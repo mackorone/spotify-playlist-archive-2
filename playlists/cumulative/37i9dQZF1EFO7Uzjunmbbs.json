@@ -4024,10 +4024,28 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 236026,
       "name": "Without You",
       "url": "https://open.spotify.com/track/0KzEhOxVbub9dglj5mMyCc"
+    },
+    {
+      "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236026,
+      "name": "Without You",
+      "url": "https://open.spotify.com/track/1wuupcEGUa2xxP5FRK3BZU"
     },
     {
       "album": {

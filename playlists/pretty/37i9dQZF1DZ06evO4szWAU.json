@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 108786,
+  "num_followers": 108822,
   "original_name": "This Is Willie Col\u00f3n",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAACt01Z9hpYlgf8DL7kzTeAx",
+  "snapshot_id": "aysPAAAAAAC82EZIP2lfhSCUDxqJGRM3",
   "tracks": [
     {
       "added_at": null,
@@ -283,26 +283,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Durando...",
-        "url": "https://open.spotify.com/album/0yNoH92hDL674j5VHPLdCQ"
-      },
-      "artists": [
-        {
-          "name": "Amilcar Boscan",
-          "url": "https://open.spotify.com/artist/4xrEN4FSoIGzynaT06oB6L"
-        },
-        {
-          "name": "Willie Col\u00f3n",
-          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
-        }
-      ],
-      "duration_ms": 254930,
-      "name": "Los Olores Del Amor",
-      "url": "https://open.spotify.com/track/7IohE5vxO2AdL0Amc5b8Qc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Cosa Nuestra",
         "url": "https://open.spotify.com/album/2ta1doHAXdTOtLLoc02fZf"
       },
@@ -319,6 +299,26 @@
       "duration_ms": 306640,
       "name": "Ausencia",
       "url": "https://open.spotify.com/track/1r6oqZhRYStrYWSeGKuCFP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Durando...",
+        "url": "https://open.spotify.com/album/0yNoH92hDL674j5VHPLdCQ"
+      },
+      "artists": [
+        {
+          "name": "Amilcar Boscan",
+          "url": "https://open.spotify.com/artist/4xrEN4FSoIGzynaT06oB6L"
+        },
+        {
+          "name": "Willie Col\u00f3n",
+          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
+        }
+      ],
+      "duration_ms": 254930,
+      "name": "Los Olores Del Amor",
+      "url": "https://open.spotify.com/track/7IohE5vxO2AdL0Amc5b8Qc"
     },
     {
       "added_at": null,
@@ -655,22 +655,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Estar Lejos",
-        "url": "https://open.spotify.com/album/6lH96T5oRD0PSBkeblpq11"
+        "name": "Canciones Del Solar De Los Aburridos",
+        "url": "https://open.spotify.com/album/1szanrwjas55YHd6OzZrCs"
       },
       "artists": [
         {
-          "name": "Fonseca",
-          "url": "https://open.spotify.com/artist/53KTldaJ8tHSkYU3nigfwP"
+          "name": "Rub\u00e9n Blades",
+          "url": "https://open.spotify.com/artist/5BwMgvRwlq61SmknvsVIQj"
         },
         {
           "name": "Willie Col\u00f3n",
           "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
         }
       ],
-      "duration_ms": 247092,
-      "name": "Estar Lejos",
-      "url": "https://open.spotify.com/track/4lmd6jUDk3bUWkID5w0CCA"
+      "duration_ms": 364160,
+      "name": "Ligia Elena",
+      "url": "https://open.spotify.com/track/38UKG3bIB4gT3EzQqE3eEm"
     },
     {
       "added_at": null,
@@ -691,26 +691,6 @@
       "duration_ms": 338013,
       "name": "Juana Pe\u00f1a",
       "url": "https://open.spotify.com/track/4GBxHI71GOyv9umXPnbs0z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Canciones Del Solar De Los Aburridos",
-        "url": "https://open.spotify.com/album/1szanrwjas55YHd6OzZrCs"
-      },
-      "artists": [
-        {
-          "name": "Rub\u00e9n Blades",
-          "url": "https://open.spotify.com/artist/5BwMgvRwlq61SmknvsVIQj"
-        },
-        {
-          "name": "Willie Col\u00f3n",
-          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
-        }
-      ],
-      "duration_ms": 364160,
-      "name": "Ligia Elena",
-      "url": "https://open.spotify.com/track/38UKG3bIB4gT3EzQqE3eEm"
     },
     {
       "added_at": null,
@@ -743,6 +723,22 @@
       "duration_ms": 354829,
       "name": "Paname\u00f1a - Remastered 2024",
       "url": "https://open.spotify.com/track/3nKFRo3pxh2KMITB9zKt0c"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Vida Mas Simple",
+        "url": "https://open.spotify.com/album/4XjOzImqR39IvSHrapxoRv"
+      },
+      "artists": [
+        {
+          "name": "Willie Col\u00f3n",
+          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
+        }
+      ],
+      "duration_ms": 247066,
+      "name": "Estar Lejos",
+      "url": "https://open.spotify.com/track/4jSg7gqa54hxILz9urk7R4"
     },
     {
       "added_at": null,
@@ -899,22 +895,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Gran Fuga (Remastered 2024)",
-        "url": "https://open.spotify.com/album/1wTxhorwJ7sqFHqzgNi2Ak"
-      },
-      "artists": [
-        {
-          "name": "Willie Col\u00f3n",
-          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
-        }
-      ],
-      "duration_ms": 336980,
-      "name": "Barrunto - Remastered 2024",
-      "url": "https://open.spotify.com/track/1HaKabYfAwChLvtMqIK7kw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Only They Could Have Made This Album (Remastered 2024)",
         "url": "https://open.spotify.com/album/7JCLehSDJvpbC1NGmypzlM"
       },
@@ -931,6 +911,22 @@
       "duration_ms": 172295,
       "name": "Plazos Traicioneros - Remastered 2024",
       "url": "https://open.spotify.com/track/7Ml5UAdvDfXljFSwHCHwTj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Gran Fuga (Remastered 2024)",
+        "url": "https://open.spotify.com/album/1wTxhorwJ7sqFHqzgNi2Ak"
+      },
+      "artists": [
+        {
+          "name": "Willie Col\u00f3n",
+          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
+        }
+      ],
+      "duration_ms": 336980,
+      "name": "Barrunto - Remastered 2024",
+      "url": "https://open.spotify.com/track/1HaKabYfAwChLvtMqIK7kw"
     },
     {
       "added_at": null,

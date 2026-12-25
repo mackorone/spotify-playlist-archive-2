@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,782 likes - 28 songs - 1 hr 49 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,784 likes - 30 songs - 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,5 +36,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 26 | [Vegas Night](https://open.spotify.com/track/7nJtQ60NjPwL9cUgCTa98H) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Joe Bux](https://open.spotify.com/artist/5WikL82bDQxBYGf9SXCPC5) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 2:17 |
 | 27 | [Snow It Falls On](https://open.spotify.com/track/0Cabsp1VdA7SWNOgWPbKW3) | [The Remote Viewer](https://open.spotify.com/artist/4T5BYqlzFmS2stSqawIeco) | [Here I Go Again On My Own](https://open.spotify.com/album/5qKWWoTkFPxQxva9ol0E3x) | 2:59 |
 | 28 | [4](https://open.spotify.com/track/5ss7Pv4U9LddFAiBhqa7dQ) | [GB](https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8) | [Ressed / Falter](https://open.spotify.com/album/2W5eUJfrd2nPwhFUM2Fq9q) | 3:00 |
+| 29 | [Peace](https://open.spotify.com/track/7aolpToyHvl4mv6FrJWtih) | [Oliver Coates](https://open.spotify.com/artist/2jToqK8MU3rtt0DYrgCIXM) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 3:38 |
+| 30 | [Riding through Drinking Harpo Dine](https://open.spotify.com/track/0xHPlFGit8TZ04EaYbgihz) | [Eliza McCarthy](https://open.spotify.com/artist/41uQGLjYtf7sn7SgRtsTBd) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 2:21 |
 
-Snapshot ID: `AAAO622LsgMRkty0WZvHtrJ+jvMiVOPq`
+Snapshot ID: `AAAO7NtseWxGWoYBXfSFHHoB9aNrthcR`

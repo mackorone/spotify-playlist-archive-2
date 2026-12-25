@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Updated every Friday with the very best classical new releases. Cover:  Louis Philippson\n\n",
+  "description": "Updated every Friday with the very best classical new releases. Cover:  Zlata Chochieva\n\n",
   "name": "New Classical",
   "tracks": [
     {
@@ -586,6 +586,52 @@
       "duration_ms": 423557,
       "name": "1. Chor - Brich dem Hungrigen dein Brot",
       "url": "https://open.spotify.com/track/0V3N0b8Tw9L38G1z9QHpCb"
+    },
+    {
+      "album": {
+        "name": "Erich Riede: Riccio - Hamletsuite, Op. 4",
+        "url": "https://open.spotify.com/album/3PvEdB3lfraqeSno2p7YI9"
+      },
+      "artists": [
+        {
+          "name": "Erich Riede",
+          "url": "https://open.spotify.com/artist/1wue6P2gYWQuZJiAPZrOFQ"
+        },
+        {
+          "name": "Capitol Symphonie Orchester",
+          "url": "https://open.spotify.com/artist/5IndMQqMsaxOQyvpcD3NAl"
+        },
+        {
+          "name": "Yuval Zorn",
+          "url": "https://open.spotify.com/artist/777TQ2QiHfHt5XfIzu1Fq8"
+        },
+        {
+          "name": "Tristan Blanchet",
+          "url": "https://open.spotify.com/artist/4uren19YTkAD1ezMqU1w6J"
+        },
+        {
+          "name": "Rinnat Moriah",
+          "url": "https://open.spotify.com/artist/1ABjw18Wc7rdyuBjNvGeyh"
+        },
+        {
+          "name": "Simon Bailey",
+          "url": "https://open.spotify.com/artist/0ZJl6olXrGIiAAWXorANNi"
+        },
+        {
+          "name": "Johannes Schwarz",
+          "url": "https://open.spotify.com/artist/1L29e1hi0z6bY6TozoyfAn"
+        },
+        {
+          "name": "Gleb Ivanov",
+          "url": "https://open.spotify.com/artist/4UxbeSOrJARCwI92GI6reW"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 323880,
+      "name": "1. Szene - K\u00f6nigin Maria, K\u00f6nig Darnley, Earl von Bothwell, Duncan, Dame der K\u00f6nigin, Kapellchor",
+      "url": "https://open.spotify.com/track/497NlvSqVLZuRC7RHI5Xc2"
     },
     {
       "album": {
@@ -86067,6 +86113,28 @@
     },
     {
       "album": {
+        "name": "Smetana: Concert Etude in C Major, JB1:73",
+        "url": "https://open.spotify.com/album/0ICOpILkkolMJL3xkXKH98"
+      },
+      "artists": [
+        {
+          "name": "Bed\u0159ich Smetana",
+          "url": "https://open.spotify.com/artist/25Eab1kIY1gh0Yo1oV04G4"
+        },
+        {
+          "name": "Ivo Kahanek",
+          "url": "https://open.spotify.com/artist/2Et1F52SF3fj7Zwu77Jdgs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 340093,
+      "name": "Concert Etude in C Major, JB1:73",
+      "url": "https://open.spotify.com/track/1qLwbVy2IgABaGjORzduw5"
+    },
+    {
+      "album": {
         "name": "Goedicke: Concert Etude, Op. 49",
         "url": "https://open.spotify.com/album/5BGs2tRBSm0MP4b20Z1vq1"
       },
@@ -95338,6 +95406,32 @@
       "duration_ms": 304013,
       "name": "Concerto No. 6 for German Flute, Op. 2: III. Amoroso",
       "url": "https://open.spotify.com/track/2waWuYjWF3qWt5GMTMon5W"
+    },
+    {
+      "album": {
+        "name": "Hertel: Oboe Concertos, Vol. 2",
+        "url": "https://open.spotify.com/album/0yQnObzE2BRykSy0GLGVKO"
+      },
+      "artists": [
+        {
+          "name": "Johannes Wilhelm Hertel",
+          "url": "https://open.spotify.com/artist/0C8hQBfL6IvnFSWLSvgglL"
+        },
+        {
+          "name": "Katarzyna Pilipiuk",
+          "url": "https://open.spotify.com/artist/0k8otUir73SFJQjV1KP103"
+        },
+        {
+          "name": "Ensemble Il Vento",
+          "url": "https://open.spotify.com/artist/25KQYsUeowQbwF2XGMMINZ"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300573,
+      "name": "Concerto No. 8 in C Major: II. Affettuoso",
+      "url": "https://open.spotify.com/track/7cFVHwjmsDhWlzqRi9OuMQ"
     },
     {
       "album": {
@@ -110143,6 +110237,36 @@
     },
     {
       "album": {
+        "name": "Christoph Graupner: Entz\u00fcckter Geist",
+        "url": "https://open.spotify.com/album/4dlTObe04k7LRP0zpqh7Q9"
+      },
+      "artists": [
+        {
+          "name": "Christoph Graupner",
+          "url": "https://open.spotify.com/artist/3EwOCXE7NAGZe9UGfundQs"
+        },
+        {
+          "name": "Sunhae Im",
+          "url": "https://open.spotify.com/artist/4LbXwXeeGL3rsFjmDGbgma"
+        },
+        {
+          "name": "teatro del mondo",
+          "url": "https://open.spotify.com/artist/2MvVparUZS7PZCrcauMkkL"
+        },
+        {
+          "name": "Andreas K\u00fcppers",
+          "url": "https://open.spotify.com/artist/3BwbrTJFOOqhuKTtmC1ewY"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242920,
+      "name": "Die Krankheit, so mich dr\u00fcckt GWV 1155/09b: 9. Aria: Entz\u00fcckter Geist",
+      "url": "https://open.spotify.com/track/2KrZrEVKgXeZd9KYkxrSEK"
+    },
+    {
+      "album": {
         "name": "Czerny: Die Kunst der Fingerfertigkeit, Op. 740: No. 14 in G Minor (Arr. Eichhorn)",
         "url": "https://open.spotify.com/album/3Rakfo6MzOJsb7mzwRS0lv"
       },
@@ -112058,6 +112182,32 @@
       "duration_ms": 155629,
       "name": "Die Zauberfl\u00f6te, K. 620, Act I: Arie. Der Vogelf\u00e4nger bin ich ja (Papageno)",
       "url": "https://open.spotify.com/track/03yYHcMIIIg4xYLmvK2Mhy"
+    },
+    {
+      "album": {
+        "name": "Mozart: Die Zauberfl\u00f6te, K. 620, Act II: Der H\u00f6lle Rache kocht in meinem Herzen (Arr. for Chamber Ensemble by Alexander Krampe)",
+        "url": "https://open.spotify.com/album/0uS7MiVUOrhwbJHGRcjSFe"
+      },
+      "artists": [
+        {
+          "name": "Wolfgang Amadeus Mozart",
+          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
+        },
+        {
+          "name": "Rudens Turku",
+          "url": "https://open.spotify.com/artist/2jHMsyqvISp7oE77DVIBPf"
+        },
+        {
+          "name": "Rudens Turku Festival Ensemble",
+          "url": "https://open.spotify.com/artist/6IqKFl6JAE7PSCisgWJ6zs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168483,
+      "name": "Die Zauberfl\u00f6te, K. 620, Act II: Der H\u00f6lle Rache kocht in meinem Herzen (Arr. for Chamber Ensemble by Alexander Krampe)",
+      "url": "https://open.spotify.com/track/4QlxYkQfIeK8QyvlVMWNxS"
     },
     {
       "album": {
@@ -119121,6 +119271,32 @@
     },
     {
       "album": {
+        "name": "Carl Loewe: II. Romanze (from: Duo for Violin and Piano in A major)",
+        "url": "https://open.spotify.com/album/586sZxG2991vpqBQ2xfqxx"
+      },
+      "artists": [
+        {
+          "name": "Carl Loewe",
+          "url": "https://open.spotify.com/artist/5UNH9SPuo9kO24Jz7yhBx7"
+        },
+        {
+          "name": "Tanja Becker-Bender",
+          "url": "https://open.spotify.com/artist/3kU7TUn1CUeKQKxNADi5YG"
+        },
+        {
+          "name": "Cord Garben",
+          "url": "https://open.spotify.com/artist/4mi2yM6mJ2FxeNelEuLqQQ"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198733,
+      "name": "Duo for Violin and Piano in A major: II. Romanze",
+      "url": "https://open.spotify.com/track/7K0ppc1BCGzPcQNbEd3TJU"
+    },
+    {
+      "album": {
         "name": "Mozart: Duos for Violin and Viola, K. 423 - 424 / Pleyel: Three Grand Duets for Violin and Viola, Op. 69, No. 1, 2 and 3",
         "url": "https://open.spotify.com/album/2v3pyFyu4wXvWYdmqaRieF"
       },
@@ -121422,6 +121598,36 @@
       "duration_ms": 187351,
       "name": "Eight Partsongs, Op. 127: No. 3, When Mary Thro' the Garden Went",
       "url": "https://open.spotify.com/track/4LRev2qMH0pDFuCiETc3iU"
+    },
+    {
+      "album": {
+        "name": "Bruch: Eight Pieces, Op. 83 \u2013 Brahms: Clarinet Trio, Op. 114",
+        "url": "https://open.spotify.com/album/1RVbUlHf9jow63S5uVC5VN"
+      },
+      "artists": [
+        {
+          "name": "Max Bruch",
+          "url": "https://open.spotify.com/artist/0521x50ZcNqqT1fKMJg5c5"
+        },
+        {
+          "name": "Evgeny Varavko",
+          "url": "https://open.spotify.com/artist/1wSo0j5GY7Fr3LApObFbDc"
+        },
+        {
+          "name": "Pavel Romanenko",
+          "url": "https://open.spotify.com/artist/6jzkqcsQXMMTy6a7DZ6zLv"
+        },
+        {
+          "name": "Andrey Stukalov",
+          "url": "https://open.spotify.com/artist/0A5uxNIjnLAIaA83xSniVs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 354336,
+      "name": "Eight Pieces for Clarinet, Viola and Piano, Op. 83: VI. Nachtgesang",
+      "url": "https://open.spotify.com/track/2wd9sPfoeXCsixSDUJ2WUr"
     },
     {
       "album": {
@@ -163668,6 +163874,32 @@
       "duration_ms": 352626,
       "name": "I Will Love Thee, O Lord (Psalm 18)",
       "url": "https://open.spotify.com/track/5AkfQWwsYghGughTHY4NTf"
+    },
+    {
+      "album": {
+        "name": "I write like the wind",
+        "url": "https://open.spotify.com/album/3DegqZWyWSPu6Ye7sozt12"
+      },
+      "artists": [
+        {
+          "name": "Phillip Faber",
+          "url": "https://open.spotify.com/artist/6rPY7BQKHTkfE64QtxVFgP"
+        },
+        {
+          "name": "Theatre Of Voices",
+          "url": "https://open.spotify.com/artist/4XFASxAPCD5LZ6omKGJI56"
+        },
+        {
+          "name": "Paul Hillier",
+          "url": "https://open.spotify.com/artist/5pECl3lGqlL7VfZXxrkAlF"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 311946,
+      "name": "I write like the wind",
+      "url": "https://open.spotify.com/track/7mdkprNHyJsrpyh6aPy69t"
     },
     {
       "album": {
@@ -357401,6 +357633,28 @@
     },
     {
       "album": {
+        "name": "String Quartet No. 1 in G Minor: II. Minuet and Trio",
+        "url": "https://open.spotify.com/album/1nKsMlGJMux79GITFREDxS"
+      },
+      "artists": [
+        {
+          "name": "Ralph Vaughan Williams",
+          "url": "https://open.spotify.com/artist/7wNkISK49lKeXuRaZcQVFe"
+        },
+        {
+          "name": "Piatti Quartet",
+          "url": "https://open.spotify.com/artist/4WdJdz5gtnka5sn1OhoF3h"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262400,
+      "name": "String Quartet No. 1 in G Minor: II. Minuet and Trio",
+      "url": "https://open.spotify.com/track/4Y6pDBTFwqEjTh0HiOgdq1"
+    },
+    {
+      "album": {
         "name": "Vaughan Williams & Holst: String Quartets",
         "url": "https://open.spotify.com/album/32GMmdNIOv4pvhkYArI4dp"
       },
@@ -368452,6 +368706,32 @@
       "duration_ms": 128653,
       "name": "Suite No. 8 in F minor in F Minor, HWV 433: IV. Courante",
       "url": "https://open.spotify.com/track/4tABQ6ivTFQ2cUmuZfnx01"
+    },
+    {
+      "album": {
+        "name": "Philidor: Suite No. 9 for Flute & Continuo in E Minor, Op. 2: IV. Rigaudon en rondeau",
+        "url": "https://open.spotify.com/album/64OOakJzbac0Z4YaZXeg9u"
+      },
+      "artists": [
+        {
+          "name": "Pierre Danican Philidor",
+          "url": "https://open.spotify.com/artist/6LEvZYV093KqikMlCFZpb3"
+        },
+        {
+          "name": "Beniamino Paganini",
+          "url": "https://open.spotify.com/artist/2mOcNdGonfacxsOdlYzjTb"
+        },
+        {
+          "name": "Musica Gloria",
+          "url": "https://open.spotify.com/artist/3CuqidpLlXPi8sC9u3PIiy"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 71000,
+      "name": "Suite No. 9 for Flute & Continuo in E Minor, Op. 2: IV. Rigaudon en rondeau",
+      "url": "https://open.spotify.com/track/7gnho6zZBeGJHXXszex6qX"
     },
     {
       "album": {
@@ -400555,6 +400835,28 @@
     },
     {
       "album": {
+        "name": "The Holly and the Ivy",
+        "url": "https://open.spotify.com/album/5rxClWkXloPwoAuI3TfNtq"
+      },
+      "artists": [
+        {
+          "name": "Anonymous",
+          "url": "https://open.spotify.com/artist/4kCZ5nyurc9eIqLJfUcW0Y"
+        },
+        {
+          "name": "Peter Breiner",
+          "url": "https://open.spotify.com/artist/50MREZ0LJcSvrtKuyTV8Su"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173386,
+      "name": "The Holly and the Ivy (Arr. for Piano by Peter Breiner)",
+      "url": "https://open.spotify.com/track/1gQd4VFb2Yxa3grgfOw3ja"
+    },
+    {
+      "album": {
         "name": "Hanns Eisler: The Hollywood Songbook: No. 24, An eine Stadt (Franz Schubert gewidmet)",
         "url": "https://open.spotify.com/album/5aV3TzyKegzbE5qbfwiHAD"
       },
@@ -412786,6 +413088,28 @@
       "duration_ms": 522544,
       "name": "Three Pieces for Blues Band and Symphony Orchestra, Op. 50: 1st Part",
       "url": "https://open.spotify.com/track/7Bq5QcBjgLxI8LexZWlpj2"
+    },
+    {
+      "album": {
+        "name": "Clarinet Perspectives",
+        "url": "https://open.spotify.com/album/3QZPysPnWLByHWQxw2a8wp"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Mike Vaccaro",
+          "url": "https://open.spotify.com/artist/1B5mvrBh1XgW26pku5H7Ls"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76775,
+      "name": "Three Pieces for Clarinet Solo: No. 1, Sempre piano e molto tranquillo",
+      "url": "https://open.spotify.com/track/4bBiXj5TfGTI8fusOrk1oJ"
     },
     {
       "album": {
@@ -429772,6 +430096,28 @@
       "duration_ms": 108905,
       "name": "Variations on a Theme of Chopin, Op. 22: Variation No. 16 Lento",
       "url": "https://open.spotify.com/track/4td07SkOWNrXZaXxjpvqab"
+    },
+    {
+      "album": {
+        "name": "Rachmaninoff: Variations on a Theme of Corelli, Op. 42: Intermezzo",
+        "url": "https://open.spotify.com/album/4uMTjarQvmf3RPWzsXemHj"
+      },
+      "artists": [
+        {
+          "name": "Sergei Rachmaninoff",
+          "url": "https://open.spotify.com/artist/0Kekt6CKSo0m5mivKcoH51"
+        },
+        {
+          "name": "Zlata Chochieva",
+          "url": "https://open.spotify.com/artist/17Lk8hvcGG9cqBLZUNHFSj"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96000,
+      "name": "Variations on a Theme of Corelli, Op. 42: Intermezzo",
+      "url": "https://open.spotify.com/track/6v84u1uXzJxoeYoDQPFjRG"
     },
     {
       "album": {

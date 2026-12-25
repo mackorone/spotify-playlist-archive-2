@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,982 songs - 7 day 5 hr 37 min
+2,983 songs - 7 day 5 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1947,6 +1947,7 @@
 | [PhonkFather](https://open.spotify.com/track/0Nirkqm0gZNueU1VmnZLUO) | [Yagharock](https://open.spotify.com/artist/3n3mQVD5YJmRUavyjIwStb) | [PhonkFather](https://open.spotify.com/album/3p64WAi3an4Vf36qPbsj7Z) | 2:31 | 2025-11-05 |  |
 | [Photograph in Drawer](https://open.spotify.com/track/2pHx5VjCUpzBBmbAbDJlYb) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Photograph in Drawer](https://open.spotify.com/album/2I4ptSP8S2Nts32zHuFueM) | 2:37 | 2026-10-05 |  |
 | [PIANO PULSE Ep 73 \| Cowboii: Life in the Township, Gipa Entertainment, and the Cowboii Grooves Concept](https://open.spotify.com/episode/1OGlTcYDTJpGpmvYQh7MMg) | [Podcast and Chill with MacG](https://open.spotify.com/show/4yen4bo4GLiP8luRt0LeWN) | [Podcast and Chill with MacG](https://open.spotify.com/album/4yen4bo4GLiP8luRt0LeWN) | 1:08:57 | 2026-12-13 |  |
+| [Piccola stella senza cielo](https://open.spotify.com/track/5dLjlpwxbg0gonK3Tjs1kC) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Piccola stella senza cielo](https://open.spotify.com/album/1tuB0uFYUKZZ8tFVzLYRVA) | 3:20 | 2026-12-24 |  |
 | [Picturesque](https://open.spotify.com/track/4idYpAc52sDGN48auh8GIz) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Picturesque](https://open.spotify.com/album/4mTZKZ8Ka3JJCCIY3ZHO04) | 4:00 | 2026-04-03 |  |
 | [Pieces of What Remains](https://open.spotify.com/track/5QQTMMGeU7V3FPyOROA8xN) | [Eduardo Mendes](https://open.spotify.com/artist/6zFDDWxcLKsKBMUwQhvZkL) | [Love Was Over 2](https://open.spotify.com/album/5LifJ9RHvyofajKP1YZrGl) | 4:34 | 2026-08-17 |  |
 | [Pijane Zombie](https://open.spotify.com/track/0clPKNLv6oNHZcD1D7fZdO) | [PIWO COMPANY](https://open.spotify.com/artist/1RRpA28CRVATyesqmDj8Pz) | [Pijane Zombie](https://open.spotify.com/album/42sdo9NngvHMJCigtLGXFS) | 2:06 | 2026-04-06 |  |

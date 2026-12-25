@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 223645,
+  "num_followers": 223669,
   "original_name": "This Is Forrest Frank",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAADOHS+j7/mKC6HpbolQP1Rk",
+  "snapshot_id": "aysPAAAAAAALYeL5WgM3yT/x2EpKNqc+",
   "tracks": [
     {
       "added_at": null,
@@ -195,22 +195,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "PRAISES (remix)",
-        "url": "https://open.spotify.com/album/0eEC6dBOEFVrqw50wKRrNW"
+        "name": "THE PRESENT",
+        "url": "https://open.spotify.com/album/1KVOQw2QpKnP1tTNDXsL51"
       },
       "artists": [
-        {
-          "name": "ELEVATION RHYTHM",
-          "url": "https://open.spotify.com/artist/0qZ8aSF0iMCQI99AAXikF8"
-        },
         {
           "name": "Forrest Frank",
           "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
         }
       ],
-      "duration_ms": 170353,
-      "name": "PRAISES (remix)",
-      "url": "https://open.spotify.com/track/1JlDJFcBJ3BSiyuokxOA1l"
+      "duration_ms": 183031,
+      "name": "THE PRESENT",
+      "url": "https://open.spotify.com/track/2nNP5SBmelGS7G59JjGHBQ"
     },
     {
       "added_at": null,
@@ -235,6 +231,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "PRAISES (remix)",
+        "url": "https://open.spotify.com/album/0eEC6dBOEFVrqw50wKRrNW"
+      },
+      "artists": [
+        {
+          "name": "ELEVATION RHYTHM",
+          "url": "https://open.spotify.com/artist/0qZ8aSF0iMCQI99AAXikF8"
+        },
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 170353,
+      "name": "PRAISES (remix)",
+      "url": "https://open.spotify.com/track/1JlDJFcBJ3BSiyuokxOA1l"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "CHILD OF GOD II",
         "url": "https://open.spotify.com/album/53E5Y0zhUmgDfX7LznfMKs"
       },
@@ -251,22 +267,6 @@
       "duration_ms": 118000,
       "name": "NOTHING ELSE",
       "url": "https://open.spotify.com/track/10ngdDwCfjLTdFqDnkE2Jg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "THE PRESENT",
-        "url": "https://open.spotify.com/album/1KVOQw2QpKnP1tTNDXsL51"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 183031,
-      "name": "THE PRESENT",
-      "url": "https://open.spotify.com/track/2nNP5SBmelGS7G59JjGHBQ"
     },
     {
       "added_at": null,
@@ -299,6 +299,22 @@
       "duration_ms": 219983,
       "name": "LIFT MY HANDS",
       "url": "https://open.spotify.com/track/3YcoI7A3ZAwskqcvF5BYuB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "THE JESUS GENERATION",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 179142,
+      "name": "PRAISE PARTY",
+      "url": "https://open.spotify.com/track/5AcLtla1qI9y7O6py8EJF8"
     },
     {
       "added_at": null,
@@ -351,8 +367,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "THE JESUS GENERATION",
-        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
+        "name": "CHILD OF GOD",
+        "url": "https://open.spotify.com/album/2xADl5pnbmSpdGiWR6CHfb"
       },
       "artists": [
         {
@@ -360,9 +376,9 @@
           "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
         }
       ],
-      "duration_ms": 179142,
-      "name": "PRAISE PARTY",
-      "url": "https://open.spotify.com/track/5AcLtla1qI9y7O6py8EJF8"
+      "duration_ms": 158016,
+      "name": "ALWAYS",
+      "url": "https://open.spotify.com/track/34FjdCbFv7A1R4vjbogjjb"
     },
     {
       "added_at": null,
@@ -379,22 +395,6 @@
       "duration_ms": 133944,
       "name": "AMEN",
       "url": "https://open.spotify.com/track/7lpxlWJ6GZbHTla59FKHgM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "CHILD OF GOD",
-        "url": "https://open.spotify.com/album/2xADl5pnbmSpdGiWR6CHfb"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 158016,
-      "name": "ALWAYS",
-      "url": "https://open.spotify.com/track/34FjdCbFv7A1R4vjbogjjb"
     },
     {
       "added_at": null,
@@ -435,6 +435,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "CHILD OF GOD",
+        "url": "https://open.spotify.com/album/2xADl5pnbmSpdGiWR6CHfb"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        },
+        {
+          "name": "Caleb Gordon",
+          "url": "https://open.spotify.com/artist/6s3XaJkcT7464G4oII9V41"
+        }
+      ],
+      "duration_ms": 207529,
+      "name": "GOD IS GOOD",
+      "url": "https://open.spotify.com/track/4SPycPiDl1PeFmwp7QPXRc"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "CRY",
         "url": "https://open.spotify.com/album/2fs3VSm0Nnl2fwA6IpZ0oW"
       },
@@ -455,22 +475,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "CHILD OF GOD",
-        "url": "https://open.spotify.com/album/2xADl5pnbmSpdGiWR6CHfb"
+        "name": "THE JESUS GENERATION",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
       },
       "artists": [
         {
           "name": "Forrest Frank",
           "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        },
-        {
-          "name": "Caleb Gordon",
-          "url": "https://open.spotify.com/artist/6s3XaJkcT7464G4oII9V41"
         }
       ],
-      "duration_ms": 207529,
-      "name": "GOD IS GOOD",
-      "url": "https://open.spotify.com/track/4SPycPiDl1PeFmwp7QPXRc"
+      "duration_ms": 154160,
+      "name": "BLESSINGS",
+      "url": "https://open.spotify.com/track/0q0ujNjF9CtAp3LAMmp4a7"
     },
     {
       "added_at": null,
@@ -495,38 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "THE JESUS GENERATION",
-        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 154160,
-      "name": "BLESSINGS",
-      "url": "https://open.spotify.com/track/0q0ujNjF9CtAp3LAMmp4a7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Thank You",
-        "url": "https://open.spotify.com/album/4JxaMl4zCyktWBBMPW2vod"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 144568,
-      "name": "Thank You",
-      "url": "https://open.spotify.com/track/28utdkpekXSsk9LSVjxnoh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Heaven On My Mind (with Forrest Frank)",
         "url": "https://open.spotify.com/album/2WoMWt180K0lhKten85CfK"
       },
@@ -547,8 +531,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "CHILD OF GOD II (BACK TO BACK)",
-        "url": "https://open.spotify.com/album/49wdSgGW3XbsRnl8x9VCLI"
+        "name": "Thank You",
+        "url": "https://open.spotify.com/album/4JxaMl4zCyktWBBMPW2vod"
       },
       "artists": [
         {
@@ -556,9 +540,9 @@
           "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
         }
       ],
-      "duration_ms": 158388,
-      "name": "GOD'S GOT MY BACK",
-      "url": "https://open.spotify.com/track/1hRNPO5VMUdIXijSs2DAgt"
+      "duration_ms": 144568,
+      "name": "Thank You",
+      "url": "https://open.spotify.com/track/28utdkpekXSsk9LSVjxnoh"
     },
     {
       "added_at": null,
@@ -575,6 +559,22 @@
       "duration_ms": 112707,
       "name": "BEST DAY EVER",
       "url": "https://open.spotify.com/track/1D6Mxahf1onmj7YvLqz69r"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "CHILD OF GOD II (BACK TO BACK)",
+        "url": "https://open.spotify.com/album/49wdSgGW3XbsRnl8x9VCLI"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 158388,
+      "name": "GOD'S GOT MY BACK",
+      "url": "https://open.spotify.com/track/1hRNPO5VMUdIXijSs2DAgt"
     },
     {
       "added_at": null,
@@ -611,6 +611,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "THE JESUS GENERATION",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 136706,
+      "name": "GOD DREAM",
+      "url": "https://open.spotify.com/track/1uLGgBtsSQPEnbG6PuXjla"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "MY LITTLE MIRACLE (feat. ZVC)",
         "url": "https://open.spotify.com/album/5Rm0dMyMcmVyb9xnJpOykN"
       },
@@ -627,22 +643,6 @@
       "duration_ms": 170549,
       "name": "MY LITTLE MIRACLE (feat. ZVC)",
       "url": "https://open.spotify.com/track/0Rz7rUqQGpaCV7AUqvj5oC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "THE JESUS GENERATION",
-        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 136706,
-      "name": "GOD DREAM",
-      "url": "https://open.spotify.com/track/1uLGgBtsSQPEnbG6PuXjla"
     },
     {
       "added_at": null,
@@ -679,6 +679,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "THE JESUS GENERATION",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 148840,
+      "name": "SMILE",
+      "url": "https://open.spotify.com/track/6J5UM6UK0VLiLBT6du1sdW"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "SOMEBODY PRAYED",
         "url": "https://open.spotify.com/album/68Jhhl9zyFSKYaleHuTbJd"
       },
@@ -695,22 +711,6 @@
       "duration_ms": 300028,
       "name": "SOMEBODY PRAYED",
       "url": "https://open.spotify.com/track/0jjnC0eVyhRRYfXLjBYFmg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "THE JESUS GENERATION",
-        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 148840,
-      "name": "SMILE",
-      "url": "https://open.spotify.com/track/6J5UM6UK0VLiLBT6du1sdW"
     },
     {
       "added_at": null,
@@ -751,6 +751,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "THE JESUS GENERATION",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
+      },
+      "artists": [
+        {
+          "name": "Forrest Frank",
+          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
+        }
+      ],
+      "duration_ms": 220522,
+      "name": "REAL LIFE",
+      "url": "https://open.spotify.com/track/3N1X4LTUJ5xFsy4oMSDWgC"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "LEMONADE (FOLK)",
         "url": "https://open.spotify.com/album/3d30N3D4MZguQ2aAJ0g7MJ"
       },
@@ -767,22 +783,6 @@
       "duration_ms": 183532,
       "name": "LEMONADE (FOLK)",
       "url": "https://open.spotify.com/track/6JM6fmIDkRckUrKmnCeT1a"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "THE JESUS GENERATION",
-        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8"
-      },
-      "artists": [
-        {
-          "name": "Forrest Frank",
-          "url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ"
-        }
-      ],
-      "duration_ms": 220522,
-      "name": "REAL LIFE",
-      "url": "https://open.spotify.com/track/3N1X4LTUJ5xFsy4oMSDWgC"
     },
     {
       "added_at": null,

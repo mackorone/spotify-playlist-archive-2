@@ -260,7 +260,7 @@
       ],
       "date_added": "2022-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 235426,
       "name": "Cannonball",
       "url": "https://open.spotify.com/track/1Ez4p27fWkO7j9F1o5aHOD"
@@ -1712,6 +1712,24 @@
       "duration_ms": 273360,
       "name": "Start a Band",
       "url": "https://open.spotify.com/track/4XE4Qu9M9QK74wI05Nb5C0"
+    },
+    {
+      "album": {
+        "name": "Incomplete",
+        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
+      },
+      "artists": [
+        {
+          "name": "X Ambassadors",
+          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229000,
+      "name": "Starving Hearts",
+      "url": "https://open.spotify.com/track/6B1gZQkKwKmcv1lpnG9goI"
     },
     {
       "album": {

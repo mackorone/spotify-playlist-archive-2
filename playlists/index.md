@@ -4590,7 +4590,7 @@
 - [OUDE MEEZINGERS](/playlists/pretty/3ismULUbSO3WkcbV1D7jn8.md)
 - [OUTSIDE](/playlists/pretty/37i9dQZF1DWT69BWwm9goV.md)
 - [Oasis \| Live '25 Tour Official Setlist](/playlists/pretty/37i9dQZF1DX1KNg2uX9Ngk.md)
-- [Obama’s Summer Playlist 26 \| Favorite Songs  of 2026 & Summer Playlist](/playlists/pretty/3xN6J0LCyVj8k1gVCguWRH.md)
+- [Obama’s Summer Playlist 26](/playlists/pretty/3xN6J0LCyVj8k1gVCguWRH.md)
 - [Oblique](/playlists/pretty/37i9dQZF1DWWv8B5EWK7bn.md)
 - [Obscure Soundtracks](/playlists/pretty/37i9dQZF1DX1VkXQDZaE2r.md)
 - [Ocean Sounds for Deep Sleep](/playlists/pretty/37i9dQZF1DWXzR2GKEiHgT.md)

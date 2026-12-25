@@ -4,7 +4,7 @@
 
 > Elegant classical guitar to accompany your favourite Italian coffee.
 
-627 songs - 1 day 2 hr 30 min
+631 songs - 1 day 2 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -463,6 +463,7 @@
 | [Santa Fiora](https://open.spotify.com/track/48j6ZrDM8WaO8plMxxc4CO) | [Amma Lerato](https://open.spotify.com/artist/0fc9IdmPLh7Gn3TwWpOBcL) | [Santa Fiora](https://open.spotify.com/album/6k4IDURpsjao81eMH4LcHF) | 2:01 | 2023-03-24 | 2023-06-03 |
 | [Saramjan](https://open.spotify.com/track/1fuyZkRvsGM42RQC8Hs306) | [Timothy Reiger](https://open.spotify.com/artist/2gJCO2wkZJeVALM0a9PpV3) | [Saramjan](https://open.spotify.com/album/4HDS8pE5Mm1MMA3Gahxt6y) | 2:17 | 2022-06-17 | 2023-09-08 |
 | [Satélite](https://open.spotify.com/track/4bACm2m5ym6bX4QaPbUwYX) | [Marta Fiscovich](https://open.spotify.com/artist/6B7cCKWOKNqdjU5bqeZAS7) | [Satélite](https://open.spotify.com/album/5Y6HlNBOqKWJEdEohqgcN2) | 2:28 | 2022-10-07 | 2023-05-20 |
+| [Say So](https://open.spotify.com/track/4ipGpWsFjGElAdZYUTy5Xm) | [Jo Rochford](https://open.spotify.com/artist/38vDOZ8sFoBrhvvJJ8l1eq) | [Say So](https://open.spotify.com/album/7FJXKkJyaEOqADblUvw88A) | 3:29 | 2026-12-25 |  |
 | [Searching](https://open.spotify.com/track/2Th9eX05sSxseR88r9fQnE) | [Donatella Monza](https://open.spotify.com/artist/3jP7DTsE4kq5Gi0KRmO045) | [Searching](https://open.spotify.com/album/3uRBe6voWCE80tm3tC65TY) | 1:37 | 2023-03-24 | 2023-06-23 |
 | [Seasons](https://open.spotify.com/track/1uKwhnXHQ32h9uGzCHQbBD) | [Camilo Branca](https://open.spotify.com/artist/2jH6TryZOIvoPpQqb1hRmc) | [Seasons](https://open.spotify.com/album/7EhDZHux2OljTwumTHb92K) | 2:33 | 2025-01-13 | 2025-06-17 |
 | [Seasons Change](https://open.spotify.com/track/4bFcRseaUHL04lIvGQy9Ss) | [Valencia Torres](https://open.spotify.com/artist/1FIDJ9PL61hAFkpZPodejt) | [Seasons Change](https://open.spotify.com/album/3MXVce2S5FrDoKTIZ7UoWD) | 2:45 | 2024-02-23 | 2024-07-18 |
@@ -486,6 +487,7 @@
 | [Silver Shore](https://open.spotify.com/track/4I56yjvCp03jYNXlF1RAI4) | [Marino Calle](https://open.spotify.com/artist/7B5DgVnyn7BhJ3gWxIWCYJ) | [Silver Shore](https://open.spotify.com/album/4SkCt13SONkfoeQdVTLwHU) | 2:45 | 2026-03-30 |  |
 | [Simpatia](https://open.spotify.com/track/4HeyYmT5CJldklMP2ZLeSJ) | [Hanni Licht](https://open.spotify.com/artist/1RWNLVpTjMKl8MCFV4SUma) | [Simpatia](https://open.spotify.com/album/3HHbMvYOgKOAcEyLrkJQ17) | 2:46 | 2023-10-27 | 2026-05-23 |
 | [Simple life](https://open.spotify.com/track/2tb68oGZwNXeh70uAsr3Wj) | [Alexa Popov](https://open.spotify.com/artist/0qVJFO1tdBqdhHfwcBoHfE) | [Simple life](https://open.spotify.com/album/7tBY8hZw8mlLceOA5NFbmp) | 2:47 | 2024-07-18 | 2026-05-23 |
+| [Sintra](https://open.spotify.com/track/6pRWhyfyMWZ9jduLtPltPM) | [Hanni Licht](https://open.spotify.com/artist/1RWNLVpTjMKl8MCFV4SUma) | [Sintra](https://open.spotify.com/album/6v59o9fVXYZ3bKY2lXkg7g) | 2:03 | 2026-12-25 |  |
 | [Skopje](https://open.spotify.com/track/0cEpSarBhZNqu46vwjPPXK) | [Laura Di Vaio](https://open.spotify.com/artist/0fsOkzhBJjiWTWcHuuC9O6) | [Skopje](https://open.spotify.com/album/3M4XSfTycOnadZIECHG14V) | 2:42 | 2025-04-02 | 2025-04-30 |
 | [Skyline](https://open.spotify.com/track/285lEr4h595zVTecy0u7Nf) | [Owen Larssen](https://open.spotify.com/artist/5KC38oAHkvoeZvx2k9Pwlo) | [Skyline](https://open.spotify.com/album/7fcgX0jd8ZbfyuPDUKWabu) | 1:44 | 2023-05-19 | 2023-09-14 |
 | [Skyward Bound](https://open.spotify.com/track/4XGBJs4nuz2J35Rd2MBIKk) | [Andreas Horschel](https://open.spotify.com/artist/7jtXTNxn8Q0LVzvSjIlldV) | [Skyward Bound](https://open.spotify.com/album/0urfNJUvVQMZ6IgsfgE2Xg) | 2:55 | 2026-03-30 |  |
@@ -523,6 +525,7 @@
 | [Sunrise With You](https://open.spotify.com/track/6x3yM2v8pDa91E03LPzcsx) | [Eden Edwards](https://open.spotify.com/artist/0bI0balwE4X0y0ZLKc5H2b) | [Sunrise With You](https://open.spotify.com/album/46nYBbaJZuUpksJMYyfXJP) | 2:00 | 2023-06-09 | 2024-05-25 |
 | [Sunset In Alcudia](https://open.spotify.com/track/24LazZmLViVcjOHPCeJikj) | [Tim Philis](https://open.spotify.com/artist/1OFXBk4WZ7ZF3I98uJ9T6j) | [Sunset In Alcudia](https://open.spotify.com/album/7CjwSRVXRjNBBEaCZHVaR5) | 2:00 | 2022-06-17 | 2023-11-24 |
 | [Sunshine In Her Hair](https://open.spotify.com/track/6Ji4I94StmYhrkNrubHCeF) | [Jim Nash](https://open.spotify.com/artist/5Q8X9eQtzN2M4kpgxOMp2m) | [Sunshine In Her Hair](https://open.spotify.com/album/6w6lRqVy3bx8ObKV5mJ11K) | 1:56 | 2022-06-17 | 2023-09-14 |
+| [Sweater Weather](https://open.spotify.com/track/4JsonAOhnisbi8JUSa7OpS) | [Jo Rochford](https://open.spotify.com/artist/38vDOZ8sFoBrhvvJJ8l1eq) | [Sweater Weather](https://open.spotify.com/album/0wX2T2ajTS6T4CYSxZlY4t) | 3:10 | 2026-12-25 |  |
 | [Sweet Freedom](https://open.spotify.com/track/5qYDw7w2kta0cIAHWLk9Qm) | [Elson Complex](https://open.spotify.com/artist/1zy5PFSUkeOY7g6bM3vooX) | [Sweet Freedom](https://open.spotify.com/album/1H1dx5HRADoZAn88UcUQhc) | 2:45 | 2022-06-17 | 2022-12-24 |
 | [Sweet Sister](https://open.spotify.com/track/76icnulB17alL2H6B8w7Gq) | [Maisy Anderson](https://open.spotify.com/artist/1LZ0rsW9h1Aaoh9kJjWUeE) | [Sweet Sister](https://open.spotify.com/album/0hLGvDz6LTn2CBQzVpu36f) | 2:28 | 2022-09-09 | 2024-04-05 |
 | [Sweet Sky](https://open.spotify.com/track/2HUz7Vn3QcsmCPrHmJojvi) | [Daniela Petrová](https://open.spotify.com/artist/0k5b5g9KNikMYLSZWikx4Y) | [Sweet Sky](https://open.spotify.com/album/7M45WfGEysgnjPlcV2Fmud) | 3:00 | 2023-02-24 | 2023-06-23 |
@@ -568,6 +571,7 @@
 | [Top of the World](https://open.spotify.com/track/64gFmyML3QwyxPG6hLO940) | [Jonka Ebony](https://open.spotify.com/artist/1JTHwGu0pNf3WuXKyaZFAE) | [Top of the World](https://open.spotify.com/album/7bOjp6cHx0RJQxxIrgVp2G) | 2:15 | 2024-11-26 | 2025-07-26 |
 | [Toque Suave](https://open.spotify.com/track/1fGMb8mMRfE81obtzM8K8p) | [Esmeralda Torres](https://open.spotify.com/artist/3bT8Meiw5qtuGhtYozTWOp) | [Toque Suave](https://open.spotify.com/album/76YZGj9oQn2KWzRdcuS4Y9) | 2:34 | 2022-08-05 | 2024-04-05 |
 | [Tot Morgen](https://open.spotify.com/track/2W0sCLz5wGHBYLBKkN3kp2) | [Jeroen Willemsen](https://open.spotify.com/artist/0zfMuidAGSx94M7j1kxmlY) | [Tot Morgen](https://open.spotify.com/album/5HhOtrIeijnW3WQxdHS13A) | 1:53 | 2023-01-06 | 2023-09-14 |
+| [Toxic](https://open.spotify.com/track/3eNAsJGrq5EZVytlXhwqox) | [Hanni Licht](https://open.spotify.com/artist/1RWNLVpTjMKl8MCFV4SUma) | [Toxic](https://open.spotify.com/album/7Hs0b6esB9NHzpKFJT9ifB) | 2:48 | 2026-12-25 |  |
 | [Tranquil Meadows](https://open.spotify.com/track/7dTpIquru8lsVAWllrWcDx) | [Remy Simon](https://open.spotify.com/artist/0ExT57wmZSDy4h6wT1AGqs) | [Tranquil Meadows](https://open.spotify.com/album/4qPQaIIy186DJ1Z0mz84nY) | 2:08 | 2024-01-12 | 2025-08-19 |
 | [Tranquility](https://open.spotify.com/track/0TACgDNHOuXWhcxAU3dKKz) | [Sounds Of Our Home](https://open.spotify.com/artist/6LkvK0WVSHZcocRLhroGOY) | [Tranquility](https://open.spotify.com/album/1HDfO5DAyhOr1HjHBApgvS) | 2:25 | 2022-06-17 | 2023-09-29 |
 | [Translucent](https://open.spotify.com/track/5JTQZAulgYZHdYvsGzIPpr) | [Denver Paige](https://open.spotify.com/artist/7u18DW0RHIYBIBZymrnVj5) | [Translucent](https://open.spotify.com/album/52GxEBUMTXix3i2AhCaFVz) | 3:16 | 2024-01-12 |  |

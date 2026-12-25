@@ -1687,6 +1687,28 @@
     },
     {
       "album": {
+        "name": "BUMPIN",
+        "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
+      },
+      "artists": [
+        {
+          "name": "SuaveRenzo",
+          "url": "https://open.spotify.com/artist/0BHHon6p3muONiLzGb1TM3"
+        },
+        {
+          "name": "Muddy2Oppy",
+          "url": "https://open.spotify.com/artist/3wma1Huu5b3eEobl36JcO7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155691,
+      "name": "BUMPIN",
+      "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
+    },
+    {
+      "album": {
         "name": "Buti Nalang",
         "url": "https://open.spotify.com/album/2zFxPP8mY2CEFE3ZHspqfM"
       },
@@ -8308,7 +8330,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 237504,
       "name": "Palaisipan",
       "url": "https://open.spotify.com/track/4Z7hKDpGq5bMmQ98fdwDOt"
@@ -10684,7 +10706,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 188271,
       "name": "So Bad (feat. Samsara 304)",
       "url": "https://open.spotify.com/track/4sBQ98I4jaBeuFh6aVJHzl"
@@ -12076,6 +12098,24 @@
       "duration_ms": 290249,
       "name": "ULAP",
       "url": "https://open.spotify.com/track/0eS0KVhvXkklVVzdhmOrHp"
+    },
+    {
+      "album": {
+        "name": "ULTI AGAD",
+        "url": "https://open.spotify.com/album/4msbv0bSAlCG6xFPLn1IXI"
+      },
+      "artists": [
+        {
+          "name": "Grizzy Bub",
+          "url": "https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137033,
+      "name": "ULTI AGAD",
+      "url": "https://open.spotify.com/track/2XIKcmOQ5Q2QEIVK73tA3b"
     },
     {
       "album": {

@@ -257,6 +257,24 @@
     },
     {
       "album": {
+        "name": "Abe\u00b4s old dory",
+        "url": "https://open.spotify.com/album/2oZGb2S3S2ZHhwQTttycMe"
+      },
+      "artists": [
+        {
+          "name": "Oaktree Melodies",
+          "url": "https://open.spotify.com/artist/0U0qUcjrya7xDHCxVkXvPV"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178441,
+      "name": "Abe\u00b4s old dory",
+      "url": "https://open.spotify.com/track/6EqtzRGmtFInJfCTm4jZ6U"
+    },
+    {
+      "album": {
         "name": "Abilene",
         "url": "https://open.spotify.com/album/0rv3TQYYHCDQPyW7Bc20Kv"
       },
@@ -268,7 +286,7 @@
       ],
       "date_added": "2025-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 152354,
       "name": "Abilene",
       "url": "https://open.spotify.com/track/2zW7bKgWk9WRrTYvRys0rR"
@@ -488,7 +506,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 161689,
       "name": "Albatroz",
       "url": "https://open.spotify.com/track/6pkOGtH05w1pZh7oF7l7rA"
@@ -1172,7 +1190,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 127439,
       "name": "Away From Home",
       "url": "https://open.spotify.com/track/0m8fZ3GiHFlrcow4Ht3Wkt"
@@ -1374,7 +1392,7 @@
       ],
       "date_added": "2023-03-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 139011,
       "name": "Beautiful symbol",
       "url": "https://open.spotify.com/track/0Sc485nvujwCllSECRF2sT"
@@ -2404,7 +2422,7 @@
       ],
       "date_added": "2024-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 192416,
       "name": "Casting Shadows",
       "url": "https://open.spotify.com/track/2BOy2Kv6cEOv7SOl9XYDWW"
@@ -2682,7 +2700,7 @@
       ],
       "date_added": "2023-03-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 123750,
       "name": "Clouded Reflection",
       "url": "https://open.spotify.com/track/0BTLhUHKgEi7Jx8uRjTAii"
@@ -2754,7 +2772,7 @@
       ],
       "date_added": "2024-02-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 132491,
       "name": "Comfort Me",
       "url": "https://open.spotify.com/track/3VR78tnaSa1owd7xP9hA2K"
@@ -4846,7 +4864,7 @@
       ],
       "date_added": "2024-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 141000,
       "name": "Fly Up",
       "url": "https://open.spotify.com/track/0qzkoEYtEm3HZYUErVqk2E"
@@ -7532,7 +7550,7 @@
       ],
       "date_added": "2025-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 158998,
       "name": "Leben",
       "url": "https://open.spotify.com/track/64Fui69wRsnb7DGj00asBt"
@@ -7658,7 +7676,7 @@
       ],
       "date_added": "2024-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 190500,
       "name": "Let's Stay Awake",
       "url": "https://open.spotify.com/track/1eUhOl2Y2ATVwbupRD4Ywz"
@@ -9880,7 +9898,7 @@
       ],
       "date_added": "2026-03-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 166750,
       "name": "Open Eyes, Open Arms",
       "url": "https://open.spotify.com/track/3hiQpbFbKepAx6zjcy4uvL"
@@ -11716,7 +11734,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 176929,
       "name": "Shadows and Sunlight",
       "url": "https://open.spotify.com/track/3b2eNZja0ok5k8QQjn3ezu"
@@ -15572,7 +15590,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 147058,
       "name": "Wind Smells the Sea",
       "url": "https://open.spotify.com/track/2REjYFKoTnUcmQ5mlycefg"

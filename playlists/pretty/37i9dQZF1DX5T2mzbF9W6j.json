@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113051,
+  "num_followers": 113047,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
-        "url": "https://open.spotify.com/album/4kaYUEmsV3KslNTZPFCXPi"
-      },
-      "artists": [
-        {
-          "name": "Pawe\u0142 Domaga\u0142a",
-          "url": "https://open.spotify.com/artist/0Gk98lHv6LlqbWPwdMiga2"
-        }
-      ],
-      "duration_ms": 212621,
-      "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
-      "url": "https://open.spotify.com/track/4sSZcoPhyj4nN7108NM7UN"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "Ca\u0142\u0105 noc",
         "url": "https://open.spotify.com/album/25zHLYu9pqBujSBajPWRgH"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 172615,
       "name": "Ca\u0142\u0105 noc",
       "url": "https://open.spotify.com/track/3rdOArgTazJOV5JFNFZSTr"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
+        "url": "https://open.spotify.com/album/4kaYUEmsV3KslNTZPFCXPi"
+      },
+      "artists": [
+        {
+          "name": "Pawe\u0142 Domaga\u0142a",
+          "url": "https://open.spotify.com/artist/0Gk98lHv6LlqbWPwdMiga2"
+        }
+      ],
+      "duration_ms": 212621,
+      "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
+      "url": "https://open.spotify.com/track/4sSZcoPhyj4nN7108NM7UN"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "Kochanie!",
-        "url": "https://open.spotify.com/album/0qu9Ob1sWLmUYcUfwA81KT"
-      },
-      "artists": [
-        {
-          "name": "Micha\u0142 Szpak",
-          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
-        }
-      ],
-      "duration_ms": 172000,
-      "name": "Kochanie!",
-      "url": "https://open.spotify.com/track/4P8CXaK6JujCRu45IaZu5x"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
         "url": "https://open.spotify.com/album/4O8TGeIiouXQHRCGAuaZ0G"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 181770,
       "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
       "url": "https://open.spotify.com/track/5LZocXXj5vhNcHzZLGp3VB"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "Kochanie!",
+        "url": "https://open.spotify.com/album/0qu9Ob1sWLmUYcUfwA81KT"
+      },
+      "artists": [
+        {
+          "name": "Micha\u0142 Szpak",
+          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
+        }
+      ],
+      "duration_ms": 172000,
+      "name": "Kochanie!",
+      "url": "https://open.spotify.com/track/4P8CXaK6JujCRu45IaZu5x"
     }
   ],
   "unique_name": "... ale najpierw kawa",

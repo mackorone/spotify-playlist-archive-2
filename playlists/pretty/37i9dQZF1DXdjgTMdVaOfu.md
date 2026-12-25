@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdjgTMdVaOfu.md) - [plain]
 
 > Music from "The Apothecary Diaries" ©日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会
 
-[Spotify](https://open.spotify.com/user/spotify) - 111,125 likes - 119 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 111,227 likes - 119 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/track/0bE2Q3CnLUKxjDHM5m32J0) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/album/3LHj1Zc1ddV8ZtKIiefJes) | 0:56 |
+| 1 | [猫猫と壬氏からのお知らせ](https://open.spotify.com/track/3klG0fqckh9r6gGq64reEA) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのお知らせ](https://open.spotify.com/album/0YMcNb1ISTYKb7qrNF8Lj0) | 1:20 |
 | 2 | [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 |
 | 3 | [クスシキ](https://open.spotify.com/track/3huSUfmhUr4entz2S0G31O) | [Mrs\. GREEN APPLE](https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9) | [クスシキ](https://open.spotify.com/album/1VoARePwuGf1zb7iYKuOqd) | 3:08 |
 | 4 | [ひとりごと](https://open.spotify.com/track/43QChW7cZQdAmWbmamy2mZ) | [Omoinotake](https://open.spotify.com/artist/63ylN6WBUUxxMsySiDmr0B) | [ひとりごと](https://open.spotify.com/album/1OGAMDzKGcyx5K5LZmHUeI) | 4:37 |
@@ -128,4 +128,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdjgTMdVaOfu.md) - [plain]
 | 118 | [雪崩](https://open.spotify.com/track/1DIenu7QJPnWzg2oJkQQ9u) | [桶狭間ありさ](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 3:21 |
 | 119 | [いのちの灯火](https://open.spotify.com/track/45xsCxpWCIgVx1kjbNQ4bu) | [三宅りむ](https://open.spotify.com/artist/3Oi8slbuWuoYwBzeK4PgDa), [内田ましろ](https://open.spotify.com/artist/7arDNJAk4aH7PIG52EWblU), [桶狭間ありさ](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:43 |
 
-Snapshot ID: `AAAAAKZkQWTYxa11XcdxEzGrM+gKAi3n`
+Snapshot ID: `AAAAAFa9xRvNeo7+YF9SIFeBcnupww7i`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 56924,
+  "num_followers": 56933,
   "original_name": "This Is Spiritbox",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAAA2JhIfKok+6fHC83VHXE1p",
+  "snapshot_id": "aysPAAAAAAA/6DAiHuXgNcwB0OOU99M5",
   "tracks": [
     {
       "added_at": null,
@@ -83,22 +83,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mourning",
-        "url": "https://open.spotify.com/album/1zdTP19mzuyL0N8GdBuU6o"
-      },
-      "artists": [
-        {
-          "name": "Spiritbox",
-          "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
-        }
-      ],
-      "duration_ms": 256024,
-      "name": "Mourning",
-      "url": "https://open.spotify.com/track/5zwngdtBYzTqYJT9gXxAdF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Blessed Be",
         "url": "https://open.spotify.com/album/0ZauJNaozUOLRC4kaaWzP5"
       },
@@ -111,6 +95,22 @@
       "duration_ms": 245830,
       "name": "Blessed Be",
       "url": "https://open.spotify.com/track/6EJwjtqOu69c0NRAk4RRcA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mourning",
+        "url": "https://open.spotify.com/album/1zdTP19mzuyL0N8GdBuU6o"
+      },
+      "artists": [
+        {
+          "name": "Spiritbox",
+          "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
+        }
+      ],
+      "duration_ms": 256024,
+      "name": "Mourning",
+      "url": "https://open.spotify.com/track/5zwngdtBYzTqYJT9gXxAdF"
     },
     {
       "added_at": null,
@@ -636,9 +636,9 @@
           "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
         }
       ],
-      "duration_ms": 338513,
-      "name": "The Mara Effect, Pt. 3",
-      "url": "https://open.spotify.com/track/0bkviQ95BYne6DqG8AWhiw"
+      "duration_ms": 280556,
+      "name": "The Mara Effect, Pt. 1",
+      "url": "https://open.spotify.com/track/0nSs7VI50BrQv7StFpHiIf"
     },
     {
       "added_at": null,
@@ -668,9 +668,9 @@
           "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
         }
       ],
-      "duration_ms": 280556,
-      "name": "The Mara Effect, Pt. 1",
-      "url": "https://open.spotify.com/track/0nSs7VI50BrQv7StFpHiIf"
+      "duration_ms": 338513,
+      "name": "The Mara Effect, Pt. 3",
+      "url": "https://open.spotify.com/track/0bkviQ95BYne6DqG8AWhiw"
     },
     {
       "added_at": null,

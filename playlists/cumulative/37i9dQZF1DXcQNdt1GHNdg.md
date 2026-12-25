@@ -4,7 +4,7 @@
 
 > Pump up your adrenaline with Cheema Y & more!
 
-367 songs - 17 hr 33 min
+368 songs - 17 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | [295](https://open.spotify.com/track/5W7DOVGQLTigu09afW7QMT) | [Sidhu Moose Wala](https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ) | [Moosetape](https://open.spotify.com/album/45ZIondgVoMB84MQQaUo9T) | 4:30 | 2023-07-18 | 2024-11-29 |
 | [2NAALI](https://open.spotify.com/track/372uAux81ur68W4hV1YFIO) | [LXMBERH](https://open.spotify.com/artist/2l5MD2vRSu1O5UfEHWs9AX), [Zealo](https://open.spotify.com/artist/6ExvbG6BYbkFG4dp57ea6k) | [2NAALI](https://open.spotify.com/album/1qmCEQP9So6urohVLBehkL) | 2:50 | 2026-07-10 | 2026-07-24 |
 | [3 THINGS](https://open.spotify.com/track/2uQZlieZO9UBpveWZJxHsC) | [Naveed Akhtar](https://open.spotify.com/artist/6WHSjjU2PxEizqDfyAsq6R) | [3 THINGS](https://open.spotify.com/album/0IsezcOoN1KzzIroVajxil) | 2:26 | 2025-01-09 | 2025-01-21 |
-| [3,13](https://open.spotify.com/track/3VaJjYo7tSJ88BY8zXPaqf) | [Pardeep Sran](https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC), [Sukh Lotey](https://open.spotify.com/artist/36HuUPCABTgaY4e8rgzSNG), [Geet](https://open.spotify.com/artist/3jWuXbAR2GuuGrY0WgDA7W) | [3,13](https://open.spotify.com/album/2v8u8nllQmZhvSzW0cjb12) | 2:57 | 2025-04-04 |  |
+| [3,13](https://open.spotify.com/track/3VaJjYo7tSJ88BY8zXPaqf) | [Pardeep Sran](https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC), [Sukh Lotey](https://open.spotify.com/artist/36HuUPCABTgaY4e8rgzSNG), [Geet](https://open.spotify.com/artist/3jWuXbAR2GuuGrY0WgDA7W) | [3,13](https://open.spotify.com/album/2v8u8nllQmZhvSzW0cjb12) | 2:57 | 2025-04-04 | 2026-12-25 |
 | [315](https://open.spotify.com/track/3RRA9krpuvRVMQVPObOkhH) | [Jasmeen Akhtar](https://open.spotify.com/artist/26Nqjj62IAXWZJptGopt9C), [Deep Harry](https://open.spotify.com/artist/3CBgusVsS3fDEdPdUFYzpK) | [315](https://open.spotify.com/album/4k9UsTgIbbnFbGzSOHhykG) | 3:15 | 2024-09-16 | 2024-11-05 |
 | [3am In Gillco](https://open.spotify.com/track/1oMW4IqpV4ulyFYk16YzSl) | [Prem Dhillon](https://open.spotify.com/artist/6IP4VnqS1pOiQcPVP4zx0H), [The Kidd](https://open.spotify.com/artist/1yLUeehqCm7X7QLRuUfZ1A) | [3am In Gillco](https://open.spotify.com/album/2xKR9o0kFAitgPrfymGw5t) | 3:19 | 2025-09-26 |  |
 | [410](https://open.spotify.com/track/0R1AZYXc34nfMaiengrkRc) | [Sidhu Moose Wala](https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ), [Sunny Malton](https://open.spotify.com/artist/2ScEhgArBEdKyU4vNHSyiY), [Offgrid](https://open.spotify.com/artist/7F8zSmymsU25wRm0x7R05Y) | [410](https://open.spotify.com/album/0kUrdWYhWYGz71c0jaGnJe) | 3:54 | 2024-07-01 | 2025-01-18 |
@@ -359,6 +359,7 @@
 | [Tutor](https://open.spotify.com/track/2KQBM1PYjg2ZpeA5xbTjrJ) | [Cheema Y](https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt), [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5) | [The Simpsons](https://open.spotify.com/album/30yeAdL28aqV7OH3gPV80K) | 3:20 | 2025-10-13 |  |
 | [Unbound](https://open.spotify.com/track/18935F4vHOp5tE19qhijCI) | [Veer Sandhu](https://open.spotify.com/artist/2X1Bu6jg2Se8OclSxn4byQ) | [Unbound](https://open.spotify.com/album/7gMXxTwci6ZbBPrF2eaftn) | 2:27 | 2025-07-16 | 2025-10-16 |
 | [UZI](https://open.spotify.com/track/4LcOcKKdlRJdWNf4Auw826) | [Harkirat Sangha](https://open.spotify.com/artist/1fhomnuqkIYFeXNoJB5DjT), [Starboy X](https://open.spotify.com/artist/0Fvud1OrUvlMHqxbEGmtnj) | [GRAVITY](https://open.spotify.com/album/1upZ0J1XNOfk4efImpsBHJ) | 2:26 | 2025-07-11 | 2025-08-01 |
+| [Vailiyaan de Sardaar \- From "Avengers: Doomsday”/Hindi Single Version](https://open.spotify.com/track/3PTHd4EyoKXZF46y6XOoOC) | [Shashwat Sachdev](https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9), [Jasmine Sandlas](https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c), [Token](https://open.spotify.com/artist/4cUfFbVZGSsJWdbfmkdxYq), [Ellisar](https://open.spotify.com/artist/2Qez6HccErqLCsJux3g4CW) | [Vailiyaan de Sardaar](https://open.spotify.com/album/7pzD7dD8dFZuLGFfXBbmpo) | 3:13 | 2026-12-24 |  |
 | [Vailly](https://open.spotify.com/track/4als7gBOm186193CZM94l1) | [Bhupinder Babbal](https://open.spotify.com/artist/5bppkTlu7F930pWlNn1b1g), [Paradox](https://open.spotify.com/artist/3fWcIRZlzhMl2YNACMvHui), [The Kidd](https://open.spotify.com/artist/1yLUeehqCm7X7QLRuUfZ1A) | [Vailly](https://open.spotify.com/album/1R2dCRsPOl8PwFia117B8f) | 2:53 | 2025-11-07 | 2026-01-24 |
 | [Vancouver](https://open.spotify.com/track/1QKIZctspbifzxSJr6i7JX) | [Cheema Y](https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt), [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5) | [Young G.O.A.T](https://open.spotify.com/album/4Qhs9M8b7MafoxTPhfG6Hq) | 2:43 | 2025-02-19 | 2025-05-07 |
 | [VIP](https://open.spotify.com/track/4j6N1xpfJRfu7N0FXXsq55) | [Manjinder Sandhu](https://open.spotify.com/artist/5wNPw9D7KCdOBmVTKCMXq3) | [VIP](https://open.spotify.com/album/6YeK5gL10aW99qixDtE4Jh) | 2:20 | 2026-09-24 | 2026-11-21 |

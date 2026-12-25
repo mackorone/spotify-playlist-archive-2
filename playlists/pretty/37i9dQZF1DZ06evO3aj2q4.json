@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 473572,
+  "num_followers": 473620,
   "original_name": "This Is Evanescence",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAACdenFiqZH2+bHx6zWwPPio",
+  "snapshot_id": "aysPAAAAAAA3M4AhSYrz+POTXJ1XyxXG",
   "tracks": [
     {
       "added_at": null,
@@ -27,8 +27,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Open Door",
-        "url": "https://open.spotify.com/album/3lFQ9ihSNR5YD0yi0yTzdC"
+        "name": "The Open Door (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/7e6bE6fK6VLwgFpGlEhJmH"
       },
       "artists": [
         {
@@ -36,57 +36,9 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 214706,
-      "name": "Call Me When You're Sober",
-      "url": "https://open.spotify.com/track/663Karu2rvKLdnY0eo1n3M"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-        "url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 249960,
-      "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-      "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Evanescence",
-        "url": "https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 269160,
-      "name": "My Heart Is Broken",
-      "url": "https://open.spotify.com/track/1Ej0xptDBpBxUM1dIPcHlm"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Fallen",
-        "url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 214946,
-      "name": "Going Under",
-      "url": "https://open.spotify.com/track/3UygY7qW2cvG9Llkay6i1i"
+      "duration_ms": 214954,
+      "name": "Call Me When You're Sober - Remastered 2026",
+      "url": "https://open.spotify.com/track/2gLcBLXfRstBECdC4773wF"
     },
     {
       "added_at": null,
@@ -107,8 +59,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/7EwLbCSl1p2ptb1EthQTgr"
+        "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+        "url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY"
       },
       "artists": [
         {
@@ -116,25 +68,9 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 235504,
-      "name": "Who Will You Follow",
-      "url": "https://open.spotify.com/track/4h0MjzC0H39u60LNqMuR4k"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Evanescence",
-        "url": "https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 221360,
-      "name": "What You Want",
-      "url": "https://open.spotify.com/track/0uOo8xRtQ6okTZMR89ppVk"
+      "duration_ms": 249960,
+      "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+      "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI"
     },
     {
       "added_at": null,
@@ -148,9 +84,25 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 262533,
-      "name": "My Immortal",
-      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M"
+      "duration_ms": 214946,
+      "name": "Going Under",
+      "url": "https://open.spotify.com/track/3UygY7qW2cvG9Llkay6i1i"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evanescence",
+        "url": "https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 269160,
+      "name": "My Heart Is Broken",
+      "url": "https://open.spotify.com/track/1Ej0xptDBpBxUM1dIPcHlm"
     },
     {
       "added_at": null,
@@ -172,7 +124,7 @@
       "added_at": null,
       "album": {
         "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
+        "url": "https://open.spotify.com/album/7EwLbCSl1p2ptb1EthQTgr"
       },
       "artists": [
         {
@@ -180,25 +132,9 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 258132,
-      "name": "Sanctuary",
-      "url": "https://open.spotify.com/track/4JUoQxflbZ4DH21s2Pp6Tq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Anywhere But Home (Live)",
-        "url": "https://open.spotify.com/album/5SpQ4sf9sXFWHgUKYCZSDF"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 256053,
-      "name": "Missing",
-      "url": "https://open.spotify.com/track/1kvuT0SqjPAUUqQJW4bxjo"
+      "duration_ms": 235504,
+      "name": "Who Will You Follow",
+      "url": "https://open.spotify.com/track/4h0MjzC0H39u60LNqMuR4k"
     },
     {
       "added_at": null,
@@ -212,9 +148,25 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 195880,
-      "name": "Everybody's Fool",
-      "url": "https://open.spotify.com/track/0tWEB6BxbI48XN79QE1JbT"
+      "duration_ms": 262533,
+      "name": "My Immortal",
+      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evanescence",
+        "url": "https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 221360,
+      "name": "What You Want",
+      "url": "https://open.spotify.com/track/0uOo8xRtQ6okTZMR89ppVk"
     },
     {
       "added_at": null,
@@ -244,9 +196,41 @@
           "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
         }
       ],
-      "duration_ms": 234224,
-      "name": "Self Destruct",
-      "url": "https://open.spotify.com/track/7hbsjFjynjjbPnDR7DuDxR"
+      "duration_ms": 258132,
+      "name": "Sanctuary",
+      "url": "https://open.spotify.com/track/4JUoQxflbZ4DH21s2Pp6Tq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fallen",
+        "url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 195880,
+      "name": "Everybody's Fool",
+      "url": "https://open.spotify.com/track/0tWEB6BxbI48XN79QE1JbT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Anywhere But Home (Live)",
+        "url": "https://open.spotify.com/album/5SpQ4sf9sXFWHgUKYCZSDF"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 256053,
+      "name": "Missing",
+      "url": "https://open.spotify.com/track/1kvuT0SqjPAUUqQJW4bxjo"
     },
     {
       "added_at": null,
@@ -263,6 +247,22 @@
       "duration_ms": 222346,
       "name": "The Change",
       "url": "https://open.spotify.com/track/03cH7hozNkNX8qWi8xbkUA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 234224,
+      "name": "Self Destruct",
+      "url": "https://open.spotify.com/track/7hbsjFjynjjbPnDR7DuDxR"
     },
     {
       "added_at": null,
@@ -299,22 +299,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/7EwLbCSl1p2ptb1EthQTgr"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 199696,
-      "name": "Tell Me When You've Had Enough",
-      "url": "https://open.spotify.com/track/6AGBZEHiJTtM0GE7iEFYRB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Evanescence",
         "url": "https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 213573,
       "name": "Made Of Stone",
       "url": "https://open.spotify.com/track/28FTCznKZRfYwJVA9OmPif"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/7EwLbCSl1p2ptb1EthQTgr"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 199696,
+      "name": "Tell Me When You've Had Enough",
+      "url": "https://open.spotify.com/track/6AGBZEHiJTtM0GE7iEFYRB"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 206650,
-      "name": "Rapture",
-      "url": "https://open.spotify.com/track/7rA5tlA3YoHwv1tOxDbxwF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Lost Whispers",
         "url": "https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 239037,
       "name": "Farther Away",
       "url": "https://open.spotify.com/track/63Yk0ZcjJSv37O8Vy7PFZi"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 206650,
+      "name": "Rapture",
+      "url": "https://open.spotify.com/track/7rA5tlA3YoHwv1tOxDbxwF"
     },
     {
       "added_at": null,
@@ -427,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 251385,
-      "name": "Beautiful Lie",
-      "url": "https://open.spotify.com/track/0WMCmlpPH050YsEFGDssPs"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Open Door (Deluxe Edition)",
         "url": "https://open.spotify.com/album/7e6bE6fK6VLwgFpGlEhJmH"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 177817,
       "name": "If You Don\u2019t Mind - Remastered 2026",
       "url": "https://open.spotify.com/track/26VnPlCLyNINWQrUrXRWzB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/5yUYipjU1lsVEFkH5SURdv"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 251385,
+      "name": "Beautiful Lie",
+      "url": "https://open.spotify.com/track/0WMCmlpPH050YsEFGDssPs"
     },
     {
       "added_at": null,
@@ -487,6 +487,22 @@
       "duration_ms": 226400,
       "name": "A New Way To Bleed",
       "url": "https://open.spotify.com/track/3UkDyGtriDY7NzOJbF0rIH"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Open Door",
+        "url": "https://open.spotify.com/album/3lFQ9ihSNR5YD0yi0yTzdC"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 262173,
+      "name": "Cloud Nine",
+      "url": "https://open.spotify.com/track/6Sh05fnlrLbMfSuI8Qur6a"
     },
     {
       "added_at": null,
@@ -527,22 +543,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Whispers",
-        "url": "https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 261537,
-      "name": "Even In Death - 2016 Version",
-      "url": "https://open.spotify.com/track/4VO8CRItRuli3cnQLBDpvv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Evanescence (Deluxe Version)",
         "url": "https://open.spotify.com/album/0CHgu3JbE3Y0XQSejmQqLU"
       },
@@ -555,6 +555,22 @@
       "duration_ms": 223280,
       "name": "Say You Will",
       "url": "https://open.spotify.com/track/4cfoU2UXXsbES5qwvdLHCO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Whispers",
+        "url": "https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 261537,
+      "name": "Even In Death - 2016 Version",
+      "url": "https://open.spotify.com/track/4VO8CRItRuli3cnQLBDpvv"
     },
     {
       "added_at": null,
@@ -591,22 +607,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Whispers",
-        "url": "https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG"
-      },
-      "artists": [
-        {
-          "name": "Evanescence",
-          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
-        }
-      ],
-      "duration_ms": 228809,
-      "name": "Breathe No More - B-Side Version",
-      "url": "https://open.spotify.com/track/2lH8hMXxuIcjpbIok9KbUj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Anywhere But Home (Live)",
         "url": "https://open.spotify.com/album/5SpQ4sf9sXFWHgUKYCZSDF"
       },
@@ -619,6 +619,22 @@
       "duration_ms": 277106,
       "name": "Thoughtless - Live From Le Z\u00e9nith,France/2004",
       "url": "https://open.spotify.com/track/3FJQNtWFNNUlF2pi3razfk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Whispers",
+        "url": "https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG"
+      },
+      "artists": [
+        {
+          "name": "Evanescence",
+          "url": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+        }
+      ],
+      "duration_ms": 228809,
+      "name": "Breathe No More - B-Side Version",
+      "url": "https://open.spotify.com/track/2lH8hMXxuIcjpbIok9KbUj"
     },
     {
       "added_at": null,

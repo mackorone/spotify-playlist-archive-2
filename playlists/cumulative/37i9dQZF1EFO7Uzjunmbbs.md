@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/21JhxcGHq3awKEjLrsnRD8">Emily Weisband</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-224 songs - 12 hr 33 min
+225 songs - 12 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -226,7 +226,8 @@
 | [When Nothing Hurts](https://open.spotify.com/track/2fA9HIEg0WAzdGVKMINAXp) | [Riley Clemmons](https://open.spotify.com/artist/7yZC6AEhvCD5NFR8yDUxCG) | [Godsend](https://open.spotify.com/album/1fVyZLsUGyDJcqgRfq8wZ2) | 3:25 | 2026-05-19 |  |
 | [When We Had Nothing](https://open.spotify.com/track/73vtN663UNxCwhBc1xwD7Q) | [Amy Wadge](https://open.spotify.com/artist/0Zh5nyS0km753bfcX4QGHp) | [Walking Disaster](https://open.spotify.com/album/5ar5qfwErZYd6JPEtS5pFX) | 3:19 | 2026-05-19 |  |
 | [Wish I Didn't](https://open.spotify.com/track/2qX8A5UFLm1cKUuB229jl3) | [Megan Moroney](https://open.spotify.com/artist/5Ppie0uPnbnvGBYRwYmlt0) | [Cloud 9](https://open.spotify.com/album/4ntHwySryzYS8Td67WlVVq) | 3:29 | 2026-05-19 |  |
-| [Without You](https://open.spotify.com/track/0KzEhOxVbub9dglj5mMyCc) | [Keith Urban](https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf) | [Get Closer \(Deluxe Version\)](https://open.spotify.com/album/62MetN2sHDnc8vVth9iInk) | 3:56 | 2026-05-19 |  |
+| [Without You](https://open.spotify.com/track/0KzEhOxVbub9dglj5mMyCc) | [Keith Urban](https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf) | [Get Closer \(Deluxe Version\)](https://open.spotify.com/album/62MetN2sHDnc8vVth9iInk) | 3:56 | 2026-05-19 | 2026-12-25 |
+| [Without You](https://open.spotify.com/track/1wuupcEGUa2xxP5FRK3BZU) | [Keith Urban](https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf) | [Get Closer](https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof) | 3:56 | 2026-12-24 |  |
 | [Wonder](https://open.spotify.com/track/0787vxvgRFKjMj5blL4qS3) | [Eric Nam](https://open.spotify.com/artist/2FLqlgckDKdmpBrvLAT5BM) | [Before We Begin](https://open.spotify.com/album/2spNE5MhZn92sIJvBszJ4B) | 2:42 | 2026-05-19 |  |
 | [Worst Guy Ever](https://open.spotify.com/track/1UfFuY6BDZVDsanqQGFgmX) | [Callista Clark](https://open.spotify.com/artist/5aizOVB0aFinBgezLPkhnm) | [Real To Me: The Way I Feel](https://open.spotify.com/album/1O0hQggcu3MyPbmvTPm3X7) | 3:08 | 2026-05-19 |  |
 | [You Don't](https://open.spotify.com/track/1BWVyk9ZbG4SzGyZAA9sWG) | [Jeremy Camp](https://open.spotify.com/artist/5wpEBloInversG3zp3CVAk), [Social Club Misfits](https://open.spotify.com/artist/0wnsM0ziqToBwQeEbH0akL) | [The Story's Not Over](https://open.spotify.com/album/3gSR4A397QFdzyvO2qihm3) | 3:33 | 2026-05-19 |  |

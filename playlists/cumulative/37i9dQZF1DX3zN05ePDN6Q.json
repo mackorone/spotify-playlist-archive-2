@@ -557,6 +557,24 @@
     },
     {
       "album": {
+        "name": "51",
+        "url": "https://open.spotify.com/album/13SZbjk7Mh5ZxmNmV4Wwtn"
+      },
+      "artists": [
+        {
+          "name": "Parteum",
+          "url": "https://open.spotify.com/artist/047rJvBYv0egT5SolmU7m4"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170322,
+      "name": "51",
+      "url": "https://open.spotify.com/track/4CYB03Mi7z3OHSBqiMXCHv"
+    },
+    {
+      "album": {
         "name": "Rap dos Novos Bandidos",
         "url": "https://open.spotify.com/album/2rYLZlhbWbcjNJg3PiwV9O"
       },
@@ -2038,6 +2056,28 @@
       "duration_ms": 139076,
       "name": "Atemporal",
       "url": "https://open.spotify.com/track/2QKebspjMVemZnHaPQZDOF"
+    },
+    {
+      "album": {
+        "name": "_US",
+        "url": "https://open.spotify.com/album/62dGgoz7zVhwhkEh8kPfJn"
+      },
+      "artists": [
+        {
+          "name": "Kamau",
+          "url": "https://open.spotify.com/artist/2oB7m9exCPwJ8jwDgKWjho"
+        },
+        {
+          "name": "Late 4 Dinner",
+          "url": "https://open.spotify.com/artist/45ypHnPhZGp9pm8iQBd02v"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173834,
+      "name": "Atividade",
+      "url": "https://open.spotify.com/track/0Alu5X1KuSKyY7iqudnyOQ"
     },
     {
       "album": {
@@ -9810,7 +9850,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 206000,
       "name": "L\u00c1 DA 019",
       "url": "https://open.spotify.com/track/0d40dU8PlnOmaCNgcMUCaA"
@@ -11352,7 +11392,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 128377,
       "name": "NEGO",
       "url": "https://open.spotify.com/track/44iDxQR7oMlY0whwmHt31W"

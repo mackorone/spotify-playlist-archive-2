@@ -4,7 +4,7 @@
 
 > Cover: Shaw
 
-599 songs - 1 day 6 hr 47 min
+600 songs - 1 day 6 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -210,7 +210,7 @@
 | [GALÈRE](https://open.spotify.com/track/5CCjNFx5hkx3GfRdux4DDQ) | [Nouvo](https://open.spotify.com/artist/5K0gCO6NzUMHZWBFLMq2Ta), [LFERDA](https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v) | [GALÈRE](https://open.spotify.com/album/3wmwLmLOPGjhyRmPPDJ5Hd) | 3:17 | 2025-02-10 | 2025-11-25 |
 | [GEL](https://open.spotify.com/track/58dy49Z54lreezffBIugSd) | [Nessyou](https://open.spotify.com/artist/36K2nrm363VIEONhc2D5Mo) | [GEL](https://open.spotify.com/album/4clLEBezykev9vyaAlqrbB) | 2:51 | 2022-11-15 | 2022-11-24 |
 | [Gelato](https://open.spotify.com/track/2mb3iYJxuKBkRNSit6taT5) | [Tagne](https://open.spotify.com/artist/3977Z9BZCFbJQYwdIdVwgc) | [Gelato](https://open.spotify.com/album/4GLsm6Gs0DcqMYDrleYbOo) | 2:58 | 2024-12-19 | 2025-06-28 |
-| [Gen Z Girl](https://open.spotify.com/track/5RHMJ0D3NdDZJbyyzk2VyK) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD) | [Gen Z Girl](https://open.spotify.com/album/3p0Yk1rIxm1GakEmcqAOgA) | 3:22 | 2026-11-13 |  |
+| [Gen Z Girl](https://open.spotify.com/track/5RHMJ0D3NdDZJbyyzk2VyK) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD) | [Gen Z Girl](https://open.spotify.com/album/3p0Yk1rIxm1GakEmcqAOgA) | 3:22 | 2026-11-13 | 2026-12-25 |
 | [GENIUS](https://open.spotify.com/track/5HmAymmymqouGgacg9ZDHK) | [VALEN](https://open.spotify.com/artist/32W9lYj8vdjc0TsHaQs1vz), [GELLO 4031](https://open.spotify.com/artist/04ffSHpIyY6Wv4nhiEhSwW) | [GENIUS](https://open.spotify.com/album/5ePSnrvivC8ydE5eguINUY) | 2:19 | 2026-10-30 | 2026-11-06 |
 | [Genkidama](https://open.spotify.com/track/0rf6OSXX9BXO3NhOh3usht) | [Inkonnu](https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4) | [Genkidama](https://open.spotify.com/album/3Yv0GD4GkCgvsiuhQOgFde) | 2:31 | 2025-11-28 | 2026-03-28 |
 | [Ghalta](https://open.spotify.com/track/6vBzvcFgcTLY8ON2pg1qFK) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ) | [PAVAROTTI X GHALTA](https://open.spotify.com/album/7HOZlpw9TvgwwTcLQhN8F4) | 2:42 | 2026-04-19 | 2026-12-11 |
@@ -473,6 +473,7 @@
 | [San Siro](https://open.spotify.com/track/0WuTPXry9d1aV446dafoO1) | [LFERDA](https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v) | [San Siro](https://open.spotify.com/album/5QOytCFrVEvxxeR3zGsjfP) | 3:24 | 2024-04-26 | 2024-10-03 |
 | [San Siro](https://open.spotify.com/track/20CeXYgWoJdheBiI89QgcK) | [LFERDA](https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v) | [2x1](https://open.spotify.com/album/5jVfTzpviF4GNj47qcrGbp) | 3:24 | 2024-10-02 | 2025-05-29 |
 | [SANTOS](https://open.spotify.com/track/5dQdIb0SogTvOjZtLpftLn) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD) | [SANTOS](https://open.spotify.com/album/7iWAdQWeCG429Zq5UusAER) | 2:48 | 2025-07-24 | 2025-08-24 |
+| [SBABI](https://open.spotify.com/track/5ozCvCKfhrk3sdrqG8gSUx) | [FVHD!](https://open.spotify.com/artist/1DngjnQ6zoZOUdhlkAySoG), [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD), [Najm](https://open.spotify.com/artist/06zZhrjGip0peNfom4XCYI) | [SWAG.MA](https://open.spotify.com/album/7lWczs0rx5kQPjIyoecdrh) | 2:17 | 2026-12-25 |  |
 | [Schillaci](https://open.spotify.com/track/4zlAIU4yZDer0WQnPZ77cw) | [Lquinze](https://open.spotify.com/artist/1kt2pBsYE0qljlM6CqnQtd) | [Beatophile Vol.3](https://open.spotify.com/album/2oVDC7GmniT13KleeofSCi) | 2:58 | 2025-05-30 | 2025-06-09 |
 | [Sentiment](https://open.spotify.com/track/4Z1yWm77qsMwDmbbPqycFP) | [Marouane](https://open.spotify.com/artist/0NOPgjB8SLX44CDPTaW0Be) | [Sentiment](https://open.spotify.com/album/4qS1zPIIKk9rzThe4qtcFd) | 3:12 | 2023-02-26 | 2023-06-02 |
 | [Sherine Freestyle](https://open.spotify.com/track/4WqVVQdQJRFScttAyDsxiq) | [Abduh](https://open.spotify.com/artist/3Urq8zrlV3dLnLnL40xqWk) | [Bridge Life](https://open.spotify.com/album/5kzfldQGBcvYgzuWLZNH2N) | 2:44 | 2025-01-14 | 2025-04-13 |

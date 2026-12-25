@@ -4,7 +4,7 @@
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Helena Deland
 
-4,596 songs - 11 day 13 hr 1 min
+4,601 songs - 11 day 13 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -273,6 +273,7 @@
 | [As I Was](https://open.spotify.com/track/02Je1UjJerrrKoaUi2KeRW) | [John Vincent III](https://open.spotify.com/artist/1sgVcCMCarG7yWGmkP9wMb) | [As I Was](https://open.spotify.com/album/07EaJNBPpgbmeC2N0nzi97) | 3:07 | 2026-05-22 | 2026-08-08 |
 | [As Long As I Live](https://open.spotify.com/track/6pe0gJ7GtQtr7OoHO5f824) | [Mat Kearney](https://open.spotify.com/artist/2NQEwAVHBNcI0tGMLlWwF1) | [Hanging by a Heartstring](https://open.spotify.com/album/5zbH8I0loWlWSEoPGDrmt4) | 3:35 | 2026-10-09 |  |
 | [As Sure As I’m Speaking](https://open.spotify.com/track/33BAnSQF1eYV3uP2sB47sm) | [Odie Leigh](https://open.spotify.com/artist/7AgbNZPRrvTpWjVbbPoUmU) | [The Only Thing Worse Than A Woman Who Lies Is A Girl Who’ll Tell Truths](https://open.spotify.com/album/26sB0HxlHsy0oM4LJ6jjNv) | 2:42 | 2023-07-14 | 2023-09-16 |
+| [As Tall As I Can \- Outro](https://open.spotify.com/track/7FAd5PRD0KF32Vm61D08m0) | [Ed Prosek](https://open.spotify.com/artist/6DchmKCVOKK707FCrLFFDW) | [As Tall As I Can \(Outro\)](https://open.spotify.com/album/6QSSr2wlFy7yeuLeEUysuD) | 2:42 | 2026-12-25 |  |
 | [Asha's Waltz](https://open.spotify.com/track/6wzp4booSJKX2CO2d8Ctho) | [Pebbledash](https://open.spotify.com/artist/5nXn4Aa9Cifzc2mdJqqrIL) | [Asha's Waltz](https://open.spotify.com/album/75UrgQ54va1o2GWrlGUTk9) | 6:25 | 2025-05-23 | 2025-07-12 |
 | [Ashe](https://open.spotify.com/track/1NYGXD18EU7QlNuD0sdx9l) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [Ashe](https://open.spotify.com/album/3OokDJn75iFhsvGmfOALoY) | 4:21 | 2024-09-06 | 2024-09-12 |
 | [Ashe](https://open.spotify.com/track/4XlNNW3ySftYPo7s7zRL0n) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [Willson](https://open.spotify.com/album/7yi77MD43JR5KZAgrOFdrz) | 4:21 | 2024-09-11 | 2024-10-26 |
@@ -1191,6 +1192,7 @@
 | [Fair To You](https://open.spotify.com/track/21ZKNvnpr0ahYMFsTffZCm) | [Vincent Lima](https://open.spotify.com/artist/7AB7bdCR5saJ0b9C4RuceX) | [Fair To You](https://open.spotify.com/album/6nXMgFLI7FcMiDR9OHnLaQ) | 3:38 | 2025-07-18 | 2025-09-14 |
 | [Fair Weather](https://open.spotify.com/track/00lpnOSUgvuShJ9myaAr1y) | [Jackson+Sellers](https://open.spotify.com/artist/5ckJTICncOrAgKg5z5OTmk) | [Breaking Point](https://open.spotify.com/album/36KsjnvXcJLoMD1VW6JhQZ) | 3:54 | 2021-11-12 | 2022-01-29 |
 | [Fair\-Weather Friend](https://open.spotify.com/track/3Xh7epn7jUCgfqIx9UHsPU) | [Mark Wilkinson](https://open.spotify.com/artist/2xotqeudHAi6eXva57U5nK) | [Fair\-Weather Friend](https://open.spotify.com/album/3D1XHet2y0tpx303Tgs1zC) | 4:06 | 2023-08-18 | 2023-10-15 |
+| [Fairfield](https://open.spotify.com/track/3WCyNbxkxKaVEO7CMM3Ce0) | [Renee Christine](https://open.spotify.com/artist/1VGSv0y30R6THoFPMiccx2) | [Fairfield](https://open.spotify.com/album/440iaMTVQmjEs6MjVw3vln) | 3:24 | 2026-12-25 |  |
 | [Fairweather](https://open.spotify.com/track/4CmA0F2I25DcHz47mXArag) | [Ken Yates](https://open.spotify.com/artist/3DjvcvDRZn3IbA68kD5Gvi) | [Fairweather](https://open.spotify.com/album/35Sw5Z7oVOdfn4Id3dqjtk) | 4:34 | 2023-01-27 | 2023-05-06 |
 | [Fairy Falls](https://open.spotify.com/track/402dP9S7AHi88JV7JWjuNF) | [Roo Panes](https://open.spotify.com/artist/0XHM5ZNJDU8e4CfbWMeSzC) | [The Summer Isles](https://open.spotify.com/album/05HEBowDsH1MMkERUsn6Tl) | 3:59 | 2023-03-24 | 2023-06-03 |
 | [faith](https://open.spotify.com/track/3Cs5k4LdYoOsewNjpupdze) | [Tarune](https://open.spotify.com/artist/2tIerRKCwa3Zz1oVBDOUlq) | [let him cry](https://open.spotify.com/album/7hqk8pRFpSOR3dAIdODu39) | 5:13 | 2025-01-24 | 2025-03-22 |
@@ -1239,6 +1241,7 @@
 | [Ferris Wheel](https://open.spotify.com/track/63HPIbP11nHHlcC2gKxLcA) | [Ásgeir](https://open.spotify.com/artist/7xUZ4069zcyBM4Bn10NQ1c) | [Ferris Wheel](https://open.spotify.com/album/3PBgZgV4CjAeBSTMvC5rkp) | 3:25 | 2025-09-19 | 2025-11-08 |
 | [ferry beer](https://open.spotify.com/track/4m3uIRqjmezoe62YcauKrQ) | [Kevin Atwater](https://open.spotify.com/artist/6ZBM319vNIirp7FOvvLVD6) | [ferry beer](https://open.spotify.com/album/2QrUSHGlG4SVva0C8PHT67) | 2:49 | 2024-09-27 | 2024-11-16 |
 | [Fever](https://open.spotify.com/track/3fBvBMzxJp9LNxkq8dhRY7) | [Kaleah Lee](https://open.spotify.com/artist/6JgC582KHI4BpHIhbFHVAQ) | [Fever](https://open.spotify.com/album/6tzccxVEVRfVEHQ3mvOAH3) | 2:52 | 2025-03-14 | 2025-04-26 |
+| [Fever](https://open.spotify.com/track/1UvZ94D3YknqZFh6DkQCNo) | [Young Jesus](https://open.spotify.com/artist/7pq7EnlN1IHSyffRTklSqP) | [Fever](https://open.spotify.com/album/1XY2fACaTeN5tpQvtX0kqd) | 3:19 | 2026-12-25 |  |
 | [Fever \- Edit](https://open.spotify.com/track/0raqMVW55oQnMJyVcHcrzh) | [Aldous Harding](https://open.spotify.com/artist/3lmR0qMiGuoIF9UC54egcG) | [Fever](https://open.spotify.com/album/2gZMfuQFFyt9OIzCRzzHEr) | 3:36 | 2022-03-11 | 2022-03-26 |
 | [FICTION](https://open.spotify.com/track/7IY4M3WEpr2LLZUETkcVIR) | [Adam Klobi](https://open.spotify.com/artist/1qxyhXlGfhiCzhNitLgSbI) | [FICTION](https://open.spotify.com/album/1beFAyrk1kXl23nA0oUJDU) | 4:07 | 2026-01-23 | 2026-03-21 |
 | [Field Song.](https://open.spotify.com/track/3mWoFs0KLmalbdYhgYRJ3R) | [Mon Rovîa](https://open.spotify.com/artist/6pvai2QB2c0defVI0UTFos) | [Field Song.](https://open.spotify.com/album/06Ql3BibRMTMGaurflbLdf) | 2:19 | 2025-10-17 | 2026-01-15 |
@@ -1348,6 +1351,7 @@
 | [Friends Or Lovers](https://open.spotify.com/track/3KLgxGNNKSFRofPkSxLBpY) | [Rusty Williams](https://open.spotify.com/artist/0FBKOaB9FKXochr33ln8VY), [Hayley Williams](https://open.spotify.com/artist/6Rx1JKzBrSzoKQtmbVmBnM) | [Grand Man \(Deluxe Edition\)](https://open.spotify.com/album/07hWXWc0u8j793H2ksjLTx) | 3:51 | 2026-01-16 | 2026-03-07 |
 | [Friendship \(with Mavis Staples\) \[From “Norah Jones is Playing Along” Podcast\]](https://open.spotify.com/track/5qCvajGQcgKD5mSAKXuTKJ) | [Norah Jones](https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N), [Mavis Staples](https://open.spotify.com/artist/0cTSCsVx04SSht9V6cpKN0) | [Friendship \(with Mavis Staples\) \[From “Norah Jones is Playing Along” Podcast\]](https://open.spotify.com/album/1oQ25Ld3o4Rk7SL1xbEgT5) | 4:25 | 2022-10-28 | 2023-03-18 |
 | [From A Different Age](https://open.spotify.com/track/7gH6veWZGy3M05dHNkCYxY) | [Bo Staloch](https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh) | [From A Different Age](https://open.spotify.com/album/5a4PZCMUGGZqRZRFnPRBK0) | 3:13 | 2026-07-03 | 2026-09-12 |
+| [From Far \(from the Netflix Film "Rebel Moon"\) \- Symphonic Version](https://open.spotify.com/track/5LcFSlX2Q7BqGu7fGNiOhd) | [Rose Betts](https://open.spotify.com/artist/3DYAP9CXyfNiM2nlu09w4i) | [Far From Far](https://open.spotify.com/album/1h5zK702FvRfyWLaLlXDz1) | 3:31 | 2026-12-25 |  |
 | [From the Jordan](https://open.spotify.com/track/1NhYiszZHN2w3F1bqN6O24) | [Thomas Csorba](https://open.spotify.com/artist/21BSy0UVoDXEiRdA9v9uUH) | [From the Jordan](https://open.spotify.com/album/69omwylpx98lNBUsDowV5s) | 3:51 | 2021-11-12 | 2022-01-08 |
 | [From The Morning](https://open.spotify.com/track/0ci3p5jGoKblSMwK5ZHrBB) | [quickly, quickly](https://open.spotify.com/artist/5XTn5Az9AcSKu0oaauC5ES) | [From The Morning](https://open.spotify.com/album/72xSZFdH5jQKwqMMFWM6hZ) | 2:39 | 2024-09-27 | 2024-11-23 |
 | [Front Door](https://open.spotify.com/track/5kLDMDRdN3EwsyXeP7pyNd) | [Fin Argus](https://open.spotify.com/artist/1oDUPFTxn5JyS8MxUe9ko4) | [Front Door](https://open.spotify.com/album/66ZfgPqDvgxUji2DQ7H5D9) | 5:35 | 2025-12-08 | 2026-02-21 |
@@ -1736,6 +1740,7 @@
 | [Hotel Bible](https://open.spotify.com/track/3UAkWAnbPGJgIXG1OsQHlD) | [Max McNown](https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp) | [Hotel Bible](https://open.spotify.com/album/6KdpUp1ly6HoraKohvN5ks) | 2:53 | 2024-10-18 | 2025-01-11 |
 | [Hotel TV](https://open.spotify.com/track/1hxwdWDVrjlyKRMXqYr6gv) | [Folk Bitch Trio](https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r) | [Hotel TV](https://open.spotify.com/album/0aHSi8fDgyazya4a9KccTn) | 4:37 | 2025-07-25 | 2025-09-14 |
 | [Hotter Than Hell](https://open.spotify.com/track/0JVfPFdJDTB7hwAMLOdcFN) | [Caitlin Canty](https://open.spotify.com/artist/3QOwPxkPpGvhbiPaEs7Pnl) | [Hotter Than Hell](https://open.spotify.com/album/0F8LSsYrppiDVa9ZfNqIbJ) | 4:32 | 2025-05-23 | 2025-07-12 |
+| [House in the Hamptons](https://open.spotify.com/track/6Ck9qcpD5jEkIaB2yctZBs) | [BRØR](https://open.spotify.com/artist/07UPjICGizU8glJbzyKxax) | [Home Sessions Part Two](https://open.spotify.com/album/5zCuRImAj29ESl9GntWNLu) | 2:56 | 2026-12-25 |  |
 | [House of Mirrors](https://open.spotify.com/track/1OztfHjlH6Li4OgmRSEnFq) | [AHI](https://open.spotify.com/artist/08Uextujt6ZT2iQmSYAJfH) | [House of Mirrors](https://open.spotify.com/album/2TvD2HKK2vXZjAD67KDQkU) | 3:21 | 2026-03-27 | 2026-05-23 |
 | [House of the Rising Sun](https://open.spotify.com/track/3a8mo25v74BMUOJ1IDUEBL) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS) | [House of the Rising Sun](https://open.spotify.com/album/2JnelnjkFZKzZQUwZFkcD1) | 3:08 | 2026-01-30 | 2026-03-28 |
 | [House on Fire](https://open.spotify.com/track/4WuggKSYB2M39BbCrwwS9R) | [Patrick Watson](https://open.spotify.com/artist/7bPs6jf983f0bjRAt1yxDM), [Martha Wainwright](https://open.spotify.com/artist/67pQ8Yr09zDDzzwWw3EG9R) | [House on Fire](https://open.spotify.com/album/5YUDDOD3moJ6X4fNriDuPt) | 4:13 | 2025-08-29 | 2025-10-18 |

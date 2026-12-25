@@ -4,7 +4,7 @@
 
 > Piano music for fall vibes and autumnal moods.
 
-582 songs - 1 day 1 hr 16 min
+583 songs - 1 day 1 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Baignade Joyeuse](https://open.spotify.com/track/1VndoWfgli0Vez1TL7MARp) | [Manuela Tigre](https://open.spotify.com/artist/2Ijh8zXrJXuH5k4u7UmSbw) | [Baignade Joyeuse](https://open.spotify.com/album/2kOsZnfnCYMhZaWz6s7ctN) | 2:37 | 2023-10-10 | 2024-04-04 |
 | [Because I Miss You](https://open.spotify.com/track/6AMskZ3bXPZ68yRaqL6MeL) | [Emíl Miati](https://open.spotify.com/artist/48EpjmQVDjsx1pW9eil7dr) | [Because I Miss You](https://open.spotify.com/album/1H6OzMtSDUQi95GR4TEdPo) | 2:25 | 2023-03-10 | 2024-04-10 |
 | [Before Dawn](https://open.spotify.com/track/42mnMZ6db1BFIzrW89JpoU) | [Shaunta Coburn](https://open.spotify.com/artist/6Brh18kVDBzXLS2Uu38SuX) | [Before Dawn](https://open.spotify.com/album/4v89u5szEzd1HZbltZ8KPq) | 2:17 | 2023-03-10 | 2026-12-04 |
+| [Before the waves](https://open.spotify.com/track/5HO07G31lMfvgJDKgsKXr6) | [Waqar Jachin](https://open.spotify.com/artist/2JrcIKr4EduwMg6DJdvnKu) | [Before the waves](https://open.spotify.com/album/7a40uT38oNHUM7AfjEYrWN) | 2:57 | 2026-12-25 |  |
 | [Belle Vie De Tous Les Jours](https://open.spotify.com/track/3irfOZS30z0snSh5vOPs2V) | [Baudouin Béringer](https://open.spotify.com/artist/1zQiEG2u3FSEMD9QU0Brxg) | [Belle Vie De Tous Les Jours](https://open.spotify.com/album/2dYmnpSKtsLNFONuHvofaI) | 2:37 | 2023-03-10 | 2025-11-06 |
 | [Beneath the Crystal Veil](https://open.spotify.com/track/6BCLePB0VnQFPJzywUI5NA) | [Luke Faulkner](https://open.spotify.com/artist/2KTBCTcRbjSO03qPsUeqq3) | [Beneath the Crystal Veil](https://open.spotify.com/album/5I8aud98hM9NxJbHTAp3yB) | 2:33 | 2023-03-10 | 2024-10-08 |
 | [Berceuse](https://open.spotify.com/track/6tw5ZIanXzO4ufu4abt7Vn) | [Sounds from a Box](https://open.spotify.com/artist/7C3BYNKkXzEBEZNMBem36s) | [Berceuse](https://open.spotify.com/album/0l8ppwTZQGMJtZEfJKEBBg) | 2:31 | 2023-03-10 |  |

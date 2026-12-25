@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 90416,
+  "num_followers": 90430,
   "original_name": "This Is Trivium",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAACjaKTMpuBaWRVUkqrBUyg1",
+  "snapshot_id": "aysPAAAAAABaR/a+ymgbiSJ70IT4SOea",
   "tracks": [
     {
       "added_at": null,
@@ -164,9 +164,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 186906,
-      "name": "The Haunting Never Ends",
-      "url": "https://open.spotify.com/track/3K7dldjDIssU1prAKTiUh2"
+      "duration_ms": 254520,
+      "name": "Lie Of It All",
+      "url": "https://open.spotify.com/track/61U5VlqhMjxWYoIfww076d"
     },
     {
       "added_at": null,
@@ -228,9 +228,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 254520,
-      "name": "Lie Of It All",
-      "url": "https://open.spotify.com/track/61U5VlqhMjxWYoIfww076d"
+      "duration_ms": 186906,
+      "name": "The Haunting Never Ends",
+      "url": "https://open.spotify.com/track/3K7dldjDIssU1prAKTiUh2"
     },
     {
       "added_at": null,
@@ -251,22 +251,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Silence in the Snow (Special Edition)",
-        "url": "https://open.spotify.com/album/5l2xUBNPkPSZB0KVrEXANI"
-      },
-      "artists": [
-        {
-          "name": "Trivium",
-          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
-        }
-      ],
-      "duration_ms": 220416,
-      "name": "Silence in the Snow",
-      "url": "https://open.spotify.com/track/6R8XKSzEw5DteWa9zAOhq3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Don't Wanna Be Me",
         "url": "https://open.spotify.com/album/6vupYQiT3uyxz2a25HUNX9"
       },
@@ -283,6 +267,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Silence in the Snow (Special Edition)",
+        "url": "https://open.spotify.com/album/5l2xUBNPkPSZB0KVrEXANI"
+      },
+      "artists": [
+        {
+          "name": "Trivium",
+          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
+        }
+      ],
+      "duration_ms": 220416,
+      "name": "Silence in the Snow",
+      "url": "https://open.spotify.com/track/6R8XKSzEw5DteWa9zAOhq3"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Crown In The Grave",
         "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
       },
@@ -292,9 +292,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 276133,
-      "name": "Death Throes",
-      "url": "https://open.spotify.com/track/19mGhL2FbJJqLHaouiWvau"
+      "duration_ms": 241453,
+      "name": "Dead Inside Of Me",
+      "url": "https://open.spotify.com/track/66sDFqR1l8jD9Svytadh6g"
     },
     {
       "added_at": null,
@@ -356,9 +356,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 241453,
-      "name": "Dead Inside Of Me",
-      "url": "https://open.spotify.com/track/66sDFqR1l8jD9Svytadh6g"
+      "duration_ms": 276133,
+      "name": "Death Throes",
+      "url": "https://open.spotify.com/track/19mGhL2FbJJqLHaouiWvau"
     },
     {
       "added_at": null,

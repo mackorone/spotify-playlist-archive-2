@@ -1,13 +1,93 @@
 {
   "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Helena Deland",
-  "num_followers": 886681,
+  "num_followers": 886679,
   "original_name": "Fresh Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ58dZG0LiJG6mYuOVDnX1AAJoVz",
+  "snapshot_id": "AAAAAPPKlJJc+g7TqATvS5qw7QBseZB3",
   "tracks": [
+    {
+      "added_at": "2026-12-25 05:00:38",
+      "album": {
+        "name": "Far From Far",
+        "url": "https://open.spotify.com/album/1h5zK702FvRfyWLaLlXDz1"
+      },
+      "artists": [
+        {
+          "name": "Rose Betts",
+          "url": "https://open.spotify.com/artist/3DYAP9CXyfNiM2nlu09w4i"
+        }
+      ],
+      "duration_ms": 211666,
+      "name": "From Far (from the Netflix Film \"Rebel Moon\") - Symphonic Version",
+      "url": "https://open.spotify.com/track/5LcFSlX2Q7BqGu7fGNiOhd"
+    },
+    {
+      "added_at": "2026-12-25 05:00:38",
+      "album": {
+        "name": "Home Sessions Part Two",
+        "url": "https://open.spotify.com/album/5zCuRImAj29ESl9GntWNLu"
+      },
+      "artists": [
+        {
+          "name": "BR\u00d8R",
+          "url": "https://open.spotify.com/artist/07UPjICGizU8glJbzyKxax"
+        }
+      ],
+      "duration_ms": 176564,
+      "name": "House in the Hamptons",
+      "url": "https://open.spotify.com/track/6Ck9qcpD5jEkIaB2yctZBs"
+    },
+    {
+      "added_at": "2026-12-25 05:00:38",
+      "album": {
+        "name": "As Tall As I Can (Outro)",
+        "url": "https://open.spotify.com/album/6QSSr2wlFy7yeuLeEUysuD"
+      },
+      "artists": [
+        {
+          "name": "Ed Prosek",
+          "url": "https://open.spotify.com/artist/6DchmKCVOKK707FCrLFFDW"
+        }
+      ],
+      "duration_ms": 162962,
+      "name": "As Tall As I Can - Outro",
+      "url": "https://open.spotify.com/track/7FAd5PRD0KF32Vm61D08m0"
+    },
+    {
+      "added_at": "2026-12-25 05:00:38",
+      "album": {
+        "name": "Fairfield",
+        "url": "https://open.spotify.com/album/440iaMTVQmjEs6MjVw3vln"
+      },
+      "artists": [
+        {
+          "name": "Renee Christine",
+          "url": "https://open.spotify.com/artist/1VGSv0y30R6THoFPMiccx2"
+        }
+      ],
+      "duration_ms": 204458,
+      "name": "Fairfield",
+      "url": "https://open.spotify.com/track/3WCyNbxkxKaVEO7CMM3Ce0"
+    },
+    {
+      "added_at": "2026-12-25 05:00:38",
+      "album": {
+        "name": "Fever",
+        "url": "https://open.spotify.com/album/1XY2fACaTeN5tpQvtX0kqd"
+      },
+      "artists": [
+        {
+          "name": "Young Jesus",
+          "url": "https://open.spotify.com/artist/7pq7EnlN1IHSyffRTklSqP"
+        }
+      ],
+      "duration_ms": 199057,
+      "name": "Fever",
+      "url": "https://open.spotify.com/track/1UvZ94D3YknqZFh6DkQCNo"
+    },
     {
       "added_at": "2026-12-18 05:01:25",
       "album": {

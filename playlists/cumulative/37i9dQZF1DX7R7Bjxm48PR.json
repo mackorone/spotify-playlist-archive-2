@@ -2033,6 +2033,24 @@
     },
     {
       "album": {
+        "name": "Onwards",
+        "url": "https://open.spotify.com/album/7IRIFj3t7oSG1teoAMNWBx"
+      },
+      "artists": [
+        {
+          "name": "Bodi Lukasz",
+          "url": "https://open.spotify.com/artist/6FhL947nyB3vI5QUecgylC"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169874,
+      "name": "Onwards",
+      "url": "https://open.spotify.com/track/77Bwt4sJdJiR6ifs3rXh6j"
+    },
+    {
+      "album": {
         "name": "Ordinary Day",
         "url": "https://open.spotify.com/album/0qJc16aboQUNte3sC9fCZg"
       },

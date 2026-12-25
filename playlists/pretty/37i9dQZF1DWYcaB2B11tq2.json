@@ -1,6 +1,6 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcos Witt",
-  "num_followers": 528819,
+  "num_followers": 528847,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
@@ -1119,6 +1119,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "Mas Profundo",
+        "url": "https://open.spotify.com/album/1uLUQM3v3i9RXGoGSMn4Nu"
+      },
+      "artists": [
+        {
+          "name": "Justin Michael",
+          "url": "https://open.spotify.com/artist/1DPzzuw8dqxW47W3uGBzTl"
+        }
+      ],
+      "duration_ms": 359999,
+      "name": "Mas Profundo",
+      "url": "https://open.spotify.com/track/2nr1nbjXz7w883AtODI9vU"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Mi Libertador",
         "url": "https://open.spotify.com/album/3jCrSepI3QyihfgochlS1m"
       },
@@ -1135,22 +1151,6 @@
       "duration_ms": 491232,
       "name": "Mi Libertador",
       "url": "https://open.spotify.com/track/3PDI2JGivXW4WguUBbhPgw"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Mas Profundo",
-        "url": "https://open.spotify.com/album/1uLUQM3v3i9RXGoGSMn4Nu"
-      },
-      "artists": [
-        {
-          "name": "Justin Michael",
-          "url": "https://open.spotify.com/artist/1DPzzuw8dqxW47W3uGBzTl"
-        }
-      ],
-      "duration_ms": 359999,
-      "name": "Mas Profundo",
-      "url": "https://open.spotify.com/track/2nr1nbjXz7w883AtODI9vU"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Eres Mi Padre - Single",
-        "url": "https://open.spotify.com/album/4SOLXXP9srioMIIX4a3TrF"
-      },
-      "artists": [
-        {
-          "name": "David Letelier",
-          "url": "https://open.spotify.com/artist/7pvsdhmhLDOCBwbPbhrB0R"
-        }
-      ],
-      "duration_ms": 544864,
-      "name": "Eres Mi Padre",
-      "url": "https://open.spotify.com/track/0FxQAc8hF5Uk6p0UJj53qh"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "El Milagro",
         "url": "https://open.spotify.com/album/00MPz0uPaS7KawOeksLPkM"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 234475,
       "name": "El Milagro",
       "url": "https://open.spotify.com/track/3BizEoaDITG8fmlqbvxE3e"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Eres Mi Padre - Single",
+        "url": "https://open.spotify.com/album/4SOLXXP9srioMIIX4a3TrF"
+      },
+      "artists": [
+        {
+          "name": "David Letelier",
+          "url": "https://open.spotify.com/artist/7pvsdhmhLDOCBwbPbhrB0R"
+        }
+      ],
+      "duration_ms": 544864,
+      "name": "Eres Mi Padre",
+      "url": "https://open.spotify.com/track/0FxQAc8hF5Uk6p0UJj53qh"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1383,30 +1383,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Tu Reino Est\u00e1 Aqu\u00ed",
-        "url": "https://open.spotify.com/album/2AbsDFYbb2NYeJcwmypX5m"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        },
-        {
-          "name": "Sof\u00eda Mancipe",
-          "url": "https://open.spotify.com/artist/13JxTQpXz8TBhXjOjYDioQ"
-        },
-        {
-          "name": "Johan Manjarr\u00e9s",
-          "url": "https://open.spotify.com/artist/1jsU0SifGEeNfwJyIS4qc7"
-        }
-      ],
-      "duration_ms": 715466,
-      "name": "Quiero Conocer a Jes\u00fas (Yeshua) / Nuestro Dios",
-      "url": "https://open.spotify.com/track/2txTXCdetbJcy8REtnZdRq"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Si Tu No Estas",
         "url": "https://open.spotify.com/album/63YxkoEStzX5qttiPP5EwG"
       },
@@ -1439,34 +1415,26 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Santo es el que Vive",
-        "url": "https://open.spotify.com/album/1nAqjj54iiVCesUX9jA47V"
+        "name": "Tu Reino Est\u00e1 Aqu\u00ed",
+        "url": "https://open.spotify.com/album/2AbsDFYbb2NYeJcwmypX5m"
       },
       "artists": [
         {
-          "name": "Montesanto",
-          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
-        }
-      ],
-      "duration_ms": 634551,
-      "name": "Santo es el que Vive",
-      "url": "https://open.spotify.com/track/2zEIWex7Tqy4zOgD68VAen"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Generacion Radical",
-        "url": "https://open.spotify.com/album/37hs4ExtExEwQeuVsfdxfT"
-      },
-      "artists": [
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        },
         {
-          "name": "Barak",
-          "url": "https://open.spotify.com/artist/2IzxJqK9NbSIdw7rQVW03P"
+          "name": "Sof\u00eda Mancipe",
+          "url": "https://open.spotify.com/artist/13JxTQpXz8TBhXjOjYDioQ"
+        },
+        {
+          "name": "Johan Manjarr\u00e9s",
+          "url": "https://open.spotify.com/artist/1jsU0SifGEeNfwJyIS4qc7"
         }
       ],
-      "duration_ms": 406184,
-      "name": "La Tierra Canta",
-      "url": "https://open.spotify.com/track/4n1uuTzvlQF4rshRbaNXXK"
+      "duration_ms": 715466,
+      "name": "Quiero Conocer a Jes\u00fas (Yeshua) / Nuestro Dios",
+      "url": "https://open.spotify.com/track/2txTXCdetbJcy8REtnZdRq"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1487,6 +1455,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "Fiesta en el desierto (la la la)",
+        "url": "https://open.spotify.com/album/7y2mzXkMb03nyEjlUjIyXJ"
+      },
+      "artists": [
+        {
+          "name": "Montesanto",
+          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
+        }
+      ],
+      "duration_ms": 338015,
+      "name": "Fiesta en el desierto (la la la)",
+      "url": "https://open.spotify.com/track/2yCTGbVoE1R62Q95o9PJPa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Dios Cuida De M\u00ed",
         "url": "https://open.spotify.com/album/3FMKKz5oAZCgXKQRpYr3Z4"
       },
@@ -1499,6 +1483,22 @@
       "duration_ms": 310961,
       "name": "Alaba A Dios",
       "url": "https://open.spotify.com/track/0QUSwslf0xbm4aDgpZfPn8"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Generacion Radical",
+        "url": "https://open.spotify.com/album/37hs4ExtExEwQeuVsfdxfT"
+      },
+      "artists": [
+        {
+          "name": "Barak",
+          "url": "https://open.spotify.com/artist/2IzxJqK9NbSIdw7rQVW03P"
+        }
+      ],
+      "duration_ms": 406184,
+      "name": "La Tierra Canta",
+      "url": "https://open.spotify.com/track/4n1uuTzvlQF4rshRbaNXXK"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1519,8 +1519,24 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Fiesta en el desierto (la la la)",
-        "url": "https://open.spotify.com/album/7y2mzXkMb03nyEjlUjIyXJ"
+        "name": "Cuan Gran Amor",
+        "url": "https://open.spotify.com/album/1lhXRDxeKylK9Ljidc9dCN"
+      },
+      "artists": [
+        {
+          "name": "Ingrid Rosario",
+          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
+        }
+      ],
+      "duration_ms": 248813,
+      "name": "Que Se Llene Tu Casa",
+      "url": "https://open.spotify.com/track/3fJc3GDymadn48CQjhIrxF"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Santo es el que Vive",
+        "url": "https://open.spotify.com/album/1nAqjj54iiVCesUX9jA47V"
       },
       "artists": [
         {
@@ -1528,41 +1544,9 @@
           "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
         }
       ],
-      "duration_ms": 338015,
-      "name": "Fiesta en el desierto (la la la)",
-      "url": "https://open.spotify.com/track/2yCTGbVoE1R62Q95o9PJPa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Creo en Ti",
-        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
-      },
-      "artists": [
-        {
-          "name": "Julio Melgar",
-          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
-        }
-      ],
-      "duration_ms": 423173,
-      "name": "Creo En Ti",
-      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Hollywood",
-        "url": "https://open.spotify.com/album/3vxZB1CdTLI4WicI7YWr2Y"
-      },
-      "artists": [
-        {
-          "name": "Tercer Cielo",
-          "url": "https://open.spotify.com/artist/2bimgkRmsxRhhuWsOnd5rz"
-        }
-      ],
-      "duration_ms": 265920,
-      "name": "Yo Te Extra\u00f1are",
-      "url": "https://open.spotify.com/track/0pfF58iE7Yxr8kz4ERJYTx"
+      "duration_ms": 634551,
+      "name": "Santo es el que Vive",
+      "url": "https://open.spotify.com/track/2zEIWex7Tqy4zOgD68VAen"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1583,18 +1567,50 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Glorioso Rey",
-        "url": "https://open.spotify.com/album/5NJAoZR1QUNbZSxUHinoAa"
+        "name": "Hollywood",
+        "url": "https://open.spotify.com/album/3vxZB1CdTLI4WicI7YWr2Y"
       },
       "artists": [
         {
-          "name": "En Esp\u00edritu Y En Verdad",
-          "url": "https://open.spotify.com/artist/39m45GawtjXnazyVoEGkfb"
+          "name": "Tercer Cielo",
+          "url": "https://open.spotify.com/artist/2bimgkRmsxRhhuWsOnd5rz"
         }
       ],
-      "duration_ms": 310231,
-      "name": "Perfume a Tus Pies",
-      "url": "https://open.spotify.com/track/2g5O5gEmjfgTDdupx7VMcp"
+      "duration_ms": 265920,
+      "name": "Yo Te Extra\u00f1are",
+      "url": "https://open.spotify.com/track/0pfF58iE7Yxr8kz4ERJYTx"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Creo en Ti",
+        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
+      },
+      "artists": [
+        {
+          "name": "Julio Melgar",
+          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
+        }
+      ],
+      "duration_ms": 423173,
+      "name": "Creo En Ti",
+      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Si Tu Presencia Conmigo No Va",
+        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
+      },
+      "artists": [
+        {
+          "name": "Oasis Ministry",
+          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
+        }
+      ],
+      "duration_ms": 288183,
+      "name": "Si Tu Presencia Conmigo No Va",
+      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1619,34 +1635,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Si Tu Presencia Conmigo No Va",
-        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
+        "name": "Glorioso Rey",
+        "url": "https://open.spotify.com/album/5NJAoZR1QUNbZSxUHinoAa"
       },
       "artists": [
         {
-          "name": "Oasis Ministry",
-          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
+          "name": "En Esp\u00edritu Y En Verdad",
+          "url": "https://open.spotify.com/artist/39m45GawtjXnazyVoEGkfb"
         }
       ],
-      "duration_ms": 288183,
-      "name": "Si Tu Presencia Conmigo No Va",
-      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Cuan Gran Amor",
-        "url": "https://open.spotify.com/album/1lhXRDxeKylK9Ljidc9dCN"
-      },
-      "artists": [
-        {
-          "name": "Ingrid Rosario",
-          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
-        }
-      ],
-      "duration_ms": 248813,
-      "name": "Que Se Llene Tu Casa",
-      "url": "https://open.spotify.com/track/3fJc3GDymadn48CQjhIrxF"
+      "duration_ms": 310231,
+      "name": "Perfume a Tus Pies",
+      "url": "https://open.spotify.com/track/2g5O5gEmjfgTDdupx7VMcp"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1663,6 +1663,26 @@
       "duration_ms": 284238,
       "name": "El Rey Te Mand\u00f3 Llamar",
       "url": "https://open.spotify.com/track/4yot6gJqaEvD5A8bLUjbn2"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Operaci\u00f3n Mundial",
+        "url": "https://open.spotify.com/album/13cS6xvlMND2HFSphWWINT"
+      },
+      "artists": [
+        {
+          "name": "Redimi2",
+          "url": "https://open.spotify.com/artist/0WZOmdnCln6FK6GM9e2tGm"
+        },
+        {
+          "name": "Christine D'Clario",
+          "url": "https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9"
+        }
+      ],
+      "duration_ms": 270186,
+      "name": "El Nombre De Jes\u00fas (feat. Christine D'clario)",
+      "url": "https://open.spotify.com/track/1cMTzjQOTt3wVAbFgTGPYN"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1735,26 +1755,6 @@
       "duration_ms": 305573,
       "name": "M\u00e1s All\u00e1 De Tu Ventana",
       "url": "https://open.spotify.com/track/2XZ1LwR4j9qlQxavgUGEyu"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Operaci\u00f3n Mundial",
-        "url": "https://open.spotify.com/album/13cS6xvlMND2HFSphWWINT"
-      },
-      "artists": [
-        {
-          "name": "Redimi2",
-          "url": "https://open.spotify.com/artist/0WZOmdnCln6FK6GM9e2tGm"
-        },
-        {
-          "name": "Christine D'Clario",
-          "url": "https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9"
-        }
-      ],
-      "duration_ms": 270186,
-      "name": "El Nombre De Jes\u00fas (feat. Christine D'clario)",
-      "url": "https://open.spotify.com/track/1cMTzjQOTt3wVAbFgTGPYN"
     },
     {
       "added_at": "2026-12-07 12:00:23",

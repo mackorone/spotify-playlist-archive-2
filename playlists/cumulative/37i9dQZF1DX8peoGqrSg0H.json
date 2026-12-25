@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: JASP.ER",
+  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: DEXX",
   "name": "T-Pop Now",
   "tracks": [
     {
@@ -164,7 +164,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 222400,
       "name": "30 (Thirty)",
       "url": "https://open.spotify.com/track/0HgQQYx7lqi1kwbRQr1uv5"
@@ -1880,6 +1880,24 @@
       "duration_ms": 187547,
       "name": "FLY",
       "url": "https://open.spotify.com/track/3b6Z9R6qkXA56Ymen3MMjf"
+    },
+    {
+      "album": {
+        "name": "Forever Love",
+        "url": "https://open.spotify.com/album/7oDDRppY5y0d86vvi8QqwY"
+      },
+      "artists": [
+        {
+          "name": "Peck Palitchoke",
+          "url": "https://open.spotify.com/artist/5rbWOWw5jmpe6zbIHCzMpm"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231506,
+      "name": "Forever Love",
+      "url": "https://open.spotify.com/track/5LxlvBAdvT8FuM1XyNWE4U"
     },
     {
       "album": {
@@ -4480,7 +4498,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 180810,
       "name": "REMOVE",
       "url": "https://open.spotify.com/track/3Fa7LpYE5X9Pgsb4SaP4lN"
@@ -7496,6 +7514,24 @@
       "duration_ms": 212571,
       "name": "\u0e04\u0e19\u0e44\u0e01\u0e25",
       "url": "https://open.spotify.com/track/63VOJDNJ3a5dve74kzWVcF"
+    },
+    {
+      "album": {
+        "name": "\u0e04\u0e19\u0e44\u0e17\u0e22\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e30\u0e44\u0e23\u0e01\u0e31\u0e1a\u0e04\u0e19\u0e40\u0e01\u0e48\u0e32 (EX)",
+        "url": "https://open.spotify.com/album/1mlapx2P2c7TFysU818Nx2"
+      },
+      "artists": [
+        {
+          "name": "DEXX",
+          "url": "https://open.spotify.com/artist/00xcYloqQIi9MrDTP7NUuA"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183360,
+      "name": "\u0e04\u0e19\u0e44\u0e17\u0e22\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e30\u0e44\u0e23\u0e01\u0e31\u0e1a\u0e04\u0e19\u0e40\u0e01\u0e48\u0e32 (EX)",
+      "url": "https://open.spotify.com/track/1eI14Nv2Bl72GaOyPRDnbU"
     },
     {
       "album": {

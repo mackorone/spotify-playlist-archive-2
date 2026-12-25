@@ -2460,7 +2460,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 188307,
       "name": "Alo, Scuze!",
       "url": "https://open.spotify.com/track/3SJ4jIR6QGX8QSth1NDwuw"
@@ -2620,7 +2620,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 182307,
       "name": "Am si haz",
       "url": "https://open.spotify.com/track/7L8qjpSEkDItxrcjoJrUlj"
@@ -3498,7 +3498,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 154668,
       "name": "Armasarul",
       "url": "https://open.spotify.com/track/3cqtI1spuRrSHPTmvJix6L"
@@ -4694,7 +4694,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 134399,
       "name": "Balans",
       "url": "https://open.spotify.com/track/0JK8MMdQNg1hHV51b2lsBA"
@@ -9767,6 +9767,24 @@
     },
     {
       "album": {
+        "name": "Darlene Love Feat. Winter Wonderland",
+        "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
+      },
+      "artists": [
+        {
+          "name": "Darlene Love",
+          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166453,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
+    },
+    {
+      "album": {
         "name": "Christmas (Baby, Please Come Home)",
         "url": "https://open.spotify.com/album/3miX7IkmfMBJhQejq5rsA6"
       },
@@ -11515,6 +11533,28 @@
     },
     {
       "album": {
+        "name": "Cum arde tigara",
+        "url": "https://open.spotify.com/album/6LOOtTOm464JBZLZ3ZCHtu"
+      },
+      "artists": [
+        {
+          "name": "Mariano",
+          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
+        },
+        {
+          "name": "Costel Biju",
+          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205189,
+      "name": "Cum arde tigara",
+      "url": "https://open.spotify.com/track/1GyGyf46raC135Lx292Nev"
+    },
+    {
+      "album": {
         "name": "Cum e sa-ti pacalesti inima",
         "url": "https://open.spotify.com/album/1woIrYQx5sY1XeGUwSC7tK"
       },
@@ -11788,7 +11828,7 @@
       ],
       "date_added": "2026-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 173144,
       "name": "C\u00e2nt\u0103 l\u0103utare",
       "url": "https://open.spotify.com/track/6GbmRPRbFkxasxrC2ee67E"
@@ -11806,7 +11846,7 @@
       ],
       "date_added": "2025-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 161142,
       "name": "C\u00e2t vrei tu",
       "url": "https://open.spotify.com/track/1yEqRiWmIaETc2FRHn7Jnr"
@@ -21816,7 +21856,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -21852,7 +21892,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -29648,7 +29688,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 194918,
       "name": "Marut, Margaritar",
       "url": "https://open.spotify.com/track/4NsHMmSMkNo01lOcttVTxZ"
@@ -30488,7 +30528,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 160122,
       "name": "MI AMOR",
       "url": "https://open.spotify.com/track/2fpArW4gdskbBMyeNSmhJ4"
@@ -36820,7 +36860,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 127187,
       "name": "PETER PARKER",
       "url": "https://open.spotify.com/track/6wkXctZWq1e1L9p9nXYq1P"
@@ -41879,6 +41919,24 @@
     },
     {
       "album": {
+        "name": "Scrie-i Mosului De Mine",
+        "url": "https://open.spotify.com/album/0A00CzBSGa3llj7zzELlQn"
+      },
+      "artists": [
+        {
+          "name": "TONI DE LA BRASOV",
+          "url": "https://open.spotify.com/artist/2xZQ4jYe1fZgPvxuQ8IyJp"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188056,
+      "name": "Scrie-i Mosului De Mine",
+      "url": "https://open.spotify.com/track/2qQIQpGjn5A7ZvkO5JTrNU"
+    },
+    {
+      "album": {
         "name": "Scrie-mi orice",
         "url": "https://open.spotify.com/album/37Z3NeilRMsilPaKVMmMsI"
       },
@@ -43258,7 +43316,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 133793,
       "name": "Simpatica",
       "url": "https://open.spotify.com/track/7rvezbe0QVV6JNUNlSFHiU"
@@ -43670,7 +43728,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 181266,
       "name": "Sleigh Ride",
       "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
@@ -46050,7 +46108,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 122165,
       "name": "Suparat",
       "url": "https://open.spotify.com/track/2aQWTDFdujYurP6t2WnvIP"
@@ -46592,7 +46650,7 @@
       ],
       "date_added": "2026-03-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 159007,
       "name": "SWIM",
       "url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712"
@@ -47336,7 +47394,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 222347,
       "name": "Te Fac Sa Mori De Mine",
       "url": "https://open.spotify.com/track/6BgYIu4nTu8t17YdozyQWK"
@@ -48128,7 +48186,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 192160,
       "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
@@ -48982,7 +49040,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 161253,
       "name": "Toata Viata Am Facut Bani Are Baiatul Vrajeala",
       "url": "https://open.spotify.com/track/0Iu91AUTxd1QSwrxMndAwq"
@@ -50974,7 +51032,7 @@
       ],
       "date_added": "2025-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 151448,
       "name": "Uneori",
       "url": "https://open.spotify.com/track/5QiaV79p5avdlQj03zQCul"

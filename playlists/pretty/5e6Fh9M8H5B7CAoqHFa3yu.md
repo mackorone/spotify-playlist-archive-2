@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,037 songs - 7 day 8 hr 53 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,038 songs - 7 day 8 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3045,5 +3045,6 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3035 | [17, 18](https://open.spotify.com/track/2EIH2iVooIilhUqhipvpQ1) | [WANDERSON GONTIJO](https://open.spotify.com/artist/5N0JUqh17a59U8IdGr48IA) | [17, 18](https://open.spotify.com/album/1Ah31b0tcRLqSfYYObejRu) | 3:06 |
 | 3036 | [Snowy Dreams](https://open.spotify.com/track/4WmY2CN6sRoiqjlPW75XNd) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Snowy Dreams](https://open.spotify.com/album/0Bg6GnchQ0AAsoVFEj4jva) | 2:38 |
 | 3037 | [Country Christmas Line Dance \- LIVE](https://open.spotify.com/track/3bGyArfSueIAOX6tXEL8XQ) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [Country Christmas Line Dance](https://open.spotify.com/album/32QgVSA1cnbhGqofiZA4Kz) | 2:48 |
+| 3038 | [Piccola stella senza cielo](https://open.spotify.com/track/5dLjlpwxbg0gonK3Tjs1kC) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Piccola stella senza cielo](https://open.spotify.com/album/1tuB0uFYUKZZ8tFVzLYRVA) | 3:20 |
 
-Snapshot ID: `AAAMu87NywITc/gdBXwNUay4BbXGhuhW`
+Snapshot ID: `AAAMvLOlWFv1inwoopklRyuWrgKAvgXJ`

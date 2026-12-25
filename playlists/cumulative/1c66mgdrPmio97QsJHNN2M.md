@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,516 songs - 7 day 16 hr 36 min
+3,517 songs - 7 day 16 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -354,7 +354,7 @@
 | [Blue Star](https://open.spotify.com/track/35aqbfDHrzA2SVQxHcAiW2) | [Haido](https://open.spotify.com/artist/7Bu8J1E5EWlbwS8OiiXBuJ) | [Tales Beyond](https://open.spotify.com/album/4NoPH8oc20Bme0GGd1TW5k) | 4:00 | 2025-11-12 | 2025-12-15 |
 | [Blush](https://open.spotify.com/track/3btfeBtQXVMVUGvpA7b7HF) | [OneNamedPeter](https://open.spotify.com/artist/5EUbQiDdmrCT0DY3JKebv7) | [Blush](https://open.spotify.com/album/0FuF0Fg7Rn5nVIKxdKON3G) | 2:18 | 2026-10-23 | 2026-11-26 |
 | [Boat Show Buzz](https://open.spotify.com/track/16DC3cIF8r9TOVlU7d3vrT) | [Jason Jarrett](https://open.spotify.com/artist/4rgw61pW4Elbxf14ssmWWO) | [Boat Show Buzz](https://open.spotify.com/album/1oDN8gJcWkTDs6XM5Xkli4) | 3:11 | 2026-05-03 | 2026-06-05 |
-| [Bock Haben](https://open.spotify.com/track/5Yg44Z4B4VHZs2OwH2C2U3) | [World Sound Creations](https://open.spotify.com/artist/7ouI7ewdzlgfkh4n1rq8OR) | [Bock Haben](https://open.spotify.com/album/0lNiOi3eis2Shf15nzbVA6) | 3:04 | 2026-11-23 |  |
+| [Bock Haben](https://open.spotify.com/track/5Yg44Z4B4VHZs2OwH2C2U3) | [World Sound Creations](https://open.spotify.com/artist/7ouI7ewdzlgfkh4n1rq8OR) | [Bock Haben](https://open.spotify.com/album/0lNiOi3eis2Shf15nzbVA6) | 3:04 | 2026-11-23 | 2026-12-25 |
 | [Body](https://open.spotify.com/track/62IKx3R9stwBimFMDRAkGn) | [Blake Schmitz](https://open.spotify.com/artist/6C5UsZ26MzmcbxIZM6geL4) | [Body](https://open.spotify.com/album/53N1pCCbbS3vCiZ3pXkKPa) | 2:27 | 2026-02-03 | 2026-03-06 |
 | [Body On Me](https://open.spotify.com/track/3uD74LCzCjXIDq3YvfES8R) | [DJ Tuncay Albayrak](https://open.spotify.com/artist/2pZVWiNZfYqFRiDaZO4Xbl) | [Body On Me](https://open.spotify.com/album/6Ocmo2MAXip9PUnKHTETaa) | 2:38 | 2026-01-28 | 2026-03-02 |
 | [Body Party](https://open.spotify.com/track/6zlLeBm2IBiFaYwckiq8Hs) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Body Party](https://open.spotify.com/album/2ZHrT8qKtovOZuEE9gKdye) | 2:47 | 2026-07-15 | 2026-08-17 |
@@ -2745,6 +2745,7 @@
 | [Starburst](https://open.spotify.com/track/0oxnGB0mXmsrasXgVAO1fA) | [Marc Vinyls](https://open.spotify.com/artist/1Jj1ewi8O25wqaO3dgM6P8) | [Starburst](https://open.spotify.com/album/11K6YCCeFgvRMqULdSB9Wc) | 3:08 | 2026-10-20 | 2026-11-21 |
 | [STARS](https://open.spotify.com/track/0vKynRZaxj6wgOjCdQLdPD) | [AS](https://open.spotify.com/artist/1IiSlUyc2h1vCsqsuEkaqB) | [STARS](https://open.spotify.com/album/2NIiP6SgDoBMHqqJi2dwaY) | 2:49 | 2026-09-21 | 2026-10-23 |
 | [Stars](https://open.spotify.com/track/25qXhrnJxeqmxpUrsBWcJA) | [Iraya92](https://open.spotify.com/artist/4eX7FgAZmYVJAX4LGY7XTY) | [Stars](https://open.spotify.com/album/0REcrthWxBjEf4A0V2arPO) | 3:28 | 2026-07-06 | 2026-08-08 |
+| [Stars Above](https://open.spotify.com/track/61zfhtFDET6Hg0TFK8fNYG) | [Purple Moon Dreamer](https://open.spotify.com/artist/5yEtbeKiTczcGXm6mbclxu) | [Stars Above](https://open.spotify.com/album/4rRqUvjM8AlSutT94hrXBx) | 2:40 | 2026-12-24 |  |
 | [Start](https://open.spotify.com/track/1SRdADFhmXCc0wbGPOLdIe) | [VIBR](https://open.spotify.com/artist/0vZNK5zgaqO82oSJH3XCRU), [Gerben Brouwer](https://open.spotify.com/artist/2RKszvr06mbY3KDzizcnGb) | [Vibin' / Start](https://open.spotify.com/album/7k0t9QFNIg1Ij8F5HykAZw) | 2:38 | 2026-10-27 | 2026-11-29 |
 | [Start Now](https://open.spotify.com/track/5VjEad340YF00HITpqkY66) | [Xandj](https://open.spotify.com/artist/0ahJ2h2w6IqiVssQdLN23e) | [Start Now](https://open.spotify.com/album/28naW6ZgI9pLHNdWTSCEPe) | 3:28 | 2026-11-11 | 2026-12-13 |
 | [Start without you](https://open.spotify.com/track/53S62rqHsM7BTg8cwtmykB) | [Mary Lou](https://open.spotify.com/artist/1Ndek8c7r79Cuhq7QfeIuW) | [Start without you](https://open.spotify.com/album/6zVzrRjS3ABsIujGrO7D4H) | 3:04 | 2026-09-04 | 2026-10-07 |
@@ -2780,7 +2781,7 @@
 | [Strings](https://open.spotify.com/track/361X77WiKwlrXU7o66aSK7) | [Lusha](https://open.spotify.com/artist/0KroU4cOMO64mhVM1jJgjz) | [The Normal Guy](https://open.spotify.com/album/3cbcHorF16RHhLbdm1o96E) | 2:27 | 2026-10-23 | 2026-11-26 |
 | [Strippers Vanish in Flickering Light](https://open.spotify.com/track/5GSXXdfLENOaxYJSHz60cd) | [Stasis Core](https://open.spotify.com/artist/7jGouNuqGNIPzU3TBguRPj), [Sterlan Starr](https://open.spotify.com/artist/7BejqXwuD9Zd1NyfeJaXXL), [Funk Lazarus](https://open.spotify.com/artist/27Lj5gvLs9RK7jYpd3q5Cf) | [Strippers Vanish in Flickering Light](https://open.spotify.com/album/72Iqkq2s14JUrJpsuml73c) | 2:18 | 2026-08-10 | 2026-09-11 |
 | [Strippers Vanish in Flickering Light](https://open.spotify.com/track/2DAezq3k2NqdhUPHBJKwHF) | [Stasis Core](https://open.spotify.com/artist/7jGouNuqGNIPzU3TBguRPj), [Sterlan Starr](https://open.spotify.com/artist/0Yk1sRer26dmxtZVNRPaCM), [Funk Lazarus](https://open.spotify.com/artist/27Lj5gvLs9RK7jYpd3q5Cf) | [Strippers Vanish in Flickering Light](https://open.spotify.com/album/3lE9ycX6b6uubql3htngDj) | 2:18 | 2026-12-22 |  |
-| [Stroll in the Sun](https://open.spotify.com/track/17sI3RmSvGBraRrRnbeArO) | [Anything's Possible](https://open.spotify.com/artist/3OkhoxcppuzK4bJswS2aZX) | [Stroll in the Sun](https://open.spotify.com/album/75ZjghigBhGdyAeKB8AKam) | 2:59 | 2025-10-04 |  |
+| [Stroll in the Sun](https://open.spotify.com/track/17sI3RmSvGBraRrRnbeArO) | [Anything's Possible](https://open.spotify.com/artist/3OkhoxcppuzK4bJswS2aZX) | [Stroll in the Sun](https://open.spotify.com/album/75ZjghigBhGdyAeKB8AKam) | 2:59 | 2025-10-04 | 2026-12-25 |
 | [Strongest Drug](https://open.spotify.com/track/73UHHFNxMT8Qs4pU9hBcuU) | [Keriah](https://open.spotify.com/artist/4bZ6zPZqyysVBP5lRQfgXy), [Kylin Stonebryg](https://open.spotify.com/artist/10YfaKtgTa8Cl30iqD3qq1) | [Strongest Drug](https://open.spotify.com/album/45LLvwhs2bGHW7k9MgmA1Y) | 3:07 | 2026-11-21 | 2026-12-23 |
 | [Struck By You](https://open.spotify.com/track/0t9gMLis4GwChM8QDXFqRw) | [Georgia Jay](https://open.spotify.com/artist/40BH0NxesBC7h5FMOcygVK) | [Struck By You](https://open.spotify.com/album/6DFALfHV8X96qJUYro9brF) | 3:29 | 2026-08-02 | 2026-09-05 |
 | [Stuck In A Moment](https://open.spotify.com/track/3WUDHQWBSf53lWfKbtCVp0) | [Pink Peaches](https://open.spotify.com/artist/6aYTftFJlm73s2Xjf4qLUF) | [Stuck In A Moment](https://open.spotify.com/album/4TIKdMM7ALHTeSNGZDKXnK) | 3:23 | 2026-01-09 | 2026-02-11 |
@@ -2989,7 +2990,7 @@
 | [The Past Is Present](https://open.spotify.com/track/0vsQjuXEr9nZFzcFoHBKyT) | [TJ Jones](https://open.spotify.com/artist/3PEeM3BXrH0nqzy8luUw3F) | [The Past Is Present](https://open.spotify.com/album/6pEp4Z4yvGrZRQ9uHQoa3P) | 2:12 | 2026-03-12 | 2026-04-13 |
 | [The Pen Remembers](https://open.spotify.com/track/32fx89KRrrXLzM5XO4Gqao) | [Lisa Sanders](https://open.spotify.com/artist/2BQg25aaLNzcIM8EuDMDvv) | [The Pen Remembers](https://open.spotify.com/album/44Ixw7AgWAUBKLPIIlMZ25) | 2:38 | 2026-09-15 | 2026-10-16 |
 | [The Perfect Storm](https://open.spotify.com/track/7nnntwfElXa9djMo39cZfX) | [Loui Daniels](https://open.spotify.com/artist/6Uwm4rmMWByLZUTEMDi9Vf) | [Genesis](https://open.spotify.com/album/3xd0zTXVjCZO3HF2MyMSW9) | 4:52 | 2026-02-23 | 2026-03-26 |
-| [The Persian](https://open.spotify.com/track/2buthbCMjZzOR4Fp1QlawX) | [Ardeshir Farah](https://open.spotify.com/artist/3ijA529qU4mK7pOsSObT0P) | [The Persian](https://open.spotify.com/album/2b5tBYvPQYIjlfLxqMr6m0) | 4:09 | 2026-11-23 |  |
+| [The Persian](https://open.spotify.com/track/2buthbCMjZzOR4Fp1QlawX) | [Ardeshir Farah](https://open.spotify.com/artist/3ijA529qU4mK7pOsSObT0P) | [The Persian](https://open.spotify.com/album/2b5tBYvPQYIjlfLxqMr6m0) | 4:09 | 2026-11-23 | 2026-12-25 |
 | [The Price of Not Being Me](https://open.spotify.com/track/5QEcw5tlMYZlbmTq1qxjdV) | [Donkey Shots](https://open.spotify.com/artist/30je3FKxjeqo7gHq3VYVNx) | [The Price of Not Being Me](https://open.spotify.com/album/7dUP5R8LClZXSqEuSOVdUA) | 3:34 | 2025-11-12 | 2025-12-13 |
 | [The Prize](https://open.spotify.com/track/0dQiBkxj3czvl8NJI7iR7k) | [1wayout](https://open.spotify.com/artist/1lNiUdVnSa160cOZ5JJ96b) | [The Prize](https://open.spotify.com/album/6JSDp7Zb8QIb07ynGvHtWq) | 3:21 | 2026-12-01 |  |
 | [The Prize is the Soul](https://open.spotify.com/track/6b71ar7PxORH4Sfj0GMpWw) | [MontVernon](https://open.spotify.com/artist/1groUtEe6F4Re1dYUnVaSm) | [Atmosphere](https://open.spotify.com/album/4fOJM9bVe7kU2ZGVlO56Dm) | 4:32 | 2025-11-15 | 2025-12-17 |

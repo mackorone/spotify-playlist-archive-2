@@ -1,6 +1,6 @@
 {
   "description": "Tracks crediting NATURE support its conservation.",
-  "num_followers": 16542,
+  "num_followers": 16547,
   "original_name": "feat. NATURE",
   "owner": {
     "name": "Spotify",
@@ -699,6 +699,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "RESTORE (444 Hz)",
+        "url": "https://open.spotify.com/album/4DEHHezUuibFPhmgLp6VVx"
+      },
+      "artists": [
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Maejor",
+          "url": "https://open.spotify.com/artist/3XcCT5MPlQPWFTJyzXbfuX"
+        }
+      ],
+      "duration_ms": 138095,
+      "name": "RESTORE (444 Hz)",
+      "url": "https://open.spotify.com/track/5FWAGAk1A5m57K4Z97PKiT"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "The Light You Bring (feat. NATURE)",
         "url": "https://open.spotify.com/album/2bH2UWXIqK7ekdjjd7Ynjr"
       },
@@ -715,26 +735,6 @@
       "duration_ms": 230379,
       "name": "The Light You Bring (feat. NATURE)",
       "url": "https://open.spotify.com/track/4uUXbzSiRKwomJY22zzuhr"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Tiene Poderes (feat. NATURE)",
-        "url": "https://open.spotify.com/album/7m2nAKwrKffUCf0hfybwUq"
-      },
-      "artists": [
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Systema Solar",
-          "url": "https://open.spotify.com/artist/2fsQcmsoEVZD4EHZOzARdx"
-        }
-      ],
-      "duration_ms": 246600,
-      "name": "Tiene Poderes (feat. NATURE)",
-      "url": "https://open.spotify.com/track/5PU2zLm2VFtORxvbC6GYjr"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -803,6 +803,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "Tiene Poderes (feat. NATURE)",
+        "url": "https://open.spotify.com/album/7m2nAKwrKffUCf0hfybwUq"
+      },
+      "artists": [
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Systema Solar",
+          "url": "https://open.spotify.com/artist/2fsQcmsoEVZD4EHZOzARdx"
+        }
+      ],
+      "duration_ms": 246600,
+      "name": "Tiene Poderes (feat. NATURE)",
+      "url": "https://open.spotify.com/track/5PU2zLm2VFtORxvbC6GYjr"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "Life Goes On (feat. NATURE)",
         "url": "https://open.spotify.com/album/3vOOrWRwuomA8OIE53YRsP"
       },
@@ -823,26 +843,6 @@
       "duration_ms": 296000,
       "name": "Life Goes On (feat. NATURE)",
       "url": "https://open.spotify.com/track/7nQXaKlRB587FSC5JftWcN"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "RESTORE (444 Hz)",
-        "url": "https://open.spotify.com/album/4DEHHezUuibFPhmgLp6VVx"
-      },
-      "artists": [
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Maejor",
-          "url": "https://open.spotify.com/artist/3XcCT5MPlQPWFTJyzXbfuX"
-        }
-      ],
-      "duration_ms": 138095,
-      "name": "RESTORE (444 Hz)",
-      "url": "https://open.spotify.com/track/5FWAGAk1A5m57K4Z97PKiT"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1119,26 +1119,22 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Pending (feat. NATURE)",
-        "url": "https://open.spotify.com/album/7nMnJbOpcPuQdP2rIRvWaC"
+        "name": "Shelter Me (feat. NATURE)",
+        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
       },
       "artists": [
         {
-          "name": "Ben Lukas Boysen",
-          "url": "https://open.spotify.com/artist/0lYoJnsYMVaAitj1pZVqER"
+          "name": "Jenny Sturgeon",
+          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Anne M\u00fcller",
-          "url": "https://open.spotify.com/artist/5sn5Gi5tH5ozpL8C3Y1uWl"
         }
       ],
-      "duration_ms": 342400,
-      "name": "Pending (feat. NATURE)",
-      "url": "https://open.spotify.com/track/02CH0iKD7ME2F2pqOqiEaR"
+      "duration_ms": 254975,
+      "name": "Shelter Me (feat. NATURE)",
+      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1187,6 +1183,30 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "Pending (feat. NATURE)",
+        "url": "https://open.spotify.com/album/7nMnJbOpcPuQdP2rIRvWaC"
+      },
+      "artists": [
+        {
+          "name": "Ben Lukas Boysen",
+          "url": "https://open.spotify.com/artist/0lYoJnsYMVaAitj1pZVqER"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Anne M\u00fcller",
+          "url": "https://open.spotify.com/artist/5sn5Gi5tH5ozpL8C3Y1uWl"
+        }
+      ],
+      "duration_ms": 342400,
+      "name": "Pending (feat. NATURE)",
+      "url": "https://open.spotify.com/track/02CH0iKD7ME2F2pqOqiEaR"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "In Purpose (feat. NATURE)",
         "url": "https://open.spotify.com/album/0EHyjPgDfmVplZ2oaPLEQG"
       },
@@ -1203,6 +1223,26 @@
       "duration_ms": 241212,
       "name": "In Purpose (feat. NATURE)",
       "url": "https://open.spotify.com/track/0fYg8DpVBD8xSY3Y2slmrR"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Dew (feat. NATURE)",
+        "url": "https://open.spotify.com/album/7lXQ19myGmHdIPBVaoeDJo"
+      },
+      "artists": [
+        {
+          "name": "NEBULAH",
+          "url": "https://open.spotify.com/artist/3VsBG9lxz1YW1CK0hGGcmf"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 257250,
+      "name": "Dew (feat. NATURE)",
+      "url": "https://open.spotify.com/track/2Juto9OSTiDPiGaVpWuQEn"
     },
     {
       "added_at": "2026-04-21 10:00:28",
@@ -1229,44 +1269,48 @@
       "url": "https://open.spotify.com/track/3mNT5C9NJRKT6LhkU9YDXb"
     },
     {
-      "added_at": "2026-02-05 08:45:41",
+      "added_at": "2026-06-08 00:27:39",
       "album": {
-        "name": "Shelter Me (feat. NATURE)",
-        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
+        "name": "A Different World",
+        "url": "https://open.spotify.com/album/58SK9T5kY14CC69JpUxb81"
       },
       "artists": [
         {
-          "name": "Jenny Sturgeon",
-          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
+          "name": "Jason Singh",
+          "url": "https://open.spotify.com/artist/5AhRKszqrz3ObgAD2prknJ"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Yazz Ahmed",
+          "url": "https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN"
         }
       ],
-      "duration_ms": 254975,
-      "name": "Shelter Me (feat. NATURE)",
-      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
+      "duration_ms": 292000,
+      "name": "A Different World",
+      "url": "https://open.spotify.com/track/2VZVYmxvW3E8pxFPULwiJd"
     },
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Dew (feat. NATURE)",
-        "url": "https://open.spotify.com/album/7lXQ19myGmHdIPBVaoeDJo"
+        "name": "Lesser Spotted (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
       },
       "artists": [
         {
-          "name": "NEBULAH",
-          "url": "https://open.spotify.com/artist/3VsBG9lxz1YW1CK0hGGcmf"
+          "name": "I. JORDAN",
+          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 257250,
-      "name": "Dew (feat. NATURE)",
-      "url": "https://open.spotify.com/track/2Juto9OSTiDPiGaVpWuQEn"
+      "duration_ms": 202122,
+      "name": "Lesser Spotted (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1291,50 +1335,6 @@
       "duration_ms": 374634,
       "name": "Koth Biro (feat. NATURE)",
       "url": "https://open.spotify.com/track/0Qhrpf41orOWGIS0Fzayqs"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Lesser Spotted (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
-      },
-      "artists": [
-        {
-          "name": "I. JORDAN",
-          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 202122,
-      "name": "Lesser Spotted (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
-    },
-    {
-      "added_at": "2026-06-08 00:27:39",
-      "album": {
-        "name": "A Different World",
-        "url": "https://open.spotify.com/album/58SK9T5kY14CC69JpUxb81"
-      },
-      "artists": [
-        {
-          "name": "Jason Singh",
-          "url": "https://open.spotify.com/artist/5AhRKszqrz3ObgAD2prknJ"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Yazz Ahmed",
-          "url": "https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN"
-        }
-      ],
-      "duration_ms": 292000,
-      "name": "A Different World",
-      "url": "https://open.spotify.com/track/2VZVYmxvW3E8pxFPULwiJd"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1519,6 +1519,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "Hot Dog on a Stick (feat. NATURE)",
+        "url": "https://open.spotify.com/album/6quHYanKkIKirUeoNWJ3ew"
+      },
+      "artists": [
+        {
+          "name": "Quinn Christopherson",
+          "url": "https://open.spotify.com/artist/0tzC81XDBWtTPfJyUg6O2j"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 168260,
+      "name": "Hot Dog on a Stick (feat. NATURE)",
+      "url": "https://open.spotify.com/track/30Ebq0g8zqlTk074KyvfKh"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "Oregon Rain (feat. NATURE)",
         "url": "https://open.spotify.com/album/7jSTzL0Nco71gqnp2PLTXA"
       },
@@ -1543,26 +1563,6 @@
       "duration_ms": 260657,
       "name": "Oregon Rain (feat. NATURE)",
       "url": "https://open.spotify.com/track/4QXodwucoCLns2sp22Azvo"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Hot Dog on a Stick (feat. NATURE)",
-        "url": "https://open.spotify.com/album/6quHYanKkIKirUeoNWJ3ew"
-      },
-      "artists": [
-        {
-          "name": "Quinn Christopherson",
-          "url": "https://open.spotify.com/artist/0tzC81XDBWtTPfJyUg6O2j"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 168260,
-      "name": "Hot Dog on a Stick (feat. NATURE)",
-      "url": "https://open.spotify.com/track/30Ebq0g8zqlTk074KyvfKh"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1781,7 +1781,7 @@
       "url": "https://open.spotify.com/track/5NvFdae8idGVQPSdVg2rJm"
     },
     {
-      "added_at": "2026-04-21 10:00:28",
+      "added_at": "2026-02-05 08:45:41",
       "album": {
         "name": "Passerine",
         "url": "https://open.spotify.com/album/33o9VUfULBRNX4dAeFLD69"
@@ -1796,17 +1796,41 @@
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Anna Phoebe",
-          "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
-        },
-        {
           "name": "Sam Lee",
           "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
+        },
+        {
+          "name": "Anna Phoebe",
+          "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
         }
       ],
-      "duration_ms": 298720,
-      "name": "Nightingale",
-      "url": "https://open.spotify.com/track/3PEKolpJBZNKo1zMROP0pV"
+      "duration_ms": 214546,
+      "name": "Philomel",
+      "url": "https://open.spotify.com/track/6Xf9xCtsSgwWAJ31gmYmS9"
+    },
+    {
+      "added_at": "2026-04-21 10:00:28",
+      "album": {
+        "name": "Love Letters from Brooklyn",
+        "url": "https://open.spotify.com/album/5IlMxjE5DrUhQzEwbdceFl"
+      },
+      "artists": [
+        {
+          "name": "Madame Gandhi",
+          "url": "https://open.spotify.com/artist/1zBHbitf3pjF7W00UIFfVf"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Gender Amplified",
+          "url": "https://open.spotify.com/artist/4GV7qQHaBqVxQLZVmRj9cK"
+        }
+      ],
+      "duration_ms": 95223,
+      "name": "All in All",
+      "url": "https://open.spotify.com/track/4W07zjSq18Ucew1BFHGguk"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1835,30 +1859,6 @@
       "duration_ms": 210094,
       "name": "Darkness In Me (feat. NATURE and Modern Tales) - Regn Edit",
       "url": "https://open.spotify.com/track/0lezNKxBACQImI2PvSJLfK"
-    },
-    {
-      "added_at": "2026-04-21 10:00:28",
-      "album": {
-        "name": "Love Letters from Brooklyn",
-        "url": "https://open.spotify.com/album/5IlMxjE5DrUhQzEwbdceFl"
-      },
-      "artists": [
-        {
-          "name": "Madame Gandhi",
-          "url": "https://open.spotify.com/artist/1zBHbitf3pjF7W00UIFfVf"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Gender Amplified",
-          "url": "https://open.spotify.com/artist/4GV7qQHaBqVxQLZVmRj9cK"
-        }
-      ],
-      "duration_ms": 95223,
-      "name": "All in All",
-      "url": "https://open.spotify.com/track/4W07zjSq18Ucew1BFHGguk"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1913,7 +1913,7 @@
       "url": "https://open.spotify.com/track/0WzoCNIiEUEHi4IfVifu1Y"
     },
     {
-      "added_at": "2026-02-05 08:45:41",
+      "added_at": "2026-04-21 10:00:28",
       "album": {
         "name": "Passerine",
         "url": "https://open.spotify.com/album/33o9VUfULBRNX4dAeFLD69"
@@ -1928,17 +1928,17 @@
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Sam Lee",
-          "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
-        },
-        {
           "name": "Anna Phoebe",
           "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
+        },
+        {
+          "name": "Sam Lee",
+          "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
         }
       ],
-      "duration_ms": 214546,
-      "name": "Philomel",
-      "url": "https://open.spotify.com/track/6Xf9xCtsSgwWAJ31gmYmS9"
+      "duration_ms": 298720,
+      "name": "Nightingale",
+      "url": "https://open.spotify.com/track/3PEKolpJBZNKo1zMROP0pV"
     },
     {
       "added_at": "2026-02-05 08:45:41",

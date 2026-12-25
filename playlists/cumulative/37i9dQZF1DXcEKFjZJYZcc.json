@@ -286,7 +286,7 @@
       ],
       "date_added": "2023-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 162938,
       "name": "An Inward Stillness",
       "url": "https://open.spotify.com/track/2uz5jMm6bt6UkoLtj6eaug"
@@ -1176,7 +1176,7 @@
       ],
       "date_added": "2023-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 122784,
       "name": "Corrente",
       "url": "https://open.spotify.com/track/6L8CQvpOSN43vjNmYwTatw"
@@ -1486,7 +1486,7 @@
       ],
       "date_added": "2024-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 134350,
       "name": "El Amanecer",
       "url": "https://open.spotify.com/track/3oPTemjjHIfNeHOcJOXNJT"
@@ -2516,6 +2516,24 @@
       "duration_ms": 151561,
       "name": "Interstellar Seasons",
       "url": "https://open.spotify.com/track/7m6PhceApKOx7Z2hFM4fIX"
+    },
+    {
+      "album": {
+        "name": "Into the Wind",
+        "url": "https://open.spotify.com/album/1Z2G8k040UMIzzvfE8GaGt"
+      },
+      "artists": [
+        {
+          "name": "Nova Blanche",
+          "url": "https://open.spotify.com/artist/5jiNBpPFvATaOvPifxoOGf"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161062,
+      "name": "Into the Wind",
+      "url": "https://open.spotify.com/track/5GdUFeHmm5zeXuCcH1wARu"
     },
     {
       "album": {
@@ -3758,6 +3776,24 @@
       "duration_ms": 150874,
       "name": "Page blanche",
       "url": "https://open.spotify.com/track/4ZPF6rVrnczObhVQbYm6bn"
+    },
+    {
+      "album": {
+        "name": "Para Siempre",
+        "url": "https://open.spotify.com/album/0rY5khx8swWUwtehgldf43"
+      },
+      "artists": [
+        {
+          "name": "Mats T\u00e4rnfors",
+          "url": "https://open.spotify.com/artist/5PkNELD0DuzkqW2I7X0ND1"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145691,
+      "name": "Para Siempre",
+      "url": "https://open.spotify.com/track/0jYFSmRyjDoKyR4Z1mTVJl"
     },
     {
       "album": {
@@ -5026,7 +5062,7 @@
       ],
       "date_added": "2024-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 130360,
       "name": "Spring Around the Corner",
       "url": "https://open.spotify.com/track/5iQj8xPir1hT976PWF5Bea"
@@ -5682,7 +5718,7 @@
       ],
       "date_added": "2025-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 147944,
       "name": "Time Will Heal",
       "url": "https://open.spotify.com/track/0pmb6g76rV00adDf5xpLIJ"
@@ -6046,7 +6082,7 @@
       ],
       "date_added": "2023-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 120380,
       "name": "Verse and stanza",
       "url": "https://open.spotify.com/track/3E1huSmDgsuGGeFlxzNXUp"

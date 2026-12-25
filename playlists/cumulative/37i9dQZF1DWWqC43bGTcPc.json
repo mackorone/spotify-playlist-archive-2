@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-21",
-  "description": "\u6700\u65b0\u6700 HITO \u7684\u83ef\u8a9e\u6d41\u884c\u6b4c\u66f2\u5c31\u5728\u9019\uff01Cover: A-Lin",
+  "description": "\u6700\u65b0\u6700 HITO \u7684\u83ef\u8a9e\u6d41\u884c\u6b4c\u66f2\u5c31\u5728\u9019\uff01Cover: \u738b\u83f2",
   "name": "\u6700Hit\u83ef\u8a9e\u699c",
   "tracks": [
     {
@@ -3680,7 +3680,7 @@
       ],
       "date_added": "2025-03-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-28",
+      "date_removed": null,
       "duration_ms": 179956,
       "name": "Wui229",
       "url": "https://open.spotify.com/track/6ys5ZWv1RTBlwBs1vRFyd1"
@@ -4639,6 +4639,24 @@
     },
     {
       "album": {
+        "name": "\u4e0b\u6b21\u9084\u6703\u518d\u898b",
+        "url": "https://open.spotify.com/album/6EwFWsfKY8e3NtySQiEY1H"
+      },
+      "artists": [
+        {
+          "name": "\u516c\u9928\u9752\u5c11\u5e74 GGteens",
+          "url": "https://open.spotify.com/artist/70tzNPv1y3Ft17QI4KLdSp"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238200,
+      "name": "\u4e0b\u6b21\u9084\u6703\u518d\u898b",
+      "url": "https://open.spotify.com/track/0aLvKLJHxaOUCFbtulgHqR"
+    },
+    {
+      "album": {
         "name": "\u4e0b\u73ed\u4e0b\u73ed",
         "url": "https://open.spotify.com/album/4z0yFlbuTlCThxIPlREAfh"
       },
@@ -4802,7 +4820,7 @@
       ],
       "date_added": "2025-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-03",
+      "date_removed": null,
       "duration_ms": 207301,
       "name": "\u4e0d\u5728\u4e4e",
       "url": "https://open.spotify.com/track/1t2mpO9GpLjRHDDX6SFWRn"
@@ -5391,6 +5409,24 @@
     },
     {
       "album": {
+        "name": "\u9084\u5728",
+        "url": "https://open.spotify.com/album/4ELzAPEeff6GdAb9wqiFk6"
+      },
+      "artists": [
+        {
+          "name": "Yoyo Sham",
+          "url": "https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248546,
+      "name": "\u4e5f\u8a31\u6240\u8b02\u52c7\u6562",
+      "url": "https://open.spotify.com/track/0c4gwoxTWwq0g98cExPebk"
+    },
+    {
+      "album": {
         "name": "\u4e91\u5411\u4e1c\u96e8\u5411\u897f",
         "url": "https://open.spotify.com/album/3tctwRKwb3BXxoi0zZBvmf"
       },
@@ -5572,7 +5608,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 213515,
       "name": "\u4efb\u5929\u5802",
       "url": "https://open.spotify.com/track/3DiqkjoV007NmDvoSC4lMk"
@@ -6052,7 +6088,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 190500,
       "name": "\u4f60\u662f__",
       "url": "https://open.spotify.com/track/3rrxHBY6G3h1y45tjwlwc4"
@@ -6490,7 +6526,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 217696,
       "name": "\u4f60\u807d\u6709\u7121",
       "url": "https://open.spotify.com/track/26QqyCGLfP1d3W76C3cNBe"
@@ -7098,7 +7134,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 237433,
       "name": "\u5076\u50cf\u5305\u88b1",
       "url": "https://open.spotify.com/track/64bPgDsKxXfS3CVkwJQMIq"
@@ -9639,6 +9675,24 @@
     },
     {
       "album": {
+        "name": "\u662f\u540d\u738b\u83f2",
+        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy"
+      },
+      "artists": [
+        {
+          "name": "Faye Wong",
+          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281476,
+      "name": "\u5875\u57c3",
+      "url": "https://open.spotify.com/track/3FjhFDc10fVW57bGnyEG98"
+    },
+    {
+      "album": {
         "name": "\u590f\u591c\u7159\u706b (Winter Version)",
         "url": "https://open.spotify.com/album/2W0C6o4GeMTLG130OtCsjh"
       },
@@ -9874,7 +9928,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 205476,
       "name": "\u5927\u684c\u5b50",
       "url": "https://open.spotify.com/track/0zZSlAshdpVI71ZeeQsQUF"
@@ -11799,6 +11853,24 @@
     },
     {
       "album": {
+        "name": "\u6efe\u77f3\u649e\u6a02\u968a2 - \u5f8c\u4f86",
+        "url": "https://open.spotify.com/album/1ip8hbnlZWzZFYvvnOL3B3"
+      },
+      "artists": [
+        {
+          "name": "\u50bb\u5b50\u8207\u767d\u75f4 Fool And Idiot",
+          "url": "https://open.spotify.com/artist/4rk0xYl7t3XftIQQedJjK4"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259500,
+      "name": "\u5f8c\u4f86 - \u6efe\u77f3\u649e\u6a02\u968a2 (\u539f\u5531:\u5289\u82e5\u82f1)",
+      "url": "https://open.spotify.com/track/0SLXUjzRXSTZOwZcIRZuke"
+    },
+    {
+      "album": {
         "name": "\u5973\u4e5f 2",
         "url": "https://open.spotify.com/album/6YmR6lDOn6VFGSBn9uu0dy"
       },
@@ -12662,7 +12734,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 242639,
       "name": "\u611b\u4e0a\u4f60\u4e0d\u662f\u6211\u6c7a\u5b9a (feat. A-Lin)",
       "url": "https://open.spotify.com/track/3F6EVsPTrU7MYCQhVOmDcg"
@@ -15199,6 +15271,24 @@
     },
     {
       "album": {
+        "name": "\u6342\u8457\u5fc3\u8df3",
+        "url": "https://open.spotify.com/album/3r2EHIkqNenCYavqP9fALV"
+      },
+      "artists": [
+        {
+          "name": "Sabrina \u80e1\u6042\u821e",
+          "url": "https://open.spotify.com/artist/378nUaqWlvNG3xRIszxzLs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195119,
+      "name": "\u6342\u8457\u5fc3\u8df3",
+      "url": "https://open.spotify.com/track/6idVx0qY7GRfNmhA17sUZy"
+    },
+    {
+      "album": {
         "name": "\u6355\u6349\u5fc3\u8df3 (\u5f71\u96c6\u300a\u5316\u5916\u4e4b\u91ab\u300b\u63d2\u66f2)",
         "url": "https://open.spotify.com/album/1T4p1BTl5cPRK45FSQQB55"
       },
@@ -17448,7 +17538,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 101200,
       "name": "\u6c42\u653e\u904e",
       "url": "https://open.spotify.com/track/3t8xBJWtT4rsY5UXCdG5xB"

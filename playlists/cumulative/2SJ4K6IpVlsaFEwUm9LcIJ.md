@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,133 songs - 2 day 21 hr 14 min
+1,135 songs - 2 day 21 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -737,6 +737,7 @@
 | [Partytime](https://open.spotify.com/track/0nVGhWnvTncLH6eInY90jO) | [The Jazz Butcher](https://open.spotify.com/artist/7zi9v3F5KzAuS3MkJtm5dc) | [Draining the Glass: 1982\-1986](https://open.spotify.com/album/49JVtWebi2mCRzMlzAHohJ) | 3:53 | 2025-01-11 | 2025-03-02 |
 | [Pas trop vite](https://open.spotify.com/track/1qFEsShxHuM0cnOqys0lkx) | [Germaine Tailleferre](https://open.spotify.com/artist/6BPFsvVekatEQbA8l07afM), [Cristina Ariagno](https://open.spotify.com/artist/1P2QbCWRfx3t99tZSUdL18) | [Tailleferre: Chamber Music and Piano Music](https://open.spotify.com/album/4zDfFkxCBgHrlk1FqLv99q) | 1:35 | 2025-06-25 | 2025-07-04 |
 | [Pawns](https://open.spotify.com/track/4gjt4fvbif0RIu3ifEbXbe) | [John Moods](https://open.spotify.com/artist/49H7TP0j57PzefFWfHZGJb) | [The Essential John Moods](https://open.spotify.com/album/6yluHZ4EXwXBrjecaBcgwP) | 2:47 | 2024-07-26 | 2024-09-08 |
+| [Peace](https://open.spotify.com/track/7aolpToyHvl4mv6FrJWtih) | [Oliver Coates](https://open.spotify.com/artist/2jToqK8MU3rtt0DYrgCIXM) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 3:38 | 2026-12-24 |  |
 | [Peace & Happiness](https://open.spotify.com/track/4ExURFwm46W9mgB9ZZFixL) | [Ted Hawkins](https://open.spotify.com/artist/1clAnI6PODaoVlbzlUPOfU) | [Watch Your Step](https://open.spotify.com/album/3XnHTwogsnLUFhC7nZ983d) | 2:32 | 2026-02-02 | 2026-03-13 |
 | [Peel](https://open.spotify.com/track/6TZlGQGbFpPiKEjWxFW5vt) | [james K](https://open.spotify.com/artist/25BObiRSDCMwVrBGIVaLIf) | [Friend](https://open.spotify.com/album/5clpTIKRLA4BTRVwrtacPp) | 3:56 | 2025-09-30 | 2025-11-15 |
 | [Pell Mell](https://open.spotify.com/track/0IDWNMoLorAHuNlXwtfyn2) | [Junk Drawer](https://open.spotify.com/artist/5t4EvkMzfu9IJui3iiL2Rs) | [Days of Heaven](https://open.spotify.com/album/3gEZf0bRhUaBevLRykTDZ5) | 3:22 | 2025-06-17 | 2025-06-24 |
@@ -797,6 +798,7 @@
 | [Reunion](https://open.spotify.com/track/7cSwv1A2yKLUIf7ya0tKxJ) | [Korea Girl](https://open.spotify.com/artist/1Z5bekaSxinwyB2pxG6pks) | [The Complete Discography](https://open.spotify.com/album/5rQPHWyiLu7mkHIb3p8F5r) | 4:21 | 2024-09-23 | 2024-11-14 |
 | [Rhubarb Pie](https://open.spotify.com/track/1UXYnTSmLGN7U1jKI8nQio) | [Fan Modine](https://open.spotify.com/artist/0WxX5uY3mZGHeFHTONNnxy) | [Slow Road to Tiny Empire](https://open.spotify.com/album/4FX5DJV3KOdaOapzzfYgHm) | 4:05 | 2024-11-25 | 2025-01-12 |
 | [Rhythm of the Rain](https://open.spotify.com/track/7GHf8dQ2wA71wYOuRsQCZP) | [The Cascades](https://open.spotify.com/artist/6qF0CJP412Gd50Rn1sFg2o) | [Rhythm Of The Rain](https://open.spotify.com/album/0JdsCjqgkPenYahT4NoE17) | 2:26 | 2025-03-01 | 2025-05-09 |
+| [Riding through Drinking Harpo Dine](https://open.spotify.com/track/0xHPlFGit8TZ04EaYbgihz) | [Eliza McCarthy](https://open.spotify.com/artist/41uQGLjYtf7sn7SgRtsTBd) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 2:21 | 2026-12-24 |  |
 | [Risingson](https://open.spotify.com/track/6ggJ6MceyHGWtUg1KLp3M1) | [Massive Attack](https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X) | [Mezzanine](https://open.spotify.com/album/49MNmJhZQewjt06rpwp6QR) | 4:58 | 2026-04-09 | 2026-05-06 |
 | [River](https://open.spotify.com/track/5d3ArMtXKdeBwBv9DCbA7W) | [玉木宏樹](https://open.spotify.com/artist/6UfotY8b9W0EPzqlwpfx7z) | [Bhagwan Shree Rajneesh](https://open.spotify.com/album/3W2sfOVM41xfJRZSd0WXdD) | 5:48 | 2024-09-27 | 2024-11-14 |
 | [Road](https://open.spotify.com/track/5ir0VEsMI7cLhN6SEiaKol) | [Nick Drake](https://open.spotify.com/artist/5c3GLXai8YOMid29ZEuR9y) | [Pink Moon](https://open.spotify.com/album/5mwOo1zikswhmfHvtqVSXg) | 1:59 | 2024-05-16 | 2024-07-12 |

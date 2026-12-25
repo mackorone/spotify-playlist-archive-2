@@ -2931,6 +2931,24 @@
     },
     {
       "album": {
+        "name": "Rest Unto the Faint",
+        "url": "https://open.spotify.com/album/7fWmws8GN1l5i5PYvArz2q"
+      },
+      "artists": [
+        {
+          "name": "zak\u00e8",
+          "url": "https://open.spotify.com/artist/22becwc1PhY3lSxHM3YThr"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 357250,
+      "name": "and the candle burneth low",
+      "url": "https://open.spotify.com/track/3VjZtsBnVCsdir2ku9B7KK"
+    },
+    {
+      "album": {
         "name": "And There Was Nowhere",
         "url": "https://open.spotify.com/album/0mfE040JKZ7JdQozxyuHDj"
       },
@@ -4931,6 +4949,24 @@
     },
     {
       "album": {
+        "name": "Before It Fades",
+        "url": "https://open.spotify.com/album/5pYvzO6oD4O52t9Jnrtebl"
+      },
+      "artists": [
+        {
+          "name": "Gai Barone",
+          "url": "https://open.spotify.com/artist/6ITKskiAcS4w9egVKClT7e"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292571,
+      "name": "Before It Fades",
+      "url": "https://open.spotify.com/track/1XKzTaxi5MPElSqmfLDWzI"
+    },
+    {
+      "album": {
         "name": "Before Life",
         "url": "https://open.spotify.com/album/2Ju4JSwJaPjMcbD9R3pXMH"
       },
@@ -5852,7 +5888,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 220052,
       "name": "Blue Embers",
       "url": "https://open.spotify.com/track/2ds6GTrFCngUvqw3lURzeY"
@@ -7340,7 +7376,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 177096,
       "name": "Chance",
       "url": "https://open.spotify.com/track/3XJ4i7iJjh99De2c53jOpZ"
@@ -11902,7 +11938,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 192976,
       "name": "Easy",
       "url": "https://open.spotify.com/track/0wVIE9syWfPabVJPWuj18i"
@@ -12070,7 +12106,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 265240,
       "name": "Edge Conditions",
       "url": "https://open.spotify.com/track/3cw8y00NHortEi81W05LuY"
@@ -12132,7 +12168,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 401000,
       "name": "El Barrio De La Luz",
       "url": "https://open.spotify.com/track/5mIbYXVv4WJ9HftSfTaEB9"
@@ -13990,6 +14026,28 @@
       "duration_ms": 330333,
       "name": "Field II: Slow Drift",
       "url": "https://open.spotify.com/track/3cjnEKxxZ1pkwTreGNwFYj"
+    },
+    {
+      "album": {
+        "name": "Field Notes",
+        "url": "https://open.spotify.com/album/3GMx220TLXLlUpNbFGjt0c"
+      },
+      "artists": [
+        {
+          "name": "Geego Boy",
+          "url": "https://open.spotify.com/artist/4lYlJVXSRFSmHOrRct5HsK"
+        },
+        {
+          "name": "arancina",
+          "url": "https://open.spotify.com/artist/5YdVyeU1XSouFk8VBSfLAO"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111174,
+      "name": "Field Notes",
+      "url": "https://open.spotify.com/track/2oKYunDktuc5lUfmPWQ2vU"
     },
     {
       "album": {
@@ -21044,7 +21102,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 109560,
       "name": "Kuss",
       "url": "https://open.spotify.com/track/31THinK8HoiEvfnUATIPXy"
@@ -21574,7 +21632,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 329256,
       "name": "Latent Seclusia",
       "url": "https://open.spotify.com/track/2IexluAo1c6aDW2mHXj6Ai"
@@ -23120,6 +23178,24 @@
       "duration_ms": 270466,
       "name": "Lucid Dreams",
       "url": "https://open.spotify.com/track/3xmF9QAYYlDkmehHhqZ5pW"
+    },
+    {
+      "album": {
+        "name": "N-ron.hci/m_1.0",
+        "url": "https://open.spotify.com/album/5oXo5Zp4ASU9pQSJwHKE8J"
+      },
+      "artists": [
+        {
+          "name": "michnorn",
+          "url": "https://open.spotify.com/artist/1BigdaQgAqAPK1bPpSJ95J"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113571,
+      "name": "Lukewarm",
+      "url": "https://open.spotify.com/track/3MNgCoht3jHKStEP3rAY14"
     },
     {
       "album": {
@@ -24755,6 +24831,28 @@
     },
     {
       "album": {
+        "name": "mistrust",
+        "url": "https://open.spotify.com/album/2t1FK534M2TxqrBjzohqVn"
+      },
+      "artists": [
+        {
+          "name": "cinar",
+          "url": "https://open.spotify.com/artist/4BuDScLx2f14Rv0C2ARnL6"
+        },
+        {
+          "name": "Peter Mowry",
+          "url": "https://open.spotify.com/artist/4mafztcbCRLBcgsVyf19nU"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96000,
+      "name": "mistrust",
+      "url": "https://open.spotify.com/track/6pdrwlpEXNBxYWDvTCSPRS"
+    },
+    {
+      "album": {
         "name": "Mitt hjerte alltid vanker",
         "url": "https://open.spotify.com/album/3JdkwT2P0mePfvGUq8zfTW"
       },
@@ -24810,6 +24908,24 @@
       "duration_ms": 276866,
       "name": "Modul",
       "url": "https://open.spotify.com/track/7Mv3oeWcNsL1MbEN7K6zKz"
+    },
+    {
+      "album": {
+        "name": "Moment of Clarity",
+        "url": "https://open.spotify.com/album/5qh3Q3SzcsLSe2ojAsMvRU"
+      },
+      "artists": [
+        {
+          "name": "yanaco",
+          "url": "https://open.spotify.com/artist/2uRX0L8p4Mdh293wJ7U8dq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192631,
+      "name": "Moment of Clarity",
+      "url": "https://open.spotify.com/track/3Oae8SJbY4UGgZME5Tkkg0"
     },
     {
       "album": {
@@ -25198,7 +25314,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 236320,
       "name": "Motive",
       "url": "https://open.spotify.com/track/0M5jlfaOrCTpsozPz86Z03"
@@ -25995,6 +26111,24 @@
     },
     {
       "album": {
+        "name": "Fl\u00e9tri / M\u00e9lancolie",
+        "url": "https://open.spotify.com/album/02fBU8LsjMf7APZptZtQRl"
+      },
+      "artists": [
+        {
+          "name": "EMBA Soundsystem",
+          "url": "https://open.spotify.com/artist/7xfw80kRsT94FJ5fcE2YYM"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360538,
+      "name": "M\u00e9lancolie",
+      "url": "https://open.spotify.com/track/0EP6c5f138Ya8UqHe57nGq"
+    },
+    {
+      "album": {
         "name": "Nacreous",
         "url": "https://open.spotify.com/album/2hGDayMSsOEzV13TJbGy5p"
       },
@@ -26774,6 +26908,24 @@
       "duration_ms": 263899,
       "name": "nofour",
       "url": "https://open.spotify.com/track/3hVlgICwiJPz5ZaFhw3tcB"
+    },
+    {
+      "album": {
+        "name": "nonsense",
+        "url": "https://open.spotify.com/album/0VFMQXObdmbDsJHJICG442"
+      },
+      "artists": [
+        {
+          "name": "v\u00e5nda",
+          "url": "https://open.spotify.com/artist/3w4GZ3FWiPgNCOXi4ZcCtd"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178225,
+      "name": "nonsense",
+      "url": "https://open.spotify.com/track/4Eeqp2cZMkaSRTvhccoJkd"
     },
     {
       "album": {
@@ -35402,7 +35554,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 211791,
       "name": "Sn\u00f6droppe",
       "url": "https://open.spotify.com/track/0HBuKoIysdzqeJ68cAR8ni"
@@ -38581,6 +38733,24 @@
     },
     {
       "album": {
+        "name": "The Farther Shore",
+        "url": "https://open.spotify.com/album/6CIpcVcvCQMbTEzfpKixlZ"
+      },
+      "artists": [
+        {
+          "name": "James Bright",
+          "url": "https://open.spotify.com/artist/7JcxJ3BRljo49dQVZ5tCFs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222354,
+      "name": "The Farther Shore",
+      "url": "https://open.spotify.com/track/5apaEUsEgxeSYgJwVgrCQE"
+    },
+    {
+      "album": {
         "name": "Light And Time",
         "url": "https://open.spotify.com/album/0kfKQpEqNNhJJrvEgM4oJs"
       },
@@ -40394,6 +40564,24 @@
       "duration_ms": 187200,
       "name": "tinySketch #102",
       "url": "https://open.spotify.com/track/07foCLUOe3v5IO04aDXhcZ"
+    },
+    {
+      "album": {
+        "name": "tinySketch #103",
+        "url": "https://open.spotify.com/album/4KPERT0o1ZoPmVOh5GzyXM"
+      },
+      "artists": [
+        {
+          "name": "kita kouhei",
+          "url": "https://open.spotify.com/artist/3AFL0gBNnoNa2wb55tImS5"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187200,
+      "name": "tinySketch #103",
+      "url": "https://open.spotify.com/track/6WUrsytwzNPtgJ812SGM3x"
     },
     {
       "album": {
@@ -45814,7 +46002,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 400000,
       "name": "\u4eca\u65e5\u304c\u9650\u308a\u306a\u304f\u9752\u3044\u306a\u3089",
       "url": "https://open.spotify.com/track/3vcNFtEkNwRrHMbgxAUaiB"

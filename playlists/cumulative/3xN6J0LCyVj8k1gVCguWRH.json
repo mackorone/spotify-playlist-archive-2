@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2019-09-29",
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "name": "Obama\u2019s Summer Playlist 26 | Favorite Songs  of 2026 & Summer Playlist",
+  "name": "Obama\u2019s Summer Playlist 26",
   "tracks": [
     {
       "album": {
@@ -4934,7 +4934,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 223464,
       "name": "All The Gold",
       "url": "https://open.spotify.com/track/0yvoQJhh3QZIH1lrOVZFsn"
@@ -61460,7 +61460,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 146181,
       "name": "Lacrimosa",
       "url": "https://open.spotify.com/track/5rOsKpqdnh1M78tgyiBqYe"
@@ -65218,7 +65218,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 233124,
       "name": "Little Life",
       "url": "https://open.spotify.com/track/5eXB3zMcYyDWxhtfqfOudT"
@@ -109077,6 +109077,24 @@
     },
     {
       "album": {
+        "name": "teeth filed down",
+        "url": "https://open.spotify.com/album/5hXixtQXpYMhWUmfdrIhlK"
+      },
+      "artists": [
+        {
+          "name": "Nathalie Miller",
+          "url": "https://open.spotify.com/artist/07Z35AYnYpCh0xfY97SsE6"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183500,
+      "name": "teeth filed down",
+      "url": "https://open.spotify.com/track/4j9aAXlJAoDKBPTDSC54e1"
+    },
+    {
+      "album": {
         "name": "Sin Miedo (del Amor y Otros Demonios) \u221e",
         "url": "https://open.spotify.com/album/00wSTrFxoSzA7eeS1UxHgd"
       },
@@ -113964,7 +113982,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 167776,
       "name": "Time Goes By",
       "url": "https://open.spotify.com/track/7F0g0Yf5AfW5XfJaihXzOH"

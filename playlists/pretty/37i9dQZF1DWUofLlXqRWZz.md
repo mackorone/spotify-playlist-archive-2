@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUofLlXqRWZz.md) - [plain]
 
 > This is Ludovico Einaudi\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 786,559 likes - 86 songs - 7 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 786,672 likes - 86 songs - 7 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,17 +20,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUofLlXqRWZz.md) - [plain]
 | 10 | [Punta Bianca](https://open.spotify.com/track/6p6xZtQkYNaKT0sxtzqtc6) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [The Summer Portraits](https://open.spotify.com/album/1WHbPQWHCi2LD1EBqq5AMs) | 4:12 |
 | 11 | [Adieux](https://open.spotify.com/track/1ymzdmQYjO3ThdlToYZnTq) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Adieux](https://open.spotify.com/album/5PPK24qrJdeoZBb8pVNWF6) | 2:55 |
 | 12 | [Santiago](https://open.spotify.com/track/7iJrqJsVc180a9IavhP1Yk) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [The Summer Portraits](https://open.spotify.com/album/1WHbPQWHCi2LD1EBqq5AMs) | 4:29 |
-| 13 | [Luminous](https://open.spotify.com/track/0UOMGdqvwCRGoEhXEJp78U) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 4:43 |
-| 14 | [Fly](https://open.spotify.com/track/4yLSpYlcO0jPPLTa3nW8zN) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Divenire](https://open.spotify.com/album/4xFNo2OWDR8wEm5I2dRdS7) | 4:38 |
-| 15 | [Una Mattina](https://open.spotify.com/track/0Dkibk70FDp6t7eOZNemNQ) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Una Mattina](https://open.spotify.com/album/0Ryad9M1b1MxSjgXdHCh1c) | 3:23 |
-| 16 | [Divenire](https://open.spotify.com/track/3uuXITRf0o9WApETIMyjhj) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Islands \- Essential Einaudi](https://open.spotify.com/album/7k1Ki5pYinGM3lME2Tv3AM) | 6:42 |
-| 17 | [Jay](https://open.spotify.com/track/4APoqrhYmINORxY4O2neDg) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Jay](https://open.spotify.com/album/4UyiqHjDhTdMs4onWlNLMk) | 3:12 |
-| 18 | [Rolling Like A Ball](https://open.spotify.com/track/264yEsvuPUzGcBO0nSCSkl) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 4:17 |
-| 19 | [Indian Yellow](https://open.spotify.com/track/6j8KPn7rmbTwlkpEbHcrS1) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 3:14 |
-| 20 | [Flora](https://open.spotify.com/track/1fb7jUF6fUYytD3h7eW11m) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 5:41 |
-| 21 | [Experience \- Solo Piano](https://open.spotify.com/track/5U87k9mIyu2sGQppcqV4Dw) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Experience \(Solo Piano\)](https://open.spotify.com/album/3Z7ioqwupmWCZx5hzWzbom) | 5:07 |
-| 22 | [Pathos](https://open.spotify.com/track/4VLkeHhCRvWWfRHImg2tP3) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Pathos \(Theme\)](https://open.spotify.com/album/2w1GSTM5Yr61X7PpeDWl6h) | 7:06 |
-| 23 | [Natural Light](https://open.spotify.com/track/1kKbVnjBHvRSMJUsNOQp2h) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 5:35 |
+| 13 | [Fly](https://open.spotify.com/track/4yLSpYlcO0jPPLTa3nW8zN) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Divenire](https://open.spotify.com/album/4xFNo2OWDR8wEm5I2dRdS7) | 4:38 |
+| 14 | [Una Mattina](https://open.spotify.com/track/0Dkibk70FDp6t7eOZNemNQ) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Una Mattina](https://open.spotify.com/album/0Ryad9M1b1MxSjgXdHCh1c) | 3:23 |
+| 15 | [Divenire](https://open.spotify.com/track/3uuXITRf0o9WApETIMyjhj) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Islands \- Essential Einaudi](https://open.spotify.com/album/7k1Ki5pYinGM3lME2Tv3AM) | 6:42 |
+| 16 | [Jay](https://open.spotify.com/track/4APoqrhYmINORxY4O2neDg) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Jay](https://open.spotify.com/album/4UyiqHjDhTdMs4onWlNLMk) | 3:12 |
+| 17 | [Rolling Like A Ball](https://open.spotify.com/track/264yEsvuPUzGcBO0nSCSkl) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 4:17 |
+| 18 | [Indian Yellow](https://open.spotify.com/track/6j8KPn7rmbTwlkpEbHcrS1) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 3:14 |
+| 19 | [Flora](https://open.spotify.com/track/1fb7jUF6fUYytD3h7eW11m) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 5:41 |
+| 20 | [Experience \- Solo Piano](https://open.spotify.com/track/5U87k9mIyu2sGQppcqV4Dw) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Experience \(Solo Piano\)](https://open.spotify.com/album/3Z7ioqwupmWCZx5hzWzbom) | 5:07 |
+| 21 | [Pathos](https://open.spotify.com/track/4VLkeHhCRvWWfRHImg2tP3) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Pathos \(Theme\)](https://open.spotify.com/album/2w1GSTM5Yr61X7PpeDWl6h) | 7:06 |
+| 22 | [Natural Light](https://open.spotify.com/track/1kKbVnjBHvRSMJUsNOQp2h) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 5:35 |
+| 23 | [Luminous](https://open.spotify.com/track/0UOMGdqvwCRGoEhXEJp78U) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 4:43 |
 | 24 | [Wind Song](https://open.spotify.com/track/48i1p3R9l9f7zjcHPJysZZ) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 3:18 |
 | 25 | [Almost June](https://open.spotify.com/track/6dxs9Sv6Ic3oQ3tl6Hozi2) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 2:53 |
 | 26 | [Swordfish](https://open.spotify.com/track/1QooJ7JbyjqXVTDFZKJ4cp) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 3:38 |
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUofLlXqRWZz.md) - [plain]
 | 85 | [Elements](https://open.spotify.com/track/1jrFczYf5NysHccOQPXnNP) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj), [Amsterdam Sinfonietta](https://open.spotify.com/artist/2qx7K1T3gw9J0JTQnaGnBD) | [Elements \(Deluxe\)](https://open.spotify.com/album/5jzohQ50TA36qTumAG1rEA) | 6:05 |
 | 86 | [Taranta \- Remastered 2020](https://open.spotify.com/track/4zMdbrKpIMxe3RFTAptsjc) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj), [Mauro Durante](https://open.spotify.com/artist/05SxaycC6mQpGMP2AEwEZM) | [Undiscovered](https://open.spotify.com/album/13N7JjBSjtRhNZwf6FpsLn) | 4:22 |
 
-Snapshot ID: `AAAAAIImAdbfNoGCrqa7A7MgxYxJxkqR`
+Snapshot ID: `AAAAACoNOYXcn8gEE9fnTXpjz2VldH/7`

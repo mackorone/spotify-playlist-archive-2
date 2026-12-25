@@ -1,6 +1,6 @@
 {
   "description": "Spotify\u304c\u6ce8\u76ee\u3059\u308b\u3001J-Hip Hop\u306e\u300c\u305d\u306e\u5148\u300d\u3092\u62c5\u3046\u30d5\u30ec\u30c3\u30b7\u30e5\u306a\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3002Cover: Esosa Vee",
-  "num_followers": 7141,
+  "num_followers": 7147,
   "original_name": "+81 Connect FRESH",
   "owner": {
     "name": "Spotify",
@@ -655,6 +655,22 @@
     {
       "added_at": "2026-12-22 15:00:21",
       "album": {
+        "name": "ARERUNAMI",
+        "url": "https://open.spotify.com/album/1iWxs8mLBtFGHCjWNm8f7K"
+      },
+      "artists": [
+        {
+          "name": "nowyoumakemeup",
+          "url": "https://open.spotify.com/artist/6jfLIDaCUgExUmt243cQ3F"
+        }
+      ],
+      "duration_ms": 144381,
+      "name": "ARERUNAMI",
+      "url": "https://open.spotify.com/track/1LLCVcfHNFoxmlKVY2v1fb"
+    },
+    {
+      "added_at": "2026-12-22 15:00:21",
+      "album": {
         "name": "MERGE",
         "url": "https://open.spotify.com/album/5rkFgV1lkcKUlmRsHts62r"
       },
@@ -779,6 +795,22 @@
     {
       "added_at": "2026-12-22 15:00:21",
       "album": {
+        "name": "Uber Melo",
+        "url": "https://open.spotify.com/album/0PAe9PRqyxye8qtIx0nbo9"
+      },
+      "artists": [
+        {
+          "name": "dracovalen",
+          "url": "https://open.spotify.com/artist/5SggdzD4XioLDaiAZgLB0P"
+        }
+      ],
+      "duration_ms": 145378,
+      "name": "Uber Melo",
+      "url": "https://open.spotify.com/track/19myAdixzjbYq6ouWTDX4z"
+    },
+    {
+      "added_at": "2026-12-22 15:00:21",
+      "album": {
         "name": "sound log",
         "url": "https://open.spotify.com/album/13gRyjGkaxk0wXJ55PkXIc"
       },
@@ -791,6 +823,22 @@
       "duration_ms": 149000,
       "name": "slay",
       "url": "https://open.spotify.com/track/47LUPbJYhWep20yc7LBx8j"
+    },
+    {
+      "added_at": "2026-12-22 15:00:21",
+      "album": {
+        "name": "Asayake",
+        "url": "https://open.spotify.com/album/1ggONDxtzNd7ST1B6RAJzY"
+      },
+      "artists": [
+        {
+          "name": "Plain Jay",
+          "url": "https://open.spotify.com/artist/6pERZIyDUwOZG4SIzIu33V"
+        }
+      ],
+      "duration_ms": 104096,
+      "name": "Asayake",
+      "url": "https://open.spotify.com/track/0g6Nh1eqmpHVVzGFTV95m4"
     },
     {
       "added_at": "2026-12-22 15:00:21",

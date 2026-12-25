@@ -1,12 +1,12 @@
 {
   "description": "Tomorrow's <a href=\"spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n\">dance hits</a>, featuring Miss Monique",
-  "num_followers": 1796576,
+  "num_followers": 1796429,
   "original_name": "Dance Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACSJLCN5i1l2Z2RSsTJ3yoirz8T4",
+  "snapshot_id": "AAAAAA+tYeVy4HkBLU39ozdBtkcEYCVR",
   "tracks": [
     {
       "added_at": "2026-12-11 05:00:43",
@@ -63,6 +63,22 @@
       "duration_ms": 183515,
       "name": "The Unknown",
       "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
+    },
+    {
+      "added_at": "2026-12-25 05:00:32",
+      "album": {
+        "name": "On da Block",
+        "url": "https://open.spotify.com/album/5wJy6ScmGGq2UoERsm38w2"
+      },
+      "artists": [
+        {
+          "name": "M-High",
+          "url": "https://open.spotify.com/artist/5lNjdR9GxHHF3twNE6ayJW"
+        }
+      ],
+      "duration_ms": 231078,
+      "name": "On da Block",
+      "url": "https://open.spotify.com/track/5SiMLU420kYSrjLtziqycN"
     },
     {
       "added_at": "2026-12-18 05:00:57",
@@ -191,6 +207,22 @@
       "duration_ms": 192005,
       "name": "White Jeep",
       "url": "https://open.spotify.com/track/1foMReJmDkBZLxvzbMbuDd"
+    },
+    {
+      "added_at": "2026-12-25 05:00:32",
+      "album": {
+        "name": "The Party",
+        "url": "https://open.spotify.com/album/1Vl7Oz6n55ojX4Pg2iXoXy"
+      },
+      "artists": [
+        {
+          "name": "Butters",
+          "url": "https://open.spotify.com/artist/2bJsNg3FLooqOymiRx2F1e"
+        }
+      ],
+      "duration_ms": 192727,
+      "name": "The Party",
+      "url": "https://open.spotify.com/track/6sitdFEwtjUg8YXow0g9aZ"
     },
     {
       "added_at": "2026-11-27 05:00:38",
@@ -1149,30 +1181,6 @@
       "url": "https://open.spotify.com/track/2Ox1sFQQbiMwKsBpJ1mD3q"
     },
     {
-      "added_at": "2026-11-06 05:01:47",
-      "album": {
-        "name": "So Fly (feat. Riton)",
-        "url": "https://open.spotify.com/album/4COMINLzCjHza7ZoC1xn1A"
-      },
-      "artists": [
-        {
-          "name": "RUZE",
-          "url": "https://open.spotify.com/artist/4UDibtvT2aaea2hEB3O3PP"
-        },
-        {
-          "name": "Kid Enigma",
-          "url": "https://open.spotify.com/artist/6xh20mDGCfR9jH2tYotdBE"
-        },
-        {
-          "name": "Riton",
-          "url": "https://open.spotify.com/artist/7i9j813KFoSBMldGqlh2Z1"
-        }
-      ],
-      "duration_ms": 126412,
-      "name": "So Fly (feat. Riton)",
-      "url": "https://open.spotify.com/track/6IQ6Ybxf0hzzcmGpmfhDS7"
-    },
-    {
       "added_at": "2026-11-13 05:00:32",
       "album": {
         "name": "Fallin",
@@ -1299,26 +1307,6 @@
       "duration_ms": 327151,
       "name": "Someone Like You",
       "url": "https://open.spotify.com/track/34kzZyRcTKCDql0or0qKLS"
-    },
-    {
-      "added_at": "2026-12-11 05:00:43",
-      "album": {
-        "name": "riflessi riflessi",
-        "url": "https://open.spotify.com/album/2fWFykZRudAL8qRYG25jeq"
-      },
-      "artists": [
-        {
-          "name": "okgiorgio",
-          "url": "https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg"
-        },
-        {
-          "name": "PARISI",
-          "url": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT"
-        }
-      ],
-      "duration_ms": 224879,
-      "name": "Liberi liberi",
-      "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
     },
     {
       "added_at": "2026-10-23 04:00:54",

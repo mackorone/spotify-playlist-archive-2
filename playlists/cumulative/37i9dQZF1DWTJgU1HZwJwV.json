@@ -8239,6 +8239,24 @@
     },
     {
       "album": {
+        "name": "Say So",
+        "url": "https://open.spotify.com/album/7FJXKkJyaEOqADblUvw88A"
+      },
+      "artists": [
+        {
+          "name": "Jo Rochford",
+          "url": "https://open.spotify.com/artist/38vDOZ8sFoBrhvvJJ8l1eq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209026,
+      "name": "Say So",
+      "url": "https://open.spotify.com/track/4ipGpWsFjGElAdZYUTy5Xm"
+    },
+    {
+      "album": {
         "name": "Searching",
         "url": "https://open.spotify.com/album/3uRBe6voWCE80tm3tC65TY"
       },
@@ -8650,6 +8668,24 @@
       "duration_ms": 167250,
       "name": "Simple life",
       "url": "https://open.spotify.com/track/2tb68oGZwNXeh70uAsr3Wj"
+    },
+    {
+      "album": {
+        "name": "Sintra",
+        "url": "https://open.spotify.com/album/6v59o9fVXYZ3bKY2lXkg7g"
+      },
+      "artists": [
+        {
+          "name": "Hanni Licht",
+          "url": "https://open.spotify.com/artist/1RWNLVpTjMKl8MCFV4SUma"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123971,
+      "name": "Sintra",
+      "url": "https://open.spotify.com/track/6pRWhyfyMWZ9jduLtPltPM"
     },
     {
       "album": {
@@ -9316,6 +9352,24 @@
       "duration_ms": 116657,
       "name": "Sunshine In Her Hair",
       "url": "https://open.spotify.com/track/6Ji4I94StmYhrkNrubHCeF"
+    },
+    {
+      "album": {
+        "name": "Sweater Weather",
+        "url": "https://open.spotify.com/album/0wX2T2ajTS6T4CYSxZlY4t"
+      },
+      "artists": [
+        {
+          "name": "Jo Rochford",
+          "url": "https://open.spotify.com/artist/38vDOZ8sFoBrhvvJJ8l1eq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190634,
+      "name": "Sweater Weather",
+      "url": "https://open.spotify.com/track/4JsonAOhnisbi8JUSa7OpS"
     },
     {
       "album": {
@@ -10130,6 +10184,24 @@
       "duration_ms": 113691,
       "name": "Tot Morgen",
       "url": "https://open.spotify.com/track/2W0sCLz5wGHBYLBKkN3kp2"
+    },
+    {
+      "album": {
+        "name": "Toxic",
+        "url": "https://open.spotify.com/album/7Hs0b6esB9NHzpKFJT9ifB"
+      },
+      "artists": [
+        {
+          "name": "Hanni Licht",
+          "url": "https://open.spotify.com/artist/1RWNLVpTjMKl8MCFV4SUma"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168746,
+      "name": "Toxic",
+      "url": "https://open.spotify.com/track/3eNAsJGrq5EZVytlXhwqox"
     },
     {
       "album": {

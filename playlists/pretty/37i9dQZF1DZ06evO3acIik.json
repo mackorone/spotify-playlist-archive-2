@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 66540,
+  "num_followers": 66543,
   "original_name": "This Is Montell Fish",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAAAXSmvQucJn1ylPtHXOao7F",
+  "snapshot_id": "aysPAAAAAAAAGnYOdFOfCYmvYRBWannb",
   "tracks": [
     {
       "added_at": null,
@@ -447,22 +447,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Days Are Getting Shorter",
-        "url": "https://open.spotify.com/album/4GYPiYB5ZXwHS3EVHv23lb"
-      },
-      "artists": [
-        {
-          "name": "Montell Fish",
-          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
-        }
-      ],
-      "duration_ms": 56000,
-      "name": "Bodies",
-      "url": "https://open.spotify.com/track/21yc8LrPyJ8v52s4PC1hUC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Call U Tomorrow",
         "url": "https://open.spotify.com/album/1weDKYVBXXt0RnzdtGHBCX"
       },
@@ -479,8 +463,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "NEST",
-        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
+        "name": "Days Are Getting Shorter",
+        "url": "https://open.spotify.com/album/4GYPiYB5ZXwHS3EVHv23lb"
       },
       "artists": [
         {
@@ -488,9 +472,9 @@
           "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
         }
       ],
-      "duration_ms": 122008,
-      "name": "Nest",
-      "url": "https://open.spotify.com/track/6FYu6uQqdrdw2aSXuxKCAo"
+      "duration_ms": 56000,
+      "name": "Bodies",
+      "url": "https://open.spotify.com/track/21yc8LrPyJ8v52s4PC1hUC"
     },
     {
       "added_at": null,
@@ -507,6 +491,22 @@
       "duration_ms": 187636,
       "name": "Hollow Lover",
       "url": "https://open.spotify.com/track/4IGKuHwRCzLU72OcKVewrA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NEST",
+        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
+      },
+      "artists": [
+        {
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        }
+      ],
+      "duration_ms": 122008,
+      "name": "Nest",
+      "url": "https://open.spotify.com/track/6FYu6uQqdrdw2aSXuxKCAo"
     },
     {
       "added_at": null,
@@ -547,22 +547,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "NEST",
-        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
-      },
-      "artists": [
-        {
-          "name": "Montell Fish",
-          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
-        }
-      ],
-      "duration_ms": 196863,
-      "name": "Soon",
-      "url": "https://open.spotify.com/track/4bYtMO7J56StUfIEEAQSPH"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Spirit Still Remains (Purgatory)",
         "url": "https://open.spotify.com/album/61BbZCf0MW7q0V3wSXbvGP"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 144008,
       "name": "Dance",
       "url": "https://open.spotify.com/track/1QOsiJuZjJI7febiK6WjVA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NEST",
+        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
+      },
+      "artists": [
+        {
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        }
+      ],
+      "duration_ms": 196863,
+      "name": "Soon",
+      "url": "https://open.spotify.com/track/4bYtMO7J56StUfIEEAQSPH"
     },
     {
       "added_at": null,
@@ -615,22 +615,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "NEST",
-        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
-      },
-      "artists": [
-        {
-          "name": "Montell Fish",
-          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
-        }
-      ],
-      "duration_ms": 188050,
-      "name": "Belong",
-      "url": "https://open.spotify.com/track/3ej0eVZ6orLdaYTk5MckFc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Spirit Still Remains (Purgatory)",
         "url": "https://open.spotify.com/album/61BbZCf0MW7q0V3wSXbvGP"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 162000,
       "name": "I'd Do Anything For You",
       "url": "https://open.spotify.com/track/781598Nn95TxDrkXny42A8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NEST",
+        "url": "https://open.spotify.com/album/0j0hwWbswXy4yEFdnT34If"
+      },
+      "artists": [
+        {
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        }
+      ],
+      "duration_ms": 188050,
+      "name": "Belong",
+      "url": "https://open.spotify.com/track/3ej0eVZ6orLdaYTk5MckFc"
     },
     {
       "added_at": null,
@@ -723,22 +723,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nights & Days.",
-        "url": "https://open.spotify.com/album/72oFlgI3oGni2dWAcr8NPO"
+        "name": "Stay (With Me).",
+        "url": "https://open.spotify.com/album/08Og51JvHzxAjafLDkrAH9"
       },
       "artists": [
-        {
-          "name": "Lord's Child",
-          "url": "https://open.spotify.com/artist/14EkDZQXCL0J9CpQ1tKIKC"
-        },
         {
           "name": "Montell Fish",
           "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
         }
       ],
-      "duration_ms": 119156,
-      "name": "6:16am",
-      "url": "https://open.spotify.com/track/3c5JcBWbG50fU28zAnsHgk"
+      "duration_ms": 303355,
+      "name": "Stay (With Me).",
+      "url": "https://open.spotify.com/track/02ophTv5wMWDp0xgil59Dt"
     },
     {
       "added_at": null,
@@ -783,18 +779,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Stay (With Me).",
-        "url": "https://open.spotify.com/album/08Og51JvHzxAjafLDkrAH9"
+        "name": "Nights & Days.",
+        "url": "https://open.spotify.com/album/72oFlgI3oGni2dWAcr8NPO"
       },
       "artists": [
+        {
+          "name": "Lord's Child",
+          "url": "https://open.spotify.com/artist/14EkDZQXCL0J9CpQ1tKIKC"
+        },
         {
           "name": "Montell Fish",
           "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
         }
       ],
-      "duration_ms": 303355,
-      "name": "Stay (With Me).",
-      "url": "https://open.spotify.com/track/02ophTv5wMWDp0xgil59Dt"
+      "duration_ms": 119156,
+      "name": "6:16am",
+      "url": "https://open.spotify.com/track/3c5JcBWbG50fU28zAnsHgk"
     },
     {
       "added_at": null,
@@ -851,22 +851,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Stay Patient.",
-        "url": "https://open.spotify.com/album/2XhxedyLppu92AMi3038ES"
-      },
-      "artists": [
-        {
-          "name": "Montell Fish",
-          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
-        }
-      ],
-      "duration_ms": 200062,
-      "name": "Stay Patient.",
-      "url": "https://open.spotify.com/track/7uvbamNsiIOUsw2QJf1BQ1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "As We Walk into Forever",
         "url": "https://open.spotify.com/album/0aPre0n3wWL8Ha8hd7E7YB"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 151500,
       "name": "Hold",
       "url": "https://open.spotify.com/track/0trbXeevXt7Zle6TZ0aLni"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Stay Patient.",
+        "url": "https://open.spotify.com/album/2XhxedyLppu92AMi3038ES"
+      },
+      "artists": [
+        {
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        }
+      ],
+      "duration_ms": 200062,
+      "name": "Stay Patient.",
+      "url": "https://open.spotify.com/track/7uvbamNsiIOUsw2QJf1BQ1"
     }
   ],
   "unique_name": "This Is Montell Fish",

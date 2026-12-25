@@ -2,7 +2,7 @@
 
 ### [Hits du Moment](https://open.spotify.com/playlist/37i9dQZF1DWVuV87wUBNwc)
 
-> ESTL au sommet de la première playlist de France.
+> Dua Lipa au sommet de la première playlist de France.
 
 522 songs - 1 day 2 hr 25 min
 

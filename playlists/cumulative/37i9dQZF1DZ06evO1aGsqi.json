@@ -393,6 +393,32 @@
     },
     {
       "album": {
+        "name": "Bando Stone and The New World",
+        "url": "https://open.spotify.com/album/4yUqNSK6jMi7Y6eWl03U5r"
+      },
+      "artists": [
+        {
+          "name": "Childish Gambino",
+          "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
+        },
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Kamasi Washington",
+          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 443205,
+      "name": "No Excuses (feat. Ludwig G\u00f6ransson & Kamasi Washington)",
+      "url": "https://open.spotify.com/track/61wsDs3Dbb11h1m2tw9eMZ"
+    },
+    {
+      "album": {
         "name": "The Odyssey (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR"
       },
@@ -698,7 +724,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 121426,
       "name": "Under Water (From \"Creed II\" Soundtrack)",
       "url": "https://open.spotify.com/track/1bLvzQn4FfejNtceBOyyov"
@@ -826,7 +852,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 266081,
       "name": "You're a Creed",
       "url": "https://open.spotify.com/track/4ZGv1NJogrgT4VWO3al1at"

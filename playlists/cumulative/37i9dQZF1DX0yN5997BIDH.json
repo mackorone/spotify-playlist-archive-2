@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-10",
-  "description": "la m\u00fasica tropical no se crea ni se destruye solo se transforma. A bailar con El Vermucito",
+  "description": "la m\u00fasica tropical no se crea ni se destruye solo se transforma. A bailar con Feid y Alvaro Diaz",
   "name": "tropic_ALT",
   "tracks": [
     {
@@ -490,7 +490,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 234857,
       "name": "AURA CUMBIERA 2",
       "url": "https://open.spotify.com/track/48ZHI2OkCwD3dry3nNirXd"
@@ -1250,7 +1250,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 180000,
       "name": "Cumbia Love",
       "url": "https://open.spotify.com/track/7ALwIR8crGQQhNnmiCXz6d"
@@ -1286,7 +1286,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 224167,
       "name": "Curandera",
       "url": "https://open.spotify.com/track/2iifySRjvU5xnBX3aQ484K"
@@ -1601,6 +1601,28 @@
     },
     {
       "album": {
+        "name": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
+        "url": "https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Alvaro Diaz",
+          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168987,
+      "name": "Dualingo",
+      "url": "https://open.spotify.com/track/3GCA6V6wYrQYue9snyIAjR"
+    },
+    {
+      "album": {
         "name": "EL CHATO",
         "url": "https://open.spotify.com/album/29Vsf8ytv5tkdHxqmIsjpT"
       },
@@ -1612,7 +1634,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 139429,
       "name": "EL CHATO",
       "url": "https://open.spotify.com/track/60tfoUa6Ri80lEtbrzs1v9"
@@ -1718,7 +1740,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 217500,
       "name": "fancYy",
       "url": "https://open.spotify.com/track/4RvL51BokDVU2d8MSI0CcD"
@@ -2134,6 +2156,24 @@
       "duration_ms": 233456,
       "name": "Glimpse of Us",
       "url": "https://open.spotify.com/track/6xGruZOHLs39ZbVccQTuPZ"
+    },
+    {
+      "album": {
+        "name": "GLORIA EUFORIA",
+        "url": "https://open.spotify.com/album/3adi5eiwxIlw5JwH9zoweT"
+      },
+      "artists": [
+        {
+          "name": "SANA SANA M\u00daSICA",
+          "url": "https://open.spotify.com/artist/59D0VJ2CC46el5zr80xBJU"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198466,
+      "name": "GLORIA EUFORIA",
+      "url": "https://open.spotify.com/track/1U2PmZjNcqUsw2A2ChxnAP"
     },
     {
       "album": {
@@ -2896,7 +2936,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 188121,
       "name": "LA FAMA",
       "url": "https://open.spotify.com/track/6Y46tOTRhkBamosyuWa6YX"
@@ -4000,7 +4040,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 245812,
       "name": "Negro Soledad",
       "url": "https://open.spotify.com/track/5FMAgKQLw8i6gWmKC94dD5"
@@ -4682,7 +4722,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 144443,
       "name": "Rollo Sentimental",
       "url": "https://open.spotify.com/track/3HxUw83kt1j7c3D3RiTOCB"
@@ -4704,7 +4744,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 135937,
       "name": "ROOF",
       "url": "https://open.spotify.com/track/5pcrVOVtK0GuLgfsALJVmV"
@@ -4952,7 +4992,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 200762,
       "name": "Satan\u00e1s",
       "url": "https://open.spotify.com/track/7g0gbrRylRMJjmTodSpgAy"
@@ -5576,7 +5616,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 183666,
       "name": "superstar",
       "url": "https://open.spotify.com/track/1hd2zjNE4l8kHDZCOWQpeH"
@@ -6454,7 +6494,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 200500,
       "name": "yaestoybien",
       "url": "https://open.spotify.com/track/5pZMzBSzMWIlyq3wyVJnkl"

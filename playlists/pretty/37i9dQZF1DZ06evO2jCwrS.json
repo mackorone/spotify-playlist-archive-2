@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 268881,
+  "num_followers": 268979,
   "original_name": "This Is H.E.R.",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAADIM5b/sQo2xzP2Hk7hHOMg",
+  "snapshot_id": "aysPAAAAAAClx/CrS4949vW+suAI/yYM",
   "tracks": [
     {
       "added_at": null,
@@ -539,26 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "This Way (From SUPERFLY - Original Soundtrack)",
-        "url": "https://open.spotify.com/album/3bfmiUsXdErmCz71FjZqnW"
-      },
-      "artists": [
-        {
-          "name": "Khalid",
-          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
-        },
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        }
-      ],
-      "duration_ms": 211204,
-      "name": "This Way - From SUPERFLY - Original Soundtrack",
-      "url": "https://open.spotify.com/track/6fbYL76UWbHdYq4B91TPQi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "From a Birds Eye View",
         "url": "https://open.spotify.com/album/3N3alcn9EvmanafUt70Vxh"
       },
@@ -579,6 +559,26 @@
       "duration_ms": 212076,
       "name": "Chronicles (feat. H.E.R. & Lil Durk)",
       "url": "https://open.spotify.com/track/6oOJL3xj8zRz6URS0SwlXC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "This Way (From SUPERFLY - Original Soundtrack)",
+        "url": "https://open.spotify.com/album/3bfmiUsXdErmCz71FjZqnW"
+      },
+      "artists": [
+        {
+          "name": "Khalid",
+          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
+        },
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        }
+      ],
+      "duration_ms": 211204,
+      "name": "This Way - From SUPERFLY - Original Soundtrack",
+      "url": "https://open.spotify.com/track/6fbYL76UWbHdYq4B91TPQi"
     },
     {
       "added_at": null,
@@ -735,18 +735,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back of My Mind",
-        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
+        "name": "COMING HOME",
+        "url": "https://open.spotify.com/album/7Ic1aiLXMmyyi0cVkk04aS"
       },
       "artists": [
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        },
         {
           "name": "H.E.R.",
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 234985,
-      "name": "For Anyone",
-      "url": "https://open.spotify.com/track/4SuZuaC4BEKZpodo1r5dBT"
+      "duration_ms": 201347,
+      "name": "Risk It All - From the Original Motion Picture \u201cThe Color Purple\u201d",
+      "url": "https://open.spotify.com/track/6hKIFYVyCIy9A5Zb3005wX"
     },
     {
       "added_at": null,
@@ -767,22 +771,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "COMING HOME",
-        "url": "https://open.spotify.com/album/7Ic1aiLXMmyyi0cVkk04aS"
+        "name": "Back of My Mind",
+        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
       },
       "artists": [
-        {
-          "name": "USHER",
-          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
-        },
         {
           "name": "H.E.R.",
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 201347,
-      "name": "Risk It All - From the Original Motion Picture \u201cThe Color Purple\u201d",
-      "url": "https://open.spotify.com/track/6hKIFYVyCIy9A5Zb3005wX"
+      "duration_ms": 234985,
+      "name": "For Anyone",
+      "url": "https://open.spotify.com/track/4SuZuaC4BEKZpodo1r5dBT"
     },
     {
       "added_at": null,
@@ -807,8 +807,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back of My Mind",
-        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
+        "name": "My Song",
+        "url": "https://open.spotify.com/album/4CuBjhv8H7ebadwJyS6MK1"
       },
       "artists": [
         {
@@ -816,9 +816,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 197613,
-      "name": "Mean It",
-      "url": "https://open.spotify.com/track/14fCqklNybaEQyF7RRmwHA"
+      "duration_ms": 350741,
+      "name": "My Song",
+      "url": "https://open.spotify.com/track/16V37tEJapC7jTli8qHImc"
     },
     {
       "added_at": null,
@@ -839,8 +839,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "My Song",
-        "url": "https://open.spotify.com/album/4CuBjhv8H7ebadwJyS6MK1"
+        "name": "Back of My Mind",
+        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
       },
       "artists": [
         {
@@ -848,29 +848,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 350741,
-      "name": "My Song",
-      "url": "https://open.spotify.com/track/16V37tEJapC7jTli8qHImc"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "I GOT ISSUES",
-        "url": "https://open.spotify.com/album/4fu0jN1IzoaXgzCfqdjOjJ"
-      },
-      "artists": [
-        {
-          "name": "YG",
-          "url": "https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY"
-        },
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        }
-      ],
-      "duration_ms": 264400,
-      "name": "Go Dumb (feat. H.E.R.)",
-      "url": "https://open.spotify.com/track/18sGGoM0OlrZNyMqVFIqP7"
+      "duration_ms": 197613,
+      "name": "Mean It",
+      "url": "https://open.spotify.com/track/14fCqklNybaEQyF7RRmwHA"
     },
     {
       "added_at": null,
@@ -891,6 +871,26 @@
       "duration_ms": 258125,
       "name": "Gotta Move On (feat. H.E.R.)",
       "url": "https://open.spotify.com/track/6ZeFPc7KUp9RH4s0Skj24H"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I GOT ISSUES",
+        "url": "https://open.spotify.com/album/4fu0jN1IzoaXgzCfqdjOjJ"
+      },
+      "artists": [
+        {
+          "name": "YG",
+          "url": "https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY"
+        },
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        }
+      ],
+      "duration_ms": 264400,
+      "name": "Go Dumb (feat. H.E.R.)",
+      "url": "https://open.spotify.com/track/18sGGoM0OlrZNyMqVFIqP7"
     },
     {
       "added_at": null,

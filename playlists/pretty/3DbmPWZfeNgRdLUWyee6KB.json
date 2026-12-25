@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAalXVVS4UvT2br8cGCZduMaVvP0vAo",
+  "snapshot_id": "AAAamCdKSiOsUAKHWIaN9By2UnfZoXJM",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2975,6 +2975,54 @@
       "duration_ms": 204455,
       "name": "Down Down Down",
       "url": "https://open.spotify.com/track/1bbiFnzswKPKqUH6tEJOFM"
+    },
+    {
+      "added_at": "2026-12-24 11:33:10",
+      "album": {
+        "name": "Brighter",
+        "url": "https://open.spotify.com/album/7xM2qsBfG3Ujq6XjA0kynS"
+      },
+      "artists": [
+        {
+          "name": "Creature in the Woods",
+          "url": "https://open.spotify.com/artist/07t2eeUfxaCKBF3NuYxszO"
+        }
+      ],
+      "duration_ms": 141437,
+      "name": "Brighter",
+      "url": "https://open.spotify.com/track/6INyJNU4mND9aGIzxrjY3G"
+    },
+    {
+      "added_at": "2026-12-24 11:33:16",
+      "album": {
+        "name": "J'aimais mieux",
+        "url": "https://open.spotify.com/album/4vDlE1ydyzP7gX1gEcCQny"
+      },
+      "artists": [
+        {
+          "name": "VOOVANT",
+          "url": "https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW"
+        }
+      ],
+      "duration_ms": 242120,
+      "name": "J'aimais mieux",
+      "url": "https://open.spotify.com/track/1zfU5vCjRw8sh4GUrFLOni"
+    },
+    {
+      "added_at": "2026-12-24 11:33:19",
+      "album": {
+        "name": "Medicine",
+        "url": "https://open.spotify.com/album/5sXF8lRxoJ2Coz8FrkaNUF"
+      },
+      "artists": [
+        {
+          "name": "Arjun C",
+          "url": "https://open.spotify.com/artist/3FmvshPQgeGEhIHVAwpTM3"
+        }
+      ],
+      "duration_ms": 199125,
+      "name": "Medicine",
+      "url": "https://open.spotify.com/track/6hg8oVe0HfXDw6cASOsa7L"
     }
   ],
   "unique_name": "New Indie Music",

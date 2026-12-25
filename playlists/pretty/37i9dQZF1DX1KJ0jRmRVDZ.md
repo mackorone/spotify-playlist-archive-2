@@ -2,22 +2,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1KJ0jRmRVDZ.md) - [plain]
 
 ### [Cloud Archive｜インターネットミュージック](https://open.spotify.com/playlist/37i9dQZF1DX1KJ0jRmRVDZ)
 
-> インターネットカルチャーから生まれたサウンドの記録。A collection of sounds shaped by internet culture\. <br/>Cover: 9Lana
+> インターネットカルチャーから生まれたサウンドの記録。A collection of sounds shaped by internet culture\. <br/>Cover: 柊マグネタイト
 
-[Spotify](https://open.spotify.com/user/spotify) - 120,195 likes - 60 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 120,222 likes - 60 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [GO ON DOLL](https://open.spotify.com/track/0PbhcLmB9H3XKvDSXTuWXQ) | [9Lana](https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ) | [GO ON DOLL](https://open.spotify.com/album/0twt8wmPnpvj3BuWIMgvgs) | 3:22 |
+| 1 | [封印桃源郷](https://open.spotify.com/track/33igMhDwmIn5vIs8XFcXZg) | [柊マグネタイト](https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx) | [旧世界レガシー](https://open.spotify.com/album/5a9tyAHyPxTpN7kbwcntnf) | 3:04 |
 | 2 | [アンノウン・マザーグース](https://open.spotify.com/track/5Vk2DNUXyStNMlZHvWjAOV) | [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [Adoの歌ってみたアルバム その２](https://open.spotify.com/album/0PXmpgtlms6OFr92wfOeNW) | 4:39 |
 | 3 | [unravel](https://open.spotify.com/track/14wNv2ZMKelDeIB8QFEiz9) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [unravel](https://open.spotify.com/album/0mTUxUQUQKhkUZAgX6yAXX) | 3:51 |
 | 4 | [君と生きて君と死にたい！](https://open.spotify.com/track/76m7HVNSn9boYZqzfdMuXq) | [Tatsuya Kitani](https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv) | [PURE](https://open.spotify.com/album/5R0dCdjb1aDADy623EOLpg) | 3:29 |
-| 5 | [封印桃源郷](https://open.spotify.com/track/33igMhDwmIn5vIs8XFcXZg) | [柊マグネタイト](https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx) | [旧世界レガシー](https://open.spotify.com/album/5a9tyAHyPxTpN7kbwcntnf) | 3:04 |
-| 6 | [KILLA](https://open.spotify.com/track/62QKQ1q60ia1JdRq3z5QLe) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [KILLA](https://open.spotify.com/album/67kLj3jphSXfZpTkPL5UsN) | 3:04 |
-| 7 | [わたしたちのオカルト](https://open.spotify.com/track/0xDVlylGQZOakMv6rVL7Ck) | [NOMELON NOLEMON](https://open.spotify.com/artist/3PRXdiVu8lUkeCKw4ZUX4B) | [わたしたちのオカルト](https://open.spotify.com/album/0LlFpGbkoAXoCQN2QxZZJ9) | 2:48 |
-| 8 | [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 |
+| 5 | [KILLA](https://open.spotify.com/track/62QKQ1q60ia1JdRq3z5QLe) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [KILLA](https://open.spotify.com/album/67kLj3jphSXfZpTkPL5UsN) | 3:04 |
+| 6 | [わたしたちのオカルト](https://open.spotify.com/track/0xDVlylGQZOakMv6rVL7Ck) | [NOMELON NOLEMON](https://open.spotify.com/artist/3PRXdiVu8lUkeCKw4ZUX4B) | [わたしたちのオカルト](https://open.spotify.com/album/0LlFpGbkoAXoCQN2QxZZJ9) | 2:48 |
+| 7 | [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 |
+| 8 | [雲を抜け風下へ私だけ](https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [雲を抜け風下へ私だけ](https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0) | 3:58 |
 | 9 | [人形たちのキャロル](https://open.spotify.com/track/6102Gu3mXFV6AxnqOJcVuU) | [Empty old City](https://open.spotify.com/artist/3RvUqTyR1WwQzNaGuBKnCY) | [Clockwork Journey](https://open.spotify.com/album/6V8TLEb8IGrGlIRt5xkd19) | 2:34 |
-| 10 | [雲を抜け風下へ私だけ](https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [雲を抜け風下へ私だけ](https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0) | 3:58 |
+| 10 | [GO ON DOLL](https://open.spotify.com/track/0PbhcLmB9H3XKvDSXTuWXQ) | [9Lana](https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ) | [GO ON DOLL](https://open.spotify.com/album/0twt8wmPnpvj3BuWIMgvgs) | 3:22 |
 | 11 | [オフライン・プラネット](https://open.spotify.com/track/0kQgNojG15hLvMAA6louUU) | [suisoh](https://open.spotify.com/artist/67dtSHfEqrggSaOaicpaXq) | [オフライン・プラネット](https://open.spotify.com/album/4aYBVCq4jAO1QXS0b6WaiE) | 4:07 |
 | 12 | [だって僕は](https://open.spotify.com/track/5VXcsabCd3WBX6UahrAP2k) | [Hoshimachi Suisei](https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX) | [だって僕は](https://open.spotify.com/album/49CqjyyEvZVjojy9zLpYhQ) | 3:57 |
 | 13 | [Magic Compact](https://open.spotify.com/track/1cayaRutrjyLyszz6jbsnp) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC) | [BIRTH IN BLUE](https://open.spotify.com/album/5wwRjqby4CCuGMhcljHpbE) | 4:04 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1KJ0jRmRVDZ.md) - [plain]
 | 59 | [ローファイブ](https://open.spotify.com/track/4nFyfLl6GIqFmDobDwdXUU) | [梓川](https://open.spotify.com/artist/2iydjGtDnXejF2L1pgsBB8) | [ローファイブ](https://open.spotify.com/album/1YWNFNM0ceSqZU3L4fXrtK) | 2:49 |
 | 60 | [PLANETS](https://open.spotify.com/track/4dXAx6MlPTqRFC804zZZQ3) | [Ayase](https://open.spotify.com/artist/1S8OQ9SqlLdD9l4paaZMuZ) | [dialogue](https://open.spotify.com/album/0nFxDK8187xYJPMMph6c7y) | 3:04 |
 
-Snapshot ID: `AAAAADqW69i47Lp5rFblr55Hvuwj9Yoo`
+Snapshot ID: `AAAAABfADe7bWMOdoY1rOdU+6e9xUDHQ`

@@ -1,6 +1,6 @@
 {
   "description": "A salute to all of the women who open up the pit. Cover: Amy Lee of Evanescence, Poppy & Courtney LaPlante of Spiritbox",
-  "num_followers": 803221,
+  "num_followers": 803314,
   "original_name": "Women of Metal",
   "owner": {
     "name": "Spotify",
@@ -1347,6 +1347,22 @@
     {
       "added_at": "2026-04-27 18:28:08",
       "album": {
+        "name": "BITE DOWN",
+        "url": "https://open.spotify.com/album/15KzBKCsWnQGYxauI5cpKr"
+      },
+      "artists": [
+        {
+          "name": "FKA Rayne",
+          "url": "https://open.spotify.com/artist/39ONBEBBOmsAwyANl4tsPt"
+        }
+      ],
+      "duration_ms": 125333,
+      "name": "BITE DOWN",
+      "url": "https://open.spotify.com/track/3FS58QCiryR8nE0d8F5hhH"
+    },
+    {
+      "added_at": "2026-04-27 18:28:08",
+      "album": {
         "name": "Blood Dynasty",
         "url": "https://open.spotify.com/album/31wydmj2g8I7IcLDYSknfQ"
       },
@@ -1375,22 +1391,6 @@
       "duration_ms": 238226,
       "name": "The Plague On Both Your Houses",
       "url": "https://open.spotify.com/track/3VauFwfAiJ4wm3EWc8P3iY"
-    },
-    {
-      "added_at": "2026-04-27 18:28:08",
-      "album": {
-        "name": "BITE DOWN",
-        "url": "https://open.spotify.com/album/15KzBKCsWnQGYxauI5cpKr"
-      },
-      "artists": [
-        {
-          "name": "FKA Rayne",
-          "url": "https://open.spotify.com/artist/39ONBEBBOmsAwyANl4tsPt"
-        }
-      ],
-      "duration_ms": 125333,
-      "name": "BITE DOWN",
-      "url": "https://open.spotify.com/track/3FS58QCiryR8nE0d8F5hhH"
     },
     {
       "added_at": "2026-04-27 18:28:08",

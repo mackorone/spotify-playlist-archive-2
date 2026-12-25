@@ -1,12 +1,12 @@
 {
   "description": "cover: Faye Wong <a href=\"https://loremandfriends.substack.com/p/26-year-end-reflections-from-junior\"> !!!!!!last substack of 2026 here!!!!!</a>   ",
-  "num_followers": 1185021,
+  "num_followers": 1185099,
   "original_name": "Lorem",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA4yVUTZmXhTQnUM21dWkLpuyXQ7",
+  "snapshot_id": "AAAAAFoh/+gZ12i0H0rimxjwm/zGOZ0H",
   "tracks": [
     {
       "added_at": "2026-12-18 17:33:03",
@@ -207,6 +207,26 @@
       "duration_ms": 201173,
       "name": "Today - 2011 Remaster",
       "url": "https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak"
+    },
+    {
+      "added_at": "2026-12-25 05:00:29",
+      "album": {
+        "name": "FC vs. KP",
+        "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
+      },
+      "artists": [
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        },
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "duration_ms": 164307,
+      "name": "Flaurrr",
+      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
     },
     {
       "added_at": "2026-12-18 17:08:50",

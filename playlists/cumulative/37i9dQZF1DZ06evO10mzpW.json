@@ -95,6 +95,24 @@
     },
     {
       "album": {
+        "name": "Trans-Millenia Music",
+        "url": "https://open.spotify.com/album/4hY9BjX7ydDk7hlXaP8ykw"
+      },
+      "artists": [
+        {
+          "name": "Pauline Anna Strom",
+          "url": "https://open.spotify.com/artist/1N5oRpOIshVJwICjXqkHPW"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 386400,
+      "name": "Cruising Altitude 36,000 Feet",
+      "url": "https://open.spotify.com/track/669cwDWm8akLjWndvNZ18z"
+    },
+    {
+      "album": {
         "name": "Trans-Millenia Consort",
         "url": "https://open.spotify.com/album/4NSbHfbNTp2hmDyFJY7INN"
       },
@@ -250,7 +268,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 148974,
       "name": "I Still Hope",
       "url": "https://open.spotify.com/track/2zOwNbJfFqXG6TqOmMLAdv"
@@ -268,7 +286,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 469240,
       "name": "In Flight Suspension",
       "url": "https://open.spotify.com/track/32Kv5jIDSYal0vfw4aP5Ri"
@@ -448,7 +466,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 265804,
       "name": "Temple Gardens at Midnight",
       "url": "https://open.spotify.com/track/6WbXm5zGLbejv5XfEmnhhm"

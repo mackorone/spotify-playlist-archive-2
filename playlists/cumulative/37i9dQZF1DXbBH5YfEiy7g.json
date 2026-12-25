@@ -555,6 +555,28 @@
     },
     {
       "album": {
+        "name": "Bonang Lerato",
+        "url": "https://open.spotify.com/album/6rWuWyfsglVbUIBtWTHXlf"
+      },
+      "artists": [
+        {
+          "name": "Mynah Rams",
+          "url": "https://open.spotify.com/artist/3MoYa5UI3oSGu0z8FOeXQp"
+        },
+        {
+          "name": "Simon Makgatholela",
+          "url": "https://open.spotify.com/artist/1dZe0pnj7NrpVvvwyz4vcq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 446036,
+      "name": "Bonang Lerato",
+      "url": "https://open.spotify.com/track/3DgRUY11P9BFlAuOvQJrPZ"
+    },
+    {
+      "album": {
         "name": "Glory in His Presence (Live)",
         "url": "https://open.spotify.com/album/4H0LkLQqfqbryyNUmzDvoq"
       },
@@ -1250,7 +1272,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 655918,
       "name": "Holy Ground/ Wakwetsima - Live",
       "url": "https://open.spotify.com/track/4XxJCiK1tNsR7YxECqrsYQ"
@@ -1826,6 +1848,24 @@
       "duration_ms": 660062,
       "name": "Joyous Medley",
       "url": "https://open.spotify.com/track/6eaKEKK7Yq5N2GSRDpZs5S"
+    },
+    {
+      "album": {
+        "name": "Ka Mengoaha",
+        "url": "https://open.spotify.com/album/3bqeKIVVxzKJdnquHgbUzN"
+      },
+      "artists": [
+        {
+          "name": "Paul K",
+          "url": "https://open.spotify.com/artist/6YT3H8mPdWExPIX0nvvc7t"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342500,
+      "name": "Ka Mengoaha",
+      "url": "https://open.spotify.com/track/1NdjSix4jUiwjeX9NdndkM"
     },
     {
       "album": {
@@ -4002,7 +4042,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 225481,
       "name": "Sinqobile",
       "url": "https://open.spotify.com/track/02B0taDniPEbwyOx6LWeIq"
@@ -4622,7 +4662,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 485960,
       "name": "Uloyiko Lwami 2.0",
       "url": "https://open.spotify.com/track/2emoPu2M9pl2m30BESXX2J"
@@ -5532,6 +5572,32 @@
       "duration_ms": 518013,
       "name": "Wenzile - Live",
       "url": "https://open.spotify.com/track/2wQEpdV8eh06s1H5OSGhLv"
+    },
+    {
+      "album": {
+        "name": "Difela Ka Wachumlilo Family (feat. Mmakubu Phokwane, Ntokozo Nkabinde, Chaz Msiza & Wachumlilo Day of Prayer) [LIVE]",
+        "url": "https://open.spotify.com/album/2XNfc41A7gREJAxAX1OuTa"
+      },
+      "artists": [
+        {
+          "name": "Wachumlilo Family's Spirit of Fire",
+          "url": "https://open.spotify.com/artist/2kapXX9BbLrujmq2EQKYTQ"
+        },
+        {
+          "name": "Ntokozo Nkabinde",
+          "url": "https://open.spotify.com/artist/797SFjCzuh2rNNXOicSlAN"
+        },
+        {
+          "name": "Wachumlilo Day of Prayer",
+          "url": "https://open.spotify.com/artist/7x646F6rr6SzoRSgdplNrL"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 509053,
+      "name": "Worship Medley (feat. Ntokozo Nkabinde & Wachumlilo Day of Prayer) - Live",
+      "url": "https://open.spotify.com/track/3IjVNBzhTX931IzGC9Emtw"
     },
     {
       "album": {

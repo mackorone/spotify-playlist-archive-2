@@ -1,6 +1,6 @@
 {
   "description": "Uplifting and happy jazz christmas classics.",
-  "num_followers": 216816,
+  "num_followers": 218279,
   "original_name": "Feel Good Christmas",
   "owner": {
     "name": "Spotify",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "When My Heart Finds Christmas",
-        "url": "https://open.spotify.com/album/1It3aEvCmT8UvUMmBm5DIV"
-      },
-      "artists": [
-        {
-          "name": "Harry Connick, Jr.",
-          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
-        }
-      ],
-      "duration_ms": 276400,
-      "name": "(It Must've Been Ol') Santa Claus",
-      "url": "https://open.spotify.com/track/54G7kjF8wbQAwG3WGmP6Ji"
-    },
-    {
-      "added_at": "2026-12-21 12:54:39",
-      "album": {
         "name": "Perfect Time of Year",
         "url": "https://open.spotify.com/album/5mx9avVIm8VDmOwwOjmN9y"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 206816,
       "name": "Perfect Time Of Year",
       "url": "https://open.spotify.com/track/5UI0toFLwTpXiWoN4AWi7p"
+    },
+    {
+      "added_at": "2026-12-21 12:54:39",
+      "album": {
+        "name": "When My Heart Finds Christmas",
+        "url": "https://open.spotify.com/album/1It3aEvCmT8UvUMmBm5DIV"
+      },
+      "artists": [
+        {
+          "name": "Harry Connick, Jr.",
+          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
+        }
+      ],
+      "duration_ms": 276400,
+      "name": "(It Must've Been Ol') Santa Claus",
+      "url": "https://open.spotify.com/track/54G7kjF8wbQAwG3WGmP6Ji"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "Mr. Christmas",
-        "url": "https://open.spotify.com/album/5JPo6hwhiDvkRXXizqE71B"
-      },
-      "artists": [
-        {
-          "name": "Brett Eldredge",
-          "url": "https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz"
-        }
-      ],
-      "duration_ms": 216042,
-      "name": "Mr. Christmas",
-      "url": "https://open.spotify.com/track/20JGzStdmjMwqOZw4w7Grt"
-    },
-    {
-      "added_at": "2026-12-21 12:54:39",
-      "album": {
         "name": "Holiday Plans",
         "url": "https://open.spotify.com/album/7kqkOOHq4IlZ5x1htvx8fL"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 167546,
       "name": "Holiday Plans",
       "url": "https://open.spotify.com/track/3scP71lzyrGFu98Qi1tPwD"
+    },
+    {
+      "added_at": "2026-12-21 12:54:39",
+      "album": {
+        "name": "Mr. Christmas",
+        "url": "https://open.spotify.com/album/5JPo6hwhiDvkRXXizqE71B"
+      },
+      "artists": [
+        {
+          "name": "Brett Eldredge",
+          "url": "https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz"
+        }
+      ],
+      "duration_ms": 216042,
+      "name": "Mr. Christmas",
+      "url": "https://open.spotify.com/track/20JGzStdmjMwqOZw4w7Grt"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -923,22 +923,18 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "The Pianoman at Christmas (The Complete Edition)",
-        "url": "https://open.spotify.com/album/6N2F5snTp3TZlsYZhf4qFG"
+        "name": "The Pianoman at Christmas",
+        "url": "https://open.spotify.com/album/6vWS3FRodKtNLbH25ZbNt5"
       },
       "artists": [
         {
           "name": "Jamie Cullum",
           "url": "https://open.spotify.com/artist/3XxxEq6BREC57nCWXbQZ7o"
-        },
-        {
-          "name": "Kansas Smitty's",
-          "url": "https://open.spotify.com/artist/7t02NhXZ77sXywJ3XghI7C"
         }
       ],
-      "duration_ms": 174090,
-      "name": "Man With The Bag",
-      "url": "https://open.spotify.com/track/6hDObWDLZG5GoEySmtSjAF"
+      "duration_ms": 162920,
+      "name": "Christmas Never Gets Old",
+      "url": "https://open.spotify.com/track/6o6DStpgZIzSyfpz0tRu8M"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -1027,18 +1023,22 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "The Pianoman at Christmas",
-        "url": "https://open.spotify.com/album/6vWS3FRodKtNLbH25ZbNt5"
+        "name": "The Pianoman at Christmas (The Complete Edition)",
+        "url": "https://open.spotify.com/album/6N2F5snTp3TZlsYZhf4qFG"
       },
       "artists": [
         {
           "name": "Jamie Cullum",
           "url": "https://open.spotify.com/artist/3XxxEq6BREC57nCWXbQZ7o"
+        },
+        {
+          "name": "Kansas Smitty's",
+          "url": "https://open.spotify.com/artist/7t02NhXZ77sXywJ3XghI7C"
         }
       ],
-      "duration_ms": 162920,
-      "name": "Christmas Never Gets Old",
-      "url": "https://open.spotify.com/track/6o6DStpgZIzSyfpz0tRu8M"
+      "duration_ms": 174090,
+      "name": "Man With The Bag",
+      "url": "https://open.spotify.com/track/6hDObWDLZG5GoEySmtSjAF"
     },
     {
       "added_at": "2026-12-21 12:54:39",

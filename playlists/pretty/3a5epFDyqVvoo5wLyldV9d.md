@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 
 > 
 
-[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 923 songs - 3 day 0 hr 9 min
+[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 927 songs - 3 day 0 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -931,5 +931,9 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 | 921 | [Ana Saharauia](https://open.spotify.com/track/68DBgKFFvkBGgEWljgDrTS) | [Mariem Hassan](https://open.spotify.com/artist/6uDfHkEF9G0FoBa97NTr4O) | [El Aaiun Egdat](https://open.spotify.com/album/2Umu4VppwSC4dO9YS4NOsS) | 5:23 |
 | 922 | [Ma Khalass](https://open.spotify.com/track/6DRQoLPPaiHl6yX8VLYaBb) | [Samira Said](https://open.spotify.com/artist/5zHWEsVHtXWQRxPqwJdUYD) | [Aweeny Beek](https://open.spotify.com/album/1J4MjWC0FIb4v6HzghTBiP) | 4:00 |
 | 923 | [Otoma Da Naba](https://open.spotify.com/track/6INOLtgsMZ6EjVYxhRczyL) | [Florence Adooni](https://open.spotify.com/artist/4804FMh4N7pndfmQsS904u) | [A.O.E.I.U\. \(An Ordinary Exercise In Unity\)](https://open.spotify.com/album/0EwETNT4Hmf6KQgN5odiWK) | 4:04 |
+| 924 | [I Mit Efterår](https://open.spotify.com/track/4mA5sq5oGL31But9KBg54j) | [Anne\-Tina](https://open.spotify.com/artist/26yRd0AW14Bmi6AFJUgl5Z) | [Anne\-Tina](https://open.spotify.com/album/4vmyEQjAiJXefVeGUM4aEb) | 3:45 |
+| 925 | [Diverge Grid](https://open.spotify.com/track/10u9dzRjXnJNBoX6G8o9C9) | [Satoshi & Makoto](https://open.spotify.com/artist/4DoCz7g09pGItevU36MmPr) | [Mirage Cafe](https://open.spotify.com/album/7vN7wbPFR4WXMH82LGVB2m) | 5:39 |
+| 926 | [Lambada \- Original Version 1989](https://open.spotify.com/track/6xepovPqjvrkEw9Y5AMmTm) | [Kaoma](https://open.spotify.com/artist/1LsXqDdYVyONhrjAORENbu) | [Lambada \- Les originaux No\. 1 de l'été \(Original 1989\)](https://open.spotify.com/album/0Lku5Y0I5aGcRSgeo2mOJm) | 3:27 |
+| 927 | [มันแปลกดีนะ](https://open.spotify.com/track/3vTTmNlC3WyHwO9xJZPbCZ) | [Ter Rewat](https://open.spotify.com/artist/0edoXHzI1rCbDSkMj8xYWz) | [เรวัต พุทธินันทน์ เต๋อ 2](https://open.spotify.com/album/1nOoT8fcd1kHyPNUu9MthW) | 3:13 |
 
-Snapshot ID: `AAAEIp3dk6T9y9oBIjBYtdCiGXKhaOxC`
+Snapshot ID: `AAAEJsGjdY3duJeG+4Eod/kVc1UEmytt`

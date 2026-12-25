@@ -1,6 +1,6 @@
 {
   "description": "This is what folk sounds like en espa\u00f1ol. Cover: selines",
-  "num_followers": 36292,
+  "num_followers": 36299,
   "original_name": "Latin Folk",
   "owner": {
     "name": "Spotify",
@@ -1215,26 +1215,6 @@
     {
       "added_at": "2026-06-17 15:34:50",
       "album": {
-        "name": "Veo Veo",
-        "url": "https://open.spotify.com/album/2cigOfCH3CpVOO5JvfvPwf"
-      },
-      "artists": [
-        {
-          "name": "Gisun",
-          "url": "https://open.spotify.com/artist/0m7deAVzyDICJb3x1Lu8kj"
-        },
-        {
-          "name": "Anthony Escand\u00f3n",
-          "url": "https://open.spotify.com/artist/2eaNtiW6LwYMhyGIxmJ90J"
-        }
-      ],
-      "duration_ms": 207999,
-      "name": "Veo Veo",
-      "url": "https://open.spotify.com/track/4j9pS5hEbPGQYhCscA7chz"
-    },
-    {
-      "added_at": "2026-06-17 15:34:50",
-      "album": {
         "name": "hasta viejitos",
         "url": "https://open.spotify.com/album/7BLfcGhwRysE5zfdi1xXsM"
       },
@@ -1255,6 +1235,26 @@
       "duration_ms": 244660,
       "name": "hasta viejitos",
       "url": "https://open.spotify.com/track/24kcHSP9RuUB9xxk4wq5Tn"
+    },
+    {
+      "added_at": "2026-06-17 15:34:50",
+      "album": {
+        "name": "Veo Veo",
+        "url": "https://open.spotify.com/album/2cigOfCH3CpVOO5JvfvPwf"
+      },
+      "artists": [
+        {
+          "name": "Gisun",
+          "url": "https://open.spotify.com/artist/0m7deAVzyDICJb3x1Lu8kj"
+        },
+        {
+          "name": "Anthony Escand\u00f3n",
+          "url": "https://open.spotify.com/artist/2eaNtiW6LwYMhyGIxmJ90J"
+        }
+      ],
+      "duration_ms": 207999,
+      "name": "Veo Veo",
+      "url": "https://open.spotify.com/track/4j9pS5hEbPGQYhCscA7chz"
     },
     {
       "added_at": "2026-06-17 15:34:50",
@@ -1687,18 +1687,18 @@
     {
       "added_at": "2026-06-17 15:34:50",
       "album": {
-        "name": "Liana Malva Concierto Sinf\u00f3nico",
-        "url": "https://open.spotify.com/album/0OA9S0pdXq1jTH4EmnwASS"
+        "name": "Est\u00e1s Aqu\u00ed",
+        "url": "https://open.spotify.com/album/7nY3pbZRnpn74B2EjV3c9n"
       },
       "artists": [
         {
-          "name": "Liana Malva",
-          "url": "https://open.spotify.com/artist/56plP53XqguNv08lDJUeTt"
+          "name": "Constanza Herrero",
+          "url": "https://open.spotify.com/artist/2PEux3R8bR42v3WJWOI4yL"
         }
       ],
-      "duration_ms": 251206,
-      "name": "La Distancia",
-      "url": "https://open.spotify.com/track/47jfhaEpGL79CuRI6PSWPh"
+      "duration_ms": 238038,
+      "name": "Est\u00e1s Aqu\u00ed",
+      "url": "https://open.spotify.com/track/48bK7pREsOWZC7Y8Jl78zu"
     }
   ],
   "unique_name": "Latin Folk",

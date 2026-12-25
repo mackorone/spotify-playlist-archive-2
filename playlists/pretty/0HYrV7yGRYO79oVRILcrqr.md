@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 241 songs - 15 hr 22 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 245 songs - 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -249,5 +249,9 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 239 | [Today](https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H) | [Whisky Sugar](https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6) | [Today](https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu) | 6:05 |
 | 240 | [Younger than me](https://open.spotify.com/track/4k2Td9LhInoJvf71BDL94q) | [Ryan Carter](https://open.spotify.com/artist/4Ovl9uvPDW9amj3ID8oNgN) | [Younger than me](https://open.spotify.com/album/28tnVK443Iad6dXZhXjoy4) | 3:45 |
 | 241 | [The One](https://open.spotify.com/track/0AVu0IKEYEUCbfPgM816Kf) | [Yesterdays Fate](https://open.spotify.com/artist/0T2Hw6JRZgA046GCeQotiR) | [The One](https://open.spotify.com/album/7xLy8FOihxHsfm8n0WyxHM) | 4:05 |
+| 242 | [0.4.Heroes](https://open.spotify.com/track/5J5QtFU5JINqLhrp2UQdzN) | [Sons of Artemis](https://open.spotify.com/artist/3CJUgHDUYepXNXEqqXUGgh) | [0.4.Heroes](https://open.spotify.com/album/1NyApNSggPiTvi77xk1JWI) | 5:56 |
+| 243 | [Devil In My Rearview](https://open.spotify.com/track/05R1vGU3BB6aIr7UiAFHOe) | [Level Down](https://open.spotify.com/artist/4BsxAOsThasPaSzyzmzTIs) | [Devil In My Rearview](https://open.spotify.com/album/6VFtmolpbZsuLN7RS2HdAC) | 3:00 |
+| 244 | [CYANIDE](https://open.spotify.com/track/5Y1aFMFPQYT0GBRpkyY8zG) | [Shadowspell](https://open.spotify.com/artist/1swbKTznVCMugK1SdkXhjC) | [CYANIDE](https://open.spotify.com/album/5ZSsrp5KtGKyvQ7Yf1tqlb) | 3:40 |
+| 245 | [Whatever Comes Next](https://open.spotify.com/track/2FgaaSlP5iBnpVpK94wTAN) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [The Singles \(2021\-2025\) Vol:1](https://open.spotify.com/album/59MvXRGgfm9m2geezsyeaH) | 3:31 |
 
-Snapshot ID: `AAAOEtNkGm0nwdADTQ2omuF9AjvdMB28`
+Snapshot ID: `AAAOFqzDWtB0dl5lohLM6EEIycADRWWs`

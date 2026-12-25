@@ -4,7 +4,7 @@
 
 > 
 
-929 songs - 3 day 0 hr 52 min
+933 songs - 3 day 1 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -218,6 +218,7 @@
 | [Disco Dancer](https://open.spotify.com/track/1np1H7mh6iUZhdBhkh3QIo) | [Kiki Gyan](https://open.spotify.com/artist/4lxYjU4q6B1KoDJOvNXzQy) | [24 Hours in a Disco 1978\-82](https://open.spotify.com/album/2f2AauWieTBpHDodyHYOcB) | 6:56 | 2021-01-16 |  |
 | [Disco Hai Disco](https://open.spotify.com/track/6kKOHE4ME847ZU5ISUbkDU) | [Vinod Pandit](https://open.spotify.com/artist/33HIufJRd1nsY47zXtEhRx) | [Jhoomo Re Jhoomo](https://open.spotify.com/album/2k3qpxiRCNY7jyYSTIu5WF) | 4:24 | 2020-12-09 |  |
 | [Disco Hi \- Life](https://open.spotify.com/track/0kzZmpztpqxb4AA0M4ddyA) | [Orlando Julius](https://open.spotify.com/artist/5nmP3vKUqynlECpm2ura7L) | [Disco Hi\-Life](https://open.spotify.com/album/7IK0j2EYruB6NZaI9EniYx) | 9:00 | 2020-07-28 |  |
+| [Diverge Grid](https://open.spotify.com/track/10u9dzRjXnJNBoX6G8o9C9) | [Satoshi & Makoto](https://open.spotify.com/artist/4DoCz7g09pGItevU36MmPr) | [Mirage Cafe](https://open.spotify.com/album/7vN7wbPFR4WXMH82LGVB2m) | 5:39 | 2026-12-24 |  |
 | [Djapana \(Sunset Dreaming\) \- Radio Mix](https://open.spotify.com/track/1YttlfnjcVeG8SN7leXjbm) | [Yothu Yindi](https://open.spotify.com/artist/5sHPYevv4ykaH79HIHqBDP) | [Tribal Voice](https://open.spotify.com/album/24taI9xwSptP27Nm9RJRvD) | 3:58 | 2025-05-19 |  |
 | [Djougou Toro](https://open.spotify.com/track/4pd0I5UlznqLhEKYDbpqPi) | [Volta Jazz](https://open.spotify.com/artist/7tr837m0bWZnXajwk9XqJI) | [Air Volta](https://open.spotify.com/album/1EvHC1dyyR441gd6dv2AK5) | 5:30 | 2023-10-18 |  |
 | [Do Bay Lan Main](https://open.spotify.com/track/6TL6uoZ5Dywzqrcq6Vh9fB) | [Patrick Saint\-Eloi](https://open.spotify.com/artist/4oxkuGlVLX6wq2RBTEdcSs) | [Misik Ce Lanmou](https://open.spotify.com/album/59N1cW1k1paZAvw9EpTTQo) | 3:43 | 2020-09-23 |  |
@@ -349,6 +350,7 @@
 | [Huos haenuy bong \(it's too late\)](https://open.spotify.com/track/4XzytmfiLksTydcnOETxZi) | [Poev Vanary](https://open.spotify.com/artist/0BFdSivw6TVVNUidmw4e50) | [Cambodian Soul Sounds, Vol\. 1](https://open.spotify.com/album/2z5OdldKTaaTaI8vEqynvM) | 3:40 | 2021-07-02 |  |
 | [I Like It \(Don't Stop\)](https://open.spotify.com/track/4EwhIMk7VPaH1mpIYNq9Li) | [Maxwell Udoh](https://open.spotify.com/artist/7sBObaY7xVN3bDVU9AW8O9) | [Survival Of The Fittest](https://open.spotify.com/album/2s8NCKgyy5HqJXMWp6FY8J) | 6:26 | 2024-03-25 |  |
 | [I Love You](https://open.spotify.com/track/1Kem0qcEu52LcaIN4hWs9p) | [Ümit Besen](https://open.spotify.com/artist/2Cusk8DpjH8r3BDvuN3ufo) | [O Gece](https://open.spotify.com/album/020idbIsTcaiScfJua8PJu) | 3:56 | 2023-05-17 |  |
+| [I Mit Efterår](https://open.spotify.com/track/4mA5sq5oGL31But9KBg54j) | [Anne\-Tina](https://open.spotify.com/artist/26yRd0AW14Bmi6AFJUgl5Z) | [Anne\-Tina](https://open.spotify.com/album/4vmyEQjAiJXefVeGUM4aEb) | 3:45 | 2026-12-24 |  |
 | [I Serenata](https://open.spotify.com/track/64n4XWpat5ZEmHLnOkVJMU) | [Arleta](https://open.spotify.com/artist/6KVMKVZCXarNNhwKxhjCmo), [Lakis Papadopoulos](https://open.spotify.com/artist/1vhL7DQsMAxapgKbSJEYJM) | [I Serenata](https://open.spotify.com/album/2BedQ1tDggNKVNR1VPwzi4) | 4:23 | 2025-03-06 |  |
 | [I Tcho Tchass](https://open.spotify.com/track/6SwZUDlpJkTAor01wUbbx1) | [Akofa Akoussah](https://open.spotify.com/artist/074ZfBySwX9MfQAOlL0hJh) | [Akofa Akoussah](https://open.spotify.com/album/76MYmID5q42L381YAFUaEq) | 3:53 | 2021-05-17 |  |
 | [I'll Be Your Man](https://open.spotify.com/track/5YLYU04Oh7iYGgPQYQz2Tq) | [Christy Essien](https://open.spotify.com/artist/23zDrpDFGx3aBQPhd0R9cA) | [Reggae Africa \(Roots & Culture 1972\-1988\)](https://open.spotify.com/album/1dmxBcJjFLV7otveN4lk6O) | 4:09 | 2022-03-04 |  |
@@ -416,6 +418,7 @@
 | [Lagé Yo](https://open.spotify.com/track/5BGUqQm2BrNYqBfa4d6vbS) | [Koumbit](https://open.spotify.com/artist/62OVG0uAvIrz8V7jskjuBS) | [Disques Debs International Vol\. 2](https://open.spotify.com/album/262e8ULuvP5U1mbCboLqyr) | 3:40 | 2023-07-06 |  |
 | [Lait de coco \- Dub](https://open.spotify.com/track/5A73Nnju5DCi8EV6wPvI5H) | [Maya](https://open.spotify.com/artist/0sMy71g5dm5Vxn1TWd8xPj) | [French Disco Boogie Sounds, Vol\. 3](https://open.spotify.com/album/1rrj6REWeqLfHuJpIZET5P) | 3:55 | 2022-02-17 |  |
 | [Lala Belu](https://open.spotify.com/track/5UiIkqFIInNtTGxbOzPmJ7) | [Hailu Mergia](https://open.spotify.com/artist/0rsN9DKQhTCvkgbByOOBIm) | [Lala Belu](https://open.spotify.com/album/5daH3Ogui4BqvMrMLaEJ2Q) | 4:42 | 2021-03-08 |  |
+| [Lambada \- Original Version 1989](https://open.spotify.com/track/6xepovPqjvrkEw9Y5AMmTm) | [Kaoma](https://open.spotify.com/artist/1LsXqDdYVyONhrjAORENbu) | [Lambada \- Les originaux No\. 1 de l'été \(Original 1989\)](https://open.spotify.com/album/0Lku5Y0I5aGcRSgeo2mOJm) | 3:27 | 2026-12-24 |  |
 | [Lanmou raid No\. 1](https://open.spotify.com/track/3DoVyT9lZ0YM82EsBMfD6n) | [Battery Cremil](https://open.spotify.com/artist/7j1Cq8wprHBrqsNmRqsoSL) | [200% Zouk souvenirs 100% Tubes](https://open.spotify.com/album/25D9a4DhXgvspWVrwF5nYR) | 5:38 | 2019-08-24 |  |
 | [Lança Perfume](https://open.spotify.com/track/3cijWAljXxxJDco4N2aLQl) | [Rita Lee](https://open.spotify.com/artist/7dnT2FUXhjirperXaH22IJ), [Roberto De Carvalho](https://open.spotify.com/artist/4w4ll81d0dR8gz989jjko1) | [Rita Lee](https://open.spotify.com/album/77whDq0J0bYLftDVMKAlK7) | 5:10 | 2026-03-12 |  |
 | [Las Palé](https://open.spotify.com/track/0VcoW5zySo7DYCt2l5mD2Z) | [Feeling Kréyol](https://open.spotify.com/artist/1e5dRbjFbRHlIOiIWGyFk9) | [Las Palé](https://open.spotify.com/album/3uIYXwWQgMPJkGiOHrt5Vz) | 4:30 | 2022-01-04 |  |
@@ -912,6 +915,7 @@
 | [Зачарованная Моя](https://open.spotify.com/track/33BQnFK04LVjyhVEcZDgax) | [Pesniary](https://open.spotify.com/artist/4gAsHRz5ZHcuD0skMevTdK) | [Late Night Tales: Khruangbin](https://open.spotify.com/album/6G9fIqCsV0qEiBsdwLOACy) | 5:54 | 2020-12-07 |  |
 | [Миллион алых роз](https://open.spotify.com/track/6hZKMAiaIepVtAtgFKm4xt) | [Alla Pugacheva](https://open.spotify.com/artist/7lyhSLlB5fWJmU5eB6k84L) | [Миллион роз](https://open.spotify.com/album/7oI0E3DdTbD85rhMg19GSU) | 5:53 | 2020-12-09 |  |
 | [مبسوطة](https://open.spotify.com/track/4JHLmPI7vZm42VqRGMiemv) | [Simone](https://open.spotify.com/artist/1TdH01YRisNttfaGubLIR1) | [الو](https://open.spotify.com/album/0dr8lDtwokH2ys7vAAxVFV) | 4:29 | 2025-02-17 |  |
+| [มันแปลกดีนะ](https://open.spotify.com/track/3vTTmNlC3WyHwO9xJZPbCZ) | [Ter Rewat](https://open.spotify.com/artist/0edoXHzI1rCbDSkMj8xYWz) | [เรวัต พุทธินันทน์ เต๋อ 2](https://open.spotify.com/album/1nOoT8fcd1kHyPNUu9MthW) | 3:13 | 2026-12-24 |  |
 | [「祭ばやじか聞こえる」のテーマ](https://open.spotify.com/track/2UxL34mfVIVv3FIUmRlPX8) | [George Yanagi](https://open.spotify.com/artist/5cRWBbkURZ0L2dgRBTqNov), [Nadja Band](https://open.spotify.com/artist/2TltXIcOAArwsRtG1TcOgX) | [Late Night Tales: Khruangbin](https://open.spotify.com/album/6G9fIqCsV0qEiBsdwLOACy) | 4:02 | 2020-12-07 |  |
 | [はらいそ \- 2019 Remastering](https://open.spotify.com/track/2OZAbQEpHe7fz92J9wSOtW) | [Haruomi Hosono](https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak), [イエロー・マジック・バンド](https://open.spotify.com/artist/5jbEAtH0taE3VOckheoojM) | [Paraiso](https://open.spotify.com/album/2WehoDdFUCXFkI1GPzNXsb) | 4:39 | 2019-11-23 |  |
 | [イエロー・マジック \(東風\)](https://open.spotify.com/track/3EsDrhZydOrpYUwHGT9ulW) | [YELLOW MAGIC ORCHESTRA](https://open.spotify.com/artist/2JIf5JxI3ypOSfrfNIIMQE) | [イエロー・マジック・オーケストラ（US版）](https://open.spotify.com/album/3qqELRjHOjEkjOiYTJNb2V) | 6:17 | 2021-01-19 |  |

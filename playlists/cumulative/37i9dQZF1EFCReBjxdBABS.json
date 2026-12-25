@@ -2028,10 +2028,28 @@
       ],
       "date_added": "2026-01-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 272763,
       "name": "Strangers",
       "url": "https://open.spotify.com/track/5yJsqZ7wqN5uelgFmeltnS"
+    },
+    {
+      "album": {
+        "name": "Anatomy",
+        "url": "https://open.spotify.com/album/5d1aw3AxnrIfxJ0zLGZrIh"
+      },
+      "artists": [
+        {
+          "name": "Death Be Not Proud",
+          "url": "https://open.spotify.com/artist/2zM0ub5AFTBuG2MJh8wjQ9"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273157,
+      "name": "Strangers",
+      "url": "https://open.spotify.com/track/4adariXBpHmdDu7kSnXmFw"
     },
     {
       "album": {

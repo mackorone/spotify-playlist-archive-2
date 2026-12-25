@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Mga bago at lumilitaw sa mundo ng OPM. Cover: nicole",
+  "description": "Mga bago at lumilitaw sa mundo ng OPM. Cover: Wilbert Ross",
   "name": "OPM Rising",
   "tracks": [
     {
@@ -753,6 +753,24 @@
     },
     {
       "album": {
+        "name": "kad\u00e5 pask\u00f6",
+        "url": "https://open.spotify.com/album/2R7atobqsCM8GuscGHdc3Z"
+      },
+      "artists": [
+        {
+          "name": "Maki",
+          "url": "https://open.spotify.com/artist/6AvnL2gWjNYs1hRVJx4huK"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228500,
+      "name": "ak\u00f6 ik\u00e5w l\u01ceng (kad\u00e5 pask\u00f6)",
+      "url": "https://open.spotify.com/track/6CT3UqapOY5ikXgRNLg8sX"
+    },
+    {
+      "album": {
         "name": "LOVES7AGE",
         "url": "https://open.spotify.com/album/69ewkNFbekxjGlMyc5kCYQ"
       },
@@ -1252,6 +1270,24 @@
       "duration_ms": 206896,
       "name": "ano na?",
       "url": "https://open.spotify.com/track/4gkzPjkYp7ktLcAflF5aPa"
+    },
+    {
+      "album": {
+        "name": "Ano?",
+        "url": "https://open.spotify.com/album/0SHsnUZYc6TSrStCLqfsa1"
+      },
+      "artists": [
+        {
+          "name": "Dilaw",
+          "url": "https://open.spotify.com/artist/6Dp4LInLyMVA2qhRqQ6AGL"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262000,
+      "name": "Ano?",
+      "url": "https://open.spotify.com/track/3oQgSEf11gWp8JPF4zsKpQ"
     },
     {
       "album": {
@@ -9667,6 +9703,24 @@
     },
     {
       "album": {
+        "name": "Kung Pasko Ngayon",
+        "url": "https://open.spotify.com/album/1jnNDQhyL3tHGXOi1BtVJp"
+      },
+      "artists": [
+        {
+          "name": "Frank Ely",
+          "url": "https://open.spotify.com/artist/4wKXUX1hMeAmlAVOi7cfG0"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277246,
+      "name": "Kung Pasko Ngayon",
+      "url": "https://open.spotify.com/track/5NC4oqJK1Td9r96QUpiOak"
+    },
+    {
+      "album": {
         "name": "Kuntento",
         "url": "https://open.spotify.com/album/3LMSihxIrTWjjhrS4yv9bR"
       },
@@ -13472,7 +13526,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 242000,
       "name": "No Angry Man",
       "url": "https://open.spotify.com/track/1AxZo7iecL3hpXj5HgRUaB"
@@ -17075,6 +17129,24 @@
     },
     {
       "album": {
+        "name": "Sabihin Mo Sa Akin",
+        "url": "https://open.spotify.com/album/4CufKm1moRVpHXe805mgKO"
+      },
+      "artists": [
+        {
+          "name": "Wilbert Ross",
+          "url": "https://open.spotify.com/artist/6bVVssXSh08il9SKx18XOA"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243451,
+      "name": "Sabihin Mo Sa Akin",
+      "url": "https://open.spotify.com/track/6s5PtChvrNJTURzL33mPH3"
+    },
+    {
+      "album": {
         "name": "Sabihin Na",
         "url": "https://open.spotify.com/album/4VLPnVy3Tpjx5VD95ODCpg"
       },
@@ -17112,7 +17184,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 202500,
       "name": "Sad Girl (feat. Ichika Nito & Gabba)",
       "url": "https://open.spotify.com/track/735s7kB0oA5PXgXtiSZLMG"

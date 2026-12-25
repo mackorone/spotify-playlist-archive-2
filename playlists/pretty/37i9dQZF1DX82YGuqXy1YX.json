@@ -1,6 +1,6 @@
 {
   "description": "All the artists playing at FORM Arcosanti 2026.",
-  "num_followers": 1267,
+  "num_followers": 1271,
   "original_name": "FORM Arcosanti Official Playlist",
   "owner": {
     "name": "Spotify",
@@ -195,22 +195,6 @@
     {
       "added_at": "2026-08-06 16:00:19",
       "album": {
-        "name": "Awake",
-        "url": "https://open.spotify.com/album/0GjrPTT00KWsalUi8jnpR9"
-      },
-      "artists": [
-        {
-          "name": "Tycho",
-          "url": "https://open.spotify.com/artist/5oOhM2DFWab8XhSdQiITry"
-        }
-      ],
-      "duration_ms": 283636,
-      "name": "Awake",
-      "url": "https://open.spotify.com/track/5MhMXTuVODDF234VDvSxQx"
-    },
-    {
-      "added_at": "2026-08-06 16:00:19",
-      "album": {
         "name": "Object Permanence (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2wupSocGm47JxOKTZtStrw"
       },
@@ -223,6 +207,22 @@
       "duration_ms": 203093,
       "name": "I'll Take It",
       "url": "https://open.spotify.com/track/0FAlG6uOeaXWuRdDxaeIQY"
+    },
+    {
+      "added_at": "2026-08-06 16:00:19",
+      "album": {
+        "name": "Awake",
+        "url": "https://open.spotify.com/album/0GjrPTT00KWsalUi8jnpR9"
+      },
+      "artists": [
+        {
+          "name": "Tycho",
+          "url": "https://open.spotify.com/artist/5oOhM2DFWab8XhSdQiITry"
+        }
+      ],
+      "duration_ms": 283636,
+      "name": "Awake",
+      "url": "https://open.spotify.com/track/5MhMXTuVODDF234VDvSxQx"
     },
     {
       "added_at": "2026-08-06 16:00:19",
@@ -259,22 +259,6 @@
     {
       "added_at": "2026-08-06 16:00:19",
       "album": {
-        "name": "shut the fuck up talking to me",
-        "url": "https://open.spotify.com/album/2As0TCvNIO3mJ4yAthXtYZ"
-      },
-      "artists": [
-        {
-          "name": "Zack Fox",
-          "url": "https://open.spotify.com/artist/1UH80jhsYsFztK0anu2FNS"
-        }
-      ],
-      "duration_ms": 158466,
-      "name": "fafo",
-      "url": "https://open.spotify.com/track/59N5Xs2k47ESLEeRB84hWW"
-    },
-    {
-      "added_at": "2026-08-06 16:00:19",
-      "album": {
         "name": "Wide Eyed",
         "url": "https://open.spotify.com/album/2PxLh2WHZRf4JOmxr1MHYn"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 232972,
       "name": "Ordinary Feelings",
       "url": "https://open.spotify.com/track/79rC6hgv09gnIRQGEqDNit"
+    },
+    {
+      "added_at": "2026-08-06 16:00:19",
+      "album": {
+        "name": "shut the fuck up talking to me",
+        "url": "https://open.spotify.com/album/2As0TCvNIO3mJ4yAthXtYZ"
+      },
+      "artists": [
+        {
+          "name": "Zack Fox",
+          "url": "https://open.spotify.com/artist/1UH80jhsYsFztK0anu2FNS"
+        }
+      ],
+      "duration_ms": 158466,
+      "name": "fafo",
+      "url": "https://open.spotify.com/track/59N5Xs2k47ESLEeRB84hWW"
     },
     {
       "added_at": "2026-08-06 16:00:19",
@@ -413,22 +413,6 @@
       "url": "https://open.spotify.com/track/1C9fCrGgtkkqS8UsB8KwA4"
     },
     {
-      "added_at": "2026-08-06 16:00:19",
-      "album": {
-        "name": "The Passionate Ones",
-        "url": "https://open.spotify.com/album/5Y3SsoA0yibZh5946vXgKS"
-      },
-      "artists": [
-        {
-          "name": "Nourished by Time",
-          "url": "https://open.spotify.com/artist/7zNkqI6qRr0OJ4XO1Pw29g"
-        }
-      ],
-      "duration_ms": 232546,
-      "name": "Max Potential",
-      "url": "https://open.spotify.com/track/3wCTxgp40YtdPAWWaqPVKI"
-    },
-    {
       "added_at": "2026-08-06 16:12:20",
       "album": {
         "name": "Summer love",
@@ -443,6 +427,22 @@
       "duration_ms": 200683,
       "name": "Summer love",
       "url": "https://open.spotify.com/track/7BK3QFosVThjZri2dDGRmE"
+    },
+    {
+      "added_at": "2026-08-06 16:00:19",
+      "album": {
+        "name": "The Passionate Ones",
+        "url": "https://open.spotify.com/album/5Y3SsoA0yibZh5946vXgKS"
+      },
+      "artists": [
+        {
+          "name": "Nourished by Time",
+          "url": "https://open.spotify.com/artist/7zNkqI6qRr0OJ4XO1Pw29g"
+        }
+      ],
+      "duration_ms": 232546,
+      "name": "Max Potential",
+      "url": "https://open.spotify.com/track/3wCTxgp40YtdPAWWaqPVKI"
     },
     {
       "added_at": "2026-08-06 16:00:19",

@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533266,
+  "num_followers": 533281,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -495,6 +495,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Gallo Jugado",
+        "url": "https://open.spotify.com/album/0b7jKVSXwY4gE2k4q5qixG"
+      },
+      "artists": [
+        {
+          "name": "Alemi Bustos",
+          "url": "https://open.spotify.com/artist/0llOGBcrHCKcZrw8mmdDkF"
+        }
+      ],
+      "duration_ms": 181014,
+      "name": "Gallo Jugado",
+      "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "La Cazadora",
         "url": "https://open.spotify.com/album/03jIAWMrRp5Bra8pIMdzK1"
       },
@@ -515,22 +531,6 @@
       "duration_ms": 191481,
       "name": "La Cazadora",
       "url": "https://open.spotify.com/track/5CJSOx4mGZk5jIoCv1QjR6"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Gallo Jugado",
-        "url": "https://open.spotify.com/album/0b7jKVSXwY4gE2k4q5qixG"
-      },
-      "artists": [
-        {
-          "name": "Alemi Bustos",
-          "url": "https://open.spotify.com/artist/0llOGBcrHCKcZrw8mmdDkF"
-        }
-      ],
-      "duration_ms": 181014,
-      "name": "Gallo Jugado",
-      "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "El Zorrillo",
-        "url": "https://open.spotify.com/album/6GfDt18SS3AEteQzxayscR"
-      },
-      "artists": [
-        {
-          "name": "Los Chavalitos",
-          "url": "https://open.spotify.com/artist/49EltEYUgnAeLArhavWfT0"
-        }
-      ],
-      "duration_ms": 137939,
-      "name": "El Zorrillo",
-      "url": "https://open.spotify.com/track/3RuFHq3HtvHtwZ1u4Qxi9b"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Clean Hats",
         "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
       },
@@ -843,6 +827,22 @@
       "duration_ms": 257927,
       "name": "Clean Hats",
       "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "El Zorrillo",
+        "url": "https://open.spotify.com/album/6GfDt18SS3AEteQzxayscR"
+      },
+      "artists": [
+        {
+          "name": "Los Chavalitos",
+          "url": "https://open.spotify.com/artist/49EltEYUgnAeLArhavWfT0"
+        }
+      ],
+      "duration_ms": 137939,
+      "name": "El Zorrillo",
+      "url": "https://open.spotify.com/track/3RuFHq3HtvHtwZ1u4Qxi9b"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1111,6 +1111,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Corridos En Vivo Fiesta Privada Vol 2",
+        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
+      },
+      "artists": [
+        {
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+        }
+      ],
+      "duration_ms": 212618,
+      "name": "El Sapo",
+      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Amigazo",
         "url": "https://open.spotify.com/album/3FyNmXbA6lwv7fYqVX9y30"
       },
@@ -1167,38 +1183,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Corridos En Vivo Fiesta Privada Vol 2",
-        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 212618,
-      "name": "El Sapo",
-      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Reconectarme",
-        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
-      },
-      "artists": [
-        {
-          "name": "Equipo HC",
-          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
-        }
-      ],
-      "duration_ms": 136915,
-      "name": "Vida de Rockstar",
-      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Rosas Blancas",
         "url": "https://open.spotify.com/album/4emygeQsd3AuXrws7SxZ4E"
       },
@@ -1219,18 +1203,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Nueva Era (Edici\u00f3n Deluxe)",
-        "url": "https://open.spotify.com/album/2HvAKgbSwdtaaUfkfGNi5V"
+        "name": "Reconectarme",
+        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
       },
       "artists": [
         {
-          "name": "Los Rojos",
-          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
         }
       ],
-      "duration_ms": 277346,
-      "name": "Caraluna / Mi Primer Mill\u00f3n - Medley Bacilos",
-      "url": "https://open.spotify.com/track/16ToQwY7VTZSRW3yObXrBv"
+      "duration_ms": 136915,
+      "name": "Vida de Rockstar",
+      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1247,6 +1231,22 @@
       "duration_ms": 166230,
       "name": "FAMA",
       "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Nueva Era (Edici\u00f3n Deluxe)",
+        "url": "https://open.spotify.com/album/2HvAKgbSwdtaaUfkfGNi5V"
+      },
+      "artists": [
+        {
+          "name": "Los Rojos",
+          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
+        }
+      ],
+      "duration_ms": 277346,
+      "name": "Caraluna / Mi Primer Mill\u00f3n - Medley Bacilos",
+      "url": "https://open.spotify.com/track/16ToQwY7VTZSRW3yObXrBv"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1351,26 +1351,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "La Loteria",
-        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
-      },
-      "artists": [
-        {
-          "name": "Grupo Aktitud",
-          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
-        },
-        {
-          "name": "Jes\u00fas Ojeda y Sus Parientes",
-          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
-        }
-      ],
-      "duration_ms": 229103,
-      "name": "La Loteria",
-      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "De M\u00e9xico Soy",
         "url": "https://open.spotify.com/album/3TlUK5ukcTDdHXan3QEIQp"
       },
@@ -1399,6 +1379,26 @@
       "duration_ms": 201588,
       "name": "Hombre Fino",
       "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "La Loteria",
+        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
+      },
+      "artists": [
+        {
+          "name": "Grupo Aktitud",
+          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
+        },
+        {
+          "name": "Jes\u00fas Ojeda y Sus Parientes",
+          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
+        }
+      ],
+      "duration_ms": 229103,
+      "name": "La Loteria",
+      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1603,6 +1603,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "El Crossover 3",
+        "url": "https://open.spotify.com/album/5zhrL4FJHuqxedfAHxqMFN"
+      },
+      "artists": [
+        {
+          "name": "La Energia Nortena",
+          "url": "https://open.spotify.com/artist/6uFxO15AG9aoz7MS4aQQvp"
+        }
+      ],
+      "duration_ms": 232847,
+      "name": "Hey There Delilah",
+      "url": "https://open.spotify.com/track/5iUDFtbjgmelY9I2Diirwk"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Noche Perfecta",
         "url": "https://open.spotify.com/album/2wzUhUA9r9XjioenmL9b2C"
       },
@@ -1619,22 +1635,6 @@
       "duration_ms": 204321,
       "name": "Noche Perfecta",
       "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "El Crossover 3",
-        "url": "https://open.spotify.com/album/5zhrL4FJHuqxedfAHxqMFN"
-      },
-      "artists": [
-        {
-          "name": "La Energia Nortena",
-          "url": "https://open.spotify.com/artist/6uFxO15AG9aoz7MS4aQQvp"
-        }
-      ],
-      "duration_ms": 232847,
-      "name": "Hey There Delilah",
-      "url": "https://open.spotify.com/track/5iUDFtbjgmelY9I2Diirwk"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1703,22 +1703,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Se Pudo",
-        "url": "https://open.spotify.com/album/4ntQtGDf75vbRRr4zcZO1t"
-      },
-      "artists": [
-        {
-          "name": "Los Rojos",
-          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
-        }
-      ],
-      "duration_ms": 170323,
-      "name": "Se Pudo",
-      "url": "https://open.spotify.com/track/32nsaXNbVf46f4q9A3RjK1"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Mi Versi\u00f3n",
         "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
       },
@@ -1731,6 +1715,22 @@
       "duration_ms": 207750,
       "name": "Mi Versi\u00f3n",
       "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Se Pudo",
+        "url": "https://open.spotify.com/album/4ntQtGDf75vbRRr4zcZO1t"
+      },
+      "artists": [
+        {
+          "name": "Los Rojos",
+          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
+        }
+      ],
+      "duration_ms": 170323,
+      "name": "Se Pudo",
+      "url": "https://open.spotify.com/track/32nsaXNbVf46f4q9A3RjK1"
     },
     {
       "added_at": "2026-12-18 06:00:21",

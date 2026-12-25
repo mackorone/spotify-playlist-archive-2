@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 489009,
+  "num_followers": 489052,
   "original_name": "This Is KISS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAAA4xtxPCZudfcAGXbxS+0xK",
+  "snapshot_id": "aysPAAAAAAARmdXF3ESzpkooNuXl/yxv",
   "tracks": [
     {
       "added_at": null,
@@ -75,22 +75,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "KISS 40",
-        "url": "https://open.spotify.com/album/721Qky2RUeTXh0rCmVvqkM"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 241106,
-      "name": "I Was Made For Lovin' You - Single Mix",
-      "url": "https://open.spotify.com/track/7dEKwMoUZCpvUFLLuJQjju"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Hot In The Shade",
         "url": "https://open.spotify.com/album/4tA5KsFziTKOuDVAUivcjM"
       },
@@ -107,6 +91,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "KISS 40",
+        "url": "https://open.spotify.com/album/721Qky2RUeTXh0rCmVvqkM"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 241106,
+      "name": "I Was Made For Lovin' You - Single Mix",
+      "url": "https://open.spotify.com/track/7dEKwMoUZCpvUFLLuJQjju"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Lick It Up",
         "url": "https://open.spotify.com/album/0dD1SMOKBDV1qBadcovw30"
       },
@@ -119,22 +119,6 @@
       "duration_ms": 236640,
       "name": "Lick It Up",
       "url": "https://open.spotify.com/track/3cXiUuiGpFmZ8OdAWKk8Ck"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Love Gun",
-        "url": "https://open.spotify.com/album/77opKywcxPnBu5aBMASS2b"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 198706,
-      "name": "Love Gun",
-      "url": "https://open.spotify.com/track/0SPBrxOUEMIKugXR4bFhxs"
     },
     {
       "added_at": null,
@@ -167,6 +151,22 @@
       "duration_ms": 227600,
       "name": "Crazy Crazy Nights",
       "url": "https://open.spotify.com/track/3YSfGJNDtF8KrHlwCAaVns"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Love Gun",
+        "url": "https://open.spotify.com/album/77opKywcxPnBu5aBMASS2b"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 198706,
+      "name": "Love Gun",
+      "url": "https://open.spotify.com/track/0SPBrxOUEMIKugXR4bFhxs"
     },
     {
       "added_at": null,
@@ -287,22 +287,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Destroyer",
-        "url": "https://open.spotify.com/album/59plsPcJYFlSA5ImekNQJ0"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 169026,
-      "name": "Shout It Out Loud",
-      "url": "https://open.spotify.com/track/3qyHjQ1zTLvPeA99CP3K9N"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Asylum",
         "url": "https://open.spotify.com/album/0WDUDVt1ZYTJX8KPwH3ast"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 235933,
       "name": "Tears Are Falling",
       "url": "https://open.spotify.com/track/1hxt3chzYLAzS4NmSSi5A3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Destroyer",
+        "url": "https://open.spotify.com/album/59plsPcJYFlSA5ImekNQJ0"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 169026,
+      "name": "Shout It Out Loud",
+      "url": "https://open.spotify.com/track/3qyHjQ1zTLvPeA99CP3K9N"
     },
     {
       "added_at": null,
@@ -511,22 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kiss (Remastered 1997)",
-        "url": "https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 262973,
-      "name": "Cold Gin - Remastered 1997",
-      "url": "https://open.spotify.com/track/23mkKrQmbtEARwmO846yj8"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dynasty",
         "url": "https://open.spotify.com/album/4FA68GsblSfvKZZRfM1tI1"
       },
@@ -539,6 +523,22 @@
       "duration_ms": 295386,
       "name": "2,000 Man",
       "url": "https://open.spotify.com/track/3TjM3SIVQksTj3pNVUZPv8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Kiss (Remastered 1997)",
+        "url": "https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 262973,
+      "name": "Cold Gin - Remastered 1997",
+      "url": "https://open.spotify.com/track/23mkKrQmbtEARwmO846yj8"
     },
     {
       "added_at": null,
@@ -575,22 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dressed To Kill (2025 Remaster)",
-        "url": "https://open.spotify.com/album/4ekx5nOmLLxYPLLoV6t8RD"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 178669,
-      "name": "C'mon And Love Me - 2025 Remaster",
-      "url": "https://open.spotify.com/track/0m6u2yOY5AYgMkGvRliCsp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dynasty",
         "url": "https://open.spotify.com/album/4FA68GsblSfvKZZRfM1tI1"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 282226,
       "name": "Magic Touch",
       "url": "https://open.spotify.com/track/3gAnPHRoANSRwp1gwv5p2m"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dressed To Kill (2025 Remaster)",
+        "url": "https://open.spotify.com/album/4ekx5nOmLLxYPLLoV6t8RD"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 178669,
+      "name": "C'mon And Love Me - 2025 Remaster",
+      "url": "https://open.spotify.com/track/0m6u2yOY5AYgMkGvRliCsp"
     },
     {
       "added_at": null,
@@ -639,22 +639,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kiss (Remastered 1997)",
-        "url": "https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 207226,
-      "name": "Nothin' To Lose - Remastered 1997",
-      "url": "https://open.spotify.com/track/4myXz1R4Mlz2vFUG8MfyJ9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Crazy Nights",
         "url": "https://open.spotify.com/album/3UBqHwvxUDl6jWxY2RhmrN"
       },
@@ -667,6 +651,22 @@
       "duration_ms": 198466,
       "name": "Turn On The Night",
       "url": "https://open.spotify.com/track/3L5dCw2G1sNtAaZ0cqUBnY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Kiss (Remastered 1997)",
+        "url": "https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 207226,
+      "name": "Nothin' To Lose - Remastered 1997",
+      "url": "https://open.spotify.com/track/4myXz1R4Mlz2vFUG8MfyJ9"
     },
     {
       "added_at": null,
@@ -703,22 +703,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creatures Of The Night",
-        "url": "https://open.spotify.com/album/5fMNBSecex43kyvmPIkxqW"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 243866,
-      "name": "Creatures Of The Night - 2022 Remastered",
-      "url": "https://open.spotify.com/track/0pd7tyhNtTKOySAvbDDbVV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dynasty",
         "url": "https://open.spotify.com/album/4FA68GsblSfvKZZRfM1tI1"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 207600,
       "name": "Goin' Blind - Live From MTV Unplugged/1995",
       "url": "https://open.spotify.com/track/0iX0reYVBCXyLfPg6zgyP9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Creatures Of The Night",
+        "url": "https://open.spotify.com/album/5fMNBSecex43kyvmPIkxqW"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 243866,
+      "name": "Creatures Of The Night - 2022 Remastered",
+      "url": "https://open.spotify.com/track/0pd7tyhNtTKOySAvbDDbVV"
     },
     {
       "added_at": null,
@@ -783,6 +783,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "MTV Unplugged",
+        "url": "https://open.spotify.com/album/5rf66ReWkobYT88G0Ky52y"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 175013,
+      "name": "Beth - Live From MTV Unplugged/1995",
+      "url": "https://open.spotify.com/track/5cPISbao7sZ27Cxj3la7lT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Rock And Roll All Nite (MOONLGHT Remix)",
         "url": "https://open.spotify.com/album/3lUWA3d8QAnpo6Gmjy5bFn"
       },
@@ -799,22 +815,6 @@
       "duration_ms": 135918,
       "name": "Rock And Roll All Nite - MOONLGHT Remix",
       "url": "https://open.spotify.com/track/2eTYcP7pFAnFZOMfXlpXO4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "MTV Unplugged",
-        "url": "https://open.spotify.com/album/5rf66ReWkobYT88G0Ky52y"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 175013,
-      "name": "Beth - Live From MTV Unplugged/1995",
-      "url": "https://open.spotify.com/track/5cPISbao7sZ27Cxj3la7lT"
     }
   ],
   "unique_name": "This Is KISS",

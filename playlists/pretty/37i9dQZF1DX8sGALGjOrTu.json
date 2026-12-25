@@ -1,6 +1,6 @@
 {
   "description": "Back to the golden age of the scene. Cover: Underoath",
-  "num_followers": 541977,
+  "num_followers": 542004,
   "original_name": "Chaos Anthems",
   "owner": {
     "name": "Spotify",
@@ -63,8 +63,8 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Three Cheers for Sweet Revenge",
-        "url": "https://open.spotify.com/album/3DuiGV3J09SUhvp8gqNx8h"
+        "name": "I Brought You My Bullets, You Brought Me Your Love",
+        "url": "https://open.spotify.com/album/3VSl97ITIbXoFQvx2DQ605"
       },
       "artists": [
         {
@@ -72,9 +72,9 @@
           "url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
         }
       ],
-      "duration_ms": 221093,
-      "name": "Thank You for the Venom",
-      "url": "https://open.spotify.com/track/0BpKPyXhWsTaWkgXeOd1Sn"
+      "duration_ms": 366560,
+      "name": "Demolition Lovers",
+      "url": "https://open.spotify.com/track/16Fp67kTFhH0XK5Cl6Oz7r"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -143,8 +143,8 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "I Brought You My Bullets, You Brought Me Your Love",
-        "url": "https://open.spotify.com/album/3VSl97ITIbXoFQvx2DQ605"
+        "name": "Three Cheers for Sweet Revenge",
+        "url": "https://open.spotify.com/album/3DuiGV3J09SUhvp8gqNx8h"
       },
       "artists": [
         {
@@ -152,9 +152,9 @@
           "url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
         }
       ],
-      "duration_ms": 366560,
-      "name": "Demolition Lovers",
-      "url": "https://open.spotify.com/track/16Fp67kTFhH0XK5Cl6Oz7r"
+      "duration_ms": 221093,
+      "name": "Thank You for the Venom",
+      "url": "https://open.spotify.com/track/0BpKPyXhWsTaWkgXeOd1Sn"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -463,22 +463,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "In Love and Death",
-        "url": "https://open.spotify.com/album/10Mw53MGdbK8KjIhBM0Wx2"
-      },
-      "artists": [
-        {
-          "name": "The Used",
-          "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
-        }
-      ],
-      "duration_ms": 205160,
-      "name": "I Caught Fire",
-      "url": "https://open.spotify.com/track/6z2Fx4b0hjqLdsJQOrNxbM"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "The Artist In The Ambulance",
         "url": "https://open.spotify.com/album/7yu7B1B8O07jAFAZEFSRXA"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 219266,
       "name": "The Artist In The Ambulance",
       "url": "https://open.spotify.com/track/0arNrzPygksLY2pEbRgBjw"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "In Love and Death",
+        "url": "https://open.spotify.com/album/10Mw53MGdbK8KjIhBM0Wx2"
+      },
+      "artists": [
+        {
+          "name": "The Used",
+          "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
+        }
+      ],
+      "duration_ms": 205160,
+      "name": "I Caught Fire",
+      "url": "https://open.spotify.com/track/6z2Fx4b0hjqLdsJQOrNxbM"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Casually Dressed And Deep In Conversation",
-        "url": "https://open.spotify.com/album/5RoKtuFghXVMHrtOf0CBKN"
-      },
-      "artists": [
-        {
-          "name": "Funeral For A Friend",
-          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
-        }
-      ],
-      "duration_ms": 317746,
-      "name": "Escape Artists Never Die",
-      "url": "https://open.spotify.com/track/34RIandjffS6fEMitjZnvF"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "The Big Dirty",
         "url": "https://open.spotify.com/album/6Bl4e9l92OjIZIGYMVR4AN"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 203426,
       "name": "No Son Of Mine",
       "url": "https://open.spotify.com/track/6vQ4wyy3AKpajRqqZxyJaW"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Casually Dressed And Deep In Conversation",
+        "url": "https://open.spotify.com/album/5RoKtuFghXVMHrtOf0CBKN"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 317746,
+      "name": "Escape Artists Never Die",
+      "url": "https://open.spotify.com/track/34RIandjffS6fEMitjZnvF"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1599,18 +1599,18 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Try This With Your Eyes Closed",
-        "url": "https://open.spotify.com/album/0UqeJDOoeBuikFNW2NX6VD"
+        "name": "Magnetic North",
+        "url": "https://open.spotify.com/album/4ej5NS1LK7oTV9JtkQ4GSo"
       },
       "artists": [
         {
-          "name": "Alesana",
-          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
+          "name": "Hopesfall",
+          "url": "https://open.spotify.com/artist/1FEgAMsvc3DM2OtT4dPn9i"
         }
       ],
-      "duration_ms": 249613,
-      "name": "Apology",
-      "url": "https://open.spotify.com/track/6hNA4yDJr0hGn0TlnmRVUQ"
+      "duration_ms": 280000,
+      "name": "Rx Contender The Pretender",
+      "url": "https://open.spotify.com/track/2DijQ0le9S4m6ZkvkOPiuK"
     }
   ],
   "unique_name": "Chaos Anthems",

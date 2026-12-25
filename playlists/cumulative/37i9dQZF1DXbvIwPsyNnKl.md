@@ -2,9 +2,9 @@
 
 ### [KALYE](https://open.spotify.com/playlist/37i9dQZF1DXbvIwPsyNnKl)
 
-> The best of Pinoy hip\-hop\. KALYE Natin 'To\. Cover: Grizzy Bub
+> The best of Pinoy hip\-hop\. KALYE Natin 'To\. Cover: Nateman
 
-509 songs - 1 day 4 hr 9 min
+511 songs - 1 day 4 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -301,7 +301,7 @@
 | [May Nanalo Na](https://open.spotify.com/track/0sRiN6LTeSEUQZOSuCG8mr) | [Loonie](https://open.spotify.com/artist/552jNI1kUtB1FPRZFliQxc), [Frizzle Anne](https://open.spotify.com/artist/0nFYwBSW3uQyPErFv96mr7) | [May Nanalo Na](https://open.spotify.com/album/2VAQoucUaHrBViTgDSyLMD) | 3:57 | 2025-05-07 | 2025-10-02 |
 | [Medyo Crazy](https://open.spotify.com/track/7JZG2ljaYhgCLz3YwcI9zH) | [Robledo Timido](https://open.spotify.com/artist/6rTxLeff3t3rivZ3rabRpw), [\_dyco](https://open.spotify.com/artist/4NzPBLN5xfDwrUwz42xpnb), [Cozyivy](https://open.spotify.com/artist/3x8luodoKaUDBXV4xnXWdS) | [Medyo Crazy](https://open.spotify.com/album/0mOyA4JrnWfOC7ai9SxJ1w) | 3:04 | 2024-09-04 | 2024-10-18 |
 | [Meron Siyang Class](https://open.spotify.com/track/7vBfUPu4C7tvm9Vu6njwzp) | [ALLMO$T](https://open.spotify.com/artist/0WleeEe3UurwlNbDGhb5Yz), [Young Blood Neet](https://open.spotify.com/artist/0Vl8gbpWPr8B6N7g5UtPSU) | [Meron Siyang Class](https://open.spotify.com/album/099tImoG47eIXfm5mD6lh1) | 4:23 | 2026-06-26 | 2026-11-20 |
-| [Millionz](https://open.spotify.com/track/35nnC1CkiFCnfhCuEIfJQx) | [Shanti Dope](https://open.spotify.com/artist/6ogIjp0fsbUxlqy9q2rvrT) | [Millionz](https://open.spotify.com/album/1i6350vDfRmlOozvH0OZQr) | 3:02 | 2026-08-28 |  |
+| [Millionz](https://open.spotify.com/track/35nnC1CkiFCnfhCuEIfJQx) | [Shanti Dope](https://open.spotify.com/artist/6ogIjp0fsbUxlqy9q2rvrT) | [Millionz](https://open.spotify.com/album/1i6350vDfRmlOozvH0OZQr) | 3:02 | 2026-08-28 | 2026-12-25 |
 | [MINAHALAGAD](https://open.spotify.com/track/0k9bmRFeWAKCJm0OtIrbd1) | [Because](https://open.spotify.com/artist/0n4a5imdLBN24fIrBWoqrv), [Hev Abi](https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T) | [MINAHALAGAD](https://open.spotify.com/album/1N6eO3cWQ1LXAJux7E21fD) | 4:11 | 2024-05-01 | 2025-01-02 |
 | [Mine](https://open.spotify.com/track/16BMFqJFcbs0iriQ5Hrkcp) | [Young Blood Neet](https://open.spotify.com/artist/0Vl8gbpWPr8B6N7g5UtPSU) | [Mine](https://open.spotify.com/album/0m4VEjA8qEHpKZfptH53uE) | 2:47 | 2024-07-24 | 2024-09-05 |
 | [Mood](https://open.spotify.com/track/27kaeLB6wRVvsaORS8O96F) | [Al James](https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm), [Muric](https://open.spotify.com/artist/48K8I2AZGPknyk914KtMzO) | [Mood](https://open.spotify.com/album/1KCy0t9OekxUxwTxfIHrbA) | 3:50 | 2023-09-20 | 2024-02-22 |
@@ -348,6 +348,7 @@
 | [PAREHAS TAYO](https://open.spotify.com/track/6KDLUcxVRvXIXMexgf9x9b) | [Nateman](https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE) | [PAREHAS TAYO](https://open.spotify.com/album/3as5iLN6ugZO7Kz4xVaHdk) | 4:16 | 2023-11-01 | 2025-02-06 |
 | [Pasaring](https://open.spotify.com/track/5vRZWSPHkzNFUr3ELlxFwW) | [Bedikz](https://open.spotify.com/artist/5Vca2SS6H3FcIf6P1MnaaI) | [Pasaring](https://open.spotify.com/album/4hypTKcQQxpw4Q9jUII5Jq) | 3:36 | 2026-03-11 | 2026-06-04 |
 | [Pasasalamat](https://open.spotify.com/track/4pUdWAnZ6BJYCUO6B4EFZL) | [Guddhist Gunatita](https://open.spotify.com/artist/4OLOVZJrO7dUqLrDyxoPOL), [Baby Blood](https://open.spotify.com/artist/43mQpC11b5yKRPDURZOC76) | [Pasasalamat](https://open.spotify.com/album/6CsiZiMduJ1XNEr63UzUGH) | 3:40 | 2026-11-20 |  |
+| [PASKONG WALA KA](https://open.spotify.com/track/2EoSk3erFbSnCdMRirhc7P) | [Nateman](https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE) | [HEARTBREAK IN DECEMBER](https://open.spotify.com/album/1iPUxIUwNOsxMRaz1coXEW) | 2:33 | 2026-12-25 |  |
 | [Pass Sa Lowkey](https://open.spotify.com/track/78sUH2ilGjWxoFp3L5EptT) | [UNXPCTD](https://open.spotify.com/artist/1ruOLaqdQdMzwH5y8rfD0Y), [Ednil Beats](https://open.spotify.com/artist/0zKg1Ug5p1QrTllISIsfqD) | [Pass Sa Lowkey](https://open.spotify.com/album/6B6K84lxNWJivNC4L5nW7F) | 5:30 | 2024-06-05 | 2024-11-28 |
 | [Pikit](https://open.spotify.com/track/1O0xVXmC9JtMeHJFnsrEP6) | [Loonie](https://open.spotify.com/artist/552jNI1kUtB1FPRZFliQxc), [Flow G](https://open.spotify.com/artist/3PDFGpPl4ienSn5Vwisfrh) | [Pikit](https://open.spotify.com/album/3HceIQ1nJ7DkSOBn0OQmrN) | 3:31 | 2023-12-06 | 2024-02-08 |
 | [PINGAW](https://open.spotify.com/track/0e7z7PqTMvf539jsRFyJZB) | [Omar Baliw](https://open.spotify.com/artist/2gZrkTQmIZCDWQMMXjkC4K) | [PINGAW](https://open.spotify.com/album/4NhIFBXNxW5qo8OkdeO7ZA) | 3:37 | 2025-07-02 | 2025-09-18 |
@@ -422,7 +423,7 @@
 | [SOBRANG SOLID](https://open.spotify.com/track/0Ol6h1ldPVt1ARNYiYLZ6g) | [Nik Makino](https://open.spotify.com/artist/3lFMRWaEWZlfXdBig97kks), [NEXXFRIDAY](https://open.spotify.com/artist/6yWj0mvdzglZZDHa0FHmpd) | [SOBRANG SOLID](https://open.spotify.com/album/7GZveuL9U8QsWEQFeG7pyC) | 3:18 | 2024-04-24 | 2025-07-24 |
 | [SOBRANG SWABE](https://open.spotify.com/track/4hrAZsIRftQWgouKcVNpn5) | [Luci J](https://open.spotify.com/artist/0HrduboguaavTbDgpOflee) | [SOBRANG SWABE](https://open.spotify.com/album/5bWsHEH7Nif5udLndhgTtU) | 3:12 | 2023-10-18 | 2023-11-11 |
 | [SONG 4 U](https://open.spotify.com/track/5uNqALZBRhu9y8lQjwBWCG) | [Clien](https://open.spotify.com/artist/1zCgO4JLvzY9JUYRoUBMqK), [Jom](https://open.spotify.com/artist/021sXp6RH5MQCCp2hmal6q), [ALLMO$T](https://open.spotify.com/artist/0WleeEe3UurwlNbDGhb5Yz), [ivan G.](https://open.spotify.com/artist/0S1iKltXNxlw9vCv4bCUY9) | [SONG 4 U](https://open.spotify.com/album/6f5sqRBMgqYNZVdjl0wDQE) | 4:01 | 2023-09-20 | 2023-10-19 |
-| [Sorry Naman](https://open.spotify.com/track/3jouxJfzi00KV9lXG2IF7P) | [GA Chillerong Ghetto](https://open.spotify.com/artist/3F76U6bJP4xJrxHqB0j8al) | [Sorry Naman](https://open.spotify.com/album/7dn99rioQFtjUHHx5Bxwg6) | 2:30 | 2026-06-10 |  |
+| [Sorry Naman](https://open.spotify.com/track/3jouxJfzi00KV9lXG2IF7P) | [GA Chillerong Ghetto](https://open.spotify.com/artist/3F76U6bJP4xJrxHqB0j8al) | [Sorry Naman](https://open.spotify.com/album/7dn99rioQFtjUHHx5Bxwg6) | 2:30 | 2026-06-10 | 2026-12-25 |
 | [Southside Luv](https://open.spotify.com/track/77MDVBj2heW9XflyYcer7w) | [Ryouji](https://open.spotify.com/artist/0LxWnRbSp4xZBKzNYjc3V4), [K\-Lv](https://open.spotify.com/artist/1wr7qGmInj8AOIJbeOG7qq) | [Southside Luv](https://open.spotify.com/album/7H0NRJAeOFs2RhL1vhVx5I) | 3:16 | 2025-11-12 | 2026-01-22 |
 | [Space Cake](https://open.spotify.com/track/6xE2B3AyqqfYix6JYG0TYG) | [SAJKA](https://open.spotify.com/artist/4oGMjYFfUBJlMIhrDdJhyL) | [Space Cake](https://open.spotify.com/album/2haBxnTf1Mq5uKqhRDlLUH) | 2:31 | 2025-10-01 | 2026-01-15 |
 | [STICK](https://open.spotify.com/track/15dgSP1ienCby6pO2uONjm) | [14K SOJA](https://open.spotify.com/artist/5RfVg1BUwNltATVrnqnDTf), [Early Shine](https://open.spotify.com/artist/6hsuIZP8Mbfazo128VMd4t), [St\. Woo](https://open.spotify.com/artist/0rDNV102X4YiySrXrgC3xy) | [STICK](https://open.spotify.com/album/6KQ6ukGhDvux6KzhEqNorL) | 2:21 | 2026-03-18 | 2026-06-11 |
@@ -506,6 +507,7 @@
 | [WholeLotta$$$](https://open.spotify.com/track/3xElh7PCedXL0WxswpWznV) | [NOHESI](https://open.spotify.com/artist/0GFan310xKLCUaxx8hcthQ), [CA$HMAN](https://open.spotify.com/artist/0jgCDXXOUZvjVFnziFCUGA) | [WholeLotta$$$](https://open.spotify.com/album/4qvJK8vYM8qQcribFTtfb8) | 2:45 | 2023-11-15 | 2023-12-30 |
 | [WholeLotta$$$](https://open.spotify.com/track/62RvyiPNzwqUfUlaalPRf3) | [NOHESI](https://open.spotify.com/artist/0GFan310xKLCUaxx8hcthQ), [CA$HMAN](https://open.spotify.com/artist/0jgCDXXOUZvjVFnziFCUGA) | [WholeLotta$$$](https://open.spotify.com/album/1ksoDWPm2BA0KccgYKpvrY) | 2:45 | 2023-09-20 | 2023-11-18 |
 | [WINSTON REDS 2](https://open.spotify.com/track/0z6ydoj3EzUiUmTO3QduzU) | [Mac Mafia](https://open.spotify.com/artist/0sNMKp05C93Igheq985SvO) | [WINSTON REDS 2](https://open.spotify.com/album/0bfvhVXPweSbdl5ykqRLX9) | 2:41 | 2026-02-20 | 2026-05-13 |
+| [Work It](https://open.spotify.com/track/3LUTLRmMCkfelMiamC1KPG) | [SAJKA](https://open.spotify.com/artist/4oGMjYFfUBJlMIhrDdJhyL) | [Work It](https://open.spotify.com/album/6V28bpLWiUihH3vYmO3wrT) | 1:56 | 2026-12-25 |  |
 | [Yakap 2018](https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ) | [Panty Droppaz League](https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD) | [For Keeps](https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4) | 5:10 | 2026-12-04 |  |
 | [YASAPWAY](https://open.spotify.com/track/2zLUK0PjtsUUcdk07FDbcv) | [Young Blood Neet](https://open.spotify.com/artist/0Vl8gbpWPr8B6N7g5UtPSU) | [PABLO: FLOOD THE STREETS MIXTAPE](https://open.spotify.com/album/0sD9Rae5zpbPxOPUUAwjPX) | 3:43 | 2026-03-25 | 2026-07-11 |
 | [YEAH WASAK](https://open.spotify.com/track/2CBYEX3DUR1Jd7tGassVas) | [Paul N Ballin](https://open.spotify.com/artist/0Hd8r7OHPwGn4ao1e0PYAu), [Uncle Dags](https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l), [Mark Beats](https://open.spotify.com/artist/5wWx9uftlyPdzXtkKkurVM) | [YEAH WASAK](https://open.spotify.com/album/089XGDPLXogK5BTlE5NjZ5) | 3:10 | 2026-11-13 |  |

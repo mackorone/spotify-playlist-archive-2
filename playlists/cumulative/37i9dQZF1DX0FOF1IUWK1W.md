@@ -2,7 +2,7 @@
 
 ### [Top Brasil](https://open.spotify.com/playlist/37i9dQZF1DX0FOF1IUWK1W)
 
-> PEDRO SAMPAIO, Mc Iguinho Ct, Gordinho Bolado, MC Marsha e os maiores hits do país\. O que tá bombando tá aqui.
+> DG e Batidão Stronda, Luan Pereira, Zé Vaqueiro, Felipe Amorim, J\. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love e os maiores hits do país\. O que tá bombando tá aqui.
 
 796 songs - 1 day 16 hr 43 min
 

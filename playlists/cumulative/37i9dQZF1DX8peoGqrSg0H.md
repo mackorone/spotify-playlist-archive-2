@@ -2,9 +2,9 @@
 
 ### [T\-Pop Now](https://open.spotify.com/playlist/37i9dQZF1DX8peoGqrSg0H)
 
-> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: JASP.ER
+> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: DEXX
 
-1,043 songs - 2 day 12 hr 56 min
+1,045 songs - 2 day 13 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [1987](https://open.spotify.com/track/5xKPYDrSEwyRRtlxEOi0lQ) | [ATLAS](https://open.spotify.com/artist/2ARzYWm034BWgJNk2IZ2N9) | [1987](https://open.spotify.com/album/1cxw73GpBf6KWNYQxqiH5D) | 4:16 | 2023-11-02 | 2023-11-10 |
 | [224 \- 11 Version](https://open.spotify.com/track/3n5MLDvuUqHv9szooWnr2B) | [2HOUSES PROJECT](https://open.spotify.com/artist/59441Mw94CYRyVUHX0Bc9H) | [224 \(11 Version\)](https://open.spotify.com/album/2eG7Z6GaUfqwHmk3VKLkgU) | 4:16 | 2025-07-31 | 2025-08-08 |
 | [247](https://open.spotify.com/track/7AQFhodzN09DtXGiIDtFrd) | [LUSS](https://open.spotify.com/artist/6hJoakJWJIDyWnYujjhhR6) | [247](https://open.spotify.com/album/0Y9jkFL7qITGFYxPIzzqi4) | 3:18 | 2022-05-26 | 2022-07-31 |
-| [30 \(Thirty\)](https://open.spotify.com/track/0HgQQYx7lqi1kwbRQr1uv5) | [JAYLERR](https://open.spotify.com/artist/72eVco16BxQJe5nE1vY72F) | [JLR](https://open.spotify.com/album/3jKUWFCYHXSQCHxr6MEMrD) | 3:42 | 2026-12-17 |  |
+| [30 \(Thirty\)](https://open.spotify.com/track/0HgQQYx7lqi1kwbRQr1uv5) | [JAYLERR](https://open.spotify.com/artist/72eVco16BxQJe5nE1vY72F) | [JLR](https://open.spotify.com/album/3jKUWFCYHXSQCHxr6MEMrD) | 3:42 | 2026-12-17 | 2026-12-25 |
 | [4TH JULY \(feat\. Jaonaay & JAOKHUN\)](https://open.spotify.com/track/5SO0VHJyRXKcc7Colokj3e) | [MEYOU](https://open.spotify.com/artist/4G5OlxtrOm9ADmu3VZgFbG), [Jaonaay](https://open.spotify.com/artist/6biI2KAsW3nrI8xzSwwxuo), [JAOKHUN](https://open.spotify.com/artist/0vF6ptBD4n9wYG9G9mHHP8) | [4TH JULY \(feat\. Jaonaay & JAOKHUN\)](https://open.spotify.com/album/1XWYDqHf79gvbcl83aeJNk) | 3:16 | 2025-07-10 | 2025-09-19 |
 | [5 A.M.](https://open.spotify.com/track/7pESqINqmOONXp4sxLlXpx) | [MOBYE ](https://open.spotify.com/artist/3Z5VM48ceWJTBmVqoZKAK5) | [5 A.M.](https://open.spotify.com/album/1cUuc54xhpnYbYosXUtN4L) | 3:41 | 2025-07-10 | 2025-07-25 |
 | [67](https://open.spotify.com/track/0HUI4f3Rw5zCR0g8nVxZka) | [gorn](https://open.spotify.com/artist/4M38O0BdnZFTOc9QjeHShV) | [67](https://open.spotify.com/album/6BEN9CdoFb3CXVDXyTRxjP) | 2:56 | 2026-07-30 | 2026-08-07 |
@@ -109,6 +109,7 @@
 | [First Snow](https://open.spotify.com/track/2ZGuVBRNwXsOO6QXgprbXA) | [Marc Tatchapon](https://open.spotify.com/artist/6bgJVFxXoLzHewXZmpdpGs) | [First Snow](https://open.spotify.com/album/0XiGf6rxrzg7vMH66faWwK) | 3:41 | 2025-05-08 | 2025-05-23 |
 | [Flame](https://open.spotify.com/track/07yq4fcfWqPecc3z6kk3bb) | [XI](https://open.spotify.com/artist/00EYO9tpVSk1YkXQs1awnQ) | [Flame](https://open.spotify.com/album/1KQkObxhoz8QXlHotEp7PS) | 3:57 | 2022-08-31 | 2022-09-09 |
 | [FLY](https://open.spotify.com/track/3b6Z9R6qkXA56Ymen3MMjf) | [JUNG](https://open.spotify.com/artist/60YtQwBpzzFgsRpcYo7kIc), [F.HERO](https://open.spotify.com/artist/2MnMuRYL9qsGvWPsZGeDGQ) | [FLY](https://open.spotify.com/album/6lKElQkCjcx8YKzKPFOsAh) | 3:07 | 2026-07-23 | 2026-07-31 |
+| [Forever Love](https://open.spotify.com/track/5LxlvBAdvT8FuM1XyNWE4U) | [Peck Palitchoke](https://open.spotify.com/artist/5rbWOWw5jmpe6zbIHCzMpm) | [Forever Love](https://open.spotify.com/album/7oDDRppY5y0d86vvi8QqwY) | 3:51 | 2026-12-24 |  |
 | [FORGET ME NOT](https://open.spotify.com/track/0VSqxk67oPYJAhiIXzW3KP) | [789SURVIVAL](https://open.spotify.com/artist/1SiMn1cDMZKmUO06X97vcj) | [FORGET ME NOT](https://open.spotify.com/album/3OIxHqzWClDjH8obB1Jkn2) | 4:03 | 2023-09-15 | 2023-11-03 |
 | [Freaking Pop \(โคตรป๊อป\)](https://open.spotify.com/track/2ldniLhrfrOfq13Kqdcjga) | [PRETZELLE](https://open.spotify.com/artist/5imDin9uo07y7ZuUiJgOU7) | [Freaking Pop \(โคตรป๊อป\)](https://open.spotify.com/album/4VhZMYVO98cMiFdVTP8BVv) | 2:58 | 2024-12-12 | 2024-12-27 |
 | [Free WiFi \(feat\. อาภาพร นครสวรรค์\)](https://open.spotify.com/track/5CA8IKh7jZPb1nOyM6NBEW) | [PERSES](https://open.spotify.com/artist/1rRs0oN28NPUQxO4TffpSY), [อาภาพร นครสวรรค์](https://open.spotify.com/artist/2gFoJCiiRRFm81zelPZR8d) | [Free WiFi \(feat\. อาภาพร นครสวรรค์\)](https://open.spotify.com/album/5wjmnS071ILpI5vf1zXyEp) | 3:41 | 2026-09-03 | 2026-10-03 |
@@ -246,7 +247,7 @@
 | [Red Kiss](https://open.spotify.com/track/61EFvlYvEhIeJ8rsD81Jr9) | [Emi Thasorn](https://open.spotify.com/artist/3L0pX41yQ7PT7yB3ZfWfgk), [Bonnie Pattraphus](https://open.spotify.com/artist/0coSKlgl5qpnMwtLajRHO1) | [Red Kiss](https://open.spotify.com/album/0DMyBCldeV3larW5Pxeumf) | 3:45 | 2026-08-13 | 2026-08-28 |
 | [RED WINE](https://open.spotify.com/track/0OtCykI4JyuFBWG9dBsH0T) | [JETAIME](https://open.spotify.com/artist/4DImmn6dNLKXoV6KsC17tu) | [RED WINE](https://open.spotify.com/album/5NDFiOaQrN2YBSW5wNqdJU) | 3:00 | 2026-05-07 | 2026-06-05 |
 | [Red Zone](https://open.spotify.com/track/5UdZNJ9Gzd71CVEyM0MLM2) | [DOM](https://open.spotify.com/artist/6ZnhVXjHWYNQakkNpO1fcL) | [Red Zone](https://open.spotify.com/album/25fGFqBeRGLkjdi2HZGG9i) | 3:38 | 2024-08-15 | 2024-08-17 |
-| [REMOVE](https://open.spotify.com/track/3Fa7LpYE5X9Pgsb4SaP4lN) | [MINDY](https://open.spotify.com/artist/2a7WiIiQJcunh4cSWmp0Gi) | [REMOVE](https://open.spotify.com/album/1lL86CtIDqOBfpVjpebldn) | 3:00 | 2026-12-17 |  |
+| [REMOVE](https://open.spotify.com/track/3Fa7LpYE5X9Pgsb4SaP4lN) | [MINDY](https://open.spotify.com/artist/2a7WiIiQJcunh4cSWmp0Gi) | [REMOVE](https://open.spotify.com/album/1lL86CtIDqOBfpVjpebldn) | 3:00 | 2026-12-17 | 2026-12-25 |
 | [Rent It From You](https://open.spotify.com/track/7Hoa908AVjfP85uRvZ6RWm) | [Third](https://open.spotify.com/artist/2rznKFXxZ6t2xZ9lAJY2xK) | [Rent It From You](https://open.spotify.com/album/6gv2oszIUUb7LFSXC2zhin) | 2:46 | 2024-08-08 | 2024-08-16 |
 | [Reply\(ได้ยัง?\)](https://open.spotify.com/track/45almb5h5jODU5kqTT1rvg) | [Praesun](https://open.spotify.com/artist/2Sh3qw7RhefxTOThPiGTb7), [jeffy](https://open.spotify.com/artist/1hQpgqfnQgLZcyRaEOlEtT) | [Reply\(ได้ยัง?\)](https://open.spotify.com/album/4y9MUk6HMlxMZzxxMqAFAv) | 3:10 | 2026-10-08 | 2026-10-23 |
 | [Rise up to the sky](https://open.spotify.com/track/6T3cUBSR6ut6BOd77fVvmv) | [ATLAS](https://open.spotify.com/artist/2ARzYWm034BWgJNk2IZ2N9) | [Rise up to the sky](https://open.spotify.com/album/5LcmngfsBhl1PI5Lucc61p) | 3:19 | 2026-10-02 | 2026-10-16 |
@@ -407,6 +408,7 @@
 | [คนในใจ \(My Only One\)](https://open.spotify.com/track/05xzhSWVFhGAtLBwEQJJeL) | [PROXIE](https://open.spotify.com/artist/4tNPboeMQnpoUX7IEbPLdF) | [คนในใจ \(My Only One\)](https://open.spotify.com/album/1zl24CXqPa80noECuJjxyY) | 3:39 | 2024-03-28 | 2024-04-12 |
 | [คนใหม่เขาดูแลอยู่](https://open.spotify.com/track/0EMa3PEf3tHITHyGYQmWV9) | [Ink Waruntorn](https://open.spotify.com/artist/1Twi7NfmUzbXF7lEMaGCqF) | [คนใหม่เขาดูแลอยู่](https://open.spotify.com/album/7uPVwd1sqU67W1sUf9oAQm) | 4:16 | 2023-03-23 | 2023-05-05 |
 | [คนไกล](https://open.spotify.com/track/63VOJDNJ3a5dve74kzWVcF) | [Patrickananda](https://open.spotify.com/artist/4gjXKx2a7GaIYwSDCBveJx) | [คนไกล](https://open.spotify.com/album/1Xe1DZBK5eVnfAhtK4RBbO) | 3:32 | 2022-05-26 | 2023-04-22 |
+| [คนไทยเป็นอะไรกับคนเก่า \(EX\)](https://open.spotify.com/track/1eI14Nv2Bl72GaOyPRDnbU) | [DEXX](https://open.spotify.com/artist/00xcYloqQIi9MrDTP7NUuA) | [คนไทยเป็นอะไรกับคนเก่า \(EX\)](https://open.spotify.com/album/1mlapx2P2c7TFysU818Nx2) | 3:03 | 2026-12-24 |  |
 | [คนไม่คุย \(Silent Mode\)](https://open.spotify.com/track/4Z64nGulQN49i9D03NcF8a) | [PROXIE](https://open.spotify.com/artist/4tNPboeMQnpoUX7IEbPLdF) | [คนไม่คุย \(Silent Mode\)](https://open.spotify.com/album/1K7cv40prwoUAbxCXX1CTh) | 3:50 | 2022-08-31 | 2024-08-30 |
 | [คนไม่น่ารัก](https://open.spotify.com/track/6pfGrakHsgPI8MPssDISPB) | [RedSpin](https://open.spotify.com/artist/3NM9LMFT0J6AhkQXov8Ck7) | [คนไม่น่ารัก](https://open.spotify.com/album/3WtbzeNwhOqF0lYFn2WQuk) | 3:13 | 2022-07-14 | 2022-07-23 |
 | [คนไม่มีหัวใจ \- เพลงจากซีรีส์ "THE WICKED GAME เกม รัก ลวง"](https://open.spotify.com/track/0jEaW2IbIanKoJp5jr5wFY) | [Offroad Kantapon](https://open.spotify.com/artist/1n1qyKoHL2ZeVUpGVYrZsL) | [คนไม่มีหัวใจ \(เพลงจากซีรีส์ "THE WICKED GAME เกม รัก ลวง"\)](https://open.spotify.com/album/2SRZyPrizHH2gBYDTdCgaG) | 3:52 | 2025-11-20 | 2025-12-12 |

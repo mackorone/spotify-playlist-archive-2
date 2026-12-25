@@ -12199,6 +12199,24 @@
     },
     {
       "album": {
+        "name": "UNTITLED (Courage)",
+        "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW"
+      },
+      "artists": [
+        {
+          "name": "SAULT",
+          "url": "https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 384313,
+      "name": "Courage",
+      "url": "https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV"
+    },
+    {
+      "album": {
         "name": "Cours, Cora, cours / Journal d'un loup-garou",
         "url": "https://open.spotify.com/album/20OjhCVhXkRXRa8sKAu52g"
       },
@@ -25749,6 +25767,28 @@
     },
     {
       "album": {
+        "name": "Hitting Exponential",
+        "url": "https://open.spotify.com/album/50z9RojZ1GF79GaVb9zwOe"
+      },
+      "artists": [
+        {
+          "name": "Karneef",
+          "url": "https://open.spotify.com/artist/7AEN1hSJCLwwF9bfMT3WmR"
+        },
+        {
+          "name": "Danksy",
+          "url": "https://open.spotify.com/artist/0QPu4LIxOdaaeER3hRI4Yd"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277009,
+      "name": "Hitting Exponential",
+      "url": "https://open.spotify.com/track/21ynmkDzltYTY70jRszYOQ"
+    },
+    {
+      "album": {
         "name": "Hold Him",
         "url": "https://open.spotify.com/album/4DU0NqdcK5B0nWrrxYj4Ss"
       },
@@ -36442,6 +36482,24 @@
       "duration_ms": 181811,
       "name": "Love You Like a Rainbow",
       "url": "https://open.spotify.com/track/5n2yojSdwu1ClUByBFp24R"
+    },
+    {
+      "album": {
+        "name": "Love's Not Dead",
+        "url": "https://open.spotify.com/album/0dlslghXE5vFE7CH6vsfv5"
+      },
+      "artists": [
+        {
+          "name": "July Talk",
+          "url": "https://open.spotify.com/artist/3EaMbsBlExxNxLvTJcZvDq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227893,
+      "name": "Love's Not Dead",
+      "url": "https://open.spotify.com/track/1fgZz30NTAijULNQLicG1M"
     },
     {
       "album": {

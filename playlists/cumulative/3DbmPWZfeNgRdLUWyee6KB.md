@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,838 songs - 4 day 11 hr 36 min
+1,841 songs - 4 day 11 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -227,6 +227,7 @@
 | [Bridge of Boldness](https://open.spotify.com/track/79566wwkKbJ9BZk7RSaus9) | [Kafiristan](https://open.spotify.com/artist/5YMvcsjHDQbAV9H5ScLyqK), [Beato Angelico](https://open.spotify.com/artist/5CJ0yEhrvURVrFstPuxFdG) | [Bridge of Boldness](https://open.spotify.com/album/7vvWldpJbLUdRHPMWdzNHG) | 3:00 | 2024-02-15 | 2025-12-28 |
 | [Bright As The Stars](https://open.spotify.com/track/5vZMfAHNm6MeaomaddB4Fq) | [Kathi Fran](https://open.spotify.com/artist/10QZVs0DFiNYbYrkKEE385) | [Bright As The Stars](https://open.spotify.com/album/6Mx8feGql3vMv1cPzdWPHH) | 3:18 | 2026-01-29 | 2026-02-28 |
 | [Bright Lights of Gaza](https://open.spotify.com/track/0fr2XR7BwfggHtpCX685sl) | [Bob Salmieri](https://open.spotify.com/artist/13WVJToFNF7CLqefdFdoqa), [Mediterranean Jazz Project](https://open.spotify.com/artist/2igMKABeT1z573MU6j9fXT), [Gianluca Urbano](https://open.spotify.com/artist/7bqtO6GVyE8cx9hWVsjnZG), [Alfredo Posillipo](https://open.spotify.com/artist/7t7CJWtF302EBxxrIefxC0) | [Bright Lights of Gaza](https://open.spotify.com/album/330q4uPmolaxV7TIAlpmmh) | 4:15 | 2024-06-13 | 2025-12-28 |
+| [Brighter](https://open.spotify.com/track/6INyJNU4mND9aGIzxrjY3G) | [Creature in the Woods](https://open.spotify.com/artist/07t2eeUfxaCKBF3NuYxszO) | [Brighter](https://open.spotify.com/album/7xM2qsBfG3Ujq6XjA0kynS) | 2:21 | 2026-12-24 |  |
 | [Bring Back the Feeling](https://open.spotify.com/track/09mfLrHrJZlJrzcogIIVCY) | [Maxwell LeVan](https://open.spotify.com/artist/6BAItgRso9SUbIyIpjcdm1) | [Bring Back the Feeling](https://open.spotify.com/album/4HKCUdRntwilj1Up7Iagn9) | 2:58 | 2026-06-25 | 2026-08-10 |
 | [Broken Conversations](https://open.spotify.com/track/6MwAfAJrR9SQfXU4eqERuH) | [Gizem Demirhan](https://open.spotify.com/artist/1E0M9BtLjPMUurgqUqpi7o) | [Broken Conversations](https://open.spotify.com/album/6i0l2X4NgBrSr2iowHKwjQ) | 3:43 | 2026-05-05 | 2026-06-05 |
 | [Broken Trust](https://open.spotify.com/track/2KhIeTdnN8IebU3nXdiXqK) | [Cormac O Caoimh](https://open.spotify.com/artist/5tTI635bEYNCY5PDx79cvt) | [Broken Trust](https://open.spotify.com/album/33PUel7sBH1AQsxQmFciKH) | 2:52 | 2025-11-11 | 2026-01-15 |
@@ -764,6 +765,7 @@
 | [Itaca](https://open.spotify.com/track/0BkmtLxSHmj3UYK28E9ii6) | [Erodoto Project](https://open.spotify.com/artist/0xRMcCIFa30RXvMGpTaDir) | [Stories: Lands, Men and Gods](https://open.spotify.com/album/28lSO60QhDMkpAaRWJDjme) | 2:26 | 2023-04-20 | 2025-11-29 |
 | [Ithaca](https://open.spotify.com/track/1vAACesNNPk8WAv26SmVUf) | [South August](https://open.spotify.com/artist/0xIi0tD6QNXv9Oq0lEw2Bl) | [Itching Through the Permafrost](https://open.spotify.com/album/21aFPA1VXrE7OtKVCBNPyY) | 3:07 | 2026-01-19 | 2026-02-20 |
 | [Iza Bella](https://open.spotify.com/track/2m33TemOMBEDzRpw1TsLhd) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Haze](https://open.spotify.com/album/0UWOt7EEXl2rOz7YPynmmn) | 3:24 | 2026-04-25 | 2026-06-05 |
+| [J'aimais mieux](https://open.spotify.com/track/1zfU5vCjRw8sh4GUrFLOni) | [VOOVANT](https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW) | [J'aimais mieux](https://open.spotify.com/album/4vDlE1ydyzP7gX1gEcCQny) | 4:02 | 2026-12-24 |  |
 | [J'veux du cash](https://open.spotify.com/track/0sXb1kv3MuS4o0ae1ElGlB) | [Glad](https://open.spotify.com/artist/02JizfSPTHzoiZUJDRXjIf) | [J'veux du cash](https://open.spotify.com/album/1cQU8FPCKoQC1s0OfySyQk) | 2:40 | 2025-12-29 | 2026-01-24 |
 | [James](https://open.spotify.com/track/27auLUTUz5zzFjkuffOEAN) | [James Sebastian](https://open.spotify.com/artist/6IX76Xz04QnJdDtcDIfoD6) | [James](https://open.spotify.com/album/03LbkbBHfZ90TWp9uUXl3R) | 2:25 | 2026-02-25 | 2026-03-25 |
 | [Jamie](https://open.spotify.com/track/2EMUuE86w3SIcmOLNAUm21) | [Lucas Emmanuel](https://open.spotify.com/artist/10Mtm0jM6uJHKLISzaVLqK) | [Jamie](https://open.spotify.com/album/5gmc8C7lR0X5x9yORfSYbv) | 4:42 | 2026-08-18 | 2026-09-17 |
@@ -970,6 +972,7 @@
 | [Maçã](https://open.spotify.com/track/0rydRbJCbrTugZjGkAZZWm) | [Salvatore Nanè](https://open.spotify.com/artist/2OyUGRvXMkmSHMSjacXjNZ), [Andrea Maia](https://open.spotify.com/artist/0GKHbfqyqJ3ViQi45PopsQ), [Luca Segala](https://open.spotify.com/artist/6J49zCELs85KDUCsgXa3X7) | [Maçã](https://open.spotify.com/album/4I6amNqmfeoBtegDw9yrJu) | 3:50 | 2023-04-27 | 2025-11-29 |
 | [MBTAM](https://open.spotify.com/track/1cnaFPJRxqXW5X0TccsoZp) | [Reject Madrigal](https://open.spotify.com/artist/7lOQKkSHBPbmIexScbnPlu), [Midas Maximus](https://open.spotify.com/artist/6gGYY4919eT5VnTW9glmW3) | [MBTAM](https://open.spotify.com/album/17Zwo5lYl2P99qpC4Ff5l3) | 2:26 | 2026-09-07 | 2026-10-03 |
 | [Measures Of Distance](https://open.spotify.com/track/5fW1XXzm3MHGnAMAg6Kzhh) | [Burnt Log](https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC) | [Feed](https://open.spotify.com/album/7LnObuB8XQDT4jBCU1jTvT) | 5:03 | 2026-05-09 | 2026-06-05 |
+| [Medicine](https://open.spotify.com/track/6hg8oVe0HfXDw6cASOsa7L) | [Arjun C](https://open.spotify.com/artist/3FmvshPQgeGEhIHVAwpTM3) | [Medicine](https://open.spotify.com/album/5sXF8lRxoJ2Coz8FrkaNUF) | 3:19 | 2026-12-24 |  |
 | [Medio lleno el vaso](https://open.spotify.com/track/62xTr4b4oXgrbMWHV5qHgU) | [Sebastián Emilio Alvarez Parafita](https://open.spotify.com/artist/2eNK11WGWZMF8rCVjxwh3j) | [Todo le di](https://open.spotify.com/album/0hBx33VEllkcMu4KYo3Po4) | 2:55 | 2025-11-25 | 2026-01-05 |
 | [Mediocre Men](https://open.spotify.com/track/1f8fJND1Iy4Qw87rPvUYIC) | [Jay Moussa\-Mann](https://open.spotify.com/artist/2aSlAzC15sb0NojtkwfsYz) | [Mediocre Men](https://open.spotify.com/album/7ePV736XzcdtRWSeOKuPcm) | 3:27 | 2026-05-01 | 2026-06-05 |
 | [Mel](https://open.spotify.com/track/2Yd5UTCFANcqxDxEV29VKm) | [LAVOLTA](https://open.spotify.com/artist/225mMwfH1uWmpEb60eyM7i), [1LUM3](https://open.spotify.com/artist/01JSyuJJh1WCHIuM3Zx7hn) | [No Jardim dos Acasos](https://open.spotify.com/album/4C7QeFe3HpzJ1tNlY9fd9i) | 2:42 | 2026-04-06 | 2026-05-03 |

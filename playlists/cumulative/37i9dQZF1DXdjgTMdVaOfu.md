@@ -4,7 +4,7 @@
 
 > Music from "The Apothecary Diaries" ©日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会
 
-169 songs - 7 hr 12 min
+170 songs - 7 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -136,7 +136,8 @@
 | [湯殿](https://open.spotify.com/track/3mIIK1DBpvJoimwz1mbqkY) | [桶狭間ありさ](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:11 | 2025-09-16 |  |
 | [湯殿の幽霊](https://open.spotify.com/track/7tGPfJMKiCjHpNRXUn9kfd) | [桶狭間ありさ](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:23 | 2025-09-16 |  |
 | [状況把握](https://open.spotify.com/track/3OAc9CISqXIREn8NnAx4Q0) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 2:15 | 2024-03-24 |  |
-| [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/track/0bE2Q3CnLUKxjDHM5m32J0) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/album/3LHj1Zc1ddV8ZtKIiefJes) | 0:56 | 2026-12-07 |  |
+| [猫猫と壬氏からのお知らせ](https://open.spotify.com/track/3klG0fqckh9r6gGq64reEA) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのお知らせ](https://open.spotify.com/album/0YMcNb1ISTYKb7qrNF8Lj0) | 1:20 | 2026-12-24 |  |
+| [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/track/0bE2Q3CnLUKxjDHM5m32J0) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/album/3LHj1Zc1ddV8ZtKIiefJes) | 0:56 | 2026-12-07 | 2026-12-25 |
 | [猫猫の日常](https://open.spotify.com/track/0DrKC2QQvK8x7EjSZWCKLQ) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 1:57 | 2024-03-24 |  |
 | [王母の血族](https://open.spotify.com/track/5Yhp3t2TXA3hp6hFRAtXEn) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:17 | 2025-09-16 |  |
 | [異母姉妹](https://open.spotify.com/track/3w5Ego39QZj8V0mNpxc7En) | [桶狭間ありさ](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 3:00 | 2025-09-16 |  |

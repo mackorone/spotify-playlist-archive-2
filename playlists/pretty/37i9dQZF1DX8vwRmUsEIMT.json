@@ -1,12 +1,12 @@
 {
-  "description": "All the new music you need to hear right now. Cover: Don Toliver",
-  "num_followers": 614044,
+  "description": "All the new music you need to hear right now. Cover: F3miii",
+  "num_followers": 614057,
   "original_name": "All New All Now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADYYyJzTQb7U1T/yC3JjXTgYQzfQ",
+  "snapshot_id": "AAAAANbUZ42CkD7t6uUu59KUbecVRASI",
   "tracks": [
     {
       "added_at": "2026-12-22 18:06:24",
@@ -23,6 +23,42 @@
       "duration_ms": 384313,
       "name": "Courage",
       "url": "https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV"
+    },
+    {
+      "added_at": "2026-12-25 00:00:20",
+      "album": {
+        "name": "MISS GORGEOUS",
+        "url": "https://open.spotify.com/album/1SPtoIi0wtVKBXgg88OOas"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 140680,
+      "name": "MISS GORGEOUS",
+      "url": "https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ"
+    },
+    {
+      "added_at": "2026-12-25 00:00:20",
+      "album": {
+        "name": "FC vs. KP",
+        "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
+      },
+      "artists": [
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        },
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "duration_ms": 164307,
+      "name": "Flaurrr",
+      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -67,6 +103,26 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "Test Us",
+        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+      },
+      "artists": [
+        {
+          "name": "Silva Bumpa",
+          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
+        },
+        {
+          "name": "Kepler.",
+          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "Test Us",
+      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
         "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
       },
@@ -85,24 +141,20 @@
       "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
     },
     {
-      "added_at": "2026-12-18 00:00:39",
+      "added_at": "2026-12-25 00:00:20",
       "album": {
-        "name": "Test Us",
-        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+        "name": "To Speak or To Die",
+        "url": "https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl"
       },
       "artists": [
         {
-          "name": "Silva Bumpa",
-          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
-        },
-        {
-          "name": "Kepler.",
-          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+          "name": "Mulaa Joans",
+          "url": "https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs"
         }
       ],
-      "duration_ms": 177500,
-      "name": "Test Us",
-      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
+      "duration_ms": 217778,
+      "name": "To Speak or To Die",
+      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -147,22 +199,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Fuck Up",
-        "url": "https://open.spotify.com/album/1s2lfiaIshtOpr1hixtbbJ"
-      },
-      "artists": [
-        {
-          "name": "Pa Salieu",
-          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
-        }
-      ],
-      "duration_ms": 172989,
-      "name": "Fuck Up",
-      "url": "https://open.spotify.com/track/2fYbPbWNHFQSFNlTgKzj4Q"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "Make Money",
         "url": "https://open.spotify.com/album/3lOnQyTOw49lzccJmFDUA9"
       },
@@ -179,6 +215,22 @@
       "duration_ms": 191359,
       "name": "Make Money",
       "url": "https://open.spotify.com/track/7b3n5N8uzxRyEafzVCBoXk"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "Fuck Up",
+        "url": "https://open.spotify.com/album/1s2lfiaIshtOpr1hixtbbJ"
+      },
+      "artists": [
+        {
+          "name": "Pa Salieu",
+          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
+        }
+      ],
+      "duration_ms": 172989,
+      "name": "Fuck Up",
+      "url": "https://open.spotify.com/track/2fYbPbWNHFQSFNlTgKzj4Q"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -203,6 +255,22 @@
       "duration_ms": 246141,
       "name": "BADDIE (with Skillibeng & Ice Beats Slide)",
       "url": "https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5"
+    },
+    {
+      "added_at": "2026-12-25 00:00:20",
+      "album": {
+        "name": "The Bar",
+        "url": "https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG"
+      },
+      "artists": [
+        {
+          "name": "Niamh McCrystal",
+          "url": "https://open.spotify.com/artist/2LoxxZskH5pEoFCfcBiyQ6"
+        }
+      ],
+      "duration_ms": 176793,
+      "name": "The Bar",
+      "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -279,6 +347,22 @@
       "duration_ms": 194395,
       "name": "Don't Forget Where You Came From (feat. Lil Baby)",
       "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
+    },
+    {
+      "added_at": "2026-12-25 00:00:20",
+      "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -1311,138 +1395,6 @@
       "duration_ms": 173281,
       "name": "Only Want You",
       "url": "https://open.spotify.com/track/4ICTiNMlVnqu60ZqZZcLio"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Someone to Hold (from the Netflix Film \"Steps\")",
-        "url": "https://open.spotify.com/album/6vPqty50dtT0gZeB1oEUfX"
-      },
-      "artists": [
-        {
-          "name": "JENNIE",
-          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
-        }
-      ],
-      "duration_ms": 212633,
-      "name": "Someone to Hold (from the Netflix Film \"Steps\")",
-      "url": "https://open.spotify.com/track/41GdHxKlxBzXZde4io6tbz"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Rendez-vous avec toi / Rendez-vous in your arms",
-        "url": "https://open.spotify.com/album/2mROGvypd4sVFJ4p8OrGAw"
-      },
-      "artists": [
-        {
-          "name": "Christine and the Queens",
-          "url": "https://open.spotify.com/artist/04vj3iPUiVh5melWr0w3xT"
-        }
-      ],
-      "duration_ms": 252146,
-      "name": "Rendez-vous in your arms",
-      "url": "https://open.spotify.com/track/5tHdQAVrdRW6NkNDniaKY9"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Do You Understand",
-        "url": "https://open.spotify.com/album/1MrHY1vwcuZk1EsYDpbIrE"
-      },
-      "artists": [
-        {
-          "name": "Gabzy",
-          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
-        }
-      ],
-      "duration_ms": 199645,
-      "name": "Do You Understand",
-      "url": "https://open.spotify.com/track/4Rt7cSWFPq3gHcGfFaFppO"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "SWALLOW!",
-        "url": "https://open.spotify.com/album/3dQzmmWFcow0z84wGW6RpD"
-      },
-      "artists": [
-        {
-          "name": "Shygirl",
-          "url": "https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy"
-        }
-      ],
-      "duration_ms": 216053,
-      "name": "Eternal",
-      "url": "https://open.spotify.com/track/7CyqGGsu0bV0fvwzQA7z9F"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Love Language",
-        "url": "https://open.spotify.com/album/1X6BLPFIeELLwBVwxYz2yD"
-      },
-      "artists": [
-        {
-          "name": "Sugababes",
-          "url": "https://open.spotify.com/artist/7rZNSLWMjTbwdLNskFbzFf"
-        }
-      ],
-      "duration_ms": 213248,
-      "name": "Love Language",
-      "url": "https://open.spotify.com/track/2F2VcPy01p1rRUdvwnXMpc"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "ACES",
-        "url": "https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH"
-      },
-      "artists": [
-        {
-          "name": "Fall Out Boy",
-          "url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX"
-        }
-      ],
-      "duration_ms": 211844,
-      "name": "ACES",
-      "url": "https://open.spotify.com/track/2sCwIkIPsvrZXbHNQWkvo8"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Carnaval De Luz",
-        "url": "https://open.spotify.com/album/07Q9bUJarYrFjhxofoenM0"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        },
-        {
-          "name": "Dolly Parton",
-          "url": "https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU"
-        }
-      ],
-      "duration_ms": 270285,
-      "name": "Torn (feat. Dolly Parton)",
-      "url": "https://open.spotify.com/track/28voksbZPIhS2dJV6iLS1h"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Everybody's Leaving",
-        "url": "https://open.spotify.com/album/2V6eJLWNrqr0VVhZeWJSaq"
-      },
-      "artists": [
-        {
-          "name": "December 10",
-          "url": "https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr"
-        }
-      ],
-      "duration_ms": 180466,
-      "name": "Everybody's Leaving",
-      "url": "https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI"
     }
   ],
   "unique_name": "All New All Now",

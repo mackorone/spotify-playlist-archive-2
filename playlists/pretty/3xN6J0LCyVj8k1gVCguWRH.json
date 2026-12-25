@@ -1,12 +1,12 @@
 {
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "num_followers": 143062,
-  "original_name": "Obama\u2019s Summer Playlist 26 | Favorite Songs  of 2026 & Summer Playlist",
+  "num_followers": 143057,
+  "original_name": "Obama\u2019s Summer Playlist 26",
   "owner": {
     "name": "SoundsDeli",
     "url": "https://open.spotify.com/user/soundsdeli"
   },
-  "snapshot_id": "AABBiBc6Z8LgimkVGtazEMQ6t0d3JseG",
+  "snapshot_id": "AABBjp3LtKyMoBN3lAtu+/slnlwb5b88",
   "tracks": [
     {
       "added_at": "2026-12-24 06:11:38",
@@ -259,6 +259,22 @@
       "duration_ms": 231086,
       "name": "Doors",
       "url": "https://open.spotify.com/track/3iU2qsthCTo5EeTE03l3Si"
+    },
+    {
+      "added_at": "2026-12-24 13:03:19",
+      "album": {
+        "name": "teeth filed down",
+        "url": "https://open.spotify.com/album/5hXixtQXpYMhWUmfdrIhlK"
+      },
+      "artists": [
+        {
+          "name": "Nathalie Miller",
+          "url": "https://open.spotify.com/artist/07Z35AYnYpCh0xfY97SsE6"
+        }
+      ],
+      "duration_ms": 183500,
+      "name": "teeth filed down",
+      "url": "https://open.spotify.com/track/4j9aAXlJAoDKBPTDSC54e1"
     },
     {
       "added_at": "2026-12-22 19:02:51",
@@ -2325,22 +2341,6 @@
       "url": "https://open.spotify.com/track/2ZDfQVxkECqhZYOReOkR3Y"
     },
     {
-      "added_at": "2026-11-24 00:03:51",
-      "album": {
-        "name": "All The Gold",
-        "url": "https://open.spotify.com/album/25N5QBaNxLGaMaeh7Nhvv2"
-      },
-      "artists": [
-        {
-          "name": "Timothy James",
-          "url": "https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg"
-        }
-      ],
-      "duration_ms": 223464,
-      "name": "All The Gold",
-      "url": "https://open.spotify.com/track/0yvoQJhh3QZIH1lrOVZFsn"
-    },
-    {
       "added_at": "2026-11-27 17:52:04",
       "album": {
         "name": "Della Chase",
@@ -2675,22 +2675,6 @@
       "duration_ms": 256226,
       "name": "If You Love Somebody Set Them Free",
       "url": "https://open.spotify.com/track/5Xhqe9xu6bKRSqLj1mS1SB"
-    },
-    {
-      "added_at": "2026-11-23 17:09:04",
-      "album": {
-        "name": "Time Goes By",
-        "url": "https://open.spotify.com/album/2ctX6zBXFaB3zGTrJyegdB"
-      },
-      "artists": [
-        {
-          "name": "Todd Carey",
-          "url": "https://open.spotify.com/artist/0LCLu0eCcX5xembxDadUbz"
-        }
-      ],
-      "duration_ms": 167776,
-      "name": "Time Goes By",
-      "url": "https://open.spotify.com/track/7F0g0Yf5AfW5XfJaihXzOH"
     },
     {
       "added_at": "2024-08-12 20:29:49",
@@ -3927,40 +3911,8 @@
       "duration_ms": 246971,
       "name": "Wild",
       "url": "https://open.spotify.com/track/34Har4LOZqdUUFQYE3VKaq"
-    },
-    {
-      "added_at": "2026-12-12 14:11:04",
-      "album": {
-        "name": "Little Life",
-        "url": "https://open.spotify.com/album/4FtJJ7mSD2DElEdaPrOif6"
-      },
-      "artists": [
-        {
-          "name": "Tessa Marie",
-          "url": "https://open.spotify.com/artist/4EDJdoAZzafzit6DSPxfUk"
-        }
-      ],
-      "duration_ms": 233124,
-      "name": "Little Life",
-      "url": "https://open.spotify.com/track/5eXB3zMcYyDWxhtfqfOudT"
-    },
-    {
-      "added_at": "2026-12-12 14:09:04",
-      "album": {
-        "name": "Lacrimosa",
-        "url": "https://open.spotify.com/album/1iKjgsjikhjxbbbbV8Iu4K"
-      },
-      "artists": [
-        {
-          "name": "Jade Patteri",
-          "url": "https://open.spotify.com/artist/1XJXL2pTiBFMe2aOkAHo3S"
-        }
-      ],
-      "duration_ms": 146181,
-      "name": "Lacrimosa",
-      "url": "https://open.spotify.com/track/5rOsKpqdnh1M78tgyiBqYe"
     }
   ],
-  "unique_name": "Obama\u2019s Summer Playlist 26 | Favorite Songs  of 2026 & Summer Playlist",
+  "unique_name": "Obama\u2019s Summer Playlist 26",
   "url": "https://open.spotify.com/playlist/3xN6J0LCyVj8k1gVCguWRH"
 }

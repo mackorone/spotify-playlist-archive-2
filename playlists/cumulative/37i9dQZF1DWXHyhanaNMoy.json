@@ -22700,7 +22700,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 130285,
       "name": "Liqa",
       "url": "https://open.spotify.com/track/16z5mi7Gkomh7Cp0T7UYgD"
@@ -29741,6 +29741,28 @@
     },
     {
       "album": {
+        "name": "OUH LA LA",
+        "url": "https://open.spotify.com/album/6rfx1PLkHCFMWotoKSjjTm"
+      },
+      "artists": [
+        {
+          "name": "Kish",
+          "url": "https://open.spotify.com/artist/2gVFsWpxGngHu7qbYbj8Ci"
+        },
+        {
+          "name": "Ransom Beatz",
+          "url": "https://open.spotify.com/artist/6fzdE3sz7e6kFOwOywdmiy"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "OUH LA LA",
+      "url": "https://open.spotify.com/track/3i7jnvQFo5jTOGVGNlH1T4"
+    },
+    {
+      "album": {
         "name": "Ghana Must Go",
         "url": "https://open.spotify.com/album/6wWGSDH4HF7kacTVIBCzCi"
       },
@@ -35268,10 +35290,32 @@
       ],
       "date_added": "2026-08-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 106909,
       "name": "SLICK",
       "url": "https://open.spotify.com/track/3AcgT1ZcF0e9YknCUD269u"
+    },
+    {
+      "album": {
+        "name": "SLICK Afro Remix (with Rema)",
+        "url": "https://open.spotify.com/album/1DhQW1rnym733UsW9vghG9"
+      },
+      "artists": [
+        {
+          "name": "Victony",
+          "url": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+        },
+        {
+          "name": "Rema",
+          "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176727,
+      "name": "SLICK Afro Remix (with Rema)",
+      "url": "https://open.spotify.com/track/0ltHYt5FZuXqG1N0EIREMj"
     },
     {
       "album": {

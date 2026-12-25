@@ -4607,6 +4607,24 @@
     },
     {
       "album": {
+        "name": "Serena",
+        "url": "https://open.spotify.com/album/4T9xWVg1J6DogQHXxU6g2e"
+      },
+      "artists": [
+        {
+          "name": "Nairuz",
+          "url": "https://open.spotify.com/artist/5Rl9GnnclvARcDxCUMO02Y"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129473,
+      "name": "Serena",
+      "url": "https://open.spotify.com/track/3HJ9Rn8iN3lyOnnH853RMv"
+    },
+    {
+      "album": {
         "name": "Sessiz Tepeler",
         "url": "https://open.spotify.com/album/4SF3qwneStFulFbf3kIlOP"
       },

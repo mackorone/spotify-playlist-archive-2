@@ -1,6 +1,6 @@
 {
   "description": "Conhe\u00e7a as novas vozes da m\u00fasica sertaneja! Foto: Heitor & Henrique, Israel & Rodolffo",
-  "num_followers": 482887,
+  "num_followers": 482884,
   "original_name": "Gera\u00e7\u00e3o Sertaneja",
   "owner": {
     "name": "Spotify",
@@ -367,22 +367,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Rastros",
-        "url": "https://open.spotify.com/album/4kNt9qMV9sqePGrj9uUKD9"
-      },
-      "artists": [
-        {
-          "name": "Breno & Caio Cesar",
-          "url": "https://open.spotify.com/artist/0qzIE6qGhz0erJe0Fy8RHt"
-        }
-      ],
-      "duration_ms": 171684,
-      "name": "Rastros",
-      "url": "https://open.spotify.com/track/25X7VcSsx26elZFaso3vQv"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "A\u00ed \u00c9 Loucura, Ep. 3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/5NsyRGDgr4Qep8JEgc7YuM"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 242316,
       "name": "Seu Astral / Enquanto Houver Raz\u00f5es - Ao Vivo",
       "url": "https://open.spotify.com/track/5s5thQ6XDeYzFf2MGjQ4yx"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Rastros",
+        "url": "https://open.spotify.com/album/4kNt9qMV9sqePGrj9uUKD9"
+      },
+      "artists": [
+        {
+          "name": "Breno & Caio Cesar",
+          "url": "https://open.spotify.com/artist/0qzIE6qGhz0erJe0Fy8RHt"
+        }
+      ],
+      "duration_ms": 171684,
+      "name": "Rastros",
+      "url": "https://open.spotify.com/track/25X7VcSsx26elZFaso3vQv"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -555,26 +555,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Conte\u00fado Abusivo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2U3WV15ARM57gJBQCYL4oG"
-      },
-      "artists": [
-        {
-          "name": "EMY",
-          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
-        },
-        {
-          "name": "Mariana Fagundes",
-          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
-        }
-      ],
-      "duration_ms": 165481,
-      "name": "Conte\u00fado Abusivo - Ao Vivo",
-      "url": "https://open.spotify.com/track/64WaTsz7QqYEXPYv0uidA7"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Tatuagem (Ao Vivo em S\u00e3o Paulo)",
         "url": "https://open.spotify.com/album/2lARVUV40jZnnWXWp4I2Fv"
       },
@@ -595,18 +575,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Barzin, Vol. 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6OMUQZatjKKedEXu1hV7Ig"
+        "name": "Conte\u00fado Abusivo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2U3WV15ARM57gJBQCYL4oG"
       },
       "artists": [
         {
-          "name": "Bruna Lipiani",
-          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+          "name": "EMY",
+          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
+        },
+        {
+          "name": "Mariana Fagundes",
+          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
         }
       ],
-      "duration_ms": 178356,
-      "name": "Porteira Fechada - Ao Vivo",
-      "url": "https://open.spotify.com/track/1yAnmsUZERvZbolGbKwCFx"
+      "duration_ms": 165481,
+      "name": "Conte\u00fado Abusivo - Ao Vivo",
+      "url": "https://open.spotify.com/track/64WaTsz7QqYEXPYv0uidA7"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -627,6 +611,22 @@
       "duration_ms": 201509,
       "name": "0 KM Chorado",
       "url": "https://open.spotify.com/track/6cWYhI4j2WzrgexGLOd3J9"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Barzin, Vol. 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6OMUQZatjKKedEXu1hV7Ig"
+      },
+      "artists": [
+        {
+          "name": "Bruna Lipiani",
+          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+        }
+      ],
+      "duration_ms": 178356,
+      "name": "Porteira Fechada - Ao Vivo",
+      "url": "https://open.spotify.com/track/1yAnmsUZERvZbolGbKwCFx"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -691,22 +691,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Guarda Roupa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7ISRu7phDPu6rhOvNb3lXX"
+        "name": "Mais 18",
+        "url": "https://open.spotify.com/album/5LSNuS83GtsRNFOYTsmb6h"
       },
       "artists": [
         {
-          "name": "EMY",
-          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
+          "name": "Jayne Martins",
+          "url": "https://open.spotify.com/artist/4lOuQLXOSijhR3rectatOm"
         },
         {
-          "name": "Day e Lara",
-          "url": "https://open.spotify.com/artist/0vsVZPe7ziQLQ3eqwUTc4H"
+          "name": "Lucca e Mateus",
+          "url": "https://open.spotify.com/artist/0410LsuDnINVvVPRBE7pOo"
         }
       ],
-      "duration_ms": 150655,
-      "name": "Guarda Roupa - Ao Vivo",
-      "url": "https://open.spotify.com/track/4xbIuGkAnhLZ4C6zVh5XpP"
+      "duration_ms": 163605,
+      "name": "Mais 18",
+      "url": "https://open.spotify.com/track/2D5BT7DLrPLcz8CCGyvsAF"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -731,22 +731,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Mais 18",
-        "url": "https://open.spotify.com/album/5LSNuS83GtsRNFOYTsmb6h"
+        "name": "Guarda Roupa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7ISRu7phDPu6rhOvNb3lXX"
       },
       "artists": [
         {
-          "name": "Jayne Martins",
-          "url": "https://open.spotify.com/artist/4lOuQLXOSijhR3rectatOm"
+          "name": "EMY",
+          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
         },
         {
-          "name": "Lucca e Mateus",
-          "url": "https://open.spotify.com/artist/0410LsuDnINVvVPRBE7pOo"
+          "name": "Day e Lara",
+          "url": "https://open.spotify.com/artist/0vsVZPe7ziQLQ3eqwUTc4H"
         }
       ],
-      "duration_ms": 163605,
-      "name": "Mais 18",
-      "url": "https://open.spotify.com/track/2D5BT7DLrPLcz8CCGyvsAF"
+      "duration_ms": 150655,
+      "name": "Guarda Roupa - Ao Vivo",
+      "url": "https://open.spotify.com/track/4xbIuGkAnhLZ4C6zVh5XpP"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -771,6 +771,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Mo\u00e7a Do Vestido Preto (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2BMNdpnrpjfTkTLi7eGHG5"
+      },
+      "artists": [
+        {
+          "name": "S\u00e2mi Rico",
+          "url": "https://open.spotify.com/artist/6glVyoyoX2Rt180V8BzE0k"
+        }
+      ],
+      "duration_ms": 155496,
+      "name": "Mo\u00e7a Do Vestido Preto - Ao Vivo",
+      "url": "https://open.spotify.com/track/22RkZFkkQ6ysBPTD2wigY7"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Subi de N\u00edvel, Vol. 3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/7tmZX2ihcmxpiX0QtaGe4m"
       },
@@ -787,22 +803,6 @@
       "duration_ms": 151645,
       "name": "Repert\u00f3rio de Desculpas - Ao Vivo",
       "url": "https://open.spotify.com/track/4A4XvbxF6xmqp2J8MYsh79"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Mo\u00e7a Do Vestido Preto (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2BMNdpnrpjfTkTLi7eGHG5"
-      },
-      "artists": [
-        {
-          "name": "S\u00e2mi Rico",
-          "url": "https://open.spotify.com/artist/6glVyoyoX2Rt180V8BzE0k"
-        }
-      ],
-      "duration_ms": 155496,
-      "name": "Mo\u00e7a Do Vestido Preto - Ao Vivo",
-      "url": "https://open.spotify.com/track/22RkZFkkQ6ysBPTD2wigY7"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Melhor Que Nada",
-        "url": "https://open.spotify.com/album/6bngCBIIs1owLd2AqaiEmx"
-      },
-      "artists": [
-        {
-          "name": "William Couto e Adriano",
-          "url": "https://open.spotify.com/artist/69s330fe8iNBuwivcPadWY"
-        }
-      ],
-      "duration_ms": 131277,
-      "name": "Melhor Que Nada",
-      "url": "https://open.spotify.com/track/3AO9yY4VXDs0lXkqjhUCVh"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Esquec\u00edvel (Ao Vivo)",
         "url": "https://open.spotify.com/album/6pIAHUlvlgeqzkgYPZ5sfd"
       },
@@ -859,6 +843,22 @@
       "duration_ms": 198794,
       "name": "Esquec\u00edvel - Ao Vivo",
       "url": "https://open.spotify.com/track/2n4pwBxp0f5rQOZsZCJ09f"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Melhor Que Nada",
+        "url": "https://open.spotify.com/album/6bngCBIIs1owLd2AqaiEmx"
+      },
+      "artists": [
+        {
+          "name": "William Couto e Adriano",
+          "url": "https://open.spotify.com/artist/69s330fe8iNBuwivcPadWY"
+        }
+      ],
+      "duration_ms": 131277,
+      "name": "Melhor Que Nada",
+      "url": "https://open.spotify.com/track/3AO9yY4VXDs0lXkqjhUCVh"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -935,26 +935,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Perdid\u00e3o",
-        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
-      },
-      "artists": [
-        {
-          "name": "Guilherme e Alessandro",
-          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
-        },
-        {
-          "name": "Jo\u00e3o Gustavo e Murilo",
-          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
-        }
-      ],
-      "duration_ms": 150396,
-      "name": "Perdid\u00e3o",
-      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Sinal De Saudade (Ao Vivo)",
         "url": "https://open.spotify.com/album/1THDmWZtr9NR2CB199hLkx"
       },
@@ -991,6 +971,26 @@
       "duration_ms": 192434,
       "name": "T\u00f4 Preparada - Ao Vivo",
       "url": "https://open.spotify.com/track/2JYLmG4jBSFyNjOOFIYu0x"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Perdid\u00e3o",
+        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
+      },
+      "artists": [
+        {
+          "name": "Guilherme e Alessandro",
+          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
+        },
+        {
+          "name": "Jo\u00e3o Gustavo e Murilo",
+          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+        }
+      ],
+      "duration_ms": 150396,
+      "name": "Perdid\u00e3o",
+      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1107,22 +1107,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Donas do Bar em Goi\u00e2nia - Parte 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6Fgxf3hh1OXOjCDjPi5Dbk"
-      },
-      "artists": [
-        {
-          "name": "Donas do Bar",
-          "url": "https://open.spotify.com/artist/6fF0MJ2PuMeOuiJ1soyMcY"
-        }
-      ],
-      "duration_ms": 158982,
-      "name": "Duzent\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/0SES1umyru6s8TpgcZqEi3"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Esse Cara N\u00e3o \u00e9 Eu (Ao Vivo)",
         "url": "https://open.spotify.com/album/2r5lTPjgH7yw92hNIUWZXs"
       },
@@ -1147,6 +1131,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Donas do Bar em Goi\u00e2nia - Parte 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6Fgxf3hh1OXOjCDjPi5Dbk"
+      },
+      "artists": [
+        {
+          "name": "Donas do Bar",
+          "url": "https://open.spotify.com/artist/6fF0MJ2PuMeOuiJ1soyMcY"
+        }
+      ],
+      "duration_ms": 158982,
+      "name": "Duzent\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/0SES1umyru6s8TpgcZqEi3"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Consequ\u00eancias",
         "url": "https://open.spotify.com/album/0v0p949o5wXUJFPAZxMptv"
       },
@@ -1159,22 +1159,6 @@
       "duration_ms": 183245,
       "name": "Consequ\u00eancias",
       "url": "https://open.spotify.com/track/1SHcSTa8zLPvKHcHDoPRDh"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Como Foi Que Eu Te Perdi (Que Que \u00c9 Isso?, Ao Vivo)",
-        "url": "https://open.spotify.com/album/2aYcn6Wz3ARzACblcxenDF"
-      },
-      "artists": [
-        {
-          "name": "Murilo e Romario",
-          "url": "https://open.spotify.com/artist/0hgLPlvTIfFVTT9SxP3n4T"
-        }
-      ],
-      "duration_ms": 146613,
-      "name": "Como Foi Que Eu Te Perdi - Que Que \u00c9 Isso?, Ao Vivo",
-      "url": "https://open.spotify.com/track/5QYRjlFVwQqbOgliJehTV3"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1195,6 +1179,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Como Foi Que Eu Te Perdi (Que Que \u00c9 Isso?, Ao Vivo)",
+        "url": "https://open.spotify.com/album/2aYcn6Wz3ARzACblcxenDF"
+      },
+      "artists": [
+        {
+          "name": "Murilo e Romario",
+          "url": "https://open.spotify.com/artist/0hgLPlvTIfFVTT9SxP3n4T"
+        }
+      ],
+      "duration_ms": 146613,
+      "name": "Como Foi Que Eu Te Perdi - Que Que \u00c9 Isso?, Ao Vivo",
+      "url": "https://open.spotify.com/track/5QYRjlFVwQqbOgliJehTV3"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "M\u00e3os Juntas (Ao Vivo)",
         "url": "https://open.spotify.com/album/7sckhZS1n1hp0ucF9muWTK"
       },
@@ -1211,22 +1211,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Um Novo Horizonte, Vol. 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1d0b7XYovD1YiOeRxYpi8q"
-      },
-      "artists": [
-        {
-          "name": "Bia Bosco",
-          "url": "https://open.spotify.com/artist/5Wc1XC9J5T1vCw8NsUt2OK"
-        }
-      ],
-      "duration_ms": 196994,
-      "name": "Casquinha - Ao Vivo",
-      "url": "https://open.spotify.com/track/5ckk9S24edg9VDFwZPT1AJ"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "No Rancho, Vol. 01 (Ao Vivo)",
         "url": "https://open.spotify.com/album/01bDZkfxolGLZ2kG18EHK6"
       },
@@ -1239,6 +1223,22 @@
       "duration_ms": 162837,
       "name": "N\u00e3o Tenho Advogado - Ao Vivo",
       "url": "https://open.spotify.com/track/5UThpd6uiIEi9cJWmNpKe6"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Um Novo Horizonte, Vol. 3 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1d0b7XYovD1YiOeRxYpi8q"
+      },
+      "artists": [
+        {
+          "name": "Bia Bosco",
+          "url": "https://open.spotify.com/artist/5Wc1XC9J5T1vCw8NsUt2OK"
+        }
+      ],
+      "duration_ms": 196994,
+      "name": "Casquinha - Ao Vivo",
+      "url": "https://open.spotify.com/track/5ckk9S24edg9VDFwZPT1AJ"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Coisas Esot\u00e9ricas / N\u00e3o Vou Mais Chorar (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3uQHjCY1j0Bbwkol3AxYw2"
-      },
-      "artists": [
-        {
-          "name": "Melissa e Milena",
-          "url": "https://open.spotify.com/artist/6uUfwRchop6ciRB2HxXDKw"
-        }
-      ],
-      "duration_ms": 206094,
-      "name": "Coisas Esot\u00e9ricas / N\u00e3o Vou Mais Chorar - Ao Vivo",
-      "url": "https://open.spotify.com/track/2WdOgGVJXlUXz6ZoUiQnrG"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Mais Neg\u00f3cio (Ao Vivo)",
         "url": "https://open.spotify.com/album/3n2ph02C2oyghd230CICPw"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 174294,
       "name": "Mais Neg\u00f3cio - Ao Vivo",
       "url": "https://open.spotify.com/track/1zDdpi8uhfXDEqs7T2RIwT"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Coisas Esot\u00e9ricas / N\u00e3o Vou Mais Chorar (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3uQHjCY1j0Bbwkol3AxYw2"
+      },
+      "artists": [
+        {
+          "name": "Melissa e Milena",
+          "url": "https://open.spotify.com/artist/6uUfwRchop6ciRB2HxXDKw"
+        }
+      ],
+      "duration_ms": 206094,
+      "name": "Coisas Esot\u00e9ricas / N\u00e3o Vou Mais Chorar - Ao Vivo",
+      "url": "https://open.spotify.com/track/2WdOgGVJXlUXz6ZoUiQnrG"
     },
     {
       "added_at": "2026-11-20 03:01:05",

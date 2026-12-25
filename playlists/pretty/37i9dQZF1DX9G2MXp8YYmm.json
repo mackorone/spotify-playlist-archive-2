@@ -1,6 +1,6 @@
 {
   "description": "Popun sevilen isimleri. Kapak: EFO, G\u00f6khan Do\u011fanay",
-  "num_followers": 186079,
+  "num_followers": 186097,
   "original_name": "Pop Radyo",
   "owner": {
     "name": "Spotify",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Ba\u015f\u0131mda Belalar",
-        "url": "https://open.spotify.com/album/4CZ5W7sAGi6indqbl6iVc5"
-      },
-      "artists": [
-        {
-          "name": "Poizi",
-          "url": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
-        }
-      ],
-      "duration_ms": 170641,
-      "name": "Ba\u015f\u0131mda Belalar",
-      "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "Medcezir",
         "url": "https://open.spotify.com/album/0LweKHF8oQbOcirInWdoLf"
       },
@@ -343,6 +327,22 @@
       "duration_ms": 171510,
       "name": "Medcezir",
       "url": "https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "Ba\u015f\u0131mda Belalar",
+        "url": "https://open.spotify.com/album/4CZ5W7sAGi6indqbl6iVc5"
+      },
+      "artists": [
+        {
+          "name": "Poizi",
+          "url": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
+        }
+      ],
+      "duration_ms": 170641,
+      "name": "Ba\u015f\u0131mda Belalar",
+      "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -403,22 +403,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "PARDON MUTLULUKLAR",
-        "url": "https://open.spotify.com/album/2YGROYa6Vg9KXEcr9DwYBP"
-      },
-      "artists": [
-        {
-          "name": "Poizi",
-          "url": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
-        }
-      ],
-      "duration_ms": 158779,
-      "name": "UYUYAMADIN D\u0130M\u0130?",
-      "url": "https://open.spotify.com/track/6ldLZlXIkKaaM9Y4bErh07"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "Bu Bir Vedaym\u0131\u015f",
         "url": "https://open.spotify.com/album/7LbnMEHCGNBeiZ7gP1b1kE"
       },
@@ -435,6 +419,22 @@
       "duration_ms": 161688,
       "name": "Bu Bir Vedaym\u0131\u015f",
       "url": "https://open.spotify.com/track/52OzBTrMMPnTxOb71BeaOw"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "PARDON MUTLULUKLAR",
+        "url": "https://open.spotify.com/album/2YGROYa6Vg9KXEcr9DwYBP"
+      },
+      "artists": [
+        {
+          "name": "Poizi",
+          "url": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
+        }
+      ],
+      "duration_ms": 158779,
+      "name": "UYUYAMADIN D\u0130M\u0130?",
+      "url": "https://open.spotify.com/track/6ldLZlXIkKaaM9Y4bErh07"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Yalan",
-        "url": "https://open.spotify.com/album/1paxbSIH7F0Z2bfba77ojX"
-      },
-      "artists": [
-        {
-          "name": "Eypio",
-          "url": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
-        }
-      ],
-      "duration_ms": 127500,
-      "name": "Yalan",
-      "url": "https://open.spotify.com/track/1kFU0WmaR0R4db69nfb4SS"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "\u015e\u0131mar\u0131k",
         "url": "https://open.spotify.com/album/2hi0BeIUFh2cqQjxYP4R1j"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 153339,
       "name": "\u015e\u0131mar\u0131k",
       "url": "https://open.spotify.com/track/1YLHRVAsWnNFCeLMfqz2dh"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "Yalan",
+        "url": "https://open.spotify.com/album/1paxbSIH7F0Z2bfba77ojX"
+      },
+      "artists": [
+        {
+          "name": "Eypio",
+          "url": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
+        }
+      ],
+      "duration_ms": 127500,
+      "name": "Yalan",
+      "url": "https://open.spotify.com/track/1kFU0WmaR0R4db69nfb4SS"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Yalanc\u0131 \u015eahidim (Live)",
-        "url": "https://open.spotify.com/album/3qMNGwXXt31nA7k9jllSw9"
-      },
-      "artists": [
-        {
-          "name": "EDIS",
-          "url": "https://open.spotify.com/artist/1AM52XHXnWAEqnQwpxTLWm"
-        }
-      ],
-      "duration_ms": 238590,
-      "name": "Yalanc\u0131 \u015eahidim - Live",
-      "url": "https://open.spotify.com/track/6zQZla6Gu8FBPUVpWHGQdX"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "Unutamazs\u0131n",
         "url": "https://open.spotify.com/album/43nJTaIBqv1ECCCMDFvPfv"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 140404,
       "name": "Unutamazs\u0131n",
       "url": "https://open.spotify.com/track/65dKYQvIz5eTTy4fqv19Ji"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "Yalanc\u0131 \u015eahidim (Live)",
+        "url": "https://open.spotify.com/album/3qMNGwXXt31nA7k9jllSw9"
+      },
+      "artists": [
+        {
+          "name": "EDIS",
+          "url": "https://open.spotify.com/artist/1AM52XHXnWAEqnQwpxTLWm"
+        }
+      ],
+      "duration_ms": 238590,
+      "name": "Yalanc\u0131 \u015eahidim - Live",
+      "url": "https://open.spotify.com/track/6zQZla6Gu8FBPUVpWHGQdX"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -911,6 +911,26 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
+        "name": "B\u0130RTANEM",
+        "url": "https://open.spotify.com/album/0FknJ1AocxFtTYnYQ1TYOv"
+      },
+      "artists": [
+        {
+          "name": "EFO",
+          "url": "https://open.spotify.com/artist/0lZydBbYE6m9mwNXB0qpsC"
+        },
+        {
+          "name": "G\u00f6khan Do\u011fanay",
+          "url": "https://open.spotify.com/artist/3fRY4aztcLLh1Hwlq5yc5c"
+        }
+      ],
+      "duration_ms": 173592,
+      "name": "B\u0130RTANEM",
+      "url": "https://open.spotify.com/track/0q9LnWZu5zaCpPYFLKvPxy"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
         "name": "Ka\u00e7sam Gitsem",
         "url": "https://open.spotify.com/album/4oxsJFAb6MdQpIBmOuoUGh"
       },
@@ -923,22 +943,6 @@
       "duration_ms": 168864,
       "name": "Ka\u00e7sam Gitsem",
       "url": "https://open.spotify.com/track/6vmhvj2k8RyAoOy4BmD5Nc"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "Bilsem Ki",
-        "url": "https://open.spotify.com/album/42u2gtEhPcL8ycsVliIndv"
-      },
-      "artists": [
-        {
-          "name": "Mela Bedel",
-          "url": "https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY"
-        }
-      ],
-      "duration_ms": 167322,
-      "name": "Bilsem Ki",
-      "url": "https://open.spotify.com/track/6afIJDjgq6YLjwHoWLD9zc"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -963,6 +967,22 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
+        "name": "Bilsem Ki",
+        "url": "https://open.spotify.com/album/42u2gtEhPcL8ycsVliIndv"
+      },
+      "artists": [
+        {
+          "name": "Mela Bedel",
+          "url": "https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY"
+        }
+      ],
+      "duration_ms": 167322,
+      "name": "Bilsem Ki",
+      "url": "https://open.spotify.com/track/6afIJDjgq6YLjwHoWLD9zc"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
         "name": "Her \u0130ki Durumda",
         "url": "https://open.spotify.com/album/4O8buhpWrEtD6bvEeoGf8o"
       },
@@ -983,26 +1003,6 @@
       "duration_ms": 190588,
       "name": "Her \u0130ki Durumda",
       "url": "https://open.spotify.com/track/0UCXX2vvVqhoFVdFL4XZa5"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "B\u0130RTANEM",
-        "url": "https://open.spotify.com/album/0FknJ1AocxFtTYnYQ1TYOv"
-      },
-      "artists": [
-        {
-          "name": "EFO",
-          "url": "https://open.spotify.com/artist/0lZydBbYE6m9mwNXB0qpsC"
-        },
-        {
-          "name": "G\u00f6khan Do\u011fanay",
-          "url": "https://open.spotify.com/artist/3fRY4aztcLLh1Hwlq5yc5c"
-        }
-      ],
-      "duration_ms": 173592,
-      "name": "B\u0130RTANEM",
-      "url": "https://open.spotify.com/track/0q9LnWZu5zaCpPYFLKvPxy"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1223,6 +1223,26 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
+        "name": "Ac\u0131yor Kalbim",
+        "url": "https://open.spotify.com/album/2svxTBuMYsgzUq6er9ROiA"
+      },
+      "artists": [
+        {
+          "name": "An\u0131l Durmu\u015f",
+          "url": "https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9"
+        },
+        {
+          "name": "Ahmet Hatipo\u011flu",
+          "url": "https://open.spotify.com/artist/2sOq4hJZRAybcz8AvKjDK4"
+        }
+      ],
+      "duration_ms": 128804,
+      "name": "Ac\u0131yor Kalbim",
+      "url": "https://open.spotify.com/track/5at6EvpZwE8neKRrDrk7gI"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
         "name": "Eyvallah",
         "url": "https://open.spotify.com/album/3JbrGUryYXMvBwEGUphRTd"
       },
@@ -1251,26 +1271,6 @@
       "duration_ms": 158627,
       "name": "Gel D\u00f6nelim Eve",
       "url": "https://open.spotify.com/track/561ZdDYPlL9esdHkWQtKPI"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "Ac\u0131yor Kalbim",
-        "url": "https://open.spotify.com/album/2svxTBuMYsgzUq6er9ROiA"
-      },
-      "artists": [
-        {
-          "name": "An\u0131l Durmu\u015f",
-          "url": "https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9"
-        },
-        {
-          "name": "Ahmet Hatipo\u011flu",
-          "url": "https://open.spotify.com/artist/2sOq4hJZRAybcz8AvKjDK4"
-        }
-      ],
-      "duration_ms": 128804,
-      "name": "Ac\u0131yor Kalbim",
-      "url": "https://open.spotify.com/track/5at6EvpZwE8neKRrDrk7gI"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1367,22 +1367,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "D\u00f6nemem",
-        "url": "https://open.spotify.com/album/53t6UXC50h0vntrARS6Ksx"
-      },
-      "artists": [
-        {
-          "name": "Murat Boz",
-          "url": "https://open.spotify.com/artist/53oeVgECSa18dkHBQ9X6Eh"
-        }
-      ],
-      "duration_ms": 225786,
-      "name": "D\u00f6nemem",
-      "url": "https://open.spotify.com/track/0mwbBqdsBCuMHzdPCv5Ev5"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "Benim Gibi Olmayacak",
         "url": "https://open.spotify.com/album/2rREPd63PJDPTqWDSjlpBw"
       },
@@ -1411,6 +1395,22 @@
       "duration_ms": 176355,
       "name": "Bir Sigara Yakt\u0131m",
       "url": "https://open.spotify.com/track/5bPi0l7YuXrFpsVaBFZE9S"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "D\u00f6nemem",
+        "url": "https://open.spotify.com/album/53t6UXC50h0vntrARS6Ksx"
+      },
+      "artists": [
+        {
+          "name": "Murat Boz",
+          "url": "https://open.spotify.com/artist/53oeVgECSa18dkHBQ9X6Eh"
+        }
+      ],
+      "duration_ms": 225786,
+      "name": "D\u00f6nemem",
+      "url": "https://open.spotify.com/track/0mwbBqdsBCuMHzdPCv5Ev5"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1447,22 +1447,6 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Merdan",
-        "url": "https://open.spotify.com/album/00c2KikU5vaiZA9qmcGcwL"
-      },
-      "artists": [
-        {
-          "name": "Emre Fel",
-          "url": "https://open.spotify.com/artist/1kRAeenoDZ5jBdzboZQuKa"
-        }
-      ],
-      "duration_ms": 207000,
-      "name": "Merdan",
-      "url": "https://open.spotify.com/track/6aWFv5Hr5rUy5jehLkcMUQ"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
         "name": "Oyuncak Gibi",
         "url": "https://open.spotify.com/album/00bUeXgfSpvvzZxSuWuYGK"
       },
@@ -1475,6 +1459,22 @@
       "duration_ms": 183991,
       "name": "Oyuncak Gibi",
       "url": "https://open.spotify.com/track/3Gztrg1zwgCP68j7QC3n4l"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "Merdan",
+        "url": "https://open.spotify.com/album/00c2KikU5vaiZA9qmcGcwL"
+      },
+      "artists": [
+        {
+          "name": "Emre Fel",
+          "url": "https://open.spotify.com/artist/1kRAeenoDZ5jBdzboZQuKa"
+        }
+      ],
+      "duration_ms": 207000,
+      "name": "Merdan",
+      "url": "https://open.spotify.com/track/6aWFv5Hr5rUy5jehLkcMUQ"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1583,18 +1583,22 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Bi' \u015eey Mi Dedin?",
-        "url": "https://open.spotify.com/album/1WYqUROtpwjq0Uy8mpDCIH"
+        "name": "vasiyet",
+        "url": "https://open.spotify.com/album/40gQ8mCkyXMnPXFvgNLDlh"
       },
       "artists": [
         {
-          "name": "Demet Akal\u0131n",
-          "url": "https://open.spotify.com/artist/1U449OOb70EZlElNjLMwCM"
+          "name": "wayb",
+          "url": "https://open.spotify.com/artist/29gpTAlwRTTA0LPefQr22Y"
+        },
+        {
+          "name": "Afra",
+          "url": "https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9"
         }
       ],
-      "duration_ms": 161538,
-      "name": "Bi' \u015eey Mi Dedin?",
-      "url": "https://open.spotify.com/track/4Sn0YqqmO5urI89XjRMFf4"
+      "duration_ms": 161313,
+      "name": "vasiyet",
+      "url": "https://open.spotify.com/track/738T9j1VjSGY8JTyWcgYYT"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1619,6 +1623,22 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
+        "name": "Bi' \u015eey Mi Dedin?",
+        "url": "https://open.spotify.com/album/1WYqUROtpwjq0Uy8mpDCIH"
+      },
+      "artists": [
+        {
+          "name": "Demet Akal\u0131n",
+          "url": "https://open.spotify.com/artist/1U449OOb70EZlElNjLMwCM"
+        }
+      ],
+      "duration_ms": 161538,
+      "name": "Bi' \u015eey Mi Dedin?",
+      "url": "https://open.spotify.com/track/4Sn0YqqmO5urI89XjRMFf4"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
         "name": "Haz\u0131r\u0131m \u0130nan Kaybolmaya",
         "url": "https://open.spotify.com/album/2mnWqcerQOD5zLTcwNnVx9"
       },
@@ -1631,22 +1651,6 @@
       "duration_ms": 189677,
       "name": "Haz\u0131r\u0131m \u0130nan Kaybolmaya",
       "url": "https://open.spotify.com/track/3j2xBX2pv5LTISBa5qwOxr"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "Yolda B\u0131rakt\u0131n",
-        "url": "https://open.spotify.com/album/4ITjljaGAy5MquOHlULvh0"
-      },
-      "artists": [
-        {
-          "name": "Mela Bedel",
-          "url": "https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY"
-        }
-      ],
-      "duration_ms": 188076,
-      "name": "Yolda B\u0131rakt\u0131n",
-      "url": "https://open.spotify.com/track/4kJEvIxJy5I3E3dxjVsXwy"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1691,22 +1695,18 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
-        "name": "Sen Neredesin?",
-        "url": "https://open.spotify.com/album/0Tj4qZdXvxvKjcClMnQSOq"
+        "name": "Yolda B\u0131rakt\u0131n",
+        "url": "https://open.spotify.com/album/4ITjljaGAy5MquOHlULvh0"
       },
       "artists": [
         {
-          "name": "Tan Ta\u015f\u00e7\u0131",
-          "url": "https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D"
-        },
-        {
-          "name": "Selami \u015eahin",
-          "url": "https://open.spotify.com/artist/4EBYDiIrM8szoEusJsTGak"
+          "name": "Mela Bedel",
+          "url": "https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY"
         }
       ],
-      "duration_ms": 184581,
-      "name": "Sen Neredesin?",
-      "url": "https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu"
+      "duration_ms": 188076,
+      "name": "Yolda B\u0131rakt\u0131n",
+      "url": "https://open.spotify.com/track/4kJEvIxJy5I3E3dxjVsXwy"
     },
     {
       "added_at": "2026-12-22 10:00:24",
@@ -1727,6 +1727,42 @@
     {
       "added_at": "2026-12-22 10:00:24",
       "album": {
+        "name": "Deliler Gibi",
+        "url": "https://open.spotify.com/album/27JQXivjKHGRBWWrhmkWBe"
+      },
+      "artists": [
+        {
+          "name": "Aykut Aks\u00f6z",
+          "url": "https://open.spotify.com/artist/522C8COCHkV0bFW4FPSvWh"
+        }
+      ],
+      "duration_ms": 200991,
+      "name": "Deliler Gibi",
+      "url": "https://open.spotify.com/track/3H6uDjUiS16eAwXW091Wq0"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
+        "name": "Sen Neredesin?",
+        "url": "https://open.spotify.com/album/0Tj4qZdXvxvKjcClMnQSOq"
+      },
+      "artists": [
+        {
+          "name": "Tan Ta\u015f\u00e7\u0131",
+          "url": "https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D"
+        },
+        {
+          "name": "Selami \u015eahin",
+          "url": "https://open.spotify.com/artist/4EBYDiIrM8szoEusJsTGak"
+        }
+      ],
+      "duration_ms": 184581,
+      "name": "Sen Neredesin?",
+      "url": "https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu"
+    },
+    {
+      "added_at": "2026-12-22 10:00:24",
+      "album": {
         "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
         "url": "https://open.spotify.com/album/4lfjn6Sthh7q4R5d3i1Sog"
       },
@@ -1739,46 +1775,6 @@
       "duration_ms": 170420,
       "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
       "url": "https://open.spotify.com/track/1kjfCYd1x5zF4dm0z9qxqv"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "vasiyet",
-        "url": "https://open.spotify.com/album/40gQ8mCkyXMnPXFvgNLDlh"
-      },
-      "artists": [
-        {
-          "name": "wayb",
-          "url": "https://open.spotify.com/artist/29gpTAlwRTTA0LPefQr22Y"
-        },
-        {
-          "name": "Afra",
-          "url": "https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9"
-        }
-      ],
-      "duration_ms": 161313,
-      "name": "vasiyet",
-      "url": "https://open.spotify.com/track/738T9j1VjSGY8JTyWcgYYT"
-    },
-    {
-      "added_at": "2026-12-22 10:00:24",
-      "album": {
-        "name": "G\u00fcnler",
-        "url": "https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy"
-      },
-      "artists": [
-        {
-          "name": "S\u0131la \u015eahin",
-          "url": "https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC"
-        },
-        {
-          "name": "Samet Karde\u015fler",
-          "url": "https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp"
-        }
-      ],
-      "duration_ms": 171818,
-      "name": "G\u00fcnler",
-      "url": "https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO"
     }
   ],
   "unique_name": "Pop Radyo",

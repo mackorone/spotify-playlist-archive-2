@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Greece.",
-  "num_followers": 150481,
+  "num_followers": 150511,
   "original_name": "Top 50 - Greece",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mr9Z8AAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsCpGAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -33,7 +33,7 @@
       "url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -57,7 +57,7 @@
       "url": "https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -81,7 +81,7 @@
       "url": "https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "BECAUSE I ALWAYS WIN",
         "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
@@ -101,31 +101,7 @@
       "url": "https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "FORTUNA",
-        "url": "https://open.spotify.com/album/2gnNoOvFM5d0VswoNtVjBv"
-      },
-      "artists": [
-        {
-          "name": "RACK",
-          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
-        },
-        {
-          "name": "MENJU",
-          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
-        },
-        {
-          "name": "Oge",
-          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
-        }
-      ],
-      "duration_ms": 158714,
-      "name": "FORTUNA",
-      "url": "https://open.spotify.com/track/4peOZFAZWUqPYngUA3rk4S"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "FINALE",
         "url": "https://open.spotify.com/album/3hFFduXaIqwVj0GJlNcmEi"
@@ -145,7 +121,7 @@
       "url": "https://open.spotify.com/track/2VmmISbeNDuqVYBk7eApTO"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -169,27 +145,31 @@
       "url": "https://open.spotify.com/track/662JJnH3YRINCA8X9W7K74"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
-        "name": "Thelima Theou",
-        "url": "https://open.spotify.com/album/1qlbOZuykxofQk6mmaLNCq"
+        "name": "FORTUNA",
+        "url": "https://open.spotify.com/album/2gnNoOvFM5d0VswoNtVjBv"
       },
       "artists": [
         {
-          "name": "Giorgos Mazonakis",
-          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
         },
         {
-          "name": "Foivos",
-          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
+          "name": "MENJU",
+          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
+        },
+        {
+          "name": "Oge",
+          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
         }
       ],
-      "duration_ms": 288883,
-      "name": "Thelima Theou",
-      "url": "https://open.spotify.com/track/11sHO43Co3TkVkFtiydsQe"
+      "duration_ms": 158714,
+      "name": "FORTUNA",
+      "url": "https://open.spotify.com/track/4peOZFAZWUqPYngUA3rk4S"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -213,7 +193,27 @@
       "url": "https://open.spotify.com/track/4e2VswDNQxwTgDb1zxoTxc"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Thelima Theou",
+        "url": "https://open.spotify.com/album/1qlbOZuykxofQk6mmaLNCq"
+      },
+      "artists": [
+        {
+          "name": "Giorgos Mazonakis",
+          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
+        },
+        {
+          "name": "Foivos",
+          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
+        }
+      ],
+      "duration_ms": 288883,
+      "name": "Thelima Theou",
+      "url": "https://open.spotify.com/track/11sHO43Co3TkVkFtiydsQe"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -237,7 +237,23 @@
       "url": "https://open.spotify.com/track/0Jy6d3qLsYR0TRcl8u04WA"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Saskepticism Vol. 3",
+        "url": "https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ"
+      },
+      "artists": [
+        {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        }
+      ],
+      "duration_ms": 178286,
+      "name": "KI AS PONA",
+      "url": "https://open.spotify.com/track/5VdUvcLPShBswsvI7oeEGI"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -261,7 +277,7 @@
       "url": "https://open.spotify.com/track/67ML09JtH9S8lsUTIW1fOq"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "Baba Yaga",
         "url": "https://open.spotify.com/album/0biPCWdyno3WC3wURTzZZB"
@@ -277,31 +293,7 @@
       "url": "https://open.spotify.com/track/2okQ93Cd5SyqHI66rLdwDJ"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "GANGSTA DISEASE",
-        "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
-      },
-      "artists": [
-        {
-          "name": "Ivan Greko",
-          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
-        },
-        {
-          "name": "HermesHermes",
-          "url": "https://open.spotify.com/artist/5PeCMyf2BO8RlAujWP0erY"
-        },
-        {
-          "name": "Eaglemany",
-          "url": "https://open.spotify.com/artist/72HxcQAvlaKuy89pluH0Un"
-        }
-      ],
-      "duration_ms": 116571,
-      "name": "ALITIS KAI MAGKAS",
-      "url": "https://open.spotify.com/track/6tYCbMMXiIyOIZWBHTZ5hw"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "ILEGAL II",
         "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
@@ -325,7 +317,31 @@
       "url": "https://open.spotify.com/track/0aAbIVXu83rsvVgElIj5cb"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "GANGSTA DISEASE",
+        "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
+      },
+      "artists": [
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        },
+        {
+          "name": "HermesHermes",
+          "url": "https://open.spotify.com/artist/5PeCMyf2BO8RlAujWP0erY"
+        },
+        {
+          "name": "Eaglemany",
+          "url": "https://open.spotify.com/artist/72HxcQAvlaKuy89pluH0Un"
+        }
+      ],
+      "duration_ms": 116571,
+      "name": "ALITIS KAI MAGKAS",
+      "url": "https://open.spotify.com/track/6tYCbMMXiIyOIZWBHTZ5hw"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "Eighteen Plus",
         "url": "https://open.spotify.com/album/4rkmQQtncb25hLHl22EgBV"
@@ -345,7 +361,7 @@
       "url": "https://open.spotify.com/track/6Owl5UnyrpxZyVOE7LiK3C"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "GANGSTA DISEASE",
         "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
@@ -369,34 +385,10 @@
       "url": "https://open.spotify.com/track/1kJVJgCHaUzdsQn1zhlFne"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
-        "name": "GANGSTA DISEASE",
-        "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
-      },
-      "artists": [
-        {
-          "name": "Ivan Greko",
-          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
-        },
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        },
-        {
-          "name": "Destiny",
-          "url": "https://open.spotify.com/artist/00EuEpMzi9sEgwVRxuPBky"
-        }
-      ],
-      "duration_ms": 126000,
-      "name": "KAKO DUO",
-      "url": "https://open.spotify.com/track/4wYji9JPd8atWplqVzdJLq"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Saskepticism Vol. 3",
-        "url": "https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ"
+        "name": "I TRIED",
+        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
       },
       "artists": [
         {
@@ -404,36 +396,36 @@
           "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
         }
       ],
-      "duration_ms": 178286,
-      "name": "KI AS PONA",
-      "url": "https://open.spotify.com/track/5VdUvcLPShBswsvI7oeEGI"
+      "duration_ms": 206769,
+      "name": "ORES",
+      "url": "https://open.spotify.com/track/4rXI3GKWppbWrlBckmSkFR"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
-        "name": "BECAUSE I ALWAYS WIN",
-        "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
+        "name": "Jojo's Tapes",
+        "url": "https://open.spotify.com/album/69Qw9Px7P0wKApdd8yrBo8"
       },
       "artists": [
         {
-          "name": "Trannos",
-          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
+          "name": "JOJO",
+          "url": "https://open.spotify.com/artist/7y3Vc1nVxf9MK2BXv5G3ul"
         },
         {
-          "name": "SKEZ",
-          "url": "https://open.spotify.com/artist/5ILWyExKu5I8poAuLyEvNH"
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
         },
         {
-          "name": "LOSHA",
-          "url": "https://open.spotify.com/artist/5kZFsM5GvvDM9J8soKtyqB"
+          "name": "Oge",
+          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
         }
       ],
-      "duration_ms": 194400,
-      "name": "EKLOGES",
-      "url": "https://open.spotify.com/track/00lG3cjy4KqSCt6i8yTYmX"
+      "duration_ms": 169523,
+      "name": "Xeno Nisi",
+      "url": "https://open.spotify.com/track/4tt8U814nIduFevXE2BfLK"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "BECAUSE I ALWAYS WIN",
         "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
@@ -461,67 +453,127 @@
       "url": "https://open.spotify.com/track/1xZ1SvALoui3R4pSqkqprW"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
-        "name": "I TRIED",
-        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
+        "name": "GANGSTA DISEASE",
+        "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
       },
       "artists": [
         {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        }
-      ],
-      "duration_ms": 206769,
-      "name": "ORES",
-      "url": "https://open.spotify.com/track/4rXI3GKWppbWrlBckmSkFR"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Jojo's Tapes",
-        "url": "https://open.spotify.com/album/69Qw9Px7P0wKApdd8yrBo8"
-      },
-      "artists": [
-        {
-          "name": "JOJO",
-          "url": "https://open.spotify.com/artist/7y3Vc1nVxf9MK2BXv5G3ul"
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
         },
-        {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        },
-        {
-          "name": "Oge",
-          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
-        }
-      ],
-      "duration_ms": 169523,
-      "name": "Xeno Nisi",
-      "url": "https://open.spotify.com/track/4tt8U814nIduFevXE2BfLK"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Romeo II",
-        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
-      },
-      "artists": [
         {
           "name": "Light",
           "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
         },
         {
-          "name": "Arab",
-          "url": "https://open.spotify.com/artist/3h3WR8UDyRk15U74xAXE7a"
+          "name": "Destiny",
+          "url": "https://open.spotify.com/artist/00EuEpMzi9sEgwVRxuPBky"
         }
       ],
-      "duration_ms": 130333,
-      "name": "Baila",
-      "url": "https://open.spotify.com/track/7h1NvRW2thbYlh0esXXORO"
+      "duration_ms": 126000,
+      "name": "KAKO DUO",
+      "url": "https://open.spotify.com/track/4wYji9JPd8atWplqVzdJLq"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "BECAUSE I ALWAYS WIN",
+        "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
+      },
+      "artists": [
+        {
+          "name": "Trannos",
+          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
+        },
+        {
+          "name": "SKEZ",
+          "url": "https://open.spotify.com/artist/5ILWyExKu5I8poAuLyEvNH"
+        },
+        {
+          "name": "LOSHA",
+          "url": "https://open.spotify.com/artist/5kZFsM5GvvDM9J8soKtyqB"
+        }
+      ],
+      "duration_ms": 194400,
+      "name": "EKLOGES",
+      "url": "https://open.spotify.com/track/00lG3cjy4KqSCt6i8yTYmX"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "10 (PART 2)",
+        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 188000,
+      "name": "KAMIA",
+      "url": "https://open.spotify.com/track/7H1UWowk8Dd2DLu0oAQEX1"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Agapo Simeni",
+        "url": "https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E"
+      },
+      "artists": [
+        {
+          "name": "Giorgos Mazonakis",
+          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
+        }
+      ],
+      "duration_ms": 269314,
+      "name": "Ores Mikres",
+      "url": "https://open.spotify.com/track/4URIs3gEDgakPiGq8bhe1G"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "MPASTARD0S",
+        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
+      },
+      "artists": [
+        {
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+        },
+        {
+          "name": "Sin Laurent",
+          "url": "https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE"
+        }
+      ],
+      "duration_ms": 178800,
+      "name": "BLACKOUT",
+      "url": "https://open.spotify.com/track/7I77ZgG8j2HforcRKrORvk"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "10 (PART 2)",
         "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
@@ -545,7 +597,43 @@
       "url": "https://open.spotify.com/track/3DqnrR1bD21LufNyXJLIsz"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
+        {
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Romeo II",
+        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "Arab",
+          "url": "https://open.spotify.com/artist/3h3WR8UDyRk15U74xAXE7a"
+        }
+      ],
+      "duration_ms": 130333,
+      "name": "Baila",
+      "url": "https://open.spotify.com/track/7h1NvRW2thbYlh0esXXORO"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "MPASTARD0S",
         "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
@@ -556,40 +644,32 @@
           "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
         },
         {
-          "name": "Sin Laurent",
-          "url": "https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE"
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
         }
       ],
-      "duration_ms": 178800,
-      "name": "BLACKOUT",
-      "url": "https://open.spotify.com/track/7I77ZgG8j2HforcRKrORvk"
+      "duration_ms": 214000,
+      "name": "DRAKOS",
+      "url": "https://open.spotify.com/track/4VE9u5CGKFqAcKUnXZGNMA"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
-        "name": "TRAPOLEON (Lost Tapes)",
-        "url": "https://open.spotify.com/album/3JWi8MwQYo4mpMybZMnbtN"
+        "name": "Mono Mia Hari",
+        "url": "https://open.spotify.com/album/01E1DzaLvcDjrdvBQWB7aj"
       },
       "artists": [
         {
-          "name": "HGEMONA$",
-          "url": "https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm"
-        },
-        {
-          "name": "RICTA",
-          "url": "https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN"
-        },
-        {
-          "name": "Mike G",
-          "url": "https://open.spotify.com/artist/7zYmrye7LvmpMkfHWrENu9"
+          "name": "Christos Mastoras",
+          "url": "https://open.spotify.com/artist/1XlTr7C0vwBmlpnsN8OMhu"
         }
       ],
-      "duration_ms": 193800,
-      "name": "POSOI ANTEXOUN",
-      "url": "https://open.spotify.com/track/5GEGYestnZOjRjEJRIqCR2"
+      "duration_ms": 218575,
+      "name": "Mono Mia Hari",
+      "url": "https://open.spotify.com/track/0OfELTs49Jo26ZP3WbAqaa"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "10 (PART 2)",
         "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
@@ -600,16 +680,64 @@
           "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        },
+        {
           "name": "Beyond",
           "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 188000,
-      "name": "KAMIA",
-      "url": "https://open.spotify.com/track/7H1UWowk8Dd2DLu0oAQEX1"
+      "duration_ms": 157166,
+      "name": "XIMEROMA",
+      "url": "https://open.spotify.com/track/3VafqbZuWdp6W7UribBHyb"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Romeo II",
+        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        }
+      ],
+      "duration_ms": 152100,
+      "name": "Katsiki",
+      "url": "https://open.spotify.com/track/1POfjcYxV9wQOErI1F8pkm"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "10",
+        "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "LILA",
+          "url": "https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 175714,
+      "name": "POIOS NA SOU TO PEI",
+      "url": "https://open.spotify.com/track/1fVMxUXpzDQCBxmdn0GClq"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "GANGSTA DISEASE",
         "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
@@ -629,7 +757,179 @@
       "url": "https://open.spotify.com/track/3oQAo7ZACJbI6Hh1tNyLP6"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+      },
+      "artists": [
+        {
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Metallo",
+        "url": "https://open.spotify.com/album/3EvE2PyxJvpHnSkPx3DEQh"
+      },
+      "artists": [
+        {
+          "name": "Sadam",
+          "url": "https://open.spotify.com/artist/5svarA8QyRUWetgH9ZouQq"
+        },
+        {
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+        }
+      ],
+      "duration_ms": 196250,
+      "name": "Metallo",
+      "url": "https://open.spotify.com/track/0BpWJbKD6OmAXO9tEpcJm0"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Pablona",
+        "url": "https://open.spotify.com/album/3ROXcwiopPy86F6moFhvvM"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "duration_ms": 171866,
+      "name": "Pablona",
+      "url": "https://open.spotify.com/track/1V01boZorT3QjQEa0xVUnT"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Love, Rack.",
+        "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
+      },
+      "artists": [
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        },
+        {
+          "name": "MENJU",
+          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
+        },
+        {
+          "name": "Oge",
+          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
+        }
+      ],
+      "duration_ms": 168500,
+      "name": "PALOMA",
+      "url": "https://open.spotify.com/track/1Dw8iGfsiO1GhA3zMmLrkA"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Love, Rack.",
+        "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
+      },
+      "artists": [
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 174750,
+      "name": "MIA",
+      "url": "https://open.spotify.com/track/6tPJmvHpENCJTsp6zA13vT"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Merry Christmas From Brenda Lee",
+        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
+      },
+      "artists": [
+        {
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "duration_ms": 126266,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "VEGANZE",
+        "url": "https://open.spotify.com/album/3gCixeUQEUORowiAA5zVqp"
+      },
+      "artists": [
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Trannos",
+          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
+        },
+        {
+          "name": "BLVD",
+          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+        }
+      ],
+      "duration_ms": 191020,
+      "name": "BANANA",
+      "url": "https://open.spotify.com/track/1m79Th6iG6CQDEym2EZFOo"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "De Me Stamatises",
+        "url": "https://open.spotify.com/album/3oGsdO6raXRBzZbqqn0q2E"
+      },
+      "artists": [
+        {
+          "name": "Despina Vandi",
+          "url": "https://open.spotify.com/artist/4aJpTCLUTPTeXfn3c9r9F0"
+        }
+      ],
+      "duration_ms": 224640,
+      "name": "Xano Esena",
+      "url": "https://open.spotify.com/track/46eWx2ceoxFHefJYbKHLxM"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Saskepticism Vol. 3",
+        "url": "https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ"
+      },
+      "artists": [
+        {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        }
+      ],
+      "duration_ms": 199142,
+      "name": "MATI TOU RA",
+      "url": "https://open.spotify.com/track/0dzh8VEEeLAsteof4FQwwg"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "BECAUSE I ALWAYS WIN",
         "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
@@ -653,147 +953,7 @@
       "url": "https://open.spotify.com/track/7E12d0ypeCGdXQ0UaXtXJE"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Agapo Simeni",
-        "url": "https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E"
-      },
-      "artists": [
-        {
-          "name": "Giorgos Mazonakis",
-          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
-        }
-      ],
-      "duration_ms": 269314,
-      "name": "Ores Mikres",
-      "url": "https://open.spotify.com/track/4URIs3gEDgakPiGq8bhe1G"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "TRAPOLEON (Lost Tapes)",
-        "url": "https://open.spotify.com/album/3JWi8MwQYo4mpMybZMnbtN"
-      },
-      "artists": [
-        {
-          "name": "HGEMONA$",
-          "url": "https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm"
-        },
-        {
-          "name": "Mike G",
-          "url": "https://open.spotify.com/artist/7zYmrye7LvmpMkfHWrENu9"
-        }
-      ],
-      "duration_ms": 150089,
-      "name": "DAY DREAM",
-      "url": "https://open.spotify.com/track/2r2wx0inQW01mMFAkXKddF"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
-        },
-        {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 214000,
-      "name": "DRAKOS",
-      "url": "https://open.spotify.com/track/4VE9u5CGKFqAcKUnXZGNMA"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Matia Klista",
-        "url": "https://open.spotify.com/album/3CILCSMmjfnXFtvbVuxqWy"
-      },
-      "artists": [
-        {
-          "name": "Lived",
-          "url": "https://open.spotify.com/artist/3IoxYnpv5Bkzms6liQrCLz"
-        }
-      ],
-      "duration_ms": 161290,
-      "name": "Matia Klista",
-      "url": "https://open.spotify.com/track/3F3UuUW6VN23MhUps3lMf7"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Romeo II",
-        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
-      },
-      "artists": [
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        },
-        {
-          "name": "RACK",
-          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
-        }
-      ],
-      "duration_ms": 152100,
-      "name": "Katsiki",
-      "url": "https://open.spotify.com/track/1POfjcYxV9wQOErI1F8pkm"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "LAST CHRISTMAS",
-        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
-      },
-      "artists": [
-        {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 262960,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "De Me Stamatises",
-        "url": "https://open.spotify.com/album/3oGsdO6raXRBzZbqqn0q2E"
-      },
-      "artists": [
-        {
-          "name": "Despina Vandi",
-          "url": "https://open.spotify.com/artist/4aJpTCLUTPTeXfn3c9r9F0"
-        }
-      ],
-      "duration_ms": 224640,
-      "name": "Xano Esena",
-      "url": "https://open.spotify.com/track/46eWx2ceoxFHefJYbKHLxM"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        }
-      ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "RICH BEFORE DEATH",
         "url": "https://open.spotify.com/album/3VA73ZIe1fZsf3CXyVIvdN"
@@ -821,235 +981,7 @@
       "url": "https://open.spotify.com/track/0yOqiWYx9xb1DY4cRrzPX9"
     },
     {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "VEGANZE",
-        "url": "https://open.spotify.com/album/3gCixeUQEUORowiAA5zVqp"
-      },
-      "artists": [
-        {
-          "name": "FLY LO",
-          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
-        },
-        {
-          "name": "Trannos",
-          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
-        },
-        {
-          "name": "BLVD",
-          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
-        }
-      ],
-      "duration_ms": 191020,
-      "name": "BANANA",
-      "url": "https://open.spotify.com/track/1m79Th6iG6CQDEym2EZFOo"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "TRAPOLEON (Lost Tapes)",
-        "url": "https://open.spotify.com/album/3JWi8MwQYo4mpMybZMnbtN"
-      },
-      "artists": [
-        {
-          "name": "HGEMONA$",
-          "url": "https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm"
-        },
-        {
-          "name": "Mike G",
-          "url": "https://open.spotify.com/artist/7zYmrye7LvmpMkfHWrENu9"
-        }
-      ],
-      "duration_ms": 141118,
-      "name": "BRICK",
-      "url": "https://open.spotify.com/track/5pNaOUOyUCwspLyAUze5BP"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "TRAPOLEON (Lost Tapes)",
-        "url": "https://open.spotify.com/album/3JWi8MwQYo4mpMybZMnbtN"
-      },
-      "artists": [
-        {
-          "name": "HGEMONA$",
-          "url": "https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm"
-        },
-        {
-          "name": "Buzz",
-          "url": "https://open.spotify.com/artist/72psY0qma8uEbuSXL8LtT5"
-        },
-        {
-          "name": "triablo",
-          "url": "https://open.spotify.com/artist/7lbowexgD4KYoAZbttTGnr"
-        }
-      ],
-      "duration_ms": 167172,
-      "name": "BLESSED",
-      "url": "https://open.spotify.com/track/630cn4PyWa2epxIF3dSPNe"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "I TRIED",
-        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
-      },
-      "artists": [
-        {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        },
-        {
-          "name": "Eleni Foureira",
-          "url": "https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2"
-        }
-      ],
-      "duration_ms": 163422,
-      "name": "PARAPANO",
-      "url": "https://open.spotify.com/track/5pq1eF1UTIXzUHjDVbv32f"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Mono Mia Hari",
-        "url": "https://open.spotify.com/album/01E1DzaLvcDjrdvBQWB7aj"
-      },
-      "artists": [
-        {
-          "name": "Christos Mastoras",
-          "url": "https://open.spotify.com/artist/1XlTr7C0vwBmlpnsN8OMhu"
-        }
-      ],
-      "duration_ms": 218575,
-      "name": "Mono Mia Hari",
-      "url": "https://open.spotify.com/track/0OfELTs49Jo26ZP3WbAqaa"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Metallo",
-        "url": "https://open.spotify.com/album/3EvE2PyxJvpHnSkPx3DEQh"
-      },
-      "artists": [
-        {
-          "name": "Sadam",
-          "url": "https://open.spotify.com/artist/5svarA8QyRUWetgH9ZouQq"
-        },
-        {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 196250,
-      "name": "Metallo",
-      "url": "https://open.spotify.com/track/0BpWJbKD6OmAXO9tEpcJm0"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "TRAPOLEON (Lost Tapes)",
-        "url": "https://open.spotify.com/album/3JWi8MwQYo4mpMybZMnbtN"
-      },
-      "artists": [
-        {
-          "name": "HGEMONA$",
-          "url": "https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm"
-        },
-        {
-          "name": "Mike G",
-          "url": "https://open.spotify.com/artist/7zYmrye7LvmpMkfHWrENu9"
-        }
-      ],
-      "duration_ms": 138857,
-      "name": "KOUFETA",
-      "url": "https://open.spotify.com/track/5JsVuuEItTETKSpw3NTcs5"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Love, Rack.",
-        "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
-      },
-      "artists": [
-        {
-          "name": "RACK",
-          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
-        },
-        {
-          "name": "MENJU",
-          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
-        },
-        {
-          "name": "Oge",
-          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
-        }
-      ],
-      "duration_ms": 168500,
-      "name": "PALOMA",
-      "url": "https://open.spotify.com/track/1Dw8iGfsiO1GhA3zMmLrkA"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "10",
-        "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
-      },
-      "artists": [
-        {
-          "name": "TOQUEL",
-          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
-        },
-        {
-          "name": "FLY LO",
-          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
-        },
-        {
-          "name": "Beyond",
-          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
-        }
-      ],
-      "duration_ms": 174153,
-      "name": "\u20ac\u20ac\u20ac",
-      "url": "https://open.spotify.com/track/70sZnMz3WKjRW1KiiLElqG"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "FTES",
-        "url": "https://open.spotify.com/album/1rGwjmU0OfJUdcxKti1Iy5"
-      },
-      "artists": [
-        {
-          "name": "SNIK",
-          "url": "https://open.spotify.com/artist/6wN4QyhoM6fN49kEB25rnl"
-        },
-        {
-          "name": "FEVERTOOHIGH",
-          "url": "https://open.spotify.com/artist/14jDG1IsRNgbwp44uyJV81"
-        }
-      ],
-      "duration_ms": 195904,
-      "name": "FTES",
-      "url": "https://open.spotify.com/track/4kl42uzJjryHvWuVyptDTW"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
-      "album": {
-        "name": "Saskepticism Vol. 3",
-        "url": "https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ"
-      },
-      "artists": [
-        {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        }
-      ],
-      "duration_ms": 199142,
-      "name": "MATI TOU RA",
-      "url": "https://open.spotify.com/track/0dzh8VEEeLAsteof4FQwwg"
-    },
-    {
-      "added_at": "2026-12-23 16:34:55",
+      "added_at": "2026-12-24 16:18:32",
       "album": {
         "name": "BABALU",
         "url": "https://open.spotify.com/album/2T4aIbOhhyYCZThZCKkHPs"
@@ -1083,6 +1015,62 @@
       "duration_ms": 213333,
       "name": "BABALU",
       "url": "https://open.spotify.com/track/2XOxeGWwahnUGe8KyCBEii"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 165900,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "10",
+        "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 181224,
+      "name": "KAKOS GIA SENA",
+      "url": "https://open.spotify.com/track/7kBrXPkGGmQMDmnz7Bi1Yh"
+    },
+    {
+      "added_at": "2026-12-24 16:18:32",
+      "album": {
+        "name": "ZORO",
+        "url": "https://open.spotify.com/album/6t6bDv7wKWaO8bXnvZiNml"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "Bobby Shmurda",
+          "url": "https://open.spotify.com/artist/34Y0ldeyUv7jBvukWOGASO"
+        }
+      ],
+      "duration_ms": 200233,
+      "name": "ZORO",
+      "url": "https://open.spotify.com/track/3dXIOrX6ixec2EcZsGcsjw"
     }
   ],
   "unique_name": "Top 50 - Greece",

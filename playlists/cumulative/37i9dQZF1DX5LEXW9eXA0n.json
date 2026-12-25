@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "New & hot K-Pop ballads. (Cover: DK) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "description": "New & hot K-Pop ballads. (Cover: Sung Si Kyung (\uc131\uc2dc\uacbd)) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
   "name": "\ubc1c\ub77c\ub4dc, \ub824\uc694 (K-Pop Ballad Hits)",
   "tracks": [
     {
@@ -16606,6 +16606,24 @@
       "duration_ms": 222619,
       "name": "Love is",
       "url": "https://open.spotify.com/track/534SllIFQuSvXIvl3wpsRg"
+    },
+    {
+      "album": {
+        "name": "Love is closer than it appears",
+        "url": "https://open.spotify.com/album/4RXrJoaQAHXmhq9VynWWlP"
+      },
+      "artists": [
+        {
+          "name": "Sung Si Kyung",
+          "url": "https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182253,
+      "name": "Love is closer than it appears",
+      "url": "https://open.spotify.com/track/77KegQMTY3HMvcWWKcYZma"
     },
     {
       "album": {

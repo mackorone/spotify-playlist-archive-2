@@ -2211,6 +2211,32 @@
     },
     {
       "album": {
+        "name": "Meu Amor",
+        "url": "https://open.spotify.com/album/3iYbNg7aca6uEL9K9s2pr0"
+      },
+      "artists": [
+        {
+          "name": "MC Dricka",
+          "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
+        },
+        {
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145643,
+      "name": "Meu Amor",
+      "url": "https://open.spotify.com/track/1rkAuSFDhLLTFsVen00MKq"
+    },
+    {
+      "album": {
         "name": "Pra Elas",
         "url": "https://open.spotify.com/album/6His16JzwBQ9Dx3a7VPm4n"
       },
@@ -3914,7 +3940,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 174962,
       "name": "Sentando no Pula Pula",
       "url": "https://open.spotify.com/track/0wKhtUFFLf4b8DIZg4MNzX"

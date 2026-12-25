@@ -4,7 +4,7 @@
 
 > cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-4,131 songs - 9 day 10 hr 48 min
+4,132 songs - 9 day 10 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1265,6 +1265,7 @@
 | [First Time Caller](https://open.spotify.com/track/3pJ1EjeERFlGkj93KWp2Fi) | [Jaguar Sun](https://open.spotify.com/artist/4WQwU51LUtrVrw0K8BMpAC), [Husbands](https://open.spotify.com/artist/2FUIaEhxMNdiBpO8ykabdP) | [First Time Caller](https://open.spotify.com/album/2mxrENnX1AxQO4iyLxUvA6) | 5:17 | 2022-09-09 | 2022-12-08 |
 | [Flames \(feat\. Ruel\)](https://open.spotify.com/track/0D1ZKHo1jI0gzOWZGhlyv3) | [SG Lewis](https://open.spotify.com/artist/0GG2cWaonE4JPrjcCCQ1EG), [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn) | [Flames](https://open.spotify.com/album/4IK6iEL3DSjo5xMDlaBBeH) | 3:36 | 2019-07-30\* | 2019-10-29 |
 | [Flash In The Pan](https://open.spotify.com/track/7cog7mmj03N9GJRLcn4KET) | [Wallice](https://open.spotify.com/artist/6d6ts87Fxm1EdULf4CaLw4) | [The Jester](https://open.spotify.com/album/3HkJCHR1gtwyyhSfLbmo83) | 3:46 | 2024-11-15 | 2025-07-26 |
+| [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) | [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [FC vs\. KP](https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG) | 2:44 | 2026-12-25 |  |
 | [Flicker of Light](https://open.spotify.com/track/3etbPFMXnAuShtcImz4UXW) | [Lola Young](https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH) | [Flicker of Light](https://open.spotify.com/album/2wwEUTNKOlvU3kfeFuoQbg) | 3:19 | 2024-08-16 | 2024-10-05 |
 | [Flor Amarelo \(Para Você\)](https://open.spotify.com/track/4TfoDylS5Is5i67nAI0oeK) | [Goofy Geese](https://open.spotify.com/artist/4ogf206MydyTFBUNeguyIl) | [Flor Amarelo \(Para Você\)](https://open.spotify.com/album/4T6O67PiUSYMRHDPsFvUHX) | 2:51 | 2022-03-18 | 2022-05-21 |
 | [Florida Kilos](https://open.spotify.com/track/0iQPnK3bi7O27c5T2HBTdr) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Ultraviolence \(Deluxe\)](https://open.spotify.com/album/1ORxRsK3MrSLvh7VQTF01F) | 4:16 | 2019-07-30\* | 2019-08-08 |

@@ -196,7 +196,7 @@
       ],
       "date_added": "2023-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-09",
+      "date_removed": null,
       "duration_ms": 247786,
       "name": "BRIGHTEST WHITE",
       "url": "https://open.spotify.com/track/06TMFKm1kw8QymT6XGMIll"
@@ -358,7 +358,7 @@
       ],
       "date_added": "2022-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 243606,
       "name": "Fashionable",
       "url": "https://open.spotify.com/track/79XqCpFNN065CQUDv32c7T"
@@ -376,7 +376,7 @@
       ],
       "date_added": "2022-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-10",
+      "date_removed": null,
       "duration_ms": 225080,
       "name": "FELICE",
       "url": "https://open.spotify.com/track/4dWeVQoerTUVrp6af7KxOb"
@@ -412,7 +412,7 @@
       ],
       "date_added": "2023-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 319213,
       "name": "Forward March!!!",
       "url": "https://open.spotify.com/track/6aA13qFJgbuL1vG006gEvl"
@@ -556,7 +556,7 @@
       ],
       "date_added": "2023-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 239213,
       "name": "Hide & Attack",
       "url": "https://open.spotify.com/track/5mX8BzqOQ4u1UwrOCztEIc"
@@ -1050,7 +1050,7 @@
       ],
       "date_added": "2023-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 194320,
       "name": "Reflection",
       "url": "https://open.spotify.com/track/78Ba4Q0sj9SMjeVKP5upNP"
@@ -1161,12 +1161,12 @@
       "artists": [
         {
           "name": "\u5927\u5d0e\u751c\u82b1 (CV.\u524d\u5ddd\u6dbc\u5b50)",
-          "url": "https://open.spotify.com/artist/2g9z5veeBlJr77ajuOwqsi"
+          "url": "https://open.spotify.com/artist/7wCkKWHgTJVQWb3vDTIJDx"
         }
       ],
       "date_added": "2022-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2023-03-10",
+      "date_removed": null,
       "duration_ms": 228760,
       "name": "Secret utopIA",
       "url": "https://open.spotify.com/track/0zJTLaOAGHZS28y433FpAg"
@@ -1544,7 +1544,7 @@
       ],
       "date_added": "2023-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-15",
+      "date_removed": null,
       "duration_ms": 286933,
       "name": "Unsung Heroes",
       "url": "https://open.spotify.com/track/78hYc1DvsAEQSMWJLpQcuR"
@@ -2014,7 +2014,7 @@
       ],
       "date_added": "2025-02-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 267200,
       "name": "\u30af\u30e9\u30a4\u30de\u30c3\u30af\u30b9\u30a2\u30a4\u30e9\u30f3\u30c9",
       "url": "https://open.spotify.com/track/6eMdOtdMOAQ3bSbQmyziQV"
@@ -2248,7 +2248,7 @@
       ],
       "date_added": "2023-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 255653,
       "name": "\u30d0\u30d9\u30eb\u30b7\u30c6\u30a3\u30fb\u30b0\u30ec\u30a4\u30b9 - 2023 Version",
       "url": "https://open.spotify.com/track/62lybkotsQ6EcgDn5Q7VWr"
@@ -3228,7 +3228,7 @@
       ],
       "date_added": "2025-02-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-24",
+      "date_removed": null,
       "duration_ms": 266000,
       "name": "\u8679\u306b\u306a\u308c",
       "url": "https://open.spotify.com/track/5jRCTIPfBEZurOJEpwFOXB"
@@ -3246,7 +3246,7 @@
       ],
       "date_added": "2022-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 314066,
       "name": "\u8679\u306e\u884c\u65b9",
       "url": "https://open.spotify.com/track/2EGyVGF3f5h1WAScAqFOnW"

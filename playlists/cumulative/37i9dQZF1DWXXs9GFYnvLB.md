@@ -2,7 +2,7 @@
 
 ### [Hot Hits Australia](https://open.spotify.com/playlist/37i9dQZF1DWXXs9GFYnvLB)
 
-> The hottest tracks with the freshest hits! Cover: Jamie Miller
+> The hottest tracks with the freshest hits! Cover: Tobiahs, VV\-Ace
 
 539 songs - 1 day 5 hr 8 min
 

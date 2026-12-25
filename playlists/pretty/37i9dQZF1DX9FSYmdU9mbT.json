@@ -1,6 +1,6 @@
 {
   "description": "Os grandes artistas da MPB. Foto: Maria Beth\u00e2nia",
-  "num_followers": 1473543,
+  "num_followers": 1473609,
   "original_name": "O Melhor da MPB",
   "owner": {
     "name": "Spotify",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-12-18 03:00:40",
       "album": {
-        "name": "A Pele do Futuro Ao Vivo",
-        "url": "https://open.spotify.com/album/1LpG0vjBhKLcUOcgGlPJ1a"
-      },
-      "artists": [
-        {
-          "name": "Gal Costa",
-          "url": "https://open.spotify.com/artist/1b8kpp4DUwt1hWaxTiWQhD"
-        }
-      ],
-      "duration_ms": 229864,
-      "name": "Chuva de Prata - Ao Vivo",
-      "url": "https://open.spotify.com/track/4vrW1O3nZJM8QQN8gzXubU"
-    },
-    {
-      "added_at": "2026-12-18 03:00:40",
-      "album": {
         "name": "Exagerado 3.0 - Single",
         "url": "https://open.spotify.com/album/7CJhsjfz2e9FujsupS99y3"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 226141,
       "name": "Exagerado 3.0",
       "url": "https://open.spotify.com/track/4D3HlCklYQQgTEuPDso96G"
+    },
+    {
+      "added_at": "2026-12-18 03:00:40",
+      "album": {
+        "name": "A Pele do Futuro Ao Vivo",
+        "url": "https://open.spotify.com/album/1LpG0vjBhKLcUOcgGlPJ1a"
+      },
+      "artists": [
+        {
+          "name": "Gal Costa",
+          "url": "https://open.spotify.com/artist/1b8kpp4DUwt1hWaxTiWQhD"
+        }
+      ],
+      "duration_ms": 229864,
+      "name": "Chuva de Prata - Ao Vivo",
+      "url": "https://open.spotify.com/track/4vrW1O3nZJM8QQN8gzXubU"
     },
     {
       "added_at": "2026-12-18 03:00:40",
@@ -719,6 +719,22 @@
     {
       "added_at": "2026-12-18 03:00:40",
       "album": {
+        "name": "Ex-Amor",
+        "url": "https://open.spotify.com/album/4fOylDdAzEOm0idOZlXVDf"
+      },
+      "artists": [
+        {
+          "name": "Ney Matogrosso",
+          "url": "https://open.spotify.com/artist/2SFIMUkCdZowbeisskDdhn"
+        }
+      ],
+      "duration_ms": 245773,
+      "name": "Ex-Amor",
+      "url": "https://open.spotify.com/track/5eN58yh1jG1af8DWgZELk0"
+    },
+    {
+      "added_at": "2026-12-18 03:00:40",
+      "album": {
         "name": "Maria Gad\u00fa",
         "url": "https://open.spotify.com/album/60zdKaNDD0nMnM90ndtcGF"
       },
@@ -747,22 +763,6 @@
       "duration_ms": 225713,
       "name": "O Que \u00c9 Que H\u00e1",
       "url": "https://open.spotify.com/track/4UPhXYKlkMcmGqoEamcABC"
-    },
-    {
-      "added_at": "2026-12-18 03:00:40",
-      "album": {
-        "name": "Ex-Amor",
-        "url": "https://open.spotify.com/album/4fOylDdAzEOm0idOZlXVDf"
-      },
-      "artists": [
-        {
-          "name": "Ney Matogrosso",
-          "url": "https://open.spotify.com/artist/2SFIMUkCdZowbeisskDdhn"
-        }
-      ],
-      "duration_ms": 245773,
-      "name": "Ex-Amor",
-      "url": "https://open.spotify.com/track/5eN58yh1jG1af8DWgZELk0"
     },
     {
       "added_at": "2026-12-18 03:00:40",
@@ -815,6 +815,22 @@
     {
       "added_at": "2026-12-18 03:00:40",
       "album": {
+        "name": "Li\u00e7\u00e3o de Vida",
+        "url": "https://open.spotify.com/album/6kiq9bXzRbrqefDZS2llhA"
+      },
+      "artists": [
+        {
+          "name": "Elza Soares",
+          "url": "https://open.spotify.com/artist/4cn4gMq0KXORHeYA45PcBi"
+        }
+      ],
+      "duration_ms": 191053,
+      "name": "Malandro",
+      "url": "https://open.spotify.com/track/4QKBTRNlO2JhK16ZvTjlhU"
+    },
+    {
+      "added_at": "2026-12-18 03:00:40",
+      "album": {
         "name": "Gal A Todo Vapor (Live)",
         "url": "https://open.spotify.com/album/5jO7LxFHE6hQr7an8IcBCs"
       },
@@ -831,18 +847,18 @@
     {
       "added_at": "2026-12-18 03:00:40",
       "album": {
-        "name": "Li\u00e7\u00e3o de Vida",
-        "url": "https://open.spotify.com/album/6kiq9bXzRbrqefDZS2llhA"
+        "name": "Gigantes",
+        "url": "https://open.spotify.com/album/0hIgIeXzJlQEEDQcrKJ6Wv"
       },
       "artists": [
         {
-          "name": "Elza Soares",
-          "url": "https://open.spotify.com/artist/4cn4gMq0KXORHeYA45PcBi"
+          "name": "Secos & Molhados",
+          "url": "https://open.spotify.com/artist/4EKJxXaAZapG14Q5FTZoxm"
         }
       ],
-      "duration_ms": 191053,
-      "name": "Malandro",
-      "url": "https://open.spotify.com/track/4QKBTRNlO2JhK16ZvTjlhU"
+      "duration_ms": 118733,
+      "name": "Rosa de Hiroshima",
+      "url": "https://open.spotify.com/track/5BUmMyyJviZZ5XxVyfUAjO"
     },
     {
       "added_at": "2026-12-18 03:00:40",
@@ -863,22 +879,6 @@
       "duration_ms": 190991,
       "name": "Tamb\u00e9m Pede Bis",
       "url": "https://open.spotify.com/track/12WNxDkTfNOVy5qajaRn6T"
-    },
-    {
-      "added_at": "2026-12-18 03:00:40",
-      "album": {
-        "name": "Gigantes",
-        "url": "https://open.spotify.com/album/0hIgIeXzJlQEEDQcrKJ6Wv"
-      },
-      "artists": [
-        {
-          "name": "Secos & Molhados",
-          "url": "https://open.spotify.com/artist/4EKJxXaAZapG14Q5FTZoxm"
-        }
-      ],
-      "duration_ms": 118733,
-      "name": "Rosa de Hiroshima",
-      "url": "https://open.spotify.com/track/5BUmMyyJviZZ5XxVyfUAjO"
     },
     {
       "added_at": "2026-12-18 03:00:40",

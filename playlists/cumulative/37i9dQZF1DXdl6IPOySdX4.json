@@ -1552,7 +1552,7 @@
       ],
       "date_added": "2022-03-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 234213,
       "name": "Close",
       "url": "https://open.spotify.com/track/2wJhFcye5iiW2mVBpGednz"
@@ -8596,6 +8596,24 @@
       "duration_ms": 173610,
       "name": "Roses",
       "url": "https://open.spotify.com/track/3mRlFZHUyvJbPTlkzg4LyJ"
+    },
+    {
+      "album": {
+        "name": "ruin me",
+        "url": "https://open.spotify.com/album/2Krrlfu9k9tfkUbyETi4rr"
+      },
+      "artists": [
+        {
+          "name": "1oftheothers",
+          "url": "https://open.spotify.com/artist/7yGiqxjv2Ij3UmbBueAB89"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143529,
+      "name": "ruin me",
+      "url": "https://open.spotify.com/track/6hMafTodSb1TezSe7J9S65"
     },
     {
       "album": {

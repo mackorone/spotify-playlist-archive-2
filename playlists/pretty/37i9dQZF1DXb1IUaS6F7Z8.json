@@ -1,6 +1,6 @@
 {
   "description": "All of the Celtic punk essentials.. Cover: Dropkick Murphys",
-  "num_followers": 517675,
+  "num_followers": 517753,
   "original_name": "Celtic Punk",
   "owner": {
     "name": "Spotify",
@@ -649,6 +649,22 @@
       "url": "https://open.spotify.com/track/1k2BRKal1XTyPGjt3osyGG"
     },
     {
+      "added_at": "2024-02-06 19:54:12",
+      "album": {
+        "name": "Hestia",
+        "url": "https://open.spotify.com/album/2pPRVxlpHiN4oSvwM18w4o"
+      },
+      "artists": [
+        {
+          "name": "The Rumjacks",
+          "url": "https://open.spotify.com/artist/0w2KUuMj7dvP8dV4tzoltd"
+        }
+      ],
+      "duration_ms": 159538,
+      "name": "Bullhead",
+      "url": "https://open.spotify.com/track/5EAEFB8usSqF2rCvwmjJbr"
+    },
+    {
       "added_at": "2022-03-18 14:59:31",
       "album": {
         "name": "Raise 'em All",
@@ -667,22 +683,6 @@
     {
       "added_at": "2022-03-18 14:59:31",
       "album": {
-        "name": "Sobriety",
-        "url": "https://open.spotify.com/album/0cprCmWUMO5iMHIH3vrBPs"
-      },
-      "artists": [
-        {
-          "name": "Jolly Jackers",
-          "url": "https://open.spotify.com/artist/3YroMUvRA81dwHWEU0bbDy"
-        }
-      ],
-      "duration_ms": 151634,
-      "name": "Sobriety",
-      "url": "https://open.spotify.com/track/4zp0UU8f8INeMz7r61q1zj"
-    },
-    {
-      "added_at": "2022-03-18 14:59:31",
-      "album": {
         "name": "The Loyal Men",
         "url": "https://open.spotify.com/album/5pYBbJGRKdn8HAIwijw788"
       },
@@ -697,20 +697,20 @@
       "url": "https://open.spotify.com/track/2FiosROHDCTuWyRGCJyPfc"
     },
     {
-      "added_at": "2024-02-06 19:54:12",
+      "added_at": "2022-03-18 14:59:31",
       "album": {
-        "name": "Hestia",
-        "url": "https://open.spotify.com/album/2pPRVxlpHiN4oSvwM18w4o"
+        "name": "Sobriety",
+        "url": "https://open.spotify.com/album/0cprCmWUMO5iMHIH3vrBPs"
       },
       "artists": [
         {
-          "name": "The Rumjacks",
-          "url": "https://open.spotify.com/artist/0w2KUuMj7dvP8dV4tzoltd"
+          "name": "Jolly Jackers",
+          "url": "https://open.spotify.com/artist/3YroMUvRA81dwHWEU0bbDy"
         }
       ],
-      "duration_ms": 159538,
-      "name": "Bullhead",
-      "url": "https://open.spotify.com/track/5EAEFB8usSqF2rCvwmjJbr"
+      "duration_ms": 151634,
+      "name": "Sobriety",
+      "url": "https://open.spotify.com/track/4zp0UU8f8INeMz7r61q1zj"
     },
     {
       "added_at": "2024-02-06 19:54:12",

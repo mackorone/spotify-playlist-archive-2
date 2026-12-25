@@ -1,6 +1,6 @@
 {
   "description": "\u723d\u3084\u304b\u306a1\u65e5\u3092\u3001\u30b9\u30ed\u30fc\u301c\u30df\u30c3\u30c9\u30c6\u30f3\u30dd\u306a\u97f3\u697d\u3068\u5171\u306b\u5fc3\u5730\u3088\u304f\u30b9\u30bf\u30fc\u30c8\u3057\u307e\u305b\u3093\u304b\uff1f\uff1f",
-  "num_followers": 88483,
+  "num_followers": 88476,
   "original_name": "Mid Tempo Magic",
   "owner": {
     "name": "Spotify",
@@ -201,22 +201,6 @@
       "url": "https://open.spotify.com/track/06pGjykKy9y55C5o9Unk0p"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Razor Love - Spotify Singles",
-        "url": "https://open.spotify.com/album/0000G6yFp7EdStmeLsx5js"
-      },
-      "artists": [
-        {
-          "name": "Folk Bitch Trio",
-          "url": "https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r"
-        }
-      ],
-      "duration_ms": 364329,
-      "name": "Razor Love - Spotify Singles",
-      "url": "https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i"
-    },
-    {
       "added_at": "2026-07-16 15:00:53",
       "album": {
         "name": "satellite",
@@ -231,6 +215,22 @@
       "duration_ms": 193838,
       "name": "satellite",
       "url": "https://open.spotify.com/track/3aGgVGFttTUFYEYwAXZae3"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Razor Love - Spotify Singles",
+        "url": "https://open.spotify.com/album/0000G6yFp7EdStmeLsx5js"
+      },
+      "artists": [
+        {
+          "name": "Folk Bitch Trio",
+          "url": "https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r"
+        }
+      ],
+      "duration_ms": 364329,
+      "name": "Razor Love - Spotify Singles",
+      "url": "https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -577,6 +577,22 @@
       "url": "https://open.spotify.com/track/1O12sL9Ekek4WY7U03cG06"
     },
     {
+      "added_at": "2026-02-19 15:16:11",
+      "album": {
+        "name": "the gates",
+        "url": "https://open.spotify.com/album/0XKZyisZfoJOCy5hK72Pnu"
+      },
+      "artists": [
+        {
+          "name": "Regina Song",
+          "url": "https://open.spotify.com/artist/3Y7gOnKYWfQlEdgXag0Z6W"
+        }
+      ],
+      "duration_ms": 262285,
+      "name": "Midsummer Mansion",
+      "url": "https://open.spotify.com/track/5eknQ3ZQFqg7C45BitzhV4"
+    },
+    {
       "added_at": "2026-11-06 10:13:47",
       "album": {
         "name": "The Hardest Thing",
@@ -609,20 +625,20 @@
       "url": "https://open.spotify.com/track/2bciYPaUeA8MhwRUjbad6L"
     },
     {
-      "added_at": "2026-02-19 15:16:11",
+      "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "the gates",
-        "url": "https://open.spotify.com/album/0XKZyisZfoJOCy5hK72Pnu"
+        "name": "I Want It Easy",
+        "url": "https://open.spotify.com/album/3fZyKX3UiJOy6QtIPw0bnG"
       },
       "artists": [
         {
-          "name": "Regina Song",
-          "url": "https://open.spotify.com/artist/3Y7gOnKYWfQlEdgXag0Z6W"
+          "name": "Lia Pappas-Kemps",
+          "url": "https://open.spotify.com/artist/7N15xabCPo5XjsUSTnGVes"
         }
       ],
-      "duration_ms": 262285,
-      "name": "Midsummer Mansion",
-      "url": "https://open.spotify.com/track/5eknQ3ZQFqg7C45BitzhV4"
+      "duration_ms": 241159,
+      "name": "I Want It Easy",
+      "url": "https://open.spotify.com/track/5YJc3C3VJx8MpfKDfl9CTv"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -639,22 +655,6 @@
       "duration_ms": 179871,
       "name": "Bluebird",
       "url": "https://open.spotify.com/track/7JC9LqrsGddVUm1s1kkVtM"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "I Want It Easy",
-        "url": "https://open.spotify.com/album/3fZyKX3UiJOy6QtIPw0bnG"
-      },
-      "artists": [
-        {
-          "name": "Lia Pappas-Kemps",
-          "url": "https://open.spotify.com/artist/7N15xabCPo5XjsUSTnGVes"
-        }
-      ],
-      "duration_ms": 241159,
-      "name": "I Want It Easy",
-      "url": "https://open.spotify.com/track/5YJc3C3VJx8MpfKDfl9CTv"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
+        "name": "Someplace Sometime Somehow",
+        "url": "https://open.spotify.com/album/3dNOkKRc9HdtAfHfeVKhQ0"
+      },
+      "artists": [
+        {
+          "name": "mpq",
+          "url": "https://open.spotify.com/artist/50lYR3K96QJ3DyOHJr3Fom"
+        }
+      ],
+      "duration_ms": 182118,
+      "name": "Someplace Sometime Somehow",
+      "url": "https://open.spotify.com/track/5XPm9MaJ9hlcfXURHANyIT"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
         "name": "Days of Heaven",
         "url": "https://open.spotify.com/album/3kgoPlwQzDHFljdZbdWmLN"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 173593,
       "name": "Therapist's Daughter",
       "url": "https://open.spotify.com/track/4Wa4o786mF0RLlLoO2Sz4R"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Someplace Sometime Somehow",
-        "url": "https://open.spotify.com/album/3dNOkKRc9HdtAfHfeVKhQ0"
-      },
-      "artists": [
-        {
-          "name": "mpq",
-          "url": "https://open.spotify.com/artist/50lYR3K96QJ3DyOHJr3Fom"
-        }
-      ],
-      "duration_ms": 182118,
-      "name": "Someplace Sometime Somehow",
-      "url": "https://open.spotify.com/track/5XPm9MaJ9hlcfXURHANyIT"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -875,22 +875,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Fantasyland",
-        "url": "https://open.spotify.com/album/55uT1MQ9TlY5sgV4w835ye"
-      },
-      "artists": [
-        {
-          "name": "Moody Joody",
-          "url": "https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz"
-        }
-      ],
-      "duration_ms": 211870,
-      "name": "Fantasyland",
-      "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Half Time",
         "url": "https://open.spotify.com/album/0MX9JO9giB5l6KpbJilx5o"
       },
@@ -919,6 +903,22 @@
       "duration_ms": 192142,
       "name": "dandelions",
       "url": "https://open.spotify.com/track/692Q0Ry0X0BV1C9XhORcVF"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Fantasyland",
+        "url": "https://open.spotify.com/album/55uT1MQ9TlY5sgV4w835ye"
+      },
+      "artists": [
+        {
+          "name": "Moody Joody",
+          "url": "https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz"
+        }
+      ],
+      "duration_ms": 211870,
+      "name": "Fantasyland",
+      "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -957,6 +957,22 @@
       "url": "https://open.spotify.com/track/1qaXXn8O6sGopWeVXRnRr6"
     },
     {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Jackie",
+        "url": "https://open.spotify.com/album/1SF3E1PRFrTKmcLnAnheaa"
+      },
+      "artists": [
+        {
+          "name": "Esme Emerson",
+          "url": "https://open.spotify.com/artist/6Jaz8RyF3F9ktK4aVFgbTL"
+        }
+      ],
+      "duration_ms": 193686,
+      "name": "Jackie",
+      "url": "https://open.spotify.com/track/24XXGis7TNNjgzKKuFhoPB"
+    },
+    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "See You Soon",
@@ -975,18 +991,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Jackie",
-        "url": "https://open.spotify.com/album/1SF3E1PRFrTKmcLnAnheaa"
+        "name": "Mood Ring",
+        "url": "https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf"
       },
       "artists": [
         {
-          "name": "Esme Emerson",
-          "url": "https://open.spotify.com/artist/6Jaz8RyF3F9ktK4aVFgbTL"
+          "name": "Sophia Bel",
+          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
         }
       ],
-      "duration_ms": 193686,
-      "name": "Jackie",
-      "url": "https://open.spotify.com/track/24XXGis7TNNjgzKKuFhoPB"
+      "duration_ms": 202616,
+      "name": "Mood Ring",
+      "url": "https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1003,22 +1019,6 @@
       "duration_ms": 222000,
       "name": "Burgers42",
       "url": "https://open.spotify.com/track/5Hy3KlVoV1CYZsLEb4C8Q1"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Mood Ring",
-        "url": "https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf"
-      },
-      "artists": [
-        {
-          "name": "Sophia Bel",
-          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
-        }
-      ],
-      "duration_ms": 202616,
-      "name": "Mood Ring",
-      "url": "https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1103,22 +1103,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "ACT II: Silkworm",
-        "url": "https://open.spotify.com/album/42v7lt7rHS8PatbcLTvnXV"
-      },
-      "artists": [
-        {
-          "name": "Deb Fan",
-          "url": "https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m"
-        }
-      ],
-      "duration_ms": 136173,
-      "name": "Woohoo",
-      "url": "https://open.spotify.com/track/4um1LI7lfwbCXDGfPmnXyC"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "'That's Enough for Me' (Music Inspired by LAIKA's Wildwood)",
         "url": "https://open.spotify.com/album/5SrZzTkAYvXBYC9qQs2Wch"
       },
@@ -1135,6 +1119,22 @@
       "duration_ms": 177076,
       "name": "'That's Enough for Me' (Music Inspired by LAIKA's Wildwood)",
       "url": "https://open.spotify.com/track/3q94ZjzdjVZJ038g52pWGh"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "ACT II: Silkworm",
+        "url": "https://open.spotify.com/album/42v7lt7rHS8PatbcLTvnXV"
+      },
+      "artists": [
+        {
+          "name": "Deb Fan",
+          "url": "https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m"
+        }
+      ],
+      "duration_ms": 136173,
+      "name": "Woohoo",
+      "url": "https://open.spotify.com/track/4um1LI7lfwbCXDGfPmnXyC"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1317,22 +1317,6 @@
       "url": "https://open.spotify.com/track/2Qj1RsGrDD9laGR9QqrBvV"
     },
     {
-      "added_at": "2026-02-19 15:16:11",
-      "album": {
-        "name": "Caterpillar",
-        "url": "https://open.spotify.com/album/4S1zoniwS9PvDJ6n2GJW8i"
-      },
-      "artists": [
-        {
-          "name": "Fiji Blue",
-          "url": "https://open.spotify.com/artist/1e7K8jD3wRuQfnwDAOeGqe"
-        }
-      ],
-      "duration_ms": 169172,
-      "name": "Caterpillar",
-      "url": "https://open.spotify.com/track/4Er5MHdgvsfc2zvqOMQRyI"
-    },
-    {
       "added_at": "2026-11-06 10:13:47",
       "album": {
         "name": "\u3074\u304b\u3074\u304b",
@@ -1347,6 +1331,22 @@
       "duration_ms": 346750,
       "name": "\u5357\u306e\u5cf6",
       "url": "https://open.spotify.com/track/5lSvpFZXL4ExGDW8nceUKe"
+    },
+    {
+      "added_at": "2026-02-19 15:16:11",
+      "album": {
+        "name": "Caterpillar",
+        "url": "https://open.spotify.com/album/4S1zoniwS9PvDJ6n2GJW8i"
+      },
+      "artists": [
+        {
+          "name": "Fiji Blue",
+          "url": "https://open.spotify.com/artist/1e7K8jD3wRuQfnwDAOeGqe"
+        }
+      ],
+      "duration_ms": 169172,
+      "name": "Caterpillar",
+      "url": "https://open.spotify.com/track/4Er5MHdgvsfc2zvqOMQRyI"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1581,6 +1581,22 @@
       "url": "https://open.spotify.com/track/7H7RhLJhWx9vp5bnTyJQjF"
     },
     {
+      "added_at": "2026-02-19 15:16:11",
+      "album": {
+        "name": "maybe",
+        "url": "https://open.spotify.com/album/0crSGw57b2pARwMMz3qnBF"
+      },
+      "artists": [
+        {
+          "name": "Michael Kaneko",
+          "url": "https://open.spotify.com/artist/36a3BbcVBJMiBGeHzpAxHb"
+        }
+      ],
+      "duration_ms": 221490,
+      "name": "maybe",
+      "url": "https://open.spotify.com/track/40MvEAg63reIXptL6U0ksZ"
+    },
+    {
       "added_at": "2026-11-06 10:13:47",
       "album": {
         "name": "It's about us",
@@ -1635,22 +1651,6 @@
       "duration_ms": 249000,
       "name": "MY\u5922\u4e2d",
       "url": "https://open.spotify.com/track/02EC8p59zsfwJmyHzXXDGw"
-    },
-    {
-      "added_at": "2026-02-19 15:16:11",
-      "album": {
-        "name": "maybe",
-        "url": "https://open.spotify.com/album/0crSGw57b2pARwMMz3qnBF"
-      },
-      "artists": [
-        {
-          "name": "Michael Kaneko",
-          "url": "https://open.spotify.com/artist/36a3BbcVBJMiBGeHzpAxHb"
-        }
-      ],
-      "duration_ms": 221490,
-      "name": "maybe",
-      "url": "https://open.spotify.com/track/40MvEAg63reIXptL6U0ksZ"
     }
   ],
   "unique_name": "Mid Tempo Magic",

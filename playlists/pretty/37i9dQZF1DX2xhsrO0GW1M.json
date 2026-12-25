@@ -1,6 +1,6 @@
 {
   "description": "Tu dosis de \u00e9xitos indie para quedar a salvo. En portada: Djo",
-  "num_followers": 1378045,
+  "num_followers": 1377921,
   "original_name": "Indiespensables",
   "owner": {
     "name": "Spotify",
@@ -1075,6 +1075,22 @@
     {
       "added_at": "2026-12-11 14:55:40",
       "album": {
+        "name": "Philadelphia's been good to me",
+        "url": "https://open.spotify.com/album/5AfELtBFbN1hM75hgqc7FI"
+      },
+      "artists": [
+        {
+          "name": "Kurt Vile",
+          "url": "https://open.spotify.com/artist/5gspAQIAH8nJUrMYgXjCJ2"
+        }
+      ],
+      "duration_ms": 296496,
+      "name": "Chance to Bleed",
+      "url": "https://open.spotify.com/track/562yKTMPiyCsZrzjXzUzSF"
+    },
+    {
+      "added_at": "2026-12-11 14:55:40",
+      "album": {
         "name": "Lifetime",
         "url": "https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z"
       },
@@ -1103,22 +1119,6 @@
       "duration_ms": 221946,
       "name": "Black Moon Rising",
       "url": "https://open.spotify.com/track/2LTah3NcoIJI9WHJW3VIlC"
-    },
-    {
-      "added_at": "2026-12-11 14:55:40",
-      "album": {
-        "name": "Philadelphia's been good to me",
-        "url": "https://open.spotify.com/album/5AfELtBFbN1hM75hgqc7FI"
-      },
-      "artists": [
-        {
-          "name": "Kurt Vile",
-          "url": "https://open.spotify.com/artist/5gspAQIAH8nJUrMYgXjCJ2"
-        }
-      ],
-      "duration_ms": 296496,
-      "name": "Chance to Bleed",
-      "url": "https://open.spotify.com/track/562yKTMPiyCsZrzjXzUzSF"
     },
     {
       "added_at": "2026-12-11 14:55:40",

@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 90's! Cover: Acda en de Munnik",
-  "num_followers": 86604,
+  "num_followers": 86626,
   "original_name": "90's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -863,6 +863,22 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
+        "name": "Linda Roos & Jessica",
+        "url": "https://open.spotify.com/album/15vMNA7eaNpwu3h8m3siCz"
+      },
+      "artists": [
+        {
+          "name": "Linda Roos & Jessica",
+          "url": "https://open.spotify.com/artist/6cMX0sjDf0CJQMI3lVY5Xc"
+        }
+      ],
+      "duration_ms": 238000,
+      "name": "Ademnood",
+      "url": "https://open.spotify.com/track/4MtbnO2jRAtFwMagTAYJwE"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
         "name": "ParaCDmol",
         "url": "https://open.spotify.com/album/2zWo1Ql9eSAWxXxKqYU3yW"
       },
@@ -875,22 +891,6 @@
       "duration_ms": 235466,
       "name": "Ik Wil Niet Dat Je Liegt",
       "url": "https://open.spotify.com/track/76ikfBK8uCzlSmhlYKQMLm"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
-        "name": "Het Beste Uit De Q Music Top 500 Van Het Foute Uur",
-        "url": "https://open.spotify.com/album/2EbhHZgmdy362RoEAE3Rbt"
-      },
-      "artists": [
-        {
-          "name": "Henk Westbroek",
-          "url": "https://open.spotify.com/artist/178yD2iAVWr5qYldTaWBA2"
-        }
-      ],
-      "duration_ms": 268723,
-      "name": "Zelfs Je Naam Is Mooi",
-      "url": "https://open.spotify.com/track/0BGiXFcfWNE1ZOJYwtbWbX"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -915,18 +915,18 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Hazes 100",
-        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
+        "name": "Het Beste Uit De Q Music Top 500 Van Het Foute Uur",
+        "url": "https://open.spotify.com/album/2EbhHZgmdy362RoEAE3Rbt"
       },
       "artists": [
         {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+          "name": "Henk Westbroek",
+          "url": "https://open.spotify.com/artist/178yD2iAVWr5qYldTaWBA2"
         }
       ],
-      "duration_ms": 219293,
-      "name": "Zomer",
-      "url": "https://open.spotify.com/track/7n6IVz6fc1yGRi1DSmkRom"
+      "duration_ms": 268723,
+      "name": "Zelfs Je Naam Is Mooi",
+      "url": "https://open.spotify.com/track/0BGiXFcfWNE1ZOJYwtbWbX"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -947,6 +947,22 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
+        "name": "Hazes 100",
+        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 219293,
+      "name": "Zomer",
+      "url": "https://open.spotify.com/track/7n6IVz6fc1yGRi1DSmkRom"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
         "name": "Lief",
         "url": "https://open.spotify.com/album/7DLAUjfxtg8iADMhPjGhbP"
       },
@@ -959,22 +975,6 @@
       "duration_ms": 284093,
       "name": "'k Heb Je Lief",
       "url": "https://open.spotify.com/track/0lhD98JGwGzR16lJTERuO3"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
-        "name": "Hollandse Sterren Collectie",
-        "url": "https://open.spotify.com/album/1FJhxTagODYnKjA4PJakmk"
-      },
-      "artists": [
-        {
-          "name": "Willeke Alberti",
-          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
-        }
-      ],
-      "duration_ms": 271986,
-      "name": "Ome Jan",
-      "url": "https://open.spotify.com/track/6UWOJvPjoFA4NoCbLw8wzI"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -995,6 +995,22 @@
       "duration_ms": 210666,
       "name": "Verliefd Zijn",
       "url": "https://open.spotify.com/track/2wLPPLc2mNOskEOtpwgqX8"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Hollandse Sterren Collectie",
+        "url": "https://open.spotify.com/album/1FJhxTagODYnKjA4PJakmk"
+      },
+      "artists": [
+        {
+          "name": "Willeke Alberti",
+          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
+        }
+      ],
+      "duration_ms": 271986,
+      "name": "Ome Jan",
+      "url": "https://open.spotify.com/track/6UWOJvPjoFA4NoCbLw8wzI"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -1031,22 +1047,6 @@
       "duration_ms": 261866,
       "name": "Banger Hart - Radio Mix",
       "url": "https://open.spotify.com/track/7wXI1Z6evrwG5ujxmeo57c"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
-        "name": "Linda Roos & Jessica",
-        "url": "https://open.spotify.com/album/15vMNA7eaNpwu3h8m3siCz"
-      },
-      "artists": [
-        {
-          "name": "Linda Roos & Jessica",
-          "url": "https://open.spotify.com/artist/6cMX0sjDf0CJQMI3lVY5Xc"
-        }
-      ],
-      "duration_ms": 238000,
-      "name": "Ademnood",
-      "url": "https://open.spotify.com/track/4MtbnO2jRAtFwMagTAYJwE"
     },
     {
       "added_at": "2024-07-09 16:41:04",

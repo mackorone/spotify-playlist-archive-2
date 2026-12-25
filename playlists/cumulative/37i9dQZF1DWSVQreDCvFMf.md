@@ -2,9 +2,9 @@
 
 ### [OPM Rising](https://open.spotify.com/playlist/37i9dQZF1DWSVQreDCvFMf)
 
-> Mga bago at lumilitaw sa mundo ng OPM\. Cover: nicole
+> Mga bago at lumilitaw sa mundo ng OPM\. Cover: Wilbert Ross
 
-1,184 songs - 3 day 1 hr 19 min
+1,188 songs - 3 day 1 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [ako naman muna](https://open.spotify.com/track/5A8SptsfoUXm7VG9SKYq2c) | [syd hartha](https://open.spotify.com/artist/3BQ7MYNeB0wMPtHYPWvu1C) | [ako naman muna](https://open.spotify.com/album/3IEwCyyO2u3pcyTgX4FKeQ) | 3:04 | 2025-11-07 | 2026-01-24 |
 | [Ako'y ako](https://open.spotify.com/track/727QxwtTQva7xPqBZuqoeZ) | [Patrick Kristoffer](https://open.spotify.com/artist/35WK3gcFIjOhmYF3AK6ZyL) | [Ako'y ako](https://open.spotify.com/album/7Kb2r7x1DOZUeiP5eipeeu) | 3:25 | 2026-07-17 | 2026-09-04 |
 | [akong ako](https://open.spotify.com/track/1Ci8ag9gmsiNhTgSAvQJo2) | [dana paulene](https://open.spotify.com/artist/7cYNDABWPazJakksQnbZFA) | [akong ako](https://open.spotify.com/album/4PP76TdEXfunxuGXh9MkL5) | 3:29 | 2025-11-13 | 2026-02-03 |
+| [akö ikåw lǎng \(kadå paskö\)](https://open.spotify.com/track/6CT3UqapOY5ikXgRNLg8sX) | [Maki](https://open.spotify.com/artist/6AvnL2gWjNYs1hRVJx4huK) | [kadå paskö](https://open.spotify.com/album/2R7atobqsCM8GuscGHdc3Z) | 3:48 | 2026-12-25 |  |
 | [Alam Ko Na](https://open.spotify.com/track/5sxzyd1SIx7COY68mfEO3y) | [DENȲ](https://open.spotify.com/artist/2Q2uIXpaRSH3Or0oT5nFXR), [Just Hush](https://open.spotify.com/artist/3KovZIDNYgQY8chiNZo2ZF), [Third Flo'](https://open.spotify.com/artist/4oq3ZPun2GUPkUBo8BzuTW) | [LOVES7AGE](https://open.spotify.com/album/69ewkNFbekxjGlMyc5kCYQ) | 4:00 | 2026-10-02 |  |
 | [Alanganin](https://open.spotify.com/track/10PRIQDXTzY4uK8X5UD348) | [Le John](https://open.spotify.com/artist/2SKZZzdGrOcdb8q3IguugV) | [Alanganin](https://open.spotify.com/album/2FnFVTIOU8qDIMxyEvaWyp) | 3:57 | 2026-02-16 | 2026-04-04 |
 | [Alas Dose](https://open.spotify.com/track/6AsLsDlKx2NCLnBm2o2E4M) | [Leona Lane](https://open.spotify.com/artist/3ccJJ7fzqjF8RWztYQleua) | [Alas Dose](https://open.spotify.com/album/6ASYrR9GxwjFMRrGoiw2Zp) | 3:34 | 2026-08-26 | 2026-10-23 |
@@ -75,6 +76,7 @@
 | [Ano Ba Talaga Tayo?](https://open.spotify.com/track/5cRzSZQQk3LYQke9HS0YE8) | [The Juans](https://open.spotify.com/artist/1YlibpAvhJBbMZMBwN1KGv), [Janine Berdin](https://open.spotify.com/artist/4qPhnQfRgdgcZEdXgENOnr) | [Ano Ba Talaga Tayo?](https://open.spotify.com/album/77qSHcJnJ4xmPlS7VXpyAF) | 4:12 | 2025-07-12 | 2025-11-22 |
 | [ano ba talaga?](https://open.spotify.com/track/25ShFEmOxAztkDH90gDjnN) | [Carousel Casualties](https://open.spotify.com/artist/5JKO1slXmXcPZghqTrYG1I) | [ano ba talaga?](https://open.spotify.com/album/3qnEoTZUorPccoiVv3KGdZ) | 3:06 | 2025-03-14 | 2025-05-24 |
 | [ano na?](https://open.spotify.com/track/4gkzPjkYp7ktLcAflF5aPa) | [rhodessa](https://open.spotify.com/artist/0XRPxTyrrVeDXLt6Wxw4UD) | [ano na?](https://open.spotify.com/album/4pdjDYCoUzkUxx6OOx9U4s) | 3:26 | 2025-07-18 | 2025-11-22 |
+| [Ano?](https://open.spotify.com/track/3oQgSEf11gWp8JPF4zsKpQ) | [Dilaw](https://open.spotify.com/artist/6Dp4LInLyMVA2qhRqQ6AGL) | [Ano?](https://open.spotify.com/album/0SHsnUZYc6TSrStCLqfsa1) | 4:22 | 2026-12-25 |  |
 | [Anoba](https://open.spotify.com/track/5vcGeHKZ6hJI6uqN5Y62ik) | [Sean Archer](https://open.spotify.com/artist/19SziRzo0hKaQCP037qnkz) | [Anoba](https://open.spotify.com/album/04CcdNUPxVcz2nvUvd3hrv) | 4:12 | 2026-02-13 | 2026-03-25 |
 | [Antipara](https://open.spotify.com/track/1IB4iOHvUzpfRKGiPyATde) | [Munimuni](https://open.spotify.com/artist/4eKq7eArL96wSQjaaMg9Ic) | [Antipara](https://open.spotify.com/album/7IUQeb72qxiDCsBRWbQVvT) | 3:41 | 2026-05-08 | 2026-07-04 |
 | [ANTOXIC](https://open.spotify.com/track/5QttlrC4uyjZt15VI4LulN) | [Janine Berdin](https://open.spotify.com/artist/4qPhnQfRgdgcZEdXgENOnr) | [LAB SONGS NG MGA TANGA](https://open.spotify.com/album/3CvI8CDpDzz6Q2nDuXWKXs) | 4:10 | 2025-09-26 | 2025-11-29 |
@@ -521,6 +523,7 @@
 | [Kung May Problema Ka](https://open.spotify.com/track/4MutWazZvqokE6WM6QoOvj) | [HEY JUNE!](https://open.spotify.com/artist/4Bxk4PebmsWgvjMrtQqBvq) | [Kung May Problema Ka](https://open.spotify.com/album/4Z53qocPuKq5tnMghl15pA) | 2:57 | 2026-06-05 | 2026-08-27 |
 | [Kung Para Lang Sa'yo](https://open.spotify.com/track/2ywDF48BJy7cb9KblyPuOl) | [EarlySeven](https://open.spotify.com/artist/1zted6kiTW8K8nR6lpSlJX) | [Red Letters](https://open.spotify.com/album/6fRHo3crlbZbvF1mPg5vM5) | 4:54 | 2026-03-09 | 2026-05-02 |
 | [kung para sa 'yo](https://open.spotify.com/track/78n4nnldHAH1GawfHlvy2m) | [Kyle Raphael](https://open.spotify.com/artist/4N9XMzF4fPBDnbYVniN6Tp) | [kung para sa 'yo](https://open.spotify.com/album/1wHubkZiZKfoBqKEgB3nOM) | 4:39 | 2026-01-19 | 2026-03-10 |
+| [Kung Pasko Ngayon](https://open.spotify.com/track/5NC4oqJK1Td9r96QUpiOak) | [Frank Ely](https://open.spotify.com/artist/4wKXUX1hMeAmlAVOi7cfG0) | [Kung Pasko Ngayon](https://open.spotify.com/album/1jnNDQhyL3tHGXOi1BtVJp) | 4:37 | 2026-12-25 |  |
 | [Kuntento](https://open.spotify.com/track/1tE324P49X1J7Hrl4BlBue) | [Matthaios](https://open.spotify.com/artist/1SrWbIDP84JcSDr0oTBAQw) | [Kuntento](https://open.spotify.com/album/3LMSihxIrTWjjhrS4yv9bR) | 3:15 | 2025-09-19 | 2025-11-29 |
 | [Kupido](https://open.spotify.com/track/2ORqUATcWTPab0J6a0cEya) | [The Red Strings](https://open.spotify.com/artist/1OReprh6WpboerPxNxuQjO) | [Kupido](https://open.spotify.com/album/31qHI9HuPqfVpvTPhvjZy5) | 3:03 | 2026-03-20 | 2026-07-04 |
 | [Kusang Dumating](https://open.spotify.com/track/2Br7mUmTXOzVbPicjcmSiV) | [Eliza Maturan](https://open.spotify.com/artist/3C1ER0cuXc8dLtaI8RvLI6) | [Kusang Dumating](https://open.spotify.com/album/3GAEeruS8yZLTovP6iV2Jd) | 3:26 | 2026-08-14 | 2026-11-03 |
@@ -724,7 +727,7 @@
 | [Ngiti](https://open.spotify.com/track/0OzQ6q4AErZG5kJGA3wbcN) | [The Juans](https://open.spotify.com/artist/1YlibpAvhJBbMZMBwN1KGv) | [TAWID](https://open.spotify.com/album/3bkrsArJCA2Wf6J3BksYot) | 3:21 | 2025-09-12 | 2025-11-22 |
 | [ngunit hindi sapat](https://open.spotify.com/track/1xusvBFG2P3CjqQi7Ez4rb) | [Elhé](https://open.spotify.com/artist/2cISyyoc7B4kws6seWRzao), [gabby parafina](https://open.spotify.com/artist/4ek9Knii9JrXc6xSwsjaHP) | [ELHÉVATE](https://open.spotify.com/album/5OsAMhWYPohj7fBlpafmD0) | 3:08 | 2026-03-06 | 2026-05-02 |
 | [Nilalang](https://open.spotify.com/track/7eMn5OCApyTgqrPPoLJWBq) | [Dilaw](https://open.spotify.com/artist/6Dp4LInLyMVA2qhRqQ6AGL) | [Nilalang](https://open.spotify.com/album/7vTwHNQJy2vVhbhDfmF6NY) | 3:29 | 2024-07-19 | 2024-11-21 |
-| [No Angry Man](https://open.spotify.com/track/1AxZo7iecL3hpXj5HgRUaB) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E) | [No Angry Man](https://open.spotify.com/album/6q9Krp2XyjtOlPf9FtOQ64) | 4:02 | 2026-11-06 |  |
+| [No Angry Man](https://open.spotify.com/track/1AxZo7iecL3hpXj5HgRUaB) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E) | [No Angry Man](https://open.spotify.com/album/6q9Krp2XyjtOlPf9FtOQ64) | 4:02 | 2026-11-06 | 2026-12-25 |
 | [NO LIMIT](https://open.spotify.com/track/2kIQmsQG3Wzoqt9WCkY8ww) | [Kyleswish](https://open.spotify.com/artist/1EMaB1ZnRpeXWruJZMtaUa), [Jawz](https://open.spotify.com/artist/6zCxAxzt79PCyDcFIJRfyg), [Juan Caoile](https://open.spotify.com/artist/6kyw9sh7ryjy1GQdPYH3Yd) | [NO LIMIT](https://open.spotify.com/album/3sVB0Nx3yLM5dBhUaFQ2pG) | 3:46 | 2026-02-13 | 2026-03-28 |
 | [No Way Now](https://open.spotify.com/track/4tliFlZ0KKMkhPHneWEZkC) | [geiko](https://open.spotify.com/artist/6buyTec2V7K6LVmL74MLl2) | [No Way Now](https://open.spotify.com/album/51mtVHG6ArBiyWoHZPI1uo) | 5:03 | 2025-10-10 | 2025-12-09 |
 | [No/Know](https://open.spotify.com/track/7MTVOkC5fhnvC4VlmwbtbB) | [mikko](https://open.spotify.com/artist/4A500iCFeQ1mlJBPskX7N8) | [No/Know](https://open.spotify.com/album/7Hsm6svi3MmUvje3jlFgix) | 3:40 | 2026-05-18 | 2026-07-18 |
@@ -917,8 +920,9 @@
 | [Sabi Mo](https://open.spotify.com/track/2RTpWOP2nBWs7524WBhyAs) | [Jenzen Guino](https://open.spotify.com/artist/3jkBa6etjIDCdf13YXJ0pS) | [Sabi Mo](https://open.spotify.com/album/6PTRz88oI6uLp3qPbeve4n) | 3:50 | 2026-07-31 | 2026-09-18 |
 | [Sabihin Lang \(Kung Ayaw Mo\)](https://open.spotify.com/track/56SW6kPw7xMoFt7kBoegP5) | [Kenaniah](https://open.spotify.com/artist/2owtRYReKCG1n2AAS5AcpS) | [Sabihin Lang \(Kung Ayaw Mo\)](https://open.spotify.com/album/1qkSx3ukJSeCnHqQlnLVsa) | 3:31 | 2025-08-01 | 2025-11-22 |
 | [Sabihin Mo Lang](https://open.spotify.com/track/7JGChCgGGxVdPMxopSTzzN) | [HEY JUNE!](https://open.spotify.com/artist/4Bxk4PebmsWgvjMrtQqBvq) | [Sabihin Mo Lang](https://open.spotify.com/album/2PgrN7s5f9iQ5cMGVFbYXE) | 3:00 | 2026-01-08 | 2026-03-10 |
+| [Sabihin Mo Sa Akin](https://open.spotify.com/track/6s5PtChvrNJTURzL33mPH3) | [Wilbert Ross](https://open.spotify.com/artist/6bVVssXSh08il9SKx18XOA) | [Sabihin Mo Sa Akin](https://open.spotify.com/album/4CufKm1moRVpHXe805mgKO) | 4:03 | 2026-12-25 |  |
 | [Sabihin Na](https://open.spotify.com/track/4wV2NZuRVLqjoWW2ehmNrP) | [Dear Dahlia](https://open.spotify.com/artist/5PstZ2n9tsytowjzUQJc2g) | [Sabihin Na](https://open.spotify.com/album/4VLPnVy3Tpjx5VD95ODCpg) | 3:42 | 2025-07-21 | 2025-11-22 |
-| [Sad Girl \(feat\. Ichika Nito & Gabba\)](https://open.spotify.com/track/735s7kB0oA5PXgXtiSZLMG) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E), [Ichika Nito](https://open.spotify.com/artist/1v7B6ZWa7QRQS3knn3Jvf4), [Gabba](https://open.spotify.com/artist/6tvCQZS4d1wJ9cA9Gl0ZqP) | [Very Ancient Way of Crying](https://open.spotify.com/album/3xbauaiHd7Ah6wzGjfmoYo) | 3:22 | 2026-11-13 |  |
+| [Sad Girl \(feat\. Ichika Nito & Gabba\)](https://open.spotify.com/track/735s7kB0oA5PXgXtiSZLMG) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E), [Ichika Nito](https://open.spotify.com/artist/1v7B6ZWa7QRQS3knn3Jvf4), [Gabba](https://open.spotify.com/artist/6tvCQZS4d1wJ9cA9Gl0ZqP) | [Very Ancient Way of Crying](https://open.spotify.com/album/3xbauaiHd7Ah6wzGjfmoYo) | 3:22 | 2026-11-13 | 2026-12-25 |
 | [Safe Ka Sa’kin](https://open.spotify.com/track/6TVJFTnZH39hC0aOlYf0J4) | [PLAYERTWO](https://open.spotify.com/artist/4wjgqUtfS9TNfMHhjEqAb7) | [Safe Ka Sa’kin](https://open.spotify.com/album/7t5inER3X1tBfYpTDSINTc) | 2:34 | 2024-09-24 | 2024-12-05 |
 | [Sagad](https://open.spotify.com/track/4hLALWdKykfWQDuIrWBXF3) | [Silent Sanctuary](https://open.spotify.com/artist/4nGp682WMiKS4X217kPw8C) | [Sagad](https://open.spotify.com/album/0i01wbyJ9iiq3d65dVKP5l) | 4:25 | 2025-04-25 | 2025-07-13 |
 | [Sagip](https://open.spotify.com/track/0hC02vQEEYV2T3MHkbcNSY) | [Jan Roberts](https://open.spotify.com/artist/0wuB9WlzVMNvwRJHope3ge) | [Sagip](https://open.spotify.com/album/1awEJdrevX9kTQDbG7ATmO) | 3:52 | 2024-07-02 | 2024-07-09 |

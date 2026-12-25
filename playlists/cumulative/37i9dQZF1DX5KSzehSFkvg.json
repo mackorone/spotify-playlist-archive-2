@@ -290,7 +290,7 @@
       ],
       "date_added": "2024-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 207761,
       "name": "AGHARAS",
       "url": "https://open.spotify.com/track/1cWINvhvBXtDhK8GpK0gZn"
@@ -1509,6 +1509,24 @@
     },
     {
       "album": {
+        "name": "GHALAT x GHALAT",
+        "url": "https://open.spotify.com/album/408RCFv5NOX1IbbCmWOu58"
+      },
+      "artists": [
+        {
+          "name": "LAZARO",
+          "url": "https://open.spotify.com/artist/471CLfthkGwHrnegKOcTbx"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181800,
+      "name": "GHALAT x GHALAT",
+      "url": "https://open.spotify.com/track/2zZzCSgNh5BB0VcgJYGgt5"
+    },
+    {
+      "album": {
         "name": "Ghali",
         "url": "https://open.spotify.com/album/6lJYLIGoeGsEEk1gdsClwg"
       },
@@ -1958,7 +1976,7 @@
       ],
       "date_added": "2024-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 190793,
       "name": "Jamais",
       "url": "https://open.spotify.com/track/0V5TEgFn7sgm8JmByj6gC1"
@@ -2420,7 +2438,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 155912,
       "name": "LBASATA",
       "url": "https://open.spotify.com/track/34CI2kHw8rt0oQUIc5lfWo"
@@ -2478,6 +2496,24 @@
       "duration_ms": 177500,
       "name": "Les Sentiments",
       "url": "https://open.spotify.com/track/71KVvbi4QzahY168VViofQ"
+    },
+    {
+      "album": {
+        "name": "Lhadra",
+        "url": "https://open.spotify.com/album/523ybFHplej0b3RQH290rJ"
+      },
+      "artists": [
+        {
+          "name": "Hind Ziadi",
+          "url": "https://open.spotify.com/artist/0jGwvpxtkFVxvk9XGunXuK"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168234,
+      "name": "Lhadra",
+      "url": "https://open.spotify.com/track/2RGIbGw4xBGU2rZe9pG8Qf"
     },
     {
       "album": {
@@ -3178,6 +3214,24 @@
       "duration_ms": 177541,
       "name": "Mon Bb D\u2019Amour",
       "url": "https://open.spotify.com/track/0MDtYGX5JhHuwJtTR4SErR"
+    },
+    {
+      "album": {
+        "name": "MONAMI",
+        "url": "https://open.spotify.com/album/03utY1x5Pwo6U0idbkS3ua"
+      },
+      "artists": [
+        {
+          "name": "OUENZA",
+          "url": "https://open.spotify.com/artist/7x2hBF3bNPwW9PnKxg9Zf8"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194366,
+      "name": "MONAMI",
+      "url": "https://open.spotify.com/track/1CSqL1J4e72CZqh87fkB7U"
     },
     {
       "album": {

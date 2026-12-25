@@ -4326,7 +4326,7 @@
       ],
       "date_added": "2024-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 165266,
       "name": "Fresh As A Daisy",
       "url": "https://open.spotify.com/track/70lTL8pZLu3TLaNa4IVrRv"
@@ -4374,7 +4374,7 @@
       ],
       "date_added": "2025-10-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-20",
+      "date_removed": null,
       "duration_ms": 167093,
       "name": "Fresh As A Daisy",
       "url": "https://open.spotify.com/track/0xzqp1cuSZzVPAniCnBROp"
@@ -6568,7 +6568,7 @@
       ],
       "date_added": "2024-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 209848,
       "name": "I've Got You Under My Skin",
       "url": "https://open.spotify.com/track/1eBKL70QNc5b1cGLSG3FZ3"
@@ -7062,6 +7062,24 @@
       "duration_ms": 141400,
       "name": "It's Just Yours",
       "url": "https://open.spotify.com/track/0ZOktVuTIInITFeD4aAWQz"
+    },
+    {
+      "album": {
+        "name": "Sinatra",
+        "url": "https://open.spotify.com/album/0EbZ5aROCwudHPDOSV2EO7"
+      },
+      "artists": [
+        {
+          "name": "Matt Dusk",
+          "url": "https://open.spotify.com/artist/1UbA3tvm40VqUsiFlJaPCs"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210186,
+      "name": "I\u2019ve Got You Under My Skin",
+      "url": "https://open.spotify.com/track/2doQKvbspOaZ8bfsJXldd5"
     },
     {
       "album": {

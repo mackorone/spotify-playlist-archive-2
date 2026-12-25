@@ -1,6 +1,6 @@
 {
   "description": "Progressive <a href=\"spotify:genre:edm_dance\">house</a> music for the late night highway.",
-  "num_followers": 1619488,
+  "num_followers": 1619500,
   "original_name": "Night Rider",
   "owner": {
     "name": "Spotify",
@@ -463,18 +463,26 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Wicked Game",
-        "url": "https://open.spotify.com/album/6h4GwAgi9ePUFoEvN7LBrx"
+        "name": "Mi Amor",
+        "url": "https://open.spotify.com/album/1HIErToMnLsPxdZkoO8nYm"
       },
       "artists": [
         {
-          "name": "KREAM",
-          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
+          "name": "ARTBAT",
+          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
+        },
+        {
+          "name": "7 SKIES",
+          "url": "https://open.spotify.com/artist/2mmqhYDTD0weseyXUf1QJ5"
+        },
+        {
+          "name": "Sadie Rose Van",
+          "url": "https://open.spotify.com/artist/26WIQmMRRABfsQCIhwtNns"
         }
       ],
-      "duration_ms": 175327,
-      "name": "Wicked Game",
-      "url": "https://open.spotify.com/track/6AJAzlq5ujQWCzzwpeGEZA"
+      "duration_ms": 207619,
+      "name": "Mi Amor",
+      "url": "https://open.spotify.com/track/2lqIo3RA26lhBY2DMDSZxG"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -519,26 +527,18 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Mi Amor",
-        "url": "https://open.spotify.com/album/1HIErToMnLsPxdZkoO8nYm"
+        "name": "Wicked Game",
+        "url": "https://open.spotify.com/album/6h4GwAgi9ePUFoEvN7LBrx"
       },
       "artists": [
         {
-          "name": "ARTBAT",
-          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
-        },
-        {
-          "name": "7 SKIES",
-          "url": "https://open.spotify.com/artist/2mmqhYDTD0weseyXUf1QJ5"
-        },
-        {
-          "name": "Sadie Rose Van",
-          "url": "https://open.spotify.com/artist/26WIQmMRRABfsQCIhwtNns"
+          "name": "KREAM",
+          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
         }
       ],
-      "duration_ms": 207619,
-      "name": "Mi Amor",
-      "url": "https://open.spotify.com/track/2lqIo3RA26lhBY2DMDSZxG"
+      "duration_ms": 175327,
+      "name": "Wicked Game",
+      "url": "https://open.spotify.com/track/6AJAzlq5ujQWCzzwpeGEZA"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -831,6 +831,22 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
+        "name": "Feel Feels",
+        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
+      },
+      "artists": [
+        {
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+        }
+      ],
+      "duration_ms": 178181,
+      "name": "Feel Feels",
+      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
         "name": "Undertone",
         "url": "https://open.spotify.com/album/6Pj4otyxWEqyhaT6JsdKEK"
       },
@@ -847,22 +863,6 @@
       "duration_ms": 186785,
       "name": "Undertone",
       "url": "https://open.spotify.com/track/5AFINGs0La7oRTsG8foLA9"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
-        "name": "Feel Feels",
-        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
-      },
-      "artists": [
-        {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
-        }
-      ],
-      "duration_ms": 178181,
-      "name": "Feel Feels",
-      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -907,26 +907,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Love Is Kind",
-        "url": "https://open.spotify.com/album/0wP1ridvw0gHq6gOkIrLBU"
-      },
-      "artists": [
-        {
-          "name": "The Chainsmokers",
-          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
-        },
-        {
-          "name": "Oaks",
-          "url": "https://open.spotify.com/artist/1X2sRzO3K7Uvry9JWbG2iO"
-        }
-      ],
-      "duration_ms": 247384,
-      "name": "Love Is Kind",
-      "url": "https://open.spotify.com/track/2xntLwIz7kwJXqD2OgWfGT"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "Rajada",
         "url": "https://open.spotify.com/album/6kYN2vsmpLd6fw6o3RwdbI"
       },
@@ -943,6 +923,26 @@
       "duration_ms": 239999,
       "name": "Rajada",
       "url": "https://open.spotify.com/track/2TfQdeD0hXYLV6Nco71GJm"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Love Is Kind",
+        "url": "https://open.spotify.com/album/0wP1ridvw0gHq6gOkIrLBU"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        },
+        {
+          "name": "Oaks",
+          "url": "https://open.spotify.com/artist/1X2sRzO3K7Uvry9JWbG2iO"
+        }
+      ],
+      "duration_ms": 247384,
+      "name": "Love Is Kind",
+      "url": "https://open.spotify.com/track/2xntLwIz7kwJXqD2OgWfGT"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1283,6 +1283,30 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
+        "name": "High On A Feeling",
+        "url": "https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR"
+      },
+      "artists": [
+        {
+          "name": "Layla Benitez",
+          "url": "https://open.spotify.com/artist/3StMSo3rzsZBfuGaGLq3IE"
+        },
+        {
+          "name": "FR3ADY",
+          "url": "https://open.spotify.com/artist/2peUHQAGgVjVEI5vW8FJya"
+        },
+        {
+          "name": "JULIANNA",
+          "url": "https://open.spotify.com/artist/3ging4yOPy9F9itepV403Q"
+        }
+      ],
+      "duration_ms": 211535,
+      "name": "High On A Feeling",
+      "url": "https://open.spotify.com/track/2VatF2I9Ycq1m81JFzwPML"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
         "name": "City Reverie",
         "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
       },
@@ -1315,30 +1339,6 @@
       "duration_ms": 173587,
       "name": "My Love For You",
       "url": "https://open.spotify.com/track/2mKSqsC50JQPjqqCjs4HLn"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
-        "name": "High On A Feeling",
-        "url": "https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR"
-      },
-      "artists": [
-        {
-          "name": "Layla Benitez",
-          "url": "https://open.spotify.com/artist/3StMSo3rzsZBfuGaGLq3IE"
-        },
-        {
-          "name": "FR3ADY",
-          "url": "https://open.spotify.com/artist/2peUHQAGgVjVEI5vW8FJya"
-        },
-        {
-          "name": "JULIANNA",
-          "url": "https://open.spotify.com/artist/3ging4yOPy9F9itepV403Q"
-        }
-      ],
-      "duration_ms": 211535,
-      "name": "High On A Feeling",
-      "url": "https://open.spotify.com/track/2VatF2I9Ycq1m81JFzwPML"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1383,6 +1383,26 @@
       "duration_ms": 267241,
       "name": "Run Away",
       "url": "https://open.spotify.com/track/3iy57ZiUayRdFStKC2s9tq"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Between Worlds",
+        "url": "https://open.spotify.com/album/0SexgY3e6pZwryFoUGn6T3"
+      },
+      "artists": [
+        {
+          "name": "Mesa & Boss",
+          "url": "https://open.spotify.com/artist/286crklkKR6w66BO79BJQG"
+        },
+        {
+          "name": "HALIENE",
+          "url": "https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj"
+        }
+      ],
+      "duration_ms": 193333,
+      "name": "Between Worlds",
+      "url": "https://open.spotify.com/track/567WUMjsir3vh28LdP28od"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1491,26 +1511,6 @@
       "duration_ms": 285797,
       "name": "Attraction - Marsh's Mix",
       "url": "https://open.spotify.com/track/0lqQP09YJFxYPd5M0AUTJc"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
-        "name": "Between Worlds",
-        "url": "https://open.spotify.com/album/0SexgY3e6pZwryFoUGn6T3"
-      },
-      "artists": [
-        {
-          "name": "Mesa & Boss",
-          "url": "https://open.spotify.com/artist/286crklkKR6w66BO79BJQG"
-        },
-        {
-          "name": "HALIENE",
-          "url": "https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj"
-        }
-      ],
-      "duration_ms": 193333,
-      "name": "Between Worlds",
-      "url": "https://open.spotify.com/track/567WUMjsir3vh28LdP28od"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1715,22 +1715,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Eruption",
-        "url": "https://open.spotify.com/album/1mloUrNLT3A1AoHwSH4viF"
-      },
-      "artists": [
-        {
-          "name": "Nora En Pure",
-          "url": "https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs"
-        }
-      ],
-      "duration_ms": 192580,
-      "name": "Eruption",
-      "url": "https://open.spotify.com/track/0sXLUA2dwnWJ0GiqT8qASp"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "Music Is Life EP",
         "url": "https://open.spotify.com/album/4AKKSJNmJr1u6Ffa3FFdXC"
       },
@@ -1771,6 +1755,22 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
+        "name": "Eruption",
+        "url": "https://open.spotify.com/album/1mloUrNLT3A1AoHwSH4viF"
+      },
+      "artists": [
+        {
+          "name": "Nora En Pure",
+          "url": "https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs"
+        }
+      ],
+      "duration_ms": 192580,
+      "name": "Eruption",
+      "url": "https://open.spotify.com/track/0sXLUA2dwnWJ0GiqT8qASp"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
         "name": "Secret Serv1ce",
         "url": "https://open.spotify.com/album/6JKav2Ubb9GrhPNJzwi6pu"
       },
@@ -1807,22 +1807,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "More than enough...",
-        "url": "https://open.spotify.com/album/51K1isfES8v2BMcKI40kXP"
-      },
-      "artists": [
-        {
-          "name": "R3HAB",
-          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
-        }
-      ],
-      "duration_ms": 212307,
-      "name": "More than enough...",
-      "url": "https://open.spotify.com/track/3yKFnRfIRmSHMWMGvjannW"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "Estimulo",
         "url": "https://open.spotify.com/album/002sr4Jvvxix3fxg8g6kHQ"
       },
@@ -1839,18 +1823,18 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Starcatcher",
-        "url": "https://open.spotify.com/album/0vknjlhMzrsKZK9A1WLqmw"
+        "name": "More than enough...",
+        "url": "https://open.spotify.com/album/51K1isfES8v2BMcKI40kXP"
       },
       "artists": [
         {
-          "name": "Tim van Werd",
-          "url": "https://open.spotify.com/artist/5UgA77bKieWHI27WVk6bPE"
+          "name": "R3HAB",
+          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
         }
       ],
-      "duration_ms": 200624,
-      "name": "Starcatcher",
-      "url": "https://open.spotify.com/track/4EdulUaz8tVsMBLiolKtrb"
+      "duration_ms": 212307,
+      "name": "More than enough...",
+      "url": "https://open.spotify.com/track/3yKFnRfIRmSHMWMGvjannW"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1871,6 +1855,22 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
+        "name": "Starcatcher",
+        "url": "https://open.spotify.com/album/0vknjlhMzrsKZK9A1WLqmw"
+      },
+      "artists": [
+        {
+          "name": "Tim van Werd",
+          "url": "https://open.spotify.com/artist/5UgA77bKieWHI27WVk6bPE"
+        }
+      ],
+      "duration_ms": 200624,
+      "name": "Starcatcher",
+      "url": "https://open.spotify.com/track/4EdulUaz8tVsMBLiolKtrb"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
         "name": "Do Not Disturb",
         "url": "https://open.spotify.com/album/2LvV5NlwQJbg46aqp8jTuL"
       },
@@ -1883,6 +1883,22 @@
       "duration_ms": 284878,
       "name": "Do Not Disturb",
       "url": "https://open.spotify.com/track/5dAeH0aTauat7QCwxeyy9r"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Sin Control",
+        "url": "https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO"
+      },
+      "artists": [
+        {
+          "name": "Ezequiel Arias",
+          "url": "https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ"
+        }
+      ],
+      "duration_ms": 238064,
+      "name": "Sin Control",
+      "url": "https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1903,22 +1919,6 @@
       "duration_ms": 245927,
       "name": "Children - Edit Mix",
       "url": "https://open.spotify.com/track/0pJDnLRe38vYS1zAhpsESV"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
-        "name": "Sin Control",
-        "url": "https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO"
-      },
-      "artists": [
-        {
-          "name": "Ezequiel Arias",
-          "url": "https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ"
-        }
-      ],
-      "duration_ms": 238064,
-      "name": "Sin Control",
-      "url": "https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E"
     }
   ],
   "unique_name": "Night Rider",

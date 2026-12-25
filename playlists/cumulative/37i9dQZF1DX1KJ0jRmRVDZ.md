@@ -2,7 +2,7 @@
 
 ### [Cloud Archive｜インターネットミュージック](https://open.spotify.com/playlist/37i9dQZF1DX1KJ0jRmRVDZ)
 
-> インターネットカルチャーから生まれたサウンドの記録。A collection of sounds shaped by internet culture\. <br/>Cover: 9Lana
+> インターネットカルチャーから生まれたサウンドの記録。A collection of sounds shaped by internet culture\. <br/>Cover: 柊マグネタイト
 
 1,942 songs - 4 day 13 hr 42 min
 

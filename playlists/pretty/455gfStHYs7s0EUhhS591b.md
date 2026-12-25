@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/455gfStHYs7s0EUhhS591b.md) - [plain]
 
 > Feel\-good summer throwbacks and chilled lounge mixes to bring the summer vibe all year round.
 
-[Armada Music](https://open.spotify.com/user/armadamusicofficial) - 54,395 likes - 225 songs - 13 hr 4 min
+[Armada Music](https://open.spotify.com/user/armadamusicofficial) - 54,393 likes - 225 songs - 13 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -234,4 +234,4 @@ pretty - [cumulative](/playlists/cumulative/455gfStHYs7s0EUhhS591b.md) - [plain]
 | 224 | [Marathon \- Summer Is Calling Remix](https://open.spotify.com/track/00Kefprttpijbg05UtVbIp) | [Lost Kings](https://open.spotify.com/artist/3hyEbRtp617pNCuuQjyOmc), [Cosmos & Creature](https://open.spotify.com/artist/6nBujjA6fus37LVZEqEULp), [Summer Is Calling](https://open.spotify.com/artist/34q9Zt0mBwYXGMeRq9m94u) | [Marathon \(Summer Is Calling Remix\)](https://open.spotify.com/album/32ozMuDCObMSygS1UIBb0b) | 3:06 |
 | 225 | [Feels Like](https://open.spotify.com/track/2mWEzqXE4Df0NVqxSvYjPW) | [ARTO](https://open.spotify.com/artist/3T70Dxzh4RhkD3jPvkRLxn) | [Feels Like](https://open.spotify.com/album/5P2AotkwVbG89TKRVbUrRp) | 3:39 |
 
-Snapshot ID: `AABzOUGDjCTXwUARVpthg2LNB6usmK9N`
+Snapshot ID: `AABzOl+pI0/1uL1GyBto1ZNvkMBRn//w`

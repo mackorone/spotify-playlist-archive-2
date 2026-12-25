@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,348 likes - 181 songs - 10 hr 49 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,348 likes - 184 songs - 10 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -189,5 +189,8 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 179 | [Velvet Sky](https://open.spotify.com/track/0xIgta9Q5wBNZAr4adiyo6) | [Becker](https://open.spotify.com/artist/1JBAK5V2WNlY6lFqztPcbh) | [Velvet Sky](https://open.spotify.com/album/68IJnapBanCWmdMcGIVESn) | 3:33 |
 | 180 | [Somewhere in between](https://open.spotify.com/track/37qwNfrnx7Pv7JVxm2ocU0) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Somewhere in between](https://open.spotify.com/album/7BHYhspXi5P4idm7tjy0ED) | 4:39 |
 | 181 | [Down Down Down](https://open.spotify.com/track/1bbiFnzswKPKqUH6tEJOFM) | [VKB Band](https://open.spotify.com/artist/4z5Gn36zfWAKYW3jut0Pop) | [Crooked Little Heart](https://open.spotify.com/album/0tUsvgpx9K1QlfUvEJOrbh) | 3:24 |
+| 182 | [Brighter](https://open.spotify.com/track/6INyJNU4mND9aGIzxrjY3G) | [Creature in the Woods](https://open.spotify.com/artist/07t2eeUfxaCKBF3NuYxszO) | [Brighter](https://open.spotify.com/album/7xM2qsBfG3Ujq6XjA0kynS) | 2:21 |
+| 183 | [J'aimais mieux](https://open.spotify.com/track/1zfU5vCjRw8sh4GUrFLOni) | [VOOVANT](https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW) | [J'aimais mieux](https://open.spotify.com/album/4vDlE1ydyzP7gX1gEcCQny) | 4:02 |
+| 184 | [Medicine](https://open.spotify.com/track/6hg8oVe0HfXDw6cASOsa7L) | [Arjun C](https://open.spotify.com/artist/3FmvshPQgeGEhIHVAwpTM3) | [Medicine](https://open.spotify.com/album/5sXF8lRxoJ2Coz8FrkaNUF) | 3:19 |
 
-Snapshot ID: `AAAalXVVS4UvT2br8cGCZduMaVvP0vAo`
+Snapshot ID: `AAAamCdKSiOsUAKHWIaN9By2UnfZoXJM`

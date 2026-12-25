@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-88 songs - 4 hr 51 min
+89 songs - 4 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@
 | [I Am](https://open.spotify.com/track/0DJBgBiYeSn6n1AXAkFVE8) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Black Panther The Album Music From And Inspired By](https://open.spotify.com/album/3pLdWdkj83EYfDN6H2N8MR) | 3:28 | 2025-08-02 | 2026-08-02 |
 | [I Lied, You Lied](https://open.spotify.com/track/1s7NR9jm7NQKWYdw0JTUyT) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [I Lied, You Lied](https://open.spotify.com/album/5hnGoe5LR6IpFvZLXGfaYz) | 3:23 | 2026-08-15 | 2026-09-12 |
 | [I Lied, You Lied](https://open.spotify.com/track/4AtKiiVqo5lIZZBwfOmshW) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [What Are The Odds](https://open.spotify.com/album/53Rf76kJAhJNtyrxLgKTRa) | 3:23 | 2026-09-12 | 2026-11-29 |
-| [I Lied, You Lied \(feat\. Katy B & Malika\) \- The Funky Remix](https://open.spotify.com/track/2IYzzferNDNQ9JUmjxmENJ) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd), [Katy B](https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M), [Malika](https://open.spotify.com/artist/4oCDlRaa8yRpe4keBeoVjb) | [I Lied, You Lied \(feat\. Katy B & Malika\) \[The Funky Remix\]](https://open.spotify.com/album/5tuAbur1FCgOdjm85RQ6Pm) | 3:23 | 2026-11-29 |  |
+| [I Lied, You Lied \(feat\. Katy B & Malika\) \- The Funky Remix](https://open.spotify.com/track/2IYzzferNDNQ9JUmjxmENJ) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd), [Katy B](https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M), [Malika](https://open.spotify.com/artist/4oCDlRaa8yRpe4keBeoVjb) | [I Lied, You Lied \(feat\. Katy B & Malika\) \[The Funky Remix\]](https://open.spotify.com/album/5tuAbur1FCgOdjm85RQ6Pm) | 3:23 | 2026-11-29 | 2026-12-25 |
 | [In The Night \(feat\. Jorja Smith & Amaarae\)](https://open.spotify.com/track/11bJ1ws3dathgY9uzADUhL) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd), [Amaarae](https://open.spotify.com/artist/21UPYSRWFKwtqvSAnFnSvS) | [Bando Stone and The New World](https://open.spotify.com/album/4yUqNSK6jMi7Y6eWl03U5r) | 3:49 | 2025-08-02 |  |
 | [Jet Lag](https://open.spotify.com/track/5CYfZNnRoSRzMwaLyl4ey1) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [WpointM](https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8) | 3:01 | 2026-09-27 |  |
 | [July](https://open.spotify.com/track/7LwR08L58CiifSFw7tqdOl) | [Wesley Joseph](https://open.spotify.com/artist/1uf6plWcu7QbKiASVlTUPa), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Forever Ends Someday](https://open.spotify.com/album/7GVpOkI5do8Hb8NOtqb39y) | 2:32 | 2026-04-20 |  |
@@ -86,6 +86,7 @@
 | [The Way I Love You \- Acoustic](https://open.spotify.com/track/2a1YoHUcoZeQMCDT5jIRMr) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [The Way I Love You / With You \(Acoustic\)](https://open.spotify.com/album/347aGCrSf0rmbfJelbJHOD) | 2:39 | 2025-11-02 | 2025-11-30 |
 | [The Way It Was](https://open.spotify.com/track/4U2CDe6ldkhHArb060Dvwf) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [What Are The Odds](https://open.spotify.com/album/53Rf76kJAhJNtyrxLgKTRa) | 3:44 | 2026-08-24 |  |
 | [This City \(feat\. Devlin\)](https://open.spotify.com/track/5izYtB29cwjnVVUVEulUv0) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd), [Devlin](https://open.spotify.com/artist/7Ks3elJhSP20mD04lgiA68) | [What Are The Odds](https://open.spotify.com/album/53Rf76kJAhJNtyrxLgKTRa) | 3:15 | 2026-08-24 |  |
+| [Time](https://open.spotify.com/track/5FUgfVlClrCcIM2bozusi8) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Be Right Back](https://open.spotify.com/album/7MbcxleVqx5qeZgXdw5FAi) | 1:54 | 2026-12-25 |  |
 | [Tomorrow](https://open.spotify.com/track/14qLa09blyCJdkRJRQ8lpV) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Lost & Found](https://open.spotify.com/album/3AlSuZnX4ZCab8eoWnnfbm) | 3:52 | 2025-12-02 | 2026-10-22 |
 | [Try Me](https://open.spotify.com/track/0pvp14nDtb1DnEgRrmcBpY) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [falling or flying](https://open.spotify.com/album/3cCpJc6LhvskN7i9w3WkaA) | 3:33 | 2025-08-02 | 2025-11-10 |
 | [Tyrant \(feat\. Jorja Smith\)](https://open.spotify.com/track/4FZOSDwALdWxcGcRbwXWJ8) | [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Isolation](https://open.spotify.com/album/4EPQtdq6vvwxuYeQTrwDVY) | 3:24 | 2025-08-02 |  |

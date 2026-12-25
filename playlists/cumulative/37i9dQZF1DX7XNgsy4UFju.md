@@ -4,7 +4,7 @@
 
 > The Best Indie Tracks of the Moment w/ Helena Deland
 
-3,698 songs - 9 day 0 hr 22 min
+3,701 songs - 9 day 0 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -667,6 +667,7 @@
 | [Couldn’t Make It Up](https://open.spotify.com/track/7s59X5LAdm9G2HUV7k62DS) | [Ben Howard](https://open.spotify.com/artist/5schNIzWdI9gJ1QRK8SBnc) | [Couldn't Make It Up](https://open.spotify.com/album/7x4nXw3hbF9h5GORc16WSV) | 3:55 | 2023-04-21 | 2023-06-17 |
 | [Count The Ways](https://open.spotify.com/track/1GLpxKAMh0NvdfFD6F8uXs) | [The Last Dinner Party](https://open.spotify.com/artist/5SHgclK1ZpTdfdAmXW7J6s) | [From The Pyre](https://open.spotify.com/album/0EAXMn91yQml5xvO6LtVhk) | 3:58 | 2025-10-17 | 2025-11-15 |
 | [Courage](https://open.spotify.com/track/28yW6WC1j43sGIjJj2Vfad) | [Ash](https://open.spotify.com/artist/4nkuNzBcYGlNmAqFWbHLqS) | [Courage](https://open.spotify.com/album/2Oiuku0z0hhVHaCzbar5cQ) | 4:26 | 2026-12-04 |  |
+| [Courage](https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV) | [SAULT](https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR) | [UNTITLED \(Courage\)](https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW) | 6:24 | 2026-12-25 |  |
 | [Cours, Cora, cours](https://open.spotify.com/track/6YPN40n5wwv1xtMGcuB3Sk) | [Lou\-Adriane Cassidy](https://open.spotify.com/artist/1M8BgMq8VcOlovA92xpxKt) | [Cours, Cora, cours / Journal d'un loup\-garou](https://open.spotify.com/album/20OjhCVhXkRXRa8sKAu52g) | 4:05 | 2025-01-17 | 2025-01-25 |
 | [Cowbella](https://open.spotify.com/track/4yiQrkO2yqBhjJbBkxexpu) | [bar italia](https://open.spotify.com/artist/6tYmTHApvspl6KAgTfHjAY) | [Cowbella](https://open.spotify.com/album/34RBWMX9yxMRJ95r1mSEdH) | 4:23 | 2025-06-20 | 2025-08-22 |
 | [Cowboy Dreams \(feat\. Cat Clyde\)](https://open.spotify.com/track/26hA16YOoGwHsBd7NeX2Iu) | [Boy Golden](https://open.spotify.com/artist/4oNZapwLKDfR92AX7LbRk1), [Cat Clyde](https://open.spotify.com/artist/7oRT0oC3vhUGQJCL6CYYzk) | [Cowboy Dreams \(feat\. Cat Clyde\)](https://open.spotify.com/album/2pKdvcwUbe6dojapgCgw2f) | 3:22 | 2025-11-14 | 2026-01-24 |
@@ -1398,6 +1399,7 @@
 | [Hijacked](https://open.spotify.com/track/1oNWzmrZE8fSJ5NitLXnzm) | [Odonis Odonis](https://open.spotify.com/artist/33qVw2pK7R3Io2tMPNOIf0) | [Hijacked](https://open.spotify.com/album/65ywGw0vrZ6XsPVKTfnybu) | 3:39 | 2025-09-19 | 2025-10-25 |
 | [HIT ME FEAT JENNA PASCALE](https://open.spotify.com/track/3l8tl8zICc9aPN7MoT6dYy) | [\_BY.ALEXANDER](https://open.spotify.com/artist/4KPgZSnwlJl4LnUDb09mCw), [Jenna Pascale](https://open.spotify.com/artist/2dJ9kBaf6P5ZUTltKgevu6) | [HIT ME FEAT JENNA PASCALE / IF SHE LAUGHS](https://open.spotify.com/album/25FeGeybR03qRhmNjTGPpb) | 2:24 | 2026-06-19 | 2026-08-08 |
 | [Hit The Sky](https://open.spotify.com/track/2Ei6xk9HEEAv16zFA60iht) | [Wolf Alice](https://open.spotify.com/artist/3btzEQD6sugImIHPMRgkwV) | [The Clearing \(B Sides\)](https://open.spotify.com/album/6HmTemMMhm4C8tiM39Dz28) | 2:39 | 2026-08-21 | 2026-09-12 |
+| [Hitting Exponential](https://open.spotify.com/track/21ynmkDzltYTY70jRszYOQ) | [Karneef](https://open.spotify.com/artist/7AEN1hSJCLwwF9bfMT3WmR), [Danksy](https://open.spotify.com/artist/0QPu4LIxOdaaeER3hRI4Yd) | [Hitting Exponential](https://open.spotify.com/album/50z9RojZ1GF79GaVb9zwOe) | 4:37 | 2026-12-25 |  |
 | [Hold Him](https://open.spotify.com/track/05PrnPGWceL8GlsdfkXeH3) | [Jesse Mac Cormack](https://open.spotify.com/artist/2H8M8TXbgq7ZF676K4Zm2C) | [Hold Him](https://open.spotify.com/album/4DU0NqdcK5B0nWrrxYj4Ss) | 3:55 | 2024-01-19 | 2024-03-30 |
 | [Hold It Against Me](https://open.spotify.com/track/6oyKOTs63UwPh5VHNirf2i) | [Billy Raffoul](https://open.spotify.com/artist/5gw5ANPCVcxU0maLiGRzzP), [Janie Bay](https://open.spotify.com/artist/0VSXm0RbmbovOLT6ADgovM) | [Hold It Against Me](https://open.spotify.com/album/5EsDi1SRQX9fj3DsHptXiJ) | 2:56 | 2026-05-15 | 2026-06-06 |
 | [Hold Me Down](https://open.spotify.com/track/0P2Oin9RGR8ILP5xYNSBiy) | [Kingfishr](https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f) | [Halcyon \(Deluxe\)](https://open.spotify.com/album/4P1BBeZSJSknyrfkLbD2Ab) | 2:34 | 2025-11-21 | 2026-01-24 |
@@ -1974,6 +1976,7 @@
 | [Love Stays](https://open.spotify.com/track/3oeju877poauSl65MQEUpQ) | [Locust](https://open.spotify.com/artist/5kytvmQqoeunOLa2LtIt1N), [Omotola](https://open.spotify.com/artist/2ubMC1fvG1gAokMFhYFbmv) | [Spectral+](https://open.spotify.com/album/0lYhCTH3TK0vcnjrtuInc6) | 4:21 | 2026-09-18 | 2026-10-09 |
 | [LOVE YOU LESS](https://open.spotify.com/track/5bhTUxSNkAZ4H3uFjSJRTY) | [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq) | [LOVE YOU LESS](https://open.spotify.com/album/4g944V0fgMbrZYEDG9E0OG) | 3:21 | 2026-01-02 | 2026-02-07 |
 | [Love You Like a Rainbow](https://open.spotify.com/track/5n2yojSdwu1ClUByBFp24R) | [The Wombats](https://open.spotify.com/artist/0Ya43ZKWHTKkAbkoJJkwIB) | [Oh! The Ocean \(Extended Version\)](https://open.spotify.com/album/5CnkossieD4tmC9sYwUNRV) | 3:01 | 2025-12-05 | 2026-01-31 |
+| [Love's Not Dead](https://open.spotify.com/track/1fgZz30NTAijULNQLicG1M) | [July Talk](https://open.spotify.com/artist/3EaMbsBlExxNxLvTJcZvDq) | [Love's Not Dead](https://open.spotify.com/album/0dlslghXE5vFE7CH6vsfv5) | 3:47 | 2026-12-25 |  |
 | [Loveback](https://open.spotify.com/track/0Dk8Dlkjjq8rwjNezQfq1Q) | [Alice Merton](https://open.spotify.com/artist/7f0OLhGgBMX9fUjm1dcPip) | [Loveback](https://open.spotify.com/album/7ow2Le44kbAjLcPMQZtZaj) | 3:37 | 2022-05-13 | 2022-06-18 |
 | [Loveless Animal, Lawless Criminal](https://open.spotify.com/track/6yuSgXobqz8GkbUbS18XCp) | [Ecco2k](https://open.spotify.com/artist/6hG0VsXXlD10l60TqiIHIX) | [Echo](https://open.spotify.com/album/3u58jGUdXH3ofvTWzFewDp) | 4:02 | 2026-11-13 | 2026-12-04 |
 | [Lover's Spit](https://open.spotify.com/track/0H4lTSvGqOj2xTWe43Awhx) | [serpentwithfeet](https://open.spotify.com/artist/1O9iHQjrVuiAYOJFCBeFSl) | [Anthems: A Celebration Of Broken Social Scene's You Forgot It In People](https://open.spotify.com/album/4HdLA0xaCNM7H5FmwVo2FT) | 2:44 | 2025-06-06 | 2025-08-22 |

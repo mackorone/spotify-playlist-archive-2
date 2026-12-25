@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-168 songs - 9 hr 19 min
+169 songs - 9 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@
 | [Knock Knock](https://open.spotify.com/track/6UucxLzsAuGqxI9QgLUZMM) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Joker: Folie à Deux \(Score from the Original Motion Picture Soundtrack\)](https://open.spotify.com/album/33L0JGh1BfqeMJW4vmYWiB) | 1:38 | 2024-11-24 | 2026-02-19 |
 | [Learning How to Act Normal](https://open.spotify.com/track/0voDqz72ORk3JETp1OUZiz) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Joker \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/16bF6lLLeVcBNgYNreGjYZ) | 1:17 | 2023-04-24 | 2024-04-02 |
 | [Leaving](https://open.spotify.com/track/0gcpkg1jdlIbNIwDPrpkiU) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Women Talking \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2szCjAfILlWcqeExhJcMLX) | 3:41 | 2023-03-09 |  |
-| [Leaving Home](https://open.spotify.com/track/40D2vS5fPUfudDmYp95Bv8) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Jóhann Jóhannsson](https://open.spotify.com/artist/3IpQziA6YwD53PQ5xbwgLF) | [Mary Magdalene \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5WqyklnAAPQqTO7NmX7XD0) | 4:58 | 2023-12-13 |  |
+| [Leaving Home](https://open.spotify.com/track/40D2vS5fPUfudDmYp95Bv8) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Jóhann Jóhannsson](https://open.spotify.com/artist/3IpQziA6YwD53PQ5xbwgLF) | [Mary Magdalene \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5WqyklnAAPQqTO7NmX7XD0) | 4:58 | 2023-12-13 | 2026-12-25 |
 | [Looking for Answers](https://open.spotify.com/track/6CYwk3fy8OPIy4ibjNlNv6) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Joker \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/16bF6lLLeVcBNgYNreGjYZ) | 0:51 | 2025-01-02 | 2025-05-31 |
 | [Love Theme \#1 / You Have an Amazing Vocabulary](https://open.spotify.com/track/50urucdTEs0Fi3038dscuo) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [The Bride! \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5XjFdeM4VwDiSGxSXvs95S) | 1:03 | 2026-03-15 | 2026-04-05 |
 | [Love Theme \#2 / I Don’t Know Where I Live](https://open.spotify.com/track/2z1sa91UooeXW2VIYwVonp) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [The Bride! \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5XjFdeM4VwDiSGxSXvs95S) | 1:25 | 2026-03-14 | 2026-03-25 |
@@ -108,6 +108,7 @@
 | [Not All Men \- From "Women Talking" Soundtrack](https://open.spotify.com/track/22YAuxChtTHX8D9so4i5R5) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Not All Men \(From "Women Talking" Soundtrack\)](https://open.spotify.com/album/2fzBDU5hPOl8AqcxOdhu2B) | 3:29 | 2023-02-01 | 2024-08-11 |
 | [Old Neighborhood](https://open.spotify.com/track/1EqLUiIgjatjz8DuELFF2k) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Joker: Folie à Deux \(Score from the Original Motion Picture Soundtrack\)](https://open.spotify.com/album/33L0JGh1BfqeMJW4vmYWiB) | 1:14 | 2024-10-02 | 2026-03-10 |
 | [Opaque](https://open.spotify.com/track/7rRPPNIKGnHzJ57IlJ1Oip) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Skúli Sverrisson](https://open.spotify.com/artist/78kBVKyMQy7r9mEul6sXoh) | [Without Sinking](https://open.spotify.com/album/3dhlZW2eiFogQaCNXDaYQQ) | 3:50 | 2023-02-01 |  |
+| [Over There](https://open.spotify.com/track/0on5sTQMYYjNHa7LCRmjdQ) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Essentials](https://open.spotify.com/album/7xi5OxLutT1cQUPlNQcvwf) | 3:12 | 2026-12-25 |  |
 | [Over There](https://open.spotify.com/track/0pGs9W5XnvyF1AdxRpxD90) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y) | [Where to From](https://open.spotify.com/album/5apo0PKU6YJutGgAfRjKTa) | 3:12 | 2025-11-02 | 2026-12-23 |
 | [Overcast](https://open.spotify.com/track/0UdssF0wBtkGmbTvCCEQFZ) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Jóhann Jóhannsson](https://open.spotify.com/artist/3IpQziA6YwD53PQ5xbwgLF) | [Without Sinking](https://open.spotify.com/album/3dhlZW2eiFogQaCNXDaYQQ) | 3:18 | 2023-02-01 | 2026-10-30 |
 | [Overcast \(Version for Orchestra\)](https://open.spotify.com/track/6fM7tB176FMm8odjsqYXd1) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Deutsches Symphonie\-Orchester Berlin](https://open.spotify.com/artist/49TgMBH68KIFiOmLMoUOWY), [Robert Ames](https://open.spotify.com/artist/0TArUQakaqRxFMynA8vA7q) | [This Will Be Us](https://open.spotify.com/album/2QQrvgTX9dLwUTycq6gi2N) | 3:26 | 2026-10-30 |  |

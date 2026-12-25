@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1016206,
+  "num_followers": 1016128,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -539,6 +539,26 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
+        "name": "A LITTLE VENGEANCE",
+        "url": "https://open.spotify.com/album/2Jue67msVNiM6BK6hnJG44"
+      },
+      "artists": [
+        {
+          "name": "Jessie Reyez",
+          "url": "https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P"
+        },
+        {
+          "name": "Muni Long",
+          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
+        }
+      ],
+      "duration_ms": 221000,
+      "name": "AIN\u2019T U TIRED? (with Muni Long)",
+      "url": "https://open.spotify.com/track/1HXdeaCEYL3zOdHA3E8Xio"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
         "name": "Qasam | Coke Studio Nu.WAV",
         "url": "https://open.spotify.com/album/4q5WpIQxf8CdHmihsCJGmM"
       },
@@ -563,22 +583,18 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "A LITTLE VENGEANCE",
-        "url": "https://open.spotify.com/album/2Jue67msVNiM6BK6hnJG44"
+        "name": "Rehab - Spotify Singles",
+        "url": "https://open.spotify.com/album/5ryoNuIzvgmHGm1mswYtq2"
       },
       "artists": [
         {
-          "name": "Jessie Reyez",
-          "url": "https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P"
-        },
-        {
-          "name": "Muni Long",
-          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
+          "name": "badm\u00f3mzjay",
+          "url": "https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h"
         }
       ],
-      "duration_ms": 221000,
-      "name": "AIN\u2019T U TIRED? (with Muni Long)",
-      "url": "https://open.spotify.com/track/1HXdeaCEYL3zOdHA3E8Xio"
+      "duration_ms": 262198,
+      "name": "Rehab - Spotify Singles",
+      "url": "https://open.spotify.com/track/2zohPykSNrLEahqVi3gKfu"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -595,22 +611,6 @@
       "duration_ms": 252185,
       "name": "After All",
       "url": "https://open.spotify.com/track/26UOQcB5QI7hzmSIz4ewol"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
-        "name": "Rehab - Spotify Singles",
-        "url": "https://open.spotify.com/album/5ryoNuIzvgmHGm1mswYtq2"
-      },
-      "artists": [
-        {
-          "name": "badm\u00f3mzjay",
-          "url": "https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h"
-        }
-      ],
-      "duration_ms": 262198,
-      "name": "Rehab - Spotify Singles",
-      "url": "https://open.spotify.com/track/2zohPykSNrLEahqVi3gKfu"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Wild Woman",
-        "url": "https://open.spotify.com/album/1qwhMXeDjwOFlqt3mYGKX6"
-      },
-      "artists": [
-        {
-          "name": "Andrea Bejar",
-          "url": "https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8"
-        }
-      ],
-      "duration_ms": 179303,
-      "name": "Wild Woman",
-      "url": "https://open.spotify.com/track/5XteAoR1RExHpPNX6qYW8x"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Dogs",
         "url": "https://open.spotify.com/album/5GBbfSqRtmtx3vqCm75uuC"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 296912,
       "name": "Dogs",
       "url": "https://open.spotify.com/track/0etXcXbnJcj6xrZIWrgDnv"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Wild Woman",
+        "url": "https://open.spotify.com/album/1qwhMXeDjwOFlqt3mYGKX6"
+      },
+      "artists": [
+        {
+          "name": "Andrea Bejar",
+          "url": "https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8"
+        }
+      ],
+      "duration_ms": 179303,
+      "name": "Wild Woman",
+      "url": "https://open.spotify.com/track/5XteAoR1RExHpPNX6qYW8x"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "IMPERFECT",
-        "url": "https://open.spotify.com/album/2XRyyT430G3Y2GgYx98jue"
-      },
-      "artists": [
-        {
-          "name": "XONARA",
-          "url": "https://open.spotify.com/artist/6Lp69qFA6hBPyvTIyQnujb"
-        }
-      ],
-      "duration_ms": 208800,
-      "name": "IMPERFECT",
-      "url": "https://open.spotify.com/track/27u25Xi7maxRX0likQbKif"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "PORNOGRAFIA AUDITIVA",
         "url": "https://open.spotify.com/album/0nRwEFPONzItt3VjqLzq2Q"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 210000,
       "name": "Putinho piru rodado",
       "url": "https://open.spotify.com/track/1jBBiD8yyKuWggjR4H2t2z"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "IMPERFECT",
+        "url": "https://open.spotify.com/album/2XRyyT430G3Y2GgYx98jue"
+      },
+      "artists": [
+        {
+          "name": "XONARA",
+          "url": "https://open.spotify.com/artist/6Lp69qFA6hBPyvTIyQnujb"
+        }
+      ],
+      "duration_ms": 208800,
+      "name": "IMPERFECT",
+      "url": "https://open.spotify.com/track/27u25Xi7maxRX0likQbKif"
     },
     {
       "added_at": "2026-12-02 12:15:35",

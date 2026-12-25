@@ -1,12 +1,12 @@
 {
   "description": "Pop you need to hear! Cover: JADE, Lara Raj",
-  "num_followers": 860627,
+  "num_followers": 860504,
   "original_name": "The Pop List",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOjtKXXF7fAPPRk8LJlaiMFAjaCW",
+  "snapshot_id": "AAAAAKtjGlAU3nVuyuw0/8dYRH9RLvHs",
   "tracks": [
     {
       "added_at": "2026-12-18 00:00:47",
@@ -67,18 +67,18 @@
     {
       "added_at": "2026-12-18 00:00:47",
       "album": {
-        "name": "Pacify",
-        "url": "https://open.spotify.com/album/2I1Ox7f2gBZSZM0P6rF4oJ"
+        "name": "Babydoll",
+        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
       },
       "artists": [
         {
-          "name": "Joesef",
-          "url": "https://open.spotify.com/artist/28EyduqESEOVMO6vglvaUZ"
+          "name": "Jamie Miller",
+          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
         }
       ],
-      "duration_ms": 239452,
-      "name": "Pacify",
-      "url": "https://open.spotify.com/track/41jzlZUkgEC9tWQDZ5miJm"
+      "duration_ms": 178822,
+      "name": "Babydoll",
+      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
     },
     {
       "added_at": "2026-12-18 00:00:47",
@@ -143,6 +143,22 @@
       "duration_ms": 215766,
       "name": "Girl of the moment",
       "url": "https://open.spotify.com/track/5ukS5QdqNMOW0m4NY5W8xa"
+    },
+    {
+      "added_at": "2026-12-18 00:00:47",
+      "album": {
+        "name": "Stop The Wedding!",
+        "url": "https://open.spotify.com/album/4dem9qxmFf4RD6fqoCH6wc"
+      },
+      "artists": [
+        {
+          "name": "Ashe",
+          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "duration_ms": 198840,
+      "name": "Stop The Wedding!",
+      "url": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T"
     },
     {
       "added_at": "2026-12-18 00:00:47",
@@ -231,6 +247,38 @@
     {
       "added_at": "2026-12-18 00:00:47",
       "album": {
+        "name": "Pacify",
+        "url": "https://open.spotify.com/album/2I1Ox7f2gBZSZM0P6rF4oJ"
+      },
+      "artists": [
+        {
+          "name": "Joesef",
+          "url": "https://open.spotify.com/artist/28EyduqESEOVMO6vglvaUZ"
+        }
+      ],
+      "duration_ms": 239452,
+      "name": "Pacify",
+      "url": "https://open.spotify.com/track/41jzlZUkgEC9tWQDZ5miJm"
+    },
+    {
+      "added_at": "2026-12-25 00:00:21",
+      "album": {
+        "name": "MISS GORGEOUS",
+        "url": "https://open.spotify.com/album/1SPtoIi0wtVKBXgg88OOas"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 140680,
+      "name": "MISS GORGEOUS",
+      "url": "https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:47",
+      "album": {
         "name": "TRDWFE (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/2zNiwxpt15iD9uXomdz8pv"
       },
@@ -247,6 +295,22 @@
       "duration_ms": 156830,
       "name": "TRDWFE (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/4EYS7wMKi6m0eqnWsbmJWD"
+    },
+    {
+      "added_at": "2026-12-25 00:00:21",
+      "album": {
+        "name": "To Speak or To Die",
+        "url": "https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl"
+      },
+      "artists": [
+        {
+          "name": "Mulaa Joans",
+          "url": "https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs"
+        }
+      ],
+      "duration_ms": 217778,
+      "name": "To Speak or To Die",
+      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x"
     },
     {
       "added_at": "2026-12-18 00:00:47",
@@ -319,6 +383,22 @@
     {
       "added_at": "2026-12-18 00:00:47",
       "album": {
+        "name": "Wrapped in Gold",
+        "url": "https://open.spotify.com/album/4Bxx9stsFbZRLfj9BgkOXC"
+      },
+      "artists": [
+        {
+          "name": "Tom Grennan",
+          "url": "https://open.spotify.com/artist/5SHxzwjek1Pipl1Yk11UHv"
+        }
+      ],
+      "duration_ms": 199363,
+      "name": "Wrapped in Gold",
+      "url": "https://open.spotify.com/track/7aiJMqO8u6PipXYLi7MewD"
+    },
+    {
+      "added_at": "2026-12-18 00:00:47",
+      "album": {
         "name": "THINK ABOUT US",
         "url": "https://open.spotify.com/album/2717sRgQmscVHMmeRS8Ets"
       },
@@ -331,6 +411,22 @@
       "duration_ms": 176000,
       "name": "THINK ABOUT US",
       "url": "https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe"
+    },
+    {
+      "added_at": "2026-12-25 00:00:21",
+      "album": {
+        "name": "The Bar",
+        "url": "https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG"
+      },
+      "artists": [
+        {
+          "name": "Niamh McCrystal",
+          "url": "https://open.spotify.com/artist/2LoxxZskH5pEoFCfcBiyQ6"
+        }
+      ],
+      "duration_ms": 176793,
+      "name": "The Bar",
+      "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC"
     },
     {
       "added_at": "2026-12-18 00:00:47",
@@ -351,22 +447,6 @@
     {
       "added_at": "2026-12-18 00:00:47",
       "album": {
-        "name": "Babydoll",
-        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
-      },
-      "artists": [
-        {
-          "name": "Jamie Miller",
-          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
-        }
-      ],
-      "duration_ms": 178822,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
         "name": "hey boyyy",
         "url": "https://open.spotify.com/album/7K9T4t0Oj0Ho8CR6Rq7hga"
       },
@@ -379,38 +459,6 @@
       "duration_ms": 278694,
       "name": "hey boyyy",
       "url": "https://open.spotify.com/track/02q72hZq4Ds2pWiBrK8HZo"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
-        "name": "Wrapped in Gold",
-        "url": "https://open.spotify.com/album/4Bxx9stsFbZRLfj9BgkOXC"
-      },
-      "artists": [
-        {
-          "name": "Tom Grennan",
-          "url": "https://open.spotify.com/artist/5SHxzwjek1Pipl1Yk11UHv"
-        }
-      ],
-      "duration_ms": 199363,
-      "name": "Wrapped in Gold",
-      "url": "https://open.spotify.com/track/7aiJMqO8u6PipXYLi7MewD"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
-        "name": "Stop The Wedding!",
-        "url": "https://open.spotify.com/album/4dem9qxmFf4RD6fqoCH6wc"
-      },
-      "artists": [
-        {
-          "name": "Ashe",
-          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
-        }
-      ],
-      "duration_ms": 198840,
-      "name": "Stop The Wedding!",
-      "url": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T"
     },
     {
       "added_at": "2026-12-18 00:00:47",
@@ -1139,54 +1187,6 @@
       "duration_ms": 165339,
       "name": "Met my match",
       "url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
-        "name": "Visitor (Deluxe)",
-        "url": "https://open.spotify.com/album/2EAbXVmQUrylFiXVSQp6TJ"
-      },
-      "artists": [
-        {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-        }
-      ],
-      "duration_ms": 178016,
-      "name": "Material Lover - from The Devil Wears Prada 2 Original Motion Picture",
-      "url": "https://open.spotify.com/track/2aQcGu5C6qFcicPsaywTEK"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
-        "name": "bloodstream",
-        "url": "https://open.spotify.com/album/4rndAJfXwOHMEPpMT8rn7Q"
-      },
-      "artists": [
-        {
-          "name": "Alyssa Grace",
-          "url": "https://open.spotify.com/artist/4eZer1QvRM8Pna0rLToV1K"
-        }
-      ],
-      "duration_ms": 177428,
-      "name": "bloodstream",
-      "url": "https://open.spotify.com/track/2oWFJJW9d1bIra3zHjR6GO"
-    },
-    {
-      "added_at": "2026-12-18 00:00:47",
-      "album": {
-        "name": "Deadbeat",
-        "url": "https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI"
-      },
-      "artists": [
-        {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        }
-      ],
-      "duration_ms": 223069,
-      "name": "Loser",
-      "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR"
     }
   ],
   "unique_name": "The Pop List",

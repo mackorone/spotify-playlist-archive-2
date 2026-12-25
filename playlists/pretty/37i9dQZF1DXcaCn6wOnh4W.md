@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,773 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,949 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -76,13 +76,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 66 | [Magic's Wand](https://open.spotify.com/track/36NJUiNewXaHmAEln2KG0Z) | [Whodini](https://open.spotify.com/artist/4dBOV77d0Fy9KcTZkieXcu) | [Funky Beat: The Best Of Whodini](https://open.spotify.com/album/4ZBTpx9ju9NzpId9WZMBph) | 5:37 |
 | 67 | [Poison Arrow](https://open.spotify.com/track/3PzT8HdsF1kqkiF8eqXhmB) | [ABC](https://open.spotify.com/artist/2s79xe5F6eUQkjwjww27Fh) | [20th Century Masters: The Millennium Collection: Best Of ABC](https://open.spotify.com/album/25wSOjnexSXVdtSmUyELkk) | 3:26 |
 | 68 | [Añunga Ñunga](https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL) | [Irakere](https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI) | [THE BEST OF IRAKERE](https://open.spotify.com/album/3AGqXHRrA1xhUM2TRHhKmV) | 6:01 |
-| 69 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
-| 70 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 69 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 70 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
 | 71 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
 | 72 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
 | 73 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
-| 74 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
-| 75 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
+| 74 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
+| 75 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
 | 76 | [Call Me](https://open.spotify.com/track/6BFGGMB7hkqCtFBLIYjEHJ) | [Go West](https://open.spotify.com/artist/7bKupnlF7XOfR1En3K8oAL) | [Go West](https://open.spotify.com/album/6IPJyrp8KxuuhMNCynoE1y) | 4:12 |
 | 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
 | 78 | [Yankee Rose](https://open.spotify.com/track/1whhjVuf71BeMzVuWeJkGZ) | [David Lee Roth](https://open.spotify.com/artist/0KyCXNSa7ZMb5LydfKbLG3) | [Rhino Hi\-Five: David Lee Roth](https://open.spotify.com/album/5AlzNFQSRMs3iAnjfSQvi0) | 3:54 |

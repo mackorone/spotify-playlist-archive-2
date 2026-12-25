@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4rWlyg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 158,366 likes - 50 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 158,394 likes - 50 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,16 +47,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4rWlyg.md) - [plain]
 | 37 | [I’ve Seen It All](https://open.spotify.com/track/47GoneztCss0TMaTQfl4Sv) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Selma Songs](https://open.spotify.com/album/28zkgsBzWmhEAQfuZF5M2S) | 5:29 |
 | 38 | [History Of Touches](https://open.spotify.com/track/4Ljm5JMrUZp88Uxq6qioOH) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vulnicura](https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC) | 3:00 |
 | 39 | [Vertebræ by Vertebræ \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:46 |
-| 40 | [Crystalline](https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Biophilia \(Deluxe Edition\)](https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn) | 5:08 |
-| 41 | [Batabid](https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 2:26 |
+| 40 | [Batabid](https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 2:26 |
+| 41 | [Crystalline](https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Biophilia \(Deluxe Edition\)](https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn) | 5:08 |
 | 42 | [Oceania](https://open.spotify.com/track/7rE0T7wX1omYDAj2LU7f1z) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Medúlla](https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN) | 3:24 |
-| 43 | [Cosmogony \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:51 |
-| 44 | [Lionsong](https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vulnicura](https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC) | 6:08 |
-| 45 | [Domestica](https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 3:25 |
+| 43 | [Who Is It \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:38 |
+| 44 | [Domestica](https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 3:25 |
+| 45 | [Lionsong](https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vulnicura](https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC) | 6:08 |
 | 46 | [Atopos](https://open.spotify.com/track/3EdZdybDWDlGC0KumeGrqc) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [Kasimyn](https://open.spotify.com/artist/2q51gH6fgmHILYSIfsVkU5) | [Fossora](https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9) | 4:46 |
-| 47 | [Who Is It \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:38 |
+| 47 | [Cosmogony \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:51 |
 | 48 | [Triumph Of A Heart](https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Medúlla](https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN) | 4:04 |
 | 49 | [It's In Our Hands](https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [It's In Our Hands, Vol\. 1](https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU) | 4:17 |
 | 50 | [Mouth's Cradle \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/0OR4cBZjLHZnBWg0S9NKZf) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:25 |
 
-Snapshot ID: `ayhsAAAAAAArI9Ljqvf8YycmFJAf0X5I`
+Snapshot ID: `aysPAAAAAADR/qNtJGjeOjmzKk5ELIsN`

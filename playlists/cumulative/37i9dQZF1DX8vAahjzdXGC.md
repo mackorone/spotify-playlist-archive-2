@@ -2,7 +2,7 @@
 
 ### [New Music Friday Indonesia](https://open.spotify.com/playlist/37i9dQZF1DX8vAahjzdXGC)
 
-> Rilisan baru pekan ini dari Last Child, Rex Orange County, Melly Goeslaw, Arash Buana, Keshya Valerie, Stray Kids, dan masih banyak lagi dari dalam dan mancanegara.
+> Rilisan baru dari Last Child, Rex Orange County, Arash Buana, Keshya Valerie, Stray Kids\. Akan kembali diperbarui tanggal 8 Januari 2027\. Selamat tahun baru!
 
 34,561 songs - 81 day 21 hr 32 min
 

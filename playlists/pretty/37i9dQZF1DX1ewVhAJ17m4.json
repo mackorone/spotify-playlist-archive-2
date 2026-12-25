@@ -1,12 +1,12 @@
 {
   "description": "All the best new songs from the pop punk scene. Cover: Like Roses",
-  "num_followers": 604351,
+  "num_followers": 604340,
   "original_name": "Pop Punk's Not Dead",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ1bchIg5R9FxTmytQVpwiK+Sj+C",
+  "snapshot_id": "AAAAAIWKHCIyCJkPym/IgQS5pJNE5IfY",
   "tracks": [
     {
       "added_at": "2026-12-15 21:07:35",
@@ -279,22 +279,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "NP Style",
-        "url": "https://open.spotify.com/album/0HRprrvUKcYaastoeLmmGJ"
-      },
-      "artists": [
-        {
-          "name": "No Pressure",
-          "url": "https://open.spotify.com/artist/1jzmHk0SLhAJjEw6NqvaLs"
-        }
-      ],
-      "duration_ms": 147888,
-      "name": "Someone Like You",
-      "url": "https://open.spotify.com/track/5LGYjwHEY2mqzxwLBlA5jJ"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "Worthy",
         "url": "https://open.spotify.com/album/3v9dyqvNaLL57rqIJQ0qvO"
       },
@@ -307,6 +291,22 @@
       "duration_ms": 191357,
       "name": "Worthy",
       "url": "https://open.spotify.com/track/6UcydD46iXzyCpoJYeM8tG"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "NP Style",
+        "url": "https://open.spotify.com/album/0HRprrvUKcYaastoeLmmGJ"
+      },
+      "artists": [
+        {
+          "name": "No Pressure",
+          "url": "https://open.spotify.com/artist/1jzmHk0SLhAJjEw6NqvaLs"
+        }
+      ],
+      "duration_ms": 147888,
+      "name": "Someone Like You",
+      "url": "https://open.spotify.com/track/5LGYjwHEY2mqzxwLBlA5jJ"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -423,22 +423,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Dissolve Me",
-        "url": "https://open.spotify.com/album/3XLInIV1tY9cr2abRMBaxO"
-      },
-      "artists": [
-        {
-          "name": "Movements",
-          "url": "https://open.spotify.com/artist/1kkyfIopIiVvaPHHlbsfac"
-        }
-      ],
-      "duration_ms": 207514,
-      "name": "Dissolve Me",
-      "url": "https://open.spotify.com/track/0CtPILcMn9wMvPjVoq2Rh6"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "Back To One",
         "url": "https://open.spotify.com/album/3d1knPLZ1zPXBDEs0wVjsp"
       },
@@ -451,6 +435,22 @@
       "duration_ms": 199000,
       "name": "Back To One",
       "url": "https://open.spotify.com/track/55pa7RQg77zdFNo4aI5RHY"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Dissolve Me",
+        "url": "https://open.spotify.com/album/3XLInIV1tY9cr2abRMBaxO"
+      },
+      "artists": [
+        {
+          "name": "Movements",
+          "url": "https://open.spotify.com/artist/1kkyfIopIiVvaPHHlbsfac"
+        }
+      ],
+      "duration_ms": 207514,
+      "name": "Dissolve Me",
+      "url": "https://open.spotify.com/track/0CtPILcMn9wMvPjVoq2Rh6"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -779,22 +779,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Sugar",
-        "url": "https://open.spotify.com/album/0rcadyPvkCU8RqcfjHiTuh"
-      },
-      "artists": [
-        {
-          "name": "Mayday Parade",
-          "url": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
-        }
-      ],
-      "duration_ms": 224508,
-      "name": "Sweet Sad Sugar",
-      "url": "https://open.spotify.com/track/6XPnQtpYuNe8X0wvn4p5K3"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "Barely Here",
         "url": "https://open.spotify.com/album/7wRLUzbIKo1teiHHukMg2U"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 164586,
       "name": "Barely Here",
       "url": "https://open.spotify.com/track/31JIr6kHiX8KOJB3M0XeLF"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Sugar",
+        "url": "https://open.spotify.com/album/0rcadyPvkCU8RqcfjHiTuh"
+      },
+      "artists": [
+        {
+          "name": "Mayday Parade",
+          "url": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
+        }
+      ],
+      "duration_ms": 224508,
+      "name": "Sweet Sad Sugar",
+      "url": "https://open.spotify.com/track/6XPnQtpYuNe8X0wvn4p5K3"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -859,22 +859,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "So Happy",
-        "url": "https://open.spotify.com/album/5hR4oE1YAVdj8QzfaLQpCp"
-      },
-      "artists": [
-        {
-          "name": "Daisy Grenade",
-          "url": "https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH"
-        }
-      ],
-      "duration_ms": 173783,
-      "name": "So Happy",
-      "url": "https://open.spotify.com/track/2wjhT6w7H9Myc7oT3A5Wnj"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "77 (feat. Avril Lavigne)",
         "url": "https://open.spotify.com/album/54XHsP7QjQy7MPPGdq5Npt"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 173842,
       "name": "77 - feat. Avril Lavigne",
       "url": "https://open.spotify.com/track/6cEG5stzTtXrrCLgWKYV6j"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "So Happy",
+        "url": "https://open.spotify.com/album/5hR4oE1YAVdj8QzfaLQpCp"
+      },
+      "artists": [
+        {
+          "name": "Daisy Grenade",
+          "url": "https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH"
+        }
+      ],
+      "duration_ms": 173783,
+      "name": "So Happy",
+      "url": "https://open.spotify.com/track/2wjhT6w7H9Myc7oT3A5Wnj"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Butterfly Effect",
-        "url": "https://open.spotify.com/album/5jW6VyljLO6aTkOp9cAP4L"
-      },
-      "artists": [
-        {
-          "name": "Honey Revenge",
-          "url": "https://open.spotify.com/artist/1DHMgO3IIYSYPJ6CFyDYnK"
-        }
-      ],
-      "duration_ms": 176381,
-      "name": "Butterfly Effect",
-      "url": "https://open.spotify.com/track/0LlYTDPa9zOcmbxbQadKG4"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "Highs and Lows",
         "url": "https://open.spotify.com/album/4QmqM5vTpq5TTljgWKd4Ld"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 223416,
       "name": "Highs and Lows",
       "url": "https://open.spotify.com/track/69jRxSLeXXM0jDq5EFMc5O"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Butterfly Effect",
+        "url": "https://open.spotify.com/album/5jW6VyljLO6aTkOp9cAP4L"
+      },
+      "artists": [
+        {
+          "name": "Honey Revenge",
+          "url": "https://open.spotify.com/artist/1DHMgO3IIYSYPJ6CFyDYnK"
+        }
+      ],
+      "duration_ms": 176381,
+      "name": "Butterfly Effect",
+      "url": "https://open.spotify.com/track/0LlYTDPa9zOcmbxbQadKG4"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -1391,22 +1391,18 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Same Kids. Just Louder.",
-        "url": "https://open.spotify.com/album/0LlxJkZcTZmqOKHdsapQuA"
+        "name": "Moments Before The Wind (Deluxe)",
+        "url": "https://open.spotify.com/album/2TBomMshXvL6lQZpt2CG3r"
       },
       "artists": [
         {
-          "name": "Slope",
-          "url": "https://open.spotify.com/artist/24ExnkYwR4QoLamXGi4sOR"
-        },
-        {
-          "name": "State Champs",
-          "url": "https://open.spotify.com/artist/1qqdO7xMptucPDMopsOdkr"
+          "name": "Free Throw",
+          "url": "https://open.spotify.com/artist/49b68DLRK5eCbtJf7Xx4Cc"
         }
       ],
-      "duration_ms": 169269,
-      "name": "LOVE",
-      "url": "https://open.spotify.com/track/3qziKijMtakmTTlHpGd8Dz"
+      "duration_ms": 155000,
+      "name": "Phoenix Down",
+      "url": "https://open.spotify.com/track/2KTXPQ7PG1Z4yrjAmmsjdl"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -1427,22 +1423,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Moments Before The Wind (Deluxe)",
-        "url": "https://open.spotify.com/album/2TBomMshXvL6lQZpt2CG3r"
-      },
-      "artists": [
-        {
-          "name": "Free Throw",
-          "url": "https://open.spotify.com/artist/49b68DLRK5eCbtJf7Xx4Cc"
-        }
-      ],
-      "duration_ms": 155000,
-      "name": "Phoenix Down",
-      "url": "https://open.spotify.com/track/2KTXPQ7PG1Z4yrjAmmsjdl"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "F.O.M.O.",
         "url": "https://open.spotify.com/album/72XfxMBfIthRjqqB7jvJA6"
       },
@@ -1455,6 +1435,26 @@
       "duration_ms": 180563,
       "name": "F.O.M.O.",
       "url": "https://open.spotify.com/track/6jOawNlALCZPj7L0MZALIz"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Same Kids. Just Louder.",
+        "url": "https://open.spotify.com/album/0LlxJkZcTZmqOKHdsapQuA"
+      },
+      "artists": [
+        {
+          "name": "Slope",
+          "url": "https://open.spotify.com/artist/24ExnkYwR4QoLamXGi4sOR"
+        },
+        {
+          "name": "State Champs",
+          "url": "https://open.spotify.com/artist/1qqdO7xMptucPDMopsOdkr"
+        }
+      ],
+      "duration_ms": 169269,
+      "name": "LOVE",
+      "url": "https://open.spotify.com/track/3qziKijMtakmTTlHpGd8Dz"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -1767,22 +1767,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Like Me Less",
-        "url": "https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc"
-      },
-      "artists": [
-        {
-          "name": "Harrison Gordon",
-          "url": "https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV"
-        }
-      ],
-      "duration_ms": 172351,
-      "name": "Like Me Less",
-      "url": "https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "Get Your Ass To Mars",
         "url": "https://open.spotify.com/album/41kUIzh1ng3MqRIH83oxyC"
       },
@@ -1795,6 +1779,22 @@
       "duration_ms": 270000,
       "name": "Get Your Ass To Mars",
       "url": "https://open.spotify.com/track/66OzlSp5sPkJOoeWXCh9r8"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Like Me Less",
+        "url": "https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc"
+      },
+      "artists": [
+        {
+          "name": "Harrison Gordon",
+          "url": "https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV"
+        }
+      ],
+      "duration_ms": 172351,
+      "name": "Like Me Less",
+      "url": "https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl"
     },
     {
       "added_at": "2026-12-15 21:07:35",
@@ -1991,22 +1991,6 @@
     {
       "added_at": "2026-12-15 21:07:35",
       "album": {
-        "name": "Stuck in a Room",
-        "url": "https://open.spotify.com/album/4X4Le64UYlb1t4zPwkSqlX"
-      },
-      "artists": [
-        {
-          "name": "Lonely Spring",
-          "url": "https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f"
-        }
-      ],
-      "duration_ms": 170600,
-      "name": "Stuck in a Room",
-      "url": "https://open.spotify.com/track/7zUudzEPpK93hOltp7N66J"
-    },
-    {
-      "added_at": "2026-12-15 21:07:35",
-      "album": {
         "name": "But What If I'm James Dean Instead?",
         "url": "https://open.spotify.com/album/5S1NrsCzwtdBEEtiRy3iEt"
       },
@@ -2019,6 +2003,22 @@
       "duration_ms": 240919,
       "name": "But What If I'm James Dean Instead?",
       "url": "https://open.spotify.com/track/39BjQKxyQvl2mpffBlG9Ib"
+    },
+    {
+      "added_at": "2026-12-15 21:07:35",
+      "album": {
+        "name": "Stuck in a Room",
+        "url": "https://open.spotify.com/album/4X4Le64UYlb1t4zPwkSqlX"
+      },
+      "artists": [
+        {
+          "name": "Lonely Spring",
+          "url": "https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f"
+        }
+      ],
+      "duration_ms": 170600,
+      "name": "Stuck in a Room",
+      "url": "https://open.spotify.com/track/7zUudzEPpK93hOltp7N66J"
     },
     {
       "added_at": "2026-12-15 21:07:35",

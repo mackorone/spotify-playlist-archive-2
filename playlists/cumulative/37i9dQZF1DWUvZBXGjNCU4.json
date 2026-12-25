@@ -2803,6 +2803,24 @@
     },
     {
       "album": {
+        "name": "Hey Ya",
+        "url": "https://open.spotify.com/album/7dfoYW5Xad3fC8IFpXNMxr"
+      },
+      "artists": [
+        {
+          "name": "Toni Barella",
+          "url": "https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189141,
+      "name": "Hey Ya",
+      "url": "https://open.spotify.com/track/40aCbd7duVyWytqfVmYsP1"
+    },
+    {
+      "album": {
         "name": "Hidden Hymns",
         "url": "https://open.spotify.com/album/0kjMhSbHbFZTgOboHGP35l"
       },

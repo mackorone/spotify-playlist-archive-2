@@ -36987,6 +36987,24 @@
     },
     {
       "album": {
+        "name": "Piccola stella senza cielo",
+        "url": "https://open.spotify.com/album/1tuB0uFYUKZZ8tFVzLYRVA"
+      },
+      "artists": [
+        {
+          "name": "Prova MI",
+          "url": "https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200280,
+      "name": "Piccola stella senza cielo",
+      "url": "https://open.spotify.com/track/5dLjlpwxbg0gonK3Tjs1kC"
+    },
+    {
+      "album": {
         "name": "Picturesque",
         "url": "https://open.spotify.com/album/4mTZKZ8Ka3JJCCIY3ZHO04"
       },

@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: EFO, Gökhan Doğanay
 
-852 songs - 1 day 19 hr 31 min
+853 songs - 1 day 19 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -243,6 +243,7 @@
 | [Deli Yangınım](https://open.spotify.com/track/2dWy6kY5UjAMxowgLylmBa) | [Emrah Karaduman](https://open.spotify.com/artist/7FvMAbdiffitFmbuJN3Vsk), [İrem Derici](https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ) | [Deli Yangınım](https://open.spotify.com/album/4E0WzArTNydcJl0ehDCxTm) | 3:45 | 2024-12-19 | 2025-11-11 |
 | [Delikanlım \- Live](https://open.spotify.com/track/6JhH7wWNy5MX6VrHIgTitQ) | [EDIS](https://open.spotify.com/artist/1AM52XHXnWAEqnQwpxTLWm) | [Delikanlım \(Live\)](https://open.spotify.com/album/4nF8sJ3IuapgSwJJIXLjWa) | 5:37 | 2026-06-18 | 2026-11-05 |
 | [Delil](https://open.spotify.com/track/6FBtVmBv2LciEc7o02CmF5) | [İrem Derici](https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ) | [Delil](https://open.spotify.com/album/0aQQsIQHfZLR1lHk5xA4NH) | 2:22 | 2024-06-27 | 2024-08-05 |
+| [Deliler Gibi](https://open.spotify.com/track/3H6uDjUiS16eAwXW091Wq0) | [Aykut Aksöz](https://open.spotify.com/artist/522C8COCHkV0bFW4FPSvWh) | [Deliler Gibi](https://open.spotify.com/album/27JQXivjKHGRBWWrhmkWBe) | 3:20 | 2026-12-22 |  |
 | [Denizler Derya](https://open.spotify.com/track/0QfeYJR33agZbEk1IKaaKk) | [Yasir Miy](https://open.spotify.com/artist/2FxIS6uj3aDXwHBU1Y2mBW), [Batuhan Kordel](https://open.spotify.com/artist/53GzfAvawfKb966INeFp18) | [Denizler Derya](https://open.spotify.com/album/2GkdmyUO37FrB3ia4XAbVX) | 4:10 | 2024-08-08 | 2024-08-23 |
 | [Derbeder](https://open.spotify.com/track/6OATjzm4jOcPr2JaTELCUQ) | [Emre Şakar](https://open.spotify.com/artist/0rdwmnIhNkunUZvqAIU0Kh) | [Derbeder](https://open.spotify.com/album/2ZDnY4BVepv4dT3AuZmDBk) | 2:23 | 2024-09-05 | 2024-09-13 |
 | [Derde Aşık Olmuşuz](https://open.spotify.com/track/4jl46TtBgBbYHQOFwpLiBi) | [Gökhan Tepe](https://open.spotify.com/artist/6C2dcLMiM7ReleaXaiHsw5) | [Derde Aşık Olmuşuz](https://open.spotify.com/album/5wq021Suabys88JlhipQSf) | 3:56 | 2025-07-31 | 2026-07-03 |
@@ -346,7 +347,7 @@
 | [Gülme Sevgilim](https://open.spotify.com/track/1tq2g22lv833CTgldH1Jv0) | [Gökhan Özen](https://open.spotify.com/artist/3QLMLmISoZnFxUdzSoT6JB) | [Gülme Sevgilim](https://open.spotify.com/album/2o4F9OlxwQq4OLWeSOSKYv) | 3:34 | 2025-07-31 | 2025-08-03 |
 | [Gülü Sevdim Dikeni Battı](https://open.spotify.com/track/2I72h0vAqdF0x3GSBs8t2N) | [Melis Fis](https://open.spotify.com/artist/59P035Jvn8eSY86obDOHZ8) | [MELODRAM](https://open.spotify.com/album/0zPAdLw028RRFlspv6SV8H) | 2:20 | 2024-06-27 | 2025-08-01 |
 | [Gülüşünle Geçer](https://open.spotify.com/track/3wEI1fhq37bF78EQ1bsYuf) | [Anıl Durmuş](https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9) | [Gülüşünle Geçer](https://open.spotify.com/album/3MEDGxXE1e77xBl5nMSXWV) | 2:43 | 2026-12-08 | 2026-12-15 |
-| [Günler](https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO) | [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC), [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp) | [Günler](https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy) | 2:51 | 2025-11-27 |  |
+| [Günler](https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO) | [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC), [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp) | [Günler](https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy) | 2:51 | 2025-11-27 | 2026-12-25 |
 | [Güvercin](https://open.spotify.com/track/6ncqJhKxLoVCleQn7prtZV) | [Gökhan Türkmen](https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm) | [Denk](https://open.spotify.com/album/6HWBclQjH6HEUmhMY4ER99) | 4:46 | 2026-12-01 | 2026-12-23 |
 | [Güzeliz](https://open.spotify.com/track/1Vkqgm6mSFV9loJc7YrvvC) | [Hakan Altun](https://open.spotify.com/artist/2AhmWHekrahJri4f5e08Tf) | [Güzeliz](https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0) | 2:50 | 2026-11-24 |  |
 | [Güzeller İçinden](https://open.spotify.com/track/6DIFiKi91XvZqywYgJ9fRY) | [MoBlack](https://open.spotify.com/artist/6Je4hal6B5wiRd46aeswrs), [Kenan Doğulu](https://open.spotify.com/artist/2RQ8NtUmg5y6tfbvCwX8jI), [Bite The Dust](https://open.spotify.com/artist/7w11DyVhSvvB7DTKYNgQzb), [Kenzi](https://open.spotify.com/artist/77Q5XSbfQxyAIR0ncyD8Dp), [Murmusica](https://open.spotify.com/artist/7jdrU9OQr55FHQVztoanvY) | [Güzeller İçinden](https://open.spotify.com/album/2b53TPKbbHeuunZane2wyv) | 6:18 | 2026-07-02 | 2026-07-10 |

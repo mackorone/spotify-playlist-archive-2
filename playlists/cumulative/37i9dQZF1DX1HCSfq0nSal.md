@@ -4,7 +4,7 @@
 
 > Si está pegao, está aquí\. Feat\. Mvrk, Quevedo
 
-1,056 songs - 2 day 10 hr 8 min
+1,057 songs - 2 day 10 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -300,6 +300,7 @@
 | [El Efecto \- Remix](https://open.spotify.com/track/74j34STf8L6uADnTN69ohv) | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq), [Chencho Corleone](https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU), [KEVVO](https://open.spotify.com/artist/4QrBoWLm2WNlPdbFhmlaUZ), [Bryant Myers](https://open.spotify.com/artist/6w9ToX5slZ4uIdmD17hJ3c), [Lyanno](https://open.spotify.com/artist/1Ts9of7VPZElwPQnqnDSfW), [Dalex](https://open.spotify.com/artist/0KPX4Ucy9dk82uj4GpKesn) | [El Efecto \(Remix\)](https://open.spotify.com/album/18wfVLHQKF0yXimErnxAfo) | 4:49 | 2025-02-10 | 2025-04-30 |
 | [El Malo](https://open.spotify.com/track/144k7KOL7ZPopw7rTTzzXN) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [Sol María](https://open.spotify.com/album/2zE9RJSh5sMV0NJ8Oc8k5s) | 3:29 | 2024-01-22 | 2024-04-02 |
 | [EL MUNDO SE VA A ACABAR](https://open.spotify.com/track/2ickiFDq9U1MKG94SSg30n) | [Omar Courtz](https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc), [KARBeats](https://open.spotify.com/artist/3KdCAZSWpRrPO0GTPnzsYV) | [EL MUNDO SE VA A ACABAR](https://open.spotify.com/album/7c6vZUg8HMdXnAtBHUFLT4) | 3:33 | 2025-12-19 | 2026-05-19 |
+| [El Padrino](https://open.spotify.com/track/0QImpiPi8pMx3B5Ovn3w7F) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [El Padrino](https://open.spotify.com/album/3z1MB6mCQKh45JcDeFBzTi) | 3:21 | 2026-12-24 |  |
 | [El Reggaetón del Disco](https://open.spotify.com/track/2bAegfjScymS90CzWlGF5B) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e), [Cris Mj](https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE) | [El Reggaetón del Disco](https://open.spotify.com/album/7GjEd77JonjCkuf1Fp1hdl) | 3:23 | 2025-04-07 | 2025-05-20 |
 | [El Sol Me Da](https://open.spotify.com/track/0IPuDbJgvcHLtb8zicEQnE) | [Bad Gyal](https://open.spotify.com/artist/4F4pp8NUW08JuXwnoxglpN) | [El Sol Me Da](https://open.spotify.com/album/5sjkOWbqvRaC1MeTvqd6Pw) | 2:40 | 2023-06-08 | 2023-06-24 |
 | [El Teléfono](https://open.spotify.com/track/614NVFo5csQqRnryl4jXs2) | [Héctor "El Father"](https://open.spotify.com/artist/2TjgzYcbTdsZjbT9OItIeB), [Wisin & Yandel](https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9) | [The Bad Boy](https://open.spotify.com/album/5eklEkHSU1l3yewxdePzRL) | 3:55 | 2025-10-14 | 2026-01-21 |
@@ -797,7 +798,7 @@
 | [Resaca](https://open.spotify.com/track/5O9qe3x4QUi7OCmkepWJat) | [Nio Garcia](https://open.spotify.com/artist/5hdhHgpxyniooUiQVaPxQ0), [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B) | [Resaca](https://open.spotify.com/album/2SxzHKPlWLNmGgtLK9cZD2) | 2:57 | 2022-01-07 | 2022-01-17 |
 | [Resentia](https://open.spotify.com/track/2ANtIUI9cipWNI685VdlZb) | [Pablo Chill\-E](https://open.spotify.com/artist/2XcZshqzPKm3iZcmt73R8D) | [Los Gangsters Tambien Lloran](https://open.spotify.com/album/1CCiPkCw8kCVIwXsNVQgJR) | 3:20 | 2025-04-22 | 2025-10-10 |
 | [Respuesta Cero](https://open.spotify.com/track/4rU3aBUWgxb8htYFwflpFc) | [Quevedo](https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K), [BlueFire](https://open.spotify.com/artist/2sfOYs479VgaVHNPJKyG4n) | [Respuesta Cero](https://open.spotify.com/album/1xWjLIRYerOH0xAmoYr8RM) | 3:23 | 2022-02-04 | 2022-06-14 |
-| [RETRICA](https://open.spotify.com/track/7AZ2LheRr13nDXyVrXKKMQ) | [Lucho RK](https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ) | [SORDO DE UN PIE](https://open.spotify.com/album/6W88MgHDPkCPL64IIH3jir) | 3:22 | 2026-10-08 |  |
+| [RETRICA](https://open.spotify.com/track/7AZ2LheRr13nDXyVrXKKMQ) | [Lucho RK](https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ) | [SORDO DE UN PIE](https://open.spotify.com/album/6W88MgHDPkCPL64IIH3jir) | 3:22 | 2026-10-08 | 2026-12-25 |
 | [Revolú](https://open.spotify.com/track/4lqJsJd7kqWVvamQ4aFHA8) | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq), [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [Cosa Nuestra](https://open.spotify.com/album/0aX0UXrHG2ceYIxTQcqJdA) | 3:35 | 2024-11-15 | 2024-12-10 |
 | [Revolú](https://open.spotify.com/track/0PLEcRTmhL9By2KMTqLbzz) | [Rvfv](https://open.spotify.com/artist/2CCgb0KApjfQDuTppovpf8) | [Revolú](https://open.spotify.com/album/5fO2I7hEgGQVV17Sky863O) | 3:20 | 2025-08-11 | 2026-01-15 |
 | [Ricky Bobby](https://open.spotify.com/track/24IeBGZDIeRA4H6EpQz8D0) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e) | [CORSA](https://open.spotify.com/album/5JNyi6vWb9zTfxa9zDHrZr) | 2:55 | 2026-05-04 | 2026-06-25 |

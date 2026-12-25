@@ -1,6 +1,6 @@
 {
   "description": "Music from \u201cBanG Dream! \u201c series! ",
-  "num_followers": 79155,
+  "num_followers": 79158,
   "original_name": "BanG Dream!",
   "owner": {
     "name": "Spotify",
@@ -735,18 +735,38 @@
     {
       "added_at": "2026-09-29 17:21:48",
       "album": {
-        "name": "\u30aa\u30ec\u30f3\u30b8 (Cover)",
-        "url": "https://open.spotify.com/album/1I465L0Mbyc0QbJb0uY50m"
+        "name": "Wonder Night Land",
+        "url": "https://open.spotify.com/album/1MCHsCgzPQAKAbNpEZrBcI"
       },
       "artists": [
         {
-          "name": "Afterglow",
-          "url": "https://open.spotify.com/artist/4Gahj9N72kVKOBZbKMu0OI"
+          "name": "\u661f\u964d\u308b\u30c6\u30a3\u30fc\u30d1\u30fc\u30c6\u30a3\u30fc",
+          "url": "https://open.spotify.com/artist/0nHSIvKUJ7HXdUjvjXHPwm"
+        },
+        {
+          "name": "\u6238\u5c71\u9999\u6f84(CV:\u611b\u7f8e)",
+          "url": "https://open.spotify.com/artist/4qqHB9SmuXrOopifD0YzMa"
+        },
+        {
+          "name": "\u9752\u8449\u30e2\u30ab(CV:\u4e09\u6fa4\u7d17\u5343\u9999)",
+          "url": "https://open.spotify.com/artist/7sSeWmBMZAZzWl1hKZ2SGa"
+        },
+        {
+          "name": "\u767d\u91d1\u71d0\u5b50(CV:\u5fd7\u5d0e\u6a3a\u97f3)",
+          "url": "https://open.spotify.com/artist/4Ra3Di0TwwE4lFA21m1Hbj"
+        },
+        {
+          "name": "\u5e83\u753a\u4e03\u6df1(CV:\u897f\u5c3e\u5915\u9999)",
+          "url": "https://open.spotify.com/artist/3caqlI0HeXm2yOTvlkEkU5"
+        },
+        {
+          "name": "\u690e\u540d\u7acb\u5e0c(CV:\u6797 \u9f13\u5b50)",
+          "url": "https://open.spotify.com/artist/0oofhdiDZ1hcRHFjJmQYTS"
         }
       ],
-      "duration_ms": 235800,
-      "name": "\u30aa\u30ec\u30f3\u30b8 - Cover",
-      "url": "https://open.spotify.com/track/1gRerODkdxiDxlXb4j6UN7"
+      "duration_ms": 238633,
+      "name": "Wonder Night Land",
+      "url": "https://open.spotify.com/track/2A4U9YGvujRynytJ5GEfDc"
     },
     {
       "added_at": "2026-09-29 17:21:48",
@@ -783,38 +803,18 @@
     {
       "added_at": "2026-09-29 17:21:48",
       "album": {
-        "name": "Wonder Night Land",
-        "url": "https://open.spotify.com/album/1MCHsCgzPQAKAbNpEZrBcI"
+        "name": "\u30aa\u30ec\u30f3\u30b8 (Cover)",
+        "url": "https://open.spotify.com/album/1I465L0Mbyc0QbJb0uY50m"
       },
       "artists": [
         {
-          "name": "\u661f\u964d\u308b\u30c6\u30a3\u30fc\u30d1\u30fc\u30c6\u30a3\u30fc",
-          "url": "https://open.spotify.com/artist/0nHSIvKUJ7HXdUjvjXHPwm"
-        },
-        {
-          "name": "\u6238\u5c71\u9999\u6f84(CV:\u611b\u7f8e)",
-          "url": "https://open.spotify.com/artist/4qqHB9SmuXrOopifD0YzMa"
-        },
-        {
-          "name": "\u9752\u8449\u30e2\u30ab(CV:\u4e09\u6fa4\u7d17\u5343\u9999)",
-          "url": "https://open.spotify.com/artist/7sSeWmBMZAZzWl1hKZ2SGa"
-        },
-        {
-          "name": "\u767d\u91d1\u71d0\u5b50(CV:\u5fd7\u5d0e\u6a3a\u97f3)",
-          "url": "https://open.spotify.com/artist/4Ra3Di0TwwE4lFA21m1Hbj"
-        },
-        {
-          "name": "\u5e83\u753a\u4e03\u6df1(CV:\u897f\u5c3e\u5915\u9999)",
-          "url": "https://open.spotify.com/artist/3caqlI0HeXm2yOTvlkEkU5"
-        },
-        {
-          "name": "\u690e\u540d\u7acb\u5e0c(CV:\u6797 \u9f13\u5b50)",
-          "url": "https://open.spotify.com/artist/0oofhdiDZ1hcRHFjJmQYTS"
+          "name": "Afterglow",
+          "url": "https://open.spotify.com/artist/4Gahj9N72kVKOBZbKMu0OI"
         }
       ],
-      "duration_ms": 238633,
-      "name": "Wonder Night Land",
-      "url": "https://open.spotify.com/track/2A4U9YGvujRynytJ5GEfDc"
+      "duration_ms": 235800,
+      "name": "\u30aa\u30ec\u30f3\u30b8 - Cover",
+      "url": "https://open.spotify.com/track/1gRerODkdxiDxlXb4j6UN7"
     },
     {
       "added_at": "2026-09-29 17:21:48",
@@ -1100,9 +1100,9 @@
           "url": "https://open.spotify.com/artist/4Gahj9N72kVKOBZbKMu0OI"
         }
       ],
-      "duration_ms": 259833,
-      "name": "\u30a2\u30a4\u306e\u30b7\u30ca\u30ea\u30aa - Cover",
-      "url": "https://open.spotify.com/track/0s0vCO5OkaM99xHLYUaeYG"
+      "duration_ms": 227466,
+      "name": "Listen!! - Cover",
+      "url": "https://open.spotify.com/track/7fPdIuNqu222MRU3LUQIHH"
     },
     {
       "added_at": "2026-09-29 17:21:48",
@@ -1228,9 +1228,9 @@
           "url": "https://open.spotify.com/artist/4Gahj9N72kVKOBZbKMu0OI"
         }
       ],
-      "duration_ms": 227466,
-      "name": "Listen!! - Cover",
-      "url": "https://open.spotify.com/track/7fPdIuNqu222MRU3LUQIHH"
+      "duration_ms": 259833,
+      "name": "\u30a2\u30a4\u306e\u30b7\u30ca\u30ea\u30aa - Cover",
+      "url": "https://open.spotify.com/track/0s0vCO5OkaM99xHLYUaeYG"
     },
     {
       "added_at": "2026-09-29 17:21:48",

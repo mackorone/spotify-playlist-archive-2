@@ -10740,7 +10740,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-15",
+      "date_removed": null,
       "duration_ms": 166453,
       "name": "Christmas (Baby Please Come Home)",
       "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
@@ -13124,7 +13124,7 @@
       ],
       "date_added": "2022-12-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 190893,
       "name": "Dansa\u00f0u vindur",
       "url": "https://open.spotify.com/track/73ENMbFLYVEP9TWB0pUlaP"
@@ -15796,7 +15796,7 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 108901,
       "name": "Dvel \u00e9g \u00ed draumah\u00f6ll",
       "url": "https://open.spotify.com/track/3ovhC4v5a73S0afcOHhnu2"
@@ -23878,7 +23878,7 @@
       ],
       "date_added": "2024-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 207029,
       "name": "Gle\u00f0ileg j\u00f3l (allir saman)",
       "url": "https://open.spotify.com/track/7pMiCG7s7FG4AAJAbIJQyv"
@@ -27490,7 +27490,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -27526,7 +27526,7 @@
       ],
       "date_added": "2025-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -29216,7 +29216,7 @@
       ],
       "date_added": "2025-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 217000,
       "name": "H\u00e1t\u00ed\u00f0arskap (feat. RAKEL)",
       "url": "https://open.spotify.com/track/2HQDa49gllQy6LKHSn4Ej0"
@@ -32564,7 +32564,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 239026,
       "name": "J\u00f3lan\u00f3tt",
       "url": "https://open.spotify.com/track/1myOBz7ASK5qR3SOX0pTvL"
@@ -32640,7 +32640,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 226626,
       "name": "J\u00f3lastundin",
       "url": "https://open.spotify.com/track/2Xd7DvPBuv5tmpeG2ttxYk"
@@ -32760,7 +32760,7 @@
       ],
       "date_added": "2024-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 252818,
       "name": "J\u00f3lin eru h\u00e9r",
       "url": "https://open.spotify.com/track/1NGPB4mibApKm5ai7sz09B"
@@ -33874,6 +33874,24 @@
       "duration_ms": 176936,
       "name": "Komdu til baka",
       "url": "https://open.spotify.com/track/02CIbA3JKDCyi5Pa79mjfT"
+    },
+    {
+      "album": {
+        "name": "Nokkur j\u00f3laleg l\u00f6g",
+        "url": "https://open.spotify.com/album/3dazdPPBqh0kdd64oFWjQs"
+      },
+      "artists": [
+        {
+          "name": "GDRN & Magn\u00fas J\u00f3hann",
+          "url": "https://open.spotify.com/artist/0llQ2h571ONTrpCS2BYXmw"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250010,
+      "name": "Komdu um j\u00f3lin",
+      "url": "https://open.spotify.com/track/6fvEEglqLHVGngh79KdCaE"
     },
     {
       "album": {
@@ -53652,7 +53670,7 @@
       ],
       "date_added": "2021-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2023-12-30",
+      "date_removed": null,
       "duration_ms": 181266,
       "name": "Sleigh Ride",
       "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"

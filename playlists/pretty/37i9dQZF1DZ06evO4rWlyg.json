@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 158366,
+  "num_followers": 158394,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAAArI9Ljqvf8YycmFJAf0X5I",
+  "snapshot_id": "aysPAAAAAADR/qNtJGjeOjmzKk5ELIsN",
   "tracks": [
     {
       "added_at": null,
@@ -683,22 +683,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Biophilia (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 308053,
-      "name": "Crystalline",
-      "url": "https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Pagan Poetry",
         "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 146200,
       "name": "Batabid",
       "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Biophilia (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 308053,
+      "name": "Crystalline",
+      "url": "https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0"
     },
     {
       "added_at": null,
@@ -744,25 +744,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 291798,
-      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Vulnicura",
-        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 368688,
-      "name": "Lionsong",
-      "url": "https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL"
+      "duration_ms": 218129,
+      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
     },
     {
       "added_at": null,
@@ -779,6 +763,22 @@
       "duration_ms": 205506,
       "name": "Domestica",
       "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Vulnicura",
+        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 368688,
+      "name": "Lionsong",
+      "url": "https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL"
     },
     {
       "added_at": null,
@@ -816,9 +816,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 218129,
-      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
+      "duration_ms": 291798,
+      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
     },
     {
       "added_at": null,

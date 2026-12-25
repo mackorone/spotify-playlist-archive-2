@@ -1623,6 +1623,24 @@
     },
     {
       "album": {
+        "name": "Bi' G\u00f6n\u00fcl Ferman\u0131",
+        "url": "https://open.spotify.com/album/6tIGtBZ6tIZKNPzFHpDa3L"
+      },
+      "artists": [
+        {
+          "name": "Polen",
+          "url": "https://open.spotify.com/artist/3l78tHbr4raiOhKaZffRyl"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157300,
+      "name": "Bi' G\u00f6n\u00fcl Ferman\u0131",
+      "url": "https://open.spotify.com/track/3ttGp39rTXUFQ7yRfGHUlA"
+    },
+    {
+      "album": {
         "name": "Bi' \u0130nansan G\u00fczelim",
         "url": "https://open.spotify.com/album/5kGD0QdQpyVjhG3zw0vLU8"
       },
@@ -6824,7 +6842,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 212538,
       "name": "Seni Unutamad\u0131m",
       "url": "https://open.spotify.com/track/2TSihn4foVahsS8Uau6876"

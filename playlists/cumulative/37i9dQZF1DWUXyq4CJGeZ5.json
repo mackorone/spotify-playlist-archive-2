@@ -887,6 +887,24 @@
     },
     {
       "album": {
+        "name": "Before the waves",
+        "url": "https://open.spotify.com/album/7a40uT38oNHUM7AfjEYrWN"
+      },
+      "artists": [
+        {
+          "name": "Waqar Jachin",
+          "url": "https://open.spotify.com/artist/2JrcIKr4EduwMg6DJdvnKu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177156,
+      "name": "Before the waves",
+      "url": "https://open.spotify.com/track/5HO07G31lMfvgJDKgsKXr6"
+    },
+    {
+      "album": {
         "name": "Belle Vie De Tous Les Jours",
         "url": "https://open.spotify.com/album/2dYmnpSKtsLNFONuHvofaI"
       },

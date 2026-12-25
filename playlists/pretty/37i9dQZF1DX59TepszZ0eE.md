@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 
 > Proudly South African Christian and Gospel music\. Cover: "<a href=https://open.spotify.com/artist/5kiRFLzxYedX55EwwIDuj3?si=jG5MXQYQSyW7WpBXiv\_qew>Omega Khunou</a>"
 
-[Spotify](https://open.spotify.com/user/spotify) - 128,433 likes - 101 songs - 11 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 128,445 likes - 101 songs - 11 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 | 100 | [Ke Tla Belaela Jwang](https://open.spotify.com/track/3yVspj81zeajWPyrE3wkVu) | [JTG Gospel Choir](https://open.spotify.com/artist/0GyDw1zJL0JJogWrT7Z7Ht) | [Ke Tla Belaela Jwang](https://open.spotify.com/album/5Djwju3Mm2ycJhk3BiFRI0) | 3:08 |
 | 101 | [Ho Bokwe \- Spontaneous / Live](https://open.spotify.com/track/06YzXOQShZuZvLjBJlXgxm) | [The Pursued](https://open.spotify.com/artist/6cFKsWnFO5y7GrI8t2nV14), [Tlholo Vctry](https://open.spotify.com/artist/1soOtuwq1bDvrmvnlMYo6g) | [The Outpouring Part 2 \(Spontaneous Worship Sessions\) \[Live\]](https://open.spotify.com/album/6huAKkKjs19H09ihfjvycq) | 11:24 |
 
-Snapshot ID: `AAAAANwvLzjMY5pQgVUgtnr5cc9WAQit`
+Snapshot ID: `AAAAANJuPWaYk38y9M7mlvvDBBjgi7a4`

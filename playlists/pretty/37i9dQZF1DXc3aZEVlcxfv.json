@@ -1,12 +1,12 @@
 {
   "description": "If you're blessed!",
-  "num_followers": 22482,
+  "num_followers": 22487,
   "original_name": "Blessed",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABJN8rScH7Cu2NTCABAfaMcwQIJN",
+  "snapshot_id": "AAAAACb4ARJpFyMydHoIg6IPPY2g7Gvz",
   "tracks": [
     {
       "added_at": "2024-09-30 14:25:52",
@@ -641,30 +641,6 @@
       "url": "https://open.spotify.com/track/636n7tssrg6jMzQa5NPijv"
     },
     {
-      "added_at": "2026-08-28 00:01:38",
-      "album": {
-        "name": "FAVOUR",
-        "url": "https://open.spotify.com/album/1wTcgfvbZAABUaM7pytnq5"
-      },
-      "artists": [
-        {
-          "name": "Daniel Mylez",
-          "url": "https://open.spotify.com/artist/3PoZsBUVUU8Veps0p9dabE"
-        },
-        {
-          "name": "Festizie",
-          "url": "https://open.spotify.com/artist/2uimm8D8LQw4mlFRGWPLQu"
-        },
-        {
-          "name": "Protek Illasheva",
-          "url": "https://open.spotify.com/artist/5E8DCdcnM0P7tHQP9CjXcP"
-        }
-      ],
-      "duration_ms": 242285,
-      "name": "FAVOUR",
-      "url": "https://open.spotify.com/track/2A5T6u23iRWLAB9pmDONkX"
-    },
-    {
       "added_at": "2026-02-27 00:01:20",
       "album": {
         "name": "Holy Love",
@@ -687,6 +663,30 @@
       "duration_ms": 170500,
       "name": "Holy Love",
       "url": "https://open.spotify.com/track/07cr2u369CWTuGefo4dygx"
+    },
+    {
+      "added_at": "2026-08-28 00:01:38",
+      "album": {
+        "name": "FAVOUR",
+        "url": "https://open.spotify.com/album/1wTcgfvbZAABUaM7pytnq5"
+      },
+      "artists": [
+        {
+          "name": "Daniel Mylez",
+          "url": "https://open.spotify.com/artist/3PoZsBUVUU8Veps0p9dabE"
+        },
+        {
+          "name": "Festizie",
+          "url": "https://open.spotify.com/artist/2uimm8D8LQw4mlFRGWPLQu"
+        },
+        {
+          "name": "Protek Illasheva",
+          "url": "https://open.spotify.com/artist/5E8DCdcnM0P7tHQP9CjXcP"
+        }
+      ],
+      "duration_ms": 242285,
+      "name": "FAVOUR",
+      "url": "https://open.spotify.com/track/2A5T6u23iRWLAB9pmDONkX"
     },
     {
       "added_at": "2026-07-31 00:01:30",
@@ -801,22 +801,6 @@
       "url": "https://open.spotify.com/track/47EuJYd1DTp6osZcwsTT13"
     },
     {
-      "added_at": "2026-05-15 00:01:23",
-      "album": {
-        "name": "Aanu Ni",
-        "url": "https://open.spotify.com/album/1bbzsjqKvhvYaJCBiskpET"
-      },
-      "artists": [
-        {
-          "name": "BisiManuel",
-          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
-        }
-      ],
-      "duration_ms": 258741,
-      "name": "Ogbon Mi O Gbe",
-      "url": "https://open.spotify.com/track/7c8gwEfww1T0J2OHyugiAt"
-    },
-    {
       "added_at": "2026-08-07 00:01:10",
       "album": {
         "name": "Many",
@@ -831,6 +815,22 @@
       "duration_ms": 158478,
       "name": "Many",
       "url": "https://open.spotify.com/track/38Bc8Z1AFPpUoWnolmwi7Y"
+    },
+    {
+      "added_at": "2026-05-15 00:01:23",
+      "album": {
+        "name": "Aanu Ni",
+        "url": "https://open.spotify.com/album/1bbzsjqKvhvYaJCBiskpET"
+      },
+      "artists": [
+        {
+          "name": "BisiManuel",
+          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
+        }
+      ],
+      "duration_ms": 258741,
+      "name": "Ogbon Mi O Gbe",
+      "url": "https://open.spotify.com/track/7c8gwEfww1T0J2OHyugiAt"
     },
     {
       "added_at": "2026-10-09 00:01:36",
@@ -1017,6 +1017,22 @@
       "url": "https://open.spotify.com/track/6fgmNr07tGMB2plXEuGf2k"
     },
     {
+      "added_at": "2026-07-10 00:01:15",
+      "album": {
+        "name": "K'OSENI",
+        "url": "https://open.spotify.com/album/14GZ39xl38lVY7kyMquigq"
+      },
+      "artists": [
+        {
+          "name": "Teninlanimi",
+          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
+        }
+      ],
+      "duration_ms": 187826,
+      "name": "K'OSENI",
+      "url": "https://open.spotify.com/track/2Nnj7poR9QgUPCP17r3PLP"
+    },
+    {
       "added_at": "2026-08-21 00:01:32",
       "album": {
         "name": "Reign Jesus",
@@ -1051,22 +1067,6 @@
       "duration_ms": 244137,
       "name": "Thank You (Psalm 7:17)",
       "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
-    },
-    {
-      "added_at": "2026-07-10 00:01:15",
-      "album": {
-        "name": "K'OSENI",
-        "url": "https://open.spotify.com/album/14GZ39xl38lVY7kyMquigq"
-      },
-      "artists": [
-        {
-          "name": "Teninlanimi",
-          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
-        }
-      ],
-      "duration_ms": 187826,
-      "name": "K'OSENI",
-      "url": "https://open.spotify.com/track/2Nnj7poR9QgUPCP17r3PLP"
     },
     {
       "added_at": "2025-12-05 00:01:10",
@@ -1145,42 +1145,6 @@
       "url": "https://open.spotify.com/track/2GYMuD74LVwPQRz5KrFzid"
     },
     {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
-        "name": "Awesome Odogwu",
-        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
-      },
-      "artists": [
-        {
-          "name": "Frank Edwards",
-          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
-        }
-      ],
-      "duration_ms": 230637,
-      "name": "Awesome Odogwu",
-      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
-    },
-    {
-      "added_at": "2026-01-23 00:01:16",
-      "album": {
-        "name": "ENOUGH FOR ME",
-        "url": "https://open.spotify.com/album/5P2RR6rOO8lTNvVxMObKmj"
-      },
-      "artists": [
-        {
-          "name": "Sinach",
-          "url": "https://open.spotify.com/artist/6hKHFC67DZJNw9tg1l0lIe"
-        },
-        {
-          "name": "Sunmisola Agbebi",
-          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
-        }
-      ],
-      "duration_ms": 580500,
-      "name": "ENOUGH FOR ME",
-      "url": "https://open.spotify.com/track/3d0LYyvQwDKG3h4R7dCZW3"
-    },
-    {
       "added_at": "2026-03-27 00:01:13",
       "album": {
         "name": "Yeshua (The Summary Of My Life)",
@@ -1201,6 +1165,22 @@
       "url": "https://open.spotify.com/track/4NCR1DUnHd1HHrCRfJu68P"
     },
     {
+      "added_at": "2026-11-06 00:02:01",
+      "album": {
+        "name": "Awesome Odogwu",
+        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
+      },
+      "artists": [
+        {
+          "name": "Frank Edwards",
+          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
+        }
+      ],
+      "duration_ms": 230637,
+      "name": "Awesome Odogwu",
+      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
+    },
+    {
       "added_at": "2026-11-13 00:01:42",
       "album": {
         "name": "Steps",
@@ -1219,6 +1199,26 @@
       "duration_ms": 183925,
       "name": "Steps",
       "url": "https://open.spotify.com/track/6Y38oLBkVNVhKxZyi8A6Dv"
+    },
+    {
+      "added_at": "2026-01-23 00:01:16",
+      "album": {
+        "name": "ENOUGH FOR ME",
+        "url": "https://open.spotify.com/album/5P2RR6rOO8lTNvVxMObKmj"
+      },
+      "artists": [
+        {
+          "name": "Sinach",
+          "url": "https://open.spotify.com/artist/6hKHFC67DZJNw9tg1l0lIe"
+        },
+        {
+          "name": "Sunmisola Agbebi",
+          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+        }
+      ],
+      "duration_ms": 580500,
+      "name": "ENOUGH FOR ME",
+      "url": "https://open.spotify.com/track/3d0LYyvQwDKG3h4R7dCZW3"
     },
     {
       "added_at": "2026-08-14 00:01:28",
@@ -1269,26 +1269,6 @@
       "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
     },
     {
-      "added_at": "2026-10-30 00:01:06",
-      "album": {
-        "name": "God's Got Me",
-        "url": "https://open.spotify.com/album/6f4RmakpmsK4Lsi5UeVSQa"
-      },
-      "artists": [
-        {
-          "name": "KobbySalm",
-          "url": "https://open.spotify.com/artist/0O4MEIc9HB5MiTfQX5eKNB"
-        },
-        {
-          "name": "Okey Sokay",
-          "url": "https://open.spotify.com/artist/5rH5wkuOiVee4XUNFwIQw1"
-        }
-      ],
-      "duration_ms": 186428,
-      "name": "God's Got Me",
-      "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
-    },
-    {
       "added_at": "2026-05-15 00:01:23",
       "album": {
         "name": "Oh My Soul",
@@ -1311,6 +1291,26 @@
       "duration_ms": 172714,
       "name": "Oh My Soul",
       "url": "https://open.spotify.com/track/5v8dMFDfK1i9ssKKfWJNCD"
+    },
+    {
+      "added_at": "2026-10-30 00:01:06",
+      "album": {
+        "name": "God's Got Me",
+        "url": "https://open.spotify.com/album/6f4RmakpmsK4Lsi5UeVSQa"
+      },
+      "artists": [
+        {
+          "name": "KobbySalm",
+          "url": "https://open.spotify.com/artist/0O4MEIc9HB5MiTfQX5eKNB"
+        },
+        {
+          "name": "Okey Sokay",
+          "url": "https://open.spotify.com/artist/5rH5wkuOiVee4XUNFwIQw1"
+        }
+      ],
+      "duration_ms": 186428,
+      "name": "God's Got Me",
+      "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
     },
     {
       "added_at": "2026-12-11 00:01:59",
@@ -1349,6 +1349,22 @@
       "url": "https://open.spotify.com/track/1uxP53jaD8jAtzlPEoLzaM"
     },
     {
+      "added_at": "2026-12-04 00:01:18",
+      "album": {
+        "name": "Jehovah-Melech (Saviour)",
+        "url": "https://open.spotify.com/album/0LnSwY4LIRPvuviqSXDgfl"
+      },
+      "artists": [
+        {
+          "name": "Uniteey",
+          "url": "https://open.spotify.com/artist/4tUY1rXQMqx0XM120mQB2E"
+        }
+      ],
+      "duration_ms": 194571,
+      "name": "Jehovah-Melech (Saviour)",
+      "url": "https://open.spotify.com/track/4hCALdCvXYQr5jmrCy9wGM"
+    },
+    {
       "added_at": "2026-11-27 00:01:31",
       "album": {
         "name": "Funmilayo",
@@ -1369,22 +1385,6 @@
       "url": "https://open.spotify.com/track/6vhpXXG5KH1eYPgJAv6zNr"
     },
     {
-      "added_at": "2026-12-04 00:01:18",
-      "album": {
-        "name": "Jehovah-Melech (Saviour)",
-        "url": "https://open.spotify.com/album/0LnSwY4LIRPvuviqSXDgfl"
-      },
-      "artists": [
-        {
-          "name": "Uniteey",
-          "url": "https://open.spotify.com/artist/4tUY1rXQMqx0XM120mQB2E"
-        }
-      ],
-      "duration_ms": 194571,
-      "name": "Jehovah-Melech (Saviour)",
-      "url": "https://open.spotify.com/track/4hCALdCvXYQr5jmrCy9wGM"
-    },
-    {
       "added_at": "2026-11-20 00:01:47",
       "album": {
         "name": "Heaven",
@@ -1399,6 +1399,22 @@
       "duration_ms": 180799,
       "name": "Heaven",
       "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
+    },
+    {
+      "added_at": "2026-12-18 00:01:40",
+      "album": {
+        "name": "Grace and Mercy (Live)",
+        "url": "https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI"
+      },
+      "artists": [
+        {
+          "name": "Evans Ogboi",
+          "url": "https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0"
+        }
+      ],
+      "duration_ms": 469985,
+      "name": "Grace and Mercy - Live",
+      "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
     },
     {
       "added_at": "2026-07-24 00:01:56",
@@ -1457,22 +1473,6 @@
       "url": "https://open.spotify.com/track/4oRAFhEZxc9j3uXjTxkgJC"
     },
     {
-      "added_at": "2026-12-18 00:01:40",
-      "album": {
-        "name": "Grace and Mercy (Live)",
-        "url": "https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI"
-      },
-      "artists": [
-        {
-          "name": "Evans Ogboi",
-          "url": "https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0"
-        }
-      ],
-      "duration_ms": 469985,
-      "name": "Grace and Mercy - Live",
-      "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
-    },
-    {
       "added_at": "2026-08-14 00:01:28",
       "album": {
         "name": "The Address",
@@ -1509,36 +1509,48 @@
       "url": "https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt"
     },
     {
-      "added_at": "2026-10-30 00:01:06",
+      "added_at": "2026-02-20 00:01:25",
       "album": {
-        "name": "Dear Lord",
-        "url": "https://open.spotify.com/album/4szZZ2krox5Qs3XC0lca1r"
+        "name": "You Are There",
+        "url": "https://open.spotify.com/album/0rFk98XNaIJkoPATUDYCjm"
       },
       "artists": [
         {
-          "name": "Adeyinka Alaseyori",
-          "url": "https://open.spotify.com/artist/47kN9Eik5yW2KPQciui9ob"
+          "name": "Yinka Okeleye",
+          "url": "https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9"
+        },
+        {
+          "name": "Olamiji Rasheed",
+          "url": "https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX"
         }
       ],
-      "duration_ms": 532062,
-      "name": "Dear Lord",
-      "url": "https://open.spotify.com/track/1GypIZsEmGFqTbmUzkoEf4"
+      "duration_ms": 381970,
+      "name": "You Are There",
+      "url": "https://open.spotify.com/track/3EAHBjhFMwuIdAS5FodQTF"
     },
     {
-      "added_at": "2026-07-24 00:01:56",
+      "added_at": "2026-10-30 00:01:06",
       "album": {
-        "name": "What A Life",
-        "url": "https://open.spotify.com/album/7JUSGZ2sWVqW5PvFpmt28Q"
+        "name": "Thanksgiving",
+        "url": "https://open.spotify.com/album/5wqaRz24G5cf72CGzAb5rq"
       },
       "artists": [
         {
-          "name": "CalledOut Music",
-          "url": "https://open.spotify.com/artist/3VY7IlU2547DIC1ca88lRH"
+          "name": "LAMB CULTURE.",
+          "url": "https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9"
+        },
+        {
+          "name": "Oyije",
+          "url": "https://open.spotify.com/artist/5yyv47kIRS1JBvjBzDOyGa"
+        },
+        {
+          "name": "Johay",
+          "url": "https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e"
         }
       ],
-      "duration_ms": 174750,
-      "name": "What A Life",
-      "url": "https://open.spotify.com/track/4Qd1bY9uaOSL4e1IdLwYow"
+      "duration_ms": 182317,
+      "name": "Thanksgiving",
+      "url": "https://open.spotify.com/track/5X4OkTscdnRzVhju5t31UP"
     }
   ],
   "unique_name": "Blessed",

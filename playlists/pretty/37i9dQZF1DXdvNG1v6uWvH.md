@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 
 > Loksins New Music Friday! Ný tónlist frá Jimi Somewhere, FKA Twigs og mörgum fleirum!
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,740 likes - 46 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,741 likes - 46 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,8 +17,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 7 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 8 | [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 |
 | 9 | [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/track/3j3r3T3oATnGVgHPgI0TgV) | [Ella Boh](https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11) | [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2) | 3:36 |
-| 10 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
-| 11 | [Test Us](https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Kepler.](https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV) | [Test Us](https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot) | 2:57 |
+| 10 | [Test Us](https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Kepler.](https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV) | [Test Us](https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot) | 2:57 |
+| 11 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
 | 12 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
 | 13 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
 | 14 | [A World So Cold](https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu) | [Smash Into Pieces](https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq) | [A World So Cold](https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY) | 3:31 |
@@ -42,8 +42,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 32 | [Loose Clue](https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa) | [Lonely Orbit](https://open.spotify.com/artist/3GI8DE56Gyo4ETE7bjkOD6) | [Loose Clue](https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ) | 4:42 |
 | 33 | [Good Luck](https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc) | [EMI WIDE](https://open.spotify.com/artist/1iBY2CNfLshyrAVMt6gBvK) | [Good Luck](https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo) | 3:08 |
 | 34 | [Night Vision](https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV) | [Suite Simone](https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip) | [FML](https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW) | 3:26 |
-| 35 | [What A Waste](https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90) | [Elsie Bay](https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE) | [what a waste of us](https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2) | 2:39 |
-| 36 | [Pick Up The Phone](https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa) | [jahanam](https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa) | [Born 2 Fuck EP](https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo) | 3:55 |
+| 35 | [Pick Up The Phone](https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa) | [jahanam](https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa) | [Born 2 Fuck EP](https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo) | 3:55 |
+| 36 | [What A Waste](https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90) | [Elsie Bay](https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE) | [what a waste of us](https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2) | 2:39 |
 | 37 | [Havets växlingar](https://open.spotify.com/track/1NeDmxjrpiIWKp7AZOnIOL) | [blutille](https://open.spotify.com/artist/6CjYEVzLxggFO372sZJN6i), [Late Verlane](https://open.spotify.com/artist/6P4APuruGUYRvwnzboQir3) | [Havets växlingar](https://open.spotify.com/album/5LE4bJqJZIp9KMBBQMlCDn) | 3:56 |
 | 38 | [GOLDEN](https://open.spotify.com/track/0us1xBgL8QhfVth23GZq5G) | [BESA TAFARI](https://open.spotify.com/artist/3i2SQtdQYT81DySrh1MFUY) | [GOLDEN](https://open.spotify.com/album/60zqDJNbxclEFO4rPnKHqK) | 2:22 |
 | 39 | [she's my guardian](https://open.spotify.com/track/3OJKlSrLTEFEDqSN8eE6QX) | [neoprada](https://open.spotify.com/artist/5iKIkVjfnOuYZlj4zXJfkC) | [she's my guardian](https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI) | 2:00 |

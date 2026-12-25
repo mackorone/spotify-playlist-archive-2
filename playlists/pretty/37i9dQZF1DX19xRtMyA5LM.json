@@ -1,15 +1,31 @@
 {
-  "description": "\u2757\ufe0fNieuwe tracks van Shep & Cor, OYSTER, Langa, Saaff en meer..",
-  "num_followers": 697749,
+  "description": "\u2757\ufe0fNieuwe tracks van OYSTER, Shep & Cor, Langa, Saaff en meer..",
+  "num_followers": 697676,
   "original_name": "Woordenschat",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALQ0fu3l94AWXiBj7AhY4BDxeJSs",
+  "snapshot_id": "AAAAALdlow9xjJNFJ09p2iRDfggPiGQz",
   "tracks": [
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
+      "album": {
+        "name": "Mindstate",
+        "url": "https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY"
+      },
+      "artists": [
+        {
+          "name": "OYSTER",
+          "url": "https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk"
+        }
+      ],
+      "duration_ms": 145104,
+      "name": "Mindstate",
+      "url": "https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc"
+    },
+    {
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Iene Miene Mutte",
         "url": "https://open.spotify.com/album/2o657beLPo2PX7tKrLyMJk"
@@ -29,23 +45,7 @@
       "url": "https://open.spotify.com/track/424pxQQtzpvzsyGgGktSVA"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
-      "album": {
-        "name": "Mindstate",
-        "url": "https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY"
-      },
-      "artists": [
-        {
-          "name": "OYSTER",
-          "url": "https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk"
-        }
-      ],
-      "duration_ms": 145104,
-      "name": "Mindstate",
-      "url": "https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc"
-    },
-    {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "ANTARCTICA",
         "url": "https://open.spotify.com/album/3KKT3AlBfsGpM1Tv4xTRxm"
@@ -65,7 +65,7 @@
       "url": "https://open.spotify.com/track/1pcQXzEkL1mYmXy1Zq32fc"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "NOORD FREESTYLE",
         "url": "https://open.spotify.com/album/3rL5LSWNEX8Agmcqfh62qY"
@@ -93,7 +93,7 @@
       "url": "https://open.spotify.com/track/6UYaL3AVdcdEtt875dDapp"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "SILENCE",
         "url": "https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX"
@@ -109,7 +109,7 @@
       "url": "https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Ratten & Snakes",
         "url": "https://open.spotify.com/album/6tjfipXYTqXIO5QGNBNRYi"
@@ -125,7 +125,7 @@
       "url": "https://open.spotify.com/track/2kRL1Ox061Qg4kGqbYsSr6"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "In De Tussentijd",
         "url": "https://open.spotify.com/album/3klqiVma7dOWlReRrFl5Um"
@@ -149,7 +149,7 @@
       "url": "https://open.spotify.com/track/4R1zaCxd3NcGbxUPDO9vtG"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Andere Frequentie",
         "url": "https://open.spotify.com/album/3mJguQFuZMGO5xu5jICQ61"
@@ -169,7 +169,7 @@
       "url": "https://open.spotify.com/track/1oEqPY4aaU3mLqne8O70D2"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Zondes",
         "url": "https://open.spotify.com/album/3Wum5Zu5uHzTzcPot9ar3h"
@@ -189,7 +189,7 @@
       "url": "https://open.spotify.com/track/1bbQXO8mIFAuKMFsKsJUDa"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "HIM",
         "url": "https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01"
@@ -205,7 +205,7 @@
       "url": "https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "DAT ENE",
         "url": "https://open.spotify.com/album/6t2IRF5QnNlcEm5D9zt9Xj"
@@ -221,7 +221,7 @@
       "url": "https://open.spotify.com/track/2oHESPG37tqrg0vaxYNMZp"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "GODSPEED",
         "url": "https://open.spotify.com/album/3ckYJluME5krLA4N8sj7jC"
@@ -249,7 +249,7 @@
       "url": "https://open.spotify.com/track/4av3NujTR2W0qCeQll8Taa"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "DOMUS",
         "url": "https://open.spotify.com/album/69tRf27Cjspimzp6d1ij15"
@@ -265,7 +265,7 @@
       "url": "https://open.spotify.com/track/7kPCKywdvgopywtcmUKbJ6"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "DE GIER",
         "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
@@ -281,7 +281,7 @@
       "url": "https://open.spotify.com/track/1SStwka8Rc6xFWMsViJgOf"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Rozengeur & Maneschijn",
         "url": "https://open.spotify.com/album/7mY7PlDeccXEJSGeKv9ixn"
@@ -297,7 +297,27 @@
       "url": "https://open.spotify.com/track/7h2s0Fq5Y3P8ez5XUPejP4"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
+      "album": {
+        "name": "Architectuur",
+        "url": "https://open.spotify.com/album/3IKRw1QKtRyxCG7leHUP8n"
+      },
+      "artists": [
+        {
+          "name": "Taylorr",
+          "url": "https://open.spotify.com/artist/0NhVoTFmR7nYqDwqJO4Uqz"
+        },
+        {
+          "name": "Hmizo",
+          "url": "https://open.spotify.com/artist/6gYNHOJgGijmZUjpcEGCEB"
+        }
+      ],
+      "duration_ms": 112941,
+      "name": "P.C Hooftstraat",
+      "url": "https://open.spotify.com/track/2pQ2TaxXUbAsutN5ORYhh7"
+    },
+    {
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Risico`s",
         "url": "https://open.spotify.com/album/6X9cyveAhtYDgord9U3glt"
@@ -313,7 +333,7 @@
       "url": "https://open.spotify.com/track/7KkJ9DdRsDHRisUplHfpVC"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "FANI",
         "url": "https://open.spotify.com/album/4nHs4PY6NcExxJv6OrTnxB"
@@ -333,7 +353,7 @@
       "url": "https://open.spotify.com/track/6v7I5fbjwYeFTgIjx8WecD"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Trapagass",
         "url": "https://open.spotify.com/album/1btr2JXN9hBIiOrTZ0XZcC"
@@ -361,7 +381,7 @@
       "url": "https://open.spotify.com/track/0jJ0V8MrjJ3DWSB0XWbzgC"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Project Flex",
         "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
@@ -377,7 +397,7 @@
       "url": "https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "DE GIER",
         "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
@@ -393,7 +413,7 @@
       "url": "https://open.spotify.com/track/6mj2tuVIVgXTtnvHD0Y77p"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "SINGLE, niet alleen",
         "url": "https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7"
@@ -409,7 +429,7 @@
       "url": "https://open.spotify.com/track/4BgOgRUQhZpjbgF9qh31uX"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Hectic",
         "url": "https://open.spotify.com/album/7AFObR47q4Iykw3Uai3lmk"
@@ -433,7 +453,7 @@
       "url": "https://open.spotify.com/track/6nduZhrN7Gom8j5VQtFfGJ"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Qlassiek",
         "url": "https://open.spotify.com/album/5JgmudoP2UJkXBLtFtUoxt"
@@ -453,7 +473,7 @@
       "url": "https://open.spotify.com/track/7oyL6g9aOxMfzpm9vzhChM"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Moro Moro",
         "url": "https://open.spotify.com/album/5IPAqoqXgdbfpvALVkD8sB"
@@ -477,7 +497,7 @@
       "url": "https://open.spotify.com/track/35RNR1E8VdPpBX11dschx9"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Martin & Gina",
         "url": "https://open.spotify.com/album/2gL3GGEWv4jH8g3Kti3SR5"
@@ -493,7 +513,7 @@
       "url": "https://open.spotify.com/track/35vFoxgHpaHegdcH314bwp"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Mooiboys & Gangsters",
         "url": "https://open.spotify.com/album/1cHT33zm5VEEg1rHn5tPiG"
@@ -509,7 +529,7 @@
       "url": "https://open.spotify.com/track/4UOlKwGwxTKnJKDJu74q8K"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Levenloos",
         "url": "https://open.spotify.com/album/7iUudsTFlOPHQIF50FaZTd"
@@ -525,7 +545,7 @@
       "url": "https://open.spotify.com/track/28qlzTikq9FXGLciSWlrSn"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Wind Tegen",
         "url": "https://open.spotify.com/album/2OEmrQ2UbrxACT8Z4RNCel"
@@ -545,7 +565,7 @@
       "url": "https://open.spotify.com/track/6bkf0DIK8HV7MrYvlAT9Cg"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Madagaskar",
         "url": "https://open.spotify.com/album/2x1a73X0WfaZWFfcrm3SUD"
@@ -561,7 +581,7 @@
       "url": "https://open.spotify.com/track/32mRRkTKmUzO15DMO1MEBu"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Silent Disco Party",
         "url": "https://open.spotify.com/album/0UUtZjNNZPgJiyDCxFEZcR"
@@ -589,7 +609,7 @@
       "url": "https://open.spotify.com/track/4SpB9WdJMlPfjE6k6b7yGL"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "F*ck You",
         "url": "https://open.spotify.com/album/69nKLe98ow7SRHwOSpC3fm"
@@ -609,7 +629,7 @@
       "url": "https://open.spotify.com/track/35DcwDIAtIIXZd8qsLl7hx"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "MANNSCHAFT",
         "url": "https://open.spotify.com/album/7DfOrLwvEfGX6CkO3fXiIZ"
@@ -629,7 +649,7 @@
       "url": "https://open.spotify.com/track/1MAs7Bj45yopDgZzRV5sYL"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "S.O.G",
         "url": "https://open.spotify.com/album/4wPCFyYI8rbk37XigQlbud"
@@ -649,7 +669,7 @@
       "url": "https://open.spotify.com/track/5zWdb1WxB2NAtztG2iCAz5"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "MAKANA",
         "url": "https://open.spotify.com/album/0HBV5VTuRz3mBJn20S6Omx"
@@ -665,7 +685,7 @@
       "url": "https://open.spotify.com/track/2S4LPgipBjt1CRogeJriCv"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "ANTARCTICA",
         "url": "https://open.spotify.com/album/3KKT3AlBfsGpM1Tv4xTRxm"
@@ -685,7 +705,7 @@
       "url": "https://open.spotify.com/track/2sAMfgO6P8HwaqV9y9yogA"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Donker",
         "url": "https://open.spotify.com/album/3bj4ALcaAWcXsUI0JhMwz1"
@@ -701,35 +721,7 @@
       "url": "https://open.spotify.com/track/1P4mwlyZD78OFJmEqomQZ1"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
-      "album": {
-        "name": "LET ME LOVE U?",
-        "url": "https://open.spotify.com/album/2BhrigAOtSWvXKsWbL9S9C"
-      },
-      "artists": [
-        {
-          "name": "Spanker",
-          "url": "https://open.spotify.com/artist/6wMnkPepu5AcV3w9rtIw09"
-        },
-        {
-          "name": "KM",
-          "url": "https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw"
-        },
-        {
-          "name": "CHO",
-          "url": "https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R"
-        },
-        {
-          "name": "Jonna Fraser",
-          "url": "https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg"
-        }
-      ],
-      "duration_ms": 146929,
-      "name": "LET ME LOVE U?",
-      "url": "https://open.spotify.com/track/2IQCI291KZPzxZVut7Lrip"
-    },
-    {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "ALLANG RIJK",
         "url": "https://open.spotify.com/album/5zjEhZd1f1szbm2jr1BsJG"
@@ -749,7 +741,7 @@
       "url": "https://open.spotify.com/track/1eSQCixrYpvI40Hpd8Q4SG"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Therapy",
         "url": "https://open.spotify.com/album/1uk4H7tt75euGa4yXZsEMD"
@@ -765,7 +757,7 @@
       "url": "https://open.spotify.com/track/78SJwGy4jvYsWaRwOa7uAN"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Laat Maar Hangen",
         "url": "https://open.spotify.com/album/4SH5M9HBZngQpKQJjhYdld"
@@ -781,7 +773,7 @@
       "url": "https://open.spotify.com/track/68QQCdnXhj0yZ1PfXJrhLr"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "HVB",
         "url": "https://open.spotify.com/album/2J0nVKpUaEfK1HfH2mDST1"
@@ -801,7 +793,7 @@
       "url": "https://open.spotify.com/track/1rmyXcwRGKDpKG9EzjmlQQ"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Gecompliceerd",
         "url": "https://open.spotify.com/album/21aULVUNsP11yI83Gdcm2A"
@@ -825,7 +817,7 @@
       "url": "https://open.spotify.com/track/4M0gnzN0BgEDgIthLbo1B7"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "OLYMPIA",
         "url": "https://open.spotify.com/album/7tjANrVYCWX3mxqL6A7q0V"
@@ -857,7 +849,7 @@
       "url": "https://open.spotify.com/track/77w1Kd6io0yfY9fuMhR2EM"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Crimi\u2019s",
         "url": "https://open.spotify.com/album/54iq2zPKKTgKUV2J8h4bGK"
@@ -873,7 +865,7 @@
       "url": "https://open.spotify.com/track/5BXW4GHpeI1sx79uf1EW5q"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Verbrand",
         "url": "https://open.spotify.com/album/5Rv9D0iV11zcCRlBwE58rb"
@@ -889,7 +881,7 @@
       "url": "https://open.spotify.com/track/6tCvMHxuh5CgLWgosmwbaL"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "S.O.G",
         "url": "https://open.spotify.com/album/4wPCFyYI8rbk37XigQlbud"
@@ -913,7 +905,7 @@
       "url": "https://open.spotify.com/track/4NKYr54p0h4sTbtbCDnhie"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Qlassiek",
         "url": "https://open.spotify.com/album/5JgmudoP2UJkXBLtFtUoxt"
@@ -929,7 +921,7 @@
       "url": "https://open.spotify.com/track/2cUSsISFlJ8EOB2EtLiTrO"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Project Flex",
         "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
@@ -945,7 +937,7 @@
       "url": "https://open.spotify.com/track/6s5clLEiXgpkYRyJSP0Gnu"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "DOMUS",
         "url": "https://open.spotify.com/album/17bPG03ez6fQfwvMH2wYGP"
@@ -965,7 +957,7 @@
       "url": "https://open.spotify.com/track/28bjLDVYB7Eu7S1zDYEBTY"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Leuven Centraal",
         "url": "https://open.spotify.com/album/6VQfUztdwVJhQxP9BMCL8U"
@@ -981,7 +973,7 @@
       "url": "https://open.spotify.com/track/1wKT1jTCw9J2yja5SvPT8I"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "OLYMPIA",
         "url": "https://open.spotify.com/album/7tjANrVYCWX3mxqL6A7q0V"
@@ -1009,7 +1001,7 @@
       "url": "https://open.spotify.com/track/4ssqFV5CiUDiaoN0AIVxbW"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Gassan",
         "url": "https://open.spotify.com/album/0IzZGWG359qUOXTTYdk9hL"
@@ -1037,7 +1029,7 @@
       "url": "https://open.spotify.com/track/075AuFWJHsixHuTGmuv3dA"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Pistache",
         "url": "https://open.spotify.com/album/1QH2lIg5RSOJAvzFIysHec"
@@ -1057,7 +1049,7 @@
       "url": "https://open.spotify.com/track/0LcFvudD0m6m0Vo2UyedFm"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "100 Tranen",
         "url": "https://open.spotify.com/album/15wwwOopO0kOZrgHNwOX7F"
@@ -1081,7 +1073,7 @@
       "url": "https://open.spotify.com/track/6FaX2maP1l59M01SomlB5M"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Mama Sorry",
         "url": "https://open.spotify.com/album/1iBFr0TmjuiuPsSd3gOE2u"
@@ -1109,7 +1101,7 @@
       "url": "https://open.spotify.com/track/34vZDzFg8kMSmJr3WbSh85"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "BLIJF RUSTIG",
         "url": "https://open.spotify.com/album/5QFofo9FIlEaSWSHWq9xXM"
@@ -1125,7 +1117,7 @@
       "url": "https://open.spotify.com/track/3ZuASB7LTpCgCTw4viLjud"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Same Level",
         "url": "https://open.spotify.com/album/1i3kJP3pOUXMAtPR5I32hq"
@@ -1141,7 +1133,7 @@
       "url": "https://open.spotify.com/track/2zNIOeSUdIKepg20IPSLhg"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Google Vertalen",
         "url": "https://open.spotify.com/album/15iwB2s4oFEYs2cyNLed4I"
@@ -1157,7 +1149,7 @@
       "url": "https://open.spotify.com/track/1SX1zcUoxN2LIZuxM2gJ1N"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Al Blancocino",
         "url": "https://open.spotify.com/album/4wHUcYPm0jRvqVDYpaTPMM"
@@ -1173,7 +1165,7 @@
       "url": "https://open.spotify.com/track/5xqYeSU1PxLW4Eh4f7Cq52"
     },
     {
-      "added_at": "2026-12-21 15:00:45",
+      "added_at": "2026-12-24 23:00:17",
       "album": {
         "name": "Andersom (feat. Boef)",
         "url": "https://open.spotify.com/album/0eZLLmggsAmrXm8ZISADy8"

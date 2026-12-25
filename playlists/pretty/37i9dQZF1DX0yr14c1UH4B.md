@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0yr14c1UH4B.md) - [plain]
 
 > It's all about the song 🎧 Cover: Emma Ogier
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,838 likes - 81 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,834 likes - 81 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,4 +90,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0yr14c1UH4B.md) - [plain]
 | 80 | [Best Laid Plans](https://open.spotify.com/track/0cyOoNrHqTMcn8FzQ0dyGk) | [Dan Croll](https://open.spotify.com/artist/5Rr15NSbi1Xjno1AEP9u21) | [Winning Streak](https://open.spotify.com/album/3UxecZTNOaTeEApix1kIO0) | 3:39 |
 | 81 | [Empty](https://open.spotify.com/track/6DThx0fdmdZuhG4ZrUg8oM) | [Sasha Alex Sloan](https://open.spotify.com/artist/4xnihxcoXWK3UqryOSnbw5) | [Empty](https://open.spotify.com/album/0i3wruZEDnREqgbnMQNVmd) | 2:41 |
 
-Snapshot ID: `AAAAAKt6dEZzDQiA4M59WDY6wZt5xx+Y`
+Snapshot ID: `AAAAADy1CV/EeR8kFR6mbx0VH6w7L4D0`

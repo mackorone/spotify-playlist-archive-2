@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAACo18TFPYEOT2ALVzLfoZRc",
+  "snapshot_id": "aysPAAAAAACrENYVaJQmROAtGmeZmk4k",
   "tracks": [
     {
       "added_at": null,
@@ -403,18 +403,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sin medir distancias",
-        "url": "https://open.spotify.com/album/0NqLWiJ5IfOUFUDTBdxGaA"
+        "name": "as\u00f3mate (ISA) [feat. Juliana]",
+        "url": "https://open.spotify.com/album/14UCzrcW0a0TZYezzYGh72"
       },
       "artists": [
+        {
+          "name": "Criss & Ronny",
+          "url": "https://open.spotify.com/artist/04byNS8WxNRTr1Fy2oQPrq"
+        },
+        {
+          "name": "Yera",
+          "url": "https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94"
+        },
+        {
+          "name": "Komadre Bullerengue",
+          "url": "https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs"
+        },
         {
           "name": "Juliana",
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 256759,
-      "name": "Sin medir distancias",
-      "url": "https://open.spotify.com/track/3JM3WhGaWoAZ6JCsH6T1zx"
+      "duration_ms": 149217,
+      "name": "as\u00f3mate (ISA) [feat. Juliana]",
+      "url": "https://open.spotify.com/track/3cwSHqCw3B6AgeboiDjews"
     },
     {
       "added_at": null,
@@ -455,30 +467,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "as\u00f3mate (ISA) [feat. Juliana]",
-        "url": "https://open.spotify.com/album/14UCzrcW0a0TZYezzYGh72"
+        "name": "Sin medir distancias",
+        "url": "https://open.spotify.com/album/0NqLWiJ5IfOUFUDTBdxGaA"
       },
       "artists": [
-        {
-          "name": "Criss & Ronny",
-          "url": "https://open.spotify.com/artist/04byNS8WxNRTr1Fy2oQPrq"
-        },
-        {
-          "name": "Yera",
-          "url": "https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94"
-        },
-        {
-          "name": "Komadre Bullerengue",
-          "url": "https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs"
-        },
         {
           "name": "Juliana",
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 149217,
-      "name": "as\u00f3mate (ISA) [feat. Juliana]",
-      "url": "https://open.spotify.com/track/3cwSHqCw3B6AgeboiDjews"
+      "duration_ms": 256759,
+      "name": "Sin medir distancias",
+      "url": "https://open.spotify.com/track/3JM3WhGaWoAZ6JCsH6T1zx"
     },
     {
       "added_at": null,
@@ -528,9 +528,9 @@
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 237272,
-      "name": "Electricidad (2:21am)",
-      "url": "https://open.spotify.com/track/5ErcJsujfGgRXsTTz7FGRm"
+      "duration_ms": 175286,
+      "name": "Presiento",
+      "url": "https://open.spotify.com/track/6xc4zqAPPvOr0zRaUo5tip"
     },
     {
       "added_at": null,
@@ -600,9 +600,9 @@
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 175286,
-      "name": "Presiento",
-      "url": "https://open.spotify.com/track/6xc4zqAPPvOr0zRaUo5tip"
+      "duration_ms": 237272,
+      "name": "Electricidad (2:21am)",
+      "url": "https://open.spotify.com/track/5ErcJsujfGgRXsTTz7FGRm"
     },
     {
       "added_at": null,

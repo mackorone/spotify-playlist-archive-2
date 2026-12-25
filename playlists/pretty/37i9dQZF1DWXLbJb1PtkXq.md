@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXLbJb1PtkXq.md) - [plain]
 
 > Les plus grands hits français des années 90\. Photo: Céline Dion
 
-[Spotify](https://open.spotify.com/user/spotify) - 214,077 likes - 50 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 214,123 likes - 50 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXLbJb1PtkXq.md) - [plain]
 | 49 | [Je sais pas jouer](https://open.spotify.com/track/5d1tSaiS9zqCEfeNn1lEqk) | [Pierpoljak](https://open.spotify.com/artist/3CRdoyoe02HlMCvt6VD7RG) | [Kingston Karma](https://open.spotify.com/album/61ibLaYRWUXsuNaCoyacBo) | 4:09 |
 | 50 | [Les poèmes de Michelle](https://open.spotify.com/track/7o66Lbfoq3QGkBpZpt3VCd) | [Teri Moïse](https://open.spotify.com/artist/3E0D2fyt1NbcmBP1QpKkUL) | [Teri Moïse \(Edition Deluxe\)](https://open.spotify.com/album/1Lc9O8OMMXJYcHjHpWLrIx) | 3:57 |
 
-Snapshot ID: `AAAAAMYsK3r1syu+AkxLUl7Jxaqo5JKt`
+Snapshot ID: `AAAAAIySsucJud4qOXwKMSDZUpBMv60O`

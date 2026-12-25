@@ -5180,7 +5180,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 156899,
       "name": "Fa\u00e7o Acontecer",
       "url": "https://open.spotify.com/track/37ApccN7IgSrnuDYMbRNHU"
@@ -5484,7 +5484,7 @@
       ],
       "date_added": "2025-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 147214,
       "name": "Foi assim",
       "url": "https://open.spotify.com/track/6fPALIGFkjmlHKuiiZLRl6"
@@ -7955,6 +7955,32 @@
     },
     {
       "album": {
+        "name": "Pacificamente Violento",
+        "url": "https://open.spotify.com/album/2HDhR1yBz6GBpo1m1ZC9DB"
+      },
+      "artists": [
+        {
+          "name": "Tulinho",
+          "url": "https://open.spotify.com/artist/4YECqT6rp19cjeH8XNvf4C"
+        },
+        {
+          "name": "Danny Brasco",
+          "url": "https://open.spotify.com/artist/05BlA7vN6o1m2dsGOgaODY"
+        },
+        {
+          "name": "Batista",
+          "url": "https://open.spotify.com/artist/5P7LznAMG6vFpraIIoE3qp"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "Mudan\u00e7as Pt. 2",
+      "url": "https://open.spotify.com/track/4cd0uMVDNonwDaQB1S4Q4H"
+    },
+    {
+      "album": {
         "name": "MUITO BRABO",
         "url": "https://open.spotify.com/album/6H7CjzXl7ILsfMqs9pyik6"
       },
@@ -7996,7 +8022,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 135600,
       "name": "Mulher Adulta Faz Assim",
       "url": "https://open.spotify.com/track/0LlMMbD5ma9XJMyJcUZnZo"
@@ -10427,6 +10453,56 @@
     },
     {
       "album": {
+        "name": "Poetas No Topo - Democracia",
+        "url": "https://open.spotify.com/album/1YwamDRxBDy5oNaxreXEz6"
+      },
+      "artists": [
+        {
+          "name": "Pineapple StormTv",
+          "url": "https://open.spotify.com/artist/09U6hmCerKcIJrixubiBjm"
+        },
+        {
+          "name": "Don L",
+          "url": "https://open.spotify.com/artist/6U98XWjrUPnPtPBjEprDmu"
+        },
+        {
+          "name": "Xam\u00e3",
+          "url": "https://open.spotify.com/artist/5YwzDz4RJfTiMHS4tdR5Lf"
+        },
+        {
+          "name": "Dk 47",
+          "url": "https://open.spotify.com/artist/7KO08sObbX1IHeiIR9b5NB"
+        },
+        {
+          "name": "Rod Rizz",
+          "url": "https://open.spotify.com/artist/44C21oZdrybmbaepup96M2"
+        },
+        {
+          "name": "Mago de Tarso",
+          "url": "https://open.spotify.com/artist/496KV2f0kNcIdXGe1i0Fh4"
+        },
+        {
+          "name": "Levinsk",
+          "url": "https://open.spotify.com/artist/54PZ5GR5xLsxj8nZ3EerOT"
+        },
+        {
+          "name": "Major RD",
+          "url": "https://open.spotify.com/artist/76hYPcWML9NGEh8LashwT5"
+        },
+        {
+          "name": "Salve Malak",
+          "url": "https://open.spotify.com/artist/7zxFc10N9BP2lg73b8cwZ0"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 636292,
+      "name": "Poetas No Topo - Democracia",
+      "url": "https://open.spotify.com/track/5QO00KpDqaRjtl4NL5RS5n"
+    },
+    {
+      "album": {
         "name": "Poetas no Topo 4",
         "url": "https://open.spotify.com/album/18qyfUQL7yiBIfSGwk8kco"
       },
@@ -12446,6 +12522,36 @@
       "duration_ms": 237726,
       "name": "Serena & Venus",
       "url": "https://open.spotify.com/track/7FVKKaicBQr7K5ybvCPKYH"
+    },
+    {
+      "album": {
+        "name": "SESS\u00c3O",
+        "url": "https://open.spotify.com/album/6vxW61bH8vG41FF45Q2ung"
+      },
+      "artists": [
+        {
+          "name": "Tulinho",
+          "url": "https://open.spotify.com/artist/4YECqT6rp19cjeH8XNvf4C"
+        },
+        {
+          "name": "NOG",
+          "url": "https://open.spotify.com/artist/1QAoT8rjnSPy5pXpu3yiHS"
+        },
+        {
+          "name": "Batista",
+          "url": "https://open.spotify.com/artist/5P7LznAMG6vFpraIIoE3qp"
+        },
+        {
+          "name": "Teo Guedx",
+          "url": "https://open.spotify.com/artist/5kKjWmIo4xMLjoMUcogE7M"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202285,
+      "name": "SESS\u00c3O",
+      "url": "https://open.spotify.com/track/0TujpqaFVlQcMiQoUEsvtJ"
     },
     {
       "album": {

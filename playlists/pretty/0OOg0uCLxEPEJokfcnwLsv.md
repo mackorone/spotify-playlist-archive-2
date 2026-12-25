@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,590 likes - 71 songs - 4 hr 29 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,602 likes - 73 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,5 +79,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 69 | [Self Control](https://open.spotify.com/track/4sMWXe2N4CZj6PhcbNqXbN) | [Glass & Gold](https://open.spotify.com/artist/1dL78t5KWXFFXtB1Obvkfc) | [Self Control](https://open.spotify.com/album/2ynuqffBfphj6YLSLSbs4h) | 2:35 |
 | 70 | [Trouble](https://open.spotify.com/track/4bAbgD2Tv3v1d0fuJNg1ar) | [The Jaded Lips](https://open.spotify.com/artist/6orV08XQAM5wA7Sm1BlrLx) | [Trouble](https://open.spotify.com/album/766W9V5Bg6ZX5rm46fuVWX) | 4:32 |
 | 71 | [Today](https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H) | [Whisky Sugar](https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6) | [Today](https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu) | 6:05 |
+| 72 | [Ghost in the Machine](https://open.spotify.com/track/4FpzYZW8n0ACFuqPbgYVHY) | [Dan Folland](https://open.spotify.com/artist/0LCVaqmDMsBXKbN8JINKFu) | [Ghost in the Machine](https://open.spotify.com/album/4odVoAJovnpjem0S5Fx0Oy) | 3:10 |
+| 73 | [The Last Time](https://open.spotify.com/track/4kHXUtvpCA25lqJV0yIvCH) | [Queen Bitch](https://open.spotify.com/artist/6s02q1DQMb0of0tBTxgeZj) | [The Last Time](https://open.spotify.com/album/2WPiK809Jwr8xMkcFmfmkP) | 5:46 |
 
-Snapshot ID: `AAAHnpRoFrbB+J72pX1byKJWse87mxso`
+Snapshot ID: `AAAHoOFHx7/vdjpmcyJ7RlBrPMnnE4Y7`

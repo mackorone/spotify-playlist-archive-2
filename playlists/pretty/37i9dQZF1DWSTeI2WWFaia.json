@@ -1,6 +1,6 @@
 {
   "description": "Lyrical, lo-fi, and lowlife raps. Cover: Westside Gunn",
-  "num_followers": 1540847,
+  "num_followers": 1540722,
   "original_name": "Spilled Ink",
   "owner": {
     "name": "Spotify",
@@ -507,22 +507,18 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
-        "name": "Heavy Is The Crown",
-        "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq"
+        "name": "Balloonerism",
+        "url": "https://open.spotify.com/album/2ANFIaCb53iam0MBkFFoxY"
       },
       "artists": [
         {
-          "name": "Anderson .Paak",
-          "url": "https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa"
-        },
-        {
-          "name": "Cordae",
-          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
+          "name": "Mac Miller",
+          "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
         }
       ],
-      "duration_ms": 175021,
-      "name": "58th Floor",
-      "url": "https://open.spotify.com/track/3txiqZvN8fITJXmoKXhW9M"
+      "duration_ms": 263941,
+      "name": "Funny Papers",
+      "url": "https://open.spotify.com/track/4pu58kqegTnOxPNJpY3kr9"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -543,18 +539,22 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
-        "name": "Balloonerism",
-        "url": "https://open.spotify.com/album/2ANFIaCb53iam0MBkFFoxY"
+        "name": "Heavy Is The Crown",
+        "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq"
       },
       "artists": [
         {
-          "name": "Mac Miller",
-          "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+          "name": "Anderson .Paak",
+          "url": "https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa"
+        },
+        {
+          "name": "Cordae",
+          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
         }
       ],
-      "duration_ms": 263941,
-      "name": "Funny Papers",
-      "url": "https://open.spotify.com/track/4pu58kqegTnOxPNJpY3kr9"
+      "duration_ms": 175021,
+      "name": "58th Floor",
+      "url": "https://open.spotify.com/track/3txiqZvN8fITJXmoKXhW9M"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -659,6 +659,26 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
+        "name": "Alfredo 2",
+        "url": "https://open.spotify.com/album/5WrpCQmbTUZuzNxGCPUFSV"
+      },
+      "artists": [
+        {
+          "name": "Freddie Gibbs",
+          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
+        },
+        {
+          "name": "The Alchemist",
+          "url": "https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu"
+        }
+      ],
+      "duration_ms": 182440,
+      "name": "Shangri La",
+      "url": "https://open.spotify.com/track/7I3cmK1BCShHs3MIZ3rOWF"
+    },
+    {
+      "added_at": "2026-12-11 21:59:21",
+      "album": {
         "name": "Life Is Beautiful",
         "url": "https://open.spotify.com/album/7KldyyeQxbaR4oXtMprIJD"
       },
@@ -679,26 +699,6 @@
       "duration_ms": 186360,
       "name": "Life Is Beautiful",
       "url": "https://open.spotify.com/track/6hh74g3EXXM8dF1Boamcyn"
-    },
-    {
-      "added_at": "2026-12-11 21:59:21",
-      "album": {
-        "name": "Alfredo 2",
-        "url": "https://open.spotify.com/album/5WrpCQmbTUZuzNxGCPUFSV"
-      },
-      "artists": [
-        {
-          "name": "Freddie Gibbs",
-          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
-        },
-        {
-          "name": "The Alchemist",
-          "url": "https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu"
-        }
-      ],
-      "duration_ms": 182440,
-      "name": "Shangri La",
-      "url": "https://open.spotify.com/track/7I3cmK1BCShHs3MIZ3rOWF"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -767,26 +767,6 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
-        "name": "Czarface Meets Frankie Pulitzer",
-        "url": "https://open.spotify.com/album/42dcDultUHOEd4QU4umdq6"
-      },
-      "artists": [
-        {
-          "name": "CZARFACE",
-          "url": "https://open.spotify.com/artist/4John8fJ3LKqFho0pselVr"
-        },
-        {
-          "name": "Frankie Pulitzer",
-          "url": "https://open.spotify.com/artist/03GXakQX7cf6cd7hZQqgYg"
-        }
-      ],
-      "duration_ms": 188813,
-      "name": "Brothers Grimm",
-      "url": "https://open.spotify.com/track/339057R1JWrRLqSu90jD31"
-    },
-    {
-      "added_at": "2026-12-11 21:59:21",
-      "album": {
         "name": "Alfredo 2",
         "url": "https://open.spotify.com/album/5WrpCQmbTUZuzNxGCPUFSV"
       },
@@ -807,6 +787,26 @@
       "duration_ms": 235400,
       "name": "Feeling (feat. Larry June)",
       "url": "https://open.spotify.com/track/4ig1U15Fek3EOm6lJppxu1"
+    },
+    {
+      "added_at": "2026-12-11 21:59:21",
+      "album": {
+        "name": "Czarface Meets Frankie Pulitzer",
+        "url": "https://open.spotify.com/album/42dcDultUHOEd4QU4umdq6"
+      },
+      "artists": [
+        {
+          "name": "CZARFACE",
+          "url": "https://open.spotify.com/artist/4John8fJ3LKqFho0pselVr"
+        },
+        {
+          "name": "Frankie Pulitzer",
+          "url": "https://open.spotify.com/artist/03GXakQX7cf6cd7hZQqgYg"
+        }
+      ],
+      "duration_ms": 188813,
+      "name": "Brothers Grimm",
+      "url": "https://open.spotify.com/track/339057R1JWrRLqSu90jD31"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -875,6 +875,30 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
+        "name": "Alfredo 2",
+        "url": "https://open.spotify.com/album/5WrpCQmbTUZuzNxGCPUFSV"
+      },
+      "artists": [
+        {
+          "name": "Freddie Gibbs",
+          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
+        },
+        {
+          "name": "The Alchemist",
+          "url": "https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu"
+        },
+        {
+          "name": "JID",
+          "url": "https://open.spotify.com/artist/6U3ybJ9UHNKEdsH7ktGBZ7"
+        }
+      ],
+      "duration_ms": 221786,
+      "name": "Gold Feet (feat. J.I.D.)",
+      "url": "https://open.spotify.com/track/6yZPdc1jlYnG9QFG8WnrMm"
+    },
+    {
+      "added_at": "2026-12-11 21:59:21",
+      "album": {
         "name": "OTIS",
         "url": "https://open.spotify.com/album/6rmmnbtyvzc0FZdpbydr9x"
       },
@@ -899,30 +923,6 @@
       "duration_ms": 375203,
       "name": "Lupita!",
       "url": "https://open.spotify.com/track/3qpzoT5HRPjF7dbwrft1DY"
-    },
-    {
-      "added_at": "2026-12-11 21:59:21",
-      "album": {
-        "name": "Alfredo 2",
-        "url": "https://open.spotify.com/album/5WrpCQmbTUZuzNxGCPUFSV"
-      },
-      "artists": [
-        {
-          "name": "Freddie Gibbs",
-          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
-        },
-        {
-          "name": "The Alchemist",
-          "url": "https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu"
-        },
-        {
-          "name": "JID",
-          "url": "https://open.spotify.com/artist/6U3ybJ9UHNKEdsH7ktGBZ7"
-        }
-      ],
-      "duration_ms": 221786,
-      "name": "Gold Feet (feat. J.I.D.)",
-      "url": "https://open.spotify.com/track/6yZPdc1jlYnG9QFG8WnrMm"
     },
     {
       "added_at": "2026-12-11 21:59:21",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 49248,
+  "num_followers": 49264,
   "original_name": "This Is Big Thief",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAAByzsXmmU4aOK9e0D/z/icL",
+  "snapshot_id": "aysPAAAAAAB4h5ei59shy+q1daDt/w/K",
   "tracks": [
     {
       "added_at": null,
@@ -452,9 +452,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 212680,
-      "name": "Haley",
-      "url": "https://open.spotify.com/track/7933H8AtrJHG5afYmlQlTX"
+      "duration_ms": 330106,
+      "name": "Mary",
+      "url": "https://open.spotify.com/track/67bAFRTpTgZU00FUUEhvKE"
     },
     {
       "added_at": null,
@@ -516,9 +516,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 330106,
-      "name": "Mary",
-      "url": "https://open.spotify.com/track/67bAFRTpTgZU00FUUEhvKE"
+      "duration_ms": 212680,
+      "name": "Haley",
+      "url": "https://open.spotify.com/track/7933H8AtrJHG5afYmlQlTX"
     },
     {
       "added_at": null,
@@ -564,9 +564,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 232466,
-      "name": "Two Hands",
-      "url": "https://open.spotify.com/track/75Y8OgF0HypPrCKcbYu3no"
+      "duration_ms": 282320,
+      "name": "Wolf",
+      "url": "https://open.spotify.com/track/5dW8gOPZsZRQOzjdmcOREc"
     },
     {
       "added_at": null,
@@ -632,9 +632,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 282320,
-      "name": "Wolf",
-      "url": "https://open.spotify.com/track/5dW8gOPZsZRQOzjdmcOREc"
+      "duration_ms": 232466,
+      "name": "Two Hands",
+      "url": "https://open.spotify.com/track/75Y8OgF0HypPrCKcbYu3no"
     },
     {
       "added_at": null,

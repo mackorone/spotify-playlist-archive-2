@@ -4369,6 +4369,24 @@
     },
     {
       "album": {
+        "name": "Best dressed",
+        "url": "https://open.spotify.com/album/79C05gs5VWjNSroNK6Edn6"
+      },
+      "artists": [
+        {
+          "name": "AR",
+          "url": "https://open.spotify.com/artist/2OJ6F82PPR8LpQDlRd43oX"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135916,
+      "name": "Best dressed",
+      "url": "https://open.spotify.com/track/72cN3oJhvToYoyYmlgaQvE"
+    },
+    {
+      "album": {
         "name": "Reckless",
         "url": "https://open.spotify.com/album/3tMOdEMreMccbQRb9AwAxc"
       },
@@ -4542,7 +4560,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 133937,
       "name": "Better Off",
       "url": "https://open.spotify.com/track/3BVUlxOax4avzn2qNMX7Eo"
@@ -7780,7 +7798,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 204000,
       "name": "can i hold on to you?",
       "url": "https://open.spotify.com/track/2J9yyaFaob5dz5hhP1B0kK"
@@ -15766,7 +15784,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 192558,
       "name": "Eye in the sky",
       "url": "https://open.spotify.com/track/15yE1LL6nYAfHGKatPR2NE"
@@ -17826,7 +17844,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 227900,
       "name": "FREAK!",
       "url": "https://open.spotify.com/track/7mElZEavWWL1PzKCeURMLl"
@@ -20146,7 +20164,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 187336,
       "name": "Gravity",
       "url": "https://open.spotify.com/track/19EPSwJXNoZJmvZGonn9XV"
@@ -23644,7 +23662,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 168162,
       "name": "I Want To",
       "url": "https://open.spotify.com/track/4IgRnraf5SQhBvSDthks0n"
@@ -25370,7 +25388,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 203294,
       "name": "It",
       "url": "https://open.spotify.com/track/4Eb5sdShej4uUlinKxVFda"
@@ -28372,6 +28390,24 @@
       "duration_ms": 302802,
       "name": "Litany of Your Name",
       "url": "https://open.spotify.com/track/2Alk9YqpSZMeVMm3sC23I0"
+    },
+    {
+      "album": {
+        "name": "Acid Viking",
+        "url": "https://open.spotify.com/album/4JKHsT37qFoVdD5yYXYnPz"
+      },
+      "artists": [
+        {
+          "name": "Lady Owl",
+          "url": "https://open.spotify.com/artist/0ecpr2cVYXUH5z3wSybqZO"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212906,
+      "name": "Lithium",
+      "url": "https://open.spotify.com/track/4f6eNSvw58g7nm47pXtbMH"
     },
     {
       "album": {
@@ -35968,7 +36004,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 165723,
       "name": "Paranoia",
       "url": "https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO"
@@ -38796,7 +38832,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 245000,
       "name": "Real Feel",
       "url": "https://open.spotify.com/track/2d620BMhFmoaUUWPjS8y1d"
@@ -46036,7 +46072,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 201500,
       "name": "Supernova",
       "url": "https://open.spotify.com/track/4xMwXQP9DbEx8KEZ3nVRqk"
@@ -46602,7 +46638,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 259116,
       "name": "Take",
       "url": "https://open.spotify.com/track/41i02015HOXdVLS371qMBT"
@@ -46876,7 +46912,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 235928,
       "name": "Tale Of The Broken",
       "url": "https://open.spotify.com/track/24dmAJXyM4rsl1juJ8yEYe"
@@ -50366,7 +50402,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 133379,
       "name": "Time",
       "url": "https://open.spotify.com/track/12Hrlh5p9kAd6deTXXdHZd"
@@ -51760,6 +51796,28 @@
       "duration_ms": 170756,
       "name": "Unique",
       "url": "https://open.spotify.com/track/0XpAW2Oh7Kn2pvz00S60gX"
+    },
+    {
+      "album": {
+        "name": "Universal",
+        "url": "https://open.spotify.com/album/505l81y3PxIkrSvgIh9KdE"
+      },
+      "artists": [
+        {
+          "name": "Anora Kito",
+          "url": "https://open.spotify.com/artist/7ascDv7TvAaT1ZOpP1dVnK"
+        },
+        {
+          "name": "AIXA",
+          "url": "https://open.spotify.com/artist/2z6YTiAh84BhJwSIF4SOjM"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193812,
+      "name": "Universal",
+      "url": "https://open.spotify.com/track/2t2oCgMhzGwT4306FIwr5Q"
     },
     {
       "album": {
@@ -54234,7 +54292,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 170608,
       "name": "Wheezing",
       "url": "https://open.spotify.com/track/1bcR0KeBZElXxO7GylojAw"

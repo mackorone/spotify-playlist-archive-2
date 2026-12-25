@@ -1,12 +1,12 @@
 {
   "description": "de sfeer van 6 uur in de ochtend in de buitenlucht",
-  "num_followers": 189519,
+  "num_followers": 189501,
   "original_name": "rustig aan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD7LGmm0fJniJFGRZp4nLA6O2vKP",
+  "snapshot_id": "AAAAAILRpxyXl5OKBtH2sexOp7ZGeW08",
   "tracks": [
     {
       "added_at": "2026-12-15 12:33:59",
@@ -455,22 +455,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "In December",
-        "url": "https://open.spotify.com/album/4U5G547sLcysFpFMgusG6e"
-      },
-      "artists": [
-        {
-          "name": "Iskander Moon",
-          "url": "https://open.spotify.com/artist/4DHxzuCSdrTZgeNMEYg7u0"
-        }
-      ],
-      "duration_ms": 384466,
-      "name": "In December",
-      "url": "https://open.spotify.com/track/6O8FiKwduEruTfs2kZouze"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "Wallflower (Acoustic)",
         "url": "https://open.spotify.com/album/0JgBb2VFLW9zldC5LLlsrh"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 157248,
       "name": "Wallflower - Acoustic",
       "url": "https://open.spotify.com/track/3Lq8hjZ7XOpqbtcVROOpTi"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "In December",
+        "url": "https://open.spotify.com/album/4U5G547sLcysFpFMgusG6e"
+      },
+      "artists": [
+        {
+          "name": "Iskander Moon",
+          "url": "https://open.spotify.com/artist/4DHxzuCSdrTZgeNMEYg7u0"
+        }
+      ],
+      "duration_ms": 384466,
+      "name": "In December",
+      "url": "https://open.spotify.com/track/6O8FiKwduEruTfs2kZouze"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Bright Belief",
-        "url": "https://open.spotify.com/album/1kGJexSZDdSZbfkmefWDaD"
-      },
-      "artists": [
-        {
-          "name": "Jonny Nash",
-          "url": "https://open.spotify.com/artist/4VnaEWTHIwbqbDCwNPpfde"
-        }
-      ],
-      "duration_ms": 282000,
-      "name": "Bright Belief",
-      "url": "https://open.spotify.com/track/4GJzoqPOhCylLzM7mtMQbw"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "Never Again",
         "url": "https://open.spotify.com/album/4ThezZScitRuZONCfkJewe"
       },
@@ -887,18 +871,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Pride",
-        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
+        "name": "Bright Belief",
+        "url": "https://open.spotify.com/album/1kGJexSZDdSZbfkmefWDaD"
       },
       "artists": [
         {
-          "name": "Dressed Like Boys",
-          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+          "name": "Jonny Nash",
+          "url": "https://open.spotify.com/artist/4VnaEWTHIwbqbDCwNPpfde"
         }
       ],
-      "duration_ms": 244421,
-      "name": "Pride",
-      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
+      "duration_ms": 282000,
+      "name": "Bright Belief",
+      "url": "https://open.spotify.com/track/4GJzoqPOhCylLzM7mtMQbw"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -919,18 +903,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Opening Night",
-        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+        "name": "Pride",
+        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
       },
       "artists": [
         {
-          "name": "Ocie Elliott",
-          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
         }
       ],
-      "duration_ms": 211027,
-      "name": "Opening Night",
-      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
+      "duration_ms": 244421,
+      "name": "Pride",
+      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -947,6 +931,22 @@
       "duration_ms": 274719,
       "name": "Getting Up",
       "url": "https://open.spotify.com/track/1JVFosBNwHoMJayaSG3wra"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "Opening Night",
+        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+      },
+      "artists": [
+        {
+          "name": "Ocie Elliott",
+          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+        }
+      ],
+      "duration_ms": 211027,
+      "name": "Opening Night",
+      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Far Away",
-        "url": "https://open.spotify.com/album/68nMPJ3cMbDq2597lVgQjV"
-      },
-      "artists": [
-        {
-          "name": "Michael Prins",
-          "url": "https://open.spotify.com/artist/02uBraNVAgl8ue5bG8B87m"
-        }
-      ],
-      "duration_ms": 238790,
-      "name": "Far Away",
-      "url": "https://open.spotify.com/track/2a99fzynGMfoImtCGn6j1E"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "The Joy of Coincidences",
         "url": "https://open.spotify.com/album/4c2E4n34cBqGr2kVzSmDD6"
       },
@@ -1167,18 +1151,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Leaving - Reminisce",
-        "url": "https://open.spotify.com/album/2R1cDeLDQthyEMIlSZnPiZ"
+        "name": "Far Away",
+        "url": "https://open.spotify.com/album/68nMPJ3cMbDq2597lVgQjV"
       },
       "artists": [
         {
-          "name": "Annelie",
-          "url": "https://open.spotify.com/artist/0Rm9NmU9uyvf7tfVt4YNKC"
+          "name": "Michael Prins",
+          "url": "https://open.spotify.com/artist/02uBraNVAgl8ue5bG8B87m"
         }
       ],
-      "duration_ms": 324453,
-      "name": "Leaving",
-      "url": "https://open.spotify.com/track/2BlK3gDtP5pgK11lVk3MsE"
+      "duration_ms": 238790,
+      "name": "Far Away",
+      "url": "https://open.spotify.com/track/2a99fzynGMfoImtCGn6j1E"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1199,6 +1183,22 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
+        "name": "Leaving - Reminisce",
+        "url": "https://open.spotify.com/album/2R1cDeLDQthyEMIlSZnPiZ"
+      },
+      "artists": [
+        {
+          "name": "Annelie",
+          "url": "https://open.spotify.com/artist/0Rm9NmU9uyvf7tfVt4YNKC"
+        }
+      ],
+      "duration_ms": 324453,
+      "name": "Leaving",
+      "url": "https://open.spotify.com/track/2BlK3gDtP5pgK11lVk3MsE"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
         "name": "Muddy Water",
         "url": "https://open.spotify.com/album/3OqleLKbKnHusFl4PP6Acl"
       },
@@ -1211,22 +1211,6 @@
       "duration_ms": 160031,
       "name": "Muddy Water",
       "url": "https://open.spotify.com/track/6yaEI01vBs2PDDrpmkwe94"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
-        "name": "I Don't Feel",
-        "url": "https://open.spotify.com/album/2EcwGODe0tlGGlB02xrMOr"
-      },
-      "artists": [
-        {
-          "name": "Aggy Ally",
-          "url": "https://open.spotify.com/artist/0BA6Cx7qcqWVHg0dUjDsZs"
-        }
-      ],
-      "duration_ms": 208944,
-      "name": "I Don't Feel",
-      "url": "https://open.spotify.com/track/3wqEwrMnhMUboJRVx0cknF"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1247,6 +1231,22 @@
       "duration_ms": 302533,
       "name": "The End",
       "url": "https://open.spotify.com/track/408Y9eM7N3ZRodHyvxxHyM"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "I Don't Feel",
+        "url": "https://open.spotify.com/album/2EcwGODe0tlGGlB02xrMOr"
+      },
+      "artists": [
+        {
+          "name": "Aggy Ally",
+          "url": "https://open.spotify.com/artist/0BA6Cx7qcqWVHg0dUjDsZs"
+        }
+      ],
+      "duration_ms": 208944,
+      "name": "I Don't Feel",
+      "url": "https://open.spotify.com/track/3wqEwrMnhMUboJRVx0cknF"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1595,22 +1595,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Sincerely, Sevens",
-        "url": "https://open.spotify.com/album/5v8vQHWZctWcuM6VpuLAFn"
-      },
-      "artists": [
-        {
-          "name": "Sevens",
-          "url": "https://open.spotify.com/artist/16TJwfQFZXTDDkPwG1FOzd"
-        }
-      ],
-      "duration_ms": 250306,
-      "name": "Exit Wounds",
-      "url": "https://open.spotify.com/track/4ExjFndsVBO5i2mAB5Eutf"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "The Moon Is Going For A Swim",
         "url": "https://open.spotify.com/album/3JhrlyhuzmS6WfSSpyunNq"
       },
@@ -1639,6 +1623,22 @@
       "duration_ms": 306766,
       "name": "Garden of Eden (In Memory Of Guus-Jan Lieberwerth)",
       "url": "https://open.spotify.com/track/4SnQhzOyj4POLPq8HCBs5B"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "Sincerely, Sevens",
+        "url": "https://open.spotify.com/album/5v8vQHWZctWcuM6VpuLAFn"
+      },
+      "artists": [
+        {
+          "name": "Sevens",
+          "url": "https://open.spotify.com/artist/16TJwfQFZXTDDkPwG1FOzd"
+        }
+      ],
+      "duration_ms": 250306,
+      "name": "Exit Wounds",
+      "url": "https://open.spotify.com/track/4ExjFndsVBO5i2mAB5Eutf"
     },
     {
       "added_at": "2026-12-15 12:33:59",

@@ -1,6 +1,6 @@
 {
   "description": "Enjoy 10 years of music from HATSUNE MIKU \"Project DIVA\" series/ \u521d\u97f3\u30df\u30af\"Project DIVA\"\u30b7\u30ea\u30fc\u30ba\u3092\u3072\u3068\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002 \u00a9 SEGA / \u00a9 Crypton Future Media, INC. <a href=\"https://piapro.net/\">www.piapro.net</a>",
-  "num_followers": 420012,
+  "num_followers": 420021,
   "original_name": "HATSUNE MIKU/ \u521d\u97f3\u30df\u30af Project DIVA series",
   "owner": {
     "name": "Spotify",
@@ -331,22 +331,6 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "MIKUNOPOLIS in LOS ANGELES \u201c\u306f\u3058\u3081\u307e\u3057\u3066\u3001\u521d\u97f3\u30df\u30af\u3067\u3059\u201d",
-        "url": "https://open.spotify.com/album/5orTbWsJiKdiKYivCwZz2Y"
-      },
-      "artists": [
-        {
-          "name": "wowaka",
-          "url": "https://open.spotify.com/artist/65MYE6R7PCyVAhHrQploNT"
-        }
-      ],
-      "duration_ms": 154480,
-      "name": "\u88cf\u8868\u30e9\u30d0\u30fc\u30ba -MIKUNOPOLIS in LOS ANGELES Live-",
-      "url": "https://open.spotify.com/track/2IB3U5cktSu6ERw7nVIEzO"
-    },
-    {
-      "added_at": "2021-05-26 02:37:36",
-      "album": {
         "name": "\u30ab\u30f3\u30bf\u30ec\u30e9",
         "url": "https://open.spotify.com/album/3EqhWMBLgBl30dhOvLvn2K"
       },
@@ -363,18 +347,18 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "GHOST",
-        "url": "https://open.spotify.com/album/1MqEDMHRTcStBWG9nJWcrf"
+        "name": "MIKUNOPOLIS in LOS ANGELES \u201c\u306f\u3058\u3081\u307e\u3057\u3066\u3001\u521d\u97f3\u30df\u30af\u3067\u3059\u201d",
+        "url": "https://open.spotify.com/album/5orTbWsJiKdiKYivCwZz2Y"
       },
       "artists": [
         {
-          "name": "DECO*27",
-          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
+          "name": "wowaka",
+          "url": "https://open.spotify.com/artist/65MYE6R7PCyVAhHrQploNT"
         }
       ],
-      "duration_ms": 210000,
-      "name": "\u30b4\u30fc\u30b9\u30c8\u30eb\u30fc\u30eb",
-      "url": "https://open.spotify.com/track/0IEl6PAxLIueFQp08vq07B"
+      "duration_ms": 154480,
+      "name": "\u88cf\u8868\u30e9\u30d0\u30fc\u30ba -MIKUNOPOLIS in LOS ANGELES Live-",
+      "url": "https://open.spotify.com/track/2IB3U5cktSu6ERw7nVIEzO"
     },
     {
       "added_at": "2021-05-26 02:37:36",
@@ -391,6 +375,22 @@
       "duration_ms": 178146,
       "name": "\u30ef\u30fc\u30eb\u30c9\u30a4\u30ba\u30de\u30a4\u30f3 -MIKUNOPOLIS in LOS ANGELES Live-",
       "url": "https://open.spotify.com/track/1chETycPdQmdJsWX1BoMVj"
+    },
+    {
+      "added_at": "2021-05-26 02:37:36",
+      "album": {
+        "name": "GHOST",
+        "url": "https://open.spotify.com/album/1MqEDMHRTcStBWG9nJWcrf"
+      },
+      "artists": [
+        {
+          "name": "DECO*27",
+          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "\u30b4\u30fc\u30b9\u30c8\u30eb\u30fc\u30eb",
+      "url": "https://open.spotify.com/track/0IEl6PAxLIueFQp08vq07B"
     },
     {
       "added_at": "2021-05-26 02:37:36",
@@ -651,22 +651,6 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "\u30b3\u30a4\u30f3\u30ed\u30c3\u30ab\u30fc\u30d9\u30a4\u30d3\u30fc",
-        "url": "https://open.spotify.com/album/44hHqfDPRrgjzDgPom68Nq"
-      },
-      "artists": [
-        {
-          "name": "Maretu",
-          "url": "https://open.spotify.com/artist/7p1fL0cAuCPDMG6oBswFhM"
-        }
-      ],
-      "duration_ms": 220108,
-      "name": "\u8133\u5185\u9769\u547d\u30ac\u30fc\u30eb2016 ver.",
-      "url": "https://open.spotify.com/track/2h9KISwTGTFe299tDsZUWr"
-    },
-    {
-      "added_at": "2021-05-26 02:37:36",
-      "album": {
         "name": "\u30dc\u30fc\u30ca\u30b9\uff3c(^o^)\uff0f",
         "url": "https://open.spotify.com/album/2JvA2EhijU6V23sWTcgJjb"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 167296,
       "name": "\u30ea\u30f3\u3061\u3083\u3093\u306a\u3046\uff01 (feat. \u521d\u97f3\u30df\u30af&\u5de1\u97f3\u30eb\u30ab)",
       "url": "https://open.spotify.com/track/6SbEHBJnDWhzCEBbRUNnVz"
+    },
+    {
+      "added_at": "2021-05-26 02:37:36",
+      "album": {
+        "name": "\u30b3\u30a4\u30f3\u30ed\u30c3\u30ab\u30fc\u30d9\u30a4\u30d3\u30fc",
+        "url": "https://open.spotify.com/album/44hHqfDPRrgjzDgPom68Nq"
+      },
+      "artists": [
+        {
+          "name": "Maretu",
+          "url": "https://open.spotify.com/artist/7p1fL0cAuCPDMG6oBswFhM"
+        }
+      ],
+      "duration_ms": 220108,
+      "name": "\u8133\u5185\u9769\u547d\u30ac\u30fc\u30eb2016 ver.",
+      "url": "https://open.spotify.com/track/2h9KISwTGTFe299tDsZUWr"
     },
     {
       "added_at": "2021-05-26 02:37:36",
@@ -1375,22 +1375,6 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "\u4e16\u754c\u5f81\u670d",
-        "url": "https://open.spotify.com/album/6bUhLpHUvNZmABsIWHV3F9"
-      },
-      "artists": [
-        {
-          "name": "Neru",
-          "url": "https://open.spotify.com/artist/0rhcL1Mw7J9YJRDpD6mhXr"
-        }
-      ],
-      "duration_ms": 194117,
-      "name": "\u6771\u4eac\u30c6\u30c7\u30a3\u30d9\u30a2",
-      "url": "https://open.spotify.com/track/6m5Rk67linNHu66VBK434T"
-    },
-    {
-      "added_at": "2021-05-26 02:37:36",
-      "album": {
         "name": "\u7a7a\u60f3\u30e1\u30e2\u30e9\u30a4\u30ba",
         "url": "https://open.spotify.com/album/6dnlAEI38OgEft5ukc6crm"
       },
@@ -1411,18 +1395,34 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "\u5fd8\u5374\u5fc3\u4e2d",
-        "url": "https://open.spotify.com/album/7CzTwUKnta2odwvoD9nldG"
+        "name": "\u4e16\u754c\u5f81\u670d",
+        "url": "https://open.spotify.com/album/6bUhLpHUvNZmABsIWHV3F9"
       },
       "artists": [
         {
-          "name": "0-9",
-          "url": "https://open.spotify.com/artist/0cy2y8TFBDP2MCrknjXNWn"
+          "name": "Neru",
+          "url": "https://open.spotify.com/artist/0rhcL1Mw7J9YJRDpD6mhXr"
         }
       ],
-      "duration_ms": 253954,
-      "name": "\u5fd8\u5374\u5fc3\u4e2d",
-      "url": "https://open.spotify.com/track/0ljbxctL8zAiBwDMFZ75xg"
+      "duration_ms": 194117,
+      "name": "\u6771\u4eac\u30c6\u30c7\u30a3\u30d9\u30a2",
+      "url": "https://open.spotify.com/track/6m5Rk67linNHu66VBK434T"
+    },
+    {
+      "added_at": "2021-05-26 02:37:36",
+      "album": {
+        "name": "Neko seT",
+        "url": "https://open.spotify.com/album/4ukngdwnH2UhFiCLi42c2y"
+      },
+      "artists": [
+        {
+          "name": "daniwellP",
+          "url": "https://open.spotify.com/artist/057M88mJrSI7zUZpSHexpe"
+        }
+      ],
+      "duration_ms": 234404,
+      "name": "\u306d\u3053\u307f\u307f\u30b9\u30a4\u30c3\u30c1",
+      "url": "https://open.spotify.com/track/53FFoxXnk2eWxvSiywyVFw"
     },
     {
       "added_at": "2021-05-26 02:37:36",
@@ -1443,18 +1443,18 @@
     {
       "added_at": "2021-05-26 02:37:36",
       "album": {
-        "name": "Neko seT",
-        "url": "https://open.spotify.com/album/4ukngdwnH2UhFiCLi42c2y"
+        "name": "\u5fd8\u5374\u5fc3\u4e2d",
+        "url": "https://open.spotify.com/album/7CzTwUKnta2odwvoD9nldG"
       },
       "artists": [
         {
-          "name": "daniwellP",
-          "url": "https://open.spotify.com/artist/057M88mJrSI7zUZpSHexpe"
+          "name": "0-9",
+          "url": "https://open.spotify.com/artist/0cy2y8TFBDP2MCrknjXNWn"
         }
       ],
-      "duration_ms": 234404,
-      "name": "\u306d\u3053\u307f\u307f\u30b9\u30a4\u30c3\u30c1",
-      "url": "https://open.spotify.com/track/53FFoxXnk2eWxvSiywyVFw"
+      "duration_ms": 253954,
+      "name": "\u5fd8\u5374\u5fc3\u4e2d",
+      "url": "https://open.spotify.com/track/0ljbxctL8zAiBwDMFZ75xg"
     },
     {
       "added_at": "2021-05-26 02:37:36",

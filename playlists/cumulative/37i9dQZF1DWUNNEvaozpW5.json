@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-26",
-  "description": "Lo mejor del rock de aqu\u00ed, como Ultraligera.",
+  "description": "Lo mejor del rock de aqu\u00ed, como Estopa.",
   "name": "Rock Espa\u00f1ol",
   "tracks": [
     {
@@ -4015,6 +4015,24 @@
     },
     {
       "album": {
+        "name": "Voy a Marte",
+        "url": "https://open.spotify.com/album/2mWy7Smxvy3hfQ0YvgKB0P"
+      },
+      "artists": [
+        {
+          "name": "Seguridad Social",
+          "url": "https://open.spotify.com/artist/5UbMQUFrcJdDstPCza7y0B"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205903,
+      "name": "Doble click",
+      "url": "https://open.spotify.com/track/40rHlx1RoQnqvPXt9XXe6Q"
+    },
+    {
+      "album": {
         "name": "Dolor y Gloria",
         "url": "https://open.spotify.com/album/4mHCYZvt90FvYNIAA1bUcL"
       },
@@ -4102,7 +4120,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 182720,
       "name": "Dos cruces",
       "url": "https://open.spotify.com/track/2hrRwMxhfAc8ngczjHzjTN"
@@ -4318,7 +4336,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 217209,
       "name": "El Ancla",
       "url": "https://open.spotify.com/track/3BKtURuoPtyjM9jNjv6ZWU"
@@ -4608,7 +4626,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 342714,
       "name": "El Cuartito de la Lavadora",
       "url": "https://open.spotify.com/track/1jqwXZqRwPxohSYCoH78Mj"
@@ -6040,7 +6058,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 199510,
       "name": "Eso que te Vuela la Cabeza (feat. Repion)",
       "url": "https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz"
@@ -6694,6 +6712,28 @@
       "duration_ms": 163316,
       "name": "Fuimos Felices Aqu\u00ed",
       "url": "https://open.spotify.com/track/3OPLIc4ivg0ccEV8KXLSE7"
+    },
+    {
+      "album": {
+        "name": "Hecho En Tiempos De Paz (Edici\u00f3n Especial)",
+        "url": "https://open.spotify.com/album/3m6Lq3sqYNUT0y27W2kKMS"
+      },
+      "artists": [
+        {
+          "name": "Viva Suecia",
+          "url": "https://open.spotify.com/artist/57s0ep3eNSg81D7ZxiuHbC"
+        },
+        {
+          "name": "Repion",
+          "url": "https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194840,
+      "name": "Fuimos Felices Aqu\u00ed (Con Repion)",
+      "url": "https://open.spotify.com/track/499Zc5NTpPL13DlvDXi2Ta"
     },
     {
       "album": {
@@ -7466,7 +7506,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 284098,
       "name": "Irracional",
       "url": "https://open.spotify.com/track/1jJ2at9Y5r3mjiVoFw0mWY"
@@ -9768,6 +9808,24 @@
       "duration_ms": 174898,
       "name": "Mal Acompa\u00f1ado",
       "url": "https://open.spotify.com/track/1bTN3Da5Uf5qVgszKxclFV"
+    },
+    {
+      "album": {
+        "name": "Perfecto Desastre",
+        "url": "https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf"
+      },
+      "artists": [
+        {
+          "name": "Landa",
+          "url": "https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230037,
+      "name": "Mala gente",
+      "url": "https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h"
     },
     {
       "album": {
@@ -12181,6 +12239,24 @@
     },
     {
       "album": {
+        "name": "Pap\u00e1",
+        "url": "https://open.spotify.com/album/481kLgvqBRURdTK58TgvhD"
+      },
+      "artists": [
+        {
+          "name": "Dani Mart\u00edn",
+          "url": "https://open.spotify.com/artist/3AIPhNgeF9S1Kyg9Yy3UQW"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247316,
+      "name": "Pap\u00e1",
+      "url": "https://open.spotify.com/track/6a1GPW1qPgAYIPo4o1EeBj"
+    },
+    {
+      "album": {
         "name": "Para llegar hasta aqu\u00ed",
         "url": "https://open.spotify.com/album/5NjQ9Or66LDDAg1UvBRXYV"
       },
@@ -13278,7 +13354,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 241904,
       "name": "Quiero un Camino (feat. Coti)",
       "url": "https://open.spotify.com/track/6fr8KHXuTCNJxqA232FIIu"
@@ -13914,6 +13990,24 @@
       "duration_ms": 190013,
       "name": "Salta!!!",
       "url": "https://open.spotify.com/track/4lpA2O8BwukysKGtUyMVtn"
+    },
+    {
+      "album": {
+        "name": "Salud y rock and roll (Versi\u00f3n 2026)",
+        "url": "https://open.spotify.com/album/4ua1MwYtDLUacCPx36ke8C"
+      },
+      "artists": [
+        {
+          "name": "Loquillo",
+          "url": "https://open.spotify.com/artist/5Fv0DQ1ZBuc2DlidtOUCZr"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268348,
+      "name": "Salud y rock and roll - Versi\u00f3n 2026",
+      "url": "https://open.spotify.com/track/6QacWyFIcwnE7mxdtuAmHz"
     },
     {
       "album": {
@@ -16444,6 +16538,24 @@
       "duration_ms": 172933,
       "name": "Vicio",
       "url": "https://open.spotify.com/track/7c9sDyogsPK8XUAubCK69Y"
+    },
+    {
+      "album": {
+        "name": "Viniste a dejar tu coraz\u00f3n",
+        "url": "https://open.spotify.com/album/6asUEtU7tizObMlPscLol2"
+      },
+      "artists": [
+        {
+          "name": "Los Secretos",
+          "url": "https://open.spotify.com/artist/2KEDbpUlz9nwtGywHT4gyf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225904,
+      "name": "Viniste a dejar tu coraz\u00f3n",
+      "url": "https://open.spotify.com/track/2rYGcseMvr50qIozc1Mob6"
     },
     {
       "album": {

@@ -1,15 +1,63 @@
 {
   "description": "Break them in, wear them out. Cover: Kane Brown",
-  "num_followers": 1348226,
+  "num_followers": 1348189,
   "original_name": "New Boots",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADvk7YF01HMiNWSTqIQrC6a8Iv4x",
+  "snapshot_id": "AAAAADjkaKiBu5Y1gRImMA1P5sOK3XJk",
   "tracks": [
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "I'm What You Get",
+        "url": "https://open.spotify.com/album/7FwqgiTS3tXBQg573FBOeX"
+      },
+      "artists": [
+        {
+          "name": "Zach John King",
+          "url": "https://open.spotify.com/artist/7d00Y5kG1ZIPvWNl8LgHqB"
+        }
+      ],
+      "duration_ms": 162026,
+      "name": "I'm What You Get",
+      "url": "https://open.spotify.com/track/4qM74q1U8CbFzogg7b14X1"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Something To Say (Deluxe)",
+        "url": "https://open.spotify.com/album/6dd2umlPod0QG71Rh1xOgJ"
+      },
+      "artists": [
+        {
+          "name": "Blake Whiten",
+          "url": "https://open.spotify.com/artist/1BjlNhp6EsDG0UMroeJbRM"
+        }
+      ],
+      "duration_ms": 199519,
+      "name": "Fall In Your Arms",
+      "url": "https://open.spotify.com/track/0YEYLAdq4OYX0xgtQAZFBp"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Kinda Love It",
+        "url": "https://open.spotify.com/album/1m3Jun2PjCQAOL72bBExnT"
+      },
+      "artists": [
+        {
+          "name": "Lainey Wilson",
+          "url": "https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC"
+        }
+      ],
+      "duration_ms": 207131,
+      "name": "Kinda Love It",
+      "url": "https://open.spotify.com/track/49uiGJL2F4Nj56cCLCQG4W"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Losing Hand",
         "url": "https://open.spotify.com/album/1L8sIfJdlmYxWIjs2GjJIv"
@@ -25,7 +73,7 @@
       "url": "https://open.spotify.com/track/7gH4uknNSbUMg3gQmAs6W9"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Steady Flame",
         "url": "https://open.spotify.com/album/1zuCMCGmT1qCnJDOQKkQDB"
@@ -41,663 +89,7 @@
       "url": "https://open.spotify.com/track/0hYsK0skrmv8lix4CM3Kjp"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "82 Chevy",
-        "url": "https://open.spotify.com/album/7lpvYU3X8W9Ts0i1eVU4U1"
-      },
-      "artists": [
-        {
-          "name": "Dasha",
-          "url": "https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I"
-        }
-      ],
-      "duration_ms": 171200,
-      "name": "82 Chevy",
-      "url": "https://open.spotify.com/track/0GBIruvIhleCfVPB1RhIg4"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Leave On A Light",
-        "url": "https://open.spotify.com/album/1FOgMp0gqpG3UGcFxxgyhG"
-      },
-      "artists": [
-        {
-          "name": "Max McNown",
-          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
-        }
-      ],
-      "duration_ms": 156981,
-      "name": "Slow Down, Slow Down",
-      "url": "https://open.spotify.com/track/6oivtFX28rYGXmritxchYv"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Love Ain't For The Faint Of Heart",
-        "url": "https://open.spotify.com/album/7G0uPAqkOc0JMiLCJcG5BE"
-      },
-      "artists": [
-        {
-          "name": "Laci Kaye Booth",
-          "url": "https://open.spotify.com/artist/6Gd7wERviclMCCWOG8qVR4"
-        }
-      ],
-      "duration_ms": 243129,
-      "name": "Hell Or Highwater",
-      "url": "https://open.spotify.com/track/0vXToEUE9g0AqSm1BSVyQV"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "The Night Champion (Deluxe)",
-        "url": "https://open.spotify.com/album/5dQrQnTJ2gNU4S2qjBP46H"
-      },
-      "artists": [
-        {
-          "name": "Koe Wetzel",
-          "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
-        },
-        {
-          "name": "Stephen Wilson Jr.",
-          "url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd"
-        }
-      ],
-      "duration_ms": 219245,
-      "name": "Hard Way (feat. Stephen Wilson Jr.)",
-      "url": "https://open.spotify.com/track/1zd46IUbQyPP34GdLa8hzG"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Girl From Louisiana",
-        "url": "https://open.spotify.com/album/7lItcVz3HyWaqculveT7So"
-      },
-      "artists": [
-        {
-          "name": "Dylan Scott",
-          "url": "https://open.spotify.com/artist/78YqeIji3mgAS2K1Maca6x"
-        }
-      ],
-      "duration_ms": 191213,
-      "name": "Girl From Louisiana",
-      "url": "https://open.spotify.com/track/7en28TQnEezIO4i2AvMPfD"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Drive Me Around",
-        "url": "https://open.spotify.com/album/69qDkGbaJxnvHgcgghY5KJ"
-      },
-      "artists": [
-        {
-          "name": "Maddie Font",
-          "url": "https://open.spotify.com/artist/15ZhybxXDhvrIFloE2oFLx"
-        }
-      ],
-      "duration_ms": 166255,
-      "name": "Make It Up To Me",
-      "url": "https://open.spotify.com/track/4IOaw8H2IAmzOS35yoAfiX"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Ain't My Problem",
-        "url": "https://open.spotify.com/album/33CMEIByvxkfdhKXWHasei"
-      },
-      "artists": [
-        {
-          "name": "Mitchell Tenpenny",
-          "url": "https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc"
-        }
-      ],
-      "duration_ms": 172822,
-      "name": "Ain't My Problem",
-      "url": "https://open.spotify.com/track/7mZaZMRLm3b8QVbXmLcGha"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Drink Things Through",
-        "url": "https://open.spotify.com/album/5c99X6OCf482Ltytfiz6tj"
-      },
-      "artists": [
-        {
-          "name": "Josh Ross",
-          "url": "https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U"
-        }
-      ],
-      "duration_ms": 193242,
-      "name": "Drink Things Through",
-      "url": "https://open.spotify.com/track/12GA1vVDSCMEZ1MmpeeMeu"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Any Place In Time",
-        "url": "https://open.spotify.com/album/4QZDDxKkCBKjpuyasd6Kog"
-      },
-      "artists": [
-        {
-          "name": "Kassi Ashton",
-          "url": "https://open.spotify.com/artist/1LCsAfmP4l13EYtzDaLMAg"
-        }
-      ],
-      "duration_ms": 195143,
-      "name": "Any Place In Time",
-      "url": "https://open.spotify.com/track/0Y72XLGZnYGDeUfFwXvxCS"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "My Kinda Love (from the Netflix Series \"Nobody Wants This\" Season 3)",
-        "url": "https://open.spotify.com/album/2wwyJnEbbzghF7YGiXD8Zq"
-      },
-      "artists": [
-        {
-          "name": "STELLA LEFTY",
-          "url": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2"
-        },
-        {
-          "name": "Bailey Zimmerman",
-          "url": "https://open.spotify.com/artist/3win9vGIxFfBRag9S63wwf"
-        }
-      ],
-      "duration_ms": 220931,
-      "name": "My Kinda Love (from the Netflix Series \"Nobody Wants This\" Season 3)",
-      "url": "https://open.spotify.com/track/6LCGa3pc4syhpx1EvGeaGA"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Fall Down",
-        "url": "https://open.spotify.com/album/3ecDEPd140KpwhwgDZ9cAp"
-      },
-      "artists": [
-        {
-          "name": "Conner Smith",
-          "url": "https://open.spotify.com/artist/0y2FPygoi6LVc75pxCgsMk"
-        }
-      ],
-      "duration_ms": 181545,
-      "name": "Fall Down",
-      "url": "https://open.spotify.com/track/3E3awHLnigmSBQZgX3p62W"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "ashley cooke",
-        "url": "https://open.spotify.com/album/5vNtvppAHCSsUdI9dBvqEy"
-      },
-      "artists": [
-        {
-          "name": "Ashley Cooke",
-          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
-        }
-      ],
-      "duration_ms": 238811,
-      "name": "dance around it",
-      "url": "https://open.spotify.com/track/29BOij3pNtniyS00CiQeq3"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Drinks Can Drink",
-        "url": "https://open.spotify.com/album/2beXZLmiccX6uTma2OWRdw"
-      },
-      "artists": [
-        {
-          "name": "Cody Lohden",
-          "url": "https://open.spotify.com/artist/1EnXabEK8GX2Lh36EgdJq1"
-        }
-      ],
-      "duration_ms": 156986,
-      "name": "Drinks Can Drink",
-      "url": "https://open.spotify.com/track/6cGeKJy82Pzsgkt3VPfpjT"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Tequila Bottles",
-        "url": "https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr"
-      },
-      "artists": [
-        {
-          "name": "Matt Schuster",
-          "url": "https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD"
-        }
-      ],
-      "duration_ms": 168351,
-      "name": "Tequila Bottles",
-      "url": "https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Roadkill",
-        "url": "https://open.spotify.com/album/4rgfMvtAGXXjiANcJB2Yro"
-      },
-      "artists": [
-        {
-          "name": "Avery Anna",
-          "url": "https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D"
-        }
-      ],
-      "duration_ms": 190398,
-      "name": "Roadkill",
-      "url": "https://open.spotify.com/track/1rHJSlIhMASkMdVmXmTuQI"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Never Said Goodbye",
-        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
-      },
-      "artists": [
-        {
-          "name": "Kameron Marlowe",
-          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
-        }
-      ],
-      "duration_ms": 199266,
-      "name": "Never Said Goodbye",
-      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "The Day I Hang It Up",
-        "url": "https://open.spotify.com/album/73CYSEv0ceeSLgJ8vyqKHi"
-      },
-      "artists": [
-        {
-          "name": "Gavin Adcock",
-          "url": "https://open.spotify.com/artist/5jG6uRqinuI83luutMpW6y"
-        },
-        {
-          "name": "Treaty Oak Revival",
-          "url": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV"
-        }
-      ],
-      "duration_ms": 234010,
-      "name": "Us Again",
-      "url": "https://open.spotify.com/track/2AcF4plsR1Fz1JUMygpVPM"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "You\u2019re Making Me Nervous",
-        "url": "https://open.spotify.com/album/0P1qVvSQQNLHVru4TrH578"
-      },
-      "artists": [
-        {
-          "name": "KC Bruner",
-          "url": "https://open.spotify.com/artist/6Hn5B6LUK3ITIJPfLBxvOg"
-        }
-      ],
-      "duration_ms": 205805,
-      "name": "You\u2019re Making Me Nervous",
-      "url": "https://open.spotify.com/track/4cd0d3vYnlzUdYSK73etBM"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Til I Can't",
-        "url": "https://open.spotify.com/album/5pEtevuI98gsOT3s2KxMkU"
-      },
-      "artists": [
-        {
-          "name": "Nate Smith",
-          "url": "https://open.spotify.com/artist/4NYMUsIcUUsBHbV9DICa5x"
-        }
-      ],
-      "duration_ms": 201797,
-      "name": "Til I Can't",
-      "url": "https://open.spotify.com/track/4zUDPGvXkm91KNdlVG1dpw"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Too Far Gone",
-        "url": "https://open.spotify.com/album/638F3gObkZXTuJQI3FkBt5"
-      },
-      "artists": [
-        {
-          "name": "Emma Smalley",
-          "url": "https://open.spotify.com/artist/0aS7MPo8k8PNxOAJmRVcDw"
-        }
-      ],
-      "duration_ms": 223252,
-      "name": "Too Far Gone",
-      "url": "https://open.spotify.com/track/4yQkY0H62mICj7tXIb44Ir"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Ramblin'",
-        "url": "https://open.spotify.com/album/2mLOKf5bL07b6un4DENa6U"
-      },
-      "artists": [
-        {
-          "name": "Dylan Gossett",
-          "url": "https://open.spotify.com/artist/4H4M0Y4cN39zIVDHvdW53x"
-        }
-      ],
-      "duration_ms": 225800,
-      "name": "Headed Back To Austin",
-      "url": "https://open.spotify.com/track/7cnI83ZwaVbJiWsgs6lUbO"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Made You Cry",
-        "url": "https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF"
-      },
-      "artists": [
-        {
-          "name": "Charles Wesley Godwin",
-          "url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC"
-        },
-        {
-          "name": "Bebe Stockwell",
-          "url": "https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9"
-        }
-      ],
-      "duration_ms": 221032,
-      "name": "Made You Cry (feat. Bebe Stockwell)",
-      "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Mr. Right / Closer Still",
-        "url": "https://open.spotify.com/album/2KGx4IG55jUfboH5hi7rXV"
-      },
-      "artists": [
-        {
-          "name": "The Castellows",
-          "url": "https://open.spotify.com/artist/18RWefCHpRm4ccmNgKSHvG"
-        }
-      ],
-      "duration_ms": 236413,
-      "name": "Mr. Right",
-      "url": "https://open.spotify.com/track/4VCf4cLJEMVhAlBLDsvgOY"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Changing",
-        "url": "https://open.spotify.com/album/6cyVRxzCRWl1RJoEILIM7A"
-      },
-      "artists": [
-        {
-          "name": "Brandon Lake",
-          "url": "https://open.spotify.com/artist/1bdnGJxkbIIys5Jhk1T74v"
-        }
-      ],
-      "duration_ms": 173949,
-      "name": "Changing",
-      "url": "https://open.spotify.com/track/4uqhnuKU2p6iFCXQwzNJox"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Heartland Rock and Roll",
-        "url": "https://open.spotify.com/album/1ocdudcpV4UuZfkptASbmo"
-      },
-      "artists": [
-        {
-          "name": "Corey Kent",
-          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
-        }
-      ],
-      "duration_ms": 179360,
-      "name": "Don't Stop Now",
-      "url": "https://open.spotify.com/track/5P8LSF6FUuvfzS6EEowwLK"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Country & Midwestern",
-        "url": "https://open.spotify.com/album/46YokONm17lfRa1SUrQ2Gw"
-      },
-      "artists": [
-        {
-          "name": "Tigirlily Gold",
-          "url": "https://open.spotify.com/artist/0z4vOhwPxS2J5ULMg8edzb"
-        }
-      ],
-      "duration_ms": 190771,
-      "name": "Girl's A Goner",
-      "url": "https://open.spotify.com/track/64cfZxCtPFGzxYrdFEyhRc"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "What Took You So Long",
-        "url": "https://open.spotify.com/album/2gA8E8MO3unrBGEPDOs2kr"
-      },
-      "artists": [
-        {
-          "name": "Jacob Hackworth",
-          "url": "https://open.spotify.com/artist/4uXRM5wXBQkzYXPannKV66"
-        }
-      ],
-      "duration_ms": 196774,
-      "name": "First Friday Night",
-      "url": "https://open.spotify.com/track/6vODhhI3hBxJ4VnTN3qjVt"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Be Alright (The Beer Girl Anthem)",
-        "url": "https://open.spotify.com/album/6nfHnI4dIGJ7lBt9B7QI9p"
-      },
-      "artists": [
-        {
-          "name": "Mackenzie Carpenter",
-          "url": "https://open.spotify.com/artist/1gYlQ5LjfQz9QPaCApCsDZ"
-        }
-      ],
-      "duration_ms": 170375,
-      "name": "Be Alright (The Beer Girl Anthem)",
-      "url": "https://open.spotify.com/track/1n0nLiRcHKdpHvzzhNmiOm"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Something's Always Breaking",
-        "url": "https://open.spotify.com/album/35bXK41wHxloQOL1XGB8tT"
-      },
-      "artists": [
-        {
-          "name": "Austin Snell",
-          "url": "https://open.spotify.com/artist/6Hd5hSFd33CfhMqtG3fjtx"
-        }
-      ],
-      "duration_ms": 186253,
-      "name": "Something's Always Breaking",
-      "url": "https://open.spotify.com/track/46eTuJbyBqwbHyIlfggFZ4"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Up There Down Here",
-        "url": "https://open.spotify.com/album/6yCLVFvNLacYqNA9G3cJUb"
-      },
-      "artists": [
-        {
-          "name": "Tyce Delk",
-          "url": "https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f"
-        }
-      ],
-      "duration_ms": 212214,
-      "name": "Up There Down Here",
-      "url": "https://open.spotify.com/track/7Inotcv9HIcxQVbQSdXFVX"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Poetic",
-        "url": "https://open.spotify.com/album/4jLEVCukY6IWQWxUxjWPTE"
-      },
-      "artists": [
-        {
-          "name": "Danielle Bradbery",
-          "url": "https://open.spotify.com/artist/5iqStkZi6QmG8sgQZQrfGN"
-        }
-      ],
-      "duration_ms": 217918,
-      "name": "Poetic",
-      "url": "https://open.spotify.com/track/4OJHLcumrr1mO3VxpnLljQ"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Kill Me or Kiss Me",
-        "url": "https://open.spotify.com/album/09bfaKKmZ80yDefSb2DY1r"
-      },
-      "artists": [
-        {
-          "name": "Ryan Hurd",
-          "url": "https://open.spotify.com/artist/7lDVEkjIURPMyUYwoQRrpw"
-        }
-      ],
-      "duration_ms": 197105,
-      "name": "Kill Me or Kiss Me",
-      "url": "https://open.spotify.com/track/68rGO8N9snmvYx6XWtMpDo"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Halfway Home",
-        "url": "https://open.spotify.com/album/1jWwjSOPby4XtOqAG4PZQ9"
-      },
-      "artists": [
-        {
-          "name": "Gareth",
-          "url": "https://open.spotify.com/artist/0r0HGFrFjLgQZch834rCSq"
-        }
-      ],
-      "duration_ms": 166173,
-      "name": "Changing My Mind",
-      "url": "https://open.spotify.com/track/7eWOv1xjEbNkVZVmjMs0Ys"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "yellow brick home // Exorcisms on the Weekend",
-        "url": "https://open.spotify.com/album/3gqNYlOhq0TMA5Pm8xJU64"
-      },
-      "artists": [
-        {
-          "name": "Stephen Wilson Jr.",
-          "url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd"
-        }
-      ],
-      "duration_ms": 307228,
-      "name": "yellow brick home",
-      "url": "https://open.spotify.com/track/0fCuaJ36HxeeuMtHTTiwWq"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Drop Anchor Here",
-        "url": "https://open.spotify.com/album/1dbEt8HquK1ogAVXcPV3ve"
-      },
-      "artists": [
-        {
-          "name": "Gabby Barrett",
-          "url": "https://open.spotify.com/artist/6Iz3eq2aQGFf7TbGT2iahL"
-        }
-      ],
-      "duration_ms": 203186,
-      "name": "Drop Anchor Here",
-      "url": "https://open.spotify.com/track/5za25Jtm5rdrKKHKoAMJEa"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Doors (SELLOUT EDIT)",
-        "url": "https://open.spotify.com/album/7oFDfGaDzCrvbXRbUYwPCK"
-      },
-      "artists": [
-        {
-          "name": "Brothers Osborne",
-          "url": "https://open.spotify.com/artist/39NR3AUhpbbqKM33vWn2fp"
-        }
-      ],
-      "duration_ms": 138360,
-      "name": "Doors - SELLOUT EDIT",
-      "url": "https://open.spotify.com/track/1aqbcxqJm2WfkpvAJDDIpx"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Divine",
-        "url": "https://open.spotify.com/album/2aGLFLSreDsb8iU7oVrm6O"
-      },
-      "artists": [
-        {
-          "name": "Phil Kane",
-          "url": "https://open.spotify.com/artist/3b4xdR11Lg8MqoAjhP9N1o"
-        }
-      ],
-      "duration_ms": 159878,
-      "name": "Divine",
-      "url": "https://open.spotify.com/track/7FLDYb4yma6shTUs3s9MG5"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "The Mountain Goat",
-        "url": "https://open.spotify.com/album/75Bd99WLCgvlqE6LLaRUVU"
-      },
-      "artists": [
-        {
-          "name": "Ian Munsick",
-          "url": "https://open.spotify.com/artist/7HjGPPtdNuHcK8crc7iNkn"
-        }
-      ],
-      "duration_ms": 197341,
-      "name": "Love is Blind",
-      "url": "https://open.spotify.com/track/4VKZrSUgUcjl1zjODBxOO5"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "You Got That",
-        "url": "https://open.spotify.com/album/6tV1BQ0HyDbBpuH35jlGub"
-      },
-      "artists": [
-        {
-          "name": "Jordan Cobb",
-          "url": "https://open.spotify.com/artist/31nNz7Tl8F7zHqphQa5gKu"
-        }
-      ],
-      "duration_ms": 182133,
-      "name": "You Got That",
-      "url": "https://open.spotify.com/track/4knEUhYHddhQubRaeQUvcw"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Dylan Marlowe",
-        "url": "https://open.spotify.com/album/1F0mesEH5vtp1x0AVobXH0"
-      },
-      "artists": [
-        {
-          "name": "Dylan Marlowe",
-          "url": "https://open.spotify.com/artist/0ZZLr8EH3aNFzYpXtaTIax"
-        }
-      ],
-      "duration_ms": 192518,
-      "name": "Shotgun Seat",
-      "url": "https://open.spotify.com/track/1720JYpe0qFATCIiVDa4NP"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "January",
         "url": "https://open.spotify.com/album/1Ht2MxZhdX7DDprkwTuTsS"
@@ -717,7 +109,663 @@
       "url": "https://open.spotify.com/track/6m1lOFUOadqEgmFNlwNfA1"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "82 Chevy",
+        "url": "https://open.spotify.com/album/7lpvYU3X8W9Ts0i1eVU4U1"
+      },
+      "artists": [
+        {
+          "name": "Dasha",
+          "url": "https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I"
+        }
+      ],
+      "duration_ms": 171200,
+      "name": "82 Chevy",
+      "url": "https://open.spotify.com/track/0GBIruvIhleCfVPB1RhIg4"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Leave On A Light",
+        "url": "https://open.spotify.com/album/1FOgMp0gqpG3UGcFxxgyhG"
+      },
+      "artists": [
+        {
+          "name": "Max McNown",
+          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
+        }
+      ],
+      "duration_ms": 156981,
+      "name": "Slow Down, Slow Down",
+      "url": "https://open.spotify.com/track/6oivtFX28rYGXmritxchYv"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Love Ain't For The Faint Of Heart",
+        "url": "https://open.spotify.com/album/7G0uPAqkOc0JMiLCJcG5BE"
+      },
+      "artists": [
+        {
+          "name": "Laci Kaye Booth",
+          "url": "https://open.spotify.com/artist/6Gd7wERviclMCCWOG8qVR4"
+        }
+      ],
+      "duration_ms": 243129,
+      "name": "Hell Or Highwater",
+      "url": "https://open.spotify.com/track/0vXToEUE9g0AqSm1BSVyQV"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "The Night Champion (Deluxe)",
+        "url": "https://open.spotify.com/album/5dQrQnTJ2gNU4S2qjBP46H"
+      },
+      "artists": [
+        {
+          "name": "Koe Wetzel",
+          "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
+        },
+        {
+          "name": "Stephen Wilson Jr.",
+          "url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd"
+        }
+      ],
+      "duration_ms": 219245,
+      "name": "Hard Way (feat. Stephen Wilson Jr.)",
+      "url": "https://open.spotify.com/track/1zd46IUbQyPP34GdLa8hzG"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Girl From Louisiana",
+        "url": "https://open.spotify.com/album/7lItcVz3HyWaqculveT7So"
+      },
+      "artists": [
+        {
+          "name": "Dylan Scott",
+          "url": "https://open.spotify.com/artist/78YqeIji3mgAS2K1Maca6x"
+        }
+      ],
+      "duration_ms": 191213,
+      "name": "Girl From Louisiana",
+      "url": "https://open.spotify.com/track/7en28TQnEezIO4i2AvMPfD"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Drive Me Around",
+        "url": "https://open.spotify.com/album/69qDkGbaJxnvHgcgghY5KJ"
+      },
+      "artists": [
+        {
+          "name": "Maddie Font",
+          "url": "https://open.spotify.com/artist/15ZhybxXDhvrIFloE2oFLx"
+        }
+      ],
+      "duration_ms": 166255,
+      "name": "Make It Up To Me",
+      "url": "https://open.spotify.com/track/4IOaw8H2IAmzOS35yoAfiX"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Ain't My Problem",
+        "url": "https://open.spotify.com/album/33CMEIByvxkfdhKXWHasei"
+      },
+      "artists": [
+        {
+          "name": "Mitchell Tenpenny",
+          "url": "https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc"
+        }
+      ],
+      "duration_ms": 172822,
+      "name": "Ain't My Problem",
+      "url": "https://open.spotify.com/track/7mZaZMRLm3b8QVbXmLcGha"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Drink Things Through",
+        "url": "https://open.spotify.com/album/5c99X6OCf482Ltytfiz6tj"
+      },
+      "artists": [
+        {
+          "name": "Josh Ross",
+          "url": "https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U"
+        }
+      ],
+      "duration_ms": 193242,
+      "name": "Drink Things Through",
+      "url": "https://open.spotify.com/track/12GA1vVDSCMEZ1MmpeeMeu"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Any Place In Time",
+        "url": "https://open.spotify.com/album/4QZDDxKkCBKjpuyasd6Kog"
+      },
+      "artists": [
+        {
+          "name": "Kassi Ashton",
+          "url": "https://open.spotify.com/artist/1LCsAfmP4l13EYtzDaLMAg"
+        }
+      ],
+      "duration_ms": 195143,
+      "name": "Any Place In Time",
+      "url": "https://open.spotify.com/track/0Y72XLGZnYGDeUfFwXvxCS"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "My Kinda Love (from the Netflix Series \"Nobody Wants This\" Season 3)",
+        "url": "https://open.spotify.com/album/2wwyJnEbbzghF7YGiXD8Zq"
+      },
+      "artists": [
+        {
+          "name": "STELLA LEFTY",
+          "url": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2"
+        },
+        {
+          "name": "Bailey Zimmerman",
+          "url": "https://open.spotify.com/artist/3win9vGIxFfBRag9S63wwf"
+        }
+      ],
+      "duration_ms": 220931,
+      "name": "My Kinda Love (from the Netflix Series \"Nobody Wants This\" Season 3)",
+      "url": "https://open.spotify.com/track/6LCGa3pc4syhpx1EvGeaGA"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Fall Down",
+        "url": "https://open.spotify.com/album/3ecDEPd140KpwhwgDZ9cAp"
+      },
+      "artists": [
+        {
+          "name": "Conner Smith",
+          "url": "https://open.spotify.com/artist/0y2FPygoi6LVc75pxCgsMk"
+        }
+      ],
+      "duration_ms": 181545,
+      "name": "Fall Down",
+      "url": "https://open.spotify.com/track/3E3awHLnigmSBQZgX3p62W"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "ashley cooke",
+        "url": "https://open.spotify.com/album/5vNtvppAHCSsUdI9dBvqEy"
+      },
+      "artists": [
+        {
+          "name": "Ashley Cooke",
+          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+        }
+      ],
+      "duration_ms": 238811,
+      "name": "dance around it",
+      "url": "https://open.spotify.com/track/29BOij3pNtniyS00CiQeq3"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Drinks Can Drink",
+        "url": "https://open.spotify.com/album/2beXZLmiccX6uTma2OWRdw"
+      },
+      "artists": [
+        {
+          "name": "Cody Lohden",
+          "url": "https://open.spotify.com/artist/1EnXabEK8GX2Lh36EgdJq1"
+        }
+      ],
+      "duration_ms": 156986,
+      "name": "Drinks Can Drink",
+      "url": "https://open.spotify.com/track/6cGeKJy82Pzsgkt3VPfpjT"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Tequila Bottles",
+        "url": "https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr"
+      },
+      "artists": [
+        {
+          "name": "Matt Schuster",
+          "url": "https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD"
+        }
+      ],
+      "duration_ms": 168351,
+      "name": "Tequila Bottles",
+      "url": "https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Roadkill",
+        "url": "https://open.spotify.com/album/4rgfMvtAGXXjiANcJB2Yro"
+      },
+      "artists": [
+        {
+          "name": "Avery Anna",
+          "url": "https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D"
+        }
+      ],
+      "duration_ms": 190398,
+      "name": "Roadkill",
+      "url": "https://open.spotify.com/track/1rHJSlIhMASkMdVmXmTuQI"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Never Said Goodbye",
+        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
+      },
+      "artists": [
+        {
+          "name": "Kameron Marlowe",
+          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
+        }
+      ],
+      "duration_ms": 199266,
+      "name": "Never Said Goodbye",
+      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "The Day I Hang It Up",
+        "url": "https://open.spotify.com/album/73CYSEv0ceeSLgJ8vyqKHi"
+      },
+      "artists": [
+        {
+          "name": "Gavin Adcock",
+          "url": "https://open.spotify.com/artist/5jG6uRqinuI83luutMpW6y"
+        },
+        {
+          "name": "Treaty Oak Revival",
+          "url": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV"
+        }
+      ],
+      "duration_ms": 234010,
+      "name": "Us Again",
+      "url": "https://open.spotify.com/track/2AcF4plsR1Fz1JUMygpVPM"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "You\u2019re Making Me Nervous",
+        "url": "https://open.spotify.com/album/0P1qVvSQQNLHVru4TrH578"
+      },
+      "artists": [
+        {
+          "name": "KC Bruner",
+          "url": "https://open.spotify.com/artist/6Hn5B6LUK3ITIJPfLBxvOg"
+        }
+      ],
+      "duration_ms": 205805,
+      "name": "You\u2019re Making Me Nervous",
+      "url": "https://open.spotify.com/track/4cd0d3vYnlzUdYSK73etBM"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Til I Can't",
+        "url": "https://open.spotify.com/album/5pEtevuI98gsOT3s2KxMkU"
+      },
+      "artists": [
+        {
+          "name": "Nate Smith",
+          "url": "https://open.spotify.com/artist/4NYMUsIcUUsBHbV9DICa5x"
+        }
+      ],
+      "duration_ms": 201797,
+      "name": "Til I Can't",
+      "url": "https://open.spotify.com/track/4zUDPGvXkm91KNdlVG1dpw"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Too Far Gone",
+        "url": "https://open.spotify.com/album/638F3gObkZXTuJQI3FkBt5"
+      },
+      "artists": [
+        {
+          "name": "Emma Smalley",
+          "url": "https://open.spotify.com/artist/0aS7MPo8k8PNxOAJmRVcDw"
+        }
+      ],
+      "duration_ms": 223252,
+      "name": "Too Far Gone",
+      "url": "https://open.spotify.com/track/4yQkY0H62mICj7tXIb44Ir"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Ramblin'",
+        "url": "https://open.spotify.com/album/2mLOKf5bL07b6un4DENa6U"
+      },
+      "artists": [
+        {
+          "name": "Dylan Gossett",
+          "url": "https://open.spotify.com/artist/4H4M0Y4cN39zIVDHvdW53x"
+        }
+      ],
+      "duration_ms": 225800,
+      "name": "Headed Back To Austin",
+      "url": "https://open.spotify.com/track/7cnI83ZwaVbJiWsgs6lUbO"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Made You Cry",
+        "url": "https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF"
+      },
+      "artists": [
+        {
+          "name": "Charles Wesley Godwin",
+          "url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC"
+        },
+        {
+          "name": "Bebe Stockwell",
+          "url": "https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9"
+        }
+      ],
+      "duration_ms": 221032,
+      "name": "Made You Cry (feat. Bebe Stockwell)",
+      "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Mr. Right / Closer Still",
+        "url": "https://open.spotify.com/album/2KGx4IG55jUfboH5hi7rXV"
+      },
+      "artists": [
+        {
+          "name": "The Castellows",
+          "url": "https://open.spotify.com/artist/18RWefCHpRm4ccmNgKSHvG"
+        }
+      ],
+      "duration_ms": 236413,
+      "name": "Mr. Right",
+      "url": "https://open.spotify.com/track/4VCf4cLJEMVhAlBLDsvgOY"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Changing",
+        "url": "https://open.spotify.com/album/6cyVRxzCRWl1RJoEILIM7A"
+      },
+      "artists": [
+        {
+          "name": "Brandon Lake",
+          "url": "https://open.spotify.com/artist/1bdnGJxkbIIys5Jhk1T74v"
+        }
+      ],
+      "duration_ms": 173949,
+      "name": "Changing",
+      "url": "https://open.spotify.com/track/4uqhnuKU2p6iFCXQwzNJox"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Heartland Rock and Roll",
+        "url": "https://open.spotify.com/album/1ocdudcpV4UuZfkptASbmo"
+      },
+      "artists": [
+        {
+          "name": "Corey Kent",
+          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
+        }
+      ],
+      "duration_ms": 179360,
+      "name": "Don't Stop Now",
+      "url": "https://open.spotify.com/track/5P8LSF6FUuvfzS6EEowwLK"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Country & Midwestern",
+        "url": "https://open.spotify.com/album/46YokONm17lfRa1SUrQ2Gw"
+      },
+      "artists": [
+        {
+          "name": "Tigirlily Gold",
+          "url": "https://open.spotify.com/artist/0z4vOhwPxS2J5ULMg8edzb"
+        }
+      ],
+      "duration_ms": 190771,
+      "name": "Girl's A Goner",
+      "url": "https://open.spotify.com/track/64cfZxCtPFGzxYrdFEyhRc"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "What Took You So Long",
+        "url": "https://open.spotify.com/album/2gA8E8MO3unrBGEPDOs2kr"
+      },
+      "artists": [
+        {
+          "name": "Jacob Hackworth",
+          "url": "https://open.spotify.com/artist/4uXRM5wXBQkzYXPannKV66"
+        }
+      ],
+      "duration_ms": 196774,
+      "name": "First Friday Night",
+      "url": "https://open.spotify.com/track/6vODhhI3hBxJ4VnTN3qjVt"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Be Alright (The Beer Girl Anthem)",
+        "url": "https://open.spotify.com/album/6nfHnI4dIGJ7lBt9B7QI9p"
+      },
+      "artists": [
+        {
+          "name": "Mackenzie Carpenter",
+          "url": "https://open.spotify.com/artist/1gYlQ5LjfQz9QPaCApCsDZ"
+        }
+      ],
+      "duration_ms": 170375,
+      "name": "Be Alright (The Beer Girl Anthem)",
+      "url": "https://open.spotify.com/track/1n0nLiRcHKdpHvzzhNmiOm"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Something's Always Breaking",
+        "url": "https://open.spotify.com/album/35bXK41wHxloQOL1XGB8tT"
+      },
+      "artists": [
+        {
+          "name": "Austin Snell",
+          "url": "https://open.spotify.com/artist/6Hd5hSFd33CfhMqtG3fjtx"
+        }
+      ],
+      "duration_ms": 186253,
+      "name": "Something's Always Breaking",
+      "url": "https://open.spotify.com/track/46eTuJbyBqwbHyIlfggFZ4"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Up There Down Here",
+        "url": "https://open.spotify.com/album/6yCLVFvNLacYqNA9G3cJUb"
+      },
+      "artists": [
+        {
+          "name": "Tyce Delk",
+          "url": "https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f"
+        }
+      ],
+      "duration_ms": 212214,
+      "name": "Up There Down Here",
+      "url": "https://open.spotify.com/track/7Inotcv9HIcxQVbQSdXFVX"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Poetic",
+        "url": "https://open.spotify.com/album/4jLEVCukY6IWQWxUxjWPTE"
+      },
+      "artists": [
+        {
+          "name": "Danielle Bradbery",
+          "url": "https://open.spotify.com/artist/5iqStkZi6QmG8sgQZQrfGN"
+        }
+      ],
+      "duration_ms": 217918,
+      "name": "Poetic",
+      "url": "https://open.spotify.com/track/4OJHLcumrr1mO3VxpnLljQ"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Kill Me or Kiss Me",
+        "url": "https://open.spotify.com/album/09bfaKKmZ80yDefSb2DY1r"
+      },
+      "artists": [
+        {
+          "name": "Ryan Hurd",
+          "url": "https://open.spotify.com/artist/7lDVEkjIURPMyUYwoQRrpw"
+        }
+      ],
+      "duration_ms": 197105,
+      "name": "Kill Me or Kiss Me",
+      "url": "https://open.spotify.com/track/68rGO8N9snmvYx6XWtMpDo"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Halfway Home",
+        "url": "https://open.spotify.com/album/1jWwjSOPby4XtOqAG4PZQ9"
+      },
+      "artists": [
+        {
+          "name": "Gareth",
+          "url": "https://open.spotify.com/artist/0r0HGFrFjLgQZch834rCSq"
+        }
+      ],
+      "duration_ms": 166173,
+      "name": "Changing My Mind",
+      "url": "https://open.spotify.com/track/7eWOv1xjEbNkVZVmjMs0Ys"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "yellow brick home // Exorcisms on the Weekend",
+        "url": "https://open.spotify.com/album/3gqNYlOhq0TMA5Pm8xJU64"
+      },
+      "artists": [
+        {
+          "name": "Stephen Wilson Jr.",
+          "url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd"
+        }
+      ],
+      "duration_ms": 307228,
+      "name": "yellow brick home",
+      "url": "https://open.spotify.com/track/0fCuaJ36HxeeuMtHTTiwWq"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Drop Anchor Here",
+        "url": "https://open.spotify.com/album/1dbEt8HquK1ogAVXcPV3ve"
+      },
+      "artists": [
+        {
+          "name": "Gabby Barrett",
+          "url": "https://open.spotify.com/artist/6Iz3eq2aQGFf7TbGT2iahL"
+        }
+      ],
+      "duration_ms": 203186,
+      "name": "Drop Anchor Here",
+      "url": "https://open.spotify.com/track/5za25Jtm5rdrKKHKoAMJEa"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Doors (SELLOUT EDIT)",
+        "url": "https://open.spotify.com/album/7oFDfGaDzCrvbXRbUYwPCK"
+      },
+      "artists": [
+        {
+          "name": "Brothers Osborne",
+          "url": "https://open.spotify.com/artist/39NR3AUhpbbqKM33vWn2fp"
+        }
+      ],
+      "duration_ms": 138360,
+      "name": "Doors - SELLOUT EDIT",
+      "url": "https://open.spotify.com/track/1aqbcxqJm2WfkpvAJDDIpx"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Divine",
+        "url": "https://open.spotify.com/album/2aGLFLSreDsb8iU7oVrm6O"
+      },
+      "artists": [
+        {
+          "name": "Phil Kane",
+          "url": "https://open.spotify.com/artist/3b4xdR11Lg8MqoAjhP9N1o"
+        }
+      ],
+      "duration_ms": 159878,
+      "name": "Divine",
+      "url": "https://open.spotify.com/track/7FLDYb4yma6shTUs3s9MG5"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "The Mountain Goat",
+        "url": "https://open.spotify.com/album/75Bd99WLCgvlqE6LLaRUVU"
+      },
+      "artists": [
+        {
+          "name": "Ian Munsick",
+          "url": "https://open.spotify.com/artist/7HjGPPtdNuHcK8crc7iNkn"
+        }
+      ],
+      "duration_ms": 197341,
+      "name": "Love is Blind",
+      "url": "https://open.spotify.com/track/4VKZrSUgUcjl1zjODBxOO5"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "You Got That",
+        "url": "https://open.spotify.com/album/6tV1BQ0HyDbBpuH35jlGub"
+      },
+      "artists": [
+        {
+          "name": "Jordan Cobb",
+          "url": "https://open.spotify.com/artist/31nNz7Tl8F7zHqphQa5gKu"
+        }
+      ],
+      "duration_ms": 182133,
+      "name": "You Got That",
+      "url": "https://open.spotify.com/track/4knEUhYHddhQubRaeQUvcw"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
+      "album": {
+        "name": "Dylan Marlowe",
+        "url": "https://open.spotify.com/album/1F0mesEH5vtp1x0AVobXH0"
+      },
+      "artists": [
+        {
+          "name": "Dylan Marlowe",
+          "url": "https://open.spotify.com/artist/0ZZLr8EH3aNFzYpXtaTIax"
+        }
+      ],
+      "duration_ms": 192518,
+      "name": "Shotgun Seat",
+      "url": "https://open.spotify.com/track/1720JYpe0qFATCIiVDa4NP"
+    },
+    {
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Honest Woman",
         "url": "https://open.spotify.com/album/17Kqr4VU1U4QiBi9jxZ9ga"
@@ -733,7 +781,7 @@
       "url": "https://open.spotify.com/track/7uanUiwGDy6VbYnrpJc8db"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Gone Fishing",
         "url": "https://open.spotify.com/album/2kQtpnDA8xZjXKs4A8864Q"
@@ -749,7 +797,7 @@
       "url": "https://open.spotify.com/track/18eNC45EfsWS78gqCEUxVi"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "OD'in On A Dream",
         "url": "https://open.spotify.com/album/7iBis0ePt8lXUgB3nyUIlb"
@@ -765,7 +813,7 @@
       "url": "https://open.spotify.com/track/28lf61JemNpfSQSsk1SwHU"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "@ Night",
         "url": "https://open.spotify.com/album/3oXi6uVi89LV8f2Kx1bWwS"
@@ -781,7 +829,7 @@
       "url": "https://open.spotify.com/track/5ZODt97DWY9XdhdZguuEAw"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "One More Hurt (feat. Wyatt Flores)",
         "url": "https://open.spotify.com/album/2erqDxjGyFqtnRMhHZO086"
@@ -801,7 +849,7 @@
       "url": "https://open.spotify.com/track/0l6NdeHB070R90KU5RswP7"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "The Moon And The Wolf",
         "url": "https://open.spotify.com/album/2VJ3IpuupWWqGodIXzzXhJ"
@@ -821,23 +869,7 @@
       "url": "https://open.spotify.com/track/3qJZpn2x6LjUoxZaqlObuI"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Kinda Love It",
-        "url": "https://open.spotify.com/album/1m3Jun2PjCQAOL72bBExnT"
-      },
-      "artists": [
-        {
-          "name": "Lainey Wilson",
-          "url": "https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC"
-        }
-      ],
-      "duration_ms": 207131,
-      "name": "Kinda Love It",
-      "url": "https://open.spotify.com/track/49uiGJL2F4Nj56cCLCQG4W"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Prayers",
         "url": "https://open.spotify.com/album/35FrcN2eNmCpszpS1HTkQq"
@@ -853,7 +885,7 @@
       "url": "https://open.spotify.com/track/7h7ZMq4oXBx0Qiuu834aQ3"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Blue Bayou",
         "url": "https://open.spotify.com/album/3SBdUPAKbNZ30WpHsAekFX"
@@ -869,7 +901,7 @@
       "url": "https://open.spotify.com/track/19aThwvapI5lEEWO0FICXE"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Set Me Free (from the Netflix Series \"Nobody Wants This\" Season 3)",
         "url": "https://open.spotify.com/album/0cVPJWwvk76ZCWTykU0lDE"
@@ -885,7 +917,7 @@
       "url": "https://open.spotify.com/track/4Qf4BzzNTJUNSuMkcY86K1"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Sides",
         "url": "https://open.spotify.com/album/6mgte0B9tIUdIKAtzVrUXf"
@@ -901,7 +933,7 @@
       "url": "https://open.spotify.com/track/1NKrKsvA7XFwhdiRQcB25L"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Bigger Picture",
         "url": "https://open.spotify.com/album/7JOIMBOsYsvLEFwTlqEyS2"
@@ -917,7 +949,7 @@
       "url": "https://open.spotify.com/track/291AWptx10JUN4s2qje2gD"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Young Manhood and Other Donatable Organs",
         "url": "https://open.spotify.com/album/22sKPJ4HaJbLghwRQXac1u"
@@ -933,7 +965,7 @@
       "url": "https://open.spotify.com/track/0mPeciUj7pSZ6fFd7FSrP6"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Still the Sparrow Sings (from the Netflix Film \"Heartland\")",
         "url": "https://open.spotify.com/album/77e0Ji2Jpi2gXnHOWUb85i"
@@ -949,7 +981,7 @@
       "url": "https://open.spotify.com/track/26WMeaCc8ytIHMQQNmkdYt"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Me Holdin' On",
         "url": "https://open.spotify.com/album/0CfmoFfZjzHz9ISbvDJ54n"
@@ -965,7 +997,7 @@
       "url": "https://open.spotify.com/track/4B6n9OdoJKMQ2jpO05nVCn"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "As Long As You're Happy",
         "url": "https://open.spotify.com/album/2HdxLx9NRfJMp0aePJjG2w"
@@ -981,7 +1013,7 @@
       "url": "https://open.spotify.com/track/5koipmP016Xoeol7cWKAn8"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "No Brakes (Deluxe)",
         "url": "https://open.spotify.com/album/0vWaE1Trw73LYPBm6yef8V"
@@ -1001,7 +1033,7 @@
       "url": "https://open.spotify.com/track/4VZy3QrPZmrxcaZLDxv1ks"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Cry Baby",
         "url": "https://open.spotify.com/album/1faiHpRU4FKgWT3nFSc25D"
@@ -1017,7 +1049,7 @@
       "url": "https://open.spotify.com/track/33lxj47LkkTn3hVHN0wgwZ"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Nothin Rich",
         "url": "https://open.spotify.com/album/7qaoqUvD06Zb5ZOJ19svYA"
@@ -1033,7 +1065,7 @@
       "url": "https://open.spotify.com/track/2pXRw1M1Qr9c9ws7R4dJ8s"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Woman To Blame",
         "url": "https://open.spotify.com/album/2yzZZfIa4a5BsspiyUxKb2"
@@ -1049,7 +1081,7 @@
       "url": "https://open.spotify.com/track/0hdiFZZIeBUyD6CSkrb2Ce"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Not Falling Out (with Carly Pearce)",
         "url": "https://open.spotify.com/album/7e8CCKsONdG5WD0zTmKFEn"
@@ -1069,7 +1101,7 @@
       "url": "https://open.spotify.com/track/2JleoQmL4KwbnZJEQtb9hY"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Signs",
         "url": "https://open.spotify.com/album/2WSyZvOGDRjPvhY6xUNZ71"
@@ -1089,7 +1121,7 @@
       "url": "https://open.spotify.com/track/2h7n0HIRYmOvE5MvI9GzSz"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "In The Feeling (Deluxe)",
         "url": "https://open.spotify.com/album/5TPWHD9a20t0eVW4RYrCME"
@@ -1105,7 +1137,7 @@
       "url": "https://open.spotify.com/track/1gR8iPbYTp8Gzpa7ScMALI"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Too Much Of A Good Thing",
         "url": "https://open.spotify.com/album/72fu5cHbVyHCdTRNO3se9x"
@@ -1121,7 +1153,7 @@
       "url": "https://open.spotify.com/track/60UGNZlMSAQnNwWVlKS4Ma"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "That's Just Me",
         "url": "https://open.spotify.com/album/0r9Hj4BldU2MjInQLgOPH6"
@@ -1137,7 +1169,7 @@
       "url": "https://open.spotify.com/track/072iLfHsfsEeGAgJY72Y8S"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Joe",
         "url": "https://open.spotify.com/album/0i4CCHDLRiqGpXu6g6SeZB"
@@ -1153,23 +1185,7 @@
       "url": "https://open.spotify.com/track/2u3wxNvNEVk4ibyBpVwMRY"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "Something To Say (Deluxe)",
-        "url": "https://open.spotify.com/album/6dd2umlPod0QG71Rh1xOgJ"
-      },
-      "artists": [
-        {
-          "name": "Blake Whiten",
-          "url": "https://open.spotify.com/artist/1BjlNhp6EsDG0UMroeJbRM"
-        }
-      ],
-      "duration_ms": 199519,
-      "name": "Fall In Your Arms",
-      "url": "https://open.spotify.com/track/0YEYLAdq4OYX0xgtQAZFBp"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Thread",
         "url": "https://open.spotify.com/album/6w3UYcK3zc3dAq0vc89WTL"
@@ -1185,7 +1201,7 @@
       "url": "https://open.spotify.com/track/2PivOCDBzpBQHA0BnIr3hf"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Coming Soon To A Honky Tonk Near You",
         "url": "https://open.spotify.com/album/69UGWayVw5TmfSf0fid4xo"
@@ -1205,7 +1221,7 @@
       "url": "https://open.spotify.com/track/1xOK8ho6DIUq6nZyCTAoe9"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Long Life Living for a Lover Boy",
         "url": "https://open.spotify.com/album/4lIiHjzHxg70JRERaRIqu8"
@@ -1221,7 +1237,7 @@
       "url": "https://open.spotify.com/track/3lZKnCnExLwrc3nZvI6xGx"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Hearts Don't Break",
         "url": "https://open.spotify.com/album/3Pe2fHRtkA3g2KUL57VeY6"
@@ -1237,7 +1253,7 @@
       "url": "https://open.spotify.com/track/5K7QjgVXpbwLy2kzrpHP27"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "In The Now",
         "url": "https://open.spotify.com/album/7etNdNYfxMHoWZor1rPtyz"
@@ -1253,7 +1269,7 @@
       "url": "https://open.spotify.com/track/1E372Wy4yb3sxYR32z4Ihh"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Two Things Can Be True",
         "url": "https://open.spotify.com/album/1jLuYCpBpqQDEj3eNs6EN5"
@@ -1269,7 +1285,7 @@
       "url": "https://open.spotify.com/track/6heFQ3lxjSyJ7YdQJ4Uz9O"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Hello, Honky Tonk",
         "url": "https://open.spotify.com/album/2I18OBK7XsoDVcVR6OZBjd"
@@ -1285,7 +1301,7 @@
       "url": "https://open.spotify.com/track/46ZQZWNYBj2i4vfryEZaKm"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Where You Been All My Life",
         "url": "https://open.spotify.com/album/44N1Z8nyE9ro0JGrxmr2G1"
@@ -1301,7 +1317,7 @@
       "url": "https://open.spotify.com/track/264p4MhhoasYU5i3JWlKQs"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Started From The Holler",
         "url": "https://open.spotify.com/album/6N1kVADLuQBz8UeNdoSpOp"
@@ -1317,7 +1333,7 @@
       "url": "https://open.spotify.com/track/6TLVUgJLPo7I4dkvVDIR81"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Carolina Shakedown",
         "url": "https://open.spotify.com/album/4dVVlrOj72vq2MRLmav4rq"
@@ -1333,7 +1349,7 @@
       "url": "https://open.spotify.com/track/3JnzeLMaTrZnL5Ms7KADIC"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Made You Look",
         "url": "https://open.spotify.com/album/3iy9oLOppchWLZ6SqNTqvW"
@@ -1349,7 +1365,7 @@
       "url": "https://open.spotify.com/track/4Xf6ROMykMi0X8MnwXHIs3"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Bottom Of It",
         "url": "https://open.spotify.com/album/1J6O9CpPfm0DWIBK6LPMaM"
@@ -1365,7 +1381,7 @@
       "url": "https://open.spotify.com/track/3PE10JeCKFs5gmrFkfyDRY"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Old Me Knew Me",
         "url": "https://open.spotify.com/album/6CvUcmJydolIqcKcZNtPPo"
@@ -1381,7 +1397,7 @@
       "url": "https://open.spotify.com/track/574ljHKjW9a16EiP6301Ml"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Songs for a Rainier Day",
         "url": "https://open.spotify.com/album/10c0TT2cOxXJQX2ZawOx1E"
@@ -1401,7 +1417,7 @@
       "url": "https://open.spotify.com/track/0mstvKxMfh2TatbJpmAC5K"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Lovers",
         "url": "https://open.spotify.com/album/3WilUQCyrwSCmiZ0mLZ9yi"
@@ -1417,7 +1433,7 @@
       "url": "https://open.spotify.com/track/1RNQC5wa8N94Go2DUcOzvx"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Heaven Without Dying",
         "url": "https://open.spotify.com/album/2otnCGXWXlzLa6Ci7guXYG"
@@ -1433,7 +1449,7 @@
       "url": "https://open.spotify.com/track/4Iv4S1O9fnamprR9Mk4L9d"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "What You Find",
         "url": "https://open.spotify.com/album/6dyEvvCaFTWcX12rw6OB72"
@@ -1449,23 +1465,7 @@
       "url": "https://open.spotify.com/track/73QaKznEULFIc05KlS1Bbc"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
-      "album": {
-        "name": "I'm What You Get",
-        "url": "https://open.spotify.com/album/7FwqgiTS3tXBQg573FBOeX"
-      },
-      "artists": [
-        {
-          "name": "Zach John King",
-          "url": "https://open.spotify.com/artist/7d00Y5kG1ZIPvWNl8LgHqB"
-        }
-      ],
-      "duration_ms": 162026,
-      "name": "I'm What You Get",
-      "url": "https://open.spotify.com/track/4qM74q1U8CbFzogg7b14X1"
-    },
-    {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Whiplash",
         "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
@@ -1481,7 +1481,7 @@
       "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Coming Home",
         "url": "https://open.spotify.com/album/1g2hOSHkqRsve1Dyn57I4a"
@@ -1497,7 +1497,7 @@
       "url": "https://open.spotify.com/track/2lKwW267UQ3pigwNd6dC23"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "And For My Next Trick...",
         "url": "https://open.spotify.com/album/6DvP7sAZ63ZPmxOB4SQ4yp"
@@ -1513,7 +1513,7 @@
       "url": "https://open.spotify.com/track/1SS8znjjlQZ7eMc9AvDGat"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Boots Up",
         "url": "https://open.spotify.com/album/7m7n9O4pZaeEhtrwXjja3i"
@@ -1529,7 +1529,7 @@
       "url": "https://open.spotify.com/track/7Ln1loGUMqAouzn6VuHtQv"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Silver Sands Marina",
         "url": "https://open.spotify.com/album/0ESd1qZt6XOB3kbqiRlTuS"
@@ -1545,7 +1545,7 @@
       "url": "https://open.spotify.com/track/3BZDakYGhC7ja1WHUbq86X"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "GREYLAN JAMES",
         "url": "https://open.spotify.com/album/4FU1RC6HI0fuOpytZdsgJG"
@@ -1561,7 +1561,7 @@
       "url": "https://open.spotify.com/track/78p52vAnejctvHlyB2mLiV"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "YOU STILL FEEL LIKE MINE",
         "url": "https://open.spotify.com/album/3l4tSYkzbk9VGuuIFiuUHE"
@@ -1581,7 +1581,7 @@
       "url": "https://open.spotify.com/track/0p9depk6pXMSHyKT3edIsy"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Hand Me Down Genes",
         "url": "https://open.spotify.com/album/2brm8feW7n9nBejZ8sIG9h"
@@ -1597,7 +1597,7 @@
       "url": "https://open.spotify.com/track/5CFgEzhDAqSLUo5lBARDll"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Love You To Death (Deluxe)",
         "url": "https://open.spotify.com/album/7haeehgB8DplWxSSnO8aav"
@@ -1613,7 +1613,7 @@
       "url": "https://open.spotify.com/track/5tk0Uz2NuriWNCYkdEgoq7"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Clean Slate",
         "url": "https://open.spotify.com/album/6ipgg8Ox8wlY6YEIMyMhMD"
@@ -1629,7 +1629,7 @@
       "url": "https://open.spotify.com/track/0bQ2vLgoYgLnBrt2jnnxL9"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Huswife",
         "url": "https://open.spotify.com/album/4FPMaszrA2tTPkEMuQmpwt"
@@ -1645,7 +1645,7 @@
       "url": "https://open.spotify.com/track/0v2IipgZ031Lja4HUbUA9j"
     },
     {
-      "added_at": "2026-12-18 05:01:14",
+      "added_at": "2026-12-25 05:00:46",
       "album": {
         "name": "Playin It Cool",
         "url": "https://open.spotify.com/album/0MP4msEVMyuEjiHgyc4PvC"

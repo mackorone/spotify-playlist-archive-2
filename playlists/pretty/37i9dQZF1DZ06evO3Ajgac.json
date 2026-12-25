@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 19613,
+  "num_followers": 19659,
   "original_name": "This Is Elmo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAACClR4C92LNbM1Yn+55yF4h",
+  "snapshot_id": "aysPAAAAAAD5EIPXzSqiUWAP1rNmbPwx",
   "tracks": [
     {
       "added_at": null,
@@ -139,6 +139,54 @@
     {
       "added_at": null,
       "album": {
+        "name": "Happy Dance",
+        "url": "https://open.spotify.com/album/7M6NyPARixmFv74BbgUFFg"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "Cookie Monster",
+          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
+        },
+        {
+          "name": "Big Bird",
+          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
+        },
+        {
+          "name": "Bert",
+          "url": "https://open.spotify.com/artist/1T8DNeUI0R8aw3GNwvqeax"
+        },
+        {
+          "name": "Ernie",
+          "url": "https://open.spotify.com/artist/1qkEx9YPevCOQhazUZK1bJ"
+        },
+        {
+          "name": "Grover",
+          "url": "https://open.spotify.com/artist/0BQ8l7C4ooQ9YqqnXsi4Vn"
+        },
+        {
+          "name": "Rosita",
+          "url": "https://open.spotify.com/artist/2wxve9scaPJQnUUKE3Q4Sf"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 131907,
+      "name": "Elmo\u2019s Letter of the Day: A!",
+      "url": "https://open.spotify.com/track/0xui0ty6djXgUytRjA26L9"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "ABC 123",
         "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
       },
@@ -191,54 +239,6 @@
       "duration_ms": 160223,
       "name": "The Sesame Street Alphabet",
       "url": "https://open.spotify.com/track/4aqTkklvLWvEIm6Y3x8zRC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Happy Dance",
-        "url": "https://open.spotify.com/album/7M6NyPARixmFv74BbgUFFg"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "Cookie Monster",
-          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
-        },
-        {
-          "name": "Big Bird",
-          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
-        },
-        {
-          "name": "Bert",
-          "url": "https://open.spotify.com/artist/1T8DNeUI0R8aw3GNwvqeax"
-        },
-        {
-          "name": "Ernie",
-          "url": "https://open.spotify.com/artist/1qkEx9YPevCOQhazUZK1bJ"
-        },
-        {
-          "name": "Grover",
-          "url": "https://open.spotify.com/artist/0BQ8l7C4ooQ9YqqnXsi4Vn"
-        },
-        {
-          "name": "Rosita",
-          "url": "https://open.spotify.com/artist/2wxve9scaPJQnUUKE3Q4Sf"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 131907,
-      "name": "Elmo\u2019s Letter of the Day: A!",
-      "url": "https://open.spotify.com/track/0xui0ty6djXgUytRjA26L9"
     },
     {
       "added_at": null,
@@ -307,26 +307,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ABC 123",
-        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 105400,
-      "name": "Elmo's Ducks",
-      "url": "https://open.spotify.com/track/2Z9MB9Mh9hg5SXGMOLFW95"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Not-Too-Late Show with Elmo: Songs",
         "url": "https://open.spotify.com/album/5kKr4R5Fzd0uT37NXkDAoB"
       },
@@ -343,6 +323,26 @@
       "duration_ms": 77909,
       "name": "Night Night Song",
       "url": "https://open.spotify.com/track/2ro3MLlkF7OJLShedmHD6v"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ABC 123",
+        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 105400,
+      "name": "Elmo's Ducks",
+      "url": "https://open.spotify.com/track/2Z9MB9Mh9hg5SXGMOLFW95"
     },
     {
       "added_at": null,
@@ -687,8 +687,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sesame Street: Kids' Favorite Songs 2",
-        "url": "https://open.spotify.com/album/16aAKJ6cx1nA0S15UTyEJm"
+        "name": "Cookie Shark",
+        "url": "https://open.spotify.com/album/6ABCXebowEL8SHkmuKAmen"
       },
       "artists": [
         {
@@ -696,17 +696,21 @@
           "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
         },
         {
-          "name": "Prairie Dawn",
-          "url": "https://open.spotify.com/artist/5XjRs0lsbkqVTVQIGxbMmS"
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "Cookie Monster",
+          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
         },
         {
           "name": "Sesame Street",
           "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
         }
       ],
-      "duration_ms": 192406,
-      "name": "Mary Had a Little Lamb",
-      "url": "https://open.spotify.com/track/121kEUeDcmXImXePRcCHKP"
+      "duration_ms": 129608,
+      "name": "Cookie Shark",
+      "url": "https://open.spotify.com/track/29RvZxAYYmEaNmno0d4htu"
     },
     {
       "added_at": null,
@@ -731,6 +735,30 @@
       "duration_ms": 151253,
       "name": "Sing",
       "url": "https://open.spotify.com/track/5cHHjFKe2uuAH4AONCdLZL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sesame Street: Kids' Favorite Songs 2",
+        "url": "https://open.spotify.com/album/16aAKJ6cx1nA0S15UTyEJm"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Prairie Dawn",
+          "url": "https://open.spotify.com/artist/5XjRs0lsbkqVTVQIGxbMmS"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 192406,
+      "name": "Mary Had a Little Lamb",
+      "url": "https://open.spotify.com/track/121kEUeDcmXImXePRcCHKP"
     },
     {
       "added_at": null,
@@ -763,66 +791,6 @@
       "duration_ms": 95740,
       "name": "What Do Monsters Love to Do?",
       "url": "https://open.spotify.com/track/2D6yjZuQxgsew0QBfdcJBx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cookie Shark",
-        "url": "https://open.spotify.com/album/6ABCXebowEL8SHkmuKAmen"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "Cookie Monster",
-          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 129608,
-      "name": "Cookie Shark",
-      "url": "https://open.spotify.com/track/29RvZxAYYmEaNmno0d4htu"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sesame Street: Kids' Favorite Songs 2",
-        "url": "https://open.spotify.com/album/16aAKJ6cx1nA0S15UTyEJm"
-      },
-      "artists": [
-        {
-          "name": "Big Bird",
-          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
-        },
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Telly Monster",
-          "url": "https://open.spotify.com/artist/5fWqHylFXgC7e6HDto9bKi"
-        },
-        {
-          "name": "The Sesame Street Kids",
-          "url": "https://open.spotify.com/artist/6kGYHssc98t3PPOiwFlb4G"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 130396,
-      "name": "The More We Sing Together",
-      "url": "https://open.spotify.com/track/1TaSCfk5ge618PmuLS1PAK"
     },
     {
       "added_at": null,
@@ -879,6 +847,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Sesame Street: Kids' Favorite Songs 2",
+        "url": "https://open.spotify.com/album/16aAKJ6cx1nA0S15UTyEJm"
+      },
+      "artists": [
+        {
+          "name": "Big Bird",
+          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
+        },
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Telly Monster",
+          "url": "https://open.spotify.com/artist/5fWqHylFXgC7e6HDto9bKi"
+        },
+        {
+          "name": "The Sesame Street Kids",
+          "url": "https://open.spotify.com/artist/6kGYHssc98t3PPOiwFlb4G"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 130396,
+      "name": "The More We Sing Together",
+      "url": "https://open.spotify.com/track/1TaSCfk5ge618PmuLS1PAK"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Blippi's Party with Sesame Street",
         "url": "https://open.spotify.com/album/29hYb113tR5KCAVjSdyw8D"
       },
@@ -907,34 +907,6 @@
       "duration_ms": 102234,
       "name": "Dino Dance - Sesame Street Version",
       "url": "https://open.spotify.com/track/5Wm3Z3Gf5PxK7GLVmfAbSM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Take Me Out to the Ball Game!",
-        "url": "https://open.spotify.com/album/3DkifXNkw86UmS614BGO1X"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Cookie Monster",
-          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 93826,
-      "name": "Take Me Out to the Ball Game!",
-      "url": "https://open.spotify.com/track/65UdHWLSMLEzz1yJtXAswi"
     },
     {
       "added_at": null,
@@ -983,6 +955,34 @@
       "duration_ms": 65511,
       "name": "Welcome to the Farm",
       "url": "https://open.spotify.com/track/40DjYpEBsTxW4rFjBkQd56"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Take Me Out to the Ball Game!",
+        "url": "https://open.spotify.com/album/3DkifXNkw86UmS614BGO1X"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Cookie Monster",
+          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
+        },
+        {
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 93826,
+      "name": "Take Me Out to the Ball Game!",
+      "url": "https://open.spotify.com/track/65UdHWLSMLEzz1yJtXAswi"
     },
     {
       "added_at": null,

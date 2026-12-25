@@ -4,7 +4,7 @@
 
 > The best new Irish music in one place\. Cover: Amble
 
-692 songs - 1 day 14 hr 38 min
+694 songs - 1 day 14 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -306,7 +306,7 @@
 | [IRON PILLS](https://open.spotify.com/track/0H9EoYRfDNaLmG6qNybojS) | [Cruel Sister](https://open.spotify.com/artist/3SZEdCibGdV5nwK99zdvs2) | [IRON PILLS](https://open.spotify.com/album/6ZDdc3VxbvV2iun2T5RhcO) | 3:18 | 2025-05-30 | 2025-11-14 |
 | [Is She Bad?](https://open.spotify.com/track/1t8HWzofDZezLlVuXQJnQn) | [Reggie](https://open.spotify.com/artist/0kJOr4qkmePXKFVm9OBK0X) | [Is She Bad?](https://open.spotify.com/album/68SnoStOUVqNIjjzDt5qr2) | 2:31 | 2026-03-17 | 2026-07-23 |
 | [is é a locht a laghad](https://open.spotify.com/track/4HNS5FBg9GwhYz2J9rVaXG) | [Bricknasty](https://open.spotify.com/artist/3BcbwxzJm5f0yppgo2Vatd) | [is é a locht a laghad](https://open.spotify.com/album/6ioKj1YhyhtsMvVO9cIXla) | 3:49 | 2025-11-14 | 2026-04-17 |
-| [It Don't Work](https://open.spotify.com/track/75Lpthr6e5q1vGsnhn5ZjE) | [Joe Butler](https://open.spotify.com/artist/2KSi09E9Ll6vK9aUcbusFw) | [It Don't Work](https://open.spotify.com/album/6yWAmbIJVSmfiRrwMA5es3) | 2:35 | 2026-10-08 |  |
+| [It Don't Work](https://open.spotify.com/track/75Lpthr6e5q1vGsnhn5ZjE) | [Joe Butler](https://open.spotify.com/artist/2KSi09E9Ll6vK9aUcbusFw) | [It Don't Work](https://open.spotify.com/album/6yWAmbIJVSmfiRrwMA5es3) | 2:35 | 2026-10-08 | 2026-12-25 |
 | [It Never Ends](https://open.spotify.com/track/7iNy3yiaStLnXuXqQbYoxJ) | [Filmore!](https://open.spotify.com/artist/2EVDuvjKJECGVAFvRN55s3) | [Idle Death Gamble](https://open.spotify.com/album/0t0ModUTkitP9VNXMQWCkc) | 3:09 | 2024-10-10 | 2025-05-31 |
 | [it's alright](https://open.spotify.com/track/7rA54vu3U32Xr2jT0evIyg) | [InBetween Honey](https://open.spotify.com/artist/3dUXgmYPiKgVslodN39C6v) | [it's alright](https://open.spotify.com/album/2sh9FG6zeOq9yl91bgwBoh) | 2:29 | 2024-07-25 | 2025-01-10 |
 | [It's Shaped You](https://open.spotify.com/track/3eImZvsLE6i54TDCMeXEpN) | [Annika Kilkenny](https://open.spotify.com/artist/6BPf3YvvXG87cFZPT9WQgx) | [It's Shaped You](https://open.spotify.com/album/5mb0SOJTYjnveSqovBZJjB) | 3:01 | 2024-09-05 | 2025-04-24 |
@@ -386,6 +386,7 @@
 | [Mind Control](https://open.spotify.com/track/5FmOlqVnQmVEmbT35R4kf8) | [CamrinWatsin](https://open.spotify.com/artist/20rKUmFZsfv9GBXiv6R9d6) | [Mind Control](https://open.spotify.com/album/0Lzihig2NEtvysDdFQtCap) | 3:12 | 2026-10-30 | 2026-12-18 |
 | [Miracles](https://open.spotify.com/track/5doPp2gLedN8gCSyZLJrYs) | [Disfreq](https://open.spotify.com/artist/2r6S8dhE6TLxyYJndSd345) | [Miracles](https://open.spotify.com/album/5LnjwExwW9VIydhVkJpWd0) | 3:03 | 2026-08-20 | 2026-10-02 |
 | [Mirror](https://open.spotify.com/track/1WZECPZz4TmBbcMQevrP8K) | [For Those I Love](https://open.spotify.com/artist/3X4mDEa1fff0zpbBp8wiOZ) | [Mirror](https://open.spotify.com/album/5S2Xg5N8mzPY4zZe1oPGZU) | 4:00 | 2025-07-30 | 2026-02-27 |
+| [MISS GORGEOUS](https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [MISS GORGEOUS](https://open.spotify.com/album/1SPtoIi0wtVKBXgg88OOas) | 2:20 | 2026-12-25 |  |
 | [Miss You Bby](https://open.spotify.com/track/4OP5MNkdpWz2dgeIqMZHdR) | [Eskimo Supreme](https://open.spotify.com/artist/39BWkkhLvWNwANtBbur1Dv) | [Miss You Bby](https://open.spotify.com/album/1CPD8wFX8t3g9mxgTkCDVg) | 3:21 | 2025-11-14 | 2026-04-17 |
 | [Mission for the Dead](https://open.spotify.com/track/5E1yFkPVgPPxI8AyejUgVs) | [Seánie Bermingham](https://open.spotify.com/artist/11SKACGCH6dgAW0RxQPMxK) | [Mission for the Dead](https://open.spotify.com/album/315ONORCqgqPkpCYyNJ2sg) | 3:48 | 2024-10-10 | 2025-05-31 |
 | [Moments](https://open.spotify.com/track/3DLlsSUvnQG2WIJSy044AN) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [Moments](https://open.spotify.com/album/7JvAa1BUvfV8YS2P3NEhJB) | 4:07 | 2024-02-02 | 2024-06-01 |
@@ -448,7 +449,7 @@
 | [Painter \(Double\-Edged Sword\)](https://open.spotify.com/track/0fSKzFql99qPY9gOl7fFBa) | [Aaron Rowe](https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke) | [Painter \(Double\-Edged Sword\)](https://open.spotify.com/album/09lj5YdwOYyPaIS5eWTh6f) | 3:50 | 2026-10-30 |  |
 | [panic](https://open.spotify.com/track/3wYgPXjKRJ1oGes3K1PxOF) | [piglet](https://open.spotify.com/artist/4AIvNjE7HJplcY1MxJplmP), [Jemima Coulter](https://open.spotify.com/artist/3fACmIrcE5VThQfuYpOJzc) | [panic](https://open.spotify.com/album/6R1QcK9EYyIpEi4gWLjYKZ) | 3:06 | 2024-06-20 | 2024-12-07 |
 | [Paris](https://open.spotify.com/track/4KxQWXimKCGVTatrSwmrYw) | [Evie](https://open.spotify.com/artist/1kOS484jvPsfcdWNpKEGG9) | [Paris](https://open.spotify.com/album/6IxEWhtC68ce07yxKnwydM) | 3:46 | 2024-04-05 | 2024-05-10 |
-| [Participating Heavyweight](https://open.spotify.com/track/0HdaCFy8N424pEQUHu8BKi) | [Search Results](https://open.spotify.com/artist/26WnkHydmkuHAgHS0ZbZjM) | [Sun or Man or God](https://open.spotify.com/album/7zw4FtCt7MIfGBJTq82bms) | 1:53 | 2026-11-27 |  |
+| [Participating Heavyweight](https://open.spotify.com/track/0HdaCFy8N424pEQUHu8BKi) | [Search Results](https://open.spotify.com/artist/26WnkHydmkuHAgHS0ZbZjM) | [Sun or Man or God](https://open.spotify.com/album/7zw4FtCt7MIfGBJTq82bms) | 1:53 | 2026-11-27 | 2026-12-25 |
 | [Passenger Seat](https://open.spotify.com/track/1d0fuygCq7natWK8kelMoY) | [Aimée](https://open.spotify.com/artist/6kiGJNxa3SvcQWfCrqL1sb) | [Passenger Seat](https://open.spotify.com/album/3NFGSk4DZw8ne96ApAJyqY) | 3:44 | 2024-04-25 | 2024-09-27 |
 | [Patchwork](https://open.spotify.com/track/2iCu9AHyRd7SGtqM2Njczy) | [Oisín](https://open.spotify.com/artist/3cEXUDLDM6nSC5dd13sBBB) | [Patchwork](https://open.spotify.com/album/14FwliJLQLlA2WPaYWUDNM) | 2:53 | 2024-06-20 | 2024-12-07 |
 | [Peace & Patience](https://open.spotify.com/track/5fdyY4Pm6lbuMJ1pjT88gN) | [Jazzy](https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP) | [Peace & Patience](https://open.spotify.com/album/0pM5BoxoJ2cU1cuZhuyafd) | 3:29 | 2026-10-22 |  |
@@ -492,7 +493,7 @@
 | [remember my name](https://open.spotify.com/track/5xmNuWZX1YTmuqH0V8Nlw3) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [remember my name](https://open.spotify.com/album/5xylOGmCjHPVBpPpo0SpbN) | 3:41 | 2026-07-22 | 2026-10-30 |
 | [Reminiscing xo](https://open.spotify.com/track/5M7ZzY4UfNJsWCE8PtDh5o) | [Daire](https://open.spotify.com/artist/7uTwNY9jO55jBLlvEWrbkH) | [Reminiscing xo](https://open.spotify.com/album/6KrxFQV1jzvijmN2FJS8af) | 3:20 | 2026-09-10 | 2026-11-13 |
 | [Ribbon Factory](https://open.spotify.com/track/5PRdIyuXDEGziNc2Raz63P) | [Madra Salach](https://open.spotify.com/artist/4ndHOxgaVPMt9xqdNzldgp) | [Ribbon Factory](https://open.spotify.com/album/19xC9OCK7OdpU7e81iNsvL) | 4:14 | 2026-10-01 |  |
-| [righteo](https://open.spotify.com/track/0iM2kP8cc2srzpiZ98jx5s) | [ffolliott](https://open.spotify.com/artist/0LznsDgbblksEJsSty0Xbz) | [Gree](https://open.spotify.com/album/5eKnhtKbP3XpC2H71MTVOk) | 2:30 | 2026-11-27 |  |
+| [righteo](https://open.spotify.com/track/0iM2kP8cc2srzpiZ98jx5s) | [ffolliott](https://open.spotify.com/artist/0LznsDgbblksEJsSty0Xbz) | [Gree](https://open.spotify.com/album/5eKnhtKbP3XpC2H71MTVOk) | 2:30 | 2026-11-27 | 2026-12-25 |
 | [Rivers](https://open.spotify.com/track/6Ly5TRE6GVx2K6vVnHa0ru) | [Conchúr White](https://open.spotify.com/artist/3CKoNNHadnfwIuDzOmX7vF) | [Rivers](https://open.spotify.com/album/5ZAcHFKb7UkBq49KSK3mG3) | 3:01 | 2024-02-02 | 2024-03-08 |
 | [Rocket Science](https://open.spotify.com/track/5DyfFs9oYRUS7KXq7zNcYE) | [Jazzy](https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP) | [Rocket Science](https://open.spotify.com/album/452Bq4BVGgqI6udqTMJKxc) | 3:00 | 2026-10-15 |  |
 | [RoseGold](https://open.spotify.com/track/3HwPz3OzoXWOEA1yiAIMZo) | [Cooks But We're Chefs](https://open.spotify.com/artist/2Q9PBFjIjNgm7N5tyL0Z83) | [RoseGold](https://open.spotify.com/album/6Ane8pLlHEehPVZWe26z4N) | 4:56 | 2024-04-05 | 2024-08-23 |
@@ -581,6 +582,7 @@
 | [Thank you](https://open.spotify.com/track/542z0dx4XkE7zFyXtUyYPj) | [Sweetlemondae](https://open.spotify.com/artist/7wW3N1chCIWsrSNM3K28nv) | [Thank you](https://open.spotify.com/album/2zHhWY8HcmDc6sIvxYBBfA) | 2:52 | 2024-11-15 | 2025-06-27 |
 | [That Sound \(Remix\)](https://open.spotify.com/track/74d4xa0cCOO6n0KYGocP1z) | [Miller Blue](https://open.spotify.com/artist/2soHr8jGZ0ATxc6X6BgmbA), [KhakiKid](https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp) | [That Sound \(Remix\)](https://open.spotify.com/album/2oSszLSsDSdh09truw76O4) | 2:32 | 2024-08-22 | 2025-03-08 |
 | [That's Gonna Be Me](https://open.spotify.com/track/3YNNRtuiTrltTzIG2RAfpC) | [Kojaque](https://open.spotify.com/artist/3ZHJIsD3uMwwjXlSpDzPtY) | [That's Gonna Be Me](https://open.spotify.com/album/2AAETGX6pJyr9SQLhgF9kD) | 2:41 | 2026-11-13 |  |
+| [The Bar](https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC) | [Niamh McCrystal](https://open.spotify.com/artist/2LoxxZskH5pEoFCfcBiyQ6) | [The Bar](https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG) | 2:56 | 2026-12-25 |  |
 | [The Blade](https://open.spotify.com/track/4xlkVxykYvk6i7Co32lMDS) | [Kingfishr](https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f) | [The Blade](https://open.spotify.com/album/0f9qhfxa46I2abFLjsEjqc) | 3:15 | 2026-02-27 | 2026-07-31 |
 | [The Car](https://open.spotify.com/track/4Qx3YoTw0ZyNbqDCUgboqz) | [Annie\-Dog](https://open.spotify.com/artist/0kWbyk1GXEB8RrVVOlKmVU) | [Annie\-Dog](https://open.spotify.com/album/2Gbd9jVGdt4xbLXNywrs69) | 3:23 | 2024-07-04 | 2025-01-10 |
 | [The Commons](https://open.spotify.com/track/5PfJka4aeWTPLTpzUaxVrb) | [Amble](https://open.spotify.com/artist/5ZC7GPz5h9zkEfjZBUDNzI) | [The Commons](https://open.spotify.com/album/4K8gqz3BWiZBfkGeoWdg6d) | 5:24 | 2024-10-10 | 2025-05-31 |

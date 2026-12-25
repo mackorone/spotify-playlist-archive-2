@@ -1,12 +1,12 @@
 {
   "description": "Punjabi aa gaye oye!",
-  "num_followers": 242671,
+  "num_followers": 242723,
   "original_name": "This Is Diljit Dosanjh",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJxezN+n4SMy1GTSBnp79RILpCNC",
+  "snapshot_id": "AAAAAJqverTvHZzrRe9Sd9nvBTeDxhBh",
   "tracks": [
     {
       "added_at": "2026-11-13 09:04:06",
@@ -113,6 +113,54 @@
       "url": "https://open.spotify.com/track/7q5Ts16ekgrDJDL2S2QaJ0"
     },
     {
+      "added_at": "2026-12-24 09:03:11",
+      "album": {
+        "name": "KING",
+        "url": "https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si"
+      },
+      "artists": [
+        {
+          "name": "Sachin-Jigar",
+          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+        },
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+        },
+        {
+          "name": "Kumaar",
+          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
+        },
+        {
+          "name": "Heisenberg",
+          "url": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
+        }
+      ],
+      "duration_ms": 115052,
+      "name": "Karo Swagat",
+      "url": "https://open.spotify.com/track/6GggFe04BEdNrP2xN6B2qO"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
+        "name": "MoonChild Era",
+        "url": "https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Lover",
+      "url": "https://open.spotify.com/track/0XwRlvv3KlOu4HWlOH34XG"
+    },
+    {
       "added_at": "2026-11-13 09:04:06",
       "album": {
         "name": "Jab Harry Met Sejal (Original Motion Picture Soundtrack)",
@@ -135,22 +183,6 @@
       "duration_ms": 256363,
       "name": "Raula",
       "url": "https://open.spotify.com/track/5fuXyn3OBdYnGmgncTLUiE"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "MoonChild Era",
-        "url": "https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Lover",
-      "url": "https://open.spotify.com/track/0XwRlvv3KlOu4HWlOH34XG"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -199,6 +231,34 @@
       "duration_ms": 251341,
       "name": "Singh Naal Jodi",
       "url": "https://open.spotify.com/track/2MIlXiV4IGhkcjhfc52xme"
+    },
+    {
+      "added_at": "2026-12-24 09:03:11",
+      "album": {
+        "name": "They Call Him King (From \"KING\")",
+        "url": "https://open.spotify.com/album/73wYO9IJYmnLVaCA0SmbFH"
+      },
+      "artists": [
+        {
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+        },
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "Heisenberg",
+          "url": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
+        },
+        {
+          "name": "Kumaar",
+          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
+        }
+      ],
+      "duration_ms": 248082,
+      "name": "They Call Him King (From \"KING\")",
+      "url": "https://open.spotify.com/track/3K3gZMaIQyK9pv2p449YAF"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -655,6 +715,22 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
+        "name": "Pagal",
+        "url": "https://open.spotify.com/album/2izEI6sWL3zcSRzakTAPfI"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        }
+      ],
+      "duration_ms": 283058,
+      "name": "Pagal",
+      "url": "https://open.spotify.com/track/7ibx4iOyi6UrLHv6rUe90d"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
         "name": "Stranger",
         "url": "https://open.spotify.com/album/0Qi3UVsHtnxNZW1WPrpxOh"
       },
@@ -675,22 +751,6 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
-        "name": "Pagal",
-        "url": "https://open.spotify.com/album/2izEI6sWL3zcSRzakTAPfI"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        }
-      ],
-      "duration_ms": 283058,
-      "name": "Pagal",
-      "url": "https://open.spotify.com/track/7ibx4iOyi6UrLHv6rUe90d"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
         "name": "Advisory",
         "url": "https://open.spotify.com/album/6iVdKO5iCIgmovlO6VP2oj"
       },
@@ -703,26 +763,6 @@
       "duration_ms": 164133,
       "name": "Heer",
       "url": "https://open.spotify.com/track/2Rjwx0ORggEHxQ6wvCZXsi"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "Saanvle (feat. Raj Ranjodh)",
-        "url": "https://open.spotify.com/album/4bU263ULrrVYSP2J7Vp97X"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "Raj Ranjodh",
-          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
-        }
-      ],
-      "duration_ms": 208333,
-      "name": "Saanvle (feat. Raj Ranjodh)",
-      "url": "https://open.spotify.com/track/7EP2pUtxJeEEqN0V7hLjNg"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -747,6 +787,26 @@
       "duration_ms": 158000,
       "name": "Kufar",
       "url": "https://open.spotify.com/track/7oODxqLHmajTXnGK0hWfj1"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
+        "name": "Saanvle (feat. Raj Ranjodh)",
+        "url": "https://open.spotify.com/album/4bU263ULrrVYSP2J7Vp97X"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "Raj Ranjodh",
+          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
+        }
+      ],
+      "duration_ms": 208333,
+      "name": "Saanvle (feat. Raj Ranjodh)",
+      "url": "https://open.spotify.com/track/7EP2pUtxJeEEqN0V7hLjNg"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -975,42 +1035,6 @@
       "duration_ms": 170882,
       "name": "Gulabi Pagg",
       "url": "https://open.spotify.com/track/35CTzZi7rJLBHvfVZZBrVr"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "MoonChild Era",
-        "url": "https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        }
-      ],
-      "duration_ms": 158513,
-      "name": "Cali",
-      "url": "https://open.spotify.com/track/2OXUK0Lwgv5Y9M5m8bI9Af"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "Ghost",
-        "url": "https://open.spotify.com/album/1d1FYLFpu2NITI6ilVaHDd"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "thiarajxtt",
-          "url": "https://open.spotify.com/artist/54BjV0qctcWp8xOip7uaJD"
-        }
-      ],
-      "duration_ms": 33245,
-      "name": "Infinite Return",
-      "url": "https://open.spotify.com/track/24sVtO6KaTmPVH3n99THBB"
     }
   ],
   "unique_name": "This Is Diljit Dosanjh",

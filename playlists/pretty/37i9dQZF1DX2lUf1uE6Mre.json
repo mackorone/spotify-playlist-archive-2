@@ -1,6 +1,6 @@
 {
   "description": "Die Playlist zur Wasserpfeife. Cover: Shirin David, Summer Cem",
-  "num_followers": 903929,
+  "num_followers": 903871,
   "original_name": "Shisha Club",
   "owner": {
     "name": "Spotify",
@@ -447,6 +447,26 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
+        "name": "Sonne \u00fcber Berlin",
+        "url": "https://open.spotify.com/album/27QReVTi8x2TlM819taRAq"
+      },
+      "artists": [
+        {
+          "name": "Capital Bra",
+          "url": "https://open.spotify.com/artist/4WZGDpNwrC0vNQyl9QzF7d"
+        },
+        {
+          "name": "Samra",
+          "url": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
+        }
+      ],
+      "duration_ms": 152459,
+      "name": "Sonne \u00fcber Berlin",
+      "url": "https://open.spotify.com/track/2dw6tVaptSJwYvKK0hVrge"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
         "name": "STRASSE",
         "url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W"
       },
@@ -467,26 +487,6 @@
       "duration_ms": 154434,
       "name": "STRASSE",
       "url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
-        "name": "Sonne \u00fcber Berlin",
-        "url": "https://open.spotify.com/album/27QReVTi8x2TlM819taRAq"
-      },
-      "artists": [
-        {
-          "name": "Capital Bra",
-          "url": "https://open.spotify.com/artist/4WZGDpNwrC0vNQyl9QzF7d"
-        },
-        {
-          "name": "Samra",
-          "url": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
-        }
-      ],
-      "duration_ms": 152459,
-      "name": "Sonne \u00fcber Berlin",
-      "url": "https://open.spotify.com/track/2dw6tVaptSJwYvKK0hVrge"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -963,22 +963,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Erinnerung",
-        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        }
-      ],
-      "duration_ms": 184093,
-      "name": "Erinnerung",
-      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "Nightmare",
         "url": "https://open.spotify.com/album/5C1Sd7q6rTVcgBTb8ObWEg"
       },
@@ -991,6 +975,22 @@
       "duration_ms": 136800,
       "name": "Nightmare",
       "url": "https://open.spotify.com/track/4mGjBB9Kfn0Znah2TIlYNG"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "Erinnerung",
+        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
+      },
+      "artists": [
+        {
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
+        }
+      ],
+      "duration_ms": 184093,
+      "name": "Erinnerung",
+      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1203,6 +1203,30 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
+        "name": "PIRATE FR\u20ac\u20ac$T\u00a5L\u00a3",
+        "url": "https://open.spotify.com/album/1PPrUd92XT9VMU6S6J02YN"
+      },
+      "artists": [
+        {
+          "name": "Bonez MC",
+          "url": "https://open.spotify.com/artist/1aS5tqEs9ci5P9KD9tZWa6"
+        },
+        {
+          "name": "DJ MAC",
+          "url": "https://open.spotify.com/artist/3EC3CDEkhHY70vYFBVasZc"
+        },
+        {
+          "name": "CrashDummy",
+          "url": "https://open.spotify.com/artist/0pyehJ4fIGvJMD8EXGLUAI"
+        }
+      ],
+      "duration_ms": 123675,
+      "name": "PIRATE FR\u20ac\u20ac$T\u00a5L\u00a3",
+      "url": "https://open.spotify.com/track/1MTM3zSGU0ZLVOoVFHbO3q"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
         "name": "MON FR\u00c8RE",
         "url": "https://open.spotify.com/album/2ChCYqCNePb3OtnYNJBIKF"
       },
@@ -1235,30 +1259,6 @@
       "duration_ms": 193413,
       "name": "Proud",
       "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
-        "name": "PIRATE FR\u20ac\u20ac$T\u00a5L\u00a3",
-        "url": "https://open.spotify.com/album/1PPrUd92XT9VMU6S6J02YN"
-      },
-      "artists": [
-        {
-          "name": "Bonez MC",
-          "url": "https://open.spotify.com/artist/1aS5tqEs9ci5P9KD9tZWa6"
-        },
-        {
-          "name": "DJ MAC",
-          "url": "https://open.spotify.com/artist/3EC3CDEkhHY70vYFBVasZc"
-        },
-        {
-          "name": "CrashDummy",
-          "url": "https://open.spotify.com/artist/0pyehJ4fIGvJMD8EXGLUAI"
-        }
-      ],
-      "duration_ms": 123675,
-      "name": "PIRATE FR\u20ac\u20ac$T\u00a5L\u00a3",
-      "url": "https://open.spotify.com/track/1MTM3zSGU0ZLVOoVFHbO3q"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1323,6 +1323,26 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
+        "name": "GET LOW",
+        "url": "https://open.spotify.com/album/3IJ5WPkhv8yeIrzsX04LbP"
+      },
+      "artists": [
+        {
+          "name": "Jamal",
+          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
+        },
+        {
+          "name": "HoodBlaq",
+          "url": "https://open.spotify.com/artist/1Wic7dyEeEpQXDBbDf6HKm"
+        }
+      ],
+      "duration_ms": 150500,
+      "name": "GET LOW",
+      "url": "https://open.spotify.com/track/6qP4Fs2q3PGCxuobxeOdXt"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
         "name": "DRINNE",
         "url": "https://open.spotify.com/album/3qMw3v7ShGsbIuszgZKExI"
       },
@@ -1343,26 +1363,6 @@
       "duration_ms": 168000,
       "name": "DRINNE",
       "url": "https://open.spotify.com/track/1QZ1Rm9H5ytBhukQbZpaXx"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
-        "name": "GET LOW",
-        "url": "https://open.spotify.com/album/3IJ5WPkhv8yeIrzsX04LbP"
-      },
-      "artists": [
-        {
-          "name": "Jamal",
-          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
-        },
-        {
-          "name": "HoodBlaq",
-          "url": "https://open.spotify.com/artist/1Wic7dyEeEpQXDBbDf6HKm"
-        }
-      ],
-      "duration_ms": 150500,
-      "name": "GET LOW",
-      "url": "https://open.spotify.com/track/6qP4Fs2q3PGCxuobxeOdXt"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1571,22 +1571,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "BRITNEY SPEARS",
-        "url": "https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1"
-      },
-      "artists": [
-        {
-          "name": "reezy",
-          "url": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
-        }
-      ],
-      "duration_ms": 169384,
-      "name": "BRITNEY SPEARS",
-      "url": "https://open.spotify.com/track/2k7TcgDkB97syfrMfJZiFW"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "so einfach",
         "url": "https://open.spotify.com/album/79YJNmJTtvOclU8oCkTg7M"
       },
@@ -1599,6 +1583,22 @@
       "duration_ms": 127776,
       "name": "so einfach",
       "url": "https://open.spotify.com/track/251CNLucRbRn7EjAYuXCgd"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "BRITNEY SPEARS",
+        "url": "https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1"
+      },
+      "artists": [
+        {
+          "name": "reezy",
+          "url": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
+        }
+      ],
+      "duration_ms": 169384,
+      "name": "BRITNEY SPEARS",
+      "url": "https://open.spotify.com/track/2k7TcgDkB97syfrMfJZiFW"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1767,26 +1767,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "BOMBA",
-        "url": "https://open.spotify.com/album/55nMza6I5YB14vZo6Yn9v9"
-      },
-      "artists": [
-        {
-          "name": "RAF Camora",
-          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
-        },
-        {
-          "name": "Lvbel C5",
-          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
-        }
-      ],
-      "duration_ms": 165799,
-      "name": "BOMBA",
-      "url": "https://open.spotify.com/track/25P9EcttXxSTTRESdfTWoT"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "ME GUSTA",
         "url": "https://open.spotify.com/album/6Ujq2Cz49wZYpgQ7CQy7cC"
       },
@@ -1803,6 +1783,26 @@
       "duration_ms": 158000,
       "name": "ME GUSTA",
       "url": "https://open.spotify.com/track/4zxKZC3ekRDXocz4ccdVj5"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "BOMBA",
+        "url": "https://open.spotify.com/album/55nMza6I5YB14vZo6Yn9v9"
+      },
+      "artists": [
+        {
+          "name": "RAF Camora",
+          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
+        },
+        {
+          "name": "Lvbel C5",
+          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
+        }
+      ],
+      "duration_ms": 165799,
+      "name": "BOMBA",
+      "url": "https://open.spotify.com/track/25P9EcttXxSTTRESdfTWoT"
     },
     {
       "added_at": "2026-12-17 23:00:55",

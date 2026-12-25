@@ -4,7 +4,7 @@
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Helena Deland
 
-11,224 songs - 27 day 5 hr 56 min
+11,228 songs - 27 day 6 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1823,6 +1823,7 @@
 | [Cherry seeds](https://open.spotify.com/track/5X9pY5zAA3KUEdmfT4vMHN) | [Pollyfromthedirt](https://open.spotify.com/artist/3mNIIIyyVyJvCeO3ZpqlpM) | [Cherry seeds](https://open.spotify.com/album/6bcqX4DDDZICR87U5OoxLb) | 2:40 | 2025-09-12 | 2025-10-18 |
 | [Cherry Sunday](https://open.spotify.com/track/0qYJhLYPKTU0SgYvPon7g6) | [2oo7](https://open.spotify.com/artist/13R1iYcEssmzmqLw7EcWFu) | [Love Letters from the Mosaic](https://open.spotify.com/album/5EKS3jwKf14VDyqxMjMHg3) | 3:10 | 2023-11-03 | 2023-12-16 |
 | [chess with friends](https://open.spotify.com/track/5bsfGuTSjqfkJdQQ4xVx9X) | [Runnner](https://open.spotify.com/artist/7adlRX57hqe6Pc4YHrSGG0) | [like dying stars, we’re reaching out](https://open.spotify.com/album/6jkHto9kw0tfs59PFEIO0c) | 2:34 | 2023-02-17 | 2023-03-18 |
+| [Chestnut](https://open.spotify.com/track/0hUkNlRs1pnIR4z6UPoxB6) | [This Is Lorelei](https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun) | [Chestnut and Dust in the Wine](https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76) | 3:57 | 2026-12-25 |  |
 | [chi girl](https://open.spotify.com/track/6tL3Sx7TzUxn8SP8G9uXvb) | [Dua Saleh](https://open.spotify.com/artist/2DGBzoOLcKLK3eWxFyugdB) | [I SHOULD CALL THEM](https://open.spotify.com/album/1xdhvEWzPjEbhIqHGmz9SS) | 3:06 | 2024-10-11 | 2024-11-16 |
 | [Chicago \(Take It Or Leave It\)](https://open.spotify.com/track/3ZMhHzlZKfbQTIiDPA5cJ2) | [Charlie Burg](https://open.spotify.com/artist/0ubGY2CcC0tvR0eE6hJaT8) | [Chicago \(Take It Or Leave It\)](https://open.spotify.com/album/4uxEwckywQKv6NE2rjbHhE) | 3:12 | 2022-06-24 | 2022-07-30 |
 | [Chicken Tenders](https://open.spotify.com/track/3D8sT8D3f5egWSQnF0fbqu) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [Chicken Tenders](https://open.spotify.com/album/6Hlyw2Jvzz7BnIQQYzSXVZ) | 2:50 | 2020-06-29 | 2020-07-24 |
@@ -4101,6 +4102,7 @@
 | [harder than it looks softer than youd think](https://open.spotify.com/track/1FVnwCTrxcmukBmTk5XdkZ) | [familypet](https://open.spotify.com/artist/0qrKkQFiL3vftNOhGuIJEX) | [harder than it looks softer than youd think](https://open.spotify.com/album/13sdluulDSOsUuL1DgXOR6) | 2:40 | 2023-01-06 | 2023-01-21 |
 | [Harder to Stand](https://open.spotify.com/track/1XLGdQAMaldwlm0nUcpLWZ) | [The Rose Hips](https://open.spotify.com/artist/6RYLjdFZYkGUP2BjaJHAsX) | [Harder to Stand](https://open.spotify.com/album/7vNhd41w5FhWjEbhJ0ZupO) | 3:32 | 2026-07-10 | 2026-08-28 |
 | [Hardline](https://open.spotify.com/track/2CucEEkaa0whK45GTNn67T) | [Julien Baker](https://open.spotify.com/artist/12zbUHbPHL5DGuJtiUfsip) | [Hardline](https://open.spotify.com/album/3kGlcEAUxbuYbvHneN9RIL) | 3:51 | 2021-01-15 | 2021-03-14 |
+| [hardly here](https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [hardly here](https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc) | 3:14 | 2026-12-25 |  |
 | [Hardness Of A Silverspoon](https://open.spotify.com/track/5oEKcYeulKqQsW4G56dqpQ) | [Murex](https://open.spotify.com/artist/3v73yV0xtIge5cSlUF0Dby) | [Hardness Of A Silverspoon](https://open.spotify.com/album/6x0d87k68ekuF281QJ2UkS) | 2:33 | 2026-06-12 | 2026-08-08 |
 | [Hardy \(feat\. Clairo\)](https://open.spotify.com/track/3XvjG8c27vgui1KDzeMejy) | [Rostam](https://open.spotify.com/artist/04XggbrM51GcFPTxBYtRXT), [Clairo](https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag) | [Hardy \(feat\. Clairo\)](https://open.spotify.com/album/0IDSYykjW6dOkY2SziKUFE) | 3:53 | 2026-05-15 | 2026-07-18 |
 | [Harmonizer](https://open.spotify.com/track/54KqCEjTcBYQm3ENeCWpXG) | [Ty Segall](https://open.spotify.com/artist/58XGUNsRNu3cVOIOYk5chx) | [Harmonizer](https://open.spotify.com/album/2UuUDTEWHRyGgIuzQReANA) | 4:48 | 2021-08-07 | 2021-09-04 |
@@ -6032,6 +6034,7 @@
 | [Love Yourself](https://open.spotify.com/track/1Gna86CVYMyQxLNHqqp8fK) | [Sufjan Stevens](https://open.spotify.com/artist/4MXUO7sVCaFgFjoTI5ox5c) | [Love Yourself / With My Whole Heart](https://open.spotify.com/album/1sIogRBpTHg0jkbrgIJWR0) | 3:48 | 2019-05-31 | 2019-06-28 |
 | [Love! love! love!](https://open.spotify.com/track/0VUrBTBFYX8tkGUbWJ5wkD) | [BLOWSOM](https://open.spotify.com/artist/7GG8nWQhwrbobKgJKTaUjI), [anaïs](https://open.spotify.com/artist/5uT4SmzhWTYv1iia2BFnVQ) | [BLOWSOM & friends](https://open.spotify.com/album/3ixRxq63i9d7drvJJf8UGs) | 3:22 | 2023-01-06 | 2023-01-21 |
 | [Love's Changing](https://open.spotify.com/track/3iVCKpWyKO17f7FLpTle5e) | [Tasha](https://open.spotify.com/artist/4ZbFpxbORhzU78ve8e62Ej) | [Love's Changing](https://open.spotify.com/album/3YLGKAVQGU3HoHTTGuAU7a) | 4:30 | 2024-08-30 | 2024-09-28 |
+| [Love's Not Dead](https://open.spotify.com/track/1fgZz30NTAijULNQLicG1M) | [July Talk](https://open.spotify.com/artist/3EaMbsBlExxNxLvTJcZvDq) | [Love's Not Dead](https://open.spotify.com/album/0dlslghXE5vFE7CH6vsfv5) | 3:47 | 2026-12-25 |  |
 | [Love, Try Not To Let Go](https://open.spotify.com/track/7AfohcV7S7wKlDxunC251v) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g) | [Love, Try Not To Let Go](https://open.spotify.com/album/2AFqo1i5mkxgmDu5AofJJ6) | 3:43 | 2022-07-22 | 2022-09-10 |
 | [love/guilt](https://open.spotify.com/track/0iZ0ga0ydu5Zje80qU2rzH) | [Still Blank](https://open.spotify.com/artist/55PWse6Vpvyruh3IPtPQ71) | [love/guilt](https://open.spotify.com/album/5EjCAi3JUihX2gmim4h5aH) | 3:05 | 2026-05-01 | 2026-06-12 |
 | [Love333](https://open.spotify.com/track/0wAQl7JsYX4PgX3YCBf8RN) | [Girlpool](https://open.spotify.com/artist/3BYXi96LqI8TwNljFKE0DZ) | [Forgiveness](https://open.spotify.com/album/1rkbaI9xnf7yi70SyGNKi2) | 3:09 | 2022-04-29 | 2022-05-14 |
@@ -10176,6 +10179,7 @@
 | [Tuesday](https://open.spotify.com/track/6bWCYpcxs8nEV9Veixv1RU) | [NEIL FRANCES](https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb) | [Tuesday](https://open.spotify.com/album/2zxImbTSvIPzi3lqEX2TQb) | 3:11 | 2020-08-30 | 2020-09-25 |
 | [Tuesday](https://open.spotify.com/track/073gctjGEOq9cXuFjldqxT) | [Toro y Moi](https://open.spotify.com/artist/6O4EGCCb6DoIiR6B1QCQgp) | [Tuesday](https://open.spotify.com/album/3OJhV8FhTJQLH979qE2QXA) | 2:29 | 2024-06-14 | 2024-07-19 |
 | [tuesdayS](https://open.spotify.com/track/12b4E9x3zLs6oGLhXJOoFx) | [COLETON RUBIN](https://open.spotify.com/artist/7Krl9mcONPsEv1stFtsWL7) | [greN](https://open.spotify.com/album/69gA3xHisFUBvTfoOIjRZm) | 3:01 | 2020-11-13 | 2021-01-08 |
+| [tumble: a solo trip](https://open.spotify.com/track/17M9GNmOFSp7x2GZiDlxiG) | [bunii](https://open.spotify.com/artist/6mx3Y8XNLPaS2pjJbQFq3W) | [A Solo Trip](https://open.spotify.com/album/09sGw5AK6Zef5uE6guVmpZ) | 1:37 | 2026-12-25 |  |
 | [Tumbleweed](https://open.spotify.com/track/3LcK5jw0MsB1Hu0O0skplj) | [Twen](https://open.spotify.com/artist/7iyWvxyp2SxGg3L66TmHbO) | [Tumbleweed](https://open.spotify.com/album/79Qf7QALzKa8fVpNlO4Ghh) | 2:17 | 2025-10-24 | 2025-11-29 |
 | [Tumblin Down](https://open.spotify.com/track/48UCmZuBo7WJLGWAAEYIg2) | [Bonny Light Horseman](https://open.spotify.com/artist/0Qi9Fcmn1DJAoG8Agf5ibb) | [Keep Me on Your Mind/See You Free](https://open.spotify.com/album/1Z22z4kTZuFWTMMA7K9N9B) | 3:29 | 2024-06-07 | 2024-07-13 |
 | [Tunnel of You](https://open.spotify.com/track/1KX30hHDvpBRvm3JXxtYEY) | [Cannons](https://open.spotify.com/artist/7FtCyCJCJaxabYO7Uyda5B) | [Fever Dream](https://open.spotify.com/album/6jJSf3YPVS7DBIvgFhyPCd) | 4:23 | 2022-03-25 | 2022-05-07 |

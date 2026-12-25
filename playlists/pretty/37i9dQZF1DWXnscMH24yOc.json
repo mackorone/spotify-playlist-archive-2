@@ -1,6 +1,6 @@
 {
   "description": "Kick back and relax with a collection of eclectic and unexpected reimaginings. Cover:  Joy Oladokun",
-  "num_followers": 526995,
+  "num_followers": 527006,
   "original_name": "Chill Covers",
   "owner": {
     "name": "Spotify",
@@ -839,22 +839,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Friday I'm in Love",
-        "url": "https://open.spotify.com/album/3SslCuIYB5WJZnBKYrMmEA"
-      },
-      "artists": [
-        {
-          "name": "Oselie",
-          "url": "https://open.spotify.com/artist/2WFpP5JesWt9H0zqKesrCJ"
-        }
-      ],
-      "duration_ms": 173475,
-      "name": "Friday I'm in Love",
-      "url": "https://open.spotify.com/track/0Mmwl88NJOfr7hSqNWXuwX"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "Dancing on My Own",
         "url": "https://open.spotify.com/album/2CKLz5tHDhnWLYuCgEztHY"
       },
@@ -871,18 +855,18 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Let Me Love You",
-        "url": "https://open.spotify.com/album/6sgv89amcLYzxSUoxjaLls"
+        "name": "Friday I'm in Love",
+        "url": "https://open.spotify.com/album/3SslCuIYB5WJZnBKYrMmEA"
       },
       "artists": [
         {
-          "name": "The Luck",
-          "url": "https://open.spotify.com/artist/1ZiLKiDuHyrckm1ubrrYtK"
+          "name": "Oselie",
+          "url": "https://open.spotify.com/artist/2WFpP5JesWt9H0zqKesrCJ"
         }
       ],
-      "duration_ms": 184177,
-      "name": "Let Me Love You",
-      "url": "https://open.spotify.com/track/64c5q8c5j09YueRimGw4l2"
+      "duration_ms": 173475,
+      "name": "Friday I'm in Love",
+      "url": "https://open.spotify.com/track/0Mmwl88NJOfr7hSqNWXuwX"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -899,6 +883,22 @@
       "duration_ms": 237876,
       "name": "Lost",
       "url": "https://open.spotify.com/track/3WPYHZy8f7KIS5fVTUmliT"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Let Me Love You",
+        "url": "https://open.spotify.com/album/6sgv89amcLYzxSUoxjaLls"
+      },
+      "artists": [
+        {
+          "name": "The Luck",
+          "url": "https://open.spotify.com/artist/1ZiLKiDuHyrckm1ubrrYtK"
+        }
+      ],
+      "duration_ms": 184177,
+      "name": "Let Me Love You",
+      "url": "https://open.spotify.com/track/64c5q8c5j09YueRimGw4l2"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -1611,6 +1611,22 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
+        "name": "Half The World Away",
+        "url": "https://open.spotify.com/album/39fIDjKtTsHshDosVQuB9i"
+      },
+      "artists": [
+        {
+          "name": "AURORA",
+          "url": "https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N"
+        }
+      ],
+      "duration_ms": 198946,
+      "name": "Half The World Away",
+      "url": "https://open.spotify.com/track/7LZPUnAC0rBCXSLIflzE3I"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
         "name": "Torn",
         "url": "https://open.spotify.com/album/00loS4Xy7s2oRHhisLGLXm"
       },
@@ -1639,22 +1655,6 @@
       "duration_ms": 154290,
       "name": "In My Life",
       "url": "https://open.spotify.com/track/3P5PjBDgbYzumxnbuahZqn"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
-        "name": "Lungs: The B-Sides",
-        "url": "https://open.spotify.com/album/6icauA0OftmxTkEEioCEbs"
-      },
-      "artists": [
-        {
-          "name": "Florence + The Machine",
-          "url": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG"
-        }
-      ],
-      "duration_ms": 199386,
-      "name": "Addicted To Love",
-      "url": "https://open.spotify.com/track/5Z9qwpdBdEEF9h4yl3p8Ns"
     }
   ],
   "unique_name": "Chill Covers",

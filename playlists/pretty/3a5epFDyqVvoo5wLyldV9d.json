@@ -6,7 +6,7 @@
     "name": "Ryan Gards",
     "url": "https://open.spotify.com/user/1230953186"
   },
-  "snapshot_id": "AAAEIp3dk6T9y9oBIjBYtdCiGXKhaOxC",
+  "snapshot_id": "AAAEJsGjdY3duJeG+4Eod/kVc1UEmytt",
   "tracks": [
     {
       "added_at": "2020-11-30 17:26:34",
@@ -15367,6 +15367,70 @@
       "duration_ms": 244389,
       "name": "Otoma Da Naba",
       "url": "https://open.spotify.com/track/6INOLtgsMZ6EjVYxhRczyL"
+    },
+    {
+      "added_at": "2026-12-24 13:56:41",
+      "album": {
+        "name": "Anne-Tina",
+        "url": "https://open.spotify.com/album/4vmyEQjAiJXefVeGUM4aEb"
+      },
+      "artists": [
+        {
+          "name": "Anne-Tina",
+          "url": "https://open.spotify.com/artist/26yRd0AW14Bmi6AFJUgl5Z"
+        }
+      ],
+      "duration_ms": 225226,
+      "name": "I Mit Efter\u00e5r",
+      "url": "https://open.spotify.com/track/4mA5sq5oGL31But9KBg54j"
+    },
+    {
+      "added_at": "2026-12-24 21:22:11",
+      "album": {
+        "name": "Mirage Cafe",
+        "url": "https://open.spotify.com/album/7vN7wbPFR4WXMH82LGVB2m"
+      },
+      "artists": [
+        {
+          "name": "Satoshi & Makoto",
+          "url": "https://open.spotify.com/artist/4DoCz7g09pGItevU36MmPr"
+        }
+      ],
+      "duration_ms": 339875,
+      "name": "Diverge Grid",
+      "url": "https://open.spotify.com/track/10u9dzRjXnJNBoX6G8o9C9"
+    },
+    {
+      "added_at": "2026-12-24 22:17:46",
+      "album": {
+        "name": "Lambada - Les originaux No. 1 de l'\u00e9t\u00e9 (Original 1989)",
+        "url": "https://open.spotify.com/album/0Lku5Y0I5aGcRSgeo2mOJm"
+      },
+      "artists": [
+        {
+          "name": "Kaoma",
+          "url": "https://open.spotify.com/artist/1LsXqDdYVyONhrjAORENbu"
+        }
+      ],
+      "duration_ms": 207466,
+      "name": "Lambada - Original Version 1989",
+      "url": "https://open.spotify.com/track/6xepovPqjvrkEw9Y5AMmTm"
+    },
+    {
+      "added_at": "2026-12-24 22:42:06",
+      "album": {
+        "name": "\u0e40\u0e23\u0e27\u0e31\u0e15 \u0e1e\u0e38\u0e17\u0e18\u0e34\u0e19\u0e31\u0e19\u0e17\u0e19\u0e4c \u0e40\u0e15\u0e4b\u0e2d 2",
+        "url": "https://open.spotify.com/album/1nOoT8fcd1kHyPNUu9MthW"
+      },
+      "artists": [
+        {
+          "name": "Ter Rewat",
+          "url": "https://open.spotify.com/artist/0edoXHzI1rCbDSkMj8xYWz"
+        }
+      ],
+      "duration_ms": 193453,
+      "name": "\u0e21\u0e31\u0e19\u0e41\u0e1b\u0e25\u0e01\u0e14\u0e35\u0e19\u0e30",
+      "url": "https://open.spotify.com/track/3vTTmNlC3WyHwO9xJZPbCZ"
     }
   ],
   "unique_name": "Worldly",

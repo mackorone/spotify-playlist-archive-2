@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5JjZ15hnHRkAds4ab4BXiz.md) - [plain]
 
 > 
 
-[realARreal](https://open.spotify.com/user/31xvwyg64bdozltzwa4srt72hk6e) - 0 likes - 802 songs - 2 day 4 hr 8 min
+[realARreal](https://open.spotify.com/user/31xvwyg64bdozltzwa4srt72hk6e) - 0 likes - 815 songs - 2 day 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -810,5 +810,18 @@ pretty - [cumulative](/playlists/cumulative/5JjZ15hnHRkAds4ab4BXiz.md) - [plain]
 | 800 | [Lose My Breath](https://open.spotify.com/track/5VkonixvlrVyNjADeOYd8g) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 3:38 |
 | 801 | [No More Sorry](https://open.spotify.com/track/0CoUvS0fLGPV6L4iFu0Byg) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 2:47 |
 | 802 | [All I Need](https://open.spotify.com/track/24YMfPZROqG0FGrxXSUcpR) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 3:05 |
+| 803 | [I Can See It \(But I Can’t Feel It\)](https://open.spotify.com/track/2xWHRDQLQxBvM19p6Goi5H) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 3:12 |
+| 804 | [You Never Should](https://open.spotify.com/track/6rbvQCavuEm2VLtbbhYaDJ) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 3:23 |
+| 805 | [Nothing Much To Lose](https://open.spotify.com/track/2IavRi85lx01S0BL7flaGq) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [Isn’t Anything](https://open.spotify.com/album/2ncj0SrtsnWzol4SWMk54b) | 3:17 |
+| 806 | [i need no trust](https://open.spotify.com/track/5WkBry0VEM3f4xhDhQU4Cu) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [feed me with your kiss](https://open.spotify.com/album/32urJuNJoupcMIDo9FRoaD) | 3:37 |
+| 807 | [emptiness inside](https://open.spotify.com/track/5Y1vsIHzNwzRwetpCLztDJ) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [feed me with your kiss](https://open.spotify.com/album/32urJuNJoupcMIDo9FRoaD) | 2:50 |
+| 808 | [i believe](https://open.spotify.com/track/1ots2Slrslc9yU4yqAiFfG) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [feed me with your kiss](https://open.spotify.com/album/32urJuNJoupcMIDo9FRoaD) | 3:02 |
+| 809 | [slow](https://open.spotify.com/track/0YY6lMfcrZEa7BTn16MK7I) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [you made me realise](https://open.spotify.com/album/2koh1DylbwkKhvxGMpA4HJ) | 3:12 |
+| 810 | [thorn](https://open.spotify.com/track/3kGDYOXxPrIZSo612DYIeC) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [you made me realise](https://open.spotify.com/album/2koh1DylbwkKhvxGMpA4HJ) | 3:37 |
+| 811 | [cigarette in your bed](https://open.spotify.com/track/6F7Es4pX9loG3v30IhZmSq) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [you made me realise](https://open.spotify.com/album/2koh1DylbwkKhvxGMpA4HJ) | 3:30 |
+| 812 | [don’t ask why](https://open.spotify.com/track/1dCigD1ijvHxGhWGlBNk9a) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [glider ep](https://open.spotify.com/album/57SSwR23cbbdiFe0yXKSAR) | 4:03 |
+| 813 | [off your face](https://open.spotify.com/track/5kGGPoUWT0hbbnhMX8iAmi) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [glider ep](https://open.spotify.com/album/57SSwR23cbbdiFe0yXKSAR) | 4:14 |
+| 814 | [swallow](https://open.spotify.com/track/5XsFBDN5x4WDf0omvrtwid) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [tremolo ep](https://open.spotify.com/album/5YjbBPUwV8PSJfrpC89SD5) | 4:53 |
+| 815 | [honey power](https://open.spotify.com/track/18yASBnOBuJ0ctTq1fxqFl) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [tremolo ep](https://open.spotify.com/album/5YjbBPUwV8PSJfrpC89SD5) | 4:33 |
 
-Snapshot ID: `AAAyeyRhweRX8X4ut6p9JFoLviQY+t4R`
+Snapshot ID: `AAAyiIkvnvJQVPQzTJ/8wPOXrGhfW7AY`

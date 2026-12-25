@@ -2,9 +2,9 @@
 
 ### [Je Moerstaal](https://open.spotify.com/playlist/37i9dQZF1DWUX3x84bv557)
 
-> Frisse Nederlandse pop\. Cover: Brace
+> Frisse Nederlandse pop\. Cover: Miss Montreal
 
-1,575 songs - 3 day 3 hr 22 min
+1,576 songs - 3 day 3 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -231,7 +231,7 @@
 | [Blindelings](https://open.spotify.com/track/24Kh86Io6xp1jLwCRjjK4m) | [Antoon](https://open.spotify.com/artist/5sBoNBXFMzoZjgHLbQueeG) | [Blindelings](https://open.spotify.com/album/61PY2ypsRLJBYM4lbAilWK) | 2:40 | 2024-01-18 | 2024-04-12 |
 | [Bodem Van De Fles](https://open.spotify.com/track/6ZfSzVtNstrFVbud4qH5RV) | [Ritse](https://open.spotify.com/artist/7CKb0N4FZ4f1MG1vViQB1d) | [Bodem Van De Fles](https://open.spotify.com/album/5qpANpV4y9DFcJixLp2rG7) | 2:41 | 2024-02-08 | 2024-03-29 |
 | [Boeie](https://open.spotify.com/track/2w5QvIqfDjg09RAe56WbiO) | [BENR](https://open.spotify.com/artist/3lC07j0oFDXJflpeAjo9eZ) | [Boeie](https://open.spotify.com/album/5Tl0c5B3lHjw0v5IQsDlBw) | 2:33 | 2023-08-24 | 2023-11-17 |
-| [BOEM!](https://open.spotify.com/track/3YQlQ6dVswVuOGtVxNMGU3) | [Samuel Welten](https://open.spotify.com/artist/3smrOozTm8zGvRfrcIyRg9), [Russo](https://open.spotify.com/artist/2rYWceJ64fH5hw2XkXR7ee) | [BOEM!](https://open.spotify.com/album/5Vwt8ws6fUX8C6Ba9DPSbo) | 2:24 | 2026-08-27 |  |
+| [BOEM!](https://open.spotify.com/track/3YQlQ6dVswVuOGtVxNMGU3) | [Samuel Welten](https://open.spotify.com/artist/3smrOozTm8zGvRfrcIyRg9), [Russo](https://open.spotify.com/artist/2rYWceJ64fH5hw2XkXR7ee) | [BOEM!](https://open.spotify.com/album/5Vwt8ws6fUX8C6Ba9DPSbo) | 2:24 | 2026-08-27 | 2026-12-25 |
 | [Bouwen Met Jou](https://open.spotify.com/track/2y9PqJ3Nhmsr0J6wgxQV5J) | [Lloyd De Meza](https://open.spotify.com/artist/59YkJoBLjFwDTvLGOpDgR7) | [Bouwen Met Jou](https://open.spotify.com/album/2eyxNgqrG2GfVPGY8Yzubs) | 3:25 | 2025-03-27 | 2025-06-20 |
 | [Brak Zijn](https://open.spotify.com/track/6U7KAEmS3hSQrHqnqCYycn) | [Young Dylan](https://open.spotify.com/artist/6qqRfVXPotai8VXd2Umpyc) | [Brak Zijn](https://open.spotify.com/album/7HohBFxEurOJSiBsGMo0J4) | 2:55 | 2023-09-28 | 2024-02-09 |
 | [Brandend Verlangen](https://open.spotify.com/track/3v0LCEsBDzmDoJ4IZeRgNd) | [Melo](https://open.spotify.com/artist/5vYBzMTW35gwevpQGsjitg) | [Brandend Verlangen](https://open.spotify.com/album/2io5WyR9WMB4yy3RA3l8sF) | 2:34 | 2025-04-24 | 2025-06-13 |
@@ -485,6 +485,7 @@
 | [GO BESTFRIEND](https://open.spotify.com/track/6sv1PdrGSGgWYzFqC5mruo) | [Roxy Dekker](https://open.spotify.com/artist/6YznhKZUZFVr418x7OUi3z) | [GO BESTFRIEND](https://open.spotify.com/album/6nkkhIZjPv3HVdAeZFLaO5) | 2:14 | 2025-09-25 | 2025-12-05 |
 | [GOAT](https://open.spotify.com/track/1TJ9GtbZEJC2Ze5J3PAVH7) | [Big2](https://open.spotify.com/artist/3B1Z5CuKo6kA4NzitgWwWV) | [GOAT](https://open.spotify.com/album/0DsFrYd1H4YaginnzMkUkP) | 2:19 | 2023-02-23 | 2023-05-10 |
 | [Goddamn](https://open.spotify.com/track/1RKkXpPjda5Ow3dih6nNI8) | [Big2](https://open.spotify.com/artist/3B1Z5CuKo6kA4NzitgWwWV) | [Lima](https://open.spotify.com/album/5Xj9VAjRTCfXHTWjHn2bxM) | 2:25 | 2023-02-23 | 2023-04-07 |
+| [Godzijdank](https://open.spotify.com/track/34vgwpucbk0SgBx5rHkzjm) | [Miss Montreal](https://open.spotify.com/artist/06eTdzI1FA6c2cPQAeVHY2) | [Godzijdank](https://open.spotify.com/album/4oBKTsH4Dznn5H17c58Yv7) | 2:24 | 2026-12-24 |  |
 | [Goed In Bed](https://open.spotify.com/track/54paMo4UsPOsR7aVNlGbIc) | [Adriaan Persons](https://open.spotify.com/artist/1TPrAXJAcBA8sUPNN39eZg) | [Goed In Bed](https://open.spotify.com/album/2WHzOvPRt80QQpIR8q4tMS) | 2:41 | 2026-05-14 | 2026-07-10 |
 | [Goed Nieuws](https://open.spotify.com/track/1qSTVPUUf1JGUc5NpIZ6mB) | [De Jeugd Van Tegenwoordig](https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq) | [Goed Nieuws](https://open.spotify.com/album/3iAznDDuEi5gm0XP4cAF1s) | 3:43 | 2023-06-01 | 2023-06-23 |
 | [Goed voor jou \(feat\. Brace\)](https://open.spotify.com/track/2k0iMnetMmzo4sm3Z15sBT) | [Lange Frans](https://open.spotify.com/artist/5I2d294l90n7EMWVNUZczE), [Brace](https://open.spotify.com/artist/2eHZ1Vns5972fZNdhnjopG) | [Goed voor jou \(feat\. Brace\)](https://open.spotify.com/album/3vSS5DFiJLfNR4HUZgZgnN) | 2:29 | 2026-05-14 | 2026-08-07 |

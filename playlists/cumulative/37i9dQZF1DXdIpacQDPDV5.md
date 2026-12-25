@@ -4,7 +4,7 @@
 
 > Canada's best dance hits featuring TDJ
 
-2,227 songs - 5 day 5 hr 55 min
+2,228 songs - 5 day 5 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -644,6 +644,7 @@
 | [Fireworks](https://open.spotify.com/track/0mogpLJRPJTCCdy5yV9qhl) | [Qrion](https://open.spotify.com/artist/0bGDTQ78MVgI5Snqo9KJZw) | [I Hope It Lasts Forever](https://open.spotify.com/album/4Xim1jo6ziwJ1Qu6QkoLPj) | 4:24 | 2021-12-31 | 2022-02-05 |
 | [fisticuffs \(feat\. tiLLie\)](https://open.spotify.com/track/2e85E7oztd8Mc5Z4iKGXcL) | [LŪN](https://open.spotify.com/artist/44RV4NtG7667JQNtX6iDZc), [tiLLie](https://open.spotify.com/artist/6toGqzw4iivB9qwDpOAiVN) | [fisticuffs \(feat\. tiLLie\)](https://open.spotify.com/album/4ZPYNKt6Wl05EKoMLM5Zkd) | 3:57 | 2022-02-25 | 2022-05-07 |
 | [Flashback feat\. Forrest](https://open.spotify.com/track/6pf3RdhxhyoHIHmggS1O5Q) | [Serge Devant](https://open.spotify.com/artist/41ZhnBiaqeoe6asIzVDvqP), [Forrest](https://open.spotify.com/artist/1lQ4MIAHlKeAEKEJXfOZN3) | [Hush Hush EP](https://open.spotify.com/album/3Mauh2Eb5iJdifhsh6QwXQ) | 4:03 | 2022-07-08 | 2022-07-30 |
+| [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) | [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [FC vs\. KP](https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG) | 2:44 | 2026-12-25 |  |
 | [Float](https://open.spotify.com/track/682KBe8WOIR8EigqvZICWO) | [Teon Gibbs](https://open.spotify.com/artist/6C526McCewIs40ZHQLrmZm), [40k](https://open.spotify.com/artist/6nAMu7pGqdwUSsGMZPUvSk) | [Float](https://open.spotify.com/album/0USwgFrdxJrDAcWcBSwpWA) | 2:51 | 2023-02-17 | 2023-03-18 |
 | [Flood](https://open.spotify.com/track/0Q9er9GdnwbKqOR94aLRPH) | [Sebastian Ingrosso](https://open.spotify.com/artist/6hyMWrxGBsOx6sWcVj1DqP) | [Flood](https://open.spotify.com/album/70RHpvA9I8bijHS46uJcj6) | 4:32 | 2024-10-18 | 2024-12-21 |
 | [FLUTE](https://open.spotify.com/track/6D1v5PAr6RKuJ8VuaS5aIO) | [MONSS](https://open.spotify.com/artist/54cUSKoWHHsLuuX2JuCAKz) | [FLUTE](https://open.spotify.com/album/5wd6GqCH0LfjgoklXABWxF) | 3:17 | 2022-11-25 | 2023-03-04 |

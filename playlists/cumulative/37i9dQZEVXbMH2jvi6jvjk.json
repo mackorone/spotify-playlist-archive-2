@@ -2794,7 +2794,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 221474,
       "name": "AMABULAWO",
       "url": "https://open.spotify.com/track/47F1eJNUYIvzU3MwdWI7VS"
@@ -7594,7 +7594,7 @@
       ],
       "date_added": "2025-06-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-05",
+      "date_removed": null,
       "duration_ms": 358008,
       "name": "Bengicela (feat. JAZZWRLD)",
       "url": "https://open.spotify.com/track/6xlxghvkH5yDv93NoHlWOx"
@@ -23872,7 +23872,7 @@
       ],
       "date_added": "2026-08-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 276139,
       "name": "H\u2019s On The Table",
       "url": "https://open.spotify.com/track/5oAunHKYK1vPSAjpQDlyNC"
@@ -36807,6 +36807,40 @@
     },
     {
       "album": {
+        "name": "Mathata",
+        "url": "https://open.spotify.com/album/6hPIeRqSRrQWkDtsAuwTh7"
+      },
+      "artists": [
+        {
+          "name": "Azraq IV",
+          "url": "https://open.spotify.com/artist/5HLGheiugGtnztbfDhlqFp"
+        },
+        {
+          "name": "Jauza814",
+          "url": "https://open.spotify.com/artist/2kfr2RQhet71X5DXL3bH2C"
+        },
+        {
+          "name": "Djy Kp",
+          "url": "https://open.spotify.com/artist/4pfkNEEgkeBLsdR95NWjzE"
+        },
+        {
+          "name": "MfanaTouchLine",
+          "url": "https://open.spotify.com/artist/2RV0TompTWunZpF57DdQzJ"
+        },
+        {
+          "name": "MajorIcey",
+          "url": "https://open.spotify.com/artist/3D1v2h1bVnBVHAx1iSocJq"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 390910,
+      "name": "Mathata",
+      "url": "https://open.spotify.com/track/0U5ojJXi7bMmHUdyJKAkt2"
+    },
+    {
+      "album": {
         "name": "MATHEMATICAL DISRESPECT",
         "url": "https://open.spotify.com/album/2na9riat7uwn9pax75cJue"
       },
@@ -41776,7 +41810,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 268146,
       "name": "Ngisebenzel' ikhaya",
       "url": "https://open.spotify.com/track/5Uxp65KHIX36jpkuVJmDfA"
@@ -46328,7 +46362,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 463611,
       "name": "Phumelela",
       "url": "https://open.spotify.com/track/3JP8KIKHcuCsngfWtq1ok0"
@@ -50510,7 +50544,7 @@
       ],
       "date_added": "2026-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 248717,
       "name": "SASEZOLA",
       "url": "https://open.spotify.com/track/1NNIWalTKTHhn3hLkgJXQ1"
@@ -51140,7 +51174,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 286944,
       "name": "Seanamarena (feat. Prince Benza)",
       "url": "https://open.spotify.com/track/3Cwd4tkBaTbpqzuFGL8A3B"
@@ -55971,6 +56005,28 @@
     },
     {
       "album": {
+        "name": "STOP AND GO",
+        "url": "https://open.spotify.com/album/3Zq94Ikh2PRWGMFc31wHSG"
+      },
+      "artists": [
+        {
+          "name": "UMnotho",
+          "url": "https://open.spotify.com/artist/2h2oLC9oYSV4kYoAnHQHhd"
+        },
+        {
+          "name": "JIKIJIKI",
+          "url": "https://open.spotify.com/artist/4Bv7LRWfDAcI13VW6SNF94"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215355,
+      "name": "Stop And Go (feat. JIKIJIKI)",
+      "url": "https://open.spotify.com/track/1DuieXflYipTbFkX45k4fF"
+    },
+    {
+      "album": {
         "name": "STOP n GO",
         "url": "https://open.spotify.com/album/62cRkfiKh54HpLnSsey7Sq"
       },
@@ -57778,7 +57834,7 @@
       ],
       "date_added": "2025-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 346277,
       "name": "Thandolwethu",
       "url": "https://open.spotify.com/track/0aXocmdjaWdkbYZ2ToDpre"

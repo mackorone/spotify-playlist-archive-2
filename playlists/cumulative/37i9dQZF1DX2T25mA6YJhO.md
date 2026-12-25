@@ -2,9 +2,9 @@
 
 ### [Rock 2026](https://open.spotify.com/playlist/37i9dQZF1DX2T25mA6YJhO)
 
-> Súbete a la nueva ola del rock español\. Foto: Tiburona.
+> Súbete a la nueva ola del rock español\. Foto: Arde Bogotá.
 
-893 songs - 1 day 22 hr 33 min
+894 songs - 1 day 22 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -283,6 +283,7 @@
 | [En todas partes](https://open.spotify.com/track/1udZzlKUDhffTRldHgh4qn) | [Marina Domínguez](https://open.spotify.com/artist/3kheYglVYKfR3TCT7oy0lO) | [En todas partes](https://open.spotify.com/album/4BWHAoBRFDkUTdVbQ7afw0) | 3:01 | 2026-09-03 | 2026-10-02 |
 | [En tu portal](https://open.spotify.com/track/4zx728yaOZ4zIy6VsXAEkg) | [Pinpilinpussies](https://open.spotify.com/artist/4Mbv7MoBUcLBWCuGBCxRf1) | [Ni un paso atrás](https://open.spotify.com/album/1RtxhZyJWsjTh7e4GqXiPv) | 2:43 | 2024-11-14 | 2025-10-10 |
 | [Enemigos del Espíritu](https://open.spotify.com/track/25qwlXlKzYADrwNMmJbz4X) | [Triángulo de Amor Bizarro](https://open.spotify.com/artist/6A6B4fkbxVlQtNASPk5e2e), [Victorias](https://open.spotify.com/artist/35lpWLoew70fDB1QQ7pW4I) | [Enemigos del Espíritu](https://open.spotify.com/album/6OxAhbXzEZaDQxL626Y7Ot) | 2:33 | 2025-11-20 | 2025-12-05 |
+| [ENGANCHADOS](https://open.spotify.com/track/4K5Hh4UPEOC5WBlqfdyNr3) | [Iced Coffeeboy](https://open.spotify.com/artist/37vyOCKaeLQZKGtMd8iadR) | [MÁS CAFÉ](https://open.spotify.com/album/2l9khmdlLX3Sikaauw1rmS) | 2:37 | 2026-12-24 |  |
 | [Entre las nubes](https://open.spotify.com/track/2ad3cLYt2XljALj2OQ1iii) | [Hipergéminis](https://open.spotify.com/artist/3lhTUYtRWfoqod7U1L10kn) | [Entre las nubes](https://open.spotify.com/album/2gNrMDx4aVs2XNolOvcRJJ) | 2:35 | 2024-10-10 | 2025-08-29 |
 | [Equivocarme](https://open.spotify.com/track/1BlM5CsCdB9v6KSwe660uM) | [Superlaser](https://open.spotify.com/artist/4WOnUj37EGQa5RZAOj7sZ4) | [Equivocarme](https://open.spotify.com/album/1i5Tf1BgiG8QhokEiq0Siu) | 3:06 | 2025-04-03 | 2025-04-25 |
 | [Era yo la que apuntaba](https://open.spotify.com/track/0Dbcv5NW0ZkBVxfJ8vRSvx) | [Las Petunias](https://open.spotify.com/artist/5ahvDss0AH60cd2AWqoU1r) | [Era yo la que apuntaba](https://open.spotify.com/album/6HjeY3Gi8xIUKSAVUk6osn) | 3:26 | 2026-11-05 |  |
@@ -806,7 +807,7 @@
 | [Tron](https://open.spotify.com/track/0YI5vHl1lQbEwvCXaRVngD) | [Los Chivatos](https://open.spotify.com/artist/1FrY0lSuDVQMmUFE3grB85) | [Tron](https://open.spotify.com/album/19YLMUuKRMIbgPl5VkyMm2) | 3:07 | 2025-05-22 | 2025-07-11 |
 | [TRUE CRIME](https://open.spotify.com/track/5Pod3AHUwpM9FpTsb8UKT7) | [levitants](https://open.spotify.com/artist/5Ed1kJRHN0Uj0BhGbRNutV) | [TRUE CRIME](https://open.spotify.com/album/77d1kgi4HPc7RPv4iFBeH8) | 3:05 | 2026-09-03 | 2026-09-18 |
 | [Trueno](https://open.spotify.com/track/5ze6sHynU7nTwWdJhPqHkF) | [Cives](https://open.spotify.com/artist/7Ed0HI0Bz14WejFKsFZfxu) | [Filautía](https://open.spotify.com/album/1tsfadpJJXY88iaIYH8IOW) | 3:34 | 2025-05-15 | 2025-05-23 |
-| [Tu desdén](https://open.spotify.com/track/15F604J9wmdF5nqgCrnkYs) | [Joven Dolores](https://open.spotify.com/artist/6SNJAvWSF0KZJbt3T162RH) | [Tu desdén](https://open.spotify.com/album/7qLqRKGoHrsxGdIJ8MTfhG) | 3:48 | 2025-03-06 |  |
+| [Tu desdén](https://open.spotify.com/track/15F604J9wmdF5nqgCrnkYs) | [Joven Dolores](https://open.spotify.com/artist/6SNJAvWSF0KZJbt3T162RH) | [Tu desdén](https://open.spotify.com/album/7qLqRKGoHrsxGdIJ8MTfhG) | 3:48 | 2025-03-06 | 2026-12-25 |
 | [Tu No Te Quieres Matar](https://open.spotify.com/track/6cFITamYQzo5D47zmXgw2O) | [Arena Polar](https://open.spotify.com/artist/537HRWUPUPU5q4uUM3bZ3s) | [Tu No Te Quieres Matar](https://open.spotify.com/album/2HhH3TO0zHIUxw33rhfFXk) | 3:06 | 2025-05-08 | 2025-05-28 |
 | [Tu nombre es una puerta por cerrar](https://open.spotify.com/track/7fnlGpqyZ8KPATE5HXHrke) | [Parquesvr](https://open.spotify.com/artist/1PpnPBZxWGm65wR6oS5Phy) | [Tu nombre es una puerta por cerrar](https://open.spotify.com/album/0eaZ0bCEMRU1WmduCGiyKH) | 4:04 | 2024-06-27 | 2025-08-22 |
 | [TU PROBLEMA](https://open.spotify.com/track/6nvfYRoa8TFba7G4T8wRFg) | [Ultraligera](https://open.spotify.com/artist/5Vv5llyiK1nlME2UNDzPBB) | [TU PROBLEMA](https://open.spotify.com/album/3fFQHVyV7xs6GiusyTRavq) | 3:44 | 2026-04-30 |  |

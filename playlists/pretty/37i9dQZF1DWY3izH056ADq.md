@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 
 > Enjoy music From "Paradox Live"! ©Paradox Live2023
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,771 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,767 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,12 +22,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 12 | [S∀G∀](https://open.spotify.com/track/1904WDc1vPTyicKpWOjYCY) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \- Road to Legend \- Consolation Match"SHOWDOWN"](https://open.spotify.com/album/3h3UOObSClYPHL4vVkuLPx) | 4:01 |
 | 13 | [Jumping Into My World](https://open.spotify.com/track/6dcdGwSr1UYjTqrjqbZok7) | [アン・フォークナー](https://open.spotify.com/artist/69FKx8Ee2gvs68j2bqh0QM), [矢戸乃上那由汰](https://open.spotify.com/artist/7nVUI9CT2OrfnsQSyyU5wK), [棗リュウ](https://open.spotify.com/artist/0t6oyiG4NxLbNHKxE4U9Tp), [円山玲央](https://open.spotify.com/artist/6Nqu7vY2QyTha9ZbcdvXnc) | [Paradox Live Shuffle Team Show \(Vol.1\)](https://open.spotify.com/album/1j9xsbEpvMvcYEBOsDB9Bm) | 3:32 |
 | 14 | [Fight For Liberty](https://open.spotify.com/track/3T6HSNJ19xJCrk9gJ8bHiC) | [獄Luck](https://open.spotify.com/artist/4R8xW1XYMELnIUPXjKsJwA) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 4:01 |
-| 15 | [Instinct](https://open.spotify.com/track/6oJoDBsnqSj2oLkqRK9olg) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Battle of Unity\- Round1 “SURVIVE”](https://open.spotify.com/album/4isR3qDA0ZGuTCkqfKBJL9) | 2:56 |
+| 15 | [Two Crowns](https://open.spotify.com/track/3zexZYulEPhRXeyUjF8Kq2) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Road to Legend\- FINAL"REVOLUTION"](https://open.spotify.com/album/28kU1S60PMk2PTrbWyR7gA) | 3:14 |
 | 16 | [RISE UP](https://open.spotify.com/track/1fB1NOeELQJwHw5kLeQEf4) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH), [The Cat's Whiskers](https://open.spotify.com/artist/2E4FGvqaZ65gGPYyFg5aUS), [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn), [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live THE ANIMATION Opening Track「RISE UP」](https://open.spotify.com/album/19rtC1twZKhiqLfnOZT6bS) | 3:40 |
 | 17 | [Break Outta Here](https://open.spotify.com/track/4dZF3VFr64aMMUZUM3kXMo) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live Opening Show\-Road to Legend\-](https://open.spotify.com/album/4W6oeLcRlI6LUDRUkxHwPs) | 3:34 |
 | 18 | [喝采 \-Leave It To Me\-](https://open.spotify.com/track/1aLgndk57WjannutLYCFT1) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live \-Road to Legend\- \(Round2 "TRUST"\)](https://open.spotify.com/album/6injsNO9iZ5sLOOwsFIi8f) | 3:44 |
 | 19 | [カタルシス](https://open.spotify.com/track/1p2JlehLqhUTd8WXiOI2wA) | [獄Luck](https://open.spotify.com/artist/4R8xW1XYMELnIUPXjKsJwA) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:30 |
-| 20 | [Two Crowns](https://open.spotify.com/track/3zexZYulEPhRXeyUjF8Kq2) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Road to Legend\- FINAL"REVOLUTION"](https://open.spotify.com/album/28kU1S60PMk2PTrbWyR7gA) | 3:14 |
+| 20 | [Instinct](https://open.spotify.com/track/6oJoDBsnqSj2oLkqRK9olg) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Battle of Unity\- Round1 “SURVIVE”](https://open.spotify.com/album/4isR3qDA0ZGuTCkqfKBJL9) | 2:56 |
 | 21 | [BaNG!!!](https://open.spotify.com/track/5SinNGF0VqJENVU294uCje) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH) | [Paradox Live Opening Show](https://open.spotify.com/album/6fKbSZBTnEwPvnCrqOcwLs) | 3:51 |
 | 22 | [edN](https://open.spotify.com/track/4oGINy3fZWYNoUZSPaGoJR) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Road to Legend\- Round1 “FATE"](https://open.spotify.com/album/3InCCQOBaZ2Xe70LeaLyOf) | 3:56 |
 | 23 | [BE A STAR](https://open.spotify.com/track/1Wp8xRAX9eE9k2j2OuG2px) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 3:12 |

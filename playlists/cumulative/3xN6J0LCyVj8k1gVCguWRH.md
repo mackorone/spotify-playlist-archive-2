@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/3xN6J0LCyVj8k1gVCguWRH.md) - cumulative - [plain](/playlists/plain/3xN6J0LCyVj8k1gVCguWRH) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/3xN6J0LCyVj8k1gVCguWRH)
 
-### [Obama’s Summer Playlist 26 \| Favorite Songs  of 2026 & Summer Playlist](https://open.spotify.com/playlist/3xN6J0LCyVj8k1gVCguWRH)
+### [Obama’s Summer Playlist 26](https://open.spotify.com/playlist/3xN6J0LCyVj8k1gVCguWRH)
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,829 songs - 15 day 22 hr 20 min
+6,830 songs - 15 day 22 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -265,7 +265,7 @@
 | [All Roads](https://open.spotify.com/track/44xH5512eqePvkF2yfmYyD) | [Dan Mangan](https://open.spotify.com/artist/5ByjU6oarxRC2Y85JpKx1n) | [Being Somewhere](https://open.spotify.com/album/6dJZLn3DKkPDAobni0ZatR) | 3:37 | 2023-03-31 | 2023-04-23 |
 | [All Smiles](https://open.spotify.com/track/6slo7PhikmUVOf9HX8ytHj) | [Carly Pearl](https://open.spotify.com/artist/3tp2PruET9DsrEfnovsJXn) | [All Smiles](https://open.spotify.com/album/6CCIu80qX2ts4fEAEvNGJw) | 3:52 | 2026-03-06 | 2026-04-07 |
 | [All That I've Got](https://open.spotify.com/track/5scge25QWThEkHekxd1kE7) | [Jeremy & The Harlequins](https://open.spotify.com/artist/0xTQM3WxnHhObdpy6SwSuD) | [All That I've Got](https://open.spotify.com/album/08GIM8Lo321LFzde75mXr6) | 3:47 | 2025-02-19 | 2025-03-03 |
-| [All The Gold](https://open.spotify.com/track/0yvoQJhh3QZIH1lrOVZFsn) | [Timothy James](https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg) | [All The Gold](https://open.spotify.com/album/25N5QBaNxLGaMaeh7Nhvv2) | 3:43 | 2026-11-24 |  |
+| [All The Gold](https://open.spotify.com/track/0yvoQJhh3QZIH1lrOVZFsn) | [Timothy James](https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg) | [All The Gold](https://open.spotify.com/album/25N5QBaNxLGaMaeh7Nhvv2) | 3:43 | 2026-11-24 | 2026-12-25 |
 | [All The King's Men](https://open.spotify.com/track/7BLKqhihCvwMsv58Mxae6q) | [Heather Cole](https://open.spotify.com/artist/3sdO9vIKiak6NMryq06LOq) | [All The King's Men](https://open.spotify.com/album/1NaWBSQT5rmPfpkADlCDWa) | 2:33 | 2023-04-21 | 2023-05-09 |
 | [All The Stars](https://open.spotify.com/track/52cLe0a55tse9WYPIcJ8K8) | [Cahama](https://open.spotify.com/artist/2XB6tykf6Cs75h0tHjX7Qz) | [All The Stars](https://open.spotify.com/album/2rcIVxSB7WcYiHfufMPQuS) | 3:39 | 2021-07-05 | 2021-07-12 |
 | [All The Things](https://open.spotify.com/track/59WfvA5CAjiwIAU1eMVFPv) | [Cabela and Schmitt](https://open.spotify.com/artist/2H54cElVw72XtIIXnlcja1) | [All The Things](https://open.spotify.com/album/67rLNx7yFMCzlL21N7aouM) | 3:45 | 2025-07-21 | 2025-08-10 |
@@ -3240,7 +3240,7 @@
 | [Lab Rats: White Coats](https://open.spotify.com/track/7l5vjtyqqqu6Q4MrC5ZoiF) | [ØZWALD](https://open.spotify.com/artist/7pwk3M6iETEiAFLwqkgLrk) | [Artificial Odyssey](https://open.spotify.com/album/0CwAF3BC2gOuFcyqX2cF6y) | 2:17 | 2022-01-07 | 2022-02-18 |
 | [Laced up Dreams](https://open.spotify.com/track/5t3lLccCF5X1lSG2d2WCzt) | [Beats Vibes](https://open.spotify.com/artist/6VDzghLcMQlpJo670gv45X) | [Laced up Dreams](https://open.spotify.com/album/6Ws9O9hj3Q64IJHLyNRrT3) | 3:14 | 2024-10-05 | 2024-10-16 |
 | [Lacey](https://open.spotify.com/track/2Bvg7SCVl2iJuv2iTruJRw) | [Osmanthus](https://open.spotify.com/artist/5fe7MIokvaxHaPj9inrlhF) | [Lacey](https://open.spotify.com/album/4z7hl3gWfhh0bQmjM49MBm) | 3:34 | 2022-08-05 | 2022-08-22 |
-| [Lacrimosa](https://open.spotify.com/track/5rOsKpqdnh1M78tgyiBqYe) | [Jade Patteri](https://open.spotify.com/artist/1XJXL2pTiBFMe2aOkAHo3S) | [Lacrimosa](https://open.spotify.com/album/1iKjgsjikhjxbbbbV8Iu4K) | 2:26 | 2026-12-12 |  |
+| [Lacrimosa](https://open.spotify.com/track/5rOsKpqdnh1M78tgyiBqYe) | [Jade Patteri](https://open.spotify.com/artist/1XJXL2pTiBFMe2aOkAHo3S) | [Lacrimosa](https://open.spotify.com/album/1iKjgsjikhjxbbbbV8Iu4K) | 2:26 | 2026-12-12 | 2026-12-25 |
 | [Ladies](https://open.spotify.com/track/44IGQ6OrKE8VZ3ARSRIBdb) | [XYV](https://open.spotify.com/artist/2hF9YV8RDtWc5PmUg7gwSP) | [Ladies](https://open.spotify.com/album/4BNaCqRvt30IPdoWAhDvL2) | 2:28 | 2021-02-06 | 2021-02-20 |
 | [Lady](https://open.spotify.com/track/6iuAbHPZ4u23AIRhbjTh9e) | [Ellaye](https://open.spotify.com/artist/4p3cSdFxcnjZmQQ9tJJxGa) | [Lady](https://open.spotify.com/album/1Jri4XdsftWIsRJQUWVgW3) | 3:59 | 2021-04-03 | 2021-04-18 |
 | [Lady Lady Lady](https://open.spotify.com/track/3FmmUDRGgqZegsm5xCoBd5) | [Sean Kool](https://open.spotify.com/artist/7L3wTnkJU2jSzeOyX30nKR) | [Blue Moon](https://open.spotify.com/album/0BGAOAZSjt7Tpvce83eckL) | 4:15 | 2021-05-08 | 2021-06-13 |
@@ -3439,7 +3439,7 @@
 | [Little Beggar](https://open.spotify.com/track/60SneKsip9T4iQHvsLj4jO) | [california emo](https://open.spotify.com/artist/2eLr10Nes67zZtuXhX5e6t) | [little beggar eating staples](https://open.spotify.com/album/7BCPFu98C7N8qQ6XsEpnkb) | 3:43 | 2024-02-04 | 2024-02-16 |
 | [Little Bit of Light](https://open.spotify.com/track/71I1Yl9zOwXVoWu1GTl5Ll) | [Younger Sun](https://open.spotify.com/artist/6bJSDuXPtZoQbQHue5ABky) | [Little Bit of Light](https://open.spotify.com/album/2puUxRCJuIArUeCR8zeLfF) | 2:51 | 2025-08-25 | 2025-09-06 |
 | [Little Leaf](https://open.spotify.com/track/6sPSC5AiYSnxYMeSrbrccN) | [Ferdinand The Bull](https://open.spotify.com/artist/2E0WFrdIMRuwEHpVlz863F) | [Little Leaf](https://open.spotify.com/album/1t3eGHmyfGjv70DUYcizaq) | 3:58 | 2026-03-05 | 2026-03-17 |
-| [Little Life](https://open.spotify.com/track/5eXB3zMcYyDWxhtfqfOudT) | [Tessa Marie](https://open.spotify.com/artist/4EDJdoAZzafzit6DSPxfUk) | [Little Life](https://open.spotify.com/album/4FtJJ7mSD2DElEdaPrOif6) | 3:53 | 2026-12-12 |  |
+| [Little Life](https://open.spotify.com/track/5eXB3zMcYyDWxhtfqfOudT) | [Tessa Marie](https://open.spotify.com/artist/4EDJdoAZzafzit6DSPxfUk) | [Little Life](https://open.spotify.com/album/4FtJJ7mSD2DElEdaPrOif6) | 3:53 | 2026-12-12 | 2026-12-25 |
 | [Little Miss](https://open.spotify.com/track/0UXyXVj5TRSuTRd0lU90xo) | [Naomi Jane](https://open.spotify.com/artist/24e3hF9IcHsGYNWMqwjIZv) | [Little Miss](https://open.spotify.com/album/1fXa9slJD0QvGCIhdTbVSR) | 2:25 | 2024-07-05 | 2024-07-17 |
 | [Little Ocean](https://open.spotify.com/track/0Op50dVnYV1xenZbxUzE4f) | [Jason Wade](https://open.spotify.com/artist/5Gn9hYd0IJiFntycrJhoIE) | [Little Ocean](https://open.spotify.com/album/6ysOVcUjMykFkLJ6LH8Wp5) | 3:32 | 2023-09-23 | 2023-12-14 |
 | [Little Ol' Me](https://open.spotify.com/track/7HlrkOKdmC5QbY5SW6STm6) | [Qwiet Type](https://open.spotify.com/artist/32ikcN3vYKoOPBK3pJi69D) | [Little Ol' Me](https://open.spotify.com/album/2645Kw19YklOgfyU9k26d8) | 4:19 | 2020-05-02 | 2020-05-24 |
@@ -5756,6 +5756,7 @@
 | [Tears](https://open.spotify.com/track/2pp6R1OYJ4aOrlPSW3nwf5) | [SK & the Kings](https://open.spotify.com/artist/0GrMwJY2CHZ8tMrM0QCW7N) | [Tears](https://open.spotify.com/album/4co1LG0NwT4GxMeFJWkmBC) | 3:34 | 2024-04-13 | 2024-04-26 |
 | [Technicolour](https://open.spotify.com/track/2nuPzkMggmo4bc57czuAkb) | [Joya Mooi](https://open.spotify.com/artist/03X2rnTnfrpid7yLZfUSGn), [Ric Wilson](https://open.spotify.com/artist/34zbMuAgXxsgqnGXSxWvCR) | [Technicolour](https://open.spotify.com/album/0rJekyyHBXYANCm4VrO3dk) | 2:43 | 2025-09-26 | 2025-11-09 |
 | [Teeth](https://open.spotify.com/track/3RHOJj7elCCF1ZDSb2Wql9) | [Clear Mortifee](https://open.spotify.com/artist/2YQJdQtHgTYz4u9vvf3DgJ), [Teddy Roxpin](https://open.spotify.com/artist/0MZ2kdIMm8GrHOzPm1QK1A), [Ricky Bakken](https://open.spotify.com/artist/2KaPiBST3SmBLVOFiXAHt7), [Smile High](https://open.spotify.com/artist/2TD6omXIh4gf6AJZlVV7oG) | [Teeth](https://open.spotify.com/album/4vQQ7QLspJRHFxmLcaqxa8) | 3:53 | 2021-09-25 | 2021-10-11 |
+| [teeth filed down](https://open.spotify.com/track/4j9aAXlJAoDKBPTDSC54e1) | [Nathalie Miller](https://open.spotify.com/artist/07Z35AYnYpCh0xfY97SsE6) | [teeth filed down](https://open.spotify.com/album/5hXixtQXpYMhWUmfdrIhlK) | 3:03 | 2026-12-24 |  |
 | [telepatía](https://open.spotify.com/track/6tDDoYIxWvMLTdKpjFkc1B) | [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM) | [Sin Miedo \(del Amor y Otros Demonios\) ∞](https://open.spotify.com/album/00wSTrFxoSzA7eeS1UxHgd) | 2:40 | 2021-05-05 | 2021-07-12 |
 | [Teleport](https://open.spotify.com/track/0Sl0DTpE41cXFwblnBt1UN) | [BAELY](https://open.spotify.com/artist/62ZRjfeyo7sLeth6Twkq6h) | [Teleport](https://open.spotify.com/album/7H4nESb8FK8bqb7g1e5x0I) | 3:45 | 2022-09-06 | 2022-09-23 |
 | [TELEPÁTICO](https://open.spotify.com/track/5WMcQ3qAxHnm734Tesu2Ep) | [Double C](https://open.spotify.com/artist/2nhkoVkDA2nMO5lHp4BG5u) | [TELEPÁTICO](https://open.spotify.com/album/3gKcAQz2gN27aJvrcoXMnr) | 2:44 | 2026-04-09 | 2026-04-23 |
@@ -6016,7 +6017,7 @@
 | [Time Fly By](https://open.spotify.com/track/7tOj7X95GbrYvayIZlWyYu) | [Elephant Motel](https://open.spotify.com/artist/0AYoGyLwbupLIZWNHbHHA8) | [Feeling Alright](https://open.spotify.com/album/26Fk2l62DFiO1Npi5lOU8V) | 2:54 | 2022-10-07 | 2022-10-30 |
 | [Time for me](https://open.spotify.com/track/3jqdqKeFApBhchK3L76e9i) | [Turestrl](https://open.spotify.com/artist/3mepMVgbkl0Q2TMmvVweXz) | [Time for me](https://open.spotify.com/album/27lgGQowropzot54kCNBBi) | 2:41 | 2023-12-15 | 2024-01-02 |
 | [Time Goes "Bye"](https://open.spotify.com/track/5JIkpWBTRbDUacnjHeBwt9) | [Jex Nwalor](https://open.spotify.com/artist/1D4bP2qFi4EcC4ZdBgH5F8) | [Time Goes "Bye"](https://open.spotify.com/album/55FALUa466PtpCqbVDbalm) | 4:21 | 2021-11-05 | 2021-11-21 |
-| [Time Goes By](https://open.spotify.com/track/7F0g0Yf5AfW5XfJaihXzOH) | [Todd Carey](https://open.spotify.com/artist/0LCLu0eCcX5xembxDadUbz) | [Time Goes By](https://open.spotify.com/album/2ctX6zBXFaB3zGTrJyegdB) | 2:47 | 2026-11-23 |  |
+| [Time Goes By](https://open.spotify.com/track/7F0g0Yf5AfW5XfJaihXzOH) | [Todd Carey](https://open.spotify.com/artist/0LCLu0eCcX5xembxDadUbz) | [Time Goes By](https://open.spotify.com/album/2ctX6zBXFaB3zGTrJyegdB) | 2:47 | 2026-11-23 | 2026-12-25 |
 | [Time Goes By](https://open.spotify.com/track/1KFPSpqW4FY8CymMg5vdri) | [Vince O'Brien](https://open.spotify.com/artist/2k54BvTF6w4iIk3Iia0KJ2) | [Time Goes By](https://open.spotify.com/album/6oJi9ttaZV1L6c79KgQsKs) | 3:46 | 2024-02-29 | 2024-03-08 |
 | [time heals](https://open.spotify.com/track/6EgrNvODkmWr8sHnN0P410) | [AIR APPARENT](https://open.spotify.com/artist/1t4CeVXKlDWTwwroCmPdk8), [our june](https://open.spotify.com/artist/5wSLHfPh75TjLhybgaAfX5) | [our june](https://open.spotify.com/album/6zd63EhRRLaOcayGEKy3QI) | 2:27 | 2025-06-10 | 2025-06-24 |
 | [Time in a bottle](https://open.spotify.com/track/0EcYj6v2KYSqXyF9KeOVXT) | [François Poitou](https://open.spotify.com/artist/7cCqzc4QhvUENcxMYxLZkh) | [Time in a bottle](https://open.spotify.com/album/4AnZwFGy3I52RHa8Nby9Vy) | 3:24 | 2025-04-25 | 2025-05-07 |

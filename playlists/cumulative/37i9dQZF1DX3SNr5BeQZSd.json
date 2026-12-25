@@ -1147,6 +1147,24 @@
     },
     {
       "album": {
+        "name": "Always the Same",
+        "url": "https://open.spotify.com/album/3OTD2Zdty2DmZQBG24wSF8"
+      },
+      "artists": [
+        {
+          "name": "so.tired",
+          "url": "https://open.spotify.com/artist/4ordIijwezMyR8fJkOaVNy"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118208,
+      "name": "Always the Same",
+      "url": "https://open.spotify.com/track/50mLpj3IyIDU2lpvpuIaQ1"
+    },
+    {
+      "album": {
         "name": "Always With You",
         "url": "https://open.spotify.com/album/58JOFrfPBXuI8bGAEb7lD4"
       },
@@ -2024,6 +2042,24 @@
       "duration_ms": 108571,
       "name": "At Night",
       "url": "https://open.spotify.com/track/3WjbjxOaLEtdti9V8Y30qC"
+    },
+    {
+      "album": {
+        "name": "at the jazz bar in Shinjuku",
+        "url": "https://open.spotify.com/album/30xDuu6p0nC1vsvDAevHPg"
+      },
+      "artists": [
+        {
+          "name": "Osaki",
+          "url": "https://open.spotify.com/artist/5mBv1P6ffkM2YlJvsBJlze"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140678,
+      "name": "at the jazz bar in Shinjuku",
+      "url": "https://open.spotify.com/track/471LFmsNxbGNTp8IsKqPIL"
     },
     {
       "album": {
@@ -4166,7 +4202,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 100000,
       "name": "broadway",
       "url": "https://open.spotify.com/track/3hg2BkF5WvdFJhOfO5Afns"
@@ -14626,7 +14662,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 115662,
       "name": "interior.",
       "url": "https://open.spotify.com/track/4Eyb4WOlCF7yxYelXSAPPG"
@@ -16593,6 +16629,24 @@
     },
     {
       "album": {
+        "name": "light off",
+        "url": "https://open.spotify.com/album/6zPlww2eNocVtVLysYoyfC"
+      },
+      "artists": [
+        {
+          "name": "Swink",
+          "url": "https://open.spotify.com/artist/1pvbdPT4qv8egDvkcOhBN0"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144657,
+      "name": "light off",
+      "url": "https://open.spotify.com/track/7vZsVcmHXHMQ1JoV4eMkys"
+    },
+    {
+      "album": {
         "name": "Cosmic Cove",
         "url": "https://open.spotify.com/album/623Qjo8XXT0kOKSPtHbxw1"
       },
@@ -17212,7 +17266,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 159545,
       "name": "Long Flights",
       "url": "https://open.spotify.com/track/6RFulPLqct0PkGfcsCJpuT"
@@ -18810,7 +18864,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 128000,
       "name": "Meadow",
       "url": "https://open.spotify.com/track/5rr6oYcXV2GnhTa4T8QqtY"
@@ -31506,6 +31560,28 @@
       "duration_ms": 194583,
       "name": "The Bad Party",
       "url": "https://open.spotify.com/track/62X7TEOUlB0cWqKcRtIKIQ"
+    },
+    {
+      "album": {
+        "name": "The Beginning",
+        "url": "https://open.spotify.com/album/51wcRKGTGBgJFpu4XnIbOE"
+      },
+      "artists": [
+        {
+          "name": "Banks",
+          "url": "https://open.spotify.com/artist/6L9h5cN2DNOoMqFRgIv7uU"
+        },
+        {
+          "name": "Notation",
+          "url": "https://open.spotify.com/artist/6Ez42bOoRelk95xv7GBMhx"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96000,
+      "name": "The Beginning",
+      "url": "https://open.spotify.com/track/4b6kJjvT3M9wB4d7OdmXzh"
     },
     {
       "album": {

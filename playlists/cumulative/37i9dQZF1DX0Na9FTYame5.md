@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-448 songs - 20 hr 17 min
+449 songs - 20 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@
 | [Bring mich nach Haus](https://open.spotify.com/track/07NDaezeYAJ2FoXxoE8GUC) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK), [SANTOS](https://open.spotify.com/artist/4hK7sEnm0se5bqoI3Yb5o1) | [Augen träumen Herzen sehen](https://open.spotify.com/album/4b81tOq2S4nIFWkVpcQlXy) | 3:02 | 2025-10-10 | 2026-01-23 |
 | [Chaos](https://open.spotify.com/track/6Ni4GeIC5CRgDC1okpGwWH) | [Apache 207](https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6) | [Chaos](https://open.spotify.com/album/1s70dAtNGUddM6SeTeY7A5) | 2:21 | 2026-08-31 |  |
 | [Chat GPT](https://open.spotify.com/track/3lbzJMBosiFEjpyyRBAWrk) | [Anna Grey](https://open.spotify.com/artist/5SFwozJTdBZNUFYYrAqH4q) | [Chat GPT](https://open.spotify.com/album/7wzvLGAY31cAsIowxkhqkp) | 2:41 | 2025-08-14 | 2026-01-24 |
+| [Checkout](https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA) | [Eddin](https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq) | [Checkout](https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7) | 2:15 | 2026-12-21 |  |
 | [Coming Home](https://open.spotify.com/track/1j0ua1p8vz5pnLwHKcRIeO) | [EstA](https://open.spotify.com/artist/2H5RJPxjfOKonBVphYdRzG) | [Coming Home](https://open.spotify.com/album/5txv1AStdjW1j9yhCZIC1s) | 2:44 | 2024-10-24 | 2026-07-03 |
 | [Coupe](https://open.spotify.com/track/6cW9a8zfRF4t7hVcW5PFCo) | [Coldyaa](https://open.spotify.com/artist/0cNwa2pvmurQR8ayUirAVW) | [Coupe](https://open.spotify.com/album/5pkv8faeJtfbAxTE7zqSK1) | 1:37 | 2026-04-09 |  |
 | [CUT](https://open.spotify.com/track/1s5qFD7akbvD7Urf8iAwqY) | [RAF Camora](https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L) | [CUT](https://open.spotify.com/album/39wN3wYWAh5oxIsoqBauPe) | 2:31 | 2025-08-21 | 2025-12-22 |
@@ -437,7 +438,7 @@
 | [Wer liebt dich jetzt ?](https://open.spotify.com/track/6CRKyj9tYGcZHt5lxuc1hT) | [SANTOS](https://open.spotify.com/artist/4hK7sEnm0se5bqoI3Yb5o1), [Shirin David](https://open.spotify.com/artist/0JBdTCGs111JKKYfLqOEBa) | [Wer liebt dich jetzt ?](https://open.spotify.com/album/1m7MCqOuh9Xf9SCrmRIXPp) | 2:43 | 2025-05-15 |  |
 | [Why Does My Heart Feel So Bad? \(feat\. Moby\)](https://open.spotify.com/track/1SU8huXD15iemDITwALHb3) | [Disarstar](https://open.spotify.com/artist/7BSNHln0lSqyDHdQ3sv0Q5), [Moby](https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF) | [Why Does My Heart Feel So Bad? \(feat\. Moby\)](https://open.spotify.com/album/2Ys0R5iCqnva2gZegSJdtw) | 2:51 | 2024-12-16 | 2025-03-25 |
 | [wie du liebst](https://open.spotify.com/track/4bydS9c1vpLXjyg79TOyb4) | [Erda](https://open.spotify.com/artist/0Zd813hYpR0qlSmJt5T8E7), [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [wie du liebst](https://open.spotify.com/album/3351R1TgdmIoBJlWqeQVgK) | 2:52 | 2026-08-13 | 2026-12-22 |
-| [wie du manchmal fehlst](https://open.spotify.com/track/2gOVXniOMdunVdYk2NUQ4p) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0), [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H), [Dauner](https://open.spotify.com/artist/2E5bmPbkiGhZ3ZK798zFIb) | [wie du manchmal fehlst](https://open.spotify.com/album/7c6bG1FchpuEbkTl8iJ4As) | 2:11 | 2024-06-28 |  |
+| [wie du manchmal fehlst](https://open.spotify.com/track/2gOVXniOMdunVdYk2NUQ4p) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0), [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H), [Dauner](https://open.spotify.com/artist/2E5bmPbkiGhZ3ZK798zFIb) | [wie du manchmal fehlst](https://open.spotify.com/album/7c6bG1FchpuEbkTl8iJ4As) | 2:11 | 2024-06-28 | 2026-12-25 |
 | [Winter](https://open.spotify.com/track/0x6Dd2PjKpp50UHtQF2xqF) | [Kurdo](https://open.spotify.com/artist/1yIifIA91WgmfzBcjbQB8i), [Sasan](https://open.spotify.com/artist/0iXuyaxgJ7Vx4bWExnUrMd) | [Winter](https://open.spotify.com/album/5tg7jbsX64TRY2pOT7Getz) | 3:02 | 2026-01-23 | 2026-03-18 |
 | [winterlove2.0](https://open.spotify.com/track/1szS7JF64tEmQke86QpFDV) | [Maikel](https://open.spotify.com/artist/2T1zM7AtA0Cd9u1m3PBFEY), [badchieff](https://open.spotify.com/artist/6GoNVmYCl0yUm4pEp80vn6), [Miksu / Macloud](https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU) | [winterlove2.0](https://open.spotify.com/album/6FVvZwks2Bz8xpYFUSbQrb) | 3:08 | 2024-06-28 | 2025-07-04 |
 | [Wir haben uns lieb](https://open.spotify.com/track/0185JMjMBr6cLbDqVOzuSI) | [Apache 207](https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6) | [21 Gramm](https://open.spotify.com/album/0xRRqJIhWIU0WASStddsWK) | 2:41 | 2025-08-28 | 2025-10-27 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaYWhpF8H0HO.md) - [plain]
 
 > Talenta tanah air yang dapat menyeberang lintas negara\. Cover: Arash Buana, Keshya Valerie
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,167 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,171 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaYWhpF8H0HO.md) - [plain]
 | 99 | [Someplace Sometime Somehow](https://open.spotify.com/track/5XPm9MaJ9hlcfXURHANyIT) | [mpq](https://open.spotify.com/artist/50lYR3K96QJ3DyOHJr3Fom) | [Someplace Sometime Somehow](https://open.spotify.com/album/3dNOkKRc9HdtAfHfeVKhQ0) | 3:02 |
 | 100 | [Shifting to a Haze](https://open.spotify.com/track/76xA4pLNHcQh7FZQpb3prh) | [In Inertia](https://open.spotify.com/artist/3MX16NmW4sAb3qxfGQTvlt) | [Unfamiliar Weather](https://open.spotify.com/album/0wP0nI1JZf0ccuGEbjPqax) | 4:55 |
 
-Snapshot ID: `AAAAAG+Kchy1arh2wDC1M7BrXfbEwx+1`
+Snapshot ID: `AAAAAKGLGeNWXUDIrvDUOa4JRh2SA26A`

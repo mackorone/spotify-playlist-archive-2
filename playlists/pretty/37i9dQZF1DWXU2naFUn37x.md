@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 
 > Zio Skinny in cover della playlist dello street rap italiano ⛓️
 
-[Spotify](https://open.spotify.com/user/spotify) - 916,694 likes - 55 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 916,655 likes - 55 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 | 54 | [Nevicare](https://open.spotify.com/track/2PqIY9tvGpXTSOS7M9m7ie) | [Don Said](https://open.spotify.com/artist/2I5bwg7ZUD8JiM12xMMGYO) | [Nevicare](https://open.spotify.com/album/3WakXDh7bEwO42ETKBaicv) | 2:02 |
 | 55 | [SOGNI INFRANTI](https://open.spotify.com/track/5tkgeYyUrkbLMPbxEjE6Ks) | [Neima Ezza](https://open.spotify.com/artist/754BUADwzMYecBgOoBaetK) | [SOGNI INFRANTI](https://open.spotify.com/album/7mN2dALUi2RAkJPqpEBkNj) | 2:38 |
 
-Snapshot ID: `AAAAADFOAW2YUkW8smxYhdl+FMRGnFEU`
+Snapshot ID: `AAAAAHVB3deb/k09Luo/oSyXmnn9MpGW`

@@ -4,7 +4,7 @@
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: テレビ大陸音頭 TV TAIRIKU ONDO
 
-4,206 songs - 11 day 2 hr 41 min
+4,207 songs - 11 day 2 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -311,7 +311,7 @@
 | [Bow!Kiss!Begin!](https://open.spotify.com/track/2pBp8CZYnee9wwTIJhLmK0) | [NEST](https://open.spotify.com/artist/7cZUI7Ws3XStbuUFNEzpfm) | [The Market on One Intense Sunny Day](https://open.spotify.com/album/02GGoIF7iW3bLTi6f9G2qF) | 2:38 | 2023-09-05 | 2023-09-13 |
 | [Bow!Kiss!Begin!](https://open.spotify.com/track/4UY9IhvtTaiWRkg5DxLOSE) | [NEST](https://open.spotify.com/artist/7cZUI7Ws3XStbuUFNEzpfm) | [The Market on One Intense Sunny Day](https://open.spotify.com/album/34hn5rRDVjXTYOF1gookeX) | 2:38 | 2023-09-05 | 2023-09-07 |
 | [BOWWOW \(feat\. POPO J\)](https://open.spotify.com/track/21sl4lpb23XV9gY5KxQp3Y) | [NIKO NIKO TAN TAN](https://open.spotify.com/artist/1A6I0Pth32o41Soay7HhZb), [POPO J](https://open.spotify.com/artist/3asn0DBHRjY3cHdlbm5kuu) | [BOWWOW \(feat\. POPO J\)](https://open.spotify.com/album/1rqI5evep7h7DOjhPGN7t5) | 3:18 | 2025-08-19 | 2025-09-19 |
-| [Boy](https://open.spotify.com/track/3eFUpyUIWFMSQ3RvUpxZXu) | [Rol3ert](https://open.spotify.com/artist/3fJfvyieATQfDE47J42H2E) | [Boy](https://open.spotify.com/album/78wMwOnARAhRxBv7Q37XOl) | 3:06 | 2026-04-28 |  |
+| [Boy](https://open.spotify.com/track/3eFUpyUIWFMSQ3RvUpxZXu) | [Rol3ert](https://open.spotify.com/artist/3fJfvyieATQfDE47J42H2E) | [Boy](https://open.spotify.com/album/78wMwOnARAhRxBv7Q37XOl) | 3:06 | 2026-04-28 | 2026-12-25 |
 | [Boy Fabrics](https://open.spotify.com/track/0psFtEQzZPSiQBYWlPvHCq) | [EXPCTR](https://open.spotify.com/artist/3ipgUyTWKYk6KAm91kTdrk) | [BOY FABRICS](https://open.spotify.com/album/31QuMAk4Aa4YQ1I3p4e1Sp) | 3:05 | 2026-06-23 | 2026-07-01 |
 | [boyhood](https://open.spotify.com/track/1Yp1nZOzYx87rAIEcyGsie) | [suL](https://open.spotify.com/artist/73fjcRCtc5eAzmKahfvi16) | [boyhood](https://open.spotify.com/album/2Ijss7j9amt9eeupiOlhrt) | 3:25 | 2024-01-23 | 2024-01-31 |
 | [Boys](https://open.spotify.com/track/2JFnPK8zBNEQ1c7Z1XOk9P) | [INNER JOURNEY](https://open.spotify.com/artist/19NLrvn6bFFk0R0UaSfGR9) | [Boys](https://open.spotify.com/album/0qLkcCZm48PFDPLU4ZzGAX) | 3:54 | 2023-03-14 | 2023-03-29 |
@@ -2093,6 +2093,7 @@
 | [sofa dance](https://open.spotify.com/track/6J4ZS19uwDVULr9N7NJC0I) | [tamanaramen](https://open.spotify.com/artist/06rauF4YCx0U1NALbqdlE3) | [sofa dance](https://open.spotify.com/album/7934eaIQrqBKATvQ8t0h3Q) | 3:52 | 2026-06-30 | 2026-07-29 |
 | [Soft](https://open.spotify.com/track/0bAZn5TiIQPn6dZzNLIr7a) | [D.B.Inches](https://open.spotify.com/artist/7KEhGKSsPLAgoNLnRG6bd8) | [Instinct, Filter Bubble](https://open.spotify.com/album/1az2i3t3zdpGymsEOkvLEW) | 6:45 | 2023-08-08 | 2023-08-23 |
 | [Soft Focus](https://open.spotify.com/track/0jOeVRwIVfiTfOjPpBwtM9) | [D.A.N.](https://open.spotify.com/artist/1pnciyHx1BO7b1EqyatTrx) | [\(SILHOUETTE\)](https://open.spotify.com/album/7g8FxgxZ6BURthvWYZH69T) | 5:15 | 2026-11-10 |  |
+| [soft reset](https://open.spotify.com/track/1zMZjDo2YtATYXDinA3STs) | [Jesse Ruins](https://open.spotify.com/artist/4cVI7xtgY25KP4nrPThYWX) | [soft reset](https://open.spotify.com/album/76WiDZUctdpwlQfj3JWoCB) | 3:30 | 2026-12-24 |  |
 | [Soggy Hammer](https://open.spotify.com/track/56MvtS4pUuRHGbF1AnBAwn) | [DimDamDonkey](https://open.spotify.com/artist/2m3tJeDFwEWdLwnJnUBQXj) | [Soggy Hammer](https://open.spotify.com/album/5LfCLU9o9yFe05y0wHR3A2) | 2:15 | 2026-08-11 | 2026-08-19 |
 | [Sol](https://open.spotify.com/track/6mMliV5nFpbX2WbYEtKImK) | [Daichi Yamamoto](https://open.spotify.com/artist/5jgE1ulvZ7sJpjlTwAOWPd) | [Sol](https://open.spotify.com/album/1ISfBItYYBdfHXxrr6uo4W) | 3:43 | 2023-10-17 | 2023-11-14 |
 | [Solution](https://open.spotify.com/track/30nexnSCk67u778mpmc3Mg) | [Fuki Kitamura](https://open.spotify.com/artist/0fOvbTCWRCSvYnOIFMiiX9) | [CONNECTION NEXT UP COMPILATION Vo\. 4](https://open.spotify.com/album/3t7ChbbMKLcqk4kauYUH1m) | 3:30 | 2024-01-23 | 2024-01-31 |

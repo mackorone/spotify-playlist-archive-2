@@ -311,6 +311,24 @@
     },
     {
       "album": {
+        "name": "Aunque Te Enamores",
+        "url": "https://open.spotify.com/album/23Frsv65DsihezbyfYRpSH"
+      },
+      "artists": [
+        {
+          "name": "Banda Rafaga",
+          "url": "https://open.spotify.com/artist/7wkJfPIttlgTC5P9dLhqzJ"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179093,
+      "name": "Bella",
+      "url": "https://open.spotify.com/track/3Oc7UkJHfkyggg54U0RC3q"
+    },
+    {
+      "album": {
         "name": "LLegaste A Mi Vida",
         "url": "https://open.spotify.com/album/7i0tEg5t19kUfUI0ZB9oYb"
       },

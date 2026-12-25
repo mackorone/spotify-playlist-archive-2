@@ -4,11 +4,12 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,089 songs - 2 day 19 hr 56 min
+1,093 songs - 2 day 20 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [\(Only Takes a\) Moment](https://open.spotify.com/track/7tNhfp7TxXc3ZPBCOBqgyV) | [James Sebastian](https://open.spotify.com/artist/6IX76Xz04QnJdDtcDIfoD6) | [\(Only Takes a\) Moment](https://open.spotify.com/album/08nJd5fnuBNRb6arPl1hNp) | 3:02 | 2026-07-15 | 2026-08-01 |
+| [0.4.Heroes](https://open.spotify.com/track/5J5QtFU5JINqLhrp2UQdzN) | [Sons of Artemis](https://open.spotify.com/artist/3CJUgHDUYepXNXEqqXUGgh) | [0.4.Heroes](https://open.spotify.com/album/1NyApNSggPiTvi77xk1JWI) | 5:56 | 2026-12-24 |  |
 | [10:35](https://open.spotify.com/track/0GoJsS7cN416pkGvpnjdzI) | [Quentin Wallace](https://open.spotify.com/artist/4ZsvhCZ5uKfGDtbq0a4SGh) | [10:35](https://open.spotify.com/album/0xuJo5o6ywuLQFSgKs1qDy) | 3:03 | 2026-10-12 | 2026-12-02 |
 | [1968 \(Revolution!\)](https://open.spotify.com/track/21Ots6rJlHoUidEw23tsLy) | [The Munyks](https://open.spotify.com/artist/0GyjNZOkGRCm5Ss6SRmPf9) | [1968 \(Revolution!\)](https://open.spotify.com/album/64eYAjoS73rJKask7i9SrC) | 4:16 | 2026-09-09 | 2026-09-20 |
 | [2 Zer0s](https://open.spotify.com/track/6lGTOo9EJf97TrtyqLHznF) | [Yixin Hai](https://open.spotify.com/artist/5zUK9kw9llOX2JPlMXOThg) | [Formation](https://open.spotify.com/album/38romOk0wPoIASYKBe7RAz) | 2:27 | 2026-12-21 |  |
@@ -202,6 +203,7 @@
 | [Curtains Rise](https://open.spotify.com/track/3C6KjAwlfoPzTXOrHOocvo) | [StellaGhost](https://open.spotify.com/artist/1BoO43MiUvsIDpAIsNUUE3) | [Curtains Rise](https://open.spotify.com/album/7kKHlsVGgT6OqcCEvDCSaV) | 4:14 | 2026-05-17 | 2026-05-26 |
 | [Cut the Music](https://open.spotify.com/track/0kub1ztt7OU6gzch4MpEjU) | [Evan Rotella](https://open.spotify.com/artist/01UvushZJthpdyuMbDFpDS) | [Cut the Music](https://open.spotify.com/album/6nM5cckt3LOiNghAkXu6Xv) | 4:06 | 2025-11-22 | 2025-12-17 |
 | [Cuánto](https://open.spotify.com/track/4Z1UvD3AAPBZuVsy3dWNXO) | [Proyecto Austero](https://open.spotify.com/artist/3BKSXPjZx4LSMToAoqQGEK) | [Latente](https://open.spotify.com/album/20uF286hrFDpPOUpndbRwX) | 4:07 | 2026-12-22 |  |
+| [CYANIDE](https://open.spotify.com/track/5Y1aFMFPQYT0GBRpkyY8zG) | [Shadowspell](https://open.spotify.com/artist/1swbKTznVCMugK1SdkXhjC) | [CYANIDE](https://open.spotify.com/album/5ZSsrp5KtGKyvQ7Yf1tqlb) | 3:40 | 2026-12-24 |  |
 | [Cántala otra vez](https://open.spotify.com/track/1Fu42K1QqGsNxlBq04WCWT) | [Amigo Buster](https://open.spotify.com/artist/2Ic6ydo8wxtfwn6XSMyGFE), [Atraco](https://open.spotify.com/artist/1b5hb1dESdAOvb0vxeXwat), [Diego Martinez](https://open.spotify.com/artist/4StowyVhL2OzkKAucW7dkV) | [Cántala otra vez](https://open.spotify.com/album/2K2ZnGoDk1Tj8L8Yc86zBl) | 3:02 | 2026-10-14 |  |
 | [Daily Dreams](https://open.spotify.com/track/36DFXNwQpHKZO7praE9GY5) | [SINEAD](https://open.spotify.com/artist/1W8hGPWp51WM8s8abI0B94) | [Daily Dreams](https://open.spotify.com/album/58o8fdFHcIadmKr35lsIOg) | 2:48 | 2026-01-03 | 2026-03-18 |
 | [Damage](https://open.spotify.com/track/1jmTMIWQVwm6tZgIUYTQMr) | [L'orca](https://open.spotify.com/artist/3Otlm558Nxk1NbixN4qgmp), [JORMA](https://open.spotify.com/artist/3btaKEJQ5ZLBJb8f170Mn9) | [Damage](https://open.spotify.com/album/4nVsIiyjD7jkXKyYohhU13) | 3:59 | 2026-09-07 | 2026-09-20 |
@@ -221,6 +223,7 @@
 | [Derinden](https://open.spotify.com/track/0vyrR0lIMW3Kwa9h8BMSgv) | [Smile Dawn](https://open.spotify.com/artist/6AyJiWjRpLlU9bqvkRJaHG) | [Derinden](https://open.spotify.com/album/5fwIEgnXEy3taaBzGYKYbL) | 4:05 | 2025-11-03 | 2025-12-17 |
 | [Desastre](https://open.spotify.com/track/5kREwbnFgF4JT0gvZBzDmM) | [young llop.mp3](https://open.spotify.com/artist/1alG0IPqW3stdy2R7Sc7bK) | [Desastre](https://open.spotify.com/album/3Tx7kwS4LYWTtO71spYXIa) | 2:12 | 2026-06-06 | 2026-06-18 |
 | [Desperate Love](https://open.spotify.com/track/4aulyKvga3asNzCNW0zWe6) | [Rick S\. Rose](https://open.spotify.com/artist/3qwZmQIimE8XsMzfsQVjKO) | [Desperate Love](https://open.spotify.com/album/7rVuju4acx7WthJiMxx6bK) | 2:56 | 2025-09-21 |  |
+| [Devil In My Rearview](https://open.spotify.com/track/05R1vGU3BB6aIr7UiAFHOe) | [Level Down](https://open.spotify.com/artist/4BsxAOsThasPaSzyzmzTIs) | [Devil In My Rearview](https://open.spotify.com/album/6VFtmolpbZsuLN7RS2HdAC) | 3:00 | 2026-12-24 |  |
 | [Devil in your Eyes](https://open.spotify.com/track/6nRgzrlhyd2yBp2T3OItgp) | [Elizabeth](https://open.spotify.com/artist/0tgidGFMzSBoxZI87spcTW), [SinCrawler](https://open.spotify.com/artist/2aGUDAsWVwhbc8bnqNx5Ho) | [Devil in your Eyes](https://open.spotify.com/album/4OWRSANXAH393AN761G6YQ) | 4:23 | 2026-09-18 | 2026-12-02 |
 | [Devil's Music](https://open.spotify.com/track/18zTYNeX6enZeyYWrA45a3) | [Sloppy Joe's](https://open.spotify.com/artist/4hlgTRrWdANjE7noHSfG72) | [Devil's Music](https://open.spotify.com/album/6QPTbxlERZmz0ENwBjVzwb) | 4:46 | 2026-03-11 | 2026-04-21 |
 | [Devil's Tritone](https://open.spotify.com/track/3iPRRYGK6HDcxWNMebuc60) | [Tommy Schenker](https://open.spotify.com/artist/6xKu6qqRUAd7RJHarRoIyC) | [Devil's Tritone](https://open.spotify.com/album/2rd9CGbE1VFveckWCmPptu) | 3:06 | 2026-12-10 |  |
@@ -1034,6 +1037,7 @@
 | [What's It Like to Be Free](https://open.spotify.com/track/64Y1ueFwl3HN72YtlzZHFf) | [Steven Luke](https://open.spotify.com/artist/0qobGcpriZgcybhS24cc8f) | [Night Full of Dreams](https://open.spotify.com/album/1VKiZPptGJp6rgox28phC4) | 3:35 | 2026-12-20 |  |
 | [What's the Deal](https://open.spotify.com/track/65mwECblaHqM3LSRBTT1nE) | [Paranoize](https://open.spotify.com/artist/2IsNoOamJMVdmEKK4dQKcS) | [What's the Deal](https://open.spotify.com/album/2nZMIWpDc27QL0NAFKWk4C) | 2:37 | 2026-05-12 | 2026-05-26 |
 | [What's Wrong With You?](https://open.spotify.com/track/34xB6KsnoMR2oTSZn47aIS) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [What's Wrong With You?](https://open.spotify.com/album/493LfPZPFGetvhsX9xH3KK) | 4:20 | 2026-11-22 | 2026-12-02 |
+| [Whatever Comes Next](https://open.spotify.com/track/2FgaaSlP5iBnpVpK94wTAN) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [The Singles \(2021\-2025\) Vol:1](https://open.spotify.com/album/59MvXRGgfm9m2geezsyeaH) | 3:31 | 2026-12-24 |  |
 | [Whatever Is Has Already Been](https://open.spotify.com/track/6cWeXN39jNVDqRk7hn5W0U) | [HELIOSYNTH](https://open.spotify.com/artist/4lgSjXq41NLvsZvcDuVlXw) | [Tedious](https://open.spotify.com/album/6sGsjQLly8sQ2GfXqn8fCE) | 7:46 | 2026-12-08 |  |
 | [Whatever You Want Is What It Means](https://open.spotify.com/track/5SEznBfFMlSXb8NRhJtFnP) | [Steve Hines](https://open.spotify.com/artist/7wnyATyxlbNuEZ8FzjIAvv) | [Whatever You Want Is What It Means](https://open.spotify.com/album/0qOB4U2o7Zw3qMnLQ9I2sr) | 2:58 | 2026-09-15 | 2026-12-02 |
 | [When I Get Old](https://open.spotify.com/track/6yFzWY5DuTVibHfhUF4H8C) | [Richie Cross](https://open.spotify.com/artist/3NA8I8e0mHJSmWKQHBBEpT) | [When I Get Old](https://open.spotify.com/album/4gLSznIkD0X8ndqSGe5rZn) | 2:27 | 2026-03-28 | 2026-05-26 |

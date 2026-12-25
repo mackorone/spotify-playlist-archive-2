@@ -2,9 +2,9 @@
 
 ### [Carta Malaysia 50](https://open.spotify.com/playlist/37i9dQZF1DXb1RLKxkHZ77)
 
-> Lagu\-lagu yang wajib ada dalam playlist\. Cover: Faizal Tahir
+> Lagu\-lagu yang wajib ada dalam playlist\. Cover: Hael Husaini
 
-1,127 songs - 2 day 22 hr 14 min
+1,128 songs - 2 day 22 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -915,6 +915,7 @@
 | [Selagi Ku Ada](https://open.spotify.com/track/4kX5RbJXuWYnNk5Nk1LSMv) | [Khai Bahar](https://open.spotify.com/artist/3jNp263VZXVLzuznuLgghq), [Nabila Razali](https://open.spotify.com/artist/2yWleHZF4HaaNjmiU8snKO) | [Selagi Ku Ada](https://open.spotify.com/album/6gJfFD4B9RRPUtyeCzFKcv) | 4:10 | 2023-01-18 | 2023-03-23 |
 | [Selalu Ada di Nadimu \(Original Soundtrack From “JUMBO"\)](https://open.spotify.com/track/4mLazr37b1WXxiV0BDvTpb) | [Bunga Citra Lestari](https://open.spotify.com/artist/30qVSJGhPhrZLKG0H9DMA9) | [Selalu Ada di Nadimu \(Original Soundtrack From “JUMBO"\)](https://open.spotify.com/album/6i5nZ5PvK5aqU27SaTsjad) | 4:41 | 2025-04-23 | 2025-06-12 |
 | [Selama Ku Bernafas](https://open.spotify.com/track/2x8v50JevSgEgBB8SDtY9T) | [Anggi Marito](https://open.spotify.com/artist/1JvbNeV9zG9Sew1JyaWsyx), [Andi Rianto](https://open.spotify.com/artist/4yRVdMqPrguKBFwZYpmke0) | [Selama Ku Bernafas](https://open.spotify.com/album/73IVBgWRjUeOAlAjFTS3CX) | 4:54 | 2024-07-17 | 2024-08-08 |
+| [Selamanya Tak Akan Sama](https://open.spotify.com/track/0v3FPBIxrKAghjjycEoJ7W) | [Aufahanie](https://open.spotify.com/artist/1pAkkbRUYGfOyd1gwxnk7C), [XO House](https://open.spotify.com/artist/7aNSTG2QwlcLeZvjlEFa23) | [Selamanya Tak Akan Sama](https://open.spotify.com/album/2AOyIzeheZdii1F5gRUGXP) | 3:40 | 2026-12-25 |  |
 | [selamat, sayang](https://open.spotify.com/track/6ob1ZzpQptmw2YjEaAMyGE) | [ABANGSAPAU](https://open.spotify.com/artist/5Aisnyp1dEc7Hg7GvcaqUw) | [ABANGSAPAU](https://open.spotify.com/album/6hyNtDzNKf2Crf5gI6wsyV) | 3:26 | 2025-10-15 | 2025-11-20 |
 | [Selesa](https://open.spotify.com/track/1P3Eyb3d119wA5AH4BhQrj) | [Hael Husaini](https://open.spotify.com/artist/1FIUUafdGtfqLIP8pmPymL) | [Selesa](https://open.spotify.com/album/232Qa7xuykRTLUblmklKmd) | 3:22 | 2026-11-05 |  |
 | [Selimut Hati](https://open.spotify.com/track/2Nyt9adixzIFRjHcUqS8S3) | [Kaleb J](https://open.spotify.com/artist/3sMsWkApnc6yPyMUsNHQlb) | [OFF GUARD](https://open.spotify.com/album/0wKIcysg2raXx70ZiBRd1s) | 4:40 | 2024-10-23 | 2024-11-21 |
@@ -1101,7 +1102,7 @@
 | [TIME BOMB](https://open.spotify.com/track/4QbT2s3ugGXHd9RiGBGrwJ) | [Isaac Voo](https://open.spotify.com/artist/2RbnX7Zq1aPx7SIglk1Nxr) | [TIME BOMB](https://open.spotify.com/album/6zGzL01WmWa517dcmDQOGB) | 3:49 | 2022-08-10 | 2022-09-01 |
 | [Timpang](https://open.spotify.com/track/6APqNqaq807wPAlaBmg5mL) | [Gloria Jessica](https://open.spotify.com/artist/0W1RLAMxDfMFW5w5pUsJpS), [Ade Govinda](https://open.spotify.com/artist/1lg1jqQMMJQQFFMnkxn0zV) | [Blue.](https://open.spotify.com/album/3dsMOi3vRhbrxnq5aRdHLG) | 4:15 | 2026-10-09 | 2026-11-27 |
 | [Tinggal Kenangan](https://open.spotify.com/track/0QSQRTxRr5NMCi0hcsLLoQ) | [Shila Amzah](https://open.spotify.com/artist/6lrBGrd0TJMQxfzSdPAn3X) | [SA25](https://open.spotify.com/album/5excjBxeTtVfZTFpueZVM3) | 3:59 | 2025-12-03 | 2026-01-15 |
-| [Tinggi](https://open.spotify.com/track/3Hvo32lRhLAyBBZDjEBgMz) | [Kmy Kmo](https://open.spotify.com/artist/43ZXvAH7c6jRsqNIRWft4P), [Luca Sickta](https://open.spotify.com/artist/3pTnpQxoPsO7pptxSxA7yG), [Niken Salindry](https://open.spotify.com/artist/3p8LxkUdPRd5hPtdTSrCoS) | [GONG](https://open.spotify.com/album/7fTLwAzwQTR9aRbLxfOVhB) | 3:40 | 2026-11-20 |  |
+| [Tinggi](https://open.spotify.com/track/3Hvo32lRhLAyBBZDjEBgMz) | [Kmy Kmo](https://open.spotify.com/artist/43ZXvAH7c6jRsqNIRWft4P), [Luca Sickta](https://open.spotify.com/artist/3pTnpQxoPsO7pptxSxA7yG), [Niken Salindry](https://open.spotify.com/artist/3p8LxkUdPRd5hPtdTSrCoS) | [GONG](https://open.spotify.com/album/7fTLwAzwQTR9aRbLxfOVhB) | 3:40 | 2026-11-20 | 2026-12-25 |
 | [Tinta Airmata](https://open.spotify.com/track/62NT3wx45JrdkS20o9McZg) | [Iera Milpan](https://open.spotify.com/artist/5zz4cBU2JXvmlgFuiCmiPI) | [Tinta Airmata](https://open.spotify.com/album/1YpRL0bQzF832Ajkvu1MVH) | 4:51 | 2026-08-28 | 2026-09-26 |
 | [Tiwikarma](https://open.spotify.com/track/1na13IdUEvCU6Hb6IaE3ei) | [K.O.I](https://open.spotify.com/artist/1WL9pzICWz3vD3TjyDwqoF) | [Tiwikarma](https://open.spotify.com/album/6VBZNKpftCTVegKkyvU3dq) | 4:18 | 2026-08-21 |  |
 | [Toksik](https://open.spotify.com/track/5aZrcT2cab2giTD1bXgsvp) | [Khai Bahar](https://open.spotify.com/artist/3jNp263VZXVLzuznuLgghq), [Yulia Kamelia](https://open.spotify.com/artist/5BBQd7bpQeEH4QciNvNsGM) | [Toksik](https://open.spotify.com/album/37pbpxSZLLj1yzGKGnc6tw) | 4:35 | 2025-12-17 | 2026-01-22 |

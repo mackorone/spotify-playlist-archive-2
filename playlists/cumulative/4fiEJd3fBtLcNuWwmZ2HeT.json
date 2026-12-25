@@ -319,6 +319,24 @@
     },
     {
       "album": {
+        "name": "Films, Sunny Spots, Graduations",
+        "url": "https://open.spotify.com/album/6p8MnsedzWHh3vwOsxfNJx"
+      },
+      "artists": [
+        {
+          "name": "Iyowa",
+          "url": "https://open.spotify.com/artist/0gox2jF74UUFl8bDQYyTFr"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212280,
+      "name": "Actress",
+      "url": "https://open.spotify.com/track/5CAq4HWrtwvlQMZyIAPdnR"
+    },
+    {
+      "album": {
         "name": "Aegen",
         "url": "https://open.spotify.com/album/3VEIqbSK27bpVpq5IqUlA6"
       },

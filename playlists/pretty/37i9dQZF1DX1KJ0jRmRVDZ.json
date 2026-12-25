@@ -1,28 +1,28 @@
 {
-  "description": "\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30ab\u30eb\u30c1\u30e3\u30fc\u304b\u3089\u751f\u307e\u308c\u305f\u30b5\u30a6\u30f3\u30c9\u306e\u8a18\u9332\u3002A collection of sounds shaped by internet culture. \nCover: 9Lana",
-  "num_followers": 120195,
+  "description": "\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30ab\u30eb\u30c1\u30e3\u30fc\u304b\u3089\u751f\u307e\u308c\u305f\u30b5\u30a6\u30f3\u30c9\u306e\u8a18\u9332\u3002A collection of sounds shaped by internet culture. \nCover: \u67ca\u30de\u30b0\u30cd\u30bf\u30a4\u30c8",
+  "num_followers": 120222,
   "original_name": "Cloud Archive\uff5c\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30df\u30e5\u30fc\u30b8\u30c3\u30af",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADqW69i47Lp5rFblr55Hvuwj9Yoo",
+  "snapshot_id": "AAAAABfADe7bWMOdoY1rOdU+6e9xUDHQ",
   "tracks": [
     {
       "added_at": "2026-12-23 00:31:35",
       "album": {
-        "name": "GO ON DOLL",
-        "url": "https://open.spotify.com/album/0twt8wmPnpvj3BuWIMgvgs"
+        "name": "\u65e7\u4e16\u754c\u30ec\u30ac\u30b7\u30fc",
+        "url": "https://open.spotify.com/album/5a9tyAHyPxTpN7kbwcntnf"
       },
       "artists": [
         {
-          "name": "9Lana",
-          "url": "https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ"
+          "name": "\u67ca\u30de\u30b0\u30cd\u30bf\u30a4\u30c8",
+          "url": "https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx"
         }
       ],
-      "duration_ms": 202077,
-      "name": "GO ON DOLL",
-      "url": "https://open.spotify.com/track/0PbhcLmB9H3XKvDSXTuWXQ"
+      "duration_ms": 184293,
+      "name": "\u5c01\u5370\u6843\u6e90\u90f7",
+      "url": "https://open.spotify.com/track/33igMhDwmIn5vIs8XFcXZg"
     },
     {
       "added_at": "2026-12-23 00:31:35",
@@ -75,22 +75,6 @@
     {
       "added_at": "2026-12-23 00:31:35",
       "album": {
-        "name": "\u65e7\u4e16\u754c\u30ec\u30ac\u30b7\u30fc",
-        "url": "https://open.spotify.com/album/5a9tyAHyPxTpN7kbwcntnf"
-      },
-      "artists": [
-        {
-          "name": "\u67ca\u30de\u30b0\u30cd\u30bf\u30a4\u30c8",
-          "url": "https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx"
-        }
-      ],
-      "duration_ms": 184293,
-      "name": "\u5c01\u5370\u6843\u6e90\u90f7",
-      "url": "https://open.spotify.com/track/33igMhDwmIn5vIs8XFcXZg"
-    },
-    {
-      "added_at": "2026-12-23 00:31:35",
-      "album": {
         "name": "KILLA",
         "url": "https://open.spotify.com/album/67kLj3jphSXfZpTkPL5UsN"
       },
@@ -139,6 +123,22 @@
     {
       "added_at": "2026-12-23 00:31:35",
       "album": {
+        "name": "\u96f2\u3092\u629c\u3051\u98a8\u4e0b\u3078\u79c1\u3060\u3051",
+        "url": "https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0"
+      },
+      "artists": [
+        {
+          "name": "\u30e8\u30eb\u30b7\u30ab",
+          "url": "https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik"
+        }
+      ],
+      "duration_ms": 238398,
+      "name": "\u96f2\u3092\u629c\u3051\u98a8\u4e0b\u3078\u79c1\u3060\u3051",
+      "url": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx"
+    },
+    {
+      "added_at": "2026-12-23 00:31:35",
+      "album": {
         "name": "Clockwork Journey",
         "url": "https://open.spotify.com/album/6V8TLEb8IGrGlIRt5xkd19"
       },
@@ -155,18 +155,18 @@
     {
       "added_at": "2026-12-23 00:31:35",
       "album": {
-        "name": "\u96f2\u3092\u629c\u3051\u98a8\u4e0b\u3078\u79c1\u3060\u3051",
-        "url": "https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0"
+        "name": "GO ON DOLL",
+        "url": "https://open.spotify.com/album/0twt8wmPnpvj3BuWIMgvgs"
       },
       "artists": [
         {
-          "name": "\u30e8\u30eb\u30b7\u30ab",
-          "url": "https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik"
+          "name": "9Lana",
+          "url": "https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ"
         }
       ],
-      "duration_ms": 238398,
-      "name": "\u96f2\u3092\u629c\u3051\u98a8\u4e0b\u3078\u79c1\u3060\u3051",
-      "url": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx"
+      "duration_ms": 202077,
+      "name": "GO ON DOLL",
+      "url": "https://open.spotify.com/track/0PbhcLmB9H3XKvDSXTuWXQ"
     },
     {
       "added_at": "2026-12-23 00:31:35",

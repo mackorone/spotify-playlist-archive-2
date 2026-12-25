@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,561 songs - 21 day 17 hr 40 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,562 songs - 21 day 17 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8569,5 +8569,6 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8559 | [リンダ リンダ](https://open.spotify.com/track/5xO0ynhnuVy9dLLOTAabac) | [パ\-ランマウム](https://open.spotify.com/artist/5I1aEYkdNib5fVrGMyREVy) | [映画「リンダ リンダ リンダ」 \(オリジナル・サウンドトラック\)](https://open.spotify.com/album/4mYQrJxldeKaHf8GDTmNYf) | 2:38 |
 | 8560 | [スマイリーを探して](https://open.spotify.com/track/0XgoXio6L2d5tFhIq0K0ty) | [Serani Poji](https://open.spotify.com/artist/6JzJhoOtjzVLZpMi3Ppz3T) | [ワンルームサバイバル](https://open.spotify.com/album/2AbeJ3WRfsuNBj60drWwWi) | 4:31 |
 | 8561 | [Easy Lovers](https://open.spotify.com/track/4u307txePIagFC4K67AdBA) | [Piero Piccioni](https://open.spotify.com/artist/2WPn0emjr8XPmMOT0bBcPe) | [Camille 2000 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3cRZJtPT7J0C8fZWJsdtFU) | 3:45 |
+| 8562 | [ゴーストルール \(feat\. 星乃一歌&初音ミク\)](https://open.spotify.com/track/2UIhqVcAxfhCWR2ysQBKz5) | [Leo/need](https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1) | [Leo/need SEKAI ALBUM vol.2\(Selected Edition\)](https://open.spotify.com/album/62rbnAyLsDsHoD7aPZfD8e) | 3:29 |
 
-Snapshot ID: `AAAOqqkFYpgwWwzdQGARRWTc/jnQlHtc`
+Snapshot ID: `AAAOq90G6W3eGPqn5lnzdnRhpdYaXpgm`

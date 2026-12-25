@@ -4,7 +4,7 @@
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Esosa Vee
 
-2,262 songs - 4 day 5 hr 59 min
+2,265 songs - 4 day 6 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -156,12 +156,14 @@
 | [Arasuji](https://open.spotify.com/track/0k5kM2Zt2AoiJRdfvMBQTg) | [SZK](https://open.spotify.com/artist/4RPWTmkbkOnlNYNXNYltmy) | [Braving tape 2](https://open.spotify.com/album/5nnrsg3j5VWI2d70rFQZeR) | 2:26 | 2026-09-08 | 2026-09-30 |
 | [Are You Ready](https://open.spotify.com/track/6ccohWxA4i8lF6uvCjjpof) | [JETG](https://open.spotify.com/artist/6FaSoiqFCltldCA2mhk5cr) | [The Hardcore of Myself](https://open.spotify.com/album/3oZxibPZ4LRgML1ZyZJCUP) | 2:01 | 2026-04-21 | 2026-05-13 |
 | [AREA](https://open.spotify.com/track/4imKCPKMqxsgxUCk2aA1uR) | [YJI](https://open.spotify.com/artist/1AlID7TtDLdiyefjcDK16k), [Gakuro](https://open.spotify.com/artist/1YdobjW9tyejHYgnFyWuwO), [Made In Crimson](https://open.spotify.com/artist/3M6jMU0i8lAdtiCII6OWAv) | [AREA](https://open.spotify.com/album/0BjTbbyzuA3gpHqXIZ7vNk) | 3:20 | 2026-12-22 |  |
+| [ARERUNAMI](https://open.spotify.com/track/1LLCVcfHNFoxmlKVY2v1fb) | [nowyoumakemeup](https://open.spotify.com/artist/6jfLIDaCUgExUmt243cQ3F) | [ARERUNAMI](https://open.spotify.com/album/1iWxs8mLBtFGHCjWNm8f7K) | 2:24 | 2026-12-22 |  |
 | [Arigatosan](https://open.spotify.com/track/6faekZ25TR4Cub44OvabFe) | [FANI](https://open.spotify.com/artist/7KsWPNNxVKsPuzFiFqipjL) | [Arigatosan](https://open.spotify.com/album/2xV98qBkp6WfecaECKyhqF) | 1:54 | 2026-07-28 | 2026-08-13 |
 | [Arigatosan \(feat\. Miyauchi\) \- Miyauchi Remix](https://open.spotify.com/track/1MMvV24DUwxEAhR8yQJsOE) | [FANI](https://open.spotify.com/artist/7KsWPNNxVKsPuzFiFqipjL), [Miyauchi](https://open.spotify.com/artist/3aj6QgNq3sqlvW2PvB3bCB) | [Arigatosan \(Remixes\)](https://open.spotify.com/album/4dBWnR7v7HPsLSXO0rPBjo) | 1:54 | 2026-12-22 |  |
 | [ARTIST](https://open.spotify.com/track/5IgQjLiVa7r6CWhKv5rqzJ) | [BABYWOODROSE](https://open.spotify.com/artist/1XzfqpnX0VAcE77JE21mPB) | [ARTIST](https://open.spotify.com/album/2FRu5EVT3LvS5Gpf6KzB6c) | 1:52 | 2026-02-17 | 2026-03-25 |
 | [Asa \(feat\. S\-rhyme\)](https://open.spotify.com/track/4FwNzrugJ60juJP3Nowydn) | [Kaede](https://open.spotify.com/artist/7AFY1eM0UyVPLNoCKvsrma), [S\-rhyme](https://open.spotify.com/artist/5mCAlLq8Kqc8totob6uWkn) | [Asa \(feat\. S\-rhyme\)](https://open.spotify.com/album/1o4qZPZ6epm72IDq8qCRLI) | 2:41 | 2025-11-18 | 2026-01-28 |
 | [Asahi](https://open.spotify.com/track/1toSnbINhlESnbFDwInsu9) | [Gang Gang](https://open.spotify.com/artist/02MyonvXJAWHvOVitOD69o), [0NLY](https://open.spotify.com/artist/4jorqszacNyGhLwNFiCA9w) | [Asahi](https://open.spotify.com/album/6IHRzi6DiOF8hjaVUHVnMj) | 2:50 | 2026-08-18 | 2026-09-30 |
 | [ASAMADE FUCKED UP \(feat\. Hideyoshi\)](https://open.spotify.com/track/4LKfbbRg9OoG8FPfkWmjV7) | [KUJA](https://open.spotify.com/artist/57mU8ikgaVL2JTK5zrr01c), [Foux](https://open.spotify.com/artist/0m9bygb96Rv5mAuRqIboP7), [Hideyoshi](https://open.spotify.com/artist/6CYau5txsDk6Flq7NmlUG7) | [ASAMADE FUCKED UP \(feat\. Hideyoshi\)](https://open.spotify.com/album/6575OScB8BLFNRSSuyxvxp) | 2:56 | 2025-03-11 | 2025-09-03 |
+| [Asayake](https://open.spotify.com/track/0g6Nh1eqmpHVVzGFTV95m4) | [Plain Jay](https://open.spotify.com/artist/6pERZIyDUwOZG4SIzIu33V) | [Asayake](https://open.spotify.com/album/1ggONDxtzNd7ST1B6RAJzY) | 1:44 | 2026-12-22 |  |
 | [Assaji](https://open.spotify.com/track/0VAyX04mjdpwMHmUCt63jL) | [JUMADIBA](https://open.spotify.com/artist/1a6hwHX0XKVKDpicEmwzCj) | [nobori \- 上り](https://open.spotify.com/album/1o9zSOMYbKWv48zUb50MfY) | 2:10 | 2024-06-11 | 2024-07-17 |
 | [assou](https://open.spotify.com/track/30lZiz1wd321NIUkMOWQoZ) | [Y1ee Coyote](https://open.spotify.com/artist/5VOVkqbK1WHNI58t4sVNFH) | [SIDE:Y TAPE II](https://open.spotify.com/album/42Iu6cEvTSvR1smxyy7EaV) | 2:23 | 2026-07-14 | 2026-08-13 |
 | [Awkward](https://open.spotify.com/track/2Bzi9P2q0uLzVJHDcc4h1d) | [AVYSS](https://open.spotify.com/artist/1MEnxfHdi3YHVkfOKjEUaC), [Siero](https://open.spotify.com/artist/6mKmlCpX0G439EH9lvFD6r), [AssToro](https://open.spotify.com/artist/1XVnuN1WPe1VMw78MuYeic) | [HOLLOW HYPE](https://open.spotify.com/album/2sjY8f5bQmjUHfEp8qCC3G) | 2:29 | 2026-07-08 | 2026-09-09 |
@@ -1888,6 +1890,7 @@
 | [TYOSTAR](https://open.spotify.com/track/0SUhQUpVB3HyJAZlkFKwxk) | [STARKIDS](https://open.spotify.com/artist/4QMLZWebJZrhxGZsvctR4x) | [TYOSTAR](https://open.spotify.com/album/54liSJKFGRRP7V4g8MRB9e) | 2:49 | 2024-04-16 | 2024-05-08 |
 | [TypeBeat \(feat\. Y1ee Coyote\)](https://open.spotify.com/track/6PHhwxFQE3PV1cauFMTO2G) | [Eien](https://open.spotify.com/artist/7p0nLKAgWDm3DNKaWTFVKX), [Y1ee Coyote](https://open.spotify.com/artist/5VOVkqbK1WHNI58t4sVNFH) | [TypeBeat \(feat\. Y1ee Coyote\)](https://open.spotify.com/album/2rh1Io3AHvZ48qTInKLu7Q) | 3:27 | 2026-02-25 | 2026-04-22 |
 | [u don't care](https://open.spotify.com/track/437xOJ4j0sRZiGQS4GDjWe) | [qwert](https://open.spotify.com/artist/2eyhSDox09lgbf339UPRUz) | [u don't care](https://open.spotify.com/album/3zcZPFePipKJZ4Dq4YeCcl) | 2:53 | 2025-02-11 | 2025-04-02 |
+| [Uber Melo](https://open.spotify.com/track/19myAdixzjbYq6ouWTDX4z) | [dracovalen](https://open.spotify.com/artist/5SggdzD4XioLDaiAZgLB0P) | [Uber Melo](https://open.spotify.com/album/0PAe9PRqyxye8qtIx0nbo9) | 2:25 | 2026-12-22 |  |
 | [UEFA](https://open.spotify.com/track/7kbcSZPjKy6TIlx3UfVoxE) | [ULTRA SMASH](https://open.spotify.com/artist/0yMAf7raVNCa4Lb1M0NwyI), [LB\-RUG](https://open.spotify.com/artist/2itiIazysYejgZ1MPW6kKS), [加藤　優太](https://open.spotify.com/artist/376MU4EJEwKoCy8XYvhG0l) | [UEFA](https://open.spotify.com/album/0S4gmLx4rZrWfYODbexVFD) | 2:40 | 2026-02-17 | 2026-03-25 |
 | [ugokuhikari](https://open.spotify.com/track/5CldiICU644zpGnQeJxC9s) | [Myghty Tommy](https://open.spotify.com/artist/4jqLZ8fErX4bAamCiKngKk) | [Hanabi](https://open.spotify.com/album/2WHfnAsLrU8EvWdVMFJ5bs) | 2:06 | 2024-11-27 | 2025-02-05 |
 | [Uhhmm \-RAPSTAR 2026\-](https://open.spotify.com/track/3IXy1f42Df6nZVlgiPIqY9) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [RAPSTAR 2026 ROOTS STAGE](https://open.spotify.com/album/1JOLcQO0V5ivgSTMCbtAp1) | 1:44 | 2026-11-24 |  |

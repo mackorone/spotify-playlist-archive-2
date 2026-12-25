@@ -46839,6 +46839,32 @@
     },
     {
       "album": {
+        "name": "ABSTRACT",
+        "url": "https://open.spotify.com/album/3czDOqFacnZiBkEGkzU6Fy"
+      },
+      "artists": [
+        {
+          "name": "MATTHEW",
+          "url": "https://open.spotify.com/artist/45bThv556KUNX5tJBTIKOU"
+        },
+        {
+          "name": "Voyvan",
+          "url": "https://open.spotify.com/artist/4bxkVzp8593nZcuTiOxapN"
+        },
+        {
+          "name": "Kid Milli",
+          "url": "https://open.spotify.com/artist/7IWshUcKfJyDWrbiF2XT8J"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "CHECKMATE (feat. Kid Milli)",
+      "url": "https://open.spotify.com/track/4J2m8ktgWlYDvwGgLVqKV3"
+    },
+    {
+      "album": {
         "name": "STAGE FIGHTER(STF) Original, Vol. 6",
         "url": "https://open.spotify.com/album/3Um5z06z6WnOLXq6XS79Tb"
       },
@@ -142211,6 +142237,28 @@
     },
     {
       "album": {
+        "name": "Joeun saram",
+        "url": "https://open.spotify.com/album/4xYqelYzq9lWpaWvbihIuU"
+      },
+      "artists": [
+        {
+          "name": "ycs",
+          "url": "https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6"
+        },
+        {
+          "name": "sn7",
+          "url": "https://open.spotify.com/artist/2uDWYOc4r1uGmlOhaFfR8x"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197605,
+      "name": "Joeun saram",
+      "url": "https://open.spotify.com/track/3AVBR0DmdOqPccomlifydP"
+    },
+    {
+      "album": {
         "name": "John",
         "url": "https://open.spotify.com/album/1rfkrpT2oyDzwMbUFUcglc"
       },
@@ -162792,6 +162840,24 @@
       "duration_ms": 198000,
       "name": "Love is Blind (Feat. Jung Kook of BTS)",
       "url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"
+    },
+    {
+      "album": {
+        "name": "Love is closer than it appears",
+        "url": "https://open.spotify.com/album/4RXrJoaQAHXmhq9VynWWlP"
+      },
+      "artists": [
+        {
+          "name": "Sung Si Kyung",
+          "url": "https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182253,
+      "name": "Love is closer than it appears",
+      "url": "https://open.spotify.com/track/77KegQMTY3HMvcWWKcYZma"
     },
     {
       "album": {
@@ -203990,6 +204056,24 @@
       "duration_ms": 277260,
       "name": "Out of Control (Feat. slchld, oceanfromtheblue)",
       "url": "https://open.spotify.com/track/0n9tHQK3R9NWRbNuj44TGB"
+    },
+    {
+      "album": {
+        "name": "Out of Frame",
+        "url": "https://open.spotify.com/album/09HhWieEmfthgBZlj0LS8l"
+      },
+      "artists": [
+        {
+          "name": "AVOKID",
+          "url": "https://open.spotify.com/artist/1pTg0Tbi7M27AnarCbdGzS"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183000,
+      "name": "Out of Frame",
+      "url": "https://open.spotify.com/track/69QcIUt0I6VnIvs0IJsnu7"
     },
     {
       "album": {
@@ -282195,6 +282279,24 @@
     },
     {
       "album": {
+        "name": "NOI MAS 3",
+        "url": "https://open.spotify.com/album/6W0X6GK5do0N1UIR0hkxyi"
+      },
+      "artists": [
+        {
+          "name": "MEENOI",
+          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225500,
+      "name": "Tree",
+      "url": "https://open.spotify.com/track/7tbBsL0CFyu7tMFVMxPUdi"
+    },
+    {
+      "album": {
         "name": "Tree",
         "url": "https://open.spotify.com/album/2dAPUL5WhLBjg1HtdW3yoE"
       },
@@ -304724,7 +304826,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 240293,
       "name": "Winter",
       "url": "https://open.spotify.com/track/7fZIlaxKbhH5GYYTkbeWXM"
@@ -312970,6 +313072,28 @@
       "duration_ms": 240543,
       "name": "You know",
       "url": "https://open.spotify.com/track/3cP2EqkvaKpcPI3EGXPLX7"
+    },
+    {
+      "album": {
+        "name": "you know",
+        "url": "https://open.spotify.com/album/4crvNJjI2Dp58xVuyc31d0"
+      },
+      "artists": [
+        {
+          "name": "Paul Blanco",
+          "url": "https://open.spotify.com/artist/2fiGm496AG7ePURQiSSJIw"
+        },
+        {
+          "name": "Yiruma",
+          "url": "https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "you know",
+      "url": "https://open.spotify.com/track/6cvNyEt8A9kP4tz8IKn7RL"
     },
     {
       "album": {

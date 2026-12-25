@@ -1,6 +1,6 @@
 {
   "description": "Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres. Cover: Jordan G. Welch",
-  "num_followers": 444730,
+  "num_followers": 444737,
   "original_name": "Faith Rising",
   "owner": {
     "name": "Spotify",
@@ -271,22 +271,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Gethsemane",
-        "url": "https://open.spotify.com/album/5yQd81Om5SCUBsBimL3U3N"
-      },
-      "artists": [
-        {
-          "name": "Hailey Hutcheson",
-          "url": "https://open.spotify.com/artist/3AffCW7hqf6m5tx0cE2G1i"
-        }
-      ],
-      "duration_ms": 173350,
-      "name": "Gethsemane",
-      "url": "https://open.spotify.com/track/0LGXeV4PrAYhKZQeTNONeu"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Restoration",
         "url": "https://open.spotify.com/album/3SPTZMQB99UUAd75sCjSrR"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 455893,
       "name": "Never Let Me Go",
       "url": "https://open.spotify.com/track/1EqJNsgG4cKCn2OleIFwrw"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Gethsemane",
+        "url": "https://open.spotify.com/album/5yQd81Om5SCUBsBimL3U3N"
+      },
+      "artists": [
+        {
+          "name": "Hailey Hutcheson",
+          "url": "https://open.spotify.com/artist/3AffCW7hqf6m5tx0cE2G1i"
+        }
+      ],
+      "duration_ms": 173350,
+      "name": "Gethsemane",
+      "url": "https://open.spotify.com/track/0LGXeV4PrAYhKZQeTNONeu"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -587,22 +587,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "IBHAR: The Chronicle (Chapter 3)",
-        "url": "https://open.spotify.com/album/3Sa1hzBGJkfQAv5d40y82m"
-      },
-      "artists": [
-        {
-          "name": "Zacardi Cortez",
-          "url": "https://open.spotify.com/artist/1e5OohAPdgqCeMq3eegvqp"
-        }
-      ],
-      "duration_ms": 409685,
-      "name": "Nobody But You - Live",
-      "url": "https://open.spotify.com/track/2VoPuqrMwBEDPfTKT3jdUy"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "The Love Of Jesus (Studio Version)",
         "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
       },
@@ -619,22 +603,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "CLAY",
-        "url": "https://open.spotify.com/album/1Hy6EUdmcoy5WIzBvwJYXJ"
+        "name": "IBHAR: The Chronicle (Chapter 3)",
+        "url": "https://open.spotify.com/album/3Sa1hzBGJkfQAv5d40y82m"
       },
       "artists": [
         {
-          "name": "RUA YOUNG",
-          "url": "https://open.spotify.com/artist/6i1jJEMjPbIki7mpvE0QQ1"
-        },
-        {
-          "name": "Jon Keith",
-          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
+          "name": "Zacardi Cortez",
+          "url": "https://open.spotify.com/artist/1e5OohAPdgqCeMq3eegvqp"
         }
       ],
-      "duration_ms": 185915,
-      "name": "CLAY",
-      "url": "https://open.spotify.com/track/6YkTF8ydY33WBp630ryP1S"
+      "duration_ms": 409685,
+      "name": "Nobody But You - Live",
+      "url": "https://open.spotify.com/track/2VoPuqrMwBEDPfTKT3jdUy"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -655,6 +635,26 @@
       "duration_ms": 409507,
       "name": "You are YHWH",
       "url": "https://open.spotify.com/track/00ojiESH7vOOIEAix3kgEl"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "CLAY",
+        "url": "https://open.spotify.com/album/1Hy6EUdmcoy5WIzBvwJYXJ"
+      },
+      "artists": [
+        {
+          "name": "RUA YOUNG",
+          "url": "https://open.spotify.com/artist/6i1jJEMjPbIki7mpvE0QQ1"
+        },
+        {
+          "name": "Jon Keith",
+          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
+        }
+      ],
+      "duration_ms": 185915,
+      "name": "CLAY",
+      "url": "https://open.spotify.com/track/6YkTF8ydY33WBp630ryP1S"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -807,26 +807,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "GAIN & GLORY (Live)",
-        "url": "https://open.spotify.com/album/0M166gvnQfbK4fPSu43iDG"
-      },
-      "artists": [
-        {
-          "name": "The River Worship",
-          "url": "https://open.spotify.com/artist/5FmxD8Ox8Fr0wd01yEsca0"
-        },
-        {
-          "name": "Alexander Pappas",
-          "url": "https://open.spotify.com/artist/5bjQjhv3Zzxo1VoxGcyaHC"
-        }
-      ],
-      "duration_ms": 263096,
-      "name": "GAIN & GLORY - Live",
-      "url": "https://open.spotify.com/track/2NqZh3T22HXTQITPb1vXgK"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Overcome",
         "url": "https://open.spotify.com/album/3qYvPRTbs2HprkZxJzEkYB"
       },
@@ -847,18 +827,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Who's That Girl?",
-        "url": "https://open.spotify.com/album/0YpkddhRo26E3WTN3068Sm"
+        "name": "GAIN & GLORY (Live)",
+        "url": "https://open.spotify.com/album/0M166gvnQfbK4fPSu43iDG"
       },
       "artists": [
         {
-          "name": "Claire Leslie",
-          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
+          "name": "The River Worship",
+          "url": "https://open.spotify.com/artist/5FmxD8Ox8Fr0wd01yEsca0"
+        },
+        {
+          "name": "Alexander Pappas",
+          "url": "https://open.spotify.com/artist/5bjQjhv3Zzxo1VoxGcyaHC"
         }
       ],
-      "duration_ms": 168386,
-      "name": "Who's That Girl?",
-      "url": "https://open.spotify.com/track/1k0ZOcukgLven36iBa9ZYv"
+      "duration_ms": 263096,
+      "name": "GAIN & GLORY - Live",
+      "url": "https://open.spotify.com/track/2NqZh3T22HXTQITPb1vXgK"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -875,6 +859,22 @@
       "duration_ms": 363529,
       "name": "You Stay The Same - Live",
       "url": "https://open.spotify.com/track/1xZLEt2xEVNaaJQw2RYzyz"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Who's That Girl?",
+        "url": "https://open.spotify.com/album/0YpkddhRo26E3WTN3068Sm"
+      },
+      "artists": [
+        {
+          "name": "Claire Leslie",
+          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
+        }
+      ],
+      "duration_ms": 168386,
+      "name": "Who's That Girl?",
+      "url": "https://open.spotify.com/track/1k0ZOcukgLven36iBa9ZYv"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1203,22 +1203,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Can't Believe You're Mine",
-        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
-      },
-      "artists": [
-        {
-          "name": "Citizens",
-          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
-        }
-      ],
-      "duration_ms": 181975,
-      "name": "Can't Believe You're Mine",
-      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Blessed Assurance (This Is My Story)",
         "url": "https://open.spotify.com/album/1uFHJmsfpmDsQLoojKKtcX"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 215240,
       "name": "Blessed Assurance (This Is My Story)",
       "url": "https://open.spotify.com/track/2bPnahexzbKdl6l3mLHcFU"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Can't Believe You're Mine",
+        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
+      },
+      "artists": [
+        {
+          "name": "Citizens",
+          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
+        }
+      ],
+      "duration_ms": 181975,
+      "name": "Can't Believe You're Mine",
+      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1659,22 +1659,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "All Things",
-        "url": "https://open.spotify.com/album/3x1Y6rgeSmZQsY9vvDVoTs"
-      },
-      "artists": [
-        {
-          "name": "Adia",
-          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
-        }
-      ],
-      "duration_ms": 182701,
-      "name": "All Things",
-      "url": "https://open.spotify.com/track/5sPhmSZliPWSHtMX9onJTC"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Redemption Story",
         "url": "https://open.spotify.com/album/4aKvBSCXqL8ddiVLq1dH9P"
       },
@@ -1687,6 +1671,22 @@
       "duration_ms": 221465,
       "name": "Redemption Story",
       "url": "https://open.spotify.com/track/6oU3y3J5tspVtev6GVGVyB"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "All Things",
+        "url": "https://open.spotify.com/album/3x1Y6rgeSmZQsY9vvDVoTs"
+      },
+      "artists": [
+        {
+          "name": "Adia",
+          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
+        }
+      ],
+      "duration_ms": 182701,
+      "name": "All Things",
+      "url": "https://open.spotify.com/track/5sPhmSZliPWSHtMX9onJTC"
     },
     {
       "added_at": "2026-12-04 05:02:44",

@@ -1579,6 +1579,24 @@
     },
     {
       "album": {
+        "name": "Beyond Understanding",
+        "url": "https://open.spotify.com/album/5Cu6wjm7vrooq8lx5wKuf6"
+      },
+      "artists": [
+        {
+          "name": "Gjermund",
+          "url": "https://open.spotify.com/artist/2FZS2EvEvApDSk425z6s4P"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142366,
+      "name": "Beyond Understanding",
+      "url": "https://open.spotify.com/track/6Hl9pQCfBNgpIvpiafLNIL"
+    },
+    {
+      "album": {
         "name": "Blue sea",
         "url": "https://open.spotify.com/album/3GMcRS0oOuCxBhkHHrwO9w"
       },

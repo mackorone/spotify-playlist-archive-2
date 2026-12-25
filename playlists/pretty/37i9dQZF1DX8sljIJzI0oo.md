@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8sljIJzI0oo.md) - [plain]
 
 > Hades66 is bringing the heat this week\. Tap in every Thursday for a refresh  <a href="https://asheardonfuego.substack.com/p/issue\-001\-introducing\-as\-heard\-on?r=8i1o2e&utm\_campaign=post&utm\_medium=web">\(and subscribe to our substack!\)</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,894,300 likes - 25 songs - 1 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,894,204 likes - 25 songs - 1 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,4 +34,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8sljIJzI0oo.md) - [plain]
 | 24 | [Bello Love](https://open.spotify.com/track/6DUJpDcQrJ3N8r9MuWZA3a) | [DJ Premier](https://open.spotify.com/artist/6GEykX11lQqp92UVOQQCC7), [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Lil Supa](https://open.spotify.com/artist/0qHbO3z6lgLE6ZYCkQBo1K) | [Bello Love](https://open.spotify.com/album/6ycs34x4CApaQ6ctfb4smL) | 3:53 |
 | 25 | [MUERTX](https://open.spotify.com/track/53KwHOtT3QntEIEob4tiEC) | [Yan Block](https://open.spotify.com/artist/6TKygPpVT29oGUogu4J9Ec) | [INDIVIDUAL](https://open.spotify.com/album/0OOuP9cAX5QayOJEtzv0tM) | 3:00 |
 
-Snapshot ID: `AAAAAKIAMv1LE4cWGp5f4CORo9ZkcU3I`
+Snapshot ID: `AAAAAJpd1vn5vY2TxkLCPK0hzXfVPBmz`

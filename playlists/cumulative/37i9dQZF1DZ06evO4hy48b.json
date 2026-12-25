@@ -1037,6 +1037,28 @@
     },
     {
       "album": {
+        "name": "Hit Radio Latino",
+        "url": "https://open.spotify.com/album/36FeuL0WrswNfZq6bzU1oA"
+      },
+      "artists": [
+        {
+          "name": "Sam Smith",
+          "url": "https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI"
+        },
+        {
+          "name": "Aitana",
+          "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166707,
+      "name": "Like I Can",
+      "url": "https://open.spotify.com/track/0IwxP7nJgsMKvdJOu54EdZ"
+    },
+    {
+      "album": {
         "name": "Like I Can (feat. Aitana)",
         "url": "https://open.spotify.com/album/5CdGQuW80JtOwCSBML58vf"
       },

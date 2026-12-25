@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 
 > Big rooms and big sounds\. Cover: AFROJACK
 
-[Spotify](https://open.spotify.com/user/spotify) - 662,166 likes - 80 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 662,232 likes - 80 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,8 +56,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 | 46 | [Ai Caralho](https://open.spotify.com/track/2PboxVJSjQJRZgQcVKNDFk) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA) | [Ai Caralho](https://open.spotify.com/album/2HtHfpS0zEkQzwed7Iob0m) | 2:44 |
 | 47 | [No Mercy](https://open.spotify.com/track/4SHAlw3C9Y1Mfqwq0thxpw) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Adam Beyer](https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu) | [No Mercy](https://open.spotify.com/album/5CQcbHQNwH9lQdLtebmmlu) | 2:35 |
 | 48 | [Around](https://open.spotify.com/track/2yZt69pBk4nk7q2qbi7ZPz) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W) | [Rave The World EP](https://open.spotify.com/album/6dk8FaoEGiQcRDWXuSZSmo) | 3:53 |
-| 49 | [Your Mind](https://open.spotify.com/track/44qYtU1RrDDBsFmywL7Gco) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD) | [Your Mind](https://open.spotify.com/album/3wFiyy5ogmbUZWBKNyGKj7) | 2:43 |
-| 50 | [Awaken Your Soul](https://open.spotify.com/track/1DP8HnjcWCZN1DNpLtMqKn) | [Nifra](https://open.spotify.com/artist/4Ipm3lGKLqzhir25JU846A) | [Awaken Your Soul](https://open.spotify.com/album/2bidWTYP4zpoO0pG1jo22f) | 2:52 |
+| 49 | [Awaken Your Soul](https://open.spotify.com/track/1DP8HnjcWCZN1DNpLtMqKn) | [Nifra](https://open.spotify.com/artist/4Ipm3lGKLqzhir25JU846A) | [Awaken Your Soul](https://open.spotify.com/album/2bidWTYP4zpoO0pG1jo22f) | 2:52 |
+| 50 | [Your Mind](https://open.spotify.com/track/44qYtU1RrDDBsFmywL7Gco) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD) | [Your Mind](https://open.spotify.com/album/3wFiyy5ogmbUZWBKNyGKj7) | 2:43 |
 | 51 | [Like Stars \(feat\. TW3LVE\)](https://open.spotify.com/track/6NvSvAxSHkdxKqB5D0PU5F) | [Frank Walker](https://open.spotify.com/artist/6rcE30MaP92XafelMNZ2Sq), [TW3LVE](https://open.spotify.com/artist/6ZWMciZmD94BCEGdxKQt7A) | [OASIS \(Deluxe\)](https://open.spotify.com/album/2O1LGwWY2U0tUFAwshIpXS) | 2:33 |
 | 52 | [Rave Master](https://open.spotify.com/track/1VJU0bkTmTMvdYgKdDnvic) | [Imanbek](https://open.spotify.com/artist/5rGrDvrLOV2VV8SCFVGWlj) | [Rave Master](https://open.spotify.com/album/2olvWqtqMwCMQaadIgie9w) | 2:16 |
 | 53 | [Overclock](https://open.spotify.com/track/7eMOYbZwgUK9c2hL54PMjj) | [Kevin de Vries](https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx), [DAMEN](https://open.spotify.com/artist/6aW9vCCdBYNKQiXAztvGwQ) | [Overclock](https://open.spotify.com/album/6PbmwxTqYLLw8MSWfrXPJR) | 3:07 |
@@ -87,6 +87,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 | 77 | [Up To No Good](https://open.spotify.com/track/30tZsPXvOp0usNfKiJehl0) | [Aresta](https://open.spotify.com/artist/2m3tbaVv1oRAtY93M1K2s4) | [Up To No Good](https://open.spotify.com/album/4eZjh5o14qvHnIcmPLoi8j) | 2:14 |
 | 78 | [Higher When I Rise](https://open.spotify.com/track/45vv0ZVpJ8sCh08YQtRQlT) | [La Fuente](https://open.spotify.com/artist/0vhJymgsCubfAfFjEGVsoD) | [Higher When I Rise](https://open.spotify.com/album/4mZreqlCfU6i3c7MPzwaeA) | 3:15 |
 | 79 | [Tonight The Devil Is a DJ](https://open.spotify.com/track/0t8Qtcn4EcCVy4SG0f8Fba) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Tonight The Devil Is a DJ](https://open.spotify.com/album/6uxTGgpBzvv4upJUM1gU1u) | 2:51 |
-| 80 | [Acid Fighter](https://open.spotify.com/track/5eXWFSa2WCYWZu2bCWFMME) | [Marnik](https://open.spotify.com/artist/6S3KljEiIOWoLMUyZrkQUc), [Charlie Sparks \(UK\)](https://open.spotify.com/artist/1lsjQdGrRe2D1nmvCVB7JZ), [Eloise Keeble](https://open.spotify.com/artist/7mOEFI30ETW9l7SFMpXoH9) | [Acid Fighter](https://open.spotify.com/album/64fMISjy0I8ZzdusV8hAIf) | 2:29 |
+| 80 | [Hardcore Vibes \- DJ T.H\. X Enerdizer X Shaun Baker Remix Edit](https://open.spotify.com/track/7KRlRkeeAO8XB0I0V7zAT1) | [Jens O.](https://open.spotify.com/artist/1DDMrVXQt53FwOcxBQvjwh), [Dj T.H.](https://open.spotify.com/artist/4ulezsrIi1ZZ4uUx1QqasZ), [Enerdizer](https://open.spotify.com/artist/0i9lZhnRq7hBiK9FQRqrUC), [Shaun Baker](https://open.spotify.com/artist/7qVzI20Li7Utd9XAa8VHLj) | [Hardcore Vibes \(DJ T.H\. X Enerdizer X Shaun Baker Remix\)](https://open.spotify.com/album/4miZngeu0LzlHxsSUj6HPU) | 2:57 |
 
 Snapshot ID: `AAAAAEAFYRl/dWOmibw6IizKalafnp+Z`

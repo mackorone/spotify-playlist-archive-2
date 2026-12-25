@@ -1,6 +1,6 @@
 {
   "description": "Single and thriving. Confidence-boosting K-pop tracks for loving yourself. \ud63c\uc790\uc5ec\ub3c4 \ube5b\ub098\ub294 \ub098\ub97c \uc704\ud574, \uc790\uc2e0\uac10\uc744 \ub192\uc5ec\uc8fc\ub294 \uc74c\uc545\uc744 \ub4e4\uc5b4\ubcf4\uc138\uc694.",
-  "num_followers": 21378,
+  "num_followers": 21376,
   "original_name": "self-love club",
   "owner": {
     "name": "Spotify",
@@ -543,6 +543,22 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
+        "name": "Cold Blooded",
+        "url": "https://open.spotify.com/album/4CTDrZw6m0dTJX17OCEbfZ"
+      },
+      "artists": [
+        {
+          "name": "Jessi",
+          "url": "https://open.spotify.com/artist/64k5e9kV9MdukXjFrR5R37"
+        }
+      ],
+      "duration_ms": 150053,
+      "name": "Cold Blooded",
+      "url": "https://open.spotify.com/track/34JfHOd0fcefm4FSPSrIhF"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
         "name": "Blooming Wings",
         "url": "https://open.spotify.com/album/6gXzhQ5MYvl2Fvept2LjhP"
       },
@@ -559,22 +575,6 @@
       "duration_ms": 148000,
       "name": "Anyone But You (Feat. MIRYO of Brown Eyed Girls)",
       "url": "https://open.spotify.com/track/2Sprbw65iHnDNsmgbSoH7C"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
-        "name": "Cold Blooded",
-        "url": "https://open.spotify.com/album/4CTDrZw6m0dTJX17OCEbfZ"
-      },
-      "artists": [
-        {
-          "name": "Jessi",
-          "url": "https://open.spotify.com/artist/64k5e9kV9MdukXjFrR5R37"
-        }
-      ],
-      "duration_ms": 150053,
-      "name": "Cold Blooded",
-      "url": "https://open.spotify.com/track/34JfHOd0fcefm4FSPSrIhF"
     },
     {
       "added_at": "2026-12-09 04:32:18",

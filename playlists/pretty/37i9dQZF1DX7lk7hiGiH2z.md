@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 
 > Zeit für Plätzchen backen, Schlittschuhlaufen und Schneemann bauen 🍪⛸️☃️
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,484 likes - 75 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,501 likes - 75 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,12 +37,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 | 27 | [Weihnachtszeit, Kinderzeit](https://open.spotify.com/track/0IHclLb62TS7CauAJJ4SU5) | [Wise Guys](https://open.spotify.com/artist/11YTrgsi6VjRCkExQBY13k), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 2:32 |
 | 28 | [Jingle Bells, Schlittenfahrt im Schnee](https://open.spotify.com/track/3kOrUgcXj6kg7biLCocVPR) | [Mark Forster](https://open.spotify.com/artist/7qXzy6c5RWT0XlVQcOBIDG), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen Winterlieder](https://open.spotify.com/album/0wLvHZNHXf35ysGUMmlGaz) | 2:53 |
 | 29 | [Christmas Bells](https://open.spotify.com/track/2NIn9H6pH7hNkt5pA3xOuU) | [Kira Kolumna](https://open.spotify.com/artist/4ZRVadQQ7rbyhiGZurqb72) | [Christmas Bells](https://open.spotify.com/album/1AY6mmAzSs7fZ1AQWS3Yf2) | 2:58 |
-| 30 | [Kekse](https://open.spotify.com/track/1wSlUQWd0HdHJ8x9i1BB0R) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Endlich Winter!](https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o) | 2:36 |
+| 30 | [Schneeballschlacht](https://open.spotify.com/track/10dVgwpVEyUqXLhxn9eFzR) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Endlich Winter!](https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o) | 3:21 |
 | 31 | [Es schneit](https://open.spotify.com/track/1FteL0Rj7iLQMLdf0bDZDm) | [Der singende Bauernhof](https://open.spotify.com/artist/1phaLooaZs3k7XOl7mCKeo) | [Es schneit](https://open.spotify.com/album/2hoQoM9oUkPts6zySiAVYI) | 2:16 |
 | 32 | [Lasst uns froh und munter sein](https://open.spotify.com/track/13q5iVQZzinrazFCAG1yFE) | [Lina Larissa Strahl](https://open.spotify.com/artist/2SXsxS4gv0ZHIZQ0kU3GDk), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 2:45 |
 | 33 | [Alle im Haus](https://open.spotify.com/track/4j9ntpwPOfLB63RJuJGaQb) | [DIKKA](https://open.spotify.com/artist/79BUGg8I39oq0mSeIetvob), [Clüsi](https://open.spotify.com/artist/48PvJeAt2fvXzJaiZ7ha7Q) | [Alle im Haus](https://open.spotify.com/album/37CgNyd6JNrBDz4HPkh7GK) | 3:05 |
 | 34 | [Leise rieselt der Schnee](https://open.spotify.com/track/5ElQqxkOJVS1sGSw7Xycsm) | [Annett Louisan](https://open.spotify.com/artist/0kcGSitPHYyZ9B7bP7wJo8), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 3:25 |
-| 35 | [Schneeballschlacht](https://open.spotify.com/track/10dVgwpVEyUqXLhxn9eFzR) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Endlich Winter!](https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o) | 3:21 |
+| 35 | [Kekse](https://open.spotify.com/track/1wSlUQWd0HdHJ8x9i1BB0R) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Endlich Winter!](https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o) | 2:36 |
 | 36 | [Das muss wohl der Winter sein \(Giraffenaffensong\)](https://open.spotify.com/track/7thgF1Ao0hvEkDmqMboZ7I) | [Glasperlenspiel](https://open.spotify.com/artist/2UFKXTZgKtOTHSqMSyAcLO), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 3:55 |
 | 37 | [Wann wird es Winter?](https://open.spotify.com/track/4z29oJTUjxv60CDkPeG8wG) | [LiederTiger](https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt) | [Kinderlieder für den Winter \- EP](https://open.spotify.com/album/5UbWocZ1joDQQ2ojYP98Nl) | 2:26 |
 | 38 | [Frosty, der Schneemann](https://open.spotify.com/track/1ubGwObUS4Pvq8ksXH076j) | [Schlagerkids](https://open.spotify.com/artist/57X6XyUFzQcVAhZOzS0jlb) | [Frosty, der Schneemann](https://open.spotify.com/album/69BJ3eeBP99zj7TvLHjB9I) | 2:06 |

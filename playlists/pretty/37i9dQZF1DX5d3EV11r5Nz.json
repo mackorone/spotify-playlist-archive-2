@@ -1,15 +1,187 @@
 {
-  "description": "Lord, have mercy. \u2626\ufe0f ",
-  "num_followers": 6010,
+  "description": "Christ is born! Glorify Him! \u2626\ufe0f",
+  "num_followers": 6150,
   "original_name": "Eastern Orthodox",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABi7ogZ1Vb0M0he9zjX1TqQV7KTn",
+  "snapshot_id": "AAAAAP2mg38Bjbmy8QjFoDQV0OWNAaQ7",
   "tracks": [
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Christ Is Born! Give Glory! Orthodox Hymns, Chants, and Carols",
+        "url": "https://open.spotify.com/album/1WRBPx7XiXHfmDWjalnZts"
+      },
+      "artists": [
+        {
+          "name": "Archangel Voices",
+          "url": "https://open.spotify.com/artist/45C4ss19w1IvozVqdYf4Ob"
+        }
+      ],
+      "duration_ms": 42226,
+      "name": "Christ Is Born ( A Festal Shout) - Sergei Glagolev",
+      "url": "https://open.spotify.com/track/5TChZnoaxgPcIZbOfSY3vc"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Hymns of the Nativity of Christ",
+        "url": "https://open.spotify.com/album/03p9NEYJFTXAaOn8b22VR8"
+      },
+      "artists": [
+        {
+          "name": "St. Symeon Orthodox Church Choir",
+          "url": "https://open.spotify.com/artist/5S0oAiJUvEwXvCZWPySkrY"
+        }
+      ],
+      "duration_ms": 82415,
+      "name": "O Ye Angelic Hosts (Stikhera Tone 6) [Holy Trinity-St. Sergius Lavra Chant]",
+      "url": "https://open.spotify.com/track/15JYZA5Yrqjy24tqHY3392"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "The Sun of Justice: Byzantine Chant for Christmas",
+        "url": "https://open.spotify.com/album/1ywTVfPACqhpcr16etC8JV"
+      },
+      "artists": [
+        {
+          "name": "John Michael Boyer",
+          "url": "https://open.spotify.com/artist/3xzACotJ8YiqzwFxobzJOU"
+        },
+        {
+          "name": "Pr\u00f3to",
+          "url": "https://open.spotify.com/artist/3KquUJ2Jk8iBqw3xpmR0gO"
+        }
+      ],
+      "duration_ms": 334346,
+      "name": "Today Born of a Virgin (Doxastikon of the Ninth Hour)",
+      "url": "https://open.spotify.com/track/5cTbPONtXlzKuPWTbtcDue"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Come, You Faithful",
+        "url": "https://open.spotify.com/album/1uEYwyZGX7VRj1XEcUQeXz"
+      },
+      "artists": [
+        {
+          "name": "St. Kassiani Antiochian Orthodox Archdiocese Choir of Australia",
+          "url": "https://open.spotify.com/artist/6FC83GiAlwKh0oc1FXhyY5"
+        }
+      ],
+      "duration_ms": 125372,
+      "name": "Your Nativity, O Christ our God",
+      "url": "https://open.spotify.com/track/5mSu6UNMO5phbVq4Gn2h5o"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Christ is born / \u0425\u0440\u0438\u0441\u0442\u043e\u0441 \u0420\u043e\u0434\u0438\u043b\u0441\u044f!",
+        "url": "https://open.spotify.com/album/1eMyMKTu4EM21WHUGV90Lw"
+      },
+      "artists": [
+        {
+          "name": "Divna Ljubojevic",
+          "url": "https://open.spotify.com/artist/4RilquEwXslu3R9KACQhnF"
+        }
+      ],
+      "duration_ms": 276653,
+      "name": "Great Doxology / \u0412\u0435\u043b\u0438\u043a\u043e\u0435 \u0441\u043b\u0430\u0432\u043e\u0441\u043b\u043e\u0432\u0438\u0435",
+      "url": "https://open.spotify.com/track/10JiFgPGVvKQfxnlLFHsOr"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Georgian Orthodox Chants",
+        "url": "https://open.spotify.com/album/0YazciqFSGMaKfUkC4hAQd"
+      },
+      "artists": [
+        {
+          "name": "Anchiskhati Vocal Ensemble",
+          "url": "https://open.spotify.com/artist/7tgbP9pZ2nQPU2hnYYZzAo"
+        }
+      ],
+      "duration_ms": 197000,
+      "name": "Shobaman Shenman",
+      "url": "https://open.spotify.com/track/0BFZ9ibQHEUagWlZprZ2Iq"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Till Morn Eternal Breaks",
+        "url": "https://open.spotify.com/album/0LXeeUZaQ5fxjVu6RAPxyb"
+      },
+      "artists": [
+        {
+          "name": "The Chamber Choir of St. Tikhon's Monastery",
+          "url": "https://open.spotify.com/artist/4Bl8YkCbvexbz7KjKI44vD"
+        },
+        {
+          "name": "Benedict Sheehan",
+          "url": "https://open.spotify.com/artist/4ZFWKoY7iOzyXrIaBMTXgK"
+        }
+      ],
+      "duration_ms": 489613,
+      "name": "The Canon of Christmas",
+      "url": "https://open.spotify.com/track/3QXTHYkZV8poAxMCgTNFmc"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Birth and Rebirth: Romanian Carols and Hymns for Christmas and Easter",
+        "url": "https://open.spotify.com/album/78j1LF6oizFAWRoFs38pte"
+      },
+      "artists": [
+        {
+          "name": "Colindatorii",
+          "url": "https://open.spotify.com/artist/1dwGgddF8Ux33qeqmrHZe3"
+        }
+      ],
+      "duration_ms": 61373,
+      "name": "Today Christ is Born",
+      "url": "https://open.spotify.com/track/1P6Rjm2YuUM1cV5StoPq8k"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Chants sacr\u00e9s g\u00e9orgiens",
+        "url": "https://open.spotify.com/album/2yCgE8ONmwi9cRy4GkrmwC"
+      },
+      "artists": [
+        {
+          "name": "Ensemble harmonie g\u00e9orgienne",
+          "url": "https://open.spotify.com/artist/5yDlJAM4UZeFAp3E562nYg"
+        },
+        {
+          "name": "Nana Peradze",
+          "url": "https://open.spotify.com/artist/1zAbyQ43alScOEflbgnHxa"
+        }
+      ],
+      "duration_ms": 97946,
+      "name": "Chant de No\u00ebl",
+      "url": "https://open.spotify.com/track/3dMx0hLWGAd8bII8F6Eaxw"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Hymns of the Nativity of Christ",
+        "url": "https://open.spotify.com/album/03p9NEYJFTXAaOn8b22VR8"
+      },
+      "artists": [
+        {
+          "name": "St. Symeon Orthodox Church Choir",
+          "url": "https://open.spotify.com/artist/5S0oAiJUvEwXvCZWPySkrY"
+        }
+      ],
+      "duration_ms": 211607,
+      "name": "Hymns of the Prefeast (Tone 4 and Byzantine Tone 3) [Today the Virgin]",
+      "url": "https://open.spotify.com/track/6CkN9OZjDQj7DGEdxZNcJz"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "More Spacious Than the Heavens",
         "url": "https://open.spotify.com/album/2kDKH9EffKNVU0GQckZowb"
@@ -25,7 +197,7 @@
       "url": "https://open.spotify.com/track/1zhwMJxKJS2pLhGPvK7V0I"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Chanting in the Language of Christ",
         "url": "https://open.spotify.com/album/1ZxgLP8ITV4iTQVPSJAySL"
@@ -41,7 +213,7 @@
       "url": "https://open.spotify.com/track/0TzxNQbqB8JkavX9JVD0C2"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Orthodox spiritual music / \u041f\u0440\u0430\u0432\u043e\u0441\u043b\u0430\u0432\u043d\u0430\u044f \u0434\u0443\u0445\u043e\u0432\u043d\u0430\u044f \u043c\u0443\u0437\u044b\u043a\u0430",
         "url": "https://open.spotify.com/album/6B0jcirdQC8a7pOyQ3L9FP"
@@ -57,7 +229,7 @@
       "url": "https://open.spotify.com/track/4fUSDMqhh6cSRtk2yodLZ5"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Vyzantini Mousiki: Otan I Anatoli Synanta Ti Dysi",
         "url": "https://open.spotify.com/album/0ajgots5DukhY4mlW7UMxV"
@@ -77,7 +249,23 @@
       "url": "https://open.spotify.com/track/2DhJdH7eCGfS1gU6ex5rRT"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
+      "album": {
+        "name": "Golden Russian Orthodox Church Music",
+        "url": "https://open.spotify.com/album/1Su3iuO66erAHzf658Ybri"
+      },
+      "artists": [
+        {
+          "name": "St. Peter St. Paul Cathedral Choir of Minsk",
+          "url": "https://open.spotify.com/artist/1tMChal9kok8X8lEuUBXAq"
+        }
+      ],
+      "duration_ms": 114453,
+      "name": "Blagoslovi Dusze Moya, Gospoda",
+      "url": "https://open.spotify.com/track/0iaA52eJfQ6cNgzcCCko2e"
+    },
+    {
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Panagia: Orthodox Hymns to the Mother of God",
         "url": "https://open.spotify.com/album/43vHNGSgl394bl8ivldBNY"
@@ -93,7 +281,7 @@
       "url": "https://open.spotify.com/track/6UCtxwpPnpOYPiAPDkPjBJ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "O Theotokos, Mother of Life - Hymns for the Feast of the Dormition of Our Most Holy Lady",
         "url": "https://open.spotify.com/album/3fA1ZsaqP4Blx7ajoiz9xA"
@@ -113,7 +301,7 @@
       "url": "https://open.spotify.com/track/02lLtEp4yWYIPHNRGTRC0C"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Memory Eternal: An Orthodox Christian Requiem",
         "url": "https://open.spotify.com/album/0R1bEIx6XYTniBbG19ZLkv"
@@ -133,7 +321,7 @@
       "url": "https://open.spotify.com/track/4ZeU5VVQQcKgh5M4mRC3vp"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Paraklesis the Mother of Light",
         "url": "https://open.spotify.com/album/4AT6mk9Y3DLoc6GujzEvw8"
@@ -149,7 +337,7 @@
       "url": "https://open.spotify.com/track/6vswqfx2LLCLQc9KYlm8wv"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Psalms",
         "url": "https://open.spotify.com/album/4GJnfTzvz6MOUTF97G6InT"
@@ -169,7 +357,7 @@
       "url": "https://open.spotify.com/track/5S6VCD9JiM8ZVMjbjrQPHZ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Treasury of Blessings",
         "url": "https://open.spotify.com/album/3fPsZt1fJ90gOKMSZt3aTa"
@@ -185,7 +373,7 @@
       "url": "https://open.spotify.com/track/3Jc3MZCWk4FUi2hvJkNaxJ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Marijo slavna",
         "url": "https://open.spotify.com/album/2cadvLR0A4QA8q19EIOQTJ"
@@ -201,7 +389,7 @@
       "url": "https://open.spotify.com/track/1kgDdmPMqkx5RyODuca5OZ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Great Compline Service (Byzantine Collection, Vol. 6)",
         "url": "https://open.spotify.com/album/7qbH2VzN9J99mWorlEoGOt"
@@ -225,7 +413,7 @@
       "url": "https://open.spotify.com/track/1U2qd7cwvvPzyQiLCBLB2Z"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u0397 \u0398\u03b5\u03af\u03b1 \u039b\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03af\u03b1 \u0391\u03b3\u03af\u03bf\u03c5 \u0399\u03c9\u03ac\u03bd\u03bd\u03bf\u03c5 \u03c4\u03bf\u03c5 \u03a7\u03c1\u03c5\u03c3\u03bf\u03c3\u03c4\u03cc\u03bc\u03bf\u03c5",
         "url": "https://open.spotify.com/album/6pfnLCIF7YA0XxT5eWAJCn"
@@ -241,7 +429,7 @@
       "url": "https://open.spotify.com/track/1q5rsWIu6mhoHE14lKEaGQ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u041f\u0440\u0430\u0432\u0430 \u0432\u0435\u0440\u0430",
         "url": "https://open.spotify.com/album/4IR5x8Apznba760NSj3SFt"
@@ -257,7 +445,7 @@
       "url": "https://open.spotify.com/track/18UJjuHetERw48SZn8qkD4"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Psalm 120 (121) [Appalachian Orthodox Chant]",
         "url": "https://open.spotify.com/album/4jKBmf6zwMZDMr866Jp3hv"
@@ -273,7 +461,7 @@
       "url": "https://open.spotify.com/track/5fA6RUMWSTwdms7glS1TBD"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Ora Enati",
         "url": "https://open.spotify.com/album/4ZmUaDjhqol3o4Z6alqiJT"
@@ -289,7 +477,7 @@
       "url": "https://open.spotify.com/track/1fjE9P3TGUZOXeRCXk5Qcb"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u0410\u043d\u0433\u0435\u043b \u043a\u043b\u0438\u0446\u0430\u0448\u0435",
         "url": "https://open.spotify.com/album/79pXRweLNx2hOYk4Ef2St1"
@@ -305,7 +493,7 @@
       "url": "https://open.spotify.com/track/2wbzeFVQZfgTxSDr0i5Cu5"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Music for Lent and Holy Week",
         "url": "https://open.spotify.com/album/0qabknzcznDshpSMUaSTFC"
@@ -321,7 +509,7 @@
       "url": "https://open.spotify.com/track/76ZdhBqOOww4ROOQYjPrRd"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Grande vigile orthodoxe de la nuit",
         "url": "https://open.spotify.com/album/5tW7WSRHdbV3qLkZiWiPI9"
@@ -337,7 +525,7 @@
       "url": "https://open.spotify.com/track/4F8z5fLL8u0yjltMEytQuU"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Anacheed Al Kanissa Al Orthodoxia",
         "url": "https://open.spotify.com/album/0we38JNLg42YmybI50K7Bv"
@@ -353,7 +541,7 @@
       "url": "https://open.spotify.com/track/3Dxjv0jXLaNf7vIzZdYMtL"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Great and Holy Pascha",
         "url": "https://open.spotify.com/album/0eUhhLgUp8QHjdCiuJ848M"
@@ -369,7 +557,7 @@
       "url": "https://open.spotify.com/track/27reMfOj186XmI3FrKCe94"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "The Holy Russian Tsar-Martyr",
         "url": "https://open.spotify.com/album/763wwewakxC3pkhHmfFQSY"
@@ -393,7 +581,7 @@
       "url": "https://open.spotify.com/track/61vUBnKLbaWSgGbkY3WFWt"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Russian Sacred Music. The Divine Wisdom Of St.Sofia Praise We In Chants",
         "url": "https://open.spotify.com/album/6OYpvFWQdIJ1uWBz8DpALU"
@@ -409,7 +597,7 @@
       "url": "https://open.spotify.com/track/58p3L9KhQJDjR4gEWY5mP3"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Lay Aside All Earthly Cares: Orthodox Choral Works in English",
         "url": "https://open.spotify.com/album/6AdI0TmmzW810ogy5zBK9u"
@@ -433,7 +621,7 @@
       "url": "https://open.spotify.com/track/7vZwwXvGndNp5c8454FaVY"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "In Search of Divine Light",
         "url": "https://open.spotify.com/album/3m9sUsYwTYmbkRV1xBLXqL"
@@ -449,7 +637,7 @@
       "url": "https://open.spotify.com/track/5h98ze5les7xrRwTRVFODY"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u0410\u043d\u0433\u0435\u043b \u043a\u043b\u0438\u0446\u0430\u0448\u0435",
         "url": "https://open.spotify.com/album/79pXRweLNx2hOYk4Ef2St1"
@@ -465,7 +653,7 @@
       "url": "https://open.spotify.com/track/4DpR8MHQsdEwdOmqWQCWH6"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "In Search of Divine Light",
         "url": "https://open.spotify.com/album/3m9sUsYwTYmbkRV1xBLXqL"
@@ -481,7 +669,7 @@
       "url": "https://open.spotify.com/track/5g2ekspcoHsND9bRZCvZqR"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438 \u043f\u0440\u0430\u0432\u043e\u0441\u043b\u0430\u0432\u0435\u043d \u0445\u043e\u0440 \u0421\u0432\u0435\u0442\u0438 \u0418\u0432\u0430\u043d \u0420\u0438\u043b\u0441\u043a\u0438",
         "url": "https://open.spotify.com/album/67HNscK3541QNtNDDPvK37"
@@ -501,7 +689,7 @@
       "url": "https://open.spotify.com/track/2kblYNa39vRo2qv3hEs4fz"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Come, Bless the Lord",
         "url": "https://open.spotify.com/album/15eHwcsW7XNP1bRdR27vEa"
@@ -517,7 +705,7 @@
       "url": "https://open.spotify.com/track/1t4MbV6AwnQd0Nsfvgjk8W"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "O Give Thanks Unto the Lord",
         "url": "https://open.spotify.com/album/6SJZjnnjlScBkBvr1BujN2"
@@ -533,7 +721,7 @@
       "url": "https://open.spotify.com/track/4slnzflT7q2Veou65rFnJc"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Man of God (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1eoaU2xR3dyG9XSg9mbrK8"
@@ -557,7 +745,7 @@
       "url": "https://open.spotify.com/track/5XcUIi3W5qlBVxKoCUnHRs"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Salmos Y Alabanzas (Canto Eclesi\u00e1stico Bizantino En Espa\u00f1ol)",
         "url": "https://open.spotify.com/album/5vQmkMUtynLzwFe7ajfgPa"
@@ -573,7 +761,7 @@
       "url": "https://open.spotify.com/track/3ysfPMsbj2J7dH9DkZAq5j"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Din casa lui \u0218tefan Vod\u0103 - Colinde",
         "url": "https://open.spotify.com/album/0psAkwjxlVFImpFO69RrXF"
@@ -589,7 +777,7 @@
       "url": "https://open.spotify.com/track/31vt1avNhr64nOSDHJCaXN"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Hymns of Easter and Pentecost III",
         "url": "https://open.spotify.com/album/2oR1fezNVNUTk2R86zkj5s"
@@ -605,7 +793,7 @@
       "url": "https://open.spotify.com/track/1rXEl9OcrTVRAChLPoG5a5"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Divine Liturgy: Sunday of the Paralytic",
         "url": "https://open.spotify.com/album/5yKrJ37H7IQOd2niJ8xifE"
@@ -625,7 +813,7 @@
       "url": "https://open.spotify.com/track/47oLksdgPRMCA1Dnm03XyA"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Orthodox Two Part Music: The Divine Liturgy",
         "url": "https://open.spotify.com/album/65XAM0mBwtwpiBQ2H6dTDv"
@@ -641,7 +829,7 @@
       "url": "https://open.spotify.com/track/0Qofoa94b598M5VVYoHahh"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Sing Praises to Our God: A Selection of Orthodox Liturgical Hymns",
         "url": "https://open.spotify.com/album/5zM1itmD0XhfLYVIelEQB9"
@@ -657,7 +845,7 @@
       "url": "https://open.spotify.com/track/7EQqAaE0iUKLJjRzOl83Cl"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Slujba Sf\u00e2ntului Cuvios Irodion de la Lainici (Grupul psaltic Sf. Mare Mucenic Dimitrie)",
         "url": "https://open.spotify.com/album/5MPKiaVSPLMxZIC5RA2UES"
@@ -673,7 +861,7 @@
       "url": "https://open.spotify.com/track/1yqadzjyV5BCPWxU5gCUSp"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Chanting in the Language of Christ",
         "url": "https://open.spotify.com/album/1ZxgLP8ITV4iTQVPSJAySL"
@@ -689,7 +877,7 @@
       "url": "https://open.spotify.com/track/0r6wOHFxOCi4LUk9YpumFE"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "The Very Best of English Orthodox Chant",
         "url": "https://open.spotify.com/album/2yCeN8O5D0Odhw7sprxg9y"
@@ -709,7 +897,7 @@
       "url": "https://open.spotify.com/track/1xaexVuWwaO7RaEflJ1hnc"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Rising from the East",
         "url": "https://open.spotify.com/album/7oY5EJXFdxM9nlXRsHuJfb"
@@ -725,7 +913,7 @@
       "url": "https://open.spotify.com/track/5HkcJpt7xdinzW1AGIMe7T"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Abundant Mercy (The Polyeleos)",
         "url": "https://open.spotify.com/album/0sRRHyvntD22FEZCKsTP41"
@@ -741,7 +929,7 @@
       "url": "https://open.spotify.com/track/23aVj7M4JBMYUSXynEGXdZ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "La Divina Liturgia De San Juan Cris\u00f3stomo (Canto Eclesi\u00e1stico Bizantino En espa\u00f1ol)",
         "url": "https://open.spotify.com/album/4Yyd2dMfdsY4bgxgvuRmxV"
@@ -757,7 +945,7 @@
       "url": "https://open.spotify.com/track/3KE9fNRzGI7iaeWOh5VfwL"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Memory Eternal: An Orthodox Christian Requiem",
         "url": "https://open.spotify.com/album/0R1bEIx6XYTniBbG19ZLkv"
@@ -777,7 +965,7 @@
       "url": "https://open.spotify.com/track/7l0Aa4nyJiUZnml83BxYhB"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Dumnezeiasca Liturghie a Marelui Vasile",
         "url": "https://open.spotify.com/album/0rQgf0SidBa85LBSmx7hcm"
@@ -793,27 +981,7 @@
       "url": "https://open.spotify.com/track/44GkfqjRQgTNnvgnYvl6L6"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
-      "album": {
-        "name": "The Sun of Justice: Byzantine Chant for Christmas",
-        "url": "https://open.spotify.com/album/1ywTVfPACqhpcr16etC8JV"
-      },
-      "artists": [
-        {
-          "name": "John Michael Boyer",
-          "url": "https://open.spotify.com/artist/3xzACotJ8YiqzwFxobzJOU"
-        },
-        {
-          "name": "Pr\u00f3to",
-          "url": "https://open.spotify.com/artist/3KquUJ2Jk8iBqw3xpmR0gO"
-        }
-      ],
-      "duration_ms": 334346,
-      "name": "Today Born of a Virgin (Doxastikon of the Ninth Hour)",
-      "url": "https://open.spotify.com/track/5cTbPONtXlzKuPWTbtcDue"
-    },
-    {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Sofia Priest Choir",
         "url": "https://open.spotify.com/album/25rN1x25Yrrz1xpsXW6WvI"
@@ -829,7 +997,7 @@
       "url": "https://open.spotify.com/track/64GI653gVq7Jmym5AwwvZ9"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Psalms",
         "url": "https://open.spotify.com/album/4GJnfTzvz6MOUTF97G6InT"
@@ -849,7 +1017,7 @@
       "url": "https://open.spotify.com/track/5jEYSrDM63REs8USjFcf6R"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Unto Jerusalem on High (Live)",
         "url": "https://open.spotify.com/album/0rsXSRqhgReZaPa6VSY6tC"
@@ -865,7 +1033,7 @@
       "url": "https://open.spotify.com/track/5rzyd9ZUrJItmhezL3dXRk"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "To Thee Belong All the Nations",
         "url": "https://open.spotify.com/album/06Hi43NwgaXn2831cyb0TO"
@@ -881,7 +1049,7 @@
       "url": "https://open.spotify.com/track/5fuXTrSLcbhWslm4Nd3S5E"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Treasury of Blessings",
         "url": "https://open.spotify.com/album/3fPsZt1fJ90gOKMSZt3aTa"
@@ -897,7 +1065,7 @@
       "url": "https://open.spotify.com/track/5WcVbEGpam7CU1BBX9mSNM"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Georgian Orthodox Chants",
         "url": "https://open.spotify.com/album/0YazciqFSGMaKfUkC4hAQd"
@@ -913,7 +1081,7 @@
       "url": "https://open.spotify.com/track/6nB7sXITpJ72DvVhQoA5NZ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "More Spacious Than the Heavens",
         "url": "https://open.spotify.com/album/2kDKH9EffKNVU0GQckZowb"
@@ -929,7 +1097,7 @@
       "url": "https://open.spotify.com/track/6UtWZ4mCFdw6jinMXPgnHh"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Sing Praises - Orthodox Christian Hymns Sung By Teen Soyo",
         "url": "https://open.spotify.com/album/22MrtHyfCHJ6gHZoUBkV2r"
@@ -945,7 +1113,7 @@
       "url": "https://open.spotify.com/track/0SXgnRNjrM27cO4orJYfxD"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "All Creation Trembled",
         "url": "https://open.spotify.com/album/46DtbgMrWNy7kbycMqxBGL"
@@ -961,7 +1129,7 @@
       "url": "https://open.spotify.com/track/7xWe3zqd0CetytJu1c2MRX"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "To Thee Belong All the Nations",
         "url": "https://open.spotify.com/album/06Hi43NwgaXn2831cyb0TO"
@@ -977,7 +1145,7 @@
       "url": "https://open.spotify.com/track/40Zak7DfUk80frzdptwhnh"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Presanctified Liturgy (Byzantine Collection, Vol. 5)",
         "url": "https://open.spotify.com/album/0VBg1V0WxYzVhfuHgx8wAk"
@@ -993,7 +1161,7 @@
       "url": "https://open.spotify.com/track/0qDJEFlx43dXmqJaMgmZba"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "To Thee Belong All the Nations",
         "url": "https://open.spotify.com/album/06Hi43NwgaXn2831cyb0TO"
@@ -1009,7 +1177,7 @@
       "url": "https://open.spotify.com/track/0tzeftmBOXDZs5y2fVU4SL"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "\u03a0\u0391\u03a1\u0391\u039a\u039b\u0397\u03a3\u0399\u03a3 \u039f\u03a3\u0399\u039f\u03a5 \u03a3\u0399\u039c\u03a9\u039d\u039f\u03a3 \u03a4\u039f\u03a5 \u039c\u03a5\u03a1\u039f\u0392\u039b\u03a5\u03a4\u039f\u03a5",
         "url": "https://open.spotify.com/album/7lAP7JehQLVTccLtYIqYoV"
@@ -1025,7 +1193,7 @@
       "url": "https://open.spotify.com/track/4vggwubCOHuLBAHHYJjlkL"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "To the Theotokos",
         "url": "https://open.spotify.com/album/6xazronYI6tELjnpUWJH9k"
@@ -1041,7 +1209,7 @@
       "url": "https://open.spotify.com/track/5O6dJ1he8o6sKY5i7SQUZd"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Let God Arise! Music of the Paschal Season (Live in Concert)",
         "url": "https://open.spotify.com/album/2EQGKn3wjQFgs3Fj4ISACg"
@@ -1057,7 +1225,7 @@
       "url": "https://open.spotify.com/track/1IHYTUazFZrtj0Rh9ZTjgd"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "St. Petersburg Optina Pustyn Male Choir: Orthodox Chants From Russia",
         "url": "https://open.spotify.com/album/7p3m5zmcuRJTnP76jubTAm"
@@ -1081,7 +1249,7 @@
       "url": "https://open.spotify.com/track/0o8OsJgKW96GfhSSLdqKhV"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "The Orthodox Divine Liturgy: Master, Bless!",
         "url": "https://open.spotify.com/album/5KKrpEtKm8vIHzG7drmSUO"
@@ -1097,7 +1265,7 @@
       "url": "https://open.spotify.com/track/3EfSNa8q5hpUBHA88lrALY"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Duhovna muzika savremenih srpskih kompozitora",
         "url": "https://open.spotify.com/album/5L9uwLwi6rT8BSP5NsDHDa"
@@ -1113,7 +1281,7 @@
       "url": "https://open.spotify.com/track/2YsG2IBndpd3YvxauW80TS"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Salmos Y Alabanzas (Canto Eclesi\u00e1stico Bizantino En Espa\u00f1ol)",
         "url": "https://open.spotify.com/album/5vQmkMUtynLzwFe7ajfgPa"
@@ -1129,7 +1297,7 @@
       "url": "https://open.spotify.com/track/2iGwUSDGLskpIjhpZKXGs3"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Divine Liturgy: Sunday of the Paralytic",
         "url": "https://open.spotify.com/album/5yKrJ37H7IQOd2niJ8xifE"
@@ -1149,7 +1317,7 @@
       "url": "https://open.spotify.com/track/3TKwQlodDYy2mrkbjbsNr1"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Orthodox Chants (The Great Voices of Bulgaria)",
         "url": "https://open.spotify.com/album/5eYN3tXWjZ7qDTg9Y5TktL"
@@ -1169,7 +1337,7 @@
       "url": "https://open.spotify.com/track/5oQOUdYVOWURCqDheh6PYd"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Cherubika",
         "url": "https://open.spotify.com/album/744Pn09IgmFjcWnyQS5JGr"
@@ -1185,7 +1353,7 @@
       "url": "https://open.spotify.com/track/6zKiOFghYDGngagHPRfAYU"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Orthodox Chants (The Great Voices of Bulgaria)",
         "url": "https://open.spotify.com/album/5eYN3tXWjZ7qDTg9Y5TktL"
@@ -1205,7 +1373,7 @@
       "url": "https://open.spotify.com/track/4918EZJmWcV1D6yUx8q6Ym"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Anacheed Al Kanissa Al Orthodoxia",
         "url": "https://open.spotify.com/album/0we38JNLg42YmybI50K7Bv"
@@ -1221,7 +1389,7 @@
       "url": "https://open.spotify.com/track/7uGHVdbH1ecXx7laMOlgzr"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Sing Praises to Our God: A Selection of Orthodox Liturgical Hymns",
         "url": "https://open.spotify.com/album/5zM1itmD0XhfLYVIelEQB9"
@@ -1237,7 +1405,7 @@
       "url": "https://open.spotify.com/track/0pdQUucNUrzXZO5Wl4RycP"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "The Hours of Pascha",
         "url": "https://open.spotify.com/album/3aKLNCogCBKdtMOlS9n8UN"
@@ -1253,7 +1421,7 @@
       "url": "https://open.spotify.com/track/6XQUmS4SxMZdKpRQo2osF7"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Lost Voices of Hagia Sophia",
         "url": "https://open.spotify.com/album/5hxlUc0DgCO72X5JSwkqdV"
@@ -1277,7 +1445,7 @@
       "url": "https://open.spotify.com/track/2YAGCM7VkNrOQxLwmYTNN2"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "St. Petersburg Optina Pustyn Male Choir: Orthodox Chants From Russia",
         "url": "https://open.spotify.com/album/7p3m5zmcuRJTnP76jubTAm"
@@ -1301,7 +1469,7 @@
       "url": "https://open.spotify.com/track/0nHEZzvuSRApTfKU0hInWM"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "More Spacious Than the Heavens",
         "url": "https://open.spotify.com/album/2kDKH9EffKNVU0GQckZowb"
@@ -1317,7 +1485,7 @@
       "url": "https://open.spotify.com/track/78lkgv7QTYP9W1veSbozPP"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Russia Liturgical Chants",
         "url": "https://open.spotify.com/album/4OwVw9tZ1JVzUVl1XxcRQQ"
@@ -1337,7 +1505,7 @@
       "url": "https://open.spotify.com/track/68u0aokgQ3wBbb6B0jZ6kj"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Vigil of St. Anthony",
         "url": "https://open.spotify.com/album/31iyLzI5PZc71pTlJ7NGBP"
@@ -1353,7 +1521,7 @@
       "url": "https://open.spotify.com/track/3ySO1vOEZxFByhX6cGj8pW"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "From Transfiguration To The Cross, Pt. 1 (Byzantine Collection, Vol. 11)",
         "url": "https://open.spotify.com/album/2ZSGtD3ZLiOwa5k9Y9yaqW"
@@ -1377,7 +1545,7 @@
       "url": "https://open.spotify.com/track/57xWWNLyHd9dg0prV8T25x"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Memory Eternal: An Orthodox Christian Requiem",
         "url": "https://open.spotify.com/album/0R1bEIx6XYTniBbG19ZLkv"
@@ -1397,7 +1565,7 @@
       "url": "https://open.spotify.com/track/6qXsOVEMUHpCAx0lgcW6Zr"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Salmos Y Alabanzas (Canto Eclesi\u00e1stico Bizantino En Espa\u00f1ol)",
         "url": "https://open.spotify.com/album/5vQmkMUtynLzwFe7ajfgPa"
@@ -1413,7 +1581,7 @@
       "url": "https://open.spotify.com/track/3mHbvxbbkug6ESlXsYwOIi"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Vigil of St. Anthony",
         "url": "https://open.spotify.com/album/31iyLzI5PZc71pTlJ7NGBP"
@@ -1429,7 +1597,7 @@
       "url": "https://open.spotify.com/track/4inrrBnNlzLZbGZOyvzgOQ"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Hymne \u00e0 la tr\u00e8s Sainte M\u00e8re de Dieu",
         "url": "https://open.spotify.com/album/3kt1s9fpCU8QWOMp1m2jxe"
@@ -1453,7 +1621,7 @@
       "url": "https://open.spotify.com/track/0VfyuuwbncHBp7qsO0giPA"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Georgian Orthodox Chants",
         "url": "https://open.spotify.com/album/0YazciqFSGMaKfUkC4hAQd"
@@ -1469,7 +1637,7 @@
       "url": "https://open.spotify.com/track/6wmBDLue5xoJecVmONshfU"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "Lamentations: Orthodox Chants of Holy Week",
         "url": "https://open.spotify.com/album/14oxLN5a50iKnJNWwVoy0T"
@@ -1485,7 +1653,7 @@
       "url": "https://open.spotify.com/track/5CLDZpfRv5NQxi1bvu4Pmn"
     },
     {
-      "added_at": "2026-12-17 21:36:53",
+      "added_at": "2026-12-24 17:59:14",
       "album": {
         "name": "The Hours of Pascha",
         "url": "https://open.spotify.com/album/3aKLNCogCBKdtMOlS9n8UN"

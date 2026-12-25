@@ -1769,6 +1769,36 @@
     },
     {
       "album": {
+        "name": "Eu Reagi!",
+        "url": "https://open.spotify.com/album/2vLbsJ3xh0CglQz4CUpgyZ"
+      },
+      "artists": [
+        {
+          "name": "Madre Beatz",
+          "url": "https://open.spotify.com/artist/4GU1CeOF51IJbREWohSNBj"
+        },
+        {
+          "name": "Iza Sabino",
+          "url": "https://open.spotify.com/artist/3bgFgu57tkJSn1ONpK9Gs3"
+        },
+        {
+          "name": "\u00c1urea Semiseria",
+          "url": "https://open.spotify.com/artist/79ZAZiRVZscNhWmqN5HBHg"
+        },
+        {
+          "name": "Cris SNJ",
+          "url": "https://open.spotify.com/artist/69qkC8x2DGT4yjuwXNFQPf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147010,
+      "name": "Eu Reagi!",
+      "url": "https://open.spotify.com/track/1cKFBJ1Zc0Cvhl1qFn5SA3"
+    },
+    {
+      "album": {
         "name": "inHouse #4: Larinhx Pecadora",
         "url": "https://open.spotify.com/album/6FLKveXSafqwOMPjeCLzPh"
       },
@@ -5244,7 +5274,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 168387,
       "name": "Sagacidade",
       "url": "https://open.spotify.com/track/2Mi4qS9zwNxEOl73MiVmtX"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 
 > Weekly new Hardstyle releases! Cover: Project One
 
-[Spotify](https://open.spotify.com/user/spotify) - 311,241 likes - 100 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 311,345 likes - 100 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 | 89 | [Break The System \- Official REBELLiON Indoor 2026 Anthem](https://open.spotify.com/track/5e8dCJPsj6JCVw7tj1vcdr) | [Exproz](https://open.spotify.com/artist/22jcDppDfbm4cqqUDzM8tU), [Regain](https://open.spotify.com/artist/0Fp1lykJGk1eInmWFbSwoK), [MC Livid](https://open.spotify.com/artist/3GvnEADrxf9LST8avbLuMe) | [Break The System \(Official REBELLiON Indoor 2026 Anthem\)](https://open.spotify.com/album/1EsfRitcHkh2DXIxKghoyC) | 4:31 |
 | 90 | [NO MORE GAMES](https://open.spotify.com/track/0qAmYtSxrGbB3p05eJJPsP) | [Malice](https://open.spotify.com/artist/0endjvK01uydkCL84mD3Z5) | [NO MORE GAMES](https://open.spotify.com/album/6WghbC0wY5HuJcsQRpgMj0) | 2:46 |
 | 91 | [Keep On Rising](https://open.spotify.com/track/5SG88NKHTrNw8IjSkBB71y) | [Primeshock](https://open.spotify.com/artist/0BtiMLqwAvO3yHcPh5BWCS), [Act of Rage](https://open.spotify.com/artist/5eHs2hHfUzGizdnrLjc3CW) | [Keep On Rising](https://open.spotify.com/album/40jzZWaAvDZFwjpSDOgWm5) | 2:24 |
-| 92 | [Drown In You](https://open.spotify.com/track/2HoDGy5If0uigA1FgtHZWc) | [Forsaken Two](https://open.spotify.com/artist/6Fb1QkQi1lcxr22RGxjsqN), [Nightcraft](https://open.spotify.com/artist/4IQIMZPSBfizEPPGdCmsXV), [Regain](https://open.spotify.com/artist/0Fp1lykJGk1eInmWFbSwoK) | [Drown In You](https://open.spotify.com/album/5HDTAJe0DsEoVsIuff1KvO) | 3:21 |
+| 92 | [Drown In You](https://open.spotify.com/track/2HoDGy5If0uigA1FgtHZWc) | [Forsaken Two](https://open.spotify.com/artist/6Fb1QkQi1lcxr22RGxjsqN), [Regain](https://open.spotify.com/artist/0Fp1lykJGk1eInmWFbSwoK), [Nightcraft](https://open.spotify.com/artist/4IQIMZPSBfizEPPGdCmsXV) | [Drown In You](https://open.spotify.com/album/5HDTAJe0DsEoVsIuff1KvO) | 3:21 |
 | 93 | [MINDCONTROLLER 2K26](https://open.spotify.com/track/6mPN16xNQrhofQVjLUOZOf) | [TNT](https://open.spotify.com/artist/1CqOLQmjzVWXQTiIN5Wucs), [Ruffneck](https://open.spotify.com/artist/4k7hlWQNcJiWSfjkr6g0mg), [Technoboy](https://open.spotify.com/artist/37jL2LnGjAkadOCszr8v7C), [Tuneboy](https://open.spotify.com/artist/3mZnhzeAyjpFhO3cIepzBr) | [MINDCONTROLLER 2K26](https://open.spotify.com/album/6bCW8FMSTndSVRbR46FOww) | 2:47 |
 | 94 | [Dream On](https://open.spotify.com/track/167HFyYEzSOjZTjaPmlRRr) | [Gunz For Hire](https://open.spotify.com/artist/0WbAxASsYdodSlqwserDAW), [Max Alexander](https://open.spotify.com/artist/6OnsUDpZzOTWMOC1q1B0vH) | [Dream On](https://open.spotify.com/album/6OM4XfvWH66YrPIobPYlpH) | 3:52 |
 | 95 | [Hit Me Hard](https://open.spotify.com/track/1DFTpjTOOmOM6Wnw2ZxeX1) | [Zatox](https://open.spotify.com/artist/27Z5l2Kfy1IaYZMg5INWqO), [VISHY](https://open.spotify.com/artist/37sTRDPfsyZFWLwJfI6B39), [Karamustan](https://open.spotify.com/artist/6byYspQlRT96pq13NzhEaw) | [Hit Me Hard](https://open.spotify.com/album/7igJXldYLXb4fFjnXXRkso) | 2:57 |

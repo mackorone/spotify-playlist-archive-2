@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdiF2k2CLnQA.md) - [plain]
 
 > Den bästa och största rocklistan i Sverige! Cover: Sabaton
 
-[Spotify](https://open.spotify.com/user/spotify) - 136,937 likes - 151 songs - 9 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 136,927 likes - 151 songs - 9 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

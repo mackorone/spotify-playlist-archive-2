@@ -2,9 +2,9 @@
 
 ### [발라드, 려요 \(K\-Pop Ballad Hits\)](https://open.spotify.com/playlist/37i9dQZF1DX5LEXW9eXA0n)
 
-> New & hot K\-Pop ballads\. \(Cover: DK\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
+> New & hot K\-Pop ballads\. \(Cover: Sung Si Kyung \(성시경\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-1,842 songs - 4 day 23 hr 38 min
+1,843 songs - 4 day 23 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -908,6 +908,7 @@
 | [Love Illusion](https://open.spotify.com/track/0RFQSzdcZOBYIBN5rOacTo) | [Kim Na Young](https://open.spotify.com/artist/4dvmLXorXADxVq8EcySEWk) | [Love Illusion](https://open.spotify.com/album/65XtBx6D49S95rheH2RS83) | 3:45 | 2024-04-15 | 2024-09-14 |
 | [Love in Color](https://open.spotify.com/track/5kde3lf0Dm5Epkb1R8hEhI) | [TAEYEON](https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu) | [My Voice \- The 1st Album](https://open.spotify.com/album/6DlCl3hBP1Gwhn0tgitGfN) | 2:57 | 2023-05-05 | 2023-05-16 |
 | [Love is](https://open.spotify.com/track/534SllIFQuSvXIvl3wpsRg) | [idea](https://open.spotify.com/artist/2LEJG6jMglnT21XNF7E8xJ) | [Love is](https://open.spotify.com/album/4kV6ajJrQSLcy82oxJY3xo) | 3:42 | 2022-07-07 | 2022-08-19 |
+| [Love is closer than it appears](https://open.spotify.com/track/77KegQMTY3HMvcWWKcYZma) | [Sung Si Kyung](https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc) | [Love is closer than it appears](https://open.spotify.com/album/4RXrJoaQAHXmhq9VynWWlP) | 3:02 | 2026-12-24 |  |
 | [love is everything \(Feat\. U\-Rim\)](https://open.spotify.com/track/68twHXbWeVxgidIyw4C8hO) | [Jeon Gunho](https://open.spotify.com/artist/3WFFsW6pFOm0e2yVQLTYCX), [U\-Rim](https://open.spotify.com/artist/4ULMN5yWXAK57P2mlJkJJI) | [love is everything](https://open.spotify.com/album/3uRqaovLpNnVqdLZlkJN5d) | 3:36 | 2023-07-07 | 2023-10-17 |
 | [love is leaving](https://open.spotify.com/track/0UNEMHYMzViUO5Pppo5lyN) | [Appetizer](https://open.spotify.com/artist/4U3iyysFpHKs9Z1Xj5i7Ed) | [love is leaving](https://open.spotify.com/album/1PqWL7FOMIe6otcFfzpYoM) | 4:02 | 2022-03-31 | 2022-04-21 |
 | [Love is over](https://open.spotify.com/track/2eJC2xIN25ZuitoeyUjvZq) | [An Nyeong](https://open.spotify.com/artist/4M9tATKeCZPhipaM6ge2VS) | [Love is over](https://open.spotify.com/album/33mp1igqC6BBqyPBmw0utT) | 3:43 | 2023-02-24 | 2023-06-23 |

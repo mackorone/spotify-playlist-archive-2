@@ -4,7 +4,7 @@
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-1,290 songs - 2 day 21 hr 3 min
+1,291 songs - 2 day 21 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -489,6 +489,7 @@
 | [Have Yourself a Merry Little Christmas \- Cover](https://open.spotify.com/track/2tnJmLRyJ8obuKcaASkDTj) | [Lady Blackbird](https://open.spotify.com/artist/0CcvfJAMRa28MnCnujCdXQ) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/16FmtROVT9yxUnPJ4JdiAz) | 2:40 | 2025-12-16 | 2026-10-15 |
 | [Have Yourself a Merry Little Christmas \- Cover](https://open.spotify.com/track/2zc5a2Dqojkb7u8ibLFPKS) | [Lady Blackbird](https://open.spotify.com/artist/0CcvfJAMRa28MnCnujCdXQ) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/1CrEHWhC0rR9tLzBj1IlWt) | 2:40 | 2025-12-16 | 2026-10-03 |
 | [Have Yourself A Merry Little Christmas \- Live at Madison Square Garden, New York, NY December 20, 2021](https://open.spotify.com/track/769UxJotKAwV9omvdurFzj) | [Billy Joel](https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e) | [Holidays](https://open.spotify.com/album/69rhSyTiteUZeQdnhZ4fDp) | 2:23 | 2026-11-27 |  |
+| [Have Yourself a Merry Little Christmas \- Live at the Kia Forum](https://open.spotify.com/track/6cutl1QnEycFlG0VY9PeI2) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [Have Yourself a Merry Little Christmas \(Live at the Kia Forum\)](https://open.spotify.com/album/6E9dd3CkOxXajy54A9ZHY4) | 2:13 | 2026-12-24 |  |
 | [Have Yourself a Merry Little Christmas \- Spotify Singles Holiday](https://open.spotify.com/track/6liolbDYbru5D2WdNOWpoQ) | [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [Have Yourself a Merry Little Christmas \- Spotify Singles Holiday](https://open.spotify.com/album/7t09nW9EJhj2oaOH8QbHxV) | 3:15 | 2026-10-14 |  |
 | [Having Grandma Here For Christmas](https://open.spotify.com/track/1GKd0Ewjs7B177vrLZJrjs) | [Subwoolfer](https://open.spotify.com/artist/633Va8wlM3hrqQ4xjqRfOf) | [Having Grandma Here For Christmas](https://open.spotify.com/album/24BmHD5BN9anMnrbHz7cMF) | 3:02 | 2022-11-18 | 2023-10-04 |
 | [Heart Of Christmas](https://open.spotify.com/track/3YUOyXxvOI598tLifFijNF) | [Cliff Richard](https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy) | [Christmas with Cliff](https://open.spotify.com/album/3s6LvCzbhw6UiWOtkvpo9s) | 3:47 | 2022-12-02 | 2023-10-10 |

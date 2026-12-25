@@ -1,12 +1,12 @@
 {
   "description": "Get served with the best Nigerian worship songs. Cover: Kaestrings",
-  "num_followers": 139266,
+  "num_followers": 139369,
   "original_name": "Naija Worship",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAm6oZMGvuewRK116jbDvckeoy5Y",
+  "snapshot_id": "AAAAAI9GUE6z15QOX9zsQaugH38HoXKd",
   "tracks": [
     {
       "added_at": "2026-04-07 00:01:04",
@@ -65,6 +65,26 @@
       "url": "https://open.spotify.com/track/6WjfbwsyCYAO4ukmityPSY"
     },
     {
+      "added_at": "2026-12-25 00:01:31",
+      "album": {
+        "name": "Eze Ebube III (Live)",
+        "url": "https://open.spotify.com/album/5JC1KYaZJjWsRR0QLbM8Gx"
+      },
+      "artists": [
+        {
+          "name": "Neon Adejo",
+          "url": "https://open.spotify.com/artist/1Ywypkj7wYHenVdKnsp3Nn"
+        },
+        {
+          "name": "Joe Mettle",
+          "url": "https://open.spotify.com/artist/1An6gOOlZ9NITlQs2ZtBCb"
+        }
+      ],
+      "duration_ms": 419664,
+      "name": "Eze Ebube III",
+      "url": "https://open.spotify.com/track/0oZ0rz3I7gBqRNAqfRZZsf"
+    },
+    {
       "added_at": "2026-04-07 00:01:04",
       "album": {
         "name": "Chinecherem (Live)",
@@ -83,42 +103,6 @@
       "duration_ms": 575361,
       "name": "Chinecherem (Live)",
       "url": "https://open.spotify.com/track/7MERrzA9P7J9NoCBYknyUA"
-    },
-    {
-      "added_at": "2026-12-18 00:01:39",
-      "album": {
-        "name": "Grace and Mercy (Live)",
-        "url": "https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI"
-      },
-      "artists": [
-        {
-          "name": "Evans Ogboi",
-          "url": "https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0"
-        }
-      ],
-      "duration_ms": 469985,
-      "name": "Grace and Mercy - Live",
-      "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
-    },
-    {
-      "added_at": "2026-12-04 00:01:14",
-      "album": {
-        "name": "Forever Yours (Live)",
-        "url": "https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9"
-      },
-      "artists": [
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
-        },
-        {
-          "name": "Rhema Onuoha",
-          "url": "https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX"
-        }
-      ],
-      "duration_ms": 907962,
-      "name": "Forever Yours - Live",
-      "url": "https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -185,24 +169,20 @@
       "url": "https://open.spotify.com/track/0RVWYiqpXx4yl4piv0MPLM"
     },
     {
-      "added_at": "2026-12-11 00:01:54",
+      "added_at": "2026-12-25 00:01:31",
       "album": {
-        "name": "How Great You Are (Live)",
-        "url": "https://open.spotify.com/album/3wco7GDcTtKA9Oe91WQe7V"
+        "name": "Gratitude Medley 2",
+        "url": "https://open.spotify.com/album/7m1uA4awoLOaxlqxJKf6EY"
       },
       "artists": [
         {
-          "name": "Ema Onyx",
-          "url": "https://open.spotify.com/artist/6Cnb464ggB0K5HuPfeci5F"
-        },
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+          "name": "Esther Jonathan",
+          "url": "https://open.spotify.com/artist/2VwZIHK1W8Izjud3aASxA9"
         }
       ],
-      "duration_ms": 613846,
-      "name": "How Great You Are - Live",
-      "url": "https://open.spotify.com/track/25mkS9Pparj7GCmJCBI5ti"
+      "duration_ms": 729921,
+      "name": "Gratitude Medley 2",
+      "url": "https://open.spotify.com/track/3ILgHbB7bQOMWbHumfFAjf"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -223,22 +203,6 @@
       "duration_ms": 326186,
       "name": "Adun - Acoustic",
       "url": "https://open.spotify.com/track/6U6GLUbyFxsQJZw1iFfkc8"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "The Message",
-        "url": "https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd"
-      },
-      "artists": [
-        {
-          "name": "Minister GUC",
-          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
-        }
-      ],
-      "duration_ms": 557329,
-      "name": "God of Vengeance",
-      "url": "https://open.spotify.com/track/49uKEYQfVMvvXdrKVskMhd"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -277,60 +241,56 @@
       "url": "https://open.spotify.com/track/05e71J5stPJGlANXswQDDu"
     },
     {
-      "added_at": "2026-12-11 00:01:54",
+      "added_at": "2026-12-04 00:01:14",
       "album": {
-        "name": "Refresh",
-        "url": "https://open.spotify.com/album/7gfD5hDy9XdqLXHyZVpcPK"
-      },
-      "artists": [
-        {
-          "name": "Pastor Emmanuel Iren",
-          "url": "https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw"
-        }
-      ],
-      "duration_ms": 427850,
-      "name": "Anointed",
-      "url": "https://open.spotify.com/track/7gsRLkrlnZHlqsUQKwAlIK"
-    },
-    {
-      "added_at": "2026-11-27 00:01:24",
-      "album": {
-        "name": "Ese Olore",
-        "url": "https://open.spotify.com/album/2CKl4q2xLvuwEYw6bVHBiw"
-      },
-      "artists": [
-        {
-          "name": "Sunmisola Agbebi",
-          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
-        },
-        {
-          "name": "Mrs. D.A. Fasoyin",
-          "url": "https://open.spotify.com/artist/65pOw3DPxbLK76WyBDMItk"
-        },
-        {
-          "name": "Oba",
-          "url": "https://open.spotify.com/artist/4hgB1AKdR6ewQkpeQN1bTA"
-        }
-      ],
-      "duration_ms": 779000,
-      "name": "Ese Olore",
-      "url": "https://open.spotify.com/track/1bJzg8QXIxBiGsgMKUq7d9"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Let It Show (Live)",
-        "url": "https://open.spotify.com/album/1yorjTPD4R9JExtEfY70ka"
+        "name": "Forever Yours (Live)",
+        "url": "https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9"
       },
       "artists": [
         {
           "name": "kaestrings",
           "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        },
+        {
+          "name": "Rhema Onuoha",
+          "url": "https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX"
         }
       ],
-      "duration_ms": 479824,
-      "name": "Let It Show (Live)",
-      "url": "https://open.spotify.com/track/0qShlAPNKT5UHib8bLn3X2"
+      "duration_ms": 907962,
+      "name": "Forever Yours - Live",
+      "url": "https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "The Message",
+        "url": "https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd"
+      },
+      "artists": [
+        {
+          "name": "Minister GUC",
+          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
+        }
+      ],
+      "duration_ms": 557329,
+      "name": "God of Vengeance",
+      "url": "https://open.spotify.com/track/49uKEYQfVMvvXdrKVskMhd"
+    },
+    {
+      "added_at": "2026-12-25 00:01:31",
+      "album": {
+        "name": "EMMANUEL (The Room Session)",
+        "url": "https://open.spotify.com/album/4r11uynwrWXlNgRhiu7PFB"
+      },
+      "artists": [
+        {
+          "name": "Joshua Adedeji",
+          "url": "https://open.spotify.com/artist/31BZDZpornRbe3joXJ35vh"
+        }
+      ],
+      "duration_ms": 190843,
+      "name": "EMMANUEL (The Room Session)",
+      "url": "https://open.spotify.com/track/3LfzUkvSmZJgw7PdYJk35A"
     },
     {
       "added_at": "2026-07-31 00:01:38",
@@ -351,6 +311,38 @@
       "duration_ms": 352500,
       "name": "HOLY",
       "url": "https://open.spotify.com/track/2pMMJBKFleLX6yb3BMEwvp"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Let It Show (Live)",
+        "url": "https://open.spotify.com/album/1yorjTPD4R9JExtEfY70ka"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 479824,
+      "name": "Let It Show (Live)",
+      "url": "https://open.spotify.com/track/0qShlAPNKT5UHib8bLn3X2"
+    },
+    {
+      "added_at": "2025-03-28 00:01:10",
+      "album": {
+        "name": "Tare (Live)",
+        "url": "https://open.spotify.com/album/1rlFzowjP2vHdilHAvSU7v"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 477280,
+      "name": "Tare (Live)",
+      "url": "https://open.spotify.com/track/4KtT8dN9QaCPNwxtJwhKmB"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -389,6 +381,26 @@
       "url": "https://open.spotify.com/track/2taXjxwpS0Mrl3PqdwWHPu"
     },
     {
+      "added_at": "2026-12-11 00:01:54",
+      "album": {
+        "name": "How Great You Are (Live)",
+        "url": "https://open.spotify.com/album/3wco7GDcTtKA9Oe91WQe7V"
+      },
+      "artists": [
+        {
+          "name": "Ema Onyx",
+          "url": "https://open.spotify.com/artist/6Cnb464ggB0K5HuPfeci5F"
+        },
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 613846,
+      "name": "How Great You Are - Live",
+      "url": "https://open.spotify.com/track/25mkS9Pparj7GCmJCBI5ti"
+    },
+    {
       "added_at": "2026-04-07 00:01:04",
       "album": {
         "name": "Nothing but the Gospel",
@@ -405,36 +417,20 @@
       "url": "https://open.spotify.com/track/1qK1fMPy2pmY8igTDT6WQ6"
     },
     {
-      "added_at": "2026-04-07 00:01:04",
+      "added_at": "2026-12-18 00:01:39",
       "album": {
-        "name": "The Message",
-        "url": "https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd"
+        "name": "Grace and Mercy (Live)",
+        "url": "https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI"
       },
       "artists": [
         {
-          "name": "Minister GUC",
-          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
+          "name": "Evans Ogboi",
+          "url": "https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0"
         }
       ],
-      "duration_ms": 370131,
-      "name": "All That Matters",
-      "url": "https://open.spotify.com/track/7aDw6ABFrazUlM4PRfUYLI"
-    },
-    {
-      "added_at": "2025-03-28 00:01:10",
-      "album": {
-        "name": "Tare (Live)",
-        "url": "https://open.spotify.com/album/1rlFzowjP2vHdilHAvSU7v"
-      },
-      "artists": [
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
-        }
-      ],
-      "duration_ms": 477280,
-      "name": "Tare (Live)",
-      "url": "https://open.spotify.com/track/4KtT8dN9QaCPNwxtJwhKmB"
+      "duration_ms": 469985,
+      "name": "Grace and Mercy - Live",
+      "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -469,20 +465,36 @@
       "url": "https://open.spotify.com/track/1ba2375k5XaAIGWPMC57y1"
     },
     {
-      "added_at": "2026-10-23 00:01:18",
+      "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "The Awakening",
-        "url": "https://open.spotify.com/album/2djsHOWioYpq0zcNYuGxAT"
+        "name": "The Message",
+        "url": "https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd"
       },
       "artists": [
         {
-          "name": "Tosin Lalemi",
-          "url": "https://open.spotify.com/artist/3PKyubC1Xaekd4wDqlZNxB"
+          "name": "Minister GUC",
+          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
         }
       ],
-      "duration_ms": 628235,
-      "name": "The Awakening",
-      "url": "https://open.spotify.com/track/7MpK3ej3ay3lmS74Ng4yET"
+      "duration_ms": 370131,
+      "name": "All That Matters",
+      "url": "https://open.spotify.com/track/7aDw6ABFrazUlM4PRfUYLI"
+    },
+    {
+      "added_at": "2026-12-11 00:01:54",
+      "album": {
+        "name": "Refresh",
+        "url": "https://open.spotify.com/album/7gfD5hDy9XdqLXHyZVpcPK"
+      },
+      "artists": [
+        {
+          "name": "Pastor Emmanuel Iren",
+          "url": "https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw"
+        }
+      ],
+      "duration_ms": 427850,
+      "name": "Anointed",
+      "url": "https://open.spotify.com/track/7gsRLkrlnZHlqsUQKwAlIK"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -507,6 +519,22 @@
       "duration_ms": 1005560,
       "name": "Mercy - Live",
       "url": "https://open.spotify.com/track/5j3fJAxQp4gQ53xOPRnzvA"
+    },
+    {
+      "added_at": "2026-07-03 00:01:25",
+      "album": {
+        "name": "Odaju (Live)",
+        "url": "https://open.spotify.com/album/1xTAicswkf5FXd59OrAVh6"
+      },
+      "artists": [
+        {
+          "name": "BisiManuel",
+          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
+        }
+      ],
+      "duration_ms": 859846,
+      "name": "Odaju - Live",
+      "url": "https://open.spotify.com/track/6Cz4scuNSdC9w9qETfL19H"
     },
     {
       "added_at": "2024-05-09 09:42:58",
@@ -553,22 +581,6 @@
       "url": "https://open.spotify.com/track/0gDyskuhux7JfUcGzn0gY9"
     },
     {
-      "added_at": "2026-07-03 00:01:25",
-      "album": {
-        "name": "Odaju (Live)",
-        "url": "https://open.spotify.com/album/1xTAicswkf5FXd59OrAVh6"
-      },
-      "artists": [
-        {
-          "name": "BisiManuel",
-          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
-        }
-      ],
-      "duration_ms": 859846,
-      "name": "Odaju - Live",
-      "url": "https://open.spotify.com/track/6Cz4scuNSdC9w9qETfL19H"
-    },
-    {
       "added_at": "2026-04-07 00:01:04",
       "album": {
         "name": "Too Faithful",
@@ -583,38 +595,6 @@
       "duration_ms": 370964,
       "name": "Too Faithful",
       "url": "https://open.spotify.com/track/0XmK2zPgY1t1msdf1jyhHw"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "HOLY PLACE",
-        "url": "https://open.spotify.com/album/2opgoS8ibTjPJCU55jgkt4"
-      },
-      "artists": [
-        {
-          "name": "Grace Idowu",
-          "url": "https://open.spotify.com/artist/77XL22LWpJkV8djPjCNoNH"
-        }
-      ],
-      "duration_ms": 257892,
-      "name": "HOLY PLACE",
-      "url": "https://open.spotify.com/track/5jkD22xzTiwTLp90CBpTmr"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Armour Of God (Live)",
-        "url": "https://open.spotify.com/album/0oa2rieSsmUvVXK29dSg8F"
-      },
-      "artists": [
-        {
-          "name": "Ebuka Songs",
-          "url": "https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM"
-        }
-      ],
-      "duration_ms": 745760,
-      "name": "Armour Of God - Live",
-      "url": "https://open.spotify.com/track/5SInR2Eowv5QAygBhBR2Um"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -637,20 +617,44 @@
       "url": "https://open.spotify.com/track/1sK5xKa8ewU1g6oPngoAeq"
     },
     {
-      "added_at": "2026-04-07 00:01:04",
+      "added_at": "2026-11-27 00:01:24",
       "album": {
-        "name": "Too Oiled",
-        "url": "https://open.spotify.com/album/0aqXe5YKPqIkGQgoTuDZKE"
+        "name": "Ese Olore",
+        "url": "https://open.spotify.com/album/2CKl4q2xLvuwEYw6bVHBiw"
       },
       "artists": [
         {
-          "name": "Victoria Orenze",
-          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
+          "name": "Sunmisola Agbebi",
+          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+        },
+        {
+          "name": "Mrs. D.A. Fasoyin",
+          "url": "https://open.spotify.com/artist/65pOw3DPxbLK76WyBDMItk"
+        },
+        {
+          "name": "Oba",
+          "url": "https://open.spotify.com/artist/4hgB1AKdR6ewQkpeQN1bTA"
         }
       ],
-      "duration_ms": 734000,
-      "name": "Too Oiled",
-      "url": "https://open.spotify.com/track/3fPWeU5dawXN52Z9geFYFR"
+      "duration_ms": 779000,
+      "name": "Ese Olore",
+      "url": "https://open.spotify.com/track/1bJzg8QXIxBiGsgMKUq7d9"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Armour Of God (Live)",
+        "url": "https://open.spotify.com/album/0oa2rieSsmUvVXK29dSg8F"
+      },
+      "artists": [
+        {
+          "name": "Ebuka Songs",
+          "url": "https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM"
+        }
+      ],
+      "duration_ms": 745760,
+      "name": "Armour Of God - Live",
+      "url": "https://open.spotify.com/track/5SInR2Eowv5QAygBhBR2Um"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -671,70 +675,18 @@
     {
       "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "In His Presence, Vol. 2",
-        "url": "https://open.spotify.com/album/3I2lS8vcbdBS76PfAJ4fDP"
+        "name": "HOLY PLACE",
+        "url": "https://open.spotify.com/album/2opgoS8ibTjPJCU55jgkt4"
       },
       "artists": [
         {
-          "name": "Dr Paul Enenche",
-          "url": "https://open.spotify.com/artist/5bbq9LbEHKVq6FEpVLuz7i"
+          "name": "Grace Idowu",
+          "url": "https://open.spotify.com/artist/77XL22LWpJkV8djPjCNoNH"
         }
       ],
-      "duration_ms": 505960,
-      "name": "You Are Always There",
-      "url": "https://open.spotify.com/track/2u1XE762ploDotScizdgh5"
-    },
-    {
-      "added_at": "2026-08-14 00:01:25",
-      "album": {
-        "name": "The Life Recording",
-        "url": "https://open.spotify.com/album/1Zs0UQ3vqlDJytajyaoiyQ"
-      },
-      "artists": [
-        {
-          "name": "Nathaniel Bassey",
-          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
-        }
-      ],
-      "duration_ms": 814591,
-      "name": "Glory to God in the Highest",
-      "url": "https://open.spotify.com/track/2wfKR78LJVyLary3V3KmFI"
-    },
-    {
-      "added_at": "2026-11-20 00:01:37",
-      "album": {
-        "name": "Oga Jesus",
-        "url": "https://open.spotify.com/album/6tqye7M4Q3QrxAUPI8jcem"
-      },
-      "artists": [
-        {
-          "name": "Eljoe Onoja",
-          "url": "https://open.spotify.com/artist/63Y0MtLSfC9rjMZ1KsqTZi"
-        }
-      ],
-      "duration_ms": 320000,
-      "name": "Oga Jesus",
-      "url": "https://open.spotify.com/track/35jFa6v2rsLiwtp1qu5JxC"
-    },
-    {
-      "added_at": "2026-11-27 00:01:24",
-      "album": {
-        "name": "The Lord Is Here",
-        "url": "https://open.spotify.com/album/3AscM1G5c7bQ5yIZwdqo1o"
-      },
-      "artists": [
-        {
-          "name": "Minister GUC",
-          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
-        },
-        {
-          "name": "THEOPHILUS SUNDAY",
-          "url": "https://open.spotify.com/artist/4cPMN7Bzz4cSb3KilevhaB"
-        }
-      ],
-      "duration_ms": 1485000,
-      "name": "You Are Worthy Lord",
-      "url": "https://open.spotify.com/track/7gnIaKUsQxgNMdRxXkgd8X"
+      "duration_ms": 257892,
+      "name": "HOLY PLACE",
+      "url": "https://open.spotify.com/track/5jkD22xzTiwTLp90CBpTmr"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -757,6 +709,106 @@
       "url": "https://open.spotify.com/track/0bqV6cwBAloZuaPTFww9F4"
     },
     {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Too Oiled",
+        "url": "https://open.spotify.com/album/0aqXe5YKPqIkGQgoTuDZKE"
+      },
+      "artists": [
+        {
+          "name": "Victoria Orenze",
+          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
+        }
+      ],
+      "duration_ms": 734000,
+      "name": "Too Oiled",
+      "url": "https://open.spotify.com/track/3fPWeU5dawXN52Z9geFYFR"
+    },
+    {
+      "added_at": "2026-08-14 00:01:25",
+      "album": {
+        "name": "The Life Recording",
+        "url": "https://open.spotify.com/album/1Zs0UQ3vqlDJytajyaoiyQ"
+      },
+      "artists": [
+        {
+          "name": "Nathaniel Bassey",
+          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
+        }
+      ],
+      "duration_ms": 814591,
+      "name": "Glory to God in the Highest",
+      "url": "https://open.spotify.com/track/2wfKR78LJVyLary3V3KmFI"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Halleluyah",
+        "url": "https://open.spotify.com/album/0BdbfimFzC4f5r7U0KoNAB"
+      },
+      "artists": [
+        {
+          "name": "Sunmisola Agbebi",
+          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+        }
+      ],
+      "duration_ms": 416232,
+      "name": "Halleluyah",
+      "url": "https://open.spotify.com/track/0JdqdYIpLzDycj6k6SyGqj"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Holy Spirit",
+        "url": "https://open.spotify.com/album/0dcPOadAg4gyXkKiSoa6N0"
+      },
+      "artists": [
+        {
+          "name": "Sunmisola Agbebi",
+          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+        }
+      ],
+      "duration_ms": 351666,
+      "name": "Holy Spirit",
+      "url": "https://open.spotify.com/track/77I6qSpZcwJoEhxNo0yCQ9"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "In His Presence, Vol. 2",
+        "url": "https://open.spotify.com/album/3I2lS8vcbdBS76PfAJ4fDP"
+      },
+      "artists": [
+        {
+          "name": "Dr Paul Enenche",
+          "url": "https://open.spotify.com/artist/5bbq9LbEHKVq6FEpVLuz7i"
+        }
+      ],
+      "duration_ms": 505960,
+      "name": "You Are Always There",
+      "url": "https://open.spotify.com/track/2u1XE762ploDotScizdgh5"
+    },
+    {
+      "added_at": "2026-07-03 00:01:25",
+      "album": {
+        "name": "Promise Keeper",
+        "url": "https://open.spotify.com/album/0AXYZMk19oDLs0iHZBCCHb"
+      },
+      "artists": [
+        {
+          "name": "Mercy Chinwo",
+          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+        },
+        {
+          "name": "Nathaniel Bassey",
+          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
+        }
+      ],
+      "duration_ms": 953130,
+      "name": "Promise Keeper",
+      "url": "https://open.spotify.com/track/7v7F2NAs359SCkFk5YBZEK"
+    },
+    {
       "added_at": "2026-08-21 00:01:28",
       "album": {
         "name": "Oluwapelumi (Live)",
@@ -773,6 +825,26 @@
       "url": "https://open.spotify.com/track/2uUdrifVx4XAyql95fXGj3"
     },
     {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Ebezina (Remix)",
+        "url": "https://open.spotify.com/album/0WCYtMFPpuBcdlLzeKfztd"
+      },
+      "artists": [
+        {
+          "name": "Preye Odede",
+          "url": "https://open.spotify.com/artist/7Aqgu2MNhHNHobtzJB1DlK"
+        },
+        {
+          "name": "PROMISE EFFIONG",
+          "url": "https://open.spotify.com/artist/427FC2Bm4pD6DM2CBt8A90"
+        }
+      ],
+      "duration_ms": 294000,
+      "name": "Ebezina - Remix",
+      "url": "https://open.spotify.com/track/4aeJUqWP7Sa1PKd8E0ZpDV"
+    },
+    {
       "added_at": "2026-04-17 00:01:36",
       "album": {
         "name": "Oranmonise",
@@ -787,6 +859,54 @@
       "duration_ms": 578901,
       "name": "Oranmonise",
       "url": "https://open.spotify.com/track/17rXiC1IuXGJ0FBDrzSMKN"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Truth in Sounds",
+        "url": "https://open.spotify.com/album/0wQ2rB1CLrUZlsYROvBDyq"
+      },
+      "artists": [
+        {
+          "name": "Victoria Orenze",
+          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
+        }
+      ],
+      "duration_ms": 546156,
+      "name": "I Get Backing",
+      "url": "https://open.spotify.com/track/5z8u1GwA8J7dBx1zMpfrjW"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "The Love Story",
+        "url": "https://open.spotify.com/album/55oOa9npkSisKLa3tvbibr"
+      },
+      "artists": [
+        {
+          "name": "Yadah",
+          "url": "https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q"
+        }
+      ],
+      "duration_ms": 431592,
+      "name": "Beyond Me",
+      "url": "https://open.spotify.com/track/1dLvBXVVbWSrZ9j0g2YyHT"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "You Are Yahweh",
+        "url": "https://open.spotify.com/album/6qLlLddtlRW1Q3Kcaf6E22"
+      },
+      "artists": [
+        {
+          "name": "Steve Crown",
+          "url": "https://open.spotify.com/artist/6ssJ7jGUrvWN8XZjggRBF3"
+        }
+      ],
+      "duration_ms": 279066,
+      "name": "You Are Yahweh",
+      "url": "https://open.spotify.com/track/5SNw8bfADobJB1peaEUWcU"
     },
     {
       "added_at": "2026-10-23 00:01:18",
@@ -811,142 +931,42 @@
     {
       "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "Halleluyah",
-        "url": "https://open.spotify.com/album/0BdbfimFzC4f5r7U0KoNAB"
+        "name": "Nara",
+        "url": "https://open.spotify.com/album/24dR45SETUfw44qynSI732"
       },
       "artists": [
         {
-          "name": "Sunmisola Agbebi",
-          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
-        }
-      ],
-      "duration_ms": 416232,
-      "name": "Halleluyah",
-      "url": "https://open.spotify.com/track/0JdqdYIpLzDycj6k6SyGqj"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "You Are Yahweh",
-        "url": "https://open.spotify.com/album/6qLlLddtlRW1Q3Kcaf6E22"
-      },
-      "artists": [
-        {
-          "name": "Steve Crown",
-          "url": "https://open.spotify.com/artist/6ssJ7jGUrvWN8XZjggRBF3"
-        }
-      ],
-      "duration_ms": 279066,
-      "name": "You Are Yahweh",
-      "url": "https://open.spotify.com/track/5SNw8bfADobJB1peaEUWcU"
-    },
-    {
-      "added_at": "2026-07-03 00:01:25",
-      "album": {
-        "name": "Promise Keeper",
-        "url": "https://open.spotify.com/album/0AXYZMk19oDLs0iHZBCCHb"
-      },
-      "artists": [
-        {
-          "name": "Mercy Chinwo",
-          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+          "name": "Tim Godfrey",
+          "url": "https://open.spotify.com/artist/509E47UmbRPKWPXOMaieh2"
         },
         {
-          "name": "Nathaniel Bassey",
-          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
+          "name": "Travis Greene",
+          "url": "https://open.spotify.com/artist/22JNV0JWTJkY1qzKJhxdRe"
         }
       ],
-      "duration_ms": 953130,
-      "name": "Promise Keeper",
-      "url": "https://open.spotify.com/track/7v7F2NAs359SCkFk5YBZEK"
+      "duration_ms": 296320,
+      "name": "Nara",
+      "url": "https://open.spotify.com/track/4cOdaT4uVp3xzVqF9l3Xx0"
     },
     {
-      "added_at": "2026-04-07 00:01:04",
+      "added_at": "2026-11-27 00:01:24",
       "album": {
-        "name": "Truth in Sounds",
-        "url": "https://open.spotify.com/album/0wQ2rB1CLrUZlsYROvBDyq"
+        "name": "The Lord Is Here",
+        "url": "https://open.spotify.com/album/3AscM1G5c7bQ5yIZwdqo1o"
       },
       "artists": [
         {
-          "name": "Victoria Orenze",
-          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
-        }
-      ],
-      "duration_ms": 546156,
-      "name": "I Get Backing",
-      "url": "https://open.spotify.com/track/5z8u1GwA8J7dBx1zMpfrjW"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Ebezina (Remix)",
-        "url": "https://open.spotify.com/album/0WCYtMFPpuBcdlLzeKfztd"
-      },
-      "artists": [
-        {
-          "name": "Preye Odede",
-          "url": "https://open.spotify.com/artist/7Aqgu2MNhHNHobtzJB1DlK"
+          "name": "Minister GUC",
+          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
         },
         {
-          "name": "PROMISE EFFIONG",
-          "url": "https://open.spotify.com/artist/427FC2Bm4pD6DM2CBt8A90"
+          "name": "THEOPHILUS SUNDAY",
+          "url": "https://open.spotify.com/artist/4cPMN7Bzz4cSb3KilevhaB"
         }
       ],
-      "duration_ms": 294000,
-      "name": "Ebezina - Remix",
-      "url": "https://open.spotify.com/track/4aeJUqWP7Sa1PKd8E0ZpDV"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "The Love Story",
-        "url": "https://open.spotify.com/album/55oOa9npkSisKLa3tvbibr"
-      },
-      "artists": [
-        {
-          "name": "Yadah",
-          "url": "https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q"
-        }
-      ],
-      "duration_ms": 431592,
-      "name": "Beyond Me",
-      "url": "https://open.spotify.com/track/1dLvBXVVbWSrZ9j0g2YyHT"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Holy Spirit",
-        "url": "https://open.spotify.com/album/0dcPOadAg4gyXkKiSoa6N0"
-      },
-      "artists": [
-        {
-          "name": "Sunmisola Agbebi",
-          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
-        }
-      ],
-      "duration_ms": 351666,
-      "name": "Holy Spirit",
-      "url": "https://open.spotify.com/track/77I6qSpZcwJoEhxNo0yCQ9"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Covenant Keeping God",
-        "url": "https://open.spotify.com/album/4t0pkEmKEjMyBB1sq3UjXp"
-      },
-      "artists": [
-        {
-          "name": "Grace Idowu",
-          "url": "https://open.spotify.com/artist/77XL22LWpJkV8djPjCNoNH"
-        },
-        {
-          "name": "Godswill Oyor",
-          "url": "https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS"
-        }
-      ],
-      "duration_ms": 836670,
-      "name": "Covenant Keeping God",
-      "url": "https://open.spotify.com/track/1hhgSr6jl97R9znizeUrM0"
+      "duration_ms": 1485000,
+      "name": "You Are Worthy Lord",
+      "url": "https://open.spotify.com/track/7gnIaKUsQxgNMdRxXkgd8X"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -969,72 +989,20 @@
       "url": "https://open.spotify.com/track/2y94Cj3pi63MPJJ52Xcfaa"
     },
     {
-      "added_at": "2026-04-07 00:01:04",
+      "added_at": "2026-05-19 11:15:36",
       "album": {
-        "name": "Nara",
-        "url": "https://open.spotify.com/album/24dR45SETUfw44qynSI732"
+        "name": "Aanu Ni",
+        "url": "https://open.spotify.com/album/1bbzsjqKvhvYaJCBiskpET"
       },
       "artists": [
         {
-          "name": "Tim Godfrey",
-          "url": "https://open.spotify.com/artist/509E47UmbRPKWPXOMaieh2"
-        },
-        {
-          "name": "Travis Greene",
-          "url": "https://open.spotify.com/artist/22JNV0JWTJkY1qzKJhxdRe"
+          "name": "BisiManuel",
+          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
         }
       ],
-      "duration_ms": 296320,
-      "name": "Nara",
-      "url": "https://open.spotify.com/track/4cOdaT4uVp3xzVqF9l3Xx0"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Who Is Like You (Live)",
-        "url": "https://open.spotify.com/album/4Z7NcJsD3IbJRCGalgEyW9"
-      },
-      "artists": [
-        {
-          "name": "Dunsin Oyekan",
-          "url": "https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM"
-        }
-      ],
-      "duration_ms": 1141000,
-      "name": "Who Is Like You - Live",
-      "url": "https://open.spotify.com/track/2gbB7Qux8u6qCZhGxlEKFo"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Nekwa Mu",
-        "url": "https://open.spotify.com/album/7p2oA7LgcP0qWhCImTMj9k"
-      },
-      "artists": [
-        {
-          "name": "Mr M & Revelation",
-          "url": "https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa"
-        }
-      ],
-      "duration_ms": 162655,
-      "name": "Nekwa Mu",
-      "url": "https://open.spotify.com/track/7e5bM94aeUAODYOC6vp2gT"
-    },
-    {
-      "added_at": "2026-12-11 00:01:54",
-      "album": {
-        "name": "See How Far",
-        "url": "https://open.spotify.com/album/1pthgFlZ5ZNAGSfdx4Aruo"
-      },
-      "artists": [
-        {
-          "name": "Yeka Onka",
-          "url": "https://open.spotify.com/artist/1hgY12QHwLbjfLrIdDG45K"
-        }
-      ],
-      "duration_ms": 238943,
-      "name": "See How Far",
-      "url": "https://open.spotify.com/track/5viwFRIJR5PLTJy0XWxrx0"
+      "duration_ms": 258741,
+      "name": "Ogbon Mi O Gbe",
+      "url": "https://open.spotify.com/track/7c8gwEfww1T0J2OHyugiAt"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -1059,22 +1027,70 @@
     {
       "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "Burn (Live)",
-        "url": "https://open.spotify.com/album/1oUyDYpRxf1UXG7ApONxCI"
+        "name": "Nekwa Mu",
+        "url": "https://open.spotify.com/album/7p2oA7LgcP0qWhCImTMj9k"
+      },
+      "artists": [
+        {
+          "name": "Mr M & Revelation",
+          "url": "https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa"
+        }
+      ],
+      "duration_ms": 162655,
+      "name": "Nekwa Mu",
+      "url": "https://open.spotify.com/track/7e5bM94aeUAODYOC6vp2gT"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Who Is Like You (Live)",
+        "url": "https://open.spotify.com/album/4Z7NcJsD3IbJRCGalgEyW9"
       },
       "artists": [
         {
           "name": "Dunsin Oyekan",
           "url": "https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM"
-        },
-        {
-          "name": "John Wilds",
-          "url": "https://open.spotify.com/artist/7EtFuC5bUGDUyl6QLyYCvg"
         }
       ],
-      "duration_ms": 1635328,
-      "name": "Burn - Live",
-      "url": "https://open.spotify.com/track/2bCgY5Cud7djpC0mATonOi"
+      "duration_ms": 1141000,
+      "name": "Who Is Like You - Live",
+      "url": "https://open.spotify.com/track/2gbB7Qux8u6qCZhGxlEKFo"
+    },
+    {
+      "added_at": "2026-10-23 00:01:18",
+      "album": {
+        "name": "The Awakening",
+        "url": "https://open.spotify.com/album/2djsHOWioYpq0zcNYuGxAT"
+      },
+      "artists": [
+        {
+          "name": "Tosin Lalemi",
+          "url": "https://open.spotify.com/artist/3PKyubC1Xaekd4wDqlZNxB"
+        }
+      ],
+      "duration_ms": 628235,
+      "name": "The Awakening",
+      "url": "https://open.spotify.com/track/7MpK3ej3ay3lmS74Ng4yET"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Covenant Keeping God",
+        "url": "https://open.spotify.com/album/4t0pkEmKEjMyBB1sq3UjXp"
+      },
+      "artists": [
+        {
+          "name": "Grace Idowu",
+          "url": "https://open.spotify.com/artist/77XL22LWpJkV8djPjCNoNH"
+        },
+        {
+          "name": "Godswill Oyor",
+          "url": "https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS"
+        }
+      ],
+      "duration_ms": 836670,
+      "name": "Covenant Keeping God",
+      "url": "https://open.spotify.com/track/1hhgSr6jl97R9znizeUrM0"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -1093,92 +1109,24 @@
       "url": "https://open.spotify.com/track/4W3PcOJiacBGCQAhDMLRPP"
     },
     {
-      "added_at": "2026-05-22 00:01:36",
-      "album": {
-        "name": "Sounds Of Healings And Hope",
-        "url": "https://open.spotify.com/album/1VwePyJjCPQK1qiTwqKDjb"
-      },
-      "artists": [
-        {
-          "name": "That Voice",
-          "url": "https://open.spotify.com/artist/3HE6xQTjAMyM3ASXdn1d81"
-        }
-      ],
-      "duration_ms": 671425,
-      "name": "Sounds Of Healings And Hope",
-      "url": "https://open.spotify.com/track/5FDGu5dbFXb7F6WVrZSLCB"
-    },
-    {
       "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "Dependable God (Medley)",
-        "url": "https://open.spotify.com/album/7CzRW6l3bcarSQ8w1wAoKj"
+        "name": "Burn (Live)",
+        "url": "https://open.spotify.com/album/1oUyDYpRxf1UXG7ApONxCI"
       },
       "artists": [
         {
-          "name": "Victor Thompson",
-          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
-        }
-      ],
-      "duration_ms": 232071,
-      "name": "Dependable God (Medley)",
-      "url": "https://open.spotify.com/track/0nFJXe8v5S5J6Jihb33RkN"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "Fragrance (feat. GGTQ All Stars)",
-        "url": "https://open.spotify.com/album/4taa6a2TeF7uSOS6280L0p"
-      },
-      "artists": [
-        {
-          "name": "Esther Oji",
-          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
+          "name": "Dunsin Oyekan",
+          "url": "https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM"
         },
         {
-          "name": "GGTQ All Stars",
-          "url": "https://open.spotify.com/artist/2lvxliTzqHNjv7hOulrHCS"
+          "name": "John Wilds",
+          "url": "https://open.spotify.com/artist/7EtFuC5bUGDUyl6QLyYCvg"
         }
       ],
-      "duration_ms": 267337,
-      "name": "Fragrance (feat. GGTQ All Stars)",
-      "url": "https://open.spotify.com/track/3BbGiJH0O5U1E9hJaFJuPO"
-    },
-    {
-      "added_at": "2026-08-28 00:01:34",
-      "album": {
-        "name": "Wonder",
-        "url": "https://open.spotify.com/album/34npUpzknuO6gTYXzhPgJW"
-      },
-      "artists": [
-        {
-          "name": "Sunmisola Agbebi",
-          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
-        },
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
-        }
-      ],
-      "duration_ms": 943500,
-      "name": "Wonder",
-      "url": "https://open.spotify.com/track/6lDtOEonI6yUjuyYp6g7X4"
-    },
-    {
-      "added_at": "2026-05-19 11:15:36",
-      "album": {
-        "name": "Aanu Ni",
-        "url": "https://open.spotify.com/album/1bbzsjqKvhvYaJCBiskpET"
-      },
-      "artists": [
-        {
-          "name": "BisiManuel",
-          "url": "https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO"
-        }
-      ],
-      "duration_ms": 258741,
-      "name": "Ogbon Mi O Gbe",
-      "url": "https://open.spotify.com/track/7c8gwEfww1T0J2OHyugiAt"
+      "duration_ms": 1635328,
+      "name": "Burn - Live",
+      "url": "https://open.spotify.com/track/2bCgY5Cud7djpC0mATonOi"
     },
     {
       "added_at": "2025-04-25 00:01:21",
@@ -1209,24 +1157,108 @@
       "url": "https://open.spotify.com/track/5denxHwiQxVrZSANjsDh8C"
     },
     {
-      "added_at": "2026-11-20 00:01:37",
+      "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "Adonai (Live)",
-        "url": "https://open.spotify.com/album/3BXk9P6kin2aBqy8XdYNkE"
+        "name": "Dependable God (Medley)",
+        "url": "https://open.spotify.com/album/7CzRW6l3bcarSQ8w1wAoKj"
       },
       "artists": [
-        {
-          "name": "Neon Adejo",
-          "url": "https://open.spotify.com/artist/1Ywypkj7wYHenVdKnsp3Nn"
-        },
         {
           "name": "Victor Thompson",
           "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
         }
       ],
-      "duration_ms": 723026,
-      "name": "Adonai - Live",
-      "url": "https://open.spotify.com/track/56fIx7nmkAljyxHGRvGtLa"
+      "duration_ms": 232071,
+      "name": "Dependable God (Medley)",
+      "url": "https://open.spotify.com/track/0nFJXe8v5S5J6Jihb33RkN"
+    },
+    {
+      "added_at": "2026-08-28 00:01:34",
+      "album": {
+        "name": "Wonder",
+        "url": "https://open.spotify.com/album/34npUpzknuO6gTYXzhPgJW"
+      },
+      "artists": [
+        {
+          "name": "Sunmisola Agbebi",
+          "url": "https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+        },
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 943500,
+      "name": "Wonder",
+      "url": "https://open.spotify.com/track/6lDtOEonI6yUjuyYp6g7X4"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Spirit Chant",
+        "url": "https://open.spotify.com/album/7FzNCkKKqToJjJGXFhWkrf"
+      },
+      "artists": [
+        {
+          "name": "Victoria Orenze",
+          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
+        }
+      ],
+      "duration_ms": 610103,
+      "name": "Spirit Chant",
+      "url": "https://open.spotify.com/track/6SmLWZs2HkAX17zcvFGcln"
+    },
+    {
+      "added_at": "2026-04-07 00:01:04",
+      "album": {
+        "name": "Fragrance (feat. GGTQ All Stars)",
+        "url": "https://open.spotify.com/album/4taa6a2TeF7uSOS6280L0p"
+      },
+      "artists": [
+        {
+          "name": "Esther Oji",
+          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
+        },
+        {
+          "name": "GGTQ All Stars",
+          "url": "https://open.spotify.com/artist/2lvxliTzqHNjv7hOulrHCS"
+        }
+      ],
+      "duration_ms": 267337,
+      "name": "Fragrance (feat. GGTQ All Stars)",
+      "url": "https://open.spotify.com/track/3BbGiJH0O5U1E9hJaFJuPO"
+    },
+    {
+      "added_at": "2026-05-22 00:01:36",
+      "album": {
+        "name": "Sounds Of Healings And Hope",
+        "url": "https://open.spotify.com/album/1VwePyJjCPQK1qiTwqKDjb"
+      },
+      "artists": [
+        {
+          "name": "That Voice",
+          "url": "https://open.spotify.com/artist/3HE6xQTjAMyM3ASXdn1d81"
+        }
+      ],
+      "duration_ms": 671425,
+      "name": "Sounds Of Healings And Hope",
+      "url": "https://open.spotify.com/track/5FDGu5dbFXb7F6WVrZSLCB"
+    },
+    {
+      "added_at": "2026-12-11 00:01:54",
+      "album": {
+        "name": "See How Far",
+        "url": "https://open.spotify.com/album/1pthgFlZ5ZNAGSfdx4Aruo"
+      },
+      "artists": [
+        {
+          "name": "Yeka Onka",
+          "url": "https://open.spotify.com/artist/1hgY12QHwLbjfLrIdDG45K"
+        }
+      ],
+      "duration_ms": 238943,
+      "name": "See How Far",
+      "url": "https://open.spotify.com/track/5viwFRIJR5PLTJy0XWxrx0"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -1247,18 +1279,26 @@
     {
       "added_at": "2026-04-07 00:01:04",
       "album": {
-        "name": "Spirit Chant",
-        "url": "https://open.spotify.com/album/7FzNCkKKqToJjJGXFhWkrf"
+        "name": "SATISFIED",
+        "url": "https://open.spotify.com/album/3CZq06hpGQ6cIUIUnPHhaU"
       },
       "artists": [
         {
-          "name": "Victoria Orenze",
-          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
+          "name": "Mercy Chinwo",
+          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+        },
+        {
+          "name": "JJ Hairston",
+          "url": "https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD"
+        },
+        {
+          "name": "Youthful Praise",
+          "url": "https://open.spotify.com/artist/6RHDefZfOAyKIPCLnwOOq0"
         }
       ],
-      "duration_ms": 610103,
-      "name": "Spirit Chant",
-      "url": "https://open.spotify.com/track/6SmLWZs2HkAX17zcvFGcln"
+      "duration_ms": 507376,
+      "name": "Excess Love (feat. JJ Hairston & Youthful Praise) - Remix",
+      "url": "https://open.spotify.com/track/02UAAdtYBua2p4Rj7qHjer"
     },
     {
       "added_at": "2026-04-07 00:01:04",
@@ -1293,6 +1333,38 @@
       "url": "https://open.spotify.com/track/7JFcGjkEFAqIepGcdHdsaP"
     },
     {
+      "added_at": "2026-11-20 00:01:37",
+      "album": {
+        "name": "Oga Jesus",
+        "url": "https://open.spotify.com/album/6tqye7M4Q3QrxAUPI8jcem"
+      },
+      "artists": [
+        {
+          "name": "Eljoe Onoja",
+          "url": "https://open.spotify.com/artist/63Y0MtLSfC9rjMZ1KsqTZi"
+        }
+      ],
+      "duration_ms": 320000,
+      "name": "Oga Jesus",
+      "url": "https://open.spotify.com/track/35jFa6v2rsLiwtp1qu5JxC"
+    },
+    {
+      "added_at": "2025-06-24 05:46:36",
+      "album": {
+        "name": "Hunger - From Our Heart to Yours (Live)",
+        "url": "https://open.spotify.com/album/5mvzsp0rnXmZYDKqVa88ac"
+      },
+      "artists": [
+        {
+          "name": "Folabi Nuel",
+          "url": "https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe"
+        }
+      ],
+      "duration_ms": 286591,
+      "name": "Yeshua - Live",
+      "url": "https://open.spotify.com/track/5cAhcefkbJ98RPfHeQfyfB"
+    },
+    {
       "added_at": "2026-04-07 00:01:04",
       "album": {
         "name": "Oba Awon Oba",
@@ -1311,46 +1383,6 @@
       "duration_ms": 733135,
       "name": "Oba Awon Oba",
       "url": "https://open.spotify.com/track/4H0ueBPmWD9XeqjeiNJVhf"
-    },
-    {
-      "added_at": "2026-04-07 00:01:04",
-      "album": {
-        "name": "SATISFIED",
-        "url": "https://open.spotify.com/album/3CZq06hpGQ6cIUIUnPHhaU"
-      },
-      "artists": [
-        {
-          "name": "Mercy Chinwo",
-          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
-        },
-        {
-          "name": "JJ Hairston",
-          "url": "https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD"
-        },
-        {
-          "name": "Youthful Praise",
-          "url": "https://open.spotify.com/artist/6RHDefZfOAyKIPCLnwOOq0"
-        }
-      ],
-      "duration_ms": 507376,
-      "name": "Excess Love (feat. JJ Hairston & Youthful Praise) - Remix",
-      "url": "https://open.spotify.com/track/02UAAdtYBua2p4Rj7qHjer"
-    },
-    {
-      "added_at": "2025-06-24 05:46:36",
-      "album": {
-        "name": "Hunger - From Our Heart to Yours (Live)",
-        "url": "https://open.spotify.com/album/5mvzsp0rnXmZYDKqVa88ac"
-      },
-      "artists": [
-        {
-          "name": "Folabi Nuel",
-          "url": "https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe"
-        }
-      ],
-      "duration_ms": 286591,
-      "name": "Yeshua - Live",
-      "url": "https://open.spotify.com/track/5cAhcefkbJ98RPfHeQfyfB"
     },
     {
       "added_at": "2026-10-09 00:01:30",
@@ -1397,84 +1429,24 @@
       "url": "https://open.spotify.com/track/4lhSUVejTiMCyE7CbytBx2"
     },
     {
-      "added_at": "2026-10-02 00:01:20",
+      "added_at": "2026-11-20 00:01:37",
       "album": {
-        "name": "WORSHIP THERAPY",
-        "url": "https://open.spotify.com/album/53Vl4o1IbVPB3pEA2KwfWH"
-      },
-      "artists": [
-        {
-          "name": "Deborah Ajayi",
-          "url": "https://open.spotify.com/artist/5BSaqURPjcHhZCV7wgOYSA"
-        }
-      ],
-      "duration_ms": 1576000,
-      "name": "WORSHIP THERAPY",
-      "url": "https://open.spotify.com/track/7jJfAsJz5Iv5wmqnv5NgZ9"
-    },
-    {
-      "added_at": "2026-11-13 00:01:50",
-      "album": {
-        "name": "Ego Ole (Live)",
-        "url": "https://open.spotify.com/album/1lWEQZSMeiE4dFvpUE6NNZ"
-      },
-      "artists": [
-        {
-          "name": "Tkeyz",
-          "url": "https://open.spotify.com/artist/6MRNiMCUDv9mDmMcaXhjgI"
-        }
-      ],
-      "duration_ms": 537464,
-      "name": "Ego Ole",
-      "url": "https://open.spotify.com/track/0gPmTJ0QcBRa2aGO4jzsAm"
-    },
-    {
-      "added_at": "2026-08-14 00:01:25",
-      "album": {
-        "name": "Eze Mo (Live)",
-        "url": "https://open.spotify.com/album/0odnu4b4TXbJbUaEmD3yjX"
+        "name": "Adonai (Live)",
+        "url": "https://open.spotify.com/album/3BXk9P6kin2aBqy8XdYNkE"
       },
       "artists": [
         {
           "name": "Neon Adejo",
           "url": "https://open.spotify.com/artist/1Ywypkj7wYHenVdKnsp3Nn"
-        }
-      ],
-      "duration_ms": 530000,
-      "name": "Eze Mo (Live)",
-      "url": "https://open.spotify.com/track/1xvCcVSNo7YrvJeDGMdk1D"
-    },
-    {
-      "added_at": "2026-09-04 00:01:02",
-      "album": {
-        "name": "I Belong",
-        "url": "https://open.spotify.com/album/4aoDkktKJffjHHi3k6YsXc"
-      },
-      "artists": [
+        },
         {
-          "name": "Esther Oji",
-          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
+          "name": "Victor Thompson",
+          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
         }
       ],
-      "duration_ms": 424247,
-      "name": "I Belong",
-      "url": "https://open.spotify.com/track/3EStBKZ79toJa7gj7nif5w"
-    },
-    {
-      "added_at": "2026-11-13 00:01:50",
-      "album": {
-        "name": "NEVER SEEN ANY GOD",
-        "url": "https://open.spotify.com/album/3CbNK4HEtKz8GMlT0GmTpP"
-      },
-      "artists": [
-        {
-          "name": "Pastor Courage",
-          "url": "https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf"
-        }
-      ],
-      "duration_ms": 642048,
-      "name": "NEVER SEEN ANY GOD",
-      "url": "https://open.spotify.com/track/2zXenx5EejjlkrPjsTRDNg"
+      "duration_ms": 723026,
+      "name": "Adonai - Live",
+      "url": "https://open.spotify.com/track/56fIx7nmkAljyxHGRvGtLa"
     },
     {
       "added_at": "2026-09-25 00:01:12",
@@ -1497,20 +1469,52 @@
       "url": "https://open.spotify.com/track/6aoZHelT2K8p3uNsKWOxxU"
     },
     {
-      "added_at": "2026-10-23 00:01:18",
+      "added_at": "2026-09-04 00:01:02",
       "album": {
-        "name": "I Believe (Live)",
-        "url": "https://open.spotify.com/album/0JqRmgSYbh7K7vABWF0opa"
+        "name": "I Belong",
+        "url": "https://open.spotify.com/album/4aoDkktKJffjHHi3k6YsXc"
       },
       "artists": [
         {
-          "name": "THEOPHILUS SUNDAY",
-          "url": "https://open.spotify.com/artist/4cPMN7Bzz4cSb3KilevhaB"
+          "name": "Esther Oji",
+          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
         }
       ],
-      "duration_ms": 1179863,
-      "name": "I Believe - Live",
-      "url": "https://open.spotify.com/track/19riP5PtckUNjgn6XKvdlf"
+      "duration_ms": 424247,
+      "name": "I Belong",
+      "url": "https://open.spotify.com/track/3EStBKZ79toJa7gj7nif5w"
+    },
+    {
+      "added_at": "2026-08-14 00:01:25",
+      "album": {
+        "name": "Eze Mo (Live)",
+        "url": "https://open.spotify.com/album/0odnu4b4TXbJbUaEmD3yjX"
+      },
+      "artists": [
+        {
+          "name": "Neon Adejo",
+          "url": "https://open.spotify.com/artist/1Ywypkj7wYHenVdKnsp3Nn"
+        }
+      ],
+      "duration_ms": 530000,
+      "name": "Eze Mo (Live)",
+      "url": "https://open.spotify.com/track/1xvCcVSNo7YrvJeDGMdk1D"
+    },
+    {
+      "added_at": "2026-10-02 00:01:20",
+      "album": {
+        "name": "WORSHIP THERAPY",
+        "url": "https://open.spotify.com/album/53Vl4o1IbVPB3pEA2KwfWH"
+      },
+      "artists": [
+        {
+          "name": "Deborah Ajayi",
+          "url": "https://open.spotify.com/artist/5BSaqURPjcHhZCV7wgOYSA"
+        }
+      ],
+      "duration_ms": 1576000,
+      "name": "WORSHIP THERAPY",
+      "url": "https://open.spotify.com/track/7jJfAsJz5Iv5wmqnv5NgZ9"
     },
     {
       "added_at": "2026-10-30 00:01:03",
@@ -1533,6 +1537,38 @@
       "url": "https://open.spotify.com/track/2nW8b9iS0bw0VqmaIURQqV"
     },
     {
+      "added_at": "2026-11-13 00:01:50",
+      "album": {
+        "name": "Ego Ole (Live)",
+        "url": "https://open.spotify.com/album/1lWEQZSMeiE4dFvpUE6NNZ"
+      },
+      "artists": [
+        {
+          "name": "Tkeyz",
+          "url": "https://open.spotify.com/artist/6MRNiMCUDv9mDmMcaXhjgI"
+        }
+      ],
+      "duration_ms": 537464,
+      "name": "Ego Ole",
+      "url": "https://open.spotify.com/track/0gPmTJ0QcBRa2aGO4jzsAm"
+    },
+    {
+      "added_at": "2026-10-23 00:01:18",
+      "album": {
+        "name": "I Believe (Live)",
+        "url": "https://open.spotify.com/album/0JqRmgSYbh7K7vABWF0opa"
+      },
+      "artists": [
+        {
+          "name": "THEOPHILUS SUNDAY",
+          "url": "https://open.spotify.com/artist/4cPMN7Bzz4cSb3KilevhaB"
+        }
+      ],
+      "duration_ms": 1179863,
+      "name": "I Believe - Live",
+      "url": "https://open.spotify.com/track/19riP5PtckUNjgn6XKvdlf"
+    },
+    {
       "added_at": "2026-09-04 00:01:02",
       "album": {
         "name": "Soli Deo Gloria",
@@ -1553,6 +1589,22 @@
       "url": "https://open.spotify.com/track/5QdSwe7gS1ORjW6CQpsgDl"
     },
     {
+      "added_at": "2026-11-13 00:01:50",
+      "album": {
+        "name": "NEVER SEEN ANY GOD",
+        "url": "https://open.spotify.com/album/3CbNK4HEtKz8GMlT0GmTpP"
+      },
+      "artists": [
+        {
+          "name": "Pastor Courage",
+          "url": "https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf"
+        }
+      ],
+      "duration_ms": 642048,
+      "name": "NEVER SEEN ANY GOD",
+      "url": "https://open.spotify.com/track/2zXenx5EejjlkrPjsTRDNg"
+    },
+    {
       "added_at": "2026-11-06 00:01:59",
       "album": {
         "name": "Elohim Adonai",
@@ -1567,22 +1619,6 @@
       "duration_ms": 281137,
       "name": "Elohim Adonai",
       "url": "https://open.spotify.com/track/0ZMglvm7PYZUw0RbwKfBnL"
-    },
-    {
-      "added_at": "2026-08-28 00:01:34",
-      "album": {
-        "name": "Praise the Lord",
-        "url": "https://open.spotify.com/album/0MOqeDAWWCC8AxxaZ9WemY"
-      },
-      "artists": [
-        {
-          "name": "Kolawole Bekes",
-          "url": "https://open.spotify.com/artist/7tLyiCHrnIe6aEsEDoAybu"
-        }
-      ],
-      "duration_ms": 728341,
-      "name": "Praise the Lord",
-      "url": "https://open.spotify.com/track/55UoVKZ4ENICeZxLMoyl0W"
     },
     {
       "added_at": "2026-10-30 00:01:03",
@@ -1605,42 +1641,6 @@
       "url": "https://open.spotify.com/track/22M26W7IWo0P9s0pZWpCLV"
     },
     {
-      "added_at": "2026-09-18 00:01:31",
-      "album": {
-        "name": "Lord I Worship You",
-        "url": "https://open.spotify.com/album/2fed8QMzlumLCURWtpQiWh"
-      },
-      "artists": [
-        {
-          "name": "Olaitan Dada",
-          "url": "https://open.spotify.com/artist/3gyUPC43mLbkoA6zy9X2q9"
-        },
-        {
-          "name": "Oluchi Onwuteaka",
-          "url": "https://open.spotify.com/artist/7CSbdMCVlzhMwfRAoDSzm8"
-        }
-      ],
-      "duration_ms": 462894,
-      "name": "Lord I Worship You",
-      "url": "https://open.spotify.com/track/14MhPqMILKexP49EocKxF6"
-    },
-    {
-      "added_at": "2026-11-20 00:01:37",
-      "album": {
-        "name": "Remember Mercy",
-        "url": "https://open.spotify.com/album/5WxSDv19DNkjriL9eEbjQw"
-      },
-      "artists": [
-        {
-          "name": "Da Voice",
-          "url": "https://open.spotify.com/artist/5Dc9tfmomwFNnBY10xj0kj"
-        }
-      ],
-      "duration_ms": 402000,
-      "name": "Remember Mercy",
-      "url": "https://open.spotify.com/track/2OHs7Fj2HUAKXmtv6hesZA"
-    },
-    {
       "added_at": "2026-05-29 00:01:47",
       "album": {
         "name": "Faithful God (Live)",
@@ -1657,22 +1657,6 @@
       "url": "https://open.spotify.com/track/2BXOwdc7zZDiV2emukRyM8"
     },
     {
-      "added_at": "2026-08-07 00:01:00",
-      "album": {
-        "name": "In Alignment",
-        "url": "https://open.spotify.com/album/1XdrE7pclRd04A4m7XNd0K"
-      },
-      "artists": [
-        {
-          "name": "Juwon Efanga",
-          "url": "https://open.spotify.com/artist/6V4LrQ6h3RYv8nE76BXOQ6"
-        }
-      ],
-      "duration_ms": 427740,
-      "name": "In Alignment",
-      "url": "https://open.spotify.com/track/36dTH9M4YGFmRNStZCSUsY"
-    },
-    {
       "added_at": "2026-08-21 00:01:28",
       "album": {
         "name": "Live Worship (Live at CCI Deeper Canada)",
@@ -1687,86 +1671,6 @@
       "duration_ms": 368000,
       "name": "Live Worship - Live at CCI Deeper Canada",
       "url": "https://open.spotify.com/track/1v14S3aQN8iFwYLpbxK8Xr"
-    },
-    {
-      "added_at": "2026-10-30 00:01:03",
-      "album": {
-        "name": "Adah",
-        "url": "https://open.spotify.com/album/7IZgWpu6IZZk94HrOSAQ1F"
-      },
-      "artists": [
-        {
-          "name": "Chris Morgan",
-          "url": "https://open.spotify.com/artist/40n0HESbOmwGQh401vtbWM"
-        }
-      ],
-      "duration_ms": 150144,
-      "name": "Adah",
-      "url": "https://open.spotify.com/track/5HEz6909gQO6WONCfWaeXt"
-    },
-    {
-      "added_at": "2026-07-17 00:01:07",
-      "album": {
-        "name": "My Life (Live)",
-        "url": "https://open.spotify.com/album/32GdJYZW4fA4cj2jnhLYPu"
-      },
-      "artists": [
-        {
-          "name": "Grace Oluwaloju",
-          "url": "https://open.spotify.com/artist/6NInTLdGUMFQHAaFnpUo9Y"
-        },
-        {
-          "name": "Mr M & Revelation",
-          "url": "https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa"
-        }
-      ],
-      "duration_ms": 493025,
-      "name": "My Life - Live",
-      "url": "https://open.spotify.com/track/0DYIqtWiEnFQUdYD0ozrGJ"
-    },
-    {
-      "added_at": "2026-10-09 00:01:30",
-      "album": {
-        "name": "SEASONS",
-        "url": "https://open.spotify.com/album/1BmP4YuPhP9LlLywQBVHLy"
-      },
-      "artists": [
-        {
-          "name": "David Dam",
-          "url": "https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc"
-        }
-      ],
-      "duration_ms": 306470,
-      "name": "Empty",
-      "url": "https://open.spotify.com/track/6pxVg4hiauSl9KgLmEZ4qw"
-    },
-    {
-      "added_at": "2026-11-20 00:01:37",
-      "album": {
-        "name": "Saviour",
-        "url": "https://open.spotify.com/album/4HJJfC09GVO1UyROGEzK1Y"
-      },
-      "artists": [
-        {
-          "name": "Taiwo Bolodeoku",
-          "url": "https://open.spotify.com/artist/0eLziWxSyjfiC3B1UdKckn"
-        },
-        {
-          "name": "Ibquake",
-          "url": "https://open.spotify.com/artist/71MYTepnDCNyybHqdcr40u"
-        },
-        {
-          "name": "Tobi Walker",
-          "url": "https://open.spotify.com/artist/5lWnHXLsUJDZ9gfcvovpxW"
-        },
-        {
-          "name": "Sounds of Heaven",
-          "url": "https://open.spotify.com/artist/1OfCVG3YGOuR6nqwtHPzuD"
-        }
-      ],
-      "duration_ms": 573888,
-      "name": "Savior",
-      "url": "https://open.spotify.com/track/5lbkKMRrVGSnlbuv73vsbj"
     },
     {
       "added_at": "2026-10-16 00:01:32",
@@ -1803,6 +1707,90 @@
       "duration_ms": 348334,
       "name": "GRACE BROUGHT ME",
       "url": "https://open.spotify.com/track/0O50xj1xKcpegzwD3Ikqn7"
+    },
+    {
+      "added_at": "2026-07-17 00:01:07",
+      "album": {
+        "name": "My Life (Live)",
+        "url": "https://open.spotify.com/album/32GdJYZW4fA4cj2jnhLYPu"
+      },
+      "artists": [
+        {
+          "name": "Grace Oluwaloju",
+          "url": "https://open.spotify.com/artist/6NInTLdGUMFQHAaFnpUo9Y"
+        },
+        {
+          "name": "Mr M & Revelation",
+          "url": "https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa"
+        }
+      ],
+      "duration_ms": 493025,
+      "name": "My Life - Live",
+      "url": "https://open.spotify.com/track/0DYIqtWiEnFQUdYD0ozrGJ"
+    },
+    {
+      "added_at": "2026-08-28 00:01:34",
+      "album": {
+        "name": "Praise the Lord",
+        "url": "https://open.spotify.com/album/0MOqeDAWWCC8AxxaZ9WemY"
+      },
+      "artists": [
+        {
+          "name": "Kolawole Bekes",
+          "url": "https://open.spotify.com/artist/7tLyiCHrnIe6aEsEDoAybu"
+        }
+      ],
+      "duration_ms": 728341,
+      "name": "Praise the Lord",
+      "url": "https://open.spotify.com/track/55UoVKZ4ENICeZxLMoyl0W"
+    },
+    {
+      "added_at": "2026-08-07 00:01:00",
+      "album": {
+        "name": "In Alignment",
+        "url": "https://open.spotify.com/album/1XdrE7pclRd04A4m7XNd0K"
+      },
+      "artists": [
+        {
+          "name": "Juwon Efanga",
+          "url": "https://open.spotify.com/artist/6V4LrQ6h3RYv8nE76BXOQ6"
+        }
+      ],
+      "duration_ms": 427740,
+      "name": "In Alignment",
+      "url": "https://open.spotify.com/track/36dTH9M4YGFmRNStZCSUsY"
+    },
+    {
+      "added_at": "2026-10-09 00:01:30",
+      "album": {
+        "name": "SEASONS",
+        "url": "https://open.spotify.com/album/1BmP4YuPhP9LlLywQBVHLy"
+      },
+      "artists": [
+        {
+          "name": "David Dam",
+          "url": "https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc"
+        }
+      ],
+      "duration_ms": 306470,
+      "name": "Empty",
+      "url": "https://open.spotify.com/track/6pxVg4hiauSl9KgLmEZ4qw"
+    },
+    {
+      "added_at": "2026-10-30 00:01:03",
+      "album": {
+        "name": "Adah",
+        "url": "https://open.spotify.com/album/7IZgWpu6IZZk94HrOSAQ1F"
+      },
+      "artists": [
+        {
+          "name": "Chris Morgan",
+          "url": "https://open.spotify.com/artist/40n0HESbOmwGQh401vtbWM"
+        }
+      ],
+      "duration_ms": 150144,
+      "name": "Adah",
+      "url": "https://open.spotify.com/track/5HEz6909gQO6WONCfWaeXt"
     }
   ],
   "unique_name": "Naija Worship",

@@ -77,6 +77,24 @@
     },
     {
       "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/4qQj8UZRD03bQjMRuM3q6v"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227520,
+      "name": "Big Promises",
+      "url": "https://open.spotify.com/track/10pbeLLVHqPzCrIEtVqcn0"
+    },
+    {
+      "album": {
         "name": "Get Closer (Deluxe Version)",
         "url": "https://open.spotify.com/album/62MetN2sHDnc8vVth9iInk"
       },
@@ -88,7 +106,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 227520,
       "name": "Big Promises",
       "url": "https://open.spotify.com/track/3L8zMcL9KojENxfoDWeTkt"
@@ -504,10 +522,28 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 317066,
       "name": "Georgia Woods",
       "url": "https://open.spotify.com/track/0TIk4vk0T7yQrlmvVBK74y"
+    },
+    {
+      "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 317066,
+      "name": "Georgia Woods",
+      "url": "https://open.spotify.com/track/5uU9Y024oaplo3V6gzfja1"
     },
     {
       "album": {
@@ -934,10 +970,28 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 273586,
       "name": "Long Hot Summer",
       "url": "https://open.spotify.com/track/3PY88239tYBnAv5LQoU2oY"
+    },
+    {
+      "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273586,
+      "name": "Long Hot Summer",
+      "url": "https://open.spotify.com/track/7zHKBxCMAc9Qt6OrIaUmyi"
     },
     {
       "album": {
@@ -1191,6 +1245,24 @@
     },
     {
       "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220386,
+      "name": "Put You In A Song",
+      "url": "https://open.spotify.com/track/4JhSfv6Xn1joCZAKWYK8jl"
+    },
+    {
+      "album": {
         "name": "Get Closer (Deluxe Version)",
         "url": "https://open.spotify.com/album/62MetN2sHDnc8vVth9iInk"
       },
@@ -1202,7 +1274,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 220386,
       "name": "Put You In A Song",
       "url": "https://open.spotify.com/track/7bkgRHkiyRO1vWzG1hTicD"
@@ -1249,6 +1321,24 @@
     },
     {
       "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288813,
+      "name": "Right On Back To You",
+      "url": "https://open.spotify.com/track/68KP9Ri46phphrZUEm5qG1"
+    },
+    {
+      "album": {
         "name": "Get Closer (Deluxe Version)",
         "url": "https://open.spotify.com/album/62MetN2sHDnc8vVth9iInk"
       },
@@ -1260,7 +1350,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 288813,
       "name": "Right On Back To You",
       "url": "https://open.spotify.com/track/7GUTR8gtKl5sd2mg4Q2V4U"
@@ -1440,10 +1530,28 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 258173,
       "name": "Shut Out The Lights",
       "url": "https://open.spotify.com/track/3P3MBCqeKrfNYChwNgTfmQ"
+    },
+    {
+      "album": {
+        "name": "Get Closer",
+        "url": "https://open.spotify.com/album/7lMeGKLPangrXWzNTiUGof"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258173,
+      "name": "Shut Out The Lights",
+      "url": "https://open.spotify.com/track/3PpWcMsz13ahjF0QDxoxIf"
     },
     {
       "album": {
@@ -1458,7 +1566,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 323040,
       "name": "Somebody Like You",
       "url": "https://open.spotify.com/track/0b9djfiuDIMw1zKH6gV74g"

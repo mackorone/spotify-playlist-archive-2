@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaLvcwjNfHBR.md) - [plain]
 
 > Your new favourite songs! Cover: FINNEAS
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,921 likes - 75 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,985 likes - 75 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaLvcwjNfHBR.md) - [plain]
 | 74 | [Write Me A Letter](https://open.spotify.com/track/2NQKHBLNYbTKyd3jHzAdoo) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Pylon](https://open.spotify.com/album/310lmJwtNvQv6SERdmD34Z) | 3:14 |
 | 75 | [Playing Dirty](https://open.spotify.com/track/5NhJn1bm3idDYKYWZDJFwS) | [Alli Kate](https://open.spotify.com/artist/4fLRDDrccUS9PGA154uwmA) | [Playing Dirty](https://open.spotify.com/album/6pl6lE6kP2oVcg4zn03ES4) | 3:03 |
 
-Snapshot ID: `AAAAAKHA7lnZfzGqRUY5wRH3Dach8MHR`
+Snapshot ID: `AAAAAD6/IgoStlsJ7FD4xwHwv8Gil72R`

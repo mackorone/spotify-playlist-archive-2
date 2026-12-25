@@ -9349,6 +9349,24 @@
     },
     {
       "album": {
+        "name": "Love Options",
+        "url": "https://open.spotify.com/album/3gsysjbCBzgYvUxt1R1HCh"
+      },
+      "artists": [
+        {
+          "name": "BESTie",
+          "url": "https://open.spotify.com/artist/1HiZjIv6iLp9cs5vX0AJKo"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194066,
+      "name": "Love Options",
+      "url": "https://open.spotify.com/track/25dC749Jog05Y43fZs2gfU"
+    },
+    {
+      "album": {
         "name": "2ND FULL ALBUM 'REBOOT'",
         "url": "https://open.spotify.com/album/4gQx8IC4zESV506dgNs0vR"
       },
@@ -10986,7 +11004,7 @@
       ],
       "date_added": "2025-04-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 216000,
       "name": "One Of My Life",
       "url": "https://open.spotify.com/track/6Mm77XGJld1QxvKyMrYbFj"
@@ -17752,7 +17770,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 280456,
       "name": "\u0e01\u0e25\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e01\u0e25\u0e31\u0e1a\u0e43\u0e08",
       "url": "https://open.spotify.com/track/3fdUQzG7th2UmvdKYO3jvK"
@@ -17810,7 +17828,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 291000,
       "name": "\u0e01\u0e25\u0e31\u0e27\u0e04\u0e27\u0e32\u0e21\u0e40\u0e2a\u0e35\u0e22\u0e43\u0e08",
       "url": "https://open.spotify.com/track/52ijTzD9HujnkPswlVPGrF"
@@ -18160,7 +18178,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 356500,
       "name": "\u0e02\u0e2d (WARM EYES)",
       "url": "https://open.spotify.com/track/5MZe9NqyaSvtoaZKCeyGee"
@@ -18308,7 +18326,7 @@
       ],
       "date_added": "2025-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 266280,
       "name": "\u0e02\u0e35\u0e49\u0e2b\u0e36\u0e07",
       "url": "https://open.spotify.com/track/1nmdJTwB575vxvNm6PdXHq"
@@ -18682,7 +18700,7 @@
       ],
       "date_added": "2026-04-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 241973,
       "name": "\u0e04\u0e19\u0e44\u0e21\u0e48\u0e40\u0e2d\u0e32\u0e16\u0e48\u0e32\u0e19",
       "url": "https://open.spotify.com/track/14Y7RH7bzQa5vrqhL53ukc"
@@ -18810,7 +18828,7 @@
       ],
       "date_added": "2024-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 258973,
       "name": "\u0e04\u0e27\u0e32\u0e21\u0e17\u0e23\u0e07\u0e08\u0e33",
       "url": "https://open.spotify.com/track/24VfUtHxbkCrscWC00toom"
@@ -20922,7 +20940,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 264626,
       "name": "\u0e17\u0e32\u0e07\u0e02\u0e2d\u0e07\u0e1d\u0e38\u0e48\u0e19 (Dust)",
       "url": "https://open.spotify.com/track/0jxzVn8rr59knZFALDokLy"
@@ -21016,7 +21034,7 @@
       ],
       "date_added": "2025-08-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 292500,
       "name": "\u0e17\u0e35\u0e48\u0e04\u0e31\u0e48\u0e19\u0e2b\u0e19\u0e31\u0e07\u0e2a\u0e37\u0e2d (Sometimes)",
       "url": "https://open.spotify.com/track/6vn8nzgxByxZDKLmIKYAkn"
@@ -24032,7 +24050,7 @@
       ],
       "date_added": "2026-07-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 198461,
       "name": "\u0e2a\u0e32\u0e22\u0e44\u0e1b",
       "url": "https://open.spotify.com/track/45VmbHRJywi2mNaIGvHs44"
@@ -24112,7 +24130,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 289847,
       "name": "\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e21\u0e31\u0e19\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e01\u0e34\u0e14 (feat. \u0e27\u0e07 PAUSE) - From \"\u0e2d\u0e31\u0e19\u0e42\u0e01\u0e30 \u0e01\u0e25\u0e23\u0e31\u0e01\u0e2a\u0e15\u0e23\u0e2d\u0e27\u0e4c\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e23\u0e35\u0e48\"",
       "url": "https://open.spotify.com/track/0JG4BZohRtuj6AE09xW7AC"
@@ -25084,7 +25102,7 @@
       ],
       "date_added": "2025-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 261948,
       "name": "\u0e40\u0e08\u0e34\u0e14\u0e08\u0e23\u0e31\u0e2a",
       "url": "https://open.spotify.com/track/756CfCm14O6NqBUld3CWv3"
@@ -27488,7 +27506,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 200439,
       "name": "\u0e44\u0e21\u0e48\u0e2d\u0e22\u0e32\u0e01\u0e08\u0e30\u0e40\u0e25\u0e27 (Not Bad)",
       "url": "https://open.spotify.com/track/35twBI2bQPkDTRvmkKgyGb"

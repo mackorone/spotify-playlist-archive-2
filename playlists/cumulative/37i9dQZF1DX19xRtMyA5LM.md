@@ -2,9 +2,9 @@
 
 ### [Woordenschat](https://open.spotify.com/playlist/37i9dQZF1DX19xRtMyA5LM)
 
-> ❗️Nieuwe tracks van Shep & Cor, OYSTER, Langa, Saaff en meer..
+> ❗️Nieuwe tracks van OYSTER, Shep & Cor, Langa, Saaff en meer..
 
-702 songs - 1 day 7 hr 37 min
+703 songs - 1 day 7 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -356,7 +356,7 @@
 | [Leef Vandaag](https://open.spotify.com/track/4sdWltOf93g9Ok3zNGVDTI) | [Cité](https://open.spotify.com/artist/1IzmTWOBk33eqWZmWpxUqp), [OYSTER](https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk) | [Leef Vandaag](https://open.spotify.com/album/3bUohj9RjzxKayLLNvSSia) | 2:45 | 2025-07-17 | 2025-09-04 |
 | [Lekker voor je](https://open.spotify.com/track/4ElhIoBu7sQuLvvP7fhAzq) | [Lil Kleine](https://open.spotify.com/artist/3AlRiyjMywTVNzTcHbf9QT) | [Lekker voor je](https://open.spotify.com/album/2WSf26RUwoJuVXk8xkUxXj) | 1:31 | 2026-02-19 | 2026-03-20 |
 | [Les Lezen](https://open.spotify.com/track/65jh319aG0gx8VpSNKUEPd) | [Safouu](https://open.spotify.com/artist/4FdxQSa75EB8AypcyHlyBy) | [Les Lezen](https://open.spotify.com/album/0xevRAoUR4X1Y5BKKMPw4b) | 2:27 | 2025-09-04 | 2025-09-19 |
-| [LET ME LOVE U?](https://open.spotify.com/track/2IQCI291KZPzxZVut7Lrip) | [Spanker](https://open.spotify.com/artist/6wMnkPepu5AcV3w9rtIw09), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [LET ME LOVE U?](https://open.spotify.com/album/2BhrigAOtSWvXKsWbL9S9C) | 2:26 | 2026-11-19 |  |
+| [LET ME LOVE U?](https://open.spotify.com/track/2IQCI291KZPzxZVut7Lrip) | [Spanker](https://open.spotify.com/artist/6wMnkPepu5AcV3w9rtIw09), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [LET ME LOVE U?](https://open.spotify.com/album/2BhrigAOtSWvXKsWbL9S9C) | 2:26 | 2026-11-19 | 2026-12-25 |
 | [Leuven Centraal](https://open.spotify.com/track/1wKT1jTCw9J2yja5SvPT8I) | [Chardy](https://open.spotify.com/artist/75TcM0uB8Oxfv6CyDzySDa) | [Leuven Centraal](https://open.spotify.com/album/6VQfUztdwVJhQxP9BMCL8U) | 3:38 | 2026-10-22 |  |
 | [Levenloos](https://open.spotify.com/track/28qlzTikq9FXGLciSWlrSn) | [LV](https://open.spotify.com/artist/0IjnsuA3IlyLM65xTg2an7) | [Levenloos](https://open.spotify.com/album/7iUudsTFlOPHQIF50FaZTd) | 3:05 | 2026-12-21 |  |
 | [LIES](https://open.spotify.com/track/46Zi8b9UbvjwNpwngsyckC) | [Lil Kleine](https://open.spotify.com/artist/3AlRiyjMywTVNzTcHbf9QT), [Yade Lauren](https://open.spotify.com/artist/2YkP9pfIZ6hJKeuppuz8qT) | [LIES](https://open.spotify.com/album/5g3O1A0CXtTT1iKll0hSiN) | 3:19 | 2025-07-17 | 2025-09-26 |
@@ -476,6 +476,7 @@
 | [Oude Kicksen](https://open.spotify.com/track/0ngDRXmotZ8QABStdaHcPt) | [HIGH SOCIETY](https://open.spotify.com/artist/4jKqyxQfzYrfO3MvccH7Ps), [Lostt](https://open.spotify.com/artist/2zvq4i4GGwZ6T5CmWcjJkk), [OYSTER](https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk), [Cité](https://open.spotify.com/artist/1IzmTWOBk33eqWZmWpxUqp), [NOBODYPANICC](https://open.spotify.com/artist/4JIZ3k1lKVbM61RPGN6QTg) | [Springplank 2 \(Deluxe\)](https://open.spotify.com/album/2H3WpgJ9cxgjMcVSwAJTlL) | 3:47 | 2025-09-04 | 2025-09-24 |
 | [OUT OF PLACE](https://open.spotify.com/track/3wpV3YcADlbf4AHXnjWtUo) | [Brokezart](https://open.spotify.com/artist/6L6GRikGI6S87FmKwsJxou), [Lusho](https://open.spotify.com/artist/28PqBC4Est3XUrAiPwvzKs), [Def](https://open.spotify.com/artist/7xSvzzpRGlGKyXVOI6IeWk), [YGN KAMII](https://open.spotify.com/artist/4iMfjEfzdvY95eaxEAPar5) | [OUT OF PLACE](https://open.spotify.com/album/6lnC223P6J1eIUb4p17PUb) | 3:10 | 2025-07-17 | 2025-09-12 |
 | [OVERDOSIS](https://open.spotify.com/track/57fi98erlDoM6LHYpk467g) | [DIKKE](https://open.spotify.com/artist/6lZ9MW0eEVePXdpa87Wag4), [Kraantje Pappie](https://open.spotify.com/artist/5yDkaiPTFbHGWCMXAEBt5Q) | [OVERDOSIS](https://open.spotify.com/album/5dZVAd4Ke0V5IGuGgHn5QW) | 3:04 | 2025-08-14 | 2025-08-29 |
+| [P.C Hooftstraat](https://open.spotify.com/track/2pQ2TaxXUbAsutN5ORYhh7) | [Taylorr](https://open.spotify.com/artist/0NhVoTFmR7nYqDwqJO4Uqz), [Hmizo](https://open.spotify.com/artist/6gYNHOJgGijmZUjpcEGCEB) | [Architectuur](https://open.spotify.com/album/3IKRw1QKtRyxCG7leHUP8n) | 1:52 | 2026-12-24 |  |
 | [Palm Trees](https://open.spotify.com/track/4RMCIDqGIL9LoXE92rVtfg) | [Siggy & D1ns](https://open.spotify.com/artist/7Hr9muVs27WNIcEqGVQGcm) | [Palm Trees](https://open.spotify.com/album/7BmN7npCMYlQiozvHhVxLU) | 2:53 | 2025-08-21 | 2025-09-12 |
 | [Papa](https://open.spotify.com/track/38kNu2R80Gqnr2fCRckmX8) | [Zack Ink](https://open.spotify.com/artist/7uaikZmOtxXTNe5kPWv5t6) | [Papa](https://open.spotify.com/album/26765TMe72HxU0CNxc6Ezb) | 2:14 | 2026-09-17 | 2026-10-02 |
 | [PAPARAPAPA](https://open.spotify.com/track/7yrfulAnWWotfb9hJBCnCt) | [Mensa](https://open.spotify.com/artist/70SvhGqakpocD7GxVYnnBC), [Driess](https://open.spotify.com/artist/1oCIudG8pNordgzuLjTMNP) | [PAPARAPAPA](https://open.spotify.com/album/2pwLnZEPCDZ2BUbmjTEyi1) | 1:36 | 2025-08-25 | 2025-09-26 |

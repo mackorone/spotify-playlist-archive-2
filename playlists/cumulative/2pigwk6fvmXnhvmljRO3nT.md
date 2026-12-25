@@ -4,7 +4,7 @@
 
 > 
 
-9,063 songs - 23 day 1 hr 3 min
+9,064 songs - 23 day 1 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -8066,6 +8066,7 @@
 | [コンプリケイション　\-still struggle version\-](https://open.spotify.com/track/2vZCZsvv3LwVw1Y8VQ2Gc3) | [ROOKiEZ is PUNK'D](https://open.spotify.com/artist/2mg9AmMi3b9jTbaOR5If4C) | [From Dusk Till Dawn](https://open.spotify.com/album/64sISj59T6qVyyYnbU4H1l) | 4:47 | 2026-03-22 |  |
 | [ゴルシンゴルシンゴルシンシン](https://open.spotify.com/track/0cvounzCbhh8eP3KPxSmf7) | [ゴールドシップ \(CV\. 上田 瞳\)](https://open.spotify.com/artist/1tODxzD6whVt82RO4FgkFE) | [『ウマ娘 プリティーダービー』WINNING LIVE 06](https://open.spotify.com/album/4yUrE4BXP4DE1Z4PxMXOPI) | 0:31 | 2025-12-30 |  |
 | [ゴーカ！ごーかい！？ファントムシーフ！](https://open.spotify.com/track/1OZloGtqs3sX7Yb4QknVXZ) | [ハロー、ハッピーワールド!](https://open.spotify.com/artist/4QiUX3o5DGs9Bc8N3LXae5) | [にこにこねくと！](https://open.spotify.com/album/107eLkxRaPZLPtE5yrUahS) | 3:39 | 2025-12-02 |  |
+| [ゴーストルール \(feat\. 星乃一歌&初音ミク\)](https://open.spotify.com/track/2UIhqVcAxfhCWR2ysQBKz5) | [Leo/need](https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1) | [Leo/need SEKAI ALBUM vol.2\(Selected Edition\)](https://open.spotify.com/album/62rbnAyLsDsHoD7aPZfD8e) | 3:29 | 2026-12-25 |  |
 | [ゴールデンタイムラバー \- 2020 Remaster](https://open.spotify.com/track/5iJuvKQAc4NvNRhcPSAPbZ) | [Sukima Switch](https://open.spotify.com/artist/0wRzWf3I4lUl9hdFF5uL0m) | [スキマノハナタバ 〜Smile Song Selection〜](https://open.spotify.com/album/5XNAwBlVPzyFX3KnFa3ZP8) | 5:43 | 2025-01-15 |  |
 | [サイサキ](https://open.spotify.com/track/5yMHjWC8xY3MvHl090qABC) | [Reol](https://open.spotify.com/artist/7rpKUJ0AnklJ8q9nIPVSpZ) | [事実上\(Special edition\)](https://open.spotify.com/album/56wJa8429dW2miEyvDb04e) | 3:37 | 2025-01-15 |  |
 | [サクラミツツキ](https://open.spotify.com/track/0Z51sIImtvHFIVomgeS1R7) | [SPYAIR](https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt) | [轍～Wadachi～](https://open.spotify.com/album/5IgvSUIyXgrR0cvpcOVqho) | 3:37 | 2025-01-15 |  |

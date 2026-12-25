@@ -4,7 +4,7 @@
 
 > Praise and Worship the Almighty God with the best songs\. A mix of both African and International songs.
 
-1,049 songs - 4 day 16 hr 14 min
+1,050 songs - 4 day 16 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | [Amin](https://open.spotify.com/track/57ophwRWxdSt2wQosA9PsJ) | [BisiManuel](https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO) | [Aanu Ni](https://open.spotify.com/album/1bbzsjqKvhvYaJCBiskpET) | 1:58 | 2026-05-29 | 2026-06-12 |
 | [Amioluwa](https://open.spotify.com/track/2taXjxwpS0Mrl3PqdwWHPu) | [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU), [Yinka Okeleye](https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9) | [Amioluwa](https://open.spotify.com/album/7syagUQVNcJnnRg9ZIHQfd) | 10:07 | 2026-01-09 |  |
 | [Anchor of My Strength](https://open.spotify.com/track/4TEFKBeXAE20j69TpHFFK7) | [Paul CleverLee](https://open.spotify.com/artist/2OmRPEQ0DmK6myhfVFKLuY), [Gerald Bishung](https://open.spotify.com/artist/7yAihRRmPVVKmZ6xvFCV7I) | [Anchor of My Strength](https://open.spotify.com/album/6j5WW5wCRQpz719p05KNzz) | 3:10 | 2025-11-14 |  |
+| [Ancient of Days Medley](https://open.spotify.com/track/0kjyGZXh80WvJueICV9DKr) | [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe) | [Ancient of Days Medley](https://open.spotify.com/album/6Aga3NF2MW828ZszDic7DP) | 4:58 | 2026-12-25 |  |
 | [Ancient Worship](https://open.spotify.com/track/01pdIFc5NQa4riiG1pw5vc) | [Philipiano](https://open.spotify.com/artist/1pvl20igVaAnDLUWxrpoTl) | [Ancient Worship](https://open.spotify.com/album/1CptoyMGUX89ZuT2HYjmtL) | 13:50 | 2025-02-21 | 2025-02-28 |
 | [Anesu \(God with us\) \- Live](https://open.spotify.com/track/3ebUYrBfGD2A0dvOxQx6Cc) | [Mmuso Worship](https://open.spotify.com/artist/5r5sBwAXxOibX4NHzP6j9s), [Chairo](https://open.spotify.com/artist/1FFHFMUEGwwivLM3rO42ce) | [Anesu \(God with us\) \[Live\]](https://open.spotify.com/album/5GI13g4MbffMBJe8adYamQ) | 11:06 | 2025-02-28 | 2025-03-13 |
 | [Anointed](https://open.spotify.com/track/0DOc9cCC5j07CXIAC02onH) | [Pastor Emmanuel Iren](https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Anointed](https://open.spotify.com/album/3Zk2GrpqEBsraDxXPp9aKH) | 7:06 | 2025-10-10 | 2025-12-04 |
@@ -526,7 +527,7 @@
 | [Knives & Lambs](https://open.spotify.com/track/5bIGoKUGaSeOFeqe8qV1aV) | [Angeloh](https://open.spotify.com/artist/16b0fWgIHXMM87ZaHe4ERg) | [Love Child 3](https://open.spotify.com/album/5yQtKbqyHDaHBdmoNzoZjm) | 5:59 | 2022-06-30 | 2023-04-17 |
 | [Ko Le Baje II](https://open.spotify.com/track/20z25vY1zdO2VqOSYsRpoU) | [John Cohen](https://open.spotify.com/artist/2FtfAArq8K0ErCdNtzwK4T), [Paul Tomisin](https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ) | [Ko Le Baje II](https://open.spotify.com/album/3tolOQi728XdH4e4SZVK6R) | 3:52 | 2026-05-01 | 2026-05-15 |
 | [Koseunti](https://open.spotify.com/track/2crS3DOA1Gmf7Y8cXVrvas) | [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU) | [Koseunti](https://open.spotify.com/album/5VfphiFcALVuNvfscznY4Z) | 4:23 | 2023-06-23 | 2024-11-28 |
-| [Kulungile Baba](https://open.spotify.com/track/1lVle6qDY5DRMiJFgHyd3i) | [S'fiso Ncwane](https://open.spotify.com/artist/3S8kh2omzAwuqU2wac2xES) | [Kulungile Baba](https://open.spotify.com/album/7iZJDcW68iks6zXB6x14Mb) | 4:44 | 2025-08-18 |  |
+| [Kulungile Baba](https://open.spotify.com/track/1lVle6qDY5DRMiJFgHyd3i) | [S'fiso Ncwane](https://open.spotify.com/artist/3S8kh2omzAwuqU2wac2xES) | [Kulungile Baba](https://open.spotify.com/album/7iZJDcW68iks6zXB6x14Mb) | 4:44 | 2025-08-18 | 2026-12-25 |
 | [Kumama](https://open.spotify.com/track/0T1976UbQjxp4gp529DmQ7) | [Malcolm Rue](https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H), [Festizie](https://open.spotify.com/artist/2uimm8D8LQw4mlFRGWPLQu), [A Tribe Apart](https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21) | [Kumama](https://open.spotify.com/album/0rE7B3Buwz2JCQjdPZWLXw) | 3:20 | 2025-03-07 | 2025-05-02 |
 | [Kumama Papa](https://open.spotify.com/track/5LwT1tPiIUszQ7C51DuEL2) | [Grace Lokwa](https://open.spotify.com/artist/1ShPOU9aA4b68tOHBSz7sW), [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM), [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Kumama](https://open.spotify.com/album/4VWqQy7daz2lmZVLZakGjb) | 4:20 | 2023-12-05 | 2023-12-10 |
 | [Kwankyerefo](https://open.spotify.com/track/2HGFZ4tbgjUdjQcXquJ6PP) | [Blessing Josiah](https://open.spotify.com/artist/7uqC0VYHRvLQ0KsJlGQiC8) | [Kwankyerefo](https://open.spotify.com/album/4FH7puasT6r5gwrI6iN9DL) | 4:00 | 2026-07-31 | 2026-08-28 |

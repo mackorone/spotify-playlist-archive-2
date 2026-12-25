@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "Lagu-lagu yang wajib ada dalam playlist. Cover: Faizal Tahir",
+  "description": "Lagu-lagu yang wajib ada dalam playlist. Cover: Hael Husaini",
   "name": "Carta Malaysia 50",
   "tracks": [
     {
@@ -17715,6 +17715,28 @@
     },
     {
       "album": {
+        "name": "Selamanya Tak Akan Sama",
+        "url": "https://open.spotify.com/album/2AOyIzeheZdii1F5gRUGXP"
+      },
+      "artists": [
+        {
+          "name": "Aufahanie",
+          "url": "https://open.spotify.com/artist/1pAkkbRUYGfOyd1gwxnk7C"
+        },
+        {
+          "name": "XO House",
+          "url": "https://open.spotify.com/artist/7aNSTG2QwlcLeZvjlEFa23"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220000,
+      "name": "Selamanya Tak Akan Sama",
+      "url": "https://open.spotify.com/track/0v3FPBIxrKAghjjycEoJ7W"
+    },
+    {
+      "album": {
         "name": "ABANGSAPAU",
         "url": "https://open.spotify.com/album/6hyNtDzNKf2Crf5gI6wsyV"
       },
@@ -21294,7 +21316,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-25",
       "duration_ms": 220842,
       "name": "Tinggi",
       "url": "https://open.spotify.com/track/3Hvo32lRhLAyBBZDjEBgMz"

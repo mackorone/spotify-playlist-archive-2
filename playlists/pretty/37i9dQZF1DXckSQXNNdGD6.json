@@ -1,6 +1,6 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: LUSILLON.",
-  "num_followers": 23069,
+  "num_followers": 23071,
   "original_name": "GLOW Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -559,26 +559,6 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "DANDO CLASE",
-        "url": "https://open.spotify.com/album/0jaKpATjABClztaJtfH12s"
-      },
-      "artists": [
-        {
-          "name": "Kercho",
-          "url": "https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR"
-        },
-        {
-          "name": "Benzie",
-          "url": "https://open.spotify.com/artist/3eohCag0W34l6pN5g3woRS"
-        }
-      ],
-      "duration_ms": 195153,
-      "name": "Golpeo",
-      "url": "https://open.spotify.com/track/3pyEWCK9U4zgwMI08MdRBy"
-    },
-    {
-      "added_at": "2026-12-07 23:00:31",
-      "album": {
         "name": "Mocatriz",
         "url": "https://open.spotify.com/album/5yxi46mo07ZvsIYSHpcYHe"
       },
@@ -611,18 +591,22 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Mejor ma\u00f1ana",
-        "url": "https://open.spotify.com/album/4Z8kBNb9uF82tZ8lyB3Zne"
+        "name": "DANDO CLASE",
+        "url": "https://open.spotify.com/album/0jaKpATjABClztaJtfH12s"
       },
       "artists": [
         {
-          "name": "Alba Reche",
-          "url": "https://open.spotify.com/artist/4mkCQKEe89EI0kn0Q7tMyK"
+          "name": "Kercho",
+          "url": "https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR"
+        },
+        {
+          "name": "Benzie",
+          "url": "https://open.spotify.com/artist/3eohCag0W34l6pN5g3woRS"
         }
       ],
-      "duration_ms": 203893,
-      "name": "Mejor ma\u00f1ana",
-      "url": "https://open.spotify.com/track/4t3ygqKQUD3iZvTl9wgkZN"
+      "duration_ms": 195153,
+      "name": "Golpeo",
+      "url": "https://open.spotify.com/track/3pyEWCK9U4zgwMI08MdRBy"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -639,6 +623,22 @@
       "duration_ms": 116963,
       "name": "Da Me",
       "url": "https://open.spotify.com/track/25wuRe51bNX1zQXWKxWm9Y"
+    },
+    {
+      "added_at": "2026-12-07 23:00:31",
+      "album": {
+        "name": "Mejor ma\u00f1ana",
+        "url": "https://open.spotify.com/album/4Z8kBNb9uF82tZ8lyB3Zne"
+      },
+      "artists": [
+        {
+          "name": "Alba Reche",
+          "url": "https://open.spotify.com/artist/4mkCQKEe89EI0kn0Q7tMyK"
+        }
+      ],
+      "duration_ms": 203893,
+      "name": "Mejor ma\u00f1ana",
+      "url": "https://open.spotify.com/track/4t3ygqKQUD3iZvTl9wgkZN"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -751,18 +751,18 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "AQUILES, Vol.1",
-        "url": "https://open.spotify.com/album/4oWBIZGmL0mAQI5NAKwNVb"
+        "name": "Agarra mi mano",
+        "url": "https://open.spotify.com/album/1kl8nbAqnfbUrFyxYznSjY"
       },
       "artists": [
         {
-          "name": "Blas Cant\u00f3",
-          "url": "https://open.spotify.com/artist/3IJtdFn9IKbFvNvZqOJA46"
+          "name": "Lucia De la Puerta",
+          "url": "https://open.spotify.com/artist/0LELId4nuwKoBlDUkRsuFa"
         }
       ],
-      "duration_ms": 173266,
-      "name": "INEVITABLE",
-      "url": "https://open.spotify.com/track/2I3gBMILZCJAfjSsRQ7GpL"
+      "duration_ms": 207310,
+      "name": "Agarra mi mano",
+      "url": "https://open.spotify.com/track/5YE1gftd3Bf8kQSp8eksZm"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -783,18 +783,18 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Agarra mi mano",
-        "url": "https://open.spotify.com/album/1kl8nbAqnfbUrFyxYznSjY"
+        "name": "AQUILES, Vol.1",
+        "url": "https://open.spotify.com/album/4oWBIZGmL0mAQI5NAKwNVb"
       },
       "artists": [
         {
-          "name": "Lucia De la Puerta",
-          "url": "https://open.spotify.com/artist/0LELId4nuwKoBlDUkRsuFa"
+          "name": "Blas Cant\u00f3",
+          "url": "https://open.spotify.com/artist/3IJtdFn9IKbFvNvZqOJA46"
         }
       ],
-      "duration_ms": 207310,
-      "name": "Agarra mi mano",
-      "url": "https://open.spotify.com/track/5YE1gftd3Bf8kQSp8eksZm"
+      "duration_ms": 173266,
+      "name": "INEVITABLE",
+      "url": "https://open.spotify.com/track/2I3gBMILZCJAfjSsRQ7GpL"
     },
     {
       "added_at": "2026-12-07 23:00:31",

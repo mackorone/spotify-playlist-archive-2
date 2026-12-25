@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 66854,
+  "num_followers": 66858,
   "original_name": "This Is Ximena Sari\u00f1ana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayhsAAAAAABjuNUh1kExqrGFJsTnvOMb",
+  "snapshot_id": "aysPAAAAAAA2YS6f2v9uNpqUtiz7a7UP",
   "tracks": [
     {
       "added_at": null,
@@ -803,22 +803,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mediocre [Edici\u00f3n Especial]",
-        "url": "https://open.spotify.com/album/4XorEyilYOodayD0mbzTcq"
-      },
-      "artists": [
-        {
-          "name": "Ximena Sari\u00f1ana",
-          "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
-        }
-      ],
-      "duration_ms": 253600,
-      "name": "No vuelvo m\u00e1s",
-      "url": "https://open.spotify.com/track/5cSOp6pWzatLGzCSuFDh0u"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Las Cosas Simples",
         "url": "https://open.spotify.com/album/4lZ99ROEF6NGeIOmce5bIW"
       },
@@ -835,8 +819,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "El Quelite (De la serie \"Mal De Amores\")",
-        "url": "https://open.spotify.com/album/0DygQgiQ0c1NjstgGJW8TI"
+        "name": "Mediocre [Edici\u00f3n Especial]",
+        "url": "https://open.spotify.com/album/4XorEyilYOodayD0mbzTcq"
       },
       "artists": [
         {
@@ -844,9 +828,9 @@
           "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
         }
       ],
-      "duration_ms": 195213,
-      "name": "El Quelite - De la serie \"Mal De Amores\"",
-      "url": "https://open.spotify.com/track/1LgNJvrcdqy8GqM6AnsgTP"
+      "duration_ms": 253600,
+      "name": "No vuelvo m\u00e1s",
+      "url": "https://open.spotify.com/track/5cSOp6pWzatLGzCSuFDh0u"
     },
     {
       "added_at": null,
@@ -891,8 +875,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mediocre [Edici\u00f3n Especial]",
-        "url": "https://open.spotify.com/album/4XorEyilYOodayD0mbzTcq"
+        "name": "El Quelite (De la serie \"Mal De Amores\")",
+        "url": "https://open.spotify.com/album/0DygQgiQ0c1NjstgGJW8TI"
       },
       "artists": [
         {
@@ -900,9 +884,9 @@
           "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
         }
       ],
-      "duration_ms": 236733,
-      "name": "La tina",
-      "url": "https://open.spotify.com/track/6m4Td7QOqE7mZqNYwD4ruF"
+      "duration_ms": 195213,
+      "name": "El Quelite - De la serie \"Mal De Amores\"",
+      "url": "https://open.spotify.com/track/1LgNJvrcdqy8GqM6AnsgTP"
     },
     {
       "added_at": null,
@@ -923,6 +907,22 @@
       "duration_ms": 209220,
       "name": "N.I.T.",
       "url": "https://open.spotify.com/track/1PE7FaEownPL5NTipf0PYC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mediocre [Edici\u00f3n Especial]",
+        "url": "https://open.spotify.com/album/4XorEyilYOodayD0mbzTcq"
+      },
+      "artists": [
+        {
+          "name": "Ximena Sari\u00f1ana",
+          "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
+        }
+      ],
+      "duration_ms": 236733,
+      "name": "La tina",
+      "url": "https://open.spotify.com/track/6m4Td7QOqE7mZqNYwD4ruF"
     },
     {
       "added_at": null,
