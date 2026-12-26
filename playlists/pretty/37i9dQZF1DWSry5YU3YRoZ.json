@@ -723,18 +723,18 @@
     {
       "added_at": "2026-06-29 08:10:11",
       "album": {
-        "name": "&10",
-        "url": "https://open.spotify.com/album/1LO8EUUBv1ZdacxIx1KoWF"
+        "name": "Your Letter (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4jds8P9MpsOKTJzmBXCMM1"
       },
       "artists": [
         {
-          "name": "DAVICHI",
-          "url": "https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq"
+          "name": "HEN",
+          "url": "https://open.spotify.com/artist/3Cit2bKhLzwUJPmP6jnXDC"
         }
       ],
-      "duration_ms": 254693,
-      "name": "Just the two of us",
-      "url": "https://open.spotify.com/track/7sZUzmcbOwDq3ABOts0K37"
+      "duration_ms": 192000,
+      "name": "Good Night",
+      "url": "https://open.spotify.com/track/1KPgxV8aJDJh26Z3Ff7N5p"
     },
     {
       "added_at": "2026-06-29 08:10:11",
@@ -775,6 +775,22 @@
     {
       "added_at": "2026-06-29 08:10:11",
       "album": {
+        "name": "&10",
+        "url": "https://open.spotify.com/album/1LO8EUUBv1ZdacxIx1KoWF"
+      },
+      "artists": [
+        {
+          "name": "DAVICHI",
+          "url": "https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq"
+        }
+      ],
+      "duration_ms": 254693,
+      "name": "Just the two of us",
+      "url": "https://open.spotify.com/track/7sZUzmcbOwDq3ABOts0K37"
+    },
+    {
+      "added_at": "2026-06-29 08:10:11",
+      "album": {
         "name": "Knock",
         "url": "https://open.spotify.com/album/0BtqrZfG23yUBgYVzL8yhm"
       },
@@ -787,22 +803,6 @@
       "duration_ms": 224066,
       "name": "They say, that is the love",
       "url": "https://open.spotify.com/track/5Nr9gmv0Y6PlY2GnooFDzN"
-    },
-    {
-      "added_at": "2026-06-29 08:10:11",
-      "album": {
-        "name": "Your Letter (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4jds8P9MpsOKTJzmBXCMM1"
-      },
-      "artists": [
-        {
-          "name": "HEN",
-          "url": "https://open.spotify.com/artist/3Cit2bKhLzwUJPmP6jnXDC"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Good Night",
-      "url": "https://open.spotify.com/track/1KPgxV8aJDJh26Z3Ff7N5p"
     },
     {
       "added_at": "2026-06-29 08:10:11",

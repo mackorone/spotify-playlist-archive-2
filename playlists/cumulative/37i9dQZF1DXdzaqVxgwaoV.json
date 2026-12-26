@@ -376,7 +376,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 227733,
       "name": "Amparito",
       "url": "https://open.spotify.com/track/4RQ0j2QKEe5gjrFsKriIF5"
@@ -2144,7 +2144,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": "2025-06-17",
+      "date_removed": null,
       "duration_ms": 174320,
       "name": "El Bailador",
       "url": "https://open.spotify.com/track/3bvQnI2iqaGMjDz7e35Kdv"
@@ -2974,7 +2974,7 @@
       ],
       "date_added": "2023-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 162298,
       "name": "El Ron de Vinola",
       "url": "https://open.spotify.com/track/0kyzl82KTVUF6WHpCQ0GpI"
@@ -4450,6 +4450,28 @@
       "duration_ms": 191333,
       "name": "La Rigola",
       "url": "https://open.spotify.com/track/5UpGVIYJvPyyMtH0IOnIya"
+    },
+    {
+      "album": {
+        "name": "Historia Musical de la Sonora Dinamita",
+        "url": "https://open.spotify.com/album/3Csad1BdWIKnjb5rxzFscE"
+      },
+      "artists": [
+        {
+          "name": "Alvaro Pava",
+          "url": "https://open.spotify.com/artist/5mYiZzPWHHMmGZ4Pl311pu"
+        },
+        {
+          "name": "La Sonora Dinamita",
+          "url": "https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234137,
+      "name": "La Suavecita",
+      "url": "https://open.spotify.com/track/0jhIuwmLqjVzknEaezIEqb"
     },
     {
       "album": {
@@ -6314,7 +6336,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 220354,
       "name": "Ojitos Hechiceros",
       "url": "https://open.spotify.com/track/6ACbgxx9BXs64G1aWVXJOV"
@@ -7428,7 +7450,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 219498,
       "name": "Se Va la Vida",
       "url": "https://open.spotify.com/track/5ayLeELVP0BNklcdHvSiDj"

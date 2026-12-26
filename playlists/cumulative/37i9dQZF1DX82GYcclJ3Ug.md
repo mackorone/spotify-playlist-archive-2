@@ -4,7 +4,7 @@
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Carrie Okay
 
-4,221 songs - 9 day 17 hr 41 min
+4,223 songs - 9 day 17 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -803,6 +803,7 @@
 | [Count The Ways](https://open.spotify.com/track/1GLpxKAMh0NvdfFD6F8uXs) | [The Last Dinner Party](https://open.spotify.com/artist/5SHgclK1ZpTdfdAmXW7J6s) | [From The Pyre](https://open.spotify.com/album/0EAXMn91yQml5xvO6LtVhk) | 3:58 | 2025-10-17 | 2025-12-06 |
 | [Counting Down The Minutes](https://open.spotify.com/track/2Yg9ed0Twe4rHVWZpul1th) | [Modern Cult](https://open.spotify.com/artist/50pL5o4gSp21B1hbAmwyRY) | [Counting Down The Minutes](https://open.spotify.com/album/4aWBRllV6n4G5akEcva38A) | 2:54 | 2026-11-20 |  |
 | [Country Mile](https://open.spotify.com/track/5oD7ZW1uUJL2QMQ4cQyNJ0) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [Country Mile / Picture Of You \(X+W\)](https://open.spotify.com/album/52GkmdDV5MIcPBgo5L4zFk) | 4:58 | 2024-09-27 | 2024-10-26 |
+| [Courage](https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV) | [SAULT](https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR) | [UNTITLED \(Courage\)](https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW) | 6:24 | 2026-12-25 |  |
 | [Cover You](https://open.spotify.com/track/2WEMin1qNkcJUtYiviSIka) | [Kelsy Karter & The Heroines](https://open.spotify.com/artist/2mAAO54PkHr3NjdlRpzEDl) | [Cover You](https://open.spotify.com/album/0R2eg8Lp8Pp80Aa9KTJaQ3) | 3:01 | 2022-12-09 | 2023-02-25 |
 | [Covergirl](https://open.spotify.com/track/00i9FK4EX5YRmgGe9WRtKj) | [Wishy](https://open.spotify.com/artist/1TkiNxDsrc0PgIWBrATCbe) | [Nature's Pill](https://open.spotify.com/album/2VeCYcmbUk083SQ6QZykQM) | 4:17 | 2026-10-02 |  |
 | [Cowboy Nudes](https://open.spotify.com/track/4GBIZMasDFztSQfK0IrNh6) | [Geese](https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4) | [Cowboy Nudes](https://open.spotify.com/album/04qJMoLGlPcBHGNt3RoEFG) | 2:50 | 2023-02-03 | 2023-04-22 |
@@ -1304,6 +1305,7 @@
 | [Flagstaff](https://open.spotify.com/track/0PXl1N2xmZxbayBQOljH4u) | [Ax and the Hatchetmen](https://open.spotify.com/artist/5WJCUSIw2Td5IEfa3LXCo9) | [Flagstaff](https://open.spotify.com/album/7bpAsA4g2GY2xZDXCOMRNM) | 2:47 | 2024-05-03 | 2024-07-13 |
 | [Flash Burns From Flashbacks](https://open.spotify.com/track/1SjA9fHunPkoeTgYMM4XnU) | [The Mars Volta](https://open.spotify.com/artist/75U40yZLLPglFgXbDVnmVs) | [The Mars Volta](https://open.spotify.com/album/6teekrqj0fRPceftGFToBR) | 2:38 | 2022-09-16 | 2022-10-08 |
 | [Flash Flood](https://open.spotify.com/track/5YEJF1PFsxr7SwgtvpQhmC) | [Ruby Waters](https://open.spotify.com/artist/5ybU1P0ufoGH5CMclUKebd) | [Flash Flood](https://open.spotify.com/album/1Z1k6oJZoPNGGTwGIrrpDq) | 2:39 | 2023-05-05 | 2023-07-01 |
+| [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) | [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [FC vs\. KP](https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG) | 2:44 | 2026-12-25 |  |
 | [Flavor of the Month](https://open.spotify.com/track/5cCuxmNLdzcPZT7hUsOQ6j) | [Hailey Haus](https://open.spotify.com/artist/5ohxvcrwDPxDTbl2fcwfUL) | [Flavor of the Month](https://open.spotify.com/album/1Uwr253jrhyi6VwSUwz5RO) | 2:20 | 2022-07-01 | 2022-08-06 |
 | [Flavorless](https://open.spotify.com/track/7CLo1ObzbEvkP7OtfXvLzZ) | [Dexter and The Moonrocks](https://open.spotify.com/artist/72sOBVpZpUwHq7i0vb26lT) | [Flavorless](https://open.spotify.com/album/0t1gBcofchH3tvt4YFwEpD) | 3:31 | 2026-02-06 | 2026-03-14 |
 | [Flea](https://open.spotify.com/track/28LRSVfLH4wJN8MRsoyr8z) | [St\. Vincent](https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6) | [Flea](https://open.spotify.com/album/74lpr1ZRBpTMV7dU5qyjTN) | 3:46 | 2024-03-29 | 2024-04-27 |

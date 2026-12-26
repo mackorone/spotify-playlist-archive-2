@@ -2,9 +2,9 @@
 
 ### [Limelight](https://open.spotify.com/playlist/37i9dQZF1DX5bKKZsnMo7c)
 
-> Dramatic, theatrical pop: PEGGY it's your moment!
+> Dramatic, theatrical pop: Barlow & Bear it's your moment!
 
-638 songs - 1 day 10 hr 44 min
+639 songs - 1 day 10 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@
 | [Bible Belt](https://open.spotify.com/track/5AON00DcAqzMBIxGl0IHm3) | [Sid Dorey](https://open.spotify.com/artist/6UcErG934cEadG4q16v37T) | [Bible Belt](https://open.spotify.com/album/191JnqnJNWLE29v3NlgtRN) | 2:40 | 2024-01-26 | 2024-02-20 |
 | [Big Dumb Heart](https://open.spotify.com/track/3T9wo7kdEAOy1h5h7kh5dw) | [Jenna Raine](https://open.spotify.com/artist/3aHe9rMa5HFTjXHw8tEz0A) | [Big Dumb Heart](https://open.spotify.com/album/1CgmwafARAUBIoyuOVCDnm) | 3:36 | 2023-11-10 | 2024-02-20 |
 | [Big Mistake](https://open.spotify.com/track/24nUZ74vZNof2v7wkK6JV3) | [eee gee](https://open.spotify.com/artist/7wwdO3koJONTrS5TtFJ8RN) | [Big Mistake](https://open.spotify.com/album/6Hvh4GrjdaKUQWkIpXmjnU) | 3:35 | 2026-04-24 | 2026-06-10 |
-| [Black Hole Baby Bottom Feeder](https://open.spotify.com/track/50QL0ndjMQrpeTnAm1zYo0) | [Grace Power](https://open.spotify.com/artist/5kiTZEnGddxglBPRbM6XqP) | [Black Hole Baby Bottom Feeder](https://open.spotify.com/album/2e496nVHcmNZEZvR3BDj66) | 3:44 | 2026-09-18 |  |
+| [Black Hole Baby Bottom Feeder](https://open.spotify.com/track/50QL0ndjMQrpeTnAm1zYo0) | [Grace Power](https://open.spotify.com/artist/5kiTZEnGddxglBPRbM6XqP) | [Black Hole Baby Bottom Feeder](https://open.spotify.com/album/2e496nVHcmNZEZvR3BDj66) | 3:44 | 2026-09-18 | 2026-12-26 |
 | [Black Sheep \- Brie Larson Vocal Version](https://open.spotify.com/track/60TThBDrPpek5k520l0W0L) | [Metric](https://open.spotify.com/artist/1rCIEwPp5OnXW0ornlSsRl), [Brie Larson](https://open.spotify.com/artist/7g77hiv179GYIwhfCgETGy) | [Black Sheep \(Brie Larson Vocal Version\)](https://open.spotify.com/album/3blvQlrV0IeDBOWqDz2yYd) | 4:54 | 2022-05-17 | 2022-11-26 |
 | [Blah Blah Blah](https://open.spotify.com/track/5R4OMPuKD1yshMdbk8ibnS) | [The Oozes](https://open.spotify.com/artist/48VgYEfRllDfyLl4BEMVSF) | [Blah Blah Blah](https://open.spotify.com/album/5a4pTggWbO3quPTamPL5wu) | 3:50 | 2022-06-14 | 2022-07-16 |
 | [Bleach](https://open.spotify.com/track/3j8mwslzqj90yjWWNwwff8) | [Isaac Dunbar](https://open.spotify.com/artist/2sBVpvpeQxK01FqIt5t816) | [Bleach](https://open.spotify.com/album/7ub18yc0hNRu7ImCIFzlYk) | 3:39 | 2022-05-17 | 2022-12-10 |
@@ -184,6 +184,7 @@
 | [Ex\-Girlfriend](https://open.spotify.com/track/30RnHZzh0YfZu7FNIBxiIH) | [Melina KB](https://open.spotify.com/artist/2bFguwibp03RkAAuC9oYrP) | [Ex\-Girlfriend](https://open.spotify.com/album/37xFZDZTBANnDJdPpXHgU8) | 2:19 | 2022-09-02 | 2022-12-10 |
 | [Expensive Taste](https://open.spotify.com/track/2Q3mfoPvqOZ4TtoXr4Uyv0) | [MEEK](https://open.spotify.com/artist/1eg46ke5TEIuJpypjaSvi0) | [Expensive Taste](https://open.spotify.com/album/2y8hAA2WoV7ox67kYWDmul) | 3:19 | 2026-07-31 |  |
 | [Expiration Dating](https://open.spotify.com/track/4RY8NabvRv6Y95x96asZbr) | [Madelline](https://open.spotify.com/artist/7t6dcfG1BhMh3LTAXhxmeL) | [Expiration Dating](https://open.spotify.com/album/6FFDFr43db7FFvrpOT6xAg) | 3:00 | 2025-05-23 |  |
+| [Eye on the Crown](https://open.spotify.com/track/2CV7BzIYjGubozyuBccarN) | [Abigail Barlow](https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu), [Barlow & Bear](https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p), [To Die For Love](https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u) | [To Die For Love \(Original Soundtrack\)](https://open.spotify.com/album/04NYW3FwpLlTNJJWahgMyg) | 2:27 | 2026-12-25 |  |
 | [Fable](https://open.spotify.com/track/1e0vsza0hIVYv9Mkz542qn) | [Gigi Perez](https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo) | [Fable](https://open.spotify.com/album/74JuKBkLUssHnghX4WusJw) | 4:21 | 2024-10-25 | 2025-07-12 |
 | [Fabulous](https://open.spotify.com/track/1LkpaAtSjAx5n4rrTkIQyu) | [MEEK](https://open.spotify.com/artist/1eg46ke5TEIuJpypjaSvi0) | [Fabulous](https://open.spotify.com/album/4RxIQmhjviMgTLRbCosPoN) | 2:33 | 2026-01-30 |  |
 | [Faces](https://open.spotify.com/track/2VOaEUAQqdOOc7fUCHNpjE) | [Livingston](https://open.spotify.com/artist/2fPsJqR6zfoHatC1eFr0eQ) | [Faces](https://open.spotify.com/album/6MtEJILItZjay2VgIWdWO1) | 3:29 | 2026-11-13 |  |

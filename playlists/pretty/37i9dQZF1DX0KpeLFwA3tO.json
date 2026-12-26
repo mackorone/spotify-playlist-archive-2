@@ -1,13 +1,45 @@
 {
   "description": "The best new music from the wide world of punk. Cover: the burbank police department",
-  "num_followers": 337022,
+  "num_followers": 337053,
   "original_name": "All New Punk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPL2WIDtqgDTRNRrR2AU89j8TmlE",
+  "snapshot_id": "AAAAAChLNuDdENJnaC7NDfNCv6Tpxe9a",
   "tracks": [
+    {
+      "added_at": "2026-12-25 05:00:43",
+      "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "added_at": "2026-12-25 05:00:43",
+      "album": {
+        "name": "How Much Art (II)",
+        "url": "https://open.spotify.com/album/68VDh1JkHmPSH9a06iL1By"
+      },
+      "artists": [
+        {
+          "name": "How Much Art",
+          "url": "https://open.spotify.com/artist/588xSD6VuBMAZf1xqf6qPy"
+        }
+      ],
+      "duration_ms": 142633,
+      "name": "How Much Art (II)",
+      "url": "https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0"
+    },
     {
       "added_at": "2026-12-18 05:01:34",
       "album": {

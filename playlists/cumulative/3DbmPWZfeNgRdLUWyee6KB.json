@@ -2171,6 +2171,28 @@
     },
     {
       "album": {
+        "name": "Another Life",
+        "url": "https://open.spotify.com/album/3Nr6j1y4qZrrvP6tXI23KB"
+      },
+      "artists": [
+        {
+          "name": "L\u00ebe Br\u0153wn",
+          "url": "https://open.spotify.com/artist/4mfih3bhrx972PCx2Jug9T"
+        },
+        {
+          "name": "Alyssa Jane",
+          "url": "https://open.spotify.com/artist/22IXfQIItP8FJ1eLcKeNM9"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135455,
+      "name": "Another Life",
+      "url": "https://open.spotify.com/track/2BmXGMErFHmpkcZ52YKbv3"
+    },
+    {
+      "album": {
         "name": "The Nymph's Vessel",
         "url": "https://open.spotify.com/album/6ADS7HvbQTiH8Qf7wMT8ub"
       },
@@ -26695,6 +26717,24 @@
     },
     {
       "album": {
+        "name": "spring",
+        "url": "https://open.spotify.com/album/0wPRI1DCWwbk2YKgXP6QdU"
+      },
+      "artists": [
+        {
+          "name": "Madeline Dean",
+          "url": "https://open.spotify.com/artist/3EvMNUWaxfM2QN4aWcKAQB"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196149,
+      "name": "spring",
+      "url": "https://open.spotify.com/track/6bPfoDK3KHUOMkNmRdbe7x"
+    },
+    {
+      "album": {
         "name": "Stance",
         "url": "https://open.spotify.com/album/1ow1SryQwVmr5RFcjwmjIs"
       },
@@ -33268,6 +33308,24 @@
       "duration_ms": 163157,
       "name": "Wieder kaputt",
       "url": "https://open.spotify.com/track/1LNvzOWKXWWiqHEXsLw3ck"
+    },
+    {
+      "album": {
+        "name": "Wieder klein",
+        "url": "https://open.spotify.com/album/5UtmpPVtDNiglNO30WgvBE"
+      },
+      "artists": [
+        {
+          "name": "DJ Ku_shi",
+          "url": "https://open.spotify.com/artist/1m1Gk4KnJpaZgZuoYo5p60"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198840,
+      "name": "Wieder klein",
+      "url": "https://open.spotify.com/track/3l1RV9Vb2bqk5SLlYozid2"
     },
     {
       "album": {

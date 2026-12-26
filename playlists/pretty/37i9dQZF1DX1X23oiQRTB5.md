@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 
 > SDM au top de la première playlist de rap français.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,415,149 likes - 40 songs - 1 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,414,881 likes - 40 songs - 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 | 39 | [Baraque au Bled](https://open.spotify.com/track/4DOmaofCT3iUb6dMllhWBc) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/1peyUGGTK1VCTcX13D9pkr) | 2:55 |
 | 40 | [C'EST NOUS](https://open.spotify.com/track/0NbqOg775aApRnRvHHcTPz) | [Iss](https://open.spotify.com/artist/4BLLuraEiS8Sb3j5csO1jd), [Doulkha](https://open.spotify.com/artist/746NtgxeCDrfBTLUOOvjBw) | [C'EST NOUS](https://open.spotify.com/album/7xS9tt6smNa4H2Olu9yz63) | 3:06 |
 
-Snapshot ID: `AAAAAHXEYEsZH4pknQwPbcdUF6QXBcYA`
+Snapshot ID: `AAAAAJF+zvPoofXzCy4viiTaTTa/SUBM`

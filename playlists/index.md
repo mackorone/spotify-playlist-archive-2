@@ -2912,7 +2912,7 @@
 - [HITS 2027 \- Today's Top Songs](/playlists/pretty/5iwkYfnHAGMEFLiHFFGnP4.md)
 - [HOT NOW \- Edgar Barrera, Keityn, Grupo Frontera & Grupo Firme](/playlists/pretty/37i9dQZF1DXc9orRugI29r.md)
 - [HOTPOP](/playlists/pretty/37i9dQZF1DXcklpCH5705e.md)
-- [HOUSE MUSIC 2026: Future Dance Hits, House & Deep Beats  🎶](/playlists/pretty/2otQLmbi8QWHjDfq3eL0DC.md)
+- [HOUSE MUSIC 2027: Future Dance Hits, House & Deep Beats  🎶](/playlists/pretty/2otQLmbi8QWHjDfq3eL0DC.md)
 - [HUMO](/playlists/pretty/37i9dQZF1DXbONvB5b3uef.md)
 - [HUSTLEANDO](/playlists/pretty/37i9dQZF1DX5U6zglSmV86.md)
 - [Habibi Gang Gang](/playlists/pretty/37i9dQZF1DX3MGdnF1V53j.md)

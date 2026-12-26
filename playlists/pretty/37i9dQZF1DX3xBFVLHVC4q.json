@@ -1,6 +1,6 @@
 {
   "description": "Music from \"Love Live! Sunshine!!\" \u00a92017 \u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30e9\u30d6\u30e9\u30a4\u30d6\uff01\u30b5\u30f3\u30b7\u30e3\u30a4\u30f3!!",
-  "num_followers": 55882,
+  "num_followers": 55879,
   "original_name": "Love Live! Sunshine!!",
   "owner": {
     "name": "Spotify",
@@ -155,22 +155,6 @@
     {
       "added_at": "2024-12-17 16:20:41",
       "album": {
-        "name": "Believe again/Brightest Melody/Over The Next Rainbow",
-        "url": "https://open.spotify.com/album/7JnPOBXbxdkrgzRPQ39ZkQ"
-      },
-      "artists": [
-        {
-          "name": "Saint Aqours Snow",
-          "url": "https://open.spotify.com/artist/6Nq96md0RCaaBFlK4OJ3jQ"
-        }
-      ],
-      "duration_ms": 299026,
-      "name": "Over The Next Rainbow",
-      "url": "https://open.spotify.com/track/3bSp8XRroNBn1YCy7IaHRa"
-    },
-    {
-      "added_at": "2024-12-17 16:20:41",
-      "album": {
         "name": "\u604b\u306b\u306a\u308a\u305f\u3044AQUARIUM",
         "url": "https://open.spotify.com/album/45b6rybZSrauqudZ4QYqQK"
       },
@@ -192,6 +176,22 @@
       },
       "artists": [
         {
+          "name": "Saint Aqours Snow",
+          "url": "https://open.spotify.com/artist/6Nq96md0RCaaBFlK4OJ3jQ"
+        }
+      ],
+      "duration_ms": 299026,
+      "name": "Over The Next Rainbow",
+      "url": "https://open.spotify.com/track/3bSp8XRroNBn1YCy7IaHRa"
+    },
+    {
+      "added_at": "2024-12-17 16:20:41",
+      "album": {
+        "name": "Believe again/Brightest Melody/Over The Next Rainbow",
+        "url": "https://open.spotify.com/album/7JnPOBXbxdkrgzRPQ39ZkQ"
+      },
+      "artists": [
+        {
           "name": "Saint Snow",
           "url": "https://open.spotify.com/artist/5bAFl5UIKoCUr4A6090lR7"
         }
@@ -199,6 +199,62 @@
       "duration_ms": 281666,
       "name": "Believe again",
       "url": "https://open.spotify.com/track/3aYg7E9EixRCtQQX5SZuat"
+    },
+    {
+      "added_at": "2024-12-17 16:20:41",
+      "album": {
+        "name": "New Romantic Sailors",
+        "url": "https://open.spotify.com/album/1mtGlnjCN7zDZWUP4zukwF"
+      },
+      "artists": [
+        {
+          "name": "Guilty Kiss",
+          "url": "https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8"
+        }
+      ],
+      "duration_ms": 282866,
+      "name": "New Romantic Sailors",
+      "url": "https://open.spotify.com/track/3JQFG9dQs2VGW6bJPDts3A"
+    },
+    {
+      "added_at": "2024-12-17 16:20:41",
+      "album": {
+        "name": "\u308f\u30fc\u3044\u308f\u3044\u308f\u3044 \u308f\u3044\u308f\u3044\u308f\u3044\uff01",
+        "url": "https://open.spotify.com/album/2OHTwcMbvQRnUkWeZSbDe4"
+      },
+      "artists": [
+        {
+          "name": "You Watanabe (CV: Shuka Saito)",
+          "url": "https://open.spotify.com/artist/4Xu7KIJcGf3HjxUFiObdcL"
+        },
+        {
+          "name": "Yoshiko Tsushima (CV: Aika Kobayashi)",
+          "url": "https://open.spotify.com/artist/4e6MC71bwNfP6rnStiWyVY"
+        },
+        {
+          "name": "Ruby Kurosawa (CV: Ai Furihata)",
+          "url": "https://open.spotify.com/artist/6xjmmhxHFSi5eDJCuTna0B"
+        }
+      ],
+      "duration_ms": 216750,
+      "name": "\u30d5\u30a1\u30dc\u30bf\u30fc\u30b8\u30e5",
+      "url": "https://open.spotify.com/track/2psUQr8PonQhzP4t7XHv8G"
+    },
+    {
+      "added_at": "2024-12-17 16:20:41",
+      "album": {
+        "name": "\u9752\u7a7aJumping Heart",
+        "url": "https://open.spotify.com/album/0Z1rNWMPEIKfdK8yISgwwZ"
+      },
+      "artists": [
+        {
+          "name": "Aqours",
+          "url": "https://open.spotify.com/artist/6zxQda06WxXX8GmCeYstwV"
+        }
+      ],
+      "duration_ms": 284413,
+      "name": "\u9752\u7a7aJumping Heart",
+      "url": "https://open.spotify.com/track/7p9Oua59fBF8L7jaD144LA"
     },
     {
       "added_at": "2024-12-17 16:20:41",
@@ -251,78 +307,6 @@
     {
       "added_at": "2024-12-17 16:20:41",
       "album": {
-        "name": "\u9752\u7a7aJumping Heart",
-        "url": "https://open.spotify.com/album/0Z1rNWMPEIKfdK8yISgwwZ"
-      },
-      "artists": [
-        {
-          "name": "Aqours",
-          "url": "https://open.spotify.com/artist/6zxQda06WxXX8GmCeYstwV"
-        }
-      ],
-      "duration_ms": 284413,
-      "name": "\u9752\u7a7aJumping Heart",
-      "url": "https://open.spotify.com/track/7p9Oua59fBF8L7jaD144LA"
-    },
-    {
-      "added_at": "2024-12-17 16:20:41",
-      "album": {
-        "name": "New Romantic Sailors",
-        "url": "https://open.spotify.com/album/1mtGlnjCN7zDZWUP4zukwF"
-      },
-      "artists": [
-        {
-          "name": "Guilty Kiss",
-          "url": "https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8"
-        }
-      ],
-      "duration_ms": 282866,
-      "name": "New Romantic Sailors",
-      "url": "https://open.spotify.com/track/3JQFG9dQs2VGW6bJPDts3A"
-    },
-    {
-      "added_at": "2024-12-17 16:20:41",
-      "album": {
-        "name": "LoveLive! Sunshine!! Takami Chika First Solo Concert Album \uff5eOne More Sunshine Story\uff5e",
-        "url": "https://open.spotify.com/album/634zNexQcxLqmJ9e884bdp"
-      },
-      "artists": [
-        {
-          "name": "\u9ad8\u6d77\u5343\u6b4c (CV.\u4f0a\u6ce2\u674f\u6a39)",
-          "url": "https://open.spotify.com/artist/6plej5RLgqzBFny1o6uODr"
-        }
-      ],
-      "duration_ms": 271160,
-      "name": "One More Sunshine Story (Album Version)",
-      "url": "https://open.spotify.com/track/7h73Xkk2JqVV2bMo0P7x06"
-    },
-    {
-      "added_at": "2024-12-17 16:20:41",
-      "album": {
-        "name": "\u308f\u30fc\u3044\u308f\u3044\u308f\u3044 \u308f\u3044\u308f\u3044\u308f\u3044\uff01",
-        "url": "https://open.spotify.com/album/2OHTwcMbvQRnUkWeZSbDe4"
-      },
-      "artists": [
-        {
-          "name": "You Watanabe (CV: Shuka Saito)",
-          "url": "https://open.spotify.com/artist/4Xu7KIJcGf3HjxUFiObdcL"
-        },
-        {
-          "name": "Yoshiko Tsushima (CV: Aika Kobayashi)",
-          "url": "https://open.spotify.com/artist/4e6MC71bwNfP6rnStiWyVY"
-        },
-        {
-          "name": "Ruby Kurosawa (CV: Ai Furihata)",
-          "url": "https://open.spotify.com/artist/6xjmmhxHFSi5eDJCuTna0B"
-        }
-      ],
-      "duration_ms": 216750,
-      "name": "\u30d5\u30a1\u30dc\u30bf\u30fc\u30b8\u30e5",
-      "url": "https://open.spotify.com/track/2psUQr8PonQhzP4t7XHv8G"
-    },
-    {
-      "added_at": "2024-12-17 16:20:41",
-      "album": {
         "name": "LoveLive! Sunshine!! Kurosawa Ruby First Solo Concert Album \uff5eRED GEM WINK\uff5e",
         "url": "https://open.spotify.com/album/5j7nXWzvMsMrXAsHTSXKXr"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 272466,
       "name": "\u30b9\u30ea\u30ea\u30f3\u30b0\u30fb\u30ef\u30f3\u30a6\u30a7\u30a4",
       "url": "https://open.spotify.com/track/0tJ6EW7EqnasppXMSXujDR"
+    },
+    {
+      "added_at": "2024-12-17 16:20:41",
+      "album": {
+        "name": "LoveLive! Sunshine!! Takami Chika First Solo Concert Album \uff5eOne More Sunshine Story\uff5e",
+        "url": "https://open.spotify.com/album/634zNexQcxLqmJ9e884bdp"
+      },
+      "artists": [
+        {
+          "name": "\u9ad8\u6d77\u5343\u6b4c (CV.\u4f0a\u6ce2\u674f\u6a39)",
+          "url": "https://open.spotify.com/artist/6plej5RLgqzBFny1o6uODr"
+        }
+      ],
+      "duration_ms": 271160,
+      "name": "One More Sunshine Story (Album Version)",
+      "url": "https://open.spotify.com/track/7h73Xkk2JqVV2bMo0P7x06"
     },
     {
       "added_at": "2024-12-17 16:20:41",

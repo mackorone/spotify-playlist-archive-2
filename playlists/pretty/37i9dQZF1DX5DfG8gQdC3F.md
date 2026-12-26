@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 ### [New Music Friday Canada](https://open.spotify.com/playlist/37i9dQZF1DX5DfG8gQdC3F)
 
-> The latest from Carrie Okay, The Chainsmokers, BLOND:ISH, Helena Deland, SonReal and Preston Pablo.
+> We'll be back next week\. Head over to <a href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk">New Music Friday USA</a> for the latest in music\. Merry Christmas and Happy Holidays!
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,347 likes - 100 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,574 likes - 100 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 99 | [Algorithms](https://open.spotify.com/track/7MPy7TpwtSTbrngJzc5BC5) | [Joey Sherrett](https://open.spotify.com/artist/6yGOa4SYnYUvyYiWeWUJPC) | [Algorithms](https://open.spotify.com/album/2DmjjO6YwevM3VeRg4OOvA) | 2:07 |
 | 100 | [Beautiful Stranger](https://open.spotify.com/track/2CvyPRon2VgRV010tPwHnO) | [ballerina](https://open.spotify.com/artist/1wW6y6ZkWaqmkWUYIVkaDv), [Slush Puppy](https://open.spotify.com/artist/58eJhHRICp87T2IFcP0bYh) | [Beautiful Stranger](https://open.spotify.com/album/0UWVrDzo8ed5Xd06z5GV82) | 3:15 |
 
-Snapshot ID: `AAAAAMRsMPt1sbqHFMaI+3gIT4vPCSBU`
+Snapshot ID: `AAAAAGJcZ3gd2IaRYdugFpq9ZKtNkdVD`

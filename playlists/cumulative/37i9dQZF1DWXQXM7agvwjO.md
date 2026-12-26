@@ -2,9 +2,9 @@
 
 ### [.ORG](https://open.spotify.com/playlist/37i9dQZF1DWXQXM7agvwjO)
 
-> Hottest indie sounds from Asia\. Cover: Gwenji \(Hong Kong\)
+> Hottest indie sounds from Asia\. Cover: kurayamisaka \(Japan\)
 
-2,983 songs - 7 day 14 hr 34 min
+2,985 songs - 7 day 14 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -204,6 +204,7 @@
 | [Bad Haircut \(feat\. JVKE\)](https://open.spotify.com/track/0b8HcbULuUTZI07s1q7o4K) | [Stephanie Poetri](https://open.spotify.com/artist/0HS00NN7MAfF59aJnfcxSO), [JVKE](https://open.spotify.com/artist/164Uj4eKjl6zTBKfJLFKKK) | [oh to be in love](https://open.spotify.com/album/4Nd7dd1PVy1LZgfmnp2fa9) | 3:42 | 2022-03-24 | 2022-05-13 |
 | [bad weather](https://open.spotify.com/track/1B7dvUWXL8tJFtsFgbj5mm) | [moon tang](https://open.spotify.com/artist/51ZhiTtynrHq7tD4xfGZV7) | [bad weather](https://open.spotify.com/album/7GcqB2QpeFKDg4gDcaN52q) | 2:53 | 2022-12-15 | 2023-02-17 |
 | [Bad Week](https://open.spotify.com/track/5o0ZSmsE7nAO0LHWO07PRe) | [Puff](https://open.spotify.com/artist/5UhiiLdlZhWqyThTakJmkw) | [Bad Week](https://open.spotify.com/album/1zpwfwI7bq37oVKUAUEnFu) | 3:28 | 2024-06-06 | 2024-06-14 |
+| [Baejjangee](https://open.spotify.com/track/19yS9ckWqeKRv4U82DhJck) | [Omega Sapien](https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU) | [Guitar and I](https://open.spotify.com/album/6KuoWakiQVNm6fNVnnYu4B) | 3:23 | 2026-12-25 |  |
 | [BAHASA BARU](https://open.spotify.com/track/2t4dVJGywyzTvjAZjzRBIN) | [Melati ESP](https://open.spotify.com/artist/2yHzkL2Cb1qMhEtFeeyr68) | [BAHASA BARU](https://open.spotify.com/album/0PnkH2LvSSZwXCtoRJdfEg) | 4:10 | 2023-03-09 | 2023-04-09 |
 | [bait](https://open.spotify.com/track/5JZrT17IzA9x7WLv0ReiPi) | [LIU KOI](https://open.spotify.com/artist/08oPfsqJWRQaDYTupwwXrE) | [numbers](https://open.spotify.com/album/26sR7nFtfkDK9R15g6yzSm) | 2:51 | 2024-11-15 | 2024-11-22 |
 | [Balloon \- Sunset Rollercoaster Remake](https://open.spotify.com/track/4PdPDjESMm6jf9VNjwLTJH) | [ADOY](https://open.spotify.com/artist/64sY7LsUjNE3ifONkftTXC), [落日飛車 Sunset Rollercoaster](https://open.spotify.com/artist/7BqRcZsHYYQeqMAOp7e532) | [us \(Sunset Rollercoaster & JORDANN\)](https://open.spotify.com/album/6k4rWWRiqarzduIMA8SYFn) | 3:42 | 2023-06-08 | 2023-06-22 |
@@ -401,7 +402,7 @@
 | [Catwalk](https://open.spotify.com/track/3HFCBkfwYzetDGXVpwJFry) | [H 3 F](https://open.spotify.com/artist/6jIK3obS1fJqb3Vu74AYX3), [Phum Viphurit](https://open.spotify.com/artist/5mqguTgtaoCMNMZD6txCh6) | [Chalawan Sound](https://open.spotify.com/album/2QYQLTBtEJ6IPW3xVnW0Go) | 4:11 | 2023-08-24 | 2024-06-01 |
 | [Cause U](https://open.spotify.com/track/1CQjCixIGB3y8NwV4f8Zsq) | [宋柏緯](https://open.spotify.com/artist/1LWJ9mrDCPd3HB2Kp1RDXK) | [Posture and Attitude](https://open.spotify.com/album/6RLEGJSkCl5o1KVQvckHRe) | 3:24 | 2022-08-04 | 2022-09-16 |
 | [Cecilia](https://open.spotify.com/track/2s65OnZf9qEqhtixjuexX6) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [Cecilia](https://open.spotify.com/album/1K5HPlcVA6LSD74GhydxR4) | 3:58 | 2025-01-23 | 2025-02-21 |
-| [Celeb life](https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot) | [Omega Sapien](https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU) | [Celeb life](https://open.spotify.com/album/2LYbHnNZHYyhXICgF30E9T) | 3:23 | 2026-12-18 |  |
+| [Celeb life](https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot) | [Omega Sapien](https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU) | [Celeb life](https://open.spotify.com/album/2LYbHnNZHYyhXICgF30E9T) | 3:23 | 2026-12-18 | 2026-12-26 |
 | [Center of the Universe](https://open.spotify.com/track/5ZibH2171yDvE6mTVAVG25) | [Easy Wanderlings](https://open.spotify.com/artist/2hfWu4We2fbIRY9kClxBHT) | [Caught in a Parade](https://open.spotify.com/album/6ogjWRRZa9qyaj6Fw62KgG) | 3:07 | 2022-10-13 | 2022-12-02 |
 | [Center Of The Universe](https://open.spotify.com/track/5d8W3FelJJYH2S5YpkP7bm) | [Easy Wanderlings](https://open.spotify.com/artist/2hfWu4We2fbIRY9kClxBHT) | [Center Of The Universe](https://open.spotify.com/album/0HrAgLrgGfqr9MC16d3HZ0) | 3:07 | 2022-10-06 | 2022-10-15 |
 | [Centre of Attention](https://open.spotify.com/track/087AOY4fMpZo1DgroSr6fv) | [Linying](https://open.spotify.com/artist/5IIP34JBy1d8kBYlAGnRaW) | [Swim, Swim](https://open.spotify.com/album/3spFKVTaFAJ9vbx76Yg71e) | 3:03 | 2025-04-03 | 2025-04-11 |
@@ -1704,7 +1705,7 @@
 | [One Summer Day \(feat\. mei ehara\)](https://open.spotify.com/track/75NDt6YwStctgaU5yotXAx) | [CHS](https://open.spotify.com/artist/3cCaTUacr5zO6U6NK4zafd), [mei ehara](https://open.spotify.com/artist/7501C4PyvqS1BWbmrYq3LF) | [SWELTERING NIGHT](https://open.spotify.com/album/1qGbg0sy8jpO9FndhNZiGK) | 6:05 | 2024-08-16 | 2024-08-30 |
 | [One Sweet Day in Paris](https://open.spotify.com/track/5Zh8a4hCjwKXnezSyRE04J) | [J.Fla](https://open.spotify.com/artist/2GbvMs4GBhcjd9d4N9sGUV) | [One Sweet Day in Paris](https://open.spotify.com/album/5SFdsGQmR5Z1zojd6EqBcY) | 3:11 | 2025-04-10 | 2025-04-18 |
 | [One True Thing](https://open.spotify.com/track/48vhhTWdLzR7CPdokfg17J) | [Suar Nasution](https://open.spotify.com/artist/3H1MQb9p1vkqnFk8DIuZWh), [Francesca Vincentie](https://open.spotify.com/artist/19qlFmNgxpcegr4a066xPJ) | [One True Thing](https://open.spotify.com/album/2BP7DTTHDQNbvo4tUUFo0E) | 4:50 | 2023-11-12 | 2023-11-24 |
-| [Onigashima](https://open.spotify.com/track/50xF2SvV6ihq4kqpIPcNp0) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/7uHN4Qb4X9PcAxILvjZpqg) | 4:23 | 2026-12-10 |  |
+| [Onigashima](https://open.spotify.com/track/50xF2SvV6ihq4kqpIPcNp0) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/7uHN4Qb4X9PcAxILvjZpqg) | 4:23 | 2026-12-10 | 2026-12-26 |
 | [Only](https://open.spotify.com/track/76GeMJsP6dA2h0bvyGPoW2) | [ROYAL ESTATE](https://open.spotify.com/artist/0VHEsvWyL8en9IA2JI4jzh) | [Only](https://open.spotify.com/album/1zX1x4Ccl9yXvqdCQmqXdu) | 3:28 | 2023-01-19 | 2023-02-24 |
 | [Only Ever in Daylight](https://open.spotify.com/track/06jRyRIKqc5BCB6lmsELZP) | [Jelita](https://open.spotify.com/artist/596BA0qMEP52RCEOiqIrnr) | [Only Ever in Daylight](https://open.spotify.com/album/2DXbHvDx5b0AjqMpWTgjv1) | 3:33 | 2022-09-01 | 2022-11-11 |
 | [Only Lovers Left Alive](https://open.spotify.com/track/3eAsfCR75Kh7zwpf9IkvKp) | [Pohon Tua](https://open.spotify.com/artist/4ohuKMlwuVBzOtdoz23dfw) | [LEGAM](https://open.spotify.com/album/54FwADEQcuohuNW4qEGe6K) | 4:57 | 2022-11-17 | 2022-12-16 |
@@ -2075,6 +2076,7 @@
 | [sober](https://open.spotify.com/track/4fP4o6BhgPplcEZB7FP2Eq) | [brkfstblend](https://open.spotify.com/artist/3RwELycfOfGHyoKYjH9iWQ) | [sober](https://open.spotify.com/album/6qyKp5EQCqoJMndwJ7h7mr) | 3:56 | 2025-01-31 | 2025-03-14 |
 | [Sober Song](https://open.spotify.com/track/6QiE9xVHfGT1s3ilFo2lVu) | [Thắng](https://open.spotify.com/artist/1oD9fKbb7qQ2nhn9JJC24F) | [Cái Đầu Tiên](https://open.spotify.com/album/5jDZKqgoVRbob6A3omYTG5) | 2:09 | 2023-05-04 | 2023-08-04 |
 | [Soda](https://open.spotify.com/track/0JM7uelOH0woxKFxGc4avA) | [Kenzo Martini](https://open.spotify.com/artist/1fc1p9LVZ3HHdCcq87JYvQ) | [Soda](https://open.spotify.com/album/5DrbBKMao1C5Wq3K4OZ0W8) | 2:41 | 2024-03-14 | 2024-04-12 |
+| [soft reset](https://open.spotify.com/track/1zMZjDo2YtATYXDinA3STs) | [Jesse Ruins](https://open.spotify.com/artist/4cVI7xtgY25KP4nrPThYWX) | [soft reset](https://open.spotify.com/album/76WiDZUctdpwlQfj3JWoCB) | 3:30 | 2026-12-25 |  |
 | [Solitude](https://open.spotify.com/track/1Tn7cUi0j40twvnJKl5OOW) | [Dreane](https://open.spotify.com/artist/3jGBrkfigCO8a21DpyiOMa) | [Solitude](https://open.spotify.com/album/2lv3jXwprDdxCMFo1op1hX) | 3:38 | 2022-12-02 | 2023-03-03 |
 | [Solo Syndrome](https://open.spotify.com/track/284yg891l9QsGNwM9KhCmB) | [Izellah](https://open.spotify.com/artist/38uOa7Wols5e1zyelOmCIV) | [Solo Syndrome](https://open.spotify.com/album/42LY1aqQEYCDRAbsAGo8Uy) | 2:29 | 2024-12-12 | 2025-01-31 |
 | [some candy talk](https://open.spotify.com/track/7hQ8zUxUQTAuHKAJO9P9nJ) | [HOME](https://open.spotify.com/artist/05TvJ2uTExkaxykVebDcJB) | [some candy talk](https://open.spotify.com/album/6tPIuHM6xmOn7AqRkPpZZ2) | 3:52 | 2025-05-29 | 2025-06-13 |
@@ -2176,7 +2178,7 @@
 | [Summer Blue](https://open.spotify.com/track/2Ms27lG6wgCr77OMRx02un) | [sucola](https://open.spotify.com/artist/7L6CL6GiXxBDPeeV8eoWrZ) | [Summer Blue](https://open.spotify.com/album/0Td7rlUSPGymoGyzkXRCZB) | 4:23 | 2025-10-02 | 2025-11-08 |
 | [Summer Breeze](https://open.spotify.com/track/4WTUBYVtbDiB4BGqnaXRGe) | [Coldiac](https://open.spotify.com/artist/42BY4cYu4ZSj37CbSYjDgA) | [Summer Breeze](https://open.spotify.com/album/6izqoWAn1h2IxXzD6X3IsP) | 4:05 | 2023-07-06 | 2023-12-09 |
 | [Summer Days](https://open.spotify.com/track/2efC256b9fQBjpxJDHP2me) | [Luby Sparks](https://open.spotify.com/artist/7qEdobpYOByvjiT4ux4vEq) | [Summer Days](https://open.spotify.com/album/5MLq5dpMMTL0F1RDDmfleu) | 3:49 | 2024-11-21 | 2024-12-21 |
-| [summer film](https://open.spotify.com/track/22XNz0VJZKVgM4CpbMLD0x) | [kurayamisaka](https://open.spotify.com/artist/5kJvtFkFAXSgbz05ZZ4mVL) | [summer film](https://open.spotify.com/album/1NE7XgXb1YQFCyco6AsEmC) | 5:49 | 2026-08-06 | 2026-10-16 |
+| [summer film](https://open.spotify.com/track/22XNz0VJZKVgM4CpbMLD0x) | [kurayamisaka](https://open.spotify.com/artist/5kJvtFkFAXSgbz05ZZ4mVL) | [summer film](https://open.spotify.com/album/1NE7XgXb1YQFCyco6AsEmC) | 5:49 | 2026-08-06 |  |
 | [Summer For You](https://open.spotify.com/track/1i2mGWu5fJCUEW6yFHYokf) | [JACKINGCONG](https://open.spotify.com/artist/3GeNpZ51ZS9nQBnvGsLBcl) | [Summer For You](https://open.spotify.com/album/2CsvQpN3f318sh8IFTD2Jh) | 4:03 | 2022-07-28 | 2022-08-26 |
 | [Summer Love](https://open.spotify.com/track/1uXIv0FXJmCuysG20r79Tb) | [Midnight Fusic](https://open.spotify.com/artist/3qzktAIByIWbxVB5XjxpqL), [Lil Asian Thiccie](https://open.spotify.com/artist/0j2BoCcPBX1B5vF8tp2nL7) | [Summer Love](https://open.spotify.com/album/7eiv3iTChbNJn5u0EEZkVu) | 3:18 | 2022-08-25 | 2022-10-14 |
 | [Summer Lover](https://open.spotify.com/track/1Gilsz4XzppcaOFkIWIdL1) | [WIM](https://open.spotify.com/artist/5cHJ17GlywtrrS6ax9xqQz) | [Summer Lover](https://open.spotify.com/album/6M29vMu4zuBbftfHKhz1sE) | 2:50 | 2026-10-22 |  |
@@ -2735,7 +2737,7 @@
 | [どうして髭を？](https://open.spotify.com/track/41QfKjANF6fiDll3MN6yxS) | [LAGHEADS](https://open.spotify.com/artist/4ByaRqzQAftsd7bdCS3hqN), [KIRINJI](https://open.spotify.com/artist/0O1UtbTe4ca7HabaiMhYZ7) | [どうして髭を？](https://open.spotify.com/album/5fkSBMSaT3TGGdQohMGaX2) | 3:18 | 2024-02-29 | 2024-03-08 |
 | [なんてね](https://open.spotify.com/track/71TekkQ6MUZf8wsUKhuxhx) | [ena mori](https://open.spotify.com/artist/5FW3vzEP2gQB3RQRNmR6ON), [Tomggg](https://open.spotify.com/artist/4IB2TdHMteDOTMAA1UbbcE) | [なんてね](https://open.spotify.com/album/3sGUJFiOE1W7QFuPwI4sAu) | 2:32 | 2024-07-12 | 2024-09-27 |
 | [のびしろ](https://open.spotify.com/track/3K3DKM9L29UkITFBW3AdrJ) | [MONO NO AWARE](https://open.spotify.com/artist/5vFyh7GL35ShoJWrXL9aUR) | [のびしろ](https://open.spotify.com/album/48AtXqpHhoWVCOBm70H98C) | 4:03 | 2026-01-29 | 2026-04-03 |
-| [ひがおちるころ](https://open.spotify.com/track/6klXTcbfTq5nRRhnM494fC) | [LOLOET](https://open.spotify.com/artist/1HNWuBGHsiQj4E06PhMQgq) | [at dusk](https://open.spotify.com/album/5LBGQHBj7wF5UhRnDaZIlT) | 4:20 | 2026-11-19 |  |
+| [ひがおちるころ](https://open.spotify.com/track/6klXTcbfTq5nRRhnM494fC) | [LOLOET](https://open.spotify.com/artist/1HNWuBGHsiQj4E06PhMQgq) | [at dusk](https://open.spotify.com/album/5LBGQHBj7wF5UhRnDaZIlT) | 4:20 | 2026-11-19 | 2026-12-26 |
 | [ふわり](https://open.spotify.com/track/40HGWMDzsbCN5uIY0znQty) | [E.scene](https://open.spotify.com/artist/3Gij27vfnbyoFhJ78ZFco5) | [ふわり](https://open.spotify.com/album/7CjB2qN8kpU8YcXn0N0Sz4) | 4:07 | 2025-09-11 | 2025-11-14 |
 | [ほうき星](https://open.spotify.com/track/0wROI0QCfZ21IslEMtJMwA) | [Toko Miura](https://open.spotify.com/artist/5nyjJRg5OdmKDdG2s9qljE) | [condominium](https://open.spotify.com/album/3tUZ7aiutrOUt1eikhxYov) | 3:49 | 2025-10-23 | 2025-11-14 |
 | [まざらない](https://open.spotify.com/track/2hjDESuFlkZLibXeCDpVQc) | [Cornelius](https://open.spotify.com/artist/2vJObElaIZWYDLpiXiJMo9) | [Refractions](https://open.spotify.com/album/4bs9E9ja4q7lZoYd9pGKb3) | 5:25 | 2026-08-27 | 2026-09-18 |

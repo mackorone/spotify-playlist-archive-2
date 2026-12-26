@@ -736,7 +736,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-03",
+      "date_removed": null,
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -2575,6 +2575,32 @@
     },
     {
       "album": {
+        "name": "COLOR SPOTIFY",
+        "url": "https://open.spotify.com/album/39Aop1tF4gQ97S8UoTu7LN"
+      },
+      "artists": [
+        {
+          "name": "Ovy On The Drums",
+          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+        },
+        {
+          "name": "Gino Mella",
+          "url": "https://open.spotify.com/artist/7HYJrA3HSTNDmkl5pylhaY"
+        },
+        {
+          "name": "Dalmata",
+          "url": "https://open.spotify.com/artist/3jGlU8UMMo44I2xeLQ6FD3"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191335,
+      "name": "COLOR SPOTIFY",
+      "url": "https://open.spotify.com/track/4MFOfKQLJ9NP5ksad3XPBd"
+    },
+    {
+      "album": {
         "name": "Columbia",
         "url": "https://open.spotify.com/album/07kam1Dks7GIucbSelfvyX"
       },
@@ -4184,7 +4210,7 @@
       ],
       "date_added": "2025-01-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 237117,
       "name": "DtMF",
       "url": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya"
@@ -5304,7 +5330,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 187076,
       "name": "EXCESOS",
       "url": "https://open.spotify.com/track/6UtWwuheJr5LLDeVypPNx7"
@@ -6503,6 +6529,28 @@
     },
     {
       "album": {
+        "name": "PISCIS",
+        "url": "https://open.spotify.com/album/1nTBX0dSqhVgzvozpT0oUY"
+      },
+      "artists": [
+        {
+          "name": "Jere Klein",
+          "url": "https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9"
+        },
+        {
+          "name": "Raven la R",
+          "url": "https://open.spotify.com/artist/0CfmWLXx6Ttp9rNUggslVq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148806,
+      "name": "KEO LOCO YO",
+      "url": "https://open.spotify.com/track/2xBffGpjItVqrKey4uFj3P"
+    },
+    {
+      "album": {
         "name": "DeB\u00cd TiRAR M\u00e1S FOToS",
         "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
       },
@@ -7150,7 +7198,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-03",
+      "date_removed": null,
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -7426,7 +7474,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 229368,
       "name": "Loba",
       "url": "https://open.spotify.com/track/1Up09hsQEhawoWWP3s010H"
@@ -7819,6 +7867,28 @@
     },
     {
       "album": {
+        "name": "Malas Ideas",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217374,
+      "name": "Malas Ideas",
+      "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
+    },
+    {
+      "album": {
         "name": "Mambinho Brasile\u00f1o",
         "url": "https://open.spotify.com/album/072mxyTA0YJiOxk61aID0u"
       },
@@ -8082,7 +8152,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 248807,
       "name": "Marc Anthony",
       "url": "https://open.spotify.com/track/4MKYJVjJekjrQqiptLeD8F"
@@ -8100,7 +8170,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 184173,
       "name": "Marlboro Rojo",
       "url": "https://open.spotify.com/track/3hpm0fTeSqlhJbnqAgaLZs"
@@ -8282,7 +8352,7 @@
       ],
       "date_added": "2025-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 205714,
       "name": "Me Reh\u00faso",
       "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o"
@@ -8566,7 +8636,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 160987,
       "name": "MILLONETA",
       "url": "https://open.spotify.com/track/2DNN1f2MOdTYWY1GnST9kr"
@@ -9084,6 +9154,24 @@
       "duration_ms": 189103,
       "name": "Nadie Esta Hablando De Amar",
       "url": "https://open.spotify.com/track/1nQRoMDJBlSokeU8NKiNvY"
+    },
+    {
+      "album": {
+        "name": "PISCIS",
+        "url": "https://open.spotify.com/album/1nTBX0dSqhVgzvozpT0oUY"
+      },
+      "artists": [
+        {
+          "name": "Jere Klein",
+          "url": "https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139381,
+      "name": "NARKITO",
+      "url": "https://open.spotify.com/track/1U9Ow1CjnIpCy6CtOzlN6R"
     },
     {
       "album": {
@@ -10342,7 +10430,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 187142,
       "name": "Perdio La Fe",
       "url": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD"
@@ -10996,7 +11084,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 139578,
       "name": "Pu\u00f1aladas",
       "url": "https://open.spotify.com/track/1hdrRqaR0GFpWrH3omUHaL"
@@ -13876,7 +13964,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 202573,
       "name": "Tremendo Desastre",
       "url": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w"
@@ -14587,6 +14675,28 @@
     },
     {
       "album": {
+        "name": "PISCIS",
+        "url": "https://open.spotify.com/album/1nTBX0dSqhVgzvozpT0oUY"
+      },
+      "artists": [
+        {
+          "name": "Jere Klein",
+          "url": "https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9"
+        },
+        {
+          "name": "Raven la R",
+          "url": "https://open.spotify.com/artist/0CfmWLXx6Ttp9rNUggslVq"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158304,
+      "name": "VIEJO CONTINENTE",
+      "url": "https://open.spotify.com/track/0iWUbgaBxgIOejnYBXcYlN"
+    },
+    {
+      "album": {
         "name": "LAS FILTRADAS",
         "url": "https://open.spotify.com/album/4AL3l5qn3kF1FMBUoW5AKq"
       },
@@ -14664,7 +14774,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 176896,
       "name": "VOLVER A COMENZAR",
       "url": "https://open.spotify.com/track/58IKIz1aj2vzOVivB6Uul3"

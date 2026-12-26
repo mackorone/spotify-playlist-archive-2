@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lrV3kHM4eB.md) - [plain]
 
 > Heroes assemble\. Ignite the Battle\. The official music from Marvel Rivals.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,298 likes - 52 songs - 1 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,321 likes - 52 songs - 1 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

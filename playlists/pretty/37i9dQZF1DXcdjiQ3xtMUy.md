@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: Christos Mastoras
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,541 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,546 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 | 49 | [Boys These Days](https://open.spotify.com/track/2emgfJ83PeCBhvt03OZAav) | [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK), [Misha Miller](https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp) | [Boys These Days](https://open.spotify.com/album/0ngLZnTdJDpSumKrwjayXe) | 2:10 |
 | 50 | [PARAÍSO](https://open.spotify.com/track/3P3FqfZ1bHWfO2cdFpNRXJ) | [Ellize](https://open.spotify.com/artist/16NpduEB1MO70qblBBj3GH), [ARCADE](https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr) | [PARAÍSO](https://open.spotify.com/album/7AXkEwed8dTCfCiyIRUv5C) | 3:02 |
 
-Snapshot ID: `AAAAAIYuwWxGVWeCEQQuwLoBm//fswuY`
+Snapshot ID: `AAAAAH8SL8h6HHPanqHZEsrxYjgmXBss`

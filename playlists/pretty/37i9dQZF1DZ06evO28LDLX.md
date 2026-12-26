@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO28LDLX.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 398 likes - 49 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 399 likes - 49 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO28LDLX.md) - [plain]
 | 48 | [Música callada I: No\. 8, Semplice](https://open.spotify.com/track/3dTNkYYlQN54pkpKJyYhra) | [Federico Mompou](https://open.spotify.com/artist/25OpIkirunuJjVw6TgTV9M), [Stephen Hough](https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP) | [Mompou: Música callada](https://open.spotify.com/album/1beT6dgdmYDnIJViobuwib) | 0:44 |
 | 49 | [4 Klavierstücke, Op\. 119: No\. 3, Intermezzo in C Major](https://open.spotify.com/track/7uzIC4PvGlDwfB5wSZTQYh) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Stephen Hough](https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP) | ["A Valley of Frost: Bach, Beethoven & more"](https://open.spotify.com/album/62Erp7EkTlQnuW2ejU3805) | 1:38 |
 
-Snapshot ID: `aym9gAAAAACH3oXGmffQClA5NdIDh5fR`
+Snapshot ID: `aysPAAAAAAAFF/vuouDDyT5XBPuoCkT4`

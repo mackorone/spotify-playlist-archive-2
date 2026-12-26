@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-28",
-  "description": "Hottest indie sounds from Asia. Cover: Gwenji (Hong Kong)",
+  "description": "Hottest indie sounds from Asia. Cover: kurayamisaka (Japan)",
   "name": ".ORG",
   "tracks": [
     {
@@ -3646,6 +3646,24 @@
       "duration_ms": 208528,
       "name": "Bad Week",
       "url": "https://open.spotify.com/track/5o0ZSmsE7nAO0LHWO07PRe"
+    },
+    {
+      "album": {
+        "name": "Guitar and I",
+        "url": "https://open.spotify.com/album/6KuoWakiQVNm6fNVnnYu4B"
+      },
+      "artists": [
+        {
+          "name": "Omega Sapien",
+          "url": "https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203304,
+      "name": "Baejjangee",
+      "url": "https://open.spotify.com/track/19yS9ckWqeKRv4U82DhJck"
     },
     {
       "album": {
@@ -7366,7 +7384,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 203146,
       "name": "Celeb life",
       "url": "https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot"
@@ -32056,7 +32074,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 263440,
       "name": "Onigashima",
       "url": "https://open.spotify.com/track/50xF2SvV6ihq4kqpIPcNp0"
@@ -39059,6 +39077,24 @@
     },
     {
       "album": {
+        "name": "soft reset",
+        "url": "https://open.spotify.com/album/76WiDZUctdpwlQfj3JWoCB"
+      },
+      "artists": [
+        {
+          "name": "Jesse Ruins",
+          "url": "https://open.spotify.com/artist/4cVI7xtgY25KP4nrPThYWX"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210229,
+      "name": "soft reset",
+      "url": "https://open.spotify.com/track/1zMZjDo2YtATYXDinA3STs"
+    },
+    {
+      "album": {
         "name": "Solitude",
         "url": "https://open.spotify.com/album/2lv3jXwprDdxCMFo1op1hX"
       },
@@ -40948,7 +40984,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-16",
+      "date_removed": null,
       "duration_ms": 349794,
       "name": "summer film",
       "url": "https://open.spotify.com/track/22XNz0VJZKVgM4CpbMLD0x"
@@ -51602,7 +51638,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 260500,
       "name": "\u3072\u304c\u304a\u3061\u308b\u3053\u308d",
       "url": "https://open.spotify.com/track/6klXTcbfTq5nRRhnM494fC"

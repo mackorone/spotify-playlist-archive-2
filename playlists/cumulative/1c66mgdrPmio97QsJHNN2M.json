@@ -131,6 +131,24 @@
     },
     {
       "album": {
+        "name": "1h",
+        "url": "https://open.spotify.com/album/5MHQKbQSYJiumGESgpf1zR"
+      },
+      "artists": [
+        {
+          "name": "Elvah",
+          "url": "https://open.spotify.com/artist/4BLfkd7iqxS9QRqfa9Z318"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148692,
+      "name": "1h",
+      "url": "https://open.spotify.com/track/42TMX1dhCkTElnHW0prDdd"
+    },
+    {
+      "album": {
         "name": "2000's Fling",
         "url": "https://open.spotify.com/album/2eXXXzYz1OEbbWmKs9H5bR"
       },
@@ -164,6 +182,24 @@
       "duration_ms": 263590,
       "name": "2022",
       "url": "https://open.spotify.com/track/357yjriyFLEAlEUXs7YpoI"
+    },
+    {
+      "album": {
+        "name": "2027",
+        "url": "https://open.spotify.com/album/0p4KkjrSrUg8GOrfu8UIZn"
+      },
+      "artists": [
+        {
+          "name": "AdigweFaith",
+          "url": "https://open.spotify.com/artist/3pCKjqpFf819LSqzCjm2ra"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197790,
+      "name": "2027",
+      "url": "https://open.spotify.com/track/3HSCRxK25W34PRFxp06zvd"
     },
     {
       "album": {
@@ -12827,6 +12863,28 @@
     },
     {
       "album": {
+        "name": "stories from another life",
+        "url": "https://open.spotify.com/album/7FfGqJnw55eUbbBziWkMhW"
+      },
+      "artists": [
+        {
+          "name": "Blocktane",
+          "url": "https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7"
+        },
+        {
+          "name": "eidra",
+          "url": "https://open.spotify.com/artist/1Mrb5CCW52Mq4NRGb4zYXM"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140812,
+      "name": "despair",
+      "url": "https://open.spotify.com/track/4HLN1WBF40czRJYZuqAlVC"
+    },
+    {
+      "album": {
         "name": "Destino",
         "url": "https://open.spotify.com/album/162Aa3hYQqEEBYsauAwlpj"
       },
@@ -25162,8 +25220,8 @@
           "url": "https://open.spotify.com/artist/2v798PeaetvjvY9gGGYkgd"
         },
         {
-          "name": "NNJA RIOT",
-          "url": "https://open.spotify.com/artist/4LVCQ3Knhx1LcPTatOdFX3"
+          "name": "Nnja Riot",
+          "url": "https://open.spotify.com/artist/107hyo5BcZHcCdIwdvkzG5"
         }
       ],
       "date_added": "2026-12-22",
@@ -43939,6 +43997,24 @@
     },
     {
       "album": {
+        "name": "Delirium",
+        "url": "https://open.spotify.com/album/6Geo6lAPXfRnOc6UVt4MrL"
+      },
+      "artists": [
+        {
+          "name": "Jonny Amoral",
+          "url": "https://open.spotify.com/artist/6NwioT96GnLXqYSS814noa"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157437,
+      "name": "Pull the Trigger",
+      "url": "https://open.spotify.com/track/1iQIsHQL0EM8VVwwuRcfPk"
+    },
+    {
+      "album": {
         "name": "Descontrol",
         "url": "https://open.spotify.com/album/3JgCqhfruEkeWLU7CEgAeQ"
       },
@@ -45492,6 +45568,28 @@
       "duration_ms": 189660,
       "name": "Rheum",
       "url": "https://open.spotify.com/track/59eYdw83aWMLoJPW6kgdNZ"
+    },
+    {
+      "album": {
+        "name": "Rhythm of the Night",
+        "url": "https://open.spotify.com/album/1HbZxt4puITnaDdEX98TGR"
+      },
+      "artists": [
+        {
+          "name": "LuumixX",
+          "url": "https://open.spotify.com/artist/0YM7PRuqPpBZUzqnD5Wh6n"
+        },
+        {
+          "name": "Zenya Crowe",
+          "url": "https://open.spotify.com/artist/1omkEiXuPWhM6PRl8UKM54"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233200,
+      "name": "Rhythm of the Night",
+      "url": "https://open.spotify.com/track/6O56OLVELQt8jMSxzQJyfO"
     },
     {
       "album": {

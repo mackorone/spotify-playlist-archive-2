@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,361 likes - 216 songs - 11 hr 38 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,359 likes - 221 songs - 11 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -210,7 +210,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 200 | [AFTER PARTY](https://open.spotify.com/track/0E6FYVRNmqio88kMYnMRvs) | [Leonnard Lowiz](https://open.spotify.com/artist/7sGqkc5ZU9FvWNJiNfjd6x) | [SOFT ADDICTION](https://open.spotify.com/album/3jmzJJzbFAEURK72kJRUHv) | 2:59 |
 | 201 | [Temporary Heaven](https://open.spotify.com/track/2n8Rd83xngUnooMLQzTmER) | [Jake Romano](https://open.spotify.com/artist/16IQneQcTx4paIHSwFIUbV) | [Temporary Heaven](https://open.spotify.com/album/0TwHSR3IbLlPyPd59L0yhg) | 3:33 |
 | 202 | [Wake Me To Dance](https://open.spotify.com/track/4KTMko2Udm6Whezdnz4xyh) | [Marvin J Hits](https://open.spotify.com/artist/140WNa7Z9clG6MSCAXsmME) | [Wake Me To Dance](https://open.spotify.com/album/5F2Bd0eEPIdB7JDm41TyQa) | 2:27 |
-| 203 | [I Can't](https://open.spotify.com/track/0urYuQDNt2FduaNduSdNg5) | [Bluehomie](https://open.spotify.com/artist/2v798PeaetvjvY9gGGYkgd), [NNJA RIOT](https://open.spotify.com/artist/4LVCQ3Knhx1LcPTatOdFX3) | [I Can't](https://open.spotify.com/album/1dMwYd0m1S0QJnlhCfBpLh) | 2:30 |
+| 203 | [I Can't](https://open.spotify.com/track/0urYuQDNt2FduaNduSdNg5) | [Bluehomie](https://open.spotify.com/artist/2v798PeaetvjvY9gGGYkgd), [Nnja Riot](https://open.spotify.com/artist/107hyo5BcZHcCdIwdvkzG5) | [I Can't](https://open.spotify.com/album/1dMwYd0m1S0QJnlhCfBpLh) | 2:30 |
 | 204 | [CHRISTMAS IS CANCELLED](https://open.spotify.com/track/1HGM9YZX3Kytx9iqW9emkw) | [DXYRA](https://open.spotify.com/artist/3vYUZvkQgdXC40jjIxuYLa) | [CHRISTMAS IS CANCELLED](https://open.spotify.com/album/4FqNbEE0NPBxBFcC2uPnUI) | 3:15 |
 | 205 | [Lucky Guess](https://open.spotify.com/track/3ApQ4vaeUNBm8OxIVF2oih) | [Cecadaverse](https://open.spotify.com/artist/0gFfsNrxLlOI1GYaLl6jLT) | [Lucky Guess](https://open.spotify.com/album/7AtupcmWKPxBuUkFoB1pBd) | 2:36 |
 | 206 | [Digital Flowers](https://open.spotify.com/track/0XujZ0WCbUp8aL9fOCUuQm) | [Ackoom](https://open.spotify.com/artist/1V9PpUnAyDummqswuIqzFq) | [Digital Flowers](https://open.spotify.com/album/7r79UyxpCHBoLDqr634vmA) | 3:19 |
@@ -224,5 +224,10 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 214 | [Portcullis](https://open.spotify.com/track/21xyLkExE9dCjmR809AJit) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Basquiat's Crown](https://open.spotify.com/album/4NDM3WS0NHHBqk5kVvwxED) | 3:12 |
 | 215 | [The Light Opens the Sky](https://open.spotify.com/track/6COnXkBZ6u7tIGlgirU8RO) | [Raphaël Novarina](https://open.spotify.com/artist/2a1ku6axhh00M3y40JK2as) | [Who Opens the Sky](https://open.spotify.com/album/3pZQSe9S9CSba2EHbJXcaN) | 2:02 |
 | 216 | [Stars Above](https://open.spotify.com/track/61zfhtFDET6Hg0TFK8fNYG) | [Purple Moon Dreamer](https://open.spotify.com/artist/5yEtbeKiTczcGXm6mbclxu) | [Stars Above](https://open.spotify.com/album/4rRqUvjM8AlSutT94hrXBx) | 2:40 |
+| 217 | [2027](https://open.spotify.com/track/3HSCRxK25W34PRFxp06zvd) | [AdigweFaith](https://open.spotify.com/artist/3pCKjqpFf819LSqzCjm2ra) | [2027](https://open.spotify.com/album/0p4KkjrSrUg8GOrfu8UIZn) | 3:17 |
+| 218 | [Pull the Trigger](https://open.spotify.com/track/1iQIsHQL0EM8VVwwuRcfPk) | [Jonny Amoral](https://open.spotify.com/artist/6NwioT96GnLXqYSS814noa) | [Delirium](https://open.spotify.com/album/6Geo6lAPXfRnOc6UVt4MrL) | 2:37 |
+| 219 | [Rhythm of the Night](https://open.spotify.com/track/6O56OLVELQt8jMSxzQJyfO) | [LuumixX](https://open.spotify.com/artist/0YM7PRuqPpBZUzqnD5Wh6n), [Zenya Crowe](https://open.spotify.com/artist/1omkEiXuPWhM6PRl8UKM54) | [Rhythm of the Night](https://open.spotify.com/album/1HbZxt4puITnaDdEX98TGR) | 3:53 |
+| 220 | [despair](https://open.spotify.com/track/4HLN1WBF40czRJYZuqAlVC) | [Blocktane](https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7), [eidra](https://open.spotify.com/artist/1Mrb5CCW52Mq4NRGb4zYXM) | [stories from another life](https://open.spotify.com/album/7FfGqJnw55eUbbBziWkMhW) | 2:20 |
+| 221 | [1h](https://open.spotify.com/track/42TMX1dhCkTElnHW0prDdd) | [Elvah](https://open.spotify.com/artist/4BLfkd7iqxS9QRqfa9Z318) | [1h](https://open.spotify.com/album/5MHQKbQSYJiumGESgpf1zR) | 2:28 |
 
-Snapshot ID: `AAA/KvS4jThho7u3wTzyhZrAzoNSYXqW`
+Snapshot ID: `AAA/Lx2UzxUfGd/ym+ueCVCtqsZEBQ4I`

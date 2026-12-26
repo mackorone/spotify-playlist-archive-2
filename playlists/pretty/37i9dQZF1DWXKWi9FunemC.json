@@ -1,6 +1,6 @@
 {
   "description": "For those who like a little bit of coffee with their Jesus.",
-  "num_followers": 405953,
+  "num_followers": 405950,
   "original_name": "Christian Coffeehouse",
   "owner": {
     "name": "Spotify",
@@ -575,6 +575,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "FREEDOM",
+        "url": "https://open.spotify.com/album/324NqJ7OSzDJ9JIV3lTYI3"
+      },
+      "artists": [
+        {
+          "name": "Anendlessocean",
+          "url": "https://open.spotify.com/artist/43bV8yQzojEPet60WrZJau"
+        }
+      ],
+      "duration_ms": 191581,
+      "name": "FREEDOM",
+      "url": "https://open.spotify.com/track/0eZSUz1xFLKJ0lzru0bkpB"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "You'll Provide",
         "url": "https://open.spotify.com/album/00eKLraFplS4tY6zU2h60z"
       },
@@ -595,22 +611,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "FREEDOM",
-        "url": "https://open.spotify.com/album/324NqJ7OSzDJ9JIV3lTYI3"
-      },
-      "artists": [
-        {
-          "name": "Anendlessocean",
-          "url": "https://open.spotify.com/artist/43bV8yQzojEPet60WrZJau"
-        }
-      ],
-      "duration_ms": 191581,
-      "name": "FREEDOM",
-      "url": "https://open.spotify.com/track/0eZSUz1xFLKJ0lzru0bkpB"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "GREATNESS",
         "url": "https://open.spotify.com/album/6smwnbu2bbkeofhIAvZ7xl"
       },
@@ -623,6 +623,30 @@
       "duration_ms": 294000,
       "name": "GREATNESS",
       "url": "https://open.spotify.com/track/0oGLqmZ6444crY4vt3Kjru"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Send Me",
+        "url": "https://open.spotify.com/album/0Jd3zAnOBkI3DHBzk472xx"
+      },
+      "artists": [
+        {
+          "name": "Ryan Ofei",
+          "url": "https://open.spotify.com/artist/1pQ5oAMGcFhkkuLqGJQUCd"
+        },
+        {
+          "name": "Lecrae",
+          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
+        },
+        {
+          "name": "Aaron Cole",
+          "url": "https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr"
+        }
+      ],
+      "duration_ms": 211612,
+      "name": "Send Me",
+      "url": "https://open.spotify.com/track/03hPC8kJyC2wClD5zmJsvp"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -655,30 +679,6 @@
       "duration_ms": 186904,
       "name": "Name of Jesus",
       "url": "https://open.spotify.com/track/4SKRyKMqcybdVMHjVP1YIG"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Send Me",
-        "url": "https://open.spotify.com/album/0Jd3zAnOBkI3DHBzk472xx"
-      },
-      "artists": [
-        {
-          "name": "Ryan Ofei",
-          "url": "https://open.spotify.com/artist/1pQ5oAMGcFhkkuLqGJQUCd"
-        },
-        {
-          "name": "Lecrae",
-          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
-        },
-        {
-          "name": "Aaron Cole",
-          "url": "https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr"
-        }
-      ],
-      "duration_ms": 211612,
-      "name": "Send Me",
-      "url": "https://open.spotify.com/track/03hPC8kJyC2wClD5zmJsvp"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Lean In",
-        "url": "https://open.spotify.com/album/1FMrGozlbBfIZwUtf8pqQW"
-      },
-      "artists": [
-        {
-          "name": "Abbie Gamboa",
-          "url": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5"
-        }
-      ],
-      "duration_ms": 166207,
-      "name": "Lean In",
-      "url": "https://open.spotify.com/track/6FEoJFSGPLBw03T0SJ7sF0"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Megan Woods",
         "url": "https://open.spotify.com/album/2MOwa0x1Psg4xMQPntR4Hw"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 192722,
       "name": "Living Miracle",
       "url": "https://open.spotify.com/track/0Hys9jXYn0TuGgw9kQpagc"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Lean In",
+        "url": "https://open.spotify.com/album/1FMrGozlbBfIZwUtf8pqQW"
+      },
+      "artists": [
+        {
+          "name": "Abbie Gamboa",
+          "url": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5"
+        }
+      ],
+      "duration_ms": 166207,
+      "name": "Lean In",
+      "url": "https://open.spotify.com/track/6FEoJFSGPLBw03T0SJ7sF0"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -879,18 +879,18 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Used To Be",
-        "url": "https://open.spotify.com/album/3RYKpZIW82JbMpULEdcxHG"
+        "name": "FAITH OVER FAME",
+        "url": "https://open.spotify.com/album/3FnKPMzKFcoISmM5LT5YsI"
       },
       "artists": [
         {
-          "name": "Jamie MacDonald",
-          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
+          "name": "Ryan Trey",
+          "url": "https://open.spotify.com/artist/5YHM0i7v5TqqibZhS0YiuX"
         }
       ],
-      "duration_ms": 181806,
-      "name": "Used To Be",
-      "url": "https://open.spotify.com/track/4wj4ogBPevGweczZNtHoZ2"
+      "duration_ms": 194527,
+      "name": "SUPERHERO",
+      "url": "https://open.spotify.com/track/4IXKuIqYieftE5Qe8caNQp"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -911,18 +911,18 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "FAITH OVER FAME",
-        "url": "https://open.spotify.com/album/3FnKPMzKFcoISmM5LT5YsI"
+        "name": "Used To Be",
+        "url": "https://open.spotify.com/album/3RYKpZIW82JbMpULEdcxHG"
       },
       "artists": [
         {
-          "name": "Ryan Trey",
-          "url": "https://open.spotify.com/artist/5YHM0i7v5TqqibZhS0YiuX"
+          "name": "Jamie MacDonald",
+          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
         }
       ],
-      "duration_ms": 194527,
-      "name": "SUPERHERO",
-      "url": "https://open.spotify.com/track/4IXKuIqYieftE5Qe8caNQp"
+      "duration_ms": 181806,
+      "name": "Used To Be",
+      "url": "https://open.spotify.com/track/4wj4ogBPevGweczZNtHoZ2"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Hallelujah",
-        "url": "https://open.spotify.com/album/6DawHg3wg4LPoTnNrmuqcq"
-      },
-      "artists": [
-        {
-          "name": "Lee Vasi",
-          "url": "https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf"
-        }
-      ],
-      "duration_ms": 213938,
-      "name": "Hallelujah",
-      "url": "https://open.spotify.com/track/2prxVbNBYsu5jj44QfqVbb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Come Meet The Man",
         "url": "https://open.spotify.com/album/0KfK2ngDxmWtEeJ4MZNKbF"
       },
@@ -1075,6 +1059,22 @@
       "duration_ms": 260985,
       "name": "Come Meet The Man",
       "url": "https://open.spotify.com/track/0kJa4Un5ssXckfhNew1mNK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Hallelujah",
+        "url": "https://open.spotify.com/album/6DawHg3wg4LPoTnNrmuqcq"
+      },
+      "artists": [
+        {
+          "name": "Lee Vasi",
+          "url": "https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf"
+        }
+      ],
+      "duration_ms": 213938,
+      "name": "Hallelujah",
+      "url": "https://open.spotify.com/track/2prxVbNBYsu5jj44QfqVbb"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Living Room Floor",
-        "url": "https://open.spotify.com/album/2TnsBQiuT5RJe7W4jmsScO"
-      },
-      "artists": [
-        {
-          "name": "Leanna Crawford",
-          "url": "https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf"
-        }
-      ],
-      "duration_ms": 259435,
-      "name": "Living Room Floor",
-      "url": "https://open.spotify.com/track/3AP4jRZHwh2mmFJvSz9riQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Verde",
         "url": "https://open.spotify.com/album/3E3LdRfij3CKKnjzNqUUdi"
       },
@@ -1223,6 +1207,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "Living Room Floor",
+        "url": "https://open.spotify.com/album/2TnsBQiuT5RJe7W4jmsScO"
+      },
+      "artists": [
+        {
+          "name": "Leanna Crawford",
+          "url": "https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf"
+        }
+      ],
+      "duration_ms": 259435,
+      "name": "Living Room Floor",
+      "url": "https://open.spotify.com/track/3AP4jRZHwh2mmFJvSz9riQ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "The Good Shepherd",
         "url": "https://open.spotify.com/album/6FVV7Kk0Tjq5M0BknaBy7b"
       },
@@ -1235,26 +1235,6 @@
       "duration_ms": 170397,
       "name": "Good Shepherd",
       "url": "https://open.spotify.com/track/5jz8HZcmQB0QlTJCRRY8dR"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Take It Slow",
-        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
-      },
-      "artists": [
-        {
-          "name": "Isla Vista Worship",
-          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
-        },
-        {
-          "name": "Aaron Cottman",
-          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
-        }
-      ],
-      "duration_ms": 154585,
-      "name": "Take It Slow",
-      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1291,6 +1271,26 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "Take It Slow",
+        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
+      },
+      "artists": [
+        {
+          "name": "Isla Vista Worship",
+          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
+        },
+        {
+          "name": "Aaron Cottman",
+          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
+        }
+      ],
+      "duration_ms": 154585,
+      "name": "Take It Slow",
+      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "Brighter Days (New Day Edition)",
         "url": "https://open.spotify.com/album/1PdlFt6ydY874VcFSz3ZlL"
       },
@@ -1303,26 +1303,6 @@
       "duration_ms": 185874,
       "name": "Brighter Days - New Day Edition",
       "url": "https://open.spotify.com/track/04Hzyc0EwQxRcDpoYP0yct"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Guiding Light",
-        "url": "https://open.spotify.com/album/5htFpjtcridl2vawGuw1Lh"
-      },
-      "artists": [
-        {
-          "name": "Taylor Armstrong",
-          "url": "https://open.spotify.com/artist/3CVk2LzA3zH6FBAXuPbnhc"
-        },
-        {
-          "name": "Callan Brown",
-          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
-        }
-      ],
-      "duration_ms": 251874,
-      "name": "Guiding Light",
-      "url": "https://open.spotify.com/track/2N0HBfhjCEeT7vIm23cOfc"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1343,6 +1323,26 @@
       "duration_ms": 178549,
       "name": "Wretched",
       "url": "https://open.spotify.com/track/3GDhdPOfCKaD9pJXtMlbbK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Guiding Light",
+        "url": "https://open.spotify.com/album/5htFpjtcridl2vawGuw1Lh"
+      },
+      "artists": [
+        {
+          "name": "Taylor Armstrong",
+          "url": "https://open.spotify.com/artist/3CVk2LzA3zH6FBAXuPbnhc"
+        },
+        {
+          "name": "Callan Brown",
+          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
+        }
+      ],
+      "duration_ms": 251874,
+      "name": "Guiding Light",
+      "url": "https://open.spotify.com/track/2N0HBfhjCEeT7vIm23cOfc"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1655,22 +1655,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Bibles Again",
-        "url": "https://open.spotify.com/album/3kx3JtanfbamWIGtqIFOwn"
-      },
-      "artists": [
-        {
-          "name": "Brent Morgan",
-          "url": "https://open.spotify.com/artist/272dr7ToE0VRsdxXlrx3PV"
-        }
-      ],
-      "duration_ms": 198281,
-      "name": "Bibles Again",
-      "url": "https://open.spotify.com/track/3BpGShSSLe8vIxtQvuWILQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Whispers",
         "url": "https://open.spotify.com/album/1vXTJVrOhoSS1jafmseOaJ"
       },
@@ -1687,6 +1671,22 @@
       "duration_ms": 179000,
       "name": "Whispers",
       "url": "https://open.spotify.com/track/1nnB4VJrgmQINmPxkeUJaU"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Bibles Again",
+        "url": "https://open.spotify.com/album/3kx3JtanfbamWIGtqIFOwn"
+      },
+      "artists": [
+        {
+          "name": "Brent Morgan",
+          "url": "https://open.spotify.com/artist/272dr7ToE0VRsdxXlrx3PV"
+        }
+      ],
+      "duration_ms": 198281,
+      "name": "Bibles Again",
+      "url": "https://open.spotify.com/track/3BpGShSSLe8vIxtQvuWILQ"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1739,22 +1739,18 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Don't Runaway",
-        "url": "https://open.spotify.com/album/3LlsY3HphvGLJ5OIAygyrn"
+        "name": "wake up",
+        "url": "https://open.spotify.com/album/1Pnu2EthKCf1TTFkecWL4c"
       },
       "artists": [
         {
-          "name": "James Paek",
-          "url": "https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz"
-        },
-        {
-          "name": "Gloria Kim",
-          "url": "https://open.spotify.com/artist/1DUd25ybTBglvAohsXTmBx"
+          "name": "Cade Biers",
+          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
         }
       ],
-      "duration_ms": 205371,
-      "name": "Don't Runaway",
-      "url": "https://open.spotify.com/track/5YkTu7GZrtSNfKfTLDCyJO"
+      "duration_ms": 186558,
+      "name": "wake up",
+      "url": "https://open.spotify.com/track/1qzWO4HCAMVwGEHaoqhnLb"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1791,18 +1787,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "wake up",
-        "url": "https://open.spotify.com/album/1Pnu2EthKCf1TTFkecWL4c"
+        "name": "Don't Runaway",
+        "url": "https://open.spotify.com/album/3LlsY3HphvGLJ5OIAygyrn"
       },
       "artists": [
         {
-          "name": "Cade Biers",
-          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
+          "name": "James Paek",
+          "url": "https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz"
+        },
+        {
+          "name": "Gloria Kim",
+          "url": "https://open.spotify.com/artist/1DUd25ybTBglvAohsXTmBx"
         }
       ],
-      "duration_ms": 186558,
-      "name": "wake up",
-      "url": "https://open.spotify.com/track/1qzWO4HCAMVwGEHaoqhnLb"
+      "duration_ms": 205371,
+      "name": "Don't Runaway",
+      "url": "https://open.spotify.com/track/5YkTu7GZrtSNfKfTLDCyJO"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1839,22 +1839,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "when i think about my jesus",
-        "url": "https://open.spotify.com/album/63lc6UbvqqCLjBej27ovMW"
-      },
-      "artists": [
-        {
-          "name": "Bella Taylor Smith",
-          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
-        }
-      ],
-      "duration_ms": 210054,
-      "name": "when i think about my jesus",
-      "url": "https://open.spotify.com/track/2zTq9WcEIZ41YP4KluCgqT"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "More And More",
         "url": "https://open.spotify.com/album/4DJBMoHwklraaGAu99Memr"
       },
@@ -1867,6 +1851,22 @@
       "duration_ms": 210466,
       "name": "More And More",
       "url": "https://open.spotify.com/track/2nVp6GTqaTxO9GLmcqwEWd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "when i think about my jesus",
+        "url": "https://open.spotify.com/album/63lc6UbvqqCLjBej27ovMW"
+      },
+      "artists": [
+        {
+          "name": "Bella Taylor Smith",
+          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+        }
+      ],
+      "duration_ms": 210054,
+      "name": "when i think about my jesus",
+      "url": "https://open.spotify.com/track/2zTq9WcEIZ41YP4KluCgqT"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1887,22 +1887,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "NO HALO",
-        "url": "https://open.spotify.com/album/213lU4rAk8SVSOs4bjAASB"
-      },
-      "artists": [
-        {
-          "name": "Ryan Ellis",
-          "url": "https://open.spotify.com/artist/7mkCeiRcySEQSSAMYbud5C"
-        }
-      ],
-      "duration_ms": 178944,
-      "name": "NO HALO",
-      "url": "https://open.spotify.com/track/4ASIujPxCr1c9Jj1JapaZ4"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "The Garden",
         "url": "https://open.spotify.com/album/53l7jN6ipLK2E3vg0xMh7W"
       },
@@ -1919,6 +1903,22 @@
       "duration_ms": 224023,
       "name": "Hope (Romans 5)",
       "url": "https://open.spotify.com/track/15rZb1Zr6G6BhLrNJjFp7Q"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "NO HALO",
+        "url": "https://open.spotify.com/album/213lU4rAk8SVSOs4bjAASB"
+      },
+      "artists": [
+        {
+          "name": "Ryan Ellis",
+          "url": "https://open.spotify.com/artist/7mkCeiRcySEQSSAMYbud5C"
+        }
+      ],
+      "duration_ms": 178944,
+      "name": "NO HALO",
+      "url": "https://open.spotify.com/track/4ASIujPxCr1c9Jj1JapaZ4"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1955,6 +1955,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "Left It In The River (Reimagined)",
+        "url": "https://open.spotify.com/album/67oYAbz3vfCF9PvxoXMuPu"
+      },
+      "artists": [
+        {
+          "name": "Jamie MacDonald",
+          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "Left It In The River - Soul",
+      "url": "https://open.spotify.com/track/1PIDEewzC6MfrErWNTJIHm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "How Can I Help A Friend",
         "url": "https://open.spotify.com/album/2DQKbOewFwgxFCQLL5n7Yo"
       },
@@ -1975,22 +1991,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Left It In The River (Reimagined)",
-        "url": "https://open.spotify.com/album/67oYAbz3vfCF9PvxoXMuPu"
-      },
-      "artists": [
-        {
-          "name": "Jamie MacDonald",
-          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Left It In The River - Soul",
-      "url": "https://open.spotify.com/track/1PIDEewzC6MfrErWNTJIHm"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Woke Up",
         "url": "https://open.spotify.com/album/1Yfmg2d9nIcaeZNRjjJdzX"
       },
@@ -2007,22 +2007,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "best thing",
-        "url": "https://open.spotify.com/album/3cReeK55hE5LnvhpLA8kh9"
-      },
-      "artists": [
-        {
-          "name": "Megan Tibbits",
-          "url": "https://open.spotify.com/artist/3J84729yu2ddpUVNcbqeWQ"
-        }
-      ],
-      "duration_ms": 233583,
-      "name": "best thing",
-      "url": "https://open.spotify.com/track/5GFxzXTom2S4ZhC7JSOBEh"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Preach",
         "url": "https://open.spotify.com/album/1ZgYmQn4Xhr4cL1lpLZl4T"
       },
@@ -2035,6 +2019,22 @@
       "duration_ms": 176330,
       "name": "Preach",
       "url": "https://open.spotify.com/track/4hKbIO9ibvhl9BtYgWZE5U"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "best thing",
+        "url": "https://open.spotify.com/album/3cReeK55hE5LnvhpLA8kh9"
+      },
+      "artists": [
+        {
+          "name": "Megan Tibbits",
+          "url": "https://open.spotify.com/artist/3J84729yu2ddpUVNcbqeWQ"
+        }
+      ],
+      "duration_ms": 233583,
+      "name": "best thing",
+      "url": "https://open.spotify.com/track/5GFxzXTom2S4ZhC7JSOBEh"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2095,18 +2095,18 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Wanderer",
-        "url": "https://open.spotify.com/album/4e7n1hfpPjDB9s9jpeqAsP"
+        "name": "for the home",
+        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
       },
       "artists": [
         {
-          "name": "Ire Toluhi",
-          "url": "https://open.spotify.com/artist/1uLf3V4Z9jtKJHJOb4Tx7K"
+          "name": "Bella Taylor Smith",
+          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
         }
       ],
-      "duration_ms": 230700,
-      "name": "Wanderer",
-      "url": "https://open.spotify.com/track/4lZvEE1UvtCEnxvUgLOkjv"
+      "duration_ms": 227647,
+      "name": "home",
+      "url": "https://open.spotify.com/track/0H7IfCWPYgWZ80V8Qf2kwJ"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2127,18 +2127,34 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "for the home",
-        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
+        "name": "Wanderer",
+        "url": "https://open.spotify.com/album/4e7n1hfpPjDB9s9jpeqAsP"
       },
       "artists": [
         {
-          "name": "Bella Taylor Smith",
-          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+          "name": "Ire Toluhi",
+          "url": "https://open.spotify.com/artist/1uLf3V4Z9jtKJHJOb4Tx7K"
         }
       ],
-      "duration_ms": 227647,
-      "name": "home",
-      "url": "https://open.spotify.com/track/0H7IfCWPYgWZ80V8Qf2kwJ"
+      "duration_ms": 230700,
+      "name": "Wanderer",
+      "url": "https://open.spotify.com/track/4lZvEE1UvtCEnxvUgLOkjv"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Heaven",
+        "url": "https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P"
+      },
+      "artists": [
+        {
+          "name": "Itohan",
+          "url": "https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1"
+        }
+      ],
+      "duration_ms": 180799,
+      "name": "Heaven",
+      "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2207,22 +2223,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Heaven",
-        "url": "https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P"
-      },
-      "artists": [
-        {
-          "name": "Itohan",
-          "url": "https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1"
-        }
-      ],
-      "duration_ms": 180799,
-      "name": "Heaven",
-      "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "A Simple, Holy Life",
         "url": "https://open.spotify.com/album/3clJnYNA02tF091Rq4DsmO"
       },
@@ -2243,22 +2243,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Burning",
-        "url": "https://open.spotify.com/album/0q2kdaHcMMsUpGPpxvlPzk"
-      },
-      "artists": [
-        {
-          "name": "Seth Carpenter",
-          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
-        }
-      ],
-      "duration_ms": 271362,
-      "name": "Burning",
-      "url": "https://open.spotify.com/track/2skkZkREeLg8p5jvQ9sS2Y"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Fix Me",
         "url": "https://open.spotify.com/album/6uUo6pmWWGBTpBco286rE1"
       },
@@ -2275,26 +2259,18 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "116 Summer Twenty-Six",
-        "url": "https://open.spotify.com/album/0R2gP7inqX1P9quWNdgmjg"
+        "name": "Burning",
+        "url": "https://open.spotify.com/album/0q2kdaHcMMsUpGPpxvlPzk"
       },
       "artists": [
         {
-          "name": "HILLARI",
-          "url": "https://open.spotify.com/artist/1bEzbwo8LkrDN0imp4dkEM"
-        },
-        {
-          "name": "Lecrae",
-          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
-        },
-        {
-          "name": "Taylor Hill",
-          "url": "https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ"
+          "name": "Seth Carpenter",
+          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
         }
       ],
-      "duration_ms": 184470,
-      "name": "Solid Ground",
-      "url": "https://open.spotify.com/track/4DZ6c0JgnL6HPQ2VTM4JFX"
+      "duration_ms": 271362,
+      "name": "Burning",
+      "url": "https://open.spotify.com/track/2skkZkREeLg8p5jvQ9sS2Y"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2319,22 +2295,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Ain't No Way",
-        "url": "https://open.spotify.com/album/7kRrf0s1HZCz1vOx1aVbxd"
-      },
-      "artists": [
-        {
-          "name": "Jamie MacDonald",
-          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
-        }
-      ],
-      "duration_ms": 167142,
-      "name": "Ain't No Way - Studio Session",
-      "url": "https://open.spotify.com/track/3qhbBibRY8TZevA51xeyBd"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "MAKE YOU PROUD",
         "url": "https://open.spotify.com/album/5fI0ZbOfLLySzFKjk61ixG"
       },
@@ -2351,6 +2311,46 @@
       "duration_ms": 160206,
       "name": "MAKE YOU PROUD",
       "url": "https://open.spotify.com/track/68nkJK0b33tAwGuB6Lmuky"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Ain't No Way",
+        "url": "https://open.spotify.com/album/7kRrf0s1HZCz1vOx1aVbxd"
+      },
+      "artists": [
+        {
+          "name": "Jamie MacDonald",
+          "url": "https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4"
+        }
+      ],
+      "duration_ms": 167142,
+      "name": "Ain't No Way - Studio Session",
+      "url": "https://open.spotify.com/track/3qhbBibRY8TZevA51xeyBd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "116 Summer Twenty-Six",
+        "url": "https://open.spotify.com/album/0R2gP7inqX1P9quWNdgmjg"
+      },
+      "artists": [
+        {
+          "name": "HILLARI",
+          "url": "https://open.spotify.com/artist/1bEzbwo8LkrDN0imp4dkEM"
+        },
+        {
+          "name": "Lecrae",
+          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
+        },
+        {
+          "name": "Taylor Hill",
+          "url": "https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ"
+        }
+      ],
+      "duration_ms": 184470,
+      "name": "Solid Ground",
+      "url": "https://open.spotify.com/track/4DZ6c0JgnL6HPQ2VTM4JFX"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2411,22 +2411,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "aroma:devotion",
-        "url": "https://open.spotify.com/album/0Is8pbhwqDFPyNiAqlkJja"
-      },
-      "artists": [
-        {
-          "name": "Elyssa Figueroa",
-          "url": "https://open.spotify.com/artist/0u6BP0u3FLrJrlWU3XwC8l"
-        }
-      ],
-      "duration_ms": 226790,
-      "name": "Here In The Moment",
-      "url": "https://open.spotify.com/track/1TlIZbnfUgZdW8vRucbYeD"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Slow Burn (Take Your Time)",
         "url": "https://open.spotify.com/album/6fIdUctKitYtODWnVbg2Dg"
       },
@@ -2443,6 +2427,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "aroma:devotion",
+        "url": "https://open.spotify.com/album/0Is8pbhwqDFPyNiAqlkJja"
+      },
+      "artists": [
+        {
+          "name": "Elyssa Figueroa",
+          "url": "https://open.spotify.com/artist/0u6BP0u3FLrJrlWU3XwC8l"
+        }
+      ],
+      "duration_ms": 226790,
+      "name": "Here In The Moment",
+      "url": "https://open.spotify.com/track/1TlIZbnfUgZdW8vRucbYeD"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "Silence",
         "url": "https://open.spotify.com/album/4Pr78CKZWWqGq6GAEo83QX"
       },
@@ -2455,6 +2455,22 @@
       "duration_ms": 233708,
       "name": "Silence",
       "url": "https://open.spotify.com/track/1shkGViIKA1j6afZNF6jwN"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Becoming",
+        "url": "https://open.spotify.com/album/3C4REww4VAXUkh4WpGDMAl"
+      },
+      "artists": [
+        {
+          "name": "C\u00e8Jae",
+          "url": "https://open.spotify.com/artist/15AlBadiR2gLPibtqELUH3"
+        }
+      ],
+      "duration_ms": 162601,
+      "name": "Becoming",
+      "url": "https://open.spotify.com/track/1lDtM5Nqoo45DzY1ftYLhd"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2503,22 +2519,6 @@
       "duration_ms": 266326,
       "name": "Little Big Dreams",
       "url": "https://open.spotify.com/track/7pJU4hwoSBRlQ2FaBcASK6"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Becoming",
-        "url": "https://open.spotify.com/album/3C4REww4VAXUkh4WpGDMAl"
-      },
-      "artists": [
-        {
-          "name": "C\u00e8Jae",
-          "url": "https://open.spotify.com/artist/15AlBadiR2gLPibtqELUH3"
-        }
-      ],
-      "duration_ms": 162601,
-      "name": "Becoming",
-      "url": "https://open.spotify.com/track/1lDtM5Nqoo45DzY1ftYLhd"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2611,22 +2611,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Though War Break Out Against Me",
-        "url": "https://open.spotify.com/album/4zZeVsP8r9geYWWWYaBTjG"
-      },
-      "artists": [
-        {
-          "name": "Brooke Ligertwood",
-          "url": "https://open.spotify.com/artist/7iETGaxJ4crz3qaljDPCKC"
-        }
-      ],
-      "duration_ms": 265781,
-      "name": "Though War Break Out Against Me",
-      "url": "https://open.spotify.com/track/2mVKWnnVVULQKkQGDFGmC1"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "fall",
         "url": "https://open.spotify.com/album/4Mtuknirk3nPI2K1QSClXa"
       },
@@ -2655,6 +2639,22 @@
       "duration_ms": 174750,
       "name": "What A Life",
       "url": "https://open.spotify.com/track/4Qd1bY9uaOSL4e1IdLwYow"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Though War Break Out Against Me",
+        "url": "https://open.spotify.com/album/4zZeVsP8r9geYWWWYaBTjG"
+      },
+      "artists": [
+        {
+          "name": "Brooke Ligertwood",
+          "url": "https://open.spotify.com/artist/7iETGaxJ4crz3qaljDPCKC"
+        }
+      ],
+      "duration_ms": 265781,
+      "name": "Though War Break Out Against Me",
+      "url": "https://open.spotify.com/track/2mVKWnnVVULQKkQGDFGmC1"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2691,22 +2691,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Again And Again",
-        "url": "https://open.spotify.com/album/3z3zLIrhtHohjQeuQrWWWJ"
-      },
-      "artists": [
-        {
-          "name": "Jonathan Ogden",
-          "url": "https://open.spotify.com/artist/2Q1d40J0u4IWGg4oZNPBZ7"
-        }
-      ],
-      "duration_ms": 238600,
-      "name": "Again And Again",
-      "url": "https://open.spotify.com/track/0adl1qoadkOyKMrDE2uvgo"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Haven't Found It Yet",
         "url": "https://open.spotify.com/album/7ktteunw3Ufv51YmMDzOVB"
       },
@@ -2719,6 +2703,22 @@
       "duration_ms": 220299,
       "name": "Haven't Found It Yet",
       "url": "https://open.spotify.com/track/71QuZXl0jPv8Z9r8QOUcmP"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Again And Again",
+        "url": "https://open.spotify.com/album/3z3zLIrhtHohjQeuQrWWWJ"
+      },
+      "artists": [
+        {
+          "name": "Jonathan Ogden",
+          "url": "https://open.spotify.com/artist/2Q1d40J0u4IWGg4oZNPBZ7"
+        }
+      ],
+      "duration_ms": 238600,
+      "name": "Again And Again",
+      "url": "https://open.spotify.com/track/0adl1qoadkOyKMrDE2uvgo"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -2931,6 +2931,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "You Started Fires",
+        "url": "https://open.spotify.com/album/7mrpGPATvvqzjKFIIHA0Q0"
+      },
+      "artists": [
+        {
+          "name": "James Paek",
+          "url": "https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz"
+        }
+      ],
+      "duration_ms": 181809,
+      "name": "Fell in Love With Today",
+      "url": "https://open.spotify.com/track/7wkw0OirdpHNF6vUSscS0k"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "Have You Heard? (Live)",
         "url": "https://open.spotify.com/album/2dwzPEmwFT9kqRz5gL5u49"
       },
@@ -2947,22 +2963,6 @@
       "duration_ms": 327945,
       "name": "Good Shepherd - Live",
       "url": "https://open.spotify.com/track/3Z5CGIlLTLf2TIitKp1Nu2"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "You Started Fires",
-        "url": "https://open.spotify.com/album/7mrpGPATvvqzjKFIIHA0Q0"
-      },
-      "artists": [
-        {
-          "name": "James Paek",
-          "url": "https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz"
-        }
-      ],
-      "duration_ms": 181809,
-      "name": "Fell in Love With Today",
-      "url": "https://open.spotify.com/track/7wkw0OirdpHNF6vUSscS0k"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -3003,30 +3003,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "For Your Glory",
-        "url": "https://open.spotify.com/album/5LrzsfRZtiVwxAqgusUd76"
-      },
-      "artists": [
-        {
-          "name": "BRAG WORSHIP",
-          "url": "https://open.spotify.com/artist/6ASpfG4TAcqCK8U5D6IVTT"
-        },
-        {
-          "name": "Trip Lee",
-          "url": "https://open.spotify.com/artist/12H1Dmi64fAmmARrsyVFzy"
-        },
-        {
-          "name": "Naomi Raine",
-          "url": "https://open.spotify.com/artist/4rc8nzClXj7sUjvsHVg6AD"
-        }
-      ],
-      "duration_ms": 202853,
-      "name": "Fortress",
-      "url": "https://open.spotify.com/track/6zcdG0NJ6uCc9rnKo4bZqB"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Never Returns Void",
         "url": "https://open.spotify.com/album/0ny0pOt7hZmOVcqDlFB0Ib"
       },
@@ -3055,6 +3031,30 @@
       "duration_ms": 144000,
       "name": "I KNOW (GOD YOU GOT A PLAN)",
       "url": "https://open.spotify.com/track/3AVqfrMoMdLdnyD1AOFCwT"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "For Your Glory",
+        "url": "https://open.spotify.com/album/5LrzsfRZtiVwxAqgusUd76"
+      },
+      "artists": [
+        {
+          "name": "BRAG WORSHIP",
+          "url": "https://open.spotify.com/artist/6ASpfG4TAcqCK8U5D6IVTT"
+        },
+        {
+          "name": "Trip Lee",
+          "url": "https://open.spotify.com/artist/12H1Dmi64fAmmARrsyVFzy"
+        },
+        {
+          "name": "Naomi Raine",
+          "url": "https://open.spotify.com/artist/4rc8nzClXj7sUjvsHVg6AD"
+        }
+      ],
+      "duration_ms": 202853,
+      "name": "Fortress",
+      "url": "https://open.spotify.com/track/6zcdG0NJ6uCc9rnKo4bZqB"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -3323,6 +3323,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "midnight saints",
+        "url": "https://open.spotify.com/album/5ZLCETFlNn19TGFOltDWnV"
+      },
+      "artists": [
+        {
+          "name": "Bianca Silver",
+          "url": "https://open.spotify.com/artist/5pGOCZ0PkA35ZGyOxgBeHL"
+        }
+      ],
+      "duration_ms": 151578,
+      "name": "doomsday",
+      "url": "https://open.spotify.com/track/6JF1iZOVOqo09Op0rcPrPf"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "In-Between",
         "url": "https://open.spotify.com/album/7p0Ylsmuljmdsk5UySQSjA"
       },
@@ -3351,22 +3367,6 @@
       "duration_ms": 235000,
       "name": "Circles",
       "url": "https://open.spotify.com/track/2XIMw76JKae8unD3h4mECk"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "midnight saints",
-        "url": "https://open.spotify.com/album/5ZLCETFlNn19TGFOltDWnV"
-      },
-      "artists": [
-        {
-          "name": "Bianca Silver",
-          "url": "https://open.spotify.com/artist/5pGOCZ0PkA35ZGyOxgBeHL"
-        }
-      ],
-      "duration_ms": 151578,
-      "name": "doomsday",
-      "url": "https://open.spotify.com/track/6JF1iZOVOqo09Op0rcPrPf"
     },
     {
       "added_at": "2026-12-07 12:00:24",

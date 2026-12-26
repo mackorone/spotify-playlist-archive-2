@@ -4,7 +4,7 @@
 
 > brand new indie songs in high rotation\. Cover: Emma Ogier
 
-3,252 songs - 8 day 4 hr 41 min
+3,254 songs - 8 day 4 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1928,6 +1928,7 @@
 | [My Love](https://open.spotify.com/track/4XM4c3zMS0orMhblnrZwnS) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [My Love](https://open.spotify.com/album/4Flne5uLAm16EoUCf2DgDt) | 2:44 | 2025-06-20 | 2025-08-23 |
 | [My Love \- Edit](https://open.spotify.com/track/0vQYe6g8bNbdUKnUnXdQQV) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [My Love](https://open.spotify.com/album/2vVVdpXVsEKwChwFpuTWqZ) | 2:57 | 2022-03-18 | 2022-04-09 |
 | [My Love Mine All Mine](https://open.spotify.com/track/3vkCueOmm7xQDoJ17W1Pm3) | [Mitski](https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK) | [The Land Is Inhospitable and So Are We](https://open.spotify.com/album/2Cn1d2KgbkAqbZCJ1RzdkA) | 2:17 | 2023-09-15 | 2024-04-10 |
+| [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 | 2026-12-25 |  |
 | [My Moon My Man](https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe) | [FINNEAS](https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX) | [My Moon My Man](https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k) | 3:22 | 2026-12-11 |  |
 | [My Name is Dark \- Art Mix](https://open.spotify.com/track/0QmLOjEusrUI7EraPfPOtU) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [My Name is Dark \(Art Mix\)](https://open.spotify.com/album/6D2snAdPa0yYZlgj0ryK4B) | 5:56 | 2019-12-07 | 2020-02-28 |
 | [My Old Ways](https://open.spotify.com/track/4whkhyXTrTgHKZzkUvdwoq) | [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | [Deadbeat](https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI) | 4:58 | 2025-10-31 | 2026-04-11 |
@@ -3137,6 +3138,7 @@
 | [When Everything Was Lost](https://open.spotify.com/track/6KpFwd5bRdGizEXTaUSoLi) | [Palace](https://open.spotify.com/artist/48vDIufGC8ujPuBiTxY8dm) | [When Everything Was Lost](https://open.spotify.com/album/4LqsBqbpTQ634UZjEcKrwj) | 4:00 | 2023-06-30 | 2023-07-07 |
 | [When He Comes Around](https://open.spotify.com/track/2ShbjyFjQJ6mRKy4NykDbU) | [TOLEDO](https://open.spotify.com/artist/2xK3hBpuuHSxmHr96TzgDO) | [When He Comes Around](https://open.spotify.com/album/4Pw4LalZWzcnve0sH4ms1H) | 3:14 | 2024-12-23 | 2025-03-22 |
 | [When I Was Younger](https://open.spotify.com/track/26nb8UvZLmzQgwCOXBGTtf) | [Bonny Light Horseman](https://open.spotify.com/artist/0Qi9Fcmn1DJAoG8Agf5ibb) | [When I Was Younger](https://open.spotify.com/album/03QaM9aGaUe4aMrI8gGICH) | 3:17 | 2024-02-27 | 2024-05-03 |
+| [When the Angel Hits the Pavement](https://open.spotify.com/track/2ByOCn4CtoJkI5h30vR1et) | [Sedona](https://open.spotify.com/artist/4ai3OpxVFijS26mHVzevoi) | [When the Angel Hits the Pavement](https://open.spotify.com/album/26zKUa0tCz8oOkCznlaux5) | 2:54 | 2026-12-25 |  |
 | [When You Know You Know](https://open.spotify.com/track/3DpvrjdkaRAinFhNLoJuKa) | [The Beths](https://open.spotify.com/artist/7DjwIxbe8kpw4pqnzAMoin) | [Expert In A Dying Field](https://open.spotify.com/album/6RWLJx7kQLSnwwPyTqPj0U) | 4:08 | 2022-09-23 | 2022-11-05 |
 | [When You Want Me \- noah's version](https://open.spotify.com/track/3hDmyFkwoZTFgwjlZw84In) | [Speelburg](https://open.spotify.com/artist/0bn8cJWYNORYFzNUxTb8n1) | [When You Want Me \(noah's version\)](https://open.spotify.com/album/1WEKg74CzCn2sroN13jilY) | 3:34 | 2023-12-08 | 2024-01-06 |
 | [Where Are You Now? \(feat\. girlhouse\)](https://open.spotify.com/track/5iYv4Kj9EEBMJRoFOlJWeb) | [The Wrecks](https://open.spotify.com/artist/458aS6ALc3QkzwfR5USt34), [girlhouse](https://open.spotify.com/artist/7AWyYXZ5tIc0xNSfKLD3QX) | [Where Are You Now? \(feat\. girlhouse\)](https://open.spotify.com/album/5bIbXSqZjr3m6DBm6t7HPQ) | 3:45 | 2022-05-06 | 2022-07-27 |

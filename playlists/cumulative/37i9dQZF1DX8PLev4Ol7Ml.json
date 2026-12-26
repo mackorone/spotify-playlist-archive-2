@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-01-01",
-  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: \u8d85\u7279\u6025",
+  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: \u8d85\u3068\u304d\u3081\u304d\u2661\u5ba3\u4f1d\u90e8",
   "name": "\u30a2\u30a4\u30c9\u30eb\u30dd\u30c3\u30d7\uff01",
   "tracks": [
     {
@@ -3036,7 +3036,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 215640,
       "name": "GENESIS",
       "url": "https://open.spotify.com/track/3Kjwbk53ar9Vgnzmexv5uf"
@@ -3912,7 +3912,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 235613,
       "name": "La la la",
       "url": "https://open.spotify.com/track/0hox6UCjxlj6JZvpPJT0IB"
@@ -4490,6 +4490,24 @@
       "duration_ms": 199986,
       "name": "Memento.",
       "url": "https://open.spotify.com/track/1WoS9Csaq9mV5AOxEkArop"
+    },
+    {
+      "album": {
+        "name": "METRO",
+        "url": "https://open.spotify.com/album/1CfGfspnqD58I5TXsEIba6"
+      },
+      "artists": [
+        {
+          "name": "ROIROM",
+          "url": "https://open.spotify.com/artist/3g5EB8SrWpWGz82HifWZSj"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270223,
+      "name": "METRO",
+      "url": "https://open.spotify.com/track/2pd5Y2XlTGTfQ3C79mdnHO"
     },
     {
       "album": {
@@ -5576,6 +5594,24 @@
       "duration_ms": 190000,
       "name": "pre-miracle",
       "url": "https://open.spotify.com/track/3BNIjxxPQDxayjzL7fXqpG"
+    },
+    {
+      "album": {
+        "name": "PRiDE",
+        "url": "https://open.spotify.com/album/2H17WSPpU0MpqQOhimrxtG"
+      },
+      "artists": [
+        {
+          "name": "\u8c46\u67f4\u306e\u5927\u7fa4",
+          "url": "https://open.spotify.com/artist/11QLgBcgI3V7d9GgnEni0e"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257526,
+      "name": "PRiDE",
+      "url": "https://open.spotify.com/track/4iHlyf8V9bMVBa2uzIANc8"
     },
     {
       "album": {
@@ -10330,7 +10366,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 261900,
       "name": "\u3067\u3063\u304b\u3044\u5922",
       "url": "https://open.spotify.com/track/3u5oJYcJgAvo2LHDsDHQUK"
@@ -10406,6 +10442,24 @@
       "duration_ms": 177052,
       "name": "\u3068\u308a\u307e\u9591\u8a71\u4f11\u984c",
       "url": "https://open.spotify.com/track/0UZOjbv2okbHOenRIm3quO"
+    },
+    {
+      "album": {
+        "name": "\u3069\u304d\u3067\u3073",
+        "url": "https://open.spotify.com/album/626JDLgVURnrW9PPxq1Kld"
+      },
+      "artists": [
+        {
+          "name": "Cho Tokimeki Sendenbu",
+          "url": "https://open.spotify.com/artist/02hwDSWEF0JdOgdIBw1gRT"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189066,
+      "name": "\u3069\u304d\u3067\u3073",
+      "url": "https://open.spotify.com/track/0D1skkJnUGD9eP05MmBpTK"
     },
     {
       "album": {
@@ -10496,6 +10550,24 @@
       "duration_ms": 219600,
       "name": "\u3069\u3093\u306a\u541b\u3082 \u3069\u3093\u306a\u591c\u3082",
       "url": "https://open.spotify.com/track/60BAcblU9Qh4VNyjfluGSi"
+    },
+    {
+      "album": {
+        "name": "\u306a\u304b\u3088\u3057\u306b\u306a\u308d\u306a\u306b\u3057\u3088\u304b\u306a",
+        "url": "https://open.spotify.com/album/6UmoS0njQxM6ssR3D8Iwlh"
+      },
+      "artists": [
+        {
+          "name": "Shiritsu Ebisu Chugaku",
+          "url": "https://open.spotify.com/artist/0hWvpmIrUgyPKOYvEGcERp"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222226,
+      "name": "\u306a\u304b\u3088\u3057\u306b\u306a\u308d\u306a\u306b\u3057\u3088\u304b\u306a",
+      "url": "https://open.spotify.com/track/6gMLUOqoqGKeG9OJ0FDa4g"
     },
     {
       "album": {
@@ -12864,7 +12936,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 204866,
       "name": "\u30ad\u30df\u306bHOLIC",
       "url": "https://open.spotify.com/track/2vXplWFWWJDej7Zb3uG7Bh"
@@ -15068,6 +15140,24 @@
       "duration_ms": 189000,
       "name": "\u30cb\u30ac\u30c6\u30aa\u30bd\u30ed\u30a4",
       "url": "https://open.spotify.com/track/69W7vJCEPZTYixMSuKnN7Q"
+    },
+    {
+      "album": {
+        "name": "\u30cb\u30b3\u30cb\u30b3\u30cb\u30b3\u30a4\u30c1",
+        "url": "https://open.spotify.com/album/1xQKNs4Iq05f6PCKkwE4GO"
+      },
+      "artists": [
+        {
+          "name": "ICEx",
+          "url": "https://open.spotify.com/artist/36eLruAH70vIII9ppzQ5QP"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193037,
+      "name": "\u30cb\u30b3\u30cb\u30b3\u30cb\u30b3\u30a4\u30c1",
+      "url": "https://open.spotify.com/track/4a3RVxuCZdnMYlcQQDKhdE"
     },
     {
       "album": {
@@ -17562,6 +17652,24 @@
       "duration_ms": 279080,
       "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01",
       "url": "https://open.spotify.com/track/32Z9wGPn5K21gwTjrthDlU"
+    },
+    {
+      "album": {
+        "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01 (Special Edition)",
+        "url": "https://open.spotify.com/album/08IzbFE7tGgLBWclkEXa6V"
+      },
+      "artists": [
+        {
+          "name": "NMB48",
+          "url": "https://open.spotify.com/artist/1DdzMfvcBzMgdX5iPu69wk"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279080,
+      "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01",
+      "url": "https://open.spotify.com/track/57e4PHjWtsMTXiC6DuhBqH"
     },
     {
       "album": {
@@ -22322,7 +22430,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 214900,
       "name": "\u79c1\u305f\u3061\u3001\u8d85\u3068\u304d\u3081\u304d\u2661\u5ba3\u4f1d\u90e8",
       "url": "https://open.spotify.com/track/2o4jYsTwmkE50VqUUHOaPV"
@@ -22412,7 +22520,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 228280,
       "name": "\u7b11\u6b62\u5343\u4e07",
       "url": "https://open.spotify.com/track/0olRDaowKA8cq7zeugqySr"

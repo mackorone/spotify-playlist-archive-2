@@ -4,7 +4,7 @@
 
 > Lo mejor del rock de aquí, como Estopa.
 
-888 songs - 2 day 8 hr 43 min
+889 songs - 2 day 8 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -539,6 +539,7 @@
 | [Me acuerdo del Li](https://open.spotify.com/track/7KamUQq7UQC9Te5Sniywm7) | [The Flying Rebollos](https://open.spotify.com/artist/6sdIHPQ0hu87ff2OGpLbIj) | [Me acuerdo del Li](https://open.spotify.com/album/5Pwm2zUx0nzdx4VT6GSQxi) | 3:30 | 2026-06-18 | 2026-07-03 |
 | [Me equivocaría otra vez](https://open.spotify.com/track/5SMdW9cbM4wTMMPI8Ck08a) | [Fito y Fitipaldis](https://open.spotify.com/artist/1tZ99AnqyjgrmPwLfGU5eo) | [Por la boca vive el pez](https://open.spotify.com/album/5iW5yzlJsGBIfsemMr8v8y) | 5:06 | 2022-05-19 |  |
 | [Me Equivoqué](https://open.spotify.com/track/4xTNvrl6CL0cY8dMXIrWez) | [Pablo Lesuit](https://open.spotify.com/artist/4lA8TrVb4WS2bcyqaokXaT) | [Me Equivoqué](https://open.spotify.com/album/0AHCIbtBSEYdAjibwruBmJ) | 3:36 | 2025-01-16 | 2025-01-24 |
+| [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/track/5Ei2bBuvqWVS4F3HyXct5C) | [Ariel Rot](https://open.spotify.com/artist/5kXK8waG1JeBQ8b5leWNSu), [Travis Birds](https://open.spotify.com/artist/7fYRHchdv1p5hyJaeoKWlB) | [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/album/6YsoUB3rxLFFB8fhnG7pT5) | 4:28 | 2026-12-24 |  |
 | [ME GUSTAS](https://open.spotify.com/track/6xJkaZEvVYuXVxQj5Q9t9R) | [La Unión](https://open.spotify.com/artist/2Ax9wZpdlg4r2zkc3pcI8U) | [ME GUSTAS](https://open.spotify.com/album/2Q1ckydv7pkpQGHHPgCngI) | 4:10 | 2026-02-19 | 2026-03-14 |
 | [Me has invitado a bailar](https://open.spotify.com/track/0JJw1ghkoEu3Yat1uOSjAE) | [Dani Fernández](https://open.spotify.com/artist/0CVOcYvRcSvOXyuR4YGKaC) | [Me has invitado a bailar](https://open.spotify.com/album/2dtz3wrC1FrShzjLEy6xDp) | 3:12 | 2024-08-22 |  |
 | [Me Levantaré Otra Vez](https://open.spotify.com/track/2yEFajNz4fcD7x5xuDEDPe) | [Boikot](https://open.spotify.com/artist/0wppCmJl3glHZZScLcs4gn), [Ska\-P](https://open.spotify.com/artist/2fiiGUBgPsIKDCE0bTthnl) | [Me Levantaré Otra Vez](https://open.spotify.com/album/6sqhqh5E8IDXaK2LhwSvGu) | 3:04 | 2026-06-18 | 2026-09-11 |
@@ -570,7 +571,7 @@
 | [Mucho mejor \(feat\. Coque Malla\)](https://open.spotify.com/track/06xLo8Oa53wmBMdWcIsqPL) | [Los Rodriguez](https://open.spotify.com/artist/3XkJyJgJDxnjdQgH0zfT8K), [Coque Malla](https://open.spotify.com/artist/2VR9eUwDCe6jccal0ZQ5FV) | [Palabras más, palabras menos](https://open.spotify.com/album/0vcyVi1DEoFqSkGEJ8H46t) | 3:54 | 2022-05-19 |  |
 | [Mujer sola, hombre solo](https://open.spotify.com/track/4L64oHad8LTensWM5YWvbd) | [Manolo Garcia](https://open.spotify.com/artist/4eBTqTx5ssOK5YwmijmfU4) | [Mujer sola, hombre solo](https://open.spotify.com/album/5v56kcomCCViUvmui0CBa6) | 4:02 | 2025-10-30 | 2025-11-14 |
 | [Mundo en Ruinas](https://open.spotify.com/track/5CoUuRhc8nxg4a3dAINzOc) | [Alejo](https://open.spotify.com/artist/4pNlsYEjhnTIVPNZRlRx1h) | [Mundo en Ruinas](https://open.spotify.com/album/0qKAI9Kb6dydMWMkwF6ssu) | 2:29 | 2025-06-26 | 2025-07-04 |
-| [Mundo imperfecto](https://open.spotify.com/track/7hlytak131AgmPYe8JsYws) | [Sidecars](https://open.spotify.com/artist/1OxGzd3ks0V8CVWtXT1VMj) | [Mundo imperfecto](https://open.spotify.com/album/3TLiYmIWEXBfGyLBRd9cud) | 3:08 | 2022-06-09 |  |
+| [Mundo imperfecto](https://open.spotify.com/track/7hlytak131AgmPYe8JsYws) | [Sidecars](https://open.spotify.com/artist/1OxGzd3ks0V8CVWtXT1VMj) | [Mundo imperfecto](https://open.spotify.com/album/3TLiYmIWEXBfGyLBRd9cud) | 3:08 | 2022-06-09 | 2026-12-26 |
 | [Mundo triste y hermoso](https://open.spotify.com/track/0W4SQFoXsPaiVW1IEoKoxw) | [Lucas Colman](https://open.spotify.com/artist/5fRFBYxLHk3yKoLS59obIq) | [Mundo triste y hermoso](https://open.spotify.com/album/3tyjSlKposYa9ZAweKv10o) | 3:25 | 2025-02-27 | 2025-03-14 |
 | [Murciélagos y Golondrinas](https://open.spotify.com/track/5vLnZ74nOCMFXO46PIo40u) | [Whisky Caravan](https://open.spotify.com/artist/2sNzYvtWH9mUVsYTiMi4Dz) | [Murciélagos y Golondrinas](https://open.spotify.com/album/080peK1bTDdLwBFu6HybQl) | 3:59 | 2025-11-06 | 2026-03-13 |
 | [Muros](https://open.spotify.com/track/1dzJj2FuKmfeFLKZ3M9CT5) | [Santero y Los Muchachos](https://open.spotify.com/artist/1KX80l2v6D9jbexW3IkWvR) | [Muros](https://open.spotify.com/album/6uDP0khkxWD7S2g8vprBjs) | 4:47 | 2025-09-18 | 2025-09-26 |

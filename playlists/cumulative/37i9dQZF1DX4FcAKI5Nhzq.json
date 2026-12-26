@@ -30695,6 +30695,24 @@
     },
     {
       "album": {
+        "name": "TTEOKBOKKI",
+        "url": "https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf"
+      },
+      "artists": [
+        {
+          "name": "HOSHI",
+          "url": "https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "TTEOKBOKKI",
+      "url": "https://open.spotify.com/track/7I7ZGh5ZyOxqLOYjE6rwIO"
+    },
+    {
+      "album": {
         "name": "TTYL",
         "url": "https://open.spotify.com/album/3YTXG84SaFHqRP7zXRdCHg"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 
 > Uma playlist de pura alma pop! Foto: ÁTOA, Aurora Pinto e Vitor Kley
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,567 likes - 75 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,580 likes - 75 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 | 74 | [QUANDO CHORO É PRA CHORAR](https://open.spotify.com/track/65kqhQ1MG1fnQeM2jBydHG) | [pikika](https://open.spotify.com/artist/2l9cXS6ljQtg4wOGYR94WN) | [QUANDO CHORO É PRA CHORAR](https://open.spotify.com/album/6E4bgvp0xCqrYiJszQXFju) | 3:26 |
 | 75 | [Pequenina Estrela](https://open.spotify.com/track/3lNhvURUnoUvmiXTVQpaMo) | [Joana Alegre](https://open.spotify.com/artist/3cNMSW7AIN2WILAlRBU2cX) | [Pequenina Estrela](https://open.spotify.com/album/2vvSTOaS8JQDK6ZozDofUG) | 3:01 |
 
-Snapshot ID: `AAAAAH9v71RvNg9L9jyw5ycU0BXO6EAT`
+Snapshot ID: `AAAAAFBXc+AHa0SBs0HIjH9GHy8mG/Ty`

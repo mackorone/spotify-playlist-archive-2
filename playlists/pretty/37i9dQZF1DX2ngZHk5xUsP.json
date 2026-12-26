@@ -1,6 +1,6 @@
 {
   "description": "Lagu-lagu pilihan yang cocok nemenin kamu menuju Bekasi",
-  "num_followers": 22084,
+  "num_followers": 22085,
   "original_name": "Bekasi Jauh, Semangat! ",
   "owner": {
     "name": "Spotify",
@@ -655,26 +655,6 @@
     {
       "added_at": "2025-09-26 09:30:14",
       "album": {
-        "name": "Our Sincere Desire",
-        "url": "https://open.spotify.com/album/57GZmG6ZYl2479tDAusXn4"
-      },
-      "artists": [
-        {
-          "name": "Pure Saturday",
-          "url": "https://open.spotify.com/artist/0rewGqZI1o6eLWEgWo4Hyn"
-        },
-        {
-          "name": "The Couch Club",
-          "url": "https://open.spotify.com/artist/54Ez4eIclterVTLzaIt4nh"
-        }
-      ],
-      "duration_ms": 221847,
-      "name": "Spoken",
-      "url": "https://open.spotify.com/track/0H5DgLDteF1kBLqQVTKCQ6"
-    },
-    {
-      "added_at": "2025-09-26 09:30:14",
-      "album": {
         "name": "FASTFOOD",
         "url": "https://open.spotify.com/album/3YTs3UdJUkNStTevXRfGWu"
       },
@@ -703,6 +683,26 @@
       "duration_ms": 275708,
       "name": "Hura-Haru",
       "url": "https://open.spotify.com/track/14uNVm8P3giMT9e5cGln7I"
+    },
+    {
+      "added_at": "2025-09-26 09:30:14",
+      "album": {
+        "name": "Our Sincere Desire",
+        "url": "https://open.spotify.com/album/57GZmG6ZYl2479tDAusXn4"
+      },
+      "artists": [
+        {
+          "name": "Pure Saturday",
+          "url": "https://open.spotify.com/artist/0rewGqZI1o6eLWEgWo4Hyn"
+        },
+        {
+          "name": "The Couch Club",
+          "url": "https://open.spotify.com/artist/54Ez4eIclterVTLzaIt4nh"
+        }
+      ],
+      "duration_ms": 221847,
+      "name": "Spoken",
+      "url": "https://open.spotify.com/track/0H5DgLDteF1kBLqQVTKCQ6"
     },
     {
       "added_at": "2025-09-26 09:30:14",

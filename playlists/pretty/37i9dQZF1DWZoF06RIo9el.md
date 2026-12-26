@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 
 > Las favoritas de diciembre 2026\. Cover: Hamilton & Sech
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,532,076 likes - 55 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,532,201 likes - 55 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,8 +15,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 | 5 | [Dónde estás](https://open.spotify.com/track/7Aqb1fB7RvYgQMau49kmxh) | [Barbas](https://open.spotify.com/artist/3YQG4u5iF13bHt2slNOCdZ), [Omar Camacho](https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ) | [Dónde estás](https://open.spotify.com/album/1YNY6FuHtCPFJ3s58JSyB5) | 2:39 |
 | 6 | [LNMLDM](https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq) | [Hades66](https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE) | [LNMLDM](https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR) | 2:44 |
 | 7 | [Tremendo Desastre](https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Tremendo Desastre](https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t) | 3:22 |
-| 8 | [Es de Tejas](https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Pisteando Con La Regida, Vol\. 4](https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB) | 3:21 |
-| 9 | [Amor De Antes](https://open.spotify.com/track/2YyYPBsc4aBgtTTWZka90i) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [Herencia De Grandes](https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz) | [Amor De Antes](https://open.spotify.com/album/6QvRIL67RYsbP5ZOsED6rD) | 3:02 |
+| 8 | [Amor De Antes](https://open.spotify.com/track/2YyYPBsc4aBgtTTWZka90i) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [Herencia De Grandes](https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz) | [Amor De Antes](https://open.spotify.com/album/6QvRIL67RYsbP5ZOsED6rD) | 3:02 |
+| 9 | [Es de Tejas](https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Pisteando Con La Regida, Vol\. 4](https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB) | 3:21 |
 | 10 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 11 | [Dreamer Hats](https://open.spotify.com/track/1ZTBkD8l4rsiZUfsxDjMRI) | [Omar Camacho](https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ) | [Dreamer Hats](https://open.spotify.com/album/3fyvfbMSBjVFB5jHq5Dvqb) | 2:18 |
 | 12 | [La Falda](https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd) | [Judeline](https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q) | [La Falda](https://open.spotify.com/album/0tbf8UBDFwP0zMfcc7zqJh) | 2:35 |
@@ -52,8 +52,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 | 42 | [bark bark bark](https://open.spotify.com/track/6Ik4yw27YQfVhhTt1tOtmV) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [bark bark bark](https://open.spotify.com/album/0PindUKbZh2ZFkgILpvTH6) | 2:26 |
 | 43 | [SOBREVALORADO](https://open.spotify.com/track/5d4A5YskfqBAFcIAny3zVm) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp) | [CARISMA](https://open.spotify.com/album/0AAfjNV5Nf9ATaMKXR5fQt) | 3:03 |
 | 44 | [De Cero](https://open.spotify.com/track/3nr0sRIoRugpqeF1PUYt6k) | [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [De Cero](https://open.spotify.com/album/0hskREe3oBksLnJHnawkk6) | 2:50 |
-| 45 | [me cuidas!](https://open.spotify.com/track/4Qo3BGa95WkK0wEssoM15X) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [me cuidas!](https://open.spotify.com/album/5clxHG7ty01B6ZS2Vdy0uH) | 3:12 |
-| 46 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
+| 45 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
+| 46 | [me cuidas!](https://open.spotify.com/track/4Qo3BGa95WkK0wEssoM15X) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [me cuidas!](https://open.spotify.com/album/5clxHG7ty01B6ZS2Vdy0uH) | 3:12 |
 | 47 | [HEELS](https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2) | [fidoisblue](https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI) | [HEELS](https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S) | 2:31 |
 | 48 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 49 | [Mercedes Rosa](https://open.spotify.com/track/0w9KWawjDKyw9p8Otdouq9) | [ZUCO OMG](https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7) | [El Más Feliz de los Tristes](https://open.spotify.com/album/3xCb1oxClCtTvz0TdQj8I0) | 3:00 |

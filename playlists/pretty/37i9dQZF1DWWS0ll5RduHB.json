@@ -1,6 +1,6 @@
 {
   "description": "\u97f3\u697d\u3092\u30dd\u30b1\u30c3\u30c8\u306b\u8a70\u3081\u3066\u6563\u6b69\u306b\u51fa\u304b\u3051\u3088\u3046\u3002\u304d\u3063\u3068\u65b0\u3057\u3044\u666f\u8272\u304c\u898b\u3048\u3066\u304f\u308b\u306f\u305a\u3002",
-  "num_followers": 51296,
+  "num_followers": 51292,
   "original_name": "Happy Stroll - \u97f3\u697d\u3068\u6563\u6b69 - ",
   "owner": {
     "name": "Spotify",
@@ -43,22 +43,6 @@
     {
       "added_at": "2026-12-11 03:20:54",
       "album": {
-        "name": "O My Beloved",
-        "url": "https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy"
-      },
-      "artists": [
-        {
-          "name": "Kings of Leon",
-          "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
-        }
-      ],
-      "duration_ms": 205741,
-      "name": "Rose",
-      "url": "https://open.spotify.com/track/0yQKZCTATuLTAeg89LccWn"
-    },
-    {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
         "name": "\u544a\u767d",
         "url": "https://open.spotify.com/album/6f3INtBrSPvgcrEJ9Y3Zge"
       },
@@ -71,6 +55,22 @@
       "duration_ms": 217176,
       "name": "\u544a\u767d",
       "url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg"
+    },
+    {
+      "added_at": "2026-12-11 03:20:54",
+      "album": {
+        "name": "O My Beloved",
+        "url": "https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy"
+      },
+      "artists": [
+        {
+          "name": "Kings of Leon",
+          "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
+        }
+      ],
+      "duration_ms": 205741,
+      "name": "Rose",
+      "url": "https://open.spotify.com/track/0yQKZCTATuLTAeg89LccWn"
     },
     {
       "added_at": "2026-12-11 03:20:54",
@@ -227,22 +227,6 @@
     {
       "added_at": "2026-12-11 03:20:54",
       "album": {
-        "name": "East Houston Tapes",
-        "url": "https://open.spotify.com/album/0mDy6JlxU2s7hImnrXtnj0"
-      },
-      "artists": [
-        {
-          "name": "Mark Ambor",
-          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
-        }
-      ],
-      "duration_ms": 150109,
-      "name": "Everyone's Invited",
-      "url": "https://open.spotify.com/track/2haRBhKu8xM9fpV9CboS0w"
-    },
-    {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
         "name": "Intentions",
         "url": "https://open.spotify.com/album/6wun2ov3Z9XcB7m5QTvtQC"
       },
@@ -255,6 +239,22 @@
       "duration_ms": 216922,
       "name": "Intentions",
       "url": "https://open.spotify.com/track/1xRYcOjkWUT0p9juSMqjcG"
+    },
+    {
+      "added_at": "2026-12-11 03:20:54",
+      "album": {
+        "name": "East Houston Tapes",
+        "url": "https://open.spotify.com/album/0mDy6JlxU2s7hImnrXtnj0"
+      },
+      "artists": [
+        {
+          "name": "Mark Ambor",
+          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
+        }
+      ],
+      "duration_ms": 150109,
+      "name": "Everyone's Invited",
+      "url": "https://open.spotify.com/track/2haRBhKu8xM9fpV9CboS0w"
     },
     {
       "added_at": "2026-04-17 03:49:21",
@@ -401,22 +401,6 @@
       "url": "https://open.spotify.com/track/1GxXymBkVQJtSPZhiyl2wZ"
     },
     {
-      "added_at": "2026-11-06 09:34:56",
-      "album": {
-        "name": "PANGEA",
-        "url": "https://open.spotify.com/album/7F0wEfyBPyUlHyCnXHQwiG"
-      },
-      "artists": [
-        {
-          "name": "Dominic Fike",
-          "url": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
-        }
-      ],
-      "duration_ms": 145099,
-      "name": "PANGEA",
-      "url": "https://open.spotify.com/track/0BA0Gdyz3UK8PJC7c44lK7"
-    },
-    {
       "added_at": "2026-10-20 15:00:08",
       "album": {
         "name": "Plein Soleil",
@@ -431,6 +415,22 @@
       "duration_ms": 205746,
       "name": "Plein Soleil",
       "url": "https://open.spotify.com/track/2jYoHERAJLmbPEzgEq3q81"
+    },
+    {
+      "added_at": "2026-11-06 09:34:56",
+      "album": {
+        "name": "PANGEA",
+        "url": "https://open.spotify.com/album/7F0wEfyBPyUlHyCnXHQwiG"
+      },
+      "artists": [
+        {
+          "name": "Dominic Fike",
+          "url": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
+        }
+      ],
+      "duration_ms": 145099,
+      "name": "PANGEA",
+      "url": "https://open.spotify.com/track/0BA0Gdyz3UK8PJC7c44lK7"
     },
     {
       "added_at": "2026-12-11 03:20:54",
@@ -741,22 +741,6 @@
       "url": "https://open.spotify.com/track/5U1UoeR6Dh0BwzoRtcXhvc"
     },
     {
-      "added_at": "2026-04-17 03:49:21",
-      "album": {
-        "name": "LOVE, LOVE, LOVE",
-        "url": "https://open.spotify.com/album/1blSqiJB7glrGiCVEQZG3f"
-      },
-      "artists": [
-        {
-          "name": "Stephen Sanchez",
-          "url": "https://open.spotify.com/artist/5XKFrudbV4IiuE5WuTPRmT"
-        }
-      ],
-      "duration_ms": 242287,
-      "name": "LOVE, LOVE, LOVE",
-      "url": "https://open.spotify.com/track/3j49aLXWWkbjQyUyvngokI"
-    },
-    {
       "added_at": "2026-10-20 15:00:08",
       "album": {
         "name": "\u30ed\u30fc\u30eb\u30d7\u30ec\u30a4\u30f3\u30b0\u30e9\u30a4\u30d5",
@@ -771,6 +755,22 @@
       "duration_ms": 215604,
       "name": "\u30ed\u30fc\u30eb\u30d7\u30ec\u30a4\u30f3\u30b0\u30e9\u30a4\u30d5",
       "url": "https://open.spotify.com/track/0g8Hl3MceZMSArjHbFsQaU"
+    },
+    {
+      "added_at": "2026-04-17 03:49:21",
+      "album": {
+        "name": "LOVE, LOVE, LOVE",
+        "url": "https://open.spotify.com/album/1blSqiJB7glrGiCVEQZG3f"
+      },
+      "artists": [
+        {
+          "name": "Stephen Sanchez",
+          "url": "https://open.spotify.com/artist/5XKFrudbV4IiuE5WuTPRmT"
+        }
+      ],
+      "duration_ms": 242287,
+      "name": "LOVE, LOVE, LOVE",
+      "url": "https://open.spotify.com/track/3j49aLXWWkbjQyUyvngokI"
     },
     {
       "added_at": "2026-10-20 15:00:08",
@@ -945,6 +945,22 @@
       "url": "https://open.spotify.com/track/7iOXb777qN8aqu8ulgZd6l"
     },
     {
+      "added_at": "2026-12-11 03:20:54",
+      "album": {
+        "name": "ZIP ROCK STAR 2",
+        "url": "https://open.spotify.com/album/2rJzXmspuogJc29T4xRQzS"
+      },
+      "artists": [
+        {
+          "name": "HENTAI SHINSHI CLUB",
+          "url": "https://open.spotify.com/artist/4vN78fN1iEh83Pgaesw2jU"
+        }
+      ],
+      "duration_ms": 236388,
+      "name": "OIKAZE",
+      "url": "https://open.spotify.com/track/6P7R9CmduvF8Wl0Vn5vrkP"
+    },
+    {
       "added_at": "2026-04-17 03:49:21",
       "album": {
         "name": "Telepono",
@@ -975,22 +991,6 @@
       "duration_ms": 163360,
       "name": "6 FEET UNDER",
       "url": "https://open.spotify.com/track/2X1desrdxPyzUKrjlNpGom"
-    },
-    {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
-        "name": "ZIP ROCK STAR 2",
-        "url": "https://open.spotify.com/album/2rJzXmspuogJc29T4xRQzS"
-      },
-      "artists": [
-        {
-          "name": "HENTAI SHINSHI CLUB",
-          "url": "https://open.spotify.com/artist/4vN78fN1iEh83Pgaesw2jU"
-        }
-      ],
-      "duration_ms": 236388,
-      "name": "OIKAZE",
-      "url": "https://open.spotify.com/track/6P7R9CmduvF8Wl0Vn5vrkP"
     },
     {
       "added_at": "2026-11-06 09:34:56",
@@ -1071,6 +1071,22 @@
       "duration_ms": 150943,
       "name": "When the Night Feels My Song",
       "url": "https://open.spotify.com/track/2QAfvEXiEihVL1VGt2NrRS"
+    },
+    {
+      "added_at": "2026-12-11 03:20:54",
+      "album": {
+        "name": "Hard Candy Christmas",
+        "url": "https://open.spotify.com/album/4LnmKYUbHkS0aUzKVwLfJi"
+      },
+      "artists": [
+        {
+          "name": "spill tab",
+          "url": "https://open.spotify.com/artist/3qqkHeEhezlIaNj1vFYH2r"
+        }
+      ],
+      "duration_ms": 187653,
+      "name": "Hard Candy Christmas",
+      "url": "https://open.spotify.com/track/5gDX9qzWe021nwTnXfNYyc"
     },
     {
       "added_at": "2026-12-11 03:20:54",
@@ -1163,22 +1179,6 @@
       "duration_ms": 173778,
       "name": "Todo Baila (feat. M. Ward)",
       "url": "https://open.spotify.com/track/2rkUvywotsLZBxHg4L6YP2"
-    },
-    {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
-        "name": "decembers",
-        "url": "https://open.spotify.com/album/0MDDTaC2fPo3GLY82z1VV9"
-      },
-      "artists": [
-        {
-          "name": "SOAK",
-          "url": "https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv"
-        }
-      ],
-      "duration_ms": 242640,
-      "name": "woodstock",
-      "url": "https://open.spotify.com/track/5ifA7LTQJ4c8FOqLk1xNYr"
     }
   ],
   "unique_name": "Happy Stroll - \u97f3\u697d\u3068\u6563\u6b69 - ",

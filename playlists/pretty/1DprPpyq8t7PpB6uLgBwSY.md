@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1DprPpyq8t7PpB6uLgBwSY.md) - [plain]
 
 > 
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 2 likes - 31 songs - 1 hr 44 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 2 likes - 32 songs - 1 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,5 +39,6 @@ pretty - [cumulative](/playlists/cumulative/1DprPpyq8t7PpB6uLgBwSY.md) - [plain]
 | 29 | [Crazy = Genius](https://open.spotify.com/track/6V68ItawQkQlZhYIf1S86C) | [Panic! At The Disco](https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK) | [Death of a Bachelor](https://open.spotify.com/album/6twKQ0EsUJHVlAr6XBylrj) | 3:18 |
 | 30 | [Grifters](https://open.spotify.com/track/7D0H4hT1QAIWb0M02IgFX8) | [Charming Disaster](https://open.spotify.com/artist/1RjkfhamohczSXjFy5WcZh) | [Love, Crime & Other Trouble](https://open.spotify.com/album/4H1ejfeqzHNozHMP0u3r0v) | 3:15 |
 | 31 | [Absinthe](https://open.spotify.com/track/4hs2FbesB8qo6H5Berbikd) | [I DONT KNOW HOW BUT THEY FOUND ME](https://open.spotify.com/artist/0Raaw7kr1Vzat4ZvHzjsJR) | [1981 Extended Play](https://open.spotify.com/album/6JmnnC2r3mvEFugTomuxWG) | 3:03 |
+| 32 | [JOYRIDE.](https://open.spotify.com/track/7Irq3diEoAatji9snaUuwq) | [Kesha](https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX) | [.](https://open.spotify.com/album/0kjnLvCvaGwRDJ53kvdqi9) | 2:30 |
 
-Snapshot ID: `AAAAJuOR1vG0rikB4HlTeDm9ElwDKRUy`
+Snapshot ID: `AAAAJ/uajKbH6/xtdZRefXlYqqvU3K5n`

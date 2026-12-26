@@ -1,6 +1,6 @@
 {
   "description": "Relax with deep house and electronica.",
-  "num_followers": 404185,
+  "num_followers": 404184,
   "original_name": "Afterhours",
   "owner": {
     "name": "Spotify",
@@ -963,6 +963,22 @@
     {
       "added_at": "2026-08-14 04:00:25",
       "album": {
+        "name": "Eyes Alive",
+        "url": "https://open.spotify.com/album/6NAGlFY0sQqLG6eQxzR6X5"
+      },
+      "artists": [
+        {
+          "name": "HVOB",
+          "url": "https://open.spotify.com/artist/6RAx8RRxoHeJIqD2d0EjOa"
+        }
+      ],
+      "duration_ms": 365069,
+      "name": "Eyes Alive",
+      "url": "https://open.spotify.com/track/4MA5ZAVcGUzomiE4uJSPUb"
+    },
+    {
+      "added_at": "2026-08-14 04:00:25",
+      "album": {
         "name": "A Radiant Sign (Remixed)",
         "url": "https://open.spotify.com/album/5gWPZTg4FHp9yi7uXjDGgM"
       },
@@ -1003,22 +1019,6 @@
     {
       "added_at": "2026-08-14 04:00:25",
       "album": {
-        "name": "Eyes Alive",
-        "url": "https://open.spotify.com/album/6NAGlFY0sQqLG6eQxzR6X5"
-      },
-      "artists": [
-        {
-          "name": "HVOB",
-          "url": "https://open.spotify.com/artist/6RAx8RRxoHeJIqD2d0EjOa"
-        }
-      ],
-      "duration_ms": 365069,
-      "name": "Eyes Alive",
-      "url": "https://open.spotify.com/track/4MA5ZAVcGUzomiE4uJSPUb"
-    },
-    {
-      "added_at": "2026-08-14 04:00:25",
-      "album": {
         "name": "Let You In (feat. East Forest)",
         "url": "https://open.spotify.com/album/5HxnTLT7UjQ2DQxtaYqG1T"
       },
@@ -1035,26 +1035,6 @@
       "duration_ms": 356373,
       "name": "Let You In (feat. East Forest)",
       "url": "https://open.spotify.com/track/2weK6bsvMtRaYWydEnMhfw"
-    },
-    {
-      "added_at": "2026-08-14 04:00:25",
-      "album": {
-        "name": "Some Type Of Skin",
-        "url": "https://open.spotify.com/album/1kLM9sRXSaIxGRz18pE6DU"
-      },
-      "artists": [
-        {
-          "name": "AURORA",
-          "url": "https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N"
-        },
-        {
-          "name": "Sofia Kourtesis",
-          "url": "https://open.spotify.com/artist/7wXTWO45lqpUejDkike0Gf"
-        }
-      ],
-      "duration_ms": 204693,
-      "name": "Some Type of Skin - Sofia Kourtesis Remix",
-      "url": "https://open.spotify.com/track/3JESF4y5o29QYebTheGju0"
     },
     {
       "added_at": "2026-08-14 04:00:25",
@@ -1079,6 +1059,26 @@
       "duration_ms": 224467,
       "name": "Need To Feel Loved - Nils Hoffmann Remix",
       "url": "https://open.spotify.com/track/20ctMnCm00vFtUUUQYSskZ"
+    },
+    {
+      "added_at": "2026-08-14 04:00:25",
+      "album": {
+        "name": "Some Type Of Skin",
+        "url": "https://open.spotify.com/album/1kLM9sRXSaIxGRz18pE6DU"
+      },
+      "artists": [
+        {
+          "name": "AURORA",
+          "url": "https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N"
+        },
+        {
+          "name": "Sofia Kourtesis",
+          "url": "https://open.spotify.com/artist/7wXTWO45lqpUejDkike0Gf"
+        }
+      ],
+      "duration_ms": 204693,
+      "name": "Some Type of Skin - Sofia Kourtesis Remix",
+      "url": "https://open.spotify.com/track/3JESF4y5o29QYebTheGju0"
     },
     {
       "added_at": "2026-08-14 04:00:25",

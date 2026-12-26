@@ -2,7 +2,7 @@
 
 ### [New Music Friday Canada](https://open.spotify.com/playlist/37i9dQZF1DX5DfG8gQdC3F)
 
-> The latest from Carrie Okay, The Chainsmokers, BLOND:ISH, Helena Deland, SonReal and Preston Pablo.
+> We'll be back next week\. Head over to <a href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk">New Music Friday USA</a> for the latest in music\. Merry Christmas and Happy Holidays!
 
 25,311 songs - 56 day 2 hr 30 min
 

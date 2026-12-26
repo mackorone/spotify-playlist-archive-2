@@ -1,6 +1,6 @@
 {
   "description": "New and recent favorites of Progressive Metal. Cover: Enslaved",
-  "num_followers": 572746,
+  "num_followers": 572748,
   "original_name": "Progressive Metal",
   "owner": {
     "name": "Spotify",
@@ -499,22 +499,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Bloom",
-        "url": "https://open.spotify.com/album/6BywEZXdVGerOv0qRNLbnF"
-      },
-      "artists": [
-        {
-          "name": "Infected Rain",
-          "url": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY"
-        }
-      ],
-      "duration_ms": 200240,
-      "name": "Bloom",
-      "url": "https://open.spotify.com/track/6sjyGLAbwiMXP0eVHanA75"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Onsra",
         "url": "https://open.spotify.com/album/10U8LiPvSiWJJSh0wbAUAv"
       },
@@ -527,6 +511,22 @@
       "duration_ms": 173000,
       "name": "Onsra",
       "url": "https://open.spotify.com/track/2hs76oH0fJ5Hbqc2LhoRFY"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Bloom",
+        "url": "https://open.spotify.com/album/6BywEZXdVGerOv0qRNLbnF"
+      },
+      "artists": [
+        {
+          "name": "Infected Rain",
+          "url": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY"
+        }
+      ],
+      "duration_ms": 200240,
+      "name": "Bloom",
+      "url": "https://open.spotify.com/track/6sjyGLAbwiMXP0eVHanA75"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Trame Noire",
-        "url": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
-      },
-      "artists": [
-        {
-          "name": "Hypno5e",
-          "url": "https://open.spotify.com/artist/5bPOuhK95xuq1UKdiqsysz"
-        }
-      ],
-      "duration_ms": 595558,
-      "name": "Trame Noire",
-      "url": "https://open.spotify.com/track/47wP6GnK6IbSns0brAJW3k"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "The Blue Nowhere",
         "url": "https://open.spotify.com/album/7qy9gnX5SXAeW9fO6pzwTh"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 628453,
       "name": "Absent Thereafter",
       "url": "https://open.spotify.com/track/55nkp5SGyMMweXrAlbv4a9"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Trame Noire",
+        "url": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
+      },
+      "artists": [
+        {
+          "name": "Hypno5e",
+          "url": "https://open.spotify.com/artist/5bPOuhK95xuq1UKdiqsysz"
+        }
+      ],
+      "duration_ms": 595558,
+      "name": "Trame Noire",
+      "url": "https://open.spotify.com/track/47wP6GnK6IbSns0brAJW3k"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "The Phantom Void",
-        "url": "https://open.spotify.com/album/3i6luWWKFx8rfVYfdfNV7E"
-      },
-      "artists": [
-        {
-          "name": "Long Distance Calling",
-          "url": "https://open.spotify.com/artist/3SiCxhceGZgzusCLHd4Zz6"
-        }
-      ],
-      "duration_ms": 473426,
-      "name": "Phantom Void",
-      "url": "https://open.spotify.com/track/5Q46MHpnqwiFcMIMGMjNVU"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Signal Fire",
         "url": "https://open.spotify.com/album/5aicoDUfebJ8VrpgH3vDHd"
       },
@@ -1639,18 +1623,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "PowerNerd",
-        "url": "https://open.spotify.com/album/6G9gnBnXUAK6s87aNa7NMY"
+        "name": "The Phantom Void",
+        "url": "https://open.spotify.com/album/3i6luWWKFx8rfVYfdfNV7E"
       },
       "artists": [
         {
-          "name": "Devin Townsend",
-          "url": "https://open.spotify.com/artist/6uejjWIOshliv2Ho0OJAQN"
+          "name": "Long Distance Calling",
+          "url": "https://open.spotify.com/artist/3SiCxhceGZgzusCLHd4Zz6"
         }
       ],
-      "duration_ms": 208431,
-      "name": "PowerNerd",
-      "url": "https://open.spotify.com/track/4iZk14JjaPO94fDVShNgdV"
+      "duration_ms": 473426,
+      "name": "Phantom Void",
+      "url": "https://open.spotify.com/track/5Q46MHpnqwiFcMIMGMjNVU"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1671,18 +1655,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Castle In The Sky",
-        "url": "https://open.spotify.com/album/0kDBMVEXfjZu41hYyzJ9Bl"
+        "name": "PowerNerd",
+        "url": "https://open.spotify.com/album/6G9gnBnXUAK6s87aNa7NMY"
       },
       "artists": [
         {
-          "name": "Within The Ruins",
-          "url": "https://open.spotify.com/artist/5mscNJ6lE9Kj7tWv4iCk7y"
+          "name": "Devin Townsend",
+          "url": "https://open.spotify.com/artist/6uejjWIOshliv2Ho0OJAQN"
         }
       ],
-      "duration_ms": 304500,
-      "name": "Castle In The Sky",
-      "url": "https://open.spotify.com/track/3G6HSTP5Y63jis4xaOCmNT"
+      "duration_ms": 208431,
+      "name": "PowerNerd",
+      "url": "https://open.spotify.com/track/4iZk14JjaPO94fDVShNgdV"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1703,6 +1687,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Castle In The Sky",
+        "url": "https://open.spotify.com/album/0kDBMVEXfjZu41hYyzJ9Bl"
+      },
+      "artists": [
+        {
+          "name": "Within The Ruins",
+          "url": "https://open.spotify.com/artist/5mscNJ6lE9Kj7tWv4iCk7y"
+        }
+      ],
+      "duration_ms": 304500,
+      "name": "Castle In The Sky",
+      "url": "https://open.spotify.com/track/3G6HSTP5Y63jis4xaOCmNT"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Winds of Time",
         "url": "https://open.spotify.com/album/5fR2dtNeHgvBVawwNz1c0N"
       },
@@ -1715,6 +1715,22 @@
       "duration_ms": 640306,
       "name": "Winds of Time",
       "url": "https://open.spotify.com/track/7piaXNn95jDeesxcdLca7E"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Insanium",
+        "url": "https://open.spotify.com/album/4BZUFFuZsZ5F4prX6GWOxv"
+      },
+      "artists": [
+        {
+          "name": "Whom Gods Destroy",
+          "url": "https://open.spotify.com/artist/6CPRNvNZxQq4thYYQVijUH"
+        }
+      ],
+      "duration_ms": 398720,
+      "name": "In the Name of War",
+      "url": "https://open.spotify.com/track/3fC5DH3Pu3DzCHlgtBUZVd"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1743,22 +1759,6 @@
       "duration_ms": 267813,
       "name": "Purified by Vengeance (Instrumental) [feat. Mark Holcomb, Periphery & Mick Gordon]",
       "url": "https://open.spotify.com/track/39TLRxXsT5Ar1vM0q7JZS2"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Insanium",
-        "url": "https://open.spotify.com/album/4BZUFFuZsZ5F4prX6GWOxv"
-      },
-      "artists": [
-        {
-          "name": "Whom Gods Destroy",
-          "url": "https://open.spotify.com/artist/6CPRNvNZxQq4thYYQVijUH"
-        }
-      ],
-      "duration_ms": 398720,
-      "name": "In the Name of War",
-      "url": "https://open.spotify.com/track/3fC5DH3Pu3DzCHlgtBUZVd"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1923,22 +1923,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Into the Light",
-        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
-      },
-      "artists": [
-        {
-          "name": "Myrath",
-          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
-        }
-      ],
-      "duration_ms": 295866,
-      "name": "Into the Light",
-      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "A gy\u00f6ny\u00f6r\u0171 \u00e1lmok ezut\u00e1n j\u00f6nnek",
         "url": "https://open.spotify.com/album/52eVUmr6MWQ9cN4amcZnJh"
       },
@@ -1951,6 +1935,22 @@
       "duration_ms": 193800,
       "name": "A gy\u00f6ny\u00f6r\u0171 \u00e1lmok ezut\u00e1n j\u00f6nnek",
       "url": "https://open.spotify.com/track/6RxNy0WXVOya0HvyYyFBZ5"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Into the Light",
+        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
+      },
+      "artists": [
+        {
+          "name": "Myrath",
+          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
+        }
+      ],
+      "duration_ms": 295866,
+      "name": "Into the Light",
+      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2099,22 +2099,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Moral and Consequence",
-        "url": "https://open.spotify.com/album/04miOpfHNxtzJXZ0KEywz0"
-      },
-      "artists": [
-        {
-          "name": "Frost*",
-          "url": "https://open.spotify.com/artist/1Ha9FtCeuoajMbOG4Kz2d7"
-        }
-      ],
-      "duration_ms": 493223,
-      "name": "Moral and Consequence",
-      "url": "https://open.spotify.com/track/3cOfZRIrGGGnNdkndnmtEC"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Overwhelming Love",
         "url": "https://open.spotify.com/album/7AKhS9gGnRyTEh6gsdnXpn"
       },
@@ -2131,18 +2115,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Envy",
-        "url": "https://open.spotify.com/album/2VA3u3c4lz0rZMisWxCIqN"
+        "name": "Moral and Consequence",
+        "url": "https://open.spotify.com/album/04miOpfHNxtzJXZ0KEywz0"
       },
       "artists": [
         {
-          "name": "Theraphosa",
-          "url": "https://open.spotify.com/artist/6KbRoNB73W0QozKoQ7T2Ge"
+          "name": "Frost*",
+          "url": "https://open.spotify.com/artist/1Ha9FtCeuoajMbOG4Kz2d7"
         }
       ],
-      "duration_ms": 270344,
-      "name": "Envy",
-      "url": "https://open.spotify.com/track/3BoLYG2QSpR1bCOhuTUsYR"
+      "duration_ms": 493223,
+      "name": "Moral and Consequence",
+      "url": "https://open.spotify.com/track/3cOfZRIrGGGnNdkndnmtEC"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2159,6 +2143,22 @@
       "duration_ms": 215000,
       "name": "Causality's Grip",
       "url": "https://open.spotify.com/track/4LAnkpI6JW7bB4hRwMYF3y"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Envy",
+        "url": "https://open.spotify.com/album/2VA3u3c4lz0rZMisWxCIqN"
+      },
+      "artists": [
+        {
+          "name": "Theraphosa",
+          "url": "https://open.spotify.com/artist/6KbRoNB73W0QozKoQ7T2Ge"
+        }
+      ],
+      "duration_ms": 270344,
+      "name": "Envy",
+      "url": "https://open.spotify.com/track/3BoLYG2QSpR1bCOhuTUsYR"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2211,6 +2211,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Third Shot",
+        "url": "https://open.spotify.com/album/0VuG7jFHxSTKxR3ggdKm2v"
+      },
+      "artists": [
+        {
+          "name": "Astronoid",
+          "url": "https://open.spotify.com/artist/2S13OV7nLeciVigE0Wxo7E"
+        }
+      ],
+      "duration_ms": 312000,
+      "name": "Third Shot",
+      "url": "https://open.spotify.com/track/5x7efls0j9BZt1jgQXU36T"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Piros kocsi, fekete \u00e9j",
         "url": "https://open.spotify.com/album/0jLHOyvimhtp1UQEGfTF9z"
       },
@@ -2243,22 +2259,6 @@
       "duration_ms": 214000,
       "name": "PANIK",
       "url": "https://open.spotify.com/track/3cETXA1GfQYdAajbUDohJZ"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Third Shot",
-        "url": "https://open.spotify.com/album/0VuG7jFHxSTKxR3ggdKm2v"
-      },
-      "artists": [
-        {
-          "name": "Astronoid",
-          "url": "https://open.spotify.com/artist/2S13OV7nLeciVigE0Wxo7E"
-        }
-      ],
-      "duration_ms": 312000,
-      "name": "Third Shot",
-      "url": "https://open.spotify.com/track/5x7efls0j9BZt1jgQXU36T"
     },
     {
       "added_at": "2026-11-20 05:02:04",

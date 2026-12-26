@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWHw0yK8z3Pm.md) - [plain]
 
 > Fearless sounds at the crossroads of country and folk\. Cover: Lisa LeBlanc
 
-[Spotify](https://open.spotify.com/user/spotify) - 70,408 likes - 100 songs - 5 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 70,405 likes - 100 songs - 5 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,9 +87,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWHw0yK8z3Pm.md) - [plain]
 | 77 | [Memories and Empties](https://open.spotify.com/track/2dlgdp1u8EgOWOy2ABLpg7) | [Colter Wall](https://open.spotify.com/artist/3xYXYzm9H3RzyQgBrYwIcx) | [Memories and Empties](https://open.spotify.com/album/3QB0ZTQH0RScbnHefHB2wr) | 3:22 |
 | 78 | [Angel](https://open.spotify.com/track/3SwFHgWiPsGEHSBYpCfM1W) | [Gabriella Rose](https://open.spotify.com/artist/4Ff6AJhOGPhMC1wezoZNTj) | [I Just Wanna Be Loved](https://open.spotify.com/album/6fJ8HGPgv0iwvcBQpC6Emg) | 3:02 |
 | 79 | [Hometown](https://open.spotify.com/track/7AsJDg1nrIoaFk7E18O2wv) | [Pelch](https://open.spotify.com/artist/1sJoi3cOOQf2J21k7K8FjV) | [Hometown](https://open.spotify.com/album/3tLfUHXsORut2UJHpqdezK) | 2:28 |
-| 80 | [Stuff](https://open.spotify.com/track/7bGFbEzrG66G5oah25BnHw) | [Bella White](https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V) | [A Sign In The Weather](https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz) | 3:23 |
-| 81 | [Jaded Songbirds](https://open.spotify.com/track/4Rq65TqCn47STqWZZPfPzf) | [Anna Graves](https://open.spotify.com/artist/4j9vFTGkTHf54MjcZvedcT) | [America's Greatest Burnout](https://open.spotify.com/album/6Dt8xZegPiDE6unSE0n7rM) | 3:06 |
-| 82 | [right by my side](https://open.spotify.com/track/4PPuGYLJA0PrQObLui6wex) | [Eric Kane](https://open.spotify.com/artist/1c0It57ov3NYgwdU1trh2Y) | [right by my side](https://open.spotify.com/album/3KOBVybYa8lG5Ko5PJtZT9) | 3:26 |
+| 80 | [right by my side](https://open.spotify.com/track/4PPuGYLJA0PrQObLui6wex) | [Eric Kane](https://open.spotify.com/artist/1c0It57ov3NYgwdU1trh2Y) | [right by my side](https://open.spotify.com/album/3KOBVybYa8lG5Ko5PJtZT9) | 3:26 |
+| 81 | [Stuff](https://open.spotify.com/track/7bGFbEzrG66G5oah25BnHw) | [Bella White](https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V) | [A Sign In The Weather](https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz) | 3:23 |
+| 82 | [Jaded Songbirds](https://open.spotify.com/track/4Rq65TqCn47STqWZZPfPzf) | [Anna Graves](https://open.spotify.com/artist/4j9vFTGkTHf54MjcZvedcT) | [America's Greatest Burnout](https://open.spotify.com/album/6Dt8xZegPiDE6unSE0n7rM) | 3:06 |
 | 83 | [Human](https://open.spotify.com/track/63oBWU1UnEwk5z441Xjngq) | [Brandi Carlile](https://open.spotify.com/artist/2sG4zTOLvjKG1PSoOyf5Ej) | [Returning To Myself](https://open.spotify.com/album/3e2Q0TkwIIfmWUAssLAJ8U) | 4:20 |
 | 84 | [Slowly](https://open.spotify.com/track/7JxTS8CQYhbGWyKQGlODRX) | [49 Winchester](https://open.spotify.com/artist/1JWMpIl0nhqFJNdO3IOQ20) | [Slowly](https://open.spotify.com/album/4SgZ5WAc9sh048NJmht81X) | 3:11 |
 | 85 | [If There's A Heaven](https://open.spotify.com/track/7lfCazSXAmsNc1bZ3d4zwx) | [Noah Cyrus](https://open.spotify.com/artist/55fhWPvDiMpLnE4ZzNXZyW), [Stephen Wilson Jr.](https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd) | [If There's A Heaven](https://open.spotify.com/album/2wztGzC37E9wJez5AMCJf3) | 5:01 |
@@ -107,6 +107,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWHw0yK8z3Pm.md) - [plain]
 | 97 | [Main Street U.S.A.](https://open.spotify.com/track/0vBLkHfCoJ7SEVyzDW86Co) | [Grace Potter](https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht) | [Trespasser](https://open.spotify.com/album/5LsTcgEL5o7ivH0CUeAgXm) | 3:35 |
 | 98 | [Sad State Of Mind](https://open.spotify.com/track/5nmRoF8pVdB2R4QbkpkFJH) | [Kady Zadora](https://open.spotify.com/artist/3e5ErlzlEHeOEHgAH0Oeew) | [Sad State Of Mind](https://open.spotify.com/album/5NIJwhadrjFd7zqbaFWdTs) | 2:39 |
 | 99 | [Rearview](https://open.spotify.com/track/3ch8gS3RWmIfpTvExfVBJb) | [Kyle McKearney](https://open.spotify.com/artist/7sAGzb8R5byxD1U13npShz) | [Rearview](https://open.spotify.com/album/2FZakM4qEkdslB5d4BrSiS) | 3:08 |
-| 100 | [Drift Away](https://open.spotify.com/track/6G7jQQIOG0BQxVkqPgywag) | [Orville Peck](https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo) | [Drift Away](https://open.spotify.com/album/6wTQPJhjkjRO50PVp2Wa2B) | 3:25 |
+| 100 | [Daisies](https://open.spotify.com/track/4q0uQNqaIchPOgvhODEsnG) | [Lily Meola](https://open.spotify.com/artist/5WC6EbIrTO76x30w5LtzS6) | [Daisies](https://open.spotify.com/album/2xW159PeikPpj7jIIJpjdv) | 3:43 |
 
 Snapshot ID: `AAAAAISuou1GLLSQHnBBoEYsxTEvxIUs`

@@ -4,11 +4,11 @@
 
 > Best EQUAL tracks from 2026 as determined by our editors\. Cover: ADÉLA
 
-3,209 songs - 7 day 9 hr 57 min
+3,210 songs - 7 day 9 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| ["forever"](https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW) | [Alicia Moffet](https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1) | ["forever"](https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK) | 3:30 | 2026-12-02 |  |
+| ["forever"](https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW) | [Alicia Moffet](https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1) | ["forever"](https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK) | 3:30 | 2026-12-02 | 2026-12-26 |
 | [\*\~Silencio...Shh](https://open.spotify.com/track/4GEH1FbhEEgnt2NNpHoPYA) | [Marf 邱彥筒](https://open.spotify.com/artist/5Lhq78PvbkHyCYiKuPHr08) | [\*\~Silencio...Shh](https://open.spotify.com/album/4sdDj0R43l053n4BF8UZ1G) | 3:24 | 2023-04-05 | 2023-05-04 |
 | [0.1秒後的世界](https://open.spotify.com/track/6HOzptW6b05V4AFp3nBOCf) | [Panther Chan](https://open.spotify.com/artist/3jS58yKkLzOd8S8IHyCsEm) | [0.1秒後的世界](https://open.spotify.com/album/4OzlVA1SKFZCmsXgCALaft) | 4:41 | 2025-01-08 | 2025-02-06 |
 | [0h G0D!!](https://open.spotify.com/track/3wvGpG9cbnWKYlMfLwyLXh) | [4s4ki](https://open.spotify.com/artist/5yCWuaBlu42BKsnW89brND) | [0h G0D!!](https://open.spotify.com/album/72t0guyJB2U5L9wM4ynPTM) | 2:40 | 2022-02-03 | 2022-03-09 |
@@ -866,6 +866,7 @@
 | [Fa Lenni](https://open.spotify.com/track/5tljYBwXPzxZ7TpLEWF8qM) | [Дeva](https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ) | [Csillag](https://open.spotify.com/album/3XU3AoSYQMuolJpj7kebC3) | 5:29 | 2025-07-16 | 2025-08-07 |
 | [Faded \(Raw\)](https://open.spotify.com/track/5AxEGHRwgBqFDZ20ilkCw6) | [Illest Morena](https://open.spotify.com/artist/2zRoFfKfqM5jaUysSG9EUI) | [Faded \(Raw\)](https://open.spotify.com/album/1YoTE6M7v7oQcdv5gHM0kb) | 2:55 | 2024-01-10 | 2024-03-07 |
 | [Failed English](https://open.spotify.com/track/7InQCJowZV0DoonCNE4mdv) | [AVIV](https://open.spotify.com/artist/1EWcnusq6BavKMW5OCsRMo) | [Failed English](https://open.spotify.com/album/0EsAm6SXsqxYhmTA7g6PKG) | 2:43 | 2022-01-05 | 2022-02-03 |
+| [Fais gaffe à toi](https://open.spotify.com/track/5SnA8y9M6VFMZlIeDiWOdN) | [Mentissa](https://open.spotify.com/artist/0cb0p26TbAeBeekZHfxWlS) | [Enfants difficiles](https://open.spotify.com/album/4LBVG6xRVEARelv5vhCQVU) | 2:51 | 2026-12-02 |  |
 | [Faixa Rosa \(feat\. Mc Carol\)](https://open.spotify.com/track/6ADQaiTWb63joaiYYXPUAf) | [Papatinho](https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv), [Jojo Maronttinni](https://open.spotify.com/artist/6bGwi8TG7T8Vcp415XooE5), [Mc Dricka](https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q), [Mc Carol](https://open.spotify.com/artist/78jcF59aMpz63E2TYmntws) | [Faixa Rosa \(feat\. Mc Carol\)](https://open.spotify.com/album/5RzMHKloQw9dB6S8OWEzsz) | 2:33 | 2022-06-01 | 2023-01-04 |
 | [Fake Happy](https://open.spotify.com/track/7z45AkgscpK9Vh5WyfF3iP) | [Seori](https://open.spotify.com/artist/2bWTIIQP9zaVc55RaMGu7e) | [Fake Happy](https://open.spotify.com/album/3Yrgk8MqQG9YCUls0iSLHv) | 2:50 | 2024-04-17 | 2024-05-03 |
 | [Fallin'](https://open.spotify.com/track/0KQx6HOpJueiSkztcS0r7D) | [Alicia Keys](https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa) | [Songs In A Minor](https://open.spotify.com/album/5qUlPoDmNxCSzqVx81RDLJ) | 3:30 | 2026-06-03 | 2026-10-08 |

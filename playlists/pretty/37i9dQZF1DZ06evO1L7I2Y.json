@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3714,
+  "num_followers": 3713,
   "original_name": "This Is N.I.N.A",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAAD+6Ir2+GNPRKsorZB2ZXd+",
+  "snapshot_id": "ayxggAAAAABMiVTC6dpc7aOKC+6aiAR7",
   "tracks": [
     {
       "added_at": null,
@@ -499,34 +499,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "B.U.M.B.A",
-        "url": "https://open.spotify.com/album/52TiBFmTsmlH8CZAgK6x61"
-      },
-      "artists": [
-        {
-          "name": "Roman\u00ed",
-          "url": "https://open.spotify.com/artist/6vw2vtVIu06GBH1elkbA3K"
-        },
-        {
-          "name": "N.I.N.A",
-          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
-        },
-        {
-          "name": "AMER7CANO",
-          "url": "https://open.spotify.com/artist/1mXCoAbb2K8iyN7y7iaVyq"
-        },
-        {
-          "name": "CHF",
-          "url": "https://open.spotify.com/artist/1HNVz8Sg0CzK1um1QNB7qS"
-        }
-      ],
-      "duration_ms": 165405,
-      "name": "B.U.M.B.A",
-      "url": "https://open.spotify.com/track/6tIJVX9cbzGpRZfA9Mk6e3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "No Campo",
         "url": "https://open.spotify.com/album/50NjgRzafjAnmQ4IAzx8mN"
       },
@@ -567,6 +539,34 @@
       "duration_ms": 158896,
       "name": "Fruto da V\u00e1rzea",
       "url": "https://open.spotify.com/track/1VUFeSWY5QpK8BSwDbZ0a2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "B.U.M.B.A",
+        "url": "https://open.spotify.com/album/52TiBFmTsmlH8CZAgK6x61"
+      },
+      "artists": [
+        {
+          "name": "Roman\u00ed",
+          "url": "https://open.spotify.com/artist/6vw2vtVIu06GBH1elkbA3K"
+        },
+        {
+          "name": "N.I.N.A",
+          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
+        },
+        {
+          "name": "AMER7CANO",
+          "url": "https://open.spotify.com/artist/1mXCoAbb2K8iyN7y7iaVyq"
+        },
+        {
+          "name": "CHF",
+          "url": "https://open.spotify.com/artist/1HNVz8Sg0CzK1um1QNB7qS"
+        }
+      ],
+      "duration_ms": 165405,
+      "name": "B.U.M.B.A",
+      "url": "https://open.spotify.com/track/6tIJVX9cbzGpRZfA9Mk6e3"
     },
     {
       "added_at": null,
@@ -839,30 +839,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Voc\u00eas V\u00e3o Ter Que Me Engolir (Zagallo)",
-        "url": "https://open.spotify.com/album/6jbAVahDN7PJc3FzhunYOe"
-      },
-      "artists": [
-        {
-          "name": "N.I.N.A",
-          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
-        },
-        {
-          "name": "Sarah Roston",
-          "url": "https://open.spotify.com/artist/44C3vWqUJwprMS1MtcY98U"
-        },
-        {
-          "name": "Dom M",
-          "url": "https://open.spotify.com/artist/1sr9tfI7nXNsh1YPTsPZcn"
-        }
-      ],
-      "duration_ms": 156631,
-      "name": "Voc\u00eas V\u00e3o Ter Que Me Engolir (Zagallo)",
-      "url": "https://open.spotify.com/track/4h4z8f6vGbbESfSiBJZ19b"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "O Jogo Virou",
         "url": "https://open.spotify.com/album/5JMSlSMw4tkpbCWcv5vhFY"
       },
@@ -883,6 +859,30 @@
       "duration_ms": 127443,
       "name": "Levantando a Ta\u00e7a",
       "url": "https://open.spotify.com/track/2Y8Ln12OBjHksmqE5mYH4u"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Voc\u00eas V\u00e3o Ter Que Me Engolir (Zagallo)",
+        "url": "https://open.spotify.com/album/6jbAVahDN7PJc3FzhunYOe"
+      },
+      "artists": [
+        {
+          "name": "N.I.N.A",
+          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
+        },
+        {
+          "name": "Sarah Roston",
+          "url": "https://open.spotify.com/artist/44C3vWqUJwprMS1MtcY98U"
+        },
+        {
+          "name": "Dom M",
+          "url": "https://open.spotify.com/artist/1sr9tfI7nXNsh1YPTsPZcn"
+        }
+      ],
+      "duration_ms": 156631,
+      "name": "Voc\u00eas V\u00e3o Ter Que Me Engolir (Zagallo)",
+      "url": "https://open.spotify.com/track/4h4z8f6vGbbESfSiBJZ19b"
     },
     {
       "added_at": null,

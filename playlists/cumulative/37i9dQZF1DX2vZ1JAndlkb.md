@@ -4,7 +4,7 @@
 
 > Frequências calmantes para relaxamento
 
-125 songs - 6 hr 8 min
+126 songs - 6 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [Brown Noise Baby](https://open.spotify.com/track/32jLpAriwqWXQu7uRFQPDF) | [Science Noise](https://open.spotify.com/artist/21rKXFXyX0IWKpYmoOaP8Q) | [Ambient Brown Noise](https://open.spotify.com/album/6QYNjdZuKZYigTitGT38bG) | 2:21 | 2026-03-31 |  |
 | [Brown Noise Calm Body](https://open.spotify.com/track/5Oc4kS5WF1SBSBenn3gcOu) | [Picturesque Sound](https://open.spotify.com/artist/4kmwcaEZw9Xs2GMUGKaR3D) | [Brown Noise Sleep Escape](https://open.spotify.com/album/3viNE5LfYfm1fgehifXmyE) | 3:12 | 2026-03-31 |  |
 | [Brown Noise Continuum](https://open.spotify.com/track/2k34sNbQDrC0fGCGd0P4qx) | [Bona Nochy](https://open.spotify.com/artist/7g1GgBFicHlx2TFzckGhfL) | [Brown Noise Continuum](https://open.spotify.com/album/6VGXBqCCNNbhkahElV4OAC) | 2:38 | 2026-03-31 |  |
+| [Brown Noise Den](https://open.spotify.com/track/3GsEujzcxVv8TBQcQENy9y) | [State Of Rest](https://open.spotify.com/artist/5H7S5ayJ5VQmg868Hat3zM) | [Brown Noise Den](https://open.spotify.com/album/4H9y4SN6Fw7ZSDHq5EuTWl) | 2:43 | 2026-03-31 |  |
 | [Brown Noise Dreamer](https://open.spotify.com/track/0rTwvDQfxosnWtcnav82MB) | [The Brownian Sleepers](https://open.spotify.com/artist/0knYqGnaAzMnPYgvzubyNN) | [Brown Noise Lullaby](https://open.spotify.com/album/4EGAs1QyIqB7tsSiHRZIbu) | 3:43 | 2026-03-31 |  |
 | [Brown Noise for a Better Sleep](https://open.spotify.com/track/1YQGoYjVe5MInsnmUnclFD) | [The Art of Nature](https://open.spotify.com/artist/1O9LwphbHD5aIvUVGxQqbR) | [Waterfall Brown Noise](https://open.spotify.com/album/3cF28iQrmlV3a0CGk9neK3) | 2:24 | 2026-03-31 |  |
 | [Brown Noise for Better Sleep](https://open.spotify.com/track/0zRljXSN8JP6KgeSWQnrk6) | [Dancing Waves](https://open.spotify.com/artist/6I734cgGnMNAYXbDKI6pxm) | [Brown Noise for Better Sleep](https://open.spotify.com/album/1aUqotTrYhLBmYmAAZ54DB) | 3:40 | 2026-03-31 |  |
@@ -41,7 +42,7 @@
 | [Brown Noise Haven: Relaxation Retreat](https://open.spotify.com/track/7hsG88Yk27DKuCcu88ujB9) | [HQ\-10](https://open.spotify.com/artist/5BntICoXdAWEKAI8q4KGk5) | [Brown Noise Haven: Relaxation Retreat](https://open.spotify.com/album/3JWbuOEdGJw5djg48lhZE7) | 3:13 | 2026-03-31 |  |
 | [Brown Noise Hibernation](https://open.spotify.com/track/44y7Vy4aMXcERazTG82Jgj) | [Alex Slumber](https://open.spotify.com/artist/220bhoAsBPF9N3gZJPgNtF) | [Lull To Brown Noise](https://open.spotify.com/album/5SNc4dgsOvkjPVwtoctXL7) | 3:10 | 2026-03-31 |  |
 | [Brown Noise Hush](https://open.spotify.com/track/05lEyUhKBZ8xzRR4o0KeBo) | [Ozonezzz](https://open.spotify.com/artist/3D4ZyZNY4vP7YHF9CtWQzZ) | [Brown Noise Sounds of Space](https://open.spotify.com/album/1qVlq3BIklC1Ej0V9xuvHq) | 2:40 | 2026-03-31 |  |
-| [Brown Noise Hymn](https://open.spotify.com/track/028Nud2cuoe1KD7n8RNcjQ) | [Nelson Noise](https://open.spotify.com/artist/6CJzQHlafHm7lio0bGcoO8) | [Brown Noise Hymn](https://open.spotify.com/album/37adVJXZEQokbuPFjdgA9F) | 3:38 | 2026-03-31 |  |
+| [Brown Noise Hymn](https://open.spotify.com/track/028Nud2cuoe1KD7n8RNcjQ) | [Nelson Noise](https://open.spotify.com/artist/6CJzQHlafHm7lio0bGcoO8) | [Brown Noise Hymn](https://open.spotify.com/album/37adVJXZEQokbuPFjdgA9F) | 3:38 | 2026-03-31 | 2026-12-26 |
 | [Brown Noise in Montreux](https://open.spotify.com/track/1ihJaVUnBGYB3hc01W3xkz) | [Hum Humming](https://open.spotify.com/artist/4Pv75nATrtWwA5uYCDvxYF) | [Brown Noise Stream](https://open.spotify.com/album/1MVMJYj22Jd7qwQC1blZ2q) | 3:34 | 2026-03-31 |  |
 | [Brown Noise in the Rain](https://open.spotify.com/track/2I11dhGUVOaNT2pLRU43Hz) | [Natural Sound Makers](https://open.spotify.com/artist/3Af6nKYYghPjQMNzRgVXe8) | [Dreamy Brown Noise](https://open.spotify.com/album/0bMOO6BIBGFEeBWna35gjr) | 2:07 | 2026-03-31 |  |
 | [Brown Noise Lullaby](https://open.spotify.com/track/1KDbyLh6A4kXAfjhRO4IeQ) | [Desi Eskil](https://open.spotify.com/artist/4vDXxjHGMDyOaPyUdRXfQj) | [Brown Noise Lullaby](https://open.spotify.com/album/0HuJWuYZrVd1eP3C9Y5Ye0) | 2:14 | 2026-03-31 |  |

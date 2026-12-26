@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvFcCTKoddA.md) - [plain]
 
 > Découvrez les créateurs de demain.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,857 likes - 12 songs - 13 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,856 likes - 12 songs - 13 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,4 +21,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvFcCTKoddA.md) - [plain]
 | 11 | [Le slim politique](https://open.spotify.com/episode/1LjgbjFRXGzGSOQCi9Jn8t) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/show/3duaATT2IJo31MFmyxv0Nf) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/album/3duaATT2IJo31MFmyxv0Nf) | 37:47 |
 | 12 | [4 HISTOIRES FLIPPANTES RACONTÉES PAR LES ABONNÉS \(Le Salon des Mystères \#33\)](https://open.spotify.com/episode/7EsWazATneJKdEVhaidGLE) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/show/1UqMGwKCHXjRJ0PYLMFvhg) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/album/1UqMGwKCHXjRJ0PYLMFvhg) | 1:21:31 |
 
-Snapshot ID: `AAAAAARy6M3wwqqsW4CkWfa0iE0eChoH`
+Snapshot ID: `AAAAAK7jPBI0nou4fPk8RieqHOIL1eeJ`

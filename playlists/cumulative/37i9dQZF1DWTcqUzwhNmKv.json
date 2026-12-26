@@ -1710,7 +1710,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 223076,
       "name": "Arriba La L",
       "url": "https://open.spotify.com/track/1Hl32N6x9KEsSn7FndpDCe"
@@ -18712,6 +18712,28 @@
       "duration_ms": 298360,
       "name": "PEN I S MALL",
       "url": "https://open.spotify.com/track/2ZzD7MEqfjMuUlqYwUGZjx"
+    },
+    {
+      "album": {
+        "name": "Perdido",
+        "url": "https://open.spotify.com/album/0Tp4DzlSV9rr5aq7efMksS"
+      },
+      "artists": [
+        {
+          "name": "Ladrones",
+          "url": "https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6"
+        },
+        {
+          "name": "Prayers",
+          "url": "https://open.spotify.com/artist/7a0G4CC3dZdKAAzVRnaRGu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281923,
+      "name": "Perdido",
+      "url": "https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 
 > All the new indie tracks worth knowing about\. Cover: Vancouver Sleep Clinic
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,234 likes - 100 songs - 5 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,226 likes - 100 songs - 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 | 99 | [Happy Song](https://open.spotify.com/track/3V0xbYs05cHy0kARhRqWcu) | [Ebop](https://open.spotify.com/artist/2Efy3ySYJ83uBkokvfdwxn) | [Happy Song](https://open.spotify.com/album/4d1NqfVe3odpnuqqg24vMg) | 2:44 |
 | 100 | [Wishing Well \- Porches Version](https://open.spotify.com/track/573NKQjwJ8qixIxoEHsEa7) | [daine](https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG), [Porches](https://open.spotify.com/artist/2JzhQYGos3RqV7MT5fWeek) | [Wishing Well \(Porches Version\)](https://open.spotify.com/album/7EFBOZE7J3pO94PAkZtq01) | 3:53 |
 
-Snapshot ID: `AAAAAHcBuGVxccOb5oHxebd7ULShg7Yl`
+Snapshot ID: `AAAAAHM7yGxhxD0t2fGtAuvJMAdm7fvy`

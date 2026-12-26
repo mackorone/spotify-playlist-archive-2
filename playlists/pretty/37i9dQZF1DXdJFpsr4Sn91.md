@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,948 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,945 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 49 | [Mä en oo sun äiti](https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C) | [Raama](https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb) | [Mä en oo sun äiti](https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz) | 2:36 |
 | 50 | [Joki](https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi) | [Coevisto](https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr), [Ella Salo](https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I) | [Joki](https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB) | 3:18 |
 
-Snapshot ID: `AAAAAGCl5nxaIaKlxYyl8EL4j+MzzOb5`
+Snapshot ID: `AAAAALFl2oy4gce59v5iwzLlUi6Zcfj5`

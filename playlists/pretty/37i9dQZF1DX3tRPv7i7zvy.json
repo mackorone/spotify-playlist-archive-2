@@ -1,6 +1,6 @@
 {
   "description": "We Outsideeeee!",
-  "num_followers": 24497,
+  "num_followers": 24516,
   "original_name": "Abonten ",
   "owner": {
     "name": "Spotify",
@@ -891,26 +891,18 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "JUNCTION",
-        "url": "https://open.spotify.com/album/4NHInxPNr71YfYTLl90XNe"
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
       },
       "artists": [
         {
-          "name": "Juls",
-          "url": "https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic"
-        },
-        {
-          "name": "Projexx",
-          "url": "https://open.spotify.com/artist/2DFzMI8SSWPYBBSxVF7b2N"
-        },
-        {
-          "name": "Pa Salieu",
-          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
         }
       ],
-      "duration_ms": 169411,
-      "name": "CUTLASS",
-      "url": "https://open.spotify.com/track/5jD8HMgbV74dlOA7WZdK1I"
+      "duration_ms": 131094,
+      "name": "Aba Jane",
+      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -939,38 +931,26 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "TRAPEEZIUM",
-        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+        "name": "JUNCTION",
+        "url": "https://open.spotify.com/album/4NHInxPNr71YfYTLl90XNe"
       },
       "artists": [
         {
-          "name": "MANAMEPEE",
-          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
-        }
-      ],
-      "duration_ms": 131094,
-      "name": "Aba Jane",
-      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "Where Do We Go From Here",
-        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
-      },
-      "artists": [
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+          "name": "Juls",
+          "url": "https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic"
         },
         {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+          "name": "Projexx",
+          "url": "https://open.spotify.com/artist/2DFzMI8SSWPYBBSxVF7b2N"
+        },
+        {
+          "name": "Pa Salieu",
+          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
         }
       ],
-      "duration_ms": 143119,
-      "name": "IDK (with Sarkodie)",
-      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
+      "duration_ms": 169411,
+      "name": "CUTLASS",
+      "url": "https://open.spotify.com/track/5jD8HMgbV74dlOA7WZdK1I"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -995,6 +975,26 @@
       "duration_ms": 207058,
       "name": "Big Bricks II",
       "url": "https://open.spotify.com/track/6HFMRiaZhoAnOolrwYp9Yu"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "Where Do We Go From Here",
+        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
+      },
+      "artists": [
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        },
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        }
+      ],
+      "duration_ms": 143119,
+      "name": "IDK (with Sarkodie)",
+      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
     },
     {
       "added_at": "2026-12-09 14:13:27",

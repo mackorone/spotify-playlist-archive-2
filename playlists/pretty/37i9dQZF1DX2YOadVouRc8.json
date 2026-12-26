@@ -1,6 +1,6 @@
 {
   "description": "afrobeats: best served chill",
-  "num_followers": 51749,
+  "num_followers": 51771,
   "original_name": "Afro Chill",
   "owner": {
     "name": "Spotify",
@@ -355,6 +355,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Business",
+        "url": "https://open.spotify.com/album/0PFTMjw4ODWOQFOoiiadKI"
+      },
+      "artists": [
+        {
+          "name": "Mavo",
+          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+        }
+      ],
+      "duration_ms": 146490,
+      "name": "Ice Cream",
+      "url": "https://open.spotify.com/track/16TR0AiDrZRV9TFOXBcSE9"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "As We Get High (feat. Omah Lay & BEAM)",
         "url": "https://open.spotify.com/album/0fIi74aWkcWjHkNVRB3QZP"
       },
@@ -379,22 +395,6 @@
       "duration_ms": 177663,
       "name": "As We Get High (feat. Omah Lay & BEAM)",
       "url": "https://open.spotify.com/track/3Yh9cNUxHN0bvkWBQ2QVdK"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Business",
-        "url": "https://open.spotify.com/album/0PFTMjw4ODWOQFOoiiadKI"
-      },
-      "artists": [
-        {
-          "name": "Mavo",
-          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
-        }
-      ],
-      "duration_ms": 146490,
-      "name": "Ice Cream",
-      "url": "https://open.spotify.com/track/16TR0AiDrZRV9TFOXBcSE9"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -783,6 +783,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Bully",
+        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+      },
+      "artists": [
+        {
+          "name": "Monaky",
+          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+        }
+      ],
+      "duration_ms": 146386,
+      "name": "Bully",
+      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Lavida Boy",
         "url": "https://open.spotify.com/album/0dNVbO6bgRlqs1d6jDZ7wy"
       },
@@ -799,22 +815,6 @@
       "duration_ms": 155999,
       "name": "Santorini",
       "url": "https://open.spotify.com/track/4ppNFofJCDaq7rpRDmyAiW"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Bully",
-        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
-      },
-      "artists": [
-        {
-          "name": "Monaky",
-          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
-        }
-      ],
-      "duration_ms": 146386,
-      "name": "Bully",
-      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -907,6 +907,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+      },
+      "artists": [
+        {
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+        }
+      ],
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Fa ye Ope le",
         "url": "https://open.spotify.com/album/5wML2aVhLdxJB3hOsgzZ7a"
       },
@@ -923,22 +939,6 @@
       "duration_ms": 186792,
       "name": "Fa ye Ope le",
       "url": "https://open.spotify.com/track/3S1KdfyONSHDNkr4maEg2a"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
-      },
-      "artists": [
-        {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
-        }
-      ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1439,6 +1439,26 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Tight Rope",
+        "url": "https://open.spotify.com/album/2ZeOk9yRVQfQ7actJcV5Jt"
+      },
+      "artists": [
+        {
+          "name": "Quest ott",
+          "url": "https://open.spotify.com/artist/4x1YCCrjVHd5jAs02esbNJ"
+        },
+        {
+          "name": "Boybreed",
+          "url": "https://open.spotify.com/artist/0c6BBWTsX4cGRLanSDldSc"
+        }
+      ],
+      "duration_ms": 194157,
+      "name": "Tight Rope",
+      "url": "https://open.spotify.com/track/3Oy3IKaPLnx896sd7oiF1w"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Perspe",
         "url": "https://open.spotify.com/album/39q1Diw7kiA322DpcOLOBF"
       },
@@ -1459,26 +1479,6 @@
       "duration_ms": 201000,
       "name": "Perspe",
       "url": "https://open.spotify.com/track/5pVFf9ldLYN9cf7v7Swgax"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Tight Rope",
-        "url": "https://open.spotify.com/album/2ZeOk9yRVQfQ7actJcV5Jt"
-      },
-      "artists": [
-        {
-          "name": "Quest ott",
-          "url": "https://open.spotify.com/artist/4x1YCCrjVHd5jAs02esbNJ"
-        },
-        {
-          "name": "Boybreed",
-          "url": "https://open.spotify.com/artist/0c6BBWTsX4cGRLanSDldSc"
-        }
-      ],
-      "duration_ms": 194157,
-      "name": "Tight Rope",
-      "url": "https://open.spotify.com/track/3Oy3IKaPLnx896sd7oiF1w"
     },
     {
       "added_at": "2026-12-11 00:01:42",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTWeWJBDCc5.md) - [plain]
 
 > 스포티파이 코리아 에디터가 고른 한국의 장소와 일상, 그리고 그곳에 남은 기억을 담은 노래들.
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,826 likes - 50 songs - 3 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,841 likes - 50 songs - 3 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTWeWJBDCc5.md) - [plain]
 | 32 | [Bus Stop](https://open.spotify.com/track/2X0Jlj1hP9q2xP5Lkd8sy4) | [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [MEENOI](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [\[A\]](https://open.spotify.com/album/7EJPkVvOwB787PxrHCrrAE) | 3:01 |
 | 33 | [Will We Be a Melody](https://open.spotify.com/track/5D4ZBKq21jlQW1HUIsg5UZ) | [Nerd Connection](https://open.spotify.com/artist/5WKUZJPvN1SScyggtPFShK) | [New Century Masterpiece Cinema](https://open.spotify.com/album/5KwPMypuECPYBPTNTxKfmy) | 4:58 |
 | 34 | [Seoul Station](https://open.spotify.com/track/6WrdxWqRY2VrXNp3dfxq8L) | [Meaningful Stone](https://open.spotify.com/artist/7EVlq3yUVHbHZZsaYSOcXt) | [To: Hana](https://open.spotify.com/album/2DrgbIxldbp8Tb8hsuwZP9) | 3:56 |
-| 35 | [너](https://open.spotify.com/track/4dR11SE6eYy2hUTC0TbHaW) | [SYSTEM SEOUL](https://open.spotify.com/artist/1YBOO3E40cq9VVNUHeQGDm), [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6) | [SS\-POP 1](https://open.spotify.com/album/0YNxRyJMnNXOfysgawFE8B) | 3:13 |
+| 35 | [너](https://open.spotify.com/track/4dR11SE6eYy2hUTC0TbHaW) | [system seoul](https://open.spotify.com/artist/1YBOO3E40cq9VVNUHeQGDm), [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6) | [SS\-POP 1](https://open.spotify.com/album/0YNxRyJMnNXOfysgawFE8B) | 3:13 |
 | 36 | [9subways](https://open.spotify.com/track/5YNzqONOicls79zGbGsVdi) | [SURL](https://open.spotify.com/artist/7owveHzN1hmQuw6Ojg4sI3) | [Aren't You?](https://open.spotify.com/album/1pyBgBOQTAvZcIEcCluNj6) | 3:25 |
 | 37 | [Yeonnam\-dong](https://open.spotify.com/track/3C54aRHrrtuVWGTlhjQ5Ev) | [RYUL](https://open.spotify.com/artist/6NA2UPZOjtjgrd4aCEiscq), [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F) | [Yeonnam\-dong](https://open.spotify.com/album/6gUBc1UThDuJiksqMxo43l) | 2:35 |
 | 38 | [Home](https://open.spotify.com/track/2bu4MfrvkaACYGemvq2Zzd) | [Choi Yu Ree](https://open.spotify.com/artist/6qvVoPGEqNCyYSjYCgfV1v) | [At least only we](https://open.spotify.com/album/7qaaMiq2ZQOa5XBioK8Tjb) | 4:26 |

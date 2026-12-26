@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5vMTfJy5XKE.md) - [plain]
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-[Spotify](https://open.spotify.com/user/spotify) - 291,334 likes - 176 songs - 9 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 291,686 likes - 176 songs - 9 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru dari Last Child, Rex Orange County, Arash Buana, Keshya Valerie, Stray Kids\. Akan kembali diperbarui tanggal 8 Januari 2027\. Selamat tahun baru!
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,296 likes - 78 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,546 likes - 78 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

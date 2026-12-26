@@ -1,6 +1,6 @@
 {
   "description": "The latest, greatest cinematic soundtracks from the big and small screen.",
-  "num_followers": 336016,
+  "num_followers": 336161,
   "original_name": "New Soundtracks",
   "owner": {
     "name": "Spotify",
@@ -8,6 +8,30 @@
   },
   "snapshot_id": "AAAAAPqqUNcbLcMhUebr8dI1+dDjmEcU",
   "tracks": [
+    {
+      "added_at": "2026-12-25 04:00:46",
+      "album": {
+        "name": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+        "url": "https://open.spotify.com/album/56dAvfOvYJfbnF14yuQhaU"
+      },
+      "artists": [
+        {
+          "name": "Hans Zimmer",
+          "url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ"
+        },
+        {
+          "name": "Kara Talve",
+          "url": "https://open.spotify.com/artist/3EHtbaE4XfijksNLg8kK3N"
+        },
+        {
+          "name": "An\u017ee Rozman",
+          "url": "https://open.spotify.com/artist/6e35AnLj77a8zEL36syCjn"
+        }
+      ],
+      "duration_ms": 296673,
+      "name": "The Boy Who Lived - from \"Harry Potter and the Philosopher's Stone\"",
+      "url": "https://open.spotify.com/track/50KL8lMeyMDjBiritTZGNS"
+    },
     {
       "added_at": "2026-12-25 04:00:46",
       "album": {

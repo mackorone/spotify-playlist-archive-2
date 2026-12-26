@@ -1,6 +1,6 @@
 {
   "description": "De grondleggers van de Nederlandse Hip-hop game",
-  "num_followers": 68460,
+  "num_followers": 68463,
   "original_name": "Grondleggers",
   "owner": {
     "name": "Spotify",
@@ -111,6 +111,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "De Machine",
+        "url": "https://open.spotify.com/album/63WtFhejAbCI1LqPhbwAVZ"
+      },
+      "artists": [
+        {
+          "name": "De Jeugd Van Tegenwoordig",
+          "url": "https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq"
+        }
+      ],
+      "duration_ms": 346280,
+      "name": "Hollereer",
+      "url": "https://open.spotify.com/track/4JVFY7J6eiTQK9JyHn5O7z"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Freddy & Bundy",
         "url": "https://open.spotify.com/album/1ngvghSiq9Ze5hMaTLIIO8"
       },
@@ -127,22 +143,6 @@
       "duration_ms": 200611,
       "name": "Begraaf Me Als Een G",
       "url": "https://open.spotify.com/track/4oW3qbGwpOxDe7wrwblpdQ"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "De Machine",
-        "url": "https://open.spotify.com/album/63WtFhejAbCI1LqPhbwAVZ"
-      },
-      "artists": [
-        {
-          "name": "De Jeugd Van Tegenwoordig",
-          "url": "https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq"
-        }
-      ],
-      "duration_ms": 346280,
-      "name": "Hollereer",
-      "url": "https://open.spotify.com/track/4JVFY7J6eiTQK9JyHn5O7z"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -211,26 +211,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Freddy & Bundy",
-        "url": "https://open.spotify.com/album/1ngvghSiq9Ze5hMaTLIIO8"
-      },
-      "artists": [
-        {
-          "name": "Crooks",
-          "url": "https://open.spotify.com/artist/0UJGBMWuG3d1ACpzVfvD0k"
-        },
-        {
-          "name": "Hef",
-          "url": "https://open.spotify.com/artist/7ge3QfYPMTjDbMoVLuuIuJ"
-        }
-      ],
-      "duration_ms": 164875,
-      "name": "Bijna",
-      "url": "https://open.spotify.com/track/4eVOPP0rkxpyYDWdPqP7Rs"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Mystery Repeats",
         "url": "https://open.spotify.com/album/0cYv2ncIFqmNYjOIeWGn3M"
       },
@@ -251,6 +231,26 @@
       "duration_ms": 166466,
       "name": "Mystery Repeats",
       "url": "https://open.spotify.com/track/409C0oCpMq7DNRojawi1cH"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Freddy & Bundy",
+        "url": "https://open.spotify.com/album/1ngvghSiq9Ze5hMaTLIIO8"
+      },
+      "artists": [
+        {
+          "name": "Crooks",
+          "url": "https://open.spotify.com/artist/0UJGBMWuG3d1ACpzVfvD0k"
+        },
+        {
+          "name": "Hef",
+          "url": "https://open.spotify.com/artist/7ge3QfYPMTjDbMoVLuuIuJ"
+        }
+      ],
+      "duration_ms": 164875,
+      "name": "Bijna",
+      "url": "https://open.spotify.com/track/4eVOPP0rkxpyYDWdPqP7Rs"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -475,22 +475,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Green Magic - Flashbacks",
-        "url": "https://open.spotify.com/album/7fNJXy3AmkLEUeXjBgeK3v"
-      },
-      "artists": [
-        {
-          "name": "Green Gang",
-          "url": "https://open.spotify.com/artist/3iPRyEwKWTfDVgwUKL4X1p"
-        }
-      ],
-      "duration_ms": 252990,
-      "name": "Blijven rennen (Feat. Adje en Hef)",
-      "url": "https://open.spotify.com/track/5uxxDAWqVH20pHZjBLtFlz"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Winne Zonder Strijd",
         "url": "https://open.spotify.com/album/669MIsrGaRpMze2ajXgfE4"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 240506,
       "name": "Zegevieren",
       "url": "https://open.spotify.com/track/7mO12vvu1kHS0VQ4eYRRHm"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Green Magic - Flashbacks",
+        "url": "https://open.spotify.com/album/7fNJXy3AmkLEUeXjBgeK3v"
+      },
+      "artists": [
+        {
+          "name": "Green Gang",
+          "url": "https://open.spotify.com/artist/3iPRyEwKWTfDVgwUKL4X1p"
+        }
+      ],
+      "duration_ms": 252990,
+      "name": "Blijven rennen (Feat. Adje en Hef)",
+      "url": "https://open.spotify.com/track/5uxxDAWqVH20pHZjBLtFlz"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -779,22 +779,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Du Zoon",
-        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
-      },
-      "artists": [
-        {
-          "name": "Kempi",
-          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
-        }
-      ],
-      "duration_ms": 179653,
-      "name": "Buschauffeur",
-      "url": "https://open.spotify.com/track/3N1qohiQ5xPgoYg9m0McId"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Ambiance",
         "url": "https://open.spotify.com/album/46EmL72r47VNWRUhRnELKC"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 240170,
       "name": "Ambiance",
       "url": "https://open.spotify.com/track/6QcH6GjDPcjixgieMwPr4j"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Du Zoon",
+        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
+      },
+      "artists": [
+        {
+          "name": "Kempi",
+          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
+        }
+      ],
+      "duration_ms": 179653,
+      "name": "Buschauffeur",
+      "url": "https://open.spotify.com/track/3N1qohiQ5xPgoYg9m0McId"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -867,22 +867,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Du Zoon",
-        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
-      },
-      "artists": [
-        {
-          "name": "Kempi",
-          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
-        }
-      ],
-      "duration_ms": 290906,
-      "name": "Wakker In Du Cel",
-      "url": "https://open.spotify.com/track/4CD7S5MjBQMTOZWEPMCqnd"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Alleen Maar Nette Mensen",
         "url": "https://open.spotify.com/album/2Ys1FuzId7YHRQfO60WpOj"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 265373,
       "name": "Hindabuilding",
       "url": "https://open.spotify.com/track/7vlBabEKsS3HFR5Bhqi8dH"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Du Zoon",
+        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
+      },
+      "artists": [
+        {
+          "name": "Kempi",
+          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
+        }
+      ],
+      "duration_ms": 290906,
+      "name": "Wakker In Du Cel",
+      "url": "https://open.spotify.com/track/4CD7S5MjBQMTOZWEPMCqnd"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1035,6 +1035,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Vloeistof",
+        "url": "https://open.spotify.com/album/20k5lZpmdy6XCpAPf9fEC2"
+      },
+      "artists": [
+        {
+          "name": "Opgezwolle",
+          "url": "https://open.spotify.com/artist/0lYZJXC0yZWGt1HdzZUd7L"
+        }
+      ],
+      "duration_ms": 255280,
+      "name": "Sporen",
+      "url": "https://open.spotify.com/track/3ql0vdOmqy74NqAqAtDXTI"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Buitenwesten",
         "url": "https://open.spotify.com/album/2hVxejRtyWEtdiAUbCtw57"
       },
@@ -1051,22 +1067,6 @@
       "duration_ms": 207986,
       "name": "Hamvraag",
       "url": "https://open.spotify.com/track/1sNi95HnJ68hxTvDUz9Bwv"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Vloeistof",
-        "url": "https://open.spotify.com/album/20k5lZpmdy6XCpAPf9fEC2"
-      },
-      "artists": [
-        {
-          "name": "Opgezwolle",
-          "url": "https://open.spotify.com/artist/0lYZJXC0yZWGt1HdzZUd7L"
-        }
-      ],
-      "duration_ms": 255280,
-      "name": "Sporen",
-      "url": "https://open.spotify.com/track/3ql0vdOmqy74NqAqAtDXTI"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1335,6 +1335,26 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Bliksemschicht",
+        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
+      },
+      "artists": [
+        {
+          "name": "Zwart Licht",
+          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
+        },
+        {
+          "name": "Leeroy",
+          "url": "https://open.spotify.com/artist/5XOot0LfXGuSWgTmolsDzn"
+        }
+      ],
+      "duration_ms": 201013,
+      "name": "Back Up Staat Klaar",
+      "url": "https://open.spotify.com/track/3njjwzzYrCrjDkOOv1udM3"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Mystery Repeats",
         "url": "https://open.spotify.com/album/0cYv2ncIFqmNYjOIeWGn3M"
       },
@@ -1355,26 +1375,6 @@
       "duration_ms": 260213,
       "name": "Time Flies",
       "url": "https://open.spotify.com/track/5qJJKhaHibXUk4XsdyPHuL"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Bliksemschicht",
-        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
-      },
-      "artists": [
-        {
-          "name": "Zwart Licht",
-          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
-        },
-        {
-          "name": "Leeroy",
-          "url": "https://open.spotify.com/artist/5XOot0LfXGuSWgTmolsDzn"
-        }
-      ],
-      "duration_ms": 201013,
-      "name": "Back Up Staat Klaar",
-      "url": "https://open.spotify.com/track/3njjwzzYrCrjDkOOv1udM3"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Bliksemschicht",
+        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
+      },
+      "artists": [
+        {
+          "name": "Zwart Licht",
+          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
+        }
+      ],
+      "duration_ms": 169973,
+      "name": "Guillotine",
+      "url": "https://open.spotify.com/track/2HTpaXLYOFVViETfrxrjm6"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Tussen Licht En Lucht",
         "url": "https://open.spotify.com/album/3aG1Mxyg15uksW77hASpvu"
       },
@@ -1443,22 +1459,6 @@
       "duration_ms": 245773,
       "name": "Los Zand",
       "url": "https://open.spotify.com/track/2BMhiLVRbBvafIKOxkKfiF"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Bliksemschicht",
-        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
-      },
-      "artists": [
-        {
-          "name": "Zwart Licht",
-          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
-        }
-      ],
-      "duration_ms": 169973,
-      "name": "Guillotine",
-      "url": "https://open.spotify.com/track/2HTpaXLYOFVViETfrxrjm6"
     },
     {
       "added_at": "2024-09-09 11:56:35",

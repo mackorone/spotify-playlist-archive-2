@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 
 > Welcome to the dark side of the club.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,707,064 likes - 100 songs - 6 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,707,197 likes - 100 songs - 6 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 | 99 | [Dārin](https://open.spotify.com/track/5VQtalJv8xQE1WfBDBu6hi) | [Phil Berg](https://open.spotify.com/artist/47MgVGK1jiCgkj4jbjVqnx) | [Dārin](https://open.spotify.com/album/4vozkyKzo9Q5wDyhM1g3kq) | 5:52 |
 | 100 | [Your Mind On Acid](https://open.spotify.com/track/6m9y6bdEEdNqJw3wz5CUUB) | [Bart Skils](https://open.spotify.com/artist/6iWBjg4b4ll4jLiParnWXT), [Deniz Koyu](https://open.spotify.com/artist/39PhMWg1aAuuZcph0OXGu6) | [Your Mind On Acid](https://open.spotify.com/album/0TVVBuBwyK8D8oYDgJjuKs) | 3:22 |
 
-Snapshot ID: `AAAAAIDgf8/NCeC8Tl5ojXJTofCOWKrp`
+Snapshot ID: `AAAAAHHnp21sxvXRTeHtVw0CXFS3gyIS`

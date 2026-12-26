@@ -4,7 +4,7 @@
 
 > 
 
-2,487 songs - 5 day 13 hr 41 min
+2,490 songs - 5 day 13 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -526,6 +526,7 @@
 | [Crystalline Chute](https://open.spotify.com/track/6GCV3poLURCiv08L3DaPUO) | [Machine Girl](https://open.spotify.com/artist/17Vw9uuOYB7XYjPt0LNFN0) | [Gemini](https://open.spotify.com/album/4vdHY7cdRkKTebKoEM6yaE) | 3:17 | 2023-02-26 |  |
 | [Cuento \- Versión de Ximena](https://open.spotify.com/track/6KH5I74Q8OccGi5KLaxfDD) | [Ximena Sariñana](https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1) | [Amarte Duele \(Versiones de Ximena\)](https://open.spotify.com/album/06fM2eKOCsrKGxrUWYYSu0) | 4:23 | 2026-02-20 |  |
 | [CURSED](https://open.spotify.com/track/00MAwuVLrMk9ahTHKgL9Te) | [AViVA](https://open.spotify.com/artist/50tDsT4wwq8FCMJNkn1D67) | [CURSED](https://open.spotify.com/album/6qcTtcxRvv9SQsl0gwTP6e) | 2:41 | 2021-11-14 |  |
+| [Cursive in Concrete](https://open.spotify.com/track/6cNstF3oouG1p01q0eJN2d) | [Cowgirl Clue](https://open.spotify.com/artist/45y43grjcZp3XvyXqfPQu4) | [Rodeo Star](https://open.spotify.com/album/5iSOQBWp04NAC5kJFAeeBA) | 2:42 | 2026-12-26 |  |
 | [Custer](https://open.spotify.com/track/3GiJq4AQK7324mfIQbpiTf) | [Slipknot](https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8) | [.5: The Gray Chapter \(Special Edition\)](https://open.spotify.com/album/0ApKaazNHf0gzjAYZauexq) | 4:14 | 2022-02-04 |  |
 | [CUT](https://open.spotify.com/track/2hCFo7Rd91GyhyamQgrV3b) | [Panchiko](https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O) | [D>E>A>T>H>M>E>T>A>L](https://open.spotify.com/album/2MASm01cgG0a0CgioQpe6Q) | 4:53 | 2022-10-02 |  |
 | [Cyberia Lyr1](https://open.spotify.com/track/4bSv6uXAGHnImto1mii9yg) | [Sewerslvt](https://open.spotify.com/artist/30F64wQIHvLiFTGaNZ73nU) | [Cyberia Lyr1+2=3](https://open.spotify.com/album/3qYvxOQTV8tAwpKdHPsnUf) | 4:54 | 2022-06-22 |  |
@@ -1589,6 +1590,7 @@
 | [On Me](https://open.spotify.com/track/4s4y5IKiOKG0Az0kUt9rSR) | [Freddie Dredd](https://open.spotify.com/artist/0dlDsD7y6ccmDm8tuWCU6F) | [Dreddalicious](https://open.spotify.com/album/2HlR4wN9A87JSjBhFVvl4f) | 1:38 | 2021-08-05 |  |
 | [On My Way](https://open.spotify.com/track/3jVpCVq7fa5fv2Crzwz0Jz) | [Why Don't We](https://open.spotify.com/artist/2jnIB6XdLvnJUeNTy5A0J2) | [Only The Beginning](https://open.spotify.com/album/6z1qeT7vI9YUsCHqufGWJy) | 3:31 | 2021-08-05 |  |
 | [On Sight](https://open.spotify.com/track/1gqkRc9WtOpnGIqxf2Hvzr) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x) | [Yeezus](https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK) | 2:36 | 2021-08-05 |  |
+| [On the Floor](https://open.spotify.com/track/0voyZfF7XtUUKH0ab7ZNgP) | [Thoom](https://open.spotify.com/artist/2Tpvy7ryLgM835gDgN2nL5) | [Everyday, Everything Is At Stake](https://open.spotify.com/album/73MzukUBuiIOYbC6V3P4Wj) | 2:08 | 2026-12-26 |  |
 | [On Your Mind](https://open.spotify.com/track/65DOggq7hTlypRT049oAsf) | [Doss](https://open.spotify.com/artist/7bQLFALIEawxhkyFiiLVhM) | [4 New Hit Songs](https://open.spotify.com/album/5dIfE5jduadGvTJRtV9q3F) | 4:06 | 2022-04-03 |  |
 | [Once In a Lifetime](https://open.spotify.com/track/5E9WGpI3vQiAoAt7gf5YYn) | [Talking Heads](https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC) | [Essential 80's Hits](https://open.spotify.com/album/2PsGMyfedDs8wlDriuMK39) | 4:19 | 2021-08-05 |  |
 | [One Dance](https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Kyla](https://open.spotify.com/artist/6TK7fjRPdy2GW2pJzNF23L) | [Views](https://open.spotify.com/album/40GMAhriYJRO1rsY4YdrZb) | 2:53 | 2021-08-05 |  |
@@ -1813,6 +1815,7 @@
 | [Robbery '95](https://open.spotify.com/track/4sisv5YE8tWpi24sCzqDiC) | [Necro](https://open.spotify.com/artist/51vjIMmHWyVqDrkxD07Jh7) | [Rare Demos & Freestyles, Vol\. 1](https://open.spotify.com/album/6mee8fRrRnYp9hbgTQopZq) | 2:43 | 2026-02-20 |  |
 | [Rock Bottom](https://open.spotify.com/track/2hwsvQAd9ZKbV77zgFOgUY) | [PureSnow](https://open.spotify.com/artist/3YwwQa3vYrdwYDGe8G3pRv) | [Revelation](https://open.spotify.com/album/5NTQVldjE6YLKtOMJKqrB8) | 3:04 | 2026-01-10 |  |
 | [rockstar \(feat\. 21 Savage\)](https://open.spotify.com/track/0e7ipj03S05BNilyu5bRzt) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft) | [beerbongs & bentleys](https://open.spotify.com/album/6trNtQUgC8cgbWcqoMYkOR) | 3:38 | 2021-08-05 |  |
+| [Rodeo Star](https://open.spotify.com/track/2lsBya6yTrw78oRgIM0xZO) | [Cowgirl Clue](https://open.spotify.com/artist/45y43grjcZp3XvyXqfPQu4) | [Rodeo Star](https://open.spotify.com/album/5iSOQBWp04NAC5kJFAeeBA) | 3:47 | 2026-12-26 |  |
 | [Rolex](https://open.spotify.com/track/0pSBuHjILhNEo55xK1zrRt) | [Ayo & Teo](https://open.spotify.com/artist/27mFvqQj8KpjmdKIqcw1mG) | [Rolex](https://open.spotify.com/album/1bHj528aZfYOKq0ve5AHMr) | 3:58 | 2025-01-01 |  |
 | [Romanticist](https://open.spotify.com/track/5YixskhSGNwmqjUrG0DTEY) | [Yves Tumor](https://open.spotify.com/artist/0qu422H5MOoQxGjd4IzHbS) | [Heaven To A Tortured Mind](https://open.spotify.com/album/5wnCTZtzIZxasRSHzI1JeW) | 1:46 | 2022-10-25 |  |
 | [Romantika](https://open.spotify.com/track/4nOOoo9OJbgnTBNHe5b6nD) | [Brutalismus 3000](https://open.spotify.com/artist/6LtXxYMIiKSy2EGHnz1f5j) | [Eros Massacre](https://open.spotify.com/album/0ZVpEzmv3wYLL1waCPPf7V) | 4:10 | 2024-10-09 |  |

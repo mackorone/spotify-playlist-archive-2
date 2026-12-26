@@ -1,6 +1,6 @@
 {
   "description": "Fall in love with the sensual sounds of Kizomba! Cover: Loony Johnson",
-  "num_followers": 253970,
+  "num_followers": 253994,
   "original_name": "Dancing Kizomba",
   "owner": {
     "name": "Spotify",
@@ -447,6 +447,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
+        "name": "Precisas Partir",
+        "url": "https://open.spotify.com/album/0WMAcun8cujrL9llIqfIka"
+      },
+      "artists": [
+        {
+          "name": "Edm\u00e1zia Mayembe",
+          "url": "https://open.spotify.com/artist/1BHwRO5nJVVR0Vdn9vwDAs"
+        }
+      ],
+      "duration_ms": 201888,
+      "name": "Precisas Partir",
+      "url": "https://open.spotify.com/track/5ImWEvmznwRcBcLFfFkZfH"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
         "name": "\u00daltima L\u00e1grima",
         "url": "https://open.spotify.com/album/4zjtymkeds3m640tebq4a5"
       },
@@ -487,22 +503,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Precisas Partir",
-        "url": "https://open.spotify.com/album/0WMAcun8cujrL9llIqfIka"
-      },
-      "artists": [
-        {
-          "name": "Edm\u00e1zia Mayembe",
-          "url": "https://open.spotify.com/artist/1BHwRO5nJVVR0Vdn9vwDAs"
-        }
-      ],
-      "duration_ms": 201888,
-      "name": "Precisas Partir",
-      "url": "https://open.spotify.com/track/5ImWEvmznwRcBcLFfFkZfH"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Longe de Ti",
         "url": "https://open.spotify.com/album/03wfykCwviZBpxcxcBEaN1"
       },
@@ -531,6 +531,22 @@
       "duration_ms": 177333,
       "name": "Coxear",
       "url": "https://open.spotify.com/track/6cKDN7ojnBtVR7b56reJ7a"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Vem Ser Feliz",
+        "url": "https://open.spotify.com/album/5I3p9Ahmt2eLYivBrjKVLK"
+      },
+      "artists": [
+        {
+          "name": "Lurhany",
+          "url": "https://open.spotify.com/artist/3ohRcZusOEIJxhbEiFkDIi"
+        }
+      ],
+      "duration_ms": 205493,
+      "name": "Vem Ser Feliz",
+      "url": "https://open.spotify.com/track/6i3jg8knbFP7BzxtO5FOsO"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -567,22 +583,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Vem Ser Feliz",
-        "url": "https://open.spotify.com/album/5I3p9Ahmt2eLYivBrjKVLK"
-      },
-      "artists": [
-        {
-          "name": "Lurhany",
-          "url": "https://open.spotify.com/artist/3ohRcZusOEIJxhbEiFkDIi"
-        }
-      ],
-      "duration_ms": 205493,
-      "name": "Vem Ser Feliz",
-      "url": "https://open.spotify.com/track/6i3jg8knbFP7BzxtO5FOsO"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Menina Mulher",
         "url": "https://open.spotify.com/album/6rq8aWZ8RXvsoKYd86nZBm"
       },
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Voc\u00ea Prometeu",
-        "url": "https://open.spotify.com/album/5nS7Ja5m7XfBnT7FIlM02F"
-      },
-      "artists": [
-        {
-          "name": "Button Rose",
-          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
-        }
-      ],
-      "duration_ms": 193043,
-      "name": "Voc\u00ea Prometeu",
-      "url": "https://open.spotify.com/track/5pBB81JzrfWe7Egt34pF59"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Mawa",
         "url": "https://open.spotify.com/album/19CtRy9IijP7sPMIhlW2ul"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 174000,
       "name": "Mawa",
       "url": "https://open.spotify.com/track/5bXvjd7qb3DTgEiHgxPMZH"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Voc\u00ea Prometeu",
+        "url": "https://open.spotify.com/album/5nS7Ja5m7XfBnT7FIlM02F"
+      },
+      "artists": [
+        {
+          "name": "Button Rose",
+          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
+        }
+      ],
+      "duration_ms": 193043,
+      "name": "Voc\u00ea Prometeu",
+      "url": "https://open.spotify.com/track/5pBB81JzrfWe7Egt34pF59"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Nha Tudo",
-        "url": "https://open.spotify.com/album/0WefWIdw92yOqUeobkfvUb"
-      },
-      "artists": [
-        {
-          "name": "Irina Barros",
-          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
-        }
-      ],
-      "duration_ms": 152139,
-      "name": "Nha Tudo",
-      "url": "https://open.spotify.com/track/2A0Rr37GBzGDgNER7YPW7G"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Lua",
         "url": "https://open.spotify.com/album/6ytjJo8hEyctTUFRjlHQHH"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 186898,
       "name": "Lua",
       "url": "https://open.spotify.com/track/3jyfrKAkc6ly4zGt0zvnQB"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Nha Tudo",
+        "url": "https://open.spotify.com/album/0WefWIdw92yOqUeobkfvUb"
+      },
+      "artists": [
+        {
+          "name": "Irina Barros",
+          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
+        }
+      ],
+      "duration_ms": 152139,
+      "name": "Nha Tudo",
+      "url": "https://open.spotify.com/track/2A0Rr37GBzGDgNER7YPW7G"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1119,22 +1119,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "TU E A LUA",
-        "url": "https://open.spotify.com/album/1RB4xQYnHkcZZjyu3vYxkS"
-      },
-      "artists": [
-        {
-          "name": "Irina Barros",
-          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
-        }
-      ],
-      "duration_ms": 168600,
-      "name": "TU E A LUA",
-      "url": "https://open.spotify.com/track/2i91LXIQTB9uRfkrVrcRKC"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Eu Aceito",
         "url": "https://open.spotify.com/album/0ikkXnUTYB4sazp41V2RQe"
       },
@@ -1151,18 +1135,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Dipos di Primavera",
-        "url": "https://open.spotify.com/album/5uygg5s3MGGKMox0euVFHZ"
+        "name": "TU E A LUA",
+        "url": "https://open.spotify.com/album/1RB4xQYnHkcZZjyu3vYxkS"
       },
       "artists": [
         {
-          "name": "Dynamo",
-          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
+          "name": "Irina Barros",
+          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
         }
       ],
-      "duration_ms": 204947,
-      "name": "Dipos di Primavera",
-      "url": "https://open.spotify.com/track/2zOReMnHmNM4EnjdoXyrYF"
+      "duration_ms": 168600,
+      "name": "TU E A LUA",
+      "url": "https://open.spotify.com/track/2i91LXIQTB9uRfkrVrcRKC"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1179,6 +1163,22 @@
       "duration_ms": 218426,
       "name": "Simbiose",
       "url": "https://open.spotify.com/track/681Mye7rtRNdAgb4zYAxDe"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Dipos di Primavera",
+        "url": "https://open.spotify.com/album/5uygg5s3MGGKMox0euVFHZ"
+      },
+      "artists": [
+        {
+          "name": "Dynamo",
+          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
+        }
+      ],
+      "duration_ms": 204947,
+      "name": "Dipos di Primavera",
+      "url": "https://open.spotify.com/track/2zOReMnHmNM4EnjdoXyrYF"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Bye Bye",
-        "url": "https://open.spotify.com/album/3N5otHQA5GL3sX9y56xOwt"
-      },
-      "artists": [
-        {
-          "name": "Avanah",
-          "url": "https://open.spotify.com/artist/4kS6NC6K4IAwuwuaAazVFY"
-        }
-      ],
-      "duration_ms": 186727,
-      "name": "Bye Bye",
-      "url": "https://open.spotify.com/track/3zHqzrkiGN7RR1OFjcS8JZ"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "BTLV",
         "url": "https://open.spotify.com/album/4p7bM6yutMVmZkWiFMes4a"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 163426,
       "name": "Limbisa - Kriolu Version",
       "url": "https://open.spotify.com/track/6kJ1Teb1Tx6XHYhbIkfmn2"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Bye Bye",
+        "url": "https://open.spotify.com/album/3N5otHQA5GL3sX9y56xOwt"
+      },
+      "artists": [
+        {
+          "name": "Avanah",
+          "url": "https://open.spotify.com/artist/4kS6NC6K4IAwuwuaAazVFY"
+        }
+      ],
+      "duration_ms": 186727,
+      "name": "Bye Bye",
+      "url": "https://open.spotify.com/track/3zHqzrkiGN7RR1OFjcS8JZ"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1479,6 +1479,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
+        "name": "Boss",
+        "url": "https://open.spotify.com/album/6fqxi82on9spYcoqiQ5mRl"
+      },
+      "artists": [
+        {
+          "name": "Anderson M\u00e1rio",
+          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
+        }
+      ],
+      "duration_ms": 183396,
+      "name": "Boss",
+      "url": "https://open.spotify.com/track/7KvpAuRJ0Mk7V69FR5578v"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
         "name": "Amor e \u00c1lcool",
         "url": "https://open.spotify.com/album/3Ku9k7NhdnPIjSJZjSsZoP"
       },
@@ -1515,22 +1531,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Boss",
-        "url": "https://open.spotify.com/album/6fqxi82on9spYcoqiQ5mRl"
-      },
-      "artists": [
-        {
-          "name": "Anderson M\u00e1rio",
-          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
-        }
-      ],
-      "duration_ms": 183396,
-      "name": "Boss",
-      "url": "https://open.spotify.com/track/7KvpAuRJ0Mk7V69FR5578v"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Teu Ego",
         "url": "https://open.spotify.com/album/2Q1f06VzUef6eeyAwa4QKa"
       },
@@ -1547,6 +1547,22 @@
       "duration_ms": 286093,
       "name": "Teu Ego",
       "url": "https://open.spotify.com/track/2ZQdBUpl0oLp97sZ1F5vdQ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Hey Odja",
+        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
+      },
+      "artists": [
+        {
+          "name": "Neyna",
+          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
+        }
+      ],
+      "duration_ms": 167180,
+      "name": "Hey Odja",
+      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1587,38 +1603,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Hey Odja",
-        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
-      },
-      "artists": [
-        {
-          "name": "Neyna",
-          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
-        }
-      ],
-      "duration_ms": 167180,
-      "name": "Hey Odja",
-      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Viver Tudo Hoje",
-        "url": "https://open.spotify.com/album/6boYtyCptIErvbTlBAL3DC"
-      },
-      "artists": [
-        {
-          "name": "Jay Oliver",
-          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
-        }
-      ],
-      "duration_ms": 191080,
-      "name": "Viver Tudo Hoje",
-      "url": "https://open.spotify.com/track/2iid8EMD4EwTXe9IdjTnHj"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Si Ki Min Kr\u00e8",
         "url": "https://open.spotify.com/album/0VW7FjphPCaebGCrlTlpzW"
       },
@@ -1639,22 +1623,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "I Love You",
-        "url": "https://open.spotify.com/album/2EhWvwxCdHOLcIZbrylw8o"
+        "name": "Viver Tudo Hoje",
+        "url": "https://open.spotify.com/album/6boYtyCptIErvbTlBAL3DC"
       },
       "artists": [
         {
-          "name": "Gui Santos",
-          "url": "https://open.spotify.com/artist/3kjKGb3DFDRYUrht01EnWK"
-        },
-        {
-          "name": "Garry",
-          "url": "https://open.spotify.com/artist/3U0IGidZSk3ObLUMwDxVxS"
+          "name": "Jay Oliver",
+          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
         }
       ],
-      "duration_ms": 189046,
-      "name": "I Love You",
-      "url": "https://open.spotify.com/track/0JEoLrMXfX2eAuBqWGLQdt"
+      "duration_ms": 191080,
+      "name": "Viver Tudo Hoje",
+      "url": "https://open.spotify.com/track/2iid8EMD4EwTXe9IdjTnHj"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1671,6 +1651,26 @@
       "duration_ms": 205301,
       "name": "Otu Padaz",
       "url": "https://open.spotify.com/track/7KRzYyu3vBMSGF03Ez3Dru"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "I Love You",
+        "url": "https://open.spotify.com/album/2EhWvwxCdHOLcIZbrylw8o"
+      },
+      "artists": [
+        {
+          "name": "Gui Santos",
+          "url": "https://open.spotify.com/artist/3kjKGb3DFDRYUrht01EnWK"
+        },
+        {
+          "name": "Garry",
+          "url": "https://open.spotify.com/artist/3U0IGidZSk3ObLUMwDxVxS"
+        }
+      ],
+      "duration_ms": 189046,
+      "name": "I Love You",
+      "url": "https://open.spotify.com/track/0JEoLrMXfX2eAuBqWGLQdt"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1707,22 +1707,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "CICLOS",
-        "url": "https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc"
-      },
-      "artists": [
-        {
-          "name": "Irina Barros",
-          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
-        }
-      ],
-      "duration_ms": 151579,
-      "name": "14",
-      "url": "https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "AROMA INSANO",
         "url": "https://open.spotify.com/album/4573oxJeE9rb62dTFdn8yV"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 157419,
       "name": "Quero Mais",
       "url": "https://open.spotify.com/track/4oeSPyT7VejCz5duJ1lwnV"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "CICLOS",
+        "url": "https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc"
+      },
+      "artists": [
+        {
+          "name": "Irina Barros",
+          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
+        }
+      ],
+      "duration_ms": 151579,
+      "name": "14",
+      "url": "https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1791,22 +1791,38 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Te Amar \u00c9 Bom",
-        "url": "https://open.spotify.com/album/3FUUwC9RIMC13RIijJtr6v"
+        "name": "Longe Daqui",
+        "url": "https://open.spotify.com/album/2lV2eLC9oG1zx36I4CO5nS"
       },
       "artists": [
         {
-          "name": "Dream Boyz",
-          "url": "https://open.spotify.com/artist/2T1cjraXeFGf3neQE2MHmf"
+          "name": "Anderson M\u00e1rio",
+          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
         },
         {
-          "name": "Anair Joelma",
-          "url": "https://open.spotify.com/artist/3moUOjaG93OQ5mGl3JLJZL"
+          "name": "Rui Orlando",
+          "url": "https://open.spotify.com/artist/1g00QP1vSwdi3mnn0PmzPa"
         }
       ],
-      "duration_ms": 201951,
-      "name": "Te Amar \u00c9 Bom",
-      "url": "https://open.spotify.com/track/1Ux9VxTb9105nbrXRFnH2X"
+      "duration_ms": 214935,
+      "name": "Longe Daqui",
+      "url": "https://open.spotify.com/track/6MexAjdg4Fc1qSudsOBGKo"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Inveja",
+        "url": "https://open.spotify.com/album/3lfVIqbMPtJdS2bU3Vbbc3"
+      },
+      "artists": [
+        {
+          "name": "Nice Life",
+          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
+        }
+      ],
+      "duration_ms": 217265,
+      "name": "Inveja",
+      "url": "https://open.spotify.com/track/0Z0mQyMYYex69RfaBoCs4L"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1823,30 +1839,6 @@
       "duration_ms": 176770,
       "name": "Mais Nada",
       "url": "https://open.spotify.com/track/2DDBR1QD9d9Qjg0a1hwOAJ"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Eyes of Love",
-        "url": "https://open.spotify.com/album/64gtrs8eA1XHFcfeBVlmfL"
-      },
-      "artists": [
-        {
-          "name": "Nice Life",
-          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
-        },
-        {
-          "name": "Tony Z",
-          "url": "https://open.spotify.com/artist/1LQV4iAHmqsgD14kDSm3Pt"
-        },
-        {
-          "name": "Skuco",
-          "url": "https://open.spotify.com/artist/4nLc6AQhRPQKGWc615P1B6"
-        }
-      ],
-      "duration_ms": 208635,
-      "name": "Eyes of Love",
-      "url": "https://open.spotify.com/track/0N5rU2oZkDgbSrX4j6PGCx"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1875,22 +1867,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Longe Daqui",
-        "url": "https://open.spotify.com/album/2lV2eLC9oG1zx36I4CO5nS"
+        "name": "Te Amar \u00c9 Bom",
+        "url": "https://open.spotify.com/album/3FUUwC9RIMC13RIijJtr6v"
       },
       "artists": [
         {
-          "name": "Anderson M\u00e1rio",
-          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
+          "name": "Dream Boyz",
+          "url": "https://open.spotify.com/artist/2T1cjraXeFGf3neQE2MHmf"
         },
         {
-          "name": "Rui Orlando",
-          "url": "https://open.spotify.com/artist/1g00QP1vSwdi3mnn0PmzPa"
+          "name": "Anair Joelma",
+          "url": "https://open.spotify.com/artist/3moUOjaG93OQ5mGl3JLJZL"
         }
       ],
-      "duration_ms": 214935,
-      "name": "Longe Daqui",
-      "url": "https://open.spotify.com/track/6MexAjdg4Fc1qSudsOBGKo"
+      "duration_ms": 201951,
+      "name": "Te Amar \u00c9 Bom",
+      "url": "https://open.spotify.com/track/1Ux9VxTb9105nbrXRFnH2X"
     }
   ],
   "unique_name": "Dancing Kizomba",

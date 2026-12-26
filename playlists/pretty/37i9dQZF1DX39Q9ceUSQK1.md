@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 
 > Nieuwe alternative & rock releases\. Cover: Honey I'm Home
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,366 likes - 100 songs - 5 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,368 likes - 100 songs - 5 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 | 99 | [Where The Goth Girls At?](https://open.spotify.com/track/5kPfThD8sI2AvIhTkf0nbs) | [Queens of the Stone Age](https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn) | [Where The Goth Girls At?](https://open.spotify.com/album/6hfZz7yAgyqjqb1bSBgsoP) | 3:28 |
 | 100 | [Wilson's At The Door](https://open.spotify.com/track/1rcneJH2JD4t2dzkEJApxy) | [Wilson A.](https://open.spotify.com/artist/5brK3zQCrbjQMdfAaiwlL2) | [Wilson's At The Door](https://open.spotify.com/album/3OJPJSRiZ23PRvW0XG5Gd6) | 2:25 |
 
-Snapshot ID: `AAAAACWhTyriWz9xyWXQDhcxspaNteGj`
+Snapshot ID: `AAAAAPmjEeycQBFjSjaFcpFgV79iqRJT`

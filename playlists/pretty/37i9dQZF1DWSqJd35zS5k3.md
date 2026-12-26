@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSqJd35zS5k3.md) - [plain]
 
 > Disfruta de la Navidad con los villancicos de siempre.
 
-[Spotify](https://open.spotify.com/user/spotify) - 218,323 likes - 50 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 218,739 likes - 50 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSqJd35zS5k3.md) - [plain]
 | 49 | [Para Pedir y Dar Posada](https://open.spotify.com/track/4QOXTmelduKKz5dYO4t7XQ) | [Coro Niños De Belen](https://open.spotify.com/artist/6525Hue8wEdzOaAcEGDO6k) | [Villancicos Navideños](https://open.spotify.com/album/5IsVYhS1DirK6mnzQhIJNh) | 6:17 |
 | 50 | [Hemos olvidado](https://open.spotify.com/track/6M4TDtwC0cjPMCOlF0RWSP) | [Dyango](https://open.spotify.com/artist/0PbO1lSBsJPgyqdEypJJVb) | [Navidad En España](https://open.spotify.com/album/4C4U9Rmq9gdtAUreLkh5oO) | 3:25 |
 
-Snapshot ID: `AAAAAOgs8vuYOqcnhhFG7z0Wj0FeHqXc`
+Snapshot ID: `AAAAAI2GJPjMV/eb6wxgeM+J3tTfLnpu`

@@ -1,6 +1,6 @@
 {
   "description": "Le meilleur des ann\u00e9es 80 en 80 titres.",
-  "num_followers": 1175807,
+  "num_followers": 1175842,
   "original_name": "Ann\u00e9es 80",
   "owner": {
     "name": "Spotify",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Comeblack",
-        "url": "https://open.spotify.com/album/18pd7kQMiCqyz0001xg4xV"
-      },
-      "artists": [
-        {
-          "name": "Scorpions",
-          "url": "https://open.spotify.com/artist/27T030eWyCQRmDyuvr1kxY"
-        }
-      ],
-      "duration_ms": 403453,
-      "name": "Still Loving You",
-      "url": "https://open.spotify.com/track/0qlZQGo9f7Ea24PPLnXq2R"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Libert\u00e9",
         "url": "https://open.spotify.com/album/7Jsx6b2L9AshOKrTFkrNQu"
       },
@@ -731,18 +715,18 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Hits Back",
-        "url": "https://open.spotify.com/album/3Zkggi5I9uH5x94DuN6u1S"
+        "name": "Comeblack",
+        "url": "https://open.spotify.com/album/18pd7kQMiCqyz0001xg4xV"
       },
       "artists": [
         {
-          "name": "The Clash",
-          "url": "https://open.spotify.com/artist/3RGLhK1IP9jnYFH4BRFJBS"
+          "name": "Scorpions",
+          "url": "https://open.spotify.com/artist/27T030eWyCQRmDyuvr1kxY"
         }
       ],
-      "duration_ms": 188240,
-      "name": "Should I Stay or Should I Go - Remastered",
-      "url": "https://open.spotify.com/track/3v8PlUFGQQDBIk1J86waCo"
+      "duration_ms": 403453,
+      "name": "Still Loving You",
+      "url": "https://open.spotify.com/track/0qlZQGo9f7Ea24PPLnXq2R"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -759,6 +743,22 @@
       "duration_ms": 335746,
       "name": "Marcia Ba\u00efla",
       "url": "https://open.spotify.com/track/43THPstJP6RXLMd7ryXyNf"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Hits Back",
+        "url": "https://open.spotify.com/album/3Zkggi5I9uH5x94DuN6u1S"
+      },
+      "artists": [
+        {
+          "name": "The Clash",
+          "url": "https://open.spotify.com/artist/3RGLhK1IP9jnYFH4BRFJBS"
+        }
+      ],
+      "duration_ms": 188240,
+      "name": "Should I Stay or Should I Go - Remastered",
+      "url": "https://open.spotify.com/track/3v8PlUFGQQDBIk1J86waCo"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -895,6 +895,22 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
+        "name": "Jeanne Mas",
+        "url": "https://open.spotify.com/album/6TPcySRXzqREzKh3LaGzxn"
+      },
+      "artists": [
+        {
+          "name": "Jeanne Mas",
+          "url": "https://open.spotify.com/artist/6ItMujsGa113JYrjlfrZXR"
+        }
+      ],
+      "duration_ms": 258746,
+      "name": "Toute premi\u00e8re fois",
+      "url": "https://open.spotify.com/track/4SHIlbYaTolnXdAFAcHGY7"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
         "name": "Greatest Hits",
         "url": "https://open.spotify.com/album/5Qc9yw34BRN9n8pi5YKZ2D"
       },
@@ -911,22 +927,6 @@
       "duration_ms": 243800,
       "name": "When the Rain Begins to Fall",
       "url": "https://open.spotify.com/track/030RDC2ayPOUM32F9IH7eE"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
-        "name": "Jeanne Mas",
-        "url": "https://open.spotify.com/album/6TPcySRXzqREzKh3LaGzxn"
-      },
-      "artists": [
-        {
-          "name": "Jeanne Mas",
-          "url": "https://open.spotify.com/artist/6ItMujsGa113JYrjlfrZXR"
-        }
-      ],
-      "duration_ms": 258746,
-      "name": "Toute premi\u00e8re fois",
-      "url": "https://open.spotify.com/track/4SHIlbYaTolnXdAFAcHGY7"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -1203,22 +1203,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
-        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
-      },
-      "artists": [
-        {
-          "name": "Bibi Flash",
-          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
-        }
-      ],
-      "duration_ms": 276642,
-      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
-      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Best of Rose Laurens",
         "url": "https://open.spotify.com/album/6pUqfX67nw1tfhexViqAjF"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 216125,
       "name": "Africa",
       "url": "https://open.spotify.com/track/57MunCijhIhsiwxaWMPskb"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
+        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
+      },
+      "artists": [
+        {
+          "name": "Bibi Flash",
+          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
+        }
+      ],
+      "duration_ms": 276642,
+      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
+      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Summer: The Original Hits",
-        "url": "https://open.spotify.com/album/2TNGyJVlzMUsD5mry6qsw2"
-      },
-      "artists": [
-        {
-          "name": "Donna Summer",
-          "url": "https://open.spotify.com/artist/2eogQKWWoohI3BSnoG7E2U"
-        }
-      ],
-      "duration_ms": 273906,
-      "name": "She Works Hard For The Money - Single Version",
-      "url": "https://open.spotify.com/track/0WfSc8grEKeHrgxo3stsat"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Les D\u00e9mons De Minuit",
         "url": "https://open.spotify.com/album/5GNpfAjxG97J1Qka2VyqY9"
       },
@@ -1311,6 +1295,22 @@
       "duration_ms": 211865,
       "name": "Les D\u00e9mons De Minuit",
       "url": "https://open.spotify.com/track/2ShTk16F2cHvhQtHGlxTR7"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Summer: The Original Hits",
+        "url": "https://open.spotify.com/album/2TNGyJVlzMUsD5mry6qsw2"
+      },
+      "artists": [
+        {
+          "name": "Donna Summer",
+          "url": "https://open.spotify.com/artist/2eogQKWWoohI3BSnoG7E2U"
+        }
+      ],
+      "duration_ms": 273906,
+      "name": "She Works Hard For The Money - Single Version",
+      "url": "https://open.spotify.com/track/0WfSc8grEKeHrgxo3stsat"
     }
   ],
   "unique_name": "Ann\u00e9es 80",

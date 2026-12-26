@@ -312,6 +312,24 @@
     {
       "album": {
         "name": "Recent Futures",
+        "url": "https://open.spotify.com/album/6q4k9ZgXbLJIdowHAnyCVj"
+      },
+      "artists": [
+        {
+          "name": "Celia Hollander",
+          "url": "https://open.spotify.com/artist/0LdvtStWB1M2XlcR9D6IhA"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 704444,
+      "name": "Big Talk",
+      "url": "https://open.spotify.com/track/0OEP4dLyrTzeBGTdC7iQpr"
+    },
+    {
+      "album": {
+        "name": "Recent Futures",
         "url": "https://open.spotify.com/album/2IbeTTdPfRgsuW15b8DT9q"
       },
       "artists": [
@@ -524,7 +542,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 250687,
       "name": "Fire / Fire",
       "url": "https://open.spotify.com/track/2NYYHQJvWv2MvI3ygpQ96t"
@@ -846,7 +864,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 229625,
       "name": "Vacant & Encouraging My Trophy Houseplant",
       "url": "https://open.spotify.com/track/2ofVGkLXke0899o5TmbWUk"
@@ -900,7 +918,7 @@
       ],
       "date_added": "2026-04-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 114551,
       "name": "Water / Fire",
       "url": "https://open.spotify.com/track/0z1HLe2IOp8rGwfeQgkIKy"

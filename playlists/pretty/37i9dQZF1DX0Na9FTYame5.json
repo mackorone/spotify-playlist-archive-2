@@ -1,6 +1,6 @@
 {
   "description": "Deutschrap f\u00fcr die emotions. Cover: Mucco",
-  "num_followers": 567621,
+  "num_followers": 567587,
   "original_name": "Rap in deep",
   "owner": {
     "name": "Spotify",
@@ -203,18 +203,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Der Teufel und das Licht",
-        "url": "https://open.spotify.com/album/0wmtdlR6RgIICHq7D5HZv4"
+        "name": "Tilt !",
+        "url": "https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq"
       },
       "artists": [
         {
-          "name": "Kontra K",
-          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+          "name": "Peter Fox",
+          "url": "https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI"
+        },
+        {
+          "name": "2nd Movement",
+          "url": "https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL"
         }
       ],
-      "duration_ms": 179536,
-      "name": "Der Teufel und das Licht",
-      "url": "https://open.spotify.com/track/50v2Raz62GdLnRhebGoUEw"
+      "duration_ms": 199661,
+      "name": "Tilt !",
+      "url": "https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -239,22 +243,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Tilt !",
-        "url": "https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq"
+        "name": "Der Teufel und das Licht",
+        "url": "https://open.spotify.com/album/0wmtdlR6RgIICHq7D5HZv4"
       },
       "artists": [
         {
-          "name": "Peter Fox",
-          "url": "https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI"
-        },
-        {
-          "name": "2nd Movement",
-          "url": "https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL"
+          "name": "Kontra K",
+          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
         }
       ],
-      "duration_ms": 199661,
-      "name": "Tilt !",
-      "url": "https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C"
+      "duration_ms": 179536,
+      "name": "Der Teufel und das Licht",
+      "url": "https://open.spotify.com/track/50v2Raz62GdLnRhebGoUEw"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -451,6 +451,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Porzellan - THE CLASSIC",
+        "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN"
+      },
+      "artists": [
+        {
+          "name": "Kontra K",
+          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+        }
+      ],
+      "duration_ms": 185734,
+      "name": "Leerer Stuhl",
+      "url": "https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "kein schlaf",
         "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
       },
@@ -467,22 +483,6 @@
       "duration_ms": 153962,
       "name": "kein schlaf",
       "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Anderer Mann",
-        "url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg"
-      },
-      "artists": [
-        {
-          "name": "Milano",
-          "url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
-        }
-      ],
-      "duration_ms": 135294,
-      "name": "Anderer Mann",
-      "url": "https://open.spotify.com/track/2aDAIq3vLuLFUUTOy1aZqY"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -507,18 +507,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Porzellan - THE CLASSIC",
-        "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN"
+        "name": "Anderer Mann",
+        "url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg"
       },
       "artists": [
         {
-          "name": "Kontra K",
-          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+          "name": "Milano",
+          "url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
         }
       ],
-      "duration_ms": 185734,
-      "name": "Leerer Stuhl",
-      "url": "https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV"
+      "duration_ms": 135294,
+      "name": "Anderer Mann",
+      "url": "https://open.spotify.com/track/2aDAIq3vLuLFUUTOy1aZqY"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -543,6 +543,26 @@
       "duration_ms": 165000,
       "name": "Abschied nehmen",
       "url": "https://open.spotify.com/track/5gXixHgeMePU7nICfVAwoD"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Haus ohne Fenster",
+        "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD"
+      },
+      "artists": [
+        {
+          "name": "Mucco",
+          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
+        },
+        {
+          "name": "Niyas",
+          "url": "https://open.spotify.com/artist/3vsudk9aA5Cx5JHEqpNY6k"
+        }
+      ],
+      "duration_ms": 201030,
+      "name": "Haus ohne Fenster",
+      "url": "https://open.spotify.com/track/2K8L2sCt1mUqFLA6CkitDz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -623,26 +643,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Haus ohne Fenster",
-        "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD"
-      },
-      "artists": [
-        {
-          "name": "Mucco",
-          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
-        },
-        {
-          "name": "Niyas",
-          "url": "https://open.spotify.com/artist/3vsudk9aA5Cx5JHEqpNY6k"
-        }
-      ],
-      "duration_ms": 201030,
-      "name": "Haus ohne Fenster",
-      "url": "https://open.spotify.com/track/2K8L2sCt1mUqFLA6CkitDz"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Seite an Seite",
         "url": "https://open.spotify.com/album/56he14BpKsirM76ZLonOa1"
       },
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Meine Welt",
-        "url": "https://open.spotify.com/album/3uCXw3zomzkSPHe9LX3HXB"
-      },
-      "artists": [
-        {
-          "name": "Eddin",
-          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
-        }
-      ],
-      "duration_ms": 149061,
-      "name": "Meine Welt",
-      "url": "https://open.spotify.com/track/00m8Dz5zDd1joPYxkHGKEl"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "1995",
         "url": "https://open.spotify.com/album/5BLwflc68gAR6cJG2tU6HK"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 166748,
       "name": "1995",
       "url": "https://open.spotify.com/track/4AdhQGPnOKrH0EJWXc2EEM"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Meine Welt",
+        "url": "https://open.spotify.com/album/3uCXw3zomzkSPHe9LX3HXB"
+      },
+      "artists": [
+        {
+          "name": "Eddin",
+          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
+        }
+      ],
+      "duration_ms": 149061,
+      "name": "Meine Welt",
+      "url": "https://open.spotify.com/track/00m8Dz5zDd1joPYxkHGKEl"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -823,6 +823,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Ohne Licht",
+        "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3"
+      },
+      "artists": [
+        {
+          "name": "Kane",
+          "url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf"
+        }
+      ],
+      "duration_ms": 207373,
+      "name": "Ohne Licht",
+      "url": "https://open.spotify.com/track/7FebpHlZvsdLKQDxInLvax"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "Keine Homies",
         "url": "https://open.spotify.com/album/0zrF3gikDWhyetVFGqL8Du"
       },
@@ -855,22 +871,6 @@
       "duration_ms": 155357,
       "name": "ich brauch dich",
       "url": "https://open.spotify.com/track/5B7FCEtCFOyFK9OPSWilmd"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Ohne Licht",
-        "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3"
-      },
-      "artists": [
-        {
-          "name": "Kane",
-          "url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf"
-        }
-      ],
-      "duration_ms": 207373,
-      "name": "Ohne Licht",
-      "url": "https://open.spotify.com/track/7FebpHlZvsdLKQDxInLvax"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -967,6 +967,22 @@
       "duration_ms": 129705,
       "name": "L\u00e4cheln (Wenn ich wein)",
       "url": "https://open.spotify.com/track/6og1RW6aAL3yvikwDZry2s"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "weil ich anders bin.",
+        "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr"
+      },
+      "artists": [
+        {
+          "name": "IBRA",
+          "url": "https://open.spotify.com/artist/7cuo0m2sTg2Pc65nc6vZTb"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "weil ich anders bin.",
+      "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1079,22 +1095,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "weil ich anders bin.",
-        "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr"
-      },
-      "artists": [
-        {
-          "name": "IBRA",
-          "url": "https://open.spotify.com/artist/7cuo0m2sTg2Pc65nc6vZTb"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "weil ich anders bin.",
-      "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Marbella",
         "url": "https://open.spotify.com/album/1TBOrXCDn26WX5L5xy0VDt"
       },
@@ -1163,22 +1163,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Kinder mit Kippen",
-        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
-      },
-      "artists": [
-        {
-          "name": "Paula Hartmann",
-          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
-        }
-      ],
-      "duration_ms": 213649,
-      "name": "Kinder mit Kippen",
-      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Fr\u00fchling im Viertel 2.0 (feat. Kane)",
         "url": "https://open.spotify.com/album/0rZurbCu8FvjKe1tZRMlnx"
       },
@@ -1199,8 +1183,24 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "KOMM N\u00c4HER",
-        "url": "https://open.spotify.com/album/0OJKAf3ZhqDrVx0aTgsEWx"
+        "name": "Kinder mit Kippen",
+        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
+      },
+      "artists": [
+        {
+          "name": "Paula Hartmann",
+          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
+        }
+      ],
+      "duration_ms": 213649,
+      "name": "Kinder mit Kippen",
+      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Bling Bling",
+        "url": "https://open.spotify.com/album/7FUJDqWr0PvHJyIJeCsswA"
       },
       "artists": [
         {
@@ -1208,13 +1208,13 @@
           "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
         },
         {
-          "name": "RAF Camora",
-          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
+          "name": "Henning May",
+          "url": "https://open.spotify.com/artist/1cH0i2n6YLrWFDDemqztay"
         }
       ],
-      "duration_ms": 138224,
-      "name": "KOMM N\u00c4HER",
-      "url": "https://open.spotify.com/track/5bw4N8amK7DNOshwCDMgIJ"
+      "duration_ms": 161882,
+      "name": "Vermissen (feat. Henning May)",
+      "url": "https://open.spotify.com/track/07f2b3CTdgKKlhv0mqUksz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1243,26 +1243,6 @@
       "duration_ms": 176040,
       "name": "ALTE BILDER",
       "url": "https://open.spotify.com/track/40p8UwWvpJ8Iiqg4ioy5zX"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Mann vom Fach",
-        "url": "https://open.spotify.com/album/0xIUY0nx09yGVjg2gZbbBF"
-      },
-      "artists": [
-        {
-          "name": "Levin Liam",
-          "url": "https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q"
-        },
-        {
-          "name": "Miksu / Macloud",
-          "url": "https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU"
-        }
-      ],
-      "duration_ms": 160813,
-      "name": "Mann vom Fach",
-      "url": "https://open.spotify.com/track/6sEoli2139kRG8Q7LfpHEY"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1303,8 +1283,28 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Bling Bling",
-        "url": "https://open.spotify.com/album/7FUJDqWr0PvHJyIJeCsswA"
+        "name": "Mann vom Fach",
+        "url": "https://open.spotify.com/album/0xIUY0nx09yGVjg2gZbbBF"
+      },
+      "artists": [
+        {
+          "name": "Levin Liam",
+          "url": "https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q"
+        },
+        {
+          "name": "Miksu / Macloud",
+          "url": "https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU"
+        }
+      ],
+      "duration_ms": 160813,
+      "name": "Mann vom Fach",
+      "url": "https://open.spotify.com/track/6sEoli2139kRG8Q7LfpHEY"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "KOMM N\u00c4HER",
+        "url": "https://open.spotify.com/album/0OJKAf3ZhqDrVx0aTgsEWx"
       },
       "artists": [
         {
@@ -1312,13 +1312,29 @@
           "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
         },
         {
-          "name": "Henning May",
-          "url": "https://open.spotify.com/artist/1cH0i2n6YLrWFDDemqztay"
+          "name": "RAF Camora",
+          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
         }
       ],
-      "duration_ms": 161882,
-      "name": "Vermissen (feat. Henning May)",
-      "url": "https://open.spotify.com/track/07f2b3CTdgKKlhv0mqUksz"
+      "duration_ms": 138224,
+      "name": "KOMM N\u00c4HER",
+      "url": "https://open.spotify.com/track/5bw4N8amK7DNOshwCDMgIJ"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "MOST VALUABLE PLAYA",
+        "url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v"
+      },
+      "artists": [
+        {
+          "name": "Jazeek",
+          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+        }
+      ],
+      "duration_ms": 140235,
+      "name": "Rollercoaster",
+      "url": "https://open.spotify.com/track/3RQcXNKroMZRYfePxAKGkz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1355,22 +1371,6 @@
       "duration_ms": 193413,
       "name": "Proud",
       "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "MOST VALUABLE PLAYA",
-        "url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v"
-      },
-      "artists": [
-        {
-          "name": "Jazeek",
-          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
-        }
-      ],
-      "duration_ms": 140235,
-      "name": "Rollercoaster",
-      "url": "https://open.spotify.com/track/3RQcXNKroMZRYfePxAKGkz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1503,22 +1503,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Mach die Augen auf",
-        "url": "https://open.spotify.com/album/6LUAQItFCJarUpFHnzMjtH"
-      },
-      "artists": [
-        {
-          "name": "CIVO",
-          "url": "https://open.spotify.com/artist/3pOnFT5MHIqIe9kcFCznZ8"
-        }
-      ],
-      "duration_ms": 111206,
-      "name": "Mach die Augen auf",
-      "url": "https://open.spotify.com/track/74EasdbNav1osDCwRCFwrS"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Majestic",
         "url": "https://open.spotify.com/album/7qNuJ1DoCy9au1vdip0f7o"
       },
@@ -1539,22 +1523,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "DUBAI",
-        "url": "https://open.spotify.com/album/73rMNDoChpSjFrI7WvpSTW"
+        "name": "Mach die Augen auf",
+        "url": "https://open.spotify.com/album/6LUAQItFCJarUpFHnzMjtH"
       },
       "artists": [
         {
-          "name": "PA Sports",
-          "url": "https://open.spotify.com/artist/2qMezKrAKRh2Z2uR3fCqHt"
-        },
-        {
-          "name": "Mucco",
-          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
+          "name": "CIVO",
+          "url": "https://open.spotify.com/artist/3pOnFT5MHIqIe9kcFCznZ8"
         }
       ],
-      "duration_ms": 165678,
-      "name": "DUBAI",
-      "url": "https://open.spotify.com/track/5K9x7Npbq2swS3XSmQjFtZ"
+      "duration_ms": 111206,
+      "name": "Mach die Augen auf",
+      "url": "https://open.spotify.com/track/74EasdbNav1osDCwRCFwrS"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1599,46 +1579,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "LET ME LOVE YOU",
-        "url": "https://open.spotify.com/album/2W46w9MTi2iEhIHFKAoHnM"
+        "name": "DUBAI",
+        "url": "https://open.spotify.com/album/73rMNDoChpSjFrI7WvpSTW"
       },
       "artists": [
         {
-          "name": "Jazeek",
-          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+          "name": "PA Sports",
+          "url": "https://open.spotify.com/artist/2qMezKrAKRh2Z2uR3fCqHt"
         },
         {
-          "name": "Luciano",
-          "url": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg"
+          "name": "Mucco",
+          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
         }
       ],
-      "duration_ms": 144500,
-      "name": "LET ME LOVE YOU",
-      "url": "https://open.spotify.com/track/1QlIvqhrLroP5Eyd4qpzvE"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Erkl\u00e4re mir die Liebe",
-        "url": "https://open.spotify.com/album/54vtpKW0Li3YhiNi8ev1XX"
-      },
-      "artists": [
-        {
-          "name": "Juju",
-          "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
-        },
-        {
-          "name": "Chapo102",
-          "url": "https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr"
-        },
-        {
-          "name": "Philipp Poisel",
-          "url": "https://open.spotify.com/artist/7HkIxdAV13bOrkOhh6H3Dg"
-        }
-      ],
-      "duration_ms": 184615,
-      "name": "Erkl\u00e4re mir die Liebe",
-      "url": "https://open.spotify.com/track/0K6QpySe2WtrAR2wXKheVh"
+      "duration_ms": 165678,
+      "name": "DUBAI",
+      "url": "https://open.spotify.com/track/5K9x7Npbq2swS3XSmQjFtZ"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1667,6 +1623,50 @@
       "duration_ms": 237250,
       "name": "Ich liebe.... (feat. MAJAN)",
       "url": "https://open.spotify.com/track/3ki3YXx0OtIjOZ0Plcj6KW"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Erkl\u00e4re mir die Liebe",
+        "url": "https://open.spotify.com/album/54vtpKW0Li3YhiNi8ev1XX"
+      },
+      "artists": [
+        {
+          "name": "Juju",
+          "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
+        },
+        {
+          "name": "Chapo102",
+          "url": "https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr"
+        },
+        {
+          "name": "Philipp Poisel",
+          "url": "https://open.spotify.com/artist/7HkIxdAV13bOrkOhh6H3Dg"
+        }
+      ],
+      "duration_ms": 184615,
+      "name": "Erkl\u00e4re mir die Liebe",
+      "url": "https://open.spotify.com/track/0K6QpySe2WtrAR2wXKheVh"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "LET ME LOVE YOU",
+        "url": "https://open.spotify.com/album/2W46w9MTi2iEhIHFKAoHnM"
+      },
+      "artists": [
+        {
+          "name": "Jazeek",
+          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+        },
+        {
+          "name": "Luciano",
+          "url": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg"
+        }
+      ],
+      "duration_ms": 144500,
+      "name": "LET ME LOVE YOU",
+      "url": "https://open.spotify.com/track/1QlIvqhrLroP5Eyd4qpzvE"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1707,6 +1707,22 @@
       "duration_ms": 154733,
       "name": "Atlantis",
       "url": "https://open.spotify.com/track/7HF2ixqp47pB4FcCSXkHP4"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Checkout",
+        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
+      },
+      "artists": [
+        {
+          "name": "Eddin",
+          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
+        }
+      ],
+      "duration_ms": 135957,
+      "name": "Checkout",
+      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1815,22 +1831,6 @@
       "duration_ms": 128641,
       "name": "Wenn der Himmel weint",
       "url": "https://open.spotify.com/track/6yT1Qf1EKbUfiROeOWtzeN"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Checkout",
-        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
-      },
-      "artists": [
-        {
-          "name": "Eddin",
-          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
-        }
-      ],
-      "duration_ms": 135957,
-      "name": "Checkout",
-      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
     },
     {
       "added_at": "2026-12-21 15:50:44",

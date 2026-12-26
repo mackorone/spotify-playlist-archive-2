@@ -2,7 +2,7 @@
 
 ### [New Hip\-Hop](https://open.spotify.com/playlist/37i9dQZF1DWV1aMSQY91oR)
 
-> The latest in hip\-hop, refreshed weekly\. Cover: Jeezy
+> The latest in hip\-hop\. We'll be back in 2027\. Cover: Jeezy
 
 5,873 songs - 11 day 14 hr 26 min
 

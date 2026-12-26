@@ -15125,6 +15125,24 @@
     },
     {
       "album": {
+        "name": "Shine",
+        "url": "https://open.spotify.com/album/2RY7d9bvpmYDqFgAcCYiqE"
+      },
+      "artists": [
+        {
+          "name": "Afonso",
+          "url": "https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Shine",
+      "url": "https://open.spotify.com/track/1htyQcvHWi1aPxGexhPTlg"
+    },
+    {
+      "album": {
         "name": "Shine on Above",
         "url": "https://open.spotify.com/album/0sZzZ9KUapfDETQm4hrDaV"
       },
@@ -15834,6 +15852,24 @@
       "duration_ms": 219634,
       "name": "Staring Down the Night",
       "url": "https://open.spotify.com/track/5rGQ8O3YfVzyTaF18XNl37"
+    },
+    {
+      "album": {
+        "name": "Starstalker",
+        "url": "https://open.spotify.com/album/1iwvRRGr37KEJiDmRuOd9y"
+      },
+      "artists": [
+        {
+          "name": "VANYRA X",
+          "url": "https://open.spotify.com/artist/3rWPyQgHJ9pvXOK7KtBX1Z"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267067,
+      "name": "Starstalker",
+      "url": "https://open.spotify.com/track/51Da5ebIdD8e5IQaIxzdil"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV7y9rCVKvZ8.md) - [plain]
 
 > Jadi lebih produktif ditemani musik terkini
 
-[Spotify](https://open.spotify.com/user/spotify) - 151,249 likes - 100 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 151,234 likes - 100 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV7y9rCVKvZ8.md) - [plain]
 | 99 | [Kepala, Pundak, Kerja Lagi \- From "Monster Pabrik Rambut"](https://open.spotify.com/track/5UUols1KA2YqKMtnaRYgJA) | [Sal Priadi](https://open.spotify.com/artist/1NjxFrpEGZTV2Ny0OJxeWu) | [Kepala, Pundak, Kerja Lagi \(From "Monster Pabrik Rambut"\)](https://open.spotify.com/album/0YuW2eFbnY4nNeFkrbzvXK) | 4:10 |
 | 100 | [Kilometer](https://open.spotify.com/track/6S3JMRXaZXFj28IiIrIQxb) | [Yovie & Nuno](https://open.spotify.com/artist/3DHOtJqv0Bw65ENlK4FiSF) | [Kilometer](https://open.spotify.com/album/2gObiuYWoaXwagEiOrGR4b) | 4:17 |
 
-Snapshot ID: `AAAAACq75taNgtRBMN3qeTan0KH0FaeC`
+Snapshot ID: `AAAAAI86Oo6rUA2xTtlJExXWWsAW6fhp`

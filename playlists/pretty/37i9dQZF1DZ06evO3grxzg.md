@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,658 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,645 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,8 +23,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 13 | [Dance The Night Away \- Cross MIx](https://open.spotify.com/track/64DfgImKmWZnLyISCWCLSg) | [AtellaGali](https://open.spotify.com/artist/64kJmYlYPeykl8UgCGLbFp), [Amanda Renee](https://open.spotify.com/artist/2JzUs8Q17CMTfP24SFCYd1), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Dance The Night Away \(Cross Mix\)](https://open.spotify.com/album/0CZoR4lMOCFVKC2rTV1q0t) | 3:38 |
 | 14 | [No Es Cierto](https://open.spotify.com/track/4Ha1sioCwumr6RWj78uaq0) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Noel Schajris](https://open.spotify.com/artist/2uEjXyVi0SA1HPpj3zquXh) | [Cantemos Juntos!](https://open.spotify.com/album/6Dlz2DGCVCx9mM8vzjXLgZ) | 3:45 |
 | 15 | [Mala Fama](https://open.spotify.com/track/2LVWDR1oEthhLIOtT4hHih) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [SIE7E](https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo) | 3:02 |
-| 16 | [Know Me Too Well](https://open.spotify.com/track/2Nn40S6ZDlqSDbIJBcXZ1f) | [New Hope Club](https://open.spotify.com/artist/2WuKU0SYZOQyY3MmE4vtez), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [New Hope Club](https://open.spotify.com/album/5UPsWf5D1tmrskgnCb0XLx) | 3:20 |
-| 17 | [A Un Beso](https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [A Un Beso](https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03) | 3:37 |
+| 16 | [A Un Beso](https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [A Un Beso](https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03) | 3:37 |
+| 17 | [Know Me Too Well](https://open.spotify.com/track/2Nn40S6ZDlqSDbIJBcXZ1f) | [New Hope Club](https://open.spotify.com/artist/2WuKU0SYZOQyY3MmE4vtez), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [New Hope Club](https://open.spotify.com/album/5UPsWf5D1tmrskgnCb0XLx) | 3:20 |
 | 18 | [Valientes](https://open.spotify.com/track/6IudR7OBnluTKlVEQqyW3A) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Atardeceres de Verano](https://open.spotify.com/album/3QU6brOObs54Jq7bzFttcu) | 3:14 |
 | 19 | [Dos Extraños](https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [SIE7E](https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo) | 3:33 |
 | 20 | [Final Feliz](https://open.spotify.com/track/38iq8FKQMjISfPQegqNcKQ) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Barloe Team](https://open.spotify.com/artist/4okiIReqptfBJ5UULmWycZ) | [Final Feliz](https://open.spotify.com/album/7yskYPx7h5lDnkodIustQX) | 3:05 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 49 | [Sola](https://open.spotify.com/track/0deRqPZ00M95Wum7f4M8gU) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Latidos de Pop Vol\. 1](https://open.spotify.com/album/2DDP0nJfEIbLwBaBwAPT5S) | 3:05 |
 | 50 | [So Good](https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Poder Popero](https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7) | 2:59 |
 
-Snapshot ID: `aysPAAAAAAAm3rAo/4nlVleq61yecFy9`
+Snapshot ID: `ayxggAAAAADDtC9KnsOzZcA/oN/mVKQP`

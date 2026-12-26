@@ -11109,6 +11109,24 @@
     },
     {
       "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "album": {
         "name": "Chaos",
         "url": "https://open.spotify.com/album/0flAFOXNfYloq2KK4mQn0m"
       },
@@ -29090,6 +29108,24 @@
       "duration_ms": 175202,
       "name": "How Losing Everything in the Fire Taught Me to Love Myself",
       "url": "https://open.spotify.com/track/6ubXfymEejch2ecJlus8UK"
+    },
+    {
+      "album": {
+        "name": "How Much Art (II)",
+        "url": "https://open.spotify.com/album/68VDh1JkHmPSH9a06iL1By"
+      },
+      "artists": [
+        {
+          "name": "How Much Art",
+          "url": "https://open.spotify.com/artist/588xSD6VuBMAZf1xqf6qPy"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142633,
+      "name": "How Much Art (II)",
+      "url": "https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0"
     },
     {
       "album": {

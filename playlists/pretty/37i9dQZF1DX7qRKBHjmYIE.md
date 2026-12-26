@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRKBHjmYIE.md) - [plain]
 
 > De aquí y de allá \~ un poquito de todo ✨ en un vibe con YOSHI.
 
-[Spotify](https://open.spotify.com/user/spotify) - 726,887 likes - 100 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 726,801 likes - 100 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,12 +55,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRKBHjmYIE.md) - [plain]
 | 45 | [miau](https://open.spotify.com/track/2Z7EkSkuK9oAnTN7AyRwMq) | [Nina del Río](https://open.spotify.com/artist/1wUSPdDC7yelxpg2mdnLGd) | [miau](https://open.spotify.com/album/6rJ72wMDmU2SMehEoVG7Ts) | 3:26 |
 | 46 | [De Cero](https://open.spotify.com/track/3nr0sRIoRugpqeF1PUYt6k) | [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [De Cero](https://open.spotify.com/album/0hskREe3oBksLnJHnawkk6) | 2:50 |
 | 47 | [BARBIE](https://open.spotify.com/track/3JmqKgkmWzwfM8W600UCIy) | [Mi Compa el Chino](https://open.spotify.com/artist/2DdimmphdLA00UsduU3SX4), [rodrii](https://open.spotify.com/artist/2Iu7IdA9ZZ4CP9JuASNhDi), [Hillkidd](https://open.spotify.com/artist/4nk1I74jOOJiPdKPU6GfWk) | [BARBIE](https://open.spotify.com/album/3TinbkrnP1G8QTZvD67PLz) | 3:27 |
-| 48 | [Aguacero](https://open.spotify.com/track/2WVMe2FHq3L92fTGnKQnmW) | [ZTVZ](https://open.spotify.com/artist/6WCmoxe1uqfNMFPqHkwzfs), [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [Aguacero](https://open.spotify.com/album/730PUegYRYkFx5zsyNnZ8X) | 3:15 |
+| 48 | [Down](https://open.spotify.com/track/5C2G9fJkUplRPY4aEOMgoI) | [ZTVZ](https://open.spotify.com/artist/6WCmoxe1uqfNMFPqHkwzfs) | [Down](https://open.spotify.com/album/1SWoztqnHAcvlYPP9bUQyI) | 2:35 |
 | 49 | [La gravedad y el tiempo.](https://open.spotify.com/track/2PSWcnLzIl0vSxEIzKfTYT) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [Jesse Baez](https://open.spotify.com/artist/4rriNpL1lxpoysDDctWgl3) | [La gravedad y el tiempo.](https://open.spotify.com/album/5L95oJ4x1Lrj419blyzCZM) | 2:42 |
 | 50 | [No es tu estilo](https://open.spotify.com/track/5RikicLu1IWphJ0y6BadSE) | [LOCKWARD](https://open.spotify.com/artist/52IDIMrGNbCUkHrpkf0F8y), [ROBI](https://open.spotify.com/artist/6ISKc7ev3V4EGnEagkXexc) | [No es tu estilo](https://open.spotify.com/album/6n2DgWN6TftYJKGNcBPW1G) | 2:22 |
-| 51 | [T O M A !](https://open.spotify.com/track/7IodjW5qSbvOpeIBIlVOwF) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp) | [T O M A !](https://open.spotify.com/album/1YSjnTrxtytIj4OHDXzaWI) | 2:40 |
-| 52 | [venus & romeo](https://open.spotify.com/track/7xPYhm2jFGzO6dZBjlS58n) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [venus & romeo](https://open.spotify.com/album/2nKTInQL5qoLf11ZXXBHnb) | 2:03 |
-| 53 | [Down](https://open.spotify.com/track/5C2G9fJkUplRPY4aEOMgoI) | [ZTVZ](https://open.spotify.com/artist/6WCmoxe1uqfNMFPqHkwzfs) | [Down](https://open.spotify.com/album/1SWoztqnHAcvlYPP9bUQyI) | 2:35 |
+| 51 | [venus & romeo](https://open.spotify.com/track/7xPYhm2jFGzO6dZBjlS58n) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [venus & romeo](https://open.spotify.com/album/2nKTInQL5qoLf11ZXXBHnb) | 2:03 |
+| 52 | [T O M A !](https://open.spotify.com/track/7IodjW5qSbvOpeIBIlVOwF) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp) | [T O M A !](https://open.spotify.com/album/1YSjnTrxtytIj4OHDXzaWI) | 2:40 |
+| 53 | [Aguacero](https://open.spotify.com/track/2WVMe2FHq3L92fTGnKQnmW) | [ZTVZ](https://open.spotify.com/artist/6WCmoxe1uqfNMFPqHkwzfs), [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [Aguacero](https://open.spotify.com/album/730PUegYRYkFx5zsyNnZ8X) | 3:15 |
 | 54 | [HEELS](https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2) | [fidoisblue](https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI) | [HEELS](https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S) | 2:31 |
 | 55 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 56 | [aunquetelopida](https://open.spotify.com/track/5OszUdNFVSsd3lGIHWGRpi) | [MAGNA](https://open.spotify.com/artist/3r7eiuLSmaw4jXeUG6NatF), [Riosse](https://open.spotify.com/artist/2j5iC8hR6INKeqJ2D1Zjiv) | [aunquetelopida](https://open.spotify.com/album/2HvFECGJfDZjGjCj4yUGsA) | 3:00 |
@@ -97,10 +97,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRKBHjmYIE.md) - [plain]
 | 87 | [Vitamina C](https://open.spotify.com/track/3rTfXhVegp74Zh2Btm3vpD) | [VEI HABACHE](https://open.spotify.com/artist/2sLkiZWy89QT6JzA3uP56Z) | [06199](https://open.spotify.com/album/6sJilcDMJaudLckAxxMxON) | 3:45 |
 | 88 | [BES4ME](https://open.spotify.com/track/4YoHssP1wgFxKIrgkAJRDD) | [Los Aptos](https://open.spotify.com/artist/4tenlYn9MG8Fda3OyDtPRO) | [BES4ME](https://open.spotify.com/album/2pDTIwOIb85dGC7Pj0RUay) | 2:33 |
 | 89 | [Cama](https://open.spotify.com/track/0nVYjNsfKAxIrUaHpyzpBR) | [Luna Luna](https://open.spotify.com/artist/5TlEHNqVreukNnk4aj7mVr) | [Cama](https://open.spotify.com/album/4fNiB7iZynQtMVMOh03A16) | 2:53 |
-| 90 | [otro día más](https://open.spotify.com/track/0MZNQzcqeGylshOBZxoKie) | [MAGNA](https://open.spotify.com/artist/3r7eiuLSmaw4jXeUG6NatF) | [otro día más](https://open.spotify.com/album/471YuJRVMB6FkBZSQXlTeJ) | 2:31 |
-| 91 | [En Tercera Persona](https://open.spotify.com/track/3qCHZJdMbtIzyQiTqClp4n) | [More](https://open.spotify.com/artist/0vLXnXSAplgnptyE3jKnpi) | [En Tercera Persona](https://open.spotify.com/album/0MqVHSORj4pxurPL2VYuKT) | 3:31 |
-| 92 | [por como me cuidas](https://open.spotify.com/track/1yvKopniXF1xWBCabuqLN9) | [Andry Kiddos](https://open.spotify.com/artist/3mXFyGsGwiXIybo2Sr4EG2) | [por como me cuidas](https://open.spotify.com/album/5JBd37KdO0T5rjZDN10WKG) | 2:04 |
-| 93 | [no te vayas](https://open.spotify.com/track/6BEubkVfewFOsd0LUwtb0C) | [Sparklmami](https://open.spotify.com/artist/50NGgQQCV0QLrOefzyuNh0) | [no te vayas](https://open.spotify.com/album/2lqWGkViqu6n36AZc9rSVJ) | 3:14 |
+| 90 | [En Tercera Persona](https://open.spotify.com/track/3qCHZJdMbtIzyQiTqClp4n) | [More](https://open.spotify.com/artist/0vLXnXSAplgnptyE3jKnpi) | [En Tercera Persona](https://open.spotify.com/album/0MqVHSORj4pxurPL2VYuKT) | 3:31 |
+| 91 | [otro día más](https://open.spotify.com/track/0MZNQzcqeGylshOBZxoKie) | [MAGNA](https://open.spotify.com/artist/3r7eiuLSmaw4jXeUG6NatF) | [otro día más](https://open.spotify.com/album/471YuJRVMB6FkBZSQXlTeJ) | 2:31 |
+| 92 | [no te vayas](https://open.spotify.com/track/6BEubkVfewFOsd0LUwtb0C) | [Sparklmami](https://open.spotify.com/artist/50NGgQQCV0QLrOefzyuNh0) | [no te vayas](https://open.spotify.com/album/2lqWGkViqu6n36AZc9rSVJ) | 3:14 |
+| 93 | [por como me cuidas](https://open.spotify.com/track/1yvKopniXF1xWBCabuqLN9) | [Andry Kiddos](https://open.spotify.com/artist/3mXFyGsGwiXIybo2Sr4EG2) | [por como me cuidas](https://open.spotify.com/album/5JBd37KdO0T5rjZDN10WKG) | 2:04 |
 | 94 | [Menina](https://open.spotify.com/track/385rwIlMfOkq2xOEKHarqh) | [Nezzah](https://open.spotify.com/artist/0i0nfbZjEBMFdTyzV4gZz6), [ZUCO OMG](https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7) | [Menina](https://open.spotify.com/album/4MhqyWnIJOp0WeLSBMl6CO) | 3:02 |
 | 95 | [Pick Me](https://open.spotify.com/track/5djUJQMd8TGlDW6nhJs1uE) | [ZUCO OMG](https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7), [Annasofia](https://open.spotify.com/artist/37GbbR22KbzWN5Wfb9djSo) | [Pick Me](https://open.spotify.com/album/2YpbOugRMPqzmoTJW6F1J0) | 2:50 |
 | 96 | [contraste](https://open.spotify.com/track/2nxDBchv9ZAYLfkr7l33Gt) | [FABIAN](https://open.spotify.com/artist/5OHLIL5eTIYJ4WXNvKkeyG) | [NIÑO BUENO](https://open.spotify.com/album/4WTG7l2mJEcwUdt2aIiL1e) | 3:11 |

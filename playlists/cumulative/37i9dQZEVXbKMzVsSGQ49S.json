@@ -13124,7 +13124,7 @@
       ],
       "date_added": "2022-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 190893,
       "name": "Dansa\u00f0u vindur",
       "url": "https://open.spotify.com/track/73ENMbFLYVEP9TWB0pUlaP"
@@ -16938,7 +16938,7 @@
       ],
       "date_added": "2024-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 122601,
       "name": "Eitt l\u00edti\u00f0 j\u00f3lalag",
       "url": "https://open.spotify.com/track/675lRaSVfxNG6Iyo3YNE2c"
@@ -23805,6 +23805,24 @@
     },
     {
       "album": {
+        "name": "Fimm m\u00edn\u00fatur \u00ed j\u00f3l",
+        "url": "https://open.spotify.com/album/208Bmg32tseHn3bqzEDm8n"
+      },
+      "artists": [
+        {
+          "name": "L\u00d3N",
+          "url": "https://open.spotify.com/artist/2vBlRBcTmCYA9wwF6maE3i"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238217,
+      "name": "Gle\u00f0i og fri\u00f0arj\u00f3l",
+      "url": "https://open.spotify.com/track/4B2L7i0fPvvq66XwdcKwNN"
+    },
+    {
+      "album": {
         "name": "Fri\u00f0arj\u00f3l",
         "url": "https://open.spotify.com/album/4vc6MDoTCUevpfrh5aBOY1"
       },
@@ -23878,7 +23896,7 @@
       ],
       "date_added": "2024-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 207029,
       "name": "Gle\u00f0ileg j\u00f3l (allir saman)",
       "url": "https://open.spotify.com/track/7pMiCG7s7FG4AAJAbIJQyv"
@@ -25996,7 +26014,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 206600,
       "name": "Have Yourself A Merry Little Christmas - Remastered 1999",
       "url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq"
@@ -27490,7 +27508,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -27526,7 +27544,7 @@
       ],
       "date_added": "2025-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -29216,7 +29234,7 @@
       ],
       "date_added": "2025-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 217000,
       "name": "H\u00e1t\u00ed\u00f0arskap (feat. RAKEL)",
       "url": "https://open.spotify.com/track/2HQDa49gllQy6LKHSn4Ej0"
@@ -32546,7 +32564,7 @@
       ],
       "date_added": "2024-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 142976,
       "name": "J\u00f3laH\u00fabbaB\u00fabba",
       "url": "https://open.spotify.com/track/5J83QenK5UT6fCY5RkIFfU"
@@ -32760,7 +32778,7 @@
       ],
       "date_added": "2024-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 252818,
       "name": "J\u00f3lin eru h\u00e9r",
       "url": "https://open.spotify.com/track/1NGPB4mibApKm5ai7sz09B"
@@ -40106,7 +40124,7 @@
       ],
       "date_added": "2024-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 182946,
       "name": "Mistletoe",
       "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc"
@@ -40124,7 +40142,7 @@
       ],
       "date_added": "2021-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 182946,
       "name": "Mistletoe",
       "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
@@ -57090,7 +57108,7 @@
       ],
       "date_added": "2022-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 195894,
       "name": "St\u00fafur",
       "url": "https://open.spotify.com/track/64yVFDc2n1cc7A9dSac0DE"
@@ -70103,6 +70121,24 @@
     },
     {
       "album": {
+        "name": "Fimm m\u00edn\u00fatur \u00ed j\u00f3l",
+        "url": "https://open.spotify.com/album/208Bmg32tseHn3bqzEDm8n"
+      },
+      "artists": [
+        {
+          "name": "L\u00d3N",
+          "url": "https://open.spotify.com/artist/2vBlRBcTmCYA9wwF6maE3i"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206968,
+      "name": "\u00c9g hlakka svo til",
+      "url": "https://open.spotify.com/track/5nFmnl2pAtDBi3m7WJDHk7"
+    },
+    {
+      "album": {
         "name": "J\u00f3lagestir Bj\u00f6rgvins: Vins\u00e6lustu l\u00f6gin 1987-2014",
         "url": "https://open.spotify.com/album/74q62NGs7NP9LrDnlpfbyD"
       },
@@ -71483,6 +71519,28 @@
     },
     {
       "album": {
+        "name": "Fimm m\u00edn\u00fatur \u00ed j\u00f3l",
+        "url": "https://open.spotify.com/album/208Bmg32tseHn3bqzEDm8n"
+      },
+      "artists": [
+        {
+          "name": "L\u00d3N",
+          "url": "https://open.spotify.com/artist/2vBlRBcTmCYA9wwF6maE3i"
+        },
+        {
+          "name": "RAKEL",
+          "url": "https://open.spotify.com/artist/5TTXO1acO5ZuuUCsZ0MXJl"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190609,
+      "name": "\u00dea\u00f0 snj\u00f3ar (feat. RAKEL)",
+      "url": "https://open.spotify.com/track/1acVgjN5M66Tuml6ufRTAc"
+    },
+    {
+      "album": {
         "name": "S\u00f6ngvakeppnin 2022",
         "url": "https://open.spotify.com/album/1SZxfKraoJgUaqcxT3xdvi"
       },
@@ -71668,7 +71726,7 @@
       ],
       "date_added": "2023-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 186357,
       "name": "\u00deessi T\u00fdp\u00edsku J\u00f3l",
       "url": "https://open.spotify.com/track/4LzdTeHlzU087CdQwqee9z"

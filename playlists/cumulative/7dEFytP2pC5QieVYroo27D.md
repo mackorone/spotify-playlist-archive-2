@@ -4,7 +4,7 @@
 
 > Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
-90 songs - 5 hr 20 min
+92 songs - 5 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [Jumpin' Jack Flash](https://open.spotify.com/track/18jDKhUZGZdsGA8A61Hbab) | [The Sweet Serenades](https://open.spotify.com/artist/2FBDYN1Vj8VBv3r9CwuReq) | [Jumpin' Jack Flash](https://open.spotify.com/album/2BDZsVCIL11fuxzF8779bY) | 3:47 | 2026-10-26 |  |
 | [Just Like a Vampire](https://open.spotify.com/track/3Rx4ItMDoTzZwFkkhixZQG) | [Twin Ritual](https://open.spotify.com/artist/7MntLrvvSs3EloUaQ8shvI) | [Just Like a Vampire](https://open.spotify.com/album/4GpgcJDpeumQ28HFABTLQj) | 3:33 | 2026-10-09 |  |
 | [Kiss Me Slowly](https://open.spotify.com/track/4lelhKiuUkMz9sf9zIImZN) | [BetaBlueX](https://open.spotify.com/artist/6KI23aYyw4EvGbksOiqKTD) | [Kiss Me Slowly](https://open.spotify.com/album/24PCuogt077TZ7jDTyLxRy) | 3:58 | 2026-10-10 |  |
+| [Knife City '68](https://open.spotify.com/track/4z231N0YuiDhbfgh3KkAZL) | [Still Years](https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE) | [There Are Dreams I Can't Sleep Off](https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8) | 2:57 | 2026-12-25 |  |
 | [La Cinématique](https://open.spotify.com/track/7etIvtckmAsQaR63L6pke7) | [La Cinématique](https://open.spotify.com/artist/3LurPngRvQ5vQHlqpF8Wx2) | [La Cinématique](https://open.spotify.com/album/6KBAxEevtwUKk4RzpXpQWY) | 2:58 | 2026-10-05 |  |
 | [LA Perfect Night](https://open.spotify.com/track/2MPfdjxM1mRe7XSLD0S281) | [GM Punk](https://open.spotify.com/artist/5iwEYxahXEk3T9dgttZOiT) | [LA Perfect Night](https://open.spotify.com/album/6IbINBYiir213SuxjMylNU) | 3:27 | 2026-10-28 |  |
 | [Laika](https://open.spotify.com/track/2GntTZ56eumFq1UqDjV5I5) | [See Jazz](https://open.spotify.com/artist/1wSsU5xuXbr3mxPXi2jgoZ) | [Is This Anything?](https://open.spotify.com/album/4s2zaWK3E9FMJO5QMYOcpT) | 3:38 | 2026-12-14 |  |
@@ -56,6 +57,7 @@
 | [Lonely Ghost](https://open.spotify.com/track/2UD6SjXJd7ITQzwodSUaeg) | [Take Me With You](https://open.spotify.com/artist/2VbSBFsebuuiRAO0tH9uwQ) | [Lonely Ghost](https://open.spotify.com/album/4h45O2eG7Jirwzr9iyZnC7) | 4:14 | 2026-08-06 |  |
 | [Looking For A Light](https://open.spotify.com/track/4j96JDEOEdmO8Gd1CajmIq) | [Velar Prana](https://open.spotify.com/artist/2WFJLkIUFKNj7QLZFyPDHg) | [Looking For A Light](https://open.spotify.com/album/1dy8VwdTH6QgPf5GIrP4Cd) | 5:46 | 2026-10-16 |  |
 | [Love Zone](https://open.spotify.com/track/51U56MLsYCJE948lhCjL7B) | [Dj TinTin](https://open.spotify.com/artist/0uGRobX3SdzKKskepl82iL), [GO](https://open.spotify.com/artist/4X7volrH7B4gkZdzFBFhg0) | [Love Zone](https://open.spotify.com/album/0QZKcHrlK9NMSpLflQJMUx) | 3:46 | 2026-11-27 |  |
+| [lovers](https://open.spotify.com/track/6TOs8APo5SUPqZx8XnnRJO) | [Mccx](https://open.spotify.com/artist/5BTo39hDCBmismBMRyBI13) | [lovers](https://open.spotify.com/album/5sTER0NjalhmBHZqfpzYT6) | 2:11 | 2026-12-25 |  |
 | [Lovesong](https://open.spotify.com/track/1E1dUB6KSJE1YCqH7OoZSl) | [Klang Fatal](https://open.spotify.com/artist/421KZhdxU6LYksDj5SvqEq) | [Lovesong](https://open.spotify.com/album/3ODv6mgvLzSaM9JVNBYgL5) | 3:26 | 2026-12-06 |  |
 | [Manic Pixie Dream Girl](https://open.spotify.com/track/3ywKeYxWyLHKihUu0xknzS) | [Torppsbride](https://open.spotify.com/artist/4AajIi9uAigYLb5TuldkdU) | [Torppsbride](https://open.spotify.com/album/2bqd4S68erlqooFzIL5SD1) | 3:40 | 2026-09-29 |  |
 | [Midnight Crush](https://open.spotify.com/track/3C3IDQHFAaGTthGpuGmQdy) | [nezzi](https://open.spotify.com/artist/6ga1iWniLAZq6AkWKnsbUE) | [Midnight Crush](https://open.spotify.com/album/7hXf4sG6r42rzEhyTHP8dp) | 3:54 | 2026-11-06 |  |

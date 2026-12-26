@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di Michele Bravi e Arisa, Madame, The Kolors, G\. Mineiro, Salmo e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,292 likes - 76 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,480 likes - 76 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 75 | [Un fiore che non muore](https://open.spotify.com/track/0crErH11GLCHoNWJMvnFwZ) | [Moregrè](https://open.spotify.com/artist/2fw5erjUYoGPxwKhOnELAm) | [Un fiore che non muore](https://open.spotify.com/album/6YJ4HUAucCcsIXvKGHsfWl) | 4:43 |
 | 76 | [Bar \- Discothèque](https://open.spotify.com/track/6Zs1xuvwVQAm4xcTTzh5cH) | [Lasael](https://open.spotify.com/artist/2zS67qAnOQTSFCiG6cDOZH) | [Bar \- Discothèque](https://open.spotify.com/album/2ZAQfLIj6V3RJVIKAAydE1) | 3:41 |
 
-Snapshot ID: `AAAAAHK2plR3xCNkthiZJMHn4a5JCKn9`
+Snapshot ID: `AAAAAPgYjjpitHxW+OmfVCoyDpQ6OIYl`

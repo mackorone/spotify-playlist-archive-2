@@ -1,6 +1,6 @@
 {
   "description": "Single and thriving. Confidence-boosting K-pop tracks for loving yourself. \ud63c\uc790\uc5ec\ub3c4 \ube5b\ub098\ub294 \ub098\ub97c \uc704\ud574, \uc790\uc2e0\uac10\uc744 \ub192\uc5ec\uc8fc\ub294 \uc74c\uc545\uc744 \ub4e4\uc5b4\ubcf4\uc138\uc694.",
-  "num_followers": 21376,
+  "num_followers": 21378,
   "original_name": "self-love club",
   "owner": {
     "name": "Spotify",
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
-        "name": "ALPHA",
-        "url": "https://open.spotify.com/album/32lsJQmgxK7swVFGZYfQWg"
-      },
-      "artists": [
-        {
-          "name": "CL",
-          "url": "https://open.spotify.com/artist/0tzSBCPJZmHTdOA3ZV2mN3"
-        }
-      ],
-      "duration_ms": 184573,
-      "name": "Let It",
-      "url": "https://open.spotify.com/track/7EUIqHUc6qKk7iVdG1W7RE"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
         "name": "INVU - The 3rd Album",
         "url": "https://open.spotify.com/album/7i2YLTVQ0dyngRuUqtGmr9"
       },
@@ -843,6 +827,22 @@
       "duration_ms": 164000,
       "name": "Cold As Hell",
       "url": "https://open.spotify.com/track/7gosH4fL73GpiJBd5GK2rC"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
+        "name": "ALPHA",
+        "url": "https://open.spotify.com/album/32lsJQmgxK7swVFGZYfQWg"
+      },
+      "artists": [
+        {
+          "name": "CL",
+          "url": "https://open.spotify.com/artist/0tzSBCPJZmHTdOA3ZV2mN3"
+        }
+      ],
+      "duration_ms": 184573,
+      "name": "Let It",
+      "url": "https://open.spotify.com/track/7EUIqHUc6qKk7iVdG1W7RE"
     },
     {
       "added_at": "2026-12-09 04:32:18",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
-        "name": "The 3rd EP",
-        "url": "https://open.spotify.com/album/1K6yALOFEiqg9KigNjRMKE"
-      },
-      "artists": [
-        {
-          "name": "10CM",
-          "url": "https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp"
-        }
-      ],
-      "duration_ms": 222826,
-      "name": "Yesterday You Left Me",
-      "url": "https://open.spotify.com/track/4iJZ12gvcunf80gym7qEM2"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
         "name": "INVU - The 3rd Album",
         "url": "https://open.spotify.com/album/7i2YLTVQ0dyngRuUqtGmr9"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 163893,
       "name": "You Better Not",
       "url": "https://open.spotify.com/track/47Vgc15moDELPzmLAQSFgO"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
+        "name": "The 3rd EP",
+        "url": "https://open.spotify.com/album/1K6yALOFEiqg9KigNjRMKE"
+      },
+      "artists": [
+        {
+          "name": "10CM",
+          "url": "https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp"
+        }
+      ],
+      "duration_ms": 222826,
+      "name": "Yesterday You Left Me",
+      "url": "https://open.spotify.com/track/4iJZ12gvcunf80gym7qEM2"
     },
     {
       "added_at": "2026-12-09 04:32:18",

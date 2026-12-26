@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 53953,
+  "num_followers": 53959,
   "original_name": "This Is Koe Wetzel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAADO9Q+HE1Y7kLBZ/6162ag/",
+  "snapshot_id": "ayxggAAAAAAtniKpxmTpWvVzI2Yf9v48",
   "tracks": [
     {
       "added_at": null,
@@ -783,18 +783,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Harold Saul High",
-        "url": "https://open.spotify.com/album/1tkILSHrftqtIaop0bcCqg"
+        "name": "The Six String Sorrow Sessions",
+        "url": "https://open.spotify.com/album/1az69IUJwlDGbVdpmrFaAN"
       },
       "artists": [
+        {
+          "name": "Southall",
+          "url": "https://open.spotify.com/artist/5fGjyURfvKXXCTcnCfU9Dl"
+        },
         {
           "name": "Koe Wetzel",
           "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
         }
       ],
-      "duration_ms": 214532,
-      "name": "What You Deserve",
-      "url": "https://open.spotify.com/track/73xnOl3QWeh0GS720CFPrO"
+      "duration_ms": 288128,
+      "name": "Gunshy (Re-recorded)",
+      "url": "https://open.spotify.com/track/2rbme7pc6goqI4wMcqIJEY"
     },
     {
       "added_at": null,
@@ -815,22 +819,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Six String Sorrow Sessions",
-        "url": "https://open.spotify.com/album/1az69IUJwlDGbVdpmrFaAN"
+        "name": "Harold Saul High",
+        "url": "https://open.spotify.com/album/1tkILSHrftqtIaop0bcCqg"
       },
       "artists": [
-        {
-          "name": "Southall",
-          "url": "https://open.spotify.com/artist/5fGjyURfvKXXCTcnCfU9Dl"
-        },
         {
           "name": "Koe Wetzel",
           "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
         }
       ],
-      "duration_ms": 288128,
-      "name": "Gunshy (Re-recorded)",
-      "url": "https://open.spotify.com/track/2rbme7pc6goqI4wMcqIJEY"
+      "duration_ms": 214532,
+      "name": "What You Deserve",
+      "url": "https://open.spotify.com/track/73xnOl3QWeh0GS720CFPrO"
     },
     {
       "added_at": null,

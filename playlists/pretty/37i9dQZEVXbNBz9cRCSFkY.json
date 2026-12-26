@@ -1,18 +1,18 @@
 {
   "description": "Your daily update of the most played tracks right now - Philippines.",
-  "num_followers": 1567158,
+  "num_followers": 1567489,
   "original_name": "Top 50 - Philippines",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsCpGAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Alice",
-        "url": "https://open.spotify.com/album/5ILL97a3SShg3yVwkYN3Wt"
+        "url": "https://open.spotify.com/album/0RfBWQ7Spwq0vsAHUasyDX"
       },
       "artists": [
         {
@@ -22,10 +22,10 @@
       ],
       "duration_ms": 199028,
       "name": "Alice",
-      "url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM"
+      "url": "https://open.spotify.com/track/576L6N4UaPBzO3toaiLN5a"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "ako ang bagyo",
         "url": "https://open.spotify.com/album/7wCQ0nUgIvnl09ozC3aCic"
@@ -41,7 +41,7 @@
       "url": "https://open.spotify.com/track/5i9PstPr3oN9uyLN3Ail1Q"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Na Para Bang",
         "url": "https://open.spotify.com/album/3PEV15iBgqpsdyUVT5pj4x"
@@ -57,7 +57,55 @@
       "url": "https://open.spotify.com/track/5U3UOiWDos9P2NWV7xTNwJ"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
+        {
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "ULTI AGAD",
+        "url": "https://open.spotify.com/album/4msbv0bSAlCG6xFPLn1IXI"
+      },
+      "artists": [
+        {
+          "name": "Grizzy Bub",
+          "url": "https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw"
+        }
+      ],
+      "duration_ms": 137033,
+      "name": "ULTI AGAD",
+      "url": "https://open.spotify.com/track/2XIKcmOQ5Q2QEIVK73tA3b"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Baby 123",
         "url": "https://open.spotify.com/album/6z2T61xva7VFBk7a2rUmrx"
@@ -77,7 +125,7 @@
       "url": "https://open.spotify.com/track/3chBLXLQgj1KB2h1KgQxmF"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Alabang",
         "url": "https://open.spotify.com/album/5vpv5UyG63jmMWoxOUZ5KH"
@@ -93,71 +141,43 @@
       "url": "https://open.spotify.com/track/3TCKsNjab1MhAJvCAmNEEd"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "ULTI AGAD",
-        "url": "https://open.spotify.com/album/4msbv0bSAlCG6xFPLn1IXI"
+        "name": "Santa Tell Me",
+        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
       },
       "artists": [
         {
-          "name": "Grizzy Bub",
-          "url": "https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw"
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 137033,
-      "name": "ULTI AGAD",
-      "url": "https://open.spotify.com/track/2XIKcmOQ5Q2QEIVK73tA3b"
+      "duration_ms": 204093,
+      "name": "Santa Tell Me",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Totoong tayo",
-        "url": "https://open.spotify.com/album/0BTA3HYXehi1FyVHPbVAVH"
+        "name": "Weng Weng",
+        "url": "https://open.spotify.com/album/6OtupUNjShdvKageqJHimo"
       },
       "artists": [
         {
-          "name": "Jin DC",
-          "url": "https://open.spotify.com/artist/4aYM8Vij7I9a2VLcAPJ6Y2"
-        }
-      ],
-      "duration_ms": 227762,
-      "name": "Totoong tayo",
-      "url": "https://open.spotify.com/track/1yMNVkAb74RJSpGrdJj1sU"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Mahal Magmahal",
-        "url": "https://open.spotify.com/album/5Bai2MfbjMYpeAbOaqXWQ3"
-      },
-      "artists": [
+          "name": "Uncle Dags",
+          "url": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+        },
         {
-          "name": "Esremborak",
-          "url": "https://open.spotify.com/artist/3LiUry0ss8UpPzbBmM9bDP"
+          "name": "Gaspari",
+          "url": "https://open.spotify.com/artist/32pwg5wo0jdAWgDIAiKKzi"
         }
       ],
-      "duration_ms": 296128,
-      "name": "Mahal Magmahal",
-      "url": "https://open.spotify.com/track/2bUvJywMOR7c56E9xdioMm"
+      "duration_ms": 219200,
+      "name": "Weng Weng",
+      "url": "https://open.spotify.com/track/6740F9FsmpoNCjbOchwM8o"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Panaginip",
-        "url": "https://open.spotify.com/album/0LQNdoYar00bkYYmKZxwQI"
-      },
-      "artists": [
-        {
-          "name": "nicole",
-          "url": "https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp"
-        }
-      ],
-      "duration_ms": 317077,
-      "name": "Panaginip",
-      "url": "https://open.spotify.com/track/6wcjLOGIdmw8BUaRho4c9L"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "TMA",
         "url": "https://open.spotify.com/album/09zbe3X21YDQF5okS6ZI1f"
@@ -185,7 +205,23 @@
       "url": "https://open.spotify.com/track/6XaDwJsHNsjbuVdnE7u2p6"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Under The Mistletoe",
+        "url": "https://open.spotify.com/album/3cr4Xgz8nnfp7iYbVqwzzH"
+      },
+      "artists": [
+        {
+          "name": "Justin Bieber",
+          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "duration_ms": 182946,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Summer Crush",
         "url": "https://open.spotify.com/album/5kfTZHSs9x8z0oMOoXiqw2"
@@ -201,27 +237,23 @@
       "url": "https://open.spotify.com/track/6dz4FTaIgrPIk7lfphecQh"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Weng Weng",
-        "url": "https://open.spotify.com/album/6OtupUNjShdvKageqJHimo"
+        "name": "Totoong tayo",
+        "url": "https://open.spotify.com/album/0BTA3HYXehi1FyVHPbVAVH"
       },
       "artists": [
         {
-          "name": "Uncle Dags",
-          "url": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
-        },
-        {
-          "name": "Gaspari",
-          "url": "https://open.spotify.com/artist/32pwg5wo0jdAWgDIAiKKzi"
+          "name": "Jin DC",
+          "url": "https://open.spotify.com/artist/4aYM8Vij7I9a2VLcAPJ6Y2"
         }
       ],
-      "duration_ms": 219200,
-      "name": "Weng Weng",
-      "url": "https://open.spotify.com/track/6740F9FsmpoNCjbOchwM8o"
+      "duration_ms": 227762,
+      "name": "Totoong tayo",
+      "url": "https://open.spotify.com/track/1yMNVkAb74RJSpGrdJj1sU"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Chinay",
         "url": "https://open.spotify.com/album/0qOlbE9yXkPGoHSUPb2oUN"
@@ -237,23 +269,23 @@
       "url": "https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Libu-Libong Buwan (Uuwian)",
-        "url": "https://open.spotify.com/album/2IklwGsXhUYe77FDKzQlRe"
+        "name": "Mahal Magmahal",
+        "url": "https://open.spotify.com/album/5Bai2MfbjMYpeAbOaqXWQ3"
       },
       "artists": [
         {
-          "name": "Kyle Raphael",
-          "url": "https://open.spotify.com/artist/4N9XMzF4fPBDnbYVniN6Tp"
+          "name": "Esremborak",
+          "url": "https://open.spotify.com/artist/3LiUry0ss8UpPzbBmM9bDP"
         }
       ],
-      "duration_ms": 178488,
-      "name": "Libu-Libong Buwan (Uuwian)",
-      "url": "https://open.spotify.com/track/3cZUIZ8i74C1Kvnix4xZez"
+      "duration_ms": 296128,
+      "name": "Mahal Magmahal",
+      "url": "https://open.spotify.com/track/2bUvJywMOR7c56E9xdioMm"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Buenos Dias",
         "url": "https://open.spotify.com/album/47OBptQQJZdsSVRQXcTjzP"
@@ -273,23 +305,55 @@
       "url": "https://open.spotify.com/track/2gJ9yQunku9U74uOkWK2og"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "kung tayo\u2019y nasa isang horror na pelikula, tiyak ako ang una mong papatayin",
-        "url": "https://open.spotify.com/album/6Z2NovhasdQJTeR7DjzoHu"
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
       },
       "artists": [
         {
-          "name": "fitterkarma",
-          "url": "https://open.spotify.com/artist/3tWAXoP37qDPvpAOnj7Zmr"
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
         }
       ],
-      "duration_ms": 276000,
-      "name": "Kalapastangan",
-      "url": "https://open.spotify.com/track/1jrTQNEEO8IUy0lu5PSUIt"
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Merry Christmas, Please Don't Call",
+        "url": "https://open.spotify.com/album/4ngrC1or0nXFHjHdRDldhW"
+      },
+      "artists": [
+        {
+          "name": "Bleachers",
+          "url": "https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI"
+        }
+      ],
+      "duration_ms": 202132,
+      "name": "Merry Christmas, Please Don't Call",
+      "url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Panaginip",
+        "url": "https://open.spotify.com/album/0LQNdoYar00bkYYmKZxwQI"
+      },
+      "artists": [
+        {
+          "name": "nicole",
+          "url": "https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp"
+        }
+      ],
+      "duration_ms": 317077,
+      "name": "Panaginip",
+      "url": "https://open.spotify.com/track/6wcjLOGIdmw8BUaRho4c9L"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Margarita",
         "url": "https://open.spotify.com/album/2W3oRbCBwYpdloEgb8h1sh"
@@ -309,39 +373,7 @@
       "url": "https://open.spotify.com/track/3JNxnEUhuUoLfE3UPt8X2J"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "PAUTANG NG PAG-IBIG",
-        "url": "https://open.spotify.com/album/4VphlVYqPHnm1fBwNyaObL"
-      },
-      "artists": [
-        {
-          "name": "Hev Abi",
-          "url": "https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T"
-        }
-      ],
-      "duration_ms": 223053,
-      "name": "ICED COFFEE O MANGO SHAKE",
-      "url": "https://open.spotify.com/track/1m88BekjzGQQsuaMecZnVO"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "The Girl Of Your Dreams",
-        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
-      },
-      "artists": [
-        {
-          "name": "Ashe",
-          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
-        }
-      ],
-      "duration_ms": 199460,
-      "name": "Stop The Wedding!",
-      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Since Day One",
         "url": "https://open.spotify.com/album/5mLe2QlFKmqeKJb6W4aJZI"
@@ -361,107 +393,107 @@
       "url": "https://open.spotify.com/track/4yzDFThA5Xd1s9aZzwyxCk"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Silakbo",
-        "url": "https://open.spotify.com/album/2WOyuTsNHF90SryrS3kmIN"
+        "name": "Merry Christmas From Brenda Lee",
+        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
       },
       "artists": [
         {
-          "name": "Cup of Joe",
-          "url": "https://open.spotify.com/artist/61nn6nOoLWjVC1ER2qFAvN"
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
         }
       ],
-      "duration_ms": 237692,
-      "name": "Multo",
-      "url": "https://open.spotify.com/track/5tlb0AxuzsMWL2GtEppXGX"
+      "duration_ms": 126266,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Shuloks",
-        "url": "https://open.spotify.com/album/70FbVi8zPEnqd19ZBnyq2s"
+        "name": "PAUTANG NG PAG-IBIG",
+        "url": "https://open.spotify.com/album/4VphlVYqPHnm1fBwNyaObL"
       },
       "artists": [
         {
-          "name": "RAPROJECT SIX",
-          "url": "https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59"
+          "name": "Hev Abi",
+          "url": "https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T"
         }
       ],
-      "duration_ms": 178639,
-      "name": "Shuloks",
-      "url": "https://open.spotify.com/track/1m4zRUexgXzzpI9Sb94bgz"
+      "duration_ms": 223053,
+      "name": "ICED COFFEE O MANGO SHAKE",
+      "url": "https://open.spotify.com/track/1m88BekjzGQQsuaMecZnVO"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Babydoll",
-        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
       },
       "artists": [
         {
-          "name": "Jamie Miller",
-          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
         }
       ],
-      "duration_ms": 178822,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "kung tayo\u2019y nasa isang horror na pelikula, tiyak ako ang una mong papatayin",
-        "url": "https://open.spotify.com/album/6Z2NovhasdQJTeR7DjzoHu"
+        "name": "BUMPIN",
+        "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
       },
       "artists": [
         {
-          "name": "fitterkarma",
-          "url": "https://open.spotify.com/artist/3tWAXoP37qDPvpAOnj7Zmr"
-        }
-      ],
-      "duration_ms": 207314,
-      "name": "Pag-Ibig ay Kanibalismo II",
-      "url": "https://open.spotify.com/track/1I44TjvgnOjZTxaGs0E44W"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "you seem pretty sad for a girl so in love",
-        "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
-      },
-      "artists": [
-        {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "duration_ms": 297090,
-      "name": "the cure",
-      "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Dominga",
-        "url": "https://open.spotify.com/album/51CwI0l4c4cDHLfAESx3qW"
-      },
-      "artists": [
-        {
-          "name": "Nateman",
-          "url": "https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE"
+          "name": "SuaveRenzo",
+          "url": "https://open.spotify.com/artist/0BHHon6p3muONiLzGb1TM3"
         },
         {
-          "name": "La Mave",
-          "url": "https://open.spotify.com/artist/1G1mO2mSe2pO8yIfIX7kEx"
+          "name": "Muddy2Oppy",
+          "url": "https://open.spotify.com/artist/3wma1Huu5b3eEobl36JcO7"
         }
       ],
-      "duration_ms": 227619,
-      "name": "Dominga",
-      "url": "https://open.spotify.com/track/4WCvw9BKw3xNYuMhDMI7iV"
+      "duration_ms": 155691,
+      "name": "BUMPIN",
+      "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Libu-Libong Buwan (Uuwian)",
+        "url": "https://open.spotify.com/album/2IklwGsXhUYe77FDKzQlRe"
+      },
+      "artists": [
+        {
+          "name": "Kyle Raphael",
+          "url": "https://open.spotify.com/artist/4N9XMzF4fPBDnbYVniN6Tp"
+        }
+      ],
+      "duration_ms": 178488,
+      "name": "Libu-Libong Buwan (Uuwian)",
+      "url": "https://open.spotify.com/track/3cZUIZ8i74C1Kvnix4xZez"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "The Girl Of Your Dreams",
+        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
+      },
+      "artists": [
+        {
+          "name": "Ashe",
+          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "duration_ms": 199460,
+      "name": "Stop The Wedding!",
+      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Ipagdadamot Kita",
         "url": "https://open.spotify.com/album/4iM2r1bgQ2XqHDVVCyKyyF"
@@ -489,27 +521,87 @@
       "url": "https://open.spotify.com/track/4F1lbAADITrGQaHh0F6g58"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "BUMPIN",
-        "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
+        "name": "kung tayo\u2019y nasa isang horror na pelikula, tiyak ako ang una mong papatayin",
+        "url": "https://open.spotify.com/album/6Z2NovhasdQJTeR7DjzoHu"
       },
       "artists": [
         {
-          "name": "SuaveRenzo",
-          "url": "https://open.spotify.com/artist/0BHHon6p3muONiLzGb1TM3"
-        },
-        {
-          "name": "Muddy2Oppy",
-          "url": "https://open.spotify.com/artist/3wma1Huu5b3eEobl36JcO7"
+          "name": "fitterkarma",
+          "url": "https://open.spotify.com/artist/3tWAXoP37qDPvpAOnj7Zmr"
         }
       ],
-      "duration_ms": 155691,
-      "name": "BUMPIN",
-      "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
+      "duration_ms": 276000,
+      "name": "Kalapastangan",
+      "url": "https://open.spotify.com/track/1jrTQNEEO8IUy0lu5PSUIt"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Shuloks",
+        "url": "https://open.spotify.com/album/70FbVi8zPEnqd19ZBnyq2s"
+      },
+      "artists": [
+        {
+          "name": "RAPROJECT SIX",
+          "url": "https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59"
+        }
+      ],
+      "duration_ms": 178639,
+      "name": "Shuloks",
+      "url": "https://open.spotify.com/track/1m4zRUexgXzzpI9Sb94bgz"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 165900,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Babydoll",
+        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
+      },
+      "artists": [
+        {
+          "name": "Jamie Miller",
+          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+        }
+      ],
+      "duration_ms": 178822,
+      "name": "Babydoll",
+      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "Silakbo",
+        "url": "https://open.spotify.com/album/2WOyuTsNHF90SryrS3kmIN"
+      },
+      "artists": [
+        {
+          "name": "Cup of Joe",
+          "url": "https://open.spotify.com/artist/61nn6nOoLWjVC1ER2qFAvN"
+        }
+      ],
+      "duration_ms": 237692,
+      "name": "Multo",
+      "url": "https://open.spotify.com/track/5tlb0AxuzsMWL2GtEppXGX"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "For Keeps",
         "url": "https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4"
@@ -525,55 +617,43 @@
       "url": "https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+        "name": "fruitcake",
+        "url": "https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg"
       },
       "artists": [
         {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+          "name": "Sabrina Carpenter",
+          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
         }
       ],
-      "duration_ms": 170718,
-      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+      "duration_ms": 189753,
+      "name": "santa doesn\u2019t know you like i do",
+      "url": "https://open.spotify.com/track/5mi0HQrZMhRb2MRdFiUP6v"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "PRIMA",
-        "url": "https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs"
+        "name": "Dominga",
+        "url": "https://open.spotify.com/album/51CwI0l4c4cDHLfAESx3qW"
       },
       "artists": [
         {
-          "name": "AD\u00c9LA",
-          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
-        }
-      ],
-      "duration_ms": 184927,
-      "name": "Ain't In LA",
-      "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Eyes Can't Lie",
-        "url": "https://open.spotify.com/album/3UTkkSuSlYZ893LoBPJMyx"
-      },
-      "artists": [
+          "name": "Nateman",
+          "url": "https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE"
+        },
         {
-          "name": "RAPROJECT SIX",
-          "url": "https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59"
+          "name": "La Mave",
+          "url": "https://open.spotify.com/artist/1G1mO2mSe2pO8yIfIX7kEx"
         }
       ],
-      "duration_ms": 273361,
-      "name": "Eyes Can't Lie",
-      "url": "https://open.spotify.com/track/3hyIrTUsUEic7sgIjl4wN1"
+      "duration_ms": 227619,
+      "name": "Dominga",
+      "url": "https://open.spotify.com/track/4WCvw9BKw3xNYuMhDMI7iV"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "Closer",
         "url": "https://open.spotify.com/album/2WkAmRyQh7XqtnVRUWzX30"
@@ -589,195 +669,135 @@
       "url": "https://open.spotify.com/track/7D2ZnXa4KgOg68ojItelCe"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "LOVES7AGE",
-        "url": "https://open.spotify.com/album/69ewkNFbekxjGlMyc5kCYQ"
+        "name": "Christmas in Our Hearts",
+        "url": "https://open.spotify.com/album/1M1Gi9L0gttpvARre57p7y"
       },
       "artists": [
         {
-          "name": "DEN\u0232",
-          "url": "https://open.spotify.com/artist/2Q2uIXpaRSH3Or0oT5nFXR"
-        },
-        {
-          "name": "Just Hush",
-          "url": "https://open.spotify.com/artist/3KovZIDNYgQY8chiNZo2ZF"
-        },
-        {
-          "name": "Third Flo'",
-          "url": "https://open.spotify.com/artist/4oq3ZPun2GUPkUBo8BzuTW"
+          "name": "Jose Mari Chan",
+          "url": "https://open.spotify.com/artist/1EHAbA1GMYOfkh9ds9eNfS"
         }
       ],
-      "duration_ms": 240013,
-      "name": "Alam Ko Na",
-      "url": "https://open.spotify.com/track/5sxzyd1SIx7COY68mfEO3y"
+      "duration_ms": 207000,
+      "name": "Christmas in Our Hearts",
+      "url": "https://open.spotify.com/track/6fu6uFC8eSFWnEcZnkIUdJ"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Being Funny In A Foreign Language",
-        "url": "https://open.spotify.com/album/0kvoCDiWdZ7eHPW7xvdg3z"
+        "name": "you seem pretty sad for a girl so in love",
+        "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
       },
       "artists": [
         {
-          "name": "The 1975",
-          "url": "https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW"
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
         }
       ],
-      "duration_ms": 326490,
-      "name": "About You",
-      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg"
+      "duration_ms": 297090,
+      "name": "the cure",
+      "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Senaryo",
-        "url": "https://open.spotify.com/album/5UNDk7qptf3EtMNoIh3w0k"
+        "name": "kung tayo\u2019y nasa isang horror na pelikula, tiyak ako ang una mong papatayin",
+        "url": "https://open.spotify.com/album/6Z2NovhasdQJTeR7DjzoHu"
       },
       "artists": [
         {
-          "name": "Adie",
-          "url": "https://open.spotify.com/artist/1DlYnIiliftt6R21Y5NOW2"
+          "name": "fitterkarma",
+          "url": "https://open.spotify.com/artist/3tWAXoP37qDPvpAOnj7Zmr"
         }
       ],
-      "duration_ms": 312405,
-      "name": "Paraluman",
-      "url": "https://open.spotify.com/track/1etOJ1EIVf7Qf51rmm0Zmd"
+      "duration_ms": 207314,
+      "name": "Pag-Ibig ay Kanibalismo II",
+      "url": "https://open.spotify.com/track/1I44TjvgnOjZTxaGs0E44W"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Sa Susunod Na Lang",
-        "url": "https://open.spotify.com/album/79UXZq6nXVVBpZgWWxb9Gq"
+        "name": "Magkasama Tayo Sa Kwento Ng Pasko",
+        "url": "https://open.spotify.com/album/1WS9Czrzo4yPXJMRhREseD"
       },
       "artists": [
         {
-          "name": "PDL",
-          "url": "https://open.spotify.com/artist/1Dlwdk88pCDKkHvThkSdqc"
-        },
-        {
-          "name": "Skusta Clee",
-          "url": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
-        },
-        {
-          "name": "Yuridope",
-          "url": "https://open.spotify.com/artist/5xOvrnVpLjzfGi69GDlzQY"
+          "name": "ABS-CBN Music All Star",
+          "url": "https://open.spotify.com/artist/2H4bbbOohoe9zhqEsiRi7j"
         }
       ],
-      "duration_ms": 214606,
-      "name": "Sa Susunod Na Lang",
-      "url": "https://open.spotify.com/track/34ob61cxp34Sf7KHK6RnSU"
+      "duration_ms": 267080,
+      "name": "Star ng Pasko",
+      "url": "https://open.spotify.com/track/0VM3fjo52ixDZVrlv4VYBm"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Palayo Sa Mundo",
-        "url": "https://open.spotify.com/album/7qVzxGZdXhtNHai0fGB9uj"
+        "name": "PRIMA",
+        "url": "https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs"
       },
       "artists": [
         {
-          "name": "Jolianne",
-          "url": "https://open.spotify.com/artist/0GuaoBVOFuVXuhbrmSD1je"
-        },
-        {
-          "name": "Arthur Nery",
-          "url": "https://open.spotify.com/artist/7uDdl5V5AETSFY7K3muu22"
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
         }
       ],
-      "duration_ms": 268571,
-      "name": "Palayo Sa Mundo",
-      "url": "https://open.spotify.com/track/4FVZYiCvdLIX8NpcY0lzda"
+      "duration_ms": 184927,
+      "name": "Ain't In LA",
+      "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Balewala",
-        "url": "https://open.spotify.com/album/6t5GzhlvN724Ng52zRvZv6"
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
       },
       "artists": [
         {
-          "name": "Loonie",
-          "url": "https://open.spotify.com/artist/552jNI1kUtB1FPRZFliQxc"
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
-      "duration_ms": 311752,
-      "name": "Balewala",
-      "url": "https://open.spotify.com/track/5DsAYK3STPu8srYNX4SXfU"
+      "duration_ms": 121526,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-        "url": "https://open.spotify.com/album/47lGFW58QJPb3i2pM53Qni"
+        "name": "Eyes Can't Lie",
+        "url": "https://open.spotify.com/album/3UTkkSuSlYZ893LoBPJMyx"
       },
       "artists": [
         {
-          "name": "The Weeknd",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+          "name": "RAPROJECT SIX",
+          "url": "https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59"
         }
       ],
-      "duration_ms": 216993,
-      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "url": "https://open.spotify.com/track/1824ElVTa8XiWOjOlujl81"
+      "duration_ms": 273361,
+      "name": "Eyes Can't Lie",
+      "url": "https://open.spotify.com/track/3hyIrTUsUEic7sgIjl4wN1"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
-        "name": "4:AM",
-        "url": "https://open.spotify.com/album/4q5XmcHLMRpPaGxX5dxa0A"
+        "name": "What If I Call (Merry Christmas, i miss you)",
+        "url": "https://open.spotify.com/album/4tBtqVg9XCTtPkxHGynwNb"
       },
       "artists": [
         {
-          "name": "HELLMERRY",
-          "url": "https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc"
+          "name": "Alex Crichton",
+          "url": "https://open.spotify.com/artist/25JtC3l1STnE2GptoHKXdD"
         }
       ],
-      "duration_ms": 228571,
-      "name": "4:AM",
-      "url": "https://open.spotify.com/track/0iq4IOcuvSXP3VNTjOLBf1"
+      "duration_ms": 246857,
+      "name": "What If I Call (Merry Christmas, i miss you)",
+      "url": "https://open.spotify.com/track/0XYALktGbnHJ1TdW0Oz5KN"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Halik Sobrang Diin Pt. 2",
-        "url": "https://open.spotify.com/album/5PsAEPorOXjYT3QmvlpQKP"
-      },
-      "artists": [
-        {
-          "name": "Gat Putch",
-          "url": "https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v"
-        },
-        {
-          "name": "Louie Grammz",
-          "url": "https://open.spotify.com/artist/0BB8aL0LTCZqyhOmahbE3N"
-        },
-        {
-          "name": "Mi'Kel",
-          "url": "https://open.spotify.com/artist/107G4dbmWXjiAsYc0sz0lx"
-        }
-      ],
-      "duration_ms": 213529,
-      "name": "Halik Sobrang Diin Pt. 2",
-      "url": "https://open.spotify.com/track/7dfdFXTFrHUfsS6ff6RQgb"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Isa lang",
-        "url": "https://open.spotify.com/album/09S77IK5S0vxVF0DfwSohF"
-      },
-      "artists": [
-        {
-          "name": "Arthur Nery",
-          "url": "https://open.spotify.com/artist/7uDdl5V5AETSFY7K3muu22"
-        }
-      ],
-      "duration_ms": 269256,
-      "name": "Isa lang",
-      "url": "https://open.spotify.com/track/0HAG6nIiEKd75yGpovuSJQ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "MATIKAS",
         "url": "https://open.spotify.com/album/2QTyml7RetBQsH6cUxnwoI"
@@ -805,7 +825,39 @@
       "url": "https://open.spotify.com/track/3rhLse4xpSYpuXuvYOrOo6"
     },
     {
-      "added_at": "2026-12-24 16:18:32",
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
+      "album": {
+        "name": "The Andy Williams Christmas Album",
+        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
+      },
+      "artists": [
+        {
+          "name": "Andy Williams",
+          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "duration_ms": 152570,
+      "name": "It's the Most Wonderful Time of the Year",
+      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
+    },
+    {
+      "added_at": "2026-12-25 15:56:19",
       "album": {
         "name": "1990",
         "url": "https://open.spotify.com/album/0eznrLbVBq88iVWNvljiUd"
@@ -819,86 +871,6 @@
       "duration_ms": 217161,
       "name": "1990",
       "url": "https://open.spotify.com/track/5iSyPFZyJUh6Dedbg6Gpvq"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Nine",
-        "url": "https://open.spotify.com/album/1rTn3zCq7RQkG8qqfR4d8J"
-      },
-      "artists": [
-        {
-          "name": "Ben&Ben",
-          "url": "https://open.spotify.com/artist/4DAcJXcjX0zlQAZAPAx4Zb"
-        }
-      ],
-      "duration_ms": 278413,
-      "name": "Lifetime (Reimagined)",
-      "url": "https://open.spotify.com/track/6vdy4GJNemrTHWhXojtM8k"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "Merry Christmas, Please Don't Call",
-        "url": "https://open.spotify.com/album/4ngrC1or0nXFHjHdRDldhW"
-      },
-      "artists": [
-        {
-          "name": "Bleachers",
-          "url": "https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI"
-        }
-      ],
-      "duration_ms": 202132,
-      "name": "Merry Christmas, Please Don't Call",
-      "url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "My Day",
-        "url": "https://open.spotify.com/album/0nIgomkDdr75IJu4aanFJl"
-      },
-      "artists": [
-        {
-          "name": "HELLMERRY",
-          "url": "https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc"
-        }
-      ],
-      "duration_ms": 229714,
-      "name": "My Day",
-      "url": "https://open.spotify.com/track/26gpJidk118QGbNcDqCHbW"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "MYSB (Miss You so Bad)",
-        "url": "https://open.spotify.com/album/4faZTb8gMHsBfrDjMOCnnL"
-      },
-      "artists": [
-        {
-          "name": "Kira",
-          "url": "https://open.spotify.com/artist/5QS9kt4vpBuruMJDplhsIq"
-        }
-      ],
-      "duration_ms": 284165,
-      "name": "MYSB (Miss You so Bad)",
-      "url": "https://open.spotify.com/track/6LIKnHYUP1ItLpKFhFL8R8"
-    },
-    {
-      "added_at": "2026-12-24 16:18:32",
-      "album": {
-        "name": "The Script",
-        "url": "https://open.spotify.com/album/1r5J0N6Ep181K0i8YuTYgO"
-      },
-      "artists": [
-        {
-          "name": "The Script",
-          "url": "https://open.spotify.com/artist/3AQRLZ9PuTAozP28Skbq8V"
-        }
-      ],
-      "duration_ms": 241373,
-      "name": "The Man Who Can't Be Moved",
-      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf"
     }
   ],
   "unique_name": "Top 50 - Philippines",

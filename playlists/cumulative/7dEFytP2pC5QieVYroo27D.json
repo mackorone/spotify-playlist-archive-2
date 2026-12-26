@@ -749,6 +749,24 @@
     },
     {
       "album": {
+        "name": "There Are Dreams I Can't Sleep Off",
+        "url": "https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8"
+      },
+      "artists": [
+        {
+          "name": "Still Years",
+          "url": "https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177375,
+      "name": "Knife City '68",
+      "url": "https://open.spotify.com/track/4z231N0YuiDhbfgh3KkAZL"
+    },
+    {
+      "album": {
         "name": "La Cin\u00e9matique",
         "url": "https://open.spotify.com/album/6KBAxEevtwUKk4RzpXpQWY"
       },
@@ -894,6 +912,24 @@
       "duration_ms": 226920,
       "name": "Love Zone",
       "url": "https://open.spotify.com/track/51U56MLsYCJE948lhCjL7B"
+    },
+    {
+      "album": {
+        "name": "lovers",
+        "url": "https://open.spotify.com/album/5sTER0NjalhmBHZqfpzYT6"
+      },
+      "artists": [
+        {
+          "name": "Mccx",
+          "url": "https://open.spotify.com/artist/5BTo39hDCBmismBMRyBI13"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131746,
+      "name": "lovers",
+      "url": "https://open.spotify.com/track/6TOs8APo5SUPqZx8XnnRJO"
     },
     {
       "album": {

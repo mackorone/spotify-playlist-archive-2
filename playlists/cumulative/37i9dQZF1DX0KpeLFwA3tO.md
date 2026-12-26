@@ -4,7 +4,7 @@
 
 > The best new music from the wide world of punk\. Cover: the burbank police department
 
-3,906 songs - 8 day 4 hr 4 min
+3,908 songs - 8 day 4 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -610,6 +610,7 @@
 | [Change](https://open.spotify.com/track/4IjMdBqGYxlZhydZjTVh6M) | [Between You & Me](https://open.spotify.com/artist/1P1y4wp6V0CwjhGcXPKgAu) | [Change](https://open.spotify.com/album/4eCE6HE8edpgwf4LLisoiG) | 3:15 | 2021-12-17 | 2022-01-21 |
 | [Changes](https://open.spotify.com/track/7lLp5dtiWkM8d0oVfnD2WS) | [EXUM](https://open.spotify.com/artist/5KJX1Zh0zfHcbwSCk5cPk0) | [Changes](https://open.spotify.com/album/5MCauxko02CqzLRjptNIuX) | 3:55 | 2023-09-15 | 2023-10-27 |
 | [Changes](https://open.spotify.com/track/7eoZz7VZAVUhRsAwLh6Jbm) | [Meet Me @ The Altar](https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK) | [Past // Present // Future \(Deluxe\)](https://open.spotify.com/album/3CSC52xCPslJCpjPFYg4fb) | 2:30 | 2023-09-28 | 2023-11-24 |
+| [CHAOS](https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg) | [Gallows](https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu) | [CHAOS & ROT](https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs) | 3:11 | 2026-12-25 |  |
 | [Chaos](https://open.spotify.com/track/7iAue4sPIFYxbWLsPLyHqO) | [Loose Articles](https://open.spotify.com/artist/07NWIkIKcZnWWmebfHcOxT) | [Chaos](https://open.spotify.com/album/0flAFOXNfYloq2KK4mQn0m) | 3:06 | 2022-02-25 | 2022-03-25 |
 | [Chaos Ball](https://open.spotify.com/track/3OYDaKkG4dgfyGLHLAvGzY) | [Bike Routes](https://open.spotify.com/artist/0sBN7TbbFmFYH29xxa6VGA) | [Prairie](https://open.spotify.com/album/0rYKyoUPaD9R3VxZOPZEKD) | 4:18 | 2026-06-26 | 2026-08-15 |
 | [CHASING AMY](https://open.spotify.com/track/77OGfz0LcbNfactwCYeE4V) | [Goldfinger](https://open.spotify.com/artist/7sVQKNtdP2NylxMgbNOJMM) | [CHASING AMY](https://open.spotify.com/album/3135mm0Uq5rmX6FzWwT6YD) | 2:57 | 2025-11-07 | 2026-02-14 |
@@ -1584,6 +1585,7 @@
 | [HOW DO YOU STOP TIME?](https://open.spotify.com/track/4bnoHSYTZhjGS2cVSxbLUd) | [SUCKERPUNCH!](https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp), [rosecoloredworld](https://open.spotify.com/artist/463Zbm3YPy7aKLqX1LBycF) | [WORST PARTY EVER \(DELUXE\)](https://open.spotify.com/album/1VrUp5kJmyspxj02rAh4fA) | 2:12 | 2026-09-04 | 2026-10-17 |
 | [How Does It Feel?](https://open.spotify.com/track/36Bf1RIqi0QbYiX8QEQmfZ) | [Grandmas House](https://open.spotify.com/artist/6BFppN7DZ1DR7zFyNTj7Nv) | [How Does It Feel?](https://open.spotify.com/album/6pQXmyYZy2SBDwc4h8EZji) | 1:35 | 2022-11-11 | 2023-02-24 |
 | [How Losing Everything in the Fire Taught Me to Love Myself](https://open.spotify.com/track/6ubXfymEejch2ecJlus8UK) | [Death Valley Girls](https://open.spotify.com/artist/0EvAIYxDOmvxkCv35jfmS9) | [Welcome to Earth](https://open.spotify.com/album/6k6X35aSPMmr8gAFNDXgy8) | 2:55 | 2026-10-09 | 2026-11-14 |
+| [How Much Art \(II\)](https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0) | [How Much Art](https://open.spotify.com/artist/588xSD6VuBMAZf1xqf6qPy) | [How Much Art \(II\)](https://open.spotify.com/album/68VDh1JkHmPSH9a06iL1By) | 2:22 | 2026-12-25 |  |
 | [How to Be a Confidante](https://open.spotify.com/track/370rggVpDGsmLMSjtriTNM) | [The Bug Club](https://open.spotify.com/artist/7eiTMbuHYUPjrAMjIhAVDB) | [How to Be a Confidante](https://open.spotify.com/album/34DzqcsR96nPyPE4Sx30Fp) | 4:38 | 2025-04-17 | 2025-06-20 |
 | [How to Do Nothing](https://open.spotify.com/track/1zDUgDCS8XuRywXmGPg1n3) | [The Good The Bad and The Zugly](https://open.spotify.com/artist/3YQf0KGXHQ5dSaSPPmUGxT) | [How to Do Nothing](https://open.spotify.com/album/4jyGcBSc5rrTUJCJ5xmWWb) | 2:44 | 2025-04-03 | 2025-06-06 |
 | [How To Live With Yourself](https://open.spotify.com/track/3bl8Ux4VCjaZTBWn4cLZIY) | [PUP](https://open.spotify.com/artist/6A7uqgC2N1nUhrCLAytHxN) | [How To Live With Yourself / Smoke Screen](https://open.spotify.com/album/4kYAjbGqM71mhKgNyiVoUv) | 2:45 | 2023-06-08 | 2023-08-25 |

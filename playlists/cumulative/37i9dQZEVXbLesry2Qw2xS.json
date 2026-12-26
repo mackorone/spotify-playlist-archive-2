@@ -685,6 +685,24 @@
     },
     {
       "album": {
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208880,
+      "name": "2000 Miles - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "album": {
         "name": "MUSIC - SORRY 4 DA WAIT",
         "url": "https://open.spotify.com/album/7sFZGbkCitoqQz7Rt3LoKg"
       },
@@ -1408,7 +1426,7 @@
       ],
       "date_added": "2024-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 153099,
       "name": "A Nonsense Christmas",
       "url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q"
@@ -2074,6 +2092,40 @@
       "duration_ms": 146602,
       "name": "Aisakell",
       "url": "https://open.spotify.com/track/4G9JWW2zsxXreVPbiVfyNl"
+    },
+    {
+      "album": {
+        "name": "Aisakell",
+        "url": "https://open.spotify.com/album/4YPBz8rh2PjnVpqyaDhR3j"
+      },
+      "artists": [
+        {
+          "name": "The Swingers",
+          "url": "https://open.spotify.com/artist/5gt7ToXqTDDPplDHro0SKL"
+        },
+        {
+          "name": "Birgit",
+          "url": "https://open.spotify.com/artist/66UFDODkrJHurxkpuaBVuo"
+        },
+        {
+          "name": "Tanja",
+          "url": "https://open.spotify.com/artist/4Vj81qxQKQzzXOTgDXznYT"
+        },
+        {
+          "name": "J\u00fcri Pootsmann",
+          "url": "https://open.spotify.com/artist/7j6Zzcpz7gTNPh69USgO8C"
+        },
+        {
+          "name": "Mikk Saar",
+          "url": "https://open.spotify.com/artist/6ts4Px0gsAtDQ8M6PEjEfm"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201184,
+      "name": "Aisakell",
+      "url": "https://open.spotify.com/track/7pTo6PJAcDmG2XQatIs68o"
     },
     {
       "album": {
@@ -6800,7 +6852,7 @@
       ],
       "date_added": "2023-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 130234,
       "name": "Blue Christmas",
       "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ"
@@ -12748,7 +12800,7 @@
       ],
       "date_added": "2022-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 222533,
       "name": "Do They Know It's Christmas? - 1984 Version",
       "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj"
@@ -15574,7 +15626,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 198269,
       "name": "esmasp\u00e4ev",
       "url": "https://open.spotify.com/track/40nzE0CptPLF2t1bZndRKj"
@@ -17458,7 +17510,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 224877,
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
@@ -21892,7 +21944,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -21928,7 +21980,7 @@
       ],
       "date_added": "2025-12-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -22496,7 +22548,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 208810,
       "name": "Housewife",
       "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
@@ -24348,7 +24400,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 193770,
       "name": "Igavene",
       "url": "https://open.spotify.com/track/0JAplnL7Ef2TlqR4N43ro3"
@@ -25786,7 +25838,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 208181,
       "name": "Jagamise aeg",
       "url": "https://open.spotify.com/track/1fXUiR1gBsrbWm2u6oxRZ8"
@@ -26276,7 +26328,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 120693,
       "name": "Jingle Bells - Remastered 1999",
       "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL"
@@ -26834,7 +26886,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 172307,
       "name": "J\u00f5ulud r\u00f5\u00f5msaks",
       "url": "https://open.spotify.com/track/3Q6ya4T8dTIiJhppOKNjZv"
@@ -26852,7 +26904,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 184813,
       "name": "J\u00f5ulutaat On Poolel Teel",
       "url": "https://open.spotify.com/track/3Neimzo349GQOWHAaihvDy"
@@ -27868,7 +27920,7 @@
       ],
       "date_added": "2026-02-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 139374,
       "name": "kesselaid",
       "url": "https://open.spotify.com/track/1uMPjLjqazWiaPrk5oohaG"
@@ -29650,7 +29702,7 @@
       ],
       "date_added": "2026-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 158951,
       "name": "lainte laul",
       "url": "https://open.spotify.com/track/4UHSjO56yPy1KLO39fZ0as"
@@ -32567,6 +32619,24 @@
     },
     {
       "album": {
+        "name": "Kelmid Ja P\u00fchakud",
+        "url": "https://open.spotify.com/album/3xiFz8RHf5ievmfLoSOuzA"
+      },
+      "artists": [
+        {
+          "name": "Vallatud Vestid",
+          "url": "https://open.spotify.com/artist/6esSIUzpgq5W1yMP7Xel72"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211026,
+      "name": "Lumisel Teel",
+      "url": "https://open.spotify.com/track/40yDpMxatVXDjChDykw24s"
+    },
+    {
+      "album": {
         "name": "HIT ME HARD AND SOFT",
         "url": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n"
       },
@@ -34822,7 +34892,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 175333,
       "name": "Mele Kalikimaka (Merry Christmas)",
       "url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo"
@@ -36342,7 +36412,7 @@
       ],
       "date_added": "2024-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-17",
+      "date_removed": null,
       "duration_ms": 182946,
       "name": "Mistletoe",
       "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc"
@@ -36360,7 +36430,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 182946,
       "name": "Mistletoe",
       "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
@@ -38276,7 +38346,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 277000,
       "name": "n \u00e4 e m e . v e e l",
       "url": "https://open.spotify.com/track/6Xix7ZYy5L0gZ3fbiuhr9s"
@@ -45460,7 +45530,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 170434,
       "name": "P\u00d5MM",
       "url": "https://open.spotify.com/track/1S4EWxfez8GEf9u9TVYNMB"
@@ -46944,7 +47014,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 158467,
       "name": "rongikupee",
       "url": "https://open.spotify.com/track/3A6OpahwiNC4UQXzdlQWDR"
@@ -47970,7 +48040,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 267600,
       "name": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
       "url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee"
@@ -49528,7 +49598,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 142613,
       "name": "Shotta's.",
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
@@ -54454,7 +54524,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 193333,
       "name": "Talve\u00f5rn",
       "url": "https://open.spotify.com/track/467cwoTEwDr2ES19LOaYsK"
@@ -56576,7 +56646,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2023-12-27",
+      "date_removed": null,
       "duration_ms": 231173,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD"
@@ -62448,7 +62518,7 @@
       ],
       "date_added": "2024-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 183613,
       "name": "White Christmas - 1947 Version",
       "url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR"
@@ -62766,10 +62836,28 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 132799,
       "name": "Winter Wonderland",
       "url": "https://open.spotify.com/track/6eODMWDVi22dpEZJoqg5h7"
+    },
+    {
+      "album": {
+        "name": "A Very Laufey Holiday",
+        "url": "https://open.spotify.com/album/32gqZfrZ51UMunez3CZDJZ"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132800,
+      "name": "Winter Wonderland",
+      "url": "https://open.spotify.com/track/4MQOInul4Fa1ymK6ocq0jM"
     },
     {
       "album": {
@@ -63548,7 +63636,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 156773,
       "name": "You Make It Feel Like Christmas (feat. Blake Shelton)",
       "url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ"
@@ -64494,7 +64582,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 197237,
       "name": "\u00fctle mulle",
       "url": "https://open.spotify.com/track/6yu6d2btUHkSQJOJun9Wy8"
@@ -65360,7 +65448,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 164571,
       "name": "\u041d\u0435 \u0432\u0438\u043d\u043e\u0432\u0435\u043d",
       "url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG"

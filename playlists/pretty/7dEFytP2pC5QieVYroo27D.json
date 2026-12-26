@@ -1,12 +1,12 @@
 {
   "description": "Driving synths, punchy beats and melodies that move you. Emotional, danceable synthpop with energy and character from emerging artists. Submit your track \u2192 sbmt.to&#x2F;synthbuster",
-  "num_followers": 2340,
+  "num_followers": 2344,
   "original_name": "Synthpop Emerging Artists",
   "owner": {
     "name": "Synthbuster",
     "url": "https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i"
   },
-  "snapshot_id": "AAAQVyPy0FhbSMEPQy0/7wGf0toIzc7r",
+  "snapshot_id": "AAAQWraO9wCw7YUs4BQ3flidEb0D0x0h",
   "tracks": [
     {
       "added_at": "2026-10-05 21:32:30",
@@ -55,6 +55,22 @@
       "duration_ms": 142382,
       "name": "More Than Love",
       "url": "https://open.spotify.com/track/0q8HLYYWzJaht75bPepoP8"
+    },
+    {
+      "added_at": "2026-12-25 18:29:08",
+      "album": {
+        "name": "There Are Dreams I Can't Sleep Off",
+        "url": "https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8"
+      },
+      "artists": [
+        {
+          "name": "Still Years",
+          "url": "https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE"
+        }
+      ],
+      "duration_ms": 177375,
+      "name": "Knife City '68",
+      "url": "https://open.spotify.com/track/4z231N0YuiDhbfgh3KkAZL"
     },
     {
       "added_at": "2026-10-14 21:01:31",
@@ -1499,6 +1515,22 @@
       "duration_ms": 201385,
       "name": "Second Breakfast",
       "url": "https://open.spotify.com/track/3tAXRuWDcFFdtKH2D6X5L8"
+    },
+    {
+      "added_at": "2026-12-25 08:03:26",
+      "album": {
+        "name": "lovers",
+        "url": "https://open.spotify.com/album/5sTER0NjalhmBHZqfpzYT6"
+      },
+      "artists": [
+        {
+          "name": "Mccx",
+          "url": "https://open.spotify.com/artist/5BTo39hDCBmismBMRyBI13"
+        }
+      ],
+      "duration_ms": 131746,
+      "name": "lovers",
+      "url": "https://open.spotify.com/track/6TOs8APo5SUPqZx8XnnRJO"
     }
   ],
   "unique_name": "Synthpop Emerging Artists",

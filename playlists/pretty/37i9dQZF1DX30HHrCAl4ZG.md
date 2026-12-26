@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30HHrCAl4ZG.md) - [plain]
 
 > Explore all things indie rock right now\. Featuring music from Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 800,164 likes - 140 songs - 8 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 800,115 likes - 140 songs - 8 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

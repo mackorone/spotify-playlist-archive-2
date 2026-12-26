@@ -4318,7 +4318,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 280000,
       "name": "BLUE SNOWFLAKE",
       "url": "https://open.spotify.com/track/3xpQUaS5brtdLQIJLnQRZi"
@@ -14662,6 +14662,24 @@
     {
       "album": {
         "name": "Gone",
+        "url": "https://open.spotify.com/album/3GEeHvTMf4aAuAi5L4iewr"
+      },
+      "artists": [
+        {
+          "name": "Cozy Sky",
+          "url": "https://open.spotify.com/artist/7ATXYbIzRyHBKJeAUGnO8u"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138383,
+      "name": "Gone",
+      "url": "https://open.spotify.com/track/3AXY9sPcf1XehydMlaPstD"
+    },
+    {
+      "album": {
+        "name": "Gone",
         "url": "https://open.spotify.com/album/6Akq8POXXtnSCqrl69v374"
       },
       "artists": [
@@ -19482,6 +19500,24 @@
     {
       "album": {
         "name": "In the Sky",
+        "url": "https://open.spotify.com/album/6DrBCLiMvjFf39e91JPwk5"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147275,
+      "name": "In the Sky",
+      "url": "https://open.spotify.com/track/126Zv52PxrreynOt014HQ2"
+    },
+    {
+      "album": {
+        "name": "In the Sky",
         "url": "https://open.spotify.com/album/7hpbKydWovmAeBp0E7VHHS"
       },
       "artists": [
@@ -19546,7 +19582,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 215440,
       "name": "In This Moment",
       "url": "https://open.spotify.com/track/0CGfuIDb3A4mqbGbfhWuDV"
@@ -19742,6 +19778,24 @@
       "duration_ms": 163636,
       "name": "Infinitely Falling",
       "url": "https://open.spotify.com/track/48Eg88wbu6IOuiOVktNWwn"
+    },
+    {
+      "album": {
+        "name": "Inner Light",
+        "url": "https://open.spotify.com/album/12CxfViT7S00npqJvrqJGN"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134869,
+      "name": "Inner Light",
+      "url": "https://open.spotify.com/track/34xowsdk1dR2i3qT9Ljxyd"
     },
     {
       "album": {
@@ -22407,6 +22461,28 @@
     },
     {
       "album": {
+        "name": "Live Young",
+        "url": "https://open.spotify.com/album/132gPNZb3gZ4k9Szxqf67u"
+      },
+      "artists": [
+        {
+          "name": "Rolipso",
+          "url": "https://open.spotify.com/artist/1EtBmvqGOtWnjDgCUFQRqI"
+        },
+        {
+          "name": "Hobes",
+          "url": "https://open.spotify.com/artist/4oJwnrOedR0fQkD9NlbrMl"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150569,
+      "name": "Live Young",
+      "url": "https://open.spotify.com/track/0be9FfNxU0HfeQ78drSDGn"
+    },
+    {
+      "album": {
         "name": "Living",
         "url": "https://open.spotify.com/album/24ULqinNPIMgMQF1Jsdlgb"
       },
@@ -24484,6 +24560,24 @@
     {
       "album": {
         "name": "Maze",
+        "url": "https://open.spotify.com/album/49E04H0ESIgSFQdwqxDls1"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118223,
+      "name": "Maze",
+      "url": "https://open.spotify.com/track/2i8sbc0NbSwWVHcjkZVTal"
+    },
+    {
+      "album": {
+        "name": "Maze",
         "url": "https://open.spotify.com/album/1EuAiftKFHqQ9oWtZC0BA0"
       },
       "artists": [
@@ -25224,7 +25318,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 194307,
       "name": "Miyan Ki Malhaar",
       "url": "https://open.spotify.com/track/4Fc4LtE1SGnzFAHVBs3oAU"
@@ -28812,6 +28906,24 @@
       "duration_ms": 184147,
       "name": "only you",
       "url": "https://open.spotify.com/track/4cmPdfoacaB7HEq7nBM6ii"
+    },
+    {
+      "album": {
+        "name": "Only You",
+        "url": "https://open.spotify.com/album/4jnJlXi2RHbEoBfz3SH5bY"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120070,
+      "name": "Only You",
+      "url": "https://open.spotify.com/track/5MoKp25oWwRc5MOebMlABv"
     },
     {
       "album": {
@@ -34346,6 +34458,24 @@
     {
       "album": {
         "name": "So Sweet",
+        "url": "https://open.spotify.com/album/5Qj5qj6JcK6bXmSzM7fM2p"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120012,
+      "name": "So Sweet",
+      "url": "https://open.spotify.com/track/2duLKx56gSewFFXW5oZwh9"
+    },
+    {
+      "album": {
+        "name": "So Sweet",
         "url": "https://open.spotify.com/album/1KGKtlcALwAzkcSDD7cot5"
       },
       "artists": [
@@ -38672,6 +38802,24 @@
       "duration_ms": 135717,
       "name": "Think of You",
       "url": "https://open.spotify.com/track/4bw146hjUlJX0zvwWOZ1yR"
+    },
+    {
+      "album": {
+        "name": "Think of You",
+        "url": "https://open.spotify.com/album/2LRWca05vDwwyVolMP6Zmi"
+      },
+      "artists": [
+        {
+          "name": "Cozy Sky",
+          "url": "https://open.spotify.com/artist/7ATXYbIzRyHBKJeAUGnO8u"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135717,
+      "name": "Think of You",
+      "url": "https://open.spotify.com/track/6UUbfzpuE9q8Xuk1V9TyZC"
     },
     {
       "album": {

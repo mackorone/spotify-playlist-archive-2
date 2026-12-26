@@ -4,7 +4,7 @@
 
 > Power Trip are on top of today's best Metal playlist.
 
-1,581 songs - 4 day 6 hr 33 min
+1,582 songs - 4 day 6 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@
 | [Arch of the Sky](https://open.spotify.com/track/3DKsTUnDggVCg1swPYZ76q) | [Insomnium](https://open.spotify.com/artist/3uIgLG971oRM5fe6v8lvQS) | [Arch of the Sky](https://open.spotify.com/album/5E6vD691GoT9FiOBNDtpLa) | 6:15 | 2026-09-18 | 2026-10-24 |
 | [Armageddon Eyes](https://open.spotify.com/track/7uzHcVdVNeUpNDdo56yMN2) | [Invent Animate](https://open.spotify.com/artist/3ALVPmg5sZexSVD2m9atEt), [Silent Planet](https://open.spotify.com/artist/0JGTiwfinlCuANGu4Gq2XU) | [Bloom In Heaven](https://open.spotify.com/album/3f895XnoWWhMeM31qE3qS0) | 4:03 | 2025-03-28 | 2025-07-12 |
 | [Around Again](https://open.spotify.com/track/4F1dxX5lITUmxLG477eSap) | [Acres](https://open.spotify.com/artist/3y43zXffnLmhyQD1K4QCmD) | [The Host](https://open.spotify.com/album/5Y8k73BTYY8bPKCacVI8jW) | 2:45 | 2025-05-02 | 2025-07-05 |
-| [Arriba La L](https://open.spotify.com/track/1Hl32N6x9KEsSn7FndpDCe) | [Ladrones](https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6) | [Arriba La L](https://open.spotify.com/album/6RY9EtwiB0SI7vZNcHIPiT) | 3:43 | 2026-07-03 |  |
+| [Arriba La L](https://open.spotify.com/track/1Hl32N6x9KEsSn7FndpDCe) | [Ladrones](https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6) | [Arriba La L](https://open.spotify.com/album/6RY9EtwiB0SI7vZNcHIPiT) | 3:43 | 2026-07-03 | 2026-12-26 |
 | [Arrow of Love](https://open.spotify.com/track/6IkcTpdDbL4OVg7skLdUyF) | [Electric Callboy](https://open.spotify.com/artist/1WNoKxsp715jez1Td4vthc) | [TEKKNO](https://open.spotify.com/album/1RCinQ2MnD8yNRsXKpeKFg) | 3:42 | 2022-09-30 | 2022-12-03 |
 | [Arsenal](https://open.spotify.com/track/3QEglzrnBHZg2yVGlo3G5j) | [Slipknot](https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8) | [Arsenal](https://open.spotify.com/album/7rbRBzaKbxyp4HnJOSgBvP) | 3:41 | 2026-09-11 |  |
 | [ARTIFICIAL SUICIDE](https://open.spotify.com/track/65pi8lRBcEEyFCEa74rLug) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [What do you want from me? + ARTIFICIAL SUICIDE + THE DEATH OF PEACE OF MIND](https://open.spotify.com/album/3UmYFTJACoS1VzbSDtWL1t) | 3:15 | 2021-12-20 | 2022-01-21 |
@@ -1005,6 +1005,7 @@
 | [Patient Number 9 \(feat\. Jeff Beck\)](https://open.spotify.com/track/6kAOsnRUgp21bPiUoVZeuJ) | [Ozzy Osbourne](https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY), [Jeff Beck](https://open.spotify.com/artist/0AD4odMWVQ2wUSlgxOB5Rl) | [Patient Number 9 \(feat\. Jeff Beck\)](https://open.spotify.com/album/6ofIoMgNMIM7cvlxjWNcpN) | 7:21 | 2022-06-24 | 2022-08-06 |
 | [Peace That Starts the War](https://open.spotify.com/track/3GDGBicHo5vRMYOEvqSURs) | [Wolves At The Gate](https://open.spotify.com/artist/0Z88iXWc4YVhtu1eFtsGk6) | [Peace That Starts the War](https://open.spotify.com/album/0OATjVGmqFTN2tNFzqxsSk) | 2:48 | 2022-02-11 | 2022-04-01 |
 | [PEN I S MALL](https://open.spotify.com/track/2ZzD7MEqfjMuUlqYwUGZjx) | [Chat Pile](https://open.spotify.com/artist/4yRSUmhuSJ3KcIMljdh4fH) | [PEN I S MALL](https://open.spotify.com/album/52HIKPlRueQJLVO1XoMBHn) | 4:58 | 2026-07-17 | 2026-09-05 |
+| [Perdido](https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn) | [Ladrones](https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6), [Prayers](https://open.spotify.com/artist/7a0G4CC3dZdKAAzVRnaRGu) | [Perdido](https://open.spotify.com/album/0Tp4DzlSV9rr5aq7efMksS) | 4:41 | 2026-12-25 |  |
 | [Perfect Soul](https://open.spotify.com/track/7FjRNlmPtWb1ra46t14rUN) | [Spiritbox](https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW) | [Perfect Soul](https://open.spotify.com/album/6trbYqn0Og2FEmucGshPg5) | 3:59 | 2024-11-18 | 2025-05-24 |
 | [Perpetual Terminal](https://open.spotify.com/track/0fcEV5CPc7QFD50pY4JhAs) | [Darkest Hour](https://open.spotify.com/artist/4dso1lISV1Atdo3O6qbhqq) | [Perpetual Terminal](https://open.spotify.com/album/4CPpslrtV51rQzvjGG98fd) | 5:47 | 2023-12-22 | 2024-05-11 |
 | [Phoenix](https://open.spotify.com/track/6ApxGWwWsiNukJAaMXWkN8) | [Gaerea](https://open.spotify.com/artist/1wXoI3Ajpv4WwQ3LmcrSBw) | [Phoenix](https://open.spotify.com/album/7go1j53wLMmsd52ejS8cyw) | 4:41 | 2026-01-16 | 2026-02-28 |

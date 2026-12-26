@@ -23065,6 +23065,24 @@
     },
     {
       "album": {
+        "name": "Only Us",
+        "url": "https://open.spotify.com/album/3m3uzXclnwMFErQeyNINDv"
+      },
+      "artists": [
+        {
+          "name": "Palmero",
+          "url": "https://open.spotify.com/artist/5hV5GLJ6kmWccJriPOPsOn"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132212,
+      "name": "Only Us",
+      "url": "https://open.spotify.com/track/4OWB2CYBq4HhHZvLeDMojd"
+    },
+    {
+      "album": {
         "name": "Only Way",
         "url": "https://open.spotify.com/album/2maCenF3IGESK8yBjd67vI"
       },
@@ -34398,6 +34416,24 @@
       "duration_ms": 136111,
       "name": "With You",
       "url": "https://open.spotify.com/track/5Bh9yee1RRVyksKctBm0F6"
+    },
+    {
+      "album": {
+        "name": "Without Me",
+        "url": "https://open.spotify.com/album/1gHyOW5yVLqDzcrFk7Nk0R"
+      },
+      "artists": [
+        {
+          "name": "After June",
+          "url": "https://open.spotify.com/artist/54ca7OngsDRKrfApI0An72"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165000,
+      "name": "Without Me",
+      "url": "https://open.spotify.com/track/2DYYUuaUg6BaRwpNVCSAjA"
     },
     {
       "album": {

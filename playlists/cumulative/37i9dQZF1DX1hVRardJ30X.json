@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "New music by Omar Camacho, Feid & Alvaro Diaz, Herencia De Grandes,  Luar La L and more.",
+  "description": "New music by ARIA VEGA & Be\u00e9le, Clave Especial, Myke Towers and more.",
   "name": "All New Latin",
   "tracks": [
     {
@@ -19909,6 +19909,32 @@
     },
     {
       "album": {
+        "name": "ARGUMENTOS",
+        "url": "https://open.spotify.com/album/2c1GhTORrSLWwM8RdtGIM0"
+      },
+      "artists": [
+        {
+          "name": "Lyon la f",
+          "url": "https://open.spotify.com/artist/55gv2ZtVnRE0Hd8LwvXTye"
+        },
+        {
+          "name": "Nacho G Flow",
+          "url": "https://open.spotify.com/artist/6RGDPzIqEVP895rTeeYk2Q"
+        },
+        {
+          "name": "CRISMOLAVISION",
+          "url": "https://open.spotify.com/artist/71HXixL2Y1cpqt7QaaTHfM"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165000,
+      "name": "ARGUMENTOS",
+      "url": "https://open.spotify.com/track/5OQLQHliLKtiq4bSyjKNeo"
+    },
+    {
+      "album": {
         "name": "Arhbo [Music from the FIFA World Cup Qatar 2022 Official Soundtrack]",
         "url": "https://open.spotify.com/album/6rjTLZmOHDByOn63ZZomyY"
       },
@@ -30488,6 +30514,28 @@
       "duration_ms": 155179,
       "name": "Besito",
       "url": "https://open.spotify.com/track/5gCptSnq32tyNBFhXWN5T7"
+    },
+    {
+      "album": {
+        "name": "HOMELESS",
+        "url": "https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ"
+      },
+      "artists": [
+        {
+          "name": "STILLZ",
+          "url": "https://open.spotify.com/artist/5U2OgD5Qd1SgfCP7swmDnI"
+        },
+        {
+          "name": "Be\u00e9le",
+          "url": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154813,
+      "name": "besito e gn",
+      "url": "https://open.spotify.com/track/04tRukANfNPFyvL2C1jk2f"
     },
     {
       "album": {
@@ -46768,7 +46816,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 112978,
       "name": "Choc\u00e1ndote",
       "url": "https://open.spotify.com/track/5daWWRGu61Aguk46wLAlMo"
@@ -52062,6 +52110,28 @@
       "duration_ms": 171081,
       "name": "comovuelo!",
       "url": "https://open.spotify.com/track/6RNBad0IoUttcCdz94yQPb"
+    },
+    {
+      "album": {
+        "name": "COMPA COLETO (con_el_cole)",
+        "url": "https://open.spotify.com/album/6QapYFzWDVUPldvHSerNKb"
+      },
+      "artists": [
+        {
+          "name": "ARIA VEGA",
+          "url": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X"
+        },
+        {
+          "name": "Be\u00e9le",
+          "url": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227333,
+      "name": "COMPA COLETO (con_el_cole)",
+      "url": "https://open.spotify.com/track/13hCP6yg9MmfF62qvOgJHG"
     },
     {
       "album": {
@@ -71640,7 +71710,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 119993,
       "name": "DISTINTO",
       "url": "https://open.spotify.com/track/0rGFwb26WoKhlS4f5gYBKc"
@@ -80520,6 +80590,42 @@
       "duration_ms": 172997,
       "name": "El Pacto",
       "url": "https://open.spotify.com/track/0tUJwCdSzXzHJaarIEm5pN"
+    },
+    {
+      "album": {
+        "name": "El Padrino",
+        "url": "https://open.spotify.com/album/3z1MB6mCQKh45JcDeFBzTi"
+      },
+      "artists": [
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201538,
+      "name": "El Padrino",
+      "url": "https://open.spotify.com/track/0QImpiPi8pMx3B5Ovn3w7F"
+    },
+    {
+      "album": {
+        "name": "El Pajarillo (En Vivo)",
+        "url": "https://open.spotify.com/album/6rZEBkYcpUa6ZCarUvY3dB"
+      },
+      "artists": [
+        {
+          "name": "Calle 24",
+          "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241349,
+      "name": "El Pajarillo - En Vivo",
+      "url": "https://open.spotify.com/track/6ZdHSU1AMttrlac9lc9yZm"
     },
     {
       "album": {
@@ -148066,7 +148172,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 165120,
       "name": "MAPA",
       "url": "https://open.spotify.com/track/65A1pjYq5fsKpmeqtpdaGO"
@@ -148674,7 +148780,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 228510,
       "name": "Marco Polo Remix",
       "url": "https://open.spotify.com/track/0BVm8EU0dSxzRbeMxO6hhp"
@@ -150879,6 +150985,24 @@
     },
     {
       "album": {
+        "name": "Me Cago En Tu Madre",
+        "url": "https://open.spotify.com/album/4OMFu6mmiQNauhZHf8HkiL"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232615,
+      "name": "Me Cago En Tu Madre",
+      "url": "https://open.spotify.com/track/1kh4I5pro5M6zkOUyKeTeD"
+    },
+    {
+      "album": {
         "name": "Me Caigo",
         "url": "https://open.spotify.com/album/3mIzqnZrrwgdJx7ojyFU9v"
       },
@@ -150894,6 +151018,24 @@
       "duration_ms": 103650,
       "name": "Me Caigo",
       "url": "https://open.spotify.com/track/0Q9YmrINbpJss0MBVSfMeE"
+    },
+    {
+      "album": {
+        "name": "A Trav\u00e9s Del Tiempo",
+        "url": "https://open.spotify.com/album/34ci6ARGPYWQLa4QyKpdYv"
+      },
+      "artists": [
+        {
+          "name": "Anakin Larios",
+          "url": "https://open.spotify.com/artist/4odik7BzbLv2khRorJG2Lh"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208800,
+      "name": "Me Canse De Morir Por Tu Amor",
+      "url": "https://open.spotify.com/track/7t4BGTXDOqjDcoT4Fen5Td"
     },
     {
       "album": {
@@ -168455,6 +168597,32 @@
     },
     {
       "album": {
+        "name": "Nada Que Perder",
+        "url": "https://open.spotify.com/album/7Djp0hmj7CuxuCgkeaLgj6"
+      },
+      "artists": [
+        {
+          "name": "Tiago PZK",
+          "url": "https://open.spotify.com/artist/5Y3MV9DZ0d87NnVm56qSY1"
+        },
+        {
+          "name": "Little Boogie",
+          "url": "https://open.spotify.com/artist/51f3tNDq1t3W7OCtokDRb0"
+        },
+        {
+          "name": "STEREO",
+          "url": "https://open.spotify.com/artist/6odI6L61c5EaXZnKWSJ7fj"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152059,
+      "name": "Nada Que Perder",
+      "url": "https://open.spotify.com/track/2qqLEOZtdXpvewxIoyG5me"
+    },
+    {
+      "album": {
         "name": "NADA SERIO",
         "url": "https://open.spotify.com/album/4v8SiyDeBYG5hMcOUWKYSi"
       },
@@ -168904,7 +169072,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 183636,
       "name": "Nadie Sabe",
       "url": "https://open.spotify.com/track/4zqU5RE1JANjSW39B1W9vs"
@@ -174086,7 +174254,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 130000,
       "name": "No Le Pare",
       "url": "https://open.spotify.com/track/6KJadixSSrSfzhXR83ZJqp"
@@ -185536,7 +185704,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 216428,
       "name": "Oshun",
       "url": "https://open.spotify.com/track/3JLBDzdFC3O8loIAGFHBJE"
@@ -218762,7 +218930,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 186201,
       "name": "Ronaldo",
       "url": "https://open.spotify.com/track/7zgW5r00xaZwgXDnKX3SVP"
@@ -229651,6 +229819,24 @@
     },
     {
       "album": {
+        "name": "SIETE",
+        "url": "https://open.spotify.com/album/1cZZZULk54koNoeTDPpGNg"
+      },
+      "artists": [
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136451,
+      "name": "SIETE",
+      "url": "https://open.spotify.com/track/0bo1esRcY72bU3d9QpEy5W"
+    },
+    {
+      "album": {
         "name": "BALANCE (B-002)",
         "url": "https://open.spotify.com/album/0NNqdkEH3zqagF3hrAgZZo"
       },
@@ -231697,6 +231883,24 @@
     },
     {
       "album": {
+        "name": "Sinceramente, No",
+        "url": "https://open.spotify.com/album/0QBEovEW6FKsTV15XvACaQ"
+      },
+      "artists": [
+        {
+          "name": "Grupo Firme",
+          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197300,
+      "name": "Sinceramente, No",
+      "url": "https://open.spotify.com/track/1g4ICICkzGjNh18oD99JyJ"
+    },
+    {
+      "album": {
         "name": "Sincero",
         "url": "https://open.spotify.com/album/3PWxaw7J5pSfAm62tU1LLd"
       },
@@ -232370,7 +232574,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 205894,
       "name": "Slow",
       "url": "https://open.spotify.com/track/7czqqo60F2aQ8B1Qs57hvr"
@@ -255316,7 +255520,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 128135,
       "name": "TU ERE LA QUE SABE",
       "url": "https://open.spotify.com/track/48gJ2LxEVipK9qqaw1lWzm"

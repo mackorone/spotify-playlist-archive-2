@@ -7640,7 +7640,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 242495,
       "name": "Christmas Lights",
       "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL"
@@ -8895,6 +8895,24 @@
     },
     {
       "album": {
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+      },
+      "artists": [
+        {
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 68760,
+      "name": "Deck The Hall - Remastered 1999",
+      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
+    },
+    {
+      "album": {
         "name": "DEEP DOWN (feat. Costi)",
         "url": "https://open.spotify.com/album/7DoCR048Uthto8y9NkYjOC"
       },
@@ -9674,7 +9692,7 @@
       ],
       "date_added": "2022-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 222533,
       "name": "Do They Know It's Christmas? - 1984 Version",
       "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj"
@@ -11074,7 +11092,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 161470,
       "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
       "url": "https://open.spotify.com/track/5lL9LlRCtdGi2o5bFD121w"
@@ -17474,7 +17492,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 191575,
       "name": "Heinill\u00e4 h\u00e4rkien kaukalon",
       "url": "https://open.spotify.com/track/7zGAw542Yr5WA7hyF9FCKR"
@@ -22086,6 +22104,32 @@
     {
       "album": {
         "name": "Greatest Christmas Songs",
+        "url": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7"
+      },
+      "artists": [
+        {
+          "name": "Perry Como",
+          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+        },
+        {
+          "name": "The Fontane Sisters",
+          "url": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15"
+        },
+        {
+          "name": "Mitchell Ayres & His Orchestra",
+          "url": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155933,
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+      "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa"
+    },
+    {
+      "album": {
+        "name": "Greatest Christmas Songs",
         "url": "https://open.spotify.com/album/1CCaTAFPyzp5XQY9nrk2TO"
       },
       "artists": [
@@ -23598,6 +23642,24 @@
       "duration_ms": 183813,
       "name": "Joulupukki matkaan jo k\u00e4y",
       "url": "https://open.spotify.com/track/4DpfayW5CH6TTlGAkwiCgd"
+    },
+    {
+      "album": {
+        "name": "Jouluvalot",
+        "url": "https://open.spotify.com/album/3u62lMJdbCasLuYWFl38dp"
+      },
+      "artists": [
+        {
+          "name": "Ellinoora",
+          "url": "https://open.spotify.com/artist/3c9CUpHeB5BCQOHp8uiPzY"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241933,
+      "name": "Jouluvalot",
+      "url": "https://open.spotify.com/track/1LmcwPzv0doj7b2waPtZvF"
     },
     {
       "album": {
@@ -32216,7 +32278,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 279318,
       "name": "Linnut muuttaa pois",
       "url": "https://open.spotify.com/track/1UWw5e8oW35KxBjz5TAaSY"
@@ -33014,7 +33076,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 178000,
       "name": "Lucky Me",
       "url": "https://open.spotify.com/track/08vkNt7YE2roKvCANAUqXO"
@@ -34946,7 +35008,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 168000,
       "name": "Mannerheim",
       "url": "https://open.spotify.com/track/1XroWO4bK8wj5mYgvc9Dvo"
@@ -45142,7 +45204,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 139565,
       "name": "PALOKUNTA",
       "url": "https://open.spotify.com/track/2WnksYjjGqdp98V7soUbyd"
@@ -47104,7 +47166,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 136810,
       "name": "Pime\u00e4 onni (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/2iTY7nlPGSCR438V8XRNCP"
@@ -61446,7 +61508,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 281000,
       "name": "Tonttu",
       "url": "https://open.spotify.com/track/5x60WCv0OvuWygiB2WKv0h"
@@ -64218,7 +64280,7 @@
       ],
       "date_added": "2023-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
@@ -64236,7 +64298,7 @@
       ],
       "date_added": "2021-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -68250,7 +68312,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 195775,
       "name": "V\u00e4\u00e4r\u00e4 nainen",
       "url": "https://open.spotify.com/track/3FeIpGFzEsR2rmPR0ZjPrJ"

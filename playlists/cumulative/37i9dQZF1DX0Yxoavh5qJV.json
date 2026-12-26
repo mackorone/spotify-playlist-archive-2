@@ -2535,6 +2535,24 @@
     },
     {
       "album": {
+        "name": "Merry Xmas Everybody",
+        "url": "https://open.spotify.com/album/4j0Lfqo4ZXJzSR6AYzZpJp"
+      },
+      "artists": [
+        {
+          "name": "Slade",
+          "url": "https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223720,
+      "name": "Merry Xmas Everybody",
+      "url": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p"
+    },
+    {
+      "album": {
         "name": "Under The Mistletoe (Deluxe Edition)",
         "url": "https://open.spotify.com/album/1wEnjjF0dtWufdTzWeQAm2"
       },

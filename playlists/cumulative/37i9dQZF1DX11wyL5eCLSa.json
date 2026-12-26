@@ -5309,6 +5309,24 @@
     },
     {
       "album": {
+        "name": "Las Malqueridas (Deluxe)",
+        "url": "https://open.spotify.com/album/2HfjhZWyHnSZnnmA3Qa7O0"
+      },
+      "artists": [
+        {
+          "name": "Nunca Jamas",
+          "url": "https://open.spotify.com/artist/5MgEV0h2E4COzAXi2BtQE7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198759,
+      "name": "El Rey del Mundo",
+      "url": "https://open.spotify.com/track/5FrER579LWbpL5BFYroBLo"
+    },
+    {
+      "album": {
         "name": "El rock and roll pas\u00f3 de moda",
         "url": "https://open.spotify.com/album/0njdapBFMgKnJQeE5g00UB"
       },
@@ -5526,7 +5544,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 113637,
       "name": "En Autom\u00e1tico",
       "url": "https://open.spotify.com/track/5E41bHwPiPITXxodxbpsvo"
@@ -10459,6 +10477,28 @@
     },
     {
       "album": {
+        "name": "Mi\u00e9nteme",
+        "url": "https://open.spotify.com/album/570wjS5ttvFNaYodmEvdR7"
+      },
+      "artists": [
+        {
+          "name": "San Charbel",
+          "url": "https://open.spotify.com/artist/0rJoQxx72uqZsnNZAiaJUx"
+        },
+        {
+          "name": "La Texana",
+          "url": "https://open.spotify.com/artist/7KXPjNDl2wveAmMIEZHQhB"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132000,
+      "name": "Mi\u00e9nteme",
+      "url": "https://open.spotify.com/track/3kPsBqP0p5iy6GQM0ypPNd"
+    },
+    {
+      "album": {
         "name": "Mochi",
         "url": "https://open.spotify.com/album/1kThfBK9dHcuzmnaLWj7PW"
       },
@@ -12226,7 +12266,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 238758,
       "name": "Pa Mis Carnales",
       "url": "https://open.spotify.com/track/2k5OUMIny0ZW6ls1y4ssGf"
@@ -14688,7 +14728,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 265173,
       "name": "Somos Como T\u00fa",
       "url": "https://open.spotify.com/track/0MxlsWY9279Pw7fiNrYnbs"
@@ -17384,6 +17424,24 @@
       "duration_ms": 174144,
       "name": "Yo Me Quedo",
       "url": "https://open.spotify.com/track/6t9ENASZMz9BDBCw3Owkpp"
+    },
+    {
+      "album": {
+        "name": "Yo Quisiera Ser",
+        "url": "https://open.spotify.com/album/0uXkFjZ6vc2vKIR1YaAhHi"
+      },
+      "artists": [
+        {
+          "name": "Los Vaguens",
+          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199680,
+      "name": "Yo Quisiera Ser",
+      "url": "https://open.spotify.com/track/4T0mASNzG14rMpnVdlnpyE"
     },
     {
       "album": {

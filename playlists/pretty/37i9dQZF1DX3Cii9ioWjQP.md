@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Cii9ioWjQP.md) - [plain]
 
 > All about Korean Jazz hits & new \(Cover: YUJIN KIM\) \(새롭고 핫한 국내 재즈 음악들을 만나보세요.\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,444 likes - 50 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,469 likes - 50 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Cii9ioWjQP.md) - [plain]
 | 49 | [Estate \(feat\. Koh Sangji\)](https://open.spotify.com/track/1c2UAjB8uv6oAYYwjcoFcG) | [MIHYANG MOON](https://open.spotify.com/artist/20FFX2QgHJ19dpzkYY4wsD), [Koh Sangji](https://open.spotify.com/artist/6aLJ3PPQ6P81K2eh5RIvIB) | [EVERMOON](https://open.spotify.com/album/7ddssjwlAWEa0xC7C9VXbr) | 5:45 |
 | 50 | [Jazz Cats](https://open.spotify.com/track/6xtFuRnxG73wkslu4Lzt6C) | [Park Sang A](https://open.spotify.com/artist/6tCEbTm5L16Cf7CdxQnIUD) | [JAZZ CATS](https://open.spotify.com/album/1TvuDWFsXT2mjEy6YJKAQG) | 3:40 |
 
-Snapshot ID: `AAAAAHaRvG2VB4PP2w73B9P34qCOHx5b`
+Snapshot ID: `AAAAAAf8OfvDnLY2KbLvDiGHn6m/IPrF`

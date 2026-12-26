@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-167 songs - 10 hr 21 min
+168 songs - 10 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -35,10 +35,11 @@
 | [Contos de Carnaval](https://open.spotify.com/track/1Zk6TjSYCQmWrxuSQagnVL) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Le Fauve](https://open.spotify.com/album/66fHMA9odM1kYnOnqlf1nm) | 3:07 | 2025-11-18 | 2025-12-29 |
 | [DCAC \- de César a Cristo](https://open.spotify.com/track/7iqIIrPypvwwtFYKlXIAs5) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Luciane Dom](https://open.spotify.com/artist/0vLqM45yX1i9uvTPyDh0mB) | [DCAC \- de César a Cristo](https://open.spotify.com/album/4KHW88xYtxZOe0Z4lZ3kMW) | 5:38 | 2025-11-28 | 2026-04-19 |
 | [DCAC \- de César a Cristo](https://open.spotify.com/track/3NErnj2YfiMqwUJz7uTcjs) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Ludom](https://open.spotify.com/artist/48eDQufEItjoNyPgM9OqQ0) | [DCAC \- de César a Cristo](https://open.spotify.com/album/7kIPr973z39ehvIO6ghBMl) | 5:38 | 2023-11-10 | 2025-11-26 |
+| [De Longe](https://open.spotify.com/track/0ir81kusnPzxMMUe3XZt4c) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Shuna](https://open.spotify.com/artist/13y9HXfV59Fz8veP17VvME) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/6fuwj86x3zTwVeBWuXfAcm) | 2:21 | 2026-12-26 |  |
 | [De Longe](https://open.spotify.com/track/5Abx2iApy5yzYgSUk7QciQ) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Shuna](https://open.spotify.com/artist/1fZ72u620OxAroHzfsFPAW) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/2ZzTHZCszn13JnYTCHN4NJ) | 2:21 | 2024-07-19 | 2025-11-22 |
 | [De Longe](https://open.spotify.com/track/6efKG3I9R3Ygr0CPnOrUEO) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Shuna](https://open.spotify.com/artist/13y9HXfV59Fz8veP17VvME) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/7sawPIwTZC4ObF1QopFHti) | 2:21 | 2025-11-26 | 2026-12-02 |
 | [Drive Slow](https://open.spotify.com/track/7FJsOGDaIDO59ptmSlFrox) | [Joabe Reis](https://open.spotify.com/artist/1JiLPWNdWWRYIkMfh4m2PK), [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Theo Croker](https://open.spotify.com/artist/7iUF39q93Xixo33E6IvNYm) | [Drive Slow](https://open.spotify.com/album/4ZkYOm4XXMJvhc1ouMkEXx) | 5:55 | 2025-05-23 | 2025-11-04 |
-| [EGOT](https://open.spotify.com/track/2EqzERflxA8ySIBQgUmOb9) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/6fuwj86x3zTwVeBWuXfAcm) | 3:52 | 2026-11-23 |  |
+| [EGOT](https://open.spotify.com/track/2EqzERflxA8ySIBQgUmOb9) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/6fuwj86x3zTwVeBWuXfAcm) | 3:52 | 2026-11-23 | 2026-12-26 |
 | [EGOT](https://open.spotify.com/track/3HVj3BM9hwU6xw7DGRa9Bq) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [EGOT](https://open.spotify.com/album/2T5hs46iISjZhIsiJiXcTy) | 3:52 | 2025-11-29 | 2026-03-18 |
 | [EGOT](https://open.spotify.com/track/5CdYmHG5yjBsRsRzui8aLc) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [EGOT](https://open.spotify.com/album/4xCsgAMtfKlE8VQmindu4m) | 3:52 | 2023-09-18 | 2025-11-29 |
 | [EGOT](https://open.spotify.com/track/5LSYq3wutWN9GgFp7NYUXD) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Zulu: Quarta Parede, Vol.3](https://open.spotify.com/album/2ZzTHZCszn13JnYTCHN4NJ) | 3:52 | 2024-06-01 | 2025-01-30 |

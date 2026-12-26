@@ -1,6 +1,6 @@
 {
   "description": "Zeit f\u00fcr Pl\u00e4tzchen backen, Schlittschuhlaufen und Schneemann bauen \ud83c\udf6a\u26f8\ufe0f\u2603\ufe0f",
-  "num_followers": 64501,
+  "num_followers": 64515,
   "original_name": "Familienzeit: Winter",
   "owner": {
     "name": "Spotify",
@@ -239,6 +239,26 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
+        "name": "Giraffenaffen 4 - Winterzeit",
+        "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
+      },
+      "artists": [
+        {
+          "name": "Namika",
+          "url": "https://open.spotify.com/artist/0HSc7yUdNSosxRb2UJnXlz"
+        },
+        {
+          "name": "Giraffenaffen",
+          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
+        }
+      ],
+      "duration_ms": 185840,
+      "name": "Rudolf, das kleine Rentier",
+      "url": "https://open.spotify.com/track/6KOT5wByCmM7y9Y7r5PNwJ"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
         "name": "Wunschzettel",
         "url": "https://open.spotify.com/album/1GClfE1OCrf0lmqg5ocKP2"
       },
@@ -264,33 +284,17 @@
       },
       "artists": [
         {
-          "name": "Namika",
-          "url": "https://open.spotify.com/artist/0HSc7yUdNSosxRb2UJnXlz"
+          "name": "Yvonne Catterfeld",
+          "url": "https://open.spotify.com/artist/5bKy7Tu2BNmfoFnDC5mncZ"
         },
         {
           "name": "Giraffenaffen",
           "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
         }
       ],
-      "duration_ms": 185840,
-      "name": "Rudolf, das kleine Rentier",
-      "url": "https://open.spotify.com/track/6KOT5wByCmM7y9Y7r5PNwJ"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Weckt den Weihnachtsmann",
-        "url": "https://open.spotify.com/album/5Q8D7jMstKaZrKh6xCc18H"
-      },
-      "artists": [
-        {
-          "name": "Volker Rosin",
-          "url": "https://open.spotify.com/artist/4LDZtk1nfyhIx4bzDDHoBf"
-        }
-      ],
-      "duration_ms": 144293,
-      "name": "Nikolaus, Nikolaus",
-      "url": "https://open.spotify.com/track/5m2iD9ImK5TxjScasHLo9H"
+      "duration_ms": 168973,
+      "name": "Winter Wunderland",
+      "url": "https://open.spotify.com/track/0QFXMMvONbv8W9XARH4Oxb"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -311,38 +315,18 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Giraffenaffen 4 - Winterzeit",
-        "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
+        "name": "Weckt den Weihnachtsmann",
+        "url": "https://open.spotify.com/album/5Q8D7jMstKaZrKh6xCc18H"
       },
       "artists": [
         {
-          "name": "Yvonne Catterfeld",
-          "url": "https://open.spotify.com/artist/5bKy7Tu2BNmfoFnDC5mncZ"
-        },
-        {
-          "name": "Giraffenaffen",
-          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
+          "name": "Volker Rosin",
+          "url": "https://open.spotify.com/artist/4LDZtk1nfyhIx4bzDDHoBf"
         }
       ],
-      "duration_ms": 168973,
-      "name": "Winter Wunderland",
-      "url": "https://open.spotify.com/track/0QFXMMvONbv8W9XARH4Oxb"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Meine 24 sch\u00f6nsten Weihnachtslieder",
-        "url": "https://open.spotify.com/album/3sua28ilsMuPVoGPlWuRsq"
-      },
-      "artists": [
-        {
-          "name": "Reinhard Horn",
-          "url": "https://open.spotify.com/artist/0yAi20HvvwcrnDFWcVldvI"
-        }
-      ],
-      "duration_ms": 148173,
-      "name": "Advent",
-      "url": "https://open.spotify.com/track/02wFNl5sVJGCB7NwAhyWCj"
+      "duration_ms": 144293,
+      "name": "Nikolaus, Nikolaus",
+      "url": "https://open.spotify.com/track/5m2iD9ImK5TxjScasHLo9H"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -359,6 +343,22 @@
       "duration_ms": 158649,
       "name": "Morgen, Kinder, wirds was geben",
       "url": "https://open.spotify.com/track/42q2WHl4d9747HHiZJK2CC"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Meine 24 sch\u00f6nsten Weihnachtslieder",
+        "url": "https://open.spotify.com/album/3sua28ilsMuPVoGPlWuRsq"
+      },
+      "artists": [
+        {
+          "name": "Reinhard Horn",
+          "url": "https://open.spotify.com/artist/0yAi20HvvwcrnDFWcVldvI"
+        }
+      ],
+      "duration_ms": 148173,
+      "name": "Advent",
+      "url": "https://open.spotify.com/track/02wFNl5sVJGCB7NwAhyWCj"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Weihnachts- und Winterlieder",
-        "url": "https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn"
-      },
-      "artists": [
-        {
-          "name": "Lichterkinder",
-          "url": "https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv"
-        }
-      ],
-      "duration_ms": 211469,
-      "name": "Winterzeit",
-      "url": "https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Giraffenaffen 4 - Winterzeit",
         "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
       },
@@ -431,6 +415,22 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
+        "name": "Weihnachts- und Winterlieder",
+        "url": "https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn"
+      },
+      "artists": [
+        {
+          "name": "Lichterkinder",
+          "url": "https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv"
+        }
+      ],
+      "duration_ms": 211469,
+      "name": "Winterzeit",
+      "url": "https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
         "name": "Alle lieben Weihnachtslieder (Deluxe Edition)",
         "url": "https://open.spotify.com/album/06ElR9CQnjxIybMwokygnk"
       },
@@ -447,34 +447,22 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Das Weihnachtsalbum Deluxe",
-        "url": "https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC"
+        "name": "Giraffenaffen Winterlieder",
+        "url": "https://open.spotify.com/album/0wLvHZNHXf35ysGUMmlGaz"
       },
       "artists": [
         {
-          "name": "Bibi und Tina",
-          "url": "https://open.spotify.com/artist/2x8vG4f0HYXzMEo3xNsoiI"
+          "name": "Mark Forster",
+          "url": "https://open.spotify.com/artist/7qXzy6c5RWT0XlVQcOBIDG"
         },
         {
-          "name": "Peter Plate",
-          "url": "https://open.spotify.com/artist/1UEipeDjRtS1qnuhmKgmXg"
-        },
-        {
-          "name": "Ulf Leo Sommer",
-          "url": "https://open.spotify.com/artist/4anaTI5qQtKKp5D6I5sgDp"
-        },
-        {
-          "name": "Katharina Hirschberg",
-          "url": "https://open.spotify.com/artist/1KWsxFpNtVFUSQlNqExGTu"
-        },
-        {
-          "name": "Harriet Herbig-Matten",
-          "url": "https://open.spotify.com/artist/66Jq97moegQjvYDLR64Sp1"
+          "name": "Giraffenaffen",
+          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
         }
       ],
-      "duration_ms": 193886,
-      "name": "Endlich wieder Weihnachten (feat. Katharina Hirschberg, Harriet Herbig-Matten)",
-      "url": "https://open.spotify.com/track/0o6QOa5hplEw5kmtHYoFID"
+      "duration_ms": 173840,
+      "name": "Jingle Bells, Schlittenfahrt im Schnee",
+      "url": "https://open.spotify.com/track/3kOrUgcXj6kg7biLCocVPR"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -515,22 +503,34 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Giraffenaffen Winterlieder",
-        "url": "https://open.spotify.com/album/0wLvHZNHXf35ysGUMmlGaz"
+        "name": "Das Weihnachtsalbum Deluxe",
+        "url": "https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC"
       },
       "artists": [
         {
-          "name": "Mark Forster",
-          "url": "https://open.spotify.com/artist/7qXzy6c5RWT0XlVQcOBIDG"
+          "name": "Bibi und Tina",
+          "url": "https://open.spotify.com/artist/2x8vG4f0HYXzMEo3xNsoiI"
         },
         {
-          "name": "Giraffenaffen",
-          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
+          "name": "Peter Plate",
+          "url": "https://open.spotify.com/artist/1UEipeDjRtS1qnuhmKgmXg"
+        },
+        {
+          "name": "Ulf Leo Sommer",
+          "url": "https://open.spotify.com/artist/4anaTI5qQtKKp5D6I5sgDp"
+        },
+        {
+          "name": "Katharina Hirschberg",
+          "url": "https://open.spotify.com/artist/1KWsxFpNtVFUSQlNqExGTu"
+        },
+        {
+          "name": "Harriet Herbig-Matten",
+          "url": "https://open.spotify.com/artist/66Jq97moegQjvYDLR64Sp1"
         }
       ],
-      "duration_ms": 173840,
-      "name": "Jingle Bells, Schlittenfahrt im Schnee",
-      "url": "https://open.spotify.com/track/3kOrUgcXj6kg7biLCocVPR"
+      "duration_ms": 193886,
+      "name": "Endlich wieder Weihnachten (feat. Katharina Hirschberg, Harriet Herbig-Matten)",
+      "url": "https://open.spotify.com/track/0o6QOa5hplEw5kmtHYoFID"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -551,22 +551,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Endlich Winter!",
-        "url": "https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o"
-      },
-      "artists": [
-        {
-          "name": "herrH",
-          "url": "https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ"
-        }
-      ],
-      "duration_ms": 201893,
-      "name": "Schneeballschlacht",
-      "url": "https://open.spotify.com/track/10dVgwpVEyUqXLhxn9eFzR"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Es schneit",
         "url": "https://open.spotify.com/album/2hoQoM9oUkPts6zySiAVYI"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 136000,
       "name": "Es schneit",
       "url": "https://open.spotify.com/track/1FteL0Rj7iLQMLdf0bDZDm"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Endlich Winter!",
+        "url": "https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o"
+      },
+      "artists": [
+        {
+          "name": "herrH",
+          "url": "https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ"
+        }
+      ],
+      "duration_ms": 201893,
+      "name": "Schneeballschlacht",
+      "url": "https://open.spotify.com/track/10dVgwpVEyUqXLhxn9eFzR"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -599,6 +599,26 @@
       "duration_ms": 165546,
       "name": "Lasst uns froh und munter sein",
       "url": "https://open.spotify.com/track/13q5iVQZzinrazFCAG1yFE"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Giraffenaffen 4 - Winterzeit",
+        "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
+      },
+      "artists": [
+        {
+          "name": "Annett Louisan",
+          "url": "https://open.spotify.com/artist/0kcGSitPHYyZ9B7bP7wJo8"
+        },
+        {
+          "name": "Giraffenaffen",
+          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
+        }
+      ],
+      "duration_ms": 205226,
+      "name": "Leise rieselt der Schnee",
+      "url": "https://open.spotify.com/track/5ElQqxkOJVS1sGSw7Xycsm"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -628,17 +648,17 @@
       },
       "artists": [
         {
-          "name": "Annett Louisan",
-          "url": "https://open.spotify.com/artist/0kcGSitPHYyZ9B7bP7wJo8"
+          "name": "Glasperlenspiel",
+          "url": "https://open.spotify.com/artist/2UFKXTZgKtOTHSqMSyAcLO"
         },
         {
           "name": "Giraffenaffen",
           "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
         }
       ],
-      "duration_ms": 205226,
-      "name": "Leise rieselt der Schnee",
-      "url": "https://open.spotify.com/track/5ElQqxkOJVS1sGSw7Xycsm"
+      "duration_ms": 235266,
+      "name": "Das muss wohl der Winter sein (Giraffenaffensong)",
+      "url": "https://open.spotify.com/track/7thgF1Ao0hvEkDmqMboZ7I"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -655,26 +675,6 @@
       "duration_ms": 156760,
       "name": "Kekse",
       "url": "https://open.spotify.com/track/1wSlUQWd0HdHJ8x9i1BB0R"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Giraffenaffen 4 - Winterzeit",
-        "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
-      },
-      "artists": [
-        {
-          "name": "Glasperlenspiel",
-          "url": "https://open.spotify.com/artist/2UFKXTZgKtOTHSqMSyAcLO"
-        },
-        {
-          "name": "Giraffenaffen",
-          "url": "https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex"
-        }
-      ],
-      "duration_ms": 235266,
-      "name": "Das muss wohl der Winter sein (Giraffenaffensong)",
-      "url": "https://open.spotify.com/track/7thgF1Ao0hvEkDmqMboZ7I"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Endlich Winter!",
-        "url": "https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o"
-      },
-      "artists": [
-        {
-          "name": "herrH",
-          "url": "https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ"
-        }
-      ],
-      "duration_ms": 175600,
-      "name": "Frohe Weihnachten",
-      "url": "https://open.spotify.com/track/7eUu6tZyNoJ5RVe7qlo0Ir"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Das Weihnachtsalbum Deluxe",
         "url": "https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 178733,
       "name": "W\u00e4r' Dezember doch f\u00fcr immer (feat. Katharina Hirschberg, Harriet Herbig-Matten, Holger Stockhaus)",
       "url": "https://open.spotify.com/track/4TkCKWiZLp3krxx7aD6vrp"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Endlich Winter!",
+        "url": "https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o"
+      },
+      "artists": [
+        {
+          "name": "herrH",
+          "url": "https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ"
+        }
+      ],
+      "duration_ms": 175600,
+      "name": "Frohe Weihnachten",
+      "url": "https://open.spotify.com/track/7eUu6tZyNoJ5RVe7qlo0Ir"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Weihnachten unter Wasser XXL-Edition *** 2026",
-        "url": "https://open.spotify.com/album/174QM1gHhhWImDFduoN2FK"
-      },
-      "artists": [
-        {
-          "name": "SpongeBob Schwammkopf",
-          "url": "https://open.spotify.com/artist/4nzfncntC1DiwIFMARUT2w"
-        }
-      ],
-      "duration_ms": 167981,
-      "name": "Fast ist es Weihnachten (Merry Christmas)",
-      "url": "https://open.spotify.com/track/67HWH8CPX4Q1ocIiwXF0mj"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Das Weihnachtsalbum Deluxe",
         "url": "https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 160226,
       "name": "Unterm Mistelzweig (feat. Benjamin Weygand)",
       "url": "https://open.spotify.com/track/4sXOfEpZb3oMt40KQ8KfNq"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Weihnachten unter Wasser XXL-Edition *** 2026",
+        "url": "https://open.spotify.com/album/174QM1gHhhWImDFduoN2FK"
+      },
+      "artists": [
+        {
+          "name": "SpongeBob Schwammkopf",
+          "url": "https://open.spotify.com/artist/4nzfncntC1DiwIFMARUT2w"
+        }
+      ],
+      "duration_ms": 167981,
+      "name": "Fast ist es Weihnachten (Merry Christmas)",
+      "url": "https://open.spotify.com/track/67HWH8CPX4Q1ocIiwXF0mj"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Weihnachtskeksrakete",
-        "url": "https://open.spotify.com/album/34ra71Y7hPwBvbwe1kse7o"
-      },
-      "artists": [
-        {
-          "name": "LiederTiger",
-          "url": "https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt"
-        }
-      ],
-      "duration_ms": 135903,
-      "name": "Weihnachtskeksrakete",
-      "url": "https://open.spotify.com/track/7hyisV0kr3uhzNcgJef3aO"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Das Weihnachtsalbum Deluxe",
         "url": "https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC"
       },
@@ -963,6 +947,22 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
+        "name": "Weihnachtskeksrakete",
+        "url": "https://open.spotify.com/album/34ra71Y7hPwBvbwe1kse7o"
+      },
+      "artists": [
+        {
+          "name": "LiederTiger",
+          "url": "https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt"
+        }
+      ],
+      "duration_ms": 135903,
+      "name": "Weihnachtskeksrakete",
+      "url": "https://open.spotify.com/track/7hyisV0kr3uhzNcgJef3aO"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
         "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
         "url": "https://open.spotify.com/album/5c0mWyYiR5b4QYd3JJHNoE"
       },
@@ -975,22 +975,6 @@
       "duration_ms": 158124,
       "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
       "url": "https://open.spotify.com/track/1FE1QAZadTxlzYznstQthF"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Ich lieb' die Weihnachtszeit",
-        "url": "https://open.spotify.com/album/7MZDk0Uq7Wj1sjfnRMKj9y"
-      },
-      "artists": [
-        {
-          "name": "3Berlin",
-          "url": "https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V"
-        }
-      ],
-      "duration_ms": 151346,
-      "name": "Ich lieb' die Weihnachtszeit",
-      "url": "https://open.spotify.com/track/6sso0VEvluZjDKaUlYWhL1"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1011,22 +995,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Meine Lieblingskinderlieder f\u00fcr den Winter und Weihnachten",
-        "url": "https://open.spotify.com/album/4G2NqjwZmldv6JYeg7cy66"
-      },
-      "artists": [
-        {
-          "name": "LiederTiger",
-          "url": "https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt"
-        }
-      ],
-      "duration_ms": 183974,
-      "name": "Schwuppdiwupp - Das Winter-Mitmachlied",
-      "url": "https://open.spotify.com/track/6kiGLj6PNP1y0Y2ZGS7GUY"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Winterzauberlieder",
         "url": "https://open.spotify.com/album/5Xhwclz0kD81yrmXZxOpFw"
       },
@@ -1039,6 +1007,38 @@
       "duration_ms": 209600,
       "name": "Die Schlittenfahrt",
       "url": "https://open.spotify.com/track/0Gy5ko2FkfuTlLHfXD6IhS"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Ich lieb' die Weihnachtszeit",
+        "url": "https://open.spotify.com/album/7MZDk0Uq7Wj1sjfnRMKj9y"
+      },
+      "artists": [
+        {
+          "name": "3Berlin",
+          "url": "https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V"
+        }
+      ],
+      "duration_ms": 151346,
+      "name": "Ich lieb' die Weihnachtszeit",
+      "url": "https://open.spotify.com/track/6sso0VEvluZjDKaUlYWhL1"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Meine Lieblingskinderlieder f\u00fcr den Winter und Weihnachten",
+        "url": "https://open.spotify.com/album/4G2NqjwZmldv6JYeg7cy66"
+      },
+      "artists": [
+        {
+          "name": "LiederTiger",
+          "url": "https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt"
+        }
+      ],
+      "duration_ms": 183974,
+      "name": "Schwuppdiwupp - Das Winter-Mitmachlied",
+      "url": "https://open.spotify.com/track/6kiGLj6PNP1y0Y2ZGS7GUY"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1095,6 +1095,26 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
+        "name": "Dibedibedab!",
+        "url": "https://open.spotify.com/album/3XGodaK7gDSCt7MoYKb20y"
+      },
+      "artists": [
+        {
+          "name": "Kikaninchen",
+          "url": "https://open.spotify.com/artist/0QOJGCTrdDQS6Qz9dsvies"
+        },
+        {
+          "name": "Christian",
+          "url": "https://open.spotify.com/artist/1YE0dGV7nezWn3VHWU6Zvo"
+        }
+      ],
+      "duration_ms": 92146,
+      "name": "KiKANiNCHEN-Weihnachtslied",
+      "url": "https://open.spotify.com/track/5CfOAeldmtNqbNTubbTr7c"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
         "name": "Meine Lieblingskinderlieder f\u00fcr die Weihnachtszeit",
         "url": "https://open.spotify.com/album/3Q442wxkCQFQ4adGwi0U3h"
       },
@@ -1107,26 +1127,6 @@
       "duration_ms": 103614,
       "name": "Stell die Stiefel raus",
       "url": "https://open.spotify.com/track/60pcT7fU0vW5Y6TutUGw1P"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Wo wohnt der Weihnachtsmann",
-        "url": "https://open.spotify.com/album/2PYGBTAHOwk6aYT3fHxAZ5"
-      },
-      "artists": [
-        {
-          "name": "Axel Fischer",
-          "url": "https://open.spotify.com/artist/1bVXntDWimvB7WNTAzhOOR"
-        },
-        {
-          "name": "Kinderlieder SonnenStimmen",
-          "url": "https://open.spotify.com/artist/547EcHyUepKvcA6KGkr50W"
-        }
-      ],
-      "duration_ms": 207000,
-      "name": "Wo wohnt der Weihnachtsmann",
-      "url": "https://open.spotify.com/track/15xIwpdEjDBeVU0u51NAeh"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1147,22 +1147,22 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Dibedibedab!",
-        "url": "https://open.spotify.com/album/3XGodaK7gDSCt7MoYKb20y"
+        "name": "Wo wohnt der Weihnachtsmann",
+        "url": "https://open.spotify.com/album/2PYGBTAHOwk6aYT3fHxAZ5"
       },
       "artists": [
         {
-          "name": "Kikaninchen",
-          "url": "https://open.spotify.com/artist/0QOJGCTrdDQS6Qz9dsvies"
+          "name": "Axel Fischer",
+          "url": "https://open.spotify.com/artist/1bVXntDWimvB7WNTAzhOOR"
         },
         {
-          "name": "Christian",
-          "url": "https://open.spotify.com/artist/1YE0dGV7nezWn3VHWU6Zvo"
+          "name": "Kinderlieder SonnenStimmen",
+          "url": "https://open.spotify.com/artist/547EcHyUepKvcA6KGkr50W"
         }
       ],
-      "duration_ms": 92146,
-      "name": "KiKANiNCHEN-Weihnachtslied",
-      "url": "https://open.spotify.com/track/5CfOAeldmtNqbNTubbTr7c"
+      "duration_ms": 207000,
+      "name": "Wo wohnt der Weihnachtsmann",
+      "url": "https://open.spotify.com/track/15xIwpdEjDBeVU0u51NAeh"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1251,22 +1251,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Unsere sch\u00f6nsten Weihnachtslieder",
-        "url": "https://open.spotify.com/album/1Bs8R1MlRykYywXeH0dEvJ"
-      },
-      "artists": [
-        {
-          "name": "Familie Sonntag",
-          "url": "https://open.spotify.com/artist/34rlWZv8uNVp6YbXJyHLoR"
-        }
-      ],
-      "duration_ms": 211586,
-      "name": "24 T\u00fcrchen",
-      "url": "https://open.spotify.com/track/3BXBI1g61AtNE0xIhJ6ONE"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Summ, Summ, Summ! - Best Of",
         "url": "https://open.spotify.com/album/6zaIi89MZCZeZHpl7lojle"
       },
@@ -1279,6 +1263,22 @@
       "duration_ms": 161733,
       "name": "Fr\u00f6hliche Weihnacht \u00fcberall",
       "url": "https://open.spotify.com/track/71XOtd7ceMQJ6eGtJQ8UzT"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Unsere sch\u00f6nsten Weihnachtslieder",
+        "url": "https://open.spotify.com/album/1Bs8R1MlRykYywXeH0dEvJ"
+      },
+      "artists": [
+        {
+          "name": "Familie Sonntag",
+          "url": "https://open.spotify.com/artist/34rlWZv8uNVp6YbXJyHLoR"
+        }
+      ],
+      "duration_ms": 211586,
+      "name": "24 T\u00fcrchen",
+      "url": "https://open.spotify.com/track/3BXBI1g61AtNE0xIhJ6ONE"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Unsere sch\u00f6nsten Weihnachtslieder",
-        "url": "https://open.spotify.com/album/1Bs8R1MlRykYywXeH0dEvJ"
-      },
-      "artists": [
-        {
-          "name": "Familie Sonntag",
-          "url": "https://open.spotify.com/artist/34rlWZv8uNVp6YbXJyHLoR"
-        }
-      ],
-      "duration_ms": 176026,
-      "name": "Pl\u00e4tzchenduft liegt in der Luft",
-      "url": "https://open.spotify.com/track/5MkqWrSiNmnXQsLsaI1VaB"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Summ, Summ, Summ! - Die beliebtesten Weihnachtslieder, Vol. 2",
         "url": "https://open.spotify.com/album/52iNynDl0MewHssFZky8yX"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 210986,
       "name": "Der Weihnachtsbaum",
       "url": "https://open.spotify.com/track/5Fag7ck8PIj1fAF4jFzWkI"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Unsere sch\u00f6nsten Weihnachtslieder",
+        "url": "https://open.spotify.com/album/1Bs8R1MlRykYywXeH0dEvJ"
+      },
+      "artists": [
+        {
+          "name": "Familie Sonntag",
+          "url": "https://open.spotify.com/artist/34rlWZv8uNVp6YbXJyHLoR"
+        }
+      ],
+      "duration_ms": 176026,
+      "name": "Pl\u00e4tzchenduft liegt in der Luft",
+      "url": "https://open.spotify.com/track/5MkqWrSiNmnXQsLsaI1VaB"
     }
   ],
   "unique_name": "Familienzeit: Winter",

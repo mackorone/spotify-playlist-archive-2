@@ -2,9 +2,9 @@
 
 ### [RAP 91 Hindi](https://open.spotify.com/playlist/37i9dQZF1DX29WNJPsxILP)
 
-> Best of Hindi Hip\-Hop! Cover: Yashraj & Dropped Out
+> Best of Hindi Hip\-Hop! Cover: Emiway Bantai
 
-386 songs - 19 hr 41 min
+387 songs - 19 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@
 | [Been a While](https://open.spotify.com/track/6FN68TXRiK095cQzv9tG5c) | [KR$NA](https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t), [Talha Anjum](https://open.spotify.com/artist/69xcFpmqTOmFNOL08Bxyci), [Umair](https://open.spotify.com/artist/1n6pjRJkTY5v8RtUCAv5pi) | [Time Will Tell](https://open.spotify.com/album/2KeoHVqxTVYsOz5ThUyQ6y) | 3:47 | 2023-03-10 | 2025-05-24 |
 | [BHAI](https://open.spotify.com/track/53hxkF0EVsn9MHZ53JKpYe) | [Loka](https://open.spotify.com/artist/0AK5uxL2fY52xEoj1bBySu), [MC Altaf](https://open.spotify.com/artist/1oMKeiHXRkg7tNqwhaS3fu), [CJ CHIRAG](https://open.spotify.com/artist/5FcuZLglRfOZQMF0tDPxDV) | [BHAI](https://open.spotify.com/album/1suvEu9VfbAwJM7HRACaQq) | 3:08 | 2025-01-06 | 2025-04-26 |
 | [Bhai Hai](https://open.spotify.com/track/0z2xoirJvVGRDXoBxaH9h8) | [Fotty Seven](https://open.spotify.com/artist/7n5rLZ6NonT1BXW1fQmbuA), [Bali](https://open.spotify.com/artist/65pmgBULHr82D3llNlHtB8), [Enzo](https://open.spotify.com/artist/0QX0UY2UJtnhfEbqUbTz6h) | [Bhai Hai](https://open.spotify.com/album/030XdUEQhiS5NI7hgvgLap) | 2:24 | 2024-06-14 |  |
-| [Bhala Kyun](https://open.spotify.com/track/0PQCaJpJm0CLEkUW2V0uf2) | [DOTM](https://open.spotify.com/artist/2AL0XQ1mbnWU5xVR6R4KRa) | [Bhala Kyun](https://open.spotify.com/album/4LOMwtCuIoTwddmvBsxta6) | 2:45 | 2025-05-30 |  |
+| [Bhala Kyun](https://open.spotify.com/track/0PQCaJpJm0CLEkUW2V0uf2) | [DOTM](https://open.spotify.com/artist/2AL0XQ1mbnWU5xVR6R4KRa) | [Bhala Kyun](https://open.spotify.com/album/4LOMwtCuIoTwddmvBsxta6) | 2:45 | 2025-05-30 | 2026-12-26 |
 | [Bhussi](https://open.spotify.com/track/4jwC6DDNc7zhe6f6g4yqAd) | [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo), [Karan Kanchan](https://open.spotify.com/artist/5mZ0Ee8OG1U9c4Wv2FKqvs) | [Bhussi](https://open.spotify.com/album/1bRdFGU7FkyGzJdODQz3dj) | 3:04 | 2023-07-24 | 2025-01-22 |
 | [Big Drama](https://open.spotify.com/track/61myCTj4EotDnPabirLGtW) | [Siroyi](https://open.spotify.com/artist/306lommsDZyts5VuMuVzEC), [Wicked Sunny](https://open.spotify.com/artist/3jOWtMZBEsXsCFp4SuzlQa), [Cyril Gabriel](https://open.spotify.com/artist/2netGerqSenOlPiDpObZum) | [Big Drama](https://open.spotify.com/album/16oR2MHMfrs1kS7E22rOTL) | 2:11 | 2026-06-26 | 2026-08-29 |
 | [Big Stepper](https://open.spotify.com/track/3SUgPgMap8duEsaG8i6lgI) | [Emiway Bantai](https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I) | [Big Stepper](https://open.spotify.com/album/6VHlMbFSIQi1BlkkRKlg3Y) | 7:54 | 2026-01-02 | 2026-02-07 |
@@ -195,6 +195,7 @@
 | [Khurafaati](https://open.spotify.com/track/1lxXvNFuid37MqqtGurjuT) | [Sammohit](https://open.spotify.com/artist/0cWoBv3cKhNM18FbRFy2x2) | [God's Child](https://open.spotify.com/album/4jT5qbEGqw4cDUxOwUDFSG) | 2:26 | 2026-11-13 | 2026-12-04 |
 | [Kider Manzil](https://open.spotify.com/track/6fSpenzImcaH7172TSL7tg) | [MC STAN](https://open.spotify.com/artist/5uemEEtB1ZC3s1KM7gReeH) | [Kider Manzil](https://open.spotify.com/album/4fxLM05E46i0XdeXpslSCC) | 3:46 | 2025-05-23 | 2025-06-28 |
 | [Killa Klassic](https://open.spotify.com/track/5Cx1RreO5b55pn3yLPbDI6) | [Naam Sujal](https://open.spotify.com/artist/6NTcSISlIHPvDleyAkOTqP) | [Killa Klassic](https://open.spotify.com/album/0ZEUspN1PZNO1mBAi2z0FD) | 2:55 | 2025-12-19 | 2026-09-26 |
+| [King Of Hearts \(From "KING"\)](https://open.spotify.com/track/3ogAWb4DXWP823HqPcqCQH) | [Sachin\-Jigar](https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO), [Emiway Bantai](https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I) | [King Of Hearts \(From "KING"\)](https://open.spotify.com/album/7okS6cVTfJHTZVnrSelmMm) | 1:27 | 2026-12-25 |  |
 | [KKBN](https://open.spotify.com/track/4uzN9fvxOY4ytWCDhB6FbZ) | [KR$NA](https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t), [Lambo Drive](https://open.spotify.com/artist/0ECy3INAe1k7665cRLCT0Y) | [Yours Truly](https://open.spotify.com/album/5U4ZWKgrnmAdWNyLBG7DAU) | 2:52 | 2025-05-23 |  |
 | [KODAK](https://open.spotify.com/track/1p2gLYTKWepMg5zA782o2T) | [King](https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU), [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo) | [MONOPOLY MOVES](https://open.spotify.com/album/5dkmnSddXf47ZX5IJ4WCtr) | 6:03 | 2026-09-25 |  |
 | [KODAK](https://open.spotify.com/track/3e1g159cSgose2jHQj9uzd) | [King](https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU), [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo) | [KODAK](https://open.spotify.com/album/3PzVNvVBZ8MnyGyWl2A3CC) | 6:03 | 2024-07-08 | 2025-05-17 |

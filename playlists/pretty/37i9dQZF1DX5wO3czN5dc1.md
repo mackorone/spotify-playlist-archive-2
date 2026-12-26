@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: Karyendasoul
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,130 likes - 95 songs - 7 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,163 likes - 95 songs - 7 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 | 94 | [Thando Yini \(feat\. MSA, Sami'Kay & Ze2\)](https://open.spotify.com/track/1dIpI1o79ytxZ79WpgEqOb) | [LKG](https://open.spotify.com/artist/6jYx8mMQ9LIUPDB7jEDY3N), [Lacole Rsa](https://open.spotify.com/artist/6X8bMEy4DM7vDJpBMRS9II), [MaWhoo](https://open.spotify.com/artist/5kwZB1xNLgB3lln1JGS2B9), [MSA](https://open.spotify.com/artist/4BH1zvz8ZEu7RqwaY5ygkI), [Sami'Kay](https://open.spotify.com/artist/7zlPsI1JA3iBmLOZIlLRQ7), [Ze2](https://open.spotify.com/artist/3oFeP83KftctMRhFh3SPtF) | [Thando Yini \(feat\. MSA, Sami Kay & Ze2\)](https://open.spotify.com/album/5jnyvBq1s4Iy0bMaNGo0Nf) | 4:53 |
 | 95 | [The Road Before You](https://open.spotify.com/track/3atKTgUQQqg3qb61mXxksS) | [Miči](https://open.spotify.com/artist/1aJGoykRBEjrMcNWOhV5am) | [The Road Before You](https://open.spotify.com/album/7stxae1ApXmRDNfXuYpMLO) | 5:33 |
 
-Snapshot ID: `AAAAALokOmuWZ0vgBfXxiFQcukk1YoAW`
+Snapshot ID: `AAAAAJc6tpvb/xsBL6O0gLKvS57cp9sy`

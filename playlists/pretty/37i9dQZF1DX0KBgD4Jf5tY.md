@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KBgD4Jf5tY.md) - [plain]
 
 > Solo musica indipendente 🇮🇹, aggiornata il mercoledì\. <a href="spotify:artist:03s1E1AnbOI5jsZ8CywUBh">Ilaria Kappler</a> in cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,373 likes - 49 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,374 likes - 49 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KBgD4Jf5tY.md) - [plain]
 | 48 | [NESSUNO](https://open.spotify.com/track/70TI3kGOvz8S2kBsCzkB0P) | [MOLTObELLO](https://open.spotify.com/artist/0y6ssu4rdIqbyP0ipQq40Q) | [MAMBO](https://open.spotify.com/album/4qCGH4Qq6gju5TzmnfegFj) | 2:27 |
 | 49 | [MARLBORO](https://open.spotify.com/track/0NWCL1wrDccL20fddwElfA) | [ISLA](https://open.spotify.com/artist/1kxIH0LbXAHPlBQsEqJAGt) | [MARLBORO](https://open.spotify.com/album/3V1oPIVoVqsp2jEZNG3sE1) | 3:20 |
 
-Snapshot ID: `AAAAAFCDzUkGlIKaLCRNlP4Tsx+eIJIF`
+Snapshot ID: `AAAAAKChCOiZnPgAv6YbjtwDGj1/kZ3p`

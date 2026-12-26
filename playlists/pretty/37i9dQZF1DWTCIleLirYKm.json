@@ -1,6 +1,6 @@
 {
   "description": "a state of mind. Cover: Charley Crockett",
-  "num_followers": 231507,
+  "num_followers": 231523,
   "original_name": "Outlaw ",
   "owner": {
     "name": "Spotify",
@@ -203,22 +203,6 @@
     {
       "added_at": "2026-08-21 04:01:33",
       "album": {
-        "name": "Top Hat Crown & the Clapmaster's Son",
-        "url": "https://open.spotify.com/album/0JGmK6gTeDeca4ijGPEUaf"
-      },
-      "artists": [
-        {
-          "name": "The Band Of Heathens",
-          "url": "https://open.spotify.com/artist/5K4gVy6DhNd39mSjuK95Y7"
-        }
-      ],
-      "duration_ms": 319227,
-      "name": "Hurricane",
-      "url": "https://open.spotify.com/track/3s5NrHgyTkuinl0TgHCHeK"
-    },
-    {
-      "added_at": "2026-08-21 04:01:33",
-      "album": {
         "name": "Ring Of Fire: The Best Of Johnny Cash",
         "url": "https://open.spotify.com/album/0ucV57dbnqmrGv9d60r6X2"
       },
@@ -231,6 +215,22 @@
       "duration_ms": 158426,
       "name": "Ring of Fire",
       "url": "https://open.spotify.com/track/6YffUZJ2R06kyxyK6onezL"
+    },
+    {
+      "added_at": "2026-08-21 04:01:33",
+      "album": {
+        "name": "Top Hat Crown & the Clapmaster's Son",
+        "url": "https://open.spotify.com/album/0JGmK6gTeDeca4ijGPEUaf"
+      },
+      "artists": [
+        {
+          "name": "The Band Of Heathens",
+          "url": "https://open.spotify.com/artist/5K4gVy6DhNd39mSjuK95Y7"
+        }
+      ],
+      "duration_ms": 319227,
+      "name": "Hurricane",
+      "url": "https://open.spotify.com/track/3s5NrHgyTkuinl0TgHCHeK"
     },
     {
       "added_at": "2026-08-21 04:01:33",
@@ -547,18 +547,18 @@
     {
       "added_at": "2026-08-21 04:01:33",
       "album": {
-        "name": "Reckless",
-        "url": "https://open.spotify.com/album/7m37BYCQsU73ZHxF1EPg1Z"
+        "name": "Guitar Town",
+        "url": "https://open.spotify.com/album/3bEnaGjQRqfoqNkAQtO1Uy"
       },
       "artists": [
         {
-          "name": "The Steeldrivers",
-          "url": "https://open.spotify.com/artist/3bLSAQPeix7Xm2e5Gtn48R"
+          "name": "Steve Earle",
+          "url": "https://open.spotify.com/artist/2UBTfUoLI07iRqGeUrwhZh"
         }
       ],
-      "duration_ms": 374440,
-      "name": "Ghosts Of Mississippi",
-      "url": "https://open.spotify.com/track/0H7ROR8cZTsh6YUgnlqjM2"
+      "duration_ms": 155266,
+      "name": "Guitar Town",
+      "url": "https://open.spotify.com/track/62ZRHYSOIT9WeZnz18kTHS"
     },
     {
       "added_at": "2026-08-21 04:01:33",
@@ -579,18 +579,18 @@
     {
       "added_at": "2026-08-21 04:01:33",
       "album": {
-        "name": "Guitar Town",
-        "url": "https://open.spotify.com/album/3bEnaGjQRqfoqNkAQtO1Uy"
+        "name": "Reckless",
+        "url": "https://open.spotify.com/album/7m37BYCQsU73ZHxF1EPg1Z"
       },
       "artists": [
         {
-          "name": "Steve Earle",
-          "url": "https://open.spotify.com/artist/2UBTfUoLI07iRqGeUrwhZh"
+          "name": "The Steeldrivers",
+          "url": "https://open.spotify.com/artist/3bLSAQPeix7Xm2e5Gtn48R"
         }
       ],
-      "duration_ms": 155266,
-      "name": "Guitar Town",
-      "url": "https://open.spotify.com/track/62ZRHYSOIT9WeZnz18kTHS"
+      "duration_ms": 374440,
+      "name": "Ghosts Of Mississippi",
+      "url": "https://open.spotify.com/track/0H7ROR8cZTsh6YUgnlqjM2"
     },
     {
       "added_at": "2026-08-21 04:01:33",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-08-21 04:01:33",
       "album": {
-        "name": "Take This Job And Shove It",
-        "url": "https://open.spotify.com/album/6XK1mI9IEtrn6HmhPV86HI"
-      },
-      "artists": [
-        {
-          "name": "Johnny Paycheck",
-          "url": "https://open.spotify.com/artist/0DchahWJGQqrqr8PMM5zQD"
-        }
-      ],
-      "duration_ms": 157773,
-      "name": "Take This Job and Shove It",
-      "url": "https://open.spotify.com/track/63CbvkHcX8VBn09CCcGDLQ"
-    },
-    {
-      "added_at": "2026-08-21 04:01:33",
-      "album": {
         "name": "Longhaired Redneck",
         "url": "https://open.spotify.com/album/79MXHXBV9uYoJgdrJESMKb"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 152426,
       "name": "Living on the Run",
       "url": "https://open.spotify.com/track/27Xzsz1vWsBn1Nq9PZy9hO"
+    },
+    {
+      "added_at": "2026-08-21 04:01:33",
+      "album": {
+        "name": "Take This Job And Shove It",
+        "url": "https://open.spotify.com/album/6XK1mI9IEtrn6HmhPV86HI"
+      },
+      "artists": [
+        {
+          "name": "Johnny Paycheck",
+          "url": "https://open.spotify.com/artist/0DchahWJGQqrqr8PMM5zQD"
+        }
+      ],
+      "duration_ms": 157773,
+      "name": "Take This Job and Shove It",
+      "url": "https://open.spotify.com/track/63CbvkHcX8VBn09CCcGDLQ"
     },
     {
       "added_at": "2026-08-21 04:01:33",
@@ -875,22 +875,6 @@
     {
       "added_at": "2026-08-21 04:01:33",
       "album": {
-        "name": "Roadrunner!",
-        "url": "https://open.spotify.com/album/3j10vE1dzWGEyVj5lcQXX0"
-      },
-      "artists": [
-        {
-          "name": "Kaitlin Butts",
-          "url": "https://open.spotify.com/artist/6QmSTo72BYMATkQVOV1axD"
-        }
-      ],
-      "duration_ms": 199400,
-      "name": "You Ain\u2019t Gotta Die (To Be Dead To Me)",
-      "url": "https://open.spotify.com/track/2l71DB43YblEWw73yWzeTm"
-    },
-    {
-      "added_at": "2026-08-21 04:01:33",
-      "album": {
         "name": "Walking Distance",
         "url": "https://open.spotify.com/album/0n7FDhF0uwZ7hKpEyH9Ycq"
       },
@@ -903,6 +887,22 @@
       "duration_ms": 196866,
       "name": "Feelin' Good Again",
       "url": "https://open.spotify.com/track/4NpYrBb5iuDqW1S5qrU3b6"
+    },
+    {
+      "added_at": "2026-08-21 04:01:33",
+      "album": {
+        "name": "Roadrunner!",
+        "url": "https://open.spotify.com/album/3j10vE1dzWGEyVj5lcQXX0"
+      },
+      "artists": [
+        {
+          "name": "Kaitlin Butts",
+          "url": "https://open.spotify.com/artist/6QmSTo72BYMATkQVOV1axD"
+        }
+      ],
+      "duration_ms": 199400,
+      "name": "You Ain\u2019t Gotta Die (To Be Dead To Me)",
+      "url": "https://open.spotify.com/track/2l71DB43YblEWw73yWzeTm"
     },
     {
       "added_at": "2026-08-21 04:01:33",

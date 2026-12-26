@@ -4,7 +4,7 @@
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-162 songs - 10 hr 33 min
+168 songs - 10 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Alright](https://open.spotify.com/track/5CQvKyzkWI7TnUu2oB9QZ0) | [Supergrass](https://open.spotify.com/artist/0sHeX8oQ6o7xic3wMf4NBU) | [I Should Coco](https://open.spotify.com/album/4XeQWsW3K9qjfv5FP9Jtcv) | 3:00 | 2025-04-14 |  |
 | [Angel](https://open.spotify.com/track/1OaeFSgNdm1jnZNiihaUUK) | [that dog.](https://open.spotify.com/artist/0tXdvAMrxsEOVmnMJIHolv) | [That Dog](https://open.spotify.com/album/3gtD00whcl4lPfCK1yEU7w) | 3:48 | 2026-11-27 |  |
 | [Angst In My Pants](https://open.spotify.com/track/1Oovzlhz3SgYVFsDcJHpVn) | [Sparks](https://open.spotify.com/artist/7pwjGKaqnfkvS7eQbHaqyH) | [Angst In My Pants](https://open.spotify.com/album/7eMZ934Zpj7TrFsEhajh7q) | 3:29 | 2023-05-26 |  |
+| [Back To Life](https://open.spotify.com/track/7vvRkLPIvfjjmCIqNxBuEZ) | [Soul II Soul](https://open.spotify.com/artist/2sIx6SmAMw9IBySG3Uj0jf), [Caron Wheeler](https://open.spotify.com/artist/2RhMHmV21ZDcSGZ872U4ZY) | [Keep On Movin'](https://open.spotify.com/album/1y3jN9LkTstdnogs1Xywni) | 3:48 | 2026-12-26 |  |
 | [Bae Nosy](https://open.spotify.com/track/2GzGt2xHBKeDAn8DlqkPBx) | [LohArano](https://open.spotify.com/artist/1niZm9pb4k3oHZbKYyNYZP) | [Bae Nosy](https://open.spotify.com/album/0oyJNLxkuCwhGTuWw07bKi) | 1:59 | 2025-03-14 |  |
 | [Be There](https://open.spotify.com/track/3mSLDBYXKqrOIUECeE5Nty) | [Low](https://open.spotify.com/artist/0wz0jO9anccPzH04N7FLBH) | [Songs for a Dead Pilot](https://open.spotify.com/album/2mHUUmVMTqr1P4hk9Q5Kor) | 4:42 | 2025-03-14 |  |
 | [Bells for Her \- 2015 Remaster](https://open.spotify.com/track/7e7HdfCu0sVcY1wXBFoxnB) | [Tori Amos](https://open.spotify.com/artist/1KsASRNugxU85T0u6zSg32) | [Under the Pink \(2015 Remaster\)](https://open.spotify.com/album/3Lqd8nVPIU0X3vFrBZZPrB) | 5:18 | 2023-05-26 |  |
@@ -45,6 +46,7 @@
 | [Drown](https://open.spotify.com/track/3eMYc6FK9XvyauIaxcJtRS) | [The Smashing Pumpkins](https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i) | [\(Rotten Apples\) The Smashing Pumpkins Greatest Hits](https://open.spotify.com/album/1cUnNrx2TxvrpwPRtvpGwn) | 4:30 | 2023-05-26 |  |
 | [Emergency](https://open.spotify.com/track/0iQd47VJs14l8EA00PlI71) | [SOFI TUKKER](https://open.spotify.com/artist/586uxXMyD5ObPuzjtrzO1Q), [Novak](https://open.spotify.com/artist/4RqAxYmN6sJO2Ty0tJ2RMy), [YAX.X](https://open.spotify.com/artist/0dPvgsYtDUI9Wcr0WREIJK) | [Emergency](https://open.spotify.com/album/4xeOgbxFCERSTBCaxuKSqY) | 3:12 | 2023-05-26 |  |
 | [Enjoy the Silence](https://open.spotify.com/track/6WK9dVrRABMkUXFLNlgWFh) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [The Singles 86\-98](https://open.spotify.com/album/61h3VS8XDROIpvQznjTPTT) | 4:15 | 2026-11-27 |  |
+| [Everybody Everybody](https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC) | [Black Box](https://open.spotify.com/artist/6tsRo8ErXzpHk3tQeH6GBW) | [Dreamland](https://open.spotify.com/album/6r4vIr4aUsK00mGHDiQkrl) | 4:07 | 2026-12-26 |  |
 | [Exit Music \(For A Film\)](https://open.spotify.com/track/0z1o5L7HJx562xZSATcIpY) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [OK Computer](https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE) | 4:27 | 2025-04-14 |  |
 | [Fade Into You](https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK) | [Mazzy Star](https://open.spotify.com/artist/37w38cCSGgKLdayTRjna4W) | [So Tonight That I Might See](https://open.spotify.com/album/5K18gTgac0q6Jma5HkV1vA) | 4:55 | 2023-05-26 |  |
 | [Far Behind](https://open.spotify.com/track/3mhOmh4tRKsMfnRmgZfeBm) | [Candlebox](https://open.spotify.com/artist/3R6c2tWDBeYB1GncjLMn9n) | [Candlebox](https://open.spotify.com/album/401V2sVeZfq8bjBqojsPRb) | 4:59 | 2025-02-14 |  |
@@ -73,6 +75,7 @@
 | [I'm Too Sexy](https://open.spotify.com/track/2wmnubOPY1hyR4fSaZ9o1T) | [Right Said Fred](https://open.spotify.com/artist/15ajdFAi5bjj5pS9laBfBL) | [Up](https://open.spotify.com/album/78u5gGU8ALR3TuvEVWV3tH) | 2:50 | 2025-02-27 |  |
 | [Inertia Creeps](https://open.spotify.com/track/3N2UhXZI4Gf64Ku3cCjz2g) | [Massive Attack](https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X) | [Mezzanine](https://open.spotify.com/album/49MNmJhZQewjt06rpwp6QR) | 5:57 | 2023-05-26 |  |
 | [Informer](https://open.spotify.com/track/2LjiPAQOVazT8sRyXL3XRs) | [Snow](https://open.spotify.com/artist/3uZFBSsMiooimnprFL9jD1) | [12 Inches Of Snow](https://open.spotify.com/album/6bNWz7bHK8M0xPfAPmFSRW) | 4:28 | 2023-05-26 |  |
+| [Insomnia \- Radio Edit](https://open.spotify.com/track/65alEHNH6CrabO8o4dXPj7) | [Faithless](https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE) | [Insomnia \(30th Anniversary\)](https://open.spotify.com/album/7lVTyKn79gfh5yQYjBngvs) | 3:34 | 2026-12-26 |  |
 | [It's My Life](https://open.spotify.com/track/0v1XpBHnsbkCn7iJ9Ucr1l) | [Bon Jovi](https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp) | [Crush](https://open.spotify.com/album/0Q9SljCrM0CL0bR23MuP69) | 3:44 | 2026-12-17 |  |
 | [Just A Girl \- From The Original Series “Yellowjackets”](https://open.spotify.com/track/7DtbrNlYifGnJc7HY0fS9i) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [Just A Girl \(From The Original Series “Yellowjackets”\)](https://open.spotify.com/album/2g9A59r1lqhUp29wxLY3Nk) | 4:34 | 2023-05-26 |  |
 | [Kick It](https://open.spotify.com/track/5GBdqlGT01XlQjNlzi5rUa) | [Peaches](https://open.spotify.com/artist/1gkSl4XpHIHI4I1WQbfXOE) | [Fatherfucker](https://open.spotify.com/album/1EsI3PiZXI4L5H7enK9hMx) | 2:33 | 2023-05-26 |  |
@@ -87,6 +90,7 @@
 | [Livin' On The Edge](https://open.spotify.com/track/3Kv9uUVgt598jYAK79fPQb) | [Aerosmith](https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH) | [Get A Grip](https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4) | 6:07 | 2025-04-14 |  |
 | [Love Comes Close](https://open.spotify.com/track/5GHjhiMYYSCfCGHHfoNVhV) | [Cold Cave](https://open.spotify.com/artist/1ssulsHf3JrWakLxa8yFad) | [Love Comes Close \(Deluxe Edition\)](https://open.spotify.com/album/2XNJcFlzfBOvL8SzihQ2E3) | 4:25 | 2023-05-26 |  |
 | [Love You](https://open.spotify.com/track/1rr1bfpdO2QCyhpHOIQw4s) | [The Free Design](https://open.spotify.com/artist/4nymPwNq7Y6i1tVs1d9WVB) | [Sing For Very Important People](https://open.spotify.com/album/0XcrfonKz9Ph1KEAenqWOE) | 2:25 | 2026-12-17 |  |
+| [Low Red Moon](https://open.spotify.com/track/0vH46KGt08lIRMll8dgDak) | [Belly](https://open.spotify.com/artist/3h1HOgVmvPlhqjz8o3LglL) | [Star](https://open.spotify.com/album/2b5r3YRZYwSAeXd7aWZjWp) | 5:32 | 2026-12-26 |  |
 | [Maid in China](https://open.spotify.com/track/5z7do5vuWxNGaUUEfjNvOk) | [The Father Figures](https://open.spotify.com/artist/5YhXGdEwTDvxwDd7gAhVqX) | [All About Everything](https://open.spotify.com/album/2Tfr5H2Mrv3e6zLACaZtnH) | 3:05 | 2023-05-26 |  |
 | [Make Your Own Kind Of Music](https://open.spotify.com/track/6H3Wa6hWR9DRMzMSd4pZkT) | [Cass Elliot](https://open.spotify.com/artist/5jX7X3kRkfJTRqAdT7RcHk) | [Mama's Big Ones](https://open.spotify.com/album/3x44BijmAfm1N7Cs7yILL4) | 2:19 | 2025-02-27 |  |
 | [Maxwell Murder](https://open.spotify.com/track/39uIrqxNaqGlJ8MKAHkyVb) | [Rancid](https://open.spotify.com/artist/6xTk3EK5T9UzudENVvu9YB) | [...And Out Come The Wolves](https://open.spotify.com/album/5M490pS7xcqY9V3lgKkrRE) | 1:25 | 2025-02-14 |  |
@@ -136,6 +140,7 @@
 | [Stayin' Alive](https://open.spotify.com/track/5WPVxossQMhnx72ZOCzo9I) | [Tropical Fuck Storm](https://open.spotify.com/artist/0mL6LBSQ4bHe6hWq90KzHL) | [Rubber Bullies / Stayin' Alive](https://open.spotify.com/album/166UJ4jKurCy2pEC373MyP) | 4:19 | 2023-05-26 |  |
 | [Street Spirit \(Fade Out\)](https://open.spotify.com/track/2QwObYJWyJTiozvs0RI7CF) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [The Bends](https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg) | 4:13 | 2023-05-26 |  |
 | [Supernova](https://open.spotify.com/track/0xQ8FPMnv2mG9VhTgpxn2R) | [Liz Phair](https://open.spotify.com/artist/2LXeJdQVcFkhkWydphLI74) | [Whip\-Smart](https://open.spotify.com/album/7b2JNONmqJRtIKTofRdcFp) | 2:48 | 2023-05-26 |  |
+| [Sweet n' Faded \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/track/0RaqjHvEiBIL2WhGg1KXAi) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [Sweet n' Faded \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/album/251Su0spdtassZSaXaooEC) | 3:17 | 2026-12-26 |  |
 | [Take Me Down](https://open.spotify.com/track/1DsJ13PQOoTZw9KtFbYYVa) | [Sonica Disturbia](https://open.spotify.com/artist/755aSu1XmV6D2KEojhlOju) | [Take Me Down](https://open.spotify.com/album/34GtwZ6nwneipbvBU3o6zX) | 3:39 | 2023-05-26 |  |
 | [The Freshmen](https://open.spotify.com/track/21jEuMn2lf37715rwjow2M) | [The Verve Pipe](https://open.spotify.com/artist/242iqFnwNhlidVBMI9GYKp) | [Villains](https://open.spotify.com/album/3sV3CL42DZ8C11MuQwVUEi) | 4:29 | 2026-11-20 |  |
 | [The Haunted](https://open.spotify.com/track/35fSzJmanlZnbUvWDWiANu) | [Dot Allison](https://open.spotify.com/artist/69IZoi4l9e7KcUpbgP9K7e), [Amy Bowman](https://open.spotify.com/artist/4BmEV40ueCBorDN132z72s) | [Heart\-Shaped Scars](https://open.spotify.com/album/7l18SXwik9wg5eeBe1hjDj) | 6:20 | 2023-05-26 |  |
@@ -153,6 +158,7 @@
 | [Truly Madly Deeply](https://open.spotify.com/track/2ntpyUU3itxHWcJnOJmVic) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden \(Original Version\)](https://open.spotify.com/album/0980NRxcxOXllQhJQ8iPu4) | 4:36 | 2026-12-21 |  |
 | [Uninvited](https://open.spotify.com/track/7c1iI6dwdCpHGYT8DGEfab) | [Alanis Morissette](https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi) | [The Collection \(Standard Edition\)](https://open.spotify.com/album/4N7LuZYpstQrtcHIoOKzqg) | 4:36 | 2023-05-26 |  |
 | [Vienna](https://open.spotify.com/track/3cbLm923IeoVDOMEPOfosc) | [Ultravox](https://open.spotify.com/artist/3iUjRVvYCsMfz7tuAQtBDI) | [The Collection](https://open.spotify.com/album/5CoUCJmVlRuGJUKjx8Zh4T) | 4:38 | 2023-05-26 |  |
+| [Violet](https://open.spotify.com/track/1VHT1SkZOeAcG696Pws5Dc) | [Hole](https://open.spotify.com/artist/5SHQUMAmEK5KmuSb0aDvsn) | [Violet](https://open.spotify.com/album/4egcLYO81iZidUlvQ9a51l) | 3:29 | 2026-12-26 |  |
 | [Virtual Insanity](https://open.spotify.com/track/24SUWisv2lYQiB3bVpE1sn) | [Jamiroquai](https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid) | [Pop Music: The Modern Era 1976\-1999](https://open.spotify.com/album/0Jh7XIEQrNQAXm7a6hbJ1h) | 3:47 | 2025-02-14 |  |
 | [Walkin' On The Sun](https://open.spotify.com/track/5kE47kpoZ7qs0jNQbqWOvU) | [Smash Mouth](https://open.spotify.com/artist/2iEvnFsWxR0Syqu2JNopAd) | [Walkin' On The Sun](https://open.spotify.com/album/7CaTN2gKvpkiNWT0Urwl5x) | 3:24 | 2026-12-21 |  |
 | [Wandering Star](https://open.spotify.com/track/7h14W1uQK7sjpVI1oVTobt) | [Portishead](https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y) | [Dummy](https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno) | 4:53 | 2026-11-27 |  |

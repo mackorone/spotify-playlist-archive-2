@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 
 > Tracks popping off in the Afro scene\. Cover: Seyi Vibez
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,597 likes - 50 songs - 2 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,861 likes - 50 songs - 2 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 | 49 | [LesVitesses](https://open.spotify.com/track/35qzueFnsuCcfELdEcQIMY) | [sleepypierre](https://open.spotify.com/artist/0TAxLQ3NNRtFzkg5ZDOmpN) | [LesVitesses](https://open.spotify.com/album/5Idl1HULCyTsoQSQPiluFx) | 2:06 |
 | 50 | [Back To Me](https://open.spotify.com/track/5uvjVYv3FKBNnGkR8mnHws) | [Naïka](https://open.spotify.com/artist/4tk2WUKBOS9nKZj7bPQIXT) | [Back To Me](https://open.spotify.com/album/16dAtPh8XVKMbfiLcgZyiq) | 3:05 |
 
-Snapshot ID: `AAAAAOYy08Sl8D8MWNdDwNq0+Md496wI`
+Snapshot ID: `AAAAAO3YXsQ4u6hRVbluAnrwMfoB+RW1`

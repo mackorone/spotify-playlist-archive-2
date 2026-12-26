@@ -6,8 +6,24 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMvLOlWFv1inwoopklRyuWrgKAvgXJ",
+  "snapshot_id": "AAAMxHIcBNUQEmfF2kxMJupjz4D2uSpU",
   "tracks": [
+    {
+      "added_at": "2026-12-25 23:01:56",
+      "album": {
+        "name": "Find a Way to Breathe",
+        "url": "https://open.spotify.com/album/7B7lVS2sTfwF0AbETparRM"
+      },
+      "artists": [
+        {
+          "name": "Jason Penna",
+          "url": "https://open.spotify.com/artist/6d10HcxyhJt6viSBQTsgDr"
+        }
+      ],
+      "duration_ms": 252633,
+      "name": "Find a Way to Breathe",
+      "url": "https://open.spotify.com/track/1GQiNlUjgdVBTJ1KdULthD"
+    },
     {
       "added_at": "2022-08-16 09:32:19",
       "album": {
@@ -45281,22 +45297,6 @@
       "url": "https://open.spotify.com/track/5Vq6OAlTw9ZsIrLwFbvapt"
     },
     {
-      "added_at": "2026-09-29 10:05:27",
-      "album": {
-        "name": "Recordandote",
-        "url": "https://open.spotify.com/album/18j993ovYdslUR5365bziS"
-      },
-      "artists": [
-        {
-          "name": "djpanthe",
-          "url": "https://open.spotify.com/artist/4tMzD6kKT4VcBQKBIZFW5i"
-        }
-      ],
-      "duration_ms": 373940,
-      "name": "Recordandote",
-      "url": "https://open.spotify.com/track/5KFU9ny7dmH3dJm49Kn5vv"
-    },
-    {
       "added_at": "2026-09-29 19:51:24",
       "album": {
         "name": "Stylistic",
@@ -51771,6 +51771,102 @@
       "duration_ms": 200280,
       "name": "Piccola stella senza cielo",
       "url": "https://open.spotify.com/track/5dLjlpwxbg0gonK3Tjs1kC"
+    },
+    {
+      "added_at": "2026-12-25 09:22:57",
+      "album": {
+        "name": "Spaziotempo",
+        "url": "https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 177639,
+      "name": "Tutto Passer\u00e0!",
+      "url": "https://open.spotify.com/track/1jVL4lRRiUHaYw6y53Ezfg"
+    },
+    {
+      "added_at": "2026-12-25 21:24:23",
+      "album": {
+        "name": "Jack Frost",
+        "url": "https://open.spotify.com/album/5WD5lITjeqlTJg7LaK1Tzw"
+      },
+      "artists": [
+        {
+          "name": "Outsider Voice beyond the horizon",
+          "url": "https://open.spotify.com/artist/5ymicfr77q7qkwz0rHqvZt"
+        }
+      ],
+      "duration_ms": 262800,
+      "name": "Jack Frost",
+      "url": "https://open.spotify.com/track/2niIIPe0cVgiJQtpHBR9Du"
+    },
+    {
+      "added_at": "2026-12-25 21:26:11",
+      "album": {
+        "name": "In The Name Of Love",
+        "url": "https://open.spotify.com/album/2hnITGv7giDVZpAhUI4pRm"
+      },
+      "artists": [
+        {
+          "name": "The Dreamers Roots",
+          "url": "https://open.spotify.com/artist/3GGadIaVfzQO2amB4criGb"
+        }
+      ],
+      "duration_ms": 204537,
+      "name": "In The Name Of Love",
+      "url": "https://open.spotify.com/track/3bpubBf13MuSjpJV6qmb8R"
+    },
+    {
+      "added_at": "2026-12-25 22:05:43",
+      "album": {
+        "name": "RAIN SERIES, Vol. 1",
+        "url": "https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn"
+      },
+      "artists": [
+        {
+          "name": "Celo Relax",
+          "url": "https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw"
+        }
+      ],
+      "duration_ms": 163840,
+      "name": "Blue Rain",
+      "url": "https://open.spotify.com/track/0nqsrzDd3YbqMG5c8byVFs"
+    },
+    {
+      "added_at": "2026-12-25 23:10:58",
+      "album": {
+        "name": "Spaziotempo",
+        "url": "https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 204759,
+      "name": "Kilimanjaro",
+      "url": "https://open.spotify.com/track/1jyd1TFna6qNzPKaptsL0E"
+    },
+    {
+      "added_at": "2026-12-26 04:31:07",
+      "album": {
+        "name": "\uc704\ud5d8\ud55c \uacf5\uc2dd",
+        "url": "https://open.spotify.com/album/6jWUWVt6wOfVWnlksY7Tcm"
+      },
+      "artists": [
+        {
+          "name": "Yen-B",
+          "url": "https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o"
+        }
+      ],
+      "duration_ms": 260000,
+      "name": "\uc704\ud5d8\ud55c \uacf5\uc2dd",
+      "url": "https://open.spotify.com/track/2hbaUYmYXMxtaIY0WnVM2X"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

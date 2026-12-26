@@ -1,6 +1,6 @@
 {
   "description": "Die Playlist zur Wasserpfeife. Cover: Shirin David, Summer Cem",
-  "num_followers": 903871,
+  "num_followers": 903793,
   "original_name": "Shisha Club",
   "owner": {
     "name": "Spotify",
@@ -467,26 +467,18 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "STRASSE",
-        "url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W"
+        "name": "Gold & Eis",
+        "url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa"
       },
       "artists": [
         {
-          "name": "Cave",
-          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
-        },
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
-        },
-        {
-          "name": "Soufian",
-          "url": "https://open.spotify.com/artist/3Vnl7pKDxagUgRJ3NMtEcE"
+          "name": "Dorian",
+          "url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
         }
       ],
-      "duration_ms": 154434,
-      "name": "STRASSE",
-      "url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
+      "duration_ms": 149400,
+      "name": "Gold & Eis",
+      "url": "https://open.spotify.com/track/6IBgJ6GAEYTGWo4rk2rg6N"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -531,18 +523,26 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Gold & Eis",
-        "url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa"
+        "name": "STRASSE",
+        "url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W"
       },
       "artists": [
         {
-          "name": "Dorian",
-          "url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
+          "name": "Cave",
+          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
+        },
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+        },
+        {
+          "name": "Soufian",
+          "url": "https://open.spotify.com/artist/3Vnl7pKDxagUgRJ3NMtEcE"
         }
       ],
-      "duration_ms": 149400,
-      "name": "Gold & Eis",
-      "url": "https://open.spotify.com/track/6IBgJ6GAEYTGWo4rk2rg6N"
+      "duration_ms": 154434,
+      "name": "STRASSE",
+      "url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -603,26 +603,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Bl\u00fcte 2",
-        "url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb"
-      },
-      "artists": [
-        {
-          "name": "Shindy",
-          "url": "https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34"
-        },
-        {
-          "name": "OG Keemo",
-          "url": "https://open.spotify.com/artist/4gJT0OnBISFA5CPMNYBGIE"
-        }
-      ],
-      "duration_ms": 167195,
-      "name": "Pimp Sport 2",
-      "url": "https://open.spotify.com/track/085SfctmG90dHFhC3f2XEG"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "Vermisse",
         "url": "https://open.spotify.com/album/0MyJNG4dGUzXMOKRHQ20OB"
       },
@@ -639,6 +619,26 @@
       "duration_ms": 154653,
       "name": "Vermisse",
       "url": "https://open.spotify.com/track/0DAe8XAFqCfdL2F649pgN0"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "Bl\u00fcte 2",
+        "url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb"
+      },
+      "artists": [
+        {
+          "name": "Shindy",
+          "url": "https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34"
+        },
+        {
+          "name": "OG Keemo",
+          "url": "https://open.spotify.com/artist/4gJT0OnBISFA5CPMNYBGIE"
+        }
+      ],
+      "duration_ms": 167195,
+      "name": "Pimp Sport 2",
+      "url": "https://open.spotify.com/track/085SfctmG90dHFhC3f2XEG"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -891,22 +891,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "GEH VON HIER",
-        "url": "https://open.spotify.com/album/5QFt31vASR3wn6XkgdB5lF"
-      },
-      "artists": [
-        {
-          "name": "Jamal",
-          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
-        }
-      ],
-      "duration_ms": 136500,
-      "name": "GEH VON HIER",
-      "url": "https://open.spotify.com/track/5mRM1823WjdJzQ12Shibvw"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "BANGBANGBANG",
         "url": "https://open.spotify.com/album/0qH4jwehlxPZ1iujCmcBaX"
       },
@@ -919,6 +903,22 @@
       "duration_ms": 132186,
       "name": "BANGBANGBANG",
       "url": "https://open.spotify.com/track/2V8HuXQLm9RaHJdfGLYnym"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "GEH VON HIER",
+        "url": "https://open.spotify.com/album/5QFt31vASR3wn6XkgdB5lF"
+      },
+      "artists": [
+        {
+          "name": "Jamal",
+          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
+        }
+      ],
+      "duration_ms": 136500,
+      "name": "GEH VON HIER",
+      "url": "https://open.spotify.com/track/5mRM1823WjdJzQ12Shibvw"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1243,26 +1243,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Proud",
-        "url": "https://open.spotify.com/album/0VFreRGO2Az7FnMXJqxaXt"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        },
-        {
-          "name": "Starian",
-          "url": "https://open.spotify.com/artist/6RDpAm5XMUZqVZlBJ1UYQw"
-        }
-      ],
-      "duration_ms": 193413,
-      "name": "Proud",
-      "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "SSJ2",
         "url": "https://open.spotify.com/album/1um7QvBqDWunTyV8moXcio"
       },
@@ -1279,6 +1259,26 @@
       "duration_ms": 189490,
       "name": "Lieb und Hass mich",
       "url": "https://open.spotify.com/track/0MCCC1i6mrxF5BIkW6YBGz"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "Proud",
+        "url": "https://open.spotify.com/album/0VFreRGO2Az7FnMXJqxaXt"
+      },
+      "artists": [
+        {
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
+        },
+        {
+          "name": "Starian",
+          "url": "https://open.spotify.com/artist/6RDpAm5XMUZqVZlBJ1UYQw"
+        }
+      ],
+      "duration_ms": 193413,
+      "name": "Proud",
+      "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1423,22 +1423,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Mein Cutie <3",
-        "url": "https://open.spotify.com/album/73MU9R7JX5phaaO5StfOA7"
-      },
-      "artists": [
-        {
-          "name": "YUNG SAINT PAUL",
-          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
-        }
-      ],
-      "duration_ms": 130914,
-      "name": "Mein Cutie <3",
-      "url": "https://open.spotify.com/track/4amIje1MIz0NbIzmso07tZ"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "My Love",
         "url": "https://open.spotify.com/album/7HBTUzOju45QlMB7Ke7ZxQ"
       },
@@ -1451,6 +1435,22 @@
       "duration_ms": 128000,
       "name": "My Love",
       "url": "https://open.spotify.com/track/3bKMMAU72yWgIIT4ZRMFte"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "Mein Cutie <3",
+        "url": "https://open.spotify.com/album/73MU9R7JX5phaaO5StfOA7"
+      },
+      "artists": [
+        {
+          "name": "YUNG SAINT PAUL",
+          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
+        }
+      ],
+      "duration_ms": 130914,
+      "name": "Mein Cutie <3",
+      "url": "https://open.spotify.com/track/4amIje1MIz0NbIzmso07tZ"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1643,8 +1643,8 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Mungu",
-        "url": "https://open.spotify.com/album/02PvRwFugzKFW86LVW5zgJ"
+        "name": "Highlight",
+        "url": "https://open.spotify.com/album/60XndUjPqFimUaGzaKmlgS"
       },
       "artists": [
         {
@@ -1652,13 +1652,13 @@
           "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
         },
         {
-          "name": "Azet",
-          "url": "https://open.spotify.com/artist/39KEQQAG9JhIt71g9NEVhh"
+          "name": "Jamin",
+          "url": "https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9"
         }
       ],
-      "duration_ms": 144080,
-      "name": "Mungu",
-      "url": "https://open.spotify.com/track/3tEQit2qjqSVcjeiXEm75A"
+      "duration_ms": 184453,
+      "name": "Highlight",
+      "url": "https://open.spotify.com/track/1ivw4hEEh8sUHcqjmuYnZ6"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1731,8 +1731,8 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Highlight",
-        "url": "https://open.spotify.com/album/60XndUjPqFimUaGzaKmlgS"
+        "name": "Mungu",
+        "url": "https://open.spotify.com/album/02PvRwFugzKFW86LVW5zgJ"
       },
       "artists": [
         {
@@ -1740,13 +1740,13 @@
           "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
         },
         {
-          "name": "Jamin",
-          "url": "https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9"
+          "name": "Azet",
+          "url": "https://open.spotify.com/artist/39KEQQAG9JhIt71g9NEVhh"
         }
       ],
-      "duration_ms": 184453,
-      "name": "Highlight",
-      "url": "https://open.spotify.com/track/1ivw4hEEh8sUHcqjmuYnZ6"
+      "duration_ms": 144080,
+      "name": "Mungu",
+      "url": "https://open.spotify.com/track/3tEQit2qjqSVcjeiXEm75A"
     },
     {
       "added_at": "2026-12-17 23:00:55",
@@ -1855,26 +1855,6 @@
     {
       "added_at": "2026-12-17 23:00:55",
       "album": {
-        "name": "Art Attack",
-        "url": "https://open.spotify.com/album/3XbLYuBgtW5613hoxoOPUi"
-      },
-      "artists": [
-        {
-          "name": "YUNG SAINT PAUL",
-          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
-        },
-        {
-          "name": "ana\u00efs",
-          "url": "https://open.spotify.com/artist/5uT4SmzhWTYv1iia2BFnVQ"
-        }
-      ],
-      "duration_ms": 166896,
-      "name": "Art Attack",
-      "url": "https://open.spotify.com/track/5BlflGhvAxyr8dC8eoJ97Y"
-    },
-    {
-      "added_at": "2026-12-17 23:00:55",
-      "album": {
         "name": "REDE",
         "url": "https://open.spotify.com/album/1HoueopEdCizCdy1VSe4BU"
       },
@@ -1891,6 +1871,26 @@
       "duration_ms": 118986,
       "name": "REDE",
       "url": "https://open.spotify.com/track/3zR8rYW1CHE72cdGarr6t2"
+    },
+    {
+      "added_at": "2026-12-17 23:00:55",
+      "album": {
+        "name": "Art Attack",
+        "url": "https://open.spotify.com/album/3XbLYuBgtW5613hoxoOPUi"
+      },
+      "artists": [
+        {
+          "name": "YUNG SAINT PAUL",
+          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
+        },
+        {
+          "name": "ana\u00efs",
+          "url": "https://open.spotify.com/artist/5uT4SmzhWTYv1iia2BFnVQ"
+        }
+      ],
+      "duration_ms": 166896,
+      "name": "Art Attack",
+      "url": "https://open.spotify.com/track/5BlflGhvAxyr8dC8eoJ97Y"
     }
   ],
   "unique_name": "Shisha Club",

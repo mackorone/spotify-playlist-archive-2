@@ -4,7 +4,7 @@
 
 > The biggest Christmas songs of all time.
 
-257 songs - 13 hr 48 min
+258 songs - 13 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -143,6 +143,7 @@
 | [Merry Christmas, Happy Holidays](https://open.spotify.com/track/47zak7zxdov1uHOb2LgFIm) | [\*NSYNC](https://open.spotify.com/artist/6Ff53KvcvAj5U7Z1vojB5o) | [Christmas Morning](https://open.spotify.com/album/1NSyC0g05NZgsjlgHmqs15) | 4:12 | 2022-10-27 | 2022-11-13 |
 | [Merry Christmas, Happy Holidays](https://open.spotify.com/track/4v9WbaxW8HdjqfUiWYWsII) | [\*NSYNC](https://open.spotify.com/artist/6Ff53KvcvAj5U7Z1vojB5o) | [Home For Christmas](https://open.spotify.com/album/6uIB97CqMcssTss9WrtX8c) | 4:15 | 2022-06-01 | 2024-04-19 |
 | [Merry Christmas, Please Don't Call](https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH) | [Bleachers](https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI) | [Merry Christmas, Please Don't Call](https://open.spotify.com/album/4ngrC1or0nXFHjHdRDldhW) | 3:22 | 2024-11-29 |  |
+| [Merry Xmas Everybody](https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p) | [Slade](https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw) | [Merry Xmas Everybody](https://open.spotify.com/album/4j0Lfqo4ZXJzSR6AYzZpJp) | 3:43 | 2026-12-25 |  |
 | [Mistletoe](https://open.spotify.com/track/32OWobmyAz8J2qA8iWekyS) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/1wEnjjF0dtWufdTzWeQAm2) | 3:02 | 2021-12-16 |  |
 | [Mistletoe](https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p) | 3:02 | 2022-06-01 | 2024-04-19 |
 | [Mistletoe](https://open.spotify.com/track/1F1KGmpwDNzTrhgNAVDx42) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Best Christmas Songs](https://open.spotify.com/album/1uU7v5rA5vfyLAN4tEiaXm) | 3:03 | 2022-10-27 | 2022-11-14 |

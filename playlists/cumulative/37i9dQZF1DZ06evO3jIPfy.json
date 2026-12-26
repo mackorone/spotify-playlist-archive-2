@@ -847,6 +847,28 @@
     },
     {
       "album": {
+        "name": "Songs of Joy & Peace",
+        "url": "https://open.spotify.com/album/02kLBmx8yfEhWw8NJcwg10"
+      },
+      "artists": [
+        {
+          "name": "Chris Botti",
+          "url": "https://open.spotify.com/artist/3eFo5fMv53RYZBYlvT5Z6a"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117746,
+      "name": "Dona Nobis Pacem (Give Us Peace)/Auld Lang Syne",
+      "url": "https://open.spotify.com/track/5lx3ybiWHOP0WKBxtXWHT3"
+    },
+    {
+      "album": {
         "name": "Our Common Nature",
         "url": "https://open.spotify.com/album/1AZ8tVwbmxaKT9FScOgSAR"
       },
@@ -1862,7 +1884,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 219853,
       "name": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: V. Bourr\u00e9es I & II",
       "url": "https://open.spotify.com/track/31CvpPHo8u00TmTzmUKZIO"

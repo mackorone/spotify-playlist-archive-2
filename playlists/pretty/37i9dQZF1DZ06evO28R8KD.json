@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 211,
+  "num_followers": 212,
   "original_name": "This Is Emily A. Sprague",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aym9gAAAAAC4vvBtD2aNSndVTlsnOyuG",
+  "snapshot_id": "ayxggAAAAABYfdd/righJ/2qu3LUcpYA",
   "tracks": [
     {
       "added_at": null,
@@ -292,9 +292,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 390000,
-      "name": "Hokkaido",
-      "url": "https://open.spotify.com/track/3Ao36qzf7iisNWhJlnOK1z"
+      "duration_ms": 435000,
+      "name": "Each Story",
+      "url": "https://open.spotify.com/track/2lsGq0qsufQcmIM30Xfy2J"
     },
     {
       "added_at": null,
@@ -356,9 +356,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 435000,
-      "name": "Each Story",
-      "url": "https://open.spotify.com/track/2lsGq0qsufQcmIM30Xfy2J"
+      "duration_ms": 390000,
+      "name": "Hokkaido",
+      "url": "https://open.spotify.com/track/3Ao36qzf7iisNWhJlnOK1z"
     },
     {
       "added_at": null,
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 386000,
-      "name": "Osaka",
-      "url": "https://open.spotify.com/track/6AE8juZVAZWNBGPNgSPAHB"
+      "duration_ms": 292000,
+      "name": "Tokyo 2",
+      "url": "https://open.spotify.com/track/5HwlciZrrOMhyAP0Fzdxlr"
     },
     {
       "added_at": null,
@@ -503,6 +503,22 @@
       "duration_ms": 252656,
       "name": "Friend Forest",
       "url": "https://open.spotify.com/track/7yTiL61OsCjCkHDA6MrDO6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "duration_ms": 342960,
+      "name": "Maple",
+      "url": "https://open.spotify.com/track/4cHHDA6aHtM2WRxwKq7pdS"
     },
     {
       "added_at": null,
@@ -532,9 +548,25 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 292000,
-      "name": "Tokyo 2",
-      "url": "https://open.spotify.com/track/5HwlciZrrOMhyAP0Fzdxlr"
+      "duration_ms": 386000,
+      "name": "Osaka",
+      "url": "https://open.spotify.com/track/6AE8juZVAZWNBGPNgSPAHB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "duration_ms": 473225,
+      "name": "Preparation",
+      "url": "https://open.spotify.com/track/2BFDk8ZI0F8IAoDTX19387"
     },
     {
       "added_at": null,
@@ -551,6 +583,54 @@
       "duration_ms": 384226,
       "name": "Horizon",
       "url": "https://open.spotify.com/track/28GQO7qa54ouDsWDjKtl0n"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "duration_ms": 264182,
+      "name": "New Air",
+      "url": "https://open.spotify.com/track/3UdkAQ6fgHy58qQM0WKJPU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "duration_ms": 304382,
+      "name": "Leaf Light",
+      "url": "https://open.spotify.com/track/1HYNCtLKeCHYxb1gKflLfF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "duration_ms": 351942,
+      "name": "Restore",
+      "url": "https://open.spotify.com/track/4cu9cd4S3p4azG7v2Ose0v"
     }
   ],
   "unique_name": "This Is Emily A. Sprague",

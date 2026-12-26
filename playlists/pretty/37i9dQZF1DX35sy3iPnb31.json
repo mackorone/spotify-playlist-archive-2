@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3919,
+  "num_followers": 3922,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Shhugar",
-        "url": "https://open.spotify.com/album/52ktymYrZxeaE07TNU39yk"
-      },
-      "artists": [
-        {
-          "name": "Baby Nova",
-          "url": "https://open.spotify.com/artist/2dvThKiNFqpd5CVFCtJuFf"
-        }
-      ],
-      "duration_ms": 213552,
-      "name": "Dodge",
-      "url": "https://open.spotify.com/track/0vNVin6XAa7EU6SGABR1gc"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Romanticize The Dive",
         "url": "https://open.spotify.com/album/75oefoG5Cn2MbBc32uNPnu"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 264586,
       "name": "Time Is A Bomb",
       "url": "https://open.spotify.com/track/2hrTEv28VPdDPnwbFMokyz"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Shhugar",
+        "url": "https://open.spotify.com/album/52ktymYrZxeaE07TNU39yk"
+      },
+      "artists": [
+        {
+          "name": "Baby Nova",
+          "url": "https://open.spotify.com/artist/2dvThKiNFqpd5CVFCtJuFf"
+        }
+      ],
+      "duration_ms": 213552,
+      "name": "Dodge",
+      "url": "https://open.spotify.com/track/0vNVin6XAa7EU6SGABR1gc"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1063,22 +1063,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Under the Same Sky",
-        "url": "https://open.spotify.com/album/0rXmFmuQm7cbb2NuPHF8lS"
-      },
-      "artists": [
-        {
-          "name": "Zenesoul",
-          "url": "https://open.spotify.com/artist/4fjVBrdMkkYdfJ3bL6lhKX"
-        }
-      ],
-      "duration_ms": 161525,
-      "name": "You Found Her",
-      "url": "https://open.spotify.com/track/5JSyd3ormliZCoveePc63H"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Best of Our Possible Lives",
         "url": "https://open.spotify.com/album/7sMzhU19W3Kmjj8SAm3lVC"
       },
@@ -1095,6 +1079,22 @@
       "duration_ms": 202980,
       "name": "Cowboy Dreams (feat. Cat Clyde)",
       "url": "https://open.spotify.com/track/30VE5CVb8ByqM1HcU28hOK"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Under the Same Sky",
+        "url": "https://open.spotify.com/album/0rXmFmuQm7cbb2NuPHF8lS"
+      },
+      "artists": [
+        {
+          "name": "Zenesoul",
+          "url": "https://open.spotify.com/artist/4fjVBrdMkkYdfJ3bL6lhKX"
+        }
+      ],
+      "duration_ms": 161525,
+      "name": "You Found Her",
+      "url": "https://open.spotify.com/track/5JSyd3ormliZCoveePc63H"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1187,6 +1187,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Le X du Y",
+        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
+      },
+      "artists": [
+        {
+          "name": "Thierry Larose",
+          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+        }
+      ],
+      "duration_ms": 229466,
+      "name": "Si j'avais un clou",
+      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "Hollowbody",
         "url": "https://open.spotify.com/album/4UelZbXLzeHu2g8WGH18Y4"
       },
@@ -1203,18 +1219,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Le X du Y",
-        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
+        "name": "Unstoppable",
+        "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
       },
       "artists": [
         {
-          "name": "Thierry Larose",
-          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+          "name": "Kalisway",
+          "url": "https://open.spotify.com/artist/36w05i5hz4ktQ9sWnmKgtK"
         }
       ],
-      "duration_ms": 229466,
-      "name": "Si j'avais un clou",
-      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
+      "duration_ms": 235088,
+      "name": "Not So Sweet",
+      "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1239,22 +1255,6 @@
       "duration_ms": 204504,
       "name": "The 4",
       "url": "https://open.spotify.com/track/5qdJdovmMW639cxGDXs9X9"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Unstoppable",
-        "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
-      },
-      "artists": [
-        {
-          "name": "Kalisway",
-          "url": "https://open.spotify.com/artist/36w05i5hz4ktQ9sWnmKgtK"
-        }
-      ],
-      "duration_ms": 235088,
-      "name": "Not So Sweet",
-      "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1375,22 +1375,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Always",
-        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
-      },
-      "artists": [
-        {
-          "name": "Valley",
-          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
-        }
-      ],
-      "duration_ms": 211204,
-      "name": "Vending Machine",
-      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Some Kind Of Life",
         "url": "https://open.spotify.com/album/7tns2iVsn2p6SSp3M0Ecv3"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 196923,
       "name": "Here & Now",
       "url": "https://open.spotify.com/track/2wKWrbIoKxMIFiD4HOgfo9"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Always",
+        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
+      },
+      "artists": [
+        {
+          "name": "Valley",
+          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
+        }
+      ],
+      "duration_ms": 211204,
+      "name": "Vending Machine",
+      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1555,22 +1555,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "DREAMS & DIVERSIONS",
-        "url": "https://open.spotify.com/album/2hWCYFIEy8Dmdi2Fq87HwT"
-      },
-      "artists": [
-        {
-          "name": "OAKK",
-          "url": "https://open.spotify.com/artist/5Fxhpw4yw2CH0k6q3b4q0y"
-        }
-      ],
-      "duration_ms": 151239,
-      "name": "TELL ME",
-      "url": "https://open.spotify.com/track/6FDO6kE0vgbcm4V5Fa1Ubw"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Patchwork",
         "url": "https://open.spotify.com/album/0rMSgeNBmQ7gvOf3ooebN0"
       },
@@ -1587,6 +1571,22 @@
       "duration_ms": 233486,
       "name": "Lean",
       "url": "https://open.spotify.com/track/0zf5ioC2WZ5S8SU8T6MMYy"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "DREAMS & DIVERSIONS",
+        "url": "https://open.spotify.com/album/2hWCYFIEy8Dmdi2Fq87HwT"
+      },
+      "artists": [
+        {
+          "name": "OAKK",
+          "url": "https://open.spotify.com/artist/5Fxhpw4yw2CH0k6q3b4q0y"
+        }
+      ],
+      "duration_ms": 151239,
+      "name": "TELL ME",
+      "url": "https://open.spotify.com/track/6FDO6kE0vgbcm4V5Fa1Ubw"
     },
     {
       "added_at": "2026-12-02 12:18:43",

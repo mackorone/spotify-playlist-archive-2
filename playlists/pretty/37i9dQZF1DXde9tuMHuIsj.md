@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXde9tuMHuIsj.md) - [plain]
 
 > The best of Latin Trap\. Cover: FANTA ROSARIO
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,477,154 likes - 100 songs - 6 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,477,111 likes - 100 songs - 6 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXde9tuMHuIsj.md) - [plain]
 | 99 | [PIN](https://open.spotify.com/track/6oPnlI69BFw388L0rx9jDT) | [TORRRES](https://open.spotify.com/artist/34PYzJSu4DHKEyhdBfsn0E), [Yan Block](https://open.spotify.com/artist/6TKygPpVT29oGUogu4J9Ec) | [PIN](https://open.spotify.com/album/2CD3IqfUkAlxtiDOURO1J0) | 2:00 |
 | 100 | [ASAP](https://open.spotify.com/track/4nuxD9efbuqu6MDze4SqSK) | [Danny Towers](https://open.spotify.com/artist/4e5oZygHeeRoTXc00gYWiu), [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e), [Midnvght](https://open.spotify.com/artist/2f0j8IhXgOli2Ub2amAiUZ) | [Sinners Club](https://open.spotify.com/album/54tbMXotxjF1LYEZ7nDYSJ) | 3:40 |
 
-Snapshot ID: `AAAAAGg8Ui36wbrdZhRQNNDdelMnHq85`
+Snapshot ID: `AAAAAGSK08vrkFCUx/Gho7X8weot0WOk`

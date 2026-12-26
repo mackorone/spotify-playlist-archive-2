@@ -4,7 +4,7 @@
 
 > Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-1,575 songs - 2 day 19 hr 44 min
+1,577 songs - 2 day 19 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1032,6 +1032,7 @@
 | [One Way](https://open.spotify.com/track/0p0AHkX14VDYYjt3bwJeeO) | [Madism](https://open.spotify.com/artist/5UUdxfBMwm0hLlLgnZtBFv), [James Hersey](https://open.spotify.com/artist/0lzV2CiahHRiGd6qpADtPS) | [One Way](https://open.spotify.com/album/1Xu8uZ770At0XYZOl08fHQ) | 2:49 | 2024-09-20 | 2024-10-07 |
 | [Only At Night](https://open.spotify.com/track/1asABsxDVUpK7iF7ELSRFI) | [RAZZ](https://open.spotify.com/artist/42vNc7YKaB7aleV5gdBz4l), [AndyBear](https://open.spotify.com/artist/3PTvL4CPoyATF3fct0pQtc), [Patrick Aretz](https://open.spotify.com/artist/44bMkU8chE8FJimdH4XyD6) | [Only At Night](https://open.spotify.com/album/04MRwmHIQPAr20HwHwyMId) | 2:20 | 2025-04-21 | 2025-08-18 |
 | [Only Us](https://open.spotify.com/track/3K1MapNENokJiM7hEKPVFY) | [ENVOL](https://open.spotify.com/artist/5h8U1AIYA23J6XR0mgNOD4) | [Only Us](https://open.spotify.com/album/0Q7CHtFnknIDlRplfLOoy9) | 2:34 | 2025-04-25 | 2025-06-15 |
+| [Only Us](https://open.spotify.com/track/4OWB2CYBq4HhHZvLeDMojd) | [Palmero](https://open.spotify.com/artist/5hV5GLJ6kmWccJriPOPsOn) | [Only Us](https://open.spotify.com/album/3m3uzXclnwMFErQeyNINDv) | 2:12 | 2026-12-25 |  |
 | [Only Way](https://open.spotify.com/track/5Pz7tQgDJLGp4lvBEcu0yM) | [Natio](https://open.spotify.com/artist/1kPCI44Jh0btRRRHjouPSc), [Nina Carr](https://open.spotify.com/artist/776UugG4CdQlYfsEUVCRqb) | [Only Way](https://open.spotify.com/album/2maCenF3IGESK8yBjd67vI) | 3:10 | 2023-09-22 | 2024-07-31 |
 | [Only You](https://open.spotify.com/track/2CP064YG2J51WCpTmn7rmu) | [Edwardo Atlas](https://open.spotify.com/artist/7fafcnfLroOhtWlp6Xh7j7), [Tropical Tide](https://open.spotify.com/artist/1WJJYyo9NHKxvjLtUoBBmW) | [Only You](https://open.spotify.com/album/0ZUYmMNbSmAlMtEcXJnLPH) | 2:51 | 2024-08-25 | 2024-09-09 |
 | [Only You](https://open.spotify.com/track/4CjwuiCcHn5lgZUtLkfeAI) | [Eugene Becker](https://open.spotify.com/artist/0CyuzTTSv7rrrgSkbereey), [Stendahl](https://open.spotify.com/artist/7hLrjiuNxZIf9JSPz2CbAo), [køhvt](https://open.spotify.com/artist/7HHOIV7VtXL6hgacfGdOxc) | [Only You](https://open.spotify.com/album/6ojsCYA4UgF9sjwZcLT87b) | 2:38 | 2026-11-01 |  |
@@ -1542,6 +1543,7 @@
 | [With You](https://open.spotify.com/track/3GgHToWEiAi0fkfi5RqSXD) | [Hokima](https://open.spotify.com/artist/5oUG50CyujwLgloGYBjdTc) | [With You](https://open.spotify.com/album/6QWXR95ARSK49Jo1YZvMny) | 2:54 | 2024-03-24 | 2024-04-02 |
 | [With You](https://open.spotify.com/track/5lVxzByzaIK07EMKKz2pTp) | [Palmero](https://open.spotify.com/artist/5hV5GLJ6kmWccJriPOPsOn) | [With You](https://open.spotify.com/album/595fpKM2TAP5iyn8GQ8Xm8) | 2:19 | 2026-10-15 |  |
 | [With You](https://open.spotify.com/track/5Bh9yee1RRVyksKctBm0F6) | [Together Alone](https://open.spotify.com/artist/3iPXJMIRyXEqq4QWOQnRnY) | [With You](https://open.spotify.com/album/2iSoiCWE5fytEqicLRk3FS) | 2:16 | 2023-10-27 | 2024-05-13 |
+| [Without Me](https://open.spotify.com/track/2DYYUuaUg6BaRwpNVCSAjA) | [After June](https://open.spotify.com/artist/54ca7OngsDRKrfApI0An72) | [Without Me](https://open.spotify.com/album/1gHyOW5yVLqDzcrFk7Nk0R) | 2:45 | 2026-12-25 |  |
 | [Without Me](https://open.spotify.com/track/5BSkWQR6E7Cl1XXM6bqQeF) | [Lane Boy](https://open.spotify.com/artist/0ABF5V88EylbLU08lCp9N3) | [Without Me](https://open.spotify.com/album/2OMqtcnZWFytJDuPZcQMpW) | 2:11 | 2024-06-02 | 2024-06-24 |
 | [Without You](https://open.spotify.com/track/6sTRRES1pZTUPbQtAYR5SW) | [RUSSI](https://open.spotify.com/artist/4fbgLD2fbdRhL5bwUwPj4U) | [Without You](https://open.spotify.com/album/1EAdonVaTPxAuT6pk1XdJw) | 2:52 | 2026-01-03 |  |
 | [Wonderwall](https://open.spotify.com/track/1zQQyk8eqbvGZZuPMMUE3S) | [NORRA](https://open.spotify.com/artist/41TOmzyp8cryPs7PXHKdb7) | [Wonderwall](https://open.spotify.com/album/4YqEWewtT3C4Yuq4hyxEZM) | 2:58 | 2024-07-05 | 2024-08-10 |

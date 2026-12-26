@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTSWzScBKziy.md) - [plain]
 
 > Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres\. Cover: Jordan G\. Welch
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,737 likes - 100 songs - 7 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,816 likes - 100 songs - 7 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,8 +95,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTSWzScBKziy.md) - [plain]
 | 85 | [Suddenly \(feat\. Brother Devan\)](https://open.spotify.com/track/09zsalPplDaqvL5LjqyGAn) | [Pastor Mike Jr.](https://open.spotify.com/artist/1aNtFg4D7HdF8jOppyKpUS), [Brother Devan](https://open.spotify.com/artist/4TIlPRWMtNB76LRimT5K9M) | [Suddenly Testimonies](https://open.spotify.com/album/0wwWBtq1dR2gkLUg9UvgKe) | 3:07 |
 | 86 | [His Cross Stands Forever \- Live](https://open.spotify.com/track/534yuQdBj5zZkoxPcCntbh) | [Northview Worship](https://open.spotify.com/artist/5tqHIr1KQ71ohQkHGxTaQZ) | [Awaken to Wonder \(Live at the Conservatory\)](https://open.spotify.com/album/6cfq5e5kqIShOaD8o6Df8b) | 5:04 |
 | 87 | [Hymns From a Barstool](https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn) | [Belle Frantz](https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL) | [Hymns From A Barstool](https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt) | 3:36 |
-| 88 | [Favor](https://open.spotify.com/track/0tntGUsNhvCREVOWN43e5n) | [Reyne L.](https://open.spotify.com/artist/3HpGGXW3yN7H6t67UweHLe), [REYNE](https://open.spotify.com/artist/5Zb2vIUyfZbX15otYc072P) | [Favor](https://open.spotify.com/album/30DjzzCf0bQy1ih9Tax635) | 2:10 |
-| 89 | [You're Not Done Moving \- Live](https://open.spotify.com/track/7qVz5lrXzPrz9dqm4rWkbx) | [Woodlands Worship](https://open.spotify.com/artist/70DKVAScY08K0FhflRSVls) | [Live At The Pavilion](https://open.spotify.com/album/4gwH1pURCTStokKAQdhDVQ) | 5:45 |
+| 88 | [You're Not Done Moving \- Live](https://open.spotify.com/track/7qVz5lrXzPrz9dqm4rWkbx) | [Woodlands Worship](https://open.spotify.com/artist/70DKVAScY08K0FhflRSVls) | [Live At The Pavilion](https://open.spotify.com/album/4gwH1pURCTStokKAQdhDVQ) | 5:45 |
+| 89 | [Favor](https://open.spotify.com/track/0tntGUsNhvCREVOWN43e5n) | [Reyne L.](https://open.spotify.com/artist/3HpGGXW3yN7H6t67UweHLe), [REYNE](https://open.spotify.com/artist/5Zb2vIUyfZbX15otYc072P) | [Favor](https://open.spotify.com/album/30DjzzCf0bQy1ih9Tax635) | 2:10 |
 | 90 | [Eve Of A Miracle](https://open.spotify.com/track/1BCrsHJ0tMg2fjl7BWMuSN) | [The Afters](https://open.spotify.com/artist/1Q9nxD19emMUTTWtFi7jZc) | [New Day New Life](https://open.spotify.com/album/3nQlQCCBtXDJzVKnBFZYOW) | 3:38 |
 | 91 | [Break The Jar \- Live](https://open.spotify.com/track/1bx89I6IemJDpXRxc62GUq) | [Southeast Worship](https://open.spotify.com/artist/48Cxaiqses3N5qczr2RJ99), [Alexis Spaulding](https://open.spotify.com/artist/32xhGxm7l6MsRd0Ms04MYb) | [Break The Jar \(Live\)](https://open.spotify.com/album/44ybjLZfz5xy8Zb5PVMhe3) | 5:14 |
 | 92 | [Make A Way \- Acoustic](https://open.spotify.com/track/2KGteXCvvjH3hTqzqwGpEM) | [Tim Hughes](https://open.spotify.com/artist/3z1cp4jtdPSklLE90162gh), [Zo Ross\-Waddell](https://open.spotify.com/artist/20ecnCfTvktxgucxSilf5N) | [Make A Way \(Acoustic\)](https://open.spotify.com/album/1efsB9WeeqhgfvI3rbbkd0) | 4:02 |

@@ -52701,6 +52701,32 @@
     },
     {
       "album": {
+        "name": "REVIVAL II",
+        "url": "https://open.spotify.com/album/2TeQgCJwxLye0PUM6ehKXz"
+      },
+      "artists": [
+        {
+          "name": "Artwork Sounds",
+          "url": "https://open.spotify.com/artist/0OxQiJ0uuDuuQ3dqkIbjwR"
+        },
+        {
+          "name": "Hypaphonik",
+          "url": "https://open.spotify.com/artist/6UL6IL0VVbVeCtvcemX7Io"
+        },
+        {
+          "name": "Dearson",
+          "url": "https://open.spotify.com/artist/1JpxwCQgCrnVtjJfifRnY2"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 397241,
+      "name": "FORGIVEN",
+      "url": "https://open.spotify.com/track/4hR87JvM6MPt9e0ytEBD9J"
+    },
+    {
+      "album": {
         "name": "Passover",
         "url": "https://open.spotify.com/album/2rnvnikQHbCmK5dWNc3sOJ"
       },
@@ -176049,42 +176075,6 @@
     },
     {
       "album": {
-        "name": "REVIVAL II",
-        "url": "https://open.spotify.com/album/2TeQgCJwxLye0PUM6ehKXz"
-      },
-      "artists": [
-        {
-          "name": "Artwork Sounds",
-          "url": "https://open.spotify.com/artist/0OxQiJ0uuDuuQ3dqkIbjwR"
-        }
-      ],
-      "date_added": "2026-12-25",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/4hR87JvM6MPt9e0ytEBD9J"
-    },
-    {
-      "album": {
-        "name": "Difela Ka Wachumlilo Family (feat. Mmakubu Phokwane, Ntokozo Nkabinde, Chaz Msiza & Wachumlilo Day of Prayer) [LIVE]",
-        "url": "https://open.spotify.com/album/2XNfc41A7gREJAxAX1OuTa"
-      },
-      "artists": [
-        {
-          "name": "Wachumlilo Family's Spirit of Fire",
-          "url": "https://open.spotify.com/artist/2kapXX9BbLrujmq2EQKYTQ"
-        }
-      ],
-      "date_added": "2026-12-25",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/3IjVNBzhTX931IzGC9Emtw"
-    },
-    {
-      "album": {
         "name": "Transitions",
         "url": "https://open.spotify.com/album/7Gz5EoGHx4kRNzkTSelrF9"
       },
@@ -190166,6 +190156,32 @@
       "duration_ms": 387428,
       "name": "Worship Medley",
       "url": "https://open.spotify.com/track/1IMg8WvlUUlgwVEfqoaxzE"
+    },
+    {
+      "album": {
+        "name": "Difela Ka Wachumlilo Family (feat. Mmakubu Phokwane, Ntokozo Nkabinde, Chaz Msiza & Wachumlilo Day of Prayer) [LIVE]",
+        "url": "https://open.spotify.com/album/2XNfc41A7gREJAxAX1OuTa"
+      },
+      "artists": [
+        {
+          "name": "Wachumlilo Family's Spirit of Fire",
+          "url": "https://open.spotify.com/artist/2kapXX9BbLrujmq2EQKYTQ"
+        },
+        {
+          "name": "Ntokozo Nkabinde",
+          "url": "https://open.spotify.com/artist/797SFjCzuh2rNNXOicSlAN"
+        },
+        {
+          "name": "Wachumlilo Day of Prayer",
+          "url": "https://open.spotify.com/artist/7x646F6rr6SzoRSgdplNrL"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 509053,
+      "name": "Worship Medley (feat. Ntokozo Nkabinde & Wachumlilo Day of Prayer) - Live",
+      "url": "https://open.spotify.com/track/3IjVNBzhTX931IzGC9Emtw"
     },
     {
       "album": {

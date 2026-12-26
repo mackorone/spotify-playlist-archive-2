@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jlzMTQ2PY5.md) - [plain]
 
 > Escape with these melodic liquid drum & bass beats
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,684 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,698 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,11 +33,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jlzMTQ2PY5.md) - [plain]
 | 23 | [Deep Dive](https://open.spotify.com/track/3IwcYrey2FxapZ9SQ0XH3e) | [Etherwood](https://open.spotify.com/artist/3GEUIa3Z0Qlivy3EcJm5RX) | [Deep Dive](https://open.spotify.com/album/7fIQhXLW2DREloOU0H0zxz) | 3:16 |
 | 24 | [Lakota \- LSB Remix](https://open.spotify.com/track/1cuOFKTqv183kejS7kX1tS) | [Technimatic](https://open.spotify.com/artist/1LhB1j0Zq3tjBeG3k8gq7V), [LSB](https://open.spotify.com/artist/7M5ogsZnEm96Va8wLKvftN), [A Little Sound](https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ) | [Lakota \(LSB Remix\)](https://open.spotify.com/album/3lECU226QLGeyEhjhmH83D) | 4:47 |
 | 25 | [Never Tell](https://open.spotify.com/track/4e2b9PcrsZD8z87sBJYXXO) | [Hybrid Minds](https://open.spotify.com/artist/05lF0DUkLJqiW5o70SScyR), [homesick](https://open.spotify.com/artist/7aExhNtzjRq6lYj7eL8pb9) | [Never Tell](https://open.spotify.com/album/602ztxO2d7gdwZKTKkqV9e) | 3:16 |
-| 26 | [Seal The Deal](https://open.spotify.com/track/3KaMkTX5m126lYdEj5Dw3X) | [BCee](https://open.spotify.com/artist/3wdwWQXJbqpJJbMdp7KfEJ) | [Seal The Deal](https://open.spotify.com/album/5Is6E5PlqwrxdkYnSVZECQ) | 4:30 |
-| 27 | [White Flag](https://open.spotify.com/track/3UqbLM9NyeJOv57bWXQaOI) | [Dogger](https://open.spotify.com/artist/79gz89B3EUt31SNQVQW1tU), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB), [Slay](https://open.spotify.com/artist/3mJPM3drRUdlDVXcc3tA0M) | [White Flag](https://open.spotify.com/album/4MOMPp99GoeKzxdx7KhUUk) | 4:04 |
+| 26 | [Angel](https://open.spotify.com/track/4FtJFhfo4HI2BapCYunmJs) | [Goldie](https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M) | [Timeless](https://open.spotify.com/album/67HPieOqDZ6G7WOM09Egbk) | 4:58 |
+| 27 | [Seal The Deal](https://open.spotify.com/track/3KaMkTX5m126lYdEj5Dw3X) | [BCee](https://open.spotify.com/artist/3wdwWQXJbqpJJbMdp7KfEJ) | [Seal The Deal](https://open.spotify.com/album/5Is6E5PlqwrxdkYnSVZECQ) | 4:30 |
 | 28 | [Good 4 U](https://open.spotify.com/track/14adSqEokEObi3GqxMTeMJ) | [Etherwood](https://open.spotify.com/artist/3GEUIa3Z0Qlivy3EcJm5RX), [Javeon](https://open.spotify.com/artist/41sCs0Q7zO0ls64jWsHnj7) | [Good 4 U](https://open.spotify.com/album/6gwOfz4KvL5DJj6Y4Pf557) | 3:51 |
-| 29 | [Angel](https://open.spotify.com/track/4FtJFhfo4HI2BapCYunmJs) | [Goldie](https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M) | [Timeless](https://open.spotify.com/album/67HPieOqDZ6G7WOM09Egbk) | 4:58 |
-| 30 | [Lovebombs](https://open.spotify.com/track/0XC1E7JdINwIbX94uT5YkU) | [London Elektricity](https://open.spotify.com/artist/4CbuwI3bEF7gQOwpxBKtal), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB), [Dunk](https://open.spotify.com/artist/3to9W3JX4kSmj4TEGlKiDS) | [Lunatics & Legends](https://open.spotify.com/album/3ykaR3X0wfsHG0JFxrmfFP) | 4:17 |
+| 29 | [Lovebombs](https://open.spotify.com/track/0XC1E7JdINwIbX94uT5YkU) | [London Elektricity](https://open.spotify.com/artist/4CbuwI3bEF7gQOwpxBKtal), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB), [Dunk](https://open.spotify.com/artist/3to9W3JX4kSmj4TEGlKiDS) | [Lunatics & Legends](https://open.spotify.com/album/3ykaR3X0wfsHG0JFxrmfFP) | 4:17 |
+| 30 | [White Flag](https://open.spotify.com/track/3UqbLM9NyeJOv57bWXQaOI) | [Dogger](https://open.spotify.com/artist/79gz89B3EUt31SNQVQW1tU), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB), [Slay](https://open.spotify.com/artist/3mJPM3drRUdlDVXcc3tA0M) | [White Flag](https://open.spotify.com/album/4MOMPp99GoeKzxdx7KhUUk) | 4:04 |
 | 31 | [Visions](https://open.spotify.com/track/1cUMjhHLPqZv7JVepLWx0I) | [Particle](https://open.spotify.com/artist/7rLJelomw75vyEpt1HwwP0) | [Visions](https://open.spotify.com/album/2eUc1a27dfnotXM45YipvI) | 4:12 |
 | 32 | [Hold You Down](https://open.spotify.com/track/48z2hzUi5p5zpzxhUTJ4Tq) | [Keeno](https://open.spotify.com/artist/6r54QO0889i9vqaeuruUSn), [Mitekiss](https://open.spotify.com/artist/1yOKWVERbo2WSQb9kcsNbH), [Kate McGill](https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d) | [Hold You Down](https://open.spotify.com/album/3RCA3ClBxZP56BwSjU70CT) | 3:48 |
 | 33 | [Roam](https://open.spotify.com/track/7KMxu4DECxwktb26HUAX5Y) | [Etherwood](https://open.spotify.com/artist/3GEUIa3Z0Qlivy3EcJm5RX), [Lottie Jones](https://open.spotify.com/artist/5dScLouYq1Xn2eUlzlpusx) | [Roam](https://open.spotify.com/album/1KvEa6mcPlaPQdh0ilJDxi) | 3:33 |

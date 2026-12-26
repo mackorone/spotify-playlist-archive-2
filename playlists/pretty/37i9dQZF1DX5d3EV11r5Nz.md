@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5d3EV11r5Nz.md) - [plain]
 
 > Christ is born! Glorify Him! ☦️
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,150 likes - 95 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,279 likes - 95 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

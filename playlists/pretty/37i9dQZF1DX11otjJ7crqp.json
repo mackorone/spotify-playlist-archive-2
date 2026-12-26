@@ -1,12 +1,12 @@
 {
   "description": "All this week's best new pop releases. Cover: Lucy Blue",
-  "num_followers": 364657,
+  "num_followers": 364896,
   "original_name": "All New Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMQ75O4bu3m9FHMtks6/HJpy9c4+",
+  "snapshot_id": "AAAAAHR+PetWm4lFiu3bHmXAKcLiOg+g",
   "tracks": [
     {
       "added_at": "2026-12-18 05:01:29",
@@ -25,20 +25,148 @@
       "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
     },
     {
-      "added_at": "2026-12-18 05:01:29",
+      "added_at": "2026-12-25 05:12:56",
       "album": {
-        "name": "LA I Love and Hate You",
-        "url": "https://open.spotify.com/album/3ka1qOJIp1vsyHUlpgRehf"
+        "name": "The Bar",
+        "url": "https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG"
       },
       "artists": [
         {
-          "name": "Seb Torgus",
-          "url": "https://open.spotify.com/artist/39fzQ0Vv8BJ3J8bkf1VFUz"
+          "name": "Niamh McCrystal",
+          "url": "https://open.spotify.com/artist/2LoxxZskH5pEoFCfcBiyQ6"
         }
       ],
-      "duration_ms": 196378,
-      "name": "One Night Stand",
-      "url": "https://open.spotify.com/track/2VFl3biwGCDj2q3i5vPmnn"
+      "duration_ms": 176793,
+      "name": "The Bar",
+      "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC"
+    },
+    {
+      "added_at": "2026-12-25 05:12:56",
+      "album": {
+        "name": "To Die For Love (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/04NYW3FwpLlTNJJWahgMyg"
+      },
+      "artists": [
+        {
+          "name": "Kelsie Watts",
+          "url": "https://open.spotify.com/artist/5yAh5wDiseQhWhh0Z2QY27"
+        },
+        {
+          "name": "Abigail Barlow",
+          "url": "https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu"
+        },
+        {
+          "name": "Barlow & Bear",
+          "url": "https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p"
+        },
+        {
+          "name": "To Die For Love",
+          "url": "https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u"
+        }
+      ],
+      "duration_ms": 169365,
+      "name": "To Die for Love",
+      "url": "https://open.spotify.com/track/6zIx6CFzktRPRSMP4KkqfK"
+    },
+    {
+      "added_at": "2026-12-25 05:12:56",
+      "album": {
+        "name": "To Speak or To Die",
+        "url": "https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl"
+      },
+      "artists": [
+        {
+          "name": "Mulaa Joans",
+          "url": "https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs"
+        }
+      ],
+      "duration_ms": 217778,
+      "name": "To Speak or To Die",
+      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x"
+    },
+    {
+      "added_at": "2026-12-25 05:15:24",
+      "album": {
+        "name": "FC vs. KP",
+        "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
+      },
+      "artists": [
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        },
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "duration_ms": 164307,
+      "name": "Flaurrr",
+      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
+    },
+    {
+      "added_at": "2026-12-25 05:15:24",
+      "album": {
+        "name": "GOD'S LIPS",
+        "url": "https://open.spotify.com/album/49bdjHPGJIS9ifVW1Zxn3x"
+      },
+      "artists": [
+        {
+          "name": "KINGS",
+          "url": "https://open.spotify.com/artist/6YQuBpbzdPGNFnyADC9QC3"
+        }
+      ],
+      "duration_ms": 172178,
+      "name": "GOD'S LIPS",
+      "url": "https://open.spotify.com/track/0BhnIaggV4gvItcNKCveOQ"
+    },
+    {
+      "added_at": "2026-12-25 05:15:24",
+      "album": {
+        "name": "<Lit Pop>",
+        "url": "https://open.spotify.com/album/7u2aGwsbFx1aHE1mkprGk2"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "Lit Pop",
+      "url": "https://open.spotify.com/track/1DOe8vFeQE8U3qzvXG4x4y"
+    },
+    {
+      "added_at": "2026-12-25 05:15:24",
+      "album": {
+        "name": "to death",
+        "url": "https://open.spotify.com/album/2V4GLwIutW7XZoqktNqplK"
+      },
+      "artists": [
+        {
+          "name": "blxty",
+          "url": "https://open.spotify.com/artist/6xCkHWTLdUoEckl5YD0S7p"
+        }
+      ],
+      "duration_ms": 144002,
+      "name": "to death",
+      "url": "https://open.spotify.com/track/1zWDBIKmWH8frNzhMQop7m"
+    },
+    {
+      "added_at": "2026-12-25 05:15:24",
+      "album": {
+        "name": "My Forever",
+        "url": "https://open.spotify.com/album/1z7jxYJp7DvmjfT2V6wvSl"
+      },
+      "artists": [
+        {
+          "name": "Mykyl",
+          "url": "https://open.spotify.com/artist/42Gj65Q4XQ9hMhLQE5hi7r"
+        }
+      ],
+      "duration_ms": 211204,
+      "name": "My Forever",
+      "url": "https://open.spotify.com/track/7xxtjKhGsYCcyPh5B1aHin"
     },
     {
       "added_at": "2026-12-18 05:01:29",
@@ -59,6 +187,22 @@
     {
       "added_at": "2026-12-18 05:01:29",
       "album": {
+        "name": "LA I Love and Hate You",
+        "url": "https://open.spotify.com/album/3ka1qOJIp1vsyHUlpgRehf"
+      },
+      "artists": [
+        {
+          "name": "Seb Torgus",
+          "url": "https://open.spotify.com/artist/39fzQ0Vv8BJ3J8bkf1VFUz"
+        }
+      ],
+      "duration_ms": 196378,
+      "name": "One Night Stand",
+      "url": "https://open.spotify.com/track/2VFl3biwGCDj2q3i5vPmnn"
+    },
+    {
+      "added_at": "2026-12-18 05:01:29",
+      "album": {
         "name": "Cigarette Daydreams",
         "url": "https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi"
       },
@@ -71,6 +215,54 @@
       "duration_ms": 209502,
       "name": "Cigarette Daydreams",
       "url": "https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5"
+    },
+    {
+      "added_at": "2026-12-18 05:01:29",
+      "album": {
+        "name": "everything everywhere all at once (jigitz edit)",
+        "url": "https://open.spotify.com/album/0iosq81u1tdeFn92tIapkh"
+      },
+      "artists": [
+        {
+          "name": "Charlotte Plank",
+          "url": "https://open.spotify.com/artist/4U5QErgn94wZGw1rJz01BO"
+        },
+        {
+          "name": "jigitz",
+          "url": "https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ"
+        }
+      ],
+      "duration_ms": 197040,
+      "name": "everything everywhere all at once - jigitz edit",
+      "url": "https://open.spotify.com/track/14A8UJlv7HWxH16qIBizHs"
+    },
+    {
+      "added_at": "2026-12-18 05:01:29",
+      "album": {
+        "name": "STRANGER THAN HEAVEN",
+        "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn"
+      },
+      "artists": [
+        {
+          "name": "Snoop Dogg",
+          "url": "https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG"
+        },
+        {
+          "name": "Tori Kelly",
+          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
+        },
+        {
+          "name": "Satoshi Fujihara",
+          "url": "https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM"
+        },
+        {
+          "name": "Ado",
+          "url": "https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl"
+        }
+      ],
+      "duration_ms": 231000,
+      "name": "STRANGER THAN HEAVEN",
+      "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw"
     },
     {
       "added_at": "2026-12-18 05:01:29",
@@ -127,26 +319,6 @@
     {
       "added_at": "2026-12-18 05:01:29",
       "album": {
-        "name": "everything everywhere all at once (jigitz edit)",
-        "url": "https://open.spotify.com/album/0iosq81u1tdeFn92tIapkh"
-      },
-      "artists": [
-        {
-          "name": "Charlotte Plank",
-          "url": "https://open.spotify.com/artist/4U5QErgn94wZGw1rJz01BO"
-        },
-        {
-          "name": "jigitz",
-          "url": "https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ"
-        }
-      ],
-      "duration_ms": 197040,
-      "name": "everything everywhere all at once - jigitz edit",
-      "url": "https://open.spotify.com/track/14A8UJlv7HWxH16qIBizHs"
-    },
-    {
-      "added_at": "2026-12-18 05:01:29",
-      "album": {
         "name": "SKZ-REPLAY 2026 Pt.2",
         "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA"
       },
@@ -175,34 +347,6 @@
       "duration_ms": 184192,
       "name": "Noah...It's Over!",
       "url": "https://open.spotify.com/track/1eSiHrcLGQIu47H3WM5x66"
-    },
-    {
-      "added_at": "2026-12-18 05:01:29",
-      "album": {
-        "name": "STRANGER THAN HEAVEN",
-        "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn"
-      },
-      "artists": [
-        {
-          "name": "Snoop Dogg",
-          "url": "https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG"
-        },
-        {
-          "name": "Tori Kelly",
-          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
-        },
-        {
-          "name": "Satoshi Fujihara",
-          "url": "https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM"
-        },
-        {
-          "name": "Ado",
-          "url": "https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl"
-        }
-      ],
-      "duration_ms": 231000,
-      "name": "STRANGER THAN HEAVEN",
-      "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw"
     },
     {
       "added_at": "2026-12-18 05:01:29",
@@ -2355,138 +2499,6 @@
       "duration_ms": 180466,
       "name": "Everybody's Leaving",
       "url": "https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI"
-    },
-    {
-      "added_at": "2026-11-22 17:24:43",
-      "album": {
-        "name": "Birthdays & Christmas",
-        "url": "https://open.spotify.com/album/0d6vLlsdQGmxRYXvvTVJLl"
-      },
-      "artists": [
-        {
-          "name": "Lauren Spencer Smith",
-          "url": "https://open.spotify.com/artist/79AyR6ATpj2LTPxfb6FX50"
-        }
-      ],
-      "duration_ms": 187696,
-      "name": "Birthdays & Christmas",
-      "url": "https://open.spotify.com/track/7jCTE8bnNMJAuPjakp4luQ"
-    },
-    {
-      "added_at": "2026-11-22 17:24:43",
-      "album": {
-        "name": "bitter",
-        "url": "https://open.spotify.com/album/1lCOpKtP8HWhlFwtkIdVzn"
-      },
-      "artists": [
-        {
-          "name": "Anya Gupta",
-          "url": "https://open.spotify.com/artist/6SHpQ6QnVZdoPVhQa3A2sL"
-        }
-      ],
-      "duration_ms": 186500,
-      "name": "bitter",
-      "url": "https://open.spotify.com/track/2pMVvDSV8awJvWDyvikDzP"
-    },
-    {
-      "added_at": "2026-11-20 05:08:31",
-      "album": {
-        "name": "All Again (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/3q8qpmIjeXy52MQfP6gykk"
-      },
-      "artists": [
-        {
-          "name": "Rose Gray",
-          "url": "https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 239568,
-      "name": "All Again (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/4RW3DE58FUD2dTyRfy7YkQ"
-    },
-    {
-      "added_at": "2026-11-22 17:24:43",
-      "album": {
-        "name": "MOSHIER\u2605PIT",
-        "url": "https://open.spotify.com/album/2ecEytzbKg0ffuTHlXgX9d"
-      },
-      "artists": [
-        {
-          "name": "MARIS",
-          "url": "https://open.spotify.com/artist/4s4sHVaj6CRcClZ7SFSKzE"
-        }
-      ],
-      "duration_ms": 152868,
-      "name": "KM$",
-      "url": "https://open.spotify.com/track/1A21VRW2dCMgJiyOljFQbV"
-    },
-    {
-      "added_at": "2026-11-22 17:24:43",
-      "album": {
-        "name": "Wait For Me",
-        "url": "https://open.spotify.com/album/1QEtRtDD4pnYTrthvroqEO"
-      },
-      "artists": [
-        {
-          "name": "PIAO",
-          "url": "https://open.spotify.com/artist/3WRVVRVjdDenvXlJgs2WXb"
-        }
-      ],
-      "duration_ms": 188520,
-      "name": "Wait For Me",
-      "url": "https://open.spotify.com/track/1R7tSmPLsyqiZ2S9HBAbqR"
-    },
-    {
-      "added_at": "2026-11-13 05:02:17",
-      "album": {
-        "name": "Digital Girlfriend",
-        "url": "https://open.spotify.com/album/00sDhwoeQA2f09emh8BPzo"
-      },
-      "artists": [
-        {
-          "name": "Ruby Rose Turner",
-          "url": "https://open.spotify.com/artist/6F8yrN99JnFHqSF9CZcj2V"
-        }
-      ],
-      "duration_ms": 171922,
-      "name": "Digital Girlfriend",
-      "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
-    },
-    {
-      "added_at": "2026-11-13 05:02:17",
-      "album": {
-        "name": "ONCE UPON A TIME",
-        "url": "https://open.spotify.com/album/6EdSkWoFNcsrKV4tRPlzmq"
-      },
-      "artists": [
-        {
-          "name": "PEGGY",
-          "url": "https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "HERETIC",
-      "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
-    },
-    {
-      "added_at": "2026-11-22 17:24:43",
-      "album": {
-        "name": "Lucky Stars / Actress",
-        "url": "https://open.spotify.com/album/5M2N3MKnskuepHKFaZWxEl"
-      },
-      "artists": [
-        {
-          "name": "Avery Lynch",
-          "url": "https://open.spotify.com/artist/7aO285xSsCbjy0q9zEqXEk"
-        }
-      ],
-      "duration_ms": 187297,
-      "name": "Lucky Stars",
-      "url": "https://open.spotify.com/track/2DOcDfVs1KuMapsTEwW4R9"
     }
   ],
   "unique_name": "All New Pop",

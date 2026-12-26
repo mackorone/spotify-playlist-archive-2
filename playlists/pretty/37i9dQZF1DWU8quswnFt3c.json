@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1016128,
+  "num_followers": 1016046,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -507,22 +507,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Morenito",
-        "url": "https://open.spotify.com/album/4qMgq0Xnm9zk1uKr6YMyRF"
-      },
-      "artists": [
-        {
-          "name": "INNA",
-          "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
-        }
-      ],
-      "duration_ms": 135694,
-      "name": "Morenito",
-      "url": "https://open.spotify.com/track/2UgaIRtWxiEmRcv6MXhFVb"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Camino a un Sue\u00f1o 2025 (En Vivo)",
         "url": "https://open.spotify.com/album/2aauaeBkAWYx4ghDcjND3k"
       },
@@ -535,6 +519,22 @@
       "duration_ms": 396202,
       "name": "Mix Poco Yo: S\u00e9 Que Te Amo / Tu Traici\u00f3n / Otra Ocupa Mi Lugar / Te He Prometido - en vivo",
       "url": "https://open.spotify.com/track/7AE9JOamNaZySdhVR17STR"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Morenito",
+        "url": "https://open.spotify.com/album/4qMgq0Xnm9zk1uKr6YMyRF"
+      },
+      "artists": [
+        {
+          "name": "INNA",
+          "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
+        }
+      ],
+      "duration_ms": 135694,
+      "name": "Morenito",
+      "url": "https://open.spotify.com/track/2UgaIRtWxiEmRcv6MXhFVb"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Memories",
-        "url": "https://open.spotify.com/album/7CheQyCUw5eah8GradRZ4q"
-      },
-      "artists": [
-        {
-          "name": "Charlotte Cardin",
-          "url": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
-        }
-      ],
-      "duration_ms": 184689,
-      "name": "Memories",
-      "url": "https://open.spotify.com/track/403gawZsw405TxgN5LIuDp"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Mudd Na Sajna",
         "url": "https://open.spotify.com/album/5oNufrn0Td0leLDHIWw6w7"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 232456,
       "name": "Mudd Na Sajna",
       "url": "https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Memories",
+        "url": "https://open.spotify.com/album/7CheQyCUw5eah8GradRZ4q"
+      },
+      "artists": [
+        {
+          "name": "Charlotte Cardin",
+          "url": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
+        }
+      ],
+      "duration_ms": 184689,
+      "name": "Memories",
+      "url": "https://open.spotify.com/track/403gawZsw405TxgN5LIuDp"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Sleeping Lion",
-        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
-      },
-      "artists": [
-        {
-          "name": "Lennon Stella",
-          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
-        }
-      ],
-      "duration_ms": 202086,
-      "name": "Smartest Person in the Room",
-      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "GI\u1eeeA M\u1ed8T V\u1ea0N NG\u01af\u1edcI",
         "url": "https://open.spotify.com/album/74mqLtK9JQryMAJXt5Bcas"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 230631,
       "name": "\u01af\u1edaC ANH TAN N\u00c1T CON TIM",
       "url": "https://open.spotify.com/track/7dDbzI8ZchvQbrTHrpOUAA"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Sleeping Lion",
+        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
+      },
+      "artists": [
+        {
+          "name": "Lennon Stella",
+          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+        }
+      ],
+      "duration_ms": 202086,
+      "name": "Smartest Person in the Room",
+      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -843,18 +843,18 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "\"forever\"",
-        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
+        "name": "Enfants difficiles",
+        "url": "https://open.spotify.com/album/4LBVG6xRVEARelv5vhCQVU"
       },
       "artists": [
         {
-          "name": "Alicia Moffet",
-          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
+          "name": "Mentissa",
+          "url": "https://open.spotify.com/artist/0cb0p26TbAeBeekZHfxWlS"
         }
       ],
-      "duration_ms": 210263,
-      "name": "\"forever\"",
-      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
+      "duration_ms": 171720,
+      "name": "Fais gaffe \u00e0 toi",
+      "url": "https://open.spotify.com/track/5SnA8y9M6VFMZlIeDiWOdN"
     },
     {
       "added_at": "2026-12-02 12:15:35",

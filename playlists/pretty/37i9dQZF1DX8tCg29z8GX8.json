@@ -1,12 +1,12 @@
 {
   "description": "mate- Bus stop!",
-  "num_followers": 22731,
+  "num_followers": 22749,
   "original_name": "Troski Rhythms",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGcNOhm7Vy1Uvq9K5+rzm7C6HS8g",
+  "snapshot_id": "AAAAAL6e4bYupGfsgTkN1RiKsVrlGfbP",
   "tracks": [
     {
       "added_at": "2026-12-18 00:01:59",
@@ -611,6 +611,22 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
+        "name": "Marry You",
+        "url": "https://open.spotify.com/album/3fjkCmyE5PXEpm4KBkpm5N"
+      },
+      "artists": [
+        {
+          "name": "Stonebwoy",
+          "url": "https://open.spotify.com/artist/2ayt5jDUuTCpoTG7sHSvuq"
+        }
+      ],
+      "duration_ms": 188888,
+      "name": "Marry You",
+      "url": "https://open.spotify.com/track/0R8VCLGJLT3xnn5gqXXQ0a"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
         "name": "Ab\u0254nefo\u0254",
         "url": "https://open.spotify.com/album/59EjUYeaMkqVvcDagvtfjb"
       },
@@ -631,22 +647,6 @@
       "duration_ms": 241311,
       "name": "Ab\u0254nefo\u0254",
       "url": "https://open.spotify.com/track/1HTypTsGSRQkJbWAZDABc1"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
-        "name": "Marry You",
-        "url": "https://open.spotify.com/album/3fjkCmyE5PXEpm4KBkpm5N"
-      },
-      "artists": [
-        {
-          "name": "Stonebwoy",
-          "url": "https://open.spotify.com/artist/2ayt5jDUuTCpoTG7sHSvuq"
-        }
-      ],
-      "duration_ms": 188888,
-      "name": "Marry You",
-      "url": "https://open.spotify.com/track/0R8VCLGJLT3xnn5gqXXQ0a"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "CHRISTO DISCO",
-        "url": "https://open.spotify.com/album/4gaAgEC4Gb0NBdl7wBSgCN"
-      },
-      "artists": [
-        {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
-        }
-      ],
-      "duration_ms": 166034,
-      "name": "FAMAME",
-      "url": "https://open.spotify.com/track/2Q914tFk8OwSG9GLUQ9peL"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "Darkest Style",
         "url": "https://open.spotify.com/album/7GvXEXzV1KzVVicSTLcge3"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 138053,
       "name": "Darkest Style",
       "url": "https://open.spotify.com/track/1PcHLgffCAgtPcHjFkIM0W"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "CHRISTO DISCO",
+        "url": "https://open.spotify.com/album/4gaAgEC4Gb0NBdl7wBSgCN"
+      },
+      "artists": [
+        {
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
+        }
+      ],
+      "duration_ms": 166034,
+      "name": "FAMAME",
+      "url": "https://open.spotify.com/track/2Q914tFk8OwSG9GLUQ9peL"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "Home",
-        "url": "https://open.spotify.com/album/7kjmgRdtAhdW0kdB3JP1t6"
-      },
-      "artists": [
-        {
-          "name": "Kwesi Arthur",
-          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
-        }
-      ],
-      "duration_ms": 225333,
-      "name": "Home",
-      "url": "https://open.spotify.com/track/4ycJf1T2Kd8pR4kGrQgsjb"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "Major League",
         "url": "https://open.spotify.com/album/48GHXPVO558BxtRQ97swGy"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 177931,
       "name": "Major League",
       "url": "https://open.spotify.com/track/4uzf6Vyc2b9UHVcGOkR38J"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "Home",
+        "url": "https://open.spotify.com/album/7kjmgRdtAhdW0kdB3JP1t6"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
+        }
+      ],
+      "duration_ms": 225333,
+      "name": "Home",
+      "url": "https://open.spotify.com/track/4ycJf1T2Kd8pR4kGrQgsjb"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "This Is Not the Tape III",
-        "url": "https://open.spotify.com/album/6LyLd9gp7xoOKaFtPxI7PI"
-      },
-      "artists": [
-        {
-          "name": "Kwesi Arthur",
-          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
-        }
-      ],
-      "duration_ms": 168346,
-      "name": "Fefe Ne Fe",
-      "url": "https://open.spotify.com/track/2NQwFpvbOhJVVxm4Y4grEV"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "Biggest Nathaniel",
         "url": "https://open.spotify.com/album/4Jif0DlXO6wmPyyRtStoqf"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 171483,
       "name": "Biggest Nathaniel",
       "url": "https://open.spotify.com/track/19BPSCAVxqbTW1UNvgz9q1"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "This Is Not the Tape III",
+        "url": "https://open.spotify.com/album/6LyLd9gp7xoOKaFtPxI7PI"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
+        }
+      ],
+      "duration_ms": 168346,
+      "name": "Fefe Ne Fe",
+      "url": "https://open.spotify.com/track/2NQwFpvbOhJVVxm4Y4grEV"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -987,26 +987,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "Violence (feat. Kweku Smoke)",
-        "url": "https://open.spotify.com/album/5osGGqJwqY0RIDmJxOyjfq"
-      },
-      "artists": [
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "Kweku Smoke",
-          "url": "https://open.spotify.com/artist/7AP5AMBQvTzTBB7IUSVLzO"
-        }
-      ],
-      "duration_ms": 185806,
-      "name": "Violence (feat. Kweku Smoke)",
-      "url": "https://open.spotify.com/track/7g7xysGXIN9YwwgpKhfV1Z"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "Lonely World",
         "url": "https://open.spotify.com/album/09FHjhBG2ymGRc7IHEKyZD"
       },
@@ -1023,6 +1003,26 @@
       "duration_ms": 186240,
       "name": "Lonely World",
       "url": "https://open.spotify.com/track/0wA8CNc2GD1YIQyXEfbj4t"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "Violence (feat. Kweku Smoke)",
+        "url": "https://open.spotify.com/album/5osGGqJwqY0RIDmJxOyjfq"
+      },
+      "artists": [
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "Kweku Smoke",
+          "url": "https://open.spotify.com/artist/7AP5AMBQvTzTBB7IUSVLzO"
+        }
+      ],
+      "duration_ms": 185806,
+      "name": "Violence (feat. Kweku Smoke)",
+      "url": "https://open.spotify.com/track/7g7xysGXIN9YwwgpKhfV1Z"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1091,6 +1091,26 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
+        "name": "Sweet Boy",
+        "url": "https://open.spotify.com/album/5bemAcOU06NptwvjYE3lLs"
+      },
+      "artists": [
+        {
+          "name": "Kuami Eugene",
+          "url": "https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl"
+        },
+        {
+          "name": "Gyakie",
+          "url": "https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ"
+        }
+      ],
+      "duration_ms": 175148,
+      "name": "Stranger",
+      "url": "https://open.spotify.com/track/242WBNiAmAI4iF41XEr4Vx"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
         "name": "ODO PA",
         "url": "https://open.spotify.com/album/4B2Bs2cX0e7mhEeHyogBiz"
       },
@@ -1131,26 +1151,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "Sweet Boy",
-        "url": "https://open.spotify.com/album/5bemAcOU06NptwvjYE3lLs"
-      },
-      "artists": [
-        {
-          "name": "Kuami Eugene",
-          "url": "https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl"
-        },
-        {
-          "name": "Gyakie",
-          "url": "https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ"
-        }
-      ],
-      "duration_ms": 175148,
-      "name": "Stranger",
-      "url": "https://open.spotify.com/track/242WBNiAmAI4iF41XEr4Vx"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "CAME OF AGE",
         "url": "https://open.spotify.com/album/1WEt6ZRsPzCTQqmRGgaRID"
       },
@@ -1163,22 +1163,6 @@
       "duration_ms": 167067,
       "name": "EASY",
       "url": "https://open.spotify.com/track/0zGx4JuFITnZggFoEWuXUh"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
-        "name": "MIX MIX (KINGSIZE)",
-        "url": "https://open.spotify.com/album/1iOc0eNChmBUZ4Kyrr1Wk9"
-      },
-      "artists": [
-        {
-          "name": "Gonaboy",
-          "url": "https://open.spotify.com/artist/4jSujazuMMQ5Pe2QV1Ca1s"
-        }
-      ],
-      "duration_ms": 180007,
-      "name": "MIX MIX (KINGSIZE)",
-      "url": "https://open.spotify.com/track/7gtiDA3nmDP7ZascKWBGVr"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1199,6 +1183,22 @@
       "duration_ms": 152307,
       "name": "WHINE AM",
       "url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "MIX MIX (KINGSIZE)",
+        "url": "https://open.spotify.com/album/1iOc0eNChmBUZ4Kyrr1Wk9"
+      },
+      "artists": [
+        {
+          "name": "Gonaboy",
+          "url": "https://open.spotify.com/artist/4jSujazuMMQ5Pe2QV1Ca1s"
+        }
+      ],
+      "duration_ms": 180007,
+      "name": "MIX MIX (KINGSIZE)",
+      "url": "https://open.spotify.com/track/7gtiDA3nmDP7ZascKWBGVr"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1275,26 +1275,6 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "No Issues",
-        "url": "https://open.spotify.com/album/67InfoNsNPlkHNQcB2FUEn"
-      },
-      "artists": [
-        {
-          "name": "Lasmid",
-          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
-        },
-        {
-          "name": "King Promise",
-          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
-        }
-      ],
-      "duration_ms": 201369,
-      "name": "No Issues",
-      "url": "https://open.spotify.com/track/4epMA12G6SPOTJryCZ4ouF"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
         "name": "Blessed & Alive",
         "url": "https://open.spotify.com/album/2AYvk74m4SKcB3v8wCaF5P"
       },
@@ -1311,6 +1291,26 @@
       "duration_ms": 246792,
       "name": "Blessed & Alive",
       "url": "https://open.spotify.com/track/6pILkyvhZy9IQKDiaJQFAO"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "No Issues",
+        "url": "https://open.spotify.com/album/67InfoNsNPlkHNQcB2FUEn"
+      },
+      "artists": [
+        {
+          "name": "Lasmid",
+          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
+        },
+        {
+          "name": "King Promise",
+          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
+        }
+      ],
+      "duration_ms": 201369,
+      "name": "No Issues",
+      "url": "https://open.spotify.com/track/4epMA12G6SPOTJryCZ4ouF"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1371,38 +1371,18 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "Perfect Combi & Naana",
-        "url": "https://open.spotify.com/album/6nFn6Yq8eq2UYaU0Lkteiv"
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
       },
       "artists": [
         {
-          "name": "King Promise",
-          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
-        },
-        {
-          "name": "Gabzy",
-          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
         }
       ],
-      "duration_ms": 181063,
-      "name": "Perfect Combi",
-      "url": "https://open.spotify.com/track/1rHPk2p3MQTh2wloo3P9zE"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
-        "name": "Wings",
-        "url": "https://open.spotify.com/album/0BGYDElNNZBTxdp2FZflOF"
-      },
-      "artists": [
-        {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Wings",
-      "url": "https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi"
+      "duration_ms": 131094,
+      "name": "Aba Jane",
+      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1431,6 +1411,26 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
+        "name": "Perfect Combi & Naana",
+        "url": "https://open.spotify.com/album/6nFn6Yq8eq2UYaU0Lkteiv"
+      },
+      "artists": [
+        {
+          "name": "King Promise",
+          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
+        },
+        {
+          "name": "Gabzy",
+          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+        }
+      ],
+      "duration_ms": 181063,
+      "name": "Perfect Combi",
+      "url": "https://open.spotify.com/track/1rHPk2p3MQTh2wloo3P9zE"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
         "name": "CAME OF AGE",
         "url": "https://open.spotify.com/album/1WEt6ZRsPzCTQqmRGgaRID"
       },
@@ -1447,38 +1447,18 @@
     {
       "added_at": "2026-12-18 00:01:59",
       "album": {
-        "name": "TRAPEEZIUM",
-        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+        "name": "Wings",
+        "url": "https://open.spotify.com/album/0BGYDElNNZBTxdp2FZflOF"
       },
       "artists": [
         {
-          "name": "MANAMEPEE",
-          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
         }
       ],
-      "duration_ms": 131094,
-      "name": "Aba Jane",
-      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
-    },
-    {
-      "added_at": "2026-12-18 00:01:59",
-      "album": {
-        "name": "Where Do We Go From Here",
-        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
-      },
-      "artists": [
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
-        },
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        }
-      ],
-      "duration_ms": 143119,
-      "name": "IDK (with Sarkodie)",
-      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
+      "duration_ms": 160000,
+      "name": "Wings",
+      "url": "https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi"
     },
     {
       "added_at": "2026-12-18 00:01:59",
@@ -1503,6 +1483,26 @@
       "duration_ms": 207058,
       "name": "Big Bricks II",
       "url": "https://open.spotify.com/track/6HFMRiaZhoAnOolrwYp9Yu"
+    },
+    {
+      "added_at": "2026-12-18 00:01:59",
+      "album": {
+        "name": "Where Do We Go From Here",
+        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
+      },
+      "artists": [
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        },
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        }
+      ],
+      "duration_ms": 143119,
+      "name": "IDK (with Sarkodie)",
+      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
     }
   ],
   "unique_name": "Troski Rhythms",

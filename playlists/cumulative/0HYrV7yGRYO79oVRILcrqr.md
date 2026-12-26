@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,093 songs - 2 day 20 hr 13 min
+1,095 songs - 2 day 20 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -826,6 +826,7 @@
 | [She Sighs](https://open.spotify.com/track/4Mc6r1DYj9Ve6D1Uu7BRTa) | [Faisal Ryan](https://open.spotify.com/artist/1YqLPQqfuH43PCN5HhwBFP) | [When It Was beautiful EP](https://open.spotify.com/album/4i00lSGJuptrLPxB3PgbZu) | 2:40 | 2026-07-21 | 2026-08-01 |
 | [She's Not There \- Mono Remastered](https://open.spotify.com/track/5BATmTqGopeifUzHN2bE0f) | [The Zombies](https://open.spotify.com/artist/2jgPkn6LuUazBoBk6vvjh5) | [Begin Here \(Mono Remastered\)](https://open.spotify.com/album/1mn5LBTE4qewxKGILnX70v) | 2:25 | 2026-04-27 | 2026-05-26 |
 | [She's the girl](https://open.spotify.com/track/45N1BAybnbjmr7GqLsWpGB) | [Al 29](https://open.spotify.com/artist/0LebYgYvKDz6SzsFyoeWxs) | [Tell me what it's for](https://open.spotify.com/album/3rbYCgf76Hv8h5GqckdG7U) | 3:38 | 2025-12-16 | 2026-04-21 |
+| [Shine](https://open.spotify.com/track/1htyQcvHWi1aPxGexhPTlg) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Shine](https://open.spotify.com/album/2RY7d9bvpmYDqFgAcCYiqE) | 4:00 | 2026-12-25 |  |
 | [Shine on Above](https://open.spotify.com/track/0xCX8MwJva1UNak7liCS2e) | [Buried in Ashes](https://open.spotify.com/artist/383ORheYnz1YLgCugxJKsb) | [Shine on Above](https://open.spotify.com/album/0sZzZ9KUapfDETQm4hrDaV) | 3:51 | 2026-12-03 |  |
 | [Shooting Star](https://open.spotify.com/track/2oK9ZdADZdxl1LuIipN4xD) | [The Liquid](https://open.spotify.com/artist/5Hw2PyccNJkCzkhlTwmJZp) | [Shooting Star](https://open.spotify.com/album/432iuO2jJuUQ6FR6llvpa6) | 2:40 | 2025-12-04 | 2025-12-17 |
 | [Shots Fired](https://open.spotify.com/track/1CUbH9qBSyMz7cdvUnapiF) | [AudioCide](https://open.spotify.com/artist/2a1Pi1SeB9Uvo5yKa2QPel) | [Shots Fired](https://open.spotify.com/album/6kuzz2EA3vlhegoE0WxyQa) | 4:40 | 2026-10-07 | 2026-12-02 |
@@ -864,6 +865,7 @@
 | [Spooning](https://open.spotify.com/track/1QA9zopIBzvzvOayi5jCWd) | [Alexis Da Rosa](https://open.spotify.com/artist/4wnSCrGwzRBlUpFnFctHAL), [Joaquín Baranzano](https://open.spotify.com/artist/3Afjpd1HTebsADh2056BuU) | [Spooning](https://open.spotify.com/album/60o276Ds2uwGPoAs2F8lQT) | 3:46 | 2026-07-14 | 2026-08-01 |
 | [Standing In The Light](https://open.spotify.com/track/4EFxWojLE1JWH8uxobQ5M4) | [Felix Commerell](https://open.spotify.com/artist/0oyPV1Y8OGya6ypcQJH36d), [Gianni Pontillo](https://open.spotify.com/artist/25WlZGbmXfwrs9dSWjyEZ7), [Thomy Gunn](https://open.spotify.com/artist/5LmWKf6HXvytwVL8ElnLcP) | [Standing In The Light](https://open.spotify.com/album/3gdxXCYrlx3NGSTtUPYSsn) | 3:46 | 2026-06-21 | 2026-07-12 |
 | [Staring Down the Night](https://open.spotify.com/track/5rGQ8O3YfVzyTaF18XNl37) | [The Boathouse](https://open.spotify.com/artist/4CEIPoMhewPh7hHijPrmP1) | [The Boathouse](https://open.spotify.com/album/49Ke9ga3FDjXfqzGdLqEJq) | 3:39 | 2026-12-01 |  |
+| [Starstalker](https://open.spotify.com/track/51Da5ebIdD8e5IQaIxzdil) | [VANYRA X](https://open.spotify.com/artist/3rWPyQgHJ9pvXOK7KtBX1Z) | [Starstalker](https://open.spotify.com/album/1iwvRRGr37KEJiDmRuOd9y) | 4:27 | 2026-12-25 |  |
 | [Starstruck](https://open.spotify.com/track/4BYasiV8oVyX8DHPtV0CMi) | [Victor Drux](https://open.spotify.com/artist/1aeuM7g2UuAoj07k1CC71h) | [Starstruck](https://open.spotify.com/album/0tiHXl3ywnPyCaooQNfgst) | 3:41 | 2026-07-08 | 2026-08-10 |
 | [State of Leonida](https://open.spotify.com/track/3MhbG1sOeCERYbjBpias4L) | [Adriaan van Willigen](https://open.spotify.com/artist/5B8NKMTyx9Dbnt6LQbnni5) | [State of Leonida](https://open.spotify.com/album/1TAxeQmTI0R3Sy79gEfDbL) | 3:25 | 2026-12-04 |  |
 | [Stay](https://open.spotify.com/track/5ih4AstOk7fxbPIDJZ45pi) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Washed Away](https://open.spotify.com/album/7FVNnbmjeSSrcKGSoErBre) | 5:25 | 2026-07-14 | 2026-08-01 |

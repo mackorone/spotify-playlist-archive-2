@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5697,
+  "num_followers": 5701,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAABNV70nJtIibxf+X3zs5+Xi",
+  "snapshot_id": "ayxggAAAAAD2n3AKhAsogYuD1ls8Ba7R",
   "tracks": [
     {
       "added_at": null,
@@ -587,22 +587,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 154040,
-      "name": "Sun Prelude",
-      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "ordinary moments",
         "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
       },
@@ -615,6 +599,22 @@
       "duration_ms": 151440,
       "name": "red letter days",
       "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 154040,
+      "name": "Sun Prelude",
+      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
     },
     {
       "added_at": null,
@@ -691,22 +691,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 168093,
-      "name": "New Moon",
-      "url": "https://open.spotify.com/track/3BUpgbitNaV2liKchkolXi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Night",
         "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 158760,
       "name": "Firefly",
       "url": "https://open.spotify.com/track/7EmsvrOOz6hZtmUCC2qtDK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 168093,
+      "name": "New Moon",
+      "url": "https://open.spotify.com/track/3BUpgbitNaV2liKchkolXi"
     },
     {
       "added_at": null,
@@ -783,22 +783,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 163440,
-      "name": "chapter one",
-      "url": "https://open.spotify.com/track/02nba6KkykOXkfX5v4As0m"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Night",
         "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
@@ -815,6 +799,46 @@
     {
       "added_at": null,
       "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 163440,
+      "name": "chapter one",
+      "url": "https://open.spotify.com/track/02nba6KkykOXkfX5v4As0m"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
+        }
+      ],
+      "duration_ms": 80866,
+      "name": "Dreamweaver: 4. Intermezzo",
+      "url": "https://open.spotify.com/track/4lloPQZSSEJmYQwINQ1MgF"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Seasons",
         "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
       },
@@ -827,6 +851,38 @@
       "duration_ms": 154560,
       "name": "Autumn",
       "url": "https://open.spotify.com/track/0ODrG7eX5xM2NuKfihPpmD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Night",
+        "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 161306,
+      "name": "City Lights",
+      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 157200,
+      "name": "nostalgia",
+      "url": "https://open.spotify.com/track/4c1ornZEyV1uVwt2TSl6V3"
     },
     {
       "added_at": null,
@@ -859,38 +915,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 157200,
-      "name": "nostalgia",
-      "url": "https://open.spotify.com/track/4c1ornZEyV1uVwt2TSl6V3"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Night",
-        "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 161306,
-      "name": "City Lights",
-      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "DAWN",
         "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
@@ -907,26 +931,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dreamweaver",
-        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+        "name": "Night",
+        "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Royal Philharmonic Orchestra",
-          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
-        },
-        {
-          "name": "Rupert Gough",
-          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 80866,
-      "name": "Dreamweaver: 4. Intermezzo",
-      "url": "https://open.spotify.com/track/4lloPQZSSEJmYQwINQ1MgF"
+      "duration_ms": 163866,
+      "name": "Night Rain",
+      "url": "https://open.spotify.com/track/6azyH08pCz9jfvg3EMCBzI"
     },
     {
       "added_at": null,
@@ -943,22 +959,6 @@
       "duration_ms": 155413,
       "name": "a walk by the sea",
       "url": "https://open.spotify.com/track/6bkYj1tLWs0g5pBIK0ewn0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Night",
-        "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 163866,
-      "name": "Night Rain",
-      "url": "https://open.spotify.com/track/6azyH08pCz9jfvg3EMCBzI"
     },
     {
       "added_at": null,
@@ -1007,22 +1007,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 194933,
-      "name": "through a rainy window",
-      "url": "https://open.spotify.com/track/4ZcVNRV2eGR1LZsueN8INB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Night",
         "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
@@ -1035,6 +1019,22 @@
       "duration_ms": 180960,
       "name": "Polar",
       "url": "https://open.spotify.com/track/640bM3EET87DtQqjccDh3g"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 194933,
+      "name": "through a rainy window",
+      "url": "https://open.spotify.com/track/4ZcVNRV2eGR1LZsueN8INB"
     },
     {
       "added_at": null,

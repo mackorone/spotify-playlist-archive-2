@@ -1,6 +1,6 @@
 {
   "description": "Lo mejor de los '70. Foto: Ismael Rivera",
-  "num_followers": 253151,
+  "num_followers": 253223,
   "original_name": "Salsa: Los '70",
   "owner": {
     "name": "Spotify",
@@ -143,22 +143,6 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "A life time of Hits.. (Live At Centro De Bellas Artes, San Juan, Puerto Rico.)",
-        "url": "https://open.spotify.com/album/6ZcpYhA2AErirv2nt3R7U2"
-      },
-      "artists": [
-        {
-          "name": "Richie Ray & Bobby Cruz",
-          "url": "https://open.spotify.com/artist/56eTRCwZ13vVWAmrG0dMnq"
-        }
-      ],
-      "duration_ms": 598853,
-      "name": "Sonido Bestial",
-      "url": "https://open.spotify.com/track/682K8AJvxcAaUWgjuQSmmN"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
         "name": "Vamonos Pal' Monte",
         "url": "https://open.spotify.com/album/5H4Hl0KVngkCy1h6Z7jrYM"
       },
@@ -171,6 +155,22 @@
       "duration_ms": 426746,
       "name": "Vamonos Pal Monte",
       "url": "https://open.spotify.com/track/5HUQRpjXwRKcXGqxTaO7ld"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "A life time of Hits.. (Live At Centro De Bellas Artes, San Juan, Puerto Rico.)",
+        "url": "https://open.spotify.com/album/6ZcpYhA2AErirv2nt3R7U2"
+      },
+      "artists": [
+        {
+          "name": "Richie Ray & Bobby Cruz",
+          "url": "https://open.spotify.com/artist/56eTRCwZ13vVWAmrG0dMnq"
+        }
+      ],
+      "duration_ms": 598853,
+      "name": "Sonido Bestial",
+      "url": "https://open.spotify.com/track/682K8AJvxcAaUWgjuQSmmN"
     },
     {
       "added_at": "2024-09-24 20:30:16",

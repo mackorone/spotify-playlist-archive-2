@@ -1,6 +1,6 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226550,
+  "num_followers": 226539,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
@@ -703,6 +703,22 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
+        "name": "Goodbye to the Valley Low (Side A)",
+        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
+      },
+      "artists": [
+        {
+          "name": "Hazlett",
+          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
+        }
+      ],
+      "duration_ms": 172304,
+      "name": "Cemetery",
+      "url": "https://open.spotify.com/track/0y4zq960wgBj2gTdpshCZ1"
+    },
+    {
+      "added_at": "2026-12-17 23:00:29",
+      "album": {
         "name": "Til the music starts again",
         "url": "https://open.spotify.com/album/5F7JWDPml2qSmPhLRAOtuK"
       },
@@ -727,18 +743,18 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Goodbye to the Valley Low (Side A)",
-        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
+        "name": "Evergreen In Your Mind",
+        "url": "https://open.spotify.com/album/2bwZckPIXlpLmPCrs83RK2"
       },
       "artists": [
         {
-          "name": "Hazlett",
-          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
+          "name": "Juni Habel",
+          "url": "https://open.spotify.com/artist/2Kn9TqqVY8YLi0ijUAAQqZ"
         }
       ],
-      "duration_ms": 172304,
-      "name": "Cemetery",
-      "url": "https://open.spotify.com/track/0y4zq960wgBj2gTdpshCZ1"
+      "duration_ms": 258783,
+      "name": "I'd Like To See It",
+      "url": "https://open.spotify.com/track/6oiT5eBtHPQc3FeCMTJMzU"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -755,22 +771,6 @@
       "duration_ms": 243920,
       "name": "The Fixer",
       "url": "https://open.spotify.com/track/21GcIl9SpMma9FrUlsFHEZ"
-    },
-    {
-      "added_at": "2026-12-17 23:00:29",
-      "album": {
-        "name": "Evergreen In Your Mind",
-        "url": "https://open.spotify.com/album/2bwZckPIXlpLmPCrs83RK2"
-      },
-      "artists": [
-        {
-          "name": "Juni Habel",
-          "url": "https://open.spotify.com/artist/2Kn9TqqVY8YLi0ijUAAQqZ"
-        }
-      ],
-      "duration_ms": 258783,
-      "name": "I'd Like To See It",
-      "url": "https://open.spotify.com/track/6oiT5eBtHPQc3FeCMTJMzU"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -887,22 +887,6 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Beekeeping",
-        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
-      },
-      "artists": [
-        {
-          "name": "Free Carmen",
-          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
-        }
-      ],
-      "duration_ms": 241826,
-      "name": "Sliding Off",
-      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
-    },
-    {
-      "added_at": "2026-12-17 23:00:29",
-      "album": {
         "name": "Deadline",
         "url": "https://open.spotify.com/album/4CqcV7Ci1YEKqDppaa2SVO"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 243000,
       "name": "Deadline",
       "url": "https://open.spotify.com/track/1SOM6upNBqbWhkJ0mSiDCI"
+    },
+    {
+      "added_at": "2026-12-17 23:00:29",
+      "album": {
+        "name": "Beekeeping",
+        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+      },
+      "artists": [
+        {
+          "name": "Free Carmen",
+          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+        }
+      ],
+      "duration_ms": 241826,
+      "name": "Sliding Off",
+      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
     },
     {
       "added_at": "2026-12-17 23:00:29",

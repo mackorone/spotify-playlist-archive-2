@@ -4,7 +4,7 @@
 
 > Future K\-Pop hits! \(Cover: WAYF BOYS\)
 
-1,836 songs - 4 day 1 hr 49 min
+1,837 songs - 4 day 1 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1631,6 +1631,7 @@
 | [Trust Me \(MIDZY\)](https://open.spotify.com/track/1NXZyqdvqt6pXe9XPaOfp1) | [ITZY](https://open.spotify.com/artist/2KC9Qb60EaY0kW4eH68vr3) | [Trust Me \(MIDZY\)](https://open.spotify.com/album/4zs9WBFiKWmvRM7s1XNcdb) | 3:41 | 2021-03-22 | 2021-06-09 |
 | [Truth](https://open.spotify.com/track/0a4O30qpS18xaHGS5l1ZCT) | [HWANG MIN HYUN](https://open.spotify.com/artist/7BwZlhJRHC1oVJr8lTxSLf) | [Truth](https://open.spotify.com/album/6eT4LKo7jWInz7LDS2Jky3) | 3:03 | 2026-02-12 | 2026-04-06 |
 | [Trying to say good\-bye](https://open.spotify.com/track/1h0bZ8hfhmGM7AYT5M1zGA) | [Moon Byul](https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL) | [Trying to say good\-bye](https://open.spotify.com/album/3WgFwwCXgMNxz2bAqwl817) | 3:58 | 2022-03-28 | 2022-05-19 |
+| [TTEOKBOKKI](https://open.spotify.com/track/7I7ZGh5ZyOxqLOYjE6rwIO) | [HOSHI](https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR) | [TTEOKBOKKI](https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf) | 2:24 | 2026-12-23 |  |
 | [TTYL](https://open.spotify.com/track/3AXryyinIY17WLddIcNjwT) | [Loossemble](https://open.spotify.com/artist/1kbVoxpFh1eDOXumLmVdKY) | [TTYL](https://open.spotify.com/album/3YTXG84SaFHqRP7zXRdCHg) | 3:03 | 2024-09-05 | 2025-03-28 |
 | [Tunnel](https://open.spotify.com/track/3msF56KakCIEkByfQm0SDF) | [LIZ \(IVE\)](https://open.spotify.com/artist/2Cl2zS9nttS8xQeCp7zYT1) | [Spooky in Love, Pt\. 1 \(Original Soundtrack\)](https://open.spotify.com/album/6jkZMicMFLzDZvEtH7mQz2) | 3:14 | 2026-07-28 | 2026-11-28 |
 | [TUNNEL VISION](https://open.spotify.com/track/5xCiLM4z1C40vHKM9r2xJ1) | [ITZY](https://open.spotify.com/artist/2KC9Qb60EaY0kW4eH68vr3) | [TUNNEL VISION](https://open.spotify.com/album/7CD7NdEDOMY5Owl9MEzgRw) | 3:05 | 2025-11-10 | 2026-01-04 |

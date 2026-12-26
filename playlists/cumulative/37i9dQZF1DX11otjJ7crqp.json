@@ -7252,7 +7252,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 239568,
       "name": "All Again (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/4RW3DE58FUD2dTyRfy7YkQ"
@@ -23086,7 +23086,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 187696,
       "name": "Birthdays & Christmas",
       "url": "https://open.spotify.com/track/7jCTE8bnNMJAuPjakp4luQ"
@@ -23360,7 +23360,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 186500,
       "name": "bitter",
       "url": "https://open.spotify.com/track/2pMVvDSV8awJvWDyvikDzP"
@@ -52016,7 +52016,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 171922,
       "name": "Digital Girlfriend",
       "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
@@ -70815,6 +70815,28 @@
     },
     {
       "album": {
+        "name": "FC vs. KP",
+        "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
+      },
+      "artists": [
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        },
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164307,
+      "name": "Flaurrr",
+      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
+    },
+    {
+      "album": {
         "name": "Never Gets Late Here",
         "url": "https://open.spotify.com/album/2wkK1n9m6c7OutXRgtvVsz"
       },
@@ -80296,6 +80318,24 @@
       "duration_ms": 140388,
       "name": "GOD'S FAVORITE",
       "url": "https://open.spotify.com/track/701Ti7VhAddNs8HtYEfAfU"
+    },
+    {
+      "album": {
+        "name": "GOD'S LIPS",
+        "url": "https://open.spotify.com/album/49bdjHPGJIS9ifVW1Zxn3x"
+      },
+      "artists": [
+        {
+          "name": "KINGS",
+          "url": "https://open.spotify.com/artist/6YQuBpbzdPGNFnyADC9QC3"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172178,
+      "name": "GOD'S LIPS",
+      "url": "https://open.spotify.com/track/0BhnIaggV4gvItcNKCveOQ"
     },
     {
       "album": {
@@ -90962,7 +91002,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 196000,
       "name": "HERETIC",
       "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
@@ -117826,7 +117866,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 152868,
       "name": "KM$",
       "url": "https://open.spotify.com/track/1A21VRW2dCMgJiyOljFQbV"
@@ -124070,6 +124110,24 @@
       "duration_ms": 228221,
       "name": "Listen When Sad",
       "url": "https://open.spotify.com/track/3mhqgCtsv3BkWXWHBKR3b0"
+    },
+    {
+      "album": {
+        "name": "<Lit Pop>",
+        "url": "https://open.spotify.com/album/7u2aGwsbFx1aHE1mkprGk2"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Lit Pop",
+      "url": "https://open.spotify.com/track/1DOe8vFeQE8U3qzvXG4x4y"
     },
     {
       "album": {
@@ -131164,7 +131222,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 187297,
       "name": "Lucky Stars",
       "url": "https://open.spotify.com/track/2DOcDfVs1KuMapsTEwW4R9"
@@ -142832,6 +142890,24 @@
       "duration_ms": 206800,
       "name": "My First Heartbreak",
       "url": "https://open.spotify.com/track/5gbUP33wFJPawjY5DxR3OA"
+    },
+    {
+      "album": {
+        "name": "My Forever",
+        "url": "https://open.spotify.com/album/1z7jxYJp7DvmjfT2V6wvSl"
+      },
+      "artists": [
+        {
+          "name": "Mykyl",
+          "url": "https://open.spotify.com/artist/42Gj65Q4XQ9hMhLQE5hi7r"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211204,
+      "name": "My Forever",
+      "url": "https://open.spotify.com/track/7xxtjKhGsYCcyPh5B1aHin"
     },
     {
       "album": {
@@ -203449,6 +203525,24 @@
     },
     {
       "album": {
+        "name": "The Bar",
+        "url": "https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG"
+      },
+      "artists": [
+        {
+          "name": "Niamh McCrystal",
+          "url": "https://open.spotify.com/artist/2LoxxZskH5pEoFCfcBiyQ6"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176793,
+      "name": "The Bar",
+      "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC"
+    },
+    {
+      "album": {
         "name": "The Beginning of Us",
         "url": "https://open.spotify.com/album/4MeY1nCrurVL8oCRNWCBzm"
       },
@@ -211247,6 +211341,54 @@
     },
     {
       "album": {
+        "name": "to death",
+        "url": "https://open.spotify.com/album/2V4GLwIutW7XZoqktNqplK"
+      },
+      "artists": [
+        {
+          "name": "blxty",
+          "url": "https://open.spotify.com/artist/6xCkHWTLdUoEckl5YD0S7p"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144002,
+      "name": "to death",
+      "url": "https://open.spotify.com/track/1zWDBIKmWH8frNzhMQop7m"
+    },
+    {
+      "album": {
+        "name": "To Die For Love (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/04NYW3FwpLlTNJJWahgMyg"
+      },
+      "artists": [
+        {
+          "name": "Kelsie Watts",
+          "url": "https://open.spotify.com/artist/5yAh5wDiseQhWhh0Z2QY27"
+        },
+        {
+          "name": "Abigail Barlow",
+          "url": "https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu"
+        },
+        {
+          "name": "Barlow & Bear",
+          "url": "https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p"
+        },
+        {
+          "name": "To Die For Love",
+          "url": "https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169365,
+      "name": "To Die for Love",
+      "url": "https://open.spotify.com/track/6zIx6CFzktRPRSMP4KkqfK"
+    },
+    {
+      "album": {
         "name": "To Each Their Own",
         "url": "https://open.spotify.com/album/4ul5BOau0CnPDCFZViEikp"
       },
@@ -211352,6 +211494,24 @@
       "duration_ms": 213528,
       "name": "To Luv Ya",
       "url": "https://open.spotify.com/track/7k76vb4Ge7q3O42pLXuUlM"
+    },
+    {
+      "album": {
+        "name": "To Speak or To Die",
+        "url": "https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl"
+      },
+      "artists": [
+        {
+          "name": "Mulaa Joans",
+          "url": "https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217778,
+      "name": "To Speak or To Die",
+      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x"
     },
     {
       "album": {
@@ -220130,7 +220290,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 188520,
       "name": "Wait For Me",
       "url": "https://open.spotify.com/track/1R7tSmPLsyqiZ2S9HBAbqR"

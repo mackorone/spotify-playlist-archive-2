@@ -410,7 +410,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 231966,
       "name": "2 Billion Years",
       "url": "https://open.spotify.com/track/2PR2Tx7srSHOo3jYSSjLwS"
@@ -1050,6 +1050,24 @@
       "duration_ms": 251203,
       "name": "a little lost",
       "url": "https://open.spotify.com/track/0aSTyLGGpbWSNh4XUK9WW4"
+    },
+    {
+      "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259232,
+      "name": "A Little More Christmas",
+      "url": "https://open.spotify.com/track/7kHrfDzV77IP8YWBjHMaSX"
     },
     {
       "album": {
@@ -2000,7 +2018,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 291826,
       "name": "AFTER",
       "url": "https://open.spotify.com/track/1HR1xM1DkwFRB9YeGmin4R"
@@ -2166,7 +2184,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 172602,
       "name": "Ahneet Siat",
       "url": "https://open.spotify.com/track/08dYX1q0JNoa0q0Mg0KGrr"
@@ -3428,6 +3446,24 @@
       "duration_ms": 232138,
       "name": "Alone Again",
       "url": "https://open.spotify.com/track/3l7FU6UPlXoutUrXPPGzqx"
+    },
+    {
+      "album": {
+        "name": "Alone for Christmas",
+        "url": "https://open.spotify.com/album/5wo8wtux8HmTmpnPshjxTk"
+      },
+      "artists": [
+        {
+          "name": "Lady K",
+          "url": "https://open.spotify.com/artist/6nJ1NBN7cTGhVvnXmg57yA"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201535,
+      "name": "Alone for Christmas",
+      "url": "https://open.spotify.com/track/5SVQGXIJ3kAcZTlk43UlA0"
     },
     {
       "album": {
@@ -5536,7 +5572,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 122500,
       "name": "Backlit",
       "url": "https://open.spotify.com/track/3UdftRvQZUmQtk0tczgvGF"
@@ -6354,7 +6390,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 183163,
       "name": "Bekeitni Yama",
       "url": "https://open.spotify.com/track/4PulzTWsKgEb6wrQSDnNdP"
@@ -11643,6 +11679,46 @@
     },
     {
       "album": {
+        "name": "Christmas",
+        "url": "https://open.spotify.com/album/5tzzTN4qbNTFvzzN1zlNtF"
+      },
+      "artists": [
+        {
+          "name": "MHeden",
+          "url": "https://open.spotify.com/artist/3eCSPoDgLi4kPxenqewxR6"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189213,
+      "name": "Christmas",
+      "url": "https://open.spotify.com/track/5wnIMoGNlwR9PBjRczuV0u"
+    },
+    {
+      "album": {
+        "name": "Christmas Day",
+        "url": "https://open.spotify.com/album/6chavZm8Y04tcG0oYNoCaS"
+      },
+      "artists": [
+        {
+          "name": "Sandy Rhinestone",
+          "url": "https://open.spotify.com/artist/4qG1Rwq5SEFhOdxzkWu1Gw"
+        },
+        {
+          "name": "The Low Rollers",
+          "url": "https://open.spotify.com/artist/7wdOsWu5Djhf2khEya7UB5"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167500,
+      "name": "Christmas Day",
+      "url": "https://open.spotify.com/track/3JRJOytnSxsnCJFAYZ3FeL"
+    },
+    {
+      "album": {
         "name": "Christmas Every Day",
         "url": "https://open.spotify.com/album/5FoVyuS07R4wpAxCmaBbVT"
       },
@@ -11658,10 +11734,68 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 183456,
       "name": "Christmas Every Day",
       "url": "https://open.spotify.com/track/6LtWgIYgHjijwjkvB21WEP"
+    },
+    {
+      "album": {
+        "name": "Christmas Failures",
+        "url": "https://open.spotify.com/album/18dM3pRsqXcsb8z8JzLDon"
+      },
+      "artists": [
+        {
+          "name": "PART2",
+          "url": "https://open.spotify.com/artist/5SURSeACq4tUIOrwiFiVc0"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248347,
+      "name": "Christmas Failures",
+      "url": "https://open.spotify.com/track/429nul8auPY6YSGqeWK9ws"
+    },
+    {
+      "album": {
+        "name": "Christmas In Our Little Town",
+        "url": "https://open.spotify.com/album/2lJmv1rrWGKvT8vC9jZZvU"
+      },
+      "artists": [
+        {
+          "name": "Tracy Todd",
+          "url": "https://open.spotify.com/artist/5VzSeyiSVPjIQC95HFeecB"
+        },
+        {
+          "name": "Todd Shannon",
+          "url": "https://open.spotify.com/artist/07QzXb9fTKQmnoHEOShf19"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234360,
+      "name": "Christmas In Our Little Town",
+      "url": "https://open.spotify.com/track/0TKvpfHQZnqTiqArgNmtwx"
+    },
+    {
+      "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282133,
+      "name": "Christmas Is in the Air",
+      "url": "https://open.spotify.com/track/3i1j7xvrB0VnhAPZWxcgaF"
     },
     {
       "album": {
@@ -11680,6 +11814,60 @@
       "duration_ms": 271600,
       "name": "Christmas Is Upon Us",
       "url": "https://open.spotify.com/track/0q1Gjt5w8yvaFuSUhcvoOC"
+    },
+    {
+      "album": {
+        "name": "Christmas Jackpot (Yes, I am ready!)",
+        "url": "https://open.spotify.com/album/1SgrTPChYaWurSSxIMki9K"
+      },
+      "artists": [
+        {
+          "name": "Sotirios Ikonomou",
+          "url": "https://open.spotify.com/artist/0oYU0a8AK3in6mPEX3LxTG"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249520,
+      "name": "Christmas Jackpot - Jingle bells (Yes, I am ready !)",
+      "url": "https://open.spotify.com/track/6XPtJndqGJSvi5ULUbNeW6"
+    },
+    {
+      "album": {
+        "name": "Christmas Night",
+        "url": "https://open.spotify.com/album/6x3t9n9MCBh6ecEzwDAeVX"
+      },
+      "artists": [
+        {
+          "name": "No Moon Tomorrow",
+          "url": "https://open.spotify.com/artist/7urYK3fuNooMgfgxTkeU17"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239000,
+      "name": "Christmas Night",
+      "url": "https://open.spotify.com/track/48UgCFqNcLMlDcPFqmK1Xe"
+    },
+    {
+      "album": {
+        "name": "Christmas without you",
+        "url": "https://open.spotify.com/album/1TwjA3rAuFBLMCphhNXEva"
+      },
+      "artists": [
+        {
+          "name": "First train rootsband",
+          "url": "https://open.spotify.com/artist/7qkR9n1WPtgV3jE77j85Gk"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274895,
+      "name": "Christmas without you",
+      "url": "https://open.spotify.com/track/0qGNLQmE5nfLBOuwI20EDo"
     },
     {
       "album": {
@@ -12529,6 +12717,24 @@
     },
     {
       "album": {
+        "name": "Cold Christmas night",
+        "url": "https://open.spotify.com/album/4ETRqtUdDPLoZcfyJFe1aV"
+      },
+      "artists": [
+        {
+          "name": "Erik Gullbransson",
+          "url": "https://open.spotify.com/artist/7fcGzWn0vEbwKY8wICokV1"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206475,
+      "name": "Cold Christmas night",
+      "url": "https://open.spotify.com/track/7da9O5K1B7JAKFhGvEOLZf"
+    },
+    {
+      "album": {
         "name": "cold coffee",
         "url": "https://open.spotify.com/album/1UyQ1OewlWmZPHtyE6jhZX"
       },
@@ -12544,6 +12750,24 @@
       "duration_ms": 182319,
       "name": "cold coffee",
       "url": "https://open.spotify.com/track/3WKQfK7IfUr5s00JdPZuxS"
+    },
+    {
+      "album": {
+        "name": "Cold Glass Of Gold At Christmas",
+        "url": "https://open.spotify.com/album/5crG50fESiOoifDF9RqKG3"
+      },
+      "artists": [
+        {
+          "name": "Norrlands Radio",
+          "url": "https://open.spotify.com/artist/47VFUrfcldh6F7Sneo1cIk"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179383,
+      "name": "Cold Glass Of Gold At Christmas",
+      "url": "https://open.spotify.com/track/6ekdV2gK0rxTwnWhI9nX8P"
     },
     {
       "album": {
@@ -14461,6 +14685,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259964,
+      "name": "Dancing Through December",
+      "url": "https://open.spotify.com/track/6ieFAqq6a2ndU4Scos4oNY"
+    },
+    {
+      "album": {
         "name": "Dancing Through The Night",
         "url": "https://open.spotify.com/album/6dDN0au8i7RN9acEuANLrT"
       },
@@ -14678,6 +14920,24 @@
       "duration_ms": 202462,
       "name": "Dark Inside",
       "url": "https://open.spotify.com/track/219Jzb2hal5xc9ZSkmlYHo"
+    },
+    {
+      "album": {
+        "name": "Dark Moon Legion",
+        "url": "https://open.spotify.com/album/664vqpFkdvOVYhEDDOzVqh"
+      },
+      "artists": [
+        {
+          "name": "Asteriya",
+          "url": "https://open.spotify.com/artist/1q1aar37HOYyG7AGhfI8F5"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253820,
+      "name": "Dark Moon Legion",
+      "url": "https://open.spotify.com/track/2tVWStcpBGVr2MhLqZYKbG"
     },
     {
       "album": {
@@ -17492,7 +17752,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 329186,
       "name": "DOUBLE DARE",
       "url": "https://open.spotify.com/track/35HyOY2YAOXgNYNWg69rcG"
@@ -17576,7 +17836,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 284765,
       "name": "Down",
       "url": "https://open.spotify.com/track/36pv3Obh4QzOuh3ZinGrcC"
@@ -21441,6 +21701,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273573,
+      "name": "Everybody's Home for Christmas",
+      "url": "https://open.spotify.com/track/6TVCa2jUveq7lohfsQWdkU"
+    },
+    {
+      "album": {
         "name": "Everyday",
         "url": "https://open.spotify.com/album/1kcVR1GIoI14hRuQiXb0To"
       },
@@ -23062,6 +23340,28 @@
       "duration_ms": 240674,
       "name": "Feet on the Ground",
       "url": "https://open.spotify.com/track/1YLKD7JoVI2EPhvT7PBcbv"
+    },
+    {
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/0iqx4kKv5d8stqB2Z2yPfC"
+      },
+      "artists": [
+        {
+          "name": "Che Velasquez",
+          "url": "https://open.spotify.com/artist/6dLbPLbrdvcPNdkWnMMQxE"
+        },
+        {
+          "name": "Banda Redenci\u00f3n",
+          "url": "https://open.spotify.com/artist/62OwxN4riWBKc4kRZeKzCj"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209367,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/051H6JU0XZVBdYmH8RGMIm"
     },
     {
       "album": {
@@ -24800,7 +25100,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 214474,
       "name": "Free",
       "url": "https://open.spotify.com/track/7loDqDCBPKOpLFlsRHRqSq"
@@ -27087,6 +27387,28 @@
     },
     {
       "album": {
+        "name": "Go Go",
+        "url": "https://open.spotify.com/album/3Orza7jN7Fo4Qh7Mtve0He"
+      },
+      "artists": [
+        {
+          "name": "Dom Astro",
+          "url": "https://open.spotify.com/artist/1yYvhpN73lwkBiZwwu16xi"
+        },
+        {
+          "name": "Annabelle Clark",
+          "url": "https://open.spotify.com/artist/55ZlRF8gs2na677g2Tt5vU"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148000,
+      "name": "Go Go",
+      "url": "https://open.spotify.com/track/4IbQ9803AA2pPv6XBXJG43"
+    },
+    {
+      "album": {
         "name": "Go Your Own Way",
         "url": "https://open.spotify.com/album/37llA7cOrwxmRdJsrauP94"
       },
@@ -28276,7 +28598,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 127343,
       "name": "G\u00f6khan Saki",
       "url": "https://open.spotify.com/track/7ssrgvLgQ1Pm7s5XsphYE6"
@@ -28312,7 +28634,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 365253,
       "name": "Haarniska",
       "url": "https://open.spotify.com/track/7zc7Gei6TeTChyOynSnnZB"
@@ -30038,6 +30360,24 @@
       "duration_ms": 160078,
       "name": "Here We Go Again",
       "url": "https://open.spotify.com/track/3Zy3U46Oo6cu2AnnF1CA4i"
+    },
+    {
+      "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288486,
+      "name": "Here's to Christmas, Here's to Us",
+      "url": "https://open.spotify.com/track/20GPhPTGMKpQ8T8IqlhOKI"
     },
     {
       "album": {
@@ -32150,6 +32490,24 @@
       "duration_ms": 427120,
       "name": "I Am On to You, Babe",
       "url": "https://open.spotify.com/track/5ltBAC2RlxWjWusw7exoDH"
+    },
+    {
+      "album": {
+        "name": "I Believe In A Thing Called Love",
+        "url": "https://open.spotify.com/album/5Zx5UABTFYzTKdsB0nijYw"
+      },
+      "artists": [
+        {
+          "name": "Marylebone Jelly",
+          "url": "https://open.spotify.com/artist/70DzJ7idRVPsCEQokmGykT"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219307,
+      "name": "I Believe In A Thing Called Love",
+      "url": "https://open.spotify.com/track/4tX3YzgZOVgQtAdZsYDnlg"
     },
     {
       "album": {
@@ -36503,6 +36861,46 @@
     },
     {
       "album": {
+        "name": "Jul i juli (Edit)",
+        "url": "https://open.spotify.com/album/1yf0TjdXNk7GAYKgUrOAF6"
+      },
+      "artists": [
+        {
+          "name": "Tr\u00f6st",
+          "url": "https://open.spotify.com/artist/6mK0tTwRa66p8BsyYqno1G"
+        },
+        {
+          "name": "GenerativeAI",
+          "url": "https://open.spotify.com/artist/1hXvacVsCidOGwadRofPxw"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197560,
+      "name": "Jul i juli - Edit",
+      "url": "https://open.spotify.com/track/3P8lXxYBrOE2uRhFwHMEUh"
+    },
+    {
+      "album": {
+        "name": "Jul i Kil",
+        "url": "https://open.spotify.com/album/6LrteiefCieODsKlsZghK3"
+      },
+      "artists": [
+        {
+          "name": "Christer Larsson",
+          "url": "https://open.spotify.com/artist/3QH1EAz6bc4C3CYHDtSALW"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195560,
+      "name": "Jul i Kil",
+      "url": "https://open.spotify.com/track/5SuqTnHP6dVgTwG7RWZtx7"
+    },
+    {
+      "album": {
         "name": "Jul med deg",
         "url": "https://open.spotify.com/album/5Qya6NkFIiFTxTMNwKVArJ"
       },
@@ -36536,7 +36934,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 116365,
       "name": "Julen \u00e4r min",
       "url": "https://open.spotify.com/track/2hkdj8xkoRFqJ3yq9vi9I9"
@@ -37595,6 +37993,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268659,
+      "name": "Keep the Christmas Lights On",
+      "url": "https://open.spotify.com/track/7Jpw4jRIAz0mwGMmEtzLuT"
+    },
+    {
+      "album": {
         "name": "Distant Lands",
         "url": "https://open.spotify.com/album/6H7lhn9T6mnBqzfeKdA2VG"
       },
@@ -38430,7 +38846,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 180342,
       "name": "Koning King Kral",
       "url": "https://open.spotify.com/track/08YQ0VipkxuZCNADYNUxtM"
@@ -38448,7 +38864,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 306086,
       "name": "Kontrollverlust",
       "url": "https://open.spotify.com/track/1iu6dk5Hwat2D6m3Svonk1"
@@ -40355,6 +40771,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256757,
+      "name": "Let the Christmas Feeling Roll",
+      "url": "https://open.spotify.com/track/76RlPb6ZBuvNIccIt3EYcJ"
+    },
+    {
+      "album": {
         "name": "Let the Love In",
         "url": "https://open.spotify.com/album/4BZ9Kk9BtHTTmVnAlz4nq2"
       },
@@ -40576,7 +41010,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 225665,
       "name": "Lick Your Skull",
       "url": "https://open.spotify.com/track/10q1N2Xe07Dd6jQlWcIZ0O"
@@ -41942,7 +42376,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 296076,
       "name": "Looking Back On Today",
       "url": "https://open.spotify.com/track/60MftWiXNzd2iCpbaEJEZQ"
@@ -41960,7 +42394,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 441937,
       "name": "Loom",
       "url": "https://open.spotify.com/track/5OOAG7pGGKHMtGphd3QaeD"
@@ -42188,7 +42622,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 167466,
       "name": "Lost In The Silence",
       "url": "https://open.spotify.com/track/58AjFzNYIiP0bYEOdsJRJI"
@@ -44659,6 +45093,24 @@
     },
     {
       "album": {
+        "name": "Maybe This Christmas",
+        "url": "https://open.spotify.com/album/3iGcwUzxtxbYhXdEuFTjdn"
+      },
+      "artists": [
+        {
+          "name": "Alma vokalensemble",
+          "url": "https://open.spotify.com/artist/5YnFNdcwvndeLT7AB7RIIv"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167309,
+      "name": "Maybe This Christmas",
+      "url": "https://open.spotify.com/track/1vV0wDnC9uAWSvCcQYLkBs"
+    },
+    {
+      "album": {
         "name": "Me and the Cockroaches",
         "url": "https://open.spotify.com/album/6OxctEtKhmgB8HPYKC6FlP"
       },
@@ -45497,6 +45949,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287357,
+      "name": "Midnight Cocoa & Candlelight",
+      "url": "https://open.spotify.com/track/6losXUL0bjzMJ7QPAZ5dbz"
+    },
+    {
+      "album": {
         "name": "Midnight Drive",
         "url": "https://open.spotify.com/album/2CTHSsqDba2w3KPF5c03xi"
       },
@@ -45620,7 +46090,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 195526,
       "name": "Mik\u00e4\u00e4n Ei Oo Pyh\u00e4\u00e4",
       "url": "https://open.spotify.com/track/6aG8SA2IdR93NJpluZ3YpL"
@@ -46602,7 +47072,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 474197,
       "name": "Monolit",
       "url": "https://open.spotify.com/track/3awtM0CmYdsPPeSVhnaDVi"
@@ -47370,6 +47840,24 @@
       "duration_ms": 194639,
       "name": "My Father",
       "url": "https://open.spotify.com/track/29gO6pjOXfKjHivB5gbeE6"
+    },
+    {
+      "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298263,
+      "name": "My Favorite Gift Is You",
+      "url": "https://open.spotify.com/track/3aqpr80FrK9m3Z2wtY17i1"
     },
     {
       "album": {
@@ -54630,7 +55118,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 168620,
       "name": "Plast & Digital",
       "url": "https://open.spotify.com/track/7Gx9uspfEABjNu0Dlawsj3"
@@ -59783,6 +60271,28 @@
     },
     {
       "album": {
+        "name": "Alone for Christmas",
+        "url": "https://open.spotify.com/album/5wo8wtux8HmTmpnPshjxTk"
+      },
+      "artists": [
+        {
+          "name": "Lady K",
+          "url": "https://open.spotify.com/artist/6nJ1NBN7cTGhVvnXmg57yA"
+        },
+        {
+          "name": "Clyde Lawless",
+          "url": "https://open.spotify.com/artist/3y85tY7qm7lnb4I2oRLEh5"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218080,
+      "name": "Santa's Death List",
+      "url": "https://open.spotify.com/track/1G2xsQkusf6NEGu9yjWI3H"
+    },
+    {
+      "album": {
         "name": "Waterville & Surf",
         "url": "https://open.spotify.com/album/6vN3JBLoOJdvW4cNXQYB0p"
       },
@@ -62746,7 +63256,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 192440,
       "name": "Slut 4 U - faster",
       "url": "https://open.spotify.com/track/5LeujrGNfSycoM95MIvl3u"
@@ -65106,7 +65616,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 237449,
       "name": "Start This Way",
       "url": "https://open.spotify.com/track/7EJlxxA1irB5phYxX2lh90"
@@ -65854,7 +66364,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 195562,
       "name": "Stockholmsjul",
       "url": "https://open.spotify.com/track/0Z9JOX0R5fkw3e9lGptsbn"
@@ -66684,7 +67194,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 249750,
       "name": "Sun tyylinen",
       "url": "https://open.spotify.com/track/1Ml2axCQsCqZdnggESXohz"
@@ -66702,7 +67212,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 218918,
       "name": "Sunday Paper",
       "url": "https://open.spotify.com/track/4QurKLoTcMLQskbJL6Gehl"
@@ -67208,6 +67718,24 @@
       "duration_ms": 132422,
       "name": "Swept Away",
       "url": "https://open.spotify.com/track/0oYp1By1VaVK0Lz1JQUak5"
+    },
+    {
+      "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276234,
+      "name": "Swing Into Christmas",
+      "url": "https://open.spotify.com/track/6ImXr2EFXVBawSIFZ080Wj"
     },
     {
       "album": {
@@ -69298,7 +69826,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 177598,
       "name": "The Days We Walked Together",
       "url": "https://open.spotify.com/track/4ss1vU54E44aSSf6yqSM6s"
@@ -69576,6 +70104,24 @@
       "duration_ms": 116250,
       "name": "The Funk",
       "url": "https://open.spotify.com/track/47cFfH8nCY07fXhyZ6jsFM"
+    },
+    {
+      "album": {
+        "name": "The Gift of Christmas",
+        "url": "https://open.spotify.com/album/2z0mRhzzOOVdjq8DPxh7nl"
+      },
+      "artists": [
+        {
+          "name": "Nancy Pallerine",
+          "url": "https://open.spotify.com/artist/67vAUI2RUID9nKEK7xOWtT"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 383200,
+      "name": "The Gift of Christmas",
+      "url": "https://open.spotify.com/track/4V8CJ4gFHCd9b6PxNNiUwJ"
     },
     {
       "album": {
@@ -70001,6 +70547,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292620,
+      "name": "The Magic We Remember",
+      "url": "https://open.spotify.com/track/7ykbHseaYBOwlEu9Aefsv0"
+    },
+    {
+      "album": {
         "name": "The Meanest Child",
         "url": "https://open.spotify.com/album/3yRVlrNP1n90MZilKn59hP"
       },
@@ -70330,7 +70894,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 267910,
       "name": "The Only One",
       "url": "https://open.spotify.com/track/4TzlMaZFo0RVEvdjI8l4ha"
@@ -72922,7 +73486,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 221386,
       "name": "Transatlantic",
       "url": "https://open.spotify.com/track/1bYsCjaXc0A1qF7vBvRnqI"
@@ -74159,6 +74723,24 @@
     },
     {
       "album": {
+        "name": "Christmas Is In The Air",
+        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
+      },
+      "artists": [
+        {
+          "name": "auravoy",
+          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276984,
+      "name": "Under the Mistletoe Tonight",
+      "url": "https://open.spotify.com/track/4lpz2WNdEifHUimKtYTNj9"
+    },
+    {
+      "album": {
         "name": "Till dig",
         "url": "https://open.spotify.com/album/62GcsjM2lUWsDsmLwBYXPf"
       },
@@ -75072,7 +75654,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 200026,
       "name": "Vad Var Det Jag Sa",
       "url": "https://open.spotify.com/track/4off4Y3VCrsxrpPjfnRY9l"
@@ -78591,6 +79173,24 @@
     },
     {
       "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/0AnZIttvzIQrxYA4IKLWr1"
+      },
+      "artists": [
+        {
+          "name": "Kalinka Events",
+          "url": "https://open.spotify.com/artist/0L5fT5ZFgUbDUH3gW1LWTX"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216774,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/4iwksFSXxIvNmzNtqAlrHm"
+    },
+    {
+      "album": {
         "name": "Cousti Carols",
         "url": "https://open.spotify.com/album/2nNvU2FmktgpTIQAF4EPXn"
       },
@@ -79594,7 +80194,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 209909,
       "name": "YEAH, I KNOW",
       "url": "https://open.spotify.com/track/3uc5aTNWug9Chz1bbAm16H"
@@ -80286,6 +80886,28 @@
       "duration_ms": 241718,
       "name": "You in the Dirt",
       "url": "https://open.spotify.com/track/4dc7iJph7c1Czp2QS0IkDa"
+    },
+    {
+      "album": {
+        "name": "You know it\u00b4s Christmas",
+        "url": "https://open.spotify.com/album/5dBOZ63Dr9Nyszx2flrs6u"
+      },
+      "artists": [
+        {
+          "name": "Far From North",
+          "url": "https://open.spotify.com/artist/5LQXTGcKJO1MaDrbasCBtR"
+        },
+        {
+          "name": "Benjamin Sp\u00e5ngberg",
+          "url": "https://open.spotify.com/artist/5oleFU8RpemCJNbHCmpBzx"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187741,
+      "name": "You know it\u00b4s Christmas",
+      "url": "https://open.spotify.com/track/0LZQjKqHv3AeGIjONF9zYF"
     },
     {
       "album": {
@@ -81156,7 +81778,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 193680,
       "name": "Z\u0142ote Grzechy",
       "url": "https://open.spotify.com/track/1WAFjtSPXfWn3F1G492hdH"
@@ -81586,7 +82208,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 325827,
       "name": "\u039a\u03a5\u039c\u0391 - LIVE AT STAVROS TOU NOTOU",
       "url": "https://open.spotify.com/track/2UatzRXidIzP8t9DIPwmee"

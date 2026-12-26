@@ -1064,7 +1064,7 @@
       ],
       "date_added": "2023-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 230253,
       "name": "Christmas Time",
       "url": "https://open.spotify.com/track/3ctivX3Mw4AbJe7CVMXCAh"
@@ -1226,7 +1226,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 196565,
       "name": "Dancing on Christmas",
       "url": "https://open.spotify.com/track/1tHnzNY5NgKkTEcM3lYi3s"
@@ -1670,7 +1670,7 @@
       ],
       "date_added": "2024-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 280733,
       "name": "For Sentimental Reasons",
       "url": "https://open.spotify.com/track/1PnnkvCYq5EVnltifNmny7"
@@ -3494,6 +3494,24 @@
       "duration_ms": 216565,
       "name": "Our Christmas",
       "url": "https://open.spotify.com/track/2WDVWdP70Qnns3npkhFifx"
+    },
+    {
+      "album": {
+        "name": "BDAY RECORD : 1222",
+        "url": "https://open.spotify.com/album/2jN76J5Gcfw5LsOUl2YJhc"
+      },
+      "artists": [
+        {
+          "name": "Moon Byul",
+          "url": "https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "Our Winter",
+      "url": "https://open.spotify.com/track/0pnymR7gCI1yWhIPiJ7d2i"
     },
     {
       "album": {

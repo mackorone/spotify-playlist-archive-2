@@ -4,7 +4,7 @@
 
 > The latest, greatest cinematic soundtracks from the big and small screen.
 
-1,039 songs - 2 day 1 hr 23 min
+1,040 songs - 2 day 1 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -800,6 +800,7 @@
 | [The Book of Boba Fett](https://open.spotify.com/track/1XkRprkVY9ntVC7KzHrlaZ) | [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [The Book of Boba Fett: Vol\. 1 \(Chapters 1\-4\) \[Original Soundtrack\]](https://open.spotify.com/album/36qgdmFn1KjBOSG55PB1Ju) | 2:55 | 2022-07-22 | 2024-04-19 |
 | [The Book of Boba Fett \- From "The Book of Boba Fett"](https://open.spotify.com/track/1YGJWCGQq7YduP7ENxgCJC) | [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [The Book of Boba Fett \(From "The Book of Boba Fett"\)](https://open.spotify.com/album/1JJlW7PNpoGxBVPTftZmHP) | 2:55 | 2022-01-07 | 2024-10-12 |
 | [The Boy on the Beach](https://open.spotify.com/track/0KDAZd02DZv25apMoV2tmF) | [Fil Eisler](https://open.spotify.com/artist/5129CrVkHTSigIoqGiseqj) | [Outer Banks: Season 5 \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/4a4wLyvJ9Hjv3gw5AJfp4W) | 4:25 | 2026-08-21 |  |
+| [The Boy Who Lived \- from "Harry Potter and the Philosopher's Stone"](https://open.spotify.com/track/50KL8lMeyMDjBiritTZGNS) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ), [Kara Talve](https://open.spotify.com/artist/3EHtbaE4XfijksNLg8kK3N), [Anže Rozman](https://open.spotify.com/artist/6e35AnLj77a8zEL36syCjn) | [The Boy Who Lived \(from "Harry Potter and the Philosopher's Stone"\)](https://open.spotify.com/album/56dAvfOvYJfbnF14yuQhaU) | 4:56 | 2026-12-25 |  |
 | [The Boys in the Boat](https://open.spotify.com/track/3bEcCaAiTeMAAwxzSm09zr) | [Alexandre Desplat](https://open.spotify.com/artist/71jzN72g8qWMCMkWC5p1Z0) | [The Boys in the Boat \| The Boys in the Boat \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1EpozxAwub0SMlCuOHvBwR) | 4:21 | 2023-12-15 | 2025-04-05 |
 | [The Brave \(feat\. Rebekah Higgs\)](https://open.spotify.com/track/34fXqqpgeS9HbVBCK2Zyt3) | [Trevor Yuile](https://open.spotify.com/artist/5M0jUxPRzeOuhtiirkZX5i), [Rebekah Higgs](https://open.spotify.com/artist/4AbMkPGO7rPqUT5Qko7haA) | [Yaga \(Original Series Soundtrack\)](https://open.spotify.com/album/1BdBIBpVtrfv3lUr6jWa8G) | 2:24 | 2026-11-06 |  |
 | [The Break In](https://open.spotify.com/track/7aiE6tA4k3kEGqYB6JiAgO) | [Keegan DeWitt](https://open.spotify.com/artist/1QkkfXx0WxSxmUIQOkSWa2) | [Friendship \(Original Soundtrack\)](https://open.spotify.com/album/3JEvyYG42Yc2RUfZmqFhkH) | 1:28 | 2025-05-09 | 2025-11-29 |

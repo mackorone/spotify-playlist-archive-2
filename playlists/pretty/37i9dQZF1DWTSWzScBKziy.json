@@ -1,6 +1,6 @@
 {
   "description": "Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres. Cover: Jordan G. Welch",
-  "num_followers": 444737,
+  "num_followers": 444816,
   "original_name": "Faith Rising",
   "owner": {
     "name": "Spotify",
@@ -1567,6 +1567,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "Live At The Pavilion",
+        "url": "https://open.spotify.com/album/4gwH1pURCTStokKAQdhDVQ"
+      },
+      "artists": [
+        {
+          "name": "Woodlands Worship",
+          "url": "https://open.spotify.com/artist/70DKVAScY08K0FhflRSVls"
+        }
+      ],
+      "duration_ms": 345960,
+      "name": "You're Not Done Moving - Live",
+      "url": "https://open.spotify.com/track/7qVz5lrXzPrz9dqm4rWkbx"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "Favor",
         "url": "https://open.spotify.com/album/30DjzzCf0bQy1ih9Tax635"
       },
@@ -1583,22 +1599,6 @@
       "duration_ms": 130125,
       "name": "Favor",
       "url": "https://open.spotify.com/track/0tntGUsNhvCREVOWN43e5n"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Live At The Pavilion",
-        "url": "https://open.spotify.com/album/4gwH1pURCTStokKAQdhDVQ"
-      },
-      "artists": [
-        {
-          "name": "Woodlands Worship",
-          "url": "https://open.spotify.com/artist/70DKVAScY08K0FhflRSVls"
-        }
-      ],
-      "duration_ms": 345960,
-      "name": "You're Not Done Moving - Live",
-      "url": "https://open.spotify.com/track/7qVz5lrXzPrz9dqm4rWkbx"
     },
     {
       "added_at": "2026-12-04 05:02:44",

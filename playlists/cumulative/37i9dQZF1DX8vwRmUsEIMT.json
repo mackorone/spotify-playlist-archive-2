@@ -6805,6 +6805,24 @@
     },
     {
       "album": {
+        "name": "Bandaid",
+        "url": "https://open.spotify.com/album/2wwPixmpH82ogzWlNk03CK"
+      },
+      "artists": [
+        {
+          "name": "December 10",
+          "url": "https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201967,
+      "name": "Bandaid",
+      "url": "https://open.spotify.com/track/1ihkwY0tNYgH6pUP35N4Pt"
+    },
+    {
+      "album": {
         "name": "bandaids",
         "url": "https://open.spotify.com/album/5JvfHXiAioipSTjXAHMXrX"
       },

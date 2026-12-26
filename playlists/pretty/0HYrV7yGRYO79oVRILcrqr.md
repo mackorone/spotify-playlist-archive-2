@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 245 songs - 15 hr 38 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,092 likes - 247 songs - 15 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -252,6 +252,8 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 242 | [0.4.Heroes](https://open.spotify.com/track/5J5QtFU5JINqLhrp2UQdzN) | [Sons of Artemis](https://open.spotify.com/artist/3CJUgHDUYepXNXEqqXUGgh) | [0.4.Heroes](https://open.spotify.com/album/1NyApNSggPiTvi77xk1JWI) | 5:56 |
 | 243 | [Devil In My Rearview](https://open.spotify.com/track/05R1vGU3BB6aIr7UiAFHOe) | [Level Down](https://open.spotify.com/artist/4BsxAOsThasPaSzyzmzTIs) | [Devil In My Rearview](https://open.spotify.com/album/6VFtmolpbZsuLN7RS2HdAC) | 3:00 |
 | 244 | [CYANIDE](https://open.spotify.com/track/5Y1aFMFPQYT0GBRpkyY8zG) | [Shadowspell](https://open.spotify.com/artist/1swbKTznVCMugK1SdkXhjC) | [CYANIDE](https://open.spotify.com/album/5ZSsrp5KtGKyvQ7Yf1tqlb) | 3:40 |
-| 245 | [Whatever Comes Next](https://open.spotify.com/track/2FgaaSlP5iBnpVpK94wTAN) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [The Singles \(2021\-2025\) Vol:1](https://open.spotify.com/album/59MvXRGgfm9m2geezsyeaH) | 3:31 |
+| 245 | [Shine](https://open.spotify.com/track/1htyQcvHWi1aPxGexhPTlg) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Shine](https://open.spotify.com/album/2RY7d9bvpmYDqFgAcCYiqE) | 4:00 |
+| 246 | [Whatever Comes Next](https://open.spotify.com/track/2FgaaSlP5iBnpVpK94wTAN) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [The Singles \(2021\-2025\) Vol:1](https://open.spotify.com/album/59MvXRGgfm9m2geezsyeaH) | 3:31 |
+| 247 | [Starstalker](https://open.spotify.com/track/51Da5ebIdD8e5IQaIxzdil) | [VANYRA X](https://open.spotify.com/artist/3rWPyQgHJ9pvXOK7KtBX1Z) | [Starstalker](https://open.spotify.com/album/1iwvRRGr37KEJiDmRuOd9y) | 4:27 |
 
-Snapshot ID: `AAAOFqzDWtB0dl5lohLM6EEIycADRWWs`
+Snapshot ID: `AAAOGN1KomR0ReZdPulsy2yNrL82zpPw`

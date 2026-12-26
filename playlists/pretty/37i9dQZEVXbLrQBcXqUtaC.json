@@ -1,87 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Saudi Arabia.",
-  "num_followers": 12023,
+  "num_followers": 12024,
   "original_name": "Top 50 - Saudi Arabia",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsCpGAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0644\u0643 \u0627\u0645\u0627\u0646\u064a",
-        "url": "https://open.spotify.com/album/5tMjSkfOSlgKZFjpcCDBGV"
-      },
-      "artists": [
-        {
-          "name": "BDR",
-          "url": "https://open.spotify.com/artist/6PWyw2TIZkZ3CWQMl4DOlr"
-        },
-        {
-          "name": "DEE PRODUCTION",
-          "url": "https://open.spotify.com/artist/1lzOr9GbqOQs0ElwEtgj66"
-        }
-      ],
-      "duration_ms": 148369,
-      "name": "\u0644\u0643 \u0627\u0645\u0627\u0646\u064a",
-      "url": "https://open.spotify.com/track/7MgVVRghmvswcmFVoan6Ym"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0634\u0644\u0648\u0646 \u0628\u064a\u0629",
-        "url": "https://open.spotify.com/album/0J0RqERed7yk2EIcnJlX9P"
-      },
-      "artists": [
-        {
-          "name": "Aws Al Saber",
-          "url": "https://open.spotify.com/artist/5cLIxAVjEMmvPOZviDlhO4"
-        }
-      ],
-      "duration_ms": 360055,
-      "name": "\u0634\u0644\u0648\u0646 \u0628\u064a\u0629",
-      "url": "https://open.spotify.com/track/4QlbWOnT3ZoR2mTsyg362u"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0639\u0641\u062a\u0646\u064a",
-        "url": "https://open.spotify.com/album/6zNPnvXdp0lpC4Kj73yp3d"
-      },
-      "artists": [
-        {
-          "name": "Sabah Mahmod",
-          "url": "https://open.spotify.com/artist/6DPTJXd1omQ1oTiR1Vy9CZ"
-        }
-      ],
-      "duration_ms": 404035,
-      "name": "\u0639\u0641\u062a\u0646\u064a",
-      "url": "https://open.spotify.com/track/5WFEeDclrtcviUwnbpHiiF"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0643\u0627\u0628\u0648\u0633",
-        "url": "https://open.spotify.com/album/1hIixRejUQz70loxW9MRvX"
-      },
-      "artists": [
-        {
-          "name": "\u0646\u0633\u0631\u064a\u0646 \u0627\u064a\u0645\u0646",
-          "url": "https://open.spotify.com/artist/373Is8nQySvoIWR30Mtz0e"
-        },
-        {
-          "name": "\u062d\u0645\u062f\u064a\u0646",
-          "url": "https://open.spotify.com/artist/6JMwt3cK9zFdosh3Fr0aQs"
-        }
-      ],
-      "duration_ms": 235246,
-      "name": "\u0643\u0627\u0628\u0648\u0633",
-      "url": "https://open.spotify.com/track/6xzC4Zbr9TpUJ1OxUxA9oK"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "GOLDEN",
         "url": "https://open.spotify.com/album/5pSk3c3wVwnb2arb6ohCPU"
@@ -101,7 +29,79 @@
       "url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0644\u0643 \u0627\u0645\u0627\u0646\u064a",
+        "url": "https://open.spotify.com/album/5tMjSkfOSlgKZFjpcCDBGV"
+      },
+      "artists": [
+        {
+          "name": "BDR",
+          "url": "https://open.spotify.com/artist/6PWyw2TIZkZ3CWQMl4DOlr"
+        },
+        {
+          "name": "DEE PRODUCTION",
+          "url": "https://open.spotify.com/artist/1lzOr9GbqOQs0ElwEtgj66"
+        }
+      ],
+      "duration_ms": 148369,
+      "name": "\u0644\u0643 \u0627\u0645\u0627\u0646\u064a",
+      "url": "https://open.spotify.com/track/7MgVVRghmvswcmFVoan6Ym"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0639\u0641\u062a\u0646\u064a",
+        "url": "https://open.spotify.com/album/6zNPnvXdp0lpC4Kj73yp3d"
+      },
+      "artists": [
+        {
+          "name": "Sabah Mahmod",
+          "url": "https://open.spotify.com/artist/6DPTJXd1omQ1oTiR1Vy9CZ"
+        }
+      ],
+      "duration_ms": 404035,
+      "name": "\u0639\u0641\u062a\u0646\u064a",
+      "url": "https://open.spotify.com/track/5WFEeDclrtcviUwnbpHiiF"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0643\u0627\u0628\u0648\u0633",
+        "url": "https://open.spotify.com/album/1hIixRejUQz70loxW9MRvX"
+      },
+      "artists": [
+        {
+          "name": "\u0646\u0633\u0631\u064a\u0646 \u0627\u064a\u0645\u0646",
+          "url": "https://open.spotify.com/artist/373Is8nQySvoIWR30Mtz0e"
+        },
+        {
+          "name": "\u062d\u0645\u062f\u064a\u0646",
+          "url": "https://open.spotify.com/artist/6JMwt3cK9zFdosh3Fr0aQs"
+        }
+      ],
+      "duration_ms": 235246,
+      "name": "\u0643\u0627\u0628\u0648\u0633",
+      "url": "https://open.spotify.com/track/6xzC4Zbr9TpUJ1OxUxA9oK"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0634\u0644\u0648\u0646 \u0628\u064a\u0629",
+        "url": "https://open.spotify.com/album/0J0RqERed7yk2EIcnJlX9P"
+      },
+      "artists": [
+        {
+          "name": "Aws Al Saber",
+          "url": "https://open.spotify.com/artist/5cLIxAVjEMmvPOZviDlhO4"
+        }
+      ],
+      "duration_ms": 360055,
+      "name": "\u0634\u0644\u0648\u0646 \u0628\u064a\u0629",
+      "url": "https://open.spotify.com/track/4QlbWOnT3ZoR2mTsyg362u"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Fallen",
         "url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm"
@@ -117,7 +117,7 @@
       "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "\u062b\u0645\u0627\u0646 \u0627\u0644\u0627\u0645",
         "url": "https://open.spotify.com/album/5GlYWKPu1cOykbSRzXOkGG"
@@ -133,23 +133,7 @@
       "url": "https://open.spotify.com/track/5zyubrL30MLbq9dwCffQSq"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Balqlb Ytaebk",
-        "url": "https://open.spotify.com/album/0HbQWsJWgJmL3SjddM1fY0"
-      },
-      "artists": [
-        {
-          "name": "Ahmad Jawad",
-          "url": "https://open.spotify.com/artist/1faLmBxCI9XL0IN7QjNxvG"
-        }
-      ],
-      "duration_ms": 427572,
-      "name": "Balqlb Ytaebk",
-      "url": "https://open.spotify.com/track/4n3MUsP1zpjUAT991KKxNy"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "BL3ANAA \u0628\u0627\u0644\u0639\u0640\u0646\u0647",
         "url": "https://open.spotify.com/album/5Vzru50534JHluLXk9zVia"
@@ -177,23 +161,7 @@
       "url": "https://open.spotify.com/track/0Fsj5r2PVbPLd1y0kLqhVG"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0645\u064a\u062a \u0627\u0646\u064a",
-        "url": "https://open.spotify.com/album/2RH0Lx9crTxiY0iEVaZ5sk"
-      },
-      "artists": [
-        {
-          "name": "Sabah Mahmod",
-          "url": "https://open.spotify.com/artist/6DPTJXd1omQ1oTiR1Vy9CZ"
-        }
-      ],
-      "duration_ms": 246021,
-      "name": "\u0645\u064a\u062a \u0627\u0646\u064a",
-      "url": "https://open.spotify.com/track/3MyX3ndru7RTKvLkMZJJeJ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "FILM NOIR",
         "url": "https://open.spotify.com/album/0FffqcK2whBazSFcAIxebQ"
@@ -209,23 +177,7 @@
       "url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u062b\u0645\u0627\u0646 \u0627\u0644\u0627\u0645",
-        "url": "https://open.spotify.com/album/5GlYWKPu1cOykbSRzXOkGG"
-      },
-      "artists": [
-        {
-          "name": "Ayed",
-          "url": "https://open.spotify.com/artist/6U4hHMBYGDF1f98bGjxC8U"
-        }
-      ],
-      "duration_ms": 291083,
-      "name": "\u0627\u0644\u0645\u0633\u0627\u0641\u0629",
-      "url": "https://open.spotify.com/track/7EBYxiuXZHqi73bCqO8G8T"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "EL BADLA WEL FOSTAN",
         "url": "https://open.spotify.com/album/7COo2NVW0Vx9iJCofiFuDB"
@@ -241,23 +193,23 @@
       "url": "https://open.spotify.com/track/33rX9JMPuR0drLx9LI3gOA"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+        "name": "Balqlb Ytaebk",
+        "url": "https://open.spotify.com/album/0HbQWsJWgJmL3SjddM1fY0"
       },
       "artists": [
         {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+          "name": "Ahmad Jawad",
+          "url": "https://open.spotify.com/artist/1faLmBxCI9XL0IN7QjNxvG"
         }
       ],
-      "duration_ms": 170718,
-      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+      "duration_ms": 427572,
+      "name": "Balqlb Ytaebk",
+      "url": "https://open.spotify.com/track/4n3MUsP1zpjUAT991KKxNy"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "\u0627\u0631\u062c\u0639 \u0639\u0644\u064a\u0646\u0627",
         "url": "https://open.spotify.com/album/0VUDEMAiaWZMowQASWSktF"
@@ -273,7 +225,27 @@
       "url": "https://open.spotify.com/track/20IgyjZCkaLFXqXERnN5tq"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Garee2a Awy - A COLORS SHOW",
+        "url": "https://open.spotify.com/album/7MtphxcCsFNj5S9FY6H4d5"
+      },
+      "artists": [
+        {
+          "name": "TUL8TE",
+          "url": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "duration_ms": 158502,
+      "name": "Garee2a Awy - A COLORS SHOW",
+      "url": "https://open.spotify.com/track/4rf1NRUuO9jRXdRSvsYpHC"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Supernova",
         "url": "https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh"
@@ -289,87 +261,7 @@
       "url": "https://open.spotify.com/track/2bkydajJOJ4tEpJPpbfetU"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Al Mafrood",
-        "url": "https://open.spotify.com/album/24zolSnYFkZFAgGuHGQRSo"
-      },
-      "artists": [
-        {
-          "name": "Aseel Hameem",
-          "url": "https://open.spotify.com/artist/10bqdRYq6Ha83UeU77iXAo"
-        }
-      ],
-      "duration_ms": 242845,
-      "name": "Al Mafrood",
-      "url": "https://open.spotify.com/track/5Aigt44wICHJ2BDshPZqvh"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "I Love You.",
-        "url": "https://open.spotify.com/album/4xkM0BwLM9H2IUcbYzpcBI"
-      },
-      "artists": [
-        {
-          "name": "The Neighbourhood",
-          "url": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
-        }
-      ],
-      "duration_ms": 240400,
-      "name": "Sweater Weather",
-      "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0627\u0631\u064a\u062f\u0643",
-        "url": "https://open.spotify.com/album/3tZ2twM4OcubjdN745NNYO"
-      },
-      "artists": [
-        {
-          "name": "Louay Adnan",
-          "url": "https://open.spotify.com/artist/25KexOOkjeW9KBFu2jorUD"
-        }
-      ],
-      "duration_ms": 251768,
-      "name": "\u0627\u0631\u064a\u062f\u0643",
-      "url": "https://open.spotify.com/track/2VWhRxRYJzlWzUXuniC01a"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "I Barely Know Her",
-        "url": "https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA"
-      },
-      "artists": [
-        {
-          "name": "sombr",
-          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-        }
-      ],
-      "duration_ms": 199032,
-      "name": "back to friends",
-      "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0631\u0627\u062d \u062a\u062a\u0646\u062f\u0645",
-        "url": "https://open.spotify.com/album/4RvQMOCNsK3FF681X2jSww"
-      },
-      "artists": [
-        {
-          "name": "\u0628\u062f\u0631",
-          "url": "https://open.spotify.com/artist/4v5tzUbdLpJ6neamcXQWBW"
-        }
-      ],
-      "duration_ms": 274179,
-      "name": "\u0631\u0627\u062d \u062a\u062a\u0646\u062f\u0645",
-      "url": "https://open.spotify.com/track/4KuT5mzcPfKqatQXXJuYsK"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Shoft Kalam",
         "url": "https://open.spotify.com/album/1swHEm5aUSHiK5tGm8ToHX"
@@ -393,71 +285,23 @@
       "url": "https://open.spotify.com/track/2HtFhMMHqwdobOT1DQC0Iu"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "you seem pretty sad for a girl so in love",
-        "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
+        "name": "\u062b\u0645\u0627\u0646 \u0627\u0644\u0627\u0645",
+        "url": "https://open.spotify.com/album/5GlYWKPu1cOykbSRzXOkGG"
       },
       "artists": [
         {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+          "name": "Ayed",
+          "url": "https://open.spotify.com/artist/6U4hHMBYGDF1f98bGjxC8U"
         }
       ],
-      "duration_ms": 297090,
-      "name": "the cure",
-      "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H"
+      "duration_ms": 291083,
+      "name": "\u0627\u0644\u0645\u0633\u0627\u0641\u0629",
+      "url": "https://open.spotify.com/track/7EBYxiuXZHqi73bCqO8G8T"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "At The Beach, In Every Life",
-        "url": "https://open.spotify.com/album/58vZavXqh1P5uoTXteudWl"
-      },
-      "artists": [
-        {
-          "name": "Gigi Perez",
-          "url": "https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo"
-        }
-      ],
-      "duration_ms": 211978,
-      "name": "Sailor Song",
-      "url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Teenage Dream",
-        "url": "https://open.spotify.com/album/2UG6T6f0Qc9SaBCIcaviLM"
-      },
-      "artists": [
-        {
-          "name": "Katy Perry",
-          "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
-        }
-      ],
-      "duration_ms": 227333,
-      "name": "The One That Got Away",
-      "url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Ghammadt Einy",
-        "url": "https://open.spotify.com/album/1K7OvOjEAYfg0zoWXXImVO"
-      },
-      "artists": [
-        {
-          "name": "Ramy Sabry",
-          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
-        }
-      ],
-      "duration_ms": 250320,
-      "name": "Kelma",
-      "url": "https://open.spotify.com/track/7pJ1Dgg2PS2LChBgGFJv7Z"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Mannek Meshta2a",
         "url": "https://open.spotify.com/album/61fBNOCEymIZdXnLuuLe4s"
@@ -473,23 +317,167 @@
       "url": "https://open.spotify.com/track/03IMg1qC7iJPjDmSoZ7paf"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "The Fame",
-        "url": "https://open.spotify.com/album/1qwlxZTNLe1jq3b0iidlue"
+        "name": "\u0645\u064a\u062a \u0627\u0646\u064a",
+        "url": "https://open.spotify.com/album/2RH0Lx9crTxiY0iEVaZ5sk"
       },
       "artists": [
         {
-          "name": "Lady Gaga",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+          "name": "Sabah Mahmod",
+          "url": "https://open.spotify.com/artist/6DPTJXd1omQ1oTiR1Vy9CZ"
         }
       ],
-      "duration_ms": 208306,
-      "name": "Paparazzi",
-      "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp"
+      "duration_ms": 246021,
+      "name": "\u0645\u064a\u062a \u0627\u0646\u064a",
+      "url": "https://open.spotify.com/track/3MyX3ndru7RTKvLkMZJJeJ"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Al Mafrood",
+        "url": "https://open.spotify.com/album/24zolSnYFkZFAgGuHGQRSo"
+      },
+      "artists": [
+        {
+          "name": "Aseel Hameem",
+          "url": "https://open.spotify.com/artist/10bqdRYq6Ha83UeU77iXAo"
+        }
+      ],
+      "duration_ms": 242845,
+      "name": "Al Mafrood",
+      "url": "https://open.spotify.com/track/5Aigt44wICHJ2BDshPZqvh"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0627\u0631\u064a\u062f\u0643",
+        "url": "https://open.spotify.com/album/3tZ2twM4OcubjdN745NNYO"
+      },
+      "artists": [
+        {
+          "name": "Louay Adnan",
+          "url": "https://open.spotify.com/artist/25KexOOkjeW9KBFu2jorUD"
+        }
+      ],
+      "duration_ms": 251768,
+      "name": "\u0627\u0631\u064a\u062f\u0643",
+      "url": "https://open.spotify.com/track/2VWhRxRYJzlWzUXuniC01a"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "I Love You.",
+        "url": "https://open.spotify.com/album/4xkM0BwLM9H2IUcbYzpcBI"
+      },
+      "artists": [
+        {
+          "name": "The Neighbourhood",
+          "url": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
+        }
+      ],
+      "duration_ms": 240400,
+      "name": "Sweater Weather",
+      "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Teenage Dream",
+        "url": "https://open.spotify.com/album/2UG6T6f0Qc9SaBCIcaviLM"
+      },
+      "artists": [
+        {
+          "name": "Katy Perry",
+          "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        }
+      ],
+      "duration_ms": 227333,
+      "name": "The One That Got Away",
+      "url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Ghammadt Einy",
+        "url": "https://open.spotify.com/album/1K7OvOjEAYfg0zoWXXImVO"
+      },
+      "artists": [
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "duration_ms": 250320,
+      "name": "Kelma",
+      "url": "https://open.spotify.com/track/7pJ1Dgg2PS2LChBgGFJv7Z"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
+        "url": "https://open.spotify.com/album/7IVWERFu8EVQuPMCOXRMBU"
+      },
+      "artists": [
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
+      "url": "https://open.spotify.com/track/7wXCvrSJxHVH0uEAzyY1Ct"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "you seem pretty sad for a girl so in love",
+        "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "duration_ms": 297090,
+      "name": "the cure",
+      "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "I Barely Know Her",
+        "url": "https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA"
+      },
+      "artists": [
+        {
+          "name": "sombr",
+          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "duration_ms": 199032,
+      "name": "back to friends",
+      "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Bird's Eye",
         "url": "https://open.spotify.com/album/1uE3dRPe3SrGdNhd1nWlSa"
@@ -505,26 +493,10 @@
       "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "\u0645\u0633\u0643\u064a\u0646 \u063a\u0644\u0637\u0627\u0646",
-        "url": "https://open.spotify.com/album/3BkeQ5yjPeqYQ7cpXGTx3v"
-      },
-      "artists": [
-        {
-          "name": "Ibraheem Alsultan",
-          "url": "https://open.spotify.com/artist/0wNnbvqku4hrJA8pOufrwA"
-        }
-      ],
-      "duration_ms": 215015,
-      "name": "\u0645\u0633\u0643\u064a\u0646 \u063a\u0644\u0637\u0627\u0646",
-      "url": "https://open.spotify.com/track/5E8TgIjf4aWnA5oKesods7"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Uneasy Listening Vol. 1 & 2",
-        "url": "https://open.spotify.com/album/7IADiGrAIAjrzBPxScLGC2"
+        "name": "Razorblade Romance",
+        "url": "https://open.spotify.com/album/36tz5XLSdscEvXvzWQwSXv"
       },
       "artists": [
         {
@@ -532,12 +504,28 @@
           "url": "https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM"
         }
       ],
-      "duration_ms": 218760,
-      "name": "Join Me In Death - Strongroom Mix",
-      "url": "https://open.spotify.com/track/3M19tMWNijQ9UCQdXS6Ill"
+      "duration_ms": 216773,
+      "name": "Join Me - Razorblade Mix",
+      "url": "https://open.spotify.com/track/0d510tdfPL5wEdjUDe9CjH"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0631\u0627\u062d \u062a\u062a\u0646\u062f\u0645",
+        "url": "https://open.spotify.com/album/4RvQMOCNsK3FF681X2jSww"
+      },
+      "artists": [
+        {
+          "name": "\u0628\u062f\u0631",
+          "url": "https://open.spotify.com/artist/4v5tzUbdLpJ6neamcXQWBW"
+        }
+      ],
+      "duration_ms": 274179,
+      "name": "\u0631\u0627\u062d \u062a\u062a\u0646\u062f\u0645",
+      "url": "https://open.spotify.com/track/4KuT5mzcPfKqatQXXJuYsK"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Grand Theft Auto VI: Original Score",
         "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
@@ -569,43 +557,71 @@
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Garee2a Awy - A COLORS SHOW",
-        "url": "https://open.spotify.com/album/7MtphxcCsFNj5S9FY6H4d5"
+        "name": "\u0645\u0633\u0643\u064a\u0646 \u063a\u0644\u0637\u0627\u0646",
+        "url": "https://open.spotify.com/album/3BkeQ5yjPeqYQ7cpXGTx3v"
       },
       "artists": [
         {
-          "name": "TUL8TE",
-          "url": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
-        },
-        {
-          "name": "COLORS",
-          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+          "name": "Ibraheem Alsultan",
+          "url": "https://open.spotify.com/artist/0wNnbvqku4hrJA8pOufrwA"
         }
       ],
-      "duration_ms": 158502,
-      "name": "Garee2a Awy - A COLORS SHOW",
-      "url": "https://open.spotify.com/track/4rf1NRUuO9jRXdRSvsYpHC"
+      "duration_ms": 215015,
+      "name": "\u0645\u0633\u0643\u064a\u0646 \u063a\u0644\u0637\u0627\u0646",
+      "url": "https://open.spotify.com/track/5E8TgIjf4aWnA5oKesods7"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
-        "url": "https://open.spotify.com/album/7IVWERFu8EVQuPMCOXRMBU"
+        "name": "At The Beach, In Every Life",
+        "url": "https://open.spotify.com/album/58vZavXqh1P5uoTXteudWl"
       },
       "artists": [
         {
-          "name": "Ramy Sabry",
-          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+          "name": "Gigi Perez",
+          "url": "https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo"
         }
       ],
-      "duration_ms": 236000,
-      "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
-      "url": "https://open.spotify.com/track/7wXCvrSJxHVH0uEAzyY1Ct"
+      "duration_ms": 211978,
+      "name": "Sailor Song",
+      "url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "The Fame",
+        "url": "https://open.spotify.com/album/1qwlxZTNLe1jq3b0iidlue"
+      },
+      "artists": [
+        {
+          "name": "Lady Gaga",
+          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        }
+      ],
+      "duration_ms": 208306,
+      "name": "Paparazzi",
+      "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Hard To Imagine The Neighbourhood Ever Changing",
         "url": "https://open.spotify.com/album/0ODLCdHBFVvKwJGeSfd1jy"
@@ -621,155 +637,7 @@
       "url": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Cigarettes After Sex",
-        "url": "https://open.spotify.com/album/5chTLnnxlxQVAgEv6YbEBe"
-      },
-      "artists": [
-        {
-          "name": "Cigarettes After Sex",
-          "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
-        }
-      ],
-      "duration_ms": 290146,
-      "name": "Apocalypse",
-      "url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Hbnah Antaha",
-        "url": "https://open.spotify.com/album/73B6jAxkcAopkWl3GSOXTc"
-      },
-      "artists": [
-        {
-          "name": "Mohamad Abdel Jabar",
-          "url": "https://open.spotify.com/artist/1cWnsJEnx8LcSFJrsCqa0x"
-        },
-        {
-          "name": "Ali Bader",
-          "url": "https://open.spotify.com/artist/74UVX9PGjQ3Hw5ZvDCKcM8"
-        }
-      ],
-      "duration_ms": 400320,
-      "name": "Hbnah Antaha",
-      "url": "https://open.spotify.com/track/1CduYZngHRf3rlSpn5sdB7"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Am I sinking or Am I swimming?",
-        "url": "https://open.spotify.com/album/0mPKxIXNf7okZAFkCTMZlV"
-      },
-      "artists": [
-        {
-          "name": "late night drive home",
-          "url": "https://open.spotify.com/artist/1muzcpVFKmKSrT7rVNAwBB"
-        }
-      ],
-      "duration_ms": 205714,
-      "name": "Stress Relief",
-      "url": "https://open.spotify.com/track/7xLfmCx9jcZNgzlIK7NupN"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "HIT ME HARD AND SOFT",
-        "url": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n"
-      },
-      "artists": [
-        {
-          "name": "Billie Eilish",
-          "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
-        }
-      ],
-      "duration_ms": 261466,
-      "name": "WILDFLOWER",
-      "url": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "\u0645\u0647\u0645\u0648\u0645",
-        "url": "https://open.spotify.com/album/3eQxtWDoSVz1Yi2Ih480Nt"
-      },
-      "artists": [
-        {
-          "name": "\u0631\u0639\u062f \u0648\u0645\u064a\u062b\u0627\u0642",
-          "url": "https://open.spotify.com/artist/0QYiXpfzdheH4vEd7pu8aL"
-        }
-      ],
-      "duration_ms": 318192,
-      "name": "\u0645\u0647\u0645\u0648\u0645",
-      "url": "https://open.spotify.com/track/45DbtGwLq1NRUN4L2jcfzJ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Illuminate",
-        "url": "https://open.spotify.com/album/1ne2D0NxoGyZd31gAM4HNd"
-      },
-      "artists": [
-        {
-          "name": "Shawn Mendes",
-          "url": "https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr"
-        }
-      ],
-      "duration_ms": 187973,
-      "name": "Treat You Better",
-      "url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Submarine",
-        "url": "https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"
-      },
-      "artists": [
-        {
-          "name": "The Mar\u00edas",
-          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
-        }
-      ],
-      "duration_ms": 236906,
-      "name": "No One Noticed",
-      "url": "https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "OK Computer",
-        "url": "https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE"
-      },
-      "artists": [
-        {
-          "name": "Radiohead",
-          "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
-        }
-      ],
-      "duration_ms": 299560,
-      "name": "Let Down",
-      "url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
-      "album": {
-        "name": "Shotta's.",
-        "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
-      },
-      "artists": [
-        {
-          "name": "Season 25",
-          "url": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
-        }
-      ],
-      "duration_ms": 142613,
-      "name": "Shotta's.",
-      "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
-    },
-    {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Tayeh Fel Amaken",
         "url": "https://open.spotify.com/album/3jagFWx4p0C3rav6lkHZ32"
@@ -785,7 +653,23 @@
       "url": "https://open.spotify.com/track/3DWEmKglQcWrxnABIUd36d"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Shotta's.",
+        "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
+      },
+      "artists": [
+        {
+          "name": "Season 25",
+          "url": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
+        }
+      ],
+      "duration_ms": 142613,
+      "name": "Shotta's.",
+      "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Ma Tehzni",
         "url": "https://open.spotify.com/album/43btwgw8Yn6c5CwmJuXali"
@@ -805,23 +689,103 @@
       "url": "https://open.spotify.com/track/3x2r8tugIvSjRFJB77zlLf"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Habibi Howa",
-        "url": "https://open.spotify.com/album/6CFZmeFJVAuc3Bc1rEVJb9"
+        "name": "Cigarettes After Sex",
+        "url": "https://open.spotify.com/album/5chTLnnxlxQVAgEv6YbEBe"
       },
       "artists": [
         {
-          "name": "Mahmoud Al Turky",
-          "url": "https://open.spotify.com/artist/1GVRoyErxhZGdvmOKGO7W7"
+          "name": "Cigarettes After Sex",
+          "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
         }
       ],
-      "duration_ms": 295157,
-      "name": "Habibi Howa",
-      "url": "https://open.spotify.com/track/3rWC89eFiYAC5enhaRLZ5X"
+      "duration_ms": 290146,
+      "name": "Apocalypse",
+      "url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Illuminate",
+        "url": "https://open.spotify.com/album/1ne2D0NxoGyZd31gAM4HNd"
+      },
+      "artists": [
+        {
+          "name": "Shawn Mendes",
+          "url": "https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr"
+        }
+      ],
+      "duration_ms": 187973,
+      "name": "Treat You Better",
+      "url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "HIT ME HARD AND SOFT",
+        "url": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n"
+      },
+      "artists": [
+        {
+          "name": "Billie Eilish",
+          "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+        }
+      ],
+      "duration_ms": 261466,
+      "name": "WILDFLOWER",
+      "url": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Am I sinking or Am I swimming?",
+        "url": "https://open.spotify.com/album/0mPKxIXNf7okZAFkCTMZlV"
+      },
+      "artists": [
+        {
+          "name": "late night drive home",
+          "url": "https://open.spotify.com/artist/1muzcpVFKmKSrT7rVNAwBB"
+        }
+      ],
+      "duration_ms": 205714,
+      "name": "Stress Relief",
+      "url": "https://open.spotify.com/track/7xLfmCx9jcZNgzlIK7NupN"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
+        "url": "https://open.spotify.com/album/6zPzqvJ0tPiB2lTR2vlqOQ"
+      },
+      "artists": [
+        {
+          "name": "Abu hayaa",
+          "url": "https://open.spotify.com/artist/5XnmAVbRL5AespaIPOuljM"
+        }
+      ],
+      "duration_ms": 140232,
+      "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
+      "url": "https://open.spotify.com/track/0itlg7LpZUGL6gwKxOr2Gh"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Submarine",
+        "url": "https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"
+      },
+      "artists": [
+        {
+          "name": "The Mar\u00edas",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        }
+      ],
+      "duration_ms": 236906,
+      "name": "No One Noticed",
+      "url": "https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "\u0644\u0645\u0627\u062d",
         "url": "https://open.spotify.com/album/2XZhCvQuYSrDQwRQuZN8aU"
@@ -837,40 +801,72 @@
       "url": "https://open.spotify.com/track/3Ojh6exk7ODqOowjKlhSYt"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Go Easy (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe"
+        "name": "Habibi Howa",
+        "url": "https://open.spotify.com/album/6CFZmeFJVAuc3Bc1rEVJb9"
       },
       "artists": [
         {
-          "name": "Dua Lipa",
-          "url": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+          "name": "Mahmoud Al Turky",
+          "url": "https://open.spotify.com/artist/1GVRoyErxhZGdvmOKGO7W7"
         }
       ],
-      "duration_ms": 191500,
-      "name": "Go Easy (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4"
+      "duration_ms": 295157,
+      "name": "Habibi Howa",
+      "url": "https://open.spotify.com/track/3rWC89eFiYAC5enhaRLZ5X"
     },
     {
-      "added_at": "2026-12-24 16:18:36",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
-        "url": "https://open.spotify.com/album/6zPzqvJ0tPiB2lTR2vlqOQ"
+        "name": "Hbnah Antaha",
+        "url": "https://open.spotify.com/album/73B6jAxkcAopkWl3GSOXTc"
       },
       "artists": [
         {
-          "name": "Abu hayaa",
-          "url": "https://open.spotify.com/artist/5XnmAVbRL5AespaIPOuljM"
+          "name": "Mohamad Abdel Jabar",
+          "url": "https://open.spotify.com/artist/1cWnsJEnx8LcSFJrsCqa0x"
+        },
+        {
+          "name": "Ali Bader",
+          "url": "https://open.spotify.com/artist/74UVX9PGjQ3Hw5ZvDCKcM8"
         }
       ],
-      "duration_ms": 140232,
-      "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
-      "url": "https://open.spotify.com/track/0itlg7LpZUGL6gwKxOr2Gh"
+      "duration_ms": 400320,
+      "name": "Hbnah Antaha",
+      "url": "https://open.spotify.com/track/1CduYZngHRf3rlSpn5sdB7"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "OK Computer",
+        "url": "https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE"
+      },
+      "artists": [
+        {
+          "name": "Radiohead",
+          "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+        }
+      ],
+      "duration_ms": 299560,
+      "name": "Let Down",
+      "url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Love Options",
+        "url": "https://open.spotify.com/album/3gsysjbCBzgYvUxt1R1HCh"
+      },
+      "artists": [
+        {
+          "name": "BESTie",
+          "url": "https://open.spotify.com/artist/1HiZjIv6iLp9cs5vX0AJKo"
+        }
+      ],
+      "duration_ms": 194066,
+      "name": "Love Options",
+      "url": "https://open.spotify.com/track/25dC749Jog05Y43fZs2gfU"
     }
   ],
   "unique_name": "Top 50 - Saudi Arabia",

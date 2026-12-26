@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAADau4m+pnrZ6p0OuBcZkIS+",
+  "snapshot_id": "ayxggAAAAACk8sk3sGuX8cWwVE0wGCGT",
   "tracks": [
     {
       "added_at": null,
@@ -144,25 +144,21 @@
           "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
         },
         {
-          "name": "Hual\u0101lai Chung",
-          "url": "https://open.spotify.com/artist/2yQnOZL6KBqo4Ar4glh6F0"
+          "name": "Villagers of Motunui",
+          "url": "https://open.spotify.com/artist/5IxJyEUqhBte1rRbViGjNm"
         },
         {
-          "name": "Rose Matafeo",
-          "url": "https://open.spotify.com/artist/6XsikqEx9qFXIAquVK1akU"
-        },
-        {
-          "name": "David Fane",
-          "url": "https://open.spotify.com/artist/5gwLn7twOXJfXjf0oJ7W2D"
+          "name": "Te Vaka",
+          "url": "https://open.spotify.com/artist/5sClZWCp2BelTSEB9cU51M"
         },
         {
           "name": "Disney",
           "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
         }
       ],
-      "duration_ms": 179040,
-      "name": "What Could Be Better Than This?",
-      "url": "https://open.spotify.com/track/0dKpTh3oDHuBTwPlKiCxAF"
+      "duration_ms": 191746,
+      "name": "We're Back",
+      "url": "https://open.spotify.com/track/7rzMGJGXXkuw2IbyHqdZlp"
     },
     {
       "added_at": null,
@@ -252,21 +248,25 @@
           "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
         },
         {
-          "name": "Villagers of Motunui",
-          "url": "https://open.spotify.com/artist/5IxJyEUqhBte1rRbViGjNm"
+          "name": "Hual\u0101lai Chung",
+          "url": "https://open.spotify.com/artist/2yQnOZL6KBqo4Ar4glh6F0"
         },
         {
-          "name": "Te Vaka",
-          "url": "https://open.spotify.com/artist/5sClZWCp2BelTSEB9cU51M"
+          "name": "Rose Matafeo",
+          "url": "https://open.spotify.com/artist/6XsikqEx9qFXIAquVK1akU"
+        },
+        {
+          "name": "David Fane",
+          "url": "https://open.spotify.com/artist/5gwLn7twOXJfXjf0oJ7W2D"
         },
         {
           "name": "Disney",
           "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
         }
       ],
-      "duration_ms": 191746,
-      "name": "We're Back",
-      "url": "https://open.spotify.com/track/7rzMGJGXXkuw2IbyHqdZlp"
+      "duration_ms": 179040,
+      "name": "What Could Be Better Than This?",
+      "url": "https://open.spotify.com/track/0dKpTh3oDHuBTwPlKiCxAF"
     },
     {
       "added_at": null,
@@ -471,26 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Mighty Nein (Prime Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/1QmjGCBvoF3o3VuXC4dHum"
-      },
-      "artists": [
-        {
-          "name": "Auli'i Cravalho",
-          "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
-        },
-        {
-          "name": "Habib",
-          "url": "https://open.spotify.com/artist/5s4yKsjfxsyBtIOCufluoU"
-        }
-      ],
-      "duration_ms": 69293,
-      "name": "Toya, The Vivid Voice",
-      "url": "https://open.spotify.com/track/2FAzZRueBka2OXAcAW4Iky"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Little Mermaid Live!",
         "url": "https://open.spotify.com/album/3vld0EGY1kKpRYrjVqFMMc"
       },
@@ -507,6 +487,26 @@
       "duration_ms": 176477,
       "name": "If Only - From \"The Little Mermaid Live!\"",
       "url": "https://open.spotify.com/track/1WM0k6YUk7GwnxXjnDMNnC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Mighty Nein (Prime Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/1QmjGCBvoF3o3VuXC4dHum"
+      },
+      "artists": [
+        {
+          "name": "Auli'i Cravalho",
+          "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
+        },
+        {
+          "name": "Habib",
+          "url": "https://open.spotify.com/artist/5s4yKsjfxsyBtIOCufluoU"
+        }
+      ],
+      "duration_ms": 69293,
+      "name": "Toya, The Vivid Voice",
+      "url": "https://open.spotify.com/track/2FAzZRueBka2OXAcAW4Iky"
     },
     {
       "added_at": null,
@@ -571,6 +571,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Future's in My Hands (Theme from \"Hailey's On It!\")",
+        "url": "https://open.spotify.com/album/1zQH2ZPY82Mul0Ki3tYRKj"
+      },
+      "artists": [
+        {
+          "name": "Auli'i Cravalho",
+          "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
+        }
+      ],
+      "duration_ms": 178166,
+      "name": "The Future's in My Hands - Theme from \"Hailey's On It!\"",
+      "url": "https://open.spotify.com/track/4Fn5xfalnbwbxv0Km0Vhhh"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Mama Who Bore Me (Rise Cast Version)",
         "url": "https://open.spotify.com/album/5htkwqMEyeNMvHdAKGcwm5"
       },
@@ -587,22 +603,6 @@
       "duration_ms": 120960,
       "name": "Mama Who Bore Me - Rise Cast Version",
       "url": "https://open.spotify.com/track/4AxvU1vUh19aQk9aA7QGCQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Future's in My Hands (Theme from \"Hailey's On It!\")",
-        "url": "https://open.spotify.com/album/1zQH2ZPY82Mul0Ki3tYRKj"
-      },
-      "artists": [
-        {
-          "name": "Auli'i Cravalho",
-          "url": "https://open.spotify.com/artist/5mnS9jJdKQQcRSqFu5YPVe"
-        }
-      ],
-      "duration_ms": 178166,
-      "name": "The Future's in My Hands - Theme from \"Hailey's On It!\"",
-      "url": "https://open.spotify.com/track/4Fn5xfalnbwbxv0Km0Vhhh"
     },
     {
       "added_at": null,

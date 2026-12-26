@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Finland.",
-  "num_followers": 188318,
+  "num_followers": 188330,
   "original_name": "Top 50 - Finland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsCpGAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "LAST CHRISTMAS",
         "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
@@ -25,7 +25,23 @@
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
+        {
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Joulun kanssas jaan (feat. Cantores Minores)",
         "url": "https://open.spotify.com/album/4hUrMPSpOYKLtDqdi8zlOS"
@@ -45,23 +61,7 @@
       "url": "https://open.spotify.com/track/3RCxl6HWK4ADOzMbY8FZCw"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        }
-      ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Everyday Is Christmas (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
@@ -77,23 +77,7 @@
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Tulkoon joulu",
-        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
-      },
-      "artists": [
-        {
-          "name": "Suvi Ter\u00e4sniska",
-          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
-        }
-      ],
-      "duration_ms": 277493,
-      "name": "Tulkoon joulu",
-      "url": "https://open.spotify.com/track/1K0ZirzQ9KtHAKOLB5efXs"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Syd\u00e4meeni joulun teen",
         "url": "https://open.spotify.com/album/22VOa9w3witxpYb1NqOY0b"
@@ -109,7 +93,7 @@
       "url": "https://open.spotify.com/track/2Kouu3rnDZ5ZVqWtPEAsGo"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Merry Christmas From Brenda Lee",
         "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
@@ -125,7 +109,23 @@
       "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Tulkoon joulu",
+        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
+      },
+      "artists": [
+        {
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
+        }
+      ],
+      "duration_ms": 277493,
+      "name": "Tulkoon joulu",
+      "url": "https://open.spotify.com/track/1K0ZirzQ9KtHAKOLB5efXs"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Christmas (Deluxe 10th Anniversary Edition)",
         "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
@@ -141,23 +141,7 @@
       "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "duration_ms": 229638,
-      "name": "Underneath the Tree",
-      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
         "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
@@ -173,23 +157,23 @@
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Hiljaisuudessa 2006",
-        "url": "https://open.spotify.com/album/48xHPaOdIKHS8mAas29K5O"
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
       },
       "artists": [
         {
-          "name": "Katri Helena",
-          "url": "https://open.spotify.com/artist/2IfvzNKtnV8PTAh7H6ZVfv"
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
         }
       ],
-      "duration_ms": 206959,
-      "name": "Joulumaa",
-      "url": "https://open.spotify.com/track/3QqsEc7mv1Kq9aWNpQgHsU"
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Feliz Navidad",
         "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
@@ -205,7 +189,23 @@
       "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Hiljaisuudessa 2006",
+        "url": "https://open.spotify.com/album/48xHPaOdIKHS8mAas29K5O"
+      },
+      "artists": [
+        {
+          "name": "Katri Helena",
+          "url": "https://open.spotify.com/artist/2IfvzNKtnV8PTAh7H6ZVfv"
+        }
+      ],
+      "duration_ms": 206959,
+      "name": "Joulumaa",
+      "url": "https://open.spotify.com/track/3QqsEc7mv1Kq9aWNpQgHsU"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Santa Tell Me",
         "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
@@ -221,39 +221,7 @@
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Minun Jouluni",
-        "url": "https://open.spotify.com/album/7rVlIh4Z0nZbqZ6PRQpKNz"
-      },
-      "artists": [
-        {
-          "name": "Antti Tuisku",
-          "url": "https://open.spotify.com/artist/54CMkgIraCOO9pSRfPKiKt"
-        }
-      ],
-      "duration_ms": 239466,
-      "name": "L\u00e4mmin lumi peitt\u00e4\u00e4 maan",
-      "url": "https://open.spotify.com/track/5T4wJfpwn3sEJdA4OovEfR"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Christmas (Deluxe 10th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
-      },
-      "artists": [
-        {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
-        }
-      ],
-      "duration_ms": 121526,
-      "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "The Andy Williams Christmas Album",
         "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
@@ -269,7 +237,7 @@
       "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "A Winter Romance",
         "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
@@ -285,59 +253,39 @@
       "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Lucky Me / Hall Of Fame",
-        "url": "https://open.spotify.com/album/6VAHIQshQXdP5badmy8PKj"
+        "name": "Minun Jouluni",
+        "url": "https://open.spotify.com/album/7rVlIh4Z0nZbqZ6PRQpKNz"
       },
       "artists": [
         {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        },
-        {
-          "name": "Mikael Gabriel",
-          "url": "https://open.spotify.com/artist/79Pc4RR5E625J7dK543jDw"
+          "name": "Antti Tuisku",
+          "url": "https://open.spotify.com/artist/54CMkgIraCOO9pSRfPKiKt"
         }
       ],
-      "duration_ms": 178000,
-      "name": "Lucky Me",
-      "url": "https://open.spotify.com/track/08vkNt7YE2roKvCANAUqXO"
+      "duration_ms": 239466,
+      "name": "L\u00e4mmin lumi peitt\u00e4\u00e4 maan",
+      "url": "https://open.spotify.com/track/5T4wJfpwn3sEJdA4OovEfR"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Linnut muuttaa pois",
-        "url": "https://open.spotify.com/album/2YXSvk3G4nTRFcW7fi3kFa"
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
       },
       "artists": [
         {
-          "name": "pehmoaino",
-          "url": "https://open.spotify.com/artist/4Qk8DhjJRW0Dwd039aVOfr"
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
-      "duration_ms": 279318,
-      "name": "Linnut muuttaa pois",
-      "url": "https://open.spotify.com/track/1UWw5e8oW35KxBjz5TAaSY"
+      "duration_ms": 121526,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Under The Mistletoe (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p"
-      },
-      "artists": [
-        {
-          "name": "Justin Bieber",
-          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-        }
-      ],
-      "duration_ms": 182946,
-      "name": "Mistletoe",
-      "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Signature Box",
         "url": "https://open.spotify.com/album/555NIhJIQ4XoS5N7VglF0v"
@@ -357,27 +305,23 @@
       "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Pime\u00e4 onni (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-        "url": "https://open.spotify.com/album/0aQcQHjFNIOxDpVCsrzwSU"
+        "name": "Under The Mistletoe (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p"
       },
       "artists": [
         {
-          "name": "Ares",
-          "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
-        },
-        {
-          "name": "pehmoaino",
-          "url": "https://open.spotify.com/artist/4Qk8DhjJRW0Dwd039aVOfr"
+          "name": "Justin Bieber",
+          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
         }
       ],
-      "duration_ms": 136810,
-      "name": "Pime\u00e4 onni (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-      "url": "https://open.spotify.com/track/2iTY7nlPGSCR438V8XRNCP"
+      "duration_ms": 182946,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Dancing with Strangers (Deluxe Edition, 2019 Remaster)",
         "url": "https://open.spotify.com/album/5tR0alqUd1KMW37vPnsOC4"
@@ -393,87 +337,7 @@
       "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Terra",
-        "url": "https://open.spotify.com/album/1dj8j4bYtVa6cuKw5ccll5"
-      },
-      "artists": [
-        {
-          "name": "Jenni Vartiainen",
-          "url": "https://open.spotify.com/artist/6PP1ZiMzBbTeRqGvhr3pV9"
-        }
-      ],
-      "duration_ms": 254466,
-      "name": "Tule meille jouluksi",
-      "url": "https://open.spotify.com/track/4WfcvoGZvyUysZBiO7DtAP"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Tulkoon joulu",
-        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
-      },
-      "artists": [
-        {
-          "name": "Suvi Ter\u00e4sniska",
-          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
-        }
-      ],
-      "duration_ms": 198733,
-      "name": "Hei mummo",
-      "url": "https://open.spotify.com/track/1gWJ4zaBSkyICr7wTEygS9"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Kirje joulupukille",
-        "url": "https://open.spotify.com/album/6VRtgMHZNe45y0mQvJhEyG"
-      },
-      "artists": [
-        {
-          "name": "Vesala",
-          "url": "https://open.spotify.com/artist/5fyBhURKALJ81CC9X4DvZP"
-        }
-      ],
-      "duration_ms": 196433,
-      "name": "Kirje joulupukille",
-      "url": "https://open.spotify.com/track/66Vf08SRjwVU8O5ru8pw30"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Kaikkien Aikojen Paras Joululevy 2",
-        "url": "https://open.spotify.com/album/0hdLTJ9wzz7rYYii8txiUp"
-      },
-      "artists": [
-        {
-          "name": "J. Karjalainen",
-          "url": "https://open.spotify.com/artist/03WFRA66hsZpJ5rqylE0vQ"
-        }
-      ],
-      "duration_ms": 175346,
-      "name": "Joulupukin T\u00f6iss\u00e4",
-      "url": "https://open.spotify.com/track/5capWv86zDd1EsxcDHOnh2"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Tulkoon joulu",
-        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
-      },
-      "artists": [
-        {
-          "name": "Suvi Ter\u00e4sniska",
-          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
-        }
-      ],
-      "duration_ms": 220773,
-      "name": "Varpunen jouluaamuna",
-      "url": "https://open.spotify.com/track/6zAQuHIi9gENYJTYuwJmvU"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Sleigh Ride",
         "url": "https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s"
@@ -489,7 +353,23 @@
       "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Terra",
+        "url": "https://open.spotify.com/album/1dj8j4bYtVa6cuKw5ccll5"
+      },
+      "artists": [
+        {
+          "name": "Jenni Vartiainen",
+          "url": "https://open.spotify.com/artist/6PP1ZiMzBbTeRqGvhr3pV9"
+        }
+      ],
+      "duration_ms": 254466,
+      "name": "Tule meille jouluksi",
+      "url": "https://open.spotify.com/track/4WfcvoGZvyUysZBiO7DtAP"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Darlene Love Feat. Winter Wonderland",
         "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
@@ -505,23 +385,23 @@
       "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Syd\u00e4meeni joulun teen",
-        "url": "https://open.spotify.com/album/22VOa9w3witxpYb1NqOY0b"
+        "name": "Tulkoon joulu",
+        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
       },
       "artists": [
         {
-          "name": "Vesa-Matti Loiri",
-          "url": "https://open.spotify.com/artist/1C3guep1CayLvcFFadeQBt"
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
         }
       ],
-      "duration_ms": 410923,
-      "name": "Tonttu",
-      "url": "https://open.spotify.com/track/6Fp6QpQkrjBp5WWLQnlbHM"
+      "duration_ms": 198733,
+      "name": "Hei mummo",
+      "url": "https://open.spotify.com/track/1gWJ4zaBSkyICr7wTEygS9"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "+-=\u00f7\u00d7 (Tour Collection: Live)",
         "url": "https://open.spotify.com/album/06Frlgl1cZOIKxNVSYrxTO"
@@ -541,55 +421,7 @@
       "url": "https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Joulun henki",
-        "url": "https://open.spotify.com/album/4GxkzDHzHRaafmLuy1TNij"
-      },
-      "artists": [
-        {
-          "name": "Suvi Ter\u00e4sniska",
-          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
-        }
-      ],
-      "duration_ms": 249760,
-      "name": "T\u00e4hti t\u00e4hdist\u00e4 kirkkain",
-      "url": "https://open.spotify.com/track/3alPDAOFUigcNwfR0sjjw7"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Varasteleva joulupukki",
-        "url": "https://open.spotify.com/album/5wTKywilRrl4uWS1dyB7bR"
-      },
-      "artists": [
-        {
-          "name": "Leevi and the leavings",
-          "url": "https://open.spotify.com/artist/5wVZvTmFDwXj7ZOc4AQZ7H"
-        }
-      ],
-      "duration_ms": 218200,
-      "name": "Jossain on kai viel\u00e4 joulu",
-      "url": "https://open.spotify.com/track/1SrJgsaUN5heU57gpCWbAU"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Joulun Rauhaa",
-        "url": "https://open.spotify.com/album/3dC2Cj3EjD5nxSBjzZlX55"
-      },
-      "artists": [
-        {
-          "name": "Happoradio",
-          "url": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd"
-        }
-      ],
-      "duration_ms": 234901,
-      "name": "Joulun rauhaa",
-      "url": "https://open.spotify.com/track/2BAzqEPPHFYIqAiYqKrPVA"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Christmas Hits",
         "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
@@ -605,58 +437,26 @@
       "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "DONY WONTANA",
-        "url": "https://open.spotify.com/album/2zDhzRulKUwl6Kqy3p2F1j"
+        "name": "Kaikkien Aikojen Paras Joululevy 2",
+        "url": "https://open.spotify.com/album/0hdLTJ9wzz7rYYii8txiUp"
       },
       "artists": [
         {
-          "name": "Dw",
-          "url": "https://open.spotify.com/artist/15Z5mFdFBkUbtTZhI0DDVP"
+          "name": "J. Karjalainen",
+          "url": "https://open.spotify.com/artist/03WFRA66hsZpJ5rqylE0vQ"
         }
       ],
-      "duration_ms": 139565,
-      "name": "PALOKUNTA",
-      "url": "https://open.spotify.com/track/2WnksYjjGqdp98V7soUbyd"
+      "duration_ms": 175346,
+      "name": "Joulupukin T\u00f6iss\u00e4",
+      "url": "https://open.spotify.com/track/5capWv86zDd1EsxcDHOnh2"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "V\u00e4\u00e4r\u00e4 nainen",
-        "url": "https://open.spotify.com/album/2Xkg1wjQyp1x92rb9wLz8T"
-      },
-      "artists": [
-        {
-          "name": "Ida",
-          "url": "https://open.spotify.com/artist/2Jfsm2UQsgIpyfnksNNIzj"
-        }
-      ],
-      "duration_ms": 195775,
-      "name": "V\u00e4\u00e4r\u00e4 nainen",
-      "url": "https://open.spotify.com/track/3FeIpGFzEsR2rmPR0ZjPrJ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Joulu",
-        "url": "https://open.spotify.com/album/02Btk2BgBMY3KD7AnMkot9"
-      },
-      "artists": [
-        {
-          "name": "Rajaton",
-          "url": "https://open.spotify.com/artist/3ZfVp9mvvJt4Zly7lxgcaR"
-        }
-      ],
-      "duration_ms": 203600,
-      "name": "Tonttu",
-      "url": "https://open.spotify.com/track/1rkqIAbd5OMS3tCL2QiTsH"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Joulun henki",
-        "url": "https://open.spotify.com/album/4GxkzDHzHRaafmLuy1TNij"
+        "name": "Tulkoon joulu",
+        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
       },
       "artists": [
         {
@@ -664,12 +464,28 @@
           "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
         }
       ],
-      "duration_ms": 291880,
-      "name": "Taivas syliss\u00e4ni",
-      "url": "https://open.spotify.com/track/2CpaM8Mba4YCtRXtAE9OKU"
+      "duration_ms": 220773,
+      "name": "Varpunen jouluaamuna",
+      "url": "https://open.spotify.com/track/6zAQuHIi9gENYJTYuwJmvU"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Kirje joulupukille",
+        "url": "https://open.spotify.com/album/6VRtgMHZNe45y0mQvJhEyG"
+      },
+      "artists": [
+        {
+          "name": "Vesala",
+          "url": "https://open.spotify.com/artist/5fyBhURKALJ81CC9X4DvZP"
+        }
+      ],
+      "duration_ms": 196433,
+      "name": "Kirje joulupukille",
+      "url": "https://open.spotify.com/track/66Vf08SRjwVU8O5ru8pw30"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Syd\u00e4meeni joulun teen",
         "url": "https://open.spotify.com/album/22VOa9w3witxpYb1NqOY0b"
@@ -680,60 +496,44 @@
           "url": "https://open.spotify.com/artist/1C3guep1CayLvcFFadeQBt"
         }
       ],
-      "duration_ms": 227148,
-      "name": "Varpunen jouluaamuna",
-      "url": "https://open.spotify.com/track/3IwuErQy06KIn7DHwIxQRJ"
+      "duration_ms": 410923,
+      "name": "Tonttu",
+      "url": "https://open.spotify.com/track/6Fp6QpQkrjBp5WWLQnlbHM"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Taivas syliss\u00e4ni",
-        "url": "https://open.spotify.com/album/5gNL5pSqihPYCAKtjwpdiK"
+        "name": "Joulun Rauhaa",
+        "url": "https://open.spotify.com/album/3dC2Cj3EjD5nxSBjzZlX55"
       },
       "artists": [
         {
-          "name": "Ilta",
-          "url": "https://open.spotify.com/artist/7wpzJLl0ElNQwRRsALqUSd"
+          "name": "Happoradio",
+          "url": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd"
         }
       ],
-      "duration_ms": 202454,
-      "name": "Taivas syliss\u00e4ni",
-      "url": "https://open.spotify.com/track/1LecaAoGYag5SGnVdj924O"
+      "duration_ms": 234901,
+      "name": "Joulun rauhaa",
+      "url": "https://open.spotify.com/track/2BAzqEPPHFYIqAiYqKrPVA"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "My Only Wish (This Year)",
-        "url": "https://open.spotify.com/album/3Hocp9QorapDRHSyZ1AOVL"
+        "name": "Varasteleva joulupukki",
+        "url": "https://open.spotify.com/album/5wTKywilRrl4uWS1dyB7bR"
       },
       "artists": [
         {
-          "name": "Britney Spears",
-          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
+          "name": "Leevi and the leavings",
+          "url": "https://open.spotify.com/artist/5wVZvTmFDwXj7ZOc4AQZ7H"
         }
       ],
-      "duration_ms": 255293,
-      "name": "My Only Wish (This Year)",
-      "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM"
+      "duration_ms": 218200,
+      "name": "Jossain on kai viel\u00e4 joulu",
+      "url": "https://open.spotify.com/track/1SrJgsaUN5heU57gpCWbAU"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Merry Christmas Everyone",
-        "url": "https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa"
-      },
-      "artists": [
-        {
-          "name": "Shakin' Stevens",
-          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
-        }
-      ],
-      "duration_ms": 220160,
-      "name": "Merry Christmas Everyone",
-      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "If I Should Fall from Grace with God (Expanded Edition)",
         "url": "https://open.spotify.com/album/4V92Puney9WxGPecKtLG4L"
@@ -753,7 +553,23 @@
       "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Syd\u00e4meeni joulun teen",
+        "url": "https://open.spotify.com/album/22VOa9w3witxpYb1NqOY0b"
+      },
+      "artists": [
+        {
+          "name": "Vesa-Matti Loiri",
+          "url": "https://open.spotify.com/artist/1C3guep1CayLvcFFadeQBt"
+        }
+      ],
+      "duration_ms": 227148,
+      "name": "Varpunen jouluaamuna",
+      "url": "https://open.spotify.com/track/3IwuErQy06KIn7DHwIxQRJ"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "Christmas Songs by Sinatra",
         "url": "https://open.spotify.com/album/4XbPmVHP7EYBMoE7ZVjKCU"
@@ -773,43 +589,7 @@
       "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
-        "url": "https://open.spotify.com/album/1mqegH5yXJDGH6P6rwznOz"
-      },
-      "artists": [
-        {
-          "name": "Cledos",
-          "url": "https://open.spotify.com/artist/0xbbe6a1x6g5eGBQfzjWSe"
-        }
-      ],
-      "duration_ms": 161470,
-      "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
-      "url": "https://open.spotify.com/track/5lL9LlRCtdGi2o5bFD121w"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
-      "album": {
-        "name": "When Christmas Comes Around...",
-        "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        },
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 242644,
-      "name": "Santa, Can\u2019t You Hear Me",
-      "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
-    },
-    {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
         "name": "White Christmas",
         "url": "https://open.spotify.com/album/42KK3F8HTm1dyv5iFsCXdw"
@@ -833,24 +613,240 @@
       "url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR"
     },
     {
-      "added_at": "2026-12-24 16:18:28",
+      "added_at": "2026-12-25 15:56:13",
       "album": {
-        "name": "Mansion Music",
-        "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
+        "name": "Joulu",
+        "url": "https://open.spotify.com/album/02Btk2BgBMY3KD7AnMkot9"
       },
       "artists": [
         {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        },
-        {
-          "name": "Turisti",
-          "url": "https://open.spotify.com/artist/6IKJyoGeFRCRDb90U6AEzp"
+          "name": "Rajaton",
+          "url": "https://open.spotify.com/artist/3ZfVp9mvvJt4Zly7lxgcaR"
         }
       ],
-      "duration_ms": 168000,
-      "name": "Mannerheim",
-      "url": "https://open.spotify.com/track/1XroWO4bK8wj5mYgvc9Dvo"
+      "duration_ms": 203600,
+      "name": "Tonttu",
+      "url": "https://open.spotify.com/track/1rkqIAbd5OMS3tCL2QiTsH"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Merry Christmas Everyone",
+        "url": "https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa"
+      },
+      "artists": [
+        {
+          "name": "Shakin' Stevens",
+          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
+        }
+      ],
+      "duration_ms": 220160,
+      "name": "Merry Christmas Everyone",
+      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "My Only Wish (This Year)",
+        "url": "https://open.spotify.com/album/3Hocp9QorapDRHSyZ1AOVL"
+      },
+      "artists": [
+        {
+          "name": "Britney Spears",
+          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
+        }
+      ],
+      "duration_ms": 255293,
+      "name": "My Only Wish (This Year)",
+      "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Joulun henki",
+        "url": "https://open.spotify.com/album/4GxkzDHzHRaafmLuy1TNij"
+      },
+      "artists": [
+        {
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
+        }
+      ],
+      "duration_ms": 291880,
+      "name": "Taivas syliss\u00e4ni",
+      "url": "https://open.spotify.com/track/2CpaM8Mba4YCtRXtAE9OKU"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Joulun henki",
+        "url": "https://open.spotify.com/album/4GxkzDHzHRaafmLuy1TNij"
+      },
+      "artists": [
+        {
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
+        }
+      ],
+      "duration_ms": 249760,
+      "name": "T\u00e4hti t\u00e4hdist\u00e4 kirkkain",
+      "url": "https://open.spotify.com/track/3alPDAOFUigcNwfR0sjjw7"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "When Christmas Comes Around...",
+        "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        },
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 242644,
+      "name": "Santa, Can\u2019t You Hear Me",
+      "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Taivas syliss\u00e4ni",
+        "url": "https://open.spotify.com/album/5gNL5pSqihPYCAKtjwpdiK"
+      },
+      "artists": [
+        {
+          "name": "Ilta",
+          "url": "https://open.spotify.com/artist/7wpzJLl0ElNQwRRsALqUSd"
+        }
+      ],
+      "duration_ms": 202454,
+      "name": "Taivas syliss\u00e4ni",
+      "url": "https://open.spotify.com/track/1LecaAoGYag5SGnVdj924O"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+      },
+      "artists": [
+        {
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "duration_ms": 68760,
+      "name": "Deck The Hall - Remastered 1999",
+      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Christmas Lights",
+        "url": "https://open.spotify.com/album/06CvxUVwS8h2aJYcCtApgy"
+      },
+      "artists": [
+        {
+          "name": "Coldplay",
+          "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+        }
+      ],
+      "duration_ms": 242495,
+      "name": "Christmas Lights",
+      "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Do They Know It\u2019s Christmas?",
+        "url": "https://open.spotify.com/album/2WlRAsKdyYOwg2tdBjxVwq"
+      },
+      "artists": [
+        {
+          "name": "Band Aid",
+          "url": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ"
+        }
+      ],
+      "duration_ms": 222533,
+      "name": "Do They Know It's Christmas? - 1984 Version",
+      "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Greatest Christmas Songs",
+        "url": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7"
+      },
+      "artists": [
+        {
+          "name": "Perry Como",
+          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+        },
+        {
+          "name": "The Fontane Sisters",
+          "url": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15"
+        },
+        {
+          "name": "Mitchell Ayres & His Orchestra",
+          "url": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5"
+        }
+      ],
+      "duration_ms": 155933,
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+      "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Jouluvalot",
+        "url": "https://open.spotify.com/album/3u62lMJdbCasLuYWFl38dp"
+      },
+      "artists": [
+        {
+          "name": "Ellinoora",
+          "url": "https://open.spotify.com/artist/3c9CUpHeB5BCQOHp8uiPzY"
+        }
+      ],
+      "duration_ms": 241933,
+      "name": "Jouluvalot",
+      "url": "https://open.spotify.com/track/1LmcwPzv0doj7b2waPtZvF"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Syd\u00e4meeni joulun teen",
+        "url": "https://open.spotify.com/album/22VOa9w3witxpYb1NqOY0b"
+      },
+      "artists": [
+        {
+          "name": "Vesa-Matti Loiri",
+          "url": "https://open.spotify.com/artist/1C3guep1CayLvcFFadeQBt"
+        }
+      ],
+      "duration_ms": 191575,
+      "name": "Heinill\u00e4 h\u00e4rkien kaukalon",
+      "url": "https://open.spotify.com/track/7zGAw542Yr5WA7hyF9FCKR"
+    },
+    {
+      "added_at": "2026-12-25 15:56:13",
+      "album": {
+        "name": "Tulkoon joulu",
+        "url": "https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP"
+      },
+      "artists": [
+        {
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
+        }
+      ],
+      "duration_ms": 281000,
+      "name": "Tonttu",
+      "url": "https://open.spotify.com/track/5x60WCv0OvuWygiB2WKv0h"
     }
   ],
   "unique_name": "Top 50 - Finland",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 
 > כל הפופ היפה והמרגש של ישראל\. קאבר: לירן דנינו
 
-[Spotify](https://open.spotify.com/user/spotify) - 61,653 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 61,655 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 | 49 | [Terrified](https://open.spotify.com/track/6Bz6DN42ftWAuyIxkA1ndk) | [Gali Givon](https://open.spotify.com/artist/2DiOrNDsdtk2BAPfBhnPEQ) | [Terrified](https://open.spotify.com/album/6EJSpC8jDIxbK1AqieDSu0) | 3:17 |
 | 50 | [LOVER](https://open.spotify.com/track/0rrE9cCu5jcJb73vV91Of9) | [Tamir](https://open.spotify.com/artist/5FCbf39u4swxvJaxC2ZcDf) | [LOVER](https://open.spotify.com/album/76zpe93VtjJJcjS5V7zSTv) | 3:14 |
 
-Snapshot ID: `AAAAAI38+kup508EzhJI/MtN0PA/1dk1`
+Snapshot ID: `AAAAAB/TK1aVJmKZST+g3yHb82y9xNYK`

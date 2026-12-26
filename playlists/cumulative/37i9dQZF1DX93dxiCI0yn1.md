@@ -2,7 +2,7 @@
 
 ### [RAPSTAR 2026](https://open.spotify.com/playlist/37i9dQZF1DX93dxiCI0yn1)
 
-> 【CAMP STAGE楽曲公開】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
+> 【RAPSTAR CAMP楽曲公開】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
 521 songs - 1 day 0 hr 44 min
 

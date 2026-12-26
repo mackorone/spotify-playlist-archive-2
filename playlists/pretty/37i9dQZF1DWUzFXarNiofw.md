@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: Ty Dolla $ign, Joyce Wrice and Keith Turner
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,824 likes - 250 songs - 13 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,838 likes - 250 songs - 13 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -157,7 +157,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 147 | [GREEN GRASS](https://open.spotify.com/track/7C5VitZZmrt9CfNfT00Nv6) | [Emmy Meli](https://open.spotify.com/artist/71szvmFWd7TUa7b6XmXj9k), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz), [Swindle](https://open.spotify.com/artist/1gH9xoeNySnEkCtR2kbPiQ) | [GREEN GRASS](https://open.spotify.com/album/50ocvp4pMX4B2oQFa2g0em) | 2:24 |
 | 148 | [Honeymoon](https://open.spotify.com/track/160wVfS6OgXxhyPkDYOhLi) | [54 Ultra](https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ) | [Honeymoon](https://open.spotify.com/album/5HZocqevwnLexkjpNCmG1l) | 3:08 |
 | 149 | [Real Romantic](https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G) | [Zsela](https://open.spotify.com/artist/7IYuY1VszmoEUu4o3tNgC6) | [Real Romantic](https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm) | 3:25 |
-| 150 | [Brown Suga \(Live\)](https://open.spotify.com/track/3te05e0S0b9Ekw7HKUptet) | [Dende](https://open.spotify.com/artist/0xq4TZno4XwBzkbLnBAhlF) | [Brown Suga Pack](https://open.spotify.com/album/7cR6IRFuRfsUfbubItNTKi) | 2:45 |
+| 150 | [Brown Suga \- Live](https://open.spotify.com/track/3te05e0S0b9Ekw7HKUptet) | [Dende](https://open.spotify.com/artist/0xq4TZno4XwBzkbLnBAhlF) | [Brown Suga Pack](https://open.spotify.com/album/7cR6IRFuRfsUfbubItNTKi) | 2:45 |
 | 151 | [freedom](https://open.spotify.com/track/6mi5LcRovenEeifhxaEGPl) | [Isaiah Kaleo](https://open.spotify.com/artist/13b0dupEOyYPm8dZqbqtb5) | [freedom](https://open.spotify.com/album/5m4EGBGTkQCyMyk18hzAL9) | 3:26 |
 | 152 | [icanthelpit](https://open.spotify.com/track/7th1vaGa2juBYR0LTJ2Dxw) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [icanthelpit](https://open.spotify.com/album/5DiFh0gEGFvcQW80btnhuV) | 2:17 |
 | 153 | [Edge of the World](https://open.spotify.com/track/4AoImzpO7KR5WPG1sKKoXF) | [dexter in the newsagent](https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa) | [Edge of the World](https://open.spotify.com/album/0hvPBpoZaslvJG92YZRO8H) | 2:51 |

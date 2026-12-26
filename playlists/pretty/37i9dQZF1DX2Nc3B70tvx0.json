@@ -1,12 +1,12 @@
 {
   "description": "brand new indie songs in high rotation. Cover: Emma Ogier",
-  "num_followers": 1894065,
+  "num_followers": 1893957,
   "original_name": "Indie's Top 50",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA/TvCrg5lR4Zx2T5OvqStVv5zAH",
+  "snapshot_id": "AAAAAHrMoR/2vjvStJhiWWARSUcNtXa7",
   "tracks": [
     {
       "added_at": "2026-10-16 04:01:22",
@@ -213,6 +213,22 @@
       "url": "https://open.spotify.com/track/6eZdZWIjhIGU7OR0FhmvqJ"
     },
     {
+      "added_at": "2026-12-25 05:00:27",
+      "album": {
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
+      },
+      "artists": [
+        {
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
+        }
+      ],
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
       "added_at": "2026-12-18 04:41:46",
       "album": {
         "name": "Swimmers",
@@ -227,6 +243,22 @@
       "duration_ms": 278877,
       "name": "Swimmers",
       "url": "https://open.spotify.com/track/02eFONg4nRjHnYf0VnfcBc"
+    },
+    {
+      "added_at": "2026-12-25 05:00:27",
+      "album": {
+        "name": "When the Angel Hits the Pavement",
+        "url": "https://open.spotify.com/album/26zKUa0tCz8oOkCznlaux5"
+      },
+      "artists": [
+        {
+          "name": "Sedona",
+          "url": "https://open.spotify.com/artist/4ai3OpxVFijS26mHVzevoi"
+        }
+      ],
+      "duration_ms": 174144,
+      "name": "When the Angel Hits the Pavement",
+      "url": "https://open.spotify.com/track/2ByOCn4CtoJkI5h30vR1et"
     },
     {
       "added_at": "2026-12-18 04:41:46",

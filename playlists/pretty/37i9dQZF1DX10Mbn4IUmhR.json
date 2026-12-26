@@ -1,6 +1,6 @@
 {
   "description": "Your frequency for today's hottest pop tracks in Mzansi. Cover: Tyla",
-  "num_followers": 6687,
+  "num_followers": 6686,
   "original_name": "pop fm",
   "owner": {
     "name": "Spotify",
@@ -919,6 +919,22 @@
     {
       "added_at": "2026-10-06 10:17:15",
       "album": {
+        "name": "Only Like You Do",
+        "url": "https://open.spotify.com/album/3pUou1oes1CEVrST0w4aMr"
+      },
+      "artists": [
+        {
+          "name": "EASY FREAK",
+          "url": "https://open.spotify.com/artist/5X9T1si7pOUmy2IayH147S"
+        }
+      ],
+      "duration_ms": 190733,
+      "name": "Only Like You Do",
+      "url": "https://open.spotify.com/track/0ENqC0poWs0qhVHKOFI3gy"
+    },
+    {
+      "added_at": "2026-10-06 10:17:15",
+      "album": {
         "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]",
         "url": "https://open.spotify.com/album/6qg58bqEAREvTlAo0ytie9"
       },
@@ -935,22 +951,6 @@
       "duration_ms": 184653,
       "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]",
       "url": "https://open.spotify.com/track/25jdAC3wA5yiwKkGD1n7t2"
-    },
-    {
-      "added_at": "2026-10-06 10:17:15",
-      "album": {
-        "name": "Only Like You Do",
-        "url": "https://open.spotify.com/album/3pUou1oes1CEVrST0w4aMr"
-      },
-      "artists": [
-        {
-          "name": "EASY FREAK",
-          "url": "https://open.spotify.com/artist/5X9T1si7pOUmy2IayH147S"
-        }
-      ],
-      "duration_ms": 190733,
-      "name": "Only Like You Do",
-      "url": "https://open.spotify.com/track/0ENqC0poWs0qhVHKOFI3gy"
     },
     {
       "added_at": "2026-10-06 10:17:15",

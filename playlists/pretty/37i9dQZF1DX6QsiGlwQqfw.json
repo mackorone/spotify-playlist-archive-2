@@ -1,6 +1,6 @@
 {
   "description": "Instrumentals from the North Indian school of music.",
-  "num_followers": 59365,
+  "num_followers": 59370,
   "original_name": "Hindustani Instrumental",
   "owner": {
     "name": "Spotify",
@@ -247,26 +247,6 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "AMMP Signature Series Volume 4 - Rag Manj Khammaj / Rag Misra Mand",
-        "url": "https://open.spotify.com/album/1Td23rJHTglRiuGmiGO6W2"
-      },
-      "artists": [
-        {
-          "name": "Ustad Ali Akbar Khan / Pandit Nikhil Banerjee",
-          "url": "https://open.spotify.com/artist/1jelB3sYBf9MGpcd0GUlns"
-        },
-        {
-          "name": "Mahapurush Misra",
-          "url": "https://open.spotify.com/artist/29kLzsMucI6Ao40Yk7jT5B"
-        }
-      ],
-      "duration_ms": 1290800,
-      "name": "Rag Misra Mand",
-      "url": "https://open.spotify.com/track/0ppq8cAPs91MBoUb4vMiCw"
-    },
-    {
-      "added_at": "2026-12-15 10:38:29",
-      "album": {
         "name": "Maestro's Choice",
         "url": "https://open.spotify.com/album/39jlxBdhC0zrBvh8WjSo8Y"
       },
@@ -299,6 +279,26 @@
       "duration_ms": 1000724,
       "name": "The Beauty of Sangat (feat. Pt. Shivkumar Sharma)",
       "url": "https://open.spotify.com/track/4hX5EPwNbF2a3hdasPewqc"
+    },
+    {
+      "added_at": "2026-12-15 10:38:29",
+      "album": {
+        "name": "AMMP Signature Series Volume 4 - Rag Manj Khammaj / Rag Misra Mand",
+        "url": "https://open.spotify.com/album/1Td23rJHTglRiuGmiGO6W2"
+      },
+      "artists": [
+        {
+          "name": "Ustad Ali Akbar Khan / Pandit Nikhil Banerjee",
+          "url": "https://open.spotify.com/artist/1jelB3sYBf9MGpcd0GUlns"
+        },
+        {
+          "name": "Mahapurush Misra",
+          "url": "https://open.spotify.com/artist/29kLzsMucI6Ao40Yk7jT5B"
+        }
+      ],
+      "duration_ms": 1290800,
+      "name": "Rag Misra Mand",
+      "url": "https://open.spotify.com/track/0ppq8cAPs91MBoUb4vMiCw"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -423,6 +423,26 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
+        "name": "Synergy",
+        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
+      },
+      "artists": [
+        {
+          "name": "Nayan Ghosh",
+          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
+        },
+        {
+          "name": "Ishaan Ghosh",
+          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+        }
+      ],
+      "duration_ms": 835312,
+      "name": "Komal Rishabh Asavari - Jhaptaal",
+      "url": "https://open.spotify.com/track/3j01dFrZ4yHMlwBwXDbc7d"
+    },
+    {
+      "added_at": "2026-12-15 10:38:29",
+      "album": {
         "name": "Home",
         "url": "https://open.spotify.com/album/7yzxuIjdVvqj6xbT9N7G8X"
       },
@@ -447,26 +467,6 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Zarin Daruwala",
-        "url": "https://open.spotify.com/album/5jdzlSnMHnc9QasQimxhGb"
-      },
-      "artists": [
-        {
-          "name": "Pandit Vibhav Nageshkar",
-          "url": "https://open.spotify.com/artist/4wIohauC6Hl22Kt2F2bD1m"
-        },
-        {
-          "name": "Zarin Daruwala",
-          "url": "https://open.spotify.com/artist/3xXsIF0r4I6TRbRdY1SS78"
-        }
-      ],
-      "duration_ms": 418466,
-      "name": "Raga Jansanmohini - Alap Jod Zala - Gat Vilambit Roopak Taal - Gat Drut Teentaal",
-      "url": "https://open.spotify.com/track/0UPhauX8iJHJAzHMEN7ULN"
-    },
-    {
-      "added_at": "2026-12-15 10:38:29",
-      "album": {
         "name": "Ethereal - Splendour of Mewar",
         "url": "https://open.spotify.com/album/4psBgEkC4mOMoWnoxUZPAn"
       },
@@ -483,22 +483,22 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Synergy",
-        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
+        "name": "Zarin Daruwala",
+        "url": "https://open.spotify.com/album/5jdzlSnMHnc9QasQimxhGb"
       },
       "artists": [
         {
-          "name": "Nayan Ghosh",
-          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
+          "name": "Pandit Vibhav Nageshkar",
+          "url": "https://open.spotify.com/artist/4wIohauC6Hl22Kt2F2bD1m"
         },
         {
-          "name": "Ishaan Ghosh",
-          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+          "name": "Zarin Daruwala",
+          "url": "https://open.spotify.com/artist/3xXsIF0r4I6TRbRdY1SS78"
         }
       ],
-      "duration_ms": 835312,
-      "name": "Komal Rishabh Asavari - Jhaptaal",
-      "url": "https://open.spotify.com/track/3j01dFrZ4yHMlwBwXDbc7d"
+      "duration_ms": 418466,
+      "name": "Raga Jansanmohini - Alap Jod Zala - Gat Vilambit Roopak Taal - Gat Drut Teentaal",
+      "url": "https://open.spotify.com/track/0UPhauX8iJHJAzHMEN7ULN"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -547,6 +547,26 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
+        "name": "Synergy",
+        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
+      },
+      "artists": [
+        {
+          "name": "Nayan Ghosh",
+          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
+        },
+        {
+          "name": "Ishaan Ghosh",
+          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+        }
+      ],
+      "duration_ms": 1236085,
+      "name": "Tilak Kamod",
+      "url": "https://open.spotify.com/track/1B9Y1TJJYIqtdCZcMXIEv0"
+    },
+    {
+      "added_at": "2026-12-15 10:38:29",
+      "album": {
         "name": "Young Masters - Kala Ramnath",
         "url": "https://open.spotify.com/album/3Cw8FheJhkCRk5a2QDQIhW"
       },
@@ -575,26 +595,6 @@
       "duration_ms": 1573306,
       "name": "Darbari Kanada, Alap",
       "url": "https://open.spotify.com/track/4VXkCcN0Rk0sIOrotrNsnD"
-    },
-    {
-      "added_at": "2026-12-15 10:38:29",
-      "album": {
-        "name": "Synergy",
-        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
-      },
-      "artists": [
-        {
-          "name": "Nayan Ghosh",
-          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
-        },
-        {
-          "name": "Ishaan Ghosh",
-          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
-        }
-      ],
-      "duration_ms": 1236085,
-      "name": "Tilak Kamod",
-      "url": "https://open.spotify.com/track/1B9Y1TJJYIqtdCZcMXIEv0"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -631,22 +631,22 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Raag Jhinjhoti by Ronu Majumdar",
-        "url": "https://open.spotify.com/album/7l5QepzzzRX79oT2Yu4qWI"
+        "name": "Synergy",
+        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
       },
       "artists": [
         {
-          "name": "Ronu Majumdar",
-          "url": "https://open.spotify.com/artist/2BtkOvKNQUqyBvK5pnSx3P"
+          "name": "Nayan Ghosh",
+          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
         },
         {
-          "name": "Ojas Adhiya",
-          "url": "https://open.spotify.com/artist/2sDMiRPYyxqIhyiyqH89jJ"
+          "name": "Ishaan Ghosh",
+          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
         }
       ],
-      "duration_ms": 1284254,
-      "name": "Raag Jhinjhoti 7.5 beats",
-      "url": "https://open.spotify.com/track/0nY3sZQ0seYfr64U0YWWw7"
+      "duration_ms": 1011907,
+      "name": "Purvi - Alap & Vilambit",
+      "url": "https://open.spotify.com/track/4YWDiGHsCcdW1OjfVDY84w"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -667,22 +667,22 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Synergy",
-        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
+        "name": "Raag Jhinjhoti by Ronu Majumdar",
+        "url": "https://open.spotify.com/album/7l5QepzzzRX79oT2Yu4qWI"
       },
       "artists": [
         {
-          "name": "Nayan Ghosh",
-          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
+          "name": "Ronu Majumdar",
+          "url": "https://open.spotify.com/artist/2BtkOvKNQUqyBvK5pnSx3P"
         },
         {
-          "name": "Ishaan Ghosh",
-          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+          "name": "Ojas Adhiya",
+          "url": "https://open.spotify.com/artist/2sDMiRPYyxqIhyiyqH89jJ"
         }
       ],
-      "duration_ms": 1011907,
-      "name": "Purvi - Alap & Vilambit",
-      "url": "https://open.spotify.com/track/4YWDiGHsCcdW1OjfVDY84w"
+      "duration_ms": 1284254,
+      "name": "Raag Jhinjhoti 7.5 beats",
+      "url": "https://open.spotify.com/track/0nY3sZQ0seYfr64U0YWWw7"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -727,18 +727,22 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Rough Guide to Indian Classical Music",
-        "url": "https://open.spotify.com/album/3hqdUUtLEQmxorRMI5hE0l"
+        "name": "Synergy",
+        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
       },
       "artists": [
         {
-          "name": "Pandit Brij Bhushan Kabra, Pandit Hariprasad Chaurasia & Pandit Shivkumar Sharma",
-          "url": "https://open.spotify.com/artist/6MqnhMsiafcPAePqc1e22r"
+          "name": "Nayan Ghosh",
+          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
+        },
+        {
+          "name": "Ishaan Ghosh",
+          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
         }
       ],
-      "duration_ms": 374173,
-      "name": "Ahir Bhairav",
-      "url": "https://open.spotify.com/track/3JLewKQMn2Xo9MPTFOTyFC"
+      "duration_ms": 768704,
+      "name": "Bhairavi",
+      "url": "https://open.spotify.com/track/41qRjfa7Lpxs9nN0RdFAfZ"
     },
     {
       "added_at": "2026-12-15 10:38:29",
@@ -759,22 +763,18 @@
     {
       "added_at": "2026-12-15 10:38:29",
       "album": {
-        "name": "Synergy",
-        "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
+        "name": "Rough Guide to Indian Classical Music",
+        "url": "https://open.spotify.com/album/3hqdUUtLEQmxorRMI5hE0l"
       },
       "artists": [
         {
-          "name": "Nayan Ghosh",
-          "url": "https://open.spotify.com/artist/5kk5TShwoM4mlhJWFqGeCF"
-        },
-        {
-          "name": "Ishaan Ghosh",
-          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+          "name": "Pandit Brij Bhushan Kabra, Pandit Hariprasad Chaurasia & Pandit Shivkumar Sharma",
+          "url": "https://open.spotify.com/artist/6MqnhMsiafcPAePqc1e22r"
         }
       ],
-      "duration_ms": 768704,
-      "name": "Bhairavi",
-      "url": "https://open.spotify.com/track/41qRjfa7Lpxs9nN0RdFAfZ"
+      "duration_ms": 374173,
+      "name": "Ahir Bhairav",
+      "url": "https://open.spotify.com/track/3JLewKQMn2Xo9MPTFOTyFC"
     },
     {
       "added_at": "2026-12-15 10:38:29",

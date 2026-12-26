@@ -1698,7 +1698,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 132500,
       "name": "3K (KRESKA KROPKA KRESKA)",
       "url": "https://open.spotify.com/track/4nJ4Hf9q8YPlGjpAP4CfwH"
@@ -6082,7 +6082,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 139494,
       "name": "BALETY",
       "url": "https://open.spotify.com/track/3hXqPp1CMHwOTZyRWtfpjF"
@@ -9783,6 +9783,24 @@
     },
     {
       "album": {
+        "name": "Kol\u0119dy polskie (p\u0142yta niebieska)",
+        "url": "https://open.spotify.com/album/6hTit9bmJgFXQ4MM5oLYGO"
+      },
+      "artists": [
+        {
+          "name": "Studio Accantus",
+          "url": "https://open.spotify.com/artist/28eErqvdX4IwmjYR0El2md"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184871,
+      "name": "B\u00f3g si\u0119 rodzi",
+      "url": "https://open.spotify.com/track/5vRJDEQTgbEA2840i7IGuX"
+    },
+    {
+      "album": {
         "name": "TTHE GRIND (DELUXE)",
         "url": "https://open.spotify.com/album/6kWghktaGeQtwLswCTSacE"
       },
@@ -11778,7 +11796,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 155492,
       "name": "Christmas (Baby Please Come Home)",
       "url": "https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN"
@@ -12558,7 +12576,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 120109,
       "name": "CO! CO! CO!",
       "url": "https://open.spotify.com/track/3Ww6Yj4BpHXIw7NXYb8bge"
@@ -17222,7 +17240,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 147957,
       "name": "Dzisiaj w Betlejem",
       "url": "https://open.spotify.com/track/6pgUuHcHlp90IMm7tWbsUY"
@@ -17258,7 +17276,7 @@
       ],
       "date_added": "2024-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 175141,
       "name": "Dzisiaj w Betlejem",
       "url": "https://open.spotify.com/track/0fv5644EXQ5Gdl0eRj6NpP"
@@ -19802,7 +19820,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 224877,
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
@@ -20955,6 +20973,24 @@
     },
     {
       "album": {
+        "name": "Kol\u0119dy polskie",
+        "url": "https://open.spotify.com/album/7ySZqddKKj9Rz5M084FEcE"
+      },
+      "artists": [
+        {
+          "name": "Studio Accantus",
+          "url": "https://open.spotify.com/artist/28eErqvdX4IwmjYR0El2md"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236745,
+      "name": "Gdy si\u0119 Chrystus rodzi",
+      "url": "https://open.spotify.com/track/3s4rT00Fpq6QimyR7IlvR0"
+    },
+    {
+      "album": {
         "name": "Kol\u0119dowo",
         "url": "https://open.spotify.com/album/4AjdqfjO4lvkp7y9Hq1VJ4"
       },
@@ -22030,7 +22066,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 207626,
       "name": "GORE GWIAZDA JEZUSOWI",
       "url": "https://open.spotify.com/track/4NLkX5Hifpl9n6KYDOOMC8"
@@ -22188,7 +22224,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 186461,
       "name": "Gourmet",
       "url": "https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu"
@@ -22714,7 +22750,7 @@
       ],
       "date_added": "2023-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 268937,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8"
@@ -22732,7 +22768,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 268956,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx"
@@ -31456,7 +31492,7 @@
       ],
       "date_added": "2023-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 165483,
       "name": "Kulig",
       "url": "https://open.spotify.com/track/4vhYckF7yzomDdqoHb3dIl"
@@ -35362,7 +35398,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 214506,
       "name": "Mario, czy ju\u017c wiesz?",
       "url": "https://open.spotify.com/track/2QQ2cKhbOUrbMBYGHQM3il"
@@ -46746,7 +46782,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 173846,
       "name": "Pastora\u0142ka od serca do ucha",
       "url": "https://open.spotify.com/track/1xtO3Kfjlcu2TuukVTIbpR"
@@ -50664,7 +50700,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 172653,
       "name": "PRZYBIE\u017bELI DO BETLEJEM",
       "url": "https://open.spotify.com/track/63MczeY2axQeDNp0jon6jf"
@@ -50736,7 +50772,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-27",
+      "date_removed": null,
       "duration_ms": 174476,
       "name": "Przybie\u017celi do Betlejem",
       "url": "https://open.spotify.com/track/0UzmyeCI1cQtOhmC1HXyC9"
@@ -51236,7 +51272,7 @@
       ],
       "date_added": "2022-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-27",
+      "date_removed": null,
       "duration_ms": 174445,
       "name": "P\u00f3jd\u017amy Wszyscy do Stajenki",
       "url": "https://open.spotify.com/track/56RYodPRkrMoTNrLOzaCja"
@@ -51254,7 +51290,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2021-12-27",
+      "date_removed": null,
       "duration_ms": 134420,
       "name": "P\u00f3jd\u017amy wszyscy do stajenki",
       "url": "https://open.spotify.com/track/5U6H5jfWZn9ZZ2lcGKEQLD"
@@ -53096,7 +53132,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 162897,
       "name": "Run Rudolph Run",
       "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF"
@@ -54888,7 +54924,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 142613,
       "name": "Shotta's.",
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
@@ -55456,6 +55492,24 @@
       "duration_ms": 366592,
       "name": "SKITZO",
       "url": "https://open.spotify.com/track/0bkV1iQHSxBaksUqgEkcbc"
+    },
+    {
+      "album": {
+        "name": "Kol\u0119dy Pod Wsp\u00f3lnym Niebem",
+        "url": "https://open.spotify.com/album/5k6k3gextLZ0cwYcI10p4Q"
+      },
+      "artists": [
+        {
+          "name": "Enej",
+          "url": "https://open.spotify.com/artist/5Dhx2Dt5jkQDTORznqwjo0"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215000,
+      "name": "Skrzypi Woz",
+      "url": "https://open.spotify.com/track/4Ee246sTngD782fIBWzicf"
     },
     {
       "album": {
@@ -56860,7 +56914,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 272393,
       "name": "Step Into Christmas - Remastered 1995",
       "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT"
@@ -60032,7 +60086,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 262306,
       "name": "Thank God It's Christmas",
       "url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM"
@@ -66146,7 +66200,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 152000,
       "name": "WI\u0118CEJ NIEBA",
       "url": "https://open.spotify.com/track/69QmbcNsdoidIHtFYCLq0m"
@@ -67682,7 +67736,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-27",
+      "date_removed": null,
       "duration_ms": 153860,
       "name": "W\u015br\u00f3d nocnej ciszy",
       "url": "https://open.spotify.com/track/2rUI8pOrDrntk70TLjGyYj"
@@ -68316,7 +68370,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 202857,
       "name": "ZA KA\u017bDYM RA2EM",
       "url": "https://open.spotify.com/track/1nrZgYrkPMjewSnjduyycX"

@@ -1,12 +1,12 @@
 {
   "description": "Ou\u00e7a as novidades e grandes louvores Pentecostais. Foto: Sara Evelyn",
-  "num_followers": 214100,
+  "num_followers": 214143,
   "original_name": "Louvores Pentecostais",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALI5b5rDf61Zg5oiFZKuiKfoGSOE",
+  "snapshot_id": "AAAAAF2IiB64OyW6s4w5aCLwdZKEdjf8",
   "tracks": [
     {
       "added_at": "2026-12-18 04:00:47",
@@ -327,6 +327,26 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Emanuelles Ao Vivo",
+        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
+      },
+      "artists": [
+        {
+          "name": "Emanuelles",
+          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
+        },
+        {
+          "name": "Soraya Moraes",
+          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
+        }
+      ],
+      "duration_ms": 164132,
+      "name": "O Carpinteiro - Ao Vivo",
+      "url": "https://open.spotify.com/track/75b3tYyV1Fwym8mz8iQyTY"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "Poder da Adora\u00e7\u00e3o (Ao Vivo)",
         "url": "https://open.spotify.com/album/3G1fEpSTuDrFITxPst8CB5"
       },
@@ -363,26 +383,6 @@
       "duration_ms": 271586,
       "name": "Tome Posse da Vit\u00f3ria (Ao Vivo)",
       "url": "https://open.spotify.com/track/0dPhAYC73cQPAfCDg9yj5T"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
-        "name": "Emanuelles Ao Vivo",
-        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
-      },
-      "artists": [
-        {
-          "name": "Emanuelles",
-          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
-        },
-        {
-          "name": "Soraya Moraes",
-          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
-        }
-      ],
-      "duration_ms": 164132,
-      "name": "O Carpinteiro - Ao Vivo",
-      "url": "https://open.spotify.com/track/75b3tYyV1Fwym8mz8iQyTY"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -619,6 +619,26 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Mesmo Sendo Deus (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56"
+      },
+      "artists": [
+        {
+          "name": "Anderson Freire",
+          "url": "https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B"
+        },
+        {
+          "name": "Eli Soares",
+          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
+        }
+      ],
+      "duration_ms": 303240,
+      "name": "Mesmo Sendo Deus (Ao Vivo)",
+      "url": "https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "H\u00e1 um Deus no C\u00e9u (Ao Vivo)",
         "url": "https://open.spotify.com/album/0RXhj4IrrkcMs9Puae55n8"
       },
@@ -639,22 +659,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Deus Realiza Sonhos",
-        "url": "https://open.spotify.com/album/1MfOrRnrObyxnSchOAfcyN"
-      },
-      "artists": [
-        {
-          "name": "Ant\u00f4nia Gomes",
-          "url": "https://open.spotify.com/artist/6xeuvoHDP4RdrmqzPP8Coe"
-        }
-      ],
-      "duration_ms": 345416,
-      "name": "Deus Realiza Sonhos",
-      "url": "https://open.spotify.com/track/4l0uNo61OKaZCyvkTSDSOW"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Como Flecha (Ao Vivo)",
         "url": "https://open.spotify.com/album/3wYNlda0UpHxAXaYgtBRdd"
       },
@@ -671,6 +675,22 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Deus Realiza Sonhos",
+        "url": "https://open.spotify.com/album/1MfOrRnrObyxnSchOAfcyN"
+      },
+      "artists": [
+        {
+          "name": "Ant\u00f4nia Gomes",
+          "url": "https://open.spotify.com/artist/6xeuvoHDP4RdrmqzPP8Coe"
+        }
+      ],
+      "duration_ms": 345416,
+      "name": "Deus Realiza Sonhos",
+      "url": "https://open.spotify.com/track/4l0uNo61OKaZCyvkTSDSOW"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "Kemilly Santos ao Vivo em S\u00e3o Paulo",
         "url": "https://open.spotify.com/album/1KAi9GUnEOYjhuVxi5xVm9"
       },
@@ -683,26 +703,6 @@
       "duration_ms": 234520,
       "name": "Eu N\u00e3o Mere\u00e7o (Ao Vivo)",
       "url": "https://open.spotify.com/track/3bFvAUuMlEVVztV4yZ4zK0"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
-        "name": "Mesmo Sendo Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56"
-      },
-      "artists": [
-        {
-          "name": "Anderson Freire",
-          "url": "https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B"
-        },
-        {
-          "name": "Eli Soares",
-          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
-        }
-      ],
-      "duration_ms": 303240,
-      "name": "Mesmo Sendo Deus (Ao Vivo)",
-      "url": "https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -999,22 +999,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Existe Um Deus",
-        "url": "https://open.spotify.com/album/6bnQQHr5AXnX0JjIuEmYtS"
-      },
-      "artists": [
-        {
-          "name": "Larissa Santos",
-          "url": "https://open.spotify.com/artist/4RIEv1J3Fy104hJIQ5FQsk"
-        }
-      ],
-      "duration_ms": 282000,
-      "name": "Existe Um Deus",
-      "url": "https://open.spotify.com/track/3PzPF5JZsGSYfhegiexh2i"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Voc\u00ea N\u00e3o Vai Parar",
         "url": "https://open.spotify.com/album/6cPHowCXcBxq1Fl50vkg6f"
       },
@@ -1031,6 +1015,22 @@
       "duration_ms": 340411,
       "name": "Voc\u00ea N\u00e3o Vai Parar",
       "url": "https://open.spotify.com/track/6xkJbkLpcamCTkFcXnwO6d"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Existe Um Deus",
+        "url": "https://open.spotify.com/album/6bnQQHr5AXnX0JjIuEmYtS"
+      },
+      "artists": [
+        {
+          "name": "Larissa Santos",
+          "url": "https://open.spotify.com/artist/4RIEv1J3Fy104hJIQ5FQsk"
+        }
+      ],
+      "duration_ms": 282000,
+      "name": "Existe Um Deus",
+      "url": "https://open.spotify.com/track/3PzPF5JZsGSYfhegiexh2i"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -1095,26 +1095,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Chora que a Vit\u00f3ria Vem (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4Gzy29Xj4HenuHeZ9keKKg"
-      },
-      "artists": [
-        {
-          "name": "Ruthe Dayanne",
-          "url": "https://open.spotify.com/artist/75b4ed2olY9BBhGZoHDjdo"
-        },
-        {
-          "name": "L\u00e9a Mendon\u00e7a",
-          "url": "https://open.spotify.com/artist/73Ye0Yvwvanmf6bqXAez97"
-        }
-      ],
-      "duration_ms": 293506,
-      "name": "Chora que a Vit\u00f3ria Vem (Ao Vivo)",
-      "url": "https://open.spotify.com/track/4vfKTqehhEovOgZAR6CdkC"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "N\u00e3o Abrimos M\u00e3o do Teu Fogo (Ao Vivo)",
         "url": "https://open.spotify.com/album/1pyGzBL2YK1rrJlo5cCmQD"
       },
@@ -1135,6 +1115,26 @@
       "duration_ms": 647185,
       "name": "N\u00e3o Abrimos M\u00e3o do Teu Fogo - Ao Vivo",
       "url": "https://open.spotify.com/track/0ZmJFfwGA6x21o09Vvuv8X"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Chora que a Vit\u00f3ria Vem (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4Gzy29Xj4HenuHeZ9keKKg"
+      },
+      "artists": [
+        {
+          "name": "Ruthe Dayanne",
+          "url": "https://open.spotify.com/artist/75b4ed2olY9BBhGZoHDjdo"
+        },
+        {
+          "name": "L\u00e9a Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/73Ye0Yvwvanmf6bqXAez97"
+        }
+      ],
+      "duration_ms": 293506,
+      "name": "Chora que a Vit\u00f3ria Vem (Ao Vivo)",
+      "url": "https://open.spotify.com/track/4vfKTqehhEovOgZAR6CdkC"
     },
     {
       "added_at": "2026-12-18 04:00:47",

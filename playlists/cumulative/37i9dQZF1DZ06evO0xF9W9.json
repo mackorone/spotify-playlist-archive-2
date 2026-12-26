@@ -588,7 +588,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 195873,
       "name": "Cuando Barre la Avenida",
       "url": "https://open.spotify.com/track/4pRUhDumDyLyaK62CKYdzA"
@@ -1322,6 +1322,24 @@
           "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
         }
       ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197318,
+      "name": "La Caja Registradora",
+      "url": "https://open.spotify.com/track/5I8T5FzoJ8k50GUJniYIqR"
+    },
+    {
+      "album": {
+        "name": "Silueta Perfecta",
+        "url": "https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN"
+      },
+      "artists": [
+        {
+          "name": "Engel Montaz",
+          "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
+        }
+      ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
       "date_removed": null,
@@ -1342,7 +1360,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 193763,
       "name": "Las Seis de la Ma\u00f1ana",
       "url": "https://open.spotify.com/track/3l4UlTNguDS8XSPCRIQNP3"
@@ -1884,7 +1902,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 155271,
       "name": "Niebla Sobre los Techos",
       "url": "https://open.spotify.com/track/6LABgwgnn5G32GEUkN4gti"
@@ -2790,7 +2808,7 @@
       ],
       "date_added": "2025-05-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-06-03",
+      "date_removed": null,
       "duration_ms": 198004,
       "name": "Quedate",
       "url": "https://open.spotify.com/track/11Tt8I1q3lBVpdqnzHVzx1"
@@ -2852,7 +2870,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 210333,
       "name": "Quedate - Live",
       "url": "https://open.spotify.com/track/2tOYbLXrwEKCVwTNYBupYc"

@@ -1,13 +1,37 @@
 {
-  "description": "Dramatic, theatrical pop: PEGGY it's your moment!",
-  "num_followers": 571922,
+  "description": "Dramatic, theatrical pop: Barlow & Bear it's your moment!",
+  "num_followers": 571884,
   "original_name": "Limelight",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALccTWp4GAASL7P09GWwBHF+qh8f",
+  "snapshot_id": "AAAAAAdnqwMCAg8PZiFCw4bsri0TcdEV",
   "tracks": [
+    {
+      "added_at": "2026-12-25 05:00:29",
+      "album": {
+        "name": "To Die For Love (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/04NYW3FwpLlTNJJWahgMyg"
+      },
+      "artists": [
+        {
+          "name": "Abigail Barlow",
+          "url": "https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu"
+        },
+        {
+          "name": "Barlow & Bear",
+          "url": "https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p"
+        },
+        {
+          "name": "To Die For Love",
+          "url": "https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u"
+        }
+      ],
+      "duration_ms": 147459,
+      "name": "Eye on the Crown",
+      "url": "https://open.spotify.com/track/2CV7BzIYjGubozyuBccarN"
+    },
     {
       "added_at": "2026-11-13 05:02:49",
       "album": {
@@ -323,22 +347,6 @@
       "duration_ms": 139004,
       "name": "Ghost in My Walls",
       "url": "https://open.spotify.com/track/3X2H97ey1e1KkmwyBFw2IW"
-    },
-    {
-      "added_at": "2026-09-18 04:00:36",
-      "album": {
-        "name": "Black Hole Baby Bottom Feeder",
-        "url": "https://open.spotify.com/album/2e496nVHcmNZEZvR3BDj66"
-      },
-      "artists": [
-        {
-          "name": "Grace Power",
-          "url": "https://open.spotify.com/artist/5kiTZEnGddxglBPRbM6XqP"
-        }
-      ],
-      "duration_ms": 224413,
-      "name": "Black Hole Baby Bottom Feeder",
-      "url": "https://open.spotify.com/track/50QL0ndjMQrpeTnAm1zYo0"
     },
     {
       "added_at": "2026-09-11 13:41:36",

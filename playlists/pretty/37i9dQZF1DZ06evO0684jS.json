@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 884659,
+  "num_followers": 884640,
   "original_name": "This Is Nicki Minaj",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAAB7J6rNCc+NVO27xONGMfGi",
+  "snapshot_id": "ayxggAAAAAAbDSOQpi6Uf3JbmFlfYqmK",
   "tracks": [
     {
       "added_at": null,
@@ -1043,10 +1043,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "You The Boss",
-        "url": "https://open.spotify.com/album/0zsPvg31izQ7kbbeF4arbL"
+        "name": "Kiss The Ring (Deluxe)",
+        "url": "https://open.spotify.com/album/1KDc01X8ZF9VYqVW6c4lvr"
       },
       "artists": [
+        {
+          "name": "DJ Khaled",
+          "url": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+        },
+        {
+          "name": "Chris Brown",
+          "url": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+        },
         {
           "name": "Rick Ross",
           "url": "https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a"
@@ -1054,11 +1062,15 @@
         {
           "name": "Nicki Minaj",
           "url": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+        },
+        {
+          "name": "Lil Wayne",
+          "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
         }
       ],
-      "duration_ms": 280666,
-      "name": "You The Boss",
-      "url": "https://open.spotify.com/track/24XPxbzGwOlPKf1pdf1ZtW"
+      "duration_ms": 267173,
+      "name": "Take It To The Head",
+      "url": "https://open.spotify.com/track/2lD4LsB3iQVnddkVM2RFAl"
     }
   ],
   "unique_name": "This Is Nicki Minaj",

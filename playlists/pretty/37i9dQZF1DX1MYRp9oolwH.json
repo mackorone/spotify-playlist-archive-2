@@ -1,12 +1,12 @@
 {
   "description": "Bringing out the best of latest love tracks\nCover : Alias Rukmini",
-  "num_followers": 173108,
+  "num_followers": 173137,
   "original_name": "Latest Romance Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADq+Xb+Fsgy8cQ9wV6QSU7GejJGT",
+  "snapshot_id": "AAAAAFPc1woqk/ojCuny0bAYDaTtFk0+",
   "tracks": [
     {
       "added_at": "2026-11-16 13:55:21",
@@ -183,6 +183,34 @@
       "duration_ms": 227569,
       "name": "Ruku Ruku Rukmini (From \"Alias Rukmini\")",
       "url": "https://open.spotify.com/track/1I1MMjsWoJG82rwvy9RbZr"
+    },
+    {
+      "added_at": "2026-12-25 09:40:34",
+      "album": {
+        "name": "Maaraani (From \"SYG - Sambarala Yeti Gattu\")",
+        "url": "https://open.spotify.com/album/53YshdLHgag6rXty1b4pUm"
+      },
+      "artists": [
+        {
+          "name": "B. Ajaneesh Loknath",
+          "url": "https://open.spotify.com/artist/3PjvC3vaZ6wh5FK6PZ4Dd5"
+        },
+        {
+          "name": "Armaan Malik",
+          "url": "https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs"
+        },
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        },
+        {
+          "name": "Sreemani",
+          "url": "https://open.spotify.com/artist/4FMXVUiqvq8093FT0KBRza"
+        }
+      ],
+      "duration_ms": 267500,
+      "name": "Maaraani (From \"SYG - Sambarala Yeti Gattu\")",
+      "url": "https://open.spotify.com/track/6O4fxUPLxw75C9B8zrL59E"
     },
     {
       "added_at": "2026-12-17 11:19:52",

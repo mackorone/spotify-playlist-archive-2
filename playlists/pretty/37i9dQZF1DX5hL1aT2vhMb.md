@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5hL1aT2vhMb.md) - [plain]
 
 > Celebrate the great women composers and classical performers who continue to transform the classical world\. Cover: Hildur Guðnadóttir
 
-[Spotify](https://open.spotify.com/user/spotify) - 102,770 likes - 174 songs - 12 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 102,782 likes - 174 songs - 12 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

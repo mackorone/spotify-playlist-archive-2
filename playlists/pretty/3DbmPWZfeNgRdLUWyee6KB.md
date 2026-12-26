@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,348 likes - 184 songs - 10 hr 59 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,349 likes - 187 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -192,5 +192,8 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 182 | [Brighter](https://open.spotify.com/track/6INyJNU4mND9aGIzxrjY3G) | [Creature in the Woods](https://open.spotify.com/artist/07t2eeUfxaCKBF3NuYxszO) | [Brighter](https://open.spotify.com/album/7xM2qsBfG3Ujq6XjA0kynS) | 2:21 |
 | 183 | [J'aimais mieux](https://open.spotify.com/track/1zfU5vCjRw8sh4GUrFLOni) | [VOOVANT](https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW) | [J'aimais mieux](https://open.spotify.com/album/4vDlE1ydyzP7gX1gEcCQny) | 4:02 |
 | 184 | [Medicine](https://open.spotify.com/track/6hg8oVe0HfXDw6cASOsa7L) | [Arjun C](https://open.spotify.com/artist/3FmvshPQgeGEhIHVAwpTM3) | [Medicine](https://open.spotify.com/album/5sXF8lRxoJ2Coz8FrkaNUF) | 3:19 |
+| 185 | [Another Life](https://open.spotify.com/track/2BmXGMErFHmpkcZ52YKbv3) | [Lëe Brœwn](https://open.spotify.com/artist/4mfih3bhrx972PCx2Jug9T), [Alyssa Jane](https://open.spotify.com/artist/22IXfQIItP8FJ1eLcKeNM9) | [Another Life](https://open.spotify.com/album/3Nr6j1y4qZrrvP6tXI23KB) | 2:15 |
+| 186 | [spring](https://open.spotify.com/track/6bPfoDK3KHUOMkNmRdbe7x) | [Madeline Dean](https://open.spotify.com/artist/3EvMNUWaxfM2QN4aWcKAQB) | [spring](https://open.spotify.com/album/0wPRI1DCWwbk2YKgXP6QdU) | 3:16 |
+| 187 | [Wieder klein](https://open.spotify.com/track/3l1RV9Vb2bqk5SLlYozid2) | [DJ Ku\_shi](https://open.spotify.com/artist/1m1Gk4KnJpaZgZuoYo5p60) | [Wieder klein](https://open.spotify.com/album/5UtmpPVtDNiglNO30WgvBE) | 3:18 |
 
-Snapshot ID: `AAAamCdKSiOsUAKHWIaN9By2UnfZoXJM`
+Snapshot ID: `AAAam8krcvFF45EAep+Ldv28CsDI8DDx`

@@ -1,12 +1,12 @@
 {
   "description": "Grandes sucessos e novidades do rock Crist\u00e3o. Foto: Colo de Deus",
-  "num_followers": 148180,
+  "num_followers": 148177,
   "original_name": "Templo do Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAApdK2dw503Its9ZaRsNWAz6kR3n",
+  "snapshot_id": "AAAAABq2e8hTNTxqYIDtVC184Mm9C5Ng",
   "tracks": [
     {
       "added_at": "2026-12-18 03:00:22",
@@ -643,26 +643,6 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
-        "name": "Louco (feat. PG)",
-        "url": "https://open.spotify.com/album/4yc5e16AJYtTFxCv4J0VTg"
-      },
-      "artists": [
-        {
-          "name": "Fred Arrais",
-          "url": "https://open.spotify.com/artist/4b6QClfbEvFpOu9Nuyun0Q"
-        },
-        {
-          "name": "PG",
-          "url": "https://open.spotify.com/artist/5K2gAsDWIVqU9rlCyxp4jM"
-        }
-      ],
-      "duration_ms": 309383,
-      "name": "Louco (feat. PG)",
-      "url": "https://open.spotify.com/track/6BFJMuXwEzGLWkjB0pOxDV"
-    },
-    {
-      "added_at": "2026-12-18 03:00:22",
-      "album": {
         "name": "O Meu Lugar",
         "url": "https://open.spotify.com/album/7DKFhuhRDNz2BeLF1NvJH2"
       },
@@ -679,6 +659,26 @@
       "duration_ms": 245912,
       "name": "O Meu Lugar",
       "url": "https://open.spotify.com/track/1qMRGu2SiEU0u9Lz1KXYP1"
+    },
+    {
+      "added_at": "2026-12-18 03:00:22",
+      "album": {
+        "name": "Louco (feat. PG)",
+        "url": "https://open.spotify.com/album/4yc5e16AJYtTFxCv4J0VTg"
+      },
+      "artists": [
+        {
+          "name": "Fred Arrais",
+          "url": "https://open.spotify.com/artist/4b6QClfbEvFpOu9Nuyun0Q"
+        },
+        {
+          "name": "PG",
+          "url": "https://open.spotify.com/artist/5K2gAsDWIVqU9rlCyxp4jM"
+        }
+      ],
+      "duration_ms": 309383,
+      "name": "Louco (feat. PG)",
+      "url": "https://open.spotify.com/track/6BFJMuXwEzGLWkjB0pOxDV"
     },
     {
       "added_at": "2026-12-18 03:00:22",
@@ -923,6 +923,22 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
+        "name": "Me Deixa",
+        "url": "https://open.spotify.com/album/5cCRbKpQUP23wd9VD6l52e"
+      },
+      "artists": [
+        {
+          "name": "Em Um",
+          "url": "https://open.spotify.com/artist/3FQdrcZWCcXiofG7Pn4jx2"
+        }
+      ],
+      "duration_ms": 333100,
+      "name": "Me Deixa",
+      "url": "https://open.spotify.com/track/7o5GLOR6dHfRKcPwJdARGo"
+    },
+    {
+      "added_at": "2026-12-18 03:00:22",
+      "album": {
         "name": "Rei da Gl\u00f3ria",
         "url": "https://open.spotify.com/album/4Ql7QaliRERc2HdfTlRapP"
       },
@@ -943,22 +959,6 @@
       "duration_ms": 339580,
       "name": "Rei da Gl\u00f3ria",
       "url": "https://open.spotify.com/track/4MoyWz9gecTgUvnMdL0Xz9"
-    },
-    {
-      "added_at": "2026-12-18 03:00:22",
-      "album": {
-        "name": "Me Deixa",
-        "url": "https://open.spotify.com/album/5cCRbKpQUP23wd9VD6l52e"
-      },
-      "artists": [
-        {
-          "name": "Em Um",
-          "url": "https://open.spotify.com/artist/3FQdrcZWCcXiofG7Pn4jx2"
-        }
-      ],
-      "duration_ms": 333100,
-      "name": "Me Deixa",
-      "url": "https://open.spotify.com/track/7o5GLOR6dHfRKcPwJdARGo"
     },
     {
       "added_at": "2026-12-18 03:00:22",

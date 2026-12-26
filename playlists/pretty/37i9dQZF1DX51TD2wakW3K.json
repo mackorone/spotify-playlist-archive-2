@@ -1,6 +1,6 @@
 {
   "description": "The rule breakers who shaped the punk rock ethos, and the artists who carry it forward today. Cover: Amy Taylor (Amyl and The Sniffers)",
-  "num_followers": 40450,
+  "num_followers": 40523,
   "original_name": "Women of Punk",
   "owner": {
     "name": "Spotify",
@@ -955,22 +955,6 @@
     {
       "added_at": "2026-07-01 16:22:16",
       "album": {
-        "name": "'Til It Kills",
-        "url": "https://open.spotify.com/album/07G1rWGaIb0iD4N6YaH2wW"
-      },
-      "artists": [
-        {
-          "name": "Tilt",
-          "url": "https://open.spotify.com/artist/71nmu8vx7OHvivVKv3dIRq"
-        }
-      ],
-      "duration_ms": 142226,
-      "name": "Libel",
-      "url": "https://open.spotify.com/track/62bgpXZkqvbKNwSx0LXyit"
-    },
-    {
-      "added_at": "2026-07-01 16:22:16",
-      "album": {
         "name": "The Punk Singer (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/7DoTlKAupC8rNAdb0tNmZ2"
       },
@@ -983,6 +967,22 @@
       "duration_ms": 196460,
       "name": "Ha Ha Ha Armageddon",
       "url": "https://open.spotify.com/track/0brTq66ZftMGbr6OfKFUM9"
+    },
+    {
+      "added_at": "2026-07-01 16:22:16",
+      "album": {
+        "name": "'Til It Kills",
+        "url": "https://open.spotify.com/album/07G1rWGaIb0iD4N6YaH2wW"
+      },
+      "artists": [
+        {
+          "name": "Tilt",
+          "url": "https://open.spotify.com/artist/71nmu8vx7OHvivVKv3dIRq"
+        }
+      ],
+      "duration_ms": 142226,
+      "name": "Libel",
+      "url": "https://open.spotify.com/track/62bgpXZkqvbKNwSx0LXyit"
     },
     {
       "added_at": "2026-07-01 16:22:16",
@@ -1355,22 +1355,6 @@
     {
       "added_at": "2026-07-01 16:22:16",
       "album": {
-        "name": "Pleasure",
-        "url": "https://open.spotify.com/album/5lkg7o5NcXN7PcfwBBv7sm"
-      },
-      "artists": [
-        {
-          "name": "Girls At Our Best!",
-          "url": "https://open.spotify.com/artist/5DYT0cYfntdC8sxyIOAhiC"
-        }
-      ],
-      "duration_ms": 120573,
-      "name": "Getting Nowhere Fast",
-      "url": "https://open.spotify.com/track/6sSYt3AFE99M6cqzD4xq3i"
-    },
-    {
-      "added_at": "2026-07-01 16:22:16",
-      "album": {
         "name": "Castle Talk",
         "url": "https://open.spotify.com/album/4lUYpT7Ksnyn2TtLMJ6Nr8"
       },
@@ -1383,6 +1367,22 @@
       "duration_ms": 206176,
       "name": "I Don't Mind It",
       "url": "https://open.spotify.com/track/4azLr54wMnoayzplNpQpRh"
+    },
+    {
+      "added_at": "2026-07-01 16:22:16",
+      "album": {
+        "name": "Pleasure",
+        "url": "https://open.spotify.com/album/5lkg7o5NcXN7PcfwBBv7sm"
+      },
+      "artists": [
+        {
+          "name": "Girls At Our Best!",
+          "url": "https://open.spotify.com/artist/5DYT0cYfntdC8sxyIOAhiC"
+        }
+      ],
+      "duration_ms": 120573,
+      "name": "Getting Nowhere Fast",
+      "url": "https://open.spotify.com/track/6sSYt3AFE99M6cqzD4xq3i"
     },
     {
       "added_at": "2026-07-01 16:22:16",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2026-07-01 16:22:16",
       "album": {
-        "name": "All That Is Over",
-        "url": "https://open.spotify.com/album/6VcqAGR33EiDjGZmWgQSpY"
-      },
-      "artists": [
-        {
-          "name": "SPRINTS",
-          "url": "https://open.spotify.com/artist/27nD8P491xX8UzG3j01eIY"
-        }
-      ],
-      "duration_ms": 160862,
-      "name": "Need",
-      "url": "https://open.spotify.com/track/27ZihatzlzN9p9kQ31uwo1"
-    },
-    {
-      "added_at": "2026-07-01 16:22:16",
-      "album": {
         "name": "Gato Negro",
         "url": "https://open.spotify.com/album/5wCqvwYFZrp5OZEANiX5t3"
       },
@@ -1515,18 +1499,18 @@
     {
       "added_at": "2026-07-01 16:22:16",
       "album": {
-        "name": "Good Living Is Coming For You",
-        "url": "https://open.spotify.com/album/6w1BFk9NRpyFLQ2SXPYEwI"
+        "name": "All That Is Over",
+        "url": "https://open.spotify.com/album/6VcqAGR33EiDjGZmWgQSpY"
       },
       "artists": [
         {
-          "name": "Sweeping Promises",
-          "url": "https://open.spotify.com/artist/5k9qBHdkzsibPmFJp1XIAt"
+          "name": "SPRINTS",
+          "url": "https://open.spotify.com/artist/27nD8P491xX8UzG3j01eIY"
         }
       ],
-      "duration_ms": 164250,
-      "name": "Eraser",
-      "url": "https://open.spotify.com/track/4PvQ9zc1eeO1xzURqgR5hH"
+      "duration_ms": 160862,
+      "name": "Need",
+      "url": "https://open.spotify.com/track/27ZihatzlzN9p9kQ31uwo1"
     },
     {
       "added_at": "2026-07-01 16:22:16",
@@ -1543,6 +1527,22 @@
       "duration_ms": 137200,
       "name": "Savage",
       "url": "https://open.spotify.com/track/0m4r5bLIF9pZrc50oh0N38"
+    },
+    {
+      "added_at": "2026-07-01 16:22:16",
+      "album": {
+        "name": "Good Living Is Coming For You",
+        "url": "https://open.spotify.com/album/6w1BFk9NRpyFLQ2SXPYEwI"
+      },
+      "artists": [
+        {
+          "name": "Sweeping Promises",
+          "url": "https://open.spotify.com/artist/5k9qBHdkzsibPmFJp1XIAt"
+        }
+      ],
+      "duration_ms": 164250,
+      "name": "Eraser",
+      "url": "https://open.spotify.com/track/4PvQ9zc1eeO1xzURqgR5hH"
     },
     {
       "added_at": "2026-07-01 16:22:16",

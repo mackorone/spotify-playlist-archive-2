@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: BAL
 
-561 songs - 1 day 4 hr 48 min
+562 songs - 1 day 4 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,6 +84,7 @@
 | [Ben Sana Gelemem](https://open.spotify.com/track/3gdY5WFt7i6BWVLie3t6hQ) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY) | [Ben Sana Gelemem](https://open.spotify.com/album/6VotTGGtlSzAuy8q5JCSsV) | 3:12 | 2024-06-20 | 2025-09-26 |
 | [Ben Senden Vazgeçtim](https://open.spotify.com/track/4yIhqxUae3MRs01FcRsHKr) | [Venüs](https://open.spotify.com/artist/0Eww2KCVprS4Lj6qoLQlpf) | [Ben Senden Vazgeçtim](https://open.spotify.com/album/07EhNBkJe0umxMd4O9bsCF) | 3:43 | 2026-11-03 |  |
 | [Ben Çok Abarttım](https://open.spotify.com/track/001eWYzEdZOl2GsXlM8cEg) | [SALİ](https://open.spotify.com/artist/6ppkNaM5kypGlnXcDhgU5n) | [Ben Çok Abarttım](https://open.spotify.com/album/0bOu9W4D0VDEI0GvDVhbMB) | 3:06 | 2026-12-22 |  |
+| [Benden Sonrası Tufan](https://open.spotify.com/track/22emMQzyNowMFrRpXPqrQF) | [Kül](https://open.spotify.com/artist/153DHS1YhPGqmOaCGWg1NP) | [Benden Sonrası Tufan](https://open.spotify.com/album/42kMv3DMpkO6gFQCM1g7GY) | 5:47 | 2026-12-22 |  |
 | [Benden Öte](https://open.spotify.com/track/6JfgPAQw0QReNRefKBu13n) | [Kaan Ceylan](https://open.spotify.com/artist/3c78ilDTckX5klD0x6fHlj) | [Benden Öte](https://open.spotify.com/album/6Qq7CP7qhgqwW3bvrMpHnw) | 2:50 | 2025-12-11 | 2026-12-24 |
 | [Beni Alıp Götürmüşler](https://open.spotify.com/track/33cFNf5A2VxX8pHjeC3Xam) | [2bin7](https://open.spotify.com/artist/2M3UxH9J4IsFHtY9OUNSlk) | [Beni Alıp Götürmüşler](https://open.spotify.com/album/36pTGIULIAIzLWLFLBY1AR) | 4:01 | 2026-02-27 | 2026-03-28 |
 | [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 | 2026-12-06 |
@@ -120,7 +121,7 @@
 | [Bu Dertten Geriye](https://open.spotify.com/track/6OCvt772Ay74ljgfkhE9Uf) | [merhababensokak](https://open.spotify.com/artist/3G9IfSbpM10wK68aNR9k4Y) | [Bu Dertten Geriye](https://open.spotify.com/album/7nsLQ2BHuADr317DUChMqm) | 3:19 | 2025-07-24 | 2025-09-01 |
 | [Bu Ne Bela](https://open.spotify.com/track/3oWagFbYIZ7kvJy7niOCi5) | [Giz](https://open.spotify.com/artist/4xHMxTG1wa06uHMezG7Hfs) | [Bu Ne Bela](https://open.spotify.com/album/4uZKjVzHBK4xa91rQYdvrT) | 2:35 | 2024-10-24 | 2025-07-11 |
 | [bu rüya bitti mi?](https://open.spotify.com/track/039fXpdshMgb4zY8hqa9uf) | [Zeki Dizdar](https://open.spotify.com/artist/24APBiHTNXuEpwYC2jag26) | [bu rüya bitti mi?](https://open.spotify.com/album/0YAcnjgMrrqKM9pqoaIK4N) | 4:14 | 2026-09-15 | 2026-10-07 |
-| [Bu Sıra Senden Dertliyim](https://open.spotify.com/track/3KfKba1FAr3wlKUB1htzAE) | [Aygül Olgaç](https://open.spotify.com/artist/06eNVrbJ2FonKD8uf8KIzE) | [Bu Sıra Senden Dertliyim](https://open.spotify.com/album/2iAdy485JLBxnTTnm7SdeG) | 2:58 | 2026-12-01 |  |
+| [Bu Sıra Senden Dertliyim](https://open.spotify.com/track/3KfKba1FAr3wlKUB1htzAE) | [Aygül Olgaç](https://open.spotify.com/artist/06eNVrbJ2FonKD8uf8KIzE) | [Bu Sıra Senden Dertliyim](https://open.spotify.com/album/2iAdy485JLBxnTTnm7SdeG) | 2:58 | 2026-12-01 | 2026-12-26 |
 | [Bu Yangın](https://open.spotify.com/track/3IQpvbZ2ziQLdZ6muToMb7) | [merhababensokak](https://open.spotify.com/artist/3G9IfSbpM10wK68aNR9k4Y) | [Bu Yangın](https://open.spotify.com/album/0Q2PPmruCGGiTnVthScLtt) | 3:02 | 2025-02-13 | 2025-04-20 |
 | [Bubi Tuzağı](https://open.spotify.com/track/1X5GPRR4W7FLcJi8zs9yTf) | [HAZE!](https://open.spotify.com/artist/3L0XBqslF2LVbq2WXxDfIT) | [Bubi Tuzağı](https://open.spotify.com/album/60dCTd6jJ6LWNyEjOIzuIs) | 3:16 | 2026-04-10 | 2026-05-23 |
 | [Bul Beni](https://open.spotify.com/track/6GVDTvq8dEIP2rMsvR3lDf) | [Dediler Ki](https://open.spotify.com/artist/0yFSM40PwMDdDgK7XCBmiH) | [Bul Beni](https://open.spotify.com/album/4BXnJB347wYgWhhxrIXXiu) | 4:00 | 2026-09-15 | 2026-10-07 |
@@ -173,7 +174,7 @@
 | [dön bak ne haldesin](https://open.spotify.com/track/2BllmYspkFLpqrbYVM3tY6) | [Öykü Dörter](https://open.spotify.com/artist/610R56u4V2V2kVtyLenbFA) | [dön bak ne haldesin](https://open.spotify.com/album/6esCyEWg0It0yLqlQ1YAKf) | 2:39 | 2024-06-20 | 2024-08-09 |
 | [Dün Gördüğüm Rüya](https://open.spotify.com/track/5zFkIyNGimqxjPLovBUXas) | [Klor](https://open.spotify.com/artist/70dKeCF38TiiLV0Z3FVGo7) | [Dün Gördüğüm Rüya](https://open.spotify.com/album/5VhULdlFyy9iDC1MMHIuFa) | 3:24 | 2024-08-08 | 2026-01-30 |
 | [Dünün Kokusu](https://open.spotify.com/track/6DDDo3ZOTVRRYeXIq5bmFF) | [Selût](https://open.spotify.com/artist/1HqUargxLzVB1RdGcFYZJd) | [Değerlim'in Hikayesi](https://open.spotify.com/album/1i6eiccWGAJXmSgTiOm2fW) | 4:50 | 2025-03-20 | 2025-05-07 |
-| [Düsseldorf](https://open.spotify.com/track/3cDoR0IOHUafcAEgkMdXgm) | [Durukan Betses](https://open.spotify.com/artist/4bwCObMA0kPsoCaDEz3eid) | [Bırak Böyle Kalsın](https://open.spotify.com/album/24EzIXqpE7cf4S77cy9Mvk) | 3:16 | 2026-12-15 |  |
+| [Düsseldorf](https://open.spotify.com/track/3cDoR0IOHUafcAEgkMdXgm) | [Durukan Betses](https://open.spotify.com/artist/4bwCObMA0kPsoCaDEz3eid) | [Bırak Böyle Kalsın](https://open.spotify.com/album/24EzIXqpE7cf4S77cy9Mvk) | 3:16 | 2026-12-15 | 2026-12-26 |
 | [Düş](https://open.spotify.com/track/5YBQb5VJOtcP9JfGO8fhZi) | [Aneeka](https://open.spotify.com/artist/3LG1Dds0r6J5oXnIHazDLb) | [Düş](https://open.spotify.com/album/1vTymFilMLsNVMCbOHJTdk) | 2:56 | 2025-08-28 | 2025-09-05 |
 | [Düşkün](https://open.spotify.com/track/19JHtrpZodlernLAUAy08D) | [Kağan Kam](https://open.spotify.com/artist/3PEWXRtbooZBDtFBdZNxUz) | [Düşkün](https://open.spotify.com/album/3HA0q9zkLWYnxlYYSIDOEc) | 2:52 | 2026-12-01 | 2026-12-23 |
 | [DÜŞLERİM](https://open.spotify.com/track/5fyQngKPy0lxTQlVXzdKz2) | [Aleyna Kalaycıoğlu](https://open.spotify.com/artist/3TKB1G75mSojFCZPks5KGJ) | [DÜŞLERİM](https://open.spotify.com/album/5hBZZAzvX2Otm312ORebxl) | 1:47 | 2024-06-20 | 2024-09-06 |
@@ -381,7 +382,7 @@
 | [Sen Ol](https://open.spotify.com/track/3jfK4hieQJyLEnQkpTcEjf) | [Ekin Kurt](https://open.spotify.com/artist/0iM3AuF59TOPyxJkpl3MiM), [Julia Jarabanda](https://open.spotify.com/artist/6hHrXYqMiRMiOQ0hTeFaTz) | [Sen Ol](https://open.spotify.com/album/72FRlkbaouw3dYnCuUHwg2) | 3:12 | 2025-08-28 | 2025-09-05 |
 | [sendin izlerim](https://open.spotify.com/track/4bQtBQfboIxsdKwLP7Do8s) | [zei](https://open.spotify.com/artist/0EuuCfvKdq4FHDyXHoOspa), [Cotard](https://open.spotify.com/artist/0OR34vxRvcPuyDK9s7EuQ8) | [mani](https://open.spotify.com/album/39HaoKUrwGZnMpxgiqPvpH) | 2:35 | 2024-06-20 | 2024-09-06 |
 | [Seni Sevmek Kaldı](https://open.spotify.com/track/5BEqptwkS8PnvKY6s5hqJF) | [Soner Han](https://open.spotify.com/artist/6rwdqGbhoOisi9wCeLKJs8) | [Seni Sevmek Kaldı](https://open.spotify.com/album/4QsAQhdmqreEcmJ7tJ2BDK) | 3:02 | 2024-08-15 | 2024-10-24 |
-| [Seni Unutamadım](https://open.spotify.com/track/2TSihn4foVahsS8Uau6876) | [Piiz](https://open.spotify.com/artist/3K2LeXoWGM9YnbtrRj4WS3) | [Seni Unutamadım](https://open.spotify.com/album/4JHiqViEOv2I69jxRxlypN) | 3:32 | 2024-09-27 | 2026-12-25 |
+| [Seni Unutamadım](https://open.spotify.com/track/2TSihn4foVahsS8Uau6876) | [Piiz](https://open.spotify.com/artist/3K2LeXoWGM9YnbtrRj4WS3) | [Seni Unutamadım](https://open.spotify.com/album/4JHiqViEOv2I69jxRxlypN) | 3:32 | 2024-09-27 |  |
 | [senin bi' hikayen yok](https://open.spotify.com/track/4kPnDITlHE8oA8H8vMe3Aa) | [Öykü Dörter](https://open.spotify.com/artist/610R56u4V2V2kVtyLenbFA) | [senin bi' hikayen yok](https://open.spotify.com/album/5AAcBxqQRiKja1wBDHUlfq) | 2:24 | 2024-10-03 | 2024-12-07 |
 | [Senin Olsun](https://open.spotify.com/track/6IRuWQvn6p0ite4H4s7J2n) | [Ceylin Arslan](https://open.spotify.com/artist/1WQSj0aNrCPWRw7zf1PYcw) | [Senin Olsun](https://open.spotify.com/album/25erIZ2spmY3cH5TgwMJUp) | 2:18 | 2025-11-06 | 2026-11-25 |
 | [Senin Yüzünden](https://open.spotify.com/track/2WPDvv1Mew0mcnh68D1LSG) | [Işıl Ayman](https://open.spotify.com/artist/5q6bMEU5EbDAOrTFUvOsC0) | [Senin Yüzünden](https://open.spotify.com/album/2WobQE09DjAqAOVne4Q4j1) | 2:56 | 2024-06-20 | 2026-11-08 |

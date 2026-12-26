@@ -4,7 +4,7 @@
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-13,135 songs - 36 day 5 hr 30 min
+13,138 songs - 36 day 5 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1987,6 +1987,7 @@
 | [Changes](https://open.spotify.com/track/1UE2CNieJRlvAL5xxyQgPT) | [Breathe Atlantis](https://open.spotify.com/artist/6YLWRVTViX4bm2mGxRy9XN), [Nico Sallach](https://open.spotify.com/artist/02UmgKnxslxUbrVpHhF9bb) | [Changes](https://open.spotify.com/album/4gDPDFL9lxg1865PN8niQB) | 3:47 | 2022-01-07 | 2022-01-28 |
 | [Changing Star](https://open.spotify.com/track/1iMI9ahj9mM3OcbkCmGs19) | [Genus Ordinis Dei](https://open.spotify.com/artist/4PorUDN5C5JRpJtinoVyTD) | [Changing Star](https://open.spotify.com/album/7hG3yg1VvLeYC8gMMLO9eZ) | 5:34 | 2023-08-04 | 2023-08-12 |
 | [Chaos](https://open.spotify.com/track/54tzGsbqPvLZmw6URGXnWN) | [Die Gemeente](https://open.spotify.com/artist/2hPR6DfqgSUDhpVjjdc5RA) | [Chaos](https://open.spotify.com/album/64Gl8GrXHZT6OgrD0OW7RD) | 2:58 | 2026-08-28 | 2026-09-19 |
+| [CHAOS](https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg) | [Gallows](https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu) | [CHAOS & ROT](https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs) | 3:11 | 2026-12-25 |  |
 | [CHAOS](https://open.spotify.com/track/7MKG6MvGpmE8qkdzXS4Rfe) | [Hollywood Undead](https://open.spotify.com/artist/0CEFCo8288kQU7mJi25s6E) | [CHAOS](https://open.spotify.com/album/1KOFi5BG2eDs7oomy6tMxW) | 3:02 | 2022-02-25 | 2022-03-11 |
 | [CHAOS](https://open.spotify.com/track/72z6yktKZpE9woK7vWQHwB) | [Les Tambours du Bronx](https://open.spotify.com/artist/2l0mjzEtb8EoHuvtzvRScT), [Andreas Kisser](https://open.spotify.com/artist/3yNa9mGfJRUql6JAHVUEo0) | [EVILUTION](https://open.spotify.com/album/3DBieKKQfuSxTpYeMOUFpQ) | 2:47 | 2023-06-02 | 2023-06-10 |
 | [Chaos](https://open.spotify.com/track/4P6BFs8E3OzTByo9ok7AKp) | [OCEANS](https://open.spotify.com/artist/7x3hXpGkI296eBLTbhbND0) | [Chaos](https://open.spotify.com/album/7b1z0C64GYdGALTUQ4b8pl) | 3:36 | 2026-08-28 | 2026-09-19 |
@@ -2656,6 +2657,7 @@
 | [Dead End](https://open.spotify.com/track/2uZNqQNuPi4WsRQFoxJaqv) | [Causality](https://open.spotify.com/artist/4GiJRTpsxLqL9tvxcSplxt) | [Dead End](https://open.spotify.com/album/5qdY7b3JyRbsyNnjIH3xhZ) | 3:55 | 2024-03-29 | 2024-04-06 |
 | [Dead End](https://open.spotify.com/track/0TChvPKuOzN3SljC5tQhDu) | [Her Last Sight](https://open.spotify.com/artist/1KbA9fRxHiOCFESxSaM29p), [The Curse Within](https://open.spotify.com/artist/1ILgHQXlqAxKPwQZCJsSKH) | [Dead End](https://open.spotify.com/album/4KL8lyu9udfu7znaCrllZe) | 4:30 | 2025-05-02 | 2025-05-17 |
 | [Dead Ends](https://open.spotify.com/track/7r8zGW8FS5u3TDqJebluTt) | [Regrowth](https://open.spotify.com/artist/0SoyFQVyn3YbBMAiSyBTE5) | [Shattered Pieces](https://open.spotify.com/album/6FzucuivkPr7S9MXkBYqEm) | 3:29 | 2026-10-02 | 2026-10-30 |
+| [DEAD ENDS MEET](https://open.spotify.com/track/5CxS4IFAleMwj36KdZaSTz) | [blacktoothed](https://open.spotify.com/artist/0guYG99gfJe7LYCF4WR3c6) | [DEAD ENDS MEET](https://open.spotify.com/album/2SllGCKAKaDXPIYytUMQ3D) | 3:08 | 2026-12-25 |  |
 | [Dead Eyes Replete](https://open.spotify.com/track/1Y3fQd3tAsN6Hmkmo7zi05) | [Cryptopsy](https://open.spotify.com/artist/29PgYwTelpNl6370XLqFtN) | [Dead Eyes Replete](https://open.spotify.com/album/012HSJB7jyoUnKmj59UsD7) | 3:57 | 2025-06-13 | 2025-06-21 |
 | [Dead Forever](https://open.spotify.com/track/6EzZvAwVxRYLBMmZ9d1bIh) | [Hurakan](https://open.spotify.com/artist/5w35Gt5153qhoSwR4MVtEU) | [Dead Forever](https://open.spotify.com/album/1aqti8cE9vfyq2c9FzsFAK) | 2:20 | 2024-11-22 | 2024-11-30 |
 | [Dead From The Start](https://open.spotify.com/track/4hSW2xfTKkxKSQwge0bCnj) | [Kill The Lights](https://open.spotify.com/artist/2b2c6xP76y8HCLiovv7kIZ) | [Dead From The Start](https://open.spotify.com/album/36Ll1xIkQxrYmb3ccmUgpe) | 3:22 | 2022-02-04 | 2022-02-25 |
@@ -8435,6 +8437,7 @@
 | [Pendulum](https://open.spotify.com/track/3QpIa2zxHPQKCUo0NyqXsr) | [Set the Sun](https://open.spotify.com/artist/1AwgzbRMGMwExrORY0Levk) | [Pendulum](https://open.spotify.com/album/2FoxHUX4HTzJ35f3QMgikT) | 4:30 | 2023-09-01 | 2023-09-09 |
 | [Pendulum Soul](https://open.spotify.com/track/2KTbdYwBj8skQ4TsJ3jbA5) | [Peasant](https://open.spotify.com/artist/01YDzkrxK32m3V88JKDxDL) | [Pendulum Soul](https://open.spotify.com/album/1wL46IJpUhKPeaUlFPVEL9) | 2:24 | 2023-09-29 | 2023-10-07 |
 | [People Pleaser](https://open.spotify.com/track/7dsm5epQNPXV0SjFmgMnNH) | [Halocene](https://open.spotify.com/artist/1S4xN9nvW5vlFoRBisdxUL) | [When Love Dies](https://open.spotify.com/album/3hkUWKWVxtVNozMV8u4Ywb) | 4:00 | 2026-04-10 | 2026-04-25 |
+| [Perdido](https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn) | [Ladrones](https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6), [Prayers](https://open.spotify.com/artist/7a0G4CC3dZdKAAzVRnaRGu) | [Perdido](https://open.spotify.com/album/0Tp4DzlSV9rr5aq7efMksS) | 4:41 | 2026-12-25 |  |
 | [Perfect Death](https://open.spotify.com/track/6IfJ3dtCO4aKkuVDruGFY8) | [Catsclaw](https://open.spotify.com/artist/7wOW98O5VLYYbJxntYe799) | [Perfect Death](https://open.spotify.com/album/3H9y4GfQ9wcPgoC9PaVMPK) | 3:26 | 2025-08-15 | 2025-08-23 |
 | [Perfect Enemy](https://open.spotify.com/track/6MEC81NC2USRrFoV7VlrRu) | [Breakdown of Sanity](https://open.spotify.com/artist/20reGZ0TQPGvwx5U4xx6D8) | [Perfect Enemy](https://open.spotify.com/album/2DeD5IrzuTcYHQAqA1kpWF) | 4:08 | 2024-12-06 | 2024-12-14 |
 | [perfect hell](https://open.spotify.com/track/3BUAJWAr6c41nfek7uNRE8) | [never easy](https://open.spotify.com/artist/3Qr5Z948M0BpkrKDFTRwv1) | [perfect hell](https://open.spotify.com/album/2mnpF84fkUpN3r2xrjl8Mn) | 2:41 | 2026-02-06 | 2026-02-21 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaoHd4tiCLZf.md) - [plain]
 
 > 'We'll always have Emily in Paris.’ Listen to the music from Emily in Paris, now streaming on Netflix.
 
-[Spotify](https://open.spotify.com/user/spotify) - 276,429 likes - 286 songs - 16 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 276,867 likes - 286 songs - 16 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -37879,6 +37879,24 @@
     },
     {
       "album": {
+        "name": "NIL",
+        "url": "https://open.spotify.com/album/2BABUgyaxTnkEFWVJ43o1O"
+      },
+      "artists": [
+        {
+          "name": "Hurricane Wisdom",
+          "url": "https://open.spotify.com/artist/4PooHx6BstbetDtBMrLyV7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 119193,
+      "name": "NIL",
+      "url": "https://open.spotify.com/track/4tP24sHsA5SKwVUE0XO76A"
+    },
+    {
+      "album": {
         "name": "Nino",
         "url": "https://open.spotify.com/album/12iv9VXqpbk8zTormKRAno"
       },
@@ -43700,6 +43718,28 @@
       "duration_ms": 223317,
       "name": "POOL PARTY (with 42 Dugg & YTB Fatt)",
       "url": "https://open.spotify.com/track/4heM9EKJoYrE2u2FR1zpqJ"
+    },
+    {
+      "album": {
+        "name": "Pop It For Me",
+        "url": "https://open.spotify.com/album/0IzppllXbV6Cc9XdstTsQc"
+      },
+      "artists": [
+        {
+          "name": "PlaqueBoyMax",
+          "url": "https://open.spotify.com/artist/79NDEw5QWlDC9KaIbogNhS"
+        },
+        {
+          "name": "Baby Osamaa",
+          "url": "https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191978,
+      "name": "Pop It For Me",
+      "url": "https://open.spotify.com/track/4ONuSfrDwO8oqNj6MzxTDu"
     },
     {
       "album": {
@@ -60160,6 +60200,24 @@
       "duration_ms": 137701,
       "name": "West to East (feat. 42 Dugg)",
       "url": "https://open.spotify.com/track/7wbEwA6nnbdZA2QESPFdea"
+    },
+    {
+      "album": {
+        "name": "Westheimer (Give It All I Got)",
+        "url": "https://open.spotify.com/album/5P1mEl5QNBLKlFK7g3ePG3"
+      },
+      "artists": [
+        {
+          "name": "Pronto Doe",
+          "url": "https://open.spotify.com/artist/3ibCHmwk4oFH5R7yVvawa6"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182158,
+      "name": "Westheimer (Give It All I Got)",
+      "url": "https://open.spotify.com/track/67n7m7O7focxZ4kLjaLetQ"
     },
     {
       "album": {

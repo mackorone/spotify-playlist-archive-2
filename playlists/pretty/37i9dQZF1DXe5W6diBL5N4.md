@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 
 > Enjoy the freshest K\-Pop new releases \(Cover: DEAN\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,218 likes - 115 songs - 6 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 366,257 likes - 115 songs - 6 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 2 | [Love is closer than it appears](https://open.spotify.com/track/77KegQMTY3HMvcWWKcYZma) | [Sung Si Kyung](https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc) | [Love is closer than it appears](https://open.spotify.com/album/4RXrJoaQAHXmhq9VynWWlP) | 3:02 |
 | 3 | [you know](https://open.spotify.com/track/6cvNyEt8A9kP4tz8IKn7RL) | [Paul Blanco](https://open.spotify.com/artist/2fiGm496AG7ePURQiSSJIw), [Yiruma](https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz) | [you know](https://open.spotify.com/album/4crvNJjI2Dp58xVuyc31d0) | 4:00 |
 | 4 | [CHECKMATE \(feat\. Kid Milli\)](https://open.spotify.com/track/4J2m8ktgWlYDvwGgLVqKV3) | [MATTHEW](https://open.spotify.com/artist/45bThv556KUNX5tJBTIKOU), [Voyvan](https://open.spotify.com/artist/4bxkVzp8593nZcuTiOxapN), [Kid Milli](https://open.spotify.com/artist/7IWshUcKfJyDWrbiF2XT8J) | [ABSTRACT](https://open.spotify.com/album/3czDOqFacnZiBkEGkzU6Fy) | 3:00 |
-| 5 | [Joeun saram](https://open.spotify.com/track/3AVBR0DmdOqPccomlifydP) | [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6), [sn7](https://open.spotify.com/artist/2uDWYOc4r1uGmlOhaFfR8x) | [Joeun saram](https://open.spotify.com/album/4xYqelYzq9lWpaWvbihIuU) | 3:17 |
+| 5 | [Joeun Saram](https://open.spotify.com/track/3AVBR0DmdOqPccomlifydP) | [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6), [sn7](https://open.spotify.com/artist/2uDWYOc4r1uGmlOhaFfR8x) | [Joeun Saram](https://open.spotify.com/album/4xYqelYzq9lWpaWvbihIuU) | 3:17 |
 | 6 | [Tree](https://open.spotify.com/track/7tbBsL0CFyu7tMFVMxPUdi) | [MEENOI](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [NOI MAS 3](https://open.spotify.com/album/6W0X6GK5do0N1UIR0hkxyi) | 3:45 |
 | 7 | [Out of Frame](https://open.spotify.com/track/69QcIUt0I6VnIvs0IJsnu7) | [AVOKID](https://open.spotify.com/artist/1pTg0Tbi7M27AnarCbdGzS) | [Out of Frame](https://open.spotify.com/album/09HhWieEmfthgBZlj0LS8l) | 3:03 |
 | 8 | [DANG](https://open.spotify.com/track/4y1ffsi5RxEdcCmuOSI07Z) | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | [DANG](https://open.spotify.com/album/6AJ93FgnycX07JxowW6uw8) | 2:56 |

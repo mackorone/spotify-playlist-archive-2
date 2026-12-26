@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Deki Alem, GULEED och DJ Seinfeld med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,123 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,191 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 49 | [complain song](https://open.spotify.com/track/5bQhufiND4Gu4BYWvtFmDa) | [Oscar Pisces](https://open.spotify.com/artist/5TRELohu6tdUmSdE9GzYS0) | [24EP](https://open.spotify.com/album/2UJAGb48GM6zmz0lynAdyp) | 1:49 |
 | 50 | [What A Waste](https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90) | [Elsie Bay](https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE) | [what a waste of us](https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2) | 2:39 |
 
-Snapshot ID: `AAAAAJ00PFQronyL2tc0DqwHTNkvgNJy`
+Snapshot ID: `AAAAAL0sOUwAZ20oxsJcG9s9kE2IXsQg`

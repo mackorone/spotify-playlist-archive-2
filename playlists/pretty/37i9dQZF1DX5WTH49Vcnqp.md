@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 
 > Music that's hard to define, but easy to love\. Cover: Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 593,096 likes - 75 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 593,056 likes - 75 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 | 74 | [If I Had The Hand Of God](https://open.spotify.com/track/0XWmRFOE1No3BrWa4f5EgO) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g) | [If I Had The Hand Of God](https://open.spotify.com/album/035OfrrI7lrwbLCSR9lT6b) | 2:41 |
 | 75 | [Counting On You](https://open.spotify.com/track/2DUrYMydlfAUkjqalCHUmX) | [Wishlist](https://open.spotify.com/artist/7KRfNZGIzB5L1QxHuknjSB) | [Big Sign](https://open.spotify.com/album/3FkIgPYaSEV39AEgvrLQER) | 4:14 |
 
-Snapshot ID: `AAAAAED/1si3aROGJjYQAc65o66CJmit`
+Snapshot ID: `AAAAAJtfAnP9pRIvKnGDUvoJYOIDFKOD`

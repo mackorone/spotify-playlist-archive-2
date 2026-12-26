@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 
 > tutte le migliori novità indie 🇮🇹  dj set in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,979 likes - 99 songs - 5 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,981 likes - 99 songs - 5 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 | 98 | [Testa](https://open.spotify.com/track/5G9A8xPzIvb9XQqQUYYxjE) | [Lucchesi](https://open.spotify.com/artist/6ItjfI2OmrJJ8HLNHlK9QP) | [Pietra Numero Due](https://open.spotify.com/album/2viKNy8Mc81DPUaEWp0doq) | 4:22 |
 | 99 | [Siedi qui](https://open.spotify.com/track/1NYa9N67Co7XkzRngDIntP) | [Éirin](https://open.spotify.com/artist/4bZViQjfhUcetbEHcpQlio), [VIANI](https://open.spotify.com/artist/1yeCAEVhF6HdUx2gT75y3r) | [Siedi qui](https://open.spotify.com/album/1iZery31XHNyMj6evUWOog) | 3:38 |
 
-Snapshot ID: `AAAAACAe6OHXNJM54MQet5IbsYq5zECU`
+Snapshot ID: `AAAAACsCsii6wb7zD5ebA2+JvDd6u54J`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 
 > Loksins New Music Friday! Ný tónlist frá Jimi Somewhere, FKA Twigs og mörgum fleirum!
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,741 likes - 46 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,743 likes - 46 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,13 +20,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 10 | [Test Us](https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Kepler.](https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV) | [Test Us](https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot) | 2:57 |
 | 11 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
 | 12 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
-| 13 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
-| 14 | [A World So Cold](https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu) | [Smash Into Pieces](https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq) | [A World So Cold](https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY) | 3:31 |
+| 13 | [A World So Cold](https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu) | [Smash Into Pieces](https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq) | [A World So Cold](https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY) | 3:31 |
+| 14 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
 | 15 | [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 |
 | 16 | [Cigarette Daydreams](https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5) | [colby!](https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl) | [Cigarette Daydreams](https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi) | 3:29 |
 | 17 | [FRSH UT](https://open.spotify.com/track/2OBor9MxkV7f4m5xEBfqKL) | [GULEED](https://open.spotify.com/artist/1Mw40k757jZuiL0NIJpdO5) | [FRSH UT](https://open.spotify.com/album/5kaO7gCEOEoqicLYLMjCi1) | 2:31 |
-| 18 | [Ambulance In My Head](https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [Ambulance In My Head](https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5) | 3:23 |
-| 19 | [louisiana](https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n) | [wadiwasneverhere](https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg) | [louisiana](https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy) | 3:18 |
+| 18 | [louisiana](https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n) | [wadiwasneverhere](https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg) | [louisiana](https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy) | 3:18 |
+| 19 | [Ambulance In My Head](https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [Ambulance In My Head](https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5) | 3:23 |
 | 20 | [Backdoor To Heaven](https://open.spotify.com/track/1rQRaSO8J6zPgZZLcx8MeX) | [Deki Alem](https://open.spotify.com/artist/2AK3F4tVjxYuqSGefozy52) | [Backdoor To Heaven / Pretty Toes](https://open.spotify.com/album/5YG3KwkyZ2VKKYEnDnP1pM) | 2:19 |
 | 21 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 22 | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq) | [Isak Benjamin](https://open.spotify.com/artist/7D4TM2uAKuP21SZw2G9V4C), [Johanna Söderberg](https://open.spotify.com/artist/3vRpnwSal7tMfcveVFDqPT) | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp) | 2:52 |
@@ -39,8 +39,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 29 | [Cell Therapy](https://open.spotify.com/track/1mPVi7xec0Ce5i4KiRe91s) | [SKAI](https://open.spotify.com/artist/2g7geQWdr5NIudJUYYFycd) | [Cell Therapy](https://open.spotify.com/album/3dTW8jjosdYErbwLcqSulV) | 2:11 |
 | 30 | [Even The Sun](https://open.spotify.com/track/32Wslpv6ZqtCxWfy76S7jj) | [The Quiet North](https://open.spotify.com/artist/1LG2Nq2MqSiaN0aYKuH97Y) | [Even The Sun](https://open.spotify.com/album/2YSmIOTnbxFmJ3Ci2lFdOs) | 4:07 |
 | 31 | [I Still Care For You](https://open.spotify.com/track/0qJsg6HceuXva0FoNQLNDi) | [April Snow](https://open.spotify.com/artist/7HMZinZS1LbGtnmELcvVmQ), [Irya Gmeyner](https://open.spotify.com/artist/3No4e9xTmvsjOeORRfPi6x) | [I Still Care For You](https://open.spotify.com/album/72rDdWl6HYFmOIKUnIxf11) | 3:38 |
-| 32 | [Loose Clue](https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa) | [Lonely Orbit](https://open.spotify.com/artist/3GI8DE56Gyo4ETE7bjkOD6) | [Loose Clue](https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ) | 4:42 |
-| 33 | [Good Luck](https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc) | [EMI WIDE](https://open.spotify.com/artist/1iBY2CNfLshyrAVMt6gBvK) | [Good Luck](https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo) | 3:08 |
+| 32 | [Good Luck](https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc) | [EMI WIDE](https://open.spotify.com/artist/1iBY2CNfLshyrAVMt6gBvK) | [Good Luck](https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo) | 3:08 |
+| 33 | [Loose Clue](https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa) | [Lonely Orbit](https://open.spotify.com/artist/3GI8DE56Gyo4ETE7bjkOD6) | [Loose Clue](https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ) | 4:42 |
 | 34 | [Night Vision](https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV) | [Suite Simone](https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip) | [FML](https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW) | 3:26 |
 | 35 | [Pick Up The Phone](https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa) | [jahanam](https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa) | [Born 2 Fuck EP](https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo) | 3:55 |
 | 36 | [What A Waste](https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90) | [Elsie Bay](https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE) | [what a waste of us](https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2) | 2:39 |
@@ -55,4 +55,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 45 | [GIRL FUCK THAT](https://open.spotify.com/track/0XAmhwkC74faoKyXOU7X3g) | [MASIV](https://open.spotify.com/artist/65f4aEVM0VBaWO3uxlx5hm), [Alice Ai](https://open.spotify.com/artist/3Pst9XlmCk0NKGGy3kVvvP) | [GIRL FUCK THAT](https://open.spotify.com/album/3F1GAPfCsAc2h5MnKlnFI7) | 3:15 |
 | 46 | [Bound To Break](https://open.spotify.com/track/3w4W01XdxXMcDNBAErfuXG) | [Celestine](https://open.spotify.com/artist/2SUGK7jpjYjvf4gDZrvTzM) | [Bound To Break](https://open.spotify.com/album/3aPjlHNgk1OAo9sdy3a6k7) | 2:25 |
 
-Snapshot ID: `AAAAACXfNWoq9gJi0dldf3gEmd9ezhQJ`
+Snapshot ID: `AAAAAAhtCpUcbSofkhr0OBEJATz9h8AN`

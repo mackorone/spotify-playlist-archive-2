@@ -1,47 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Romania.",
-  "num_followers": 39355,
+  "num_followers": 39353,
   "original_name": "Top 50 - Romania",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsCpGAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Aroganta",
-        "url": "https://open.spotify.com/album/0exq6QvUfWk1gKdTGet7Kq"
-      },
-      "artists": [
-        {
-          "name": "Mariano",
-          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
-        }
-      ],
-      "duration_ms": 169795,
-      "name": "Aroganta",
-      "url": "https://open.spotify.com/track/5CP04HPY0NybXS5SZ3OLBm"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "\u0218i ce dac\u0103 sunt \u021bigan",
-        "url": "https://open.spotify.com/album/0R6u5MA3AoysL8Nu64ALNY"
-      },
-      "artists": [
-        {
-          "name": "Ursaru",
-          "url": "https://open.spotify.com/artist/3bxxzWVZpk4rfuuQUESsAy"
-        }
-      ],
-      "duration_ms": 137872,
-      "name": "\u0218i ce dac\u0103 sunt \u021bigan",
-      "url": "https://open.spotify.com/track/3vEGGFXGPjqW2p40wOX3Xj"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "LAST CHRISTMAS",
         "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
@@ -57,39 +25,7 @@
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Meduza",
-        "url": "https://open.spotify.com/album/0wYL4LMc6jUh6duy4a1fy9"
-      },
-      "artists": [
-        {
-          "name": "Aerozen",
-          "url": "https://open.spotify.com/artist/5RqcTk3xp9dW1BLsdQ0NE9"
-        }
-      ],
-      "duration_ms": 196271,
-      "name": "Meduza",
-      "url": "https://open.spotify.com/track/7EUrEnWcsPqIniqFFL32Te"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Manele VECHI TOP",
-        "url": "https://open.spotify.com/album/4FqvTvlMwWzEQAiMwOLsHX"
-      },
-      "artists": [
-        {
-          "name": "Denisa",
-          "url": "https://open.spotify.com/artist/4EO93NpDQGwrdlzlQfnDCW"
-        }
-      ],
-      "duration_ms": 205434,
-      "name": "PA PA IUBIRE",
-      "url": "https://open.spotify.com/track/5QNFNjZbwfP6ah7NpDelXV"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Merry Christmas",
         "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
@@ -105,7 +41,279 @@
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+      },
+      "artists": [
+        {
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Merry Christmas From Brenda Lee",
+        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
+      },
+      "artists": [
+        {
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "duration_ms": 126266,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 165900,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Aroganta",
+        "url": "https://open.spotify.com/album/0exq6QvUfWk1gKdTGet7Kq"
+      },
+      "artists": [
+        {
+          "name": "Mariano",
+          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
+        }
+      ],
+      "duration_ms": 169795,
+      "name": "Aroganta",
+      "url": "https://open.spotify.com/track/5CP04HPY0NybXS5SZ3OLBm"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "\u0218i ce dac\u0103 sunt \u021bigan",
+        "url": "https://open.spotify.com/album/0R6u5MA3AoysL8Nu64ALNY"
+      },
+      "artists": [
+        {
+          "name": "Ursaru",
+          "url": "https://open.spotify.com/artist/3bxxzWVZpk4rfuuQUESsAy"
+        }
+      ],
+      "duration_ms": 137872,
+      "name": "\u0218i ce dac\u0103 sunt \u021bigan",
+      "url": "https://open.spotify.com/track/3vEGGFXGPjqW2p40wOX3Xj"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Santa Tell Me",
+        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 204093,
+      "name": "Santa Tell Me",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "A Winter Romance",
+        "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
+      },
+      "artists": [
+        {
+          "name": "Dean Martin",
+          "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "duration_ms": 117146,
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "The Andy Williams Christmas Album",
+        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
+      },
+      "artists": [
+        {
+          "name": "Andy Williams",
+          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "duration_ms": 152570,
+      "name": "It's the Most Wonderful Time of the Year",
+      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Manele VECHI TOP",
+        "url": "https://open.spotify.com/album/4FqvTvlMwWzEQAiMwOLsHX"
+      },
+      "artists": [
+        {
+          "name": "Denisa",
+          "url": "https://open.spotify.com/artist/4EO93NpDQGwrdlzlQfnDCW"
+        }
+      ],
+      "duration_ms": 205434,
+      "name": "PA PA IUBIRE",
+      "url": "https://open.spotify.com/track/5QNFNjZbwfP6ah7NpDelXV"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 121526,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Meduza",
+        "url": "https://open.spotify.com/album/0wYL4LMc6jUh6duy4a1fy9"
+      },
+      "artists": [
+        {
+          "name": "Aerozen",
+          "url": "https://open.spotify.com/artist/5RqcTk3xp9dW1BLsdQ0NE9"
+        }
+      ],
+      "duration_ms": 196271,
+      "name": "Meduza",
+      "url": "https://open.spotify.com/track/7EUrEnWcsPqIniqFFL32Te"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 207199,
+      "name": "It's Beginning to Look a Lot like Christmas",
+      "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Sub Fereastra La Om Bun",
+        "url": "https://open.spotify.com/album/6O8xXZv6TRdkntzuCqDTQb"
+      },
+      "artists": [
+        {
+          "name": "Suzana \u0219i Daciana Vlad",
+          "url": "https://open.spotify.com/artist/12app1Pz3LIKxcvBfWVJI4"
+        }
+      ],
+      "duration_ms": 246866,
+      "name": "Sub Fereastra La Om Bun",
+      "url": "https://open.spotify.com/track/7txb4BYsSxE9wZ2RxFucPy"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Feliciano",
+          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "duration_ms": 181794,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Marut, Margaritar",
+        "url": "https://open.spotify.com/album/07FpQ4olJGf2rzdIHCW0i4"
+      },
+      "artists": [
+        {
+          "name": "Cipri Popescu",
+          "url": "https://open.spotify.com/artist/2jgMSIdFB1sZf5jDcCiCT7"
+        }
+      ],
+      "duration_ms": 194918,
+      "name": "Marut, Margaritar",
+      "url": "https://open.spotify.com/track/4NsHMmSMkNo01lOcttVTxZ"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Sleigh Ride",
+        "url": "https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s"
+      },
+      "artists": [
+        {
+          "name": "The Ronettes",
+          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+        }
+      ],
+      "duration_ms": 181266,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Rujat\u0103, botoxat\u0103",
         "url": "https://open.spotify.com/album/3kTD8pJ20LXcROuyWurZRU"
@@ -133,87 +341,39 @@
       "url": "https://open.spotify.com/track/3AViDSQuXJ23bSFQbZlAlq"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
-        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+        "name": "Darlene Love Feat. Winter Wonderland",
+        "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
       },
       "artists": [
         {
-          "name": "Bobby Helms",
-          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+          "name": "Darlene Love",
+          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
         }
       ],
-      "duration_ms": 130973,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+      "duration_ms": 166453,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Everyday Is Christmas (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
       },
       "artists": [
         {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 165900,
-      "name": "Snowman",
-      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+      "duration_ms": 192160,
+      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Merry Christmas From Brenda Lee",
-        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
-      },
-      "artists": [
-        {
-          "name": "Brenda Lee",
-          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
-        }
-      ],
-      "duration_ms": 126266,
-      "name": "Rockin' Around The Christmas Tree",
-      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "VINOVAT",
-        "url": "https://open.spotify.com/album/1GpkVlh4ZgBFPgWB60e9E9"
-      },
-      "artists": [
-        {
-          "name": "VANILLA",
-          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
-        }
-      ],
-      "duration_ms": 180277,
-      "name": "VINOVAT",
-      "url": "https://open.spotify.com/track/3YkBwuBdPVoYk5MnclfgCT"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Turbo tequila",
-        "url": "https://open.spotify.com/album/34cr0dou8laDyv2msPPVDN"
-      },
-      "artists": [
-        {
-          "name": "Costel Biju",
-          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Turbo tequila",
-      "url": "https://open.spotify.com/track/692n2Ux3uDN2cy1LrBqko8"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Shotta's.",
         "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
@@ -229,23 +389,87 @@
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Santa Tell Me",
-        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
+        "name": "VINOVAT",
+        "url": "https://open.spotify.com/album/1GpkVlh4ZgBFPgWB60e9E9"
       },
       "artists": [
         {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+          "name": "VANILLA",
+          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
         }
       ],
-      "duration_ms": 204093,
-      "name": "Santa Tell Me",
-      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
+      "duration_ms": 180277,
+      "name": "VINOVAT",
+      "url": "https://open.spotify.com/track/3YkBwuBdPVoYk5MnclfgCT"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Turbo tequila",
+        "url": "https://open.spotify.com/album/34cr0dou8laDyv2msPPVDN"
+      },
+      "artists": [
+        {
+          "name": "Costel Biju",
+          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Turbo tequila",
+      "url": "https://open.spotify.com/track/692n2Ux3uDN2cy1LrBqko8"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Home Alone (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY"
+      },
+      "artists": [
+        {
+          "name": "John Williams",
+          "url": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb"
+        }
+      ],
+      "duration_ms": 85266,
+      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Under The Mistletoe",
+        "url": "https://open.spotify.com/album/3cr4Xgz8nnfp7iYbVqwzzH"
+      },
+      "artists": [
+        {
+          "name": "Justin Bieber",
+          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "duration_ms": 182946,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "Seara Lui Cr\u0103ciun",
+        "url": "https://open.spotify.com/album/1Mj15wTooZtKE3xothlaXl"
+      },
+      "artists": [
+        {
+          "name": "Colind\u0103torii Bihorului",
+          "url": "https://open.spotify.com/artist/0Yd4ZpwPMoztfsQp892Vc6"
+        }
+      ],
+      "duration_ms": 290666,
+      "name": "Seara Lui Cr\u0103ciun",
+      "url": "https://open.spotify.com/track/1R7OXAl0QaUoHiA1gzY81P"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Nu r\u0103s\u0103ri\u021bi stele",
         "url": "https://open.spotify.com/album/2ZdyAFBaYBs4EUsGp1oB7L"
@@ -261,7 +485,7 @@
       "url": "https://open.spotify.com/track/3VJgRYPFOnDdhfqWGuUPib"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "A Iesit Soarele Din Nori",
         "url": "https://open.spotify.com/album/0QHzykYLP3YGtTk6TKpilF"
@@ -277,71 +501,79 @@
       "url": "https://open.spotify.com/track/2bAhWfbMvRFT3c2UdOaySN"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+        "name": "Ziua-I Mare, Seara-I Sf\u00e2nt\u0103",
+        "url": "https://open.spotify.com/album/3hVgAvCZ4NvmjCfkkLqvsK"
       },
       "artists": [
         {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+          "name": "Ion Paladi",
+          "url": "https://open.spotify.com/artist/2elC21mEhDp2tmT0liltGu"
+        },
+        {
+          "name": "Paula Seling",
+          "url": "https://open.spotify.com/artist/0GeZRE8dyvgduV3KTvLFC3"
         }
       ],
-      "duration_ms": 229638,
-      "name": "Underneath the Tree",
-      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+      "duration_ms": 305322,
+      "name": "Ziua-I Mare, Seara-I Sf\u00e2nt\u0103",
+      "url": "https://open.spotify.com/track/2fMouCghg2kkonHshPXkwY"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "A Winter Romance",
-        "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
+        "name": "Signature Box",
+        "url": "https://open.spotify.com/album/555NIhJIQ4XoS5N7VglF0v"
       },
       "artists": [
         {
-          "name": "Dean Martin",
-          "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+          "name": "John Lennon",
+          "url": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+        },
+        {
+          "name": "Yoko Ono",
+          "url": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
         }
       ],
-      "duration_ms": 117146,
-      "name": "Let It Snow! Let It Snow! Let It Snow!",
-      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
+      "duration_ms": 214333,
+      "name": "Happy Xmas (War Is Over) - Remastered 2010",
+      "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "The Andy Williams Christmas Album",
-        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
+        "name": "Colt de rai",
+        "url": "https://open.spotify.com/album/12E5hRYvMur7QCt0zkn0HF"
       },
       "artists": [
         {
-          "name": "Andy Williams",
-          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+          "name": "Alex Botea",
+          "url": "https://open.spotify.com/artist/0P8GOB6ZytMhZX8fd1OUsz"
         }
       ],
-      "duration_ms": 152570,
-      "name": "It's the Most Wonderful Time of the Year",
-      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
+      "duration_ms": 258857,
+      "name": "Colt de rai",
+      "url": "https://open.spotify.com/track/2noAaFEMSINNOsPnMqTZC0"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Christmas",
-        "url": "https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un"
+        "name": "Merry Christmas Everyone",
+        "url": "https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa"
       },
       "artists": [
         {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+          "name": "Shakin' Stevens",
+          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
         }
       ],
-      "duration_ms": 119786,
-      "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
+      "duration_ms": 220160,
+      "name": "Merry Christmas Everyone",
+      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Poala mea",
         "url": "https://open.spotify.com/album/7r3W6Z0Rw1gmMBFnlAXnGv"
@@ -361,91 +593,71 @@
       "url": "https://open.spotify.com/track/0O9sVjHhmFyyUeWmUFtg4h"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Colt de rai",
-        "url": "https://open.spotify.com/album/12E5hRYvMur7QCt0zkn0HF"
+        "name": "Scrie-i Mosului De Mine",
+        "url": "https://open.spotify.com/album/0A00CzBSGa3llj7zzELlQn"
       },
       "artists": [
         {
-          "name": "Alex Botea",
-          "url": "https://open.spotify.com/artist/0P8GOB6ZytMhZX8fd1OUsz"
+          "name": "TONI DE LA BRASOV",
+          "url": "https://open.spotify.com/artist/2xZQ4jYe1fZgPvxuQ8IyJp"
         }
       ],
-      "duration_ms": 258857,
-      "name": "Colt de rai",
-      "url": "https://open.spotify.com/track/2noAaFEMSINNOsPnMqTZC0"
+      "duration_ms": 188056,
+      "name": "Scrie-i Mosului De Mine",
+      "url": "https://open.spotify.com/track/2qQIQpGjn5A7ZvkO5JTrNU"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Christmas (Deluxe 10th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+        "name": "Condeiul cu cerneala neagra",
+        "url": "https://open.spotify.com/album/5FVuU9Rb9L9WcaWlMoP4Qx"
       },
       "artists": [
         {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+          "name": "Tzanca Uraganu",
+          "url": "https://open.spotify.com/artist/5h0wBmd25qPcGSInl3dp66"
         }
       ],
-      "duration_ms": 207199,
-      "name": "It's Beginning to Look a Lot like Christmas",
-      "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
+      "duration_ms": 157834,
+      "name": "Condeiul cu cerneala neagra",
+      "url": "https://open.spotify.com/track/7sUlVzWMLN7tvfVu3EDHjm"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Feliz Navidad",
-        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
       },
       "artists": [
         {
-          "name": "Jos\u00e9 Feliciano",
-          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 181794,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
+      "duration_ms": 68760,
+      "name": "Deck The Hall - Remastered 1999",
+      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Sub Fereastra La Om Bun",
-        "url": "https://open.spotify.com/album/6O8xXZv6TRdkntzuCqDTQb"
+        "name": "Colinda Cr\u0103ciunului",
+        "url": "https://open.spotify.com/album/0QM7Xgso8eaqhfLtZnfsNA"
       },
       "artists": [
         {
-          "name": "Suzana \u0219i Daciana Vlad",
-          "url": "https://open.spotify.com/artist/12app1Pz3LIKxcvBfWVJI4"
+          "name": "Vasilica Pustiu",
+          "url": "https://open.spotify.com/artist/6TXRlCM8S9QHJ4u9DczZGT"
         }
       ],
-      "duration_ms": 246866,
-      "name": "Sub Fereastra La Om Bun",
-      "url": "https://open.spotify.com/track/7txb4BYsSxE9wZ2RxFucPy"
+      "duration_ms": 213932,
+      "name": "Colinda Cr\u0103ciunului",
+      "url": "https://open.spotify.com/track/6pcx5HXf2Vj2PvyccTswwF"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Sheik Yo Body",
-        "url": "https://open.spotify.com/album/4kTTrLM15TobYToXLERtC6"
-      },
-      "artists": [
-        {
-          "name": "Babasha",
-          "url": "https://open.spotify.com/artist/1Iq14y98EVmnXUah4ldJnl"
-        },
-        {
-          "name": "Adi Ploiesteanu",
-          "url": "https://open.spotify.com/artist/5tjo9S3AcLqbrLinGFtblY"
-        }
-      ],
-      "duration_ms": 148688,
-      "name": "Sheik Yo Body",
-      "url": "https://open.spotify.com/track/3lalW2qJFjoMXtFTUFQLt8"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "#BACKto2016",
         "url": "https://open.spotify.com/album/3KHJfZhAWTSJ3n27AFr5jg"
@@ -465,63 +677,27 @@
       "url": "https://open.spotify.com/track/26IKNxppsNJmj0opiicwDv"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Taj Mahal",
-        "url": "https://open.spotify.com/album/3CFqZPqAQvYgUWGAYy8vMT"
+        "name": "When Christmas Comes Around...",
+        "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
       },
       "artists": [
         {
-          "name": "rares",
-          "url": "https://open.spotify.com/artist/6Lovpq3UamSOdAbcQAqbz9"
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
         },
         {
-          "name": "Lazy Ed",
-          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
-        },
-        {
-          "name": "Costel Biju",
-          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 161632,
-      "name": "Taj Mahal",
-      "url": "https://open.spotify.com/track/5JVGD7bFXKxWbSt1KItPz0"
+      "duration_ms": 242644,
+      "name": "Santa, Can\u2019t You Hear Me",
+      "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Marut, Margaritar",
-        "url": "https://open.spotify.com/album/07FpQ4olJGf2rzdIHCW0i4"
-      },
-      "artists": [
-        {
-          "name": "Cipri Popescu",
-          "url": "https://open.spotify.com/artist/2jgMSIdFB1sZf5jDcCiCT7"
-        }
-      ],
-      "duration_ms": 194918,
-      "name": "Marut, Margaritar",
-      "url": "https://open.spotify.com/track/4NsHMmSMkNo01lOcttVTxZ"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Sleigh Ride",
-        "url": "https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s"
-      },
-      "artists": [
-        {
-          "name": "The Ronettes",
-          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
-        }
-      ],
-      "duration_ms": 181266,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "MAMACITA DALE",
         "url": "https://open.spotify.com/album/7lFF78lVOBz7vO3lcZGkgf"
@@ -537,59 +713,27 @@
       "url": "https://open.spotify.com/track/5QIWFauNk8XbGOg67Vb8uA"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Condeiul cu cerneala neagra",
-        "url": "https://open.spotify.com/album/5FVuU9Rb9L9WcaWlMoP4Qx"
+        "name": "Sheik Yo Body",
+        "url": "https://open.spotify.com/album/4kTTrLM15TobYToXLERtC6"
       },
       "artists": [
         {
-          "name": "Tzanca Uraganu",
-          "url": "https://open.spotify.com/artist/5h0wBmd25qPcGSInl3dp66"
-        }
-      ],
-      "duration_ms": 157834,
-      "name": "Condeiul cu cerneala neagra",
-      "url": "https://open.spotify.com/track/7sUlVzWMLN7tvfVu3EDHjm"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "#BACKto2016",
-        "url": "https://open.spotify.com/album/3KHJfZhAWTSJ3n27AFr5jg"
-      },
-      "artists": [
-        {
-          "name": "Berechet",
-          "url": "https://open.spotify.com/artist/50vNYJ9Cj5MfsFqGqI7JXQ"
+          "name": "Babasha",
+          "url": "https://open.spotify.com/artist/1Iq14y98EVmnXUah4ldJnl"
         },
         {
-          "name": "CERCEL",
-          "url": "https://open.spotify.com/artist/5VH2lbLnYKXXHSJcbemxwR"
+          "name": "Adi Ploiesteanu",
+          "url": "https://open.spotify.com/artist/5tjo9S3AcLqbrLinGFtblY"
         }
       ],
-      "duration_ms": 135000,
-      "name": "LA NOI E CEARTA",
-      "url": "https://open.spotify.com/track/5JIvqVjmdJ7i5UIEjgTjVQ"
+      "duration_ms": 148688,
+      "name": "Sheik Yo Body",
+      "url": "https://open.spotify.com/track/3lalW2qJFjoMXtFTUFQLt8"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Suparat",
-        "url": "https://open.spotify.com/album/28vu1uH9pEbf6qu9TlrOt3"
-      },
-      "artists": [
-        {
-          "name": "Bote",
-          "url": "https://open.spotify.com/artist/5ZysteEOAE4NFn6sbeD49c"
-        }
-      ],
-      "duration_ms": 122165,
-      "name": "Suparat",
-      "url": "https://open.spotify.com/track/2aQWTDFdujYurP6t2WnvIP"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "\u021ai-am furat femeia",
         "url": "https://open.spotify.com/album/7tsUnDSouDhC14oX6q5iDs"
@@ -605,7 +749,23 @@
       "url": "https://open.spotify.com/track/0SExv1gZf1xahar5i0rV8x"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
+      "album": {
+        "name": "La S\u0103v\u00e2r\u015fitu' lumii / Colinde 2",
+        "url": "https://open.spotify.com/album/0krzbu9hmK2jIPnfR3t9x4"
+      },
+      "artists": [
+        {
+          "name": "Stefan Hrusca",
+          "url": "https://open.spotify.com/artist/6l6cvAPpAXHxNHYzSHHTCu"
+        }
+      ],
+      "duration_ms": 140160,
+      "name": "Afar\u0103 Ninge Lini\u015ftit",
+      "url": "https://open.spotify.com/track/1e9213HmxfiBf3ZEmCd1dU"
+    },
+    {
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "888",
         "url": "https://open.spotify.com/album/0nOx92YDM4B6KLWeTVhbhc"
@@ -621,91 +781,23 @@
       "url": "https://open.spotify.com/track/52WSv1pJToTwF8qCZbHBHG"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "M\u0103 sun\u0103 nebunele",
-        "url": "https://open.spotify.com/album/4N4PLJa3NezmNCZugWYRqN"
+        "name": "Asta-i seara luminoas\u0103",
+        "url": "https://open.spotify.com/album/5BIvlGEbSkcikFJUsAqnTo"
       },
       "artists": [
         {
-          "name": "Lazy Ed",
-          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
+          "name": "Suzana si Daciana Vlad",
+          "url": "https://open.spotify.com/artist/5JE0ZXIlqKQ4VNZ7dwsNll"
         }
       ],
-      "duration_ms": 189000,
-      "name": "M\u0103 sun\u0103 nebunele",
-      "url": "https://open.spotify.com/track/14WRFJcCJpyQnPAj4hv7O7"
+      "duration_ms": 213969,
+      "name": "Asta-i seara luminoas\u0103",
+      "url": "https://open.spotify.com/track/1P9hrMASLeqJnqjn6EEm9s"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Hazolina",
-        "url": "https://open.spotify.com/album/4upj57p63IS1nFebjr0S3E"
-      },
-      "artists": [
-        {
-          "name": "Bogdan DLP",
-          "url": "https://open.spotify.com/artist/2MiJmNQKPgwLZMr35cVqtq"
-        }
-      ],
-      "duration_ms": 152000,
-      "name": "Hazolina",
-      "url": "https://open.spotify.com/track/5NMilcHFhhivtUCwqoASI0"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Cum e sa-ti pacalesti inima",
-        "url": "https://open.spotify.com/album/1woIrYQx5sY1XeGUwSC7tK"
-      },
-      "artists": [
-        {
-          "name": "Tzanca Uraganu",
-          "url": "https://open.spotify.com/artist/5h0wBmd25qPcGSInl3dp66"
-        }
-      ],
-      "duration_ms": 183439,
-      "name": "Cum e sa-ti pacalesti inima",
-      "url": "https://open.spotify.com/track/4ZyzJTyO9YGBcmewiXP7n4"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Alo, Scuze!",
-        "url": "https://open.spotify.com/album/4reJm9Y1lomVx3fmHS1iCy"
-      },
-      "artists": [
-        {
-          "name": "Iuly Neamtu",
-          "url": "https://open.spotify.com/artist/5d3bc9MSib3NPeIDxYIIWD"
-        }
-      ],
-      "duration_ms": 188307,
-      "name": "Alo, Scuze!",
-      "url": "https://open.spotify.com/track/3SJ4jIR6QGX8QSth1NDwuw"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Cum arde tigara",
-        "url": "https://open.spotify.com/album/6LOOtTOm464JBZLZ3ZCHtu"
-      },
-      "artists": [
-        {
-          "name": "Mariano",
-          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
-        },
-        {
-          "name": "Costel Biju",
-          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
-        }
-      ],
-      "duration_ms": 205189,
-      "name": "Cum arde tigara",
-      "url": "https://open.spotify.com/track/1GyGyf46raC135Lx292Nev"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Bolnavi am\u00e2ndoi",
         "url": "https://open.spotify.com/album/5k9LeFil6sYgrnfUzBdEtO"
@@ -725,39 +817,23 @@
       "url": "https://open.spotify.com/track/2rZhXHx9kCsT8jkRbUKsDE"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
-        "name": "Am si haz",
-        "url": "https://open.spotify.com/album/3JmAsluvmV3ewvuyfN0yIo"
+        "name": "McCartney II (Special Edition)",
+        "url": "https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV"
       },
       "artists": [
         {
-          "name": "Mariano",
-          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
+          "name": "Paul McCartney",
+          "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
         }
       ],
-      "duration_ms": 182307,
-      "name": "Am si haz",
-      "url": "https://open.spotify.com/track/7L8qjpSEkDItxrcjoJrUlj"
+      "duration_ms": 227653,
+      "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
     },
     {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Scrie-i Mosului De Mine",
-        "url": "https://open.spotify.com/album/0A00CzBSGa3llj7zzELlQn"
-      },
-      "artists": [
-        {
-          "name": "TONI DE LA BRASOV",
-          "url": "https://open.spotify.com/artist/2xZQ4jYe1fZgPvxuQ8IyJp"
-        }
-      ],
-      "duration_ms": 188056,
-      "name": "Scrie-i Mosului De Mine",
-      "url": "https://open.spotify.com/track/2qQIQpGjn5A7ZvkO5JTrNU"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
+      "added_at": "2026-12-25 15:56:12",
       "album": {
         "name": "Te juri ca vrei",
         "url": "https://open.spotify.com/album/4053tbO4BfcEx1t6HIHwhk"
@@ -771,94 +847,6 @@
       "duration_ms": 163200,
       "name": "Te juri ca vrei",
       "url": "https://open.spotify.com/track/6HyehozKV4IAOs4HCfOvKF"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Darlene Love Feat. Winter Wonderland",
-        "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
-      },
-      "artists": [
-        {
-          "name": "Darlene Love",
-          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
-        }
-      ],
-      "duration_ms": 166453,
-      "name": "Christmas (Baby Please Come Home)",
-      "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "M-as Certa Iar Cu Tine",
-        "url": "https://open.spotify.com/album/5wTurVjtKsZ2L3FQAW6eVx"
-      },
-      "artists": [
-        {
-          "name": "Florin Salam",
-          "url": "https://open.spotify.com/artist/6Ujb9g9pljLl91qELsPZYo"
-        }
-      ],
-      "duration_ms": 266983,
-      "name": "M-as Certa Iar Cu Tine",
-      "url": "https://open.spotify.com/track/1krlXaWKv5ziuRuGsQXFMW"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "7 din 7",
-        "url": "https://open.spotify.com/album/4q3iKz4tg5UUxlnpADDq5W"
-      },
-      "artists": [
-        {
-          "name": "VANILLA",
-          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
-        },
-        {
-          "name": "Alex Velea",
-          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
-        }
-      ],
-      "duration_ms": 167578,
-      "name": "7 din 7",
-      "url": "https://open.spotify.com/track/0tFGvE5jMG4rl8e0gP71ti"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "Christmas Hits",
-        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
-      },
-      "artists": [
-        {
-          "name": "Nat King Cole",
-          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-        }
-      ],
-      "duration_ms": 192160,
-      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
-    },
-    {
-      "added_at": "2026-12-24 16:18:27",
-      "album": {
-        "name": "MI AMOR",
-        "url": "https://open.spotify.com/album/4oZost3ZopR7LQa9NEKMUQ"
-      },
-      "artists": [
-        {
-          "name": "EFRA",
-          "url": "https://open.spotify.com/artist/0XgqZLH6hcDOTlOt6v4v3w"
-        },
-        {
-          "name": "Alex Botea",
-          "url": "https://open.spotify.com/artist/0P8GOB6ZytMhZX8fd1OUsz"
-        }
-      ],
-      "duration_ms": 160122,
-      "name": "MI AMOR",
-      "url": "https://open.spotify.com/track/2fpArW4gdskbBMyeNSmhJ4"
     }
   ],
   "unique_name": "Top 50 - Romania",

@@ -434,7 +434,7 @@
       ],
       "date_added": "2024-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 242181,
       "name": "9 \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32",
       "url": "https://open.spotify.com/track/1RIcNj56JKuH0WB9AyNARB"
@@ -4830,7 +4830,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 200000,
       "name": "Event",
       "url": "https://open.spotify.com/track/69R76jmCfq3wz7A7N3E5Js"
@@ -8072,7 +8072,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 310736,
       "name": "KRYPTONITE",
       "url": "https://open.spotify.com/track/28UzaoYUjL3iCaDhXFXk9M"
@@ -8090,7 +8090,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 310736,
       "name": "Kryptonite",
       "url": "https://open.spotify.com/track/5Sjh897ZdtbjuCdPWirjI9"
@@ -19121,6 +19121,24 @@
     },
     {
       "album": {
+        "name": "\u0e04\u0e38\u0e13\u0e40\u0e01\u0e47\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e25\u0e31\u0e1a\u0e44\u0e14\u0e49\u0e44\u0e2b\u0e21",
+        "url": "https://open.spotify.com/album/0vyHVuW90UueeOcOhiAaEl"
+      },
+      "artists": [
+        {
+          "name": "Armchair",
+          "url": "https://open.spotify.com/artist/12WQ39HU6t5eDvwjK0GFzT"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279453,
+      "name": "\u0e04\u0e38\u0e13\u0e40\u0e01\u0e47\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e25\u0e31\u0e1a\u0e44\u0e14\u0e49\u0e44\u0e2b\u0e21",
+      "url": "https://open.spotify.com/track/1HfQcqDwV3UASZUOpMp9A9"
+    },
+    {
+      "album": {
         "name": "This City Won\u2019t Be Lonely Anymore",
         "url": "https://open.spotify.com/album/3ChHwbwIhGCH4gprc66ZgU"
       },
@@ -21176,7 +21194,7 @@
       ],
       "date_added": "2024-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 236062,
       "name": "\u0e17\u0e35\u0e48\u0e40\u0e14\u0e34\u0e21",
       "url": "https://open.spotify.com/track/4KZRjuldIGTS7AQUPbUvbs"
@@ -21360,7 +21378,7 @@
       ],
       "date_added": "2025-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 196187,
       "name": "\u0e19\u0e04\u0e23\u0e14\u0e32\u0e23\u0e32",
       "url": "https://open.spotify.com/track/1x0rPOZKfNKkfWETw4nB6K"
@@ -22858,7 +22876,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-26",
       "duration_ms": 200170,
       "name": "\u0e23\u0e31\u0e01\u0e21\u0e37\u0e2d\u0e2a\u0e2d\u0e07",
       "url": "https://open.spotify.com/track/0TzEnyFFIUct5l7vQLvJId"
@@ -25011,6 +25029,24 @@
     },
     {
       "album": {
+        "name": "\u0e40\u0e01\u0e47\u0e1a\u0e17\u0e23\u0e07",
+        "url": "https://open.spotify.com/album/4mGTrmubmPqm5IVXIPJSb6"
+      },
+      "artists": [
+        {
+          "name": "FULL",
+          "url": "https://open.spotify.com/artist/33qb8ygOiyswUe29Dv5FRE"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252500,
+      "name": "\u0e40\u0e01\u0e47\u0e1a\u0e17\u0e23\u0e07",
+      "url": "https://open.spotify.com/track/4woxSfX4USlwykEevoC64g"
+    },
+    {
+      "album": {
         "name": "Popstar",
         "url": "https://open.spotify.com/album/46bPZgDz1psyr7QOgu36lE"
       },
@@ -26726,6 +26762,28 @@
       "duration_ms": 204878,
       "name": "\u0e42\u0e17\u0e23\u0e21\u0e32\u0e17\u0e35\u0e48\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e19\u0e35\u0e49 (Phone Number)",
       "url": "https://open.spotify.com/track/4XcbpTFSnuADlw3ZgE3sYM"
+    },
+    {
+      "album": {
+        "name": "\u0e42\u0e19\u0e23\u0e32\u0e2b\u0e4c\u0e1e\u0e25\u0e31\u0e14\u0e16\u0e34\u0e48\u0e19",
+        "url": "https://open.spotify.com/album/2b4HPzPXGiotp6bQJZ56oT"
+      },
+      "artists": [
+        {
+          "name": "\u0e41\u0e19\u0e4a\u0e17 \u0e23\u0e32\u0e40\u0e0a\u0e19\u0e17\u0e23\u0e4c",
+          "url": "https://open.spotify.com/artist/4jIqSgk3RCLAVFE3BIPXp3"
+        },
+        {
+          "name": "\u0e01\u0e25\u0e49\u0e27\u0e22 \u0e41\u0e2a\u0e15\u0e21\u0e1b\u0e4c",
+          "url": "https://open.spotify.com/artist/6W8r4SCaD4qRQ6NxskN3vp"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224032,
+      "name": "\u0e42\u0e19\u0e23\u0e32\u0e2b\u0e4c\u0e1e\u0e25\u0e31\u0e14\u0e16\u0e34\u0e48\u0e19",
+      "url": "https://open.spotify.com/track/4uzrKIOg6txuhQMrODWRMe"
     },
     {
       "album": {

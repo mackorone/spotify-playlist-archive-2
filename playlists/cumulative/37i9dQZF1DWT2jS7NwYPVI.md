@@ -4,7 +4,7 @@
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Awning
 
-4,506 songs - 10 day 3 hr 35 min
+4,508 songs - 10 day 3 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1659,6 +1659,7 @@
 | [Hard Working Man](https://open.spotify.com/track/2DaEFCMaprAH4vZmzQYaxc) | [Marcus King](https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a) | [Hard Working Man](https://open.spotify.com/album/49kNMARqo9FtWJ8OFIGF7s) | 3:37 | 2022-04-22 | 2022-05-20 |
 | [HARD2TELL](https://open.spotify.com/track/4hOjT0UtqEMGbAEukb84zR) | [Bilmuri](https://open.spotify.com/artist/5Rc75vGFBWZPgL7EXb4k89) | [HARD2TELL](https://open.spotify.com/album/4aJGlUg8Cms9VtzKS4OrqA) | 2:59 | 2025-12-05 | 2025-12-20 |
 | [Harder to Stand](https://open.spotify.com/track/1XLGdQAMaldwlm0nUcpLWZ) | [The Rose Hips](https://open.spotify.com/artist/6RYLjdFZYkGUP2BjaJHAsX) | [Harder to Stand](https://open.spotify.com/album/7vNhd41w5FhWjEbhJ0ZupO) | 3:32 | 2026-07-10 | 2026-10-03 |
+| [hardly here](https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [hardly here](https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc) | 3:14 | 2026-12-25 |  |
 | [Harley](https://open.spotify.com/track/35hgaNam8alvYUy7FHBAJl) | [Master Peace](https://open.spotify.com/artist/4GNHtO2iEJ09r4JNTlqnO9) | [Harley](https://open.spotify.com/album/4Yjouh8baN1M2FvKh9Nt6Z) | 2:41 | 2025-07-18 | 2025-09-06 |
 | [HATE 2 LUV U](https://open.spotify.com/track/0cg2EwJcOFj4S7ZDoDhBMc) | [AViVA](https://open.spotify.com/artist/50tDsT4wwq8FCMJNkn1D67) | [HATE 2 LUV U](https://open.spotify.com/album/5exZjAvyfhdDdssxOcWfRj) | 2:57 | 2023-11-24 | 2023-12-09 |
 | [Hate Dancin'](https://open.spotify.com/track/7L92yGqlDk9fnTX46sFjb1) | [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Hate Dancin'](https://open.spotify.com/album/61Qbw51nRB1Rysb00dA3BP) | 3:16 | 2022-10-21 | 2022-11-12 |
@@ -1821,6 +1822,7 @@
 | [hover like a GODDESS](https://open.spotify.com/track/5lq8H9zq9v4wDVyNHOoTVX) | [WILLOW](https://open.spotify.com/artist/3rWZHrfrsPBxVy692yAIxF) | [hover like a GODDESS](https://open.spotify.com/album/4arIDrVDtHLb3qVOY35Qvf) | 2:23 | 2022-08-05 | 2022-09-09 |
 | [HOW 2 GET AWAY WITH MURDER](https://open.spotify.com/track/2VoU7RnUBTp3mxFJBhUIPX) | [South Arcade](https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF) | [HOW 2 GET AWAY WITH MURDER](https://open.spotify.com/album/3BTXpSYeLv97CKmcVId9TI) | 2:58 | 2024-08-16 | 2024-09-21 |
 | [How Dare You](https://open.spotify.com/track/4S0Q8MNy4zBBP6PnsCFcrw) | [L.S\. Dunes](https://open.spotify.com/artist/2uRjuSX3CCVJO0KBA518XG) | [How Dare You](https://open.spotify.com/album/3L5bRcNkenGGOdSvmPRZ0Q) | 3:43 | 2024-02-16 | 2024-03-23 |
+| [How Much Art \(II\)](https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0) | [How Much Art](https://open.spotify.com/artist/588xSD6VuBMAZf1xqf6qPy) | [How Much Art \(II\)](https://open.spotify.com/album/68VDh1JkHmPSH9a06iL1By) | 2:22 | 2026-12-25 |  |
 | [How To Hide A Body](https://open.spotify.com/track/1IdJzfAHivOqqxrKJV7vPc) | [Daisy Grenade](https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH) | [How To Hide A Body](https://open.spotify.com/album/2KtAUlsmDGvAJztdw25nAN) | 2:41 | 2024-10-18 | 2025-02-15 |
 | [How to Hold a Knife](https://open.spotify.com/track/0X09CrNSf6i0OWSVqU3RT0) | [quannnic](https://open.spotify.com/artist/6X9yxRiccMK40GHKfUFZEu) | [How to Hold a Knife](https://open.spotify.com/album/0PQLyt9P4Qi94KgwTnsvcH) | 2:56 | 2023-09-29 | 2023-10-21 |
 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 | 2026-11-06 |  |

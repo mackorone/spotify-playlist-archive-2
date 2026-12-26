@@ -1,6 +1,6 @@
 {
   "description": "A soundscape of chilled electronic and compositional ambient music, to help you unwind.",
-  "num_followers": 666517,
+  "num_followers": 666504,
   "original_name": "The Wind Down",
   "owner": {
     "name": "Spotify",
@@ -647,22 +647,6 @@
     {
       "added_at": "2026-11-05 13:58:48",
       "album": {
-        "name": "Swim",
-        "url": "https://open.spotify.com/album/7tkmjD2hcGbjZvHhpQnLBI"
-      },
-      "artists": [
-        {
-          "name": "Henry Green",
-          "url": "https://open.spotify.com/artist/0VbDAlm2KUlKI5UhXRBKWp"
-        }
-      ],
-      "duration_ms": 243100,
-      "name": "Swim",
-      "url": "https://open.spotify.com/track/76jLlcqIuqBv3SXx5fcnfW"
-    },
-    {
-      "added_at": "2026-11-05 13:58:48",
-      "album": {
         "name": "Fractal",
         "url": "https://open.spotify.com/album/5MeltqrIcaTDQzfJAunW6m"
       },
@@ -675,6 +659,22 @@
       "duration_ms": 222653,
       "name": "Fractal",
       "url": "https://open.spotify.com/track/6X8rafA2jNs00EYtlao12t"
+    },
+    {
+      "added_at": "2026-11-05 13:58:48",
+      "album": {
+        "name": "Swim",
+        "url": "https://open.spotify.com/album/7tkmjD2hcGbjZvHhpQnLBI"
+      },
+      "artists": [
+        {
+          "name": "Henry Green",
+          "url": "https://open.spotify.com/artist/0VbDAlm2KUlKI5UhXRBKWp"
+        }
+      ],
+      "duration_ms": 243100,
+      "name": "Swim",
+      "url": "https://open.spotify.com/track/76jLlcqIuqBv3SXx5fcnfW"
     },
     {
       "added_at": "2026-11-05 13:58:48",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-11-05 13:58:48",
       "album": {
-        "name": "Think Tomorrow",
-        "url": "https://open.spotify.com/album/0Y4RcSfy7TOVDyuQFvU2dk"
-      },
-      "artists": [
-        {
-          "name": "Nuage",
-          "url": "https://open.spotify.com/artist/40aC0ICH8LjuNvZrh30WtD"
-        }
-      ],
-      "duration_ms": 280645,
-      "name": "Think Tomorrow",
-      "url": "https://open.spotify.com/track/6mw92ldgNYOy1EupraEGI5"
-    },
-    {
-      "added_at": "2026-11-05 13:58:48",
-      "album": {
         "name": "Tides",
         "url": "https://open.spotify.com/album/4Qf13iLtFmcyjNZt9fChJV"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 216751,
       "name": "Tides",
       "url": "https://open.spotify.com/track/2Q8JhBUBD748dc1yUZCtuM"
+    },
+    {
+      "added_at": "2026-11-05 13:58:48",
+      "album": {
+        "name": "Think Tomorrow",
+        "url": "https://open.spotify.com/album/0Y4RcSfy7TOVDyuQFvU2dk"
+      },
+      "artists": [
+        {
+          "name": "Nuage",
+          "url": "https://open.spotify.com/artist/40aC0ICH8LjuNvZrh30WtD"
+        }
+      ],
+      "duration_ms": 280645,
+      "name": "Think Tomorrow",
+      "url": "https://open.spotify.com/track/6mw92ldgNYOy1EupraEGI5"
     },
     {
       "added_at": "2026-11-05 13:58:48",

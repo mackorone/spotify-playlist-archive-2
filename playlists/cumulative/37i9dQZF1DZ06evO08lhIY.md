@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-98 songs - 5 hr 24 min
+99 songs - 5 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,7 +64,8 @@
 | [LIKE WATER](https://open.spotify.com/track/6KwOD3JZmNkhm1MdMInrm3) | [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [CHILD OF GOD II](https://open.spotify.com/album/53E5Y0zhUmgDfX7LznfMKs) | 2:44 | 2025-07-15 |  |
 | [Lord & Savior](https://open.spotify.com/track/6NhGHKljfUWHHqtJ8HYDoZ) | [Sam Rivera](https://open.spotify.com/artist/4BuHGiGgKtUUHqthu6Ze5x), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [Lord & Savior](https://open.spotify.com/album/5wLwMD0nztFz3iDjQJZ6sD) | 2:53 | 2026-04-20 |  |
 | [Lord & Savior](https://open.spotify.com/track/7iSuMiRlJNceKCE3ES6HBr) | [Sam Rivera](https://open.spotify.com/artist/4BuHGiGgKtUUHqthu6Ze5x), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [Lord & Savior](https://open.spotify.com/album/3bWSFLDWSQwlDvyPp1Fdbs) | 2:53 | 2025-07-15 | 2026-04-20 |
-| [Melody](https://open.spotify.com/track/0QDzvCDTphXN4P0waDbWRS) | [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Melody](https://open.spotify.com/album/5ohhAarbKDSjtPZO54IbP7) | 3:57 | 2025-07-15 |  |
+| [Melody](https://open.spotify.com/track/0QDzvCDTphXN4P0waDbWRS) | [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Melody](https://open.spotify.com/album/5ohhAarbKDSjtPZO54IbP7) | 3:57 | 2025-07-15 | 2026-12-26 |
+| [Melody](https://open.spotify.com/track/7CMOOnbvgkyOt9d15ddBN4) | [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Melody](https://open.spotify.com/album/5VVP2fFq56V8gboKau6Jki) | 3:57 | 2026-12-26 |  |
 | [Moli](https://open.spotify.com/track/3W685fAux52ys6yYukSQy9) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [LE:GEND](https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2), [Sunkey Daniel](https://open.spotify.com/artist/7IdxAtzHsVz6Huvtylg2uB) | [Father's House](https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX) | 3:31 | 2026-12-13 |  |
 | [My Matter](https://open.spotify.com/track/14yL1XMDM7d7VTsIqB0TFf) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Victor Thompson](https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas), [Becca Folkes](https://open.spotify.com/artist/6gNm3KPTOr2uiejwae6rHb) | [My Matter](https://open.spotify.com/album/3yADLSdEDyjsn8ncyIJnaF) | 2:53 | 2025-07-15 | 2026-12-20 |
 | [Never Ever \(feat\. Limoblaze, Chevelle Franklyn, Forward City\)](https://open.spotify.com/track/3jCqFxGnJCvL6x7aWHKGw6) | [Travis Greene](https://open.spotify.com/artist/22JNV0JWTJkY1qzKJhxdRe), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Chevelle Franklyn](https://open.spotify.com/artist/7mJ39b6DNnEJ263UqTvKmc), [Forward City](https://open.spotify.com/artist/58bqbgcmYuTyHDGGkHbrFH) | [Made In The South](https://open.spotify.com/album/3QHcxJF7Phwk45RQ4aJb4d) | 3:35 | 2025-09-09 | 2025-09-26 |

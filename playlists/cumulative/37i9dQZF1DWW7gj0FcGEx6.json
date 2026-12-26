@@ -15209,6 +15209,32 @@
     },
     {
       "album": {
+        "name": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+        "url": "https://open.spotify.com/album/56dAvfOvYJfbnF14yuQhaU"
+      },
+      "artists": [
+        {
+          "name": "Hans Zimmer",
+          "url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ"
+        },
+        {
+          "name": "Kara Talve",
+          "url": "https://open.spotify.com/artist/3EHtbaE4XfijksNLg8kK3N"
+        },
+        {
+          "name": "An\u017ee Rozman",
+          "url": "https://open.spotify.com/artist/6e35AnLj77a8zEL36syCjn"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 296673,
+      "name": "The Boy Who Lived - from \"Harry Potter and the Philosopher's Stone\"",
+      "url": "https://open.spotify.com/track/50KL8lMeyMDjBiritTZGNS"
+    },
+    {
+      "album": {
         "name": "The Boys in the Boat | The Boys in the Boat (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1EpozxAwub0SMlCuOHvBwR"
       },

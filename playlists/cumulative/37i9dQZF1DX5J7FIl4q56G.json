@@ -37199,6 +37199,24 @@
     },
     {
       "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "album": {
         "name": "CHAOS",
         "url": "https://open.spotify.com/album/1KOFi5BG2eDs7oomy6tMxW"
       },
@@ -49810,6 +49828,24 @@
       "duration_ms": 209000,
       "name": "Dead Ends",
       "url": "https://open.spotify.com/track/7r8zGW8FS5u3TDqJebluTt"
+    },
+    {
+      "album": {
+        "name": "DEAD ENDS MEET",
+        "url": "https://open.spotify.com/album/2SllGCKAKaDXPIYytUMQ3D"
+      },
+      "artists": [
+        {
+          "name": "blacktoothed",
+          "url": "https://open.spotify.com/artist/0guYG99gfJe7LYCF4WR3c6"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188318,
+      "name": "DEAD ENDS MEET",
+      "url": "https://open.spotify.com/track/5CxS4IFAleMwj36KdZaSTz"
     },
     {
       "album": {
@@ -158196,6 +158232,28 @@
       "duration_ms": 240000,
       "name": "People Pleaser",
       "url": "https://open.spotify.com/track/7dsm5epQNPXV0SjFmgMnNH"
+    },
+    {
+      "album": {
+        "name": "Perdido",
+        "url": "https://open.spotify.com/album/0Tp4DzlSV9rr5aq7efMksS"
+      },
+      "artists": [
+        {
+          "name": "Ladrones",
+          "url": "https://open.spotify.com/artist/5KGNQQzk32VSQv9If4X7A6"
+        },
+        {
+          "name": "Prayers",
+          "url": "https://open.spotify.com/artist/7a0G4CC3dZdKAAzVRnaRGu"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281923,
+      "name": "Perdido",
+      "url": "https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn"
     },
     {
       "album": {

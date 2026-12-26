@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,598 songs - 13 day 1 hr 21 min
+5,600 songs - 13 day 1 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2422,6 +2422,7 @@
 | [INFINITI](https://open.spotify.com/track/3K82MZpe65NslZWmh3PdEq) | [Fabio Fiore](https://open.spotify.com/artist/3SZ5A6DRAzy47jfvupUpGx) | [INFINITI](https://open.spotify.com/album/626LqWFHmlS2PMQGLRmeEE) | 3:09 | 2025-06-27 |  |
 | [INFINITO](https://open.spotify.com/track/2bUg8VgR5UyZXty1KKBlYM) | [Federico Schintu](https://open.spotify.com/artist/27Of0Lw3xTLYjwrueFYpVN) | [INFINITO](https://open.spotify.com/album/3muJFvcredew2ho51eK05K) | 3:14 | 2025-06-01 |  |
 | [Infinity Love](https://open.spotify.com/track/3LttYxOkaU3qvvz1j0EPP6) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [R&B music album](https://open.spotify.com/album/0cTefedcGjVOy0QYnpq33N) | 2:44 | 2025-09-20 |  |
+| [Ink and Memories](https://open.spotify.com/track/2yoolvFw5w5HIOcuU4Cfpu) | [$T Money$](https://open.spotify.com/artist/7FaHB5yrW4hjuwGbbX4gL4), [Luh Rocket Bang](https://open.spotify.com/artist/7gUANljCj7r0zIjRE83Xdm) | [Ink and Memories](https://open.spotify.com/album/1w9EfGqwjHXDKs122UlXjt) | 2:47 | 2026-12-25 |  |
 | [Inner Mi](https://open.spotify.com/track/73nrKtxMBltP7z7gRV4yq2) | [Proudly Sure](https://open.spotify.com/artist/2lmsWZS9JJ97pMdbWChF0B) | [Inner Mi](https://open.spotify.com/album/7GjzloOYkjNhLIfqYbYtGo) | 3:29 | 2025-06-04 |  |
 | [Innovation in Rhythm](https://open.spotify.com/track/5kCaYbsXmS6OEePu07BW0b) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Cyber Electro\-Music](https://open.spotify.com/album/3vRDhvvZ7bNY4ZidlEHF2B) | 2:28 | 2025-09-18 |  |
 | [Innovation in Rhythm \(another\)](https://open.spotify.com/track/6fFyC2tCHe2bbAW6y8fnw8) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Cyber Electro\-Music](https://open.spotify.com/album/3vRDhvvZ7bNY4ZidlEHF2B) | 2:16 | 2025-09-18 |  |
@@ -3769,6 +3770,7 @@
 | [Prado Negra](https://open.spotify.com/track/5FWAGGkvGW7pyJpCZ6LUiD) | [The Samu](https://open.spotify.com/artist/1hyzQSk08cK1aPlEKx5dOP) | [Prado Negra](https://open.spotify.com/album/3wM8FOTYqRsQI6AXpKegdi) | 3:11 | 2026-05-30 |  |
 | [Precious](https://open.spotify.com/track/1cBxAm8a0fENn2ix3Dfm3u) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [Playing the Angel \(Deluxe\)](https://open.spotify.com/album/57o8ROknLhGAxhiLKTOwSt) | 4:10 | 2026-11-03 |  |
 | [Precision](https://open.spotify.com/track/2v0EGZ57xziY8aZMc79Hwl) | [SoFaygo](https://open.spotify.com/artist/2SJhf6rTOU53g8yBdAjPby), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [Precision](https://open.spotify.com/album/5a7AhbzPPOpwiiuI3ETuAe) | 2:38 | 2025-07-28 |  |
+| [Preguntas Encendidas](https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V) | [The Tramp´s Dream](https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l) | [Preguntas Encendidas](https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB) | 5:42 | 2026-12-25 |  |
 | [Premierm Plus](https://open.spotify.com/track/3jKWfYIZ2QFA2g7kyAoMjM) | [HOZATHEBOSS](https://open.spotify.com/artist/5qlQBBPsnIsx0UxLSVotFj) | [Premierm Plus](https://open.spotify.com/album/7Kv3Zm5Ku73LE5p5Tv4jPd) | 2:58 | 2025-07-24 |  |
 | [Presagio](https://open.spotify.com/track/0aGQnAIPURJd1RELEAHTtN) | [Omar Vega](https://open.spotify.com/artist/6L3IMMDoS80aLwE3xktcPN) | [Rumbo de luz](https://open.spotify.com/album/3DMjyJVMfigfeVNMkmlehx) | 3:35 | 2025-06-11 |  |
 | [Press Play, Break Free](https://open.spotify.com/track/6v4pazDmwzisDfVqV5GrEd) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Tape'n roll](https://open.spotify.com/album/6yfNduDodOKYVRsLkl2Awp) | 3:18 | 2025-09-19 |  |
@@ -3888,7 +3890,7 @@
 | [Rebel Soul](https://open.spotify.com/track/6JCO2Sp295DrQi5Mu5Ix0t) | [Riiver Brukes](https://open.spotify.com/artist/3Uqhtmf0RC1zjRPxoRDWjS) | [Rebel Soul](https://open.spotify.com/album/6UkFPm3iask9d6xcxwVYN9) | 3:55 | 2026-06-26 |  |
 | [Rebellion's Fire](https://open.spotify.com/track/654UuP9v8Jt7NV6YPtudIA) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Rock'n roll Pop Modern Hits](https://open.spotify.com/album/5TKb0dzplMyuhjmMv2iFim) | 2:55 | 2025-05-27 |  |
 | [Rebellion's Fire \(another\)](https://open.spotify.com/track/7w2EeMM1UfSg4AFI6UshNP) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Rock'n roll Pop Modern Hits](https://open.spotify.com/album/5TKb0dzplMyuhjmMv2iFim) | 2:08 | 2025-09-18 |  |
-| [Recordandote](https://open.spotify.com/track/5KFU9ny7dmH3dJm49Kn5vv) | [djpanthe](https://open.spotify.com/artist/4tMzD6kKT4VcBQKBIZFW5i) | [Recordandote](https://open.spotify.com/album/18j993ovYdslUR5365bziS) | 6:13 | 2026-09-29 |  |
+| [Recordandote](https://open.spotify.com/track/5KFU9ny7dmH3dJm49Kn5vv) | [djpanthe](https://open.spotify.com/artist/4tMzD6kKT4VcBQKBIZFW5i) | [Recordandote](https://open.spotify.com/album/18j993ovYdslUR5365bziS) | 6:13 | 2026-09-29 | 2026-12-26 |
 | [Recuerdos de una Noche](https://open.spotify.com/track/37fEtr5FV4tbQaj2gdEMXQ) | [Los Pasteles Verdes](https://open.spotify.com/artist/2lHzW2pMhRYX3ohx5lZY8y) | [Recuerdos de una Noche](https://open.spotify.com/album/6PlNbBWuaj4ixkmlHHmH9N) | 2:59 | 2026-11-03 |  |
 | [Red Cap, Blue Star](https://open.spotify.com/track/6orpNkaB5N8mFEEwQ6eypw) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [FOR CHARLIE](https://open.spotify.com/album/0Xn5dxCEWmsvZkMHsXNy23) | 3:11 | 2026-04-13 |  |
 | [Red Cap, Blue Star oh](https://open.spotify.com/track/4BRdMoNdI4jW9v3rb2k4vP) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [FOR CHARLIE](https://open.spotify.com/album/0Xn5dxCEWmsvZkMHsXNy23) | 2:54 | 2026-04-13 |  |

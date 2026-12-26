@@ -1,6 +1,6 @@
 {
   "description": "Mellow down the mood with these Telugu tracks\nCover: Dear Comrade",
-  "num_followers": 114973,
+  "num_followers": 115003,
   "original_name": "Mellow Telugu",
   "owner": {
     "name": "Spotify",
@@ -717,6 +717,22 @@
       "url": "https://open.spotify.com/track/6bPRGizJcgvsREfNI76hbm"
     },
     {
+      "added_at": "2026-08-27 10:33:18",
+      "album": {
+        "name": "Oh Baby",
+        "url": "https://open.spotify.com/album/57ZKIhcW8ADGBb4aaDn7Fl"
+      },
+      "artists": [
+        {
+          "name": "Mohana Bhogaraju",
+          "url": "https://open.spotify.com/artist/2nWYQRy7Ikh7CyWnvZZouD"
+        }
+      ],
+      "duration_ms": 228533,
+      "name": "Naalo Maimarapu",
+      "url": "https://open.spotify.com/track/2J66O8gYIqJy3YffPMV1eU"
+    },
+    {
       "added_at": "2026-09-23 15:40:51",
       "album": {
         "name": "The Paradise (Telugu)",
@@ -739,22 +755,6 @@
       "duration_ms": 222500,
       "name": "Uyyalo Uyyalo (Female)",
       "url": "https://open.spotify.com/track/0hA3jkijDBZePC5GaOMmL1"
-    },
-    {
-      "added_at": "2026-08-27 10:33:18",
-      "album": {
-        "name": "Oh Baby",
-        "url": "https://open.spotify.com/album/57ZKIhcW8ADGBb4aaDn7Fl"
-      },
-      "artists": [
-        {
-          "name": "Mohana Bhogaraju",
-          "url": "https://open.spotify.com/artist/2nWYQRy7Ikh7CyWnvZZouD"
-        }
-      ],
-      "duration_ms": 228533,
-      "name": "Naalo Maimarapu",
-      "url": "https://open.spotify.com/track/2J66O8gYIqJy3YffPMV1eU"
     },
     {
       "added_at": "2026-08-27 10:33:18",
@@ -1079,6 +1079,22 @@
     {
       "added_at": "2026-08-27 10:33:18",
       "album": {
+        "name": "Pelli Choopulu (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/28IIZL1NzZXe8XiUnAEkdN"
+      },
+      "artists": [
+        {
+          "name": "Amritavarshini KC",
+          "url": "https://open.spotify.com/artist/2PFEzYX50XbriutPxZa9QZ"
+        }
+      ],
+      "duration_ms": 291500,
+      "name": "Chinuku Taake..",
+      "url": "https://open.spotify.com/track/4ewe55AoVtNZQZMihVmp9u"
+    },
+    {
+      "added_at": "2026-08-27 10:33:18",
+      "album": {
         "name": "Mahanati",
         "url": "https://open.spotify.com/album/0Inb1EOqKno7hCcv9q5tP1"
       },
@@ -1091,30 +1107,6 @@
       "duration_ms": 197589,
       "name": "Sada Nannu",
       "url": "https://open.spotify.com/track/2vhQo1YVhZVFTohJIlHg3v"
-    },
-    {
-      "added_at": "2026-08-27 10:33:18",
-      "album": {
-        "name": "Dear Comrade",
-        "url": "https://open.spotify.com/album/5WkhNq7kpZIdZC5BZysNFy"
-      },
-      "artists": [
-        {
-          "name": "Gowtham Bharadwaj",
-          "url": "https://open.spotify.com/artist/4iPWkK6w5BekqTgXcg8f7L"
-        },
-        {
-          "name": "Justin Prabhakaran",
-          "url": "https://open.spotify.com/artist/3ocTwOjekTkFdD695eKuQr"
-        },
-        {
-          "name": "Rehman",
-          "url": "https://open.spotify.com/artist/7bWwpkumEXBbHWcc0k1OI7"
-        }
-      ],
-      "duration_ms": 146819,
-      "name": "Nee Neeli Kannullona",
-      "url": "https://open.spotify.com/track/2yu7RgQlNTwvyUPk7lsD9j"
     }
   ],
   "unique_name": "Mellow Telugu",

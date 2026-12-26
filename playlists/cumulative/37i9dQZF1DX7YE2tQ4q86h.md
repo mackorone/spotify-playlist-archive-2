@@ -4,7 +4,7 @@
 
 > Slayyyter is THE main pop girl emergency✨
 
-1,883 songs - 3 day 22 hr 43 min
+1,885 songs - 3 day 22 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -279,6 +279,7 @@
 | [Can We Talk About Me?](https://open.spotify.com/track/144HD6H46Fkqen2mLoU74O) | [Paula Jivén](https://open.spotify.com/artist/42VDvOzr6eyxscOD2ax83D) | [Can We Talk About Me?](https://open.spotify.com/album/3MG4Q3ipd9raU28ZBxv89f) | 2:44 | 2023-01-27 | 2023-03-11 |
 | [Can't Get Enough](https://open.spotify.com/track/5mw0BIlFhqy2i8PujBXURc) | [Glowie](https://open.spotify.com/artist/303SwmjLibkh8OJH5xxZOM) | [Can't Get Enough](https://open.spotify.com/album/5tImLntTupOx3AGUeEa5Zz) | 2:32 | 2022-05-20 | 2022-06-11 |
 | [Can't Tame Her](https://open.spotify.com/track/4vOoQh9MhS9pyrbvc8LyMz) | [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | [Can't Tame Her](https://open.spotify.com/album/7ytOBcbbFsYDHojnMP5Gs7) | 3:16 | 2023-01-27 | 2023-11-11 |
+| [Canada Dry](https://open.spotify.com/track/0LXwUjycZDcukbIY68GHuV) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [She’s the Best](https://open.spotify.com/album/4HLo8X3jcJpPXQpHpkvJak) | 3:21 | 2026-12-25 |  |
 | [Candy](https://open.spotify.com/track/31tp6dG3by6hyHfICBsqG9) | [Claudia Valentina](https://open.spotify.com/artist/1LZNFyDqn3t4DnOFpfK84I) | [Candy](https://open.spotify.com/album/78GUla8L6F8rT4K1UOYayc) | 1:58 | 2025-05-23 | 2025-07-19 |
 | [Candyland](https://open.spotify.com/track/6nMmi5fObqHcwe5t94rZ5P) | [Eva Timush](https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk) | [Candyland](https://open.spotify.com/album/05zN6o7SPzRnAUCKg6iphk) | 2:42 | 2023-04-14 | 2023-06-24 |
 | [Candyland](https://open.spotify.com/track/5r20oWs4gfu2UM91XX82yb) | [Stela Cole](https://open.spotify.com/artist/1PlWf6idMAz65Luiq6aOY9) | [Candyland](https://open.spotify.com/album/5fkAyegufxhQeKg9r51iAU) | 2:46 | 2024-06-21 | 2024-07-19 |
@@ -435,6 +436,7 @@
 | [DJesus](https://open.spotify.com/track/6PWoqFfl4HwgsScx99CyF2) | [Magdalene](https://open.spotify.com/artist/3UYOQKTtbI8icWKAH8My1c) | [DJesus](https://open.spotify.com/album/0PkfgoOTi7L3nwJxMoWJOq) | 2:54 | 2026-02-06 | 2026-05-02 |
 | [DNA](https://open.spotify.com/track/7BY3cDT9ARKMB7ECDhfKCj) | [Kyra Machida](https://open.spotify.com/artist/4yedjyL6mOCHvzO8CbaMT6) | [DNA](https://open.spotify.com/album/74gYKkxvKyV6VS69V4QBq9) | 2:03 | 2025-05-23 | 2025-07-12 |
 | [DNH](https://open.spotify.com/track/1PGde5PALlkGdlPizKNDLo) | [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [DNH](https://open.spotify.com/album/3tUeyucSQP4QdGyf02wKDN) | 2:27 | 2026-07-31 | 2026-10-24 |
+| [Do It](https://open.spotify.com/track/4BBL8YQ1SUhSbcsEguX8kL) | [underscores](https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7) | [U](https://open.spotify.com/album/1qSS0T6Ffrb3rFVpizzOuk) | 3:33 | 2026-12-25 |  |
 | [Do It](https://open.spotify.com/track/5BDo6TzD8q0oNtqhhXU3nx) | [underscores](https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7) | [Do It](https://open.spotify.com/album/3q2koL9KwKQxUue4hn8oWg) | 3:33 | 2025-11-07 | 2026-03-07 |
 | [Do Me Dirty](https://open.spotify.com/track/29wAf0XiMYMPFBMadvT51z) | [Reece](https://open.spotify.com/artist/0znYdSCG2n7myCQ8BRsJqL) | [Do Me Dirty](https://open.spotify.com/album/51iiHTcUuYbivJdU8PRAsf) | 1:46 | 2022-05-06 | 2022-05-20 |
 | [Do You Well \(feat\. Perfume Genius\)](https://open.spotify.com/track/7GOVV7GTEAvrLaUalM7Qol) | [Nakhane](https://open.spotify.com/artist/2nrShcJFP8D5bQT8RgdBhH), [Perfume Genius](https://open.spotify.com/artist/2ueoLVCXQ948OfhVvAy3Nn) | [Do You Well \(feat\. Perfume Genius\)](https://open.spotify.com/album/2sxQnzQKlbA02qhvSH3fuK) | 3:33 | 2022-10-28 | 2022-11-19 |
@@ -1146,7 +1148,7 @@
 | [Miss Belladonna](https://open.spotify.com/track/3h4Xrayt7oyzdXWe6u14oK) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [Miss Belladonna](https://open.spotify.com/album/1Ne9xZgi6No2s4JpxBPyfC) | 3:04 | 2023-07-21 | 2023-10-18 |
 | [Miss You More](https://open.spotify.com/track/0w79fqXUs1QEGFBr5kdcrX) | [Minelli](https://open.spotify.com/artist/5T0j6On1EthT2QVNXh8vqc) | [Miss You More](https://open.spotify.com/album/3LOTqawjdH2mEq1lXqLvY7) | 3:18 | 2025-07-18 | 2025-08-09 |
 | [Moana Lisa](https://open.spotify.com/track/1URzejrHReBIbIXX8BZr6Y) | [Only Fire](https://open.spotify.com/artist/4Cp42FwqEytHeaudurPKiN) | [Moana Lisa](https://open.spotify.com/album/61vtTrAMbyc7bSI1ObnmnT) | 3:04 | 2024-03-22 | 2024-08-31 |
-| [Moaning](https://open.spotify.com/track/4LNrbE2jNLlvzIeCmEmklg) | [Aluna](https://open.spotify.com/artist/5ITI6SEoUZMIXXkzCfr4oE), [Jengi](https://open.spotify.com/artist/4lgrPvofm0IT605L9OrOTN) | [Moaning](https://open.spotify.com/album/5btxgzMmAjCueii6ZtT2R8) | 3:12 | 2026-10-09 |  |
+| [Moaning](https://open.spotify.com/track/4LNrbE2jNLlvzIeCmEmklg) | [Aluna](https://open.spotify.com/artist/5ITI6SEoUZMIXXkzCfr4oE), [Jengi](https://open.spotify.com/artist/4lgrPvofm0IT605L9OrOTN) | [Moaning](https://open.spotify.com/album/5btxgzMmAjCueii6ZtT2R8) | 3:12 | 2026-10-09 | 2026-12-26 |
 | [Molly In The Club](https://open.spotify.com/track/1ngbCM8cVBEcE3yCFdelAU) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Molly In The Club](https://open.spotify.com/album/1Z5c4jEcH46WtxXhAE7lCw) | 3:36 | 2026-06-26 | 2026-11-20 |
 | [Mona Lisa](https://open.spotify.com/track/72lUoCaeg17uXhbfmsRRRt) | [Miles & Miles](https://open.spotify.com/artist/00hQm1Gj5PmmqpQPfKVP0U), [Alex Hosking](https://open.spotify.com/artist/5YCU9eHY4IYTyNa8XRFuw9) | [Mona Lisa](https://open.spotify.com/album/4L7Udo48s2YmvC0Oq2fFkF) | 2:57 | 2023-03-03 | 2023-08-12 |
 | [MONA LISA](https://open.spotify.com/track/6yHRGd0A1mF3tys6GNTlnD) | [skøien](https://open.spotify.com/artist/0nLcBTkyWqwEsUJB2Xnw6y) | [MONA LISA](https://open.spotify.com/album/7yu5BR8fzZ7i0zsGxNxFhq) | 2:29 | 2026-01-16 | 2026-04-18 |
@@ -1278,7 +1280,7 @@
 | [PARADISE](https://open.spotify.com/track/15vFR8puc7KZ1YvTWP23A7) | [Madison Rose](https://open.spotify.com/artist/4XgL05GiIZGJev3EwBnbsE) | [PARADISE](https://open.spotify.com/album/5B5bNotk4KQ4MlwZfzBtXM) | 2:44 | 2024-05-24 | 2024-08-17 |
 | [Paradise](https://open.spotify.com/track/3ol5EIFVcL4XneXKXjQpfx) | [Sophie and the Giants](https://open.spotify.com/artist/4FrXHrpbDLNyO3pbVv8RmF), [Purple Disco Machine](https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4) | [Paradise](https://open.spotify.com/album/7Ddr2KE2jdn3QRvcuFGDE3) | 3:17 | 2023-06-16 | 2023-09-09 |
 | [PARTIES IN LA](https://open.spotify.com/track/7ilxKzPgTaF5P8N8BBlKFW) | [XKYLAR](https://open.spotify.com/artist/0wel071ci7nqjnNT0ywKWq) | [PARTIES IN LA](https://open.spotify.com/album/67DRtDC05EXXlanrnThwvw) | 2:28 | 2026-05-23 |  |
-| [Party](https://open.spotify.com/track/0zbf6dj8GkCdYRRRph7ELk) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [Party](https://open.spotify.com/album/674Qcc5Gc2YpyGE7oDMpiQ) | 3:21 | 2026-09-18 |  |
+| [Party](https://open.spotify.com/track/0zbf6dj8GkCdYRRRph7ELk) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [Party](https://open.spotify.com/album/674Qcc5Gc2YpyGE7oDMpiQ) | 3:21 | 2026-09-18 | 2026-12-26 |
 | [party 4 u](https://open.spotify.com/track/2RdEC8Ff83WkX7kDVCHseE) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [how i'm feeling now](https://open.spotify.com/album/3a9qH2VEsSiOZvMrjaS0Nu) | 4:56 | 2025-05-09 | 2025-08-05 |
 | [Party Animal](https://open.spotify.com/track/4YVoPRtD3oIZzLIDoQ4h3B) | [Ella Red](https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R) | [Party Animal](https://open.spotify.com/album/3qXR3nSUOkcMhoY7Yc0gr7) | 2:19 | 2025-11-21 | 2026-03-07 |
 | [PARTY b4 the PARTY](https://open.spotify.com/track/78jrpGKYNsfqjEtuVUFifU) | [World Scout: The Final Piece](https://open.spotify.com/artist/0vm835pGiUfPxKi9MMKNAT) | [World Scout: The Final Piece \- Finale](https://open.spotify.com/album/3cEPCpMVJuIXrBmX7KtwM0) | 2:24 | 2026-05-15 | 2026-08-28 |

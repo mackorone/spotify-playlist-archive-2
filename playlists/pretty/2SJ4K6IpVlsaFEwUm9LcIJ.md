@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,784 likes - 30 songs - 1 hr 55 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,789 likes - 36 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,9 +34,15 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 24 | [Roots Without a Tree](https://open.spotify.com/track/0CLUZfdJjYXRymjpvcO1wC) | [Atlas Sound](https://open.spotify.com/artist/3kGhAL9j1WyNjNkWTRQd8T) | [Thanatos](https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh) | 4:04 |
 | 25 | [Heaven's What You Make of It](https://open.spotify.com/track/0pohutAm3ZjgQ9Ukk6RWcj) | [Dummy](https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC) | [do you love the color of the sky?](https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X) | 4:27 |
 | 26 | [Vegas Night](https://open.spotify.com/track/7nJtQ60NjPwL9cUgCTa98H) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Joe Bux](https://open.spotify.com/artist/5WikL82bDQxBYGf9SXCPC5) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 2:17 |
-| 27 | [Snow It Falls On](https://open.spotify.com/track/0Cabsp1VdA7SWNOgWPbKW3) | [The Remote Viewer](https://open.spotify.com/artist/4T5BYqlzFmS2stSqawIeco) | [Here I Go Again On My Own](https://open.spotify.com/album/5qKWWoTkFPxQxva9ol0E3x) | 2:59 |
-| 28 | [4](https://open.spotify.com/track/5ss7Pv4U9LddFAiBhqa7dQ) | [GB](https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8) | [Ressed / Falter](https://open.spotify.com/album/2W5eUJfrd2nPwhFUM2Fq9q) | 3:00 |
-| 29 | [Peace](https://open.spotify.com/track/7aolpToyHvl4mv6FrJWtih) | [Oliver Coates](https://open.spotify.com/artist/2jToqK8MU3rtt0DYrgCIXM) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 3:38 |
-| 30 | [Riding through Drinking Harpo Dine](https://open.spotify.com/track/0xHPlFGit8TZ04EaYbgihz) | [Eliza McCarthy](https://open.spotify.com/artist/41uQGLjYtf7sn7SgRtsTBd) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 2:21 |
+| 27 | [What Would the Community Think](https://open.spotify.com/track/11UgYUfNKu4hwLRZMz1FGB) | [Cat Power](https://open.spotify.com/artist/6G7OerKc3eBO9sVkRNopFC) | [What Would the Community Think](https://open.spotify.com/album/7bQqrdbMzEBXsJZi1z2Xg2) | 4:30 |
+| 28 | [Snow It Falls On](https://open.spotify.com/track/0Cabsp1VdA7SWNOgWPbKW3) | [The Remote Viewer](https://open.spotify.com/artist/4T5BYqlzFmS2stSqawIeco) | [Here I Go Again On My Own](https://open.spotify.com/album/5qKWWoTkFPxQxva9ol0E3x) | 2:59 |
+| 29 | [4](https://open.spotify.com/track/5ss7Pv4U9LddFAiBhqa7dQ) | [GB](https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8) | [Ressed / Falter](https://open.spotify.com/album/2W5eUJfrd2nPwhFUM2Fq9q) | 3:00 |
+| 30 | [Peace](https://open.spotify.com/track/7aolpToyHvl4mv6FrJWtih) | [Oliver Coates](https://open.spotify.com/artist/2jToqK8MU3rtt0DYrgCIXM) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 3:38 |
+| 31 | [Riding through Drinking Harpo Dine](https://open.spotify.com/track/0xHPlFGit8TZ04EaYbgihz) | [Eliza McCarthy](https://open.spotify.com/artist/41uQGLjYtf7sn7SgRtsTBd) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 2:21 |
+| 32 | [I See](https://open.spotify.com/track/6pnBJ7uk5ts7QcaJY4XW3b) | [Letters To Cleo](https://open.spotify.com/artist/7E41j1yL9ZeTWfqe9bUGgw) | [Aurora Gory Alice](https://open.spotify.com/album/6zhu5JppyczTRXGzHA2qr8) | 3:50 |
+| 33 | [Money for Nothing](https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR) | [Dire Straits](https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T) | [Brothers in Arms](https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s) | 8:26 |
+| 34 | [Cross\-Eyed Mary](https://open.spotify.com/track/6MBZyLisOWTChcevgFqwVr) | [Jethro Tull](https://open.spotify.com/artist/6w6z8m4WXX7Tub4Rb6Lu7R) | [Aqualung \(Special Edition\)](https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x) | 4:10 |
+| 35 | [In A Broken Dream](https://open.spotify.com/track/0DpyE1JwimaQaiFXQdwUCZ) | [Python Lee Jackson](https://open.spotify.com/artist/7lWPkt4uoVwqSO7QpuYmdN), [Rod Stewart](https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT) | [Another Country \(Deluxe\)](https://open.spotify.com/album/09Yadl464p9NgLDXSrEDCx) | 4:15 |
+| 36 | [All the Way from Memphis](https://open.spotify.com/track/5lP2EYWk8LFUkM0grPWUFT) | [Mott The Hoople](https://open.spotify.com/artist/6ysQi6NI88X627t2srsWz6) | [Mott \(Expanded Edition\)](https://open.spotify.com/album/3ApRy4edE6ZYi081aFpq4s) | 5:02 |
 
-Snapshot ID: `AAAO7NtseWxGWoYBXfSFHHoB9aNrthcR`
+Snapshot ID: `AAAO85UE9arlXT6sDR3QZAThFIuvSIMk`

@@ -2,9 +2,9 @@
 
 ### [All New Country](https://open.spotify.com/playlist/37i9dQZF1DWVn8zvR5ROMB)
 
-> Country music's latest offerings featuring Matt Schuster, Twin Fin and more.
+> Country music's latest offerings featuring Matt Schuster, Charley Crockett, Drayton Farley with Charles Wesley Godwin and more.
 
-14,541 songs - 33 day 3 hr 53 min
+14,547 songs - 33 day 4 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -586,6 +586,7 @@
 | [Am I The Only One?](https://open.spotify.com/track/0utUgfWxhTPD1cbJZaC6Qd) | [Faith Hopkins](https://open.spotify.com/artist/326PYQYslGD5zlF1gJVx2W) | [Am I The Only One?](https://open.spotify.com/album/7Fqzssr5DKaXeq2YFuh4uM) | 3:34 | 2025-01-17 | 2025-01-25 |
 | [Amarillo Highway](https://open.spotify.com/track/4lRrDM5VfKSsCvfYcJUDdB) | [Emily Nenni](https://open.spotify.com/artist/63BuZ8jcRTEc8SLZdGlXQy) | [Amarillo Highway](https://open.spotify.com/album/0Z4yz9EHXKxnh9rspEDkGQ) | 3:24 | 2024-04-12 | 2024-04-19 |
 | [Amarillo Rain \- Studio Version](https://open.spotify.com/track/7giCW08332oBixdVLupaYk) | [Eric Paslay](https://open.spotify.com/artist/4TONBKcqVR1LmPdfJxvkMU) | [Fall](https://open.spotify.com/album/3nWZWDMm7rfwQR4FuZOxjn) | 4:06 | 2026-12-04 |  |
+| [Amarillo Slim](https://open.spotify.com/track/6diryvMcIclTm2HopFg0QU) | [Charley Crockett](https://open.spotify.com/artist/3BJX1nYizKvWpZTY5HOAr4) | [Amarillo Slim](https://open.spotify.com/album/1Zj2fHxNQRF6sEAtZPYqpV) | 3:59 | 2026-12-25 |  |
 | [Amarillo Texas](https://open.spotify.com/track/31VJOPfdQWT7qk3uOpFhJR) | [Samuel Harness](https://open.spotify.com/artist/4IurroJbsfB9oj5HsJ6k9P) | [Amarillo Texas](https://open.spotify.com/album/7A2JtEoPMaGUNFoORfjRij) | 3:24 | 2026-06-05 | 2026-06-13 |
 | [Amazed \- 2023 Version](https://open.spotify.com/track/5aNWkf4fMqNyHTfyRoLBPb) | [Lonestar](https://open.spotify.com/artist/3qbnxnvUqR14MJ9g8QwZJK) | [Amazed \(2023 Version\)](https://open.spotify.com/album/6QLsa4MHsoFtFfPRDSaroH) | 4:22 | 2023-03-03 | 2023-03-11 |
 | [Amazing Grace / My Chains Are Gone](https://open.spotify.com/track/76Sn7FKuDkw4SssotSi5Rr) | [Reba McEntire](https://open.spotify.com/artist/02rd0anEWfMtF7iMku9uor) | [My Chains Are Gone](https://open.spotify.com/album/3ohEFNgpDUA4xmIfdSCkTN) | 4:26 | 2022-03-25 | 2022-04-02 |
@@ -1506,6 +1507,7 @@
 | [Boots On](https://open.spotify.com/track/0MQVEBkmB1Prh8XBCKU8qH) | [The BoykinZ](https://open.spotify.com/artist/45yX0sqYmkP2IgBtKVJKSL) | [Boots On](https://open.spotify.com/album/0GrQ3LekozZX2IFQ9BSme6) | 2:19 | 2026-12-04 | 2026-12-11 |
 | [Boots On The Ground](https://open.spotify.com/track/2I61Y0ktUhj1SOYEIfghE4) | [Chris Young](https://open.spotify.com/artist/4BYxqVkZyFjtik7crYLg5Q) | [I Didn't Come Here To Leave](https://open.spotify.com/album/1OnI72xhWUPmOmUeh6BInY) | 2:38 | 2025-10-17 | 2025-10-25 |
 | [Boots Up](https://open.spotify.com/track/7Ln1loGUMqAouzn6VuHtQv) | [George Birge](https://open.spotify.com/artist/27R1aBy7FfkYevfYen4sMp) | [Boots Up](https://open.spotify.com/album/7m7n9O4pZaeEhtrwXjja3i) | 3:03 | 2026-10-23 | 2026-10-30 |
+| [Boots, Buzz and Honky Tonk Nights](https://open.spotify.com/track/0WqmMPThBSO9OJPWlOrRXC) | [Northlake Shivers](https://open.spotify.com/artist/7sJkU4O3no0nJO7X29gnUb) | [Boots, Buzz and Honky Tonk Nights](https://open.spotify.com/album/0q1nfDNTFKP9A1JCo8qGJ4) | 3:09 | 2026-12-25 |  |
 | [Boots, Jeans, and Jesus](https://open.spotify.com/track/4S7yZud2fDiFHjgE5YazJm) | [Sophia Scott](https://open.spotify.com/artist/3lNLsfeVJSiSyjk2tXnPAp) | [Boots, Jeans, and Jesus](https://open.spotify.com/album/7FVrXxjvf7zhCNBGOw0dJ8) | 2:37 | 2023-07-07 | 2023-07-15 |
 | [Bootstraps](https://open.spotify.com/track/5dOhsb84eymtsGPWHskyXf) | [Crowe Boys](https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id) | [Bootstraps](https://open.spotify.com/album/5ibI9d8OXiWfXPz8kOcgFs) | 3:31 | 2025-02-21 | 2025-03-01 |
 | [Borderline Crazy](https://open.spotify.com/track/34oho2CpJGEwWIkKXWDlfl) | [William Beckmann](https://open.spotify.com/artist/3AJURVT7BuD01gl1nQS5tb) | [Borderline Crazy](https://open.spotify.com/album/39wv4qX3kkItq0V4AjOXVg) | 3:26 | 2024-10-25 | 2024-11-02 |
@@ -2973,6 +2975,7 @@
 | [Debris](https://open.spotify.com/track/6fGHAP3BoOYRCqZVrRqqCl) | [Crowe Boys](https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id) | [Made To Wander](https://open.spotify.com/album/3i7xonkApM3yPV3Fwa6Ias) | 4:19 | 2025-06-06 | 2025-06-14 |
 | [Deceiver](https://open.spotify.com/track/3v2jic6BJXxD9tZBRXQVjT) | [Jared Redden](https://open.spotify.com/artist/57X85IMhk8Vdd0LG5slHDg) | [The Deceiver](https://open.spotify.com/album/4JQ4DRdtqL8aVBBo67XyPw) | 2:26 | 2025-01-31 | 2025-02-08 |
 | [December](https://open.spotify.com/track/6W07xvoWz9oUJsCrHLgO6R) | [Eddie And The Getaway](https://open.spotify.com/artist/7oTkfyZOcKQuCUFnSVLB3j) | [December](https://open.spotify.com/album/3DyLodm7V10lkpCQxAxeol) | 2:28 | 2026-12-11 |  |
+| [December \- Live Acoustic](https://open.spotify.com/track/3cuiQn7RfPSzM82fV8czMQ) | [Eddie And The Getaway](https://open.spotify.com/artist/7oTkfyZOcKQuCUFnSVLB3j) | [December \(Live Acoustic\)](https://open.spotify.com/album/2YK0qD2nBiVkAo1avUn14J) | 2:36 | 2026-12-25 |  |
 | [Deep Blue](https://open.spotify.com/track/19z7vqa3x0LOGPCFRIv6QF) | [ERNEST](https://open.spotify.com/artist/4GGfAshSkqoxpZdoaHm7ky) | [Deep Blue](https://open.spotify.com/album/6yjMAa5hW9tTXxwKZTBfa6) | 3:17 | 2026-03-27 | 2026-04-04 |
 | [Deep Creek](https://open.spotify.com/track/5rsNlCqnnuu89icdMkO1Rb) | [Demun Jones](https://open.spotify.com/artist/1LkLu8Wywk1qLvWUYAQiZR), [Brandon Hartt](https://open.spotify.com/artist/2I1y08CRzIMouGeCYzPVMb) | [Deep Creek](https://open.spotify.com/album/56nF5vr56IXqttefq8N6GX) | 3:12 | 2022-07-29 | 2022-08-06 |
 | [Deep Cut](https://open.spotify.com/track/01ppBjDJh4MhSApKJyCQ2T) | [Peytan Porter](https://open.spotify.com/artist/6uB0wKbu8WGThZDsRmDBkT) | [Deep Cut \- B Side](https://open.spotify.com/album/7cgAKT1hxAhSAebaej514D) | 2:53 | 2026-05-29 | 2026-06-06 |
@@ -3696,6 +3699,7 @@
 | [Enough](https://open.spotify.com/track/0ZUrff449ZBdoBst0zvMBS) | [Trevor Martin](https://open.spotify.com/artist/1FeE27dT4UOntdjYV9uUgt) | [Enough](https://open.spotify.com/album/5kgFzO3flRPbZf7edd8qv7) | 3:14 | 2024-12-27 | 2025-01-11 |
 | [Enough Ain’t Enough](https://open.spotify.com/track/6GIxnUo2ntYeRHfMxeeVy1) | [Tyce Delk](https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f) | [Enough Ain’t Enough](https://open.spotify.com/album/7r3u20Qk6qyjv4OguObxxg) | 3:16 | 2025-11-14 | 2025-11-22 |
 | [Enough for Me](https://open.spotify.com/track/1d2a95PtIAb46Hr4QQ4F3X) | [Payton Smith](https://open.spotify.com/artist/4ZLKYFbf4KJWJR0MeQWLEt) | [Enough for Me](https://open.spotify.com/album/7EKccqamRPKHSnq0dnIs5R) | 3:19 | 2025-06-13 | 2025-06-21 |
+| [Enough Rope](https://open.spotify.com/track/1awuyNWHw9FL2p3Tr8l6mD) | [Drayton Farley](https://open.spotify.com/artist/05o2ENqv0CV8aD6BWKEaBD), [Charles Wesley Godwin](https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC) | [Enough Rope](https://open.spotify.com/album/4nI1BGxJ0rtFYtsf7USDcM) | 3:34 | 2026-12-25 |  |
 | [Enough Rope](https://open.spotify.com/track/42WcYXx9LPE4J1K33uUOfW) | [Max Alan](https://open.spotify.com/artist/5iZ49r3ayCqsUesaetPDcr) | [Enough Rope](https://open.spotify.com/album/1kFhhEDsmnxNtjZaolxc2b) | 3:46 | 2026-11-07 | 2026-11-14 |
 | [Entertained Yet?](https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi) | [Halle Kearns](https://open.spotify.com/artist/1qhXfHiXKvDP2563X2uFpY) | [Entertained Yet?](https://open.spotify.com/album/1phAROblUzBgGI907kGW2l) | 4:04 | 2026-12-11 |  |
 | [Entertainment Tonight](https://open.spotify.com/track/0AgMWmxEHjKpPWPJQ1X9ty) | [Jenna Davis](https://open.spotify.com/artist/6oXQgzqvbeAem9kPX0pXnD) | [Entertainment Tonight](https://open.spotify.com/album/6U2USVbq3ht8z61tXWKRta) | 2:44 | 2026-04-10 | 2026-04-18 |
@@ -13193,6 +13197,7 @@
 | [Up Out & Gone](https://open.spotify.com/track/7cZWDSWe2F6eFuEw6PLWOV) | [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | [Up Out & Gone](https://open.spotify.com/album/5wQV2yzSVcLdvVCRyTqAiV) | 2:56 | 2026-03-27 | 2026-04-04 |
 | [Up There Down Here](https://open.spotify.com/track/1116cRlf1zVJXVI2fUUwFD) | [Jake Owen](https://open.spotify.com/artist/1n2pb9Tsfe4SwAjmUac6YT) | [Up There Down Here](https://open.spotify.com/album/77uuIsKBiuPTSu8EjDP0r0) | 3:20 | 2022-03-25 | 2022-04-02 |
 | [Up There Down Here](https://open.spotify.com/track/7Inotcv9HIcxQVbQSdXFVX) | [Tyce Delk](https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f) | [Up There Down Here](https://open.spotify.com/album/6yCLVFvNLacYqNA9G3cJUb) | 3:32 | 2026-09-11 | 2026-09-19 |
+| [UP TO ME](https://open.spotify.com/track/5eXddVzpiloER4OLUsNYKa) | [Caleb Avery](https://open.spotify.com/artist/4SVAPuYXS1lKFwD67Q2JDQ) | [UP TO ME](https://open.spotify.com/album/0CjmWISOSoTznA2jRAboop) | 2:15 | 2026-12-25 |  |
 | [Up To No Good](https://open.spotify.com/track/1ONzSL8Plw5xoFmmDPl0zA) | [Warren Zeiders](https://open.spotify.com/artist/7kplJl06UmldxLKseURAYi) | [Up To No Good](https://open.spotify.com/album/0kqS0orSS5DX8QseZAPAQW) | 2:13 | 2022-07-22 | 2022-07-30 |
 | [Up To You](https://open.spotify.com/track/46bwdJJ0wlNB5zlEiiaf2d) | [Caleb Lathrop](https://open.spotify.com/artist/40bsTqQeta2NZ0KHrRqN7w) | [Up To You](https://open.spotify.com/album/7nEUtPgAruyY1F85iUbDLR) | 2:41 | 2024-11-08 | 2024-11-16 |
 | [Up Yours](https://open.spotify.com/track/32cOhoqi47gRehXNGO301L) | [Trey Lewis](https://open.spotify.com/artist/15tTVhFpH8EFXeDgO9xkRO) | [Up Yours](https://open.spotify.com/album/5127CHujKnwbDDn6ddYWR3) | 3:09 | 2023-05-05 | 2023-05-13 |
@@ -13941,6 +13946,7 @@
 | [Whole 'Nother High](https://open.spotify.com/track/00FcfqbL9i71toO13YTyvY) | [Dan Alley](https://open.spotify.com/artist/6mOaDIBpmWwmIomB44G25s), [Mae Estes](https://open.spotify.com/artist/6352GDDDFjnbhNMDbCRIuX) | [Keepin' On](https://open.spotify.com/album/7hDDBx3exHOgE7xivyL51c) | 3:11 | 2026-09-04 | 2026-09-19 |
 | [Whole 'Nother Margarita](https://open.spotify.com/track/376smmRygF9WbLvsotPLvU) | [Julia Cole](https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene) | [Whole 'Nother Margarita](https://open.spotify.com/album/5qdi7EOw7ltv8lVgbtyb0J) | 3:20 | 2022-07-15 | 2022-07-23 |
 | [Whole 'Nother Margarita \- Acoustic](https://open.spotify.com/track/4hvNQkbhvKEKmfxiolDE1y) | [Julia Cole](https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene) | [Whole 'Nother Margarita \(Acoustic\)](https://open.spotify.com/album/3j6QL06lKT2tWS9aiM8gh1) | 3:20 | 2022-09-02 | 2022-09-10 |
+| [Whole Again](https://open.spotify.com/track/286oaSIRkI84FjUYYpglv2) | [Molly Erickson](https://open.spotify.com/artist/54yEZFnJSLzpVaKfnDmgym) | [Whole Again](https://open.spotify.com/album/5suGnqmapCAFpHWWZU3IKI) | 3:51 | 2026-12-25 |  |
 | [Whole Heart](https://open.spotify.com/track/6IPEAeNHvQraQvgMiHfCdW) | [Skrizzly Adams](https://open.spotify.com/artist/6cHNKcqDykgDCRgnvKdSfK) | [Whole Heart](https://open.spotify.com/album/32phS7hvOVnYutyKUGchDx) | 2:03 | 2022-07-22 | 2022-07-30 |
 | [Whole Lotta Heaven](https://open.spotify.com/track/0qXhqE3uvLWL3cs2HpQaug) | [Joey Greer](https://open.spotify.com/artist/0ZvGvF2SeEeUUTV8NlIXn4) | [Whole Lotta Heaven](https://open.spotify.com/album/7cRUHxfuLWHl0VMe7imioy) | 3:09 | 2022-01-21 | 2022-01-29 |
 | [Whole Lotta Little](https://open.spotify.com/track/3YwOO8wXM9wqXM0dHt36WM) | [Emily Ann Roberts](https://open.spotify.com/artist/4ZuggB1YawAAZOBL4pI9J8) | [Whole Lotta Little](https://open.spotify.com/album/5bHMTEFb66TzkgSpTOxGJK) | 2:43 | 2022-10-07 | 2022-10-15 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including SYML, LACAZETTE, Juju, Lous and The Yakuza, Haftbefehl & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,701 likes - 72 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,761 likes - 72 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 71 | [Grace Jones](https://open.spotify.com/track/6LyeHREbBBJsQgFkOTlB29) | [Evelinn Trouble](https://open.spotify.com/artist/49GbMjOzWCx2QZHPCY6F5K) | [DIZZY](https://open.spotify.com/album/2ynxtvlKkbsfSYTAEovWkw) | 4:28 |
 | 72 | [Weiter](https://open.spotify.com/track/3skJTS0pnSir4Wakxu0l9v) | [Roland Kaiser](https://open.spotify.com/artist/1uphmI1bErhHslREq9QusL) | [Weiter](https://open.spotify.com/album/2SjVfbqNFczP95DWBRaIFa) | 3:41 |
 
-Snapshot ID: `AAAAAP024HGjCAnje85/BqtP0aj4r0St`
+Snapshot ID: `AAAAAIE7EthBxFwF1CVYazyAlm2TEX+H`

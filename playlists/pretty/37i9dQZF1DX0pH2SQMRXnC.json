@@ -1,6 +1,6 @@
 {
   "description": "Only the BIGGEST Hardstyle bangers \ud83d\udca5",
-  "num_followers": 1581651,
+  "num_followers": 1581818,
   "original_name": "Hardstyle Bangers",
   "owner": {
     "name": "Spotify",
@@ -591,6 +591,22 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
+        "name": "Bla Bla",
+        "url": "https://open.spotify.com/album/7huPh2mY2zRHlUafJ8ng4k"
+      },
+      "artists": [
+        {
+          "name": "D-Block & S-te-Fan",
+          "url": "https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z"
+        }
+      ],
+      "duration_ms": 196800,
+      "name": "Bla Bla",
+      "url": "https://open.spotify.com/track/05gFWhldfinMC8LDEYZIyd"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
         "name": "Hard Beat",
         "url": "https://open.spotify.com/album/6JdGln5CLBPWHGgelscMt0"
       },
@@ -615,22 +631,6 @@
       "duration_ms": 188702,
       "name": "Hard Beat",
       "url": "https://open.spotify.com/track/7Gs5hS0rQsdE5GVjovT5rm"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
-        "name": "Bla Bla",
-        "url": "https://open.spotify.com/album/7huPh2mY2zRHlUafJ8ng4k"
-      },
-      "artists": [
-        {
-          "name": "D-Block & S-te-Fan",
-          "url": "https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z"
-        }
-      ],
-      "duration_ms": 196800,
-      "name": "Bla Bla",
-      "url": "https://open.spotify.com/track/05gFWhldfinMC8LDEYZIyd"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "HYMN 4 THE WKND",
-        "url": "https://open.spotify.com/album/3cs3oTzZwIJLyyYwbwvtWl"
-      },
-      "artists": [
-        {
-          "name": "Kronos",
-          "url": "https://open.spotify.com/artist/2B3mYtzGes0f92Yfn4mVQD"
-        }
-      ],
-      "duration_ms": 182083,
-      "name": "HYMN 4 THE WKND",
-      "url": "https://open.spotify.com/track/0X9eKIGGSHKbwOEX6aa6F6"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
         "name": "Darkest Hour (The Clock)",
         "url": "https://open.spotify.com/album/4eI1N5KbjJ5j4Mfa8yZPhM"
       },
@@ -983,18 +967,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Gathering Of Gods",
-        "url": "https://open.spotify.com/album/0XhaJpk3HzfsI1Y7XzSou4"
+        "name": "HYMN 4 THE WKND",
+        "url": "https://open.spotify.com/album/3cs3oTzZwIJLyyYwbwvtWl"
       },
       "artists": [
         {
-          "name": "Angerfist",
-          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
+          "name": "Kronos",
+          "url": "https://open.spotify.com/artist/2B3mYtzGes0f92Yfn4mVQD"
         }
       ],
-      "duration_ms": 128914,
-      "name": "Gathering Of Gods",
-      "url": "https://open.spotify.com/track/1V3nY66kSpmOdNXjs7LNjA"
+      "duration_ms": 182083,
+      "name": "HYMN 4 THE WKND",
+      "url": "https://open.spotify.com/track/0X9eKIGGSHKbwOEX6aa6F6"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1019,6 +1003,22 @@
       "duration_ms": 138000,
       "name": "I Like To Move It",
       "url": "https://open.spotify.com/track/11mihFv2UTOzdDD9DrStYu"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
+        "name": "Gathering Of Gods",
+        "url": "https://open.spotify.com/album/0XhaJpk3HzfsI1Y7XzSou4"
+      },
+      "artists": [
+        {
+          "name": "Angerfist",
+          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
+        }
+      ],
+      "duration_ms": 128914,
+      "name": "Gathering Of Gods",
+      "url": "https://open.spotify.com/track/1V3nY66kSpmOdNXjs7LNjA"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1307,18 +1307,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Oye Papi",
-        "url": "https://open.spotify.com/album/4yHBRNEhdchHtMdW1i74Dk"
+        "name": "The Unknown",
+        "url": "https://open.spotify.com/album/5iAXhh4YQQHZ4CKPvqye36"
       },
       "artists": [
         {
-          "name": "The Straikerz",
-          "url": "https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l"
+          "name": "Frequencerz",
+          "url": "https://open.spotify.com/artist/5cPNMq5lKAoAKyv5kdpz9s"
         }
       ],
-      "duration_ms": 133882,
-      "name": "Oye Papi",
-      "url": "https://open.spotify.com/track/6UUrN6SNm4nauWp13pfzQx"
+      "duration_ms": 215000,
+      "name": "The Unknown",
+      "url": "https://open.spotify.com/track/7fF76vvWwpgilCXwIqA19p"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1343,18 +1343,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "The Unknown",
-        "url": "https://open.spotify.com/album/5iAXhh4YQQHZ4CKPvqye36"
+        "name": "Oye Papi",
+        "url": "https://open.spotify.com/album/4yHBRNEhdchHtMdW1i74Dk"
       },
       "artists": [
         {
-          "name": "Frequencerz",
-          "url": "https://open.spotify.com/artist/5cPNMq5lKAoAKyv5kdpz9s"
+          "name": "The Straikerz",
+          "url": "https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l"
         }
       ],
-      "duration_ms": 215000,
-      "name": "The Unknown",
-      "url": "https://open.spotify.com/track/7fF76vvWwpgilCXwIqA19p"
+      "duration_ms": 133882,
+      "name": "Oye Papi",
+      "url": "https://open.spotify.com/track/6UUrN6SNm4nauWp13pfzQx"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1627,26 +1627,6 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Captain Jack (Hardstyle Remix)",
-        "url": "https://open.spotify.com/album/5MKishj8Fi7UJDDr2EucMo"
-      },
-      "artists": [
-        {
-          "name": "Captain Jack",
-          "url": "https://open.spotify.com/artist/1b81zU0IfjHE8krv2IZ0Hf"
-        },
-        {
-          "name": "Primeshock",
-          "url": "https://open.spotify.com/artist/0BtiMLqwAvO3yHcPh5BWCS"
-        }
-      ],
-      "duration_ms": 184596,
-      "name": "Captain Jack (Hardstyle Remix)",
-      "url": "https://open.spotify.com/track/5ZrZAYgSzp1vU6shfbrbPz"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
         "name": "Free (feat. Starsplash)",
         "url": "https://open.spotify.com/album/3g4YQYRWn89pIIAGhRIqNf"
       },
@@ -1667,6 +1647,26 @@
       "duration_ms": 150000,
       "name": "Free (feat. Starsplash)",
       "url": "https://open.spotify.com/track/1Juo1H8h7Gbg4m0d9qOdxq"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
+        "name": "Captain Jack (Hardstyle Remix)",
+        "url": "https://open.spotify.com/album/5MKishj8Fi7UJDDr2EucMo"
+      },
+      "artists": [
+        {
+          "name": "Captain Jack",
+          "url": "https://open.spotify.com/artist/1b81zU0IfjHE8krv2IZ0Hf"
+        },
+        {
+          "name": "Primeshock",
+          "url": "https://open.spotify.com/artist/0BtiMLqwAvO3yHcPh5BWCS"
+        }
+      ],
+      "duration_ms": 184596,
+      "name": "Captain Jack (Hardstyle Remix)",
+      "url": "https://open.spotify.com/track/5ZrZAYgSzp1vU6shfbrbPz"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1707,6 +1707,22 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
+        "name": "Dia De Los Muertos",
+        "url": "https://open.spotify.com/album/5VvNMLeMWPdGKhDj8fr5VY"
+      },
+      "artists": [
+        {
+          "name": "Gunz For Hire",
+          "url": "https://open.spotify.com/artist/0WbAxASsYdodSlqwserDAW"
+        }
+      ],
+      "duration_ms": 215590,
+      "name": "Dia De Los Muertos",
+      "url": "https://open.spotify.com/track/50nwmMcvFwPpbTU85WZC7h"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
         "name": "Get High",
         "url": "https://open.spotify.com/album/1inNSojfp9GpD1UjNsQqSP"
       },
@@ -1723,22 +1739,6 @@
       "duration_ms": 146080,
       "name": "Get High",
       "url": "https://open.spotify.com/track/3cCaThaCDh36KtTR64QWrv"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
-        "name": "Dia De Los Muertos",
-        "url": "https://open.spotify.com/album/5VvNMLeMWPdGKhDj8fr5VY"
-      },
-      "artists": [
-        {
-          "name": "Gunz For Hire",
-          "url": "https://open.spotify.com/artist/0WbAxASsYdodSlqwserDAW"
-        }
-      ],
-      "duration_ms": 215590,
-      "name": "Dia De Los Muertos",
-      "url": "https://open.spotify.com/track/50nwmMcvFwPpbTU85WZC7h"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1803,30 +1803,6 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Hellfire",
-        "url": "https://open.spotify.com/album/3Wb5vyruAzmiQ62nRIqCJ4"
-      },
-      "artists": [
-        {
-          "name": "HOLY PRIEST",
-          "url": "https://open.spotify.com/artist/5UG2ipdnA4vk8Eevkf1s06"
-        },
-        {
-          "name": "Warface",
-          "url": "https://open.spotify.com/artist/1wuQQfTDZhgNb4GJyhThUs"
-        },
-        {
-          "name": "CATALYST",
-          "url": "https://open.spotify.com/artist/27D1XEtLUVpo52WMshLMpX"
-        }
-      ],
-      "duration_ms": 164129,
-      "name": "Hellfire",
-      "url": "https://open.spotify.com/track/6AYH1SJfRCKCj0zEXuHwzZ"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
         "name": "HEAR THIZ MF",
         "url": "https://open.spotify.com/album/03OA9l45Pee4ix15dXhtxX"
       },
@@ -1847,6 +1823,30 @@
       "duration_ms": 143264,
       "name": "HEAR THIZ MF",
       "url": "https://open.spotify.com/track/6694BDIOC1J5OgyMWVqK2a"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
+        "name": "Hellfire",
+        "url": "https://open.spotify.com/album/3Wb5vyruAzmiQ62nRIqCJ4"
+      },
+      "artists": [
+        {
+          "name": "HOLY PRIEST",
+          "url": "https://open.spotify.com/artist/5UG2ipdnA4vk8Eevkf1s06"
+        },
+        {
+          "name": "Warface",
+          "url": "https://open.spotify.com/artist/1wuQQfTDZhgNb4GJyhThUs"
+        },
+        {
+          "name": "CATALYST",
+          "url": "https://open.spotify.com/artist/27D1XEtLUVpo52WMshLMpX"
+        }
+      ],
+      "duration_ms": 164129,
+      "name": "Hellfire",
+      "url": "https://open.spotify.com/track/6AYH1SJfRCKCj0zEXuHwzZ"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -1915,6 +1915,26 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
+        "name": "FCK DOOM ZAAG!",
+        "url": "https://open.spotify.com/album/1JbKCFroR9YzE0jJLHwN06"
+      },
+      "artists": [
+        {
+          "name": "Rooler",
+          "url": "https://open.spotify.com/artist/2lpFs8QJyIeVDb2Sq4vZYi"
+        },
+        {
+          "name": "Kronos",
+          "url": "https://open.spotify.com/artist/2B3mYtzGes0f92Yfn4mVQD"
+        }
+      ],
+      "duration_ms": 117750,
+      "name": "FCK DOOM ZAAG!",
+      "url": "https://open.spotify.com/track/32agjb8yo2D8muo8v1rZvH"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
         "name": "Gemini",
         "url": "https://open.spotify.com/album/0Goq9xAACLk1g7OkyjQt5S"
       },
@@ -1935,26 +1955,6 @@
       "duration_ms": 150400,
       "name": "Gemini",
       "url": "https://open.spotify.com/track/16ji1BU5uDmBUgZoWS4SpU"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
-        "name": "FCK DOOM ZAAG!",
-        "url": "https://open.spotify.com/album/1JbKCFroR9YzE0jJLHwN06"
-      },
-      "artists": [
-        {
-          "name": "Rooler",
-          "url": "https://open.spotify.com/artist/2lpFs8QJyIeVDb2Sq4vZYi"
-        },
-        {
-          "name": "Kronos",
-          "url": "https://open.spotify.com/artist/2B3mYtzGes0f92Yfn4mVQD"
-        }
-      ],
-      "duration_ms": 117750,
-      "name": "FCK DOOM ZAAG!",
-      "url": "https://open.spotify.com/track/32agjb8yo2D8muo8v1rZvH"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2111,6 +2111,22 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
+        "name": "Say My Name",
+        "url": "https://open.spotify.com/album/4dqHl8fKO6P425shFTdXQP"
+      },
+      "artists": [
+        {
+          "name": "The Saints",
+          "url": "https://open.spotify.com/artist/0CE9b5MpyYgJNxa2bNkOMc"
+        }
+      ],
+      "duration_ms": 120937,
+      "name": "Say My Name",
+      "url": "https://open.spotify.com/track/0eJcHvpws3PMadlPdvdWMN"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
         "name": "The Tunnel",
         "url": "https://open.spotify.com/album/3jmkZoQR95gXny1yMmXXiV"
       },
@@ -2127,22 +2143,6 @@
       "duration_ms": 179612,
       "name": "The Tunnel",
       "url": "https://open.spotify.com/track/6ldvSkajnSb7ntkImkQjBP"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
-        "name": "Say My Name",
-        "url": "https://open.spotify.com/album/4dqHl8fKO6P425shFTdXQP"
-      },
-      "artists": [
-        {
-          "name": "The Saints",
-          "url": "https://open.spotify.com/artist/0CE9b5MpyYgJNxa2bNkOMc"
-        }
-      ],
-      "duration_ms": 120937,
-      "name": "Say My Name",
-      "url": "https://open.spotify.com/track/0eJcHvpws3PMadlPdvdWMN"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2235,22 +2235,6 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "SOLDIER",
-        "url": "https://open.spotify.com/album/78q3LhYTYglAK0sBEnHpUU"
-      },
-      "artists": [
-        {
-          "name": "Coone",
-          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
-        }
-      ],
-      "duration_ms": 175875,
-      "name": "SOLDIER",
-      "url": "https://open.spotify.com/track/2beFMUSrJ9Z16ZZVysmEvO"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
         "name": "A Thousand Years",
         "url": "https://open.spotify.com/album/1BdEeKu1QwHrrikFShyAIb"
       },
@@ -2267,18 +2251,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Runaway (U & I)",
-        "url": "https://open.spotify.com/album/3GiRVHT6OamD78C6zwIzWh"
+        "name": "SOLDIER",
+        "url": "https://open.spotify.com/album/78q3LhYTYglAK0sBEnHpUU"
       },
       "artists": [
         {
-          "name": "Galactixx",
-          "url": "https://open.spotify.com/artist/450u38hSRh0Q2UyghEbjpS"
+          "name": "Coone",
+          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
         }
       ],
-      "duration_ms": 171210,
-      "name": "Runaway (U & I)",
-      "url": "https://open.spotify.com/track/2GU0nAkkzivhIbTEpebuXo"
+      "duration_ms": 175875,
+      "name": "SOLDIER",
+      "url": "https://open.spotify.com/track/2beFMUSrJ9Z16ZZVysmEvO"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2303,6 +2287,22 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
+        "name": "Runaway (U & I)",
+        "url": "https://open.spotify.com/album/3GiRVHT6OamD78C6zwIzWh"
+      },
+      "artists": [
+        {
+          "name": "Galactixx",
+          "url": "https://open.spotify.com/artist/450u38hSRh0Q2UyghEbjpS"
+        }
+      ],
+      "duration_ms": 171210,
+      "name": "Runaway (U & I)",
+      "url": "https://open.spotify.com/track/2GU0nAkkzivhIbTEpebuXo"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
         "name": "To The Stars",
         "url": "https://open.spotify.com/album/3WLK4mhYX8BpgK4SnuxuNK"
       },
@@ -2319,26 +2319,6 @@
       "duration_ms": 226411,
       "name": "To The Stars",
       "url": "https://open.spotify.com/track/1NYy7VqdcGOqsglbex3K4i"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
-        "name": "Till I Collapse",
-        "url": "https://open.spotify.com/album/38wErlxsJZ55IxGjT3Zq0c"
-      },
-      "artists": [
-        {
-          "name": "Coone",
-          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
-        },
-        {
-          "name": "KAMI",
-          "url": "https://open.spotify.com/artist/5nodOFXcI3HPPhfqhWwd06"
-        }
-      ],
-      "duration_ms": 158007,
-      "name": "Till I Collapse",
-      "url": "https://open.spotify.com/track/2G5pp5lBvvOZobxOhimIh6"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2367,22 +2347,22 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Hurt",
-        "url": "https://open.spotify.com/album/5GoB4H0bcNomG8POYgbv2e"
+        "name": "Till I Collapse",
+        "url": "https://open.spotify.com/album/38wErlxsJZ55IxGjT3Zq0c"
       },
       "artists": [
         {
-          "name": "Galactixx",
-          "url": "https://open.spotify.com/artist/450u38hSRh0Q2UyghEbjpS"
+          "name": "Coone",
+          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
         },
         {
-          "name": "Ecstatic",
-          "url": "https://open.spotify.com/artist/7tEAlsvmuaVnKQyswnonem"
+          "name": "KAMI",
+          "url": "https://open.spotify.com/artist/5nodOFXcI3HPPhfqhWwd06"
         }
       ],
-      "duration_ms": 202838,
-      "name": "Hurt",
-      "url": "https://open.spotify.com/track/1K8aGQY4UJv1A193qpZ1Tv"
+      "duration_ms": 158007,
+      "name": "Till I Collapse",
+      "url": "https://open.spotify.com/track/2G5pp5lBvvOZobxOhimIh6"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2403,6 +2383,26 @@
       "duration_ms": 232421,
       "name": "Dream On",
       "url": "https://open.spotify.com/track/167HFyYEzSOjZTjaPmlRRr"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
+        "name": "Hurt",
+        "url": "https://open.spotify.com/album/5GoB4H0bcNomG8POYgbv2e"
+      },
+      "artists": [
+        {
+          "name": "Galactixx",
+          "url": "https://open.spotify.com/artist/450u38hSRh0Q2UyghEbjpS"
+        },
+        {
+          "name": "Ecstatic",
+          "url": "https://open.spotify.com/artist/7tEAlsvmuaVnKQyswnonem"
+        }
+      ],
+      "duration_ms": 202838,
+      "name": "Hurt",
+      "url": "https://open.spotify.com/track/1K8aGQY4UJv1A193qpZ1Tv"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2435,18 +2435,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Life Beyond (Official REBiRTH Festival 2026 Euphoric OST)",
-        "url": "https://open.spotify.com/album/1Vqmo2asu6xtQARtSbAb5W"
+        "name": "DAS IST KEIN TECHNO",
+        "url": "https://open.spotify.com/album/5a1KFvAwgyQuVQXlZoJR8m"
       },
       "artists": [
         {
-          "name": "Refuzion",
-          "url": "https://open.spotify.com/artist/1BpCQRsYuiRg1TXKR2SQe1"
+          "name": "Rebelion",
+          "url": "https://open.spotify.com/artist/5JcSyYpBdqCmjJyVlKh7Yg"
         }
       ],
-      "duration_ms": 193889,
-      "name": "Life Beyond - Official REBiRTH Festival 2026 Euphoric OST",
-      "url": "https://open.spotify.com/track/7fT2ofZja11JZtq9GUQtAu"
+      "duration_ms": 165003,
+      "name": "DAS IST KEIN TECHNO",
+      "url": "https://open.spotify.com/track/3wm8Rei9gYJRGKfWVCAB2x"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2471,18 +2471,18 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "DAS IST KEIN TECHNO",
-        "url": "https://open.spotify.com/album/5a1KFvAwgyQuVQXlZoJR8m"
+        "name": "Life Beyond (Official REBiRTH Festival 2026 Euphoric OST)",
+        "url": "https://open.spotify.com/album/1Vqmo2asu6xtQARtSbAb5W"
       },
       "artists": [
         {
-          "name": "Rebelion",
-          "url": "https://open.spotify.com/artist/5JcSyYpBdqCmjJyVlKh7Yg"
+          "name": "Refuzion",
+          "url": "https://open.spotify.com/artist/1BpCQRsYuiRg1TXKR2SQe1"
         }
       ],
-      "duration_ms": 165003,
-      "name": "DAS IST KEIN TECHNO",
-      "url": "https://open.spotify.com/track/3wm8Rei9gYJRGKfWVCAB2x"
+      "duration_ms": 193889,
+      "name": "Life Beyond - Official REBiRTH Festival 2026 Euphoric OST",
+      "url": "https://open.spotify.com/track/7fT2ofZja11JZtq9GUQtAu"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2639,30 +2639,6 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Big City Life (BassWar & CaoX Remix)",
-        "url": "https://open.spotify.com/album/2wvD2ukyl9sYPTsuyjcdyS"
-      },
-      "artists": [
-        {
-          "name": "R.I.O.",
-          "url": "https://open.spotify.com/artist/0Ol3Jol2T3lZZVLNNzWPhj"
-        },
-        {
-          "name": "Nicco",
-          "url": "https://open.spotify.com/artist/56JVNVix1HgLwxGGHnSAdq"
-        },
-        {
-          "name": "BassWar & CaoX",
-          "url": "https://open.spotify.com/artist/51tt6NkXmo371S9xG4tMHX"
-        }
-      ],
-      "duration_ms": 211764,
-      "name": "Big City Life - BassWar & CaoX Remix",
-      "url": "https://open.spotify.com/track/0gkSAe8SBP4ufXgIMfB5VK"
-    },
-    {
-      "added_at": "2026-12-21 14:05:38",
-      "album": {
         "name": "FACE 2 FACE",
         "url": "https://open.spotify.com/album/1y0fetRabv8tGvn4mCrJUf"
       },
@@ -2679,6 +2655,26 @@
       "duration_ms": 167250,
       "name": "FACE 2 FACE",
       "url": "https://open.spotify.com/track/72xHjfgbAQ98I84wzTbINz"
+    },
+    {
+      "added_at": "2026-12-21 14:05:38",
+      "album": {
+        "name": "Another Love",
+        "url": "https://open.spotify.com/album/2bfcMjTP3vG8cI0cLBF7YA"
+      },
+      "artists": [
+        {
+          "name": "Ran-D",
+          "url": "https://open.spotify.com/artist/7IeovKzVkfcG9mIJGNzTcT"
+        },
+        {
+          "name": "Mark With a K",
+          "url": "https://open.spotify.com/artist/4OPaH4YIqua9DUnI7t0fOQ"
+        }
+      ],
+      "duration_ms": 314348,
+      "name": "Another Love",
+      "url": "https://open.spotify.com/track/66n4fD7vHrJ6jTOqexH8Ny"
     },
     {
       "added_at": "2026-12-21 14:05:38",
@@ -2755,22 +2751,26 @@
     {
       "added_at": "2026-12-21 14:05:38",
       "album": {
-        "name": "Another Love",
-        "url": "https://open.spotify.com/album/2bfcMjTP3vG8cI0cLBF7YA"
+        "name": "Big City Life (BassWar & CaoX Remix)",
+        "url": "https://open.spotify.com/album/2wvD2ukyl9sYPTsuyjcdyS"
       },
       "artists": [
         {
-          "name": "Ran-D",
-          "url": "https://open.spotify.com/artist/7IeovKzVkfcG9mIJGNzTcT"
+          "name": "R.I.O.",
+          "url": "https://open.spotify.com/artist/0Ol3Jol2T3lZZVLNNzWPhj"
         },
         {
-          "name": "Mark With a K",
-          "url": "https://open.spotify.com/artist/4OPaH4YIqua9DUnI7t0fOQ"
+          "name": "Nicco",
+          "url": "https://open.spotify.com/artist/56JVNVix1HgLwxGGHnSAdq"
+        },
+        {
+          "name": "BassWar & CaoX",
+          "url": "https://open.spotify.com/artist/51tt6NkXmo371S9xG4tMHX"
         }
       ],
-      "duration_ms": 314348,
-      "name": "Another Love",
-      "url": "https://open.spotify.com/track/66n4fD7vHrJ6jTOqexH8Ny"
+      "duration_ms": 211764,
+      "name": "Big City Life - BassWar & CaoX Remix",
+      "url": "https://open.spotify.com/track/0gkSAe8SBP4ufXgIMfB5VK"
     },
     {
       "added_at": "2026-12-21 14:05:38",

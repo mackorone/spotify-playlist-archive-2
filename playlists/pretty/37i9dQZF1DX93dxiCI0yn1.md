@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 
 ### [RAPSTAR 2026](https://open.spotify.com/playlist/37i9dQZF1DX93dxiCI0yn1)
 
-> 【CAMP STAGE楽曲公開】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
+> 【RAPSTAR CAMP楽曲公開】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,347 likes - 136 songs - 6 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,483 likes - 136 songs - 6 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -145,4 +145,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 | 135 | [japanese](https://open.spotify.com/track/3GkTpWHIlz19hXKfyTC2U0) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [LEGION](https://open.spotify.com/album/5lnXktiHS3ays84EqOYAVw) | 2:46 |
 | 136 | [0<<freestyle](https://open.spotify.com/track/26c7xXMVglXCYSSkLClXhd) | [Merry](https://open.spotify.com/artist/4DKfTzjYeuqPd68iQxESOs) | [Under The Baybridge](https://open.spotify.com/album/7u64Ay7OfplNIEPikIj19d) | 2:46 |
 
-Snapshot ID: `AAAAAG9tvpzOXJixTU0FQnOfgjsCAzz2`
+Snapshot ID: `AAAAAI20l8PquRiVOiQUM7KTlJp+0hzy`

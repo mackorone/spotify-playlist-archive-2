@@ -2,9 +2,9 @@
 
 ### [State of Mind](https://open.spotify.com/playlist/37i9dQZF1DX1YPTAhwehsC)
 
-> Up and down I\-95\. Cover: Busta Rhymes
+> Up and down I\-95\. Cover: Meek Mill
 
-2,264 songs - 4 day 6 hr 59 min
+2,266 songs - 4 day 7 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -105,6 +105,7 @@
 | [Ain’t No Fun](https://open.spotify.com/track/7hUpFUXJsDXMKopFz3Q2AP) | [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop), [Big K.R.I.T.](https://open.spotify.com/artist/0CKa42Jqrc9fSFbDjePaXP), [Girl Talk](https://open.spotify.com/artist/6awzBEyEEwWHOjLox1DkLr), [Smoke DZA](https://open.spotify.com/artist/3kf0gOpxWtkyeMNJVDQPtd) | [Ain’t No Fun](https://open.spotify.com/album/3dJ5oJaFMMsIsBz1nU4wk6) | 2:27 | 2022-04-08 | 2022-04-29 |
 | [AIR FORCE \(BLACK DEMARCO\)](https://open.spotify.com/track/4WGk4UwyQD0mxTN6gEL4wl) | [A$AP Rocky](https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca) | [Don't Be Dumb](https://open.spotify.com/album/4itKk52E9ZCdWUQcFAkud9) | 3:44 | 2026-01-16 | 2026-01-24 |
 | [AIT](https://open.spotify.com/track/6E9LKEHvz6u35qTRyF4sxt) | [Hood Tali](https://open.spotify.com/artist/3zE7bOr2rPmW2ZYzG9VZRN), [Skrilla](https://open.spotify.com/artist/3qdQnBjEBHrk5nZYxXdV1U) | [AIT](https://open.spotify.com/album/4zIswRlOletijXUHo12pde) | 2:34 | 2026-08-07 |  |
+| [AK47](https://open.spotify.com/track/2SR95rjtZTmLlJhUXnj9KE) | [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc) | [AK47](https://open.spotify.com/album/4SYJwmqAi3RP4714RIT4rH) | 4:14 | 2026-12-25 |  |
 | [Al Pacino](https://open.spotify.com/track/4QqCwUVo0YDB4FZPkxQxOc) | [A$AP TyY](https://open.spotify.com/artist/3XRvpMCFnLf5pF3uiiuLfY), [A$AP Twelvyy](https://open.spotify.com/artist/0tPjSrb43a58uznKru1k2P) | [Al Pacino](https://open.spotify.com/album/4c7QeDvdFGVHfe4Q4igrO3) | 2:25 | 2022-11-04 | 2023-02-18 |
 | [Alcatraz](https://open.spotify.com/track/5MNBATfg8bUvBkMGIFQ1PU) | [French Montana](https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv) | [Alcatraz](https://open.spotify.com/album/3Mo0CFMWfN5VtsZ5X6KbEj) | 2:21 | 2022-05-20 | 2022-06-04 |
 | [ALENA\(ኣለና\)PARADISE LOST](https://open.spotify.com/track/2Y05SQlUbQSHsf6xKWerru) | [Sideshow](https://open.spotify.com/artist/53xeKWbSRuGgTxViJTAZKC) | [TIGRAY FUNK](https://open.spotify.com/album/2ffHSjHOlyZeKhP7vpbrsK) | 1:44 | 2026-03-06 |  |
@@ -1575,6 +1576,7 @@
 | [Point Me 2 \(with Cardi B\)](https://open.spotify.com/track/69ZBK01gsgWUnA55BEaAPu) | [FendiDa Rappa](https://open.spotify.com/artist/7oXyXDUyxRjYXWC5L5EuGy), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Point Me 2 \(with Cardi B\)](https://open.spotify.com/album/5My6f8l17o6nvsTDT8Qd2l) | 3:45 | 2023-07-07 | 2023-08-19 |
 | [Poker Night](https://open.spotify.com/track/6JdZmGwVwxtdjY4GwUzCXr) | [Armani Caesar](https://open.spotify.com/artist/53S3boqktbqiB1JfHzsu1f) | [Poker Night](https://open.spotify.com/album/5Exn9ByIbD37Ew6fEhgzvb) | 2:53 | 2022-05-20 | 2022-06-25 |
 | [Pon de River](https://open.spotify.com/track/2j8JwskHQF2SZcli0PwhDJ) | [Shordie Shordie](https://open.spotify.com/artist/5fyvTyetDr7gvLafBsEEhU) | [Pon de River](https://open.spotify.com/album/33cO3U6w4Voi8C7CT5jAo1) | 2:32 | 2022-06-24 | 2022-07-09 |
+| [Pop It For Me](https://open.spotify.com/track/4ONuSfrDwO8oqNj6MzxTDu) | [PlaqueBoyMax](https://open.spotify.com/artist/79NDEw5QWlDC9KaIbogNhS), [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [Pop It For Me](https://open.spotify.com/album/0IzppllXbV6Cc9XdstTsQc) | 3:11 | 2026-12-25 |  |
 | [Pop My Shit](https://open.spotify.com/track/4TlfHMKk6pFPsR8XvawFq6) | [B Jack$](https://open.spotify.com/artist/2bnV4zuMP2tBXzsGbPmkuo) | [No Guest List](https://open.spotify.com/album/2xTeGaKSGR9TG8JWjA4HOx) | 2:26 | 2025-06-27 | 2025-07-05 |
 | [Popcorn & Chocolate](https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8) | [Wallo267](https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1) | [Popcorn & Chocolate](https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo) | 2:35 | 2026-12-18 |  |
 | [Poppin](https://open.spotify.com/track/6fPD92TEq6KsEV7L7nmhZ3) | [SAINt JHN](https://open.spotify.com/artist/0H39MdGGX6dbnnQPt6NQkZ) | [Poppin](https://open.spotify.com/album/2vWmskQ93na9eB8RqsvvUR) | 2:46 | 2025-01-24 | 2025-02-01 |
@@ -2122,7 +2124,7 @@
 | [Walk..\. Before You Fly!](https://open.spotify.com/track/3ubkL7b0GPqRCLJSlrqMND) | [Ben Reilly](https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv), [Powers Pleasant](https://open.spotify.com/artist/0fYw4bch7qTxBZLS3rSVMj) | [Don't Lose The Plot!](https://open.spotify.com/album/5zrkxyXaVyuQdNp7RzMuau) | 2:08 | 2025-09-19 | 2025-11-22 |
 | [Walkin Lick](https://open.spotify.com/track/3pgkWyXIFjeyAC8JVDCwqY) | [FCG Heem](https://open.spotify.com/artist/6GSZ8C4Dyu5VsGz16jAgPC) | [Walkin Lick](https://open.spotify.com/album/58soLgHviEngUxntjwGyDf) | 2:29 | 2022-10-07 | 2022-11-29 |
 | [Walls Closin Inn](https://open.spotify.com/track/73eUpI2ybYFhfAy9zVtsgW) | [xaviersobased](https://open.spotify.com/artist/2oM7LMPFu882oC6jSwEqjd) | [Walls Closin Inn](https://open.spotify.com/album/0Fqb14D6NeRDaWJvgAdQq8) | 1:58 | 2026-10-02 |  |
-| [Wanna Be Free \(feat\. G Herbo\)](https://open.spotify.com/track/52blwVMCkXvyyNAEW0JGv9) | [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc), [G Herbo](https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5) | [Wanna Be Free \(feat\. G Herbo\)](https://open.spotify.com/album/5IM3tOYcuK8pEiYpf2JuK7) | 5:49 | 2026-10-16 |  |
+| [Wanna Be Free \(feat\. G Herbo\)](https://open.spotify.com/track/52blwVMCkXvyyNAEW0JGv9) | [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc), [G Herbo](https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5) | [Wanna Be Free \(feat\. G Herbo\)](https://open.spotify.com/album/5IM3tOYcuK8pEiYpf2JuK7) | 5:49 | 2026-10-16 | 2026-12-26 |
 | [Wanna Come Thru](https://open.spotify.com/track/1peSFUNahpj7paMnJGg9aX) | [Coi Leray](https://open.spotify.com/artist/6AMd49uBDJfhf30Ak2QR5s), [Mike WiLL Made\-It](https://open.spotify.com/artist/0NWbwDZY1VkRqFafuQm6wk) | [Wanna Come Thru](https://open.spotify.com/album/5XlqlnXXjWMlgfj2Y4pyOF) | 2:11 | 2024-01-26 | 2024-02-03 |
 | [WANNA GET SEXY \(with Bay Swag\)](https://open.spotify.com/track/1yy3k7t0HzRFD3KW4UVLcT) | [Diany Dior](https://open.spotify.com/artist/4A0F4D2N7CtAVHPNUHftem), [Bay Swag](https://open.spotify.com/artist/0ShmUyGC785pMDaRdP5Sap) | [WANNA GET SEXY \(with Bay Swag\)](https://open.spotify.com/album/3slaZYw4Ni4XtrxIjX1VWy) | 2:47 | 2024-08-09 | 2024-08-24 |
 | [War Over Land](https://open.spotify.com/track/6gn1jvInLQ352xxZEjPGz4) | [JPEGMAFIA](https://open.spotify.com/artist/6yJ6QQ3Y5l0s0tn7b0arrO) | [War Over Land](https://open.spotify.com/album/00hlYRC7F3voGuZqhf5fG2) | 2:54 | 2026-05-08 | 2026-05-30 |

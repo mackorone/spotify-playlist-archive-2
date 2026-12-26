@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from Peruzzi, Seyi Vibez, Kizz Daniel, Wendy Shay and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,679 likes - 43 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 238,545 likes - 43 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,4 +52,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 42 | [Gangster](https://open.spotify.com/track/6h8ysYPibSsV45zXtFkcOH) | [Gary Gary](https://open.spotify.com/artist/2nrhzJUWFibOK9NzCL1Sst), [WAVE$TAR](https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ), [Suono Sai](https://open.spotify.com/artist/14sJMBcF035eGzDwdxEcSX) | [Gangster](https://open.spotify.com/album/3qUCIou1X1JbeszLJIChwp) | 1:54 |
 | 43 | [Believe II](https://open.spotify.com/track/0XYWeUT6zzdtTWiMHL3hqF) | [chris angel](https://open.spotify.com/artist/1ozlX5cThEOu1WKIUDXxUP), [Exhibeat](https://open.spotify.com/artist/6b8ftgvC1sSGUs36jhYohf), [Banky W.](https://open.spotify.com/artist/1c61yiH4iYE7cHtjAYSUu3), [Susu](https://open.spotify.com/artist/0jJj2J4mhDh5mH0bWRa82t) | [Believe II](https://open.spotify.com/album/3okZg9S8iChCEwsCNpvZNE) | 3:17 |
 
-Snapshot ID: `AAAAAANGujV5TJ2nQE/o9yx82wME6bwR`
+Snapshot ID: `AAAAABe4dYk8ak7EAbr0DgtDrxLvChIM`

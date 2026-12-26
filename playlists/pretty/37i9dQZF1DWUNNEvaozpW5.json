@@ -1,6 +1,6 @@
 {
   "description": "Lo mejor del rock de aqu\u00ed, como Estopa.",
-  "num_followers": 621662,
+  "num_followers": 621665,
   "original_name": "Rock Espa\u00f1ol",
   "owner": {
     "name": "Spotify",
@@ -763,6 +763,22 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
+        "name": "Feo, Fuerte y Formal",
+        "url": "https://open.spotify.com/album/4D4nUPgZckdsczheG6hYIF"
+      },
+      "artists": [
+        {
+          "name": "Loquillo Y Los Trogloditas",
+          "url": "https://open.spotify.com/artist/4EM1gc21UrYHQ3eal963Xl"
+        }
+      ],
+      "duration_ms": 242266,
+      "name": "Feo Fuerte y Formal",
+      "url": "https://open.spotify.com/track/24w139jhWNnuQjnlhlzLvi"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
         "name": "Camiseta de Rokanrol",
         "url": "https://open.spotify.com/album/5MoUrojZxMjUK8FzT23n4l"
       },
@@ -779,22 +795,6 @@
       "duration_ms": 229832,
       "name": "Camiseta de Rokanrol",
       "url": "https://open.spotify.com/track/1eHr7GbGrNMIb01YUwLdku"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
-        "name": "Feo, Fuerte y Formal",
-        "url": "https://open.spotify.com/album/4D4nUPgZckdsczheG6hYIF"
-      },
-      "artists": [
-        {
-          "name": "Loquillo Y Los Trogloditas",
-          "url": "https://open.spotify.com/artist/4EM1gc21UrYHQ3eal963Xl"
-        }
-      ],
-      "duration_ms": 242266,
-      "name": "Feo Fuerte y Formal",
-      "url": "https://open.spotify.com/track/24w139jhWNnuQjnlhlzLvi"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Correos",
-        "url": "https://open.spotify.com/album/2CT7oREbwTDOSWIMjRCCaY"
-      },
-      "artists": [
-        {
-          "name": "Platero Y Tu",
-          "url": "https://open.spotify.com/artist/1fQt5j7DTPuAOjdbTYgWav"
-        }
-      ],
-      "duration_ms": 236413,
-      "name": "Cigarrito",
-      "url": "https://open.spotify.com/track/2Gt5oL4aEufZvJy9KjEkxi"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "La Ley Del Desierto",
         "url": "https://open.spotify.com/album/12q1hQoVuKLVUaqlksygIu"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 210893,
       "name": "Escuela de Calor",
       "url": "https://open.spotify.com/track/7J0niAY0FLzGiCVJUREl88"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Correos",
+        "url": "https://open.spotify.com/album/2CT7oREbwTDOSWIMjRCCaY"
+      },
+      "artists": [
+        {
+          "name": "Platero Y Tu",
+          "url": "https://open.spotify.com/artist/1fQt5j7DTPuAOjdbTYgWav"
+        }
+      ],
+      "duration_ms": 236413,
+      "name": "Cigarrito",
+      "url": "https://open.spotify.com/track/2Gt5oL4aEufZvJy9KjEkxi"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Uno",
-        "url": "https://open.spotify.com/album/2Qjd3FONI5uY8A8BW5XcDl"
-      },
-      "artists": [
-        {
-          "name": "Arco",
-          "url": "https://open.spotify.com/artist/3HdW1zs4IHQSFa3gebmlGY"
-        }
-      ],
-      "duration_ms": 188914,
-      "name": "Lo dif\u00edcil",
-      "url": "https://open.spotify.com/track/78Tr4OatbnIyx9cwGp5vp1"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Veo Veo Mamoneo",
         "url": "https://open.spotify.com/album/7u66tmYVMMEgIRbSrvKNVI"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 243040,
       "name": "Masculino singular",
       "url": "https://open.spotify.com/track/52QD2RqoYu47mKA1gs4I3M"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Uno",
+        "url": "https://open.spotify.com/album/2Qjd3FONI5uY8A8BW5XcDl"
+      },
+      "artists": [
+        {
+          "name": "Arco",
+          "url": "https://open.spotify.com/artist/3HdW1zs4IHQSFa3gebmlGY"
+        }
+      ],
+      "duration_ms": 188914,
+      "name": "Lo dif\u00edcil",
+      "url": "https://open.spotify.com/track/78Tr4OatbnIyx9cwGp5vp1"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1815,6 +1815,22 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
+        "name": "Perfecto Desastre",
+        "url": "https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf"
+      },
+      "artists": [
+        {
+          "name": "Landa",
+          "url": "https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2"
+        }
+      ],
+      "duration_ms": 230037,
+      "name": "Mala gente",
+      "url": "https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
         "name": "Yo y mi manager",
         "url": "https://open.spotify.com/album/51kXqNYofVJOAddDYiQKVb"
       },
@@ -1831,22 +1847,6 @@
       "duration_ms": 221794,
       "name": "Yo y mi manager",
       "url": "https://open.spotify.com/track/2n4iCJiPQTlUtPZL9s7T72"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
-        "name": "Perfecto Desastre",
-        "url": "https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf"
-      },
-      "artists": [
-        {
-          "name": "Landa",
-          "url": "https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2"
-        }
-      ],
-      "duration_ms": 230037,
-      "name": "Mala gente",
-      "url": "https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -2019,18 +2019,22 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Mundo imperfecto",
-        "url": "https://open.spotify.com/album/3TLiYmIWEXBfGyLBRd9cud"
+        "name": "Me est\u00e1s atrapando otra vez (feat. Travis Birds)",
+        "url": "https://open.spotify.com/album/6YsoUB3rxLFFB8fhnG7pT5"
       },
       "artists": [
         {
-          "name": "Sidecars",
-          "url": "https://open.spotify.com/artist/1OxGzd3ks0V8CVWtXT1VMj"
+          "name": "Ariel Rot",
+          "url": "https://open.spotify.com/artist/5kXK8waG1JeBQ8b5leWNSu"
+        },
+        {
+          "name": "Travis Birds",
+          "url": "https://open.spotify.com/artist/7fYRHchdv1p5hyJaeoKWlB"
         }
       ],
-      "duration_ms": 188893,
-      "name": "Mundo imperfecto",
-      "url": "https://open.spotify.com/track/7hlytak131AgmPYe8JsYws"
+      "duration_ms": 268585,
+      "name": "Me est\u00e1s atrapando otra vez (feat. Travis Birds)",
+      "url": "https://open.spotify.com/track/5Ei2bBuvqWVS4F3HyXct5C"
     }
   ],
   "unique_name": "Rock Espa\u00f1ol",

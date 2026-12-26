@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Madrigal ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 332,905 likes - 116 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 333,243 likes - 116 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,8 +86,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 76 | [Rise Above \(feat\. Sophie Joe\)](https://open.spotify.com/track/5WQGQabFieCcfSLolGekCe) | [ELIF](https://open.spotify.com/artist/1yatuhSYBeceXdDRg67hrm), [Guychu](https://open.spotify.com/artist/3pnCny3VwnYfjKSTJXz1LT), [SENDME](https://open.spotify.com/artist/4LkgtRhaargWi4kM8kDTio), [Sophie Joe](https://open.spotify.com/artist/2u9chNOBtm4RQE7kdH4U12) | [Rise Above \(feat\. Sophie Joe\)](https://open.spotify.com/album/6rgGh1SNConOsJ7VREloAG) | 6:14 |
 | 77 | [Zaman](https://open.spotify.com/track/30OS2xfAADRUQPgl4DlygS) | [Alperist](https://open.spotify.com/artist/0YsdrLO305XC0YYNatQFFE) | [Zaman](https://open.spotify.com/album/0Nl9byl4pvd0FygAy4MQ8f) | 2:13 |
 | 78 | [Gel](https://open.spotify.com/track/7wjpfiw7Qvp4BSOY77w5WK) | [Daha İki Durak Var](https://open.spotify.com/artist/5BsDr7OodfKCA4NhJTkva9) | [Gel](https://open.spotify.com/album/2AdBCD7IRZHRYyGbaHw2xY) | 3:40 |
-| 79 | [Gaijin](https://open.spotify.com/track/017rDmLUCPZJhcgDW0XYyx) | [Emirhan Derindere](https://open.spotify.com/artist/02ee5p3Y260uyyh5g4ETZ9) | [Gaijin](https://open.spotify.com/album/0w18TXeqKtzES5jKxGzel9) | 2:01 |
-| 80 | [Nefsi Müdafa](https://open.spotify.com/track/0bSOHls0AqCGanY6nJZlfG) | [İntizam](https://open.spotify.com/artist/76iFb9a4FN6MWbdRTZbIdo) | [Nefsi Müdafa](https://open.spotify.com/album/76BQNC7OaIkaMQMC1EnGzB) | 3:30 |
+| 79 | [Gaijin](https://open.spotify.com/track/017rDmLUCPZJhcgDW0XYyx) | [Emirhan Derindere](https://open.spotify.com/artist/02ee5p3Y260uyyh5g4ETZ9) | [Gaijin](https://open.spotify.com/album/0w18TXeqKtzES5jKxGzel9) | 1:56 |
+| 80 | [Nefsi Müdafaa](https://open.spotify.com/track/0bSOHls0AqCGanY6nJZlfG) | [İntizam](https://open.spotify.com/artist/76iFb9a4FN6MWbdRTZbIdo) | [Nefsi Müdafaa](https://open.spotify.com/album/76BQNC7OaIkaMQMC1EnGzB) | 3:30 |
 | 81 | [Üf Üf](https://open.spotify.com/track/4OZU76mWN7vkCJT1nqd5Es) | [ROYAL](https://open.spotify.com/artist/5j5RJN0un51Rike3aBtInp) | [Üf Üf](https://open.spotify.com/album/19vTCL0LD3KXgohz7ns6nX) | 2:01 |
 | 82 | [JESUS MOD](https://open.spotify.com/track/3Ip9VpgMJFPOx1GY9y74tf) | [Sabote](https://open.spotify.com/artist/1xEnYsjo4RFbpdv2P29rma), [Mossatein](https://open.spotify.com/artist/2nzjMFrEVj2XzemUitRZES) | [JESUS MOD](https://open.spotify.com/album/59M9FyW5eyMrT5XfyJoxRF) | 2:58 |
 | 83 | [sen1 dusundum](https://open.spotify.com/track/6CtyDc52HnaQFc8ECIgLCf) | [toco](https://open.spotify.com/artist/06t14dhSBdvA4A4WiiLV0R), [yiidkukidap](https://open.spotify.com/artist/5v3gbnQb2K1mvfotyTLsjC) | [sen1 dusundum](https://open.spotify.com/album/6TCCLdCQtylgPYS8ph942u) | 2:09 |

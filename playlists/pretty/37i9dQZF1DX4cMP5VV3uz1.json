@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167681,
+  "num_followers": 167685,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -55,22 +55,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Set You Free",
-        "url": "https://open.spotify.com/album/2BJWf56WWnTfxfP4xCiTup"
-      },
-      "artists": [
-        {
-          "name": "Delta Heavy",
-          "url": "https://open.spotify.com/artist/7GvVTb8yFV0ZrdI30Qce6T"
-        }
-      ],
-      "duration_ms": 183297,
-      "name": "Set You Free",
-      "url": "https://open.spotify.com/track/0ZtsqqqeOWnqpYIs5ncQSe"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Killer Instinct",
         "url": "https://open.spotify.com/album/5dwrtS7cJBbDQtCACylbtO"
       },
@@ -87,6 +71,22 @@
       "duration_ms": 192000,
       "name": "Killer Instinct",
       "url": "https://open.spotify.com/track/5QxsTNWixkNSuhlsVMdiOn"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Set You Free",
+        "url": "https://open.spotify.com/album/2BJWf56WWnTfxfP4xCiTup"
+      },
+      "artists": [
+        {
+          "name": "Delta Heavy",
+          "url": "https://open.spotify.com/artist/7GvVTb8yFV0ZrdI30Qce6T"
+        }
+      ],
+      "duration_ms": 183297,
+      "name": "Set You Free",
+      "url": "https://open.spotify.com/track/0ZtsqqqeOWnqpYIs5ncQSe"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -447,6 +447,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "IDENTITY",
+        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
+      },
+      "artists": [
+        {
+          "name": "Skepsis",
+          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
+        },
+        {
+          "name": "Window Kid",
+          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
+        }
+      ],
+      "duration_ms": 138857,
+      "name": "Stepped Out",
+      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Options",
         "url": "https://open.spotify.com/album/0coZoi5RIGHl1myhhZLZi6"
       },
@@ -467,26 +487,6 @@
       "duration_ms": 202758,
       "name": "Options",
       "url": "https://open.spotify.com/track/4owdWOLUOV9GuYxaTRIcdu"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "IDENTITY",
-        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
-      },
-      "artists": [
-        {
-          "name": "Skepsis",
-          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
-        },
-        {
-          "name": "Window Kid",
-          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
-        }
-      ],
-      "duration_ms": 138857,
-      "name": "Stepped Out",
-      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -555,26 +555,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Heart & Soul",
-        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
-      },
-      "artists": [
-        {
-          "name": "Hamdi",
-          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
-        },
-        {
-          "name": "D Double E",
-          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
-        }
-      ],
-      "duration_ms": 195428,
-      "name": "Heart & Soul",
-      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Messed Up",
         "url": "https://open.spotify.com/album/5lnTtWSd9nFA6eCjWy7zal"
       },
@@ -595,6 +575,26 @@
       "duration_ms": 156342,
       "name": "Messed Up",
       "url": "https://open.spotify.com/track/5B7tYgOD3Fuf9ld9WKdqzX"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Heart & Soul",
+        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
+      },
+      "artists": [
+        {
+          "name": "Hamdi",
+          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
+        },
+        {
+          "name": "D Double E",
+          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
+        }
+      ],
+      "duration_ms": 195428,
+      "name": "Heart & Soul",
+      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -639,6 +639,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Bad Boy Flows",
+        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
+      },
+      "artists": [
+        {
+          "name": "Gray",
+          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
+        }
+      ],
+      "duration_ms": 161724,
+      "name": "Bad Boy Flows",
+      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Golden Hour",
         "url": "https://open.spotify.com/album/1v7qNQqm5gCsn0jMKMAPEF"
       },
@@ -663,38 +679,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Bad Boy Flows",
-        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
-      },
-      "artists": [
-        {
-          "name": "Gray",
-          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
-        }
-      ],
-      "duration_ms": 161724,
-      "name": "Bad Boy Flows",
-      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Piano Shadow",
-        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
-      },
-      "artists": [
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 184827,
-      "name": "Piano Shadow",
-      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Trippin",
         "url": "https://open.spotify.com/album/0mSBVhdmCPBTfll09ao591"
       },
@@ -711,18 +695,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "I Want It",
-        "url": "https://open.spotify.com/album/3fyYwIw63xPQjjGyuaR3k7"
+        "name": "Piano Shadow",
+        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
       },
       "artists": [
         {
-          "name": "Phibes",
-          "url": "https://open.spotify.com/artist/21VZgcYa29ZVvRQzmUNakx"
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
         }
       ],
       "duration_ms": 184827,
-      "name": "I Want It",
-      "url": "https://open.spotify.com/track/0koM2DO4r86DTCrkgDbvcn"
+      "name": "Piano Shadow",
+      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -767,18 +751,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Shadow Reign",
-        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
+        "name": "I Want It",
+        "url": "https://open.spotify.com/album/3fyYwIw63xPQjjGyuaR3k7"
       },
       "artists": [
         {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+          "name": "Phibes",
+          "url": "https://open.spotify.com/artist/21VZgcYa29ZVvRQzmUNakx"
         }
       ],
-      "duration_ms": 159085,
-      "name": "Shadow Reign",
-      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
+      "duration_ms": 184827,
+      "name": "I Want It",
+      "url": "https://open.spotify.com/track/0koM2DO4r86DTCrkgDbvcn"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -795,6 +779,22 @@
       "duration_ms": 222068,
       "name": "Genesis II",
       "url": "https://open.spotify.com/track/6jkFiUGy2bKFREJ7nJcwtl"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Shadow Reign",
+        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
+      },
+      "artists": [
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 159085,
+      "name": "Shadow Reign",
+      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -927,6 +927,50 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Revival",
+        "url": "https://open.spotify.com/album/3bWQuWVizOR2XxzSDJRWeX"
+      },
+      "artists": [
+        {
+          "name": "Flava D",
+          "url": "https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ"
+        },
+        {
+          "name": "Casey Club",
+          "url": "https://open.spotify.com/artist/2bmnpyZiHHOCrU988FwaJj"
+        },
+        {
+          "name": "DRIIA",
+          "url": "https://open.spotify.com/artist/4bBcD1Iabv9tLFcZ6FGdys"
+        }
+      ],
+      "duration_ms": 194571,
+      "name": "Revival",
+      "url": "https://open.spotify.com/track/7jhGzwO9ZsNUa3OlIHxlgl"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Who Do You Run To",
+        "url": "https://open.spotify.com/album/1CZTy3CowxpmOmMBqkDw4m"
+      },
+      "artists": [
+        {
+          "name": "Lee Mvtthews",
+          "url": "https://open.spotify.com/artist/2rf0ufpy1NIUGmEHqq27GC"
+        },
+        {
+          "name": "Cammie Robinson",
+          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
+        }
+      ],
+      "duration_ms": 193103,
+      "name": "Who Do You Run To",
+      "url": "https://open.spotify.com/track/336qwnx84ZYM0hnxvSLb6K"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Top Of My Game",
         "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
       },
@@ -955,50 +999,6 @@
       "duration_ms": 192861,
       "name": "Cash4Gold",
       "url": "https://open.spotify.com/track/1Fr6RsdLxupOXUVno8KWmW"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Who Do You Run To",
-        "url": "https://open.spotify.com/album/1CZTy3CowxpmOmMBqkDw4m"
-      },
-      "artists": [
-        {
-          "name": "Lee Mvtthews",
-          "url": "https://open.spotify.com/artist/2rf0ufpy1NIUGmEHqq27GC"
-        },
-        {
-          "name": "Cammie Robinson",
-          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
-        }
-      ],
-      "duration_ms": 193103,
-      "name": "Who Do You Run To",
-      "url": "https://open.spotify.com/track/336qwnx84ZYM0hnxvSLb6K"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Revival",
-        "url": "https://open.spotify.com/album/3bWQuWVizOR2XxzSDJRWeX"
-      },
-      "artists": [
-        {
-          "name": "Flava D",
-          "url": "https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ"
-        },
-        {
-          "name": "Casey Club",
-          "url": "https://open.spotify.com/artist/2bmnpyZiHHOCrU988FwaJj"
-        },
-        {
-          "name": "DRIIA",
-          "url": "https://open.spotify.com/artist/4bBcD1Iabv9tLFcZ6FGdys"
-        }
-      ],
-      "duration_ms": 194571,
-      "name": "Revival",
-      "url": "https://open.spotify.com/track/7jhGzwO9ZsNUa3OlIHxlgl"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1115,6 +1115,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+      },
+      "artists": [
+        {
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+        }
+      ],
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Check 2",
         "url": "https://open.spotify.com/album/4OC9mwcMzU06jQNYoqYJpc"
       },
@@ -1135,18 +1151,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+        "name": "Sensation",
+        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
       },
       "artists": [
         {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+          "name": "T-Lex",
+          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
         }
       ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
+      "duration_ms": 224914,
+      "name": "Sensation",
+      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1175,18 +1191,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Sensation",
-        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
+        "name": "Medication",
+        "url": "https://open.spotify.com/album/0yqXYikDslo1kMqOHcQJ9h"
       },
       "artists": [
         {
-          "name": "T-Lex",
-          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
+          "name": "Rendah",
+          "url": "https://open.spotify.com/artist/2DD20dIAwiGrP8DFKoFGdX"
+        },
+        {
+          "name": "B Live",
+          "url": "https://open.spotify.com/artist/5Dyi0c3gAWXi520W10rX1U"
         }
       ],
-      "duration_ms": 224914,
-      "name": "Sensation",
-      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
+      "duration_ms": 176914,
+      "name": "Medication",
+      "url": "https://open.spotify.com/track/2xryqZ3f5NMyWVheVwBUj3"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1211,26 +1231,6 @@
       "duration_ms": 235885,
       "name": "Round To Ya Speaker - Hoax Remix",
       "url": "https://open.spotify.com/track/4kfJwkKazFS4yiZP473cHv"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Medication",
-        "url": "https://open.spotify.com/album/0yqXYikDslo1kMqOHcQJ9h"
-      },
-      "artists": [
-        {
-          "name": "Rendah",
-          "url": "https://open.spotify.com/artist/2DD20dIAwiGrP8DFKoFGdX"
-        },
-        {
-          "name": "B Live",
-          "url": "https://open.spotify.com/artist/5Dyi0c3gAWXi520W10rX1U"
-        }
-      ],
-      "duration_ms": 176914,
-      "name": "Medication",
-      "url": "https://open.spotify.com/track/2xryqZ3f5NMyWVheVwBUj3"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1295,26 +1295,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Divide",
-        "url": "https://open.spotify.com/album/2gSAexo18VLrvqY0I7e4yZ"
-      },
-      "artists": [
-        {
-          "name": "Sub Killaz",
-          "url": "https://open.spotify.com/artist/5prZyzacNgCvsfzZjztfTZ"
-        },
-        {
-          "name": "Amplify",
-          "url": "https://open.spotify.com/artist/64EuuwyWuF2bYlwwrLyN1n"
-        }
-      ],
-      "duration_ms": 274285,
-      "name": "Divide",
-      "url": "https://open.spotify.com/track/6nQND6wJ3haJTgR2R4ydCK"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Hitman",
         "url": "https://open.spotify.com/album/1ArZBdgPscE9w45S9hN7U6"
       },
@@ -1331,6 +1311,26 @@
       "duration_ms": 200228,
       "name": "Hitman",
       "url": "https://open.spotify.com/track/7kHq3IH6Tgb63WrEDEuVSz"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Divide",
+        "url": "https://open.spotify.com/album/2gSAexo18VLrvqY0I7e4yZ"
+      },
+      "artists": [
+        {
+          "name": "Sub Killaz",
+          "url": "https://open.spotify.com/artist/5prZyzacNgCvsfzZjztfTZ"
+        },
+        {
+          "name": "Amplify",
+          "url": "https://open.spotify.com/artist/64EuuwyWuF2bYlwwrLyN1n"
+        }
+      ],
+      "duration_ms": 274285,
+      "name": "Divide",
+      "url": "https://open.spotify.com/track/6nQND6wJ3haJTgR2R4ydCK"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1599,26 +1599,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "On Sight",
-        "url": "https://open.spotify.com/album/07Jcx9In4WdY7GjugmLQG2"
-      },
-      "artists": [
-        {
-          "name": "Holy Goof",
-          "url": "https://open.spotify.com/artist/2gNmFyBanPG1slh2pHnCtU"
-        },
-        {
-          "name": "Jman",
-          "url": "https://open.spotify.com/artist/4yBjkJ6MdQUxHdWBwTavEm"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "On Sight",
-      "url": "https://open.spotify.com/track/0ijGlidUPwYb4m7rrzAhmn"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Hot (Niall T Remix)",
         "url": "https://open.spotify.com/album/5283nItqUmYJJRompTzyzh"
       },
@@ -1635,6 +1615,26 @@
       "duration_ms": 139142,
       "name": "Hot - Niall T Remix",
       "url": "https://open.spotify.com/track/7A1Ordhe6P9MARHxG5S8Cb"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "On Sight",
+        "url": "https://open.spotify.com/album/07Jcx9In4WdY7GjugmLQG2"
+      },
+      "artists": [
+        {
+          "name": "Holy Goof",
+          "url": "https://open.spotify.com/artist/2gNmFyBanPG1slh2pHnCtU"
+        },
+        {
+          "name": "Jman",
+          "url": "https://open.spotify.com/artist/4yBjkJ6MdQUxHdWBwTavEm"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "On Sight",
+      "url": "https://open.spotify.com/track/0ijGlidUPwYb4m7rrzAhmn"
     },
     {
       "added_at": "2026-12-04 00:00:23",

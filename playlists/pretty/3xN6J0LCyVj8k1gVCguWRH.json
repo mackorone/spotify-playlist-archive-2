@@ -1,29 +1,13 @@
 {
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "num_followers": 143057,
+  "num_followers": 143049,
   "original_name": "Obama\u2019s Summer Playlist 26",
   "owner": {
     "name": "SoundsDeli",
     "url": "https://open.spotify.com/user/soundsdeli"
   },
-  "snapshot_id": "AABBjp3LtKyMoBN3lAtu+/slnlwb5b88",
+  "snapshot_id": "AABBkXX0EstNvYQcPx7vJtn6faIEeuVa",
   "tracks": [
-    {
-      "added_at": "2026-12-24 06:11:38",
-      "album": {
-        "name": "Leave You Keh",
-        "url": "https://open.spotify.com/album/4eg77Wj5uCClisZ6zr2qmb"
-      },
-      "artists": [
-        {
-          "name": "Joechriz",
-          "url": "https://open.spotify.com/artist/7xDqHe77Cg5LqHH0UufDET"
-        }
-      ],
-      "duration_ms": 157714,
-      "name": "Leave You Keh",
-      "url": "https://open.spotify.com/track/7bQTj0Rq3NU1Yg5YH4utYu"
-    },
     {
       "added_at": "2026-12-09 03:37:32",
       "album": {
@@ -175,22 +159,6 @@
       "duration_ms": 177674,
       "name": "Sleepless in a Hotel Room",
       "url": "https://open.spotify.com/track/2za9t2qpWyUpIhnJcwopPt"
-    },
-    {
-      "added_at": "2026-12-16 00:21:39",
-      "album": {
-        "name": "Tudo Que Tem F\u00f4lego",
-        "url": "https://open.spotify.com/album/61ZEszhPeZeR6CxYjMJRna"
-      },
-      "artists": [
-        {
-          "name": "Nelci Schallenberger",
-          "url": "https://open.spotify.com/artist/4h5md8yUW1aEmYMTrlYcAq"
-        }
-      ],
-      "duration_ms": 226000,
-      "name": "Presente de Deus",
-      "url": "https://open.spotify.com/track/5frjQ85km45Wc8rYHcYuTO"
     },
     {
       "added_at": "2026-12-09 03:39:49",
@@ -2213,38 +2181,6 @@
       "url": "https://open.spotify.com/track/7MVDFfGdny4cUlA90RAYx3"
     },
     {
-      "added_at": "2026-11-25 15:20:35",
-      "album": {
-        "name": "g00d day",
-        "url": "https://open.spotify.com/album/2knieDeHud3h7dVCnw1uTm"
-      },
-      "artists": [
-        {
-          "name": "House of EL",
-          "url": "https://open.spotify.com/artist/0UMMEX2H03BK9oleRvjHos"
-        }
-      ],
-      "duration_ms": 174732,
-      "name": "miley",
-      "url": "https://open.spotify.com/track/5pewxQ09eKB5WlymHBhDL7"
-    },
-    {
-      "added_at": "2026-11-26 01:49:04",
-      "album": {
-        "name": "Almost to the Moon",
-        "url": "https://open.spotify.com/album/5U5UPu1BhiutwDwn4HJpVv"
-      },
-      "artists": [
-        {
-          "name": "Daisy Gray",
-          "url": "https://open.spotify.com/artist/7hQeIIUp0TXkNgxPZzF7Th"
-        }
-      ],
-      "duration_ms": 192355,
-      "name": "Almost to the Moon",
-      "url": "https://open.spotify.com/track/2mUzd56lmUmRqF3MwyyzaQ"
-    },
-    {
       "added_at": "2026-12-08 12:06:04",
       "album": {
         "name": "Marauder (That Was Once Joy)",
@@ -2307,22 +2243,6 @@
       "duration_ms": 177196,
       "name": "20",
       "url": "https://open.spotify.com/track/09Sx8zvif6LpQU43c1NiPf"
-    },
-    {
-      "added_at": "2026-11-24 19:07:51",
-      "album": {
-        "name": "Pele na Pele",
-        "url": "https://open.spotify.com/album/2XvXCwcPz5MVY0AxN22v5C"
-      },
-      "artists": [
-        {
-          "name": "Mikaela & Melany",
-          "url": "https://open.spotify.com/artist/4vpudZ3MPaJobRhiVdYETT"
-        }
-      ],
-      "duration_ms": 151011,
-      "name": "Pele na Pele",
-      "url": "https://open.spotify.com/track/3Prx5TyhsEyxLmrrhmNhxZ"
     },
     {
       "added_at": "2026-11-28 00:02:12",
@@ -3863,6 +3783,38 @@
       "duration_ms": 427093,
       "name": "Love & Hate",
       "url": "https://open.spotify.com/track/7oOEFDLSQscl0uGulnIEmG"
+    },
+    {
+      "added_at": "2026-12-24 06:11:38",
+      "album": {
+        "name": "Leave You Keh",
+        "url": "https://open.spotify.com/album/4eg77Wj5uCClisZ6zr2qmb"
+      },
+      "artists": [
+        {
+          "name": "Joechriz",
+          "url": "https://open.spotify.com/artist/7xDqHe77Cg5LqHH0UufDET"
+        }
+      ],
+      "duration_ms": 157714,
+      "name": "Leave You Keh",
+      "url": "https://open.spotify.com/track/7bQTj0Rq3NU1Yg5YH4utYu"
+    },
+    {
+      "added_at": "2026-12-16 00:21:39",
+      "album": {
+        "name": "Tudo Que Tem F\u00f4lego",
+        "url": "https://open.spotify.com/album/61ZEszhPeZeR6CxYjMJRna"
+      },
+      "artists": [
+        {
+          "name": "Nelci Schallenberger",
+          "url": "https://open.spotify.com/artist/4h5md8yUW1aEmYMTrlYcAq"
+        }
+      ],
+      "duration_ms": 226000,
+      "name": "Presente de Deus",
+      "url": "https://open.spotify.com/track/5frjQ85km45Wc8rYHcYuTO"
     },
     {
       "added_at": "2026-12-17 22:43:04",

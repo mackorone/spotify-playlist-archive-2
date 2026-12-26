@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med andreas odbjerg & Søren Torpegaard Lund, dreng&piger og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,874 likes - 48 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,927 likes - 48 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 47 | [complain song](https://open.spotify.com/track/5bQhufiND4Gu4BYWvtFmDa) | [Oscar Pisces](https://open.spotify.com/artist/5TRELohu6tdUmSdE9GzYS0) | [24EP](https://open.spotify.com/album/2UJAGb48GM6zmz0lynAdyp) | 1:49 |
 | 48 | [What A Waste](https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90) | [Elsie Bay](https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE) | [what a waste of us](https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2) | 2:39 |
 
-Snapshot ID: `AAAAAB/Lq6iL0bBHFw1MdUfUDkHOwcZu`
+Snapshot ID: `AAAAAHEZaXZ0seuGrZLlkj3oon662g/r`

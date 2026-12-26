@@ -1,6 +1,6 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1420461,
+  "num_followers": 1420366,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -703,6 +703,22 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Bad Lion",
+        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
+      },
+      "artists": [
+        {
+          "name": "Red Lion",
+          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
+        }
+      ],
+      "duration_ms": 177931,
+      "name": "Rihanna Rio",
+      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Quanto \u00c9?",
         "url": "https://open.spotify.com/album/4LcLPqeejBFDvQ5fVSaLB8"
       },
@@ -727,22 +743,6 @@
       "duration_ms": 118109,
       "name": "Quanto \u00c9?",
       "url": "https://open.spotify.com/track/3YHftpifPXU3x3gIaEU2XU"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Bad Lion",
-        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
-      },
-      "artists": [
-        {
-          "name": "Red Lion",
-          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
-        }
-      ],
-      "duration_ms": 177931,
-      "name": "Rihanna Rio",
-      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1015,6 +1015,26 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Kyan Ao Vivo no SALA",
+        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
+      },
+      "artists": [
+        {
+          "name": "Podpah Records",
+          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
+        },
+        {
+          "name": "Kyan",
+          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
+        }
+      ],
+      "duration_ms": 155500,
+      "name": "Neguin 171 - Ao Vivo no SALA",
+      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Frequ\u00eancia Noturna",
         "url": "https://open.spotify.com/album/1IwdedKR6KUaR2cpIAxoa8"
       },
@@ -1039,26 +1059,6 @@
       "duration_ms": 221538,
       "name": "FREQU\u00caNCIA",
       "url": "https://open.spotify.com/track/3yEMsxcXJrKGJMcYxvKQUE"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Kyan Ao Vivo no SALA",
-        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
-      },
-      "artists": [
-        {
-          "name": "Podpah Records",
-          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
-        },
-        {
-          "name": "Kyan",
-          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
-        }
-      ],
-      "duration_ms": 155500,
-      "name": "Neguin 171 - Ao Vivo no SALA",
-      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1263,6 +1263,30 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        },
+        {
+          "name": "Aisla",
+          "url": "https://open.spotify.com/artist/4lhIuVhxYmbjTjw41KGGlF"
+        }
+      ],
+      "duration_ms": 149538,
+      "name": "Papo de Signo",
+      "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Nas Ruas Vol.1",
         "url": "https://open.spotify.com/album/1VxGiWbMN5McWZZERHcF0j"
       },
@@ -1287,30 +1311,6 @@
       "duration_ms": 146060,
       "name": "Praiou",
       "url": "https://open.spotify.com/track/5fXT2P9gOQpzAX1nSaFxQO"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Permita-se",
-        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
-      },
-      "artists": [
-        {
-          "name": "Yan Cloud",
-          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
-        },
-        {
-          "name": "JnrBeats",
-          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
-        },
-        {
-          "name": "Aisla",
-          "url": "https://open.spotify.com/artist/4lhIuVhxYmbjTjw41KGGlF"
-        }
-      ],
-      "duration_ms": 149538,
-      "name": "Papo de Signo",
-      "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1343,34 +1343,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "BAILA IGUAL VINI",
-        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
-      },
-      "artists": [
-        {
-          "name": "Arthurzim",
-          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
-        },
-        {
-          "name": "3X",
-          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
-        },
-        {
-          "name": "OLIE",
-          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
-        },
-        {
-          "name": "JHXW",
-          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
-        }
-      ],
-      "duration_ms": 160718,
-      "name": "BAILA IGUAL VINI",
-      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "Escolhas",
         "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
       },
@@ -1399,6 +1371,34 @@
       "duration_ms": 181079,
       "name": "Escolhas",
       "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "BAILA IGUAL VINI",
+        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+      },
+      "artists": [
+        {
+          "name": "Arthurzim",
+          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+        },
+        {
+          "name": "3X",
+          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+        },
+        {
+          "name": "OLIE",
+          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
+        },
+        {
+          "name": "JHXW",
+          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+        }
+      ],
+      "duration_ms": 160718,
+      "name": "BAILA IGUAL VINI",
+      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
     },
     {
       "added_at": "2026-12-11 03:01:49",

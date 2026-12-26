@@ -1,6 +1,6 @@
 {
   "description": "Descubre el futuro de la m\u00fasica en M\u00e9xico en compa\u00f1\u00eda de Pepe Walker",
-  "num_followers": 93790,
+  "num_followers": 93787,
   "original_name": "RADAR M\u00e9xico",
   "owner": {
     "name": "Spotify",
@@ -567,6 +567,26 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
+        "name": "Amor x Dosis (Deluxe)",
+        "url": "https://open.spotify.com/album/2rHFxiVI5DgyChVksONf3n"
+      },
+      "artists": [
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        },
+        {
+          "name": "Oscar Ortiz",
+          "url": "https://open.spotify.com/artist/0FvHxb8a4I0A2i8jKCsFei"
+        }
+      ],
+      "duration_ms": 185717,
+      "name": "Chiquilla",
+      "url": "https://open.spotify.com/track/3lvdDPBEUT4bDjaUY6itKN"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
         "name": "Me Ilumin\u00e9",
         "url": "https://open.spotify.com/album/0M9tAy51bRMeT7xGdPJGP5"
       },
@@ -587,26 +607,6 @@
       "duration_ms": 138720,
       "name": "Me Ilumin\u00e9",
       "url": "https://open.spotify.com/track/62jHLKgkJtuuJUmCidGUEo"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
-        "name": "Amor x Dosis (Deluxe)",
-        "url": "https://open.spotify.com/album/2rHFxiVI5DgyChVksONf3n"
-      },
-      "artists": [
-        {
-          "name": "Emmanuel Cortes",
-          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
-        },
-        {
-          "name": "Oscar Ortiz",
-          "url": "https://open.spotify.com/artist/0FvHxb8a4I0A2i8jKCsFei"
-        }
-      ],
-      "duration_ms": 185717,
-      "name": "Chiquilla",
-      "url": "https://open.spotify.com/track/3lvdDPBEUT4bDjaUY6itKN"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -675,26 +675,6 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
-        "name": "a la mitad",
-        "url": "https://open.spotify.com/album/7BKm5M8gOpJIdxi5tdvdwY"
-      },
-      "artists": [
-        {
-          "name": "Majo Rivas",
-          "url": "https://open.spotify.com/artist/3S4muLLIYiYK4P9ApjyLbY"
-        },
-        {
-          "name": "Kendall Pe\u00f1a",
-          "url": "https://open.spotify.com/artist/2Sb4Db1YYVwCK3l04E9cpn"
-        }
-      ],
-      "duration_ms": 174460,
-      "name": "a la mitad",
-      "url": "https://open.spotify.com/track/1dbDRlYvm4KaCVzMVUPlby"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
         "name": "URUS",
         "url": "https://open.spotify.com/album/1L3Kqo9rwTmDUpRZxdGJuR"
       },
@@ -711,6 +691,26 @@
       "duration_ms": 146865,
       "name": "URUS",
       "url": "https://open.spotify.com/track/1orFV83o0XxHF3HHyJCsLD"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
+        "name": "a la mitad",
+        "url": "https://open.spotify.com/album/7BKm5M8gOpJIdxi5tdvdwY"
+      },
+      "artists": [
+        {
+          "name": "Majo Rivas",
+          "url": "https://open.spotify.com/artist/3S4muLLIYiYK4P9ApjyLbY"
+        },
+        {
+          "name": "Kendall Pe\u00f1a",
+          "url": "https://open.spotify.com/artist/2Sb4Db1YYVwCK3l04E9cpn"
+        }
+      ],
+      "duration_ms": 174460,
+      "name": "a la mitad",
+      "url": "https://open.spotify.com/track/1dbDRlYvm4KaCVzMVUPlby"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -843,30 +843,6 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
-        "name": "Miop\u00eda",
-        "url": "https://open.spotify.com/album/5PfX9dsNuzkPZ4gpBA02Lw"
-      },
-      "artists": [
-        {
-          "name": "Wuicho kun",
-          "url": "https://open.spotify.com/artist/5WXiEvcwEw6bgiPBg7Eo2E"
-        },
-        {
-          "name": "Mai Grc",
-          "url": "https://open.spotify.com/artist/761tunlrRfUDgAl3c0YSFb"
-        },
-        {
-          "name": "SORKI",
-          "url": "https://open.spotify.com/artist/7o6GKsh3DbgdZVv3wi989P"
-        }
-      ],
-      "duration_ms": 212250,
-      "name": "Miop\u00eda",
-      "url": "https://open.spotify.com/track/5dhLkd9H7LQI9YGsBzNxkC"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
         "name": "W",
         "url": "https://open.spotify.com/album/1k4LIFLuSsXyS4VjsS3O0t"
       },
@@ -899,6 +875,30 @@
       "duration_ms": 203276,
       "name": "Uno Pal Otro",
       "url": "https://open.spotify.com/track/0l71BthJpkTG4x0UscJh2F"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
+        "name": "Miop\u00eda",
+        "url": "https://open.spotify.com/album/5PfX9dsNuzkPZ4gpBA02Lw"
+      },
+      "artists": [
+        {
+          "name": "Wuicho kun",
+          "url": "https://open.spotify.com/artist/5WXiEvcwEw6bgiPBg7Eo2E"
+        },
+        {
+          "name": "Mai Grc",
+          "url": "https://open.spotify.com/artist/761tunlrRfUDgAl3c0YSFb"
+        },
+        {
+          "name": "SORKI",
+          "url": "https://open.spotify.com/artist/7o6GKsh3DbgdZVv3wi989P"
+        }
+      ],
+      "duration_ms": 212250,
+      "name": "Miop\u00eda",
+      "url": "https://open.spotify.com/track/5dhLkd9H7LQI9YGsBzNxkC"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -955,26 +955,6 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
-        "name": "Tempestad",
-        "url": "https://open.spotify.com/album/3ROgzkUpea1ABUTLIVgtuE"
-      },
-      "artists": [
-        {
-          "name": "Wuicho kun",
-          "url": "https://open.spotify.com/artist/5WXiEvcwEw6bgiPBg7Eo2E"
-        },
-        {
-          "name": "Arroba Nat",
-          "url": "https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4"
-        }
-      ],
-      "duration_ms": 255605,
-      "name": "Tempestad",
-      "url": "https://open.spotify.com/track/26MgGRiHVchclnV6kR4jLL"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
         "name": "house sin ti",
         "url": "https://open.spotify.com/album/1d7OOEA9nFDbeLQdS8d0Gv"
       },
@@ -991,6 +971,26 @@
       "duration_ms": 186210,
       "name": "nos hacemos mal",
       "url": "https://open.spotify.com/track/3T7BkSxbXEtgj3H1mYGElU"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
+        "name": "Tempestad",
+        "url": "https://open.spotify.com/album/3ROgzkUpea1ABUTLIVgtuE"
+      },
+      "artists": [
+        {
+          "name": "Wuicho kun",
+          "url": "https://open.spotify.com/artist/5WXiEvcwEw6bgiPBg7Eo2E"
+        },
+        {
+          "name": "Arroba Nat",
+          "url": "https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4"
+        }
+      ],
+      "duration_ms": 255605,
+      "name": "Tempestad",
+      "url": "https://open.spotify.com/track/26MgGRiHVchclnV6kR4jLL"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -1103,22 +1103,18 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
-        "name": "Dirty Money",
-        "url": "https://open.spotify.com/album/6ZY90lysSyNJyRZbLrRQyo"
+        "name": "Cereza",
+        "url": "https://open.spotify.com/album/7cLLmRt2PwNs66wbjtuxiR"
       },
       "artists": [
         {
           "name": "Mosmo",
           "url": "https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr"
-        },
-        {
-          "name": "Grupo Maximo Grado",
-          "url": "https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ"
         }
       ],
-      "duration_ms": 154785,
-      "name": "Dirty Money",
-      "url": "https://open.spotify.com/track/63olBLnupdKLRaOfbqFmco"
+      "duration_ms": 198150,
+      "name": "Cereza",
+      "url": "https://open.spotify.com/track/2VGS9wYeryfMENNEbdD2jy"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -1135,22 +1131,6 @@
       "duration_ms": 196629,
       "name": "Ping\u00fcinos",
       "url": "https://open.spotify.com/track/6vmzWzScqJ70yumSCoNa3y"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
-        "name": "GU\u00c1RDAME.",
-        "url": "https://open.spotify.com/album/2Oc768ixeMZuYm1N6oxOJ0"
-      },
-      "artists": [
-        {
-          "name": "Yukun",
-          "url": "https://open.spotify.com/artist/4ov9qGZvnL4JWyKXDYSCPB"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "GU\u00c1RDAME.",
-      "url": "https://open.spotify.com/track/7n8UU4gGWIaPfKaoXjwQUx"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -1175,6 +1155,22 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
+        "name": "GU\u00c1RDAME.",
+        "url": "https://open.spotify.com/album/2Oc768ixeMZuYm1N6oxOJ0"
+      },
+      "artists": [
+        {
+          "name": "Yukun",
+          "url": "https://open.spotify.com/artist/4ov9qGZvnL4JWyKXDYSCPB"
+        }
+      ],
+      "duration_ms": 135000,
+      "name": "GU\u00c1RDAME.",
+      "url": "https://open.spotify.com/track/7n8UU4gGWIaPfKaoXjwQUx"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
         "name": "Todav\u00eda No",
         "url": "https://open.spotify.com/album/5ysZfMbmco9uRHe98XPiZq"
       },
@@ -1195,18 +1191,50 @@
     {
       "added_at": "2026-11-06 05:59:35",
       "album": {
-        "name": "Cereza",
-        "url": "https://open.spotify.com/album/7cLLmRt2PwNs66wbjtuxiR"
+        "name": "Dirty Money",
+        "url": "https://open.spotify.com/album/6ZY90lysSyNJyRZbLrRQyo"
       },
       "artists": [
         {
           "name": "Mosmo",
           "url": "https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr"
+        },
+        {
+          "name": "Grupo Maximo Grado",
+          "url": "https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ"
         }
       ],
-      "duration_ms": 198150,
-      "name": "Cereza",
-      "url": "https://open.spotify.com/track/2VGS9wYeryfMENNEbdD2jy"
+      "duration_ms": 154785,
+      "name": "Dirty Money",
+      "url": "https://open.spotify.com/track/63olBLnupdKLRaOfbqFmco"
+    },
+    {
+      "added_at": "2026-11-06 05:59:35",
+      "album": {
+        "name": "En el sur//Flakita (REMIX)",
+        "url": "https://open.spotify.com/album/77xAgVySzn76nQ2fNNYLac"
+      },
+      "artists": [
+        {
+          "name": "\u00a1Carly",
+          "url": "https://open.spotify.com/artist/0K8Zo9AanUegE8ld2OLkHd"
+        },
+        {
+          "name": "FLVCKKA",
+          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+        },
+        {
+          "name": "Glorygl0ck",
+          "url": "https://open.spotify.com/artist/4BKfnmgVx0UB6a7tzD4AfL"
+        },
+        {
+          "name": "Dj Subaru",
+          "url": "https://open.spotify.com/artist/3X81ZyCCECcL69zUcqrtJu"
+        }
+      ],
+      "duration_ms": 186639,
+      "name": "En el sur - REMIX",
+      "url": "https://open.spotify.com/track/7h31UFRcfMvKgBKIWDWVFg"
     },
     {
       "added_at": "2026-11-06 05:59:35",
@@ -1239,34 +1267,6 @@
       "duration_ms": 149617,
       "name": "No Perd\u00ed La Fe",
       "url": "https://open.spotify.com/track/1E0Ok2WEsRmm93n9xNo3wg"
-    },
-    {
-      "added_at": "2026-11-06 05:59:35",
-      "album": {
-        "name": "En el sur//Flakita (REMIX)",
-        "url": "https://open.spotify.com/album/77xAgVySzn76nQ2fNNYLac"
-      },
-      "artists": [
-        {
-          "name": "\u00a1Carly",
-          "url": "https://open.spotify.com/artist/0K8Zo9AanUegE8ld2OLkHd"
-        },
-        {
-          "name": "FLVCKKA",
-          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
-        },
-        {
-          "name": "Glorygl0ck",
-          "url": "https://open.spotify.com/artist/4BKfnmgVx0UB6a7tzD4AfL"
-        },
-        {
-          "name": "Dj Subaru",
-          "url": "https://open.spotify.com/artist/3X81ZyCCECcL69zUcqrtJu"
-        }
-      ],
-      "duration_ms": 186639,
-      "name": "En el sur - REMIX",
-      "url": "https://open.spotify.com/track/7h31UFRcfMvKgBKIWDWVFg"
     },
     {
       "added_at": "2026-11-06 05:59:35",

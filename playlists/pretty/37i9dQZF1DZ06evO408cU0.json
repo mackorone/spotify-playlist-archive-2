@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65949,
+  "num_followers": 65954,
   "original_name": "This Is Banda Carnaval",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aysPAAAAAABMe07C1SimqPmiDH5MwH7u",
+  "snapshot_id": "ayxggAAAAACU2x4BY06PBFw0ape631Lp",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "No Es F\u00e1cil",
-        "url": "https://open.spotify.com/album/6p52FuV6nC5ol13P2jtC3Q"
-      },
-      "artists": [
-        {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
-        }
-      ],
-      "duration_ms": 242248,
-      "name": "No Es F\u00e1cil",
-      "url": "https://open.spotify.com/track/3jRhNimqzpTbEEg1l7uQyT"
-    },
     {
       "added_at": null,
       "album": {
@@ -275,22 +259,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Historia De Mis Manos",
-        "url": "https://open.spotify.com/album/5xSNjB8PaOWJ4nSW3WF50z"
-      },
-      "artists": [
-        {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
-        }
-      ],
-      "duration_ms": 140453,
-      "name": "El Que Se Enamora Pierde",
-      "url": "https://open.spotify.com/track/24Yw6Hoi0sPaJKb16uQZGI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Porque As\u00ed Ten\u00eda Que Ser",
         "url": "https://open.spotify.com/album/6SNW0LavcXREHAQcMA9Zdk"
       },
@@ -303,6 +271,22 @@
       "duration_ms": 253053,
       "name": "Esta Vez Soy Yo",
       "url": "https://open.spotify.com/track/65faC3lVw7RvGuaMv82NxS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Historia De Mis Manos",
+        "url": "https://open.spotify.com/album/5xSNjB8PaOWJ4nSW3WF50z"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 140453,
+      "name": "El Que Se Enamora Pierde",
+      "url": "https://open.spotify.com/track/24Yw6Hoi0sPaJKb16uQZGI"
     },
     {
       "added_at": null,
@@ -443,6 +427,22 @@
       "duration_ms": 180200,
       "name": "As\u00ed Te Necesito",
       "url": "https://open.spotify.com/track/0VjQnUClspAvDIejRi8vRl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "No Es F\u00e1cil",
+        "url": "https://open.spotify.com/album/6p52FuV6nC5ol13P2jtC3Q"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 242248,
+      "name": "No Es F\u00e1cil",
+      "url": "https://open.spotify.com/track/3jRhNimqzpTbEEg1l7uQyT"
     },
     {
       "added_at": null,
@@ -619,22 +619,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Corridos, Rancheras Y Caballos En Vivo",
-        "url": "https://open.spotify.com/album/0Qy6qGMqzEoZCUu0hKtMu2"
-      },
-      "artists": [
-        {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
-        }
-      ],
-      "duration_ms": 141746,
-      "name": "El P\u00e1jaro Azul - En Vivo",
-      "url": "https://open.spotify.com/track/6yv8dwewBWu7Fc4VSI1IiT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "No Tiene Precio",
         "url": "https://open.spotify.com/album/5YvHY9xcYR1kjEm2Fpxu0B"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 183640,
       "name": "Si Se Trata De Ti",
       "url": "https://open.spotify.com/track/7Mdf5g453UuOPEwjlwc2X6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Corridos, Rancheras Y Caballos En Vivo",
+        "url": "https://open.spotify.com/album/0Qy6qGMqzEoZCUu0hKtMu2"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 141746,
+      "name": "El P\u00e1jaro Azul - En Vivo",
+      "url": "https://open.spotify.com/track/6yv8dwewBWu7Fc4VSI1IiT"
     },
     {
       "added_at": null,

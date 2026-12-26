@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,841 songs - 4 day 11 hr 46 min
+1,844 songs - 4 day 11 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Annet blod og DNA/Sjelevenn](https://open.spotify.com/track/0qFNPhIhBOtjOF1y0pfAOZ) | [G.M.L.](https://open.spotify.com/artist/4H1Hn4nIuzTyDQY2RuGUYC) | [Nostalgi](https://open.spotify.com/album/0238UGZP3T67WKpTJzO2Bg) | 3:51 | 2026-06-09 | 2026-07-19 |
 | [Another Cold Night in Chile](https://open.spotify.com/track/4U9wAy7SZrFtLoddShRllT) | [Tyler Davis](https://open.spotify.com/artist/6pwJdVo23zP5HTxzVdUQQC) | [Another Cold Night in Chile](https://open.spotify.com/album/7CKnc19vPdvtaZg1x1WZZr) | 3:32 | 2026-06-17 | 2026-07-19 |
 | [Another Goodbye](https://open.spotify.com/track/5yutgXr4hZanogTM7zxNR9) | [Fiery Gizzard](https://open.spotify.com/artist/3xtv6gkHJzD5OIw1X3Km0Q) | [Another Goodbye](https://open.spotify.com/album/5KI7IMOyJbImYN8pOGTTep) | 4:12 | 2026-11-21 |  |
+| [Another Life](https://open.spotify.com/track/2BmXGMErFHmpkcZ52YKbv3) | [Lëe Brœwn](https://open.spotify.com/artist/4mfih3bhrx972PCx2Jug9T), [Alyssa Jane](https://open.spotify.com/artist/22IXfQIItP8FJ1eLcKeNM9) | [Another Life](https://open.spotify.com/album/3Nr6j1y4qZrrvP6tXI23KB) | 2:15 | 2026-12-25 |  |
 | [Another Liquid Morning](https://open.spotify.com/track/1GUYfGyDlbXPfby77Wokp0) | [Angelo Ceriani Lofi Project](https://open.spotify.com/artist/0LC1JuXqN4iw9mouw8uak0) | [The Nymph's Vessel](https://open.spotify.com/album/6ADS7HvbQTiH8Qf7wMT8ub) | 2:40 | 2026-10-08 | 2026-11-12 |
 | [Antidote](https://open.spotify.com/track/6HidUQd2zsPED0wenu4HTK) | [t\-WIN](https://open.spotify.com/artist/5iD7Mz3QWvVuXXXpHXlk2s), [Crisisbeatzz](https://open.spotify.com/artist/4477MF4pLmodsnC5bLBM4x), [A Too Lyrical](https://open.spotify.com/artist/1uvEtoW9SltUZ8bTZBIt64) | [Antidote](https://open.spotify.com/album/0Uz2hkErLP4W0eA8j2Q6y4) | 4:04 | 2026-03-16 | 2026-04-12 |
 | [Anxiety You](https://open.spotify.com/track/470eynl4mNNwdfnjmpXP1M) | [Elysium](https://open.spotify.com/artist/2NC1GXUAZDH9D8uu809kXg) | [Anxiety You](https://open.spotify.com/album/03qy6zCm1Y7oMSZIFDXSax) | 5:32 | 2026-05-26 | 2026-07-03 |
@@ -1423,6 +1424,7 @@
 | [Spike](https://open.spotify.com/track/3PF0i0pCKArrwlQ2jA7kkp) | [Lydike](https://open.spotify.com/artist/5pfQvVGF8XX7d1hwJ1CGzh) | [Madly In Love](https://open.spotify.com/album/2xNqGlxvnfq1JMlAlTLzLu) | 3:35 | 2026-10-17 | 2026-11-12 |
 | [Spiraling](https://open.spotify.com/track/4mK98zx2RJBIO5KVB4F42l) | [N.A.S.P.](https://open.spotify.com/artist/1ySg5talFpiWbJvUqouoIl) | [Spiraling](https://open.spotify.com/album/3NGzGeSEAGmsTIdOD4cygO) | 4:24 | 2026-03-02 | 2026-04-12 |
 | [Spit Me Out](https://open.spotify.com/track/7ivSMyiVYhgF3RdJptRXTu) | [Mia Knox](https://open.spotify.com/artist/0A1S6lxHxtebgeix4RUTix) | [Spit Me Out](https://open.spotify.com/album/6uIa2WNAzkXo44Md75LRmv) | 3:54 | 2025-10-17 | 2025-12-21 |
+| [spring](https://open.spotify.com/track/6bPfoDK3KHUOMkNmRdbe7x) | [Madeline Dean](https://open.spotify.com/artist/3EvMNUWaxfM2QN4aWcKAQB) | [spring](https://open.spotify.com/album/0wPRI1DCWwbk2YKgXP6QdU) | 3:16 | 2026-12-25 |  |
 | [Stance](https://open.spotify.com/track/3xGu3cFDogiN8ZEDOIT95D) | [Eclazz](https://open.spotify.com/artist/1mfX5sgrGA9X3UjCM5aUAy) | [Stance](https://open.spotify.com/album/1ow1SryQwVmr5RFcjwmjIs) | 2:44 | 2026-01-20 | 2026-02-20 |
 | [Stand Up](https://open.spotify.com/track/1i9G9QJk7VwyiEyPE9QRlb) | [Krio](https://open.spotify.com/artist/6fP0UUQ2SsI2xvbqGhXDbN) | [Stand Up](https://open.spotify.com/album/5D15vHFZgrvUdLQWATteUQ) | 2:45 | 2026-09-04 | 2026-10-03 |
 | [Starlight Street](https://open.spotify.com/track/3UHZ0QZoOMvGn9jBOEsqO4) | [Trapcat Beats](https://open.spotify.com/artist/6iTQDp3xRUH4O25eyoIx3r), [Cloud Beats](https://open.spotify.com/artist/2D7ETTZvlZRzYCRBW1iyha) | [Starlight Street](https://open.spotify.com/album/6BA49qgn3q0lOEYjcl8BCb) | 1:52 | 2026-04-11 | 2026-05-14 |
@@ -1769,6 +1771,7 @@
 | [Wicked Man](https://open.spotify.com/track/0GcXpH7SJHPoz2ig2AIGub) | [Mikey Sovereign](https://open.spotify.com/artist/6s6EknLmFnL0AxRtnaexIJ) | [Wicked Man](https://open.spotify.com/album/5dhRHe66pkX1UmayK6GZUb) | 4:52 | 2026-07-05 | 2026-08-10 |
 | [Wide Awake](https://open.spotify.com/track/4b34QqJbXageXnFaBkEmWm) | [Chronic Dream](https://open.spotify.com/artist/5DrfeL7Xz1eERHtX009WIk), [April Afternoon](https://open.spotify.com/artist/6gZQ5pWQx9xVEAMVw2SgXk) | [Wide Awake](https://open.spotify.com/album/5lv7wvo9Rs99PjAkpQdIYq) | 3:33 | 2025-11-11 | 2025-12-21 |
 | [Wieder kaputt](https://open.spotify.com/track/1LNvzOWKXWWiqHEXsLw3ck) | [K3Ø](https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU) | [Wieder kaputt](https://open.spotify.com/album/2wTS8Z0ghKkvqOL2LPdtl0) | 2:43 | 2026-12-20 |  |
+| [Wieder klein](https://open.spotify.com/track/3l1RV9Vb2bqk5SLlYozid2) | [DJ Ku\_shi](https://open.spotify.com/artist/1m1Gk4KnJpaZgZuoYo5p60) | [Wieder klein](https://open.spotify.com/album/5UtmpPVtDNiglNO30WgvBE) | 3:18 | 2026-12-25 |  |
 | [Wildflower](https://open.spotify.com/track/6x4AHO4gGPobqEmgkspSfj) | [Katherine Winston](https://open.spotify.com/artist/3EEDivClbmPwyqrMpTaRIP) | [Something Special, Nothing Fancy](https://open.spotify.com/album/6PNV3MFwwKLOi5fsV3CTKV) | 4:21 | 2026-01-07 | 2026-02-03 |
 | [Wildflower Skin \- Acoustic Version](https://open.spotify.com/track/25G6D8vXxBoSsCph9Gy4OB) | [Bloom Duet](https://open.spotify.com/artist/553BCMHF8yVAM1hkgB9XEu) | [Wildflower Skin \(Acoustic Version\)](https://open.spotify.com/album/4RIviYvR2pU3MvsK3Xghya) | 3:46 | 2026-10-30 | 2026-12-04 |
 | [will\-o'\-whispers](https://open.spotify.com/track/484wdetUhnQIb0ZEuRRaXQ) | [The Paperbags](https://open.spotify.com/artist/0xWOcjzU2TvVdqM6pmsMJk) | [will\-o'\-whispers](https://open.spotify.com/album/6CYlPowd8kJVS5bgoEujCd) | 4:44 | 2026-12-09 |  |
