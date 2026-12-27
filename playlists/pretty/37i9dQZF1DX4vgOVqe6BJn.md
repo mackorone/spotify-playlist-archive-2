@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 
 > The official soundtrack for EA SPORTS FC 27.
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,360 likes - 107 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,369 likes - 107 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,12 +74,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 64 | [デトロイト｜Detoroito](https://open.spotify.com/track/6DZbO6wJuGzUyy2lARqAmC) | [bed](https://open.spotify.com/artist/5nJqGF6KUDFS2jVMW9Oix9) | [円相 ｜Enso](https://open.spotify.com/album/13JammOxbOwU9ft8PElfDT) | 4:19 |
 | 65 | [Achtung! Optimism](https://open.spotify.com/track/5HSYmEWmFBByYKquigO6OF) | [Digitalism](https://open.spotify.com/artist/2fBURuq7FrlH6z5F92mpOl) | [Optimism](https://open.spotify.com/album/2XDnp6nVUaEXWrHbqwP54t) | 4:08 |
 | 66 | [Too On](https://open.spotify.com/track/3Q4TgCU3WopMMQFgs3iutO) | [Steel Beans](https://open.spotify.com/artist/5oWONdpBAddO3mxZfYwiyh), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Steel Beans](https://open.spotify.com/album/3HWe5b34UFa85VqZNvxNFD) | 3:41 |
-| 67 | [The Rush](https://open.spotify.com/track/6x5d2Q0jtdnQLy45AHK8Q5) | [Paul Prier](https://open.spotify.com/artist/5FAoLXLkCfaQDBDGeZbBtX) | [The Rush](https://open.spotify.com/album/4vtQe8MwFPVpAGnHDsUHKZ) | 4:33 |
-| 68 | [Moon And Back](https://open.spotify.com/track/1oWgxKqMRdTEMna4ny7Sls) | [MaWayy](https://open.spotify.com/artist/6p6hgLendP25D8QRQINsPp), [Wagathoni](https://open.spotify.com/artist/4pSHFpfi0gyBuvPsb93UyY) | [Moon And Back](https://open.spotify.com/album/0dOt8bZuT1r9sqOxBiEoyx) | 3:24 |
+| 67 | [Moon And Back](https://open.spotify.com/track/1oWgxKqMRdTEMna4ny7Sls) | [MaWayy](https://open.spotify.com/artist/6p6hgLendP25D8QRQINsPp), [Wagathoni](https://open.spotify.com/artist/4pSHFpfi0gyBuvPsb93UyY) | [Moon And Back](https://open.spotify.com/album/0dOt8bZuT1r9sqOxBiEoyx) | 3:24 |
+| 68 | [The Rush](https://open.spotify.com/track/6x5d2Q0jtdnQLy45AHK8Q5) | [Paul Prier](https://open.spotify.com/artist/5FAoLXLkCfaQDBDGeZbBtX) | [The Rush](https://open.spotify.com/album/4vtQe8MwFPVpAGnHDsUHKZ) | 4:33 |
 | 69 | [Small Town Life](https://open.spotify.com/track/0pMHeLbRHgky3mGNKqEXHu) | [JAMIE WEBSTER](https://open.spotify.com/artist/5ugVdZNXtMIj6ECTzGsyqS) | [Small Town Life](https://open.spotify.com/album/09I0lCsItGZqM5pD6DsmQ3) | 3:47 |
 | 70 | [Motivation](https://open.spotify.com/track/0LpEb3Nz2TM0v6QCA2oMfu) | [Rylo & Le Prof](https://open.spotify.com/artist/1BU6jib1ToNI7Lh7qxCRl4) | [Motivation](https://open.spotify.com/album/2yrs2NkdZBt3vxu2S5AZ7s) | 2:42 |
-| 71 | [Look Up](https://open.spotify.com/track/4Zluf3UZvWHcx3nDe6PrXs) | [Sycco](https://open.spotify.com/artist/4meTRfbaVba24HXyBwbKJ0) | [Look Up](https://open.spotify.com/album/4gvR5KMuBMZRFRX6Y0urnk) | 3:04 |
-| 72 | [Chirotear](https://open.spotify.com/track/4TQ4Q6zYB3bNvujQUApEYd) | [Joaquín Coronel](https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT) | [Chirotear](https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL) | 2:37 |
+| 71 | [Chirotear](https://open.spotify.com/track/4TQ4Q6zYB3bNvujQUApEYd) | [Joaquín Coronel](https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT) | [Chirotear](https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL) | 2:37 |
+| 72 | [Look Up](https://open.spotify.com/track/4Zluf3UZvWHcx3nDe6PrXs) | [Sycco](https://open.spotify.com/artist/4meTRfbaVba24HXyBwbKJ0) | [Look Up](https://open.spotify.com/album/4gvR5KMuBMZRFRX6Y0urnk) | 3:04 |
 | 73 | [Joga Bonito](https://open.spotify.com/track/2UHYoi6pW9N29YGXwWjhCb) | [Nonô](https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO) | [Joga Bonito](https://open.spotify.com/album/39i5d3bQBuVnOd2kTwflPw) | 2:04 |
 | 74 | [WAY UP](https://open.spotify.com/track/3nbk007nugb1fDPq4TAvst) | [MIYACHI](https://open.spotify.com/artist/04mGcrL09AEKdlGVrjpf1P), [Yvng Patra](https://open.spotify.com/artist/2gkb6UKhXZeuEN5EBQkQv8), [Doc Pauly](https://open.spotify.com/artist/0kiYqUpirlc7GR5GfrwVtz) | [WAY UP](https://open.spotify.com/album/47FynGHTV7VUYqAGfnZm9q) | 2:21 |
 | 75 | [This World Of Mine](https://open.spotify.com/track/6bttpK4KFgtKwCfQ8oIaWQ) | [Bluprint](https://open.spotify.com/artist/4wCBSh6bVNDGxOfnem1F5Z), [Confz](https://open.spotify.com/artist/0rDKqHGVAr2uveD7FEyVCE), [Hayley May](https://open.spotify.com/artist/1WcwbtAnG5HWNbPPK84ued) | [This World Of Mine](https://open.spotify.com/album/67qqzqcaVGJ0FBAkfy6J38) | 3:06 |
@@ -100,9 +100,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 90 | [Ethereal](https://open.spotify.com/track/0iSLB5okQOzIwzx9vJiDdT) | [ORKID](https://open.spotify.com/artist/2fTfS7krIHHUCF6dRQmbkG) | [In All Of My Tomorrows](https://open.spotify.com/album/52gf1YDvLm2WfjW5URSQkg) | 2:21 |
 | 91 | [It Grows On Trees \(Money\)](https://open.spotify.com/track/1MlM3cDZ9P4baCP27CHxBp) | [AKA](https://open.spotify.com/artist/3HmRclJ92Niwvq6SXvdhqv) | [It Grows On Trees \(Money\)](https://open.spotify.com/album/3p1P70gZCWLHlPbDFpDR4W) | 3:04 |
 | 92 | [Étoile Filante](https://open.spotify.com/track/6EuvKVXsQrJa7nePwN7ve7) | [Chien Méchant](https://open.spotify.com/artist/3tGEmt91uOUsBANyfWmABd) | [Chien Méchant](https://open.spotify.com/album/1Qw8GNSNWGMFT6TMJH7SWb) | 3:29 |
-| 93 | [Starlight](https://open.spotify.com/track/2yjtd82H0rbUZ7E8ho4A85) | [Dante Spinetta](https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC) | [DÍA 3](https://open.spotify.com/album/10pLIYumFEMuL69sxaFQcJ) | 3:50 |
-| 94 | [ça fait pas mal](https://open.spotify.com/track/2KjU7FiqbBPWyFoCEIFVMt) | [Squeezie](https://open.spotify.com/artist/0xECfhlRzRRIIe2Co5HX6n) | [ça fait pas mal](https://open.spotify.com/album/7MhZ8SB166albaIb1qnqRc) | 2:36 |
-| 95 | [BLOOM](https://open.spotify.com/track/2UjL9PumdAIde8LDN9iwJD) | [Smallx](https://open.spotify.com/artist/4PgPJfNYhFaHAV5C5dFhYS), [Saib](https://open.spotify.com/artist/6N4HlHINMvoTyAL0yhBUCk) | [NAFIDA](https://open.spotify.com/album/2y09iaCtieD2Aj1lsEpKvs) | 2:41 |
+| 93 | [BLOOM](https://open.spotify.com/track/2UjL9PumdAIde8LDN9iwJD) | [Smallx](https://open.spotify.com/artist/4PgPJfNYhFaHAV5C5dFhYS), [Saib](https://open.spotify.com/artist/6N4HlHINMvoTyAL0yhBUCk) | [NAFIDA](https://open.spotify.com/album/2y09iaCtieD2Aj1lsEpKvs) | 2:41 |
+| 94 | [Starlight](https://open.spotify.com/track/2yjtd82H0rbUZ7E8ho4A85) | [Dante Spinetta](https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC) | [DÍA 3](https://open.spotify.com/album/10pLIYumFEMuL69sxaFQcJ) | 3:50 |
+| 95 | [ça fait pas mal](https://open.spotify.com/track/2KjU7FiqbBPWyFoCEIFVMt) | [Squeezie](https://open.spotify.com/artist/0xECfhlRzRRIIe2Co5HX6n) | [ça fait pas mal](https://open.spotify.com/album/7MhZ8SB166albaIb1qnqRc) | 2:36 |
 | 96 | [Her Eyes](https://open.spotify.com/track/2GVil5jFuIJAIrGgVXJnN7) | [ZAINAB](https://open.spotify.com/artist/4FzIDBCmkaXaPkGzJLG0M9) | [Her Eyes](https://open.spotify.com/album/1NGSNi1qumOz2ioRd4pvni) | 3:05 |
 | 97 | [No More Sprechgesang](https://open.spotify.com/track/2A8zMRMfQtBiZ3mH1FEuHl) | [The Itch](https://open.spotify.com/artist/64Db5ZXKSHKOKC7h1brQck) | [It's The Hope That Kills You](https://open.spotify.com/album/5ChzhdQiXPBZ9NmmYRjYPy) | 2:45 |
 | 98 | [Un peu plus souvent \- Yuksek remix](https://open.spotify.com/track/120kY8jKTboT6gcQPlU7Ij) | [Alexia Gredy](https://open.spotify.com/artist/2LZ44MLhhXG2SlHhWUOGXg), [Yuksek](https://open.spotify.com/artist/2ePIzx9NjxplS724QMZtsf) | [Un peu plus souvent \(Yuksek remix\)](https://open.spotify.com/album/3WdCI0B0T0b2myEJUWmS3j) | 3:33 |

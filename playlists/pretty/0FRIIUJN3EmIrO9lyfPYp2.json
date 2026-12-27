@@ -6,8 +6,48 @@
     "name": "dreamscape",
     "url": "https://open.spotify.com/user/9rn7brfa1vc5yomz3r115w8kf"
   },
-  "snapshot_id": "AAACxV32wIYJtxgxC8Bgtz7nCDlhVO4g",
+  "snapshot_id": "AAACxlFnY6rBZMwuhvsSMoA8dVT1sd8+",
   "tracks": [
+    {
+      "added_at": "2026-12-26 18:45:43",
+      "album": {
+        "name": "avenoir (Jay Karin stutter remix)",
+        "url": "https://open.spotify.com/album/3VdmKQBIKX2dCgXqFfRxdm"
+      },
+      "artists": [
+        {
+          "name": ".diedlonely",
+          "url": "https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur"
+        },
+        {
+          "name": "Jay Karin",
+          "url": "https://open.spotify.com/artist/1MaQRDI7QUo8lm9vwWrBfL"
+        }
+      ],
+      "duration_ms": 92908,
+      "name": "avenoir (Jay Karin stutter remix)",
+      "url": "https://open.spotify.com/track/2Vs8nkmYqVLxeiwHjlDo42"
+    },
+    {
+      "added_at": "2026-12-26 18:45:43",
+      "album": {
+        "name": "our dreams are broken (remixes)",
+        "url": "https://open.spotify.com/album/3Qv1SysTKHKB4w5BOvgQne"
+      },
+      "artists": [
+        {
+          "name": "Aphrosyne",
+          "url": "https://open.spotify.com/artist/0JXUt0kCDTQLT4AESRuRa9"
+        },
+        {
+          "name": "\u043c\u0435\u0440\u0442\u0432\u0430\u044f \u043c\u0438\u043b\u0430\u044f icant",
+          "url": "https://open.spotify.com/artist/2dmEygE121mgGjzC3Yf3IS"
+        }
+      ],
+      "duration_ms": 121852,
+      "name": "our dreams are broken (slowed)",
+      "url": "https://open.spotify.com/track/1c5GiVqOPEIRx6GRBVsJH9"
+    },
     {
       "added_at": "2026-12-18 18:13:29",
       "album": {

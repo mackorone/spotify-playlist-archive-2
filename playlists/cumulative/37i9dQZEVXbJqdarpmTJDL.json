@@ -8038,7 +8038,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 191020,
       "name": "BANANA",
       "url": "https://open.spotify.com/track/1m79Th6iG6CQDEym2EZFOo"
@@ -9574,7 +9574,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 178800,
       "name": "BLACKOUT",
       "url": "https://open.spotify.com/track/7I77ZgG8j2HforcRKrORvk"
@@ -11944,6 +11944,24 @@
       "duration_ms": 264324,
       "name": "CARNIVAL",
       "url": "https://open.spotify.com/track/3w0w2T288dec0mgeZZqoNN"
+    },
+    {
+      "album": {
+        "name": "Home Alone (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY"
+      },
+      "artists": [
+        {
+          "name": "John Williams",
+          "url": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85266,
+      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI"
     },
     {
       "album": {
@@ -17200,7 +17218,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 214000,
       "name": "DRAKOS",
       "url": "https://open.spotify.com/track/4VE9u5CGKFqAcKUnXZGNMA"
@@ -53904,7 +53922,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 151333,
       "name": "RS7",
       "url": "https://open.spotify.com/track/3oQAo7ZACJbI6Hh1tNyLP6"
@@ -61162,7 +61180,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 183000,
       "name": "TETTEH",
       "url": "https://open.spotify.com/track/0yOqiWYx9xb1DY4cRrzPX9"
@@ -62598,6 +62616,28 @@
       "duration_ms": 154509,
       "name": "TIMORIA",
       "url": "https://open.spotify.com/track/3KotXMUGYUHQPMVEmLWjQG"
+    },
+    {
+      "album": {
+        "name": "TIMOROS",
+        "url": "https://open.spotify.com/album/26m7bfSdoRa7j2u8y0JMMU"
+      },
+      "artists": [
+        {
+          "name": "HermesHermes",
+          "url": "https://open.spotify.com/artist/5PeCMyf2BO8RlAujWP0erY"
+        },
+        {
+          "name": "BLVD",
+          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157674,
+      "name": "TIMOROS",
+      "url": "https://open.spotify.com/track/0LjacqmxEJISyDPEyVdVxR"
     },
     {
       "album": {
@@ -65260,7 +65300,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
@@ -65278,7 +65318,7 @@
       ],
       "date_added": "2021-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -68250,7 +68290,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 157166,
       "name": "XIMEROMA",
       "url": "https://open.spotify.com/track/3VafqbZuWdp6W7UribBHyb"

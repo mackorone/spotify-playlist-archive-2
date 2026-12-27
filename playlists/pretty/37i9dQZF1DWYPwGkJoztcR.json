@@ -1,6 +1,6 @@
 {
   "description": "Koffie met gemoedelijke muziek op de achtergrond.",
-  "num_followers": 398744,
+  "num_followers": 398739,
   "original_name": "'t Koffiehuis",
   "owner": {
     "name": "Spotify",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Better Man",
-        "url": "https://open.spotify.com/album/3AoxpOQGQDnYI4aTvGV6UD"
-      },
-      "artists": [
-        {
-          "name": "Jim Gardner",
-          "url": "https://open.spotify.com/artist/2G6eENqmaNAqfkQKiG3dun"
-        }
-      ],
-      "duration_ms": 153973,
-      "name": "Better Man",
-      "url": "https://open.spotify.com/track/1EbPdSGUieuXiUj6pThOOP"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "Forbidden Road (From Better Man: Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6pAOd2iCX6jY6ILI4lWNGZ"
       },
@@ -339,6 +323,22 @@
       "duration_ms": 197419,
       "name": "Forbidden Road (From Better Man: Original Motion Picture Soundtrack)",
       "url": "https://open.spotify.com/track/2ngt7XvZ6ypAnyeFI7SZoK"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Better Man",
+        "url": "https://open.spotify.com/album/3AoxpOQGQDnYI4aTvGV6UD"
+      },
+      "artists": [
+        {
+          "name": "Jim Gardner",
+          "url": "https://open.spotify.com/artist/2G6eENqmaNAqfkQKiG3dun"
+        }
+      ],
+      "duration_ms": 153973,
+      "name": "Better Man",
+      "url": "https://open.spotify.com/track/1EbPdSGUieuXiUj6pThOOP"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Here's To Forever",
-        "url": "https://open.spotify.com/album/3p9p5hYgfz4AiC3tNfX4g7"
-      },
-      "artists": [
-        {
-          "name": "Bart van Liemt",
-          "url": "https://open.spotify.com/artist/3xLM1wsWj19ZjpYwmuyX5D"
-        }
-      ],
-      "duration_ms": 184883,
-      "name": "Here's To Forever",
-      "url": "https://open.spotify.com/track/1kPqJKym5MEHXO0Mpdh4Bx"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "On The Way",
         "url": "https://open.spotify.com/album/3H2v38YigQUXP24Yhq49YA"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 192373,
       "name": "On The Way",
       "url": "https://open.spotify.com/track/0TvxrH69oDuV4k9NZAvs3l"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Here's To Forever",
+        "url": "https://open.spotify.com/album/3p9p5hYgfz4AiC3tNfX4g7"
+      },
+      "artists": [
+        {
+          "name": "Bart van Liemt",
+          "url": "https://open.spotify.com/artist/3xLM1wsWj19ZjpYwmuyX5D"
+        }
+      ],
+      "duration_ms": 184883,
+      "name": "Here's To Forever",
+      "url": "https://open.spotify.com/track/1kPqJKym5MEHXO0Mpdh4Bx"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -831,26 +831,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Never Felt The Rain (feat. FENNE)",
-        "url": "https://open.spotify.com/album/5l1lpfVQcauzbECuyD5BxQ"
-      },
-      "artists": [
-        {
-          "name": "Cas Heim",
-          "url": "https://open.spotify.com/artist/0yXP3FUiGEKpLAXV1czUIE"
-        },
-        {
-          "name": "FENNE",
-          "url": "https://open.spotify.com/artist/1iEwzHojkE2rHcDAJDQOuo"
-        }
-      ],
-      "duration_ms": 269253,
-      "name": "Never Felt The Rain (feat. FENNE)",
-      "url": "https://open.spotify.com/track/3X9RJFvBRpfiHrWeB3iE9V"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "Spotify Singles",
         "url": "https://open.spotify.com/album/5YcB3oSnzUImqETGH3jqeq"
       },
@@ -879,6 +859,26 @@
       "duration_ms": 182106,
       "name": "Let's Stay Together",
       "url": "https://open.spotify.com/track/6kttTC4qm7W8CTfOLcMrMG"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Never Felt The Rain (feat. FENNE)",
+        "url": "https://open.spotify.com/album/5l1lpfVQcauzbECuyD5BxQ"
+      },
+      "artists": [
+        {
+          "name": "Cas Heim",
+          "url": "https://open.spotify.com/artist/0yXP3FUiGEKpLAXV1czUIE"
+        },
+        {
+          "name": "FENNE",
+          "url": "https://open.spotify.com/artist/1iEwzHojkE2rHcDAJDQOuo"
+        }
+      ],
+      "duration_ms": 269253,
+      "name": "Never Felt The Rain (feat. FENNE)",
+      "url": "https://open.spotify.com/track/3X9RJFvBRpfiHrWeB3iE9V"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "When She\u2019s Around",
-        "url": "https://open.spotify.com/album/69fr8ZMZokAd4Y93g69Rhy"
-      },
-      "artists": [
-        {
-          "name": "Milo Meskens",
-          "url": "https://open.spotify.com/artist/2os0uvECng2MYlxDj5iEbc"
-        }
-      ],
-      "duration_ms": 215280,
-      "name": "When She\u2019s Around",
-      "url": "https://open.spotify.com/track/7pttXx6E8Vp9B6shTVzmA2"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "Happy, Pt. 2",
         "url": "https://open.spotify.com/album/6ZU1LCfGkXbU7Ot0R528yi"
       },
@@ -947,18 +931,18 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "I'm In Heaven",
-        "url": "https://open.spotify.com/album/4g68SKo4DiuPYlpRdblVme"
+        "name": "When She\u2019s Around",
+        "url": "https://open.spotify.com/album/69fr8ZMZokAd4Y93g69Rhy"
       },
       "artists": [
         {
-          "name": "Goldkimono",
-          "url": "https://open.spotify.com/artist/3krHIfEy37pVe0zjdisDBk"
+          "name": "Milo Meskens",
+          "url": "https://open.spotify.com/artist/2os0uvECng2MYlxDj5iEbc"
         }
       ],
-      "duration_ms": 205671,
-      "name": "I'm In Heaven",
-      "url": "https://open.spotify.com/track/5Ycw4NgU1nxx2aFZbX1ULW"
+      "duration_ms": 215280,
+      "name": "When She\u2019s Around",
+      "url": "https://open.spotify.com/track/7pttXx6E8Vp9B6shTVzmA2"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -975,6 +959,22 @@
       "duration_ms": 211111,
       "name": "Better Tomorrow",
       "url": "https://open.spotify.com/track/0DXMmLSftFOYvAB84xcWzA"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "I'm In Heaven",
+        "url": "https://open.spotify.com/album/4g68SKo4DiuPYlpRdblVme"
+      },
+      "artists": [
+        {
+          "name": "Goldkimono",
+          "url": "https://open.spotify.com/artist/3krHIfEy37pVe0zjdisDBk"
+        }
+      ],
+      "duration_ms": 205671,
+      "name": "I'm In Heaven",
+      "url": "https://open.spotify.com/track/5Ycw4NgU1nxx2aFZbX1ULW"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1027,22 +1027,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Amsterdam",
-        "url": "https://open.spotify.com/album/5Poc7rMFKXvwGejX9WWJfy"
-      },
-      "artists": [
-        {
-          "name": "Sarah Julia",
-          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
-        }
-      ],
-      "duration_ms": 245562,
-      "name": "Amsterdam",
-      "url": "https://open.spotify.com/track/7Get7yGumhmImlPmD1fKOM"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "What Makes A King",
         "url": "https://open.spotify.com/album/59ZHtyohHl6rHbajav5ofK"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 168433,
       "name": "What Makes A King",
       "url": "https://open.spotify.com/track/0quGcjPmKx83IghLfgcS3P"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Amsterdam",
+        "url": "https://open.spotify.com/album/5Poc7rMFKXvwGejX9WWJfy"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "duration_ms": 245562,
+      "name": "Amsterdam",
+      "url": "https://open.spotify.com/track/7Get7yGumhmImlPmD1fKOM"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1143,22 +1143,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Don't Leave Me Now",
-        "url": "https://open.spotify.com/album/3242iTcpKXzQe4zFTp2AMz"
-      },
-      "artists": [
-        {
-          "name": "Lucas Hamming",
-          "url": "https://open.spotify.com/artist/4iDpNIlF0YzksZ35iQf196"
-        }
-      ],
-      "duration_ms": 232082,
-      "name": "Don't Leave Me Now",
-      "url": "https://open.spotify.com/track/6WmFcu5t23LYIw6jotpn5Z"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "I Wish It Was Me",
         "url": "https://open.spotify.com/album/3YhWKkSuaPObtp05eAyM37"
       },
@@ -1171,6 +1155,22 @@
       "duration_ms": 241456,
       "name": "I Wish It Was Me",
       "url": "https://open.spotify.com/track/38OxCvP1WuCYg9W1V4461M"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Don't Leave Me Now",
+        "url": "https://open.spotify.com/album/3242iTcpKXzQe4zFTp2AMz"
+      },
+      "artists": [
+        {
+          "name": "Lucas Hamming",
+          "url": "https://open.spotify.com/artist/4iDpNIlF0YzksZ35iQf196"
+        }
+      ],
+      "duration_ms": 232082,
+      "name": "Don't Leave Me Now",
+      "url": "https://open.spotify.com/track/6WmFcu5t23LYIw6jotpn5Z"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1291,26 +1291,18 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "At My Worst (feat. philine & Remy van Kesteren)",
-        "url": "https://open.spotify.com/album/3SQlbSAOLKTVGyei9tKNPC"
+        "name": "Always Lost",
+        "url": "https://open.spotify.com/album/2JnYn3rCK1aGomksow3WtA"
       },
       "artists": [
         {
-          "name": "Melle",
-          "url": "https://open.spotify.com/artist/0tNutPAfpYEeY6YEzwIXQp"
-        },
-        {
-          "name": "philine",
-          "url": "https://open.spotify.com/artist/5VyGPIz23xzQUyXocTxAvL"
-        },
-        {
-          "name": "Remy Van Kesteren",
-          "url": "https://open.spotify.com/artist/5x183GdNFhX9FETwGNpOZE"
+          "name": "Emma Hessels",
+          "url": "https://open.spotify.com/artist/2EBGNZQqTRCOmaLi10FQ2g"
         }
       ],
-      "duration_ms": 207058,
-      "name": "At My Worst (feat. philine & Remy van Kesteren)",
-      "url": "https://open.spotify.com/track/1folSXp8ckfkK0wsoXWsUZ"
+      "duration_ms": 199000,
+      "name": "Always Lost",
+      "url": "https://open.spotify.com/track/1GLJrhvJcD7MDzH4oSfimf"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1331,18 +1323,26 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Always Lost",
-        "url": "https://open.spotify.com/album/2JnYn3rCK1aGomksow3WtA"
+        "name": "At My Worst (feat. philine & Remy van Kesteren)",
+        "url": "https://open.spotify.com/album/3SQlbSAOLKTVGyei9tKNPC"
       },
       "artists": [
         {
-          "name": "Emma Hessels",
-          "url": "https://open.spotify.com/artist/2EBGNZQqTRCOmaLi10FQ2g"
+          "name": "Melle",
+          "url": "https://open.spotify.com/artist/0tNutPAfpYEeY6YEzwIXQp"
+        },
+        {
+          "name": "philine",
+          "url": "https://open.spotify.com/artist/5VyGPIz23xzQUyXocTxAvL"
+        },
+        {
+          "name": "Remy Van Kesteren",
+          "url": "https://open.spotify.com/artist/5x183GdNFhX9FETwGNpOZE"
         }
       ],
-      "duration_ms": 199000,
-      "name": "Always Lost",
-      "url": "https://open.spotify.com/track/1GLJrhvJcD7MDzH4oSfimf"
+      "duration_ms": 207058,
+      "name": "At My Worst (feat. philine & Remy van Kesteren)",
+      "url": "https://open.spotify.com/track/1folSXp8ckfkK0wsoXWsUZ"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1507,22 +1507,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "For A Minute",
-        "url": "https://open.spotify.com/album/5YEaUXCdPjPfRvasyl89gH"
-      },
-      "artists": [
-        {
-          "name": "n\u00e9om\u00ed",
-          "url": "https://open.spotify.com/artist/7bfwKXhmR1JF1PiBzaxY2b"
-        }
-      ],
-      "duration_ms": 215514,
-      "name": "For A Minute",
-      "url": "https://open.spotify.com/track/55qf0ylgBDcQaKj0eWYpJb"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "I'm Always On Stage",
         "url": "https://open.spotify.com/album/7cp6JGilOv7SbJxOSzc1UB"
       },
@@ -1535,6 +1519,22 @@
       "duration_ms": 243546,
       "name": "I'm Always On Stage",
       "url": "https://open.spotify.com/track/2GR3y9iXb5Lae2KLQJUy2J"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "For A Minute",
+        "url": "https://open.spotify.com/album/5YEaUXCdPjPfRvasyl89gH"
+      },
+      "artists": [
+        {
+          "name": "n\u00e9om\u00ed",
+          "url": "https://open.spotify.com/artist/7bfwKXhmR1JF1PiBzaxY2b"
+        }
+      ],
+      "duration_ms": 215514,
+      "name": "For A Minute",
+      "url": "https://open.spotify.com/track/55qf0ylgBDcQaKj0eWYpJb"
     },
     {
       "added_at": "2026-11-17 11:00:01",
@@ -1603,22 +1603,6 @@
     {
       "added_at": "2026-11-17 11:00:01",
       "album": {
-        "name": "Toy Heart",
-        "url": "https://open.spotify.com/album/0af3f7ejJ7Y3nsLhVnvc9I"
-      },
-      "artists": [
-        {
-          "name": "Judy Blank",
-          "url": "https://open.spotify.com/artist/2Kqa4BYcpEq4KXX9fYmRpH"
-        }
-      ],
-      "duration_ms": 197960,
-      "name": "Toy Heart",
-      "url": "https://open.spotify.com/track/0y9CKIUQGBPdeTU3Mjo389"
-    },
-    {
-      "added_at": "2026-11-17 11:00:01",
-      "album": {
         "name": "You Got Me Hurt (Acoustic)",
         "url": "https://open.spotify.com/album/6K8sqso55MSlz26PYW7yI3"
       },
@@ -1631,6 +1615,22 @@
       "duration_ms": 214052,
       "name": "You Got Me Hurt - Acoustic",
       "url": "https://open.spotify.com/track/4AU7JPfolYuSGHpmCMyD3D"
+    },
+    {
+      "added_at": "2026-11-17 11:00:01",
+      "album": {
+        "name": "Toy Heart",
+        "url": "https://open.spotify.com/album/0af3f7ejJ7Y3nsLhVnvc9I"
+      },
+      "artists": [
+        {
+          "name": "Judy Blank",
+          "url": "https://open.spotify.com/artist/2Kqa4BYcpEq4KXX9fYmRpH"
+        }
+      ],
+      "duration_ms": 197960,
+      "name": "Toy Heart",
+      "url": "https://open.spotify.com/track/0y9CKIUQGBPdeTU3Mjo389"
     },
     {
       "added_at": "2026-11-17 11:00:01",

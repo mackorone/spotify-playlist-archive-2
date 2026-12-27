@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-99 songs - 5 hr 28 min
+100 songs - 5 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@
 | [Hallelujah](https://open.spotify.com/track/78AoColXHDjQ437lJgqj1z) | [Ty Bello](https://open.spotify.com/artist/2iWK4awJAvQtgg1cUHaU9J), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [I Speak Lion](https://open.spotify.com/album/1gwrURQqtM1NQZXSLsstHJ) | 4:17 | 2026-11-17 | 2026-11-18 |
 | [Happy](https://open.spotify.com/track/6GyCy9Nvyft6H0YED1Mp8i) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Sam Rivera](https://open.spotify.com/artist/4BuHGiGgKtUUHqthu6Ze5x) | [Young & Chosen](https://open.spotify.com/album/6brEcgs4ErYAGL7PxpxBF7) | 2:30 | 2025-07-15 | 2025-08-07 |
 | [Holy Father](https://open.spotify.com/track/0khMxEkp975pdbm1Xw0cJ5) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [Young & Chosen](https://open.spotify.com/album/6brEcgs4ErYAGL7PxpxBF7) | 2:42 | 2025-07-15 |  |
+| [I'm Ready](https://open.spotify.com/track/0mRWaF33YsMHCZjSDoLepy) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [METANOIA](https://open.spotify.com/album/6DZgMfVrDgyAKdvTHsMEUH) | 3:05 | 2026-12-27 |  |
 | [I'm Ready](https://open.spotify.com/track/4MeBfW1xgl07PR7pnE0Bwz) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [I'm Ready](https://open.spotify.com/album/6S7gLUI8nQr3HRW79IjTaH) | 3:05 | 2025-07-15 | 2025-09-06 |
 | [Ife](https://open.spotify.com/track/2nJhs8l5xICetQBh01TWbr) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [LE:GEND](https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2) | [Father's House](https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX) | 2:09 | 2026-12-18 |  |
 | [Ife Wami](https://open.spotify.com/track/1UECz0x5gEGn8ZqNVWwdFV) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [121SELAH](https://open.spotify.com/artist/3D0PnJS2WA0lgjLgMz0Oqq) | [Ife Wami](https://open.spotify.com/album/0swfSBWaESRDOO8SXGQtjz) | 2:17 | 2025-07-15 | 2025-07-20 |
@@ -73,7 +74,7 @@
 | [No Weapon](https://open.spotify.com/track/3RKwd5uzFGHEeMqykGMCFA) | [116](https://open.spotify.com/artist/7tTsvTUJ7lXBezazP5jU72), [DC3](https://open.spotify.com/artist/2lrBGpN0NUi6w739TX7YZf), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Lecrae](https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW) | [No Weapon](https://open.spotify.com/album/3H1mKmeLwq1L2cLBL0eeAx) | 2:16 | 2025-07-16 | 2025-07-18 |
 | [No Weapon](https://open.spotify.com/track/451BWzLHOOqv8ptWBoXOl2) | [116](https://open.spotify.com/artist/7tTsvTUJ7lXBezazP5jU72), [DC3](https://open.spotify.com/artist/2lrBGpN0NUi6w739TX7YZf), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Lecrae](https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW) | [116 Summer Twenty\-Five](https://open.spotify.com/album/7G2SrKvVnLOYt7mSbEqcU3) | 2:16 | 2025-07-18 | 2025-12-30 |
 | [Okay](https://open.spotify.com/track/4ETyEblde6ir6msxLcxCzf) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Ada Ehi](https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt) | [Okay](https://open.spotify.com/album/6orYBQIGMOfDChGKz3SJ84) | 2:35 | 2025-07-15 | 2026-12-19 |
-| [One Day](https://open.spotify.com/track/0w39hcmQv902JMN5ZL862C) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [KB](https://open.spotify.com/artist/77IKXFvO7SpWrq8hflrUXc) | [One Day](https://open.spotify.com/album/7GH4rWGig9L57E7PIM2wR3) | 2:50 | 2025-07-15 |  |
+| [One Day](https://open.spotify.com/track/0w39hcmQv902JMN5ZL862C) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [KB](https://open.spotify.com/artist/77IKXFvO7SpWrq8hflrUXc) | [One Day](https://open.spotify.com/album/7GH4rWGig9L57E7PIM2wR3) | 2:50 | 2025-07-15 | 2026-12-27 |
 | [Otua](https://open.spotify.com/track/0j7SDzXYdMozTH5uB1fgln) | [Ada Ehi](https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt), [Frank Edwards](https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [Otua](https://open.spotify.com/album/1P7mBPZyfXzz0S5AxXDfMq) | 6:22 | 2025-07-15 |  |
 | [Outcome](https://open.spotify.com/track/2CSEiMkbokFumchneg4l1Y) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [LE:GEND](https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2) | [Father's House](https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX) | 2:50 | 2026-12-20 |  |
 | [Over](https://open.spotify.com/track/5w53DU4ZVdIn5J7iHP18gT) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Elle Limebear](https://open.spotify.com/artist/7MCV4p3QmcYDMTfiE0ZWMD) | [Over](https://open.spotify.com/album/3pea7BAnzcaMlscFEhMfRD) | 2:48 | 2025-07-15 |  |

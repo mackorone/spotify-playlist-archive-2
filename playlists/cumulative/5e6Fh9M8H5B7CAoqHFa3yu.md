@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,990 songs - 7 day 6 hr 6 min
+2,993 songs - 7 day 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2326,6 +2326,7 @@
 | [Sobredosis de Tiempo](https://open.spotify.com/track/7k3mLOHCemcn8Zb8NwvqNr) | [Roo González](https://open.spotify.com/artist/1bq6uD30fgU0irRRDQsuKh) | [El \- III](https://open.spotify.com/album/6zTdnjoheDE7a63QPThLcw) | 3:54 | 2025-10-26 |  |
 | [soft static summer](https://open.spotify.com/track/5PKJun6W17mqA9mAvoVwj0) | [Potao](https://open.spotify.com/artist/5GD2Wl5un0dmmR10arYp5P) | [Space is waiting](https://open.spotify.com/album/6bXj35VTwniDyFcdDkwDPO) | 2:59 | 2026-05-22 |  |
 | [Software 5.0](https://open.spotify.com/track/3qK1HAhGu5Hpt50JCoNdgu) | [CrisVola](https://open.spotify.com/artist/2UHuefqH026GvDNMJjmsTo) | [Software 5.0](https://open.spotify.com/album/3xh1UYwwKcQCd6nkh4wW78) | 2:27 | 2023-03-15 |  |
+| [Sogni Che Non Mi Han Seguito](https://open.spotify.com/track/1uVcZValAeyuNxKwBFk4gh) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 3:21 | 2026-12-26 |  |
 | [Solaris](https://open.spotify.com/track/0jUE5RevXFNJHd8nuMn88g) | [Mischa Plus](https://open.spotify.com/artist/7JS3DVlq1iHThu4k2OcmNh) | [Solaris](https://open.spotify.com/album/6RHlEyOX7xQSTQeAb49GW8) | 3:25 | 2025-11-10 |  |
 | [Soldier](https://open.spotify.com/track/3XNqldYiG9yjybANACOLea) | [Brandon Wolf Hill Beats](https://open.spotify.com/artist/5jmdyJX8m6wyUCs8e6wDaJ) | [Fresh Beats](https://open.spotify.com/album/2AmVDeeaizA342YJPuq08F) | 2:53 | 2026-09-02 |  |
 | [Soldier Angel](https://open.spotify.com/track/0M0mW2yWiQNdogf68eVKdM) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Elettricità \(Radio Version\)](https://open.spotify.com/album/5XqEsAqAOJQS52RC0qOq7A) | 2:57 | 2024-05-25 |  |
@@ -2753,6 +2754,7 @@
 | [Veloz](https://open.spotify.com/track/684O5uzlLPREElx1sVhy1P) | [Melany Cubero](https://open.spotify.com/artist/4OrIEJHh24oAbE1evJRR7c) | [Invisible](https://open.spotify.com/album/26CgmwfJA3HjUE9A8SBZ47) | 3:12 | 2026-03-09 |  |
 | [Velvet Coastline](https://open.spotify.com/track/4NqqrbgNXDsevemzHnpiM9) | [Aural Nouveau](https://open.spotify.com/artist/0su1VTrnP1IEDCdcsn7C8i) | [Velvet Coastline](https://open.spotify.com/album/2lzSDfCayOvMXinKZHEUe5) | 3:09 | 2025-08-08 |  |
 | [VENEZUELA QUERIDA](https://open.spotify.com/track/0TFh5PqPUfRIfL6nKeHoCI) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [VENEZUELA QUERIDA](https://open.spotify.com/album/4oEzaEQtaLnY7FcXUyxpWD) | 4:22 | 2025-07-08 |  |
+| [Ventitré](https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Ventitré](https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1) | 3:06 | 2026-12-26 |  |
 | [Verano, de amor](https://open.spotify.com/track/0TNEXtbNpnefhXoC8vfb6u) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Estaciones](https://open.spotify.com/album/6cPmSd73dLyqLlaEMXQrOD) | 3:37 | 2026-04-12 |  |
 | [Verano, en sus brazos](https://open.spotify.com/track/5jif0s1bKKO0ywH5EFuYJs) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Estaciones](https://open.spotify.com/album/6cPmSd73dLyqLlaEMXQrOD) | 2:27 | 2026-04-12 |  |
 | [VERDEBLU](https://open.spotify.com/track/0KgHOIRobU5tYfBWfTq5fd) | [Federico Secondulfo](https://open.spotify.com/artist/6QyvRBPAQzedBqKzVeXQzq) | [VERDEBLU](https://open.spotify.com/album/69CBYq4zeMd7fxTacXCYKB) | 3:07 | 2026-12-06 |  |
@@ -2820,6 +2822,7 @@
 | [Webs of Midnight](https://open.spotify.com/track/7pJgJtwxITfpSqe2sbyx5d) | [Roberto Senchiu](https://open.spotify.com/artist/6YOzBCyZMjxlDtQmpYvgoC) | [Noir in Flames](https://open.spotify.com/album/5o9PPQXjyIyhtBeCdnp753) | 3:32 | 2026-03-23 |  |
 | [Weed With Dub Love](https://open.spotify.com/track/0KXm5JRyIfoWM38BS20acy) | [Eter Dub](https://open.spotify.com/artist/0jJUaAYWFTgU3u2rJ2hemD) | [Eternally Wise](https://open.spotify.com/album/55JXe3ycpfulvzRPxaWxM9) | 4:32 | 2024-05-01 |  |
 | [Weep Not](https://open.spotify.com/track/65dS9Pg5o4jfkKB6inBhwx) | [R\-Juna](https://open.spotify.com/artist/0aQXmVGvxpQmQ3UbZttDBb) | [Dubs and Praises](https://open.spotify.com/album/3sY7rsSxS37DDDnAzfRFvq) | 4:08 | 2024-07-06 |  |
+| [Weird Girl](https://open.spotify.com/track/6xNe0TUuIDa6YiI6Y1AdbJ) | [Mira Sthira](https://open.spotify.com/artist/2hFK4B23ncCVrAqT29eqiq) | [Weird Girl](https://open.spotify.com/album/1OESZlZjjs74udB6OBVAE7) | 3:21 | 2026-12-26 |  |
 | [Went On Our Way](https://open.spotify.com/track/4frcw0YK2Fs0QYG8yzrmIH) | [Arthur Kirk](https://open.spotify.com/artist/50YhuL2TblOjKzgQQhCgZV) | [Went On Our Way](https://open.spotify.com/album/7EJZhGNGGa7tuLr23cuyK4) | 5:32 | 2025-05-19 |  |
 | [WER ZAHLT?](https://open.spotify.com/track/1tyHRSnq2wSfnlqT7AIQkG) | [du zahlst](https://open.spotify.com/artist/0F36hCCYXBoTzRbZX0D3iJ) | [WER ZAHLT?](https://open.spotify.com/album/6M6QZyne28WhzUzSMZn1ju) | 4:19 | 2026-02-16 |  |
 | [Westside Boogie](https://open.spotify.com/track/1MJBGA9MJr1TEox9h7MCLF) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Westside Boogie](https://open.spotify.com/album/4TS2CFnVY2TdQi4Otqltrf) | 1:19 | 2026-02-05 |  |

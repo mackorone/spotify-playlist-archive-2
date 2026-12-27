@@ -4,7 +4,7 @@
 
 > Melt into the Atmospheric Calm with these mellow beats and ambient tones.
 
-449 songs - 1 day 0 hr 27 min
+450 songs - 1 day 0 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -62,9 +62,10 @@
 | [Avori](https://open.spotify.com/track/2Fq3ZwxleE9ahYEAvcZSji) | [Mirova](https://open.spotify.com/artist/3sD5yaSCD2OZCQGFvIGPDL) | [Avori](https://open.spotify.com/album/4pWrxItDLygNwhM6pHIgeO) | 2:51 | 2022-12-30 | 2025-12-11 |
 | [Awa To Koi](https://open.spotify.com/track/7IuFNGDAQvfaVCwaHFX3d9) | [Rhucle](https://open.spotify.com/artist/0y0cl3t1UlQf0730g7Zjkl) | [Maboroshi No Sazanami](https://open.spotify.com/album/18X35cKJVDH2iZUiI02wLH) | 2:57 | 2022-12-30 | 2026-08-18 |
 | [Awash](https://open.spotify.com/track/4vU5TfGGHeIwKVzWSov8TM) | [Manual](https://open.spotify.com/artist/57OTTQNo2lt78ydJsxwOLm) | [Awash](https://open.spotify.com/album/5G1QrK23ZwsQrKDjpbVNo7) | 5:39 | 2020-12-08\* | 2021-05-27 |
+| [Axiom Alpha 61.3 Hz \- 71.5 Hz](https://open.spotify.com/track/7hmbbryCyz2DPgyli58bkM) | [Milo Graves](https://open.spotify.com/artist/5hzPkgJBMM9LUlO00sH6TV) | [Axiom Alpha 61.3 Hz \- 71.5 Hz](https://open.spotify.com/album/3uygA3cnwfYOEOhCRiJlYj) | 3:12 | 2026-10-05 |  |
 | [Back to the Start](https://open.spotify.com/track/10yIs9zsN0BNnXJpejnZ2v) | [The Album Leaf](https://open.spotify.com/artist/02uPe16VFxPaiueQsPEDkE) | [Back to the Start \- Single](https://open.spotify.com/album/5nIpv7xaUzcjTyp3V1jgd9) | 4:46 | 2021-01-15 | 2022-07-29 |
 | [Back to the Start](https://open.spotify.com/track/4Pdnt4VOAv26b1ILvtAoRj) | [The Album Leaf](https://open.spotify.com/artist/02uPe16VFxPaiueQsPEDkE) | [Between Waves \(Deluxe Version\)](https://open.spotify.com/album/3u63zDEJeJaxwSixfMCGRD) | 4:47 | 2022-07-22 | 2023-02-27 |
-| [Balance in Bloom](https://open.spotify.com/track/2PTZ2mIRsL4yKY0nsn1AJN) | [Ursae Minoris](https://open.spotify.com/artist/6AaoxXuj5Iwi9Tm1BATmFo) | [Balance in Bloom](https://open.spotify.com/album/1xhhGOCmwut1qth5LOusjH) | 2:58 | 2025-10-01 |  |
+| [Balance in Bloom](https://open.spotify.com/track/2PTZ2mIRsL4yKY0nsn1AJN) | [Ursae Minoris](https://open.spotify.com/artist/6AaoxXuj5Iwi9Tm1BATmFo) | [Balance in Bloom](https://open.spotify.com/album/1xhhGOCmwut1qth5LOusjH) | 2:58 | 2025-10-01 | 2026-12-27 |
 | [barely there](https://open.spotify.com/track/4vRPnhqQZkdUVh30iDyM9a) | [allbelow](https://open.spotify.com/artist/7KbyoaBgM7uMBITNzfHFi4) | [barely there](https://open.spotify.com/album/7hoZpcYmvSa7FNjIjHqcFt) | 1:56 | 2025-12-10 |  |
 | [Beautiful Design](https://open.spotify.com/track/1Vnqd9ySFHFnXUuOeflQqr) | [dream index](https://open.spotify.com/artist/4qQhnABlGWb6DvXyTI4bTN) | [Beautiful Design](https://open.spotify.com/album/49owziR1u29dhr8009A3ey) | 3:18 | 2025-05-14 |  |
 | [Becoming](https://open.spotify.com/track/03UL1scBVN2RB1ZcRaVAPE) | [Teen Daze](https://open.spotify.com/artist/2GE6MAdyGzeXpY9TwIYd3l) | [Themes for Dying Earth](https://open.spotify.com/album/3kRQEsk9IVeoHmgN9kGReU) | 1:25 | 2020-12-08\* | 2021-09-22 |

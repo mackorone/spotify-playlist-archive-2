@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 
 > Questionable in both morals and taste.
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 203 songs - 11 hr 28 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 204 songs - 11 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -211,5 +211,6 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 | 201 | [Dirt Man](https://open.spotify.com/track/0yM1sU6TAp8OEhwTC1ImNN) | [Carter Vail](https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK) | [Songs From The Internet](https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX) | 0:35 |
 | 202 | [Customer Service](https://open.spotify.com/track/5Pnh1Ye2dhQOAQmxfxOV0R) | [Sugar Pit](https://open.spotify.com/artist/5xd7qZAa7qyYO8QpsEEBkv) | [Customer Service](https://open.spotify.com/album/4iZQPnSSp67KqtZop27Wi1) | 1:52 |
 | 203 | [JOYRIDE.](https://open.spotify.com/track/7Irq3diEoAatji9snaUuwq) | [Kesha](https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX) | [.](https://open.spotify.com/album/0kjnLvCvaGwRDJ53kvdqi9) | 2:30 |
+| 204 | [Emotional Pain](https://open.spotify.com/track/2iQd999HkXHv3gqbj5vSAC) | [Thumpasaurus](https://open.spotify.com/artist/13peDbMKVZpn5nanRC96WJ) | [Thumpaverse](https://open.spotify.com/album/7ps0rVhNghO82IhDctJNCi) | 3:00 |
 
-Snapshot ID: `AAABGu1oEYJ/Q2+ArjE0NP5V/kv/1cjx`
+Snapshot ID: `AAABG8DprCmdDxUAaYPLG9GdglUcNaPa`

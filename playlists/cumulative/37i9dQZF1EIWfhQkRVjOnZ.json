@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-04-23",
-  "description": "<a href=spotify:playlist:37i9dQZF1EIY9lpvgbLYDO>Inhale Exhale</a>, <a href=spotify:playlist:37i9dQZF1EIXgervdrMvYK>Oh, Sleeper</a> and <a href=spotify:playlist:37i9dQZF1EIVcLurUJRrPU>This Or The Apocalypse</a>",
+  "description": "<a href=spotify:playlist:37i9dQZF1EIXgervdrMvYK>Oh, Sleeper</a>, <a href=spotify:playlist:37i9dQZF1EIVcLurUJRrPU>This Or The Apocalypse</a> and <a href=spotify:playlist:37i9dQZF1EIY9lpvgbLYDO>Inhale Exhale</a>",
   "name": "Destroy The Runner Mix",
   "tracks": [
     {
@@ -34,7 +34,7 @@
       ],
       "date_added": "2024-04-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 244680,
       "name": "1984",
       "url": "https://open.spotify.com/track/7uxiZMCFC2F4LBcI9DF8iX"
@@ -106,7 +106,7 @@
       ],
       "date_added": "2024-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 230533,
       "name": "A Call To The Faithful",
       "url": "https://open.spotify.com/track/3BAGoosCoAadI2UhrKLMu2"
@@ -322,7 +322,7 @@
       ],
       "date_added": "2024-05-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 210893,
       "name": "A Threnody For Modern Romance",
       "url": "https://open.spotify.com/track/40hir97i5PBSkB3rURdnLl"
@@ -718,7 +718,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 280653,
       "name": "Battle For Hoth",
       "url": "https://open.spotify.com/track/6Ig5YhprNWHfdaDuJA2Aa2"
@@ -1226,7 +1226,7 @@
       ],
       "date_added": "2025-02-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 217000,
       "name": "Compromised",
       "url": "https://open.spotify.com/track/62bn0wrhmzWQzsBLQNGlwp"
@@ -1334,7 +1334,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 249733,
       "name": "Crimson Grim",
       "url": "https://open.spotify.com/track/7xpZCf829QQ48ffpW5lwDk"
@@ -1586,7 +1586,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 227293,
       "name": "Deliverance",
       "url": "https://open.spotify.com/track/0iGbZvEQaiwMhvANv5lztz"
@@ -2421,6 +2421,24 @@
     },
     {
       "album": {
+        "name": "Metanoia",
+        "url": "https://open.spotify.com/album/17NarYciOFunGoSF3b7GXB"
+      },
+      "artists": [
+        {
+          "name": "For All Eternity",
+          "url": "https://open.spotify.com/artist/5dAJhja3GDIAnA3YUbI27c"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222853,
+      "name": "Further from Hate",
+      "url": "https://open.spotify.com/track/4CjvjCtd7Iqy9CQ5FLMj01"
+    },
+    {
+      "album": {
         "name": "Dead Years",
         "url": "https://open.spotify.com/album/3V4DrVvHE1FP50MAkP12WL"
       },
@@ -2432,7 +2450,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 261027,
       "name": "Gaunt and Fierce",
       "url": "https://open.spotify.com/track/5PjaVML7QOrgpfCEFuREUJ"
@@ -2756,7 +2774,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 265053,
       "name": "I'm Only Laughing On The Outside",
       "url": "https://open.spotify.com/track/7mNsu6R8pbqN3izTMRrXKR"
@@ -3062,7 +3080,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 268106,
       "name": "Lamnidae",
       "url": "https://open.spotify.com/track/29eeXRFIJ9xPtFTGvVkU97"
@@ -3242,7 +3260,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 240453,
       "name": "Malevolence",
       "url": "https://open.spotify.com/track/3m5t9Z6DyQCjepVvz7sjNv"
@@ -3988,7 +4006,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 167472,
       "name": "People Are Crazy",
       "url": "https://open.spotify.com/track/18nrWX9s4WiA7yEnWF8XmY"
@@ -4132,7 +4150,7 @@
       ],
       "date_added": "2025-02-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 210533,
       "name": "Re-Ignite The Fires",
       "url": "https://open.spotify.com/track/2ivM2lU3FaRz67qQbQ8MB0"
@@ -4384,7 +4402,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 230800,
       "name": "Revelations",
       "url": "https://open.spotify.com/track/3Oi4BztRkiy6JoERyO4rH3"
@@ -4438,7 +4456,7 @@
       ],
       "date_added": "2024-05-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 140973,
       "name": "Rose Among The Ashes",
       "url": "https://open.spotify.com/track/4jZNdbXOohNNPMRbaybFQS"
@@ -4528,7 +4546,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 260063,
       "name": "Salty Grave",
       "url": "https://open.spotify.com/track/4Lq9mauZAuMsdN29Mp7k39"
@@ -4838,7 +4856,7 @@
       ],
       "date_added": "2024-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 223880,
       "name": "Solid Ground",
       "url": "https://open.spotify.com/track/1icI4F8fzvF0APPJHfyu2w"
@@ -5742,7 +5760,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 210480,
       "name": "The Road To Hell Is Paved With Good Intentions (feat. Craig Owens of Chiodos)",
       "url": "https://open.spotify.com/track/5x97GqwWM5X5JBz7Q7lyyX"
@@ -6120,7 +6138,7 @@
       ],
       "date_added": "2025-02-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 261013,
       "name": "This Ship, A Coffin",
       "url": "https://open.spotify.com/track/1UabJxjcG7QquUxbFNZDqM"
@@ -6588,7 +6606,7 @@
       ],
       "date_added": "2024-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 251320,
       "name": "When Everything Falls",
       "url": "https://open.spotify.com/track/5z9amXA7pdaWIuHLmcOoaV"
@@ -6642,7 +6660,7 @@
       ],
       "date_added": "2025-02-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 240906,
       "name": "Whiskey For The Soul",
       "url": "https://open.spotify.com/track/4xaYcuZHCaB4RRhEQ9J0p6"

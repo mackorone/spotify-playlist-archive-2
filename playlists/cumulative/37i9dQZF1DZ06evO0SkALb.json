@@ -219,6 +219,24 @@
     },
     {
       "album": {
+        "name": "I'm Blessed",
+        "url": "https://open.spotify.com/album/3QzhFMsQAECe4fEeoRmVXD"
+      },
+      "artists": [
+        {
+          "name": "Lou Rawls",
+          "url": "https://open.spotify.com/artist/1zJBFCev9UwOMcrZsLi2od"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155893,
+      "name": "Amen",
+      "url": "https://open.spotify.com/track/1f6QTxHJhJ9xEp8t0LifC5"
+    },
+    {
+      "album": {
         "name": "At Last",
         "url": "https://open.spotify.com/album/67kL3Ynn7m3sl8gkharjQb"
       },
@@ -536,7 +554,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 217400,
       "name": "Down Here On The Ground",
       "url": "https://open.spotify.com/track/2jHXXHkASDngd4paf4R7ZG"

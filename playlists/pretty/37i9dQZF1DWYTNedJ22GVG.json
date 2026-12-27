@@ -1,6 +1,6 @@
 {
   "description": "Tinsel! Lights! Yelling! These family-friendly Christmas songs will get the party started.",
-  "num_followers": 216268,
+  "num_followers": 216773,
   "original_name": "Family Christmas Party",
   "owner": {
     "name": "Spotify",
@@ -131,22 +131,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Like It's Christmas",
-        "url": "https://open.spotify.com/album/2SOQX9qSOQhxc0PsI5LNnu"
-      },
-      "artists": [
-        {
-          "name": "Jonas Brothers",
-          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
-        }
-      ],
-      "duration_ms": 200880,
-      "name": "Like It's Christmas",
-      "url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "2000 Miles - Spotify Singles Holiday",
         "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
       },
@@ -159,6 +143,22 @@
       "duration_ms": 208880,
       "name": "2000 Miles - Spotify Singles Holiday",
       "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "Like It's Christmas",
+        "url": "https://open.spotify.com/album/2SOQX9qSOQhxc0PsI5LNnu"
+      },
+      "artists": [
+        {
+          "name": "Jonas Brothers",
+          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
+        }
+      ],
+      "duration_ms": 200880,
+      "name": "Like It's Christmas",
+      "url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -419,6 +419,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
+        "name": "You Make It Feel Like Christmas",
+        "url": "https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc"
+      },
+      "artists": [
+        {
+          "name": "Gwen Stefani",
+          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
+        }
+      ],
+      "duration_ms": 177773,
+      "name": "Jingle Bells",
+      "url": "https://open.spotify.com/track/0Ar318cfljZEyc6nLN8CxG"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
         "name": "Under The Mistletoe (Deluxe Edition)",
         "url": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p"
       },
@@ -435,22 +451,6 @@
       "duration_ms": 225333,
       "name": "Drummer Boy",
       "url": "https://open.spotify.com/track/0Pd4lsvSDPkcNCxbcz0UeV"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
-        "name": "You Make It Feel Like Christmas",
-        "url": "https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc"
-      },
-      "artists": [
-        {
-          "name": "Gwen Stefani",
-          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
-        }
-      ],
-      "duration_ms": 177773,
-      "name": "Jingle Bells",
-      "url": "https://open.spotify.com/track/0Ar318cfljZEyc6nLN8CxG"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "You For Christmas",
-        "url": "https://open.spotify.com/album/30Kw3uH0UKxEllvLTZuE4q"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "duration_ms": 174004,
-      "name": "You For Christmas",
-      "url": "https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "A Very Kacey Christmas",
         "url": "https://open.spotify.com/album/7sIB15nu0Rp1vR8wXnTx3a"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 179973,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/7us9KL6g1bLBAoUSVu7Qzb"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "You For Christmas",
+        "url": "https://open.spotify.com/album/30Kw3uH0UKxEllvLTZuE4q"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 174004,
+      "name": "You For Christmas",
+      "url": "https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "duration_ms": 169084,
-      "name": "My Favorite Things",
-      "url": "https://open.spotify.com/track/3DzYn4QDEQcyLMD1DQTbYw"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "A Very Kacey Christmas",
         "url": "https://open.spotify.com/album/7sIB15nu0Rp1vR8wXnTx3a"
       },
@@ -823,6 +807,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 169084,
+      "name": "My Favorite Things",
+      "url": "https://open.spotify.com/track/3DzYn4QDEQcyLMD1DQTbYw"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
         "name": "We Need Christmas",
         "url": "https://open.spotify.com/album/4hAvijE0G2RXBn7zvBUUvo"
       },
@@ -835,22 +835,6 @@
       "duration_ms": 140160,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/3J0gUsBf8rRdHYQDKqYC7Q"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
-        "name": "Christmas Songs for Kids",
-        "url": "https://open.spotify.com/album/1qPzTVWMBb13dtBH1LOaO7"
-      },
-      "artists": [
-        {
-          "name": "Kidsongs",
-          "url": "https://open.spotify.com/artist/4kFnO9EhFN74EK1a2UH5ZW"
-        }
-      ],
-      "duration_ms": 112906,
-      "name": "All I Want For Christmas Is My Two Front Teeth",
-      "url": "https://open.spotify.com/track/2W6PhqzPHHbppHqe3LbGC0"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -887,6 +871,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
+        "name": "Christmas Songs for Kids",
+        "url": "https://open.spotify.com/album/1qPzTVWMBb13dtBH1LOaO7"
+      },
+      "artists": [
+        {
+          "name": "Kidsongs",
+          "url": "https://open.spotify.com/artist/4kFnO9EhFN74EK1a2UH5ZW"
+        }
+      ],
+      "duration_ms": 112906,
+      "name": "All I Want For Christmas Is My Two Front Teeth",
+      "url": "https://open.spotify.com/track/2W6PhqzPHHbppHqe3LbGC0"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
         "name": "Christmas (Baby Please Come Home) [From Sing 2]",
         "url": "https://open.spotify.com/album/0gnVoCrQKFmqRY5DdqLRxL"
       },
@@ -915,6 +915,22 @@
       "duration_ms": 156080,
       "name": "Christmas (Baby Please Come Home) (feat. Scarlett Johansson, Taron Egerton, Reese Witherspoon & Tori Kelly)",
       "url": "https://open.spotify.com/track/6wUYUvIqn9swoQSaeW9ZVp"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "Man With The Bag",
+        "url": "https://open.spotify.com/album/12VFW6qpEFjwKbMphXZpQG"
+      },
+      "artists": [
+        {
+          "name": "Jessie J",
+          "url": "https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou"
+        }
+      ],
+      "duration_ms": 161973,
+      "name": "Man With The Bag",
+      "url": "https://open.spotify.com/track/3E1DLz9jCFpvtQp9u9kKnH"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -951,22 +967,6 @@
       "duration_ms": 244946,
       "name": "I Got My Love To Keep Me Warm",
       "url": "https://open.spotify.com/track/5nglKcNAb8j8hq3iNHNwir"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
-        "name": "Man With The Bag",
-        "url": "https://open.spotify.com/album/12VFW6qpEFjwKbMphXZpQG"
-      },
-      "artists": [
-        {
-          "name": "Jessie J",
-          "url": "https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou"
-        }
-      ],
-      "duration_ms": 161973,
-      "name": "Man With The Bag",
-      "url": "https://open.spotify.com/track/3E1DLz9jCFpvtQp9u9kKnH"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -1155,22 +1155,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "I Love Holidays",
-        "url": "https://open.spotify.com/album/1qXvs0Uyu3Kw2JYgbTZ4Rp"
-      },
-      "artists": [
-        {
-          "name": "Babble Bop",
-          "url": "https://open.spotify.com/artist/5vp20RxxkwlezWHgiiP0Hg"
-        }
-      ],
-      "duration_ms": 145144,
-      "name": "We Wish You A Merry Christmas",
-      "url": "https://open.spotify.com/track/5tN00QECQb12DGmsxH1aUa"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "Christmas Wishes",
         "url": "https://open.spotify.com/album/2PPk3TptgPXwwo2qhRP7lI"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 166146,
       "name": "Baby It's Cold Outside (with Michael Bubl\u00e9)",
       "url": "https://open.spotify.com/track/7gtf27x5BZ183iSHMIlyV8"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "I Love Holidays",
+        "url": "https://open.spotify.com/album/1qXvs0Uyu3Kw2JYgbTZ4Rp"
+      },
+      "artists": [
+        {
+          "name": "Babble Bop",
+          "url": "https://open.spotify.com/artist/5vp20RxxkwlezWHgiiP0Hg"
+        }
+      ],
+      "duration_ms": 145144,
+      "name": "We Wish You A Merry Christmas",
+      "url": "https://open.spotify.com/track/5tN00QECQb12DGmsxH1aUa"
     },
     {
       "added_at": "2026-12-18 17:45:58",

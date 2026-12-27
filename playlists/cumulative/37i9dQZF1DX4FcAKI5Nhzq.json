@@ -1613,24 +1613,6 @@
     },
     {
       "album": {
-        "name": "Aura <Dream Drip>",
-        "url": "https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI"
-      },
-      "artists": [
-        {
-          "name": "tripleS",
-          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
-        }
-      ],
-      "date_added": "2026-12-11",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 254000,
-      "name": "Aura <Dream Drip>",
-      "url": "https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo"
-    },
-    {
-      "album": {
         "name": "ReDeFINE",
         "url": "https://open.spotify.com/album/78OxOrAiiseIh63k1LmUWX"
       },
@@ -8502,6 +8484,24 @@
       "duration_ms": 243866,
       "name": "Draw",
       "url": "https://open.spotify.com/track/6tb0S6rSzgrf5sgeUPL8sr"
+    },
+    {
+      "album": {
+        "name": "Aura <Dream Drip>",
+        "url": "https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254000,
+      "name": "Dream Drip",
+      "url": "https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo"
     },
     {
       "album": {

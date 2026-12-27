@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 > The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,677,173 likes - 112 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,676,846 likes - 112 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

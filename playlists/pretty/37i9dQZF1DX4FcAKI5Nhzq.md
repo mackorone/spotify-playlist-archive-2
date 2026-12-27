@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 
 > Future K\-Pop hits! \(Cover: WAYF BOYS\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 880,962 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 880,924 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 | 2 | [DANG](https://open.spotify.com/track/4y1ffsi5RxEdcCmuOSI07Z) | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | [DANG](https://open.spotify.com/album/6AJ93FgnycX07JxowW6uw8) | 2:56 |
 | 3 | [Good night \(Feat\. ASH ISLAND\)](https://open.spotify.com/track/0sriusrN1kXKU6PjDalOne) | [BE'O](https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7), [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE) | [Good night](https://open.spotify.com/album/2IfPziJWR2Jliw3Xj0pbxt) | 2:40 |
 | 4 | [TTEOKBOKKI](https://open.spotify.com/track/7I7ZGh5ZyOxqLOYjE6rwIO) | [HOSHI](https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR) | [TTEOKBOKKI](https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf) | 2:24 |
-| 5 | [Aura <Dream Drip>](https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo) | [tripleS](https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK) | [Aura <Dream Drip>](https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI) | 4:14 |
+| 5 | [Dream Drip](https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo) | [tripleS](https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK) | [Aura <Dream Drip>](https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI) | 4:14 |
 | 6 | [Love is Blind \(Feat\. Jung Kook of BTS\)](https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7) | [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [Jung Kook](https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc) | [Prankstar](https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah) | 3:18 |
 | 7 | [Over The New World](https://open.spotify.com/track/42fgMKagEXKDlAoYx9A0de) | [SAY MY NAME](https://open.spotify.com/artist/1YPfjEiECyLURKu09GfilS), [Beccaberry](https://open.spotify.com/artist/2voDdEXDJcUK3ssByTyGnD) | [Over The New World](https://open.spotify.com/album/1S5GG8N8zSGiX6slhmb9yi) | 2:47 |
 | 8 | [King’s Way](https://open.spotify.com/track/4ZVcpE2rxJIPZ4rW2MKbEd) | [AMPERS&ONE](https://open.spotify.com/artist/4T0Chh3DGxJrEs3gM0biqg) | [PATHFINDER](https://open.spotify.com/album/0rjYMWjSR1G70FETUVHNw2) | 2:40 |

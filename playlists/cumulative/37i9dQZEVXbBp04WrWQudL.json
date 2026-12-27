@@ -3869,6 +3869,24 @@
     },
     {
       "album": {
+        "name": "I Wish It Could Be Christmas Everyday",
+        "url": "https://open.spotify.com/album/1qRGFUFOHPbXWz3EMQKiDx"
+      },
+      "artists": [
+        {
+          "name": "Wizzard",
+          "url": "https://open.spotify.com/artist/7823Dim2TzjiQQ9wRQxyi9"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295850,
+      "name": "I Wish It Could Be Christmas Everyday",
+      "url": "https://open.spotify.com/track/1j58ZEB0F1DpZdLh6hyUtE"
+    },
+    {
+      "album": {
         "name": "ICONIC BY MISTAKE",
         "url": "https://open.spotify.com/album/39w9lg3tLM6zlw2jMO8RpT"
       },
@@ -5869,6 +5887,24 @@
     },
     {
       "album": {
+        "name": "One More Sleep",
+        "url": "https://open.spotify.com/album/1onbmH6U1y2XXY1sq7RHBm"
+      },
+      "artists": [
+        {
+          "name": "Leona Lewis",
+          "url": "https://open.spotify.com/artist/5lKZWd6HiSCLfnDGrq9RAm"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257088,
+      "name": "One More Sleep",
+      "url": "https://open.spotify.com/track/2Kzz4Y2aofHVLZcPMH5Ud1"
+    },
+    {
+      "album": {
         "name": "Online",
         "url": "https://open.spotify.com/album/4EGsaFq8tIo5gcxtdbYxlW"
       },
@@ -6730,7 +6766,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 207402,
       "name": "Santa Baby",
       "url": "https://open.spotify.com/track/4MDhxPCr65ZkaQtCVnGqUX"
@@ -6770,10 +6806,28 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 104874,
       "name": "Santa Claus Is Coming to Town",
       "url": "https://open.spotify.com/track/439Z01mzEhhVx0rksx2lVl"
+    },
+    {
+      "album": {
+        "name": "Santa Claus Is Coming To Town",
+        "url": "https://open.spotify.com/album/5Glqq6vBol41cZUgyLcBZn"
+      },
+      "artists": [
+        {
+          "name": "The Jackson 5",
+          "url": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187237,
+      "name": "Santa Claus Is Coming To Town",
+      "url": "https://open.spotify.com/track/2r6v49BTQJCLIemZBYmwk5"
     },
     {
       "album": {
@@ -7672,7 +7726,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 114708,
       "name": "Suzuki (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"

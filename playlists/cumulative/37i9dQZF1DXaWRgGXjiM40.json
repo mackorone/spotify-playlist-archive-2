@@ -2467,6 +2467,28 @@
     },
     {
       "album": {
+        "name": "Saudade Dela (Ao Vivo)",
+        "url": "https://open.spotify.com/album/39gQH1fCMnvljheHBlcu7I"
+      },
+      "artists": [
+        {
+          "name": "Dom Marcos e Davi",
+          "url": "https://open.spotify.com/artist/7tx9ylrfhriRDpQicRV7gm"
+        },
+        {
+          "name": "Fernando & Sorocaba",
+          "url": "https://open.spotify.com/artist/1oSgjdbgLYULVmEBojPRw8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171603,
+      "name": "Saudade Dela - Ao Vivo",
+      "url": "https://open.spotify.com/track/0Xiiw4QfASl4tG01FNBRch"
+    },
+    {
+      "album": {
         "name": "Saudade N\u00edvel Hard",
         "url": "https://open.spotify.com/album/3IcSLQztms4Fu55HXI7Tye"
       },
@@ -2554,7 +2576,7 @@
       ],
       "date_added": "2023-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 156371,
       "name": "Serenata - Ao Vivo",
       "url": "https://open.spotify.com/track/5fY9bVl1Wj4PIM3wnduWop"

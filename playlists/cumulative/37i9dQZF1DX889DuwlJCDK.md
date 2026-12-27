@@ -4,7 +4,7 @@
 
 > 新進気鋭の邦ロックサウンドをひとつのプレイリストに。cover: なきごと
 
-2,112 songs - 5 day 7 hr 39 min
+2,113 songs - 5 day 7 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -364,6 +364,7 @@
 | [Humor](https://open.spotify.com/track/0K3ArgrXsahh2OntyMdmVJ) | [kohamo](https://open.spotify.com/artist/5zDPLSwW50hJIsOIy7hDVe) | [On my mind](https://open.spotify.com/album/6hB5fYsx2ayYSQZR7iZ61Z) | 4:15 | 2026-07-28 | 2026-08-12 |
 | [Hurtful](https://open.spotify.com/track/6gh1cRv4IXgxDL2DoHVAWN) | [35.7](https://open.spotify.com/artist/0r2fuN8lNQF4p6KRgxCVnP) | [Hurtful](https://open.spotify.com/album/4YoswP6eE7QlXkKMyO7FpZ) | 3:32 | 2023-08-08 | 2023-09-06 |
 | [I can't admit to your sexual desires](https://open.spotify.com/track/0zEsgcRZ9furHmel3bEPVW) | [zibaku](https://open.spotify.com/artist/5v29HXYBYnNCkNu9deNW7v) | [I can't admit to your sexual desires](https://open.spotify.com/album/1LOfnOjwNAH9DNdaXxsm50) | 3:00 | 2025-07-22 | 2025-07-30 |
+| [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/track/5vlKQu7UcXnDTndinUniF5) | [KUZIRA](https://open.spotify.com/artist/3BPlRvUsbJdNM0nM8wqmbV) | [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC) | 3:28 | 2026-12-22 |  |
 | [I feel like…](https://open.spotify.com/track/1mHWqFBo47AmE4V4th8dqT) | [Panorama Panama Town](https://open.spotify.com/artist/7sfAmVy66Zdt9ykZwcg7hf) | [I feel like…](https://open.spotify.com/album/21VSqH3Nb4Kw0IGdSFavex) | 4:41 | 2026-02-03 | 2026-02-25 |
 | [I Hate You](https://open.spotify.com/track/0SipTZ65qQa42smbXkaRLm) | [セカンドバッカー](https://open.spotify.com/artist/1eoddE8A9kEX2amRoYSZJr) | [I Wish I Had Done It That Way](https://open.spotify.com/album/7D5619wt5jiVLlj7vL2s75) | 3:24 | 2026-05-19 | 2026-05-27 |
 | [I hear a sound.](https://open.spotify.com/track/3eb4W8Fr1qFxK7TcUxJUBw) | [CVLTE](https://open.spotify.com/artist/3IVZ4DbJgnhOtXQruNdomA) | [I hear a sound.](https://open.spotify.com/album/6GMBykkVPW4hCSb3mVklc9) | 3:36 | 2025-11-25 | 2025-12-22 |
@@ -1744,7 +1745,7 @@
 | [恋煩い](https://open.spotify.com/track/4GM3olV4EELDZGGAm4MGPP) | [BILLY BOO](https://open.spotify.com/artist/22RzKvEl3GXukiDDKub9Ey) | [恋煩い](https://open.spotify.com/album/0DZOPN4pTugKbodMKW9haM) | 3:50 | 2026-12-01 |  |
 | [悪いようにはせえへんから](https://open.spotify.com/track/48zlNRf0vmgzR2RsXNq8je) | [ポンツクピーヤ](https://open.spotify.com/artist/0j56Vr9S3Iq3Inp8pLX02Q) | [悪いようにはせえへんから](https://open.spotify.com/album/0y8Sso7wwyDRJFGyl26CMV) | 3:49 | 2024-07-16 | 2024-07-31 |
 | [悪い人](https://open.spotify.com/track/3wMoMcMjI1HQxhxj5tZFKc) | [osage](https://open.spotify.com/artist/4PC4yqIacQxiKL43y2Ml5x) | [歌えもしない恋ばっかだ](https://open.spotify.com/album/1EGHr2eod1nYEOoHDHP31j) | 2:51 | 2026-01-13 | 2026-03-11 |
-| [悪魔になっても](https://open.spotify.com/track/6QnPFsAxCSvAwmwdtLHL6O) | [bokula.](https://open.spotify.com/artist/03d8apfHOy2uV3oLL9lsFG) | [悪魔になっても](https://open.spotify.com/album/54C0uDmzUs9LC32NAyS0xp) | 3:09 | 2026-11-17 |  |
+| [悪魔になっても](https://open.spotify.com/track/6QnPFsAxCSvAwmwdtLHL6O) | [bokula.](https://open.spotify.com/artist/03d8apfHOy2uV3oLL9lsFG) | [悪魔になっても](https://open.spotify.com/album/54C0uDmzUs9LC32NAyS0xp) | 3:09 | 2026-11-17 | 2026-12-27 |
 | [悲しみはバスに乗って](https://open.spotify.com/track/685IX0kJOYsV254JpHnMdi) | [Macaroni Empitsu](https://open.spotify.com/artist/1t17z3vfuc82cxSDMrvryJ) | [悲しみはバスに乗って](https://open.spotify.com/album/4x7fCYXopnEfgQIkp9vNpq) | 3:55 | 2023-08-15 | 2024-12-18 |
 | [悲劇のヒロイン](https://open.spotify.com/track/72BOlvC2hg6TDSu6RfvtpB) | [My Hair is Bad](https://open.spotify.com/artist/0d4XqzcMpgP6eQZ6TIW2pI) | [悲劇のヒロイン](https://open.spotify.com/album/7KTH9kITVs2j6bSouUtCLX) | 3:49 | 2024-02-13 | 2024-12-18 |
 | [意解けない](https://open.spotify.com/track/6scErVzEb9MrpaMQCeTFld) | [ammo](https://open.spotify.com/artist/3482dVicMV9A5tThd1ufSx) | [意解けない](https://open.spotify.com/album/3kbsCLdjF3xWylKkSzvUtN) | 3:47 | 2024-07-16 | 2024-09-18 |

@@ -1,6 +1,6 @@
 {
   "description": "Stompers, floaters and floorshakers - these are the tracks that defined the Northern Soul movement.",
-  "num_followers": 153337,
+  "num_followers": 153352,
   "original_name": "Northern Soul Classics",
   "owner": {
     "name": "Spotify",
@@ -491,22 +491,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "War And Peace",
-        "url": "https://open.spotify.com/album/26pzgagMwY4opUvVUdSuum"
-      },
-      "artists": [
-        {
-          "name": "Edwin Starr",
-          "url": "https://open.spotify.com/artist/1B8AXU6gIIafpyLEpbcv1u"
-        }
-      ],
-      "duration_ms": 174000,
-      "name": "Time",
-      "url": "https://open.spotify.com/track/6uOEOFItvADPCgiAKGPr4s"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "After Hours The Collection: Northern Soul Masters",
         "url": "https://open.spotify.com/album/5iJaTFZeejbvdeDSpA65E5"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 125693,
       "name": "Here I Go Again",
       "url": "https://open.spotify.com/track/0tRUmgZigd9uWdAF37oWNG"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "War And Peace",
+        "url": "https://open.spotify.com/album/26pzgagMwY4opUvVUdSuum"
+      },
+      "artists": [
+        {
+          "name": "Edwin Starr",
+          "url": "https://open.spotify.com/artist/1B8AXU6gIIafpyLEpbcv1u"
+        }
+      ],
+      "duration_ms": 174000,
+      "name": "Time",
+      "url": "https://open.spotify.com/track/6uOEOFItvADPCgiAKGPr4s"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -592,13 +592,13 @@
       },
       "artists": [
         {
-          "name": "Sandi Sheldon",
-          "url": "https://open.spotify.com/artist/5h7BKJSdnYnC7ciVgs3Mp0"
+          "name": "Billy Butler",
+          "url": "https://open.spotify.com/artist/1nWzeAq1znj206rT3xWdwt"
         }
       ],
-      "duration_ms": 175893,
-      "name": "You're Gonna Make Me Love You",
-      "url": "https://open.spotify.com/track/6BB7Ubl0MlFmvMcJu7dNl0"
+      "duration_ms": 145080,
+      "name": "Right Track - Single Version",
+      "url": "https://open.spotify.com/track/0B9KUe1doo2XUq4GSif9kl"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -608,13 +608,13 @@
       },
       "artists": [
         {
-          "name": "Billy Butler",
-          "url": "https://open.spotify.com/artist/1nWzeAq1znj206rT3xWdwt"
+          "name": "Sandi Sheldon",
+          "url": "https://open.spotify.com/artist/5h7BKJSdnYnC7ciVgs3Mp0"
         }
       ],
-      "duration_ms": 145080,
-      "name": "Right Track - Single Version",
-      "url": "https://open.spotify.com/track/0B9KUe1doo2XUq4GSif9kl"
+      "duration_ms": 175893,
+      "name": "You're Gonna Make Me Love You",
+      "url": "https://open.spotify.com/track/6BB7Ubl0MlFmvMcJu7dNl0"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -635,22 +635,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Ella",
-        "url": "https://open.spotify.com/album/1gIOAaCU8xAxXqxpVBrvK7"
-      },
-      "artists": [
-        {
-          "name": "Ella Fitzgerald",
-          "url": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
-        }
-      ],
-      "duration_ms": 154906,
-      "name": "Get Ready",
-      "url": "https://open.spotify.com/track/2Kxh6HuGxouqloIspfjGP1"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "The Northern Soul Story Vol.1: The Twisted Wheel",
         "url": "https://open.spotify.com/album/4m7PZF4kH6K7JKOp2vlf3d"
       },
@@ -663,6 +647,22 @@
       "duration_ms": 158066,
       "name": "Soul Time - Single Version",
       "url": "https://open.spotify.com/track/3im4hrqpF3MW0uTtwuNHxZ"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "Ella",
+        "url": "https://open.spotify.com/album/1gIOAaCU8xAxXqxpVBrvK7"
+      },
+      "artists": [
+        {
+          "name": "Ella Fitzgerald",
+          "url": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
+        }
+      ],
+      "duration_ms": 154906,
+      "name": "Get Ready",
+      "url": "https://open.spotify.com/track/2Kxh6HuGxouqloIspfjGP1"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -843,22 +843,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "For Northern Soul Collectors: Volume 1",
-        "url": "https://open.spotify.com/album/5LfuUAzs0DljxBH9unjGW9"
-      },
-      "artists": [
-        {
-          "name": "Bobby Paris",
-          "url": "https://open.spotify.com/artist/5AEzIXzU4LV8Q3MKTKUXv9"
-        }
-      ],
-      "duration_ms": 190626,
-      "name": "I Walked Away",
-      "url": "https://open.spotify.com/track/6pbrgU3wtMWM4FkyOtZnnb"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "You Don't Love Me",
         "url": "https://open.spotify.com/album/7zvspDmbM2UD3vAgTAkD7I"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 164675,
       "name": "You Don't Love Me",
       "url": "https://open.spotify.com/track/68uVSzhYCHlQK59uhOe1wm"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "For Northern Soul Collectors: Volume 1",
+        "url": "https://open.spotify.com/album/5LfuUAzs0DljxBH9unjGW9"
+      },
+      "artists": [
+        {
+          "name": "Bobby Paris",
+          "url": "https://open.spotify.com/artist/5AEzIXzU4LV8Q3MKTKUXv9"
+        }
+      ],
+      "duration_ms": 190626,
+      "name": "I Walked Away",
+      "url": "https://open.spotify.com/track/6pbrgU3wtMWM4FkyOtZnnb"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Music Merchant A-Sides (The Holland Dozier Holland 45s)",
-        "url": "https://open.spotify.com/album/2Slz3mn2T1Bm7eKbSXY3aC"
-      },
-      "artists": [
-        {
-          "name": "Eloise Laws",
-          "url": "https://open.spotify.com/artist/4RJjnfYCmudnzG5AyMVnte"
-        }
-      ],
-      "duration_ms": 207040,
-      "name": "Love Factory",
-      "url": "https://open.spotify.com/track/6FDcVkmQ1buSvITzLG3Vec"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Northern Soul: 20 Original Classics",
         "url": "https://open.spotify.com/album/0WaJQ19J0GfyGfuVIE1SrK"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 184613,
       "name": "Suspicion",
       "url": "https://open.spotify.com/track/7neHlDOzLf0qFgEzeK8L8t"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "Music Merchant A-Sides (The Holland Dozier Holland 45s)",
+        "url": "https://open.spotify.com/album/2Slz3mn2T1Bm7eKbSXY3aC"
+      },
+      "artists": [
+        {
+          "name": "Eloise Laws",
+          "url": "https://open.spotify.com/artist/4RJjnfYCmudnzG5AyMVnte"
+        }
+      ],
+      "duration_ms": 207040,
+      "name": "Love Factory",
+      "url": "https://open.spotify.com/track/6FDcVkmQ1buSvITzLG3Vec"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1120,13 +1120,13 @@
       },
       "artists": [
         {
-          "name": "The Sweet Things",
-          "url": "https://open.spotify.com/artist/604AUHQHCsMb50eBHNvwe1"
+          "name": "Larry Williams & Johnny Watson",
+          "url": "https://open.spotify.com/artist/20HVf2j1u1qObPT1ZZERcl"
         }
       ],
-      "duration_ms": 154853,
-      "name": "I'm In a World of Trouble - Single Version",
-      "url": "https://open.spotify.com/track/2odfCOYhjN8mo75tUclkrO"
+      "duration_ms": 140613,
+      "name": "Too Late",
+      "url": "https://open.spotify.com/track/7F7iU4t2IGL5VrmVOASbpW"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1136,13 +1136,13 @@
       },
       "artists": [
         {
-          "name": "Larry Williams & Johnny Watson",
-          "url": "https://open.spotify.com/artist/20HVf2j1u1qObPT1ZZERcl"
+          "name": "The Sweet Things",
+          "url": "https://open.spotify.com/artist/604AUHQHCsMb50eBHNvwe1"
         }
       ],
-      "duration_ms": 140613,
-      "name": "Too Late",
-      "url": "https://open.spotify.com/track/7F7iU4t2IGL5VrmVOASbpW"
+      "duration_ms": 154853,
+      "name": "I'm In a World of Trouble - Single Version",
+      "url": "https://open.spotify.com/track/2odfCOYhjN8mo75tUclkrO"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "New Vibrations",
-        "url": "https://open.spotify.com/album/17pK7FO1957b0Ap3PubWOh"
-      },
-      "artists": [
-        {
-          "name": "The Vibrations",
-          "url": "https://open.spotify.com/artist/3BLqcKdqgBI3oJvVg7Odz8"
-        }
-      ],
-      "duration_ms": 127981,
-      "name": "Gonna Get Along Without You Now - Single Version",
-      "url": "https://open.spotify.com/track/1qgtXp0dM8HSxlnbSQZDuc"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "For Northern Soul Collectors: Volume 1",
         "url": "https://open.spotify.com/album/5LfuUAzs0DljxBH9unjGW9"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 159653,
       "name": "Skiing in the Snow",
       "url": "https://open.spotify.com/track/0MGUfjPDUqMUJBhfWGQhHx"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "New Vibrations",
+        "url": "https://open.spotify.com/album/17pK7FO1957b0Ap3PubWOh"
+      },
+      "artists": [
+        {
+          "name": "The Vibrations",
+          "url": "https://open.spotify.com/artist/3BLqcKdqgBI3oJvVg7Odz8"
+        }
+      ],
+      "duration_ms": 127981,
+      "name": "Gonna Get Along Without You Now - Single Version",
+      "url": "https://open.spotify.com/track/1qgtXp0dM8HSxlnbSQZDuc"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1323,22 +1323,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Northern Soul: The Collection",
-        "url": "https://open.spotify.com/album/3uCwV0WZeLe6ElssasAInn"
-      },
-      "artists": [
-        {
-          "name": "Frankie & The Classicals",
-          "url": "https://open.spotify.com/artist/4UWGfxt79IQdviWgqwTWV6"
-        }
-      ],
-      "duration_ms": 121800,
-      "name": "What Shall I Do",
-      "url": "https://open.spotify.com/track/4vHlngqfKqieP4z48uSGoH"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "The Northern Soul Story Vol.4: Wigan Casino",
         "url": "https://open.spotify.com/album/6PgTpu4A3QmoR79tNmk4Ml"
       },
@@ -1371,18 +1355,18 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Northern Soul Scene",
-        "url": "https://open.spotify.com/album/67UoZsODIDU1g4gN1uJmSk"
+        "name": "Northern Soul: The Collection",
+        "url": "https://open.spotify.com/album/3uCwV0WZeLe6ElssasAInn"
       },
       "artists": [
         {
-          "name": "Micky Moonshine",
-          "url": "https://open.spotify.com/artist/7KSmZ7H3mfxLiuh27Fc2L7"
+          "name": "Frankie & The Classicals",
+          "url": "https://open.spotify.com/artist/4UWGfxt79IQdviWgqwTWV6"
         }
       ],
-      "duration_ms": 204133,
-      "name": "Name It You Got It",
-      "url": "https://open.spotify.com/track/4rf0BgkvLftBjVCfCA9qXV"
+      "duration_ms": 121800,
+      "name": "What Shall I Do",
+      "url": "https://open.spotify.com/track/4vHlngqfKqieP4z48uSGoH"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1399,6 +1383,22 @@
       "duration_ms": 207080,
       "name": "It Really Hurts Me Girl",
       "url": "https://open.spotify.com/track/7ARc5XRTlhg5KMrZeFnjbi"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Northern Soul Scene",
+        "url": "https://open.spotify.com/album/67UoZsODIDU1g4gN1uJmSk"
+      },
+      "artists": [
+        {
+          "name": "Micky Moonshine",
+          "url": "https://open.spotify.com/artist/7KSmZ7H3mfxLiuh27Fc2L7"
+        }
+      ],
+      "duration_ms": 204133,
+      "name": "Name It You Got It",
+      "url": "https://open.spotify.com/track/4rf0BgkvLftBjVCfCA9qXV"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Northern Soul Story Vol.2: The Golden Torch",
-        "url": "https://open.spotify.com/album/4zfzl9fPsQccToLbNMsoLM"
-      },
-      "artists": [
-        {
-          "name": "Willie Kendrick",
-          "url": "https://open.spotify.com/artist/70Pp3qLS73T2JAaUAr7RQ4"
-        }
-      ],
-      "duration_ms": 144466,
-      "name": "Change Your Ways",
-      "url": "https://open.spotify.com/track/20hJJEwKs22FGHa41NwDO1"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "I'll Shed No Tears",
         "url": "https://open.spotify.com/album/1MLNYdex6LuKBWOfVDP6u5"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 146346,
       "name": "Love Is After Me",
       "url": "https://open.spotify.com/track/2Tt1yaGexvMmavbTEpuPDk"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Northern Soul Story Vol.2: The Golden Torch",
+        "url": "https://open.spotify.com/album/4zfzl9fPsQccToLbNMsoLM"
+      },
+      "artists": [
+        {
+          "name": "Willie Kendrick",
+          "url": "https://open.spotify.com/artist/70Pp3qLS73T2JAaUAr7RQ4"
+        }
+      ],
+      "duration_ms": 144466,
+      "name": "Change Your Ways",
+      "url": "https://open.spotify.com/track/20hJJEwKs22FGHa41NwDO1"
     },
     {
       "added_at": "2024-03-22 16:05:01",

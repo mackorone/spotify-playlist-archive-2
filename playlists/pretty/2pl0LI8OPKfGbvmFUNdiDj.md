@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,448 likes - 40 songs - 2 hr 13 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,458 likes - 46 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,5 +48,11 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 38 | [Lie to Me](https://open.spotify.com/track/6JiT9L1teaMCii6788912a) | [Anchor End](https://open.spotify.com/artist/3KzOQRh1A98EEqIOmguy1Z) | [Lie to Me](https://open.spotify.com/album/38y3gYWTQ5GMrY6uRLaAog) | 2:16 |
 | 39 | [Love is a Sad Place](https://open.spotify.com/track/4EVnAOaybakB83aWIn5lhc) | [Jules Martinez](https://open.spotify.com/artist/4hn3AObsESMShZlS90Mt56) | [Goodbye and See You Never !](https://open.spotify.com/album/7xWXhKPrGxTJokrRgabEkd) | 2:46 |
 | 40 | [Sympathy](https://open.spotify.com/track/4dHRAsGtaWzmucHg5fXygl) | [David Barker](https://open.spotify.com/artist/4UDSkUqrACHzelxN3VbQDM) | [Analog Soul](https://open.spotify.com/album/6JiEvXmwnDAO0zIzo5pyNK) | 3:48 |
+| 41 | [Graves Of Hearts](https://open.spotify.com/track/7s616pVB5CcOUV3H2zRoa0) | [Rue Rue](https://open.spotify.com/artist/78cnqjlGd1LUdz4zt5AgxU) | [Graves Of Hearts](https://open.spotify.com/album/6HkaORs5i2grjnS2rZDhq8) | 2:36 |
+| 42 | [Rota](https://open.spotify.com/track/5F9zVVUmAA3kFZIqvh7SQj) | [Pesto](https://open.spotify.com/artist/541LPFSazdFRmwH8h08ixh) | [Pesto](https://open.spotify.com/album/2CJ8AbWk8ymw5Mv2Lr6wHJ) | 4:51 |
+| 43 | [Asaras](https://open.spotify.com/track/62xq9WdgHyP5cbRv0F52gV) | [Revolana](https://open.spotify.com/artist/10GMiQxPVYdUZ5OceNBtNC) | [Asaras](https://open.spotify.com/album/3nXKijrySo0UHIhZCGwY4c) | 3:03 |
+| 44 | [Stepping Into Light](https://open.spotify.com/track/15jMSKPy3o21cXSQaZkBH9) | [UDrimmy](https://open.spotify.com/artist/1z4UTJXpmJbT6kgP7hjhMl) | [Stepping Into Light](https://open.spotify.com/album/02AhcKAh5E7tqvtjG4cr9b) | 3:10 |
+| 45 | [Ocean](https://open.spotify.com/track/0zJluBh4nDegpYeSNeD4d0) | [Lunna Lucci](https://open.spotify.com/artist/30IVnXMgAE5SH1SzymlePr) | [Ocean](https://open.spotify.com/album/29j2MOCylrdPwx0uE8zGfQ) | 3:35 |
+| 46 | [Memphis 3](https://open.spotify.com/track/6khSbTIfn5sZATx7AA0UNd) | [Graveyard Choir](https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2) | [Memphis 3](https://open.spotify.com/album/27VNYFFSUzJb8GzJkMHJuX) | 4:23 |
 
-Snapshot ID: `AAAE2wYkaFdFr5x1w7HX3YiRltd+rtMG`
+Snapshot ID: `AAAE4QGDgTSMdx20HqlmdNO8OLWA9KMl`

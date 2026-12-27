@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: EFO, Gökhan Doğanay
 
-853 songs - 1 day 19 hr 34 min
+854 songs - 1 day 19 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -347,11 +347,12 @@
 | [Gülme Sevgilim](https://open.spotify.com/track/1tq2g22lv833CTgldH1Jv0) | [Gökhan Özen](https://open.spotify.com/artist/3QLMLmISoZnFxUdzSoT6JB) | [Gülme Sevgilim](https://open.spotify.com/album/2o4F9OlxwQq4OLWeSOSKYv) | 3:34 | 2025-07-31 | 2025-08-03 |
 | [Gülü Sevdim Dikeni Battı](https://open.spotify.com/track/2I72h0vAqdF0x3GSBs8t2N) | [Melis Fis](https://open.spotify.com/artist/59P035Jvn8eSY86obDOHZ8) | [MELODRAM](https://open.spotify.com/album/0zPAdLw028RRFlspv6SV8H) | 2:20 | 2024-06-27 | 2025-08-01 |
 | [Gülüşünle Geçer](https://open.spotify.com/track/3wEI1fhq37bF78EQ1bsYuf) | [Anıl Durmuş](https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9) | [Gülüşünle Geçer](https://open.spotify.com/album/3MEDGxXE1e77xBl5nMSXWV) | 2:43 | 2026-12-08 | 2026-12-15 |
-| [Günler](https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO) | [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC), [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp) | [Günler](https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy) | 2:51 | 2025-11-27 |  |
+| [Günler](https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO) | [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC), [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp) | [Günler](https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy) | 2:51 | 2025-11-27 | 2026-12-27 |
 | [Güvercin](https://open.spotify.com/track/6ncqJhKxLoVCleQn7prtZV) | [Gökhan Türkmen](https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm) | [Denk](https://open.spotify.com/album/6HWBclQjH6HEUmhMY4ER99) | 4:46 | 2026-12-01 | 2026-12-23 |
 | [Güzeliz](https://open.spotify.com/track/1Vkqgm6mSFV9loJc7YrvvC) | [Hakan Altun](https://open.spotify.com/artist/2AhmWHekrahJri4f5e08Tf) | [Güzeliz](https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0) | 2:50 | 2026-11-24 |  |
 | [Güzeller İçinden](https://open.spotify.com/track/6DIFiKi91XvZqywYgJ9fRY) | [MoBlack](https://open.spotify.com/artist/6Je4hal6B5wiRd46aeswrs), [Kenan Doğulu](https://open.spotify.com/artist/2RQ8NtUmg5y6tfbvCwX8jI), [Bite The Dust](https://open.spotify.com/artist/7w11DyVhSvvB7DTKYNgQzb), [Kenzi](https://open.spotify.com/artist/77Q5XSbfQxyAIR0ncyD8Dp), [Murmusica](https://open.spotify.com/artist/7jdrU9OQr55FHQVztoanvY) | [Güzeller İçinden](https://open.spotify.com/album/2b53TPKbbHeuunZane2wyv) | 6:18 | 2026-07-02 | 2026-07-10 |
 | [Ha Leylim](https://open.spotify.com/track/75WVsYxlIGjuTiCl2roWlQ) | [Mabel Matiz](https://open.spotify.com/artist/1dpqJqIuNqideTvmxBsSku) | [Ha Leylim](https://open.spotify.com/album/1ymhtkA6s0diNC71vDoZFL) | 3:36 | 2026-08-11 |  |
+| [Haddinden Fazla](https://open.spotify.com/track/0TLmb3WKUOftDNdjKWUXLD) | [Alişan](https://open.spotify.com/artist/321nPMiJ4ZY5ihxMz99R4J) | [Haddinden Fazla](https://open.spotify.com/album/1tGv8bt0B4uLYpzwGJ2KKu) | 3:10 | 2026-12-22 |  |
 | [HADİ YALLAH](https://open.spotify.com/track/7yX64IrU5m4gHlTB7Y5qy2) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY) | [HADİ YALLAH](https://open.spotify.com/album/3ig7bx1DD6fyl9hgzFs8fC) | 2:47 | 2025-08-07 | 2025-11-20 |
 | [Hain](https://open.spotify.com/track/7ABENqYsfEzv1KHpnlV3Vj) | [Bahadır Tatlıöz](https://open.spotify.com/artist/2cJHtXWQuFgxQ0GkpE7dNR) | [Hain](https://open.spotify.com/album/6QQvURc9aYL6RTOEfwF1KD) | 3:21 | 2024-06-27 | 2024-08-04 |
 | [HAİNSİN](https://open.spotify.com/track/7BIWqwuOJMKQN2GCjXQ7Fh) | [Poizi](https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5) | [HAİNSİN](https://open.spotify.com/album/3fc3SX1q9MkuWynn6xvvzx) | 1:57 | 2025-06-26 | 2026-05-02 |

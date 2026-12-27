@@ -1,6 +1,6 @@
 {
   "description": "Long-shadow roots rock, folk, and Americana. Grit-worn, brooding, and  dark.",
-  "num_followers": 825973,
+  "num_followers": 826001,
   "original_name": "Southern Gothic",
   "owner": {
     "name": "Spotify",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Two Coats",
-        "url": "https://open.spotify.com/album/1PasnDvFzjSWX1hf14KF6B"
-      },
-      "artists": [
-        {
-          "name": "Robert Plant",
-          "url": "https://open.spotify.com/artist/1OwarW4LEHnoep20ixRA0y"
-        }
-      ],
-      "duration_ms": 299054,
-      "name": "Two Coats",
-      "url": "https://open.spotify.com/track/4KyTHzNEavebTcUHWxR8Zs"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Avalon",
         "url": "https://open.spotify.com/album/2wMd9lN22jtiv8NsqJ4gIg"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 331908,
       "name": "Shake off Your Flesh",
       "url": "https://open.spotify.com/track/47g2mXyhE93TrvmXS2J8JI"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Two Coats",
+        "url": "https://open.spotify.com/album/1PasnDvFzjSWX1hf14KF6B"
+      },
+      "artists": [
+        {
+          "name": "Robert Plant",
+          "url": "https://open.spotify.com/artist/1OwarW4LEHnoep20ixRA0y"
+        }
+      ],
+      "duration_ms": 299054,
+      "name": "Two Coats",
+      "url": "https://open.spotify.com/track/4KyTHzNEavebTcUHWxR8Zs"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Psycho From Texas",
-        "url": "https://open.spotify.com/album/3iDak2XzfVwRQHT2phsRbz"
-      },
-      "artists": [
-        {
-          "name": "Kitty Coen",
-          "url": "https://open.spotify.com/artist/7MY6uLRlctB9wtKoE6DLef"
-        }
-      ],
-      "duration_ms": 166974,
-      "name": "Psycho From Texas",
-      "url": "https://open.spotify.com/track/1TQqnXqtN4cv8HanpdYoni"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Wooden Machine",
         "url": "https://open.spotify.com/album/1pTDcGfgXQEwT2uzMuKTT3"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 222170,
       "name": "Ashes",
       "url": "https://open.spotify.com/track/1bSaCwYFe8qwTcNuEIFvKV"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Psycho From Texas",
+        "url": "https://open.spotify.com/album/3iDak2XzfVwRQHT2phsRbz"
+      },
+      "artists": [
+        {
+          "name": "Kitty Coen",
+          "url": "https://open.spotify.com/artist/7MY6uLRlctB9wtKoE6DLef"
+        }
+      ],
+      "duration_ms": 166974,
+      "name": "Psycho From Texas",
+      "url": "https://open.spotify.com/track/1TQqnXqtN4cv8HanpdYoni"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1475,22 +1475,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Leaving The Zoo",
-        "url": "https://open.spotify.com/album/3zmh3e8iqYzJhvEDcfmgkf"
-      },
-      "artists": [
-        {
-          "name": "Renny Conti",
-          "url": "https://open.spotify.com/artist/27C5xkyXM5kWgVqqdR9aqY"
-        }
-      ],
-      "duration_ms": 323341,
-      "name": "Leaving the Zoo",
-      "url": "https://open.spotify.com/track/48yHIdE2cS9InGZf95kKXF"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Twin",
         "url": "https://open.spotify.com/album/5GhI019oC8mS6czOfouj2J"
       },
@@ -1507,6 +1491,22 @@
       "duration_ms": 196890,
       "name": "Where the Enemy Sleeps",
       "url": "https://open.spotify.com/track/17YEHsH3LwT9yqqQhuid8k"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Leaving The Zoo",
+        "url": "https://open.spotify.com/album/3zmh3e8iqYzJhvEDcfmgkf"
+      },
+      "artists": [
+        {
+          "name": "Renny Conti",
+          "url": "https://open.spotify.com/artist/27C5xkyXM5kWgVqqdR9aqY"
+        }
+      ],
+      "duration_ms": 323341,
+      "name": "Leaving the Zoo",
+      "url": "https://open.spotify.com/track/48yHIdE2cS9InGZf95kKXF"
     },
     {
       "added_at": "2026-11-13 00:01:01",

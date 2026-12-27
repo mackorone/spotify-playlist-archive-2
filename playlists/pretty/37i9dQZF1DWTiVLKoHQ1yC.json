@@ -1,6 +1,6 @@
 {
   "description": "Come alive with this progressive & melodic house selection.",
-  "num_followers": 266492,
+  "num_followers": 266514,
   "original_name": "Melodic & Euphoric",
   "owner": {
     "name": "Spotify",
@@ -819,26 +819,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Are You Listening?",
-        "url": "https://open.spotify.com/album/6JR1NWD5XSpkqF3eFi6mY5"
-      },
-      "artists": [
-        {
-          "name": "Jerro",
-          "url": "https://open.spotify.com/artist/1WHFu22zN1C6F11Z1rt12K"
-        },
-        {
-          "name": "Afnan Prince",
-          "url": "https://open.spotify.com/artist/0T3J2fxgciLGud2pwqHixZ"
-        }
-      ],
-      "duration_ms": 230731,
-      "name": "Are You Listening?",
-      "url": "https://open.spotify.com/track/2SexQvWdaFwUSneynQe3lF"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Chasing Ghosts",
         "url": "https://open.spotify.com/album/6SjsSADxNyzHxGbh0qQfq4"
       },
@@ -855,6 +835,26 @@
       "duration_ms": 252935,
       "name": "Chasing Ghosts",
       "url": "https://open.spotify.com/track/4uzqcDlCOl0et4pGtfkka5"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Are You Listening?",
+        "url": "https://open.spotify.com/album/6JR1NWD5XSpkqF3eFi6mY5"
+      },
+      "artists": [
+        {
+          "name": "Jerro",
+          "url": "https://open.spotify.com/artist/1WHFu22zN1C6F11Z1rt12K"
+        },
+        {
+          "name": "Afnan Prince",
+          "url": "https://open.spotify.com/artist/0T3J2fxgciLGud2pwqHixZ"
+        }
+      ],
+      "duration_ms": 230731,
+      "name": "Are You Listening?",
+      "url": "https://open.spotify.com/track/2SexQvWdaFwUSneynQe3lF"
     },
     {
       "added_at": "2026-11-06 00:00:40",

@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,141 songs - 2 day 21 hr 50 min
+1,142 songs - 2 day 21 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -935,6 +935,7 @@
 | [Swallow Flight](https://open.spotify.com/track/4CfbteEAn22sKkQzO26eVj) | [Jeanette](https://open.spotify.com/artist/2bJsPbaZmSrRcC01HHTHnW) | [Prefab in the Sun](https://open.spotify.com/album/5XblF8JPyv9aSmQx5qOcJ8) | 3:38 | 2026-03-12 | 2026-05-06 |
 | [Swallows Wings](https://open.spotify.com/track/5mHHXclA1wfLKDDokBP6dH) | [22º Halo](https://open.spotify.com/artist/6p355yiyJc67iSNeWLM8WH) | [Lily of the Valley](https://open.spotify.com/album/5Xl8RTXQgTwt4IJdP6G2sq) | 3:10 | 2024-11-21 | 2025-01-12 |
 | [Sweepstakes Prize](https://open.spotify.com/track/7s3548yd3bletCda8v5zQs) | [Mirah](https://open.spotify.com/artist/5AZHg5fZjuN4FzGUnaiQcj) | [You Think It's Like This But Really It's Like This](https://open.spotify.com/album/2TBjVIWGpjU5J0VkKNq0Ff) | 4:49 | 2026-04-02 | 2026-05-06 |
+| [Sweetest Thing on This Side of Heaven](https://open.spotify.com/track/6O69NGPST8QReoHAplv9OL) | [Papa Bear & His Cubs](https://open.spotify.com/artist/6Q9ErFPYnMBBjqrtxp55Gv) | [You're so Fine](https://open.spotify.com/album/22kWUpDiarfEBR01M9Oei5) | 3:41 | 2026-12-26 |  |
 | [Sweetly Said](https://open.spotify.com/track/62HyIpBWRpbBluxo8hXmYh) | [Elysium](https://open.spotify.com/artist/4y8Caq0S6ShCGJ7VFejLzk) | [Glisten](https://open.spotify.com/album/2W767NIRwGTWJ0fLmeEIfr) | 4:02 | 2026-10-05 | 2026-12-08 |
 | [Swimming](https://open.spotify.com/track/0sTjyzgd2K5htQpU8ienNe) | [Flawed Mangoes](https://open.spotify.com/artist/4MrQDA45Gd0llLrwFUzimG) | [Swimming](https://open.spotify.com/album/7dGLag4xmWGKjyokzYJP8q) | 3:08 | 2025-12-25 | 2026-01-15 |
 | [tailspin](https://open.spotify.com/track/2HCAD5bvGGJ658BWAIHJ78) | [Esther Rose](https://open.spotify.com/artist/2oHUiSQkf9M1TELQvNJJPs), [Video Age](https://open.spotify.com/artist/4aTQ05Ddh21E2CJFSZy7ZW) | [Want](https://open.spotify.com/album/4fsOql8FCbElE7nnkR0ZXW) | 3:38 | 2025-08-02 | 2025-09-11 |

@@ -18,11 +18,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1SlEIw.md) - [plain]
 | 8 | [愛の放浪者 \- Vocalized Version](https://open.spotify.com/track/2vHszXmgBO8zOR87nB2Gd2) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク大紀行](https://open.spotify.com/album/4tJAqLvsQbbQKbRxMax1Kd) | 5:41 |
 | 9 | [Jiyuu no Tsubasa](https://open.spotify.com/track/66dEMjbh1l8CN5uShkxxiw) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [Shingeki no Kiseki](https://open.spotify.com/album/4YsgCmHIRwFV6n0gT6vhGh) | 5:31 |
 | 10 | [Nisennen..\. Moshiku wa..\. Nimannen Go no Kimi e](https://open.spotify.com/track/5seGEgJaETjGClu9VAzaUL) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [Shingeki no Kioku](https://open.spotify.com/album/6zWhLRGx9cQ67CQqAKOXKd) | 4:39 |
-| 11 | [希望へ向う譚詩曲 \- Long Version](https://open.spotify.com/track/2TgXmAwExxDQkk5JctjUyr) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク小紀行](https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu) | 8:08 |
+| 11 | [彼の者の名は… \- Vocalized Version](https://open.spotify.com/track/0CWovibJtbgtjWKQN9OX5v) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク小紀行](https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu) | 6:12 |
 | 12 | [君は僕の希望 \- Vocalized Version](https://open.spotify.com/track/11Z0ESWmihfMooJCVDngWz) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク大紀行](https://open.spotify.com/album/4tJAqLvsQbbQKbRxMax1Kd) | 5:10 |
 | 13 | [Guren no Zahyo](https://open.spotify.com/track/4uMEel3TRiWwH0h4oKGaGu) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [Shingeki no Kiseki](https://open.spotify.com/album/4YsgCmHIRwFV6n0gT6vhGh) | 5:06 |
 | 14 | [Saigo no Kyojin](https://open.spotify.com/track/0xrFv2ZCGupIkrwx4qgbXg) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [Shingeki no Kioku](https://open.spotify.com/album/6zWhLRGx9cQ67CQqAKOXKd) | 3:57 |
-| 15 | [彼の者の名は… \- Vocalized Version](https://open.spotify.com/track/0CWovibJtbgtjWKQN9OX5v) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク小紀行](https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu) | 6:12 |
+| 15 | [希望へ向う譚詩曲 \- Long Version](https://open.spotify.com/track/2TgXmAwExxDQkk5JctjUyr) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク小紀行](https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu) | 8:08 |
 | 16 | [雛鳥 \- Vocalized Version](https://open.spotify.com/track/15IvoIfa5eyGjOzBqx95gl) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク大紀行](https://open.spotify.com/album/4tJAqLvsQbbQKbRxMax1Kd) | 5:15 |
 | 17 | [自由の代償](https://open.spotify.com/track/3ZFzgqASP9HTaQoeTvHff1) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [進撃の軌跡](https://open.spotify.com/album/3U1A6AmPCRcWIndw1KKtuz) | 5:49 |
 | 18 | [13 no Fuyu](https://open.spotify.com/track/4zhnD2o1YYsTagGR1yXhLO) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [Shingeki no Kioku](https://open.spotify.com/album/6zWhLRGx9cQ67CQqAKOXKd) | 5:27 |
@@ -34,4 +34,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1SlEIw.md) - [plain]
 | 24 | [花が散る世界 \- Vocalized Version](https://open.spotify.com/track/75zWVtdvpl23vtRH4LnFS5) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク大紀行](https://open.spotify.com/album/4tJAqLvsQbbQKbRxMax1Kd) | 4:37 |
 | 25 | [ルクセンダルク紀行](https://open.spotify.com/track/0PbbrQy8ZkdRf5PDyXXcgN) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [ルクセンダルク大紀行](https://open.spotify.com/album/4tJAqLvsQbbQKbRxMax1Kd) | 11:27 |
 
-Snapshot ID: `ayxggAAAAAA1NZwxzzcEBWAj2i0kZlRP`
+Snapshot ID: `ay2yAAAAAAC0r36f6J62vEb8jydZYbqq`

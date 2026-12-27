@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Loïc Nottet, Dressed Like Boys, Pegassi,  Issah & John Fraser and more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,539 likes - 70 songs - 3 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,538 likes - 70 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 69 | [VOLTA LOGO](https://open.spotify.com/track/6HbPNv8IK3PrljJWRzkc9H) | [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV) | [VOLTA LOGO](https://open.spotify.com/album/7BEihdgbM2qHzxSdKcbHu3) | 2:52 |
 | 70 | [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5) | [Uncle Waffles](https://open.spotify.com/artist/68McnNC9twEtiynOAJRRgZ), [Skillibeng](https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst), [Ice Beats Slide](https://open.spotify.com/artist/6ynMrlCLJfmijr0XFdtvH5) | [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/album/2IQF79040dRn5M47DmYu3u) | 4:06 |
 
-Snapshot ID: `AAAAAEOxP6z7Hr4YLJFzYMRkbZvN+KUX`
+Snapshot ID: `AAAAANlzYm+60tmi5GJvITVUNR6RPUF7`

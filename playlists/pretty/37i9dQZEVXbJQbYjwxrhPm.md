@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJQbYjwxrhPm.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Bulgaria.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,047 likes - 50 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,048 likes - 50 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJQbYjwxrhPm.md) - [plain]
 | 44 | [OT STAROTO](https://open.spotify.com/track/1uY6bR9vlVn1ZlAlK0FoEm) | [Bandata Na Ruba](https://open.spotify.com/artist/12fCNCkYtNfyBZ3zjFGri8), [MOMO RECORDS](https://open.spotify.com/artist/5f1C9EB4G4MrxxmWmZP5Wo), [Garjoka](https://open.spotify.com/artist/2HB7K5UdSuYXmdxsPkK8Tm), [Dim4ou](https://open.spotify.com/artist/6URykZzv72st8HDMcJNrsV) | [OT STAROTO](https://open.spotify.com/album/4ZDkJGTTGh9v4g4IvjW62V) | 3:51 |
 | 45 | [Забранените игри](https://open.spotify.com/track/23sidjYjCS6C2DNasaTBYv) | [Kiara](https://open.spotify.com/artist/3J4l3yj3cNs6TifveDvk9Z) | [Забранените игри](https://open.spotify.com/album/02SmLRl8xoFXYeDKf7fyeC) | 2:59 |
 | 46 | [Роклята ти пада](https://open.spotify.com/track/4SAkhbT3gRgT0vMhxQnwtT) | [Galin](https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai), [Yanitsa](https://open.spotify.com/artist/3a4iT4FdFp6x0IqVTl47vR) | [Роклята ти пада](https://open.spotify.com/album/21G1yBasNLkT1pjFXbMG7f) | 3:50 |
-| 47 | [Holly Jolly Christmas](https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 2:01 |
+| 47 | [Holly Jolly Christmas](https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas](https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un) | 1:59 |
 | 48 | [Vinovna](https://open.spotify.com/track/3rCr3GaLdvKdIaA3jJW50l) | [Emanuela](https://open.spotify.com/artist/1lxHE7dVKOVaIjGOIu8svG) | [Notarialno zaveren](https://open.spotify.com/album/6JOJoBWkGdgf1sCgtGyXjv) | 3:42 |
 | 49 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 50 | [Момче без сърце](https://open.spotify.com/track/751kslplg7iAx3bD98pZgs) | [Galin](https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai) | [Момче без сърце](https://open.spotify.com/album/0QhobJTe9QmWeatBHl6c71) | 4:01 |
 
-Snapshot ID: `MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MsNFEAAAAAAAAAAAAAAAAAAAAAAAAGVu`

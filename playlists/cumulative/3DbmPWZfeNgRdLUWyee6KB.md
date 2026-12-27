@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,844 songs - 4 day 11 hr 55 min
+1,846 songs - 4 day 12 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -574,6 +574,7 @@
 | [Ghosts We Outgrow](https://open.spotify.com/track/2GPIlG6RpB1owa9L4ymThA) | [Marionette Noir](https://open.spotify.com/artist/4rDm5cA7jpu6LF95zokjHA) | [The Quiet After Him](https://open.spotify.com/album/3hRLtNSZTZtdp7Sljym8Wc) | 4:38 | 2026-11-04 | 2026-12-04 |
 | [Giammatteo](https://open.spotify.com/track/7rqiD3ucbslzxgY7MV8z8Q) | [Daniele Foschia](https://open.spotify.com/artist/7p5aD6fiPyqk1EJcdrsJGJ) | [Giammatteo](https://open.spotify.com/album/0atOfzRYVlb5JyOUgu6dgd) | 3:35 | 2026-01-05 | 2026-02-03 |
 | [Gitani di camargue](https://open.spotify.com/track/4ebdvjJR1ILzkbmZwrodlJ) | [Erodoto Project](https://open.spotify.com/artist/0xRMcCIFa30RXvMGpTaDir) | [Molòn Labè \(Come and Get Them!\)](https://open.spotify.com/album/7IaWrlaoTDtILz5I2fzDY7) | 3:53 | 2023-04-20 | 2025-11-29 |
+| [Gli sbranati](https://open.spotify.com/track/3tnLdxQ8oou8ghXcADnQEr) | [VonDatty](https://open.spotify.com/artist/7uY2pBXQqjFoIoFRMdsB4I) | [Gli sbranati](https://open.spotify.com/album/6wV78NKLPQePX1tABeBiqi) | 4:56 | 2026-12-26 |  |
 | [Glimpse](https://open.spotify.com/track/6gLTJWbw0uEtvQi128RsdR) | [Field of View](https://open.spotify.com/artist/77F2OeJqiPVTeAwBeu2gxG) | [In My Own Way](https://open.spotify.com/album/5eBSKHjtj9mFF6QwkKYYBi) | 2:30 | 2026-04-21 | 2026-06-05 |
 | [Gloves and Pants](https://open.spotify.com/track/1hlahbgfZDJURKR0Rkbuz4) | [Echo Boulevard](https://open.spotify.com/artist/1gALePO988dZS6ODOta7q4) | [Gloves and Pants](https://open.spotify.com/album/4Dhr841dZ5UIfWigaDpEqp) | 3:09 | 2026-08-22 | 2026-09-17 |
 | [Glowing Cactus](https://open.spotify.com/track/22hpgnYXuwVD913Z6pqjm7) | [J\. Lee Bone](https://open.spotify.com/artist/6gGiDRa5txAU73w00S1zXs) | [Glowing Cactus](https://open.spotify.com/album/2nl2fjbG6SyUp8QOqGPU0w) | 3:17 | 2026-10-11 | 2026-11-12 |
@@ -1280,6 +1281,7 @@
 | [Rest In Me](https://open.spotify.com/track/5p1E3w1CRRyMoCSmA7vC9N) | [The Pleasure Merchants](https://open.spotify.com/artist/0HLhZJBnQ6Sz23PW4cIyHF) | [Rest In Me](https://open.spotify.com/album/1uZFqbuf6bwd2No55cGprC) | 4:09 | 2025-12-27 | 2026-01-24 |
 | [Resta qui](https://open.spotify.com/track/3DWXaxpZITEuneQtpqmnYS) | [R.A.L.P.H.](https://open.spotify.com/artist/0LdP1ZUQhcxTZj5DeRT4cY) | [Resta qui](https://open.spotify.com/album/615U7jBZ12XBVNJEUQRwCe) | 3:05 | 2026-04-04 | 2026-05-03 |
 | [Restiamo nemici](https://open.spotify.com/track/1OCFBrSkGhaZVR1k858Bst) | [kreio](https://open.spotify.com/artist/3kRclwJ3uJqLsAYwLLjcZK) | [Restiamo nemici](https://open.spotify.com/album/1KOrCzajSDTCz2vsY1cMIw) | 3:27 | 2026-04-21 | 2026-06-05 |
+| [Resurrection](https://open.spotify.com/track/30MIExzeIEg9qO0qctaVc6) | [Gabri\-Chily](https://open.spotify.com/artist/3vyUjKsXYCureiYWGU3u8k) | [Resurrection](https://open.spotify.com/album/4lB1KoH3ibE5kNSowTWazJ) | 4:04 | 2026-12-26 |  |
 | [Retorno do Dito Pródigo](https://open.spotify.com/track/2D6oww1SkDRuGu88srxGFT) | [Lóca](https://open.spotify.com/artist/2ECfxEdcFBvof4Ny6PCwBY) | [Retorno do Dito Pródigo](https://open.spotify.com/album/5oEtMWsJPd3s939btoWTuc) | 4:05 | 2026-05-20 | 2026-07-03 |
 | [Rewind](https://open.spotify.com/track/5SoFyOYhxezOJUihbnccUl) | [Cyfnos](https://open.spotify.com/artist/14ywOW1zA8u5jYhABPTkDr) | [Coda](https://open.spotify.com/album/0zE11JuqyTk2HdGeyhIGHZ) | 2:29 | 2026-01-05 | 2026-02-20 |
 | [Right By Me](https://open.spotify.com/track/4dkwAnUATnfpuxD0OejpSx) | [Schönfelder Entertainment](https://open.spotify.com/artist/6Sh7cBPFsRls63qlBK8Ldn) | [Right By Me](https://open.spotify.com/album/1TpzWay2SKms1hoVX4AZLi) | 3:11 | 2026-08-05 | 2026-09-17 |

@@ -1,6 +1,6 @@
 {
   "description": "Calm piano music for enhanced concentration.",
-  "num_followers": 1455066,
+  "num_followers": 1455006,
   "original_name": "Perfect Concentration",
   "owner": {
     "name": "Spotify",
@@ -187,6 +187,22 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
+        "name": "Lonely Lights",
+        "url": "https://open.spotify.com/album/7zERRdz6JnH1qndyc2KExU"
+      },
+      "artists": [
+        {
+          "name": "Into the Harmonies",
+          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
+        }
+      ],
+      "duration_ms": 155040,
+      "name": "Lonely Lights",
+      "url": "https://open.spotify.com/track/06W2idQQI9nToYkue7MSVw"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
         "name": "Alder",
         "url": "https://open.spotify.com/album/6uW1dHFYMcBynJexmoRdBl"
       },
@@ -215,22 +231,6 @@
       "duration_ms": 153681,
       "name": "The Heart Remembers",
       "url": "https://open.spotify.com/track/0yLqLsRqfODfUMYyUbOnqb"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
-        "name": "Lonely Lights",
-        "url": "https://open.spotify.com/album/7zERRdz6JnH1qndyc2KExU"
-      },
-      "artists": [
-        {
-          "name": "Into the Harmonies",
-          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
-        }
-      ],
-      "duration_ms": 155040,
-      "name": "Lonely Lights",
-      "url": "https://open.spotify.com/track/06W2idQQI9nToYkue7MSVw"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -363,22 +363,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Regarde les flammes danser",
-        "url": "https://open.spotify.com/album/1aFkM7ohLd3j6LmvMqgNQV"
-      },
-      "artists": [
-        {
-          "name": "Leo Nocta",
-          "url": "https://open.spotify.com/artist/1BOoMqm6EGpw6D36gt76PI"
-        }
-      ],
-      "duration_ms": 131960,
-      "name": "Regarde les flammes danser",
-      "url": "https://open.spotify.com/track/3FiarvAUxKc8N5uMT8yFKi"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Lost in your light",
         "url": "https://open.spotify.com/album/4OGR54PPjoNCX3HzqXfYNa"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 150183,
       "name": "Lost in your light",
       "url": "https://open.spotify.com/track/03WCxjmI3kGMf4UPMVcFHp"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Regarde les flammes danser",
+        "url": "https://open.spotify.com/album/1aFkM7ohLd3j6LmvMqgNQV"
+      },
+      "artists": [
+        {
+          "name": "Leo Nocta",
+          "url": "https://open.spotify.com/artist/1BOoMqm6EGpw6D36gt76PI"
+        }
+      ],
+      "duration_ms": 131960,
+      "name": "Regarde les flammes danser",
+      "url": "https://open.spotify.com/track/3FiarvAUxKc8N5uMT8yFKi"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Br\u00fblante",
-        "url": "https://open.spotify.com/album/61xylbaTzrl6BCKITSXEFN"
-      },
-      "artists": [
-        {
-          "name": "Lucien Valli\u00e8re",
-          "url": "https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G"
-        }
-      ],
-      "duration_ms": 144434,
-      "name": "Br\u00fblante",
-      "url": "https://open.spotify.com/track/1odAiMcVPK2ICByCZ47Uxk"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Lysithea",
         "url": "https://open.spotify.com/album/0j6dhJ8LwkmtCbTOYMdTH3"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 134512,
       "name": "Lysithea",
       "url": "https://open.spotify.com/track/4XBdquxpnwZRjFiM55TRkQ"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Br\u00fblante",
+        "url": "https://open.spotify.com/album/61xylbaTzrl6BCKITSXEFN"
+      },
+      "artists": [
+        {
+          "name": "Lucien Valli\u00e8re",
+          "url": "https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G"
+        }
+      ],
+      "duration_ms": 144434,
+      "name": "Br\u00fblante",
+      "url": "https://open.spotify.com/track/1odAiMcVPK2ICByCZ47Uxk"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Slowness Within",
-        "url": "https://open.spotify.com/album/17sb0A1FVV1alrS66l2vIa"
-      },
-      "artists": [
-        {
-          "name": "Into the Harmonies",
-          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
-        }
-      ],
-      "duration_ms": 127238,
-      "name": "Slowness Within",
-      "url": "https://open.spotify.com/track/37yMja7S79WxV3EmvEKR5F"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Quiet Steps",
         "url": "https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 166535,
       "name": "Quiet Steps",
       "url": "https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Slowness Within",
+        "url": "https://open.spotify.com/album/17sb0A1FVV1alrS66l2vIa"
+      },
+      "artists": [
+        {
+          "name": "Into the Harmonies",
+          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
+        }
+      ],
+      "duration_ms": 127238,
+      "name": "Slowness Within",
+      "url": "https://open.spotify.com/track/37yMja7S79WxV3EmvEKR5F"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Little Boy",
-        "url": "https://open.spotify.com/album/22j6ckEXQqatndRT7AFLYT"
-      },
-      "artists": [
-        {
-          "name": "Haru Kitamura",
-          "url": "https://open.spotify.com/artist/6qjQ8iKIjHkc6x5wodNJiD"
-        }
-      ],
-      "duration_ms": 122000,
-      "name": "Little Boy",
-      "url": "https://open.spotify.com/track/4ugfH6l185E6ahXiWQdmdD"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Tales of This",
         "url": "https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66"
       },
@@ -763,18 +747,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "The Opening",
-        "url": "https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb"
+        "name": "Little Boy",
+        "url": "https://open.spotify.com/album/22j6ckEXQqatndRT7AFLYT"
       },
       "artists": [
         {
-          "name": "M\u00f3ret Labino",
-          "url": "https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP"
+          "name": "Haru Kitamura",
+          "url": "https://open.spotify.com/artist/6qjQ8iKIjHkc6x5wodNJiD"
         }
       ],
-      "duration_ms": 140558,
-      "name": "The Opening",
-      "url": "https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP"
+      "duration_ms": 122000,
+      "name": "Little Boy",
+      "url": "https://open.spotify.com/track/4ugfH6l185E6ahXiWQdmdD"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -791,6 +775,22 @@
       "duration_ms": 158580,
       "name": "A Fresh Start",
       "url": "https://open.spotify.com/track/2jlX4uHv42kpI4RrkjF9LK"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "The Opening",
+        "url": "https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb"
+      },
+      "artists": [
+        {
+          "name": "M\u00f3ret Labino",
+          "url": "https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP"
+        }
+      ],
+      "duration_ms": 140558,
+      "name": "The Opening",
+      "url": "https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Remember those quiet evenings",
-        "url": "https://open.spotify.com/album/7CWDWm6UhHaEvXvNbSxzjl"
-      },
-      "artists": [
-        {
-          "name": "Ivan Blois",
-          "url": "https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp"
-        }
-      ],
-      "duration_ms": 156500,
-      "name": "Remember those quiet evenings",
-      "url": "https://open.spotify.com/track/6K6xmEal7cYw4UaWr5W88w"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Secret Meadow",
         "url": "https://open.spotify.com/album/3vqbinG3yAqZhYdCuq9eKM"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 147524,
       "name": "Secret Meadow",
       "url": "https://open.spotify.com/track/0CtYYa8anV9WcP4R7WEP6c"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Remember those quiet evenings",
+        "url": "https://open.spotify.com/album/7CWDWm6UhHaEvXvNbSxzjl"
+      },
+      "artists": [
+        {
+          "name": "Ivan Blois",
+          "url": "https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp"
+        }
+      ],
+      "duration_ms": 156500,
+      "name": "Remember those quiet evenings",
+      "url": "https://open.spotify.com/track/6K6xmEal7cYw4UaWr5W88w"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Find The Light Behind The Clouds",
-        "url": "https://open.spotify.com/album/3nfBykXL4VSjn141KAOKQq"
-      },
-      "artists": [
-        {
-          "name": "Muri\u00ebl Bostdorp",
-          "url": "https://open.spotify.com/artist/0X98pXmiqyxLXGiLjkj4rq"
-        }
-      ],
-      "duration_ms": 139885,
-      "name": "Find The Light Behind The Clouds",
-      "url": "https://open.spotify.com/track/6lO855y2athPU69GEgmFnV"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Men At Sea",
         "url": "https://open.spotify.com/album/5mv6rGTFnZoN2OFqOMZsfp"
       },
@@ -1083,18 +1067,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Autumnal",
-        "url": "https://open.spotify.com/album/7a7f6qmks202aOFuAfomMM"
+        "name": "Find The Light Behind The Clouds",
+        "url": "https://open.spotify.com/album/3nfBykXL4VSjn141KAOKQq"
       },
       "artists": [
         {
-          "name": "Max Dew",
-          "url": "https://open.spotify.com/artist/2BtPnrfL2fH8v7QrWO0mEW"
+          "name": "Muri\u00ebl Bostdorp",
+          "url": "https://open.spotify.com/artist/0X98pXmiqyxLXGiLjkj4rq"
         }
       ],
-      "duration_ms": 124416,
-      "name": "Autumnal",
-      "url": "https://open.spotify.com/track/6i653T49GCokF7aFcgG76h"
+      "duration_ms": 139885,
+      "name": "Find The Light Behind The Clouds",
+      "url": "https://open.spotify.com/track/6lO855y2athPU69GEgmFnV"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1111,6 +1095,22 @@
       "duration_ms": 143750,
       "name": "Azalea",
       "url": "https://open.spotify.com/track/0Y8MBkgAK872pVX48wWpL5"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Autumnal",
+        "url": "https://open.spotify.com/album/7a7f6qmks202aOFuAfomMM"
+      },
+      "artists": [
+        {
+          "name": "Max Dew",
+          "url": "https://open.spotify.com/artist/2BtPnrfL2fH8v7QrWO0mEW"
+        }
+      ],
+      "duration_ms": 124416,
+      "name": "Autumnal",
+      "url": "https://open.spotify.com/track/6i653T49GCokF7aFcgG76h"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Affection",
-        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
-      },
-      "artists": [
-        {
-          "name": "Robert Gafforelli",
-          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
-        }
-      ],
-      "duration_ms": 207219,
-      "name": "Affection",
-      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "The Magic of a Piano",
         "url": "https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 167844,
       "name": "The Magic of a Piano",
       "url": "https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Affection",
+        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
+      },
+      "artists": [
+        {
+          "name": "Robert Gafforelli",
+          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
+        }
+      ],
+      "duration_ms": 207219,
+      "name": "Affection",
+      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1883,22 +1883,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Over Quiet Water",
-        "url": "https://open.spotify.com/album/2uq2Cn4Bd5fmboZYmvaeYv"
-      },
-      "artists": [
-        {
-          "name": "B. Isidor",
-          "url": "https://open.spotify.com/artist/1TlpCopNm1IpA2d8mADVzy"
-        }
-      ],
-      "duration_ms": 160062,
-      "name": "Over Quiet Water",
-      "url": "https://open.spotify.com/track/3YiPKS1QLD6Tfnu267SjTv"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "In Passing",
         "url": "https://open.spotify.com/album/0qjys17O7yhsYvSEnu1FWF"
       },
@@ -1927,6 +1911,22 @@
       "duration_ms": 143709,
       "name": "Sunlight On Her Cheek",
       "url": "https://open.spotify.com/track/4bQfsF4r3GDqwhQk96vOze"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Over Quiet Water",
+        "url": "https://open.spotify.com/album/2uq2Cn4Bd5fmboZYmvaeYv"
+      },
+      "artists": [
+        {
+          "name": "B. Isidor",
+          "url": "https://open.spotify.com/artist/1TlpCopNm1IpA2d8mADVzy"
+        }
+      ],
+      "duration_ms": 160062,
+      "name": "Over Quiet Water",
+      "url": "https://open.spotify.com/track/3YiPKS1QLD6Tfnu267SjTv"
     },
     {
       "added_at": "2026-12-25 04:00:10",

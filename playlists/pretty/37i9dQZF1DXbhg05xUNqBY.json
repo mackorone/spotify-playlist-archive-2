@@ -1,6 +1,6 @@
 {
   "description": "Let go and let God.",
-  "num_followers": 344565,
+  "num_followers": 344556,
   "original_name": "Be Still",
   "owner": {
     "name": "Spotify",
@@ -483,6 +483,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "God Has Done",
+        "url": "https://open.spotify.com/album/1ziaEKFSpubNis50aiMcrg"
+      },
+      "artists": [
+        {
+          "name": "Victor Thompson",
+          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
+        }
+      ],
+      "duration_ms": 179817,
+      "name": "God Has Done",
+      "url": "https://open.spotify.com/track/3k3Ax0x2M9OJGLOEtix5YB"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "Help Me Try (Acoustic Versions)",
         "url": "https://open.spotify.com/album/4uXsPyBoc9uEWxNNZUtMoJ"
       },
@@ -499,22 +515,6 @@
       "duration_ms": 216111,
       "name": "Our Bread - Acoustic Version",
       "url": "https://open.spotify.com/track/7lLrhPJ83ThM2GN8Zau2N3"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "God Has Done",
-        "url": "https://open.spotify.com/album/1ziaEKFSpubNis50aiMcrg"
-      },
-      "artists": [
-        {
-          "name": "Victor Thompson",
-          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
-        }
-      ],
-      "duration_ms": 179817,
-      "name": "God Has Done",
-      "url": "https://open.spotify.com/track/3k3Ax0x2M9OJGLOEtix5YB"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -675,22 +675,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Soli Deo Gloria",
-        "url": "https://open.spotify.com/album/0QBE22A4wBg6TH3ajwRY5S"
-      },
-      "artists": [
-        {
-          "name": "Antoine Bradford",
-          "url": "https://open.spotify.com/artist/1FYE37rOHOrxO1lHAQUkCl"
-        }
-      ],
-      "duration_ms": 257903,
-      "name": "Soli Deo Gloria",
-      "url": "https://open.spotify.com/track/2bUGMRtFRUSxoDbhGtiutI"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "PERFECT LOVE",
         "url": "https://open.spotify.com/album/0PMxARqTORfITZcNB0DXKl"
       },
@@ -707,18 +691,34 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "I'm Going",
-        "url": "https://open.spotify.com/album/2hGXHWbl2zxJmfZpzBnc2X"
+        "name": "Soli Deo Gloria",
+        "url": "https://open.spotify.com/album/0QBE22A4wBg6TH3ajwRY5S"
       },
       "artists": [
         {
-          "name": "Chelsea Plank",
-          "url": "https://open.spotify.com/artist/2rZyX9csPrIfGn1E7iSF7y"
+          "name": "Antoine Bradford",
+          "url": "https://open.spotify.com/artist/1FYE37rOHOrxO1lHAQUkCl"
         }
       ],
-      "duration_ms": 239311,
-      "name": "I'm Going",
-      "url": "https://open.spotify.com/track/1x7ymQpO53Ln9wiTDTTbmM"
+      "duration_ms": 257903,
+      "name": "Soli Deo Gloria",
+      "url": "https://open.spotify.com/track/2bUGMRtFRUSxoDbhGtiutI"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Agnus Dei",
+        "url": "https://open.spotify.com/album/0FI9YzwKRttLTCbYj4kHor"
+      },
+      "artists": [
+        {
+          "name": "Megan Tibbits",
+          "url": "https://open.spotify.com/artist/3J84729yu2ddpUVNcbqeWQ"
+        }
+      ],
+      "duration_ms": 316343,
+      "name": "Agnus Dei",
+      "url": "https://open.spotify.com/track/3UTgRmOlROxB1Ly99MAMzv"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -743,18 +743,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Agnus Dei",
-        "url": "https://open.spotify.com/album/0FI9YzwKRttLTCbYj4kHor"
+        "name": "I'm Going",
+        "url": "https://open.spotify.com/album/2hGXHWbl2zxJmfZpzBnc2X"
       },
       "artists": [
         {
-          "name": "Megan Tibbits",
-          "url": "https://open.spotify.com/artist/3J84729yu2ddpUVNcbqeWQ"
+          "name": "Chelsea Plank",
+          "url": "https://open.spotify.com/artist/2rZyX9csPrIfGn1E7iSF7y"
         }
       ],
-      "duration_ms": 316343,
-      "name": "Agnus Dei",
-      "url": "https://open.spotify.com/track/3UTgRmOlROxB1Ly99MAMzv"
+      "duration_ms": 239311,
+      "name": "I'm Going",
+      "url": "https://open.spotify.com/track/1x7ymQpO53Ln9wiTDTTbmM"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1319,22 +1319,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "UNION",
-        "url": "https://open.spotify.com/album/0NNV9E7n3DiKP7bUZxXo20"
-      },
-      "artists": [
-        {
-          "name": "Mark Barlow",
-          "url": "https://open.spotify.com/artist/6hR5fuwetYvTHfea4EwHvl"
-        }
-      ],
-      "duration_ms": 246170,
-      "name": "UNION",
-      "url": "https://open.spotify.com/track/1hUMw4pYM4Gy5xDGC4TaNZ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "The One",
         "url": "https://open.spotify.com/album/4kMsE5VU9kluT1t8LjnjXi"
       },
@@ -1351,6 +1335,22 @@
       "duration_ms": 162142,
       "name": "The One",
       "url": "https://open.spotify.com/track/3ZJy2ZkZE0yAmTI6XlekFl"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "UNION",
+        "url": "https://open.spotify.com/album/0NNV9E7n3DiKP7bUZxXo20"
+      },
+      "artists": [
+        {
+          "name": "Mark Barlow",
+          "url": "https://open.spotify.com/artist/6hR5fuwetYvTHfea4EwHvl"
+        }
+      ],
+      "duration_ms": 246170,
+      "name": "UNION",
+      "url": "https://open.spotify.com/track/1hUMw4pYM4Gy5xDGC4TaNZ"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2003,22 +2003,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "God Is Love",
-        "url": "https://open.spotify.com/album/1qo1kILODkFrkg5oJTNGzL"
-      },
-      "artists": [
-        {
-          "name": "Paul Zach",
-          "url": "https://open.spotify.com/artist/6OXhFcIGqhYoum3CZBPF38"
-        }
-      ],
-      "duration_ms": 308560,
-      "name": "God Is Love",
-      "url": "https://open.spotify.com/track/4q5xJZOlHLtlnrN8P3oAXJ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Give Us Clean Hands",
         "url": "https://open.spotify.com/album/2MrH1aB26vqSLLxsNdUEUC"
       },
@@ -2047,6 +2031,22 @@
       "duration_ms": 308269,
       "name": "Voice So Precious",
       "url": "https://open.spotify.com/track/5NxUJEBbB0sMvpgzEsq3b2"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "God Is Love",
+        "url": "https://open.spotify.com/album/1qo1kILODkFrkg5oJTNGzL"
+      },
+      "artists": [
+        {
+          "name": "Paul Zach",
+          "url": "https://open.spotify.com/artist/6OXhFcIGqhYoum3CZBPF38"
+        }
+      ],
+      "duration_ms": 308560,
+      "name": "God Is Love",
+      "url": "https://open.spotify.com/track/4q5xJZOlHLtlnrN8P3oAXJ"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2123,22 +2123,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "In Returning and Rest",
-        "url": "https://open.spotify.com/album/749ia6qL8OJmKlQ2YgP7pl"
-      },
-      "artists": [
-        {
-          "name": "Doyina",
-          "url": "https://open.spotify.com/artist/73qNTHegO6mcJzMrkaZN91"
-        }
-      ],
-      "duration_ms": 176386,
-      "name": "In Returning and Rest",
-      "url": "https://open.spotify.com/track/2Xn3rQuKYB24vE05FmVrBT"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Do it Afraid",
         "url": "https://open.spotify.com/album/6GavSFP4o2UDFcNqK6LNAR"
       },
@@ -2155,6 +2139,22 @@
       "duration_ms": 164605,
       "name": "Do it Afraid",
       "url": "https://open.spotify.com/track/0StcAP13GuQxuhkC8JNTzd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "In Returning and Rest",
+        "url": "https://open.spotify.com/album/749ia6qL8OJmKlQ2YgP7pl"
+      },
+      "artists": [
+        {
+          "name": "Doyina",
+          "url": "https://open.spotify.com/artist/73qNTHegO6mcJzMrkaZN91"
+        }
+      ],
+      "duration_ms": 176386,
+      "name": "In Returning and Rest",
+      "url": "https://open.spotify.com/track/2Xn3rQuKYB24vE05FmVrBT"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2467,6 +2467,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "God I'm Just Grateful",
+        "url": "https://open.spotify.com/album/3Ku3hlCOpPp4pUzvb7ZKx0"
+      },
+      "artists": [
+        {
+          "name": "Lullapop",
+          "url": "https://open.spotify.com/artist/1sJhbiQRSIKZeTYEZfzBSV"
+        }
+      ],
+      "duration_ms": 154213,
+      "name": "God I'm Just Grateful",
+      "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "For Future Reference",
         "url": "https://open.spotify.com/album/2n8mfMw3npk0pm6yJ4XrRT"
       },
@@ -2519,38 +2535,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "How Long?",
-        "url": "https://open.spotify.com/album/48hqK0OMQ1PTPcZFXHNWCq"
-      },
-      "artists": [
-        {
-          "name": "Sarah Juers",
-          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
-        }
-      ],
-      "duration_ms": 126000,
-      "name": "How Long?",
-      "url": "https://open.spotify.com/track/0q26Gae4J6oq6BswvzIu2l"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "God I'm Just Grateful",
-        "url": "https://open.spotify.com/album/3Ku3hlCOpPp4pUzvb7ZKx0"
-      },
-      "artists": [
-        {
-          "name": "Lullapop",
-          "url": "https://open.spotify.com/artist/1sJhbiQRSIKZeTYEZfzBSV"
-        }
-      ],
-      "duration_ms": 154213,
-      "name": "God I'm Just Grateful",
-      "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Where You Found Me",
         "url": "https://open.spotify.com/album/5Ek7IXlnZTsHTHmC8kTxt7"
       },
@@ -2563,6 +2547,22 @@
       "duration_ms": 320580,
       "name": "Seen What I Have Seen",
       "url": "https://open.spotify.com/track/0ICgAlYUYUr0snPhO4LwfK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "How Long?",
+        "url": "https://open.spotify.com/album/48hqK0OMQ1PTPcZFXHNWCq"
+      },
+      "artists": [
+        {
+          "name": "Sarah Juers",
+          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
+        }
+      ],
+      "duration_ms": 126000,
+      "name": "How Long?",
+      "url": "https://open.spotify.com/track/0q26Gae4J6oq6BswvzIu2l"
     },
     {
       "added_at": "2026-12-07 12:00:19",

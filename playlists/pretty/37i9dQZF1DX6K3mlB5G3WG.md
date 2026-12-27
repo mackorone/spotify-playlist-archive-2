@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 
 > The Kolors in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,297 likes - 100 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,294 likes - 100 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 | 99 | [CLASSE '99](https://open.spotify.com/track/0zWdI8zvYvBOooxnM0iHmu) | [Saitta](https://open.spotify.com/artist/6MJnrBcAbw4LkPo9Albwd6) | [CLASSE '99](https://open.spotify.com/album/4G5vtBEEKPRV3ho0QDw7VO) | 3:00 |
 | 100 | [Scivoli](https://open.spotify.com/track/0EDdvUUGMVah70HPQm2Has) | [ggiovanni](https://open.spotify.com/artist/1oT8K7RFmacAPafRlcdnw9) | [Scivoli](https://open.spotify.com/album/6soJsYXi5F83OLgOVaWczb) | 2:35 |
 
-Snapshot ID: `AAAAAFQ6DIC4TPrsC1kdAR3IvUPch2QQ`
+Snapshot ID: `AAAAAPrSexqDTBcByzxbUuInWwjmtdiy`

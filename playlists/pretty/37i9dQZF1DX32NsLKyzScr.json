@@ -1,12 +1,12 @@
 {
   "description": "Tap it back or go for a spin with these uptempo tracks!",
-  "num_followers": 2577365,
+  "num_followers": 2577333,
   "original_name": "Power Hour",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEW+AHv90mdAZPbaM+SOl6DKF7zb",
+  "snapshot_id": "AAAAADFlh7vwdzsZ37mh4H+GX6S4Ks/v",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:52",
@@ -787,26 +787,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Beautiful (with Joji)",
-        "url": "https://open.spotify.com/album/2CpahiICjXexEynp7scGe4"
-      },
-      "artists": [
-        {
-          "name": "Anyma",
-          "url": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN"
-        },
-        {
-          "name": "Joji",
-          "url": "https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"
-        }
-      ],
-      "duration_ms": 215433,
-      "name": "Beautiful (with Joji)",
-      "url": "https://open.spotify.com/track/1vH3BkNnHqOpWA4jsmDEH2"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Mi Amor",
         "url": "https://open.spotify.com/album/1HIErToMnLsPxdZkoO8nYm"
       },
@@ -827,6 +807,26 @@
       "duration_ms": 207619,
       "name": "Mi Amor",
       "url": "https://open.spotify.com/track/2lqIo3RA26lhBY2DMDSZxG"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "Beautiful (with Joji)",
+        "url": "https://open.spotify.com/album/2CpahiICjXexEynp7scGe4"
+      },
+      "artists": [
+        {
+          "name": "Anyma",
+          "url": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN"
+        },
+        {
+          "name": "Joji",
+          "url": "https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"
+        }
+      ],
+      "duration_ms": 215433,
+      "name": "Beautiful (with Joji)",
+      "url": "https://open.spotify.com/track/1vH3BkNnHqOpWA4jsmDEH2"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -907,6 +907,26 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Somebody Told Me (Solomun Remix)",
+        "url": "https://open.spotify.com/album/6rjpmpU3SWEp4zSn17JWcv"
+      },
+      "artists": [
+        {
+          "name": "The Killers",
+          "url": "https://open.spotify.com/artist/0C0XlULifJtAgn6ZNCW2eu"
+        },
+        {
+          "name": "Solomun",
+          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
+        }
+      ],
+      "duration_ms": 221262,
+      "name": "Somebody Told Me - Solomun Remix",
+      "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "Beautiful Places",
         "url": "https://open.spotify.com/album/5VazojcPIKmubxUoM69WLi"
       },
@@ -971,22 +991,22 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Somebody Told Me (Solomun Remix)",
-        "url": "https://open.spotify.com/album/6rjpmpU3SWEp4zSn17JWcv"
+        "name": "Ghost Dance",
+        "url": "https://open.spotify.com/album/3OCShZ7NWWQIBte2YbBDZB"
       },
       "artists": [
         {
-          "name": "The Killers",
-          "url": "https://open.spotify.com/artist/0C0XlULifJtAgn6ZNCW2eu"
+          "name": "Brunello",
+          "url": "https://open.spotify.com/artist/7FZIk8RSha4GBa4ZEPuytU"
         },
         {
-          "name": "Solomun",
-          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
+          "name": "Vargas",
+          "url": "https://open.spotify.com/artist/5QYFmxyElbfvHtovLIsjDb"
         }
       ],
-      "duration_ms": 221262,
-      "name": "Somebody Told Me - Solomun Remix",
-      "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
+      "duration_ms": 372480,
+      "name": "Ghost Dance",
+      "url": "https://open.spotify.com/track/3x6CEyquRREaQ9ZBbBhrGe"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1007,26 +1027,6 @@
       "duration_ms": 163373,
       "name": "Caught Up",
       "url": "https://open.spotify.com/track/1GwI8ik0vvF625erRXLYY8"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Ghost Dance",
-        "url": "https://open.spotify.com/album/3OCShZ7NWWQIBte2YbBDZB"
-      },
-      "artists": [
-        {
-          "name": "Brunello",
-          "url": "https://open.spotify.com/artist/7FZIk8RSha4GBa4ZEPuytU"
-        },
-        {
-          "name": "Vargas",
-          "url": "https://open.spotify.com/artist/5QYFmxyElbfvHtovLIsjDb"
-        }
-      ],
-      "duration_ms": 372480,
-      "name": "Ghost Dance",
-      "url": "https://open.spotify.com/track/3x6CEyquRREaQ9ZBbBhrGe"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1055,6 +1055,22 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "This One Is For All The Ravers",
+        "url": "https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR"
+      },
+      "artists": [
+        {
+          "name": "KI/KI",
+          "url": "https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS"
+        }
+      ],
+      "duration_ms": 191224,
+      "name": "This One Is For All The Ravers",
+      "url": "https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "ALL THE TIME",
         "url": "https://open.spotify.com/album/6wDs2CP86hhNiDlySlMgZy"
       },
@@ -1075,22 +1091,6 @@
       "duration_ms": 180340,
       "name": "ALL THE TIME",
       "url": "https://open.spotify.com/track/1V8eQfZ1zpcdA9ctIb6fY7"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "This One Is For All The Ravers",
-        "url": "https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR"
-      },
-      "artists": [
-        {
-          "name": "KI/KI",
-          "url": "https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS"
-        }
-      ],
-      "duration_ms": 191224,
-      "name": "This One Is For All The Ravers",
-      "url": "https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1267,26 +1267,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Time",
-        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
-      },
-      "artists": [
-        {
-          "name": "Alok",
-          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
-        },
-        {
-          "name": "Massano",
-          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
-        }
-      ],
-      "duration_ms": 172615,
-      "name": "Time",
-      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Ultimate",
         "url": "https://open.spotify.com/album/1J0amqaJF8C6UEDaoIhha4"
       },
@@ -1307,6 +1287,26 @@
       "duration_ms": 135230,
       "name": "Ultimate",
       "url": "https://open.spotify.com/track/0lBxnukGy2HjeXA4RFXPZM"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "Time",
+        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Massano",
+          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
+        }
+      ],
+      "duration_ms": 172615,
+      "name": "Time",
+      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1531,26 +1531,18 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Dracula (with JENNIE) [Boys Noize Disko Version]",
-        "url": "https://open.spotify.com/album/3SjpreHDixSfXNxVNJDU0s"
+        "name": "The Unknown",
+        "url": "https://open.spotify.com/album/4RD2yEu3rj3Ypc7u3xgW8n"
       },
       "artists": [
         {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        },
-        {
-          "name": "JENNIE",
-          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
-        },
-        {
-          "name": "Boys Noize",
-          "url": "https://open.spotify.com/artist/62k5LKMhymqlDNo2DWOvvv"
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
         }
       ],
-      "duration_ms": 240318,
-      "name": "Dracula (with JENNIE) - Boys Noize Disko Version",
-      "url": "https://open.spotify.com/track/53AnN5mzvc62M1KOT45ffl"
+      "duration_ms": 183515,
+      "name": "The Unknown",
+      "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1571,18 +1563,26 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "The Unknown",
-        "url": "https://open.spotify.com/album/4RD2yEu3rj3Ypc7u3xgW8n"
+        "name": "Dracula (with JENNIE) [Boys Noize Disko Version]",
+        "url": "https://open.spotify.com/album/3SjpreHDixSfXNxVNJDU0s"
       },
       "artists": [
         {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "JENNIE",
+          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+        },
+        {
+          "name": "Boys Noize",
+          "url": "https://open.spotify.com/artist/62k5LKMhymqlDNo2DWOvvv"
         }
       ],
-      "duration_ms": 183515,
-      "name": "The Unknown",
-      "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
+      "duration_ms": 240318,
+      "name": "Dracula (with JENNIE) - Boys Noize Disko Version",
+      "url": "https://open.spotify.com/track/53AnN5mzvc62M1KOT45ffl"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1719,6 +1719,26 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Rivers",
+        "url": "https://open.spotify.com/album/1RtBxchPVfar3NI1jY35O8"
+      },
+      "artists": [
+        {
+          "name": "AFROJACK",
+          "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
+        },
+        {
+          "name": "Am\u00e9l",
+          "url": "https://open.spotify.com/artist/6OHd6Z5k9ZmBJ91oqeSpDG"
+        }
+      ],
+      "duration_ms": 202739,
+      "name": "Rivers",
+      "url": "https://open.spotify.com/track/77QlT4RN0SUlGG1nasBR16"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "When The Light Breaks",
         "url": "https://open.spotify.com/album/1TUAfWl3NJj9yG1Bv9LwvA"
       },
@@ -1739,26 +1759,6 @@
       "duration_ms": 213554,
       "name": "When The Light Breaks",
       "url": "https://open.spotify.com/track/5rPj0HY2HsT8qneZQL0jJk"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Rivers",
-        "url": "https://open.spotify.com/album/1RtBxchPVfar3NI1jY35O8"
-      },
-      "artists": [
-        {
-          "name": "AFROJACK",
-          "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
-        },
-        {
-          "name": "Am\u00e9l",
-          "url": "https://open.spotify.com/artist/6OHd6Z5k9ZmBJ91oqeSpDG"
-        }
-      ],
-      "duration_ms": 202739,
-      "name": "Rivers",
-      "url": "https://open.spotify.com/track/77QlT4RN0SUlGG1nasBR16"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -2175,6 +2175,30 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Open Up",
+        "url": "https://open.spotify.com/album/192Pzuh4HmahIX9GQiLqaH"
+      },
+      "artists": [
+        {
+          "name": "Victor Ruiz",
+          "url": "https://open.spotify.com/artist/0xgdNNa5mIbnJKp8AG8S4z"
+        },
+        {
+          "name": "Kos:mo",
+          "url": "https://open.spotify.com/artist/0DlU4o8v7xq5AnJTFb6onr"
+        },
+        {
+          "name": "Jabul",
+          "url": "https://open.spotify.com/artist/2cHjzwS2x8PxOhEW5kJ29T"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "Open Up",
+      "url": "https://open.spotify.com/track/1AvTBZBEpgAmfUGw4iDGzT"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "Another Life",
         "url": "https://open.spotify.com/album/3II7Hydkx3F4yOXdUGntwJ"
       },
@@ -2211,30 +2235,6 @@
       "duration_ms": 172941,
       "name": "All My Life (feat. John Martin)",
       "url": "https://open.spotify.com/track/6ad31Nv4XWsxZqNGWzOcEd"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Open Up",
-        "url": "https://open.spotify.com/album/192Pzuh4HmahIX9GQiLqaH"
-      },
-      "artists": [
-        {
-          "name": "Victor Ruiz",
-          "url": "https://open.spotify.com/artist/0xgdNNa5mIbnJKp8AG8S4z"
-        },
-        {
-          "name": "Kos:mo",
-          "url": "https://open.spotify.com/artist/0DlU4o8v7xq5AnJTFb6onr"
-        },
-        {
-          "name": "Jabul",
-          "url": "https://open.spotify.com/artist/2cHjzwS2x8PxOhEW5kJ29T"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "Open Up",
-      "url": "https://open.spotify.com/track/1AvTBZBEpgAmfUGw4iDGzT"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -2487,26 +2487,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Welcome 2 Miami",
-        "url": "https://open.spotify.com/album/5fYN1CVZnEcvflPDa0UvHW"
-      },
-      "artists": [
-        {
-          "name": "DANNY AVILA",
-          "url": "https://open.spotify.com/artist/1Xv1qZHJ1hnRlWHRTZ3uci"
-        },
-        {
-          "name": "Nicole Moudaber",
-          "url": "https://open.spotify.com/artist/7ixDtqtITfqx5lZQGh5gKe"
-        }
-      ],
-      "duration_ms": 192923,
-      "name": "Welcome 2 Miami",
-      "url": "https://open.spotify.com/track/1cKE1icepv5syN00224VYX"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "High On A Feeling",
         "url": "https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR"
       },
@@ -2527,6 +2507,26 @@
       "duration_ms": 211535,
       "name": "High On A Feeling",
       "url": "https://open.spotify.com/track/2VatF2I9Ycq1m81JFzwPML"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "Welcome 2 Miami",
+        "url": "https://open.spotify.com/album/5fYN1CVZnEcvflPDa0UvHW"
+      },
+      "artists": [
+        {
+          "name": "DANNY AVILA",
+          "url": "https://open.spotify.com/artist/1Xv1qZHJ1hnRlWHRTZ3uci"
+        },
+        {
+          "name": "Nicole Moudaber",
+          "url": "https://open.spotify.com/artist/7ixDtqtITfqx5lZQGh5gKe"
+        }
+      ],
+      "duration_ms": 192923,
+      "name": "Welcome 2 Miami",
+      "url": "https://open.spotify.com/track/1cKE1icepv5syN00224VYX"
     },
     {
       "added_at": "2026-12-18 05:00:52",

@@ -4,7 +4,7 @@
 
 > 世界中のロックシーンを彩る話題曲をチェック。Cover: South Arcade
 
-2,468 songs - 6 day 0 hr 22 min
+2,469 songs - 6 day 0 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@
 | [All over me](https://open.spotify.com/track/4DHDIHlWldxXFqCugQCq8m) | [HAIM](https://open.spotify.com/artist/4Ui2kfOqGujY81UcPrb5KE) | [I quit](https://open.spotify.com/album/2Ub8XBjb6OsCIwM8KA9Sa6) | 3:22 | 2025-06-19 | 2025-10-03 |
 | [All the Noise](https://open.spotify.com/track/6Tgj4AN3ufqIeIVqxnCE1N) | [Spacey Jane](https://open.spotify.com/artist/6V70yeZQCoSR2M3fyW8qiA) | [All the Noise](https://open.spotify.com/album/1vqh5RgezLNVZwDLxTsdKc) | 2:59 | 2025-01-23 | 2025-03-17 |
 | [All Tomorrows](https://open.spotify.com/track/0O2gPm9esN8EvppEUJM93k) | [DYGL](https://open.spotify.com/artist/43kKsfG1eZSFW785NtHDYs) | [All Tomorrows](https://open.spotify.com/album/2ZtExOtOCWer99GzPkT5jW) | 4:02 | 2026-03-19 | 2026-04-10 |
+| [Allergic To Myself](https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Allergic To Myself](https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG) | 2:43 | 2026-12-17 |  |
 | [Alligator](https://open.spotify.com/track/7Ji5WgryQfftdi7zN4BPUM) | [Billy Raffoul](https://open.spotify.com/artist/5gw5ANPCVcxU0maLiGRzzP) | [I Wish You Were Here](https://open.spotify.com/album/79rdMg18u6pvwJLTEFQ8cy) | 2:45 | 2023-03-23 | 2023-03-31 |
 | [Alma Mater](https://open.spotify.com/track/0XJ5H4jtFNrlywhYkhjCcb) | [Bleachers](https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI) | [Alma Mater](https://open.spotify.com/album/33ZsoPlzcb0TXIdZQlSqHH) | 3:30 | 2023-11-16 | 2023-11-24 |
 | [Almost Like Being in Love](https://open.spotify.com/track/3qizV4OtxenPpgi4GIGR2U) | [Rod Stewart](https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT), [Jools Holland](https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e) | [Almost Like Being in Love](https://open.spotify.com/album/0Nh59ZpVKxw8TM7nHNEOYk) | 2:39 | 2023-12-07 | 2023-12-15 |
@@ -1219,7 +1220,7 @@
 | [Leap Years](https://open.spotify.com/track/5VaWu5KxCmOdp7RDLodofW) | [One Step Closer](https://open.spotify.com/artist/4yGs9CrVnCHJ96553ySxFb) | [Leap Years](https://open.spotify.com/album/4wzM7nTc1gGCQheDLFRRqo) | 2:39 | 2024-02-29 | 2024-03-08 |
 | [Leave Her](https://open.spotify.com/track/4AbYZMzeVqGE8Ys4wbI0PT) | [d4vd](https://open.spotify.com/artist/5y8tKLUfMvliMe8IKamR32) | [Withering](https://open.spotify.com/album/1EX0HxNyID0uOOiKeYF9wG) | 2:44 | 2024-02-08 | 2025-07-04 |
 | [LEAVE IT ALL BEHIND](https://open.spotify.com/track/6OuMeKOWACC0acKVleXvTC) | [F.HERO](https://open.spotify.com/artist/2MnMuRYL9qsGvWPsZGeDGQ), [Bodyslam](https://open.spotify.com/artist/76VTagPgPgPlFE7hfjT0Zt), [BABYMETAL](https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq) | [LEAVE IT ALL BEHIND](https://open.spotify.com/album/1MIXnmRStAxYzf7qufHpLR) | 4:07 | 2024-03-14 | 2024-03-22 |
-| [Leave Me Behind](https://open.spotify.com/track/725iRJfbDtAXjWiO3pDIpQ) | [Nickelback](https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF) | [Leave Me Behind](https://open.spotify.com/album/0PTnNwY4AWv7JaUJlq3IiE) | 3:48 | 2026-08-21 |  |
+| [Leave Me Behind](https://open.spotify.com/track/725iRJfbDtAXjWiO3pDIpQ) | [Nickelback](https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF) | [Leave Me Behind](https://open.spotify.com/album/0PTnNwY4AWv7JaUJlq3IiE) | 3:48 | 2026-08-21 | 2026-12-27 |
 | [Lecture 25](https://open.spotify.com/track/5NKOEid35mXxvcPbV11pLb) | [My New Band Believe](https://open.spotify.com/artist/5bPSCPf8wOY03ENKd6Aw9O) | [Lecture 25](https://open.spotify.com/album/1t0OR1fkgxJon5CAosQWMl) | 3:06 | 2026-03-05 | 2026-03-13 |
 | [Left Behind](https://open.spotify.com/track/1fELNqKkbCNDWpxJHOXuVY) | [The Plot In You](https://open.spotify.com/artist/1cJ5tVoeAEFcZBAwSZ0CtF) | [Left Behind \(Acoustic\)](https://open.spotify.com/album/3vXU8TC9EDEdmnRUoGuOb1) | 3:26 | 2024-02-01 | 2024-03-13 |
 | [Left Behind](https://open.spotify.com/track/5G6jZFDAFlpAA9v5LTV4NI) | [The Plot In You](https://open.spotify.com/artist/1cJ5tVoeAEFcZBAwSZ0CtF) | [Left Behind](https://open.spotify.com/album/2efABZ7jsJTkRkZALraqEM) | 3:26 | 2023-04-14 | 2024-01-18 |

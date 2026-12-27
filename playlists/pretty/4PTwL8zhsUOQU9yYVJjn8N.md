@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/4PTwL8zhsUOQU9yYVJjn8N.md) - [plain]
 
 ### [^\_^ All kittydog songs](https://open.spotify.com/playlist/4PTwL8zhsUOQU9yYVJjn8N)
 
-> Includes instrumentals , collabs, ect blahblah balb yeah their other songs are on her soundcloud ! These r js all the song they made on spotify
+> Includes instrumentals , collabs, ect blahblah balb yeah their other songs are on her soundcloud ! These r js all the song they made on spotify — I DONT SUPPORT KITTYDOG!!😅😅
 
 [sharpness](https://open.spotify.com/user/31chgttghqjpipwv6lmleig6cssq) - 437 likes - 277 songs - 8 hr 52 min
 
@@ -205,9 +205,9 @@ pretty - [cumulative](/playlists/cumulative/4PTwL8zhsUOQU9yYVJjn8N.md) - [plain]
 | 195 | [Anymore](https://open.spotify.com/track/6pfSkblIvBclJXPvFcwNaf) | [MADAME SCARLETT](https://open.spotify.com/artist/4mg8GHGlnYZLHI57YAPU1P), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [ANYMORE](https://open.spotify.com/album/7zB4u0DjsIia8iT1Or7FXF) | 2:12 |
 | 196 | [Anymore \- Phantom Edition](https://open.spotify.com/track/0qy6FxHLmUMhiJIYFCgCvc) | [MADAME SCARLETT](https://open.spotify.com/artist/4mg8GHGlnYZLHI57YAPU1P) | [ANYMORE](https://open.spotify.com/album/7zB4u0DjsIia8iT1Or7FXF) | 3:15 |
 | 197 | [Pity Party](https://open.spotify.com/track/3rR2rXXBCei5ila2JH1RLL) | [Belak](https://open.spotify.com/artist/2y83yKCgoia21m1ot4WxPL), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [Pity Party](https://open.spotify.com/album/39OWPReW8XvQn3dRSCkqNL) | 2:53 |
-| 198 | [fresh carcasses.](https://open.spotify.com/track/5znRinARbnUolImY145V1A) | [heykalil](https://open.spotify.com/artist/3JFj1ZTOTyjXo17ajYfYiZ), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v), [yanno](https://open.spotify.com/artist/2HA2MA1o03ZV3hsHCvlH2J) | [bunnywonderland.deluxe](https://open.spotify.com/album/7FiZcYqaMGucvlKaFR4Wsz) | 3:28 |
+| 198 | [fresh carcasses.](https://open.spotify.com/track/5znRinARbnUolImY145V1A) | [heykalil](https://open.spotify.com/artist/3JFj1ZTOTyjXo17ajYfYiZ), [yanno](https://open.spotify.com/artist/2HA2MA1o03ZV3hsHCvlH2J) | [bunnywonderland.deluxe](https://open.spotify.com/album/7FiZcYqaMGucvlKaFR4Wsz) | 3:28 |
 | 199 | [fresh carcasses.](https://open.spotify.com/track/7gRlBmCxBdIpn14Y9aqq3I) | [heykalil](https://open.spotify.com/artist/3JFj1ZTOTyjXo17ajYfYiZ), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [fresh carcasses.](https://open.spotify.com/album/2m8hrKWHyfaqrybfcAmEEH) | 3:16 |
-| 200 | [fresh carcasses.](https://open.spotify.com/track/2oIaAK3Bg5bQ8qZQ7gYZoT) | [heykalil](https://open.spotify.com/artist/3JFj1ZTOTyjXo17ajYfYiZ), [yanno](https://open.spotify.com/artist/2HA2MA1o03ZV3hsHCvlH2J), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [bunny wonderland](https://open.spotify.com/album/0qjsg1otuIsBLC77UBm6ET) | 3:28 |
+| 200 | [fresh carcasses.](https://open.spotify.com/track/2oIaAK3Bg5bQ8qZQ7gYZoT) | [heykalil](https://open.spotify.com/artist/3JFj1ZTOTyjXo17ajYfYiZ), [yanno](https://open.spotify.com/artist/2HA2MA1o03ZV3hsHCvlH2J) | [bunny wonderland](https://open.spotify.com/album/0qjsg1otuIsBLC77UBm6ET) | 3:28 |
 | 201 | [rose tints](https://open.spotify.com/track/5PcC91JT46zbmpSXO4htwO) | [Joshua Lanuarii](https://open.spotify.com/artist/5UrcSa9Z62ghyOdApP1Uyw), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [AWAY FROM WHAT MATTERS](https://open.spotify.com/album/4BFOVKidGy8yuH8JbM6iI2) | 3:14 |
 | 202 | [Stay true](https://open.spotify.com/track/2lS3JK9ZgW47cMsxYbGV0x) | [Learke](https://open.spotify.com/artist/5rEAVvM5n9AgQAmkVSdn8A), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [tired brain analysis](https://open.spotify.com/album/0LiiAziPBESMJM0An8mctj) | 4:08 |
 | 203 | [Tell me!!](https://open.spotify.com/track/4JqNAoZkRgZZrZPgmQe2PI) | [Learke](https://open.spotify.com/artist/5rEAVvM5n9AgQAmkVSdn8A), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [tired brain analysis](https://open.spotify.com/album/0LiiAziPBESMJM0An8mctj) | 3:13 |
@@ -286,4 +286,4 @@ pretty - [cumulative](/playlists/cumulative/4PTwL8zhsUOQU9yYVJjn8N.md) - [plain]
 | 276 | [FREEMYSOUL](https://open.spotify.com/track/4H7n1ZRInTptvHZ5Qpl0RP) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [FREEMYSOUL](https://open.spotify.com/album/5RrHs976XuFkbzJBzR2DKA) | 1:36 |
 | 277 | [lost in The Moment!!!](https://open.spotify.com/track/3hWFwUUzJfKDPXmftJOjHI) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [lost in The Moment!!!](https://open.spotify.com/album/5bOB6F46GPIgJ73jigYkfz) | 2:42 |
 
-Snapshot ID: `AAAAutEoXsjLy+3MS02sivbXcldiC3EY`
+Snapshot ID: `AAAAu2//pF3a/ozIJl+luDROrh9OtbgH`

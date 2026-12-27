@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 
 > Loksins New Music Friday! Ný tónlist frá Jimi Somewhere, FKA Twigs og mörgum fleirum!
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,743 likes - 46 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,740 likes - 46 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,8 +21,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 11 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
 | 12 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
 | 13 | [A World So Cold](https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu) | [Smash Into Pieces](https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq) | [A World So Cold](https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY) | 3:31 |
-| 14 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
-| 15 | [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 |
+| 14 | [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 |
+| 15 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
 | 16 | [Cigarette Daydreams](https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5) | [colby!](https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl) | [Cigarette Daydreams](https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi) | 3:29 |
 | 17 | [FRSH UT](https://open.spotify.com/track/2OBor9MxkV7f4m5xEBfqKL) | [GULEED](https://open.spotify.com/artist/1Mw40k757jZuiL0NIJpdO5) | [FRSH UT](https://open.spotify.com/album/5kaO7gCEOEoqicLYLMjCi1) | 2:31 |
 | 18 | [louisiana](https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n) | [wadiwasneverhere](https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg) | [louisiana](https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy) | 3:18 |

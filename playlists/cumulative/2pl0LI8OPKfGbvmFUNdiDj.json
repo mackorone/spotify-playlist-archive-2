@@ -951,6 +951,24 @@
     },
     {
       "album": {
+        "name": "Asaras",
+        "url": "https://open.spotify.com/album/3nXKijrySo0UHIhZCGwY4c"
+      },
+      "artists": [
+        {
+          "name": "Revolana",
+          "url": "https://open.spotify.com/artist/10GMiQxPVYdUZ5OceNBtNC"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183442,
+      "name": "Asaras",
+      "url": "https://open.spotify.com/track/62xq9WdgHyP5cbRv0F52gV"
+    },
+    {
+      "album": {
         "name": "Lifelike Figures",
         "url": "https://open.spotify.com/album/2eRVXNj2T29DPJqFsB7A7H"
       },
@@ -4369,6 +4387,24 @@
     },
     {
       "album": {
+        "name": "Graves Of Hearts",
+        "url": "https://open.spotify.com/album/6HkaORs5i2grjnS2rZDhq8"
+      },
+      "artists": [
+        {
+          "name": "Rue Rue",
+          "url": "https://open.spotify.com/artist/78cnqjlGd1LUdz4zt5AgxU"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156129,
+      "name": "Graves Of Hearts",
+      "url": "https://open.spotify.com/track/7s616pVB5CcOUV3H2zRoa0"
+    },
+    {
+      "album": {
         "name": "Superstitions Fade",
         "url": "https://open.spotify.com/album/6q7sbsq8GVQTzrk4LujFkm"
       },
@@ -6851,6 +6887,24 @@
     },
     {
       "album": {
+        "name": "Memphis 3",
+        "url": "https://open.spotify.com/album/27VNYFFSUzJb8GzJkMHJuX"
+      },
+      "artists": [
+        {
+          "name": "Graveyard Choir",
+          "url": "https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263148,
+      "name": "Memphis 3",
+      "url": "https://open.spotify.com/track/6khSbTIfn5sZATx7AA0UNd"
+    },
+    {
+      "album": {
         "name": "MERKAV\u00c1",
         "url": "https://open.spotify.com/album/5TvvDO3PiMc1kfoRblhIy9"
       },
@@ -7556,6 +7610,24 @@
       "duration_ms": 221048,
       "name": "Note To Myself",
       "url": "https://open.spotify.com/track/5gicU7deaXdsF7tY9Ofy7y"
+    },
+    {
+      "album": {
+        "name": "Ocean",
+        "url": "https://open.spotify.com/album/29j2MOCylrdPwx0uE8zGfQ"
+      },
+      "artists": [
+        {
+          "name": "Lunna Lucci",
+          "url": "https://open.spotify.com/artist/30IVnXMgAE5SH1SzymlePr"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215913,
+      "name": "Ocean",
+      "url": "https://open.spotify.com/track/0zJluBh4nDegpYeSNeD4d0"
     },
     {
       "album": {
@@ -8551,6 +8623,24 @@
     },
     {
       "album": {
+        "name": "Pesto",
+        "url": "https://open.spotify.com/album/2CJ8AbWk8ymw5Mv2Lr6wHJ"
+      },
+      "artists": [
+        {
+          "name": "Pesto",
+          "url": "https://open.spotify.com/artist/541LPFSazdFRmwH8h08ixh"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291883,
+      "name": "Rota",
+      "url": "https://open.spotify.com/track/5F9zVVUmAA3kFZIqvh7SQj"
+    },
+    {
+      "album": {
         "name": "Rubber Mask of Holy Wrath",
         "url": "https://open.spotify.com/album/1HT3BgWaNHZZnsyUMEgKnV"
       },
@@ -9334,6 +9424,24 @@
       "duration_ms": 216840,
       "name": "Stars Align",
       "url": "https://open.spotify.com/track/4FhPpakes0g6M04Vi4O8Kc"
+    },
+    {
+      "album": {
+        "name": "Stepping Into Light",
+        "url": "https://open.spotify.com/album/02AhcKAh5E7tqvtjG4cr9b"
+      },
+      "artists": [
+        {
+          "name": "UDrimmy",
+          "url": "https://open.spotify.com/artist/1z4UTJXpmJbT6kgP7hjhMl"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190361,
+      "name": "Stepping Into Light",
+      "url": "https://open.spotify.com/track/15jMSKPy3o21cXSQaZkBH9"
     },
     {
       "album": {

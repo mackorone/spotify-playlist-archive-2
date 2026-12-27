@@ -2,9 +2,9 @@
 
 ### [RAP GENERACJA](https://open.spotify.com/playlist/37i9dQZF1DWXJnyndhASBe)
 
-> Największe rapowe kawałki w tej chwili\. Cover: Pezet, Sokół
+> Największe rapowe kawałki w tej chwili\. Cover: Sobel
 
-1,257 songs - 2 day 10 hr 44 min
+1,258 songs - 2 day 10 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | [7 DAM](https://open.spotify.com/track/0u4LafmewDz5L2FNqqWGud) | [Zeamsone](https://open.spotify.com/artist/1FdfWn1DrRwWDtRK8faYKY) | [7 DAM](https://open.spotify.com/album/6Mu6pSBimQAd9i334j2nQw) | 2:14 | 2024-06-06 | 2024-11-22 |
 | [700 koni](https://open.spotify.com/track/2KhFSKETirak72KCS1S8Ov) | [Malik Montana](https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E), [Lot808](https://open.spotify.com/artist/2aNeuKW2ShJIZpLrYsZ3yW), [CUZCO$](https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei) | [700 koni](https://open.spotify.com/album/4ACe5SdQTrvmOgCvrIgw8a) | 2:32 | 2026-08-13 | 2026-09-11 |
 | [808mafia](https://open.spotify.com/track/7k5pY9KttW463wLTUosWKN) | [Mlody Korden](https://open.spotify.com/artist/7pSrnhnLz5gKS5LZ9WvhlG), [Białas](https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE) | [808mafia](https://open.spotify.com/album/3yTpZT6DEFeXcCN8FsKntd) | 2:57 | 2024-08-29 | 2024-09-06 |
+| [8:08](https://open.spotify.com/track/3Lwg9LSMEIaITJEmAM80SI) | [Sobel](https://open.spotify.com/artist/56VhOZOF6hwqrbNYwkmcsH), [Malik Montana](https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E), [Oskar83](https://open.spotify.com/artist/7BIHYaTeyOxOKV7EyHF0Z4) | [8:08](https://open.spotify.com/album/4xWnqCBaE58KDYvUsGbb09) | 2:50 | 2026-12-26 |  |
 | [8MILA](https://open.spotify.com/track/5zOQ3PjlARswR8wvJaby8A) | [Guzior](https://open.spotify.com/artist/7uWyXPJ04ihdQdYGGw3xVV) | [8MILA](https://open.spotify.com/album/4aKvcMUnw2chfeJ8aa9FY0) | 3:23 | 2024-04-04 | 2024-05-01 |
 | [911](https://open.spotify.com/track/0spb4Kfcsn8t37E1Qv7f3m) | [Malik Montana](https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E), [OG ENZO](https://open.spotify.com/artist/4NvUzGnIZ4z0sSD4bnX3zi) | [911](https://open.spotify.com/album/0tbekMBVgamh1qFEoZJuio) | 2:29 | 2024-07-04 | 2025-02-14 |
 | [@champagnepapi](https://open.spotify.com/track/1y62mw3mC3mtVOOtjrVVl1) | [Otsochodzi](https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB), [Oki](https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd), [lohleq](https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF) | [TTHE GRIND](https://open.spotify.com/album/4Y8udVOO6op71DcUdwtMtP) | 2:31 | 2024-04-04 | 2024-06-21 |
@@ -224,7 +225,7 @@
 | [Ciągle tutaj jestem \(diss na raka\)](https://open.spotify.com/track/0wvxzE8JEintqBBhaWVvoU) | [Bedoes 2115](https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74), [Maja Mecan](https://open.spotify.com/artist/2o92Q0VLN8KIMTm7Xj4Kbe), [Fundacja Cancer Fighters](https://open.spotify.com/artist/4uQMFJbG5e9wBn8CWasdmf), [Kubi Producent](https://open.spotify.com/artist/0WDJa0qnagyOnMaiD26wht), [Voskovy](https://open.spotify.com/artist/5nJBmBtvFT2vyiZxdA6pgE) | [Ciągle tutaj jestem \(diss na raka\)](https://open.spotify.com/album/61ZsllmBRIiz5QO5Hp4nzj) | 2:45 | 2026-04-14 | 2026-06-12 |
 | [Clown](https://open.spotify.com/track/3vur868mFUc4nMXpfvCDM7) | [Oliwka Brazil](https://open.spotify.com/artist/7HhC70MoKQYjd2lnF5Znhs), [WIKTOR](https://open.spotify.com/artist/41SecAZJsj3EFDiiO8FpXN) | [Oh My Gawd](https://open.spotify.com/album/09VBO00Nq8UBvPNB07XWJS) | 2:05 | 2024-11-28 | 2024-12-13 |
 | [co by się nie działo](https://open.spotify.com/track/0WTvAeSKmSE7SE73u40OLG) | [Kukon](https://open.spotify.com/artist/3U5Oag04Yl2WnvPULOlsMD), [@atutowy](https://open.spotify.com/artist/53UpeT3katrOaJmhSiRp2a), [Phunk'ill](https://open.spotify.com/artist/6jSShb0II1n6RNMCmqBSSM) | [co by się nie działo](https://open.spotify.com/album/1KyewsVbz0uYBY4SMEu5Tt) | 3:19 | 2023-12-22 | 2024-01-25 |
-| [CO ICH BOLI](https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1) | [Waima](https://open.spotify.com/artist/1gfxO9EsNea8tyDzrHexdp), [krvchy](https://open.spotify.com/artist/6qcwTqb6gTXBCQ97Avu4Xt) | [EXTAZZA \(DELUXE\)](https://open.spotify.com/album/2sEGOOfsYT5uX3e90UPjUz) | 2:06 | 2026-12-17 |  |
+| [CO ICH BOLI](https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1) | [Waima](https://open.spotify.com/artist/1gfxO9EsNea8tyDzrHexdp), [krvchy](https://open.spotify.com/artist/6qcwTqb6gTXBCQ97Avu4Xt) | [EXTAZZA \(DELUXE\)](https://open.spotify.com/album/2sEGOOfsYT5uX3e90UPjUz) | 2:06 | 2026-12-17 | 2026-12-27 |
 | [co ja wam zrobiłem?](https://open.spotify.com/track/6QuGHPcmE72o7dsnKRXrNw) | [CatchUp](https://open.spotify.com/artist/14M41VoNuxxvBXaigqZ9D9), [Hubert.](https://open.spotify.com/artist/7dlH4L7i8CtRUZMQDSuXqH), [Def Jam World Tour](https://open.spotify.com/artist/1PFMCqDezh9wVkmmWZlv16) | [co ja wam zrobiłem?](https://open.spotify.com/album/2rCRBXHobv53bIL0sl9fTj) | 2:40 | 2024-06-13 | 2024-06-21 |
 | [Co ty mi dasz ale to DRILL](https://open.spotify.com/track/0cN69CM2rw5hoEgeGdF87m) | [Kizo](https://open.spotify.com/artist/2IHoZ3RrDJIikMRsYgHjhy), [młody klakson](https://open.spotify.com/artist/5OpbwO25KnXFv2nUYlMwOu), [Mig](https://open.spotify.com/artist/00ekfPE5ZS3NwF8H8o8GBk) | [Co ty mi dasz ale to DRILL](https://open.spotify.com/album/0wfRReRNYIdKi0yP5XCrvm) | 2:12 | 2024-03-26 | 2024-06-14 |
 | [CO TY WIESZ](https://open.spotify.com/track/0s7js2T1FEyn4iz8M7vAxc) | [Kronkel Dom](https://open.spotify.com/artist/1dkyORGHN0TOmjzu5qCO45), [Deemz](https://open.spotify.com/artist/3gm9b6AeMf2eGQTLashkDt) | [CO TY WIESZ](https://open.spotify.com/album/5hTCqA1stkMaEb1F6w8Uef) | 2:04 | 2024-07-18 | 2024-08-30 |

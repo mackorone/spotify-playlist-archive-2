@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1LU4UHKqdtg.md) - [plain]
 
 > Girls groups/solo artists shining beyond borders\. グローバルに活躍するガールズグループ/ソロアーティストを一つのプレイリストに。Cover: ITZY
 
-[Spotify](https://open.spotify.com/user/spotify) - 474,136 likes - 80 songs - 3 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 474,152 likes - 80 songs - 3 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1LU4UHKqdtg.md) - [plain]
 | 22 | [Polaroid](https://open.spotify.com/track/55iomGptxGNCATEVvwqKB5) | [Yves](https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce) | [Cute & Anxiety](https://open.spotify.com/album/4iz6A2tTDUz4qExXlaGYfd) | 2:32 |
 | 23 | [rage](https://open.spotify.com/track/1qjsvLzhxdyehMlh4k6NAT) | [eyed](https://open.spotify.com/artist/4AwqBlNjVpNnDEQnB2nBks) | [rage](https://open.spotify.com/album/2zY9T1UUZfC6xYWcJT0L2O) | 3:52 |
 | 24 | [Christmas Came Early](https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Christmas Came Early](https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ) | 2:55 |
-| 25 | [Aura <Dream Drip>](https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo) | [tripleS](https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK) | [Aura <Dream Drip>](https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI) | 4:14 |
+| 25 | [Dream Drip](https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo) | [tripleS](https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK) | [Aura <Dream Drip>](https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI) | 4:14 |
 | 26 | [Before Sunrise](https://open.spotify.com/track/4ZkM1Zy8NYBP9Jsi9b3IKd) | [WENDY](https://open.spotify.com/artist/0FRUZvZNPzM3YJMABJxf2K) | [Gleam Hour](https://open.spotify.com/album/7cpvQwipRjHGg1PJRKxtU6) | 3:20 |
 | 27 | [ICONIC HEART](https://open.spotify.com/track/1OLAjffdDJibTrUGAwApVk) | [Hearts2Hearts](https://open.spotify.com/artist/1ZLU77nRzQIaP23mVSYpCQ) | [ICONIC HEART](https://open.spotify.com/album/337CTgSMpCJrrK6BihJmPW) | 3:09 |
 | 28 | [Tarantino](https://open.spotify.com/track/3bgnrHHwyYRtz3ykzAVImy) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [PRESS PLAY](https://open.spotify.com/album/7H0c8sfmrbAbrMjYuEvWQk) | 2:51 |

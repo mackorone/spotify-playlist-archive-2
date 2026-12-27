@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7k1b9eIxnmB.md) - [plain]
 
 > Here comes the Maestro with his best of 90s!
 
-[Spotify](https://open.spotify.com/user/spotify) - 198,597 likes - 100 songs - 8 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 198,630 likes - 100 songs - 8 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7k1b9eIxnmB.md) - [plain]
 | 22 | [Aattama Therottama](https://open.spotify.com/track/6B8UmdUMhZyyAJKTYibavN) | [Swarnalatha](https://open.spotify.com/artist/7N0SBLJFpCyQSsv4MfRJ5d) | [Captain Prabhakaran \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2yARHhU9QpNkZZ9ujc7DMB) | 5:14 |
 | 23 | [Thanga Nilavukkul](https://open.spotify.com/track/2uWFpyyxOutIWqFzLWD65C) | [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8) | [Rickshaw Mama](https://open.spotify.com/album/6jZjT5hXr9l52693G4etGJ) | 5:05 |
 | 24 | [Nila Kayum](https://open.spotify.com/track/17i9gJP9iPpLIWgeBw7JpQ) | [Mano](https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um), [S\. Janaki](https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu) | [Chembaruthi](https://open.spotify.com/album/5ztp5QLPlMZP4BSQt0kVUu) | 5:02 |
-| 25 | [Paartha Vizhi](https://open.spotify.com/track/0yi6Rwny6GCTV9JvAsusTs) | [K\. J\. Yesudas](https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52) | [Gunaa](https://open.spotify.com/album/1xM7QyMaNVSNVD2lXt3a44) | 2:32 |
-| 26 | [Chinnathai Aval](https://open.spotify.com/track/2e7p9lCh0XU0IjOS08G10l) | [S\. Janaki](https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu), [Ilaiyaraaja](https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7), [Vaali](https://open.spotify.com/artist/7m3MZA0qYo7ZHvsDONlc5r) | [Thalapathi](https://open.spotify.com/album/49aJppWozUgAxp8D8D6e6U) | 3:19 |
+| 25 | [Chinnathai Aval](https://open.spotify.com/track/2e7p9lCh0XU0IjOS08G10l) | [S\. Janaki](https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu), [Ilaiyaraaja](https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7), [Vaali](https://open.spotify.com/artist/7m3MZA0qYo7ZHvsDONlc5r) | [Thalapathi](https://open.spotify.com/album/49aJppWozUgAxp8D8D6e6U) | 3:19 |
+| 26 | [Paartha Vizhi](https://open.spotify.com/track/0yi6Rwny6GCTV9JvAsusTs) | [K\. J\. Yesudas](https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52) | [Gunaa](https://open.spotify.com/album/1xM7QyMaNVSNVD2lXt3a44) | 2:32 |
 | 27 | [Poovoma Oorgolam](https://open.spotify.com/track/3PDV7A1ufKpw9mV2PxMLKB) | [Swarnalatha](https://open.spotify.com/artist/7N0SBLJFpCyQSsv4MfRJ5d), [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8) | [Chinna Thambi \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/537JJWEccfDCupXUjr6m1t) | 4:51 |
 | 28 | [Sundari](https://open.spotify.com/track/6mssbRQ5gvSac5YWjPiVgl) | [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8), [S\. Janaki](https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu), [Ilaiyaraaja](https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7), [Vaali](https://open.spotify.com/artist/7m3MZA0qYo7ZHvsDONlc5r) | [Thalapathi](https://open.spotify.com/album/49aJppWozUgAxp8D8D6e6U) | 7:09 |
 | 29 | [En Mana Vaanil](https://open.spotify.com/track/1AKvEngTr5h7XLNgjeXNTQ) | [Hariharan](https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu) | [Kaasi](https://open.spotify.com/album/2XnITBsPXdedwMdxBZAJCL) | 5:38 |

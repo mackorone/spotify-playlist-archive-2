@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,782 likes - 50 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,788 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,18 +45,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 35 | [Love Voodoo](https://open.spotify.com/track/3RI7hSJl6R0AJ1F2iYZqyB) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:58 |
 | 36 | [GIVE IT ALL UP \(feat\. Tove Lo\)](https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:07 |
 | 37 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 |
-| 38 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 38 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
 | 39 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
-| 40 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
+| 40 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
 | 41 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
 | 42 | [Violence of Summer \(Love's Taking Over\)](https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:22 |
 | 43 | [What Are the Chances?](https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Paper Gods](https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP) | 4:55 |
 | 44 | [ALL OF YOU](https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 4:05 |
 | 45 | [I Don't Want Your Love \- Shep Pettibone Mix; 2010 Remaster](https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 3:52 |
-| 46 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 |
-| 47 | [White Lines \(Don't Do It\) \[feat\. Melle Mel & Grandmaster Flash & The Furious Five\]](https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Grandmaster Melle Mel](https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0), [Grandmaster Flash](https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk), [The Furious Five](https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 5:31 |
+| 46 | [White Lines \(Don't Do It\) \[feat\. Melle Mel & Grandmaster Flash & The Furious Five\]](https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Grandmaster Melle Mel](https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0), [Grandmaster Flash](https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk), [The Furious Five](https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 5:31 |
+| 47 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 |
 | 48 | [Shadows on Your Side \- 2010 Remaster](https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:03 |
 | 49 | [BLACK MOONLIGHT](https://open.spotify.com/track/4NaR2d7KJd0q9l73nf33yS) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE](https://open.spotify.com/album/0KisxbRkcWcpSLtjioptif) | 3:06 |
 | 50 | [WING](https://open.spotify.com/track/1ho6oMAuDoJ6r0mopG360r) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:19 |
 
-Snapshot ID: `ayxggAAAAAAuwbMssdLn7P+xPIXtp8o8`
+Snapshot ID: `ay2yAAAAAABtR6Ihd25Ev5l8Ad9Bv7BP`

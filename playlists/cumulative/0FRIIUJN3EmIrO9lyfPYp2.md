@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,143 songs - 1 day 15 hr 42 min
+1,145 songs - 1 day 15 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -99,6 +99,7 @@
 | [autumn](https://open.spotify.com/track/2Hqg1vNASgGFKe3tVjDLfC) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [ihatemyjob](https://open.spotify.com/artist/56FljFqP7tSmnd0jx4lpzO) | [autumn](https://open.spotify.com/album/2M7cR98Xus1pciLjo9nTGN) | 1:50 | 2026-02-14 |  |
 | [autumn lullaby](https://open.spotify.com/track/5cFekq1rgnJo9nEcosXmB9) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX) | [noise garden](https://open.spotify.com/album/7uJFQOC6p1ANPrrhguuTVG) | 1:55 | 2025-03-14 |  |
 | [Avalanche](https://open.spotify.com/track/7Mz2tdVTaEZTogLwDuwO5g) | [silent collision](https://open.spotify.com/artist/0LLN5gLVXdG4JppMASYxNP) | [Avalanche](https://open.spotify.com/album/0l5YWHONdiKPd8bAKg7mZ8) | 2:51 | 2026-01-02 | 2026-06-09 |
+| [avenoir \(Jay Karin stutter remix\)](https://open.spotify.com/track/2Vs8nkmYqVLxeiwHjlDo42) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [Jay Karin](https://open.spotify.com/artist/1MaQRDI7QUo8lm9vwWrBfL) | [avenoir \(Jay Karin stutter remix\)](https://open.spotify.com/album/3VdmKQBIKX2dCgXqFfRxdm) | 1:32 | 2026-12-26 |  |
 | [await](https://open.spotify.com/track/3gUdFoH6nteCt0EbtPhych) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM) | [await](https://open.spotify.com/album/7AwQijx205yMELPmOLXIix) | 2:29 | 2025-12-05 | 2026-01-03 |
 | [Back home](https://open.spotify.com/track/6AlgQrvALx6qVBXHvaAmpJ) | [Kaiv](https://open.spotify.com/artist/2CjA0kHoULDHJz1ffRo6Ac), [umbrella corp](https://open.spotify.com/artist/2uTtTtYADFpoOSiZ3PvAhZ) | [Back home](https://open.spotify.com/album/7FFinFFKawZW1w7qhSTIWJ) | 1:40 | 2025-09-05 | 2026-01-03 |
 | [back to space](https://open.spotify.com/track/37p8UQMsO8A1X1HYuFhz3G) | [anoare](https://open.spotify.com/artist/2qL3xnITjqG3pZUfJkJzmT), [milioraf](https://open.spotify.com/artist/2atsHEA7GQc0DR0guiEzkd) | [back to space](https://open.spotify.com/album/126dWVoJjbH3Zj7LSmI9AH) | 2:01 | 2025-11-07 | 2026-01-03 |
@@ -730,6 +731,7 @@
 | [Oneiric Pulsation](https://open.spotify.com/track/3xXgjYttt1LCvdprzpXMEU) | [Redamancia](https://open.spotify.com/artist/3lqsyfxa3aF75hhaGWS7RE) | [Oneiric Pulsation](https://open.spotify.com/album/7foeciqe3pPucD060KhAVG) | 1:57 | 2025-12-05 | 2026-01-03 |
 | [opaque](https://open.spotify.com/track/7AxjcZqTLgcGSqy6lTOljp) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [opaque](https://open.spotify.com/album/354yEDDqT5X4PEoUiSavBe) | 1:46 | 2025-04-11 |  |
 | [our dreams are broken](https://open.spotify.com/track/2RwoCItnPCsny1es7vJZsz) | [Aphrosyne](https://open.spotify.com/artist/0JXUt0kCDTQLT4AESRuRa9), [мертвая милая icant](https://open.spotify.com/artist/2dmEygE121mgGjzC3Yf3IS) | [our dreams are broken](https://open.spotify.com/album/7yh4CTFeNgkaAly8RCh6Dt) | 1:47 | 2026-12-02 |  |
+| [our dreams are broken \(slowed\)](https://open.spotify.com/track/1c5GiVqOPEIRx6GRBVsJH9) | [Aphrosyne](https://open.spotify.com/artist/0JXUt0kCDTQLT4AESRuRa9), [мертвая милая icant](https://open.spotify.com/artist/2dmEygE121mgGjzC3Yf3IS) | [our dreams are broken \(remixes\)](https://open.spotify.com/album/3Qv1SysTKHKB4w5BOvgQne) | 2:01 | 2026-12-26 |  |
 | [out at sea](https://open.spotify.com/track/2N8lqeXm4ubl0jfOnRlLvb) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [out at sea](https://open.spotify.com/album/3Hm2eKEQ4H4FK0BvD1T8dc) | 2:39 | 2025-02-07 |  |
 | [outer world](https://open.spotify.com/track/7rw41Yjd8eUfUxXXFGNZGB) | [statika](https://open.spotify.com/artist/3KPFNV6o4yLNlhNGPBGz83) | [outer world](https://open.spotify.com/album/0Ig55lknnNGqj3o7SuWKmn) | 1:44 | 2025-01-17 | 2026-01-03 |
 | [outlands](https://open.spotify.com/track/2CRMi4AI5xsmUsWJUC0ZHv) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX), [alixe.](https://open.spotify.com/artist/5CqGgJNg6sTMBr8KbBCqYn) | [outlands](https://open.spotify.com/album/31KTNuHLFfqHjbaZBw5n6O) | 1:26 | 2026-10-04 |  |

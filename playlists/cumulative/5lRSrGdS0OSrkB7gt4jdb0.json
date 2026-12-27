@@ -963,6 +963,24 @@
     },
     {
       "album": {
+        "name": "Thumpaverse",
+        "url": "https://open.spotify.com/album/7ps0rVhNghO82IhDctJNCi"
+      },
+      "artists": [
+        {
+          "name": "Thumpasaurus",
+          "url": "https://open.spotify.com/artist/13peDbMKVZpn5nanRC96WJ"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196107,
+      "name": "Talkin' Bout",
+      "url": "https://open.spotify.com/track/6CTD4ZWJLSDuWESkdFYOrk"
+    },
+    {
+      "album": {
         "name": "The Black Parade / Living with Ghosts (The 10th Anniversary Edition)",
         "url": "https://open.spotify.com/album/29mlJg2PpuihKDNYZalIxw"
       },

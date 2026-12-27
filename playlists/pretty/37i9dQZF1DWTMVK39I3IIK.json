@@ -1,6 +1,6 @@
 {
   "description": "unge kniv \ud83d\udd2a @Fri\u00f0a Saiya",
-  "num_followers": 47122,
+  "num_followers": 47124,
   "original_name": "ung kniv ",
   "owner": {
     "name": "Spotify",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Sweetheart",
-        "url": "https://open.spotify.com/album/4WxyYrADTCr2OOuzX9AURz"
-      },
-      "artists": [
-        {
-          "name": "Lea Romea",
-          "url": "https://open.spotify.com/artist/6wmoRZXV3XJDZkZryNV8Yb"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Bider Det I Mig",
-      "url": "https://open.spotify.com/track/1Dq0FH27wkPeddOo3N57Pc"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "I Made It (feat. Andreas Odbjerg)",
         "url": "https://open.spotify.com/album/6wfDg2hy0GrwJEOQ7h1yMD"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 209923,
       "name": "I Made It (feat. Andreas Odbjerg)",
       "url": "https://open.spotify.com/track/43jK7qyJgxFIDSDbTeIjZ6"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Sweetheart",
+        "url": "https://open.spotify.com/album/4WxyYrADTCr2OOuzX9AURz"
+      },
+      "artists": [
+        {
+          "name": "Lea Romea",
+          "url": "https://open.spotify.com/artist/6wmoRZXV3XJDZkZryNV8Yb"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Bider Det I Mig",
+      "url": "https://open.spotify.com/track/1Dq0FH27wkPeddOo3N57Pc"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -623,22 +623,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Pissoir",
-        "url": "https://open.spotify.com/album/44yvHIEEJXArf5hWPlea4E"
-      },
-      "artists": [
-        {
-          "name": "S\u00f8n",
-          "url": "https://open.spotify.com/artist/1hPnocntW3PwV6fsiifdNr"
-        }
-      ],
-      "duration_ms": 185533,
-      "name": "Pissoir",
-      "url": "https://open.spotify.com/track/2zd5aojgRe21i2R0kgrpb0"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "S\u00f8vnl\u00f8s",
         "url": "https://open.spotify.com/album/7DmRBNaNbulvvaYJnKPoiN"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 149304,
       "name": "S\u00f8vnl\u00f8s",
       "url": "https://open.spotify.com/track/5Yl5GYYL1r9BYQMJCR0rMN"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Pissoir",
+        "url": "https://open.spotify.com/album/44yvHIEEJXArf5hWPlea4E"
+      },
+      "artists": [
+        {
+          "name": "S\u00f8n",
+          "url": "https://open.spotify.com/artist/1hPnocntW3PwV6fsiifdNr"
+        }
+      ],
+      "duration_ms": 185533,
+      "name": "Pissoir",
+      "url": "https://open.spotify.com/track/2zd5aojgRe21i2R0kgrpb0"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -835,54 +835,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Memo",
-        "url": "https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7"
-      },
-      "artists": [
-        {
-          "name": "Astrid Matthesen",
-          "url": "https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C"
-        }
-      ],
-      "duration_ms": 251903,
-      "name": "Memo",
-      "url": "https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "lao shi",
-        "url": "https://open.spotify.com/album/2QAToXwax3o7UkhpMZSsW3"
-      },
-      "artists": [
-        {
-          "name": "Helena Gao",
-          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
-        }
-      ],
-      "duration_ms": 131440,
-      "name": "lao shi",
-      "url": "https://open.spotify.com/track/6Z3mpXWlxpH91pkxtvhfYK"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "Septembersol",
-        "url": "https://open.spotify.com/album/2zGAvHYfKm6dHMx31A8FoU"
-      },
-      "artists": [
-        {
-          "name": "Mona Moroni",
-          "url": "https://open.spotify.com/artist/38PAFXQi0atIV2ztzlIdAS"
-        }
-      ],
-      "duration_ms": 213000,
-      "name": "Septembersol",
-      "url": "https://open.spotify.com/track/7G49uERj3bMgHiqfv4PVMf"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Hygge & Hustle",
         "url": "https://open.spotify.com/album/2Srx5oXpWlK50X7XF4RYpb"
       },
@@ -903,22 +855,50 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Det, Man Vander, Vokser",
-        "url": "https://open.spotify.com/album/6E6WiXDFMhMxLO4FjAdH6r"
+        "name": "Memo",
+        "url": "https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7"
       },
       "artists": [
         {
-          "name": "Sira Jovina",
-          "url": "https://open.spotify.com/artist/6J9AFauvtJJ8brNaiWwWat"
-        },
-        {
-          "name": "Oilly Wallace",
-          "url": "https://open.spotify.com/artist/2Str5hCf89OLMWRz2zwJ6F"
+          "name": "Astrid Matthesen",
+          "url": "https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C"
         }
       ],
-      "duration_ms": 171614,
-      "name": "Solrig Altan",
-      "url": "https://open.spotify.com/track/5t9Zq4DT9FtqXOqB5Vl4bI"
+      "duration_ms": 251903,
+      "name": "Memo",
+      "url": "https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Septembersol",
+        "url": "https://open.spotify.com/album/2zGAvHYfKm6dHMx31A8FoU"
+      },
+      "artists": [
+        {
+          "name": "Mona Moroni",
+          "url": "https://open.spotify.com/artist/38PAFXQi0atIV2ztzlIdAS"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "Septembersol",
+      "url": "https://open.spotify.com/track/7G49uERj3bMgHiqfv4PVMf"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "lao shi",
+        "url": "https://open.spotify.com/album/2QAToXwax3o7UkhpMZSsW3"
+      },
+      "artists": [
+        {
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+        }
+      ],
+      "duration_ms": 131440,
+      "name": "lao shi",
+      "url": "https://open.spotify.com/track/6Z3mpXWlxpH91pkxtvhfYK"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -935,6 +915,26 @@
       "duration_ms": 224980,
       "name": "Alt hvad jeg vil",
       "url": "https://open.spotify.com/track/7LXkZBJYXjXIYCV9sUpNNk"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Det, Man Vander, Vokser",
+        "url": "https://open.spotify.com/album/6E6WiXDFMhMxLO4FjAdH6r"
+      },
+      "artists": [
+        {
+          "name": "Sira Jovina",
+          "url": "https://open.spotify.com/artist/6J9AFauvtJJ8brNaiWwWat"
+        },
+        {
+          "name": "Oilly Wallace",
+          "url": "https://open.spotify.com/artist/2Str5hCf89OLMWRz2zwJ6F"
+        }
+      ],
+      "duration_ms": 171614,
+      "name": "Solrig Altan",
+      "url": "https://open.spotify.com/track/5t9Zq4DT9FtqXOqB5Vl4bI"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -1111,18 +1111,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Somebody Else",
-        "url": "https://open.spotify.com/album/5ixLrST22xz2PcqTsHb6zu"
+        "name": "T\u00e6nker Du P\u00e5 Mig?",
+        "url": "https://open.spotify.com/album/1RVwtNHwIsWPXv3uXD9ZUC"
       },
       "artists": [
         {
-          "name": "Brimheim",
-          "url": "https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J"
+          "name": "Lippe",
+          "url": "https://open.spotify.com/artist/7EPhmvvqs37w88QArWUy26"
         }
       ],
-      "duration_ms": 178213,
-      "name": "Somebody Else",
-      "url": "https://open.spotify.com/track/42TZ8v1FCmjONt811taDFA"
+      "duration_ms": 179200,
+      "name": "T\u00e6nker Du P\u00e5 Mig?",
+      "url": "https://open.spotify.com/track/5IC0GWUBVd52Q4EkTciuet"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -1159,18 +1159,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "T\u00e6nker Du P\u00e5 Mig?",
-        "url": "https://open.spotify.com/album/1RVwtNHwIsWPXv3uXD9ZUC"
+        "name": "Somebody Else",
+        "url": "https://open.spotify.com/album/5ixLrST22xz2PcqTsHb6zu"
       },
       "artists": [
         {
-          "name": "Lippe",
-          "url": "https://open.spotify.com/artist/7EPhmvvqs37w88QArWUy26"
+          "name": "Brimheim",
+          "url": "https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J"
         }
       ],
-      "duration_ms": 179200,
-      "name": "T\u00e6nker Du P\u00e5 Mig?",
-      "url": "https://open.spotify.com/track/5IC0GWUBVd52Q4EkTciuet"
+      "duration_ms": 178213,
+      "name": "Somebody Else",
+      "url": "https://open.spotify.com/track/42TZ8v1FCmjONt811taDFA"
     },
     {
       "added_at": "2026-12-07 11:24:07",

@@ -1,6 +1,6 @@
 {
   "description": "Lagu-lagu pilihan yang cocok nemenin kamu menuju Bekasi",
-  "num_followers": 22085,
+  "num_followers": 22086,
   "original_name": "Bekasi Jauh, Semangat! ",
   "owner": {
     "name": "Spotify",
@@ -739,6 +739,22 @@
     {
       "added_at": "2025-09-26 09:30:14",
       "album": {
+        "name": "Surfin' Java",
+        "url": "https://open.spotify.com/album/3uT9x3fRiGdHWWsH59yOvG"
+      },
+      "artists": [
+        {
+          "name": "The Mentawais",
+          "url": "https://open.spotify.com/artist/0hj0i2IkfZpSCUPPFqVMhR"
+        }
+      ],
+      "duration_ms": 205217,
+      "name": "Surfin' Java",
+      "url": "https://open.spotify.com/track/1gZilfYqLdnpOtc33O2OyM"
+    },
+    {
+      "added_at": "2025-09-26 09:30:14",
+      "album": {
         "name": "ISYANA",
         "url": "https://open.spotify.com/album/5j8Y7IqRpYBl9PnA4Tl1qI"
       },
@@ -755,22 +771,6 @@
       "duration_ms": 411653,
       "name": "UNDER GOD'S PLAN",
       "url": "https://open.spotify.com/track/04gCHn28qdAxXudjuvLUMh"
-    },
-    {
-      "added_at": "2025-09-26 09:30:14",
-      "album": {
-        "name": "Surfin' Java",
-        "url": "https://open.spotify.com/album/3uT9x3fRiGdHWWsH59yOvG"
-      },
-      "artists": [
-        {
-          "name": "The Mentawais",
-          "url": "https://open.spotify.com/artist/0hj0i2IkfZpSCUPPFqVMhR"
-        }
-      ],
-      "duration_ms": 205217,
-      "name": "Surfin' Java",
-      "url": "https://open.spotify.com/track/1gZilfYqLdnpOtc33O2OyM"
     },
     {
       "added_at": "2025-09-26 09:30:14",

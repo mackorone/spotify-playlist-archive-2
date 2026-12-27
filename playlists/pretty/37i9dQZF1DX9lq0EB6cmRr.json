@@ -1,12 +1,12 @@
 {
   "description": "Discover the latest Korean classical & new age music! (Cover: Denis Sungho) \ucd5c\uc2e0 \ud55c\uad6d \ud074\ub798\uc2dd\uacfc \ub274\uc5d0\uc774\uc9c0 \ud2b8\ub799\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!",
-  "num_followers": 6029,
+  "num_followers": 6032,
   "original_name": "Classics Korea",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABpyHS5NT0aGIeBWwo/sdNAjZhKR",
+  "snapshot_id": "AAAAANF60TE4obzsu71GOaByuBf7j60D",
   "tracks": [
     {
       "added_at": "2026-12-17 05:38:44",
@@ -367,6 +367,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "Will You Be My Home",
+        "url": "https://open.spotify.com/album/13yLpvNzqweJpCr8qESF9R"
+      },
+      "artists": [
+        {
+          "name": "Danny Koo",
+          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
+        }
+      ],
+      "duration_ms": 210653,
+      "name": "Will You Be My Home",
+      "url": "https://open.spotify.com/track/3DyrC9aI6gvoi8FxTi9J1z"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "Mozart: Die Zauberfl\u00f6te",
         "url": "https://open.spotify.com/album/0e8ebBTgGPU7a1KSUPm1fA"
       },
@@ -435,22 +451,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Will You Be My Home",
-        "url": "https://open.spotify.com/album/13yLpvNzqweJpCr8qESF9R"
-      },
-      "artists": [
-        {
-          "name": "Danny Koo",
-          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
-        }
-      ],
-      "duration_ms": 210653,
-      "name": "Will You Be My Home",
-      "url": "https://open.spotify.com/track/3DyrC9aI6gvoi8FxTi9J1z"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "The Forestella",
         "url": "https://open.spotify.com/album/6hs2qZO4ybDSIudDKpgxxU"
       },
@@ -515,6 +515,26 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "Ravel: The Complete Solo Piano Works",
+        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
+      },
+      "artists": [
+        {
+          "name": "Maurice Ravel",
+          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
+        },
+        {
+          "name": "Seong-Jin Cho",
+          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
+        }
+      ],
+      "duration_ms": 119626,
+      "name": "\u00c0 la mani\u00e8re de Chabrier, M. 63/2",
+      "url": "https://open.spotify.com/track/0PVWsdWXzvm2vqgefuwBSd"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "Rachmaninoff: Piano Concerto No. 3 (Live from the 2022 Cliburn Competition)",
         "url": "https://open.spotify.com/album/0PTxe1JTvE79g8q92tjV0w"
       },
@@ -539,26 +559,6 @@
       "duration_ms": 868000,
       "name": "Piano Concerto No. 3 in D Minor, Op. 30: III. Finale. Alla breve - Live from the 2022 Cliburn Competition",
       "url": "https://open.spotify.com/track/422oXq1hR9kAeAXl4lbDYv"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "Ravel: The Complete Solo Piano Works",
-        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
-      },
-      "artists": [
-        {
-          "name": "Maurice Ravel",
-          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
-        },
-        {
-          "name": "Seong-Jin Cho",
-          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
-        }
-      ],
-      "duration_ms": 119626,
-      "name": "\u00c0 la mani\u00e8re de Chabrier, M. 63/2",
-      "url": "https://open.spotify.com/track/0PVWsdWXzvm2vqgefuwBSd"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -623,6 +623,26 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "Ravel: The Complete Solo Piano Works",
+        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
+      },
+      "artists": [
+        {
+          "name": "Maurice Ravel",
+          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
+        },
+        {
+          "name": "Seong-Jin Cho",
+          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
+        }
+      ],
+      "duration_ms": 383360,
+      "name": "Gaspard de la nuit, M. 55: I. Ondine",
+      "url": "https://open.spotify.com/track/0SpvEGsrmEbuOIaP5FQFTK"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "Rachmaninoff: Piano Concerto No. 3 (Live from the 2022 Cliburn Competition)",
         "url": "https://open.spotify.com/album/0PTxe1JTvE79g8q92tjV0w"
       },
@@ -647,26 +667,6 @@
       "duration_ms": 653320,
       "name": "Piano Concerto No. 3 in D Minor, Op. 30: II. Intermezzo. Adagio - Live from the 2022 Cliburn Competition",
       "url": "https://open.spotify.com/track/34aRAR8kZkj4rdIsTJuiuQ"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "Ravel: The Complete Solo Piano Works",
-        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
-      },
-      "artists": [
-        {
-          "name": "Maurice Ravel",
-          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
-        },
-        {
-          "name": "Seong-Jin Cho",
-          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
-        }
-      ],
-      "duration_ms": 383360,
-      "name": "Gaspard de la nuit, M. 55: I. Ondine",
-      "url": "https://open.spotify.com/track/0SpvEGsrmEbuOIaP5FQFTK"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -947,22 +947,26 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "The Handel Project: Handel-Suites & Brahms-Variations",
-        "url": "https://open.spotify.com/album/2CXQ8RsgMPr1QeuNQP0ArE"
+        "name": "psalms",
+        "url": "https://open.spotify.com/album/4Ktg38RHv8ILmXSjaQPqMX"
       },
       "artists": [
         {
-          "name": "George Frideric Handel",
-          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
+          "name": "jung jaeil",
+          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
         },
         {
-          "name": "Seong-Jin Cho",
-          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
+          "name": "Budapest Scoring Orchestra and Choir",
+          "url": "https://open.spotify.com/artist/3NZvimFMfoIm2D6SLCT8PJ"
+        },
+        {
+          "name": "Jung Eun Hye",
+          "url": "https://open.spotify.com/artist/616kilzy3c6aaHmiEoSrp1"
         }
       ],
-      "duration_ms": 257040,
-      "name": "Minuet in G Minor, HWV 434 No. 4 (Arr. Kempff for Piano)",
-      "url": "https://open.spotify.com/track/54o2CXo5WVAMIYHW0k9pqs"
+      "duration_ms": 217480,
+      "name": "26.9",
+      "url": "https://open.spotify.com/track/74Bg9EeK0eKTWi32RCQPPV"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -987,26 +991,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "psalms",
-        "url": "https://open.spotify.com/album/4Ktg38RHv8ILmXSjaQPqMX"
+        "name": "The Handel Project: Handel-Suites & Brahms-Variations",
+        "url": "https://open.spotify.com/album/2CXQ8RsgMPr1QeuNQP0ArE"
       },
       "artists": [
         {
-          "name": "jung jaeil",
-          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
         },
         {
-          "name": "Budapest Scoring Orchestra and Choir",
-          "url": "https://open.spotify.com/artist/3NZvimFMfoIm2D6SLCT8PJ"
-        },
-        {
-          "name": "Jung Eun Hye",
-          "url": "https://open.spotify.com/artist/616kilzy3c6aaHmiEoSrp1"
+          "name": "Seong-Jin Cho",
+          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
         }
       ],
-      "duration_ms": 217480,
-      "name": "26.9",
-      "url": "https://open.spotify.com/track/74Bg9EeK0eKTWi32RCQPPV"
+      "duration_ms": 257040,
+      "name": "Minuet in G Minor, HWV 434 No. 4 (Arr. Kempff for Piano)",
+      "url": "https://open.spotify.com/track/54o2CXo5WVAMIYHW0k9pqs"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1111,22 +1111,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "THE WAR",
-        "url": "https://open.spotify.com/album/36vxVW2Dnh8vpwOR7wdSNs"
-      },
-      "artists": [
-        {
-          "name": "LA POEM",
-          "url": "https://open.spotify.com/artist/0FnUIVrcXuabu4ec2Wu1tG"
-        }
-      ],
-      "duration_ms": 212986,
-      "name": "The War",
-      "url": "https://open.spotify.com/track/6XxWCHSggKK5lmUGRe1oa0"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "2022 Winter SMTOWN : SMCU PALACE",
         "url": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw"
       },
@@ -1139,6 +1123,22 @@
       "duration_ms": 129440,
       "name": "Welcome To SMCU PALACE",
       "url": "https://open.spotify.com/track/3EyZKeSteCNatEQuVlkm9a"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "THE WAR",
+        "url": "https://open.spotify.com/album/36vxVW2Dnh8vpwOR7wdSNs"
+      },
+      "artists": [
+        {
+          "name": "LA POEM",
+          "url": "https://open.spotify.com/artist/0FnUIVrcXuabu4ec2Wu1tG"
+        }
+      ],
+      "duration_ms": 212986,
+      "name": "The War",
+      "url": "https://open.spotify.com/track/6XxWCHSggKK5lmUGRe1oa0"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1175,6 +1175,22 @@
       "duration_ms": 289613,
       "name": "Ave Maria \"Tanti anni prima\" (Arr. for Violin and Piano by Cho Yoonseung)",
       "url": "https://open.spotify.com/track/6M1P67H2GXqqhEb5XbQLob"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "A Christmas Symphony",
+        "url": "https://open.spotify.com/album/6XkOhydeYpbV2rRGOyUdQ9"
+      },
+      "artists": [
+        {
+          "name": "cho min gyu",
+          "url": "https://open.spotify.com/artist/0z18ejgzsJmt0DWuCshKv1"
+        }
+      ],
+      "duration_ms": 194413,
+      "name": "A Christmas Symphony",
+      "url": "https://open.spotify.com/track/6iNSCePbwUiSDQ2bF5yj3e"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1223,22 +1239,6 @@
       "duration_ms": 177413,
       "name": "Piano Concerto No. 3 in D Minor, Op. 30: I. Allegro ma non tanto (Opening) - Live from the 2022 Cliburn Competition",
       "url": "https://open.spotify.com/track/7r6Hv4JRo3nOUTynbkNFPm"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "A Christmas Symphony",
-        "url": "https://open.spotify.com/album/6XkOhydeYpbV2rRGOyUdQ9"
-      },
-      "artists": [
-        {
-          "name": "cho min gyu",
-          "url": "https://open.spotify.com/artist/0z18ejgzsJmt0DWuCshKv1"
-        }
-      ],
-      "duration_ms": 194413,
-      "name": "A Christmas Symphony",
-      "url": "https://open.spotify.com/track/6iNSCePbwUiSDQ2bF5yj3e"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1583,22 +1583,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Live in Stradium",
-        "url": "https://open.spotify.com/album/3OqvH7dyzquIUVdcPLgR4h"
-      },
-      "artists": [
-        {
-          "name": "YOONHAN",
-          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
-        }
-      ],
-      "duration_ms": 1681968,
-      "name": "Live in Stradium 1",
-      "url": "https://open.spotify.com/track/5lRo9JjGxSJ2LI80OswoTA"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "CONTINUUM - 40th Anniversary Special Album",
         "url": "https://open.spotify.com/album/2pkmvgbJV40b1nzoYgF4Tu"
       },
@@ -1611,6 +1595,22 @@
       "duration_ms": 261186,
       "name": "How Beautiful",
       "url": "https://open.spotify.com/track/6kaeKCOLi6vfsewk7HQBeS"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Live in Stradium",
+        "url": "https://open.spotify.com/album/3OqvH7dyzquIUVdcPLgR4h"
+      },
+      "artists": [
+        {
+          "name": "YOONHAN",
+          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
+        }
+      ],
+      "duration_ms": 1681968,
+      "name": "Live in Stradium 1",
+      "url": "https://open.spotify.com/track/5lRo9JjGxSJ2LI80OswoTA"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1731,6 +1731,30 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "Connected",
+        "url": "https://open.spotify.com/album/1omw0PdB8y3wQpPffwWDMw"
+      },
+      "artists": [
+        {
+          "name": "Danny Koo",
+          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
+        },
+        {
+          "name": "Cho Yoonseung",
+          "url": "https://open.spotify.com/artist/0B9Omv7ftLzVz20MwuLeUv"
+        },
+        {
+          "name": "YUN HYUN SANG",
+          "url": "https://open.spotify.com/artist/3LuLOMW2yPLjbclSIDAw0W"
+        }
+      ],
+      "duration_ms": 314573,
+      "name": "8 Humoresques, Op.101: No.7, Poco lento e grazioso (Arr. for Violin, Vibraphone and Piano by Cho Yoonseung)",
+      "url": "https://open.spotify.com/track/78BAlsZXq7OxquB7hsz4TM"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "MOZART: Piano Works 1",
         "url": "https://open.spotify.com/album/5shrL6GpKa19wuephOtqDO"
       },
@@ -1771,30 +1795,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Connected",
-        "url": "https://open.spotify.com/album/1omw0PdB8y3wQpPffwWDMw"
-      },
-      "artists": [
-        {
-          "name": "Danny Koo",
-          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
-        },
-        {
-          "name": "Cho Yoonseung",
-          "url": "https://open.spotify.com/artist/0B9Omv7ftLzVz20MwuLeUv"
-        },
-        {
-          "name": "YUN HYUN SANG",
-          "url": "https://open.spotify.com/artist/3LuLOMW2yPLjbclSIDAw0W"
-        }
-      ],
-      "duration_ms": 314573,
-      "name": "8 Humoresques, Op.101: No.7, Poco lento e grazioso (Arr. for Violin, Vibraphone and Piano by Cho Yoonseung)",
-      "url": "https://open.spotify.com/track/78BAlsZXq7OxquB7hsz4TM"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Dear Forest",
         "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
       },
@@ -1827,6 +1827,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "Lovely Night",
+        "url": "https://open.spotify.com/album/4lrTjfIh8foTGkaitpI39J"
+      },
+      "artists": [
+        {
+          "name": "Hyunsoo Park",
+          "url": "https://open.spotify.com/artist/5FFIobzpoENexOu1dXGd0s"
+        }
+      ],
+      "duration_ms": 202584,
+      "name": "Lovely Night",
+      "url": "https://open.spotify.com/track/5mMzR4exCSdokzXVQh2VOq"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "MOZART: Piano Works 1",
         "url": "https://open.spotify.com/album/5shrL6GpKa19wuephOtqDO"
       },
@@ -1843,22 +1859,6 @@
       "duration_ms": 205573,
       "name": "Piano Sonata No. 16 in C Major, K. 545 \"Sonata facile\": I. Allegro",
       "url": "https://open.spotify.com/track/2mRgoOBAGtuDz8qbYd4HXc"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "Lovely Night",
-        "url": "https://open.spotify.com/album/4lrTjfIh8foTGkaitpI39J"
-      },
-      "artists": [
-        {
-          "name": "Hyunsoo Park",
-          "url": "https://open.spotify.com/artist/5FFIobzpoENexOu1dXGd0s"
-        }
-      ],
-      "duration_ms": 202584,
-      "name": "Lovely Night",
-      "url": "https://open.spotify.com/track/5mMzR4exCSdokzXVQh2VOq"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1919,18 +1919,18 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Esthesia",
-        "url": "https://open.spotify.com/album/09PNC6kLYjYD6spmPc3dbH"
+        "name": "Dear Forest",
+        "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
       },
       "artists": [
         {
-          "name": "jung jaeil",
-          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
+          "name": "Hong Jin Ho",
+          "url": "https://open.spotify.com/artist/7tcubelUDbviHoBqVGeEQ3"
         }
       ],
-      "duration_ms": 243640,
-      "name": "Esthesia",
-      "url": "https://open.spotify.com/track/1mvEfhUAcAp696WII9S24W"
+      "duration_ms": 195283,
+      "name": "When We Meet Again",
+      "url": "https://open.spotify.com/track/4OahKkWYPduOcSB8PrBdvl"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1951,18 +1951,18 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Dear Forest",
-        "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
+        "name": "Esthesia",
+        "url": "https://open.spotify.com/album/09PNC6kLYjYD6spmPc3dbH"
       },
       "artists": [
         {
-          "name": "Hong Jin Ho",
-          "url": "https://open.spotify.com/artist/7tcubelUDbviHoBqVGeEQ3"
+          "name": "jung jaeil",
+          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
         }
       ],
-      "duration_ms": 195283,
-      "name": "When We Meet Again",
-      "url": "https://open.spotify.com/track/4OahKkWYPduOcSB8PrBdvl"
+      "duration_ms": 243640,
+      "name": "Esthesia",
+      "url": "https://open.spotify.com/track/1mvEfhUAcAp696WII9S24W"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1999,26 +1999,18 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "psalms",
-        "url": "https://open.spotify.com/album/4Ktg38RHv8ILmXSjaQPqMX"
+        "name": "Love Again",
+        "url": "https://open.spotify.com/album/5tJbCZf6eQpp4CANZXG7fQ"
       },
       "artists": [
         {
-          "name": "jung jaeil",
-          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
-        },
-        {
-          "name": "Budapest Scoring Orchestra and Choir",
-          "url": "https://open.spotify.com/artist/3NZvimFMfoIm2D6SLCT8PJ"
-        },
-        {
-          "name": "Jung Eun Hye",
-          "url": "https://open.spotify.com/artist/616kilzy3c6aaHmiEoSrp1"
+          "name": "Paul Kim",
+          "url": "https://open.spotify.com/artist/2FRCeQL1u1A7YLxXde0Y1R"
         }
       ],
-      "duration_ms": 371146,
-      "name": "memorare",
-      "url": "https://open.spotify.com/track/6K0CsO1HJbf7k2eOYg9khP"
+      "duration_ms": 207893,
+      "name": "Love Again",
+      "url": "https://open.spotify.com/track/6bM1AM7nvmkpFxUaH3eWk5"
     }
   ],
   "unique_name": "Classics Korea",

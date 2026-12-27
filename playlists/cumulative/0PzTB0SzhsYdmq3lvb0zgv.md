@@ -2,7 +2,7 @@
 
 ### [Coffee house \| Koffie & Chill](https://open.spotify.com/playlist/0PzTB0SzhsYdmq3lvb0zgv)
 
-> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer\. Kerst
+> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer.
 
 633 songs - 1 day 11 hr 19 min
 

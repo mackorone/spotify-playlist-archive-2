@@ -933,6 +933,28 @@
     },
     {
       "album": {
+        "name": "METANOIA",
+        "url": "https://open.spotify.com/album/6DZgMfVrDgyAKdvTHsMEUH"
+      },
+      "artists": [
+        {
+          "name": "K3ndrick",
+          "url": "https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5"
+        },
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185062,
+      "name": "I'm Ready",
+      "url": "https://open.spotify.com/track/0mRWaF33YsMHCZjSDoLepy"
+    },
+    {
+      "album": {
         "name": "I'm Ready",
         "url": "https://open.spotify.com/album/6S7gLUI8nQr3HRW79IjTaH"
       },
@@ -1542,7 +1564,7 @@
       ],
       "date_added": "2025-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 170118,
       "name": "One Day",
       "url": "https://open.spotify.com/track/0w39hcmQv902JMN5ZL862C"

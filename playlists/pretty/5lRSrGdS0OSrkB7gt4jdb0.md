@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5lRSrGdS0OSrkB7gt4jdb0.md) - [plain]
 
 > We all need an angry playlist
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 69 songs - 3 hr 54 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 70 songs - 3 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,5 +77,6 @@ pretty - [cumulative](/playlists/cumulative/5lRSrGdS0OSrkB7gt4jdb0.md) - [plain]
 | 67 | [Fuck Up Your Shit](https://open.spotify.com/track/0W80RUTEEz2g4tI0Gi80PW) | [Carter Vail](https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK) | [Songs From The Internet](https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX) | 0:44 |
 | 68 | [White Fang Safari](https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [Zookeeper](https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp) | 2:48 |
 | 69 | [Customer Service](https://open.spotify.com/track/5Pnh1Ye2dhQOAQmxfxOV0R) | [Sugar Pit](https://open.spotify.com/artist/5xd7qZAa7qyYO8QpsEEBkv) | [Customer Service](https://open.spotify.com/album/4iZQPnSSp67KqtZop27Wi1) | 1:52 |
+| 70 | [Talkin' Bout](https://open.spotify.com/track/6CTD4ZWJLSDuWESkdFYOrk) | [Thumpasaurus](https://open.spotify.com/artist/13peDbMKVZpn5nanRC96WJ) | [Thumpaverse](https://open.spotify.com/album/7ps0rVhNghO82IhDctJNCi) | 3:16 |
 
-Snapshot ID: `AAAAVNFECNB4y47Rs/PgVewBd+5uKy/z`
+Snapshot ID: `AAAAVcpEppM3lBvFASe084TMbd0x6bJN`

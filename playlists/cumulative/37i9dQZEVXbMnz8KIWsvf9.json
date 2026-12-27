@@ -744,7 +744,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -6794,7 +6794,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 200000,
       "name": "HPNY",
       "url": "https://open.spotify.com/track/4lLjvJe6oxDIL2VJjWWwf7"
@@ -8072,7 +8072,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 310736,
       "name": "KRYPTONITE",
       "url": "https://open.spotify.com/track/28UzaoYUjL3iCaDhXFXk9M"
@@ -8090,7 +8090,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 310736,
       "name": "Kryptonite",
       "url": "https://open.spotify.com/track/5Sjh897ZdtbjuCdPWirjI9"
@@ -8260,7 +8260,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -9360,7 +9360,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 194066,
       "name": "Love Options",
       "url": "https://open.spotify.com/track/25dC749Jog05Y43fZs2gfU"
@@ -12846,7 +12846,7 @@
       ],
       "date_added": "2021-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-28",
+      "date_removed": null,
       "duration_ms": 204093,
       "name": "Santa Tell Me",
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
@@ -17723,6 +17723,28 @@
     },
     {
       "album": {
+        "name": "\u0e01\u0e23\u0e36\u0e48\u0e21",
+        "url": "https://open.spotify.com/album/55pLxVZGYQvOAFB8St3DL2"
+      },
+      "artists": [
+        {
+          "name": "Pearpilincys",
+          "url": "https://open.spotify.com/artist/3Htj1ew5zqwv3nJNNFfXxP"
+        },
+        {
+          "name": "BLVCKHEART",
+          "url": "https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220298,
+      "name": "\u0e01\u0e23\u0e36\u0e48\u0e21",
+      "url": "https://open.spotify.com/track/7iYHnE5E2AuPpCQWu7kwYq"
+    },
+    {
+      "album": {
         "name": "\u0e44\u0e1f\u0e01\u0e25\u0e32\u0e07\u0e04\u0e37\u0e19",
         "url": "https://open.spotify.com/album/31eKAtKWWzdhzSn2PG21up"
       },
@@ -17828,7 +17850,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 291000,
       "name": "\u0e01\u0e25\u0e31\u0e27\u0e04\u0e27\u0e32\u0e21\u0e40\u0e2a\u0e35\u0e22\u0e43\u0e08",
       "url": "https://open.spotify.com/track/52ijTzD9HujnkPswlVPGrF"
@@ -19132,7 +19154,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 279453,
       "name": "\u0e04\u0e38\u0e13\u0e40\u0e01\u0e47\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e25\u0e31\u0e1a\u0e44\u0e14\u0e49\u0e44\u0e2b\u0e21",
       "url": "https://open.spotify.com/track/1HfQcqDwV3UASZUOpMp9A9"
@@ -21052,7 +21074,7 @@
       ],
       "date_added": "2025-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 292500,
       "name": "\u0e17\u0e35\u0e48\u0e04\u0e31\u0e48\u0e19\u0e2b\u0e19\u0e31\u0e07\u0e2a\u0e37\u0e2d (Sometimes)",
       "url": "https://open.spotify.com/track/6vn8nzgxByxZDKLmIKYAkn"
@@ -25040,7 +25062,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 252500,
       "name": "\u0e40\u0e01\u0e47\u0e1a\u0e17\u0e23\u0e07",
       "url": "https://open.spotify.com/track/4woxSfX4USlwykEevoC64g"

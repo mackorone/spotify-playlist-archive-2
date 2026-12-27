@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-103 songs - 6 hr 52 min
+104 songs - 6 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Abril](https://open.spotify.com/track/0YjPR65MgY5cIFVtOuuAdt) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [Vitor Kivitz](https://open.spotify.com/artist/32UsyOM3D9SLWD1hSIYo5d) | [Doze](https://open.spotify.com/album/1sUTbCE2WUT0AHNWzP8QRb) | 3:49 | 2023-07-09 |  |
 | [Agosto](https://open.spotify.com/track/7yp9JZDgBPuOoHCmZIVpmC) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Doze](https://open.spotify.com/album/1sUTbCE2WUT0AHNWzP8QRb) | 5:03 | 2026-05-08 | 2026-09-13 |
 | [Agosto](https://open.spotify.com/track/3R43RMacWkMUFF1KrSQynL) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [Mauro Henrique](https://open.spotify.com/artist/3KypZFGzCHTbqXAAhFuLwd) | [Agosto](https://open.spotify.com/album/0prdRbt3UnxKHVvWB4gkR2) | 5:02 | 2023-08-18 | 2024-05-08 |
+| [Amor Puro](https://open.spotify.com/track/4Zos0A9B74RVNbFvqlfLPM) | [Whindersson Nunes](https://open.spotify.com/artist/2emd6h8cx0U8QUAxDddXPF), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Amor Puro](https://open.spotify.com/album/1JeTNQJEr3WmCk8nNMkPH1) | 3:21 | 2026-12-27 |  |
 | [Asas](https://open.spotify.com/track/19bV8Y5dqrDUNgV2uCV69Q) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Asas](https://open.spotify.com/album/0t6Y2mC822PeB4CI3bvFwC) | 3:37 | 2023-07-09 | 2023-12-14 |
 | [Asas](https://open.spotify.com/track/0dhtPfFgvM2IgIRbsO0Wn1) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [André Nine](https://open.spotify.com/artist/5cc7XCY3YdVmFDYw9LklMq) | [Catarse: Lado B](https://open.spotify.com/album/0VtThfRfXxZKzI1thF7PSt) | 3:37 | 2023-12-13 |  |
 | [Assim Eu Sou \(feat\. Daniela Araújo\)](https://open.spotify.com/track/05mwu7pLihvrLbqnJ7UkHf) | [Paulo Cesar Baruk](https://open.spotify.com/artist/0GQKmEguhkY8DCzH4NdJvD), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Graça](https://open.spotify.com/album/4qqAlVI0hP6ChNG47MTzpl) | 3:36 | 2023-07-09 | 2024-08-06 |
@@ -110,6 +111,6 @@
 | [Você Consegue Sim](https://open.spotify.com/track/0Y5aPaB3hkQ2JiWU9BZfFn) | [Jessé Aguiar](https://open.spotify.com/artist/0g4xsygciHCrujQzdXUudC), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Acústico, Vol\. 2](https://open.spotify.com/album/4y7PkUs6sIIuKdlbkUFxGB) | 3:19 | 2023-07-09 |  |
 | [Volta](https://open.spotify.com/track/1miCqZ9vKOVNDRGDyeNKFu) | [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC) | [Daniela Araújo](https://open.spotify.com/album/3Zf565n9xral9OaJJ0VVVQ) | 5:16 | 2023-07-09 | 2026-11-09 |
 | [Éramos Iguais \(feat\. Daniela Araújo & Rashid\)](https://open.spotify.com/track/27YVyh5IDUSnjC23NlUfOw) | [Lito Atalaia](https://open.spotify.com/artist/40VTmb5TDKq5wom2CAnvU3), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH) | [Boaz Novaz](https://open.spotify.com/album/1POssn3x8pJZztmDsUFXUM) | 4:27 | 2023-07-09 | 2023-11-11 |
-| [És Bem Vindo](https://open.spotify.com/track/6W3NKMnae3fBi1JPI1qrfX) | [Turma do Barulho](https://open.spotify.com/artist/3VXunR6vEr8Yi3Mbhdyrch), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [Jorginho Araújo](https://open.spotify.com/artist/4r2RITYiPz9BqPPNGNHJIs) | [Turma do Barulho, Vol\. 8](https://open.spotify.com/album/5u2yVQjw9WZ2bgAAtmck9K) | 3:02 | 2026-03-20 |  |
+| [És Bem Vindo](https://open.spotify.com/track/6W3NKMnae3fBi1JPI1qrfX) | [Turma do Barulho](https://open.spotify.com/artist/3VXunR6vEr8Yi3Mbhdyrch), [Daniela Araújo](https://open.spotify.com/artist/0V3UPrVVcCxIxQU43xYDxC), [Jorginho Araújo](https://open.spotify.com/artist/4r2RITYiPz9BqPPNGNHJIs) | [Turma do Barulho, Vol\. 8](https://open.spotify.com/album/5u2yVQjw9WZ2bgAAtmck9K) | 3:02 | 2026-03-20 | 2026-12-27 |
 
 \*This playlist was first scraped on 2023-07-10. Prior content cannot be recovered.

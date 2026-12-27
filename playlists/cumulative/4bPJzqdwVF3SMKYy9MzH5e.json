@@ -14895,6 +14895,24 @@
     },
     {
       "album": {
+        "name": "For Me / The Principle",
+        "url": "https://open.spotify.com/album/40qVKGh58oLwUxyViNT0jx"
+      },
+      "artists": [
+        {
+          "name": "iKeda",
+          "url": "https://open.spotify.com/artist/0xP5DJaYjqU3oTOPbP7Skt"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202042,
+      "name": "For Me",
+      "url": "https://open.spotify.com/track/2gWIeHVzV6NoVcQ8M8oXdD"
+    },
+    {
+      "album": {
         "name": "Counterfeit Arcade",
         "url": "https://open.spotify.com/album/3OdykG7E7VoQwsG38E2Bux"
       },

@@ -10681,6 +10681,24 @@
     },
     {
       "album": {
+        "name": "Gli sbranati",
+        "url": "https://open.spotify.com/album/6wV78NKLPQePX1tABeBiqi"
+      },
+      "artists": [
+        {
+          "name": "VonDatty",
+          "url": "https://open.spotify.com/artist/7uY2pBXQqjFoIoFRMdsB4I"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 296254,
+      "name": "Gli sbranati",
+      "url": "https://open.spotify.com/track/3tnLdxQ8oou8ghXcADnQEr"
+    },
+    {
+      "album": {
         "name": "In My Own Way",
         "url": "https://open.spotify.com/album/5eBSKHjtj9mFF6QwkKYYBi"
       },
@@ -23974,6 +23992,24 @@
       "duration_ms": 207639,
       "name": "Restiamo nemici",
       "url": "https://open.spotify.com/track/1OCFBrSkGhaZVR1k858Bst"
+    },
+    {
+      "album": {
+        "name": "Resurrection",
+        "url": "https://open.spotify.com/album/4lB1KoH3ibE5kNSowTWazJ"
+      },
+      "artists": [
+        {
+          "name": "Gabri-Chily",
+          "url": "https://open.spotify.com/artist/3vyUjKsXYCureiYWGU3u8k"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244605,
+      "name": "Resurrection",
+      "url": "https://open.spotify.com/track/30MIExzeIEg9qO0qctaVc6"
     },
     {
       "album": {

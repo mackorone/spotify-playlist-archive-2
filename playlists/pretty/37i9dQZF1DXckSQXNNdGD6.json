@@ -1,6 +1,6 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: LUSILLON.",
-  "num_followers": 23070,
+  "num_followers": 23067,
   "original_name": "GLOW Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -271,18 +271,22 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Ay!",
-        "url": "https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5"
+        "name": "Ay Amor",
+        "url": "https://open.spotify.com/album/24zbNGOGUKdAzsHIsa7zxL"
       },
       "artists": [
         {
-          "name": "Mar\u00eda Pel\u00e1e",
-          "url": "https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq"
+          "name": "Ptazeta",
+          "url": "https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN"
+        },
+        {
+          "name": "Juacko",
+          "url": "https://open.spotify.com/artist/0LLnP7NEsEQ1pSCfsuYURr"
         }
       ],
-      "duration_ms": 183483,
-      "name": "Ay!",
-      "url": "https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs"
+      "duration_ms": 131150,
+      "name": "Ay Amor",
+      "url": "https://open.spotify.com/track/7wMmqdopL0YxhFmn6WSStr"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -327,22 +331,18 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Ay Amor",
-        "url": "https://open.spotify.com/album/24zbNGOGUKdAzsHIsa7zxL"
+        "name": "Ay!",
+        "url": "https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5"
       },
       "artists": [
         {
-          "name": "Ptazeta",
-          "url": "https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN"
-        },
-        {
-          "name": "Juacko",
-          "url": "https://open.spotify.com/artist/0LLnP7NEsEQ1pSCfsuYURr"
+          "name": "Mar\u00eda Pel\u00e1e",
+          "url": "https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq"
         }
       ],
-      "duration_ms": 131150,
-      "name": "Ay Amor",
-      "url": "https://open.spotify.com/track/7wMmqdopL0YxhFmn6WSStr"
+      "duration_ms": 183483,
+      "name": "Ay!",
+      "url": "https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -675,42 +675,18 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Manual de Belleza",
-        "url": "https://open.spotify.com/album/2CgN7GeZdAbOeqsrra7x4b"
+        "name": "Manual de Romer\u00eda",
+        "url": "https://open.spotify.com/album/74g36yb3N2FdsGIoUf4CH0"
       },
       "artists": [
         {
           "name": "Rodrigo Cuevas",
           "url": "https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO"
-        },
-        {
-          "name": "Massiel",
-          "url": "https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T"
         }
       ],
-      "duration_ms": 271383,
-      "name": "Un Mundo Feliz",
-      "url": "https://open.spotify.com/track/2DYuMgoUq4Dyiz7k2UfCJf"
-    },
-    {
-      "added_at": "2026-12-07 23:00:31",
-      "album": {
-        "name": "JHONNY",
-        "url": "https://open.spotify.com/album/4J2lVjLVledSnr0eM5uHUA"
-      },
-      "artists": [
-        {
-          "name": "BAJOCERO X",
-          "url": "https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq"
-        },
-        {
-          "name": "Kercho",
-          "url": "https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR"
-        }
-      ],
-      "duration_ms": 158297,
-      "name": "JHONNY",
-      "url": "https://open.spotify.com/track/1gSfI5vGpoPI8lwcBfzLmW"
+      "duration_ms": 201316,
+      "name": "ALL\u00c1 ARRIBITA",
+      "url": "https://open.spotify.com/track/1C5K3rwkMi81uq2maBIAfm"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -731,6 +707,26 @@
       "duration_ms": 160684,
       "name": "El Destello",
       "url": "https://open.spotify.com/track/3RejEb5bp6ixsZxUa9yEWA"
+    },
+    {
+      "added_at": "2026-12-07 23:00:31",
+      "album": {
+        "name": "JHONNY",
+        "url": "https://open.spotify.com/album/4J2lVjLVledSnr0eM5uHUA"
+      },
+      "artists": [
+        {
+          "name": "BAJOCERO X",
+          "url": "https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq"
+        },
+        {
+          "name": "Kercho",
+          "url": "https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR"
+        }
+      ],
+      "duration_ms": 158297,
+      "name": "JHONNY",
+      "url": "https://open.spotify.com/track/1gSfI5vGpoPI8lwcBfzLmW"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -767,18 +763,22 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Manual de Romer\u00eda",
-        "url": "https://open.spotify.com/album/74g36yb3N2FdsGIoUf4CH0"
+        "name": "Manual de Belleza",
+        "url": "https://open.spotify.com/album/2CgN7GeZdAbOeqsrra7x4b"
       },
       "artists": [
         {
           "name": "Rodrigo Cuevas",
           "url": "https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO"
+        },
+        {
+          "name": "Massiel",
+          "url": "https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T"
         }
       ],
-      "duration_ms": 201316,
-      "name": "ALL\u00c1 ARRIBITA",
-      "url": "https://open.spotify.com/track/1C5K3rwkMi81uq2maBIAfm"
+      "duration_ms": 271383,
+      "name": "Un Mundo Feliz",
+      "url": "https://open.spotify.com/track/2DYuMgoUq4Dyiz7k2UfCJf"
     },
     {
       "added_at": "2026-12-07 23:00:31",

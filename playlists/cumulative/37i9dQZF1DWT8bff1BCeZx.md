@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,206 songs - 3 day 8 hr 46 min
+1,207 songs - 3 day 8 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | [African Praise Medley: Everybody Looko Looko / Ojasope / Baba Mimo Mowasope / Wamilele / Awesome Mighty God / Odiaga / Hallelujah / Jehovah Jireh](https://open.spotify.com/track/4RW6Po4zZi5TiHX6yXvnha) | [Dayo Bello](https://open.spotify.com/artist/2rsakqcHwgb4tSOP6UFaMA) | [Resurrection Praise Project \(Live\)](https://open.spotify.com/album/7zW9ri7brioqtdyJvgcbqT) | 16:08 | 2023-04-06 | 2025-03-14 |
 | [Afro Praise 1](https://open.spotify.com/track/7LzzKW44Q6I1wFN1JHei7c) | [Sonnie Badu](https://open.spotify.com/artist/52tpqX8Cxa7eiWUgHHSWBo) | [Colours of Africa: Live in London](https://open.spotify.com/album/4UIwyWDtiJ6l9Cgvcdp3Jd) | 4:39 | 2023-04-06 | 2025-02-28 |
 | [Afro Praise 3](https://open.spotify.com/track/319HK6tHJu3zAzUGS7nxAK) | [Sonnie Badu](https://open.spotify.com/artist/52tpqX8Cxa7eiWUgHHSWBo) | [Colours of Africa: Live in London](https://open.spotify.com/album/4UIwyWDtiJ6l9Cgvcdp3Jd) | 5:42 | 2023-04-06 | 2023-05-16 |
-| [After The Storm](https://open.spotify.com/track/4hXheeJyYrG8j6YpKzZd38) | [Del B](https://open.spotify.com/artist/6lDz9VhPe8FMyUEWpMdj2t), [DJ Boat](https://open.spotify.com/artist/0Btky5ia7ihAQE8UEXPmbQ) | [After The Storm](https://open.spotify.com/album/0KAOzTgE6sRm9LKOoFsPW4) | 2:48 | 2026-03-27 |  |
+| [After The Storm](https://open.spotify.com/track/4hXheeJyYrG8j6YpKzZd38) | [Del B](https://open.spotify.com/artist/6lDz9VhPe8FMyUEWpMdj2t), [DJ Boat](https://open.spotify.com/artist/0Btky5ia7ihAQE8UEXPmbQ) | [After The Storm](https://open.spotify.com/album/0KAOzTgE6sRm9LKOoFsPW4) | 2:48 | 2026-03-27 | 2026-12-27 |
 | [AGABA](https://open.spotify.com/track/5hXAJRds3U5MG6yxLuJoXp) | [Austin Ikpe King](https://open.spotify.com/artist/7u3fwJ5NE0zgHcwZwPIEa0), [SOD MUSIQ](https://open.spotify.com/artist/7mnFt3PI9H2cGgHDLROJHY), [Day 3](https://open.spotify.com/artist/1V8YmQ4aOqbzU0TksheISz) | [AGABA](https://open.spotify.com/album/3pGN2oHv8WlKUWk8nm80nt) | 3:36 | 2025-02-14 | 2025-06-06 |
 | [AGABA](https://open.spotify.com/track/2CljurYlwVbQ2qMtrY2Pys) | [Blessing Lopez](https://open.spotify.com/artist/3311Wqrg5A5Zji9GUitIHd) | [AGABA](https://open.spotify.com/album/4VfMu1gbyTQEBuqLgOLKLT) | 2:43 | 2026-07-24 | 2026-09-25 |
 | [Agaba\(My daddy run it\)](https://open.spotify.com/track/1VGKNlz85roTgKnG24GXAJ) | [A Mose](https://open.spotify.com/artist/4ioJbpi0sNGUUq2b8tnH0X), [Clinton Flames](https://open.spotify.com/artist/3LEYSk47eQzeiwihi4f1Ye) | [A New Season](https://open.spotify.com/album/6LsiBRcp2nAtCSaD2ZRt4Q) | 3:03 | 2025-07-25 | 2025-08-22 |
@@ -473,6 +473,7 @@
 | [I Carry Fire](https://open.spotify.com/track/3OqtPMbBFOs3kxCzsG3lYL) | [Celestine Donkor](https://open.spotify.com/artist/7eEbZowRaxxKXr3aIA9YDc) | [I Carry Fire](https://open.spotify.com/album/0B3pl5ySe3L4oMakIWcclc) | 6:11 | 2025-09-26 | 2025-11-14 |
 | [I Carry God](https://open.spotify.com/track/0xXddFk3eUcd8SGdkxKOzp) | [Abimbola Funke Fagun](https://open.spotify.com/artist/1EHVpqPo4ZxRBrKqhL49po), [Mike Abdul](https://open.spotify.com/artist/2xsK8uSdgTzy65SicS3LzK) | [I Carry God](https://open.spotify.com/album/2nx9CnLKR95SAONx2Clzqn) | 3:31 | 2024-05-31 | 2025-02-28 |
 | [I Choose Joy](https://open.spotify.com/track/45mxfVFTZFoCgKeR1LfSFi) | [Henrisoul](https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL) | [I Choose Joy](https://open.spotify.com/album/3y068coIwQHk5zWV9S1PB6) | 5:28 | 2026-08-28 | 2026-12-03 |
+| [I CONCUR II](https://open.spotify.com/track/63s1t51ObsAynLoNuwBl9F) | [Moses Onofeghara](https://open.spotify.com/artist/5kGx50WZX5gqEa706mmOqT), [Bidemi Olaoba](https://open.spotify.com/artist/6zgGhksQtJmJzAOalAeUSV) | [I CONCUR II](https://open.spotify.com/album/2YKXPxHgh9BuGXcqm6erT9) | 3:02 | 2026-12-18 |  |
 | [I Confess](https://open.spotify.com/track/5b7qnyG18YUzdAOTHGW1oc) | [Delight Munachy](https://open.spotify.com/artist/4HHLYB6bM6IuVvr2uOKj3P) | [I Confess](https://open.spotify.com/album/12UCtEqgjy91xGvQrDVy34) | 2:28 | 2025-11-07 | 2026-01-15 |
 | [I Get Backing](https://open.spotify.com/track/5z8u1GwA8J7dBx1zMpfrjW) | [Victoria Orenze](https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso) | [Truth in Sounds](https://open.spotify.com/album/0wQ2rB1CLrUZlsYROvBDyq) | 9:06 | 2023-04-06 | 2025-03-14 |
 | [I Give You My Heart](https://open.spotify.com/track/1ri603uIAZccad7u7zqvJw) | [LAMB CULTURE.](https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9), [Johay](https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e) | [I Give You My Heart](https://open.spotify.com/album/3LrA9IKU7bdU6xVfZ79NzG) | 2:04 | 2025-02-07 | 2025-05-30 |

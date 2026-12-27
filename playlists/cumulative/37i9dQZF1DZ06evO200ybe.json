@@ -1453,6 +1453,24 @@
     },
     {
       "album": {
+        "name": "Chet Baker With Fifty Italian Strings",
+        "url": "https://open.spotify.com/album/0tHdQOsn3a95ALBXltvNWX"
+      },
+      "artists": [
+        {
+          "name": "Chet Baker",
+          "url": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196266,
+      "name": "Violets For Your Furs",
+      "url": "https://open.spotify.com/track/3HydWLxKWLoWPWJKoLT9Ip"
+    },
+    {
+      "album": {
         "name": "Ballads For Two",
         "url": "https://open.spotify.com/album/1wXiZcjOj0oUX4rJqUiOQl"
       },

@@ -1,6 +1,6 @@
 {
   "description": "Powerful and rhythmic  metal for maximum power during your workout.",
-  "num_followers": 728366,
+  "num_followers": 728390,
   "original_name": "Extreme Metal Workout",
   "owner": {
     "name": "Spotify",
@@ -199,22 +199,6 @@
     {
       "added_at": "2026-12-15 21:56:59",
       "album": {
-        "name": "Landfall",
-        "url": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp"
-      },
-      "artists": [
-        {
-          "name": "Wage War",
-          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
-        }
-      ],
-      "duration_ms": 222418,
-      "name": "Landfall",
-      "url": "https://open.spotify.com/track/0PQB8DYOOavNJpZ1eMwFc2"
-    },
-    {
-      "added_at": "2026-12-15 21:56:59",
-      "album": {
         "name": "BLACK SHEEP",
         "url": "https://open.spotify.com/album/1SsXI4HzkULJ9IgCRNdobu"
       },
@@ -227,6 +211,22 @@
       "duration_ms": 249520,
       "name": "BLACK SHEEP",
       "url": "https://open.spotify.com/track/68chs4vh0WYHDXrUgxKdWj"
+    },
+    {
+      "added_at": "2026-12-15 21:56:59",
+      "album": {
+        "name": "Landfall",
+        "url": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp"
+      },
+      "artists": [
+        {
+          "name": "Wage War",
+          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
+        }
+      ],
+      "duration_ms": 222418,
+      "name": "Landfall",
+      "url": "https://open.spotify.com/track/0PQB8DYOOavNJpZ1eMwFc2"
     },
     {
       "added_at": "2026-12-15 21:56:59",
@@ -359,22 +359,6 @@
     {
       "added_at": "2026-12-15 21:56:59",
       "album": {
-        "name": "The Allfather Awakens",
-        "url": "https://open.spotify.com/album/3wWGwDzC7aLeOOV85PUMmh"
-      },
-      "artists": [
-        {
-          "name": "Amon Amarth",
-          "url": "https://open.spotify.com/artist/3pulcT2wt7FEG10lQlqDJL"
-        }
-      ],
-      "duration_ms": 276706,
-      "name": "The Allfather Awakes",
-      "url": "https://open.spotify.com/track/4ndnzG7zf1Rqdq50OcOqsS"
-    },
-    {
-      "added_at": "2026-12-15 21:56:59",
-      "album": {
         "name": "Torture",
         "url": "https://open.spotify.com/album/7AaZ6zhZXDKilXqsJ52g8b"
       },
@@ -391,6 +375,22 @@
     {
       "added_at": "2026-12-15 21:56:59",
       "album": {
+        "name": "The Allfather Awakens",
+        "url": "https://open.spotify.com/album/3wWGwDzC7aLeOOV85PUMmh"
+      },
+      "artists": [
+        {
+          "name": "Amon Amarth",
+          "url": "https://open.spotify.com/artist/3pulcT2wt7FEG10lQlqDJL"
+        }
+      ],
+      "duration_ms": 276706,
+      "name": "The Allfather Awakes",
+      "url": "https://open.spotify.com/track/4ndnzG7zf1Rqdq50OcOqsS"
+    },
+    {
+      "added_at": "2026-12-15 21:56:59",
+      "album": {
         "name": "Unwelcome Guest",
         "url": "https://open.spotify.com/album/4LchU9bc3MTZbssgHixTXN"
       },
@@ -403,22 +403,6 @@
       "duration_ms": 187488,
       "name": "Gun In The Duffel Bag",
       "url": "https://open.spotify.com/track/27MixsuGrkyJS8PFbFSncV"
-    },
-    {
-      "added_at": "2026-12-15 21:56:59",
-      "album": {
-        "name": "A Fate Worse Than Loneliness",
-        "url": "https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM"
-      },
-      "artists": [
-        {
-          "name": "Showing Teeth",
-          "url": "https://open.spotify.com/artist/6NmmsGOQdDqyXlNVA6uGWv"
-        }
-      ],
-      "duration_ms": 192966,
-      "name": "Rip",
-      "url": "https://open.spotify.com/track/1Glz7E3sauWiXVCouKDmiA"
     },
     {
       "added_at": "2026-12-15 21:56:59",
@@ -443,6 +427,22 @@
       "duration_ms": 263161,
       "name": "HOUSE ON SAND (feat. Eric V. of I Prevail)",
       "url": "https://open.spotify.com/track/6ZObKi7oiOXcFOPFzssJHH"
+    },
+    {
+      "added_at": "2026-12-15 21:56:59",
+      "album": {
+        "name": "A Fate Worse Than Loneliness",
+        "url": "https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM"
+      },
+      "artists": [
+        {
+          "name": "Showing Teeth",
+          "url": "https://open.spotify.com/artist/6NmmsGOQdDqyXlNVA6uGWv"
+        }
+      ],
+      "duration_ms": 192966,
+      "name": "Rip",
+      "url": "https://open.spotify.com/track/1Glz7E3sauWiXVCouKDmiA"
     },
     {
       "added_at": "2026-12-15 21:56:59",
@@ -1527,22 +1527,6 @@
     {
       "added_at": "2026-12-15 21:56:59",
       "album": {
-        "name": "The Blood Is Calling",
-        "url": "https://open.spotify.com/album/4E99mKgB3ShUwiS5pv0Dyk"
-      },
-      "artists": [
-        {
-          "name": "\u00c6ther Realm",
-          "url": "https://open.spotify.com/artist/0zDqgJmDuaocA7TMvJX1d1"
-        }
-      ],
-      "duration_ms": 323893,
-      "name": "The Blood Is Calling",
-      "url": "https://open.spotify.com/track/5AZMsX7vXUpFEC1rw1VV5d"
-    },
-    {
-      "added_at": "2026-12-15 21:56:59",
-      "album": {
         "name": "Curse Us",
         "url": "https://open.spotify.com/album/5M0HrALsh99LkP1xfz39cI"
       },
@@ -1555,6 +1539,22 @@
       "duration_ms": 282850,
       "name": "Curse Us",
       "url": "https://open.spotify.com/track/7rST24w7mbPpLXbPtJHtD4"
+    },
+    {
+      "added_at": "2026-12-15 21:56:59",
+      "album": {
+        "name": "The Blood Is Calling",
+        "url": "https://open.spotify.com/album/4E99mKgB3ShUwiS5pv0Dyk"
+      },
+      "artists": [
+        {
+          "name": "\u00c6ther Realm",
+          "url": "https://open.spotify.com/artist/0zDqgJmDuaocA7TMvJX1d1"
+        }
+      ],
+      "duration_ms": 323893,
+      "name": "The Blood Is Calling",
+      "url": "https://open.spotify.com/track/5AZMsX7vXUpFEC1rw1VV5d"
     },
     {
       "added_at": "2026-12-15 21:56:59",

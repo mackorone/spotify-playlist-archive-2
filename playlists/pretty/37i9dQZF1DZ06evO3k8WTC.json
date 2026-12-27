@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAAKAPgBZoddMEG5ighBczPn",
+  "snapshot_id": "ay2yAAAAAAA5JOlFlCpe8nlpcoraDJUI",
   "tracks": [
     {
       "added_at": null,
@@ -116,15 +116,15 @@
           "url": "https://open.spotify.com/artist/5E2rtn57BM2WPjwak4kGd5"
         }
       ],
-      "duration_ms": 240920,
-      "name": "Metronome Arthritis",
-      "url": "https://open.spotify.com/track/6qNexfLfNiGD3RPiaUvqNT"
+      "duration_ms": 244093,
+      "name": "198d",
+      "url": "https://open.spotify.com/track/4YvaVYEOZdrpwd6HlalDXO"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Acrobatic Tenement",
-        "url": "https://open.spotify.com/album/2VHpCS4RKmaIHoaIBZFeip"
+        "name": "in\u2022ter a\u2022li\u2022a",
+        "url": "https://open.spotify.com/album/0WVX9vbT6mcYkMP3yL260X"
       },
       "artists": [
         {
@@ -132,9 +132,9 @@
           "url": "https://open.spotify.com/artist/5E2rtn57BM2WPjwak4kGd5"
         }
       ],
-      "duration_ms": 206639,
-      "name": "Initiation",
-      "url": "https://open.spotify.com/track/5R2mTACdp1umG0oEAF4HOg"
+      "duration_ms": 207400,
+      "name": "Governed By Contagions",
+      "url": "https://open.spotify.com/track/7wL7VWm3YcSX7kvuZ9InHT"
     },
     {
       "added_at": null,
@@ -180,15 +180,15 @@
           "url": "https://open.spotify.com/artist/5E2rtn57BM2WPjwak4kGd5"
         }
       ],
-      "duration_ms": 244093,
-      "name": "198d",
-      "url": "https://open.spotify.com/track/4YvaVYEOZdrpwd6HlalDXO"
+      "duration_ms": 240920,
+      "name": "Metronome Arthritis",
+      "url": "https://open.spotify.com/track/6qNexfLfNiGD3RPiaUvqNT"
     },
     {
       "added_at": null,
       "album": {
-        "name": "in\u2022ter a\u2022li\u2022a",
-        "url": "https://open.spotify.com/album/0WVX9vbT6mcYkMP3yL260X"
+        "name": "Acrobatic Tenement",
+        "url": "https://open.spotify.com/album/2VHpCS4RKmaIHoaIBZFeip"
       },
       "artists": [
         {
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/5E2rtn57BM2WPjwak4kGd5"
         }
       ],
-      "duration_ms": 207400,
-      "name": "Governed By Contagions",
-      "url": "https://open.spotify.com/track/7wL7VWm3YcSX7kvuZ9InHT"
+      "duration_ms": 206639,
+      "name": "Initiation",
+      "url": "https://open.spotify.com/track/5R2mTACdp1umG0oEAF4HOg"
     },
     {
       "added_at": null,

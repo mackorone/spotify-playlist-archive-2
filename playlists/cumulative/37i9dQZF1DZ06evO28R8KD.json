@@ -99,6 +99,24 @@
     },
     {
       "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144322,
+      "name": "Festival",
+      "url": "https://open.spotify.com/track/39xDPy9gyMYj8A9HsDM2Sa"
+    },
+    {
+      "album": {
         "name": "Touchtheplants Presents: Breathing Instruments",
         "url": "https://open.spotify.com/album/6eLJW3hB8GMFBmGGw3dvBe"
       },
@@ -272,7 +290,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 304382,
       "name": "Leaf Light",
       "url": "https://open.spotify.com/track/1HYNCtLKeCHYxb1gKflLfF"
@@ -298,6 +316,24 @@
     {
       "album": {
         "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342960,
+      "name": "Maple",
+      "url": "https://open.spotify.com/track/1QyOlVHb20jDRnnYHW9B0U"
+    },
+    {
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
         "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
       },
       "artists": [
@@ -308,7 +344,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 342960,
       "name": "Maple",
       "url": "https://open.spotify.com/track/4cHHDA6aHtM2WRxwKq7pdS"
@@ -366,6 +402,24 @@
       "duration_ms": 575320,
       "name": "Mirror",
       "url": "https://open.spotify.com/track/2S4TjDCuFEqewoBxzW2VYd"
+    },
+    {
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 343975,
+      "name": "Mist",
+      "url": "https://open.spotify.com/track/6nOWu2Yxnf4S8UWZ3iDIbn"
     },
     {
       "album": {
@@ -434,10 +488,28 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 264182,
       "name": "New Air",
       "url": "https://open.spotify.com/track/3UdkAQ6fgHy58qQM0WKJPU"
+    },
+    {
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264182,
+      "name": "New Air",
+      "url": "https://open.spotify.com/track/7E0TonlAvzxXT20c0zqD5W"
     },
     {
       "album": {
@@ -550,6 +622,24 @@
     {
       "album": {
         "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 473225,
+      "name": "Preparation",
+      "url": "https://open.spotify.com/track/0geHMoGKY5tcmFx2cKDnWd"
+    },
+    {
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
         "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
       },
       "artists": [
@@ -560,7 +650,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 473225,
       "name": "Preparation",
       "url": "https://open.spotify.com/track/2BFDk8ZI0F8IAoDTX19387"
@@ -586,6 +676,24 @@
     {
       "album": {
         "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 351942,
+      "name": "Restore",
+      "url": "https://open.spotify.com/track/3cGUWycbAMoHKt4UpnJHba"
+    },
+    {
+      "album": {
+        "name": "The Trees Are Thinking About Sleep",
         "url": "https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB"
       },
       "artists": [
@@ -596,7 +704,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 351942,
       "name": "Restore",
       "url": "https://open.spotify.com/track/4cu9cd4S3p4azG7v2Ose0v"
@@ -614,7 +722,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 223663,
       "name": "Rising",
       "url": "https://open.spotify.com/track/4HYX9F5lh33yKbIc5Ie42G"
@@ -668,7 +776,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 209014,
       "name": "Sing To",
       "url": "https://open.spotify.com/track/7ayv8G1IIkKt1oOuKns0Yq"

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 73732,
+  "num_followers": 73729,
   "original_name": "This Is Fernanda Brum",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAABFmpLhC7jtNIzNbJ3BnP9k",
+  "snapshot_id": "ay2yAAAAAACXLX+OrXVeFjtUVV/lp0sh",
   "tracks": [
     {
       "added_at": null,
@@ -327,22 +327,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nada Mais Importa",
-        "url": "https://open.spotify.com/album/3VncXc1LWVDOFpHN8kfMZt"
-      },
-      "artists": [
-        {
-          "name": "Fernanda Brum",
-          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
-        }
-      ],
-      "duration_ms": 234736,
-      "name": "Nada Mais Importa",
-      "url": "https://open.spotify.com/track/4bcOnlOqTKCvaL4QTk4T88"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Da Eternidade",
         "url": "https://open.spotify.com/album/0Djnza7Nqw27F8YqJL0R64"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 290249,
       "name": "Suas Digitais",
       "url": "https://open.spotify.com/track/0IRSfwWSF4uQiYe6cxQWsV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Nada Mais Importa",
+        "url": "https://open.spotify.com/album/3VncXc1LWVDOFpHN8kfMZt"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Brum",
+          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+        }
+      ],
+      "duration_ms": 234736,
+      "name": "Nada Mais Importa",
+      "url": "https://open.spotify.com/track/4bcOnlOqTKCvaL4QTk4T88"
     },
     {
       "added_at": null,
@@ -451,22 +451,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Quebrantado Cora\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/18iixhv4a9Qr040CdmOCOU"
-      },
-      "artists": [
-        {
-          "name": "Fernanda Brum",
-          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
-        }
-      ],
-      "duration_ms": 256255,
-      "name": "O Amor Que Cura",
-      "url": "https://open.spotify.com/track/27kYyisy1Or7SFxUdyWZIL"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Liberta-me",
         "url": "https://open.spotify.com/album/29i2u8AJzIHYkyo5PFCuNT"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 301255,
       "name": "Rasgando o Cora\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/5zZwoproPHsIgob7Qco75l"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Quebrantado Cora\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/18iixhv4a9Qr040CdmOCOU"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Brum",
+          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+        }
+      ],
+      "duration_ms": 256255,
+      "name": "O Amor Que Cura",
+      "url": "https://open.spotify.com/track/27kYyisy1Or7SFxUdyWZIL"
     },
     {
       "added_at": null,
@@ -895,6 +895,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Da Eternidade",
+        "url": "https://open.spotify.com/album/0Djnza7Nqw27F8YqJL0R64"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Brum",
+          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+        }
+      ],
+      "duration_ms": 284026,
+      "name": "Santo (Holy)",
+      "url": "https://open.spotify.com/track/4l90mbIMuolQaY84Y07Y2G"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Sonhos",
         "url": "https://open.spotify.com/album/1sUvDkBy5POHFyvSuuKmBC"
       },
@@ -911,8 +927,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Da Eternidade",
-        "url": "https://open.spotify.com/album/0Djnza7Nqw27F8YqJL0R64"
+        "name": "Liberta-me",
+        "url": "https://open.spotify.com/album/29i2u8AJzIHYkyo5PFCuNT"
       },
       "artists": [
         {
@@ -920,9 +936,9 @@
           "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
         }
       ],
-      "duration_ms": 284026,
-      "name": "Santo (Holy)",
-      "url": "https://open.spotify.com/track/4l90mbIMuolQaY84Y07Y2G"
+      "duration_ms": 225883,
+      "name": "Preciso de Uma Chance",
+      "url": "https://open.spotify.com/track/5wGYqyGUDOA757piVlrJmb"
     },
     {
       "added_at": null,
@@ -951,22 +967,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Liberta-me",
-        "url": "https://open.spotify.com/album/29i2u8AJzIHYkyo5PFCuNT"
-      },
-      "artists": [
-        {
-          "name": "Fernanda Brum",
-          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
-        }
-      ],
-      "duration_ms": 225883,
-      "name": "Preciso de Uma Chance",
-      "url": "https://open.spotify.com/track/5wGYqyGUDOA757piVlrJmb"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Profetizando \u00e0s Na\u00e7\u00f5es",
         "url": "https://open.spotify.com/album/7KI7DRHKZjdoWvHhP39j3T"
       },
@@ -983,22 +983,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ir Mais Al\u00e9m (Ao Vivo)",
-        "url": "https://open.spotify.com/album/67DouBkLdNfd7yyKX8VPK7"
+        "name": "Liberta-me",
+        "url": "https://open.spotify.com/album/29i2u8AJzIHYkyo5PFCuNT"
       },
       "artists": [
-        {
-          "name": "Quatro por Um",
-          "url": "https://open.spotify.com/artist/5Ai5CFwarvc7z5SZp6s8dz"
-        },
         {
           "name": "Fernanda Brum",
           "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
         }
       ],
-      "duration_ms": 399834,
-      "name": "Ir Mais Al\u00e9m - Ao Vivo",
-      "url": "https://open.spotify.com/track/6TDJtDaJrvFQQ9gh1WXjIr"
+      "duration_ms": 297261,
+      "name": "Liberta-me",
+      "url": "https://open.spotify.com/track/6kNhJ3xdVnPeZKyo3Umjql"
     }
   ],
   "unique_name": "This Is Fernanda Brum",

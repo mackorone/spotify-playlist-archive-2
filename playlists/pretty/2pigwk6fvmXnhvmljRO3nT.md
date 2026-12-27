@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,563 songs - 21 day 17 hr 47 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,569 songs - 21 day 18 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8571,5 +8571,11 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8561 | [Easy Lovers](https://open.spotify.com/track/4u307txePIagFC4K67AdBA) | [Piero Piccioni](https://open.spotify.com/artist/2WPn0emjr8XPmMOT0bBcPe) | [Camille 2000 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3cRZJtPT7J0C8fZWJsdtFU) | 3:45 |
 | 8562 | [ゴーストルール \(feat\. 星乃一歌&初音ミク\)](https://open.spotify.com/track/2UIhqVcAxfhCWR2ysQBKz5) | [Leo/need](https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1) | [Leo/need SEKAI ALBUM vol.2\(Selected Edition\)](https://open.spotify.com/album/62rbnAyLsDsHoD7aPZfD8e) | 3:29 |
 | 8563 | [Mistletoe](https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p) | 3:02 |
+| 8564 | [A Nonsense Christmas](https://open.spotify.com/track/73ye7F9Ub51dQ3CrnCHFhr) | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [fruitcake](https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg) | 2:33 |
+| 8565 | [Haikei Shounenyo](https://open.spotify.com/track/4TW371JWvZvKnP9mkRyruo) | [Hump Back](https://open.spotify.com/artist/0zgpYPDY3hFaK1DqbWgCjI) | [Haikei Shounenyo](https://open.spotify.com/album/4ZezqRCvBndW8XdrxrD9jg) | 3:08 |
+| 8566 | [花占い](https://open.spotify.com/track/4ETc1oFREuqQss7VQ1Y4mj) | [Vaundy](https://open.spotify.com/artist/2IUl3m1H1EQ7QfNbNWvgru) | [replica](https://open.spotify.com/album/4LWbfv8uvEF3oz7YBFxmzn) | 3:27 |
+| 8567 | [Distortion!!](https://open.spotify.com/track/3l8rIBKJUDQFqQfKvcpQ1w) | [結束バンド](https://open.spotify.com/artist/2nvl0N9GwyX69RRBMEZ4OD) | [結束バンド](https://open.spotify.com/album/5ZGzGGNAB6U7QlKpdaMu0d) | 3:23 |
+| 8568 | [Strawberry Trapper](https://open.spotify.com/track/4ApmNv5aFTqOmRAvbyBAqe) | [Guilty Kiss](https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8) | [Shooting Star Warrior](https://open.spotify.com/album/3AURhSm8JEItARJf4vVTlg) | 3:55 |
+| 8569 | [Guilty Night, Guilty Kiss!](https://open.spotify.com/track/0k1c9E8unkD2FDnJhKMMT2) | [Guilty Kiss](https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8) | [Shooting Star Warrior](https://open.spotify.com/album/3AURhSm8JEItARJf4vVTlg) | 4:06 |
 
-Snapshot ID: `AAAOrCBDIENNKnNnPVWTJrsAzdglOrt/`
+Snapshot ID: `AAAOsjCNXXClOBBsmR+zoXNvmMjHkdOM`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 
 > 日本独自のポップカルチャー=アイドル。"楽曲推し"でお届けします。Cover: 超ときめき♡宣伝部
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,115 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,133 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 | 10 | [君ロス](https://open.spotify.com/track/18BRtaQsSP0LLEmvB2Iv9Q) | [Nogizaka46](https://open.spotify.com/artist/08lN7bm4Etec8ETFxaTUmq) | [君ロス](https://open.spotify.com/album/3TCHDF2KeE9Ol0xVvvbgou) | 5:15 |
 | 11 | [エトランス・フィーバー](https://open.spotify.com/track/3n3uXkYLroZj7dgnuLLcpU) | [chotokkyu](https://open.spotify.com/artist/0udR1QMfgT37SQnL1QClTU) | [エトランス・フィーバー](https://open.spotify.com/album/2LjGzqUESmhs5Y2v01kU5a) | 3:50 |
 | 12 | [Closer](https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ) | [SixTONES](https://open.spotify.com/artist/7dhueqtbx2NVq1leXyqaNl) | [Closer](https://open.spotify.com/album/1644YOoZb09kdvgJScWV9d) | 3:53 |
-| 13 | [なかよしになろなにしよかな](https://open.spotify.com/track/6gMLUOqoqGKeG9OJ0FDa4g) | [Shiritsu Ebisu Chugaku](https://open.spotify.com/artist/0hWvpmIrUgyPKOYvEGcERp) | [なかよしになろなにしよかな](https://open.spotify.com/album/6UmoS0njQxM6ssR3D8Iwlh) | 3:42 |
+| 13 | [なかよしになろ　なにしよかな](https://open.spotify.com/track/6gMLUOqoqGKeG9OJ0FDa4g) | [Shiritsu Ebisu Chugaku](https://open.spotify.com/artist/0hWvpmIrUgyPKOYvEGcERp) | [なかよしになろ　なにしよかな](https://open.spotify.com/album/6UmoS0njQxM6ssR3D8Iwlh) | 3:42 |
 | 14 | [PRiDE](https://open.spotify.com/track/4iHlyf8V9bMVBa2uzIANc8) | [豆柴の大群](https://open.spotify.com/artist/11QLgBcgI3V7d9GgnEni0e) | [PRiDE](https://open.spotify.com/album/2H17WSPpU0MpqQOhimrxtG) | 4:17 |
 | 15 | [見つけて！](https://open.spotify.com/track/4QtmT778beqk5fF5vVZxwN) | [CANDY TUNE](https://open.spotify.com/artist/4Yq4M6kdQTjkPBOp7aPJrA) | [見つけて！](https://open.spotify.com/album/2cbFzEQqMC37FMEQRZR6pp) | 3:38 |
 | 16 | [本当のことを言うと](https://open.spotify.com/track/4J8JcQBWtKRpFC2ck4W0Fw) | [timelesz](https://open.spotify.com/artist/1ZFfhzyXjPvbzSYPlCIwo3) | [本当のことを言うと](https://open.spotify.com/album/5VTCUl1mNqwHSVl30hu4DW) | 4:11 |

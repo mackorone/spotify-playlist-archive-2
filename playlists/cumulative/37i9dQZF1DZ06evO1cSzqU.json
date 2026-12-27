@@ -358,7 +358,7 @@
       ],
       "date_added": "2025-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 299466,
       "name": "Coming Home",
       "url": "https://open.spotify.com/track/00LQrrlaoPrNwOXBvu1W8W"
@@ -524,6 +524,24 @@
       "duration_ms": 221803,
       "name": "Gas In The Tank - On Stage",
       "url": "https://open.spotify.com/track/7g9dPLF3LjFQdjbtRnPFSx"
+    },
+    {
+      "album": {
+        "name": "Return to Forever",
+        "url": "https://open.spotify.com/album/0RusB2gbtyrdcHEymyycdO"
+      },
+      "artists": [
+        {
+          "name": "Scorpions",
+          "url": "https://open.spotify.com/artist/27T030eWyCQRmDyuvr1kxY"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291573,
+      "name": "Gypsy Life",
+      "url": "https://open.spotify.com/track/5LKiWwxNCLR5BQ0sER1TKM"
     },
     {
       "album": {

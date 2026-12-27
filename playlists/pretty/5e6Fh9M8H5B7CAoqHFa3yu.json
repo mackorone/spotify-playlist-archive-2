@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMxHIcBNUQEmfF2kxMJupjz4D2uSpU",
+  "snapshot_id": "AAAMx7S2T23GFxJ7zzYYktq0IAdZ9L43",
   "tracks": [
     {
       "added_at": "2026-12-25 23:01:56",
@@ -51867,6 +51867,54 @@
       "duration_ms": 260000,
       "name": "\uc704\ud5d8\ud55c \uacf5\uc2dd",
       "url": "https://open.spotify.com/track/2hbaUYmYXMxtaIY0WnVM2X"
+    },
+    {
+      "added_at": "2026-12-26 09:15:36",
+      "album": {
+        "name": "Weird Girl",
+        "url": "https://open.spotify.com/album/1OESZlZjjs74udB6OBVAE7"
+      },
+      "artists": [
+        {
+          "name": "Mira Sthira",
+          "url": "https://open.spotify.com/artist/2hFK4B23ncCVrAqT29eqiq"
+        }
+      ],
+      "duration_ms": 201954,
+      "name": "Weird Girl",
+      "url": "https://open.spotify.com/track/6xNe0TUuIDa6YiI6Y1AdbJ"
+    },
+    {
+      "added_at": "2026-12-26 09:28:13",
+      "album": {
+        "name": "Ventitr\u00e9",
+        "url": "https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 186800,
+      "name": "Ventitr\u00e9",
+      "url": "https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1"
+    },
+    {
+      "added_at": "2026-12-26 19:03:06",
+      "album": {
+        "name": "Passione Artificiale",
+        "url": "https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 201959,
+      "name": "Sogni Che Non Mi Han Seguito",
+      "url": "https://open.spotify.com/track/1uVcZValAeyuNxKwBFk4gh"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

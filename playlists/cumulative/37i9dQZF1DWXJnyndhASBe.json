@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Pezet, Sok\u00f3\u0142",
+  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Sobel",
   "name": "RAP GENERACJA",
   "tracks": [
     {
@@ -1156,6 +1156,32 @@
       "duration_ms": 177744,
       "name": "808mafia",
       "url": "https://open.spotify.com/track/7k5pY9KttW463wLTUosWKN"
+    },
+    {
+      "album": {
+        "name": "8:08",
+        "url": "https://open.spotify.com/album/4xWnqCBaE58KDYvUsGbb09"
+      },
+      "artists": [
+        {
+          "name": "Sobel",
+          "url": "https://open.spotify.com/artist/56VhOZOF6hwqrbNYwkmcsH"
+        },
+        {
+          "name": "Malik Montana",
+          "url": "https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E"
+        },
+        {
+          "name": "Oskar83",
+          "url": "https://open.spotify.com/artist/7BIHYaTeyOxOKV7EyHF0Z4"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170086,
+      "name": "8:08",
+      "url": "https://open.spotify.com/track/3Lwg9LSMEIaITJEmAM80SI"
     },
     {
       "album": {
@@ -5316,7 +5342,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 126477,
       "name": "CO ICH BOLI",
       "url": "https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1"

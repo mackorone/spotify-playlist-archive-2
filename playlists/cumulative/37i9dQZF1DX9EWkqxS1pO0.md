@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: BAL
 
-562 songs - 1 day 4 hr 54 min
+563 songs - 1 day 4 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,7 +84,7 @@
 | [Ben Sana Gelemem](https://open.spotify.com/track/3gdY5WFt7i6BWVLie3t6hQ) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY) | [Ben Sana Gelemem](https://open.spotify.com/album/6VotTGGtlSzAuy8q5JCSsV) | 3:12 | 2024-06-20 | 2025-09-26 |
 | [Ben Senden Vazgeçtim](https://open.spotify.com/track/4yIhqxUae3MRs01FcRsHKr) | [Venüs](https://open.spotify.com/artist/0Eww2KCVprS4Lj6qoLQlpf) | [Ben Senden Vazgeçtim](https://open.spotify.com/album/07EhNBkJe0umxMd4O9bsCF) | 3:43 | 2026-11-03 |  |
 | [Ben Çok Abarttım](https://open.spotify.com/track/001eWYzEdZOl2GsXlM8cEg) | [SALİ](https://open.spotify.com/artist/6ppkNaM5kypGlnXcDhgU5n) | [Ben Çok Abarttım](https://open.spotify.com/album/0bOu9W4D0VDEI0GvDVhbMB) | 3:06 | 2026-12-22 |  |
-| [Benden Sonrası Tufan](https://open.spotify.com/track/22emMQzyNowMFrRpXPqrQF) | [Kül](https://open.spotify.com/artist/153DHS1YhPGqmOaCGWg1NP) | [Benden Sonrası Tufan](https://open.spotify.com/album/42kMv3DMpkO6gFQCM1g7GY) | 5:47 | 2026-12-22 |  |
+| [Benden Sonrası Tufan](https://open.spotify.com/track/22emMQzyNowMFrRpXPqrQF) | [Kül](https://open.spotify.com/artist/153DHS1YhPGqmOaCGWg1NP) | [Benden Sonrası Tufan](https://open.spotify.com/album/42kMv3DMpkO6gFQCM1g7GY) | 5:47 | 2026-12-22 | 2026-12-27 |
 | [Benden Öte](https://open.spotify.com/track/6JfgPAQw0QReNRefKBu13n) | [Kaan Ceylan](https://open.spotify.com/artist/3c78ilDTckX5klD0x6fHlj) | [Benden Öte](https://open.spotify.com/album/6Qq7CP7qhgqwW3bvrMpHnw) | 2:50 | 2025-12-11 | 2026-12-24 |
 | [Beni Alıp Götürmüşler](https://open.spotify.com/track/33cFNf5A2VxX8pHjeC3Xam) | [2bin7](https://open.spotify.com/artist/2M3UxH9J4IsFHtY9OUNSlk) | [Beni Alıp Götürmüşler](https://open.spotify.com/album/36pTGIULIAIzLWLFLBY1AR) | 4:01 | 2026-02-27 | 2026-03-28 |
 | [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 | 2026-12-06 |
@@ -140,6 +140,7 @@
 | [CEFA](https://open.spotify.com/track/2E353Ryk8kbFjQrhYqOKpY) | [Azalp](https://open.spotify.com/artist/7hfpzXndG6A2QaUeJJ985O) | [CEFA](https://open.spotify.com/album/6fdmo0O7mZdb7IV23M3FwQ) | 3:23 | 2026-12-01 |  |
 | [Cehennem](https://open.spotify.com/track/6ehRO2mp6xhudE2d9AnZZ5) | [Ozthewiz](https://open.spotify.com/artist/2ANKUXtknFmV4EKgoix3kC) | [Cehennem](https://open.spotify.com/album/6Iyv9RjR6T2OcEV2EK8Uu1) | 2:25 | 2024-06-20 | 2024-08-09 |
 | [Cehennemin 7\. Katı](https://open.spotify.com/track/0qY5UficufBBTbaz4ws4mU) | [Klor](https://open.spotify.com/artist/70dKeCF38TiiLV0Z3FVGo7) | [Cehennemin 7\. Katı](https://open.spotify.com/album/3lKnbBidabZqQawdK1cG4Y) | 3:08 | 2025-09-12 | 2025-10-15 |
+| [Cici Kız](https://open.spotify.com/track/58WIWIr69nQPC01QwqGUwH) | [Duygu Sim](https://open.spotify.com/artist/4tf8NPBiSDHJTokLCTlYTg) | [Cici Kız](https://open.spotify.com/album/0ka0btM8oU2SGYw8yVsA7Z) | 2:52 | 2026-12-22 |  |
 | [Ciğerime](https://open.spotify.com/track/2O3ysWkXe7ehFsGOsDP2jm) | [DOU](https://open.spotify.com/artist/2J8Nce1x2zTbkW3RCXCYtn) | [Ciğerime](https://open.spotify.com/album/4ccL83QgnBIb1Y6g4qQSSu) | 3:32 | 2024-12-19 | 2026-12-01 |
 | [CRUSH!](https://open.spotify.com/track/4uFIhAOi62bRG1OhmQfDB9) | [CRUSH](https://open.spotify.com/artist/2JEo6ivzJS4vQbHZycSsS6) | [CRUSH!](https://open.spotify.com/album/3Ayegr0sD9IvpNiGFsVzR0) | 2:28 | 2026-07-31 | 2026-12-01 |
 | [Dans Etmem Lazım](https://open.spotify.com/track/5eFpxTYC6twewb3ZjwYrkQ) | [Ekin Alkan](https://open.spotify.com/artist/0i4hCPoTk7AFp2i10Qwxud) | [Dans Etmem Lazım](https://open.spotify.com/album/7KfM6hleD0FeO4e7sJ1MHF) | 3:25 | 2024-06-20 | 2024-07-09 |

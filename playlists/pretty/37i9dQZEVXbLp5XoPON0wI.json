@@ -1,12 +1,12 @@
 {
   "description": "Your weekly update of the most played tracks right now - USA.",
-  "num_followers": 304816,
+  "num_followers": 304839,
   "original_name": "Top Songs - USA",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsH6mAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsNFEAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
       "added_at": "2026-12-25 16:12:56",
@@ -139,8 +139,8 @@
     {
       "added_at": "2026-12-25 16:12:56",
       "album": {
-        "name": "Christmas Hits",
-        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/6k51H67R2UQKO3obc8N8cE"
       },
       "artists": [
         {
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 192160,
-      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
+      "duration_ms": 192150,
+      "name": "The Christmas Song (Merry Christmas To You)",
+      "url": "https://open.spotify.com/track/6LKD8vAApYGpDBBXRgXBsO"
     },
     {
       "added_at": "2026-12-25 16:12:56",
@@ -203,8 +203,8 @@
     {
       "added_at": "2026-12-25 16:12:56",
       "album": {
-        "name": "Christmas",
-        "url": "https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un"
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
       },
       "artists": [
         {
@@ -212,9 +212,9 @@
           "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
-      "duration_ms": 119786,
+      "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
     },
     {
       "added_at": "2026-12-25 16:12:56",
@@ -323,8 +323,8 @@
     {
       "added_at": "2026-12-25 16:12:56",
       "album": {
-        "name": "Christmas Hits",
-        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/6k51H67R2UQKO3obc8N8cE"
       },
       "artists": [
         {
@@ -332,9 +332,9 @@
           "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 68760,
-      "name": "Deck The Hall - Remastered 1999",
-      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
+      "duration_ms": 68758,
+      "name": "Deck The Hall",
+      "url": "https://open.spotify.com/track/6K3w9IsUVZ71tfd7OJaQbz"
     },
     {
       "added_at": "2026-12-25 16:12:56",
@@ -835,8 +835,8 @@
     {
       "added_at": "2026-12-25 16:12:56",
       "album": {
-        "name": "Christmas Time",
-        "url": "https://open.spotify.com/album/148QFZQ3umLClC6BxhniUC"
+        "name": "Someday At Christmas (Expanded Edition)",
+        "url": "https://open.spotify.com/album/5u5N49bmeRViCYzcDq3fsA"
       },
       "artists": [
         {
@@ -844,9 +844,9 @@
           "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
         }
       ],
-      "duration_ms": 148146,
-      "name": "What Christmas Means To Me - Single Version / Mono",
-      "url": "https://open.spotify.com/track/2FU5iJ2k78i8lKN9gsme63"
+      "duration_ms": 147800,
+      "name": "What Christmas Means To Me",
+      "url": "https://open.spotify.com/track/7xZsOJBebpV9lsX3XUV7x3"
     }
   ],
   "unique_name": "Top Songs - USA",

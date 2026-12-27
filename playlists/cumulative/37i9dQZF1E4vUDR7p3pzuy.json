@@ -752,7 +752,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 182389,
       "name": "Accept",
       "url": "https://open.spotify.com/track/5O1L8eAjh2zsrNlJk5zgX3"
@@ -1938,7 +1938,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 222911,
       "name": "Ati Your Funeral",
       "url": "https://open.spotify.com/track/4yTkDKlVjNHZOYi9uLhcsT"
@@ -2562,7 +2562,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 197162,
       "name": "Belladonna (This Is How You Die)",
       "url": "https://open.spotify.com/track/3aFjFZEmtjkXToERLZInvC"
@@ -3486,7 +3486,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 218546,
       "name": "Brave The Cold",
       "url": "https://open.spotify.com/track/2sVnTE0rieo29561ooXHYR"
@@ -4580,7 +4580,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 193358,
       "name": "Chemically Enslaved (sex cells) (Original Version)",
       "url": "https://open.spotify.com/track/6RqLV1mlzwZcDDWCNL1TDC"
@@ -4866,7 +4866,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 341333,
       "name": "Clara Anima - Two Witches Remix",
       "url": "https://open.spotify.com/track/37Lb8gYhSNKULZI2SVko1L"
@@ -8322,7 +8322,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 228600,
       "name": "Embroidery",
       "url": "https://open.spotify.com/track/45k3H2DuvtlnP8ghPOB1wu"
@@ -10206,7 +10206,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 282382,
       "name": "Freelove",
       "url": "https://open.spotify.com/track/0iYkRgZUOwvafSLaBwv1KE"
@@ -10268,7 +10268,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 216032,
       "name": "Friday Escape",
       "url": "https://open.spotify.com/track/5OBnjLijavtXpnzEQKbYxL"
@@ -13274,7 +13274,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 282000,
       "name": "In The Rose Garden",
       "url": "https://open.spotify.com/track/5TFKIzXIiQEqzUdQrNY7AN"
@@ -14032,6 +14032,24 @@
       "duration_ms": 323500,
       "name": "It's No Good",
       "url": "https://open.spotify.com/track/2Dc6DRMr5fKhcLn57iwnjz"
+    },
+    {
+      "album": {
+        "name": "It's not to late",
+        "url": "https://open.spotify.com/album/34EmzPSIp26hyognrjUorf"
+      },
+      "artists": [
+        {
+          "name": "Astrali",
+          "url": "https://open.spotify.com/artist/56xCYbKwdDCEkxZFArBwNW"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248347,
+      "name": "It's not to late",
+      "url": "https://open.spotify.com/track/5B0KivxCCxUJwrH2USs8Pa"
     },
     {
       "album": {
@@ -14920,7 +14938,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 172500,
       "name": "Layers",
       "url": "https://open.spotify.com/track/2w68LiCEisB0exE4UxEer2"
@@ -15068,6 +15086,24 @@
       "duration_ms": 240000,
       "name": "Lena",
       "url": "https://open.spotify.com/track/1GP8hd4auBi1Uvg5q0Ng9h"
+    },
+    {
+      "album": {
+        "name": "let live.",
+        "url": "https://open.spotify.com/album/3ykPQztexs6v44wbegMSJJ"
+      },
+      "artists": [
+        {
+          "name": "SPIIRAL",
+          "url": "https://open.spotify.com/artist/2MNOsEKFbWpezBWYtSrtZC"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134634,
+      "name": "let live.",
+      "url": "https://open.spotify.com/track/107Cl2izSNyZ65blgHibLj"
     },
     {
       "album": {
@@ -15324,7 +15360,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 340000,
       "name": "Life Whisper & New Life - Reprise",
       "url": "https://open.spotify.com/track/6FhnVWokFfKBvsW33H5HCA"
@@ -15432,7 +15468,7 @@
       ],
       "date_added": "2026-04-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-30",
+      "date_removed": null,
       "duration_ms": 159010,
       "name": "lighter - sped up",
       "url": "https://open.spotify.com/track/6XyocV0fhzxBkuVHyRKeK9"
@@ -15630,7 +15666,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 202636,
       "name": "Liquid Satan",
       "url": "https://open.spotify.com/track/77CYssPv9zHze2olTpeFGq"
@@ -16092,7 +16128,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 235853,
       "name": "Lucifer\u2019s Song",
       "url": "https://open.spotify.com/track/3nTpIsF9hZUx5oOFdbCepS"
@@ -18224,7 +18260,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 265826,
       "name": "No More P.O.D.",
       "url": "https://open.spotify.com/track/6O9DfvkI8UECAmXSgmdQ6H"
@@ -18996,7 +19032,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 154008,
       "name": "Onyx Melange Stranded On The Coast",
       "url": "https://open.spotify.com/track/7dkXudKfSok9rSmaKemLZA"
@@ -19506,7 +19542,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 237551,
       "name": "PARADOX - Deak Ferance Remix",
       "url": "https://open.spotify.com/track/2HaY9keHdPdnmkGG5edM8A"
@@ -19614,7 +19650,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 279955,
       "name": "Perfectly Imperfect",
       "url": "https://open.spotify.com/track/1JQsSIgOpfWpzR8sf0OPd1"
@@ -20334,7 +20370,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 262000,
       "name": "Purge",
       "url": "https://open.spotify.com/track/1j3kTBYf5bp6YiaBL5xkXj"
@@ -20442,7 +20478,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 252455,
       "name": "Raging Sun",
       "url": "https://open.spotify.com/track/4sAtiFV6hA29xgGTxLpNt1"
@@ -23386,7 +23422,7 @@
       ],
       "date_added": "2025-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 302000,
       "name": "So Cold - Rising Phoenix",
       "url": "https://open.spotify.com/track/0P479qWIPJeJdWAoJxa5Ec"
@@ -24448,7 +24484,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 210500,
       "name": "Struggle",
       "url": "https://open.spotify.com/track/0LufHqU1K0M08WNNxc5XhG"
@@ -25110,7 +25146,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-02",
+      "date_removed": null,
       "duration_ms": 162692,
       "name": "Take Me",
       "url": "https://open.spotify.com/track/7MKiPnh557rhQK9FTJAGBr"
@@ -28080,7 +28116,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 199541,
       "name": "Trust the Pain",
       "url": "https://open.spotify.com/track/1mx38pvy0aNRdig8o3NRko"
@@ -28192,7 +28228,7 @@
       ],
       "date_added": "2026-06-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 141473,
       "name": "Turning Of The Tide",
       "url": "https://open.spotify.com/track/02rAWyVWYXO04CJj4xxigU"
@@ -28408,7 +28444,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 266646,
       "name": "Under My Skin",
       "url": "https://open.spotify.com/track/5KYBf6L4mpJQkvSlAhUKsj"
@@ -28690,7 +28726,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 185510,
       "name": "Vampire Desire",
       "url": "https://open.spotify.com/track/7G4G4Dmpok1ptnbXRGSMKq"
@@ -30414,7 +30450,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 147120,
       "name": "Why",
       "url": "https://open.spotify.com/track/6QjP97IdE1fAfuO3nWxlwf"
@@ -30890,7 +30926,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 190146,
       "name": "You are in my vision",
       "url": "https://open.spotify.com/track/5IDISsfG1jNZ98Du5f8VuP"

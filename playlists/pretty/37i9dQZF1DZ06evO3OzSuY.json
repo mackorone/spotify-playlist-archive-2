@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 26033,
+  "num_followers": 26038,
   "original_name": "This Is Zendaya",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAABCdU/z8rJJJ4I/ueH54MYW",
+  "snapshot_id": "ay2yAAAAAABprjXsMa6zoO9TouCl0fZv",
   "tracks": [
     {
       "added_at": null,
@@ -367,6 +367,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Swag It Out - Single",
+        "url": "https://open.spotify.com/album/2nqXchNFJiwWRae1YHAlSg"
+      },
+      "artists": [
+        {
+          "name": "Zendaya",
+          "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
+        }
+      ],
+      "duration_ms": 192475,
+      "name": "Swag It Out",
+      "url": "https://open.spotify.com/track/1UQbzags87OFERvmaJw9yb"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Smallfoot (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6ZlM4XjfDsaqBQiAY2GVy9"
       },
@@ -383,22 +399,6 @@
       "duration_ms": 132173,
       "name": "Wonderful Questions",
       "url": "https://open.spotify.com/track/5rBFUw16Me6aAM1uZker9a"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Swag It Out - Single",
-        "url": "https://open.spotify.com/album/2nqXchNFJiwWRae1YHAlSg"
-      },
-      "artists": [
-        {
-          "name": "Zendaya",
-          "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
-        }
-      ],
-      "duration_ms": 192475,
-      "name": "Swag It Out",
-      "url": "https://open.spotify.com/track/1UQbzags87OFERvmaJw9yb"
     },
     {
       "added_at": null,

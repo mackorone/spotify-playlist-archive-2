@@ -1,6 +1,6 @@
 {
   "description": "Emotional and powerful - let your feelings out with these rock power ballads. Cover: Tina Turner",
-  "num_followers": 1246161,
+  "num_followers": 1246196,
   "original_name": "Rock Power Ballads",
   "owner": {
     "name": "Spotify",
@@ -1583,6 +1583,22 @@
     {
       "added_at": "2024-06-26 02:22:53",
       "album": {
+        "name": "MTV Unplugged",
+        "url": "https://open.spotify.com/album/7HUFiEGHoty4bhJetqJa3h"
+      },
+      "artists": [
+        {
+          "name": "Scorpions",
+          "url": "https://open.spotify.com/artist/27T030eWyCQRmDyuvr1kxY"
+        }
+      ],
+      "duration_ms": 225173,
+      "name": "When the Smoke Is Going Down - MTV Unplugged",
+      "url": "https://open.spotify.com/track/4H8pOSgzSBkoZmjgZ0fOlf"
+    },
+    {
+      "added_at": "2024-06-26 02:22:53",
+      "album": {
         "name": "Trixter",
         "url": "https://open.spotify.com/album/0XZ1S3qHK4OPgA0o8itUMb"
       },
@@ -1595,22 +1611,6 @@
       "duration_ms": 305706,
       "name": "One In A Million",
       "url": "https://open.spotify.com/track/21c4eOwp47FhhiFQWBLMz6"
-    },
-    {
-      "added_at": "2024-06-26 02:22:53",
-      "album": {
-        "name": "The Headless Children",
-        "url": "https://open.spotify.com/album/73tznjCvNu9tDQW5jcrglq"
-      },
-      "artists": [
-        {
-          "name": "W.A.S.P.",
-          "url": "https://open.spotify.com/artist/3BVkDHWRvLJEyKdvhLbjsq"
-        }
-      ],
-      "duration_ms": 308593,
-      "name": "Forever Free",
-      "url": "https://open.spotify.com/track/2q8D48dCoOJHo4hSm6n1T1"
     }
   ],
   "unique_name": "Rock Power Ballads",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,044 songs - 7 day 9 hr 15 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,047 songs - 7 day 9 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3052,5 +3052,8 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3042 | [Blue Rain](https://open.spotify.com/track/0nqsrzDd3YbqMG5c8byVFs) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [RAIN SERIES, Vol\. 1](https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn) | 2:43 |
 | 3043 | [Kilimanjaro](https://open.spotify.com/track/1jyd1TFna6qNzPKaptsL0E) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 3:24 |
 | 3044 | [위험한 공식](https://open.spotify.com/track/2hbaUYmYXMxtaIY0WnVM2X) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [위험한 공식](https://open.spotify.com/album/6jWUWVt6wOfVWnlksY7Tcm) | 4:20 |
+| 3045 | [Weird Girl](https://open.spotify.com/track/6xNe0TUuIDa6YiI6Y1AdbJ) | [Mira Sthira](https://open.spotify.com/artist/2hFK4B23ncCVrAqT29eqiq) | [Weird Girl](https://open.spotify.com/album/1OESZlZjjs74udB6OBVAE7) | 3:21 |
+| 3046 | [Ventitré](https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Ventitré](https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1) | 3:06 |
+| 3047 | [Sogni Che Non Mi Han Seguito](https://open.spotify.com/track/1uVcZValAeyuNxKwBFk4gh) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 3:21 |
 
-Snapshot ID: `AAAMxHIcBNUQEmfF2kxMJupjz4D2uSpU`
+Snapshot ID: `AAAMx7S2T23GFxJ7zzYYktq0IAdZ9L43`

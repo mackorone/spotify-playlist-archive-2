@@ -1,6 +1,6 @@
 {
   "description": "Para honrar a los muertos con el m\u00e1s sublime placer terrenal.",
-  "num_followers": 230796,
+  "num_followers": 230792,
   "original_name": "D\u00eda de Muertos",
   "owner": {
     "name": "Spotify",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Tiempo transcurrido",
-        "url": "https://open.spotify.com/album/4IGFOWjEuIfnmeQYEEglUz"
-      },
-      "artists": [
-        {
-          "name": "Caf\u00e9 Tacvba",
-          "url": "https://open.spotify.com/artist/09xj0S68Y1OU1vHMCZAIvz"
-        }
-      ],
-      "duration_ms": 171573,
-      "name": "La muerte chiquita",
-      "url": "https://open.spotify.com/track/4JH1M62gVDNDhDAUiQB3Qv"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "Payaso",
         "url": "https://open.spotify.com/album/1t1tLeEvAthN8QnMpB69QN"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 166933,
       "name": "Cuatro Cirios",
       "url": "https://open.spotify.com/track/3hShdCOJ49ylBCCjkN0hv1"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Tiempo transcurrido",
+        "url": "https://open.spotify.com/album/4IGFOWjEuIfnmeQYEEglUz"
+      },
+      "artists": [
+        {
+          "name": "Caf\u00e9 Tacvba",
+          "url": "https://open.spotify.com/artist/09xj0S68Y1OU1vHMCZAIvz"
+        }
+      ],
+      "duration_ms": 171573,
+      "name": "La muerte chiquita",
+      "url": "https://open.spotify.com/track/4JH1M62gVDNDhDAUiQB3Qv"
     },
     {
       "added_at": "2026-06-24 20:03:44",
@@ -1127,22 +1127,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Chicavasco",
-        "url": "https://open.spotify.com/album/4xBpsjQYsGbGbN2cX3DilI"
-      },
-      "artists": [
-        {
-          "name": "Rana Santacruz",
-          "url": "https://open.spotify.com/artist/7gZ8QMSrZHEepUJBqdg1Y1"
-        }
-      ],
-      "duration_ms": 254280,
-      "name": "El Funeral De Tacho",
-      "url": "https://open.spotify.com/track/0xruZEA0OwFm8B6J1LnABD"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "Banda de los Muertos",
         "url": "https://open.spotify.com/album/2zkMyaGBpT2swb6k90jmO1"
       },
@@ -1155,6 +1139,22 @@
       "duration_ms": 187440,
       "name": "Ay Mexicanita",
       "url": "https://open.spotify.com/track/15Aju7YDD1m8LEwyoJGxTX"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Chicavasco",
+        "url": "https://open.spotify.com/album/4xBpsjQYsGbGbN2cX3DilI"
+      },
+      "artists": [
+        {
+          "name": "Rana Santacruz",
+          "url": "https://open.spotify.com/artist/7gZ8QMSrZHEepUJBqdg1Y1"
+        }
+      ],
+      "duration_ms": 254280,
+      "name": "El Funeral De Tacho",
+      "url": "https://open.spotify.com/track/0xruZEA0OwFm8B6J1LnABD"
     },
     {
       "added_at": "2026-06-24 20:03:44",

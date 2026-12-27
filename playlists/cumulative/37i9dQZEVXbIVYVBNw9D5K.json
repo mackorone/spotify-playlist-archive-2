@@ -5797,6 +5797,24 @@
     },
     {
       "album": {
+        "name": "bici bici",
+        "url": "https://open.spotify.com/album/45qkCdBME3yXaDnR6yT2Sm"
+      },
+      "artists": [
+        {
+          "name": "EGE!",
+          "url": "https://open.spotify.com/artist/5chlGLYjNChbXjDbojObt5"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158494,
+      "name": "bici bici",
+      "url": "https://open.spotify.com/track/0KXMyMpfDZVbLJIy2LYSqo"
+    },
+    {
+      "album": {
         "name": "Son Feci EP",
         "url": "https://open.spotify.com/album/0xf8Fop940B7lQoODf6Ccv"
       },
@@ -8164,7 +8182,7 @@
       ],
       "date_added": "2026-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 198595,
       "name": "Daha \u0130yi",
       "url": "https://open.spotify.com/track/2AhfH5OG1o12XEqGZUgEPT"

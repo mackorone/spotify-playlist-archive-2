@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 
 > Khuphuka lapho… seku\-late! Cover: Zulu Queens
 
-[Spotify](https://open.spotify.com/user/spotify) - 273,764 likes - 100 songs - 7 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 273,977 likes - 100 songs - 7 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 | 3 | [Madagascar](https://open.spotify.com/track/6zrSV6339hY4MjN9JoJ6cb) | [Sminofu](https://open.spotify.com/artist/7lpGctutZNeN7UKIyEFbPg) | [iTekisi](https://open.spotify.com/album/0WcvW7hJWCFvf4lP6uKO9E) | 4:20 |
 | 4 | [Sengithole Omunye](https://open.spotify.com/track/46rac4X07nXvGTPezZKMSu) | [Feza](https://open.spotify.com/artist/1UwTwoC4T1i6vzwsQgIWB0) | [Imizamo Yami](https://open.spotify.com/album/3Lfbsj7w7y2qzKbnDsicPI) | 4:18 |
 | 5 | [Myeke \(feat\. Sne Ntuli\)](https://open.spotify.com/track/6AHXrxdVlMDI7Zs7buBGiT) | [Mshinwemali](https://open.spotify.com/artist/16Sxr5Kd5KJIUXTUVtmVOV), [Sne Ntuli](https://open.spotify.com/artist/7a3R5VMZYPhutTAMipMBAc) | [Awulutho Wena](https://open.spotify.com/album/2rFhajmLJkXFyZrW1uXZDw) | 4:21 |
-| 6 | [Wang'convinser](https://open.spotify.com/track/18Jv5KaJtZIXdm3gxta6nJ) | [MaShandu](https://open.spotify.com/artist/40lqiTOqy6rNO9zU2OolEF), [Okwanda](https://open.spotify.com/artist/3CUkDwGba5GzzVyw5fZ2SM), [LilyFaith](https://open.spotify.com/artist/4NptbBcRjmRZYpFSMfmutv) | [Wang'convinser](https://open.spotify.com/album/6B5lUJjJbCSeX1sAhXqtS4) | 4:04 |
+| 6 | [Wang'convinser](https://open.spotify.com/track/18Jv5KaJtZIXdm3gxta6nJ) | [MaShandu](https://open.spotify.com/artist/7B7vcYs3ibsRHzlgQQrdRp), [Okwanda](https://open.spotify.com/artist/3CUkDwGba5GzzVyw5fZ2SM), [LilyFaith](https://open.spotify.com/artist/4NptbBcRjmRZYpFSMfmutv) | [Wang'convinser](https://open.spotify.com/album/6B5lUJjJbCSeX1sAhXqtS4) | 4:04 |
 | 7 | [Luqale sakudlala](https://open.spotify.com/track/7pfoxzRahKsNhDMejTE14u) | [G\-Jealous](https://open.spotify.com/artist/0FbbF0rKiD7zN90OMJqCn7) | [Luqale sakudlala](https://open.spotify.com/album/1aqGyinECF4WLGCPOPG1xT) | 3:39 |
 | 8 | [Usungikhombisile](https://open.spotify.com/track/40Pz55sGOiG7enWMDnq36u) | [Nkeshemba](https://open.spotify.com/artist/5mcQQWaTilvZ99xmDg9LCU) | [Imikhonto](https://open.spotify.com/album/6X5yIlflEhPDxmuEe2Uki6) | 4:27 |
 | 9 | [Sine Pride \(feat\. Shenge Wasehlalankosi & MaGumede Wenu\)](https://open.spotify.com/track/7yKMHVKCco0FGJpaW2WmkJ) | [Skhanga](https://open.spotify.com/artist/6lFcggGAwriultjU0Ziyny), [Shenge Wasehlalankosi](https://open.spotify.com/artist/6OtlecLaA62XUdzRZDSeBz), [MaGumede Wenu](https://open.spotify.com/artist/7BAitaCXU3wEbIz7aY6tHQ) | [Zikhonkotha Ehambayo](https://open.spotify.com/album/146an281Z0OSsEJm7P3mKC) | 3:35 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 | 99 | [Ngeke Ungiphathe](https://open.spotify.com/track/2g1yV6PlYp2qYOdP6K2ui4) | [Menzi](https://open.spotify.com/artist/0PIYUjDZszDZSZGLhYvmyZ) | [Ngeke Ungiphathe](https://open.spotify.com/album/0G0VUPHu7fDuvVrCWlGJTM) | 4:40 |
 | 100 | [Fusegi Ngempela Manje!](https://open.spotify.com/track/5uCxT0vTqqJSgjUgZCBSmJ) | [LIMIT NALA](https://open.spotify.com/artist/0ysbLY7TUvj3AKV2W7ZCFY) | [NO CHANCE](https://open.spotify.com/album/6te22nhwMSwD2mlRwqLXhL) | 10:19 |
 
-Snapshot ID: `AAAAAMyqVsiQBjtfwYxiyDX9Vvwn/DOb`
+Snapshot ID: `AAAAAKlO2G25gggS+AFQpEDU3mGdnj94`

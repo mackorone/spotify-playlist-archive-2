@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 232645,
+  "num_followers": 232637,
   "original_name": "This Is Danna Paola",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAADDtC9KnsOzZcA/oN/mVKQP",
+  "snapshot_id": "ay2yAAAAAABZVkyOG5kjqs3sIivBtQgT",
   "tracks": [
     {
       "added_at": null,
@@ -115,30 +115,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mexico",
-        "url": "https://open.spotify.com/album/05fpdfFa3XDb7gA5X822JO"
-      },
-      "artists": [
-        {
-          "name": "Dimitri Vegas & Like Mike",
-          "url": "https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk"
-        },
-        {
-          "name": "Ne-Yo",
-          "url": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
-        },
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 153109,
-      "name": "Mexico",
-      "url": "https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fresh Finds Hits",
         "url": "https://open.spotify.com/album/2gtSd14b8h4A6M0llkdG87"
       },
@@ -159,6 +135,30 @@
       "duration_ms": 197550,
       "name": "Si Tu Vuelas - Hadal Ahbek [Alok Remix]",
       "url": "https://open.spotify.com/track/5I9V9CKa0czqhqiySv8L0S"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mexico",
+        "url": "https://open.spotify.com/album/05fpdfFa3XDb7gA5X822JO"
+      },
+      "artists": [
+        {
+          "name": "Dimitri Vegas & Like Mike",
+          "url": "https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk"
+        },
+        {
+          "name": "Ne-Yo",
+          "url": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 153109,
+      "name": "Mexico",
+      "url": "https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460"
     },
     {
       "added_at": null,
@@ -243,38 +243,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Atrevete A So\u00f1ar",
-        "url": "https://open.spotify.com/album/5DUBqcDzBOQeLQNU6oVk4d"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        },
-        {
-          "name": "Las Divinas",
-          "url": "https://open.spotify.com/artist/5GsCDlhZrJrmJi3EaSS5oY"
-        },
-        {
-          "name": "Las Populares",
-          "url": "https://open.spotify.com/artist/2DUNKEtgbgyBJA7TdX3bcX"
-        },
-        {
-          "name": "Los Klasicos",
-          "url": "https://open.spotify.com/artist/3zE35VTA8dJXtbx8YTHzBq"
-        },
-        {
-          "name": "Los Basikos",
-          "url": "https://open.spotify.com/artist/2tDH13R8KOOQlWh3qnNOC2"
-        }
-      ],
-      "duration_ms": 158040,
-      "name": "Quiero, Quiero",
-      "url": "https://open.spotify.com/track/3TgEOp9U4NjZVUFKTZIZL3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dance The Night Away (Cross Mix)",
         "url": "https://open.spotify.com/album/0CZoR4lMOCFVKC2rTV1q0t"
       },
@@ -319,22 +287,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 182466,
-      "name": "Mala Fama",
-      "url": "https://open.spotify.com/track/2LVWDR1oEthhLIOtT4hHih"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Un Beso",
         "url": "https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03"
       },
@@ -347,6 +299,22 @@
       "duration_ms": 217000,
       "name": "A Un Beso",
       "url": "https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SIE7E",
+        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 182466,
+      "name": "Mala Fama",
+      "url": "https://open.spotify.com/track/2LVWDR1oEthhLIOtT4hHih"
     },
     {
       "added_at": null,
@@ -387,22 +355,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 213120,
-      "name": "Dos Extra\u00f1os",
-      "url": "https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Final Feliz",
         "url": "https://open.spotify.com/album/7yskYPx7h5lDnkodIustQX"
       },
@@ -419,6 +371,22 @@
       "duration_ms": 185091,
       "name": "Final Feliz",
       "url": "https://open.spotify.com/track/38iq8FKQMjISfPQegqNcKQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SIE7E",
+        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 213120,
+      "name": "Dos Extra\u00f1os",
+      "url": "https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro"
     },
     {
       "added_at": null,
@@ -959,6 +927,22 @@
       "duration_ms": 179720,
       "name": "So Good",
       "url": "https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Canciones para Ni\u00f1os",
+        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 208133,
+      "name": "Chiquita Pero Picosa - Versi\u00f3n Pop",
+      "url": "https://open.spotify.com/track/5sUkfv8Bhpv82qTmHPrC7X"
     }
   ],
   "unique_name": "This Is Danna Paola",

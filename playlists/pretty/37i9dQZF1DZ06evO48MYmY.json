@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 350670,
+  "num_followers": 350680,
   "original_name": "This Is Simon & Garfunkel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAAw3bEOykhRRpHv4CSEB/DJ",
+  "snapshot_id": "ay2yAAAAAADmfGuq0cV7v8LuS2KUS75T",
   "tracks": [
     {
       "added_at": null,
@@ -427,6 +427,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Old Friends",
+        "url": "https://open.spotify.com/album/3m1Gr5BQXhKZKf2yV7h2nl"
+      },
+      "artists": [
+        {
+          "name": "Simon & Garfunkel",
+          "url": "https://open.spotify.com/artist/70cRZdQywnSFp9pnc2WTCE"
+        }
+      ],
+      "duration_ms": 109293,
+      "name": "Comfort and Joy",
+      "url": "https://open.spotify.com/track/3yYEohHRvVGAi8ySv8pHeY"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Still Crazy After All These Years",
         "url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W"
       },
@@ -439,22 +455,6 @@
       "duration_ms": 231479,
       "name": "My Little Town",
       "url": "https://open.spotify.com/track/3obrfotpr4kLCKiOu2GZ4Q"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Old Friends",
-        "url": "https://open.spotify.com/album/3m1Gr5BQXhKZKf2yV7h2nl"
-      },
-      "artists": [
-        {
-          "name": "Simon & Garfunkel",
-          "url": "https://open.spotify.com/artist/70cRZdQywnSFp9pnc2WTCE"
-        }
-      ],
-      "duration_ms": 171293,
-      "name": "Blues Run the Game - Studio Outtake - 1965",
-      "url": "https://open.spotify.com/track/6tMRhn8hTFJm2A87tmjJPr"
     },
     {
       "added_at": null,
@@ -491,6 +491,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Old Friends",
+        "url": "https://open.spotify.com/album/3m1Gr5BQXhKZKf2yV7h2nl"
+      },
+      "artists": [
+        {
+          "name": "Simon & Garfunkel",
+          "url": "https://open.spotify.com/artist/70cRZdQywnSFp9pnc2WTCE"
+        }
+      ],
+      "duration_ms": 171293,
+      "name": "Blues Run the Game - Studio Outtake - 1965",
+      "url": "https://open.spotify.com/track/6tMRhn8hTFJm2A87tmjJPr"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Wednesday Morning, 3 A.M.",
         "url": "https://open.spotify.com/album/5pnJrocLlZ3FWEbcr2PTz0"
       },
@@ -503,22 +519,6 @@
       "duration_ms": 171659,
       "name": "The Sun Is Burning",
       "url": "https://open.spotify.com/track/3bophIN3WTxzLd4yiIZv6X"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Old Friends",
-        "url": "https://open.spotify.com/album/3m1Gr5BQXhKZKf2yV7h2nl"
-      },
-      "artists": [
-        {
-          "name": "Simon & Garfunkel",
-          "url": "https://open.spotify.com/artist/70cRZdQywnSFp9pnc2WTCE"
-        }
-      ],
-      "duration_ms": 109293,
-      "name": "Comfort and Joy",
-      "url": "https://open.spotify.com/track/3yYEohHRvVGAi8ySv8pHeY"
     },
     {
       "added_at": null,

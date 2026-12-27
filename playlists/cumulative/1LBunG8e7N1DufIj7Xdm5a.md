@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,600 songs - 13 day 1 hr 29 min
+5,603 songs - 13 day 1 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1694,6 +1694,7 @@
 | [Estar Dónde Tú Estás](https://open.spotify.com/track/4PGamhJVyyFlAB4nUJlb6A) | [Luz Entre Ruinas](https://open.spotify.com/artist/6ihnEVCMt4Z0Of7gMA2K2f) | [Estar Dónde Tú Estás](https://open.spotify.com/album/7ETg2N9BGdMBTM9gXzfhR2) | 4:09 | 2026-09-12 |  |
 | [Estate Mediterranea](https://open.spotify.com/track/5L4vDCUWLvMWZRGLy5eksH) | [ALI](https://open.spotify.com/artist/3DJfqc8zXlT27LYHh7NHtC) | [Estate Mediterranea](https://open.spotify.com/album/63XIHU4F5Wo3qOCnx9D6RI) | 3:30 | 2025-06-24 |  |
 | [Estate Senza Fine](https://open.spotify.com/track/5PoRCTVy71ZktLKIfELZ57) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Playlist Italia 2025](https://open.spotify.com/album/6DUX6UOq97rQeTwOKXGzKM) | 1:49 | 2025-09-12 |  |
+| [Este Diciembre](https://open.spotify.com/track/15j6SljYTq9jGRWM6SOUIQ) | [The Samu](https://open.spotify.com/artist/1hyzQSk08cK1aPlEKx5dOP) | [Este Diciembre](https://open.spotify.com/album/06VgVIcwXUb0EAZtKemwtG) | 2:28 | 2026-12-26 |  |
 | [Estranei](https://open.spotify.com/track/1FeKKIwmQ1sS4DPniLLEaT) | [Maledetto](https://open.spotify.com/artist/2csLuQAaoanlNaHP8FMkES) | [Estranei](https://open.spotify.com/album/1skmozP6QLcI0OiMJSv4OZ) | 2:54 | 2026-10-08 |  |
 | [Estranged \- Demo](https://open.spotify.com/track/2vzD0wKcG68wJOrhQE4BEM) | [Blissen](https://open.spotify.com/artist/1L2cL2b8Q3dOYhqOiFISYi) | [Estranged \(Demo\)](https://open.spotify.com/album/6UMINyoC0ZVlJZhouWHUXI) | 3:33 | 2025-05-20 |  |
 | [Estrechez De Corazón](https://open.spotify.com/track/3NJRgHeqBfHW8EI7ZYpg0z) | [Los Prisioneros](https://open.spotify.com/artist/2mSHY8JOR0nRi3mtHqVa04) | [Corazones](https://open.spotify.com/album/1XqzXn8a7Z15Z5tBSouXcH) | 6:23 | 2026-11-03 |  |
@@ -3215,6 +3216,7 @@
 | [My Beloved Monster](https://open.spotify.com/track/6eBtWLeIcimzxOoX0fk42Z) | [Eels](https://open.spotify.com/artist/3zunDAtRDg7kflREzWAhxl) | [Beautiful Freak](https://open.spotify.com/album/6WEY2G6OgFXLqO0hYUBuii) | 2:12 | 2025-12-04 |  |
 | [My Brother's Keeper](https://open.spotify.com/track/4lHn4SUb4plFWMBSu3RMdo) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [UNBROKEN LEGACY](https://open.spotify.com/album/705K785hTBEwawYwJhKjUR) | 3:10 | 2026-08-20 |  |
 | [My Brother's Keeper \(fomo mode\)](https://open.spotify.com/track/6cxiA28LlysHnYCO6F5vqH) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [UNBROKEN LEGACY](https://open.spotify.com/album/705K785hTBEwawYwJhKjUR) | 3:04 | 2026-08-20 |  |
+| [MY DREAMS WILL COME ALIVE](https://open.spotify.com/track/5PPIvRA04iTHMXoADgL6cl) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [MY DREAMS WILL COME ALIVE](https://open.spotify.com/album/5d39HcG7pY6PCRELcGYUUY) | 2:32 | 2026-12-26 |  |
 | [My Fallen Hero \(Reimagined\)](https://open.spotify.com/track/5GZTcFrPPTmsO7P9V1cZDR) | [Echo Chamber One](https://open.spotify.com/artist/6iZsHDwRP0FqyRhkkvee4Z) | [My Fallen Hero \(Reimagined\)](https://open.spotify.com/album/2Z1FEcMVdojlc24iooCg1U) | 3:41 | 2026-02-22 |  |
 | [My Fault](https://open.spotify.com/track/5FqRvHHicxxAkT5RPZj8Kf) | [Amal Jose](https://open.spotify.com/artist/3Anq76ZrEHBAx6zx3VBBlL) | [My Fault](https://open.spotify.com/album/0GgN0Gk6CnTitn8MfF1gg5) | 3:27 | 2025-07-12 |  |
 | [My Favourite Dress](https://open.spotify.com/track/3bS36e0FO8IKJKzPeY1xNI) | [The Wedding Present](https://open.spotify.com/artist/4tyCvqG48h4LdcbFfWBjR9) | [George Best Plus](https://open.spotify.com/album/1FeNklwHkwnhjkHP9ziHMu) | 4:14 | 2025-11-05 |  |
@@ -5193,6 +5195,7 @@
 | [Venom Empire](https://open.spotify.com/track/0e4yxUFFm0nZG84xLAJqrI) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Neon Apocalypse](https://open.spotify.com/album/0CjDkfwPy9Iw8wYV8GKLRG) | 2:50 | 2025-09-16 |  |
 | [Venom Era](https://open.spotify.com/track/4BxCmLkY01OrdmwCRRGj1x) | [Cobra queen](https://open.spotify.com/artist/12Tv2ExqmgbVkXDhV8Hwlc) | [Venom Era](https://open.spotify.com/album/4v10iyNKix3Sn7tHL934di) | 3:25 | 2026-08-06 |  |
 | [Venom Heart \#Music \#NewMusic \#Viral](https://open.spotify.com/track/1jTm59EhkuMUDnAiyzmmPc) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Absinthe Nights \#Music \#NewMusic \#Viral](https://open.spotify.com/album/4OEm70Vv5QIeDRUKSrKx1m) | 3:29 | 2025-09-15 |  |
+| [Ventitré](https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Ventitré](https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1) | 3:06 | 2026-12-26 |  |
 | [Vento di Carta](https://open.spotify.com/track/5vN7af7Dnmn11oYdSfUOEE) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Musica pop in italiano 2025](https://open.spotify.com/album/28rwBadApgcQzz4GIG0fLX) | 2:49 | 2025-09-17 |  |
 | [Vento di Carta \(another\)](https://open.spotify.com/track/2icxpkHMvRpCoGBevZJQ67) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Musica pop in italiano 2025](https://open.spotify.com/album/28rwBadApgcQzz4GIG0fLX) | 2:57 | 2025-09-17 |  |
 | [Vento d’Estate](https://open.spotify.com/track/3FA4u5RpjwJ1gvcMoqevWH) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Musica italiana cool](https://open.spotify.com/album/4UNUcft7M8fVXZslCWB6cV) | 2:26 | 2025-09-13 |  |

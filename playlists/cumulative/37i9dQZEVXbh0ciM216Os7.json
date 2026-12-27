@@ -227,6 +227,28 @@
     },
     {
       "album": {
+        "name": "06 Cleveland",
+        "url": "https://open.spotify.com/album/0wCcjQdmvk5gbOt6MCudKB"
+      },
+      "artists": [
+        {
+          "name": "mgk",
+          "url": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
+        },
+        {
+          "name": "Doe Boy",
+          "url": "https://open.spotify.com/artist/6aLoJJxz7MV2iZ423S8tJC"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186533,
+      "name": "06 Cleveland",
+      "url": "https://open.spotify.com/track/55iEvzLDGjgCd1zts7tFsd"
+    },
+    {
+      "album": {
         "name": "1,2,3",
         "url": "https://open.spotify.com/album/0cPsq00Sji6goDviluDhHo"
       },
@@ -11332,7 +11354,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 128000,
       "name": "But I Do",
       "url": "https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq"
@@ -19162,7 +19184,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 1068533,
       "name": "Dogs - Early Version Rough Mix",
       "url": "https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9"
@@ -35428,7 +35450,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 154253,
       "name": "I hate you",
       "url": "https://open.spotify.com/track/1MUEHdHhGQCXrIuZonJTYo"
@@ -49332,7 +49354,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 256293,
       "name": "Money, Cash, Hoes - Radio Edit",
       "url": "https://open.spotify.com/track/4KKZ3YkbHKqmpleYaZkPE7"
@@ -50370,7 +50392,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 208920,
       "name": "Murderous",
       "url": "https://open.spotify.com/track/1WYFwsuxXLXwb2CXoa0mhy"
@@ -67144,6 +67166,24 @@
       "duration_ms": 226300,
       "name": "SIGN OF SE7EN",
       "url": "https://open.spotify.com/track/14X6iwIgWHSdsEdkVOP7jZ"
+    },
+    {
+      "album": {
+        "name": "Sign of the Times",
+        "url": "https://open.spotify.com/album/1GgaakW3knuXgt76SDQuR7"
+      },
+      "artists": [
+        {
+          "name": "AMH",
+          "url": "https://open.spotify.com/artist/2TSwn8irgXwsoPyWVjPmnl"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215036,
+      "name": "Sign of the Times",
+      "url": "https://open.spotify.com/track/5BUu8nbOXsZaFn5S3ioVUn"
     },
     {
       "album": {
@@ -85826,7 +85866,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 218873,
       "name": "Where Yo Drive At (feat. Al\u00e9 Araya)",
       "url": "https://open.spotify.com/track/1V9SOA1wGtab8nHlyH0Z7w"

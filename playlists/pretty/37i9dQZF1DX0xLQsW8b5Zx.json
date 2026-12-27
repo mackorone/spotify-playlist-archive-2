@@ -1,6 +1,6 @@
 {
   "description": "Live fast, die awesome! A great mix of the best rockabilly tracks.",
-  "num_followers": 546628,
+  "num_followers": 546613,
   "original_name": "Rockabilly Mania",
   "owner": {
     "name": "Spotify",
@@ -531,22 +531,6 @@
     {
       "added_at": "2025-10-24 14:43:53",
       "album": {
-        "name": "Rock & Roll Is Everywhere",
-        "url": "https://open.spotify.com/album/74UQcWKIYIRoZHGjczEXvU"
-      },
-      "artists": [
-        {
-          "name": "The Go Getters",
-          "url": "https://open.spotify.com/artist/5UR2Ohlvs9osiEwbJVQHiq"
-        }
-      ],
-      "duration_ms": 129493,
-      "name": "Hip Shakin' Baby",
-      "url": "https://open.spotify.com/track/2UhkB6rKxTdWJj3wiYkcyx"
-    },
-    {
-      "added_at": "2025-10-24 14:43:53",
-      "album": {
         "name": "Rock In Threes!",
         "url": "https://open.spotify.com/album/3Oz8GlDjzuPH777lTIOhyD"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 160466,
       "name": "Another Sunday Morning",
       "url": "https://open.spotify.com/track/2apLwonKTtSflF9U5SNuD0"
+    },
+    {
+      "added_at": "2025-10-24 14:43:53",
+      "album": {
+        "name": "Rock & Roll Is Everywhere",
+        "url": "https://open.spotify.com/album/74UQcWKIYIRoZHGjczEXvU"
+      },
+      "artists": [
+        {
+          "name": "The Go Getters",
+          "url": "https://open.spotify.com/artist/5UR2Ohlvs9osiEwbJVQHiq"
+        }
+      ],
+      "duration_ms": 129493,
+      "name": "Hip Shakin' Baby",
+      "url": "https://open.spotify.com/track/2UhkB6rKxTdWJj3wiYkcyx"
     },
     {
       "added_at": "2025-10-24 14:43:53",
@@ -691,6 +691,22 @@
     {
       "added_at": "2025-10-24 14:43:53",
       "album": {
+        "name": "The Best Of The EMI Years",
+        "url": "https://open.spotify.com/album/7gdnNeLNm05j7gzB3qEB90"
+      },
+      "artists": [
+        {
+          "name": "Dave Edmunds",
+          "url": "https://open.spotify.com/artist/65Gh3BfK84aTIugiRCgLBA"
+        }
+      ],
+      "duration_ms": 189320,
+      "name": "King Of Love",
+      "url": "https://open.spotify.com/track/3mxjg9uRfR9LXVkuwepexN"
+    },
+    {
+      "added_at": "2025-10-24 14:43:53",
+      "album": {
         "name": "Tear It Up: The Complete Legedary Coral Recordings",
         "url": "https://open.spotify.com/album/5EEZg4wJpSRVqRi1nxwKL6"
       },
@@ -703,22 +719,6 @@
       "duration_ms": 132400,
       "name": "Drinking Wine Spo-Dee-O-Dee - Single Version",
       "url": "https://open.spotify.com/track/2kfSF4imGkVpJXR4MSKccm"
-    },
-    {
-      "added_at": "2025-10-24 14:43:53",
-      "album": {
-        "name": "Our Brand",
-        "url": "https://open.spotify.com/album/2x4X3CEv2XmPvNBVd309pz"
-      },
-      "artists": [
-        {
-          "name": "Hillbilly Hellcats",
-          "url": "https://open.spotify.com/artist/11m1eWZOcuGHyNnE2m32SB"
-        }
-      ],
-      "duration_ms": 149293,
-      "name": "Rockabilly Rebel",
-      "url": "https://open.spotify.com/track/2x8crqLADWUdP27pFsF8JT"
     },
     {
       "added_at": "2025-10-24 14:43:53",
@@ -743,18 +743,18 @@
     {
       "added_at": "2025-10-24 14:43:53",
       "album": {
-        "name": "The Best Of The EMI Years",
-        "url": "https://open.spotify.com/album/7gdnNeLNm05j7gzB3qEB90"
+        "name": "Our Brand",
+        "url": "https://open.spotify.com/album/2x4X3CEv2XmPvNBVd309pz"
       },
       "artists": [
         {
-          "name": "Dave Edmunds",
-          "url": "https://open.spotify.com/artist/65Gh3BfK84aTIugiRCgLBA"
+          "name": "Hillbilly Hellcats",
+          "url": "https://open.spotify.com/artist/11m1eWZOcuGHyNnE2m32SB"
         }
       ],
-      "duration_ms": 189320,
-      "name": "King Of Love",
-      "url": "https://open.spotify.com/track/3mxjg9uRfR9LXVkuwepexN"
+      "duration_ms": 149293,
+      "name": "Rockabilly Rebel",
+      "url": "https://open.spotify.com/track/2x8crqLADWUdP27pFsF8JT"
     },
     {
       "added_at": "2025-10-24 14:43:53",

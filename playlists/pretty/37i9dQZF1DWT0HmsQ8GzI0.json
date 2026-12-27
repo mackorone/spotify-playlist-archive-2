@@ -1,6 +1,6 @@
 {
   "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: girlhood, Indigo, laurie.",
-  "num_followers": 17287,
+  "num_followers": 17290,
   "original_name": "Nemazapop",
   "owner": {
     "name": "Spotify",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00daszunk az \u00e1rral",
-        "url": "https://open.spotify.com/album/1EtIyDqDAdNQc7LbZmGrku"
-      },
-      "artists": [
-        {
-          "name": "Blahalouisiana",
-          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
-        }
-      ],
-      "duration_ms": 169500,
-      "name": "\u00daszunk az \u00e1rral",
-      "url": "https://open.spotify.com/track/6nHlJ0Iq3lGzggoQ3v1OHj"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "IM\u00c1G\u00d3",
         "url": "https://open.spotify.com/album/6a7Dw3UNp2o57zyLn2vFeQ"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 185142,
       "name": "\u00dcDV A KLUBBAN",
       "url": "https://open.spotify.com/track/6lqGo3OzCYhPGIX4IRZYDT"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00daszunk az \u00e1rral",
+        "url": "https://open.spotify.com/album/1EtIyDqDAdNQc7LbZmGrku"
+      },
+      "artists": [
+        {
+          "name": "Blahalouisiana",
+          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+        }
+      ],
+      "duration_ms": 169500,
+      "name": "\u00daszunk az \u00e1rral",
+      "url": "https://open.spotify.com/track/6nHlJ0Iq3lGzggoQ3v1OHj"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1075,22 +1075,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
-        "url": "https://open.spotify.com/album/31fF9TEfPk5yCoVrmiGz1o"
-      },
-      "artists": [
-        {
-          "name": "Lenkke_",
-          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
-        }
-      ],
-      "duration_ms": 270830,
-      "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
-      "url": "https://open.spotify.com/track/7cpvbgMfldIejIVFMpUiVZ"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Portug\u00edzer",
         "url": "https://open.spotify.com/album/05V71VFk9C52HFiLSLt1Mx"
       },
@@ -1103,6 +1087,22 @@
       "duration_ms": 242899,
       "name": "Portug\u00edzer",
       "url": "https://open.spotify.com/track/0lnVWY8vppgZX8rfw3twUg"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
+        "url": "https://open.spotify.com/album/31fF9TEfPk5yCoVrmiGz1o"
+      },
+      "artists": [
+        {
+          "name": "Lenkke_",
+          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
+        }
+      ],
+      "duration_ms": 270830,
+      "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
+      "url": "https://open.spotify.com/track/7cpvbgMfldIejIVFMpUiVZ"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1131,26 +1131,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "ALL-IN",
-        "url": "https://open.spotify.com/album/5OBtMgai6IIIudhnm0hGBz"
-      },
-      "artists": [
-        {
-          "name": "Duckshell",
-          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
-        },
-        {
-          "name": "V\u00e1rkonyi Csib\u00e9szek",
-          "url": "https://open.spotify.com/artist/1RoqJqUGdtcjnKyGARoWF3"
-        }
-      ],
-      "duration_ms": 218508,
-      "name": "ALL-IN",
-      "url": "https://open.spotify.com/track/2y4F6BLHSKnwfaML1PVWk0"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "MR. CITYWIDE",
         "url": "https://open.spotify.com/album/68sblQXoXXUG7KHyXw6RGz"
       },
@@ -1171,6 +1151,26 @@
       "duration_ms": 187849,
       "name": "MARIO",
       "url": "https://open.spotify.com/track/08m9oJ1bpBWLl1k66Uk7LS"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "ALL-IN",
+        "url": "https://open.spotify.com/album/5OBtMgai6IIIudhnm0hGBz"
+      },
+      "artists": [
+        {
+          "name": "Duckshell",
+          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
+        },
+        {
+          "name": "V\u00e1rkonyi Csib\u00e9szek",
+          "url": "https://open.spotify.com/artist/1RoqJqUGdtcjnKyGARoWF3"
+        }
+      ],
+      "duration_ms": 218508,
+      "name": "ALL-IN",
+      "url": "https://open.spotify.com/track/2y4F6BLHSKnwfaML1PVWk0"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1231,54 +1231,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Csillagb\u00f3l f\u00e9ny",
-        "url": "https://open.spotify.com/album/75ehWIPCih0JSCRexiIm0V"
-      },
-      "artists": [
-        {
-          "name": "Aurevoir.",
-          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
-        }
-      ],
-      "duration_ms": 251423,
-      "name": "Csillagb\u00f3l f\u00e9ny",
-      "url": "https://open.spotify.com/track/4gWLzsy21pYAa5mxUo0zLQ"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "Hulljanak r\u00e1m az \u00e9vek",
-        "url": "https://open.spotify.com/album/4M6yJbeE626gvo8PcKg77C"
-      },
-      "artists": [
-        {
-          "name": "M\u00e1klik\u0151r",
-          "url": "https://open.spotify.com/artist/1mEClPszmbqTkgnBgQ57Ui"
-        }
-      ],
-      "duration_ms": 258000,
-      "name": "Sosem el\u00e9g",
-      "url": "https://open.spotify.com/track/2iu6Nf7YsIknHMCs09pxEI"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "leszarom",
-        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
-      },
-      "artists": [
-        {
-          "name": "Art\u016br Rambo",
-          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
-        }
-      ],
-      "duration_ms": 161000,
-      "name": "leszarom",
-      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Tiszta",
         "url": "https://open.spotify.com/album/3GPnAcSz02JpmbzwkewUdS"
       },
@@ -1299,6 +1251,54 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "Csillagb\u00f3l f\u00e9ny",
+        "url": "https://open.spotify.com/album/75ehWIPCih0JSCRexiIm0V"
+      },
+      "artists": [
+        {
+          "name": "Aurevoir.",
+          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
+        }
+      ],
+      "duration_ms": 251423,
+      "name": "Csillagb\u00f3l f\u00e9ny",
+      "url": "https://open.spotify.com/track/4gWLzsy21pYAa5mxUo0zLQ"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "leszarom",
+        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
+      },
+      "artists": [
+        {
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+        }
+      ],
+      "duration_ms": 161000,
+      "name": "leszarom",
+      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Hulljanak r\u00e1m az \u00e9vek",
+        "url": "https://open.spotify.com/album/4M6yJbeE626gvo8PcKg77C"
+      },
+      "artists": [
+        {
+          "name": "M\u00e1klik\u0151r",
+          "url": "https://open.spotify.com/artist/1mEClPszmbqTkgnBgQ57Ui"
+        }
+      ],
+      "duration_ms": 258000,
+      "name": "Sosem el\u00e9g",
+      "url": "https://open.spotify.com/track/2iu6Nf7YsIknHMCs09pxEI"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "Itt vagyok",
         "url": "https://open.spotify.com/album/7CEFNw5QYzZRW57p2gV15q"
       },
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Menj",
-        "url": "https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9"
-      },
-      "artists": [
-        {
-          "name": "Aurevoir.",
-          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
-        }
-      ],
-      "duration_ms": 227391,
-      "name": "Menj",
-      "url": "https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "AK\u00c1RKIFIA",
         "url": "https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7"
       },
@@ -1343,6 +1327,22 @@
       "duration_ms": 197511,
       "name": "Ak\u00e1rkifia",
       "url": "https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Menj",
+        "url": "https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9"
+      },
+      "artists": [
+        {
+          "name": "Aurevoir.",
+          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
+        }
+      ],
+      "duration_ms": 227391,
+      "name": "Menj",
+      "url": "https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1399,22 +1399,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00f6szt\u00f6nl\u00e9ny",
-        "url": "https://open.spotify.com/album/004wN5oBtLrQXu2aG81bpp"
-      },
-      "artists": [
-        {
-          "name": "Aurevoir.",
-          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
-        }
-      ],
-      "duration_ms": 255804,
-      "name": "\u00f6szt\u00f6nl\u00e9ny",
-      "url": "https://open.spotify.com/track/4QTDgBwVECjKz17iMlTCN0"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Magam sem tudom",
         "url": "https://open.spotify.com/album/6k6hfT293PG9NduWzLC55r"
       },
@@ -1427,6 +1411,22 @@
       "duration_ms": 190335,
       "name": "Magam sem tudom",
       "url": "https://open.spotify.com/track/22xCahAMd6iR2r7AsVqnvk"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00f6szt\u00f6nl\u00e9ny",
+        "url": "https://open.spotify.com/album/004wN5oBtLrQXu2aG81bpp"
+      },
+      "artists": [
+        {
+          "name": "Aurevoir.",
+          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
+        }
+      ],
+      "duration_ms": 255804,
+      "name": "\u00f6szt\u00f6nl\u00e9ny",
+      "url": "https://open.spotify.com/track/4QTDgBwVECjKz17iMlTCN0"
     }
   ],
   "unique_name": "Nemazapop",

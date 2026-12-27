@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 
 > Big rooms and big sounds\. Cover: AFROJACK
 
-[Spotify](https://open.spotify.com/user/spotify) - 662,297 likes - 80 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 662,381 likes - 80 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,8 +41,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 | 31 | [Move It 2 The Drum](https://open.spotify.com/track/6GJUsoUQG6fDz5yFyTyfxW) | [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA) | [Move It 2 The Drum](https://open.spotify.com/album/415ILB52mOjN4EuM0fYZeR) | 2:35 |
 | 32 | [Sound Of The Police](https://open.spotify.com/track/3dnlHQtAIVLjU3jE9iEqvU) | [Bonka](https://open.spotify.com/artist/3HIgSx8t7957kFVbwGrSRF), [Acina](https://open.spotify.com/artist/1C6ozlkCi2ogt3F3N8Qc7B) | [Sound Of The Police](https://open.spotify.com/album/4gXVqtGhjGidM5Kv071e2Y) | 2:00 |
 | 33 | [Tokyo Drift](https://open.spotify.com/track/36Cv79TksfjnPhlrN1D9wN) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD), [Vion Konger](https://open.spotify.com/artist/30IONe5gqXy6MXSNHVCCYP) | [Tokyo Drift](https://open.spotify.com/album/6e0MNDK26gYK1WYAgSrQix) | 2:26 |
-| 34 | [Turn Up The Bass](https://open.spotify.com/track/2QL5BIL8ngij9hgLjppSYW) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [W&W](https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4) | [Turn Up The Bass](https://open.spotify.com/album/7CJm3F9qU26oPl30iRx81L) | 2:27 |
-| 35 | [Jump Around](https://open.spotify.com/track/2To0cWOoMe86SXYStBI5Pk) | [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8), [Charlie Sparks \(UK\)](https://open.spotify.com/artist/1lsjQdGrRe2D1nmvCVB7JZ) | [Jump Around](https://open.spotify.com/album/5aiwfgZqjmU8SqC0Y8cOth) | 2:43 |
+| 34 | [Jump Around](https://open.spotify.com/track/2To0cWOoMe86SXYStBI5Pk) | [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8), [Charlie Sparks \(UK\)](https://open.spotify.com/artist/1lsjQdGrRe2D1nmvCVB7JZ) | [Jump Around](https://open.spotify.com/album/5aiwfgZqjmU8SqC0Y8cOth) | 2:43 |
+| 35 | [Turn Up The Bass](https://open.spotify.com/track/2QL5BIL8ngij9hgLjppSYW) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [W&W](https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4) | [Turn Up The Bass](https://open.spotify.com/album/7CJm3F9qU26oPl30iRx81L) | 2:27 |
 | 36 | [PWR](https://open.spotify.com/track/1m2ZPf3N9I3bEFds3TwHNQ) | [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Marten Hørger](https://open.spotify.com/artist/0EdUwJSqkMmsH6Agg3G8Ls), [Men Machine](https://open.spotify.com/artist/7zoHSez9dJIUMkvgxvM0Z2), [SNAP!](https://open.spotify.com/artist/2FrKQPjJe4pVMZOgm0ESOx) | [Men Machine EP](https://open.spotify.com/album/1FDbMjE2YKFJTEAcSicacm) | 2:18 |
 | 37 | [Mambo No\. 5](https://open.spotify.com/track/6vBeABbvaGW1D2ERG8oBD5) | [Bonka](https://open.spotify.com/artist/3HIgSx8t7957kFVbwGrSRF), [Acina](https://open.spotify.com/artist/1C6ozlkCi2ogt3F3N8Qc7B), [THNDERZ](https://open.spotify.com/artist/4rCSOIelSj4xsI1Zo5WM23) | [Mambo No\. 5](https://open.spotify.com/album/3xlxlGMfdvRJBmAS4izdAs) | 2:10 |
 | 38 | [Euphoria](https://open.spotify.com/track/3dL80LEvdLfZllIKdCeGFN) | [The Hitmen](https://open.spotify.com/artist/44de5I8rbCwTAjBF1xYv75), [Nasha](https://open.spotify.com/artist/4rjMrD55Od3MSYRyl3xt6n) | [Euphoria](https://open.spotify.com/album/0QJZAHxcKEhpQPkBgiCwX4) | 3:58 |

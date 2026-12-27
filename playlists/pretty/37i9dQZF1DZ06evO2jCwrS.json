@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 269054,
+  "num_followers": 269115,
   "original_name": "This Is H.E.R.",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAC8Etj8pN84i9KGS5Q3h1uV",
+  "snapshot_id": "ay2yAAAAAAB+NejHSt9bPQv8nQm9Se1M",
   "tracks": [
     {
       "added_at": null,
@@ -364,9 +364,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 214243,
-      "name": "Avenue",
-      "url": "https://open.spotify.com/track/3hAGmPnGix8RTb1vy5qZcb"
+      "duration_ms": 304653,
+      "name": "Jungle",
+      "url": "https://open.spotify.com/track/3C23UChONVCL0A3U9uWO5u"
     },
     {
       "added_at": null,
@@ -432,9 +432,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 304653,
-      "name": "Jungle",
-      "url": "https://open.spotify.com/track/3C23UChONVCL0A3U9uWO5u"
+      "duration_ms": 214243,
+      "name": "Avenue",
+      "url": "https://open.spotify.com/track/3hAGmPnGix8RTb1vy5qZcb"
     },
     {
       "added_at": null,
@@ -635,6 +635,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Back of My Mind",
+        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
+      },
+      "artists": [
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        }
+      ],
+      "duration_ms": 246491,
+      "name": "Closer To Me",
+      "url": "https://open.spotify.com/track/0DdcFe5GpJ5CQpNJ5xskBi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Hold Us Together (Hope Mix)",
         "url": "https://open.spotify.com/album/1v2udzifT2MKC7HBgz8BlU"
       },
@@ -655,22 +671,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back of My Mind",
-        "url": "https://open.spotify.com/album/4IwODpNZKFYkHWXSeWMGmP"
-      },
-      "artists": [
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        }
-      ],
-      "duration_ms": 246491,
-      "name": "Closer To Me",
-      "url": "https://open.spotify.com/track/0DdcFe5GpJ5CQpNJ5xskBi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Used To Know Her",
         "url": "https://open.spotify.com/album/0IMTA2Wz6p8CNZ0MDK2zvg"
       },
@@ -683,26 +683,6 @@
       "duration_ms": 172974,
       "name": "Going (Full)",
       "url": "https://open.spotify.com/track/0dxG43dwlFFILCBorf51Hh"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Forgotten Island (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/35c85zu97RJsuQm9iefPoG"
-      },
-      "artists": [
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        },
-        {
-          "name": "Liza Soberano",
-          "url": "https://open.spotify.com/artist/0QlglE94M2mY5Z38nD8meG"
-        }
-      ],
-      "duration_ms": 213400,
-      "name": "BRB",
-      "url": "https://open.spotify.com/track/42nwO20vTimvQgJszbsc5P"
     },
     {
       "added_at": null,
@@ -731,6 +711,26 @@
       "duration_ms": 201026,
       "name": "Where I Go (feat. H.E.R.)",
       "url": "https://open.spotify.com/track/3MlQPB0wJuopo3NTZGlMpI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Forgotten Island (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/35c85zu97RJsuQm9iefPoG"
+      },
+      "artists": [
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        },
+        {
+          "name": "Liza Soberano",
+          "url": "https://open.spotify.com/artist/0QlglE94M2mY5Z38nD8meG"
+        }
+      ],
+      "duration_ms": 213400,
+      "name": "BRB",
+      "url": "https://open.spotify.com/track/42nwO20vTimvQgJszbsc5P"
     },
     {
       "added_at": null,

@@ -610,7 +610,7 @@
       ],
       "date_added": "2021-02-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 217786,
       "name": "First Sight",
       "url": "https://open.spotify.com/track/7A4eu80BnbdWEAEBO7pTyC"
@@ -3656,6 +3656,24 @@
       "duration_ms": 217417,
       "name": "\ud3c9\uc0dd",
       "url": "https://open.spotify.com/track/1HJHe0MtRQ6FZgEdXR7KFd"
+    },
+    {
+      "album": {
+        "name": "\uae40\uac74\ubaa8 2\uc9d1",
+        "url": "https://open.spotify.com/album/5ND7qVlRIWS9z3GIZBDFOz"
+      },
+      "artists": [
+        {
+          "name": "Kim Gun Mo",
+          "url": "https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO"
+        }
+      ],
+      "date_added": "2024-04-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216764,
+      "name": "\ud551\uacc4",
+      "url": "https://open.spotify.com/track/66LavauVo3GW8h4u7osJTk"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,642 songs - 13 day 3 hr 39 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,645 songs - 13 day 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5650,5 +5650,8 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5640 | [Date Cuenta \- Demo Versión](https://open.spotify.com/track/5nQQPtYNlk2Pnb6xg2KNMv) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm) | [Date Cuenta \(Demo Versión\)](https://open.spotify.com/album/5DF9k1GrvvHXlg8qcMShyx) | 3:27 |
 | 5641 | [Ink and Memories](https://open.spotify.com/track/2yoolvFw5w5HIOcuU4Cfpu) | [$T Money$](https://open.spotify.com/artist/7FaHB5yrW4hjuwGbbX4gL4), [Luh Rocket Bang](https://open.spotify.com/artist/7gUANljCj7r0zIjRE83Xdm) | [Ink and Memories](https://open.spotify.com/album/1w9EfGqwjHXDKs122UlXjt) | 2:47 |
 | 5642 | [Preguntas Encendidas](https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V) | [The Tramp´s Dream](https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l) | [Preguntas Encendidas](https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB) | 5:42 |
+| 5643 | [MY DREAMS WILL COME ALIVE](https://open.spotify.com/track/5PPIvRA04iTHMXoADgL6cl) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [MY DREAMS WILL COME ALIVE](https://open.spotify.com/album/5d39HcG7pY6PCRELcGYUUY) | 2:32 |
+| 5644 | [Ventitré](https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Ventitré](https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1) | 3:06 |
+| 5645 | [Este Diciembre](https://open.spotify.com/track/15j6SljYTq9jGRWM6SOUIQ) | [The Samu](https://open.spotify.com/artist/1hyzQSk08cK1aPlEKx5dOP) | [Este Diciembre](https://open.spotify.com/album/06VgVIcwXUb0EAZtKemwtG) | 2:28 |
 
-Snapshot ID: `AAALdED+ukaTOfS+MVVXB3yamGvNLTia`
+Snapshot ID: `AAALdyTzQ+4JC03cjADQsb7Xh4c9U4Pk`

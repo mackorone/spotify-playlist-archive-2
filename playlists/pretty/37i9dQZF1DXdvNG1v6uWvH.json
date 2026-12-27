@@ -1,6 +1,6 @@
 {
   "description": "Loksins New Music Friday! N\u00fd t\u00f3nlist fr\u00e1 Jimi Somewhere, FKA Twigs og m\u00f6rgum fleirum!",
-  "num_followers": 9743,
+  "num_followers": 9740,
   "original_name": "New Music Friday Iceland",
   "owner": {
     "name": "Spotify",
@@ -267,6 +267,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "Great Dreams",
+        "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
+      },
+      "artists": [
+        {
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+        }
+      ],
+      "duration_ms": 302887,
+      "name": "Great Dreams",
+      "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "\u00d6.2",
         "url": "https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l"
       },
@@ -287,22 +303,6 @@
       "duration_ms": 243093,
       "name": "Feel The Real",
       "url": "https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Great Dreams",
-        "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
-      },
-      "artists": [
-        {
-          "name": "Helena Deland",
-          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
-        }
-      ],
-      "duration_ms": 302887,
-      "name": "Great Dreams",
-      "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
     },
     {
       "added_at": "2026-12-18 00:00:39",

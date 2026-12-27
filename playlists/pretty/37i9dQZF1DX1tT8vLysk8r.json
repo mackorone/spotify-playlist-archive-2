@@ -1,6 +1,6 @@
 {
   "description": "An introduction to the best-loved works of Russian composer Sergei Prokofiev.",
-  "num_followers": 51717,
+  "num_followers": 51731,
   "original_name": "This Is Prokofiev",
   "owner": {
     "name": "Spotify",
@@ -731,6 +731,26 @@
     {
       "added_at": "2025-12-15 12:32:08",
       "album": {
+        "name": "Prokofiev: Symphony No. 1",
+        "url": "https://open.spotify.com/album/4IDBIQLxAYQpZ3swed0naF"
+      },
+      "artists": [
+        {
+          "name": "Sergei Prokofiev",
+          "url": "https://open.spotify.com/artist/4kHtgiRnpmFIV5Tm4BIs8l"
+        },
+        {
+          "name": "Yuri Temirkanov",
+          "url": "https://open.spotify.com/artist/7E4yppLZhjBxHC1pH5JGbu"
+        }
+      ],
+      "duration_ms": 253960,
+      "name": "Symphony No. 1, Op. 25 in D \"Classical\": Allegro con brio",
+      "url": "https://open.spotify.com/track/4Wm2MlcN6f3XnGIm1TM5pQ"
+    },
+    {
+      "added_at": "2025-12-15 12:32:08",
+      "album": {
         "name": "Prokofiev: Peter and the Wolf; Classical Symphony Op.25; March Op.99; Overture Op.34",
         "url": "https://open.spotify.com/album/2Z9WmnUhN1lmSbetmXVCYt"
       },
@@ -755,26 +775,6 @@
       "duration_ms": 85706,
       "name": "Peter and the Wolf, Op. 67 (Narration Rev. Sting): On a Branch of a Big Tree Sat a Little Bird",
       "url": "https://open.spotify.com/track/17e1ieZ1lIoc3qFh0wcfyH"
-    },
-    {
-      "added_at": "2025-12-15 12:32:08",
-      "album": {
-        "name": "Prokofiev: Symphony No. 1",
-        "url": "https://open.spotify.com/album/4IDBIQLxAYQpZ3swed0naF"
-      },
-      "artists": [
-        {
-          "name": "Sergei Prokofiev",
-          "url": "https://open.spotify.com/artist/4kHtgiRnpmFIV5Tm4BIs8l"
-        },
-        {
-          "name": "Yuri Temirkanov",
-          "url": "https://open.spotify.com/artist/7E4yppLZhjBxHC1pH5JGbu"
-        }
-      ],
-      "duration_ms": 253960,
-      "name": "Symphony No. 1, Op. 25 in D \"Classical\": Allegro con brio",
-      "url": "https://open.spotify.com/track/4Wm2MlcN6f3XnGIm1TM5pQ"
     },
     {
       "added_at": "2025-12-15 12:32:08",

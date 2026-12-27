@@ -1,6 +1,6 @@
 {
   "description": "Allerbeste songs van de 90's! Cover: No Doubt",
-  "num_followers": 90153,
+  "num_followers": 90170,
   "original_name": "90's Allerbeste",
   "owner": {
     "name": "Spotify",
@@ -515,22 +515,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "The Hits--Chapter One",
-        "url": "https://open.spotify.com/album/1NslKOZobWxINFaFkLol3r"
-      },
-      "artists": [
-        {
-          "name": "Backstreet Boys",
-          "url": "https://open.spotify.com/artist/5rSXSAkZ67PYJSvpUpkOr7"
-        }
-      ],
-      "duration_ms": 213600,
-      "name": "I Want It That Way",
-      "url": "https://open.spotify.com/track/6e40mgJiCid5HRAGrbpGA6"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "Life Thru A Lens",
         "url": "https://open.spotify.com/album/31Sx9uz9KqlvmX07Pvp0wN"
       },
@@ -543,6 +527,22 @@
       "duration_ms": 262000,
       "name": "Let Me Entertain You",
       "url": "https://open.spotify.com/track/0SLtqCrXBRrnkxSOMA3X4W"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "The Hits--Chapter One",
+        "url": "https://open.spotify.com/album/1NslKOZobWxINFaFkLol3r"
+      },
+      "artists": [
+        {
+          "name": "Backstreet Boys",
+          "url": "https://open.spotify.com/artist/5rSXSAkZ67PYJSvpUpkOr7"
+        }
+      ],
+      "duration_ms": 213600,
+      "name": "I Want It That Way",
+      "url": "https://open.spotify.com/track/6e40mgJiCid5HRAGrbpGA6"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -759,6 +759,22 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
+        "name": "Van Dik Hout",
+        "url": "https://open.spotify.com/album/74dehe0e0Thai6kw4u0Jrc"
+      },
+      "artists": [
+        {
+          "name": "Van Dik Hout",
+          "url": "https://open.spotify.com/artist/7t1YgV4PxSjBg9P8ZqE4Vo"
+        }
+      ],
+      "duration_ms": 244933,
+      "name": "Stil In Mij",
+      "url": "https://open.spotify.com/track/3xOiF0xnt47PgOwprICudF"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
         "name": "Eros",
         "url": "https://open.spotify.com/album/5MDsDepmrXoKkYwY8ZyS3r"
       },
@@ -775,22 +791,6 @@
       "duration_ms": 291133,
       "name": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
       "url": "https://open.spotify.com/track/63RAhyfI3l2612x8q53BOh"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
-        "name": "Van Dik Hout",
-        "url": "https://open.spotify.com/album/74dehe0e0Thai6kw4u0Jrc"
-      },
-      "artists": [
-        {
-          "name": "Van Dik Hout",
-          "url": "https://open.spotify.com/artist/7t1YgV4PxSjBg9P8ZqE4Vo"
-        }
-      ],
-      "duration_ms": 244933,
-      "name": "Stil In Mij",
-      "url": "https://open.spotify.com/track/3xOiF0xnt47PgOwprICudF"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -891,22 +891,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Twenty Four Seven",
-        "url": "https://open.spotify.com/album/4cJ5qo8hbiK3Tmign9vzUh"
-      },
-      "artists": [
-        {
-          "name": "Tina Turner",
-          "url": "https://open.spotify.com/artist/1zuJe6b1roixEKMOtyrEak"
-        }
-      ],
-      "duration_ms": 225043,
-      "name": "When the Heartache Is Over",
-      "url": "https://open.spotify.com/track/0coFccPox52uxHy3cdLhBr"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "Volumia!",
         "url": "https://open.spotify.com/album/3RG3z8qzEU5ZztjWvfAcvs"
       },
@@ -919,6 +903,22 @@
       "duration_ms": 224933,
       "name": "Hou me vast",
       "url": "https://open.spotify.com/track/5MpQcSDV8mCDRo9DL4gsYM"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "Twenty Four Seven",
+        "url": "https://open.spotify.com/album/4cJ5qo8hbiK3Tmign9vzUh"
+      },
+      "artists": [
+        {
+          "name": "Tina Turner",
+          "url": "https://open.spotify.com/artist/1zuJe6b1roixEKMOtyrEak"
+        }
+      ],
+      "duration_ms": 225043,
+      "name": "When the Heartache Is Over",
+      "url": "https://open.spotify.com/track/0coFccPox52uxHy3cdLhBr"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1311,6 +1311,22 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
+        "name": "Out Of Time (U.S. Version)",
+        "url": "https://open.spotify.com/album/4v5hSLj6ClyLqj2nnaPbfD"
+      },
+      "artists": [
+        {
+          "name": "R.E.M.",
+          "url": "https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg"
+        }
+      ],
+      "duration_ms": 267733,
+      "name": "Losing My Religion",
+      "url": "https://open.spotify.com/track/74EV0g12ihUoOUXMprFpZB"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
         "name": "The Platinum Collection (Greatest Hits I II & III - 2011 Remaster)",
         "url": "https://open.spotify.com/album/60Yx1xATvlWpAMzsBMMTSE"
       },
@@ -1331,18 +1347,18 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Out Of Time (U.S. Version)",
-        "url": "https://open.spotify.com/album/4v5hSLj6ClyLqj2nnaPbfD"
+        "name": "Unlimited Hits & Remixes",
+        "url": "https://open.spotify.com/album/31ZELjZPFpr5326F1uojYm"
       },
       "artists": [
         {
-          "name": "R.E.M.",
-          "url": "https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg"
+          "name": "2 Unlimited",
+          "url": "https://open.spotify.com/artist/18JD8DVlD1fakDAw7E9LFC"
         }
       ],
-      "duration_ms": 267733,
-      "name": "Losing My Religion",
-      "url": "https://open.spotify.com/track/74EV0g12ihUoOUXMprFpZB"
+      "duration_ms": 223694,
+      "name": "No Limit",
+      "url": "https://open.spotify.com/track/7pSJmBTlbA4S5zSLsj6Pzz"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1359,22 +1375,6 @@
       "duration_ms": 191026,
       "name": "Lemon Tree",
       "url": "https://open.spotify.com/track/4fXGWiVhlOLdhwRDP6pIFG"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
-        "name": "Unlimited Hits & Remixes",
-        "url": "https://open.spotify.com/album/31ZELjZPFpr5326F1uojYm"
-      },
-      "artists": [
-        {
-          "name": "2 Unlimited",
-          "url": "https://open.spotify.com/artist/18JD8DVlD1fakDAw7E9LFC"
-        }
-      ],
-      "duration_ms": 223694,
-      "name": "No Limit",
-      "url": "https://open.spotify.com/track/7pSJmBTlbA4S5zSLsj6Pzz"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1555,6 +1555,22 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
+        "name": "Stoosh",
+        "url": "https://open.spotify.com/album/2tpuwkJIorBM1pScIxGQfs"
+      },
+      "artists": [
+        {
+          "name": "Skunk Anansie",
+          "url": "https://open.spotify.com/artist/5HlXA01kcjssYDT7EoqUJF"
+        }
+      ],
+      "duration_ms": 207360,
+      "name": "Hedonism (Just Because You Feel Good)",
+      "url": "https://open.spotify.com/track/625QR3rZtbYlpKm2JisGab"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
         "name": "The Best Of Me",
         "url": "https://open.spotify.com/album/4kbE34G5bxaxwuCqz0NEw4"
       },
@@ -1619,34 +1635,18 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "The Platinum Collection",
-        "url": "https://open.spotify.com/album/3we7A7UllAuA6QH6U9jmHs"
+        "name": "Love Shine a Light (15th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/29gNuIQQWjYgtsDOeoYkTk"
       },
       "artists": [
         {
-          "name": "Genesis",
-          "url": "https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50"
+          "name": "Katrina & The Waves",
+          "url": "https://open.spotify.com/artist/2TzHIUhVpeeDxyJPpQfnV3"
         }
       ],
-      "duration_ms": 257506,
-      "name": "Jesus He Knows Me",
-      "url": "https://open.spotify.com/track/5WjHfw8Y5D947Qk5qw71YY"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
-        "name": "Best! The Singles",
-        "url": "https://open.spotify.com/album/45fP2Xav7Q8EvOWNXxSHVC"
-      },
-      "artists": [
-        {
-          "name": "Londonbeat",
-          "url": "https://open.spotify.com/artist/0gcMPgunYh4rX1UOdvZKBn"
-        }
-      ],
-      "duration_ms": 229773,
-      "name": "I've Been Thinking About You",
-      "url": "https://open.spotify.com/track/3zjZaGqcepRo80Btq4C1x0"
+      "duration_ms": 187947,
+      "name": "Love Shine a Light",
+      "url": "https://open.spotify.com/track/0WdBh2BQOq9U7PMk6sWzMz"
     }
   ],
   "unique_name": "90's Allerbeste",

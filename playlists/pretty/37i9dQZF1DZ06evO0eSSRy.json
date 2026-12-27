@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAAHW1uch/5mT0WEhV+UuGqQ",
+  "snapshot_id": "ay2yAAAAAACX+kDszo9H9B/7k2nF+kvu",
   "tracks": [
     {
       "added_at": null,
@@ -180,9 +180,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 211029,
-      "name": "Then People Forget",
-      "url": "https://open.spotify.com/track/3brIRujiNsAw7xXNJt9V9I"
+      "duration_ms": 223946,
+      "name": "Semi Finalists",
+      "url": "https://open.spotify.com/track/6Qu0iz1FNYPaCMaR8iBPTO"
     },
     {
       "added_at": null,
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 223946,
-      "name": "Semi Finalists",
-      "url": "https://open.spotify.com/track/6Qu0iz1FNYPaCMaR8iBPTO"
+      "duration_ms": 211029,
+      "name": "Then People Forget",
+      "url": "https://open.spotify.com/track/3brIRujiNsAw7xXNJt9V9I"
     },
     {
       "added_at": null,
@@ -340,9 +340,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 415965,
-      "name": "Always Assuming",
-      "url": "https://open.spotify.com/track/7g7dzfLIPgeVX9ccPKn9eF"
+      "duration_ms": 190753,
+      "name": "Vapor Cloud",
+      "url": "https://open.spotify.com/track/0v4ScCoJhov9bWdNYP19b4"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Boy",
-        "url": "https://open.spotify.com/album/66JcnvXctFOhPeNeYH6gTh"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
-      "duration_ms": 201534,
-      "name": "Boy",
-      "url": "https://open.spotify.com/track/3LZJ9sQuqQxYXK7xr7a26z"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fixed It All",
         "url": "https://open.spotify.com/album/5GVTqRW3SJkS0oCU0YREVG"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 241920,
       "name": "Mike + Susan",
       "url": "https://open.spotify.com/track/14iRhVzDOc9EKuRIbzsczQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Boy",
+        "url": "https://open.spotify.com/album/66JcnvXctFOhPeNeYH6gTh"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 201534,
+      "name": "Boy",
+      "url": "https://open.spotify.com/track/3LZJ9sQuqQxYXK7xr7a26z"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 495546,
+  "num_followers": 495719,
   "original_name": "This Is Valent\u00edn Elizalde",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAABulJflpYP5TOVjsrZYWy2v",
+  "snapshot_id": "ay2yAAAAAABmjvivbVDm7PkR/BaXC5jl",
   "tracks": [
     {
       "added_at": null,
@@ -539,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Regresan Los Mafiosos",
-        "url": "https://open.spotify.com/album/6t1A1wEKK74pqQkS06OTzY"
-      },
-      "artists": [
-        {
-          "name": "Valent\u00edn Elizalde",
-          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
-        }
-      ],
-      "duration_ms": 145853,
-      "name": "Mi Virgencita",
-      "url": "https://open.spotify.com/track/2uKWSWKk9Mi7tCFgDg7Tui"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "3 Grandes De La Banda En Homenaje A Jos\u00e9 Alfredo Jim\u00e9nez",
         "url": "https://open.spotify.com/album/7MqSnitKxSy1vMXb35250u"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 187062,
       "name": "El Hijo Del Pueblo",
       "url": "https://open.spotify.com/track/1Ccnqnx2Rp9msuOCudiqwg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Regresan Los Mafiosos",
+        "url": "https://open.spotify.com/album/6t1A1wEKK74pqQkS06OTzY"
+      },
+      "artists": [
+        {
+          "name": "Valent\u00edn Elizalde",
+          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+        }
+      ],
+      "duration_ms": 145853,
+      "name": "Mi Virgencita",
+      "url": "https://open.spotify.com/track/2uKWSWKk9Mi7tCFgDg7Tui"
     },
     {
       "added_at": null,
@@ -635,22 +635,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Valentin Elizalde En Vivo",
-        "url": "https://open.spotify.com/album/59xpl8GLkPx7p6cuEVrZ8L"
-      },
-      "artists": [
-        {
-          "name": "Valent\u00edn Elizalde",
-          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
-        }
-      ],
-      "duration_ms": 235520,
-      "name": "Ac\u00e1 Entre Nos - En Vivo Desde Delfos, Guadalajara/2002",
-      "url": "https://open.spotify.com/track/2YBcpGHHvg9vfCosDvTeal"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Se Les Pelo Baltazar",
         "url": "https://open.spotify.com/album/6u1WedqeupmhpAlkyNU7XW"
       },
@@ -667,8 +651,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Regresan Los Mafiosos",
-        "url": "https://open.spotify.com/album/6t1A1wEKK74pqQkS06OTzY"
+        "name": "Valentin Elizalde En Vivo",
+        "url": "https://open.spotify.com/album/59xpl8GLkPx7p6cuEVrZ8L"
       },
       "artists": [
         {
@@ -676,9 +660,25 @@
           "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
         }
       ],
-      "duration_ms": 207933,
-      "name": "Hola Y Adios",
-      "url": "https://open.spotify.com/track/7eF430WJ46ij8TOEYzyIor"
+      "duration_ms": 235520,
+      "name": "Ac\u00e1 Entre Nos - En Vivo Desde Delfos, Guadalajara/2002",
+      "url": "https://open.spotify.com/track/2YBcpGHHvg9vfCosDvTeal"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Regresan Los Mafiosos",
+        "url": "https://open.spotify.com/album/3aFk1AI4jvwBZEVeH4DeI4"
+      },
+      "artists": [
+        {
+          "name": "Valent\u00edn Elizalde",
+          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+        }
+      ],
+      "duration_ms": 181000,
+      "name": "Tu Mirada, Tu Pelo, Y Tu Boca(La Playa)",
+      "url": "https://open.spotify.com/track/1Pa2qNJPCTp2PahIdZ3Fyf"
     },
     {
       "added_at": null,
@@ -724,15 +724,15 @@
           "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
         }
       ],
-      "duration_ms": 170706,
-      "name": "Las Tres Mujeres - En Vivo Desde Delfos, Guadalajara/2002",
-      "url": "https://open.spotify.com/track/1YJDWGOYsWDzbf2n6TlwzD"
+      "duration_ms": 184306,
+      "name": "Mi Gusto Es - En Vivo Desde Delfos, Guadalajara/2002",
+      "url": "https://open.spotify.com/track/02fiVilPtgr2v54oU7V0Tz"
     },
     {
       "added_at": null,
       "album": {
         "name": "Regresan Los Mafiosos",
-        "url": "https://open.spotify.com/album/3aFk1AI4jvwBZEVeH4DeI4"
+        "url": "https://open.spotify.com/album/6t1A1wEKK74pqQkS06OTzY"
       },
       "artists": [
         {
@@ -740,9 +740,9 @@
           "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
         }
       ],
-      "duration_ms": 181000,
-      "name": "Tu Mirada, Tu Pelo, Y Tu Boca(La Playa)",
-      "url": "https://open.spotify.com/track/1Pa2qNJPCTp2PahIdZ3Fyf"
+      "duration_ms": 207933,
+      "name": "Hola Y Adios",
+      "url": "https://open.spotify.com/track/7eF430WJ46ij8TOEYzyIor"
     },
     {
       "added_at": null,
@@ -788,9 +788,9 @@
           "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
         }
       ],
-      "duration_ms": 184306,
-      "name": "Mi Gusto Es - En Vivo Desde Delfos, Guadalajara/2002",
-      "url": "https://open.spotify.com/track/02fiVilPtgr2v54oU7V0Tz"
+      "duration_ms": 170706,
+      "name": "Las Tres Mujeres - En Vivo Desde Delfos, Guadalajara/2002",
+      "url": "https://open.spotify.com/track/1YJDWGOYsWDzbf2n6TlwzD"
     },
     {
       "added_at": null,

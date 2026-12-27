@@ -1,6 +1,6 @@
 {
   "description": "Listen to women at full volume. Cover: The Womack Sisters",
-  "num_followers": 65565,
+  "num_followers": 65567,
   "original_name": "EQUAL US",
   "owner": {
     "name": "Spotify",
@@ -311,18 +311,22 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Too Bo$$y",
-        "url": "https://open.spotify.com/album/1qcQBEA1u6UOMjbpNp99So"
+        "name": "NWM",
+        "url": "https://open.spotify.com/album/2UlvJKa3ErOUugM6NNEjEs"
       },
       "artists": [
         {
-          "name": "Flo Milli",
-          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
+          "name": "Kash Doll",
+          "url": "https://open.spotify.com/artist/3u579Gdap91lMptBSdXTpf"
+        },
+        {
+          "name": "Alex Vaughn",
+          "url": "https://open.spotify.com/artist/24S5IyzXICyGscL4vYshdq"
         }
       ],
-      "duration_ms": 153048,
-      "name": "Too Bo$$y",
-      "url": "https://open.spotify.com/track/1IFK4fgCXVzl2WmrcXO7J5"
+      "duration_ms": 192000,
+      "name": "NWM",
+      "url": "https://open.spotify.com/track/3xcGQuK0hKDB8a3eW2Wb5R"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -343,22 +347,18 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "NWM",
-        "url": "https://open.spotify.com/album/2UlvJKa3ErOUugM6NNEjEs"
+        "name": "Too Bo$$y",
+        "url": "https://open.spotify.com/album/1qcQBEA1u6UOMjbpNp99So"
       },
       "artists": [
         {
-          "name": "Kash Doll",
-          "url": "https://open.spotify.com/artist/3u579Gdap91lMptBSdXTpf"
-        },
-        {
-          "name": "Alex Vaughn",
-          "url": "https://open.spotify.com/artist/24S5IyzXICyGscL4vYshdq"
+          "name": "Flo Milli",
+          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
         }
       ],
-      "duration_ms": 192000,
-      "name": "NWM",
-      "url": "https://open.spotify.com/track/3xcGQuK0hKDB8a3eW2Wb5R"
+      "duration_ms": 153048,
+      "name": "Too Bo$$y",
+      "url": "https://open.spotify.com/track/1IFK4fgCXVzl2WmrcXO7J5"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -411,22 +411,6 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Throw That Money",
-        "url": "https://open.spotify.com/album/6xd4OdM21eHL9NXqnFFCSS"
-      },
-      "artists": [
-        {
-          "name": "Flo Milli",
-          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
-        }
-      ],
-      "duration_ms": 125142,
-      "name": "Throw That Money",
-      "url": "https://open.spotify.com/track/4QYMDDTvN9aSYAeXjmCv29"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
         "name": "AUDACITY",
         "url": "https://open.spotify.com/album/03QBipeNRLRu3DRb48t6yi"
       },
@@ -439,6 +423,22 @@
       "duration_ms": 169093,
       "name": "Expensive & Difficult",
       "url": "https://open.spotify.com/track/5M2AlK2QmQEgWbtGjj0epX"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "Throw That Money",
+        "url": "https://open.spotify.com/album/6xd4OdM21eHL9NXqnFFCSS"
+      },
+      "artists": [
+        {
+          "name": "Flo Milli",
+          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
+        }
+      ],
+      "duration_ms": 125142,
+      "name": "Throw That Money",
+      "url": "https://open.spotify.com/track/4QYMDDTvN9aSYAeXjmCv29"
     },
     {
       "added_at": "2026-11-08 19:40:25",

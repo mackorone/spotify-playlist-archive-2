@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-651 songs - 1 day 12 hr 57 min
+657 songs - 1 day 13 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | [Apocalypticated](https://open.spotify.com/track/7afKSNMqHE9RTEurgxjXRi) | [Met1hod](https://open.spotify.com/artist/1l40FvIvVg9uZyRZpwMXql) | [Apocalypticated](https://open.spotify.com/album/55is4wGGblko5h6K5RE2ZK) | 4:08 | 2025-11-17 | 2026-01-05 |
 | [Apparently Dead](https://open.spotify.com/track/7KU3oqTPIO1vH8Dm3qT9NO) | [Dead Horse Riding](https://open.spotify.com/artist/7wqNTaQeGwXNjejl4XLokL) | [Phoenix \- Breaking the Cycle](https://open.spotify.com/album/25fUK2kTg4PxRZndSf57ns) | 4:22 | 2026-03-30 | 2026-05-26 |
 | [Artificial Intelligence](https://open.spotify.com/track/4Q4dia1Ln26H29TrcsyuBY) | [The New Old](https://open.spotify.com/artist/0YPr7kEbKKF1wICVeL71tb) | [Artificial Intelligence](https://open.spotify.com/album/0qEV9qVrOfS2HtWSXNBpJS) | 3:02 | 2026-06-13 | 2026-08-08 |
+| [Asaras](https://open.spotify.com/track/62xq9WdgHyP5cbRv0F52gV) | [Revolana](https://open.spotify.com/artist/10GMiQxPVYdUZ5OceNBtNC) | [Asaras](https://open.spotify.com/album/3nXKijrySo0UHIhZCGwY4c) | 3:03 | 2026-12-26 |  |
 | [Ashes](https://open.spotify.com/track/5Ft6nMdweaJkJAJX57SHza) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Lifelike Figures](https://open.spotify.com/album/2eRVXNj2T29DPJqFsB7A7H) | 3:57 | 2026-01-19 | 2026-02-21 |
 | [Astrifer](https://open.spotify.com/track/66NCwHAAArMOhD6aduLl6g) | [IDŌL](https://open.spotify.com/artist/3nmBN4kK0iZ0yoYymH7RMS) | [Spectra](https://open.spotify.com/album/0dRFvEUEt5gg9u4TVhLJpe) | 4:08 | 2025-11-08 | 2025-12-01 |
 | [Autumn Fall](https://open.spotify.com/track/1bm4evNgnGNc6TkrW5coXx) | [Legends of the Seven Golden Vampires](https://open.spotify.com/artist/5MWBriMQP4x8AeTN48ErdZ) | [Autumn Fall](https://open.spotify.com/album/7x7BkLrEek3R6ekBdB6mrB) | 2:56 | 2025-12-30 | 2026-01-25 |
@@ -242,6 +243,7 @@
 | [Goodbye](https://open.spotify.com/track/5PbhYrim2us62q3B5iZLgS) | [Taylor D](https://open.spotify.com/artist/6EYjKhsmEVEBEvyvtta5sg) | [Goodbye](https://open.spotify.com/album/6ngXvbiqCMNswvzOCN2GiE) | 2:52 | 2026-09-06 | 2026-10-14 |
 | [goodbye \- 2025 remastered](https://open.spotify.com/track/10arqRDmhZcdhWZvpC3Ko0) | [Władek Sheen](https://open.spotify.com/artist/5elwcM1iBIib16jSGK1SQe) | [hypnotize](https://open.spotify.com/album/1H2wW7fI1Y6GUijZxPo2gJ) | 2:55 | 2025-12-24 | 2026-01-15 |
 | [Grace is Gone](https://open.spotify.com/track/5QyGhIs60QO3KOVMv7X54y) | [Austin\-Tucker](https://open.spotify.com/artist/2872bA5szcRoCBEQSlpWhq) | [Grace is Gone](https://open.spotify.com/album/6NJPxxjLZ1gD0zNOQbKcbN) | 4:13 | 2026-04-22 | 2026-05-26 |
+| [Graves Of Hearts](https://open.spotify.com/track/7s616pVB5CcOUV3H2zRoa0) | [Rue Rue](https://open.spotify.com/artist/78cnqjlGd1LUdz4zt5AgxU) | [Graves Of Hearts](https://open.spotify.com/album/6HkaORs5i2grjnS2rZDhq8) | 2:36 | 2026-12-26 |  |
 | [Great Escape](https://open.spotify.com/track/1Qk1TypCuztmSRnPucphnq) | [Ignatius Reilly](https://open.spotify.com/artist/5EvmRBc82fhLAJla8bdCt3) | [Superstitions Fade](https://open.spotify.com/album/6q7sbsq8GVQTzrk4LujFkm) | 5:29 | 2025-11-08 | 2025-12-01 |
 | [Gregorian Time](https://open.spotify.com/track/2GLBxwXrIY5P2kHzZDAtek) | [Lily Quinn](https://open.spotify.com/artist/2vDtkusMUDE17BfHasvShX) | [Seraphic Whisper](https://open.spotify.com/album/3uzuuzA6r2Po42yaiqOS0F) | 4:08 | 2025-12-01 | 2026-01-05 |
 | [Guau Guau](https://open.spotify.com/track/6c63incVIBg4FCtvxFUqZX) | [Nico Tallac](https://open.spotify.com/artist/7afY95ejJDhYH50Ce2mgsT) | [En Fin](https://open.spotify.com/album/4nZsWk64LWVpk3Dui3czf8) | 4:32 | 2025-11-03 | 2025-12-01 |
@@ -377,6 +379,7 @@
 | [Mein Block](https://open.spotify.com/track/0cHc5tyUQ1PkOCgz5kLmxc) | [DCI Dashcam](https://open.spotify.com/artist/6cL9wQrj7bdDnYtM6aeyRV) | [Mein Block](https://open.spotify.com/album/7zwRE5aoBDcuYBOzlENOxU) | 2:27 | 2025-12-25 | 2026-01-15 |
 | [Melbourne Cat](https://open.spotify.com/track/72cmQI7HC2RNIKeGbKUPNH) | [Jack Dahlqvist](https://open.spotify.com/artist/3J2oT5Sue8H2uhUVDvw1bI) | [Melbourne Cat](https://open.spotify.com/album/0acC0pSJGsYNirxkfWlOxK) | 4:18 | 2026-06-17 | 2026-08-08 |
 | [Memories](https://open.spotify.com/track/5Jpq2l82zrAp0IxgeLR8c2) | [Nissu](https://open.spotify.com/artist/0jFlIuRMZuBZrowaOZXEe0) | [Memories](https://open.spotify.com/album/6Kbr8PFQrTu0J2GmK8o5uz) | 3:32 | 2026-04-06 | 2026-07-02 |
+| [Memphis 3](https://open.spotify.com/track/6khSbTIfn5sZATx7AA0UNd) | [Graveyard Choir](https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2) | [Memphis 3](https://open.spotify.com/album/27VNYFFSUzJb8GzJkMHJuX) | 4:23 | 2026-12-27 |  |
 | [MERKAVÁ](https://open.spotify.com/track/6lv3CY0BItKVXV42uhGbSG) | [Kibbutz Paradiso](https://open.spotify.com/artist/21vbXHIW0qY3qchdDPmAmB) | [MERKAVÁ](https://open.spotify.com/album/5TvvDO3PiMc1kfoRblhIy9) | 3:09 | 2025-12-24 | 2026-01-15 |
 | [Meta](https://open.spotify.com/track/6bkUhClIp0aid5XGt3dA1e) | [HIRUNDO](https://open.spotify.com/artist/07ZBrNvM8jzpBrKNV7F5jk) | [Meta](https://open.spotify.com/album/5NkecLhbahD5w3xgFxYoH1) | 3:24 | 2026-04-25 | 2026-07-02 |
 | [Minding My Business](https://open.spotify.com/track/1AYKrxVWjGxkUdcOxadqzw) | [CallMeWhoElse](https://open.spotify.com/artist/3sLFnlQ8XFsPNqZ2ly2cCo) | [Minding My Business](https://open.spotify.com/album/5XZYS9zWdncFogtSThtheL) | 1:39 | 2025-11-22 | 2026-01-05 |
@@ -415,6 +418,7 @@
 | [Northwest Cold Front](https://open.spotify.com/track/68wLXJHCHHJDQFvaz80M2V) | [Bones In The Museum](https://open.spotify.com/artist/1JszlHY0LGPoLA4CrPsBwT) | [Northwest Cold Front](https://open.spotify.com/album/2WG2iFsEYOA97j8aVikg6c) | 3:07 | 2026-03-09 | 2026-05-26 |
 | [Not a Moment](https://open.spotify.com/track/3xJfZkI3APO8NYKKGCPiZu) | [Rob De Santis](https://open.spotify.com/artist/6u32qUBZnBH6bZFxm0kemC) | [Not a Moment](https://open.spotify.com/album/6Bn0R6sA52tNWW2P4eRpPU) | 2:26 | 2025-11-01 | 2025-12-01 |
 | [Note To Myself](https://open.spotify.com/track/5gicU7deaXdsF7tY9Ofy7y) | [Satya](https://open.spotify.com/artist/3AuLKYl8ryJkeclCUJDniJ) | [Note To Myself](https://open.spotify.com/album/1dZvMqXdqPtlWV50cRIlMU) | 3:41 | 2026-01-24 | 2026-02-21 |
+| [Ocean](https://open.spotify.com/track/0zJluBh4nDegpYeSNeD4d0) | [Lunna Lucci](https://open.spotify.com/artist/30IVnXMgAE5SH1SzymlePr) | [Ocean](https://open.spotify.com/album/29j2MOCylrdPwx0uE8zGfQ) | 3:35 | 2026-12-27 |  |
 | [Ocean Floor](https://open.spotify.com/track/1Ftf2kYACoXtuBXiqh8Y8K) | [Cam Get'm](https://open.spotify.com/artist/5fma43UccUMYLftsgZWoWh) | [Ocean Floor](https://open.spotify.com/album/7qMJHefVxa2LLZ9AH4HHO0) | 4:04 | 2026-07-03 | 2026-08-08 |
 | [OMG](https://open.spotify.com/track/7Hne5xde6zGqJWx4LTa93l) | [Sweet Electric](https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm) | [Something Something Disco](https://open.spotify.com/album/1PrZie0NfaYvlTTfB8DAve) | 3:57 | 2026-11-11 | 2026-12-20 |
 | [omw?](https://open.spotify.com/track/0E6XbtAElPNaZklrg7TISP) | [Cody Caprice](https://open.spotify.com/artist/5RvimT5xpoT9hv0rgKRFXL) | [Catalyst](https://open.spotify.com/album/3Mdlq7baYKAOflVaIP9Poa) | 2:39 | 2025-11-05 | 2025-12-01 |
@@ -469,6 +473,7 @@
 | [Robocop](https://open.spotify.com/track/1GQrrXpf35AYMDfuc4a5CW) | [Noiz Ritual](https://open.spotify.com/artist/2RQ8ipqWpztVcqcT5iz0e6) | [Embrace The Noiz](https://open.spotify.com/album/0rznfmsxNj6GewVHUoyP12) | 4:03 | 2025-11-01 | 2025-12-01 |
 | [Rockstar](https://open.spotify.com/track/5xePohNIJrQi9AwgZMTbd6) | [Dersanger](https://open.spotify.com/artist/5CapMNHkBB40oR5V8BOAX9), [Ignoto Music](https://open.spotify.com/artist/7utJKHbQcZNkYBtJiFNpQa) | [Rockstar](https://open.spotify.com/album/6XRzx8zwdVwcUIfxG9Ommo) | 2:49 | 2026-01-18 | 2026-02-21 |
 | [Rollercoaster](https://open.spotify.com/track/34sMc8ETsF8MszlYl4TtpW) | [Arctic Lights](https://open.spotify.com/artist/3cd4BlvueSaLJrLKVo4Qq6) | [Rollercoaster](https://open.spotify.com/album/7nb8lrg9F5kZLLFrPEjIQ1) | 3:08 | 2025-11-17 | 2026-01-05 |
+| [Rota](https://open.spotify.com/track/5F9zVVUmAA3kFZIqvh7SQj) | [Pesto](https://open.spotify.com/artist/541LPFSazdFRmwH8h08ixh) | [Pesto](https://open.spotify.com/album/2CJ8AbWk8ymw5Mv2Lr6wHJ) | 4:51 | 2026-12-26 |  |
 | [Rubber Mask of Holy Wrath](https://open.spotify.com/track/6tOh6oOtAGujuKPeMJSw8K) | [Robert Owen](https://open.spotify.com/artist/7EvDQWz5idEg2HJs7EyErm) | [Rubber Mask of Holy Wrath](https://open.spotify.com/album/1HT3BgWaNHZZnsyUMEgKnV) | 8:31 | 2026-06-05 |  |
 | [RUIN MY NIGHT](https://open.spotify.com/track/1K26NnEUacXVssx2VyN6Fw) | [KING TUT PROJECT](https://open.spotify.com/artist/49ZU77EBsUGTKXM7dLt9S6), [LIL GHETTI](https://open.spotify.com/artist/69n8TMKQqkLJo6JdppWe5r) | [RUIN MY NIGHT](https://open.spotify.com/album/2MIhhCkCjd7mbne3FHg0AI) | 3:32 | 2026-01-18 | 2026-02-21 |
 | [Run, Cinderella](https://open.spotify.com/track/3byIGxwllmdPbfpwzrIDyG) | [Reggie Gray](https://open.spotify.com/artist/1n74ONSmpTNu4WYwMGxKHh) | [40 Days](https://open.spotify.com/album/5mVB4IdzqLak9ldSKbVD9b) | 3:32 | 2026-03-16 | 2026-04-25 |
@@ -512,6 +517,7 @@
 | [Split](https://open.spotify.com/track/3D4U2FQsMZ0jJpwnts4BYT) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Split](https://open.spotify.com/album/6utV4kr5ZpWo2iK1Hw9Dqf) | 5:21 | 2025-11-30 | 2026-01-05 |
 | [Stained](https://open.spotify.com/track/7Hj7UgsBlX8leTucrQt8w5) | [HD Petique](https://open.spotify.com/artist/7t3GzjYuYF41Xh00Duo1LX) | [Stained](https://open.spotify.com/album/1i9KIgz3vYE2Oz3FdYVu8w) | 4:12 | 2026-09-06 | 2026-10-14 |
 | [Stars Align](https://open.spotify.com/track/4FhPpakes0g6M04Vi4O8Kc) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [Stars Align](https://open.spotify.com/album/25js2Ko44rO4pOvU5nfr0S) | 3:36 | 2025-11-17 | 2026-01-05 |
+| [Stepping Into Light](https://open.spotify.com/track/15jMSKPy3o21cXSQaZkBH9) | [UDrimmy](https://open.spotify.com/artist/1z4UTJXpmJbT6kgP7hjhMl) | [Stepping Into Light](https://open.spotify.com/album/02AhcKAh5E7tqvtjG4cr9b) | 3:10 | 2026-12-27 |  |
 | [Stereo Romance](https://open.spotify.com/track/1V9vDOFT9l98U0hYW0zq2B) | [Penny Deluxe](https://open.spotify.com/artist/4IqTVknJLCF3Z1gjDPKe2t) | [Stereo Romance](https://open.spotify.com/album/4aj1EEu1FouN8DkCQixHLH) | 4:00 | 2025-11-24 | 2026-01-05 |
 | [Storm The Castle](https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Storm The Castle](https://open.spotify.com/album/4hB4aK6vwxjHlWP1umA8ON) | 3:42 | 2026-11-03 | 2026-12-20 |
 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 | 2026-12-09 |  |

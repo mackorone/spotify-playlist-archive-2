@@ -4,7 +4,7 @@
 
 > 
 
-2,490 songs - 5 day 13 hr 50 min
+2,491 songs - 5 day 13 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -791,6 +791,7 @@
 | [Fly \- FKJ Remix](https://open.spotify.com/track/2cbWaw8K4fKvR9kgBg3ugq) | [June Marieezy](https://open.spotify.com/artist/538d30rb03lrsD9u8Yipar), [FKJ](https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z) | [Fly \(The Remixes\)](https://open.spotify.com/album/42kuwlXkfhDrH6mvH53EL7) | 4:12 | 2021-08-05 |  |
 | [fly sht](https://open.spotify.com/track/2V875q2TKxJrT3jR4TyKEE) | [Destroy Lonely](https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD) | [If Looks Could Kill](https://open.spotify.com/album/2Sl8X3Uu2N4B2pVa9y5U29) | 3:30 | 2025-01-13 |  |
 | [FODE PRA KARALHO](https://open.spotify.com/track/38rXikWlOpWfwEz4tx1tep) | [petrus.wav](https://open.spotify.com/artist/0yvZFjUmr182h8ibQd1LrM), [DJ Rafinha Duarte](https://open.spotify.com/artist/6FkdZL65sL243K1Wrfgzws), [Mc Gw](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2) | [FODE PRA KARALHO](https://open.spotify.com/album/67p2bbPEwvrpk3X3bgyYHZ) | 2:00 | 2026-02-12 | 2026-02-17 |
+| [For Me](https://open.spotify.com/track/2gWIeHVzV6NoVcQ8M8oXdD) | [iKeda](https://open.spotify.com/artist/0xP5DJaYjqU3oTOPbP7Skt) | [For Me / The Principle](https://open.spotify.com/album/40qVKGh58oLwUxyViNT0jx) | 3:22 | 2026-12-26 |  |
 | [For the Departed](https://open.spotify.com/track/5BZp6bbnf3BQ2s9YGkQMpV) | [Shayfer James](https://open.spotify.com/artist/0PftqT3Gvj1IszkeRLHK9G) | [Counterfeit Arcade](https://open.spotify.com/album/3OdykG7E7VoQwsG38E2Bux) | 3:40 | 2022-11-10 |  |
 | [For the Last Time](https://open.spotify.com/track/240audWazVjwvwh7XwfSZE) | [$uicideboy$](https://open.spotify.com/artist/1VPmR4DJC1PlOtd0IADAO0) | [For the Last Time](https://open.spotify.com/album/4CcyRnFW6Vgf372ca3xFGR) | 2:36 | 2021-08-05 |  |
 | [For the Love of God](https://open.spotify.com/track/16xCWV37AMhm9x5RtaoEyk) | [Mindless Self Indulgence](https://open.spotify.com/artist/5R5MLOQbI4lb7GHYioPqoN) | [PINK](https://open.spotify.com/album/7rG4vuycKANcRMivzlkpuD) | 2:13 | 2023-04-23 |  |

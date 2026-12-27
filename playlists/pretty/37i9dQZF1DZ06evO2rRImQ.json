@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 207507,
+  "num_followers": 207519,
   "original_name": "This Is Banda Los Recoditos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAClUWeoPpcC5pzkt/hyHs92",
+  "snapshot_id": "ay2yAAAAAAA43hqOnQ3cKZzJI1AA57J5",
   "tracks": [
     {
       "added_at": null,
@@ -475,22 +475,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tu Abandono, Vol. 4",
-        "url": "https://open.spotify.com/album/511z4jviH9R9lDQkNbwsNz"
-      },
-      "artists": [
-        {
-          "name": "Banda Los Recoditos",
-          "url": "https://open.spotify.com/artist/4bPiOPI4V99cepEftvBYak"
-        }
-      ],
-      "duration_ms": 185579,
-      "name": "Al Ver Que Te Vas",
-      "url": "https://open.spotify.com/track/4JSZYFKUFdGSvsru6tuQOU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "En Vivo",
         "url": "https://open.spotify.com/album/7B0TYXtXBC9tXV6wFnE5It"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 234093,
       "name": "Mi Enemigo El Amor - En Vivo",
       "url": "https://open.spotify.com/track/1mubehT6tuQaByo7qGR2Ie"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tu Abandono, Vol. 4",
+        "url": "https://open.spotify.com/album/511z4jviH9R9lDQkNbwsNz"
+      },
+      "artists": [
+        {
+          "name": "Banda Los Recoditos",
+          "url": "https://open.spotify.com/artist/4bPiOPI4V99cepEftvBYak"
+        }
+      ],
+      "duration_ms": 185579,
+      "name": "Al Ver Que Te Vas",
+      "url": "https://open.spotify.com/track/4JSZYFKUFdGSvsru6tuQOU"
     },
     {
       "added_at": null,
@@ -735,8 +735,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Toda Madre",
-        "url": "https://open.spotify.com/album/1wQmPnmTyFBI0DSAkQUmzy"
+        "name": "Banda Sinaloense los Recoditos",
+        "url": "https://open.spotify.com/album/5HXSJxEDbdOBjaRcHZm4wy"
       },
       "artists": [
         {
@@ -744,9 +744,9 @@
           "url": "https://open.spotify.com/artist/4bPiOPI4V99cepEftvBYak"
         }
       ],
-      "duration_ms": 141280,
-      "name": "Voy A Pistear",
-      "url": "https://open.spotify.com/track/3htX61NfCT8CGg6m0VFoUJ"
+      "duration_ms": 179432,
+      "name": "Un Solo Cielo",
+      "url": "https://open.spotify.com/track/4stl58kTet0Jj6fvzWUa4h"
     },
     {
       "added_at": null,
@@ -767,8 +767,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Banda Sinaloense los Recoditos",
-        "url": "https://open.spotify.com/album/5HXSJxEDbdOBjaRcHZm4wy"
+        "name": "A Toda Madre",
+        "url": "https://open.spotify.com/album/1wQmPnmTyFBI0DSAkQUmzy"
       },
       "artists": [
         {
@@ -776,9 +776,9 @@
           "url": "https://open.spotify.com/artist/4bPiOPI4V99cepEftvBYak"
         }
       ],
-      "duration_ms": 179432,
-      "name": "Un Solo Cielo",
-      "url": "https://open.spotify.com/track/4stl58kTet0Jj6fvzWUa4h"
+      "duration_ms": 141280,
+      "name": "Voy A Pistear",
+      "url": "https://open.spotify.com/track/3htX61NfCT8CGg6m0VFoUJ"
     },
     {
       "added_at": null,

@@ -644,7 +644,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 189333,
       "name": "Ain't gonna happen",
       "url": "https://open.spotify.com/track/4rKjrEIH9GxPG3xoxSoFom"
@@ -1192,7 +1192,7 @@
       ],
       "date_added": "2026-07-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 220000,
       "name": "Apache",
       "url": "https://open.spotify.com/track/4IgoUMRncx2KtiaZy9Iv4w"
@@ -1702,7 +1702,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 191515,
       "name": "Bare Kom",
       "url": "https://open.spotify.com/track/0dUJ1rLlBobauCNgJJ8cp1"
@@ -2332,7 +2332,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 173200,
       "name": "Born to Run",
       "url": "https://open.spotify.com/track/3cwCT04m8jmmha7gP9JWsf"
@@ -2350,7 +2350,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 242796,
       "name": "Borte nu",
       "url": "https://open.spotify.com/track/7qJHIWro691ebJIws46iiC"
@@ -3002,7 +3002,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 216756,
       "name": "Carry The Light",
       "url": "https://open.spotify.com/track/01QlANmhnuBGjN4ZzACMhR"
@@ -3218,7 +3218,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 209142,
       "name": "Chili",
       "url": "https://open.spotify.com/track/7sSKJNXkU4Km8q3vp2wJJJ"
@@ -3596,7 +3596,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 201996,
       "name": "Complaining",
       "url": "https://open.spotify.com/track/3GHf6JZCs41fBZXTrbWQzO"
@@ -4108,7 +4108,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 212487,
       "name": "Danse p\u00e5 bordet",
       "url": "https://open.spotify.com/track/29GTV7qlqfoRK3EDc7h4df"
@@ -4198,7 +4198,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 190520,
       "name": "Dead and Reborn",
       "url": "https://open.spotify.com/track/4tu69AK3TMZ3v8Lz67qoeo"
@@ -4894,7 +4894,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 198765,
       "name": "Do As I Do",
       "url": "https://open.spotify.com/track/2ZQKK2ivat6J4nK0xe6aMI"
@@ -4966,7 +4966,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 231808,
       "name": "Do You Remember",
       "url": "https://open.spotify.com/track/3Mkwbxqb9xDTSSBzEevOS5"
@@ -5258,7 +5258,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 291969,
       "name": "Dragonfighter",
       "url": "https://open.spotify.com/track/71KjAeng0I37N9wvdvbkbp"
@@ -7028,6 +7028,24 @@
       "duration_ms": 144428,
       "name": "Fire On Horizon",
       "url": "https://open.spotify.com/track/38vqJVPPCCBlirU7xNRWOd"
+    },
+    {
+      "album": {
+        "name": "Fireflies",
+        "url": "https://open.spotify.com/album/3Lteyy2gePAVCoonJJBxSv"
+      },
+      "artists": [
+        {
+          "name": "GarageBand",
+          "url": "https://open.spotify.com/artist/6paOCxbaSPczG06fc825Mq"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279000,
+      "name": "Fireflies",
+      "url": "https://open.spotify.com/track/6sJB6Gru64OZgNW7WcSB6P"
     },
     {
       "album": {
@@ -9080,7 +9098,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 204999,
       "name": "Hvis jeg f\u00e5r lov",
       "url": "https://open.spotify.com/track/0442X9eSmosvLUvC2hgL8V"
@@ -9286,7 +9304,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 202500,
       "name": "I Gotta Stay",
       "url": "https://open.spotify.com/track/6r6gvGwfdWG8my9Z7XAou3"
@@ -10100,7 +10118,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 167285,
       "name": "Iron Line",
       "url": "https://open.spotify.com/track/4NVfZCQJskqECiopkrCFws"
@@ -10548,7 +10566,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 203936,
       "name": "Kanskje Litt Dumt at Det Kom Menneska",
       "url": "https://open.spotify.com/track/1okpt9RGM0DAizBMBCJzXZ"
@@ -10714,7 +10732,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 254426,
       "name": "Kings of the City",
       "url": "https://open.spotify.com/track/7pfAmgSGUXCsgQqBVoyNWu"
@@ -10808,7 +10826,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 214001,
       "name": "Klokkene ringer for kvelden",
       "url": "https://open.spotify.com/track/3nO9J7Dfm4GTQkcQtYRVO0"
@@ -10866,7 +10884,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 223733,
       "name": "Kommer Snart Hjem",
       "url": "https://open.spotify.com/track/6p5CkI16VdMh74tbiPvwuB"
@@ -11642,7 +11660,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 238500,
       "name": "Lisa",
       "url": "https://open.spotify.com/track/6sshZNrIatwYG79atH8YRE"
@@ -12230,7 +12248,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 199578,
       "name": "Mamma Africa",
       "url": "https://open.spotify.com/track/6Xk6wl1An7cH9RRpKIBdr9"
@@ -12338,7 +12356,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -12706,7 +12724,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 136717,
       "name": "Men Kj\u00e6re Deg Du Brenner Jo",
       "url": "https://open.spotify.com/track/0ZGOOtve8s6Vlr7aXlsjjX"
@@ -13546,7 +13564,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 232000,
       "name": "My Heroin",
       "url": "https://open.spotify.com/track/6qmcht0ya4g8wzJIfL0MqO"
@@ -14488,7 +14506,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 273066,
       "name": "N\u00e6turs\u00f3l",
       "url": "https://open.spotify.com/track/1VcUv115fw1EekXOsdSEF8"
@@ -15188,7 +15206,7 @@
       ],
       "date_added": "2026-01-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 338747,
       "name": "Pandora",
       "url": "https://open.spotify.com/track/3ErzdaWtq7GJvLN0VfPFh5"
@@ -16002,7 +16020,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 223051,
       "name": "Progress",
       "url": "https://open.spotify.com/track/6UaMb5HuoDC9Kf5N6d72jK"
@@ -16038,7 +16056,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 218504,
       "name": "Prolog",
       "url": "https://open.spotify.com/track/3jY33HrpQnWcRD6MDNYvEq"
@@ -16468,10 +16486,28 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 209400,
       "name": "Revolusjonens Aggregat!",
       "url": "https://open.spotify.com/track/5PB5mVGzO5eflBPZ5R1mFa"
+    },
+    {
+      "album": {
+        "name": "The Last Dance Before...",
+        "url": "https://open.spotify.com/album/5m2P40EV8Qx90r4DeKnXIs"
+      },
+      "artists": [
+        {
+          "name": "Mr.Tom",
+          "url": "https://open.spotify.com/artist/7d6Ocxd6iXMM2cxfPBVfXB"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163046,
+      "name": "Revolution",
+      "url": "https://open.spotify.com/track/6hYWbg0JGLtv5JoUpPlZqM"
     },
     {
       "album": {
@@ -17474,7 +17510,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 177562,
       "name": "She's Outside",
       "url": "https://open.spotify.com/track/5h0OQLMrwlAHKC1xlO5DG3"
@@ -17492,7 +17528,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 245000,
       "name": "Ship of Sorrow",
       "url": "https://open.spotify.com/track/4nM1YRktjwhcRg41vBbKaA"
@@ -17852,7 +17888,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 158500,
       "name": "Small Hands",
       "url": "https://open.spotify.com/track/5n1HIK0ojoOtRt4uCvYfur"
@@ -18122,7 +18158,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 193304,
       "name": "Som en egen man",
       "url": "https://open.spotify.com/track/7xyQqrndudqpdan5PYfMgI"
@@ -18724,7 +18760,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 331440,
       "name": "Stranden",
       "url": "https://open.spotify.com/track/7v05GxuaQtCW32RuhPThPa"
@@ -18976,7 +19012,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 217000,
       "name": "Surviving - Demo",
       "url": "https://open.spotify.com/track/51EjIOlT6UaNTlMQZvd3pa"
@@ -22196,7 +22232,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 227445,
       "name": "Vad V\u00e4rlden Beh\u00f6ver Nu",
       "url": "https://open.spotify.com/track/2Jfd9rGy1O0qNSD66pMUyI"
@@ -22340,7 +22376,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 256635,
       "name": "Verdens Verste Dude",
       "url": "https://open.spotify.com/track/0PzwCrALKA0u0vHMHZ2Hoy"
@@ -22592,7 +22628,7 @@
       ],
       "date_added": "2026-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 286750,
       "name": "Vortex",
       "url": "https://open.spotify.com/track/4f2s8tjc9RB3yDkLnyWdbG"
@@ -24150,6 +24186,24 @@
       "duration_ms": 333000,
       "name": "Zelts",
       "url": "https://open.spotify.com/track/5hUZLAo0wGQmshciviNTJ4"
+    },
+    {
+      "album": {
+        "name": "Ashes",
+        "url": "https://open.spotify.com/album/2sg2OKDvScM2lg2nbYpwWW"
+      },
+      "artists": [
+        {
+          "name": "Green Moss",
+          "url": "https://open.spotify.com/artist/71HRJgrTJcKGpdng1o2LWX"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208333,
+      "name": "Zero Gravity",
+      "url": "https://open.spotify.com/track/7IT5jJrDHsP1EzFMRMwIJr"
     },
     {
       "album": {

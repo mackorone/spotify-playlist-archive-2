@@ -1440,7 +1440,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 184927,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
@@ -1458,7 +1458,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 130973,
       "name": "Aj dnes v Betl\u00e9m\u011b",
       "url": "https://open.spotify.com/track/3Y11gPU9jy6tYX9P172QxN"
@@ -3360,7 +3360,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 171425,
       "name": "BACKSEAT",
       "url": "https://open.spotify.com/track/01w3dcqYpyB6wibYEjUjhE"
@@ -3694,7 +3694,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 170624,
       "name": "Balkan Paradise (feat. CA$HANOVA BULHAR)",
       "url": "https://open.spotify.com/track/4Jzkzpf018hwnwNEpd0HU4"
@@ -6522,7 +6522,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 214674,
       "name": "B\u00edl\u00e9 V\u00e1noce",
       "url": "https://open.spotify.com/track/7hDSZprO7fGorw4a8tYnJy"
@@ -7674,7 +7674,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 152813,
       "name": "Cht\u00edc, aby spal",
       "url": "https://open.spotify.com/track/2zLIvuczM1BbQ7bt7syjjk"
@@ -8048,7 +8048,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 57760,
       "name": "Co to ten slav\u00ed\u010dek",
       "url": "https://open.spotify.com/track/78COdpTqxnuj2ktJuanJVr"
@@ -8424,7 +8424,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 170000,
       "name": "COUP\u00c9",
       "url": "https://open.spotify.com/track/5dKhmVbvctqme1rfkuGAJz"
@@ -9380,7 +9380,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 69546,
       "name": "Dej B\u016fh \u0161t\u011bst\u00ed",
       "url": "https://open.spotify.com/track/7bzYe9VWwDAL49IX9Mw9Nb"
@@ -10990,6 +10990,24 @@
       "duration_ms": 183127,
       "name": "Drillin",
       "url": "https://open.spotify.com/track/6ECu6BgMJSVP9D8dnY5Amh"
+    },
+    {
+      "album": {
+        "name": "TIMBERLAKETRAPPED 3",
+        "url": "https://open.spotify.com/album/6mx7BQMo9ayQv9Fyd7R4YL"
+      },
+      "artists": [
+        {
+          "name": "CA$HANOVA BULHAR",
+          "url": "https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174306,
+      "name": "Drip City Life",
+      "url": "https://open.spotify.com/track/6vimqYNmaM5Mq6cGLG3x2h"
     },
     {
       "album": {
@@ -15778,7 +15796,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 133248,
       "name": "G\u00d4\u0147O",
       "url": "https://open.spotify.com/track/5MKb0FrtBOCLosD4sGKGcI"
@@ -16850,7 +16868,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 100377,
       "name": "HIP THRUST",
       "url": "https://open.spotify.com/track/3kjReKinqmvImzc9CAXDGk"
@@ -19274,7 +19292,7 @@
       ],
       "date_added": "2024-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 152570,
       "name": "It's the Most Wonderful Time of the Year",
       "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
@@ -19492,7 +19510,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 105706,
       "name": "Jak jsi kr\u00e1sn\u00e9, nevi\u0148\u00e1tko",
       "url": "https://open.spotify.com/track/7ocryNIsfHWP18Cz6y3lgD"
@@ -19536,7 +19554,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 49920,
       "name": "Jak si kr\u00e1sn\u00e9, nevi\u0148\u00e1tko",
       "url": "https://open.spotify.com/track/4Z4mtsEziebLtaJbOc7efX"
@@ -19572,7 +19590,7 @@
       ],
       "date_added": "2026-07-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 187512,
       "name": "Jan Koller",
       "url": "https://open.spotify.com/track/7bAHmn4F4qOjXk53gWJx7m"
@@ -20468,7 +20486,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 75280,
       "name": "J\u00e1 bych r\u00e1d k Betl\u00e9mu",
       "url": "https://open.spotify.com/track/34RkMjekP7DKOnETw4stwy"
@@ -20540,7 +20558,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 110413,
       "name": "J\u00e1 mal\u00fd p\u0159ich\u00e1z\u00edm koledovat",
       "url": "https://open.spotify.com/track/48nNnmvzt0ODM90fHBpxrg"
@@ -20692,7 +20710,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 71640,
       "name": "K Je\u017e\u00ed\u0161kovi do Betl\u00e9ma",
       "url": "https://open.spotify.com/track/0XwBtqJonZhJP82Lu1FdxK"
@@ -21566,7 +21584,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 163626,
       "name": "KENPACHI&YACHIRU",
       "url": "https://open.spotify.com/track/6QRyVEroDCbxGnFsnEgJl5"
@@ -22536,7 +22554,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 103291,
       "name": "KURVY V POZORU",
       "url": "https://open.spotify.com/track/5sNrjyTnypj1YrPiDos8wr"
@@ -23316,7 +23334,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 117146,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
@@ -23356,7 +23374,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 155453,
       "name": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
       "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts"
@@ -24524,7 +24542,7 @@
       ],
       "date_added": "2026-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 161584,
       "name": "Luana",
       "url": "https://open.spotify.com/track/4CxXpegBmsRoBoH0BcRrvk"
@@ -27562,7 +27580,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 80653,
       "name": "My t\u0159i kr\u00e1lov\u00e9",
       "url": "https://open.spotify.com/track/1tqUNEjQf2jeFSDLwJB5FL"
@@ -28442,7 +28460,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 143090,
       "name": "Nab\u011bhnu na Byt",
       "url": "https://open.spotify.com/track/4ECKui3qnFOaqqSkqTbtyq"
@@ -28584,7 +28602,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 89693,
       "name": "Narodil se Kristus P\u00e1n",
       "url": "https://open.spotify.com/track/5Lwk9UkMboCFNTQVGbJ7Bz"
@@ -29624,7 +29642,7 @@
       ],
       "date_added": "2025-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 114346,
       "name": "Nesem v\u00e1m noviny",
       "url": "https://open.spotify.com/track/7uc4ayOEoN4fxputnmjJej"
@@ -30028,7 +30046,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 172000,
       "name": "Ne\u0159\u00edkej, co m\u00e1 se st\u00e1t",
       "url": "https://open.spotify.com/track/5ZVg4ScDZijCiVwDjF8MmI"
@@ -31230,7 +31248,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 150612,
       "name": "N\u00e1dech",
       "url": "https://open.spotify.com/track/2Vsci1GxM2V4YlTZoeqS5J"
@@ -31582,7 +31600,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 143606,
       "name": "Ohe\u0148",
       "url": "https://open.spotify.com/track/1L2mon9AFKofCZt6w9Te8c"
@@ -32048,7 +32066,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 146922,
       "name": "ONLY WAY OUT IS THROUGH THE SHITS 2",
       "url": "https://open.spotify.com/track/3CltNWCSBFVajxJAY2bUBX"
@@ -32600,7 +32618,7 @@
       ],
       "date_added": "2024-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 216363,
       "name": "Painkillers",
       "url": "https://open.spotify.com/track/3QCRSIRZyCM2JjR4DTiwzF"
@@ -33380,7 +33398,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 207440,
       "name": "PERPETUUM MOBILE",
       "url": "https://open.spotify.com/track/54Ds61aYzZyAwKwBSS49vJ"
@@ -33610,7 +33628,7 @@
       ],
       "date_added": "2024-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 174117,
       "name": "Pist\u00e1cie (feat. Sofian Medjmedj)",
       "url": "https://open.spotify.com/track/5LG6E6hwx6u84X7hMVkpKp"
@@ -34624,7 +34642,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 126614,
       "name": "Pra\u017esk\u00fd holky",
       "url": "https://open.spotify.com/track/3aMAB9HR14SJ3jves85YqR"
@@ -35296,7 +35314,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 178333,
       "name": "Purpura",
       "url": "https://open.spotify.com/track/77VlLztFXNfoMgQ06x61eF"
@@ -35472,7 +35490,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 119360,
       "name": "P\u00e1sli ovce Vala\u0161i",
       "url": "https://open.spotify.com/track/7de9rU50eYWGKfNcvdZIqS"
@@ -35920,7 +35938,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 120866,
       "name": "Radostn\u011b budem zp\u00edvati",
       "url": "https://open.spotify.com/track/7B5IgnuLZh8edkNOdONCBv"
@@ -36388,6 +36406,24 @@
       "duration_ms": 98152,
       "name": "Renaissance",
       "url": "https://open.spotify.com/track/55u5QIlEuzCipJBtZPdJio"
+    },
+    {
+      "album": {
+        "name": "TIMBERLAKETRAPPED 3",
+        "url": "https://open.spotify.com/album/6mx7BQMo9ayQv9Fyd7R4YL"
+      },
+      "artists": [
+        {
+          "name": "CA$HANOVA BULHAR",
+          "url": "https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114626,
+      "name": "Requiem za swag",
+      "url": "https://open.spotify.com/track/5zMsclRz29cQ2nTGrqVATV"
     },
     {
       "album": {
@@ -37040,7 +37076,7 @@
       ],
       "date_added": "2021-03-27",
       "date_added_asterisk": true,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 211891,
       "name": "Rozd\u011blen\u00fd sv\u011bty",
       "url": "https://open.spotify.com/track/65sTVVVMDnczku5Gt2PTmt"
@@ -37474,7 +37510,7 @@
       ],
       "date_added": "2023-02-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 149589,
       "name": "Saf\u00edr",
       "url": "https://open.spotify.com/track/1tpWtFdAuY9chjl5YhzsTP"
@@ -39086,7 +39122,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 242893,
       "name": "Sliby se maj plnit o V\u00e1noc\u00edch",
       "url": "https://open.spotify.com/track/6NrF748CUGYJ7wS7GXUL7r"
@@ -39166,7 +39202,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 73146,
       "name": "Sly\u0161eli jsme v Betl\u00e9m\u011b",
       "url": "https://open.spotify.com/track/3LOKH6lAWy2X1teeLTL28k"
@@ -40610,7 +40646,7 @@
       ],
       "date_added": "2024-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 208468,
       "name": "Stastne a vesele - Original Verzia",
       "url": "https://open.spotify.com/track/6DVTBu9IYryPTncQvOATKK"
@@ -40748,7 +40784,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 226236,
       "name": "Sta\u010d\u00ed v\u011b\u0159it",
       "url": "https://open.spotify.com/track/790o16BBIUFRRClWnRyoS2"
@@ -40766,7 +40802,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 231640,
       "name": "Stedry vecer nastal",
       "url": "https://open.spotify.com/track/37juTjuPcJj8fY5qePVOJ0"
@@ -40806,6 +40842,24 @@
       "duration_ms": 272393,
       "name": "Step Into Christmas",
       "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT"
+    },
+    {
+      "album": {
+        "name": "TIMBERLAKETRAPPED 3",
+        "url": "https://open.spotify.com/album/6mx7BQMo9ayQv9Fyd7R4YL"
+      },
+      "artists": [
+        {
+          "name": "CA$HANOVA BULHAR",
+          "url": "https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142702,
+      "name": "Stereo 2Love",
+      "url": "https://open.spotify.com/track/0dbenSGFxyjH4JA9IBmrIP"
     },
     {
       "album": {
@@ -42798,7 +42852,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 165755,
       "name": "te\u010f nebo nikdy",
       "url": "https://open.spotify.com/track/0ySASfIHtl663vyHARh74j"
@@ -42916,7 +42970,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 145270,
       "name": "thank you based god",
       "url": "https://open.spotify.com/track/6xBhTofgers7RYLwzyZM7e"
@@ -44004,7 +44058,7 @@
       ],
       "date_added": "2026-05-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 147428,
       "name": "TINTED WINDOWS",
       "url": "https://open.spotify.com/track/6POwIXzSrKPQvDRjR3buns"
@@ -45328,7 +45382,7 @@
       ],
       "date_added": "2024-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 226800,
       "name": "T\u0159i o\u0159\u00ed\u0161ky",
       "url": "https://open.spotify.com/track/1R8epzsY34G3grJaSToxa2"
@@ -45626,7 +45680,7 @@
       ],
       "date_added": "2023-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
@@ -45644,7 +45698,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -46752,7 +46806,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 166066,
       "name": "Vesel\u00e9 V\u00e1noce",
       "url": "https://open.spotify.com/track/5mdNRmqCc8052dYppz1RQn"
@@ -47062,7 +47116,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 206817,
       "name": "Vodka nen\u00ed voda",
       "url": "https://open.spotify.com/track/33l3BKJazySRMviJXQVTBJ"
@@ -47394,7 +47448,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 205440,
       "name": "Vzpomene\u0161 si?",
       "url": "https://open.spotify.com/track/6IZJzEaBEHhyc3kFFM157L"
@@ -47460,7 +47514,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 234545,
       "name": "V\u00e1noce B\u00edl\u00fd",
       "url": "https://open.spotify.com/track/0VmvuJg8pqAqKetgTwguYi"
@@ -47482,7 +47536,7 @@
       ],
       "date_added": "2023-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 190109,
       "name": "V\u00e1noce jako d\u0159\u00edv",
       "url": "https://open.spotify.com/track/3CpohZA83EHkZESssbvvMe"
@@ -47642,7 +47696,7 @@
       ],
       "date_added": "2024-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 193548,
       "name": "V\u00edtej mezi n\u00e1ma (feat. STEIN27)",
       "url": "https://open.spotify.com/track/4oLJGn19J4OWAPC7fV5b5E"
@@ -48806,6 +48860,28 @@
       "duration_ms": 222580,
       "name": "Whisper My Name",
       "url": "https://open.spotify.com/track/7KGHenqXZofXNm5MKDbT3J"
+    },
+    {
+      "album": {
+        "name": "White girl music",
+        "url": "https://open.spotify.com/album/1TKj0Mrb8JIO3fobmiE02b"
+      },
+      "artists": [
+        {
+          "name": "Robin Zoot",
+          "url": "https://open.spotify.com/artist/28oxY7ZfDt1BJFf8FVfpEh"
+        },
+        {
+          "name": "DANZ HUN",
+          "url": "https://open.spotify.com/artist/6grJGiDYFWywlj5KHyGjiJ"
+        }
+      ],
+      "date_added": "2026-12-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140292,
+      "name": "White girl music",
+      "url": "https://open.spotify.com/track/1v6dzmQtiCvdr9vKl9tPUn"
     },
     {
       "album": {
@@ -50398,7 +50474,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 189240,
       "name": "Zima, Zima",
       "url": "https://open.spotify.com/track/6erh6oHgoSUDNcAu3X6DIa"
@@ -50830,7 +50906,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 75653,
       "name": "\u010cas radosti, veselosti",
       "url": "https://open.spotify.com/track/7mZM7FjoAzQmFfS6uIFcyw"
@@ -51142,7 +51218,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 53116,
       "name": "\u0160t\u011bdr\u00fd ve\u010der nastal",
       "url": "https://open.spotify.com/track/3XwC8v4tZOLFqjiJFQ2AbY"

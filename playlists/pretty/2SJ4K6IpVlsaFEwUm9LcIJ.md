@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,789 likes - 36 songs - 2 hr 25 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,790 likes - 37 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,5 +44,6 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 34 | [Cross\-Eyed Mary](https://open.spotify.com/track/6MBZyLisOWTChcevgFqwVr) | [Jethro Tull](https://open.spotify.com/artist/6w6z8m4WXX7Tub4Rb6Lu7R) | [Aqualung \(Special Edition\)](https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x) | 4:10 |
 | 35 | [In A Broken Dream](https://open.spotify.com/track/0DpyE1JwimaQaiFXQdwUCZ) | [Python Lee Jackson](https://open.spotify.com/artist/7lWPkt4uoVwqSO7QpuYmdN), [Rod Stewart](https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT) | [Another Country \(Deluxe\)](https://open.spotify.com/album/09Yadl464p9NgLDXSrEDCx) | 4:15 |
 | 36 | [All the Way from Memphis](https://open.spotify.com/track/5lP2EYWk8LFUkM0grPWUFT) | [Mott The Hoople](https://open.spotify.com/artist/6ysQi6NI88X627t2srsWz6) | [Mott \(Expanded Edition\)](https://open.spotify.com/album/3ApRy4edE6ZYi081aFpq4s) | 5:02 |
+| 37 | [Sweetest Thing on This Side of Heaven](https://open.spotify.com/track/6O69NGPST8QReoHAplv9OL) | [Papa Bear & His Cubs](https://open.spotify.com/artist/6Q9ErFPYnMBBjqrtxp55Gv) | [You're so Fine](https://open.spotify.com/album/22kWUpDiarfEBR01M9Oei5) | 3:41 |
 
-Snapshot ID: `AAAO85UE9arlXT6sDR3QZAThFIuvSIMk`
+Snapshot ID: `AAAO9N5ePalGp7S4PXdMn1MoujpYkrfU`

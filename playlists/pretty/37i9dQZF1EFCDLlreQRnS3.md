@@ -100,8 +100,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCDLlreQRnS3.md) - [plain]
 | 90 | [Shapeshifting](https://open.spotify.com/track/0wyrhNheLaN7wyiW1TaJ0D) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Préface](https://open.spotify.com/album/3rl3hmwkjUzD3S6CRnubvv) | 3:26 |
 | 91 | [Yeah Yeah Yeah](https://open.spotify.com/track/7pJeq5nRA2NhrRuIxvM3ZV) | [Rea Garvey](https://open.spotify.com/artist/0bmxU94V20pNJ2Vie9kFYv), [Stress](https://open.spotify.com/artist/2piHSX9fKmsCD8tbfX1cJg) | [HALO](https://open.spotify.com/album/64qanlJYo3CsSuzReUMA5n) | 2:55 |
 | 92 | [Risk It All](https://open.spotify.com/track/0RQIdU5viqMCvNFzhsl1vm) | [Julian Cross](https://open.spotify.com/artist/1TRFjpBEneFJJloCqSC4sG) | [Risk It All](https://open.spotify.com/album/0ZOuoTofMXmlSLPodtCq6x) | 3:12 |
-| 93 | [Comfortable](https://open.spotify.com/track/4h7ZS66TqqTnQcNn9DDZkx) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Résumé](https://open.spotify.com/album/1LdMSrbrbw2Gabc5na3mcO) | 3:56 |
-| 94 | [Destination](https://open.spotify.com/track/0gY0h3DvEFqPNYfVrafY25) | [The Magician](https://open.spotify.com/artist/4WUGQykLBGFfsl0Qjl6TDM), [Nico de Andrea](https://open.spotify.com/artist/3h1aCZ3gZ4zIWxnsxcBrPD) | [Destination](https://open.spotify.com/album/5CHGLdsHjJzJ8lqdyT4X8l) | 2:55 |
+| 93 | [Destination](https://open.spotify.com/track/0gY0h3DvEFqPNYfVrafY25) | [The Magician](https://open.spotify.com/artist/4WUGQykLBGFfsl0Qjl6TDM), [Nico de Andrea](https://open.spotify.com/artist/3h1aCZ3gZ4zIWxnsxcBrPD) | [Destination](https://open.spotify.com/album/5CHGLdsHjJzJ8lqdyT4X8l) | 2:55 |
+| 94 | [Comfortable](https://open.spotify.com/track/4h7ZS66TqqTnQcNn9DDZkx) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Résumé](https://open.spotify.com/album/1LdMSrbrbw2Gabc5na3mcO) | 3:56 |
 | 95 | [So Bad](https://open.spotify.com/track/59uj1ZeGNnj1GaeEthJZVj) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [So Bad](https://open.spotify.com/album/2h5vAOf9Z6R1NpyLgTqemo) | 3:05 |
 | 96 | [Foundations](https://open.spotify.com/track/7lkwDDJUosg2aejawcon9O) | [Adam Ulanicki](https://open.spotify.com/artist/1vpmKYpHvgrwxooa6PCtsQ) | [Foundations](https://open.spotify.com/album/7B0pezOTRnXZQyURsjirjc) | 2:50 |
 | 97 | [Bilder im Kopf](https://open.spotify.com/track/2R1zXcvgZz74fjZM3VUQlT) | [Ella Endlich](https://open.spotify.com/artist/5CbCf86F6Ecw5oXkzlnDF2) | [Im Vertrauen](https://open.spotify.com/album/224TphESj01IM70mwROTgj) | 3:10 |
@@ -158,4 +158,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCDLlreQRnS3.md) - [plain]
 | 148 | [Let Me Go](https://open.spotify.com/track/0O7mRBcpMI336QFM2y4mI5) | [Mike Schmid](https://open.spotify.com/artist/0pnxrtBsRrvxeBTjHduofB) | [Midnight Revelator](https://open.spotify.com/album/2hZZwGD9YjvOterIIyyiUs) | 4:13 |
 | 149 | [Tell Me](https://open.spotify.com/track/5kVCnX3Den54b4GYGDkmsY) | [Girl Kills Boy](https://open.spotify.com/artist/3ZZu5TqCXwALsGqPFOueAP) | [The Early Years](https://open.spotify.com/album/1VH9q8s8Pb0yKtPmoYqIqB) | 4:11 |
 
-Snapshot ID: `AclSQgAAAACyd33pUzcVKodI+efvdNMq`
+Snapshot ID: `AclX7AAAAAAR0vGQEngTnfi5ZYkDFfE7`

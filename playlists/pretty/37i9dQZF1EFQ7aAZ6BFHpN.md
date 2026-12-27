@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6f8N8qe1L2qiB0f5U0sCp7">George Gershwin</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 675 likes - 218 songs - 15 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 674 likes - 218 songs - 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -113,8 +113,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 103 | [Rialto Ripples](https://open.spotify.com/track/1qIThzIpVP8GyTx8Y6lu5g) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [The Piano Rolls, Volume Two](https://open.spotify.com/album/5m3U1X9I0oltjme3PeFTlq) | 1:54 |
 | 104 | [Nothing But Love](https://open.spotify.com/track/5h4VW490aww3I7ikwmNipF) | [Brian Wilson](https://open.spotify.com/artist/4Q82S0VzF8qlCb4PnSDurj) | [Brian Wilson Reimagines Gershwin](https://open.spotify.com/album/5V2xLFiybTKxScEAFEqPTW) | 3:24 |
 | 105 | [Unidentified Piece for Banjo](https://open.spotify.com/track/7qwg41kYUkFQXhyl0jQ4b9) | [Béla Fleck](https://open.spotify.com/artist/2ka8z2lwkcp13fG8Wyv3xU) | [Rhapsody in Blue \(grass\)](https://open.spotify.com/album/5XeyyuXub22TpOXd3B1RzB) | 3:19 |
-| 106 | [Promenade \(Walking The Dog\)](https://open.spotify.com/track/50ixhMuQBDlZcXFbOMW6Yq) | [Nelson Riddle](https://open.spotify.com/artist/6PyGlGbMoNqkofF14K4BWb) | [Ella Fitzgerald Sings The George And Ira Gershwin Song Book](https://open.spotify.com/album/0R4cTfOy202dHa2x1bMnsw) | 2:32 |
-| 107 | [Oh Dey's So Fresh And Fine \(Strawberry Woman\)](https://open.spotify.com/track/4ngD285cJ9UXUQZ2FbyOJL) | [Oscar Peterson](https://open.spotify.com/artist/6zkX5fhrSD4tdVOmimR9wB) | [Plays Porgy And Bess](https://open.spotify.com/album/083nSCiHBU3Ah6IUQKzjxL) | 0:52 |
+| 106 | [Oh Dey's So Fresh And Fine \(Strawberry Woman\)](https://open.spotify.com/track/4ngD285cJ9UXUQZ2FbyOJL) | [Oscar Peterson](https://open.spotify.com/artist/6zkX5fhrSD4tdVOmimR9wB) | [Plays Porgy And Bess](https://open.spotify.com/album/083nSCiHBU3Ah6IUQKzjxL) | 0:52 |
+| 107 | [Promenade \(Walking The Dog\)](https://open.spotify.com/track/50ixhMuQBDlZcXFbOMW6Yq) | [Nelson Riddle](https://open.spotify.com/artist/6PyGlGbMoNqkofF14K4BWb) | [Ella Fitzgerald Sings The George And Ira Gershwin Song Book](https://open.spotify.com/album/0R4cTfOy202dHa2x1bMnsw) | 2:32 |
 | 108 | [Giselle \- Act 1: Introduction](https://open.spotify.com/track/0Uf1ezObVPzlvugGi7CYky) | [Adolphe Adam](https://open.spotify.com/artist/71VUVLmoTKKYfIugkavMeS), [London Symphony Orchestra](https://open.spotify.com/artist/5yxyJsFanEAuwSM5kOuZKc), [Anatole Fistoulari](https://open.spotify.com/artist/2WWEvS7IZ5jBu3EP1bqCea) | [Adam: Giselle/Offenbach: Gaité Parisienne; Strauss, J\. II: Graduation Ball](https://open.spotify.com/album/69wuOrNMMy9vWt36y0cHMI) | 2:21 |
 | 109 | [Piano Concerto in F: 1\. Allegro](https://open.spotify.com/track/0EWCclJHzzzqSnDSRL43qq) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Werner Haas](https://open.spotify.com/artist/4iOVIMcUg6zfAPv2Dz01eq), [Monte\-Carlo Philharmonic Orchestra](https://open.spotify.com/artist/76E9R87sGDjIRdjl9d67Ed), [Edo de Waart](https://open.spotify.com/artist/6ZI0A8Ffc8are1mphRfpVl) | [Gershwin: I Got Rhythm/Piano Concerto in F/Rhapsody No.2, etc.](https://open.spotify.com/album/03xRpBgJGzWj3X0tcrOg3H) | 12:46 |
 | 110 | [Do It Again!](https://open.spotify.com/track/4ZOSEcF3nnaRxDOOONETQk) | [Eartha Kitt](https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC) | [Bad But Beautiful](https://open.spotify.com/album/69E3FdYF11QJ6CNGC3ljZe) | 2:36 |
@@ -227,4 +227,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 217 | [Oh Heav'nly Father \(Made Popular By "Porgy And Bess"\) \[Karaoke Version\]](https://open.spotify.com/track/3K3YY1Nv14j7rmOyLGyeoG) | [Party Tyme Karaoke](https://open.spotify.com/artist/3JoDcjZtpq0ccldFgYmeAB) | [Party Tyme Karaoke \- Show Tunes 9](https://open.spotify.com/album/4bq7fw1nhLQwJpvZzo0ayY) | 1:47 |
 | 218 | [Porgy and Bess Pt\. 1: Mornin', Lawyer, Looking for Somebody?...](https://open.spotify.com/track/7wF4JJbUQpMiWcoZBp8hGM) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Milestones of Jazz Legends \- Duke Ellington and the His Vocalists, Vol\. 5](https://open.spotify.com/album/1602dgfqYNYgL15Sd2cd2h) | 4:23 |
 
-Snapshot ID: `AclSdAAAAABCvruHWOm0hFqFF+RjROGW`
+Snapshot ID: `AclX2AAAAAAW0H4Tm0JnaCyHdks42rwI`

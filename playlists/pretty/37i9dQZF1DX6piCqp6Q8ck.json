@@ -1,6 +1,6 @@
 {
   "description": "Uplifting and happy jazz christmas classics.",
-  "num_followers": 218846,
+  "num_followers": 219093,
   "original_name": "Feel Good Christmas",
   "owner": {
     "name": "Spotify",
@@ -463,18 +463,18 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "This Time Of The Year",
-        "url": "https://open.spotify.com/album/0szcykJDXIrks6ETFZF6Zw"
+        "name": "a cozy christmas",
+        "url": "https://open.spotify.com/album/7rA2UGd6OBHpGkyNdMezhF"
       },
       "artists": [
         {
-          "name": "June Christy",
-          "url": "https://open.spotify.com/artist/7D51E97yRZ8Su45PW9zbzP"
+          "name": "aron!",
+          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
         }
       ],
-      "duration_ms": 129533,
-      "name": "The Merriest",
-      "url": "https://open.spotify.com/track/2hDdstWRM7fF0Tf1RZmduM"
+      "duration_ms": 200222,
+      "name": "mistletoe and holly",
+      "url": "https://open.spotify.com/track/6SlBPzOtfq7MttLxLOM1EO"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -495,18 +495,18 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "a cozy christmas",
-        "url": "https://open.spotify.com/album/7rA2UGd6OBHpGkyNdMezhF"
+        "name": "This Time Of The Year",
+        "url": "https://open.spotify.com/album/0szcykJDXIrks6ETFZF6Zw"
       },
       "artists": [
         {
-          "name": "aron!",
-          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
+          "name": "June Christy",
+          "url": "https://open.spotify.com/artist/7D51E97yRZ8Su45PW9zbzP"
         }
       ],
-      "duration_ms": 200222,
-      "name": "mistletoe and holly",
-      "url": "https://open.spotify.com/track/6SlBPzOtfq7MttLxLOM1EO"
+      "duration_ms": 129533,
+      "name": "The Merriest",
+      "url": "https://open.spotify.com/track/2hDdstWRM7fF0Tf1RZmduM"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "The Man With The Bag",
-        "url": "https://open.spotify.com/album/21Xq5vgILkNpVZiGKjBgdd"
-      },
-      "artists": [
-        {
-          "name": "Diana Krall",
-          "url": "https://open.spotify.com/artist/5z1VAFwT35EVvCp1XlZZuL"
-        }
-      ],
-      "duration_ms": 123241,
-      "name": "The Man With The Bag",
-      "url": "https://open.spotify.com/track/2R60AwEI6yNX8iJ0EEfKPD"
-    },
-    {
-      "added_at": "2026-12-21 12:54:39",
-      "album": {
         "name": "Christmas Is\u2026",
         "url": "https://open.spotify.com/album/4lDNpF4lVOsq1hyrKJN59L"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 239546,
       "name": "Christmas Is",
       "url": "https://open.spotify.com/track/7w2N65YAK9aEQ8WbWtKunT"
+    },
+    {
+      "added_at": "2026-12-21 12:54:39",
+      "album": {
+        "name": "The Man With The Bag",
+        "url": "https://open.spotify.com/album/21Xq5vgILkNpVZiGKjBgdd"
+      },
+      "artists": [
+        {
+          "name": "Diana Krall",
+          "url": "https://open.spotify.com/artist/5z1VAFwT35EVvCp1XlZZuL"
+        }
+      ],
+      "duration_ms": 123241,
+      "name": "The Man With The Bag",
+      "url": "https://open.spotify.com/track/2R60AwEI6yNX8iJ0EEfKPD"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -723,26 +723,6 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
-        "name": "Rudolph, the Red-Nosed Reindeer",
-        "url": "https://open.spotify.com/album/6lal9JhZK4ctetNcVb4OJK"
-      },
-      "artists": [
-        {
-          "name": "Jill Barber",
-          "url": "https://open.spotify.com/artist/0Geq9Y20DjOlUjvmFZtzGx"
-        },
-        {
-          "name": "Matthew Barber",
-          "url": "https://open.spotify.com/artist/2mhqgf0GxdfXpO6gwLohyX"
-        }
-      ],
-      "duration_ms": 156200,
-      "name": "Rudolph, the Red-Nosed Reindeer",
-      "url": "https://open.spotify.com/track/0QnznO6imspkpxHFY1c34b"
-    },
-    {
-      "added_at": "2026-12-21 12:54:39",
-      "album": {
         "name": "Hot Jazz for a Cool Night: a Jazz Christmas",
         "url": "https://open.spotify.com/album/02iLLB1FrzSb0V0pRqpjHS"
       },
@@ -771,6 +751,26 @@
       "duration_ms": 180240,
       "name": "We Three Kings",
       "url": "https://open.spotify.com/track/6Z2g3GpvZOGBzWIJw4gVNz"
+    },
+    {
+      "added_at": "2026-12-21 12:54:39",
+      "album": {
+        "name": "Rudolph, the Red-Nosed Reindeer",
+        "url": "https://open.spotify.com/album/6lal9JhZK4ctetNcVb4OJK"
+      },
+      "artists": [
+        {
+          "name": "Jill Barber",
+          "url": "https://open.spotify.com/artist/0Geq9Y20DjOlUjvmFZtzGx"
+        },
+        {
+          "name": "Matthew Barber",
+          "url": "https://open.spotify.com/artist/2mhqgf0GxdfXpO6gwLohyX"
+        }
+      ],
+      "duration_ms": 156200,
+      "name": "Rudolph, the Red-Nosed Reindeer",
+      "url": "https://open.spotify.com/track/0QnznO6imspkpxHFY1c34b"
     },
     {
       "added_at": "2026-12-21 12:54:39",
@@ -887,6 +887,22 @@
     {
       "added_at": "2026-12-21 12:54:39",
       "album": {
+        "name": "Crescent City Christmas Card",
+        "url": "https://open.spotify.com/album/2NByhuKF7RIqf9OQhs6rJ6"
+      },
+      "artists": [
+        {
+          "name": "Wynton Marsalis",
+          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Hark! The Herald Angels Sing",
+      "url": "https://open.spotify.com/track/0xKTdKwBalLkjGh5wKfGaD"
+    },
+    {
+      "added_at": "2026-12-21 12:54:39",
+      "album": {
         "name": "Pretty/Groovy (Expanded Edition)",
         "url": "https://open.spotify.com/album/2ne69wnZ79HpZDBS8Zc1XJ"
       },
@@ -903,22 +919,6 @@
       "duration_ms": 199773,
       "name": "Winter Wonderland - 78 Take",
       "url": "https://open.spotify.com/track/27gwp5yTiJQWxK1ay5w2T0"
-    },
-    {
-      "added_at": "2026-12-21 12:54:39",
-      "album": {
-        "name": "Crescent City Christmas Card",
-        "url": "https://open.spotify.com/album/2NByhuKF7RIqf9OQhs6rJ6"
-      },
-      "artists": [
-        {
-          "name": "Wynton Marsalis",
-          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Hark! The Herald Angels Sing",
-      "url": "https://open.spotify.com/track/0xKTdKwBalLkjGh5wKfGaD"
     },
     {
       "added_at": "2026-12-21 12:54:39",

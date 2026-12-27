@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 
 > Les nouveautés rap franco sans frontières\. Photo: White\-B
 
-[Spotify](https://open.spotify.com/user/spotify) - 25,808 likes - 100 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 25,813 likes - 100 songs - 4 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,15 +84,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 74 | [Lululemon](https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Lululemon](https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P) | 2:51 |
 | 75 | [Ballon D'or](https://open.spotify.com/track/3ygslH1eoPaSrhW8ewR4Og) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Casus Belli](https://open.spotify.com/album/14hA41kJGeJi4MfY3EcMqk) | 3:26 |
 | 76 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
-| 77 | [On s'en remettra](https://open.spotify.com/track/7JvzRToaM519jq828PQtX2) | [Bigflo & Oli](https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs) | [On s'en remettra](https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx) | 3:04 |
-| 78 | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 |
-| 79 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
+| 77 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
+| 78 | [On s'en remettra](https://open.spotify.com/track/7JvzRToaM519jq828PQtX2) | [Bigflo & Oli](https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs) | [On s'en remettra](https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx) | 3:04 |
+| 79 | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 |
 | 80 | [ATL](https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [ATL](https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2) | 2:43 |
 | 81 | [PILIER](https://open.spotify.com/track/14Gt0PQM7nxO5Etc2wwcpU) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [M.I.L.S 4](https://open.spotify.com/album/11XkHp613L7iXDGbQV9lAJ) | 3:10 |
 | 82 | [RANIA](https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL) | [Niro](https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q) | [RANIA](https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV) | 3:42 |
 | 83 | [Pow Pow / Allo Doudou](https://open.spotify.com/track/4hTc2VnvYoOJwS8QXXhT0p) | [Niska](https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV), [litleboy lsbeats767](https://open.spotify.com/artist/63eOPc8OECJcJQDoNrD4zY), [Miimii KDS](https://open.spotify.com/artist/0mpZpEH8VcL0tYoGLhR8sd) | [Pow Pow / Allo Doudou](https://open.spotify.com/album/5mnRbWynBTViMMW10m1nlB) | 3:39 |
-| 84 | [Outfit](https://open.spotify.com/track/1HQwlH7X57uel45g0gAX8l) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Outfit](https://open.spotify.com/album/4NZPLdLPNP6WTS0TjdPdlt) | 2:28 |
-| 85 | [RAP d’arabe](https://open.spotify.com/track/6GptmYh60KaZ2QfUEfjOby) | [Saïf](https://open.spotify.com/artist/1bbr3P3o6BGIdvTWKb6rxL) | [RAP d’arabe](https://open.spotify.com/album/5k4CfMeOgL4wICbkzmWODJ) | 3:01 |
+| 84 | [RAP d’arabe](https://open.spotify.com/track/6GptmYh60KaZ2QfUEfjOby) | [Saïf](https://open.spotify.com/artist/1bbr3P3o6BGIdvTWKb6rxL) | [RAP d’arabe](https://open.spotify.com/album/5k4CfMeOgL4wICbkzmWODJ) | 3:01 |
+| 85 | [Outfit](https://open.spotify.com/track/1HQwlH7X57uel45g0gAX8l) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Outfit](https://open.spotify.com/album/4NZPLdLPNP6WTS0TjdPdlt) | 2:28 |
 | 86 | [Saison](https://open.spotify.com/track/1ajWju5j00x9HeUXzGtuxb) | [HMZ](https://open.spotify.com/artist/6pg4S5KTCPiEBp0rSWsaI6), [Werenoi](https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh) | [Dans la tempête](https://open.spotify.com/album/3VeiHhDIRUUeg7EyMwNhaQ) | 2:30 |
 | 87 | [L'humain](https://open.spotify.com/track/4TK7vNav592pavcStbeTsD) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [L'humain](https://open.spotify.com/album/0iL2qBxWhrhEccFz37OaQG) | 2:56 |
 | 88 | [Macronie](https://open.spotify.com/track/5PEFCh1GU2LteiIJzYrvE0) | [Niska](https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV) | [Macronie](https://open.spotify.com/album/2wdiFkGKgrvWoPxg2uw9jO) | 2:49 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 99 | [INCOGNITO](https://open.spotify.com/track/2uoKEakNdnvTGA5YOgQKZx) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD) | [INCOGNITO](https://open.spotify.com/album/5vxY4g17h34gpaeuiMfSo5) | 2:38 |
 | 100 | [XXX](https://open.spotify.com/track/5mtzwk6cwqNgxCS6TCtOrv) | [Orelsan](https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN) | [XXX](https://open.spotify.com/album/4u1g17fxbFOwgKPtFkIKrx) | 2:10 |
 
-Snapshot ID: `AAAAAGY/WMvOtKcoPA/wtNTZjsGlwlnU`
+Snapshot ID: `AAAAACx5HMUm6/FhiiFVdDegsZZTPF+O`

@@ -1,6 +1,6 @@
 {
   "description": "\u65b0\u9032\u6c17\u92ed\u306e\u90a6\u30ed\u30c3\u30af\u30b5\u30a6\u30f3\u30c9\u3092\u3072\u3068\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002cover: \u306a\u304d\u3054\u3068",
-  "num_followers": 23491,
+  "num_followers": 23494,
   "original_name": "\u9752\u6625\u3068\u4e00\u77ac",
   "owner": {
     "name": "Spotify",
@@ -875,22 +875,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "lost child",
-        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
-      },
-      "artists": [
-        {
-          "name": "chilldspot",
-          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
-        }
-      ],
-      "duration_ms": 221250,
-      "name": "lost child",
-      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u30a8\u30b4",
         "url": "https://open.spotify.com/album/4vc1Ncw9rr38JhtzAKUrkc"
       },
@@ -903,6 +887,22 @@
       "duration_ms": 246406,
       "name": "\u30a8\u30b4",
       "url": "https://open.spotify.com/track/40kJCdBL13f2chrKdn8oXP"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "lost child",
+        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
+      },
+      "artists": [
+        {
+          "name": "chilldspot",
+          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
+        }
+      ],
+      "duration_ms": 221250,
+      "name": "lost child",
+      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -955,6 +955,22 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
+        "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+        "url": "https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC"
+      },
+      "artists": [
+        {
+          "name": "Junkie Machine",
+          "url": "https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg"
+        }
+      ],
+      "duration_ms": 244714,
+      "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+      "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
         "name": "\u3057\u3042\u308f\u305b\u306e\u5b9a\u7fa9",
         "url": "https://open.spotify.com/album/1ivoFMGpUfaSdAjJxAhXxp"
       },
@@ -983,22 +999,6 @@
       "duration_ms": 210925,
       "name": "\u3075\u308f\u8f2a",
       "url": "https://open.spotify.com/track/2NArNH7uxom58eWbhEAQXi"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
-        "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
-        "url": "https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC"
-      },
-      "artists": [
-        {
-          "name": "Junkie Machine",
-          "url": "https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg"
-        }
-      ],
-      "duration_ms": 244714,
-      "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
-      "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "FLASHBULB",
-        "url": "https://open.spotify.com/album/2Ab8Cerp6XYaiKEs2K3vPZ"
-      },
-      "artists": [
-        {
-          "name": "Omoinotake",
-          "url": "https://open.spotify.com/artist/63ylN6WBUUxxMsySiDmr0B"
-        }
-      ],
-      "duration_ms": 219266,
-      "name": "FLASHBULB",
-      "url": "https://open.spotify.com/track/5ctRwWDnQxNtAS7wVjbuZj"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u58f0",
         "url": "https://open.spotify.com/album/235jTSmJ5xMNzaj7ojmXWz"
       },
@@ -1339,18 +1323,18 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u304b\u306a\u308f\u306a\u3044\u3001 / \u541b\u306b\u4f1a\u3044\u305f\u304f\u3066\u6b7b\u306b\u305d\u3046",
-        "url": "https://open.spotify.com/album/5p1gklZpUPtNGkob9w4G67"
+        "name": "FLASHBULB",
+        "url": "https://open.spotify.com/album/2Ab8Cerp6XYaiKEs2K3vPZ"
       },
       "artists": [
         {
-          "name": "Centimillimental",
-          "url": "https://open.spotify.com/artist/0aRqEPPTtQd3pGuB4tJxVw"
+          "name": "Omoinotake",
+          "url": "https://open.spotify.com/artist/63ylN6WBUUxxMsySiDmr0B"
         }
       ],
-      "duration_ms": 218653,
-      "name": "\u541b\u306b\u4f1a\u3044\u305f\u304f\u3066\u6b7b\u306b\u305d\u3046",
-      "url": "https://open.spotify.com/track/2hpNl3k1IUMK3inbfSzFmQ"
+      "duration_ms": 219266,
+      "name": "FLASHBULB",
+      "url": "https://open.spotify.com/track/5ctRwWDnQxNtAS7wVjbuZj"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1367,6 +1351,22 @@
       "duration_ms": 341266,
       "name": "\u3072\u3089\u304c\u306a",
       "url": "https://open.spotify.com/track/6RgJD1QdbKJe3TIkjrXhnR"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u304b\u306a\u308f\u306a\u3044\u3001 / \u541b\u306b\u4f1a\u3044\u305f\u304f\u3066\u6b7b\u306b\u305d\u3046",
+        "url": "https://open.spotify.com/album/5p1gklZpUPtNGkob9w4G67"
+      },
+      "artists": [
+        {
+          "name": "Centimillimental",
+          "url": "https://open.spotify.com/artist/0aRqEPPTtQd3pGuB4tJxVw"
+        }
+      ],
+      "duration_ms": 218653,
+      "name": "\u541b\u306b\u4f1a\u3044\u305f\u304f\u3066\u6b7b\u306b\u305d\u3046",
+      "url": "https://open.spotify.com/track/2hpNl3k1IUMK3inbfSzFmQ"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "MEDiCiNEON",
-        "url": "https://open.spotify.com/album/7toBWrvNuBwJRUqpHBlO0L"
-      },
-      "artists": [
-        {
-          "name": "\u732b\u80cc\u306e\u30cd\u30a4\u30d3\u30fc\u30bb\u30be\u30f3",
-          "url": "https://open.spotify.com/artist/4nb7U1TIRL1MNen0uj3QYN"
-        }
-      ],
-      "duration_ms": 241839,
-      "name": "\u602a\u76d7\u30a2\u30d9\u30d9\u30ce\u30d9",
-      "url": "https://open.spotify.com/track/7qg2sJLdQxzFNlfagnPssE"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "City Lights",
         "url": "https://open.spotify.com/album/3QM7lk1YAI10zJNrv1mfkQ"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 198233,
       "name": "City Lights",
       "url": "https://open.spotify.com/track/5ydJSSgj2A3ccGQvpmMYsw"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "MEDiCiNEON",
+        "url": "https://open.spotify.com/album/7toBWrvNuBwJRUqpHBlO0L"
+      },
+      "artists": [
+        {
+          "name": "\u732b\u80cc\u306e\u30cd\u30a4\u30d3\u30fc\u30bb\u30be\u30f3",
+          "url": "https://open.spotify.com/artist/4nb7U1TIRL1MNen0uj3QYN"
+        }
+      ],
+      "duration_ms": 241839,
+      "name": "\u602a\u76d7\u30a2\u30d9\u30d9\u30ce\u30d9",
+      "url": "https://open.spotify.com/track/7qg2sJLdQxzFNlfagnPssE"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1563,22 +1563,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u53e3\u7b1b",
-        "url": "https://open.spotify.com/album/1h2F6gDLtH6SY2Tz0cZYdK"
-      },
-      "artists": [
-        {
-          "name": "SATOH",
-          "url": "https://open.spotify.com/artist/5JHlNfEowjO3TBglD42vAi"
-        }
-      ],
-      "duration_ms": 197142,
-      "name": "\u53e3\u7b1b",
-      "url": "https://open.spotify.com/track/6uokerjdzAIjWNJbyL9Sy6"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u5149",
         "url": "https://open.spotify.com/album/7164p8emSekXHOtgGC6cxc"
       },
@@ -1595,18 +1579,34 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u60aa\u9b54\u306b\u306a\u3063\u3066\u3082",
-        "url": "https://open.spotify.com/album/54C0uDmzUs9LC32NAyS0xp"
+        "name": "\u53e3\u7b1b",
+        "url": "https://open.spotify.com/album/1h2F6gDLtH6SY2Tz0cZYdK"
       },
       "artists": [
         {
-          "name": "bokula.",
-          "url": "https://open.spotify.com/artist/03d8apfHOy2uV3oLL9lsFG"
+          "name": "SATOH",
+          "url": "https://open.spotify.com/artist/5JHlNfEowjO3TBglD42vAi"
         }
       ],
-      "duration_ms": 189000,
-      "name": "\u60aa\u9b54\u306b\u306a\u3063\u3066\u3082",
-      "url": "https://open.spotify.com/track/6QnPFsAxCSvAwmwdtLHL6O"
+      "duration_ms": 197142,
+      "name": "\u53e3\u7b1b",
+      "url": "https://open.spotify.com/track/6uokerjdzAIjWNJbyL9Sy6"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "I Don't Care About Christmas (Anymore)",
+        "url": "https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC"
+      },
+      "artists": [
+        {
+          "name": "KUZIRA",
+          "url": "https://open.spotify.com/artist/3BPlRvUsbJdNM0nM8wqmbV"
+        }
+      ],
+      "duration_ms": 208212,
+      "name": "I Don't Care About Christmas (Anymore)",
+      "url": "https://open.spotify.com/track/5vlKQu7UcXnDTndinUniF5"
     }
   ],
   "unique_name": "\u9752\u6625\u3068\u4e00\u77ac",

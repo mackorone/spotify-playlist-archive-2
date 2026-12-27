@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16883,
+  "num_followers": 16889,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAADGIMLaZd1FLmnReoNAfp+",
+  "snapshot_id": "ay2yAAAAAAC6saZc721PxSzWy3hYOhHv",
   "tracks": [
     {
       "added_at": null,
@@ -343,26 +343,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "CREED: Original Motion Picture Soundtrack",
-        "url": "https://open.spotify.com/album/6Vl1FiigNmVpKDMXpRVUCA"
+        "name": "Sinners (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/6PQXsiHd4AjrAqhWLd5HyT"
       },
       "artists": [
         {
-          "name": "Meek Mill",
-          "url": "https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc"
-        },
-        {
-          "name": "Jhen\u00e9 Aiko",
-          "url": "https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk"
-        },
-        {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Sinners Movie",
+          "url": "https://open.spotify.com/artist/0SBtkuQnoKrDFqsMNrFzhU"
         }
       ],
-      "duration_ms": 294925,
-      "name": "Lord Knows / Fighting Stronger",
-      "url": "https://open.spotify.com/track/767T5vqvDToZ8LtqT8iZx9"
+      "duration_ms": 208613,
+      "name": "Smokestack Twins",
+      "url": "https://open.spotify.com/track/7bC8wBzEbugsYjLDBkFnSO"
     },
     {
       "added_at": null,
@@ -407,22 +403,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sinners (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/6PQXsiHd4AjrAqhWLd5HyT"
+        "name": "CREED: Original Motion Picture Soundtrack",
+        "url": "https://open.spotify.com/album/6Vl1FiigNmVpKDMXpRVUCA"
       },
       "artists": [
         {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+          "name": "Meek Mill",
+          "url": "https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc"
         },
         {
-          "name": "Sinners Movie",
-          "url": "https://open.spotify.com/artist/0SBtkuQnoKrDFqsMNrFzhU"
+          "name": "Jhen\u00e9 Aiko",
+          "url": "https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk"
+        },
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 208613,
-      "name": "Smokestack Twins",
-      "url": "https://open.spotify.com/track/7bC8wBzEbugsYjLDBkFnSO"
+      "duration_ms": 294925,
+      "name": "Lord Knows / Fighting Stronger",
+      "url": "https://open.spotify.com/track/767T5vqvDToZ8LtqT8iZx9"
     },
     {
       "added_at": null,
@@ -443,22 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
-        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 316430,
-      "name": "WINDMILLS",
-      "url": "https://open.spotify.com/track/0WBa6rf5NCpkAbvhgWgmEE"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Black Panther (Original Score)",
         "url": "https://open.spotify.com/album/7KDslrXaOYS28ferZi5UVK"
       },
@@ -475,6 +459,38 @@
       "duration_ms": 140125,
       "name": "Wakanda",
       "url": "https://open.spotify.com/track/2mjbf9ZvCoYqTi0RZ2FTUJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
+        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 316430,
+      "name": "WINDMILLS",
+      "url": "https://open.spotify.com/track/0WBa6rf5NCpkAbvhgWgmEE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Creed (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 80818,
+      "name": "Caught in the Shadow",
+      "url": "https://open.spotify.com/track/1fu14M9rg8sDOlbJ7OAFaI"
     },
     {
       "added_at": null,
@@ -503,38 +519,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creed (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 80818,
-      "name": "Caught in the Shadow",
-      "url": "https://open.spotify.com/track/1fu14M9rg8sDOlbJ7OAFaI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
-        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 235570,
-      "name": "BETRAYAL",
-      "url": "https://open.spotify.com/track/5SQWjbR3GyT9Mt8z2MbnUN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Black Panther: Wakanda Forever (Original Score)",
         "url": "https://open.spotify.com/album/2lPz7qiqG7TfvKr3S1Lv6p"
       },
@@ -551,6 +535,22 @@
       "duration_ms": 155480,
       "name": "We Know What You Whisper",
       "url": "https://open.spotify.com/track/55SCtqrks5WVsUHC2TxnLC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
+        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 235570,
+      "name": "BETRAYAL",
+      "url": "https://open.spotify.com/track/5SQWjbR3GyT9Mt8z2MbnUN"
     },
     {
       "added_at": null,
@@ -595,6 +595,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 93603,
+      "name": "Rotta",
+      "url": "https://open.spotify.com/track/0N2vpZbs6kgXM5BZuYFkw2"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
         "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 480945,
       "name": "RAINY NIGHT IN TALLINN",
       "url": "https://open.spotify.com/track/5r6l0sPvfeAPjQ67fCgOwG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 180666,
-      "name": "Go Kid",
-      "url": "https://open.spotify.com/track/0c5ySgApQVeR06Bey6D7Gy"
     },
     {
       "added_at": null,
@@ -659,6 +659,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 180666,
+      "name": "Go Kid",
+      "url": "https://open.spotify.com/track/0c5ySgApQVeR06Bey6D7Gy"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
         "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
       },
@@ -671,22 +687,6 @@
       "duration_ms": 218993,
       "name": "FREEPORT",
       "url": "https://open.spotify.com/track/0ASvZIiB2Ml32DlUhfaOhx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 93603,
-      "name": "Rotta",
-      "url": "https://open.spotify.com/track/0N2vpZbs6kgXM5BZuYFkw2"
     },
     {
       "added_at": null,

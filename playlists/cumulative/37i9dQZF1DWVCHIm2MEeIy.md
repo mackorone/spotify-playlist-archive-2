@@ -4,7 +4,7 @@
 
 > The party has arrived! 🪩  Cover: Solomun
 
-742 songs - 2 day 10 hr 32 min
+743 songs - 2 day 10 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -337,7 +337,7 @@
 | [Kick It \- Edit](https://open.spotify.com/track/5QkTw6fF8aqqoMj0t8yvhQ) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Kick It](https://open.spotify.com/album/5Cmv0oOZJ2OqZhEvJkLVKN) | 3:42 | 2025-01-06 | 2025-01-12 |
 | [Known](https://open.spotify.com/track/7HifJr6sXlPCtnfPnMC0Rg) | [Visual Impact](https://open.spotify.com/artist/4x6uqIBNtjpOK15euwKiVI) | [Known](https://open.spotify.com/album/2xnS4KlBwyc8sYKPJ5kmpk) | 4:26 | 2022-11-14 | 2022-12-27 |
 | [La Boda](https://open.spotify.com/track/5oHra96Tox8eauhmnjX3cX) | [Jamek Ortega](https://open.spotify.com/artist/0z4954ccQLUdwTHCSMXtem) | [La Boda](https://open.spotify.com/album/15C1SmceDEUS2XThFomQZv) | 3:45 | 2026-04-30 |  |
-| [La Vida Loca](https://open.spotify.com/track/7G3YyjDSgzQ5qETgyyn2s9) | [Karla Blum](https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO) | [La Vida Loca](https://open.spotify.com/album/1aFM7DwLHZEsqTTyBF0aaj) | 3:02 | 2026-08-27 |  |
+| [La Vida Loca](https://open.spotify.com/track/7G3YyjDSgzQ5qETgyyn2s9) | [Karla Blum](https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO) | [La Vida Loca](https://open.spotify.com/album/1aFM7DwLHZEsqTTyBF0aaj) | 3:02 | 2026-08-27 | 2026-12-27 |
 | [Lady Cherry](https://open.spotify.com/track/1FegqJzuhbp7XZY4gT5EoW) | [Whitesquare](https://open.spotify.com/artist/3bMbfexE8OmHIPigyIpROI) | [Discreet Moment Thing Pt\. 2](https://open.spotify.com/album/7FK2B1ZpjFe2JI5B3MXea0) | 5:42 | 2022-06-24 | 2023-05-20 |
 | [Lady Cherry](https://open.spotify.com/track/5Aub2PCLAJi4QuMnN5g5d3) | [Whitesquare](https://open.spotify.com/artist/3bMbfexE8OmHIPigyIpROI) | [Discreet Moment Thing Pt\. 2](https://open.spotify.com/album/5eaviny1LfRUn4benBg9XD) | 5:42 | 2022-04-15 | 2022-07-27 |
 | [Landa](https://open.spotify.com/track/4QKgq7twx3wHL3fS73WKHo) | [Cassian](https://open.spotify.com/artist/1ChtRJ3f4rbv4vtz87i6CD) | [Unity Pt\. 3](https://open.spotify.com/album/6oQPnEVls3b5rYADbS1TvE) | 6:00 | 2022-08-12 | 2024-01-05 |
@@ -661,6 +661,7 @@
 | [The Sky Is Red](https://open.spotify.com/track/2CYsjZ2oxUK9KhKqEAMTsL) | [Lexer](https://open.spotify.com/artist/2vDXLZ9mI3CdTPPIzFUKlY) | [Focus](https://open.spotify.com/album/6KW528cMftBmJE4k6R1Kvv) | 6:54 | 2022-04-15 | 2022-07-29 |
 | [The Telepath](https://open.spotify.com/track/56rfbVxwhyZ8ru7uo1BJrJ) | [Fritz Kalkbrenner](https://open.spotify.com/artist/08Ut1tYxtmgIInVyQqohkM) | [The Telepath](https://open.spotify.com/album/7MKlDCqLisacqJ2ynQ9FVQ) | 3:36 | 2024-08-12 | 2026-08-28 |
 | [The Underground](https://open.spotify.com/track/7wGmPBuP4YuLGd8VBr3tXT) | [Alan Dixon](https://open.spotify.com/artist/0yEnnivHzCPxaTfNbWjV7x), [mOat](https://open.spotify.com/artist/5cwcCt2XL9QIC0yZy33Fds), [Tom Diesel](https://open.spotify.com/artist/7rolJUC0OEHjIesmKcAGKX) | [The Underground](https://open.spotify.com/album/1EVXcljYwqRs05PCzODyWB) | 3:26 | 2025-06-26 | 2026-12-18 |
+| [The Underground \- Extended Mix](https://open.spotify.com/track/20yNWKYokmxQdFJo9TchKE) | [Celeda](https://open.spotify.com/artist/6eOBEYGx9M4t87osYMIakb), [Jesús Fernández](https://open.spotify.com/artist/6bZ11vzZLe2XZhvgLVcZum), [Karl8 & Andrea Monta](https://open.spotify.com/artist/4fMsgTeKWUFIthLdhpNEjC) | [The Underground](https://open.spotify.com/album/3URfbFDvjOYm15WjPrWe9D) | 5:42 | 2026-12-17 |  |
 | [The Volume](https://open.spotify.com/track/1qWRGD7w0sd4ManHNxEjOa) | [Nicole Moudaber](https://open.spotify.com/artist/7ixDtqtITfqx5lZQGh5gKe), [Alan T](https://open.spotify.com/artist/4ljjZIEv8N2ggxgoOzTOkb) | [The Volume / The Music Is Mine](https://open.spotify.com/album/3JLDi2TBdao3xxxFXoYGNc) | 6:37 | 2022-04-15 | 2022-04-29 |
 | [The World Beyond](https://open.spotify.com/track/5zb4897baRg1VyAWz8Eza6) | [Kellerkind](https://open.spotify.com/artist/4GYQytEFxnzqH96O6QywsA) | [The World Beyond](https://open.spotify.com/album/7Eojs6PgVi8zqW6y8qGhVB) | 6:56 | 2022-04-15 | 2022-07-29 |
 | [The World Is Yours](https://open.spotify.com/track/6K9pYyxTDqXWXxGJbzxGAM) | [MRAK](https://open.spotify.com/artist/4JLXtk9bdFy9xkslFY91dY), [braev](https://open.spotify.com/artist/7mGCESDlw5ChfZQTQ3eUIS) | [The Pledge](https://open.spotify.com/album/1HKLAFY8fdSVaHGYF1cR7i) | 3:35 | 2024-07-04 |  |

@@ -766,10 +766,28 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 234306,
       "name": "Desolation",
       "url": "https://open.spotify.com/track/12Qjvl0y8zDR8Kgt58h1B7"
+    },
+    {
+      "album": {
+        "name": "Resolution (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/5k9w7NXES6AJYYddjDVBsR"
+      },
+      "artists": [
+        {
+          "name": "Lamb of God",
+          "url": "https://open.spotify.com/artist/3JFsVIxOn7STeilPICkkB2"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234306,
+      "name": "Desolation",
+      "url": "https://open.spotify.com/track/1UsgSALP1RPB0ctaK4Xrzg"
     },
     {
       "album": {

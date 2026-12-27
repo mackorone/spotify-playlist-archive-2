@@ -1023,6 +1023,24 @@
     },
     {
       "album": {
+        "name": "Thumpaverse",
+        "url": "https://open.spotify.com/album/7ps0rVhNghO82IhDctJNCi"
+      },
+      "artists": [
+        {
+          "name": "Thumpasaurus",
+          "url": "https://open.spotify.com/artist/13peDbMKVZpn5nanRC96WJ"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180029,
+      "name": "Emotional Pain",
+      "url": "https://open.spotify.com/track/2iQd999HkXHv3gqbj5vSAC"
+    },
+    {
+      "album": {
         "name": "Death of a Bachelor",
         "url": "https://open.spotify.com/album/6twKQ0EsUJHVlAr6XBylrj"
       },

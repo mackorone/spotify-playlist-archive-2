@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/0PzTB0SzhsYdmq3lvb0zgv.md) - [plain]
 
 ### [Coffee house \| Koffie & Chill](https://open.spotify.com/playlist/0PzTB0SzhsYdmq3lvb0zgv)
 
-> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer\. Kerst
+> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer.
 
-[Filtr Nederland](https://open.spotify.com/user/sonymusicnl) - 191,015 likes - 275 songs - 14 hr 50 min
+[Filtr Nederland](https://open.spotify.com/user/sonymusicnl) - 191,005 likes - 275 songs - 14 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -284,4 +284,4 @@ pretty - [cumulative](/playlists/cumulative/0PzTB0SzhsYdmq3lvb0zgv.md) - [plain]
 | 274 | [La Lune](https://open.spotify.com/track/0DwaOWI1kC2s98qLj0LTDd) | [Billie Marten](https://open.spotify.com/artist/02YLJJnWC7YQVixkjEBRn7) | [Writing of Blues and Yellows \(Deluxe Version\)](https://open.spotify.com/album/3WHmv6ghPoM7oA0rP6jMkT) | 3:07 |
 | 275 | [Laredo](https://open.spotify.com/track/2dOFhIxKh4REr6WdUkeZnb) | [Leon Bridges](https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x) | [Laredo](https://open.spotify.com/album/5JtinpKHCtawRnc4CWq2JR) | 3:16 |
 
-Snapshot ID: `AAAxEzoku6NTzrf4blbHM755wZwDhTmr`
+Snapshot ID: `AAAxFIYfA0umcSohfHc5HajNZTce8dWr`

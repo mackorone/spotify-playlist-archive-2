@@ -2444,7 +2444,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 228533,
       "name": "A Thousand Highways",
       "url": "https://open.spotify.com/track/5f0ONwP20evXNGXOQyIyHU"
@@ -51378,7 +51378,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 225342,
       "name": "Hypnotized",
       "url": "https://open.spotify.com/track/6qcBkRU7LCKJfqa84ICn9B"
@@ -87674,7 +87674,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 226000,
       "name": "Presente de Deus",
       "url": "https://open.spotify.com/track/5frjQ85km45Wc8rYHcYuTO"
@@ -112958,7 +112958,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 174065,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/7MVDFfGdny4cUlA90RAYx3"
@@ -123853,6 +123853,24 @@
     },
     {
       "album": {
+        "name": "When The Lights Go Down",
+        "url": "https://open.spotify.com/album/2hCxdQj43sZbbVQahV9L1C"
+      },
+      "artists": [
+        {
+          "name": "Kristoffer Andreassen",
+          "url": "https://open.spotify.com/artist/5rfKPPtNrqzs2GISEpt2Ke"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "When The Lights Go Down",
+      "url": "https://open.spotify.com/track/1bO4piHOx2CGRgUCdRe7yP"
+    },
+    {
+      "album": {
         "name": "Darryl C.",
         "url": "https://open.spotify.com/album/3ZrSggBUh5JtzixISHXLyU"
       },
@@ -128490,7 +128508,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 172762,
       "name": "You Make It Christmas",
       "url": "https://open.spotify.com/track/3UA6sYwmffywkPtxRseqVN"

@@ -1,6 +1,6 @@
 {
   "description": "Uma sele\u00e7\u00e3o sertaneja para voc\u00ea curtir a sua paix\u00e3o sem limites.",
-  "num_followers": 942185,
+  "num_followers": 942134,
   "original_name": "Paix\u00e3o Bandida",
   "owner": {
     "name": "Spotify",
@@ -827,6 +827,26 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
+        "name": "Saudade Dela (Ao Vivo)",
+        "url": "https://open.spotify.com/album/39gQH1fCMnvljheHBlcu7I"
+      },
+      "artists": [
+        {
+          "name": "Dom Marcos e Davi",
+          "url": "https://open.spotify.com/artist/7tx9ylrfhriRDpQicRV7gm"
+        },
+        {
+          "name": "Fernando & Sorocaba",
+          "url": "https://open.spotify.com/artist/1oSgjdbgLYULVmEBojPRw8"
+        }
+      ],
+      "duration_ms": 171603,
+      "name": "Saudade Dela - Ao Vivo",
+      "url": "https://open.spotify.com/track/0Xiiw4QfASl4tG01FNBRch"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
         "name": "Da Minha Casa Pra Sua (Ao Vivo)",
         "url": "https://open.spotify.com/album/1l8SlujuKwMRpzoXwOAo8l"
       },
@@ -859,22 +879,6 @@
       "duration_ms": 174863,
       "name": "S de Saudade",
       "url": "https://open.spotify.com/track/3J5Pu25BODMex4Jpy4l6FL"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
-        "name": "Todos Os Cantos, Vol. 2 (ao Vivo)",
-        "url": "https://open.spotify.com/album/3mTbv6MyAR4KEDh0w8s9Nk"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00edlia Mendon\u00e7a",
-          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-        }
-      ],
-      "duration_ms": 156371,
-      "name": "Serenata - Ao Vivo",
-      "url": "https://open.spotify.com/track/5fY9bVl1Wj4PIM3wnduWop"
     }
   ],
   "unique_name": "Paix\u00e3o Bandida",

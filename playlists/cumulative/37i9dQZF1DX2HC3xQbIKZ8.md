@@ -4,7 +4,7 @@
 
 > Pacific reggae, roots rockers\. Relax, you're on island time\. Cover: Te Wehi
 
-290 songs - 17 hr 45 min
+291 songs - 17 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -205,7 +205,7 @@
 | [Place To Be](https://open.spotify.com/track/7JFpuEBhJzBCFWWmW27vPF) | [People of the PA](https://open.spotify.com/artist/0ZFEJl5p4qhQJ0pnloHeFs), [House of Shem](https://open.spotify.com/artist/2ERWeFslDVHB4E9pSSw845) | [Place To Be](https://open.spotify.com/album/0ZaueDxjLbgYYT8iMe3hQW) | 3:49 | 2023-11-28 | 2025-09-10 |
 | [Power of Love \- Reggae](https://open.spotify.com/track/5FW9a89r3hjYtOCyuDMORD) | [Myshaan](https://open.spotify.com/artist/0gVfAlaeZLxf89TRVWW3ZN) | [Power of Love \(Reggae\)](https://open.spotify.com/album/4Dmq6VCmupTaY7YOZhz089) | 3:15 | 2025-09-09 | 2026-06-18 |
 | [Praise Jah In The Moonlight](https://open.spotify.com/track/3h5TiWTqGxjSjFrbruPFH9) | [YG Marley](https://open.spotify.com/artist/0n4Fao9kbjgM76RmVlfSwr) | [Praise Jah In The Moonlight](https://open.spotify.com/album/3BicSFhksEP3QHanmBM1Wd) | 4:23 | 2024-01-17 |  |
-| [PRETTY GYAL](https://open.spotify.com/track/4C2uLpeiOtQjDDC3XSsLvt) | [COTERIE](https://open.spotify.com/artist/0152lAerTxFtfqXBnJi8TY) | [PRETTY GYAL](https://open.spotify.com/album/5tKNi4aE8aI5kAsIKs1MpO) | 3:38 | 2026-05-11 |  |
+| [PRETTY GYAL](https://open.spotify.com/track/4C2uLpeiOtQjDDC3XSsLvt) | [COTERIE](https://open.spotify.com/artist/0152lAerTxFtfqXBnJi8TY) | [PRETTY GYAL](https://open.spotify.com/album/5tKNi4aE8aI5kAsIKs1MpO) | 3:38 | 2026-05-11 | 2026-12-27 |
 | [Prince Charming](https://open.spotify.com/track/06goB8fnjdVuCuyDmgTX3F) | [Rebel Souljahz](https://open.spotify.com/artist/6DW0QgM048WZ1eDJfq9ZhS) | [Prince Charming](https://open.spotify.com/album/6hrHPCTTR3Dh1iaYBnw9ax) | 4:09 | 2023-11-28 | 2025-09-10 |
 | [Purea / Cool It Down](https://open.spotify.com/track/0nMbU8GJdT4HqYZycdbTQC) | [COTERIE](https://open.spotify.com/artist/0152lAerTxFtfqXBnJi8TY) | [Purea / Cool It Down](https://open.spotify.com/album/0kkFbhQEcnThqJTKVYYjJO) | 4:38 | 2023-11-28 | 2025-09-10 |
 | [Ready For Your Love](https://open.spotify.com/track/5q4WGDbnbTmWXhsd7e1tn2) | [Bobby Alu](https://open.spotify.com/artist/1ZkjRupjk0iaff7ame7kZc) | [Ready For Your Love](https://open.spotify.com/album/55YLRkYaqer5WR5M0XIPQU) | 4:44 | 2024-02-07 | 2025-09-10 |
@@ -240,6 +240,7 @@
 | [Slow Ride](https://open.spotify.com/track/7utGEYOcNDczxmiNEf162K) | [Sublime](https://open.spotify.com/artist/0EdvGhlC1FkGItLOWQzG4J), [Slightly Stoopid](https://open.spotify.com/artist/6MxlVTY6PmY8Nyn16fvxtb), [Stick Figure](https://open.spotify.com/artist/5SXEylV07TC57eanSxxg4R) | [Slow Ride](https://open.spotify.com/album/3LK1Pf2stMGqONSkOUIZZX) | 3:52 | 2025-05-08 |  |
 | [Slow Up](https://open.spotify.com/track/6INwzydOIayqZGXtr732YW) | [Tomorrow People](https://open.spotify.com/artist/06pkUJtvwH93XlSdc0RAOY), [Josh Wawa](https://open.spotify.com/artist/1oMTlALW2sKMJfvcbahRUz) | [Slow Up](https://open.spotify.com/album/3nPzDSC3Jx9gmLblpzZtrx) | 3:39 | 2023-11-28 | 2025-09-10 |
 | [Slowly](https://open.spotify.com/track/7oaq2kZQXREqCN7flvblov) | [Ismuki](https://open.spotify.com/artist/72C1ypMUqI4dVpwUf601RG), [Chris Young](https://open.spotify.com/artist/24nf3HFgkV1Qer9ZqIPfUB), [Stegga Bwoy](https://open.spotify.com/artist/7Izwcum9BvJfbkQR8CdUPs) | [Slowly](https://open.spotify.com/album/48cDtcnsnRFuhnc7XjSsoI) | 4:24 | 2025-09-09 | 2026-05-30 |
+| [Smoke It Up](https://open.spotify.com/track/4BgXUqs2xgnYRTN12TGgix) | [Corrella](https://open.spotify.com/artist/3zo9C8J8m3VlXb9hNlLcJX) | [Smoke It Up](https://open.spotify.com/album/0ttztk95H661U5Rd5Al21t) | 3:42 | 2026-12-21 |  |
 | [So True](https://open.spotify.com/track/5gAHSJPdHqz2MHc5WsfXnD) | [The Black Seeds](https://open.spotify.com/artist/0Q35wRRhdsU8EbsJ1eouCY) | [On the Sun](https://open.spotify.com/album/6bB9QEMR57Ce6HBAADpvQv) | 3:54 | 2025-09-09 |  |
 | [So True / Koia Ko Koe](https://open.spotify.com/track/7wBWcOC52UDk3OEejLKHAJ) | [The Black Seeds](https://open.spotify.com/artist/0Q35wRRhdsU8EbsJ1eouCY) | [So True / Koia Ko Koe](https://open.spotify.com/album/6NoNRr7Wh8J7WBEdRdhclH) | 3:52 | 2023-11-28 | 2025-09-10 |
 | [Souljah Feeling](https://open.spotify.com/track/2Plq6KG55s843PdMT1Yurn) | [Tomorrow People](https://open.spotify.com/artist/06pkUJtvwH93XlSdc0RAOY), [Chad Chambers](https://open.spotify.com/artist/3afbPu5x8f61qABONqINA3) | [One](https://open.spotify.com/album/77Qc0TCXokpAnt751M6ii5) | 3:24 | 2025-09-09 |  |

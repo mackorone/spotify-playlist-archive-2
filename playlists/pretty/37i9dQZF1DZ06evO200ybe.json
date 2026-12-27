@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 128479,
+  "num_followers": 128494,
   "original_name": "This Is Chet Baker",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAADgV0YAfHqZHPnzUMm/GGpf",
+  "snapshot_id": "ay2yAAAAAACYSqJzmG9gNuPmoJztm45v",
   "tracks": [
     {
       "added_at": null,
@@ -175,22 +175,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chet Baker Sings And Plays (Remastered 2004)",
-        "url": "https://open.spotify.com/album/6NVtIIsVMTuphtcAN9FxCc"
-      },
-      "artists": [
-        {
-          "name": "Chet Baker",
-          "url": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
-        }
-      ],
-      "duration_ms": 223706,
-      "name": "Let's Get Lost",
-      "url": "https://open.spotify.com/track/0UZFhlhUMrYyzzyOHkylM3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Trumpet Artistry Of Chet Baker",
         "url": "https://open.spotify.com/album/7HFvgWxtZA8orDNNTO6WHM"
       },
@@ -207,6 +191,22 @@
       "duration_ms": 195960,
       "name": "Moon Love",
       "url": "https://open.spotify.com/track/3Tl1ZkXpawreFbQLeLSPXT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chet Baker Sings And Plays (Remastered 2004)",
+        "url": "https://open.spotify.com/album/6NVtIIsVMTuphtcAN9FxCc"
+      },
+      "artists": [
+        {
+          "name": "Chet Baker",
+          "url": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
+        }
+      ],
+      "duration_ms": 223706,
+      "name": "Let's Get Lost",
+      "url": "https://open.spotify.com/track/0UZFhlhUMrYyzzyOHkylM3"
     },
     {
       "added_at": null,
@@ -747,6 +747,22 @@
       "duration_ms": 196146,
       "name": "Lullaby Of The Leaves",
       "url": "https://open.spotify.com/track/2ynGfwePiLptW599QebWbr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chet Baker With Fifty Italian Strings",
+        "url": "https://open.spotify.com/album/0tHdQOsn3a95ALBXltvNWX"
+      },
+      "artists": [
+        {
+          "name": "Chet Baker",
+          "url": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
+        }
+      ],
+      "duration_ms": 196266,
+      "name": "Violets For Your Furs",
+      "url": "https://open.spotify.com/track/3HydWLxKWLoWPWJKoLT9Ip"
     }
   ],
   "unique_name": "This Is Chet Baker",

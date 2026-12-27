@@ -1072,10 +1072,28 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-27",
       "duration_ms": 209200,
       "name": "Into the Fire - 1995 Remaster",
       "url": "https://open.spotify.com/track/2nCRjFVNNfpedJevLrMBLI"
+    },
+    {
+      "album": {
+        "name": "In Rock (2018 Remaster)",
+        "url": "https://open.spotify.com/album/3yWO0OWcsKQa46sqSgR3uj"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209673,
+      "name": "Into the Fire - 2018 Remaster",
+      "url": "https://open.spotify.com/track/0k9BKrd7lpKlNiMNFDSzDn"
     },
     {
       "album": {

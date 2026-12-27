@@ -1,6 +1,6 @@
 {
   "description": "\u00a1PUEEERTAAAAAAAAS! ",
-  "num_followers": 263725,
+  "num_followers": 263746,
   "original_name": "Jaripeo",
   "owner": {
     "name": "Spotify",
@@ -171,22 +171,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Nos Pertenecemos",
-        "url": "https://open.spotify.com/album/2yOe1iSolv9Fe9ZhlvJsF4"
-      },
-      "artists": [
-        {
-          "name": "Banda Torera Del Valle",
-          "url": "https://open.spotify.com/artist/7hiqN2yRNPbpMIZ2giCZX5"
-        }
-      ],
-      "duration_ms": 276540,
-      "name": "A Gozar",
-      "url": "https://open.spotify.com/track/6PVeZNxyYK1ta2qmbJJRaT"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Banda La Jaripera Vol.1",
         "url": "https://open.spotify.com/album/0GAamZXoKD58SatXppxSSn"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 216320,
       "name": "El Toro Mambo",
       "url": "https://open.spotify.com/track/4IMnHiK4j5yY0XWC9XmOcz"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Nos Pertenecemos",
+        "url": "https://open.spotify.com/album/2yOe1iSolv9Fe9ZhlvJsF4"
+      },
+      "artists": [
+        {
+          "name": "Banda Torera Del Valle",
+          "url": "https://open.spotify.com/artist/7hiqN2yRNPbpMIZ2giCZX5"
+        }
+      ],
+      "duration_ms": 276540,
+      "name": "A Gozar",
+      "url": "https://open.spotify.com/track/6PVeZNxyYK1ta2qmbJJRaT"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Comandos de Michoac\u00e1n",
-        "url": "https://open.spotify.com/album/6fV1noTc4bEO1CfW8wkoFA"
-      },
-      "artists": [
-        {
-          "name": "Los Elegantes de la Banda",
-          "url": "https://open.spotify.com/artist/1eDU6zze1IhtqUGcLu026H"
-        }
-      ],
-      "duration_ms": 182346,
-      "name": "Peque\u00f1a De Ojos Brujos",
-      "url": "https://open.spotify.com/track/11tKgwnryAHa6om6OjIZhX"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Puras De Viento En Vivo, Vol. 2",
         "url": "https://open.spotify.com/album/2I1QM5M1gqlrpV6IbkYUrz"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 179063,
       "name": "El Son De La Rabia - En Vivo",
       "url": "https://open.spotify.com/track/1vJCOsDg9LZRIZImi0oBb6"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Comandos de Michoac\u00e1n",
+        "url": "https://open.spotify.com/album/6fV1noTc4bEO1CfW8wkoFA"
+      },
+      "artists": [
+        {
+          "name": "Los Elegantes de la Banda",
+          "url": "https://open.spotify.com/artist/1eDU6zze1IhtqUGcLu026H"
+        }
+      ],
+      "duration_ms": 182346,
+      "name": "Peque\u00f1a De Ojos Brujos",
+      "url": "https://open.spotify.com/track/11tKgwnryAHa6om6OjIZhX"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Puras Chicotedas, Vol. 2",
-        "url": "https://open.spotify.com/album/6mbswRFWJZYdNHJcyIla2y"
-      },
-      "artists": [
-        {
-          "name": "Banda Sinaloense MM",
-          "url": "https://open.spotify.com/artist/6fgCB45zXDURhJVchnPA0S"
-        }
-      ],
-      "duration_ms": 129560,
-      "name": "El Son de los Aguacates",
-      "url": "https://open.spotify.com/track/4HMxfNzokt7s7zPFN0LdI1"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Puras De Viento En Vivo, Vol. 2",
         "url": "https://open.spotify.com/album/2I1QM5M1gqlrpV6IbkYUrz"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 175934,
       "name": "La Conga Roja - En Vivo",
       "url": "https://open.spotify.com/track/4KdUaKzkre2iDLqR8N6W3I"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Puras Chicotedas, Vol. 2",
+        "url": "https://open.spotify.com/album/6mbswRFWJZYdNHJcyIla2y"
+      },
+      "artists": [
+        {
+          "name": "Banda Sinaloense MM",
+          "url": "https://open.spotify.com/artist/6fgCB45zXDURhJVchnPA0S"
+        }
+      ],
+      "duration_ms": 129560,
+      "name": "El Son de los Aguacates",
+      "url": "https://open.spotify.com/track/4HMxfNzokt7s7zPFN0LdI1"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Kraken",
-        "url": "https://open.spotify.com/album/31VRqX2KYghVfj4hxp8K5i"
-      },
-      "artists": [
-        {
-          "name": "Banda Aires del Pac\u00edfico",
-          "url": "https://open.spotify.com/artist/19mnuaz6IV93BapGucACZH"
-        }
-      ],
-      "duration_ms": 253325,
-      "name": "Kraken",
-      "url": "https://open.spotify.com/track/09L9pzE5wVrNEbbtQ9Tv0N"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "De Nueva Cuenta",
         "url": "https://open.spotify.com/album/0yyfGnZEgRiTWBmpzu1DL4"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 178933,
       "name": "Por Una Lagrima",
       "url": "https://open.spotify.com/track/5XBtCDWEbrNMNYPl73SGu5"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Kraken",
+        "url": "https://open.spotify.com/album/31VRqX2KYghVfj4hxp8K5i"
+      },
+      "artists": [
+        {
+          "name": "Banda Aires del Pac\u00edfico",
+          "url": "https://open.spotify.com/artist/19mnuaz6IV93BapGucACZH"
+        }
+      ],
+      "duration_ms": 253325,
+      "name": "Kraken",
+      "url": "https://open.spotify.com/track/09L9pzE5wVrNEbbtQ9Tv0N"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Los Ixtlahuaca",
-        "url": "https://open.spotify.com/album/2j916nOvOLXLpC7OUz5U49"
-      },
-      "artists": [
-        {
-          "name": "Banda La Reyna de Oaxaca",
-          "url": "https://open.spotify.com/artist/0BsNy71GupPGl8vkwLSSJI"
-        }
-      ],
-      "duration_ms": 234954,
-      "name": "Los Ixtlahuaca",
-      "url": "https://open.spotify.com/track/5RdrrkGOo9RjFqpKX0qD2I"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "El Guateque",
         "url": "https://open.spotify.com/album/4wcH9aFTZCj2kB7eDoXPrj"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 208266,
       "name": "El Guateque",
       "url": "https://open.spotify.com/track/68jj5roQ7KgqCAnpWNnsEU"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Los Ixtlahuaca",
+        "url": "https://open.spotify.com/album/2j916nOvOLXLpC7OUz5U49"
+      },
+      "artists": [
+        {
+          "name": "Banda La Reyna de Oaxaca",
+          "url": "https://open.spotify.com/artist/0BsNy71GupPGl8vkwLSSJI"
+        }
+      ],
+      "duration_ms": 234954,
+      "name": "Los Ixtlahuaca",
+      "url": "https://open.spotify.com/track/5RdrrkGOo9RjFqpKX0qD2I"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Homenaje a un Grande",
-        "url": "https://open.spotify.com/album/7Bai5sq5asXPXxSYRcAYQ1"
-      },
-      "artists": [
-        {
-          "name": "Banda la Sinaloense de Alex Ojeda",
-          "url": "https://open.spotify.com/artist/6ucSqPKWD0QdphhjNrVnUf"
-        }
-      ],
-      "duration_ms": 167133,
-      "name": "Sangoloteadito",
-      "url": "https://open.spotify.com/track/1TGxZRm9X1ErxpGSvTrCoJ"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "\u00a1\u00a1La Explosiva!!",
         "url": "https://open.spotify.com/album/49pZIrjzr3D1ABMIFI0nGP"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 182920,
       "name": "Arriba Pichataro",
       "url": "https://open.spotify.com/track/4qgZRDRozAvoTiDtvj0qJe"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Homenaje a un Grande",
+        "url": "https://open.spotify.com/album/7Bai5sq5asXPXxSYRcAYQ1"
+      },
+      "artists": [
+        {
+          "name": "Banda la Sinaloense de Alex Ojeda",
+          "url": "https://open.spotify.com/artist/6ucSqPKWD0QdphhjNrVnUf"
+        }
+      ],
+      "duration_ms": 167133,
+      "name": "Sangoloteadito",
+      "url": "https://open.spotify.com/track/1TGxZRm9X1ErxpGSvTrCoJ"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -991,22 +991,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Fiesta de Enero",
-        "url": "https://open.spotify.com/album/14wBf39CUmkvJqXvR8OKPg"
-      },
-      "artists": [
-        {
-          "name": "La Unica Flor De Chirimoyo",
-          "url": "https://open.spotify.com/artist/7H68WnqkPEXWadoCUkXKD9"
-        }
-      ],
-      "duration_ms": 145397,
-      "name": "Fiesta de Enero",
-      "url": "https://open.spotify.com/track/5KhK6Wjsr7GBeLKrPlWune"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Mujer Alegre",
         "url": "https://open.spotify.com/album/5l1c87A41VA7IZijmFfdat"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 217894,
       "name": "Mujer Alegre",
       "url": "https://open.spotify.com/track/7eKL6KLXRYboZ74w0138qx"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Fiesta de Enero",
+        "url": "https://open.spotify.com/album/14wBf39CUmkvJqXvR8OKPg"
+      },
+      "artists": [
+        {
+          "name": "La Unica Flor De Chirimoyo",
+          "url": "https://open.spotify.com/artist/7H68WnqkPEXWadoCUkXKD9"
+        }
+      ],
+      "duration_ms": 145397,
+      "name": "Fiesta de Enero",
+      "url": "https://open.spotify.com/track/5KhK6Wjsr7GBeLKrPlWune"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -1139,22 +1139,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Y Sigue la Historia (12 Exitos \u00a1\u00a1 la Explosiva!!)",
-        "url": "https://open.spotify.com/album/54fAyGnLO7KQjjWdB1nQaV"
-      },
-      "artists": [
-        {
-          "name": "Banda Sinaloense de Acero",
-          "url": "https://open.spotify.com/artist/2SKZP0y4x69KfHpd8QSDRe"
-        }
-      ],
-      "duration_ms": 135146,
-      "name": "El Sauce y la Palma",
-      "url": "https://open.spotify.com/track/1qmNvOyMuWtVCsLD4fvdz1"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Las Mamirriquis",
         "url": "https://open.spotify.com/album/3Q6ytU0NXA47Ba4HEhaE6I"
       },
@@ -1175,6 +1159,22 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
+        "name": "Y Sigue la Historia (12 Exitos \u00a1\u00a1 la Explosiva!!)",
+        "url": "https://open.spotify.com/album/54fAyGnLO7KQjjWdB1nQaV"
+      },
+      "artists": [
+        {
+          "name": "Banda Sinaloense de Acero",
+          "url": "https://open.spotify.com/artist/2SKZP0y4x69KfHpd8QSDRe"
+        }
+      ],
+      "duration_ms": 135146,
+      "name": "El Sauce y la Palma",
+      "url": "https://open.spotify.com/track/1qmNvOyMuWtVCsLD4fvdz1"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
         "name": "Puros Popurris De Sones",
         "url": "https://open.spotify.com/album/2DbxbOYecqfAD3alfKSSXJ"
       },
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "De la Ciudad pal' Rancho (Puro A\u00f1uuu Weiii)",
-        "url": "https://open.spotify.com/album/2JN6smXOqkzHF0dXAtCFcJ"
-      },
-      "artists": [
-        {
-          "name": "Banda La Fregona",
-          "url": "https://open.spotify.com/artist/5QjGlm1dx35Pgsg5S1hVf7"
-        }
-      ],
-      "duration_ms": 165146,
-      "name": "El Son de los Ocampo",
-      "url": "https://open.spotify.com/track/1SbZqxZoxZKuJTQzEDwV2M"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Que Lindo Es Michoac\u00e1n! (Puros Sones!)",
         "url": "https://open.spotify.com/album/2SZ3bcNDilMhbkhCBZv8WR"
       },
@@ -1219,6 +1203,22 @@
       "duration_ms": 138640,
       "name": "El Tiliche",
       "url": "https://open.spotify.com/track/1Nzjgrrt5viVSG8ZSVS4WJ"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "De la Ciudad pal' Rancho (Puro A\u00f1uuu Weiii)",
+        "url": "https://open.spotify.com/album/2JN6smXOqkzHF0dXAtCFcJ"
+      },
+      "artists": [
+        {
+          "name": "Banda La Fregona",
+          "url": "https://open.spotify.com/artist/5QjGlm1dx35Pgsg5S1hVf7"
+        }
+      ],
+      "duration_ms": 165146,
+      "name": "El Son de los Ocampo",
+      "url": "https://open.spotify.com/track/1SbZqxZoxZKuJTQzEDwV2M"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -1399,22 +1399,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "\u00a1\u00a1La Explosiva!!",
-        "url": "https://open.spotify.com/album/49pZIrjzr3D1ABMIFI0nGP"
-      },
-      "artists": [
-        {
-          "name": "Banda Sinaloense Acero de Pablo Molina Jr.",
-          "url": "https://open.spotify.com/artist/53qlNZcUOqKJpIdF61XYBc"
-        }
-      ],
-      "duration_ms": 217280,
-      "name": "La Yaquesita",
-      "url": "https://open.spotify.com/track/2Lr44VAzPc6jM9Qgd9Ihhj"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "Puros Popurris De Sones",
         "url": "https://open.spotify.com/album/2DbxbOYecqfAD3alfKSSXJ"
       },
@@ -1427,6 +1411,22 @@
       "duration_ms": 288072,
       "name": "Homenaje a Un Barbaro ... Son Del Muerto / Juan Colorado / Toro De Once / Arriba Pichataro /Son De Los Chinelos /Flor De Pi\u00f1a",
       "url": "https://open.spotify.com/track/28cM4koCwfkUIprAMLHNRd"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "\u00a1\u00a1La Explosiva!!",
+        "url": "https://open.spotify.com/album/49pZIrjzr3D1ABMIFI0nGP"
+      },
+      "artists": [
+        {
+          "name": "Banda Sinaloense Acero de Pablo Molina Jr.",
+          "url": "https://open.spotify.com/artist/53qlNZcUOqKJpIdF61XYBc"
+        }
+      ],
+      "duration_ms": 217280,
+      "name": "La Yaquesita",
+      "url": "https://open.spotify.com/track/2Lr44VAzPc6jM9Qgd9Ihhj"
     },
     {
       "added_at": "2026-09-25 06:00:25",
@@ -1463,22 +1463,6 @@
     {
       "added_at": "2026-09-25 06:00:25",
       "album": {
-        "name": "Haciendo Historia",
-        "url": "https://open.spotify.com/album/2YPhK6xUjkzscg4IfsLoFN"
-      },
-      "artists": [
-        {
-          "name": "Banda Los Tecateando",
-          "url": "https://open.spotify.com/artist/2uWjEIYCwEoNTL37llzsfe"
-        }
-      ],
-      "duration_ms": 252107,
-      "name": "El Son Del Veneno",
-      "url": "https://open.spotify.com/track/4cqHYRCRyS4e1KHgLgxQmH"
-    },
-    {
-      "added_at": "2026-09-25 06:00:25",
-      "album": {
         "name": "De Puro Gusto! (18 A\u00f1os de Trayectoria)",
         "url": "https://open.spotify.com/album/5BMdxiYzfvfpdBC7oc0WIx"
       },
@@ -1507,6 +1491,22 @@
       "duration_ms": 173106,
       "name": "Juan Colorado",
       "url": "https://open.spotify.com/track/2Vq8dMWAxw1NFLhFSa83ss"
+    },
+    {
+      "added_at": "2026-09-25 06:00:25",
+      "album": {
+        "name": "Haciendo Historia",
+        "url": "https://open.spotify.com/album/2YPhK6xUjkzscg4IfsLoFN"
+      },
+      "artists": [
+        {
+          "name": "Banda Los Tecateando",
+          "url": "https://open.spotify.com/artist/2uWjEIYCwEoNTL37llzsfe"
+        }
+      ],
+      "duration_ms": 252107,
+      "name": "El Son Del Veneno",
+      "url": "https://open.spotify.com/track/4cqHYRCRyS4e1KHgLgxQmH"
     },
     {
       "added_at": "2026-09-25 06:00:25",

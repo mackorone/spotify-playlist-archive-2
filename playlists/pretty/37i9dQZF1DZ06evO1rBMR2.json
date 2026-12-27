@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 133169,
+  "num_followers": 133179,
   "original_name": "This Is Los Huracanes del Norte",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAABAcdD5gSpk4rnPzTCNGbTx",
+  "snapshot_id": "ay2yAAAAAADyrl9sY3tYI0T4zsGIIfB9",
   "tracks": [
     {
       "added_at": null,
@@ -27,22 +27,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "En Vivo Desde Monterrey",
-        "url": "https://open.spotify.com/album/3m5srgyz9ySxGVpnMkxldJ"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 211493,
-      "name": "Que Me Lleve El Diablo - En Vivo",
-      "url": "https://open.spotify.com/track/6AshXTa1GeNYf9mpLfJwl0"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Con Fuerza y Sentimiento: Legado Norte\u00f1o",
         "url": "https://open.spotify.com/album/2eQNUZSF2grKGYk05AZ68f"
       },
@@ -55,6 +39,22 @@
       "duration_ms": 121013,
       "name": "La Escuadra (En Que Trabaja El Muchacho)",
       "url": "https://open.spotify.com/track/3gxbdfAgpjJiODrpx64e0C"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "En Vivo Desde Monterrey",
+        "url": "https://open.spotify.com/album/3m5srgyz9ySxGVpnMkxldJ"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 211493,
+      "name": "Que Me Lleve El Diablo - En Vivo",
+      "url": "https://open.spotify.com/track/6AshXTa1GeNYf9mpLfJwl0"
     },
     {
       "added_at": null,
@@ -155,22 +155,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Puro Pa` Arriba",
-        "url": "https://open.spotify.com/album/4C1N5LValUfNBZAyXMeeyY"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 190615,
-      "name": "Fue Mentira",
-      "url": "https://open.spotify.com/track/0h6F0CVBmpDI5Cy2xteqRe"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Los Huracanes del Norte - 40 Aniversario",
         "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
       },
@@ -183,6 +167,22 @@
       "duration_ms": 180062,
       "name": "911",
       "url": "https://open.spotify.com/track/4YeaTpf0S4VB6uC0QvCCfr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Puro Pa` Arriba",
+        "url": "https://open.spotify.com/album/4C1N5LValUfNBZAyXMeeyY"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 190615,
+      "name": "Fue Mentira",
+      "url": "https://open.spotify.com/track/0h6F0CVBmpDI5Cy2xteqRe"
     },
     {
       "added_at": null,
@@ -219,22 +219,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Puro Pa` Arriba",
-        "url": "https://open.spotify.com/album/4C1N5LValUfNBZAyXMeeyY"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 193697,
-      "name": "El Hombre De Negro",
-      "url": "https://open.spotify.com/track/652n8ymCgyYGeRx6S5eLxy"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mi Complemento",
         "url": "https://open.spotify.com/album/7JKpf35ZaaKj3WHpV7oEsH"
       },
@@ -247,6 +231,22 @@
       "duration_ms": 160966,
       "name": "Me Bebi Tu Recuerdo",
       "url": "https://open.spotify.com/track/0CkKryCkeDtsAmC3a5ZKeZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Puro Pa` Arriba",
+        "url": "https://open.spotify.com/album/4C1N5LValUfNBZAyXMeeyY"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 193697,
+      "name": "El Hombre De Negro",
+      "url": "https://open.spotify.com/track/652n8ymCgyYGeRx6S5eLxy"
     },
     {
       "added_at": null,
@@ -303,22 +303,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Como Un Hurac\u00e1n",
-        "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 190824,
-      "name": "A Mi Modo",
-      "url": "https://open.spotify.com/track/1vynakag84NqP2KuHAWAM0"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Con Nuevos Horizontes",
         "url": "https://open.spotify.com/album/6XYncu9rKiiMcrE2eCejpl"
       },
@@ -331,6 +315,22 @@
       "duration_ms": 173035,
       "name": "Doble Fondo Carga Pesada (LIVE0",
       "url": "https://open.spotify.com/track/6TOAAPGzz2ZD59pBsO3Hau"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Como Un Hurac\u00e1n",
+        "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 190824,
+      "name": "A Mi Modo",
+      "url": "https://open.spotify.com/track/1vynakag84NqP2KuHAWAM0"
     },
     {
       "added_at": null,
@@ -367,22 +367,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Como Un Hurac\u00e1n",
-        "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 189920,
-      "name": "Como Un Hurac\u00e1n",
-      "url": "https://open.spotify.com/track/5U7g6wibwpR1vaRRRz5p3g"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "En Que Trabaja El Muchacho",
         "url": "https://open.spotify.com/album/78sB90ztB36qs1CQuAerxB"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 145188,
       "name": "Sangre De Gallo",
       "url": "https://open.spotify.com/track/1nNhBCnOQQuo62aXIj6FdW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Como Un Hurac\u00e1n",
+        "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 189920,
+      "name": "Como Un Hurac\u00e1n",
+      "url": "https://open.spotify.com/track/5U7g6wibwpR1vaRRRz5p3g"
     },
     {
       "added_at": null,
@@ -431,6 +431,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Los Huracanes del Norte - 40 Aniversario",
+        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 175151,
+      "name": "Te Perdone Una Vez",
+      "url": "https://open.spotify.com/track/4dEVSu7IUCDm1wkRsaC5SU"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Como Un Hurac\u00e1n",
         "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
       },
@@ -443,22 +459,6 @@
       "duration_ms": 159164,
       "name": "Ahora Por Ley",
       "url": "https://open.spotify.com/track/67iR6hdDeR3kLWKLcgnev4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Los Huracanes del Norte - 40 Aniversario",
-        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 173609,
-      "name": "La Ram Verde",
-      "url": "https://open.spotify.com/track/15yHD5mVhHPk57HKJZneMu"
     },
     {
       "added_at": null,
@@ -495,6 +495,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Los Huracanes del Norte - 40 Aniversario",
+        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 173609,
+      "name": "La Ram Verde",
+      "url": "https://open.spotify.com/track/15yHD5mVhHPk57HKJZneMu"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Como Un Hurac\u00e1n",
         "url": "https://open.spotify.com/album/6EJrmuOfreSo4Efuhk0YB9"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 173693,
       "name": "Cero A La Izquierda",
       "url": "https://open.spotify.com/track/3CmoQ0OMhcXKHHL1BLCATS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Los Huracanes del Norte - 40 Aniversario",
-        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 175151,
-      "name": "Te Perdone Una Vez",
-      "url": "https://open.spotify.com/track/4dEVSu7IUCDm1wkRsaC5SU"
     },
     {
       "added_at": null,
@@ -627,8 +627,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Los Huracanes del Norte - 40 Aniversario",
-        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
+        "name": "Dejate Querer",
+        "url": "https://open.spotify.com/album/5U7O4yUcT9DZTycloxy5zO"
       },
       "artists": [
         {
@@ -636,9 +636,9 @@
           "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
         }
       ],
-      "duration_ms": 173733,
-      "name": "Cruz De Madera",
-      "url": "https://open.spotify.com/track/2toJ7xrqoeGas5RLnrifgM"
+      "duration_ms": 155520,
+      "name": "El Arrepentido",
+      "url": "https://open.spotify.com/track/7diR6II5qYpMKEVSooEXKz"
     },
     {
       "added_at": null,
@@ -663,8 +663,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dejate Querer",
-        "url": "https://open.spotify.com/album/5U7O4yUcT9DZTycloxy5zO"
+        "name": "Los Huracanes del Norte - 40 Aniversario",
+        "url": "https://open.spotify.com/album/2j5szS1qydIXtQl79I6TPW"
       },
       "artists": [
         {
@@ -672,9 +672,9 @@
           "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
         }
       ],
-      "duration_ms": 155520,
-      "name": "El Arrepentido",
-      "url": "https://open.spotify.com/track/7diR6II5qYpMKEVSooEXKz"
+      "duration_ms": 173733,
+      "name": "Cruz De Madera",
+      "url": "https://open.spotify.com/track/2toJ7xrqoeGas5RLnrifgM"
     },
     {
       "added_at": null,
@@ -695,22 +695,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Con Nuevos Horizontes",
-        "url": "https://open.spotify.com/album/6XYncu9rKiiMcrE2eCejpl"
-      },
-      "artists": [
-        {
-          "name": "Los Huracanes del Norte",
-          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
-        }
-      ],
-      "duration_ms": 161071,
-      "name": "La Venganza Del Viejito",
-      "url": "https://open.spotify.com/track/0EXLXkgeAym7heIBtaoNbW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mi Complemento",
         "url": "https://open.spotify.com/album/7JKpf35ZaaKj3WHpV7oEsH"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 198687,
       "name": "La Higuera",
       "url": "https://open.spotify.com/track/4LSjWECyl1hUIr2B6bD9R6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Con Nuevos Horizontes",
+        "url": "https://open.spotify.com/album/6XYncu9rKiiMcrE2eCejpl"
+      },
+      "artists": [
+        {
+          "name": "Los Huracanes del Norte",
+          "url": "https://open.spotify.com/artist/2wmwGWrqRizLaSEYrm5dzZ"
+        }
+      ],
+      "duration_ms": 161071,
+      "name": "La Venganza Del Viejito",
+      "url": "https://open.spotify.com/track/0EXLXkgeAym7heIBtaoNbW"
     },
     {
       "added_at": null,

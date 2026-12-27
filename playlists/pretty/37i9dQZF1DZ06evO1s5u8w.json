@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 206115,
+  "num_followers": 206130,
   "original_name": "This Is Talking Heads",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAABJrdb65B+6IFz5QHqXGITi",
+  "snapshot_id": "ay2yAAAAAAAo8APUwVX+Q0KYPPra3fgk",
   "tracks": [
     {
       "added_at": null,
@@ -639,18 +639,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Little Creatures",
-        "url": "https://open.spotify.com/album/5Dja2ASXd7MOM628iwYdtA"
+        "name": "True Stories",
+        "url": "https://open.spotify.com/album/5PvkD4XryLL9oC4NFItYIM"
       },
       "artists": [
         {
           "name": "Talking Heads",
           "url": "https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC"
+        },
+        {
+          "name": "Jerry Harrison",
+          "url": "https://open.spotify.com/artist/1GkiKu2FJFSBrXSL8wKFzy"
         }
       ],
-      "duration_ms": 370680,
-      "name": "Television Man - 2005 Remaster",
-      "url": "https://open.spotify.com/track/02eyUrxu8saTFZoxzNHtHz"
+      "duration_ms": 271813,
+      "name": "Love for Sale - 2005 Remaster",
+      "url": "https://open.spotify.com/track/1RqNYDlHoHNdr3QGLtzKtb"
     },
     {
       "added_at": null,
@@ -671,22 +675,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "True Stories",
-        "url": "https://open.spotify.com/album/5PvkD4XryLL9oC4NFItYIM"
+        "name": "Little Creatures",
+        "url": "https://open.spotify.com/album/5Dja2ASXd7MOM628iwYdtA"
       },
       "artists": [
         {
           "name": "Talking Heads",
           "url": "https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC"
-        },
-        {
-          "name": "Jerry Harrison",
-          "url": "https://open.spotify.com/artist/1GkiKu2FJFSBrXSL8wKFzy"
         }
       ],
-      "duration_ms": 271813,
-      "name": "Love for Sale - 2005 Remaster",
-      "url": "https://open.spotify.com/track/1RqNYDlHoHNdr3QGLtzKtb"
+      "duration_ms": 370680,
+      "name": "Television Man - 2005 Remaster",
+      "url": "https://open.spotify.com/track/02eyUrxu8saTFZoxzNHtHz"
     },
     {
       "added_at": null,

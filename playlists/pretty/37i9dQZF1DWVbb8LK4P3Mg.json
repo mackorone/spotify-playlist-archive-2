@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: george)",
-  "num_followers": 157746,
+  "num_followers": 157757,
   "original_name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",
   "owner": {
     "name": "Spotify",
@@ -307,22 +307,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "4SHOBOIZ MIXTAPE",
-        "url": "https://open.spotify.com/album/3XzKcbKfLPWSOG7BJbC98O"
-      },
-      "artists": [
-        {
-          "name": "LNGSHOT",
-          "url": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
-        }
-      ],
-      "duration_ms": 131000,
-      "name": "Next 2 U (Carol Remix)",
-      "url": "https://open.spotify.com/track/3CJ3UqLW2LcdlySGaUQxsu"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "Jingle Bell Rock",
         "url": "https://open.spotify.com/album/7dSaBwUid0hjWdJ5QzIKyu"
       },
@@ -339,22 +323,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "Butter (Holiday Remix)",
-        "url": "https://open.spotify.com/album/4cmHvSMDrSRe2sLodew8sV"
-      },
-      "artists": [
-        {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "duration_ms": 161894,
-      "name": "Butter (Holiday Remix)",
-      "url": "https://open.spotify.com/track/3IA9LkBEVhJDOxOnh1nf8a"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "Pop (Holiday Ver.)",
         "url": "https://open.spotify.com/album/05BNuc4A3prhYgZYraj3xZ"
       },
@@ -367,6 +335,38 @@
       "duration_ms": 134436,
       "name": "Pop - Holiday Ver.",
       "url": "https://open.spotify.com/track/6Yc60XEdR0NLjPKQ8oAkaw"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "4SHOBOIZ MIXTAPE",
+        "url": "https://open.spotify.com/album/3XzKcbKfLPWSOG7BJbC98O"
+      },
+      "artists": [
+        {
+          "name": "LNGSHOT",
+          "url": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
+        }
+      ],
+      "duration_ms": 131000,
+      "name": "Next 2 U (Carol Remix)",
+      "url": "https://open.spotify.com/track/3CJ3UqLW2LcdlySGaUQxsu"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Butter (Holiday Remix)",
+        "url": "https://open.spotify.com/album/4cmHvSMDrSRe2sLodew8sV"
+      },
+      "artists": [
+        {
+          "name": "BTS",
+          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+        }
+      ],
+      "duration_ms": 161894,
+      "name": "Butter (Holiday Remix)",
+      "url": "https://open.spotify.com/track/3IA9LkBEVhJDOxOnh1nf8a"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -459,22 +459,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "The Guest",
-        "url": "https://open.spotify.com/album/3gDByEehSHvWgCty03mraC"
-      },
-      "artists": [
-        {
-          "name": "AKMU",
-          "url": "https://open.spotify.com/artist/6OwKE9Ez6ALxpTaKcT5ayv"
-        }
-      ],
-      "duration_ms": 215786,
-      "name": "The Guest",
-      "url": "https://open.spotify.com/track/3lwjZ4yjJ5sxN50J0LtQwi"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "Perfect Night (Holiday Remix)",
         "url": "https://open.spotify.com/album/0YaaIvxu7OH0OxUSnM9WFH"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 162336,
       "name": "Perfect Night - Holiday Remix",
       "url": "https://open.spotify.com/track/40CJrEAyXS8qe0BBFbYbJO"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "The Guest",
+        "url": "https://open.spotify.com/album/3gDByEehSHvWgCty03mraC"
+      },
+      "artists": [
+        {
+          "name": "AKMU",
+          "url": "https://open.spotify.com/artist/6OwKE9Ez6ALxpTaKcT5ayv"
+        }
+      ],
+      "duration_ms": 215786,
+      "name": "The Guest",
+      "url": "https://open.spotify.com/track/3lwjZ4yjJ5sxN50J0LtQwi"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -523,22 +523,6 @@
       "duration_ms": 210400,
       "name": "OMG (FRNK Remix)",
       "url": "https://open.spotify.com/track/4yjDMKCAeLovlo9ih0AgXW"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "I Want You (Remix)",
-        "url": "https://open.spotify.com/album/4BfFjn3XSrWCAQCphLGmzy"
-      },
-      "artists": [
-        {
-          "name": "ENHYPEN",
-          "url": "https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "I Want You - Holiday Ver.",
-      "url": "https://open.spotify.com/track/5itM9dEGtQSyR3tzm6HCqX"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -587,6 +571,22 @@
       "duration_ms": 100664,
       "name": "Made My Night - Holiday Remix",
       "url": "https://open.spotify.com/track/32TEHWUAoImaBAQ4sAa3Fn"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "I Want You (Remix)",
+        "url": "https://open.spotify.com/album/4BfFjn3XSrWCAQCphLGmzy"
+      },
+      "artists": [
+        {
+          "name": "ENHYPEN",
+          "url": "https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "I Want You - Holiday Ver.",
+      "url": "https://open.spotify.com/track/5itM9dEGtQSyR3tzm6HCqX"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -671,22 +671,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "Merry-Chri",
-        "url": "https://open.spotify.com/album/4oqQrLd2zP701hWtcGx0Vr"
-      },
-      "artists": [
-        {
-          "name": "BoA",
-          "url": "https://open.spotify.com/artist/4muJrGMndyYWqZtfk8OWy4"
-        }
-      ],
-      "duration_ms": 332666,
-      "name": "Merry-Chri",
-      "url": "https://open.spotify.com/track/3yVUAgXBPozhKKeXphiTY3"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "This Christmas \u2013 Winter is Coming",
         "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 267250,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/6eAMa0e7WCbjM7ivbAhvkq"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Merry-Chri",
+        "url": "https://open.spotify.com/album/4oqQrLd2zP701hWtcGx0Vr"
+      },
+      "artists": [
+        {
+          "name": "BoA",
+          "url": "https://open.spotify.com/artist/4muJrGMndyYWqZtfk8OWy4"
+        }
+      ],
+      "duration_ms": 332666,
+      "name": "Merry-Chri",
+      "url": "https://open.spotify.com/track/3yVUAgXBPozhKKeXphiTY3"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "Eve eve",
-        "url": "https://open.spotify.com/album/0JxPPMM1L3VgOvnnEsqwdh"
-      },
-      "artists": [
-        {
-          "name": "Hyelyn Joo",
-          "url": "https://open.spotify.com/artist/3XnKEXjrEOZnc2FlaFDK8E"
-        }
-      ],
-      "duration_ms": 251812,
-      "name": "Eve eve",
-      "url": "https://open.spotify.com/track/49F86fQpXojKgB2TPJx5mh"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "JOY - SM STATION",
         "url": "https://open.spotify.com/album/5UkUr57L6X1gopnzG1dyBa"
       },
@@ -751,18 +735,18 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "Spotify Singles - Holiday",
-        "url": "https://open.spotify.com/album/5AVL4k3pesuk0jRkTeCOSm"
+        "name": "Eve eve",
+        "url": "https://open.spotify.com/album/0JxPPMM1L3VgOvnnEsqwdh"
       },
       "artists": [
         {
-          "name": "LEEHI",
-          "url": "https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu"
+          "name": "Hyelyn Joo",
+          "url": "https://open.spotify.com/artist/3XnKEXjrEOZnc2FlaFDK8E"
         }
       ],
-      "duration_ms": 211346,
-      "name": "For You (Holiday Remix) - Spotify Singles Holiday",
-      "url": "https://open.spotify.com/track/7I4DnQPWhzZvK79px5UhT5"
+      "duration_ms": 251812,
+      "name": "Eve eve",
+      "url": "https://open.spotify.com/track/49F86fQpXojKgB2TPJx5mh"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -779,6 +763,22 @@
       "duration_ms": 204554,
       "name": "Candy Cane",
       "url": "https://open.spotify.com/track/1SO3jE0lOysjtylF6y3FWt"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Spotify Singles - Holiday",
+        "url": "https://open.spotify.com/album/5AVL4k3pesuk0jRkTeCOSm"
+      },
+      "artists": [
+        {
+          "name": "LEEHI",
+          "url": "https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu"
+        }
+      ],
+      "duration_ms": 211346,
+      "name": "For You (Holiday Remix) - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/7I4DnQPWhzZvK79px5UhT5"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -991,6 +991,38 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "Christmas Promises",
+        "url": "https://open.spotify.com/album/17v4k2kHnaVSMDHD4Mnym1"
+      },
+      "artists": [
+        {
+          "name": "CHUNG HA",
+          "url": "https://open.spotify.com/artist/2PSJ6YriU7JsFucxACpU7Y"
+        }
+      ],
+      "duration_ms": 188053,
+      "name": "Sleigh",
+      "url": "https://open.spotify.com/track/2aQOWXdQRnmfcQaFcWyidG"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "This Christmas \u2013 Winter is Coming",
+        "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
+      },
+      "artists": [
+        {
+          "name": "TAEYEON",
+          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+        }
+      ],
+      "duration_ms": 167456,
+      "name": "The Magic of Christmas Time",
+      "url": "https://open.spotify.com/track/35OjjtMHKnPdOAsEZ6M9OA"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "Christmas Fever",
         "url": "https://open.spotify.com/album/5J2XvmVymUphtXV8lJwhcs"
       },
@@ -1003,6 +1035,22 @@
       "duration_ms": 210308,
       "name": "Christmas Fever",
       "url": "https://open.spotify.com/track/5zJgLkNMU7p9xGhMshV46X"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Lonely Christmas",
+        "url": "https://open.spotify.com/album/6EdZ5jg5tJ0vV97VzXFG7a"
+      },
+      "artists": [
+        {
+          "name": "MONSTA X",
+          "url": "https://open.spotify.com/artist/4TnGh5PKbSjpYqpIdlW5nz"
+        }
+      ],
+      "duration_ms": 217866,
+      "name": "Lonely Christmas",
+      "url": "https://open.spotify.com/track/2vJP8zpSkssJjuddm63jyS"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1031,6 +1079,22 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "Beep Beep (Carol Remix)",
+        "url": "https://open.spotify.com/album/5fO6QHDh0OPuB5pu6M6hp3"
+      },
+      "artists": [
+        {
+          "name": "LNGSHOT",
+          "url": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
+        }
+      ],
+      "duration_ms": 199000,
+      "name": "Beep Beep (Carol Remix)",
+      "url": "https://open.spotify.com/track/0oTJYSn4PJF4c3VvIqZkFJ"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "This Christmas \u2013 Winter is Coming",
         "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
       },
@@ -1040,41 +1104,9 @@
           "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
         }
       ],
-      "duration_ms": 167456,
-      "name": "The Magic of Christmas Time",
-      "url": "https://open.spotify.com/track/35OjjtMHKnPdOAsEZ6M9OA"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "Lonely Christmas",
-        "url": "https://open.spotify.com/album/6EdZ5jg5tJ0vV97VzXFG7a"
-      },
-      "artists": [
-        {
-          "name": "MONSTA X",
-          "url": "https://open.spotify.com/artist/4TnGh5PKbSjpYqpIdlW5nz"
-        }
-      ],
-      "duration_ms": 217866,
-      "name": "Lonely Christmas",
-      "url": "https://open.spotify.com/track/2vJP8zpSkssJjuddm63jyS"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "Christmas Promises",
-        "url": "https://open.spotify.com/album/17v4k2kHnaVSMDHD4Mnym1"
-      },
-      "artists": [
-        {
-          "name": "CHUNG HA",
-          "url": "https://open.spotify.com/artist/2PSJ6YriU7JsFucxACpU7Y"
-        }
-      ],
-      "duration_ms": 188053,
-      "name": "Sleigh",
-      "url": "https://open.spotify.com/track/2aQOWXdQRnmfcQaFcWyidG"
+      "duration_ms": 259339,
+      "name": "Christmas without You",
+      "url": "https://open.spotify.com/track/617cDTzVRFEwYPzi3FKaXT"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1111,22 +1143,6 @@
       "duration_ms": 216564,
       "name": "Ex-Mas",
       "url": "https://open.spotify.com/track/4OPHXmAsFf5BcMhUSITwm1"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "This Christmas \u2013 Winter is Coming",
-        "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
-      },
-      "artists": [
-        {
-          "name": "TAEYEON",
-          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
-        }
-      ],
-      "duration_ms": 259339,
-      "name": "Christmas without You",
-      "url": "https://open.spotify.com/track/617cDTzVRFEwYPzi3FKaXT"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1195,22 +1211,6 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "Beep Beep (Carol Remix)",
-        "url": "https://open.spotify.com/album/5fO6QHDh0OPuB5pu6M6hp3"
-      },
-      "artists": [
-        {
-          "name": "LNGSHOT",
-          "url": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
-        }
-      ],
-      "duration_ms": 199000,
-      "name": "Beep Beep (Carol Remix)",
-      "url": "https://open.spotify.com/track/0oTJYSn4PJF4c3VvIqZkFJ"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
         "name": "SEASONS",
         "url": "https://open.spotify.com/album/18VqntcpIxlNqJerVxFHTD"
       },
@@ -1223,6 +1223,22 @@
       "duration_ms": 211425,
       "name": "SEASONS",
       "url": "https://open.spotify.com/track/10OEQdjmXQythIMxOWK3GE"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "TTEOKBOKKI",
+        "url": "https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf"
+      },
+      "artists": [
+        {
+          "name": "HOSHI",
+          "url": "https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "TTEOKBOKKI",
+      "url": "https://open.spotify.com/track/7I7ZGh5ZyOxqLOYjE6rwIO"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1279,6 +1295,22 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "This Christmas \u2013 Winter is Coming",
+        "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
+      },
+      "artists": [
+        {
+          "name": "TAEYEON",
+          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+        }
+      ],
+      "duration_ms": 215101,
+      "name": "I'm all ears",
+      "url": "https://open.spotify.com/track/7KJUpJgGaQTdSq3L5StCfi"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "Wish to Wish",
         "url": "https://open.spotify.com/album/6DmYT4XWlTpyQqKD7Z3rkx"
       },
@@ -1295,18 +1327,18 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "This Christmas \u2013 Winter is Coming",
-        "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
+        "name": "5 Christmas Languages",
+        "url": "https://open.spotify.com/album/2iI6CpAodkzQyYxFbxHApH"
       },
       "artists": [
         {
-          "name": "TAEYEON",
-          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+          "name": "JAMIE",
+          "url": "https://open.spotify.com/artist/2YXlVLKq3X3soXd2aXUtIT"
         }
       ],
-      "duration_ms": 215101,
-      "name": "I'm all ears",
-      "url": "https://open.spotify.com/track/7KJUpJgGaQTdSq3L5StCfi"
+      "duration_ms": 204906,
+      "name": "5 Christmas Languages",
+      "url": "https://open.spotify.com/track/5wy21ZeTCwveMpA5cktc7S"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1339,22 +1371,6 @@
       "duration_ms": 190306,
       "name": "Funky Glitter Christmas",
       "url": "https://open.spotify.com/track/6hnOv3KeFpIwLER7okvLjq"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "5 Christmas Languages",
-        "url": "https://open.spotify.com/album/2iI6CpAodkzQyYxFbxHApH"
-      },
-      "artists": [
-        {
-          "name": "JAMIE",
-          "url": "https://open.spotify.com/artist/2YXlVLKq3X3soXd2aXUtIT"
-        }
-      ],
-      "duration_ms": 204906,
-      "name": "5 Christmas Languages",
-      "url": "https://open.spotify.com/track/5wy21ZeTCwveMpA5cktc7S"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1459,18 +1475,18 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "The Road : Celebration - The 11th Album Vol.2",
-        "url": "https://open.spotify.com/album/1B3ZMbdmeSFWI2WmXTD0Ny"
+        "name": "This is our Christmas",
+        "url": "https://open.spotify.com/album/3ADSwkFOeDnuQDctZUJkDp"
       },
       "artists": [
         {
-          "name": "SUPER JUNIOR",
-          "url": "https://open.spotify.com/artist/6gzXCdfYfFe5XKhPKkYqxV"
+          "name": "Forestella",
+          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
         }
       ],
-      "duration_ms": 213280,
-      "name": "Celebrate",
-      "url": "https://open.spotify.com/track/1z3TKT67SglIzFmHM7xxyK"
+      "duration_ms": 283461,
+      "name": "This is our Christmas",
+      "url": "https://open.spotify.com/track/6JCcs5VOFi0o2w674bDLjN"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1491,6 +1507,22 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "The Road : Celebration - The 11th Album Vol.2",
+        "url": "https://open.spotify.com/album/1B3ZMbdmeSFWI2WmXTD0Ny"
+      },
+      "artists": [
+        {
+          "name": "SUPER JUNIOR",
+          "url": "https://open.spotify.com/artist/6gzXCdfYfFe5XKhPKkYqxV"
+        }
+      ],
+      "duration_ms": 213280,
+      "name": "Celebrate",
+      "url": "https://open.spotify.com/track/1z3TKT67SglIzFmHM7xxyK"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "Letters to Santa",
         "url": "https://open.spotify.com/album/509eN4HXKIS6EfxUwBQ8S0"
       },
@@ -1503,38 +1535,6 @@
       "duration_ms": 159616,
       "name": "I Still Believe in Santa",
       "url": "https://open.spotify.com/track/3QzRFgACehCoVpE4jRkQCE"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "This is our Christmas",
-        "url": "https://open.spotify.com/album/3ADSwkFOeDnuQDctZUJkDp"
-      },
-      "artists": [
-        {
-          "name": "Forestella",
-          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
-        }
-      ],
-      "duration_ms": 283461,
-      "name": "This is our Christmas",
-      "url": "https://open.spotify.com/track/6JCcs5VOFi0o2w674bDLjN"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "Home Alone",
-        "url": "https://open.spotify.com/album/0bMqLF8krN1CGAdm6L9GbA"
-      },
-      "artists": [
-        {
-          "name": "cylinder",
-          "url": "https://open.spotify.com/artist/4ydjJObKbtpABiTRVFh2mx"
-        }
-      ],
-      "duration_ms": 190973,
-      "name": "Winter Theater",
-      "url": "https://open.spotify.com/track/60nU1fMu2yelgc1TN83Eop"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1555,18 +1555,18 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/7FOruuAoRntAE1TmGzukOQ"
+        "name": "Home Alone",
+        "url": "https://open.spotify.com/album/0bMqLF8krN1CGAdm6L9GbA"
       },
       "artists": [
         {
-          "name": "ALL(H)OURS",
-          "url": "https://open.spotify.com/artist/2m5lRlEucobWPA1V6xqxWO"
+          "name": "cylinder",
+          "url": "https://open.spotify.com/artist/4ydjJObKbtpABiTRVFh2mx"
         }
       ],
-      "duration_ms": 193728,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/0y8c42IjxOGn8O87ZNxZMZ"
+      "duration_ms": 190973,
+      "name": "Winter Theater",
+      "url": "https://open.spotify.com/track/60nU1fMu2yelgc1TN83Eop"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1603,6 +1603,22 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/7FOruuAoRntAE1TmGzukOQ"
+      },
+      "artists": [
+        {
+          "name": "ALL(H)OURS",
+          "url": "https://open.spotify.com/artist/2m5lRlEucobWPA1V6xqxWO"
+        }
+      ],
+      "duration_ms": 193728,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/0y8c42IjxOGn8O87ZNxZMZ"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "Deep White",
         "url": "https://open.spotify.com/album/5ZNWN9mFs5KhPUctDTSW9Y"
       },
@@ -1631,6 +1647,46 @@
       "duration_ms": 206493,
       "name": "I Need You",
       "url": "https://open.spotify.com/track/68fpO1QFaZAssEl9c6546S"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "BDAY RECORD : 1222",
+        "url": "https://open.spotify.com/album/2jN76J5Gcfw5LsOUl2YJhc"
+      },
+      "artists": [
+        {
+          "name": "Moon Byul",
+          "url": "https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Our Winter",
+      "url": "https://open.spotify.com/track/0pnymR7gCI1yWhIPiJ7d2i"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Okay!, Video Letter",
+        "url": "https://open.spotify.com/album/1pZMEVidRWZrHB7Iyxm9su"
+      },
+      "artists": [
+        {
+          "name": "JAEHA",
+          "url": "https://open.spotify.com/artist/4CF0QZtzsHDYdTHqipMGdh"
+        },
+        {
+          "name": "Gist",
+          "url": "https://open.spotify.com/artist/7MWT3sTDz6GemZla4Y5oCk"
+        },
+        {
+          "name": "Giwon",
+          "url": "https://open.spotify.com/artist/0p3SJn2qPmo3A4Yby7XIxV"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "Okay! (Feat. Gist, Giwon)",
+      "url": "https://open.spotify.com/track/79OcurJFMzMNUQPnJdsoSm"
     },
     {
       "added_at": "2026-12-24 09:29:55",
@@ -1667,6 +1723,54 @@
     {
       "added_at": "2026-12-24 09:29:55",
       "album": {
+        "name": "Christmas, With Love",
+        "url": "https://open.spotify.com/album/1YZ1BoTxkTIu5xi1DdDE0S"
+      },
+      "artists": [
+        {
+          "name": "Heo Hoy Kyung",
+          "url": "https://open.spotify.com/artist/5z8B2oTjiZbpbMB6rAfPGl"
+        }
+      ],
+      "duration_ms": 200291,
+      "name": "With Me, With U",
+      "url": "https://open.spotify.com/track/5qTKQpvzWgNHHWO8o0UcRT"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "Christmas Time",
+        "url": "https://open.spotify.com/album/2iiAglDTCM1gUDjdPwpXFA"
+      },
+      "artists": [
+        {
+          "name": "KyoungSeo",
+          "url": "https://open.spotify.com/artist/4rxWm4OrS8IRQ3YxDUwnJA"
+        }
+      ],
+      "duration_ms": 230253,
+      "name": "Christmas Time",
+      "url": "https://open.spotify.com/track/3ctivX3Mw4AbJe7CVMXCAh"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
+        "name": "My Favorite Winter",
+        "url": "https://open.spotify.com/album/6zF9RvcFJOgl4GV4ySUmUp"
+      },
+      "artists": [
+        {
+          "name": "Jung Seung Hwan",
+          "url": "https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng"
+        }
+      ],
+      "duration_ms": 237080,
+      "name": "D-day",
+      "url": "https://open.spotify.com/track/5u7y6dLbCVbCGZCwEz8RBE"
+    },
+    {
+      "added_at": "2026-12-24 09:29:55",
+      "album": {
         "name": "C9 Single Album '2022 C9 Christmas'",
         "url": "https://open.spotify.com/album/01q9YVreuTo2O0KrCgG9hr"
       },
@@ -1695,106 +1799,6 @@
       "duration_ms": 207880,
       "name": "Merry Merry Christmas",
       "url": "https://open.spotify.com/track/4PrwSC5G3C9xZsmDBHV5FE"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "My Favorite Winter",
-        "url": "https://open.spotify.com/album/6zF9RvcFJOgl4GV4ySUmUp"
-      },
-      "artists": [
-        {
-          "name": "Jung Seung Hwan",
-          "url": "https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng"
-        }
-      ],
-      "duration_ms": 237080,
-      "name": "D-day",
-      "url": "https://open.spotify.com/track/5u7y6dLbCVbCGZCwEz8RBE"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "Christmas, With Love",
-        "url": "https://open.spotify.com/album/1YZ1BoTxkTIu5xi1DdDE0S"
-      },
-      "artists": [
-        {
-          "name": "Heo Hoy Kyung",
-          "url": "https://open.spotify.com/artist/5z8B2oTjiZbpbMB6rAfPGl"
-        }
-      ],
-      "duration_ms": 200291,
-      "name": "With Me, With U",
-      "url": "https://open.spotify.com/track/5qTKQpvzWgNHHWO8o0UcRT"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "SATELLITE",
-        "url": "https://open.spotify.com/album/48AZZ4Ry6QARCUWLC7dqpW"
-      },
-      "artists": [
-        {
-          "name": "LEE DAE HWI",
-          "url": "https://open.spotify.com/artist/5j4ZfrjfKJhMBbDgTFxIwB"
-        },
-        {
-          "name": "Grass",
-          "url": "https://open.spotify.com/artist/3IAV4UlkGi0MzK0rEijrHi"
-        }
-      ],
-      "duration_ms": 165486,
-      "name": "SATELLITE",
-      "url": "https://open.spotify.com/track/2jvYOUaoyzaq9RIvyaYw9r"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "KIIRASMAS",
-        "url": "https://open.spotify.com/album/59Bz9tbhqzqj5IgQP0x5kV"
-      },
-      "artists": [
-        {
-          "name": "KIIRAS",
-          "url": "https://open.spotify.com/artist/21reDxe0sRtmiUmBIfffaZ"
-        }
-      ],
-      "duration_ms": 213000,
-      "name": "KIIRASMAS",
-      "url": "https://open.spotify.com/track/4ZS0ihT9lEzL4MKjDip7N5"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "Christmas Time",
-        "url": "https://open.spotify.com/album/2iiAglDTCM1gUDjdPwpXFA"
-      },
-      "artists": [
-        {
-          "name": "KyoungSeo",
-          "url": "https://open.spotify.com/artist/4rxWm4OrS8IRQ3YxDUwnJA"
-        }
-      ],
-      "duration_ms": 230253,
-      "name": "Christmas Time",
-      "url": "https://open.spotify.com/track/3ctivX3Mw4AbJe7CVMXCAh"
-    },
-    {
-      "added_at": "2026-12-24 09:29:55",
-      "album": {
-        "name": "BDAY RECORD : 1222",
-        "url": "https://open.spotify.com/album/2jN76J5Gcfw5LsOUl2YJhc"
-      },
-      "artists": [
-        {
-          "name": "Moon Byul",
-          "url": "https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "Our Winter",
-      "url": "https://open.spotify.com/track/0pnymR7gCI1yWhIPiJ7d2i"
     }
   ],
   "unique_name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",

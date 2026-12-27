@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 161970,
+  "num_followers": 161962,
   "original_name": "This Is Aline Barros",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayxggAAAAAAcMP9x7yCbKHw0XkNgqxch",
+  "snapshot_id": "ay2yAAAAAACXIYdSrWss+u5Ox1RqSYfc",
   "tracks": [
     {
       "added_at": null,
@@ -691,6 +691,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Em Meio a Tua Gl\u00f3ria",
+        "url": "https://open.spotify.com/album/3pGVDzXoAt8yRQYV1Ex17s"
+      },
+      "artists": [
+        {
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        }
+      ],
+      "duration_ms": 256202,
+      "name": "Em Meio a Tua Gl\u00f3ria",
+      "url": "https://open.spotify.com/track/4cUldPw6AlaiU4uiPiXm5o"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "COMUNH\u00c3O - Fernandinho Em Casa, vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/0bDmTYJxrUlLdVEWdtsyg5"
       },
@@ -743,22 +759,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tem Que Haver Mais",
-        "url": "https://open.spotify.com/album/6vnoBJ5LAM8CQMNKrqPC96"
-      },
-      "artists": [
-        {
-          "name": "Aline Barros",
-          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        }
-      ],
-      "duration_ms": 359040,
-      "name": "Tem Que Haver Mais",
-      "url": "https://open.spotify.com/track/3W3ZsM73DdsgCUcIpMCtXe"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Simples Assim (Ao Vivo)",
         "url": "https://open.spotify.com/album/1L7kgbWgsfOvuBLWvN78bW"
       },
@@ -779,8 +779,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Em Meio a Tua Gl\u00f3ria",
-        "url": "https://open.spotify.com/album/3pGVDzXoAt8yRQYV1Ex17s"
+        "name": "Tem Que Haver Mais",
+        "url": "https://open.spotify.com/album/6vnoBJ5LAM8CQMNKrqPC96"
       },
       "artists": [
         {
@@ -788,9 +788,9 @@
           "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
         }
       ],
-      "duration_ms": 256202,
-      "name": "Em Meio a Tua Gl\u00f3ria",
-      "url": "https://open.spotify.com/track/4cUldPw6AlaiU4uiPiXm5o"
+      "duration_ms": 359040,
+      "name": "Tem Que Haver Mais",
+      "url": "https://open.spotify.com/track/3W3ZsM73DdsgCUcIpMCtXe"
     },
     {
       "added_at": null,
