@@ -910,7 +910,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 277105,
       "name": "El Robot",
       "url": "https://open.spotify.com/track/3GpAxhaS9Lc4WN3VeE1X4D"
@@ -1260,10 +1260,28 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 182726,
       "name": "Lo Que Pesa Mi Palabra",
       "url": "https://open.spotify.com/track/22CX8X60Firyrc65cnVceL"
+    },
+    {
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167114,
+      "name": "Lonche",
+      "url": "https://open.spotify.com/track/2DWZndLFkTTG1YGIc4DpMF"
     },
     {
       "album": {
@@ -2018,6 +2036,24 @@
       "duration_ms": 228379,
       "name": "Sobre Mis Pies",
       "url": "https://open.spotify.com/track/4mnveTVKzkbkT23GBDfRnj"
+    },
+    {
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224885,
+      "name": "Suerte Para Todos",
+      "url": "https://open.spotify.com/track/6B5lNf3e5nL9t470IWzBlE"
     },
     {
       "album": {

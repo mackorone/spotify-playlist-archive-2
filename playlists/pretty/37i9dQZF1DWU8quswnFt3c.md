@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 
 > Best EQUAL tracks from 2026 as determined by our editors\. Cover: ADÉLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,015,991 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,015,925 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,8 +33,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 | 23 | [Che fastidio!](https://open.spotify.com/track/1k3pzheXrbtHgvvOsQeMkU) | [Ditonellapiaga](https://open.spotify.com/artist/7HtzacrJpksCiS6qHypb8l) | [Che fastidio!](https://open.spotify.com/album/1sIUqfQsBmRIlSmhDnkB0u) | 3:14 |
 | 24 | [Champagne](https://open.spotify.com/track/4sQRdcGkzlTL6zHGZH1RZt) | [Suzane](https://open.spotify.com/artist/00CTomLgA78xvwEwL0woWx) | [Millénium](https://open.spotify.com/album/2ouSVI0YALXE1GjD1pHoot) | 3:09 |
 | 25 | [BH](https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [assumo os riscos](https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5) | 2:37 |
-| 26 | [Pair of Dice](https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj) | [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [Pair of Dice](https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL) | 4:29 |
-| 27 | [Bottles & Lights](https://open.spotify.com/track/5SmgfoGrzf8y6FWvQtBhlt) | [Chxrry](https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ), [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E) | [U, Me & My Ego](https://open.spotify.com/album/57esSZdPuChqy2bso66lwX) | 3:25 |
+| 26 | [Bottles & Lights](https://open.spotify.com/track/5SmgfoGrzf8y6FWvQtBhlt) | [Chxrry](https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ), [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E) | [U, Me & My Ego](https://open.spotify.com/album/57esSZdPuChqy2bso66lwX) | 3:25 |
+| 27 | [Pair of Dice](https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj) | [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [Pair of Dice](https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL) | 4:29 |
 | 28 | [LET IT B](https://open.spotify.com/track/75W4r7XzGhlgSWSRbVO3oa) | [bambi](https://open.spotify.com/artist/5ic8bWWvZHWf0dDBi9ThNk) | [B](https://open.spotify.com/album/7is4lQft9LA35zqfkE6YQE) | 4:18 |
 | 29 | [Talk To Me, Zara](https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk) | [Robyn](https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2), [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | [Talk To Me, Zara](https://open.spotify.com/album/5geHXgOaOjbB15V5Yx1bqM) | 3:13 |
 | 30 | [Mix Poco Yo: Sé Que Te Amo / Tu Traición / Otra Ocupa Mi Lugar / Te He Prometido \- en vivo](https://open.spotify.com/track/7AE9JOamNaZySdhVR17STR) | [Corazón Serrano](https://open.spotify.com/artist/4UuICMmKQKNyCJfBg6lFFD) | [Camino a un Sueño 2025 \(En Vivo\)](https://open.spotify.com/album/2aauaeBkAWYx4ghDcjND3k) | 6:36 |
@@ -43,8 +43,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 | 33 | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/track/3NzuLGv6JWOQ8qo8DnLSOd) | [Shae Gill](https://open.spotify.com/artist/3bWIy9AUrQdiNeS62Bp3OP), [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [Abdullah Kasumbi](https://open.spotify.com/artist/0GlE0oxdKhuakcFHkeZ7fR) | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/album/4q5WpIQxf8CdHmihsCJGmM) | 3:07 |
 | 34 | [Rehab \- Spotify Singles](https://open.spotify.com/track/2zohPykSNrLEahqVi3gKfu) | [badmómzjay](https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h) | [Rehab \- Spotify Singles](https://open.spotify.com/album/5ryoNuIzvgmHGm1mswYtq2) | 4:22 |
 | 35 | [After All](https://open.spotify.com/track/26UOQcB5QI7hzmSIz4ewol) | [Carly Rae Jepsen](https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju) | [Day and Night](https://open.spotify.com/album/1XWFzAYlF1ihMFPU4a9YQg) | 4:12 |
-| 36 | [Mudd Na Sajna](https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT) | [Madhubanti Bagchi](https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h), [Siddharth Amit Bhavsar](https://open.spotify.com/artist/2DQZm7ErqpqiT4nxF9i4a2) | [Mudd Na Sajna](https://open.spotify.com/album/5oNufrn0Td0leLDHIWw6w7) | 3:52 |
-| 37 | [Dogs](https://open.spotify.com/track/0etXcXbnJcj6xrZIWrgDnv) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [Dogs](https://open.spotify.com/album/5GBbfSqRtmtx3vqCm75uuC) | 4:56 |
+| 36 | [Dogs](https://open.spotify.com/track/0etXcXbnJcj6xrZIWrgDnv) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [Dogs](https://open.spotify.com/album/5GBbfSqRtmtx3vqCm75uuC) | 4:56 |
+| 37 | [Mudd Na Sajna](https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT) | [Madhubanti Bagchi](https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h), [Siddharth Amit Bhavsar](https://open.spotify.com/artist/2DQZm7ErqpqiT4nxF9i4a2) | [Mudd Na Sajna](https://open.spotify.com/album/5oNufrn0Td0leLDHIWw6w7) | 3:52 |
 | 38 | [Memories](https://open.spotify.com/track/403gawZsw405TxgN5LIuDp) | [Charlotte Cardin](https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK) | [Memories](https://open.spotify.com/album/7CheQyCUw5eah8GradRZ4q) | 3:04 |
 | 39 | [Wild Woman](https://open.spotify.com/track/5XteAoR1RExHpPNX6qYW8x) | [Andrea Bejar](https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8) | [Wild Woman](https://open.spotify.com/album/1qwhMXeDjwOFlqt3mYGKX6) | 2:59 |
 | 40 | [PARTY](https://open.spotify.com/track/1oRovB4I1ZmRMkk8qoouBr) | [Goldie Boutilier](https://open.spotify.com/artist/392WuM1Yb4QRI0GG4epyn5) | [PARTY](https://open.spotify.com/album/7GsDyPuQvAeuIAukkjV69V) | 3:37 |

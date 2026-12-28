@@ -1678,7 +1678,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 246838,
       "name": "can we go back?",
       "url": "https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34"
@@ -2526,7 +2526,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 237226,
       "name": "Dwell In The House",
       "url": "https://open.spotify.com/track/3Qo5Y6SA4fRJLmQ1DqLuWH"
@@ -7042,7 +7042,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 276517,
       "name": "Mothers Womb",
       "url": "https://open.spotify.com/track/0v7tqM086OM3qguLPv79Zl"
@@ -10758,6 +10758,28 @@
       "duration_ms": 231182,
       "name": "Trust In God / Blessed Assurance",
       "url": "https://open.spotify.com/track/3V4YXdFvGT2ycg1JIcLwFR"
+    },
+    {
+      "album": {
+        "name": "Trust In You",
+        "url": "https://open.spotify.com/album/7tq3wDPppOklp8W6TQ2ybD"
+      },
+      "artists": [
+        {
+          "name": "SON.",
+          "url": "https://open.spotify.com/artist/4mA4iGdnkLQWW3klqWHbsJ"
+        },
+        {
+          "name": "Maddi Jane",
+          "url": "https://open.spotify.com/artist/6p0HFtE6QhdHNY1H4Nk0mo"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178664,
+      "name": "Trust In You",
+      "url": "https://open.spotify.com/track/7ePDyEUH3WKahPIyJrAaPo"
     },
     {
       "album": {

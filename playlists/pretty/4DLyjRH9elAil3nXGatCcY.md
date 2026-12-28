@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4DLyjRH9elAil3nXGatCcY.md) - [plain]
 
 > 
 
-[Melody](https://open.spotify.com/user/lemo1sgsji7o3jac2spebn5ih) - 7,544 likes - 603 songs - 1 day 15 hr 22 min
+[Melody](https://open.spotify.com/user/lemo1sgsji7o3jac2spebn5ih) - 7,545 likes - 605 songs - 1 day 15 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -611,5 +611,7 @@ pretty - [cumulative](/playlists/cumulative/4DLyjRH9elAil3nXGatCcY.md) - [plain]
 | 601 | [Vampires \- Instrumental](https://open.spotify.com/track/1y4b0aF5jQaBUXLbMxVEPE) | [The Midnight](https://open.spotify.com/artist/2NFrAuh8RQdQoS7iYFbckw) | [Endless Summer \(The Instrumentals\)](https://open.spotify.com/album/6Ps5rLCGCHuQvLXHnhsW9j) | 5:15 |
 | 602 | [bag TF up](https://open.spotify.com/track/5moS96HyivwASueSMzhSBh) | [bbno$](https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz) | [bbno$](https://open.spotify.com/album/6NnOcPG7uLUSpJTS83Ra1T) | 2:36 |
 | 603 | [Like Honey](https://open.spotify.com/track/2CfOTSCzWFllw51O6oWaP1) | [Dixon Dallas](https://open.spotify.com/artist/2xmmjD4GfeJ5BRueLvPqec) | [Like Honey](https://open.spotify.com/album/7okzfPuBOWY1q774CvjSfu) | 2:47 |
+| 604 | [The Hero of Rhyme](https://open.spotify.com/track/6VqDlTqw5zsuJ4GJ34s5fT) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Player Select](https://open.spotify.com/album/6y8858Db8Mr8ufCBlhaXxO) | 1:57 |
+| 605 | [It's Dangerous to Go Alone](https://open.spotify.com/track/15NZOot78g0uXpgf4ZacZW) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Starbomb Ex Plus Alpha](https://open.spotify.com/album/2R3kcBGdsR1Ep6aXbUwfI3) | 2:41 |
 
-Snapshot ID: `AAABoYHVhJCXpMALUEnh0GKstLTtPUlf`
+Snapshot ID: `AAABo/Kaemoq0IwJkOnI/sMdQdLehxdd`

@@ -4,7 +4,7 @@
 
 > 新進気鋭の邦ロックサウンドをひとつのプレイリストに。cover: なきごと
 
-2,113 songs - 5 day 7 hr 43 min
+2,114 songs - 5 day 7 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1424,6 +1424,7 @@
 | [マリーミー・マリーユー](https://open.spotify.com/track/79wYL180gWrkKx6aTq7gSc) | [the shes gone](https://open.spotify.com/artist/689D5sYXTKmpBXqAkAu0H7) | [マリーミー・マリーユー](https://open.spotify.com/album/6cpLYzk9KdbGySD82MwhfJ) | 4:16 | 2026-06-02 | 2026-07-15 |
 | [マンガパンチ！](https://open.spotify.com/track/77sCfUnPzZuxgpnLvYzJlU) | [I was born](https://open.spotify.com/artist/06mhRcKAyG22X6wKdMhUhv) | [マンガパンチ！](https://open.spotify.com/album/52nVitisMtbpvB06zlsM13) | 3:17 | 2024-07-16 | 2024-07-31 |
 | [マーガレット](https://open.spotify.com/track/2Bkkl5nQXfApA8gZAGumqZ) | [Blue Mash](https://open.spotify.com/artist/1qG4m6PAWqUuJ2b3Ahfr07) | [マーガレット](https://open.spotify.com/album/4kImCH3F6sEZW4dUJcKG6R) | 4:20 | 2024-03-26 | 2024-04-03 |
+| [ミザール](https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5) | [Gum\-9](https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn) | [ミザール](https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j) | 4:27 | 2026-12-22 |  |
 | [ミスター・ブルースカイ](https://open.spotify.com/track/6glcoO077gTGhgdVI9X5wA) | [Macaroni Empitsu](https://open.spotify.com/artist/1t17z3vfuc82cxSDMrvryJ) | [CHOSYOKU](https://open.spotify.com/album/4oal4axj41REAu9bIHvsXF) | 3:53 | 2026-02-17 |  |
 | [ミス・ユー](https://open.spotify.com/track/3LW6M3h8HYoqb0jZEmFuJV) | [shytaupe](https://open.spotify.com/artist/26JbIcCELE7o1nl8pw6Vlg) | [ミス・ユー](https://open.spotify.com/album/5w8p6TNNeM2YOY1uDVrFAT) | 3:43 | 2026-01-13 | 2026-05-13 |
 | [ミックス](https://open.spotify.com/track/5sAf1YOrqP7t4uMng90FWR) | [マルシィ](https://open.spotify.com/artist/7oQ6zxSp4eQjvVkk9rGIDV) | [ミックス](https://open.spotify.com/album/2IrEhqLiVmJZRgSY4W0djK) | 3:29 | 2023-08-15 | 2023-10-12 |
@@ -1592,7 +1593,7 @@
 | [占いたいっ！](https://open.spotify.com/track/5rHgmWM65vFy5b0lk3O5Eu) | [三四少女](https://open.spotify.com/artist/5vvyC8VELrIam8i6hKfyBS) | [占いたいっ！](https://open.spotify.com/album/0Z7AfFQIwR8pRkBZLJLEFn) | 4:24 | 2026-02-11 | 2026-03-04 |
 | [卵と牛乳とレコード](https://open.spotify.com/track/1wfRPHwKj5lQA4tLjHKqVp) | [セブンス・ベガ](https://open.spotify.com/artist/4vTpw8jh1edDWj0ATZYgd7) | [卵と牛乳とレコード](https://open.spotify.com/album/7FjJs5TXU71fhxuU06zpGX) | 3:58 | 2025-04-08 | 2025-04-16 |
 | [反抗の声明 \-Re:Parade\-](https://open.spotify.com/track/0A397RxgzP4w4uX9u9UXC2) | [Broken my toybox](https://open.spotify.com/artist/029Mw3yRazj0XYdWr72c61) | [反抗の声明 \-Re:Parade\-](https://open.spotify.com/album/0A9lGg90QH1IroTp2lOUkS) | 4:27 | 2026-09-15 | 2026-09-23 |
-| [口笛](https://open.spotify.com/track/6uokerjdzAIjWNJbyL9Sy6) | [SATOH](https://open.spotify.com/artist/5JHlNfEowjO3TBglD42vAi) | [口笛](https://open.spotify.com/album/1h2F6gDLtH6SY2Tz0cZYdK) | 3:17 | 2026-11-03 |  |
+| [口笛](https://open.spotify.com/track/6uokerjdzAIjWNJbyL9Sy6) | [SATOH](https://open.spotify.com/artist/5JHlNfEowjO3TBglD42vAi) | [口笛](https://open.spotify.com/album/1h2F6gDLtH6SY2Tz0cZYdK) | 3:17 | 2026-11-03 | 2026-12-28 |
 | [可愛いユナちゃん](https://open.spotify.com/track/51Wglv2PINrDBmgjFBZAet) | [超☆社会的サンダル](https://open.spotify.com/artist/6T3QAYc6bkesA1o8mCc7G4) | [可愛いユナちゃん](https://open.spotify.com/album/2Tq9r4PxlmsRHur9umG7Aw) | 3:59 | 2023-11-21 | 2023-11-29 |
 | [右手](https://open.spotify.com/track/1gRsOSSymSwU4hsFprUehA) | [ペルシカリア](https://open.spotify.com/artist/4FdJpSAmMOX4yoYTAzjLKB) | [右手](https://open.spotify.com/album/61ux780J09g4pu6ROMBpkM) | 2:52 | 2025-02-18 | 2025-02-26 |
 | [合鍵とアイロニー](https://open.spotify.com/track/6Ne6n6vGbAy8yVULukUSZg) | [yutori](https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0) | [合鍵とアイロニー](https://open.spotify.com/album/3ydU0e13X6At2DnAsNG1Qf) | 2:52 | 2024-12-17 | 2025-04-02 |

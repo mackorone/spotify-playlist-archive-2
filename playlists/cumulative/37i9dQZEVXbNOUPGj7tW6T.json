@@ -1168,7 +1168,7 @@
       ],
       "date_added": "2023-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -4920,7 +4920,7 @@
       ],
       "date_added": "2024-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 168751,
       "name": "Cumbia Francesa",
       "url": "https://open.spotify.com/track/1JctrSKhY0vXXdMc9cTNiq"
@@ -6588,7 +6588,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 235760,
       "name": "El Tel\u00e9fono",
       "url": "https://open.spotify.com/track/6viC2tfK0mf86pcqxIoUOG"
@@ -7536,7 +7536,7 @@
       ],
       "date_added": "2024-01-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 174329,
       "name": "Faltan 5 Pa' las 12",
       "url": "https://open.spotify.com/track/17Kwdd9xubJr27UVruMPGf"
@@ -7692,7 +7692,7 @@
       ],
       "date_added": "2023-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 181794,
       "name": "Feliz Navidad",
       "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
@@ -9304,7 +9304,7 @@
       ],
       "date_added": "2024-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 130973,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
@@ -9482,7 +9482,7 @@
       ],
       "date_added": "2025-01-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 199114,
       "name": "KLOuFRENS",
       "url": "https://open.spotify.com/track/4MUrUT38U98olfnyzMBCzm"
@@ -9562,7 +9562,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 207533,
       "name": "L a k e n o s h i",
       "url": "https://open.spotify.com/track/6OoYmAP9oZtBiSomWpDTWP"
@@ -9766,7 +9766,7 @@
       ],
       "date_added": "2022-01-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 242573,
       "name": "LA CANCI\u00d3N",
       "url": "https://open.spotify.com/track/0fea68AdmYNygeTGI4RC18"
@@ -9990,7 +9990,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 164970,
       "name": "La Historia de Nuestro Amor",
       "url": "https://open.spotify.com/track/7KBJIDzn7Cu5BccZeHHbJF"
@@ -10420,7 +10420,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 249608,
       "name": "La player (Bandolera)",
       "url": "https://open.spotify.com/track/0VKkyBKCXyR99navhVRqcP"
@@ -10766,7 +10766,7 @@
       ],
       "date_added": "2024-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -13210,7 +13210,7 @@
       ],
       "date_added": "2024-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 259825,
       "name": "Navidad Sin Ti",
       "url": "https://open.spotify.com/track/7EuZwFgnxU17qwyaEPRKJN"
@@ -14049,6 +14049,28 @@
     },
     {
       "album": {
+        "name": "Oh Galega da Porra | Meu V\u00edcio \u00e9 Galega",
+        "url": "https://open.spotify.com/album/7Bi6yQwOyGJ3F2euoBirvB"
+      },
+      "artists": [
+        {
+          "name": "Iguzin",
+          "url": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135724,
+      "name": "Oh Galega da Porra | Meu V\u00edcio \u00e9 Galega",
+      "url": "https://open.spotify.com/track/5N0l5s1Vco8jDiNuQrUEbo"
+    },
+    {
+      "album": {
         "name": "Ohnana",
         "url": "https://open.spotify.com/album/3IdVqIfyLPqxPZusYgifLo"
       },
@@ -14340,7 +14362,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 236000,
       "name": "Oye Mi Lola",
       "url": "https://open.spotify.com/track/1NxxVAALfAbxVJ0IxP6Fx7"
@@ -16850,7 +16872,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 183170,
       "name": "Recordar\u00e1s que te amo - \u00c9xitos Sudam\u00e9rica",
       "url": "https://open.spotify.com/track/3MGnmGjGVg0HjDI6R0PnBk"
@@ -16910,6 +16932,68 @@
       "duration_ms": 231594,
       "name": "Reloj",
       "url": "https://open.spotify.com/track/4loQgPwJHocL3dFwLfjb1J"
+    },
+    {
+      "album": {
+        "name": "Resenha 011",
+        "url": "https://open.spotify.com/album/1LhebDO6XtaZgHniXxYL6q"
+      },
+      "artists": [
+        {
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        },
+        {
+          "name": "Mc Livinho",
+          "url": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
+        },
+        {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "Mc Don Juan",
+          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        },
+        {
+          "name": "Davi Motta",
+          "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "name": "Iguzin",
+          "url": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+        },
+        {
+          "name": "Mc Davi",
+          "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
+        },
+        {
+          "name": "MC Dricka",
+          "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
+        },
+        {
+          "name": "MC Mari",
+          "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
+        },
+        {
+          "name": "Mc Lele JP",
+          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Gaab",
+          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 489489,
+      "name": "Resenha 011",
+      "url": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc"
     },
     {
       "album": {
@@ -18234,7 +18318,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 205021,
       "name": "Siempre Te Amare",
       "url": "https://open.spotify.com/track/2cadquw1ayrXx5RBSnWge5"
@@ -18524,7 +18608,7 @@
       ],
       "date_added": "2024-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 307910,
       "name": "Sola (Remix)",
       "url": "https://open.spotify.com/track/5q2JbCNi4FcnglgPfxcV65"
@@ -18948,7 +19032,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 183529,
       "name": "SUPERESTRELLA",
       "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47"
@@ -19028,7 +19112,7 @@
       ],
       "date_added": "2026-03-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 159007,
       "name": "SWIM",
       "url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712"
@@ -19359,6 +19443,24 @@
     },
     {
       "album": {
+        "name": "Te Imagino",
+        "url": "https://open.spotify.com/album/5wlpcIXWRQQ2IrpvKkGSzN"
+      },
+      "artists": [
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251639,
+      "name": "Te Imagino",
+      "url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4"
+    },
+    {
+      "album": {
         "name": "EL \u00daLTIMO TOUR DEL MUNDO",
         "url": "https://open.spotify.com/album/2d9BCZeAAhiZWPpbX9aPCW"
       },
@@ -19432,7 +19534,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 177841,
       "name": "Te Quiero Asi",
       "url": "https://open.spotify.com/track/372WH7eXbJKJX37iYPeqvR"
@@ -19486,7 +19588,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 182112,
       "name": "Te Voy Amar",
       "url": "https://open.spotify.com/track/0HOSWmsBBeTK7atAoC0yd2"
@@ -19914,7 +20016,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 151929,
       "name": "Tirar la Casa por la Ventana",
       "url": "https://open.spotify.com/track/0T77HhY5ImqWy8iL7odnu4"
@@ -19992,7 +20094,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 367680,
       "name": "Toda - Remix",
       "url": "https://open.spotify.com/track/6RRnUWV7wemVRFZjPRQo66"
@@ -20170,7 +20272,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 200013,
       "name": "Tomame O Dejame",
       "url": "https://open.spotify.com/track/5IuY6IXvQPdrxB45f1gLvL"
@@ -20392,7 +20494,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 225880,
       "name": "Tu Boda",
       "url": "https://open.spotify.com/track/5mp6OBKCAjN4UYRvhOuUze"
@@ -21646,7 +21748,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 235336,
       "name": "VeLD\u00c1",
       "url": "https://open.spotify.com/track/7d6yK8v8J484SWH5prIQiE"
@@ -23036,7 +23138,7 @@
       ],
       "date_added": "2025-05-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 216506,
       "name": "\u2060LUCES DE COLORES",
       "url": "https://open.spotify.com/track/5dDlknAL9imbXXl7uG7oqe"

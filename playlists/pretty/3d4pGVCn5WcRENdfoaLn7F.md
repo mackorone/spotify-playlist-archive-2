@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,019 likes - 71 songs - 4 hr 2 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,022 likes - 72 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,5 +79,6 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 69 | [Truth or Dare](https://open.spotify.com/track/6RAD7Lin0BQtx21XcsthS7) | [JOLEY](https://open.spotify.com/artist/2cXxoIGWmm4vhzkC9DWoVH) | [Truth or Dare](https://open.spotify.com/album/2rwFawNZlTdW2AnfZPeXb5) | 2:35 |
 | 70 | [Be Right Here](https://open.spotify.com/track/5bb4mLHW4JaJjLB7z9Pu38) | [Dave Christen](https://open.spotify.com/artist/3pLpSZzfhqSloT7Cidly8l) | [Be Right Here](https://open.spotify.com/album/5jjjFyrWKTaATTx3P4UtHs) | 4:09 |
 | 71 | [Symptoms of You](https://open.spotify.com/track/2JpOjYurMmAaEZGpM8SFnO) | [Rich Packman](https://open.spotify.com/artist/0QCcrb1f3NFZleDodMIMU7) | [Symptoms of You](https://open.spotify.com/album/3FzbJenoiPOrEzbpIWqNBP) | 3:16 |
+| 72 | [Gone Away](https://open.spotify.com/track/2PDumeUwrnTGOUQXRbrR4S) | [Aura Davis](https://open.spotify.com/artist/7phDlcL0THknSVzXipd3Vf) | [Eloquently Aggressive](https://open.spotify.com/album/5c4wVbOikXsC6TJPQldCvV) | 3:25 |
 
-Snapshot ID: `AAAES3Lri7ZSYc9JN/uMaEgXH4ZbfdnQ`
+Snapshot ID: `AAAETPTpZ2S5sWvtKVkgTa+MFtx/QSml`

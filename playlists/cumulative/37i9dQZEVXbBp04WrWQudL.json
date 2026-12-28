@@ -64,7 +64,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 142851,
       "name": "A Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/0Thd4rR9nOMaO1XgOFkGZq"
@@ -582,7 +582,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 244543,
       "name": "Baby It's Cold Outside (duet with Michael Bubl\u00e9)",
       "url": "https://open.spotify.com/track/2J3Z1fvpSqffU7XNjf5qEv"
@@ -618,7 +618,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 189924,
       "name": "Babydoll",
       "url": "https://open.spotify.com/track/0Lsu4kjV6NSxOLaYh1nL97"
@@ -796,7 +796,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 126911,
       "name": "BATE COXA",
       "url": "https://open.spotify.com/track/6GhMk1USRZ7O6zBbNQRweX"
@@ -822,7 +822,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 227986,
       "name": "BbY WOW",
       "url": "https://open.spotify.com/track/2d4FSdKcsMiKVFKBcZxs2f"
@@ -1231,6 +1231,28 @@
     },
     {
       "album": {
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2SFKuM7GFghMGa2VjkkKNi"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 322375,
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/0eECJZU7xI18CQqql6xUSb"
+    },
+    {
+      "album": {
         "name": "Cadeira Cativa",
         "url": "https://open.spotify.com/album/7uv43FOieujx1hKPcALPyf"
       },
@@ -1412,7 +1434,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 261461,
       "name": "Christmas Lights",
       "url": "https://open.spotify.com/track/00feZWO2H1q1Yh8HgOGS43"
@@ -1430,7 +1452,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 224757,
       "name": "Christmas Tree Farm",
       "url": "https://open.spotify.com/track/7iRXha1jqlcRjUJOxnTunK"
@@ -1878,7 +1900,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 237504,
       "name": "Dai Dai",
       "url": "https://open.spotify.com/track/59ulCNXlrxTeZ86ZshGkS8"
@@ -1940,6 +1962,28 @@
       "duration_ms": 278378,
       "name": "De Lejitos - Remix",
       "url": "https://open.spotify.com/track/0Yfh01HYCPRmp6k4iJWKvO"
+    },
+    {
+      "album": {
+        "name": "deaf note",
+        "url": "https://open.spotify.com/album/2KCH1StLpcC3mK5qwDz89s"
+      },
+      "artists": [
+        {
+          "name": "Ken Carson",
+          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+        },
+        {
+          "name": "Playboi Carti",
+          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199540,
+      "name": "deaf note",
+      "url": "https://open.spotify.com/track/4HGzr0CrVgNIKxYptGBBWl"
     },
     {
       "album": {
@@ -2106,7 +2150,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 257010,
       "name": "Do They Know It's Christmas? - Video (Version C)",
       "url": "https://open.spotify.com/track/0uxsKQUWS7xUKOgZXcV2Eo"
@@ -3272,7 +3316,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 158592,
       "name": "Happy Holiday / The Holiday Season",
       "url": "https://open.spotify.com/track/5rPEGNkJRZmCgbhaQja1yV"
@@ -3584,7 +3628,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 209088,
       "name": "Housewife",
       "url": "https://open.spotify.com/track/7C6i75mzAOyJz1K3nqgMAr"
@@ -3602,7 +3646,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 219690,
       "name": "Housewife - Live from The Victoria's Secret Fashion Show 2026",
       "url": "https://open.spotify.com/track/61LsiYvjx6R4taEZUOyWQb"
@@ -3790,7 +3834,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 179971,
       "name": "I Saw Mommy Kissing Santa Claus",
       "url": "https://open.spotify.com/track/6rwQIk7DUid9WAe6duT5dm"
@@ -3880,7 +3924,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 295850,
       "name": "I Wish It Could Be Christmas Everyday",
       "url": "https://open.spotify.com/track/1j58ZEB0F1DpZdLh6hyUtE"
@@ -4182,7 +4226,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 130175,
       "name": "Jingle Bell Rock - Daryl's Version - HD",
       "url": "https://open.spotify.com/track/2MZwI4aZpLbH7E8RSdk09W"
@@ -4656,7 +4700,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 135841,
       "name": "Little Saint Nick",
       "url": "https://open.spotify.com/track/57LOIKnRcgotXfRU3x4i9D"
@@ -5150,7 +5194,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 180674,
       "name": "Mele Kalikimaka",
       "url": "https://open.spotify.com/track/0q5f1nSTpzR4uibdsmLdkn"
@@ -5226,7 +5270,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 199423,
       "name": "Merry Christmas, Please Don't Call",
       "url": "https://open.spotify.com/track/7lQiIv27atvJgcKaoC7e8V"
@@ -5898,7 +5942,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 257088,
       "name": "One More Sleep",
       "url": "https://open.spotify.com/track/2Kzz4Y2aofHVLZcPMH5Ud1"
@@ -6314,7 +6358,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 149418,
       "name": "Postinho de Gasolina",
       "url": "https://open.spotify.com/track/6UZq14fcGEzuMvnryb02He"
@@ -6404,7 +6448,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 92821,
       "name": "P\u00f3s - Ao Vivo",
       "url": "https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH"
@@ -6574,7 +6618,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 444992,
       "name": "Resenha dos Amigos 4.0",
       "url": "https://open.spotify.com/track/5YyNgNIPA4V1Zz4I2TfZ3T"
@@ -6650,7 +6694,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 166299,
       "name": "Romansexx del Ruido",
       "url": "https://open.spotify.com/track/5k7YbzaNBXaZykwdim92Jf"
@@ -6694,7 +6738,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 136424,
       "name": "Rudolph The Red-Nosed Reindeer",
       "url": "https://open.spotify.com/track/4LKMdxVOqZOGxck4ZeiD7h"
@@ -6788,7 +6832,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 138054,
       "name": "Santa Claus Is Coming To Town",
       "url": "https://open.spotify.com/track/18aKzQhm9NQV7TwoSZICty"
@@ -6824,7 +6868,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 187237,
       "name": "Santa Claus Is Coming To Town",
       "url": "https://open.spotify.com/track/2r6v49BTQJCLIemZBYmwk5"
@@ -7124,7 +7168,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 147840,
       "name": "Silver Bells",
       "url": "https://open.spotify.com/track/1yNMCngld4jKwDRG5MYEiU"
@@ -7548,7 +7592,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 208298,
       "name": "Stop The Wedding!",
       "url": "https://open.spotify.com/track/4aMJ34GZtHbDu5rolkF0Hy"
@@ -7726,7 +7770,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 114708,
       "name": "Suzuki (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"
@@ -7824,7 +7868,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 187711,
       "name": "take me home (4 christmas)",
       "url": "https://open.spotify.com/track/5ILgxqmRS3ST1nXlAFnAr2"
@@ -7918,7 +7962,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 175330,
       "name": "The Christmas Song",
       "url": "https://open.spotify.com/track/0LK7S2EhGB144TOdZoLnSx"
@@ -7972,7 +8016,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 170880,
       "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
       "url": "https://open.spotify.com/track/7cHl0IFDvszPoC7paK38eB"
@@ -8012,7 +8056,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 210458,
       "name": "The Governor's Waltz - Live at Electric Lady",
       "url": "https://open.spotify.com/track/0ZkiAfyLsztEgF0AWapFet"
@@ -8084,7 +8128,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 157802,
       "name": "The Happy Song",
       "url": "https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP"
@@ -8160,7 +8204,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 245333,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/2mlhZ7lNgH1ExRHwuOknUy"
@@ -8562,7 +8606,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 219840,
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
       "url": "https://open.spotify.com/track/4bDuMySQigKCs7SdvqA0p6"
@@ -8580,7 +8624,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 290718,
       "name": "Vuelve",
       "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"
@@ -8926,7 +8970,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 189043,
       "name": "You're Under Arrest",
       "url": "https://open.spotify.com/track/74NlZddGvBw0RfEXR0hDje"

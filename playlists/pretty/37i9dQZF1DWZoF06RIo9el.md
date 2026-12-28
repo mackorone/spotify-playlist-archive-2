@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 
 > Las favoritas de diciembre 2026\. Cover: Hamilton & Sech
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,532,042 likes - 55 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,531,854 likes - 55 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,22 +46,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 | 36 | [Príncipe](https://open.spotify.com/track/2b39GNmHpEx0RRbKNJEdlf) | [Blua](https://open.spotify.com/artist/43Vc14K5S0k4Vt34OpVFdM) | [Príncipe](https://open.spotify.com/album/7pgIrWQsslCCYVKvXSxcb9) | 3:01 |
 | 37 | [Con Esos Celos](https://open.spotify.com/track/63LvRvvdM73126Ye2Sbsdt) | [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [Con Esos Celos](https://open.spotify.com/album/6d1eXu99bHIaP9NgVz4Y6H) | 2:13 |
 | 38 | [Barbie](https://open.spotify.com/track/5ZJPlwaqxs7yX7Aqe0TTgJ) | [Huan62](https://open.spotify.com/artist/08yYd8o1CrOjIpGHP2I6zU) | [62 GANG](https://open.spotify.com/album/3lq6BbV7iqzrC50JTzs9Pu) | 1:27 |
-| 39 | [DR\. STRANGE](https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8) | [Anakin Larios](https://open.spotify.com/artist/4odik7BzbLv2khRorJG2Lh), [Diferente Nivel](https://open.spotify.com/artist/5dHdCFMXwl9JofjKjS1MW0) | [DR\. STRANGE](https://open.spotify.com/album/67WRjyo3MxIFQ1iAd2tPrz) | 2:43 |
-| 40 | [siete veces](https://open.spotify.com/track/0hG1rclLdrv3OzVWimq6dO) | [feel trip.](https://open.spotify.com/artist/7ysdcHcrr06qQJ1BL0dKVU) | [feel trip.](https://open.spotify.com/album/0ulcvQush73hnL6XY3odm7) | 2:25 |
+| 39 | [siete veces](https://open.spotify.com/track/0hG1rclLdrv3OzVWimq6dO) | [feel trip.](https://open.spotify.com/artist/7ysdcHcrr06qQJ1BL0dKVU) | [feel trip.](https://open.spotify.com/album/0ulcvQush73hnL6XY3odm7) | 2:25 |
+| 40 | [DR\. STRANGE](https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8) | [Anakin Larios](https://open.spotify.com/artist/4odik7BzbLv2khRorJG2Lh), [Diferente Nivel](https://open.spotify.com/artist/5dHdCFMXwl9JofjKjS1MW0) | [DR\. STRANGE](https://open.spotify.com/album/67WRjyo3MxIFQ1iAd2tPrz) | 2:43 |
 | 41 | [Todo Baila \(feat\. M\. Ward\)](https://open.spotify.com/track/2rkUvywotsLZBxHg4L6YP2) | [Silvana Estrada](https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7), [M\. Ward](https://open.spotify.com/artist/6nXSnNEdLuKTzAQozRtqiI) | [Vendrán Suaves Lluvias \(y el tiempo prudente\)](https://open.spotify.com/album/2yhcXITwUBTEAs3g3l5AXB) | 2:53 |
 | 42 | [bark bark bark](https://open.spotify.com/track/6Ik4yw27YQfVhhTt1tOtmV) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [bark bark bark](https://open.spotify.com/album/0PindUKbZh2ZFkgILpvTH6) | 2:26 |
 | 43 | [SOBREVALORADO](https://open.spotify.com/track/5d4A5YskfqBAFcIAny3zVm) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp) | [CARISMA](https://open.spotify.com/album/0AAfjNV5Nf9ATaMKXR5fQt) | 3:03 |
 | 44 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
 | 45 | [De Cero](https://open.spotify.com/track/3nr0sRIoRugpqeF1PUYt6k) | [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [De Cero](https://open.spotify.com/album/0hskREe3oBksLnJHnawkk6) | 2:50 |
 | 46 | [me cuidas!](https://open.spotify.com/track/4Qo3BGa95WkK0wEssoM15X) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [me cuidas!](https://open.spotify.com/album/5clxHG7ty01B6ZS2Vdy0uH) | 3:12 |
-| 47 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
-| 48 | [HEELS](https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2) | [fidoisblue](https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI) | [HEELS](https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S) | 2:31 |
+| 47 | [HEELS](https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2) | [fidoisblue](https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI) | [HEELS](https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S) | 2:31 |
+| 48 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 49 | [Mercedes Rosa](https://open.spotify.com/track/0w9KWawjDKyw9p8Otdouq9) | [ZUCO OMG](https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7) | [El Más Feliz de los Tristes](https://open.spotify.com/album/3xCb1oxClCtTvz0TdQj8I0) | 3:00 |
 | 50 | [CARIÑO](https://open.spotify.com/track/6GR5SpN5QMumyDgmaGjecM) | [Melanie Santiler](https://open.spotify.com/artist/1ZN9ReUi4VKQjhzQDVV3Zk) | [LOS CISNES](https://open.spotify.com/album/557XWOuNRadtqs2rByxVuk) | 2:57 |
 | 51 | [Best Thing About You](https://open.spotify.com/track/3W5BiJJrv3dSDInp29NYbg) | [Miluhska](https://open.spotify.com/artist/7N3So4jUBd3uUbbx40TjpY) | [Best Thing About You](https://open.spotify.com/album/5FH6cnwcActIdCYprc6s7B) | 3:09 |
 | 52 | [Bashiata](https://open.spotify.com/track/1sxTOfJebwCInle9Wc0YGt) | [Chuwi](https://open.spotify.com/artist/6wF1Cz760dpdbX9RJIDpQW) | [Bashiata](https://open.spotify.com/album/52B2HnetcclvWedmBU9aQc) | 4:12 |
 | 53 | [Kamikaze](https://open.spotify.com/track/337HLzkpopP6hTZLVdoMRq) | [Caleb Calloway](https://open.spotify.com/artist/11usEAQkFE6UJwsyAKkchi) | [Kamikaze](https://open.spotify.com/album/7xTXZtNhkE0igCjsCYzyUw) | 3:28 |
-| 54 | [LA MENTIRA](https://open.spotify.com/track/6irIbX2RdQt8mJEEWPX7mE) | [Abrildefresa](https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk) | [LA MENTIRA](https://open.spotify.com/album/1vHufPTexEXLqq7eigg4ex) | 3:01 |
-| 55 | [Viento](https://open.spotify.com/track/6CyYoVfRzoOgGYbw5hGfDT) | [NTO](https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq), [Sinego](https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb) | [Viento](https://open.spotify.com/album/28V9dPDGcUekMXJ50iNlMU) | 3:05 |
+| 54 | [Viento](https://open.spotify.com/track/6CyYoVfRzoOgGYbw5hGfDT) | [NTO](https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq), [Sinego](https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb) | [Viento](https://open.spotify.com/album/28V9dPDGcUekMXJ50iNlMU) | 3:05 |
+| 55 | [LA MENTIRA](https://open.spotify.com/track/6irIbX2RdQt8mJEEWPX7mE) | [Abrildefresa](https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk) | [LA MENTIRA](https://open.spotify.com/album/1vHufPTexEXLqq7eigg4ex) | 3:01 |
 
 Snapshot ID: `AAAAAJQvbwwJ2IjT3ycszLwJofmYd2XC`

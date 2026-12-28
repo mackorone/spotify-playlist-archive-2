@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2476,
+  "num_followers": 2477,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAByw8oQXHZShtsYiWwXhpuS",
+  "snapshot_id": "ay8DgAAAAAAdgL0W5Ze5vHWyYiS+NFW3",
   "tracks": [
     {
       "added_at": null,
@@ -371,26 +371,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
-        "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
+        "name": "Debussy: Pr\u00e9ludes, Book 1, CD 125: VIII. La fille aux cheveux de lin (Arr. Spindler for Violin & Orchestra)",
+        "url": "https://open.spotify.com/album/4LnUHGoOw5snSVmCB9E2Z3"
       },
       "artists": [
         {
-          "name": "Anton\u00edn Dvo\u0159\u00e1k",
-          "url": "https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF"
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
         },
         {
-          "name": "Los Angeles Philharmonic",
-          "url": "https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU"
+          "name": "Mar\u00eda Due\u00f1as",
+          "url": "https://open.spotify.com/artist/3tzzRz6WvbIF021Ak4l2PE"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
         },
         {
           "name": "Gustavo Dudamel",
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 591586,
-      "name": "Symphony No. 8 in G Major, Op. 88, B. 163: I. Allegro con brio",
-      "url": "https://open.spotify.com/track/3Xg6nZtQsjamXL7vDrdNMl"
+      "duration_ms": 151466,
+      "name": "Pr\u00e9ludes, Book 1, CD 125: VIII. La fille aux cheveux de lin (Arr. Spindler for Violin & Orchestra)",
+      "url": "https://open.spotify.com/track/3F9BW0Y8JB7tmTRNZrIfIz"
     },
     {
       "added_at": null,
@@ -483,30 +487,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Homage to Heifetz",
-        "url": "https://open.spotify.com/album/2G6BxZBQ8C3QA0PqgPdS09"
+        "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
+        "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
       },
       "artists": [
         {
-          "name": "\u00c9douard Lalo",
-          "url": "https://open.spotify.com/artist/4kWXpaUAQNnuCcaPiwFYW1"
+          "name": "Anton\u00edn Dvo\u0159\u00e1k",
+          "url": "https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF"
         },
         {
-          "name": "Mar\u00eda Due\u00f1as",
-          "url": "https://open.spotify.com/artist/3tzzRz6WvbIF021Ak4l2PE"
-        },
-        {
-          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
-          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+          "name": "Los Angeles Philharmonic",
+          "url": "https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU"
         },
         {
           "name": "Gustavo Dudamel",
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 394160,
-      "name": "Symphonie espagnole, Op. 21: IV. Andante",
-      "url": "https://open.spotify.com/track/2xHvsR402Hr8Cb6oSA6D4R"
+      "duration_ms": 591586,
+      "name": "Symphony No. 8 in G Major, Op. 88, B. 163: I. Allegro con brio",
+      "url": "https://open.spotify.com/track/3Xg6nZtQsjamXL7vDrdNMl"
     },
     {
       "added_at": null,
@@ -591,13 +591,13 @@
     {
       "added_at": null,
       "album": {
-        "name": "Debussy: Pr\u00e9ludes, Book 1, CD 125: VIII. La fille aux cheveux de lin (Arr. Spindler for Violin & Orchestra)",
-        "url": "https://open.spotify.com/album/4LnUHGoOw5snSVmCB9E2Z3"
+        "name": "Homage to Heifetz",
+        "url": "https://open.spotify.com/album/2G6BxZBQ8C3QA0PqgPdS09"
       },
       "artists": [
         {
-          "name": "Claude Debussy",
-          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+          "name": "\u00c9douard Lalo",
+          "url": "https://open.spotify.com/artist/4kWXpaUAQNnuCcaPiwFYW1"
         },
         {
           "name": "Mar\u00eda Due\u00f1as",
@@ -612,9 +612,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 151466,
-      "name": "Pr\u00e9ludes, Book 1, CD 125: VIII. La fille aux cheveux de lin (Arr. Spindler for Violin & Orchestra)",
-      "url": "https://open.spotify.com/track/3F9BW0Y8JB7tmTRNZrIfIz"
+      "duration_ms": 394160,
+      "name": "Symphonie espagnole, Op. 21: IV. Andante",
+      "url": "https://open.spotify.com/track/2xHvsR402Hr8Cb6oSA6D4R"
     },
     {
       "added_at": null,
@@ -884,9 +884,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 707000,
-      "name": "Symphony No. 9 in E Minor, Op. 95, B. 178, \"From the New World\": II. Largo",
-      "url": "https://open.spotify.com/track/51mXEQIsErrBPKyWiEpWqn"
+      "duration_ms": 553853,
+      "name": "Symphony No. 7 in D Minor, Op. 70, B. 141: II. Poco adagio",
+      "url": "https://open.spotify.com/track/4O7rrlxcpvmNvBPSiRWQ4N"
     },
     {
       "added_at": null,
@@ -908,9 +908,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 553853,
-      "name": "Symphony No. 7 in D Minor, Op. 70, B. 141: II. Poco adagio",
-      "url": "https://open.spotify.com/track/4O7rrlxcpvmNvBPSiRWQ4N"
+      "duration_ms": 707000,
+      "name": "Symphony No. 9 in E Minor, Op. 95, B. 178, \"From the New World\": II. Largo",
+      "url": "https://open.spotify.com/track/51mXEQIsErrBPKyWiEpWqn"
     }
   ],
   "unique_name": "This Is Gustavo Dudamel",

@@ -1,29 +1,13 @@
 {
   "description": "A weekly rotation of new indie,  alternative, dreampop, electronic, postpunk and lofi music \ud83d\udc9c",
-  "num_followers": 60760,
+  "num_followers": 60761,
   "original_name": "Compact Cassette",
   "owner": {
     "name": "David Dean Burkhart",
     "url": "https://open.spotify.com/user/0z4xefp3blhykemskd7ymri3j"
   },
-  "snapshot_id": "AABvC+wupYeqK50Wm3qNQ2xxgeJvwP3o",
+  "snapshot_id": "AABvI/D37oXPpN384shmKFbSBnwif60z",
   "tracks": [
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Close to the Glass",
-        "url": "https://open.spotify.com/album/0RTY6BRUIsyJEgWbZkFj3D"
-      },
-      "artists": [
-        {
-          "name": "The Notwist",
-          "url": "https://open.spotify.com/artist/1o4xLcugkCtDDOw7POAMha"
-        }
-      ],
-      "duration_ms": 270956,
-      "name": "Kong",
-      "url": "https://open.spotify.com/track/6m9j7wMRhhQwaYNnzLu0zw"
-    },
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
@@ -139,6 +123,22 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
+        "name": "Close to the Glass",
+        "url": "https://open.spotify.com/album/0RTY6BRUIsyJEgWbZkFj3D"
+      },
+      "artists": [
+        {
+          "name": "The Notwist",
+          "url": "https://open.spotify.com/artist/1o4xLcugkCtDDOw7POAMha"
+        }
+      ],
+      "duration_ms": 270956,
+      "name": "Kong",
+      "url": "https://open.spotify.com/track/6m9j7wMRhhQwaYNnzLu0zw"
+    },
+    {
+      "added_at": "2026-12-21 07:02:11",
+      "album": {
         "name": "all my friends are idiots",
         "url": "https://open.spotify.com/album/7jePt70bu1eRQDqqmqcw25"
       },
@@ -151,22 +151,6 @@
       "duration_ms": 173962,
       "name": "all my friends are idiots",
       "url": "https://open.spotify.com/track/59yirSqWmyV9jVh9W4mTmE"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Plexus",
-        "url": "https://open.spotify.com/album/2wughsoxhyOW8V0KIo1YkO"
-      },
-      "artists": [
-        {
-          "name": "Starling",
-          "url": "https://open.spotify.com/artist/1CD5G3Yqzu1TpkqpxWFGFC"
-        }
-      ],
-      "duration_ms": 167844,
-      "name": "Sunbeam",
-      "url": "https://open.spotify.com/track/6xO3AuiGF06YyUe6yOwjor"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -187,26 +171,18 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "We Emit A Visible Light That Vanishes When We Die.",
-        "url": "https://open.spotify.com/album/3a1e4JGZq476DE4MLRvmU1"
+        "name": "Plexus",
+        "url": "https://open.spotify.com/album/2wughsoxhyOW8V0KIo1YkO"
       },
       "artists": [
         {
-          "name": "Nelson Comes To Visit",
-          "url": "https://open.spotify.com/artist/1ODxdL5aSmVFGJk7QsiCCG"
-        },
-        {
-          "name": "Superdestroyer",
-          "url": "https://open.spotify.com/artist/1BKoL492av00bPb9Vwb4HY"
-        },
-        {
-          "name": "Leave Nelson B",
-          "url": "https://open.spotify.com/artist/38qRQG1qLJ6nfK9xo8Om3R"
+          "name": "Starling",
+          "url": "https://open.spotify.com/artist/1CD5G3Yqzu1TpkqpxWFGFC"
         }
       ],
-      "duration_ms": 119798,
-      "name": "Owning Nothing Will Cost You",
-      "url": "https://open.spotify.com/track/75Ti3zq2JBvhYZMgYNJ4fB"
+      "duration_ms": 167844,
+      "name": "Sunbeam",
+      "url": "https://open.spotify.com/track/6xO3AuiGF06YyUe6yOwjor"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -523,22 +499,6 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "Stars Above",
-        "url": "https://open.spotify.com/album/34AN30D6wsgL91xTIsStpE"
-      },
-      "artists": [
-        {
-          "name": "sweet93",
-          "url": "https://open.spotify.com/artist/1bZAIpozrb4BckaTTRm52y"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "Stars Above",
-      "url": "https://open.spotify.com/track/4coOLKzvTTj7zQ9mzP3gxp"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
         "name": "Benefit of the Doubt",
         "url": "https://open.spotify.com/album/2qzAHgbwN5hCEL3rzDkMJC"
       },
@@ -551,38 +511,6 @@
       "duration_ms": 281213,
       "name": "Benefit of the Doubt",
       "url": "https://open.spotify.com/track/713NRrku8lvx6Luo8jsrKN"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "If Only",
-        "url": "https://open.spotify.com/album/1Cat1oARZGLRIfRwjU3eAC"
-      },
-      "artists": [
-        {
-          "name": "Diamond Cafe",
-          "url": "https://open.spotify.com/artist/5iy5vWoWLniL8EMg5pFRrh"
-        }
-      ],
-      "duration_ms": 208500,
-      "name": "If Only",
-      "url": "https://open.spotify.com/track/57rJWiLRAmZuqDZqcf3qsk"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Millionaire Money",
-        "url": "https://open.spotify.com/album/7vRzDaris7opeq6f4UN43N"
-      },
-      "artists": [
-        {
-          "name": "Angela Autumn",
-          "url": "https://open.spotify.com/artist/2gyodrfLfK8xF0sSaxBZXQ"
-        }
-      ],
-      "duration_ms": 182140,
-      "name": "Millionaire Money",
-      "url": "https://open.spotify.com/track/11Xej6CravthiyPLMqTvKe"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -731,6 +659,54 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
+        "name": "Blue Tin Can",
+        "url": "https://open.spotify.com/album/2z5IfrgbAr84xlxuMOc8QP"
+      },
+      "artists": [
+        {
+          "name": "Sam.Ellia",
+          "url": "https://open.spotify.com/artist/7tGc9ZOCrVdRd9cXFnQ7qs"
+        }
+      ],
+      "duration_ms": 277782,
+      "name": "Blue Tin Can",
+      "url": "https://open.spotify.com/track/4oUWTvyt8zwvksOho66t8h"
+    },
+    {
+      "added_at": "2026-12-21 07:02:11",
+      "album": {
+        "name": "Suffocation",
+        "url": "https://open.spotify.com/album/0PQfpd8vI06v6BHbQw58MA"
+      },
+      "artists": [
+        {
+          "name": "Peepland",
+          "url": "https://open.spotify.com/artist/3pwtP6E1rAtlc6ovpcNkHW"
+        }
+      ],
+      "duration_ms": 242289,
+      "name": "Shy Girl",
+      "url": "https://open.spotify.com/track/7DS2fjBBBe6AZidIXfkR6T"
+    },
+    {
+      "added_at": "2026-12-21 07:02:11",
+      "album": {
+        "name": "Sad Disco (Cover Song)",
+        "url": "https://open.spotify.com/album/61vIcmRGYpOkrXZoV0BVvz"
+      },
+      "artists": [
+        {
+          "name": "julius belair",
+          "url": "https://open.spotify.com/artist/4Us1CmRZOhLJp9UFcA2y1g"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "Sad Disco - Cover Song",
+      "url": "https://open.spotify.com/track/5PjA3Frk5avplcpcuMOQJ2"
+    },
+    {
+      "added_at": "2026-12-21 07:02:11",
+      "album": {
         "name": "Believer",
         "url": "https://open.spotify.com/album/19VsLR7idZdpFkpmwBG0aC"
       },
@@ -747,18 +723,18 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "night at the bar",
-        "url": "https://open.spotify.com/album/3C4yn2Z7k4kImGRGokxzbr"
+        "name": "Love & Devotion",
+        "url": "https://open.spotify.com/album/42fhlB5f4z7LhWlOevlwXy"
       },
       "artists": [
         {
-          "name": "Love Seats",
-          "url": "https://open.spotify.com/artist/5TpcFHcLdEiGjsiuj9hiD6"
+          "name": "Sam and Louise Sullivan",
+          "url": "https://open.spotify.com/artist/2pI9qPV311bnXUoJHhdtqF"
         }
       ],
-      "duration_ms": 138926,
-      "name": "night at the bar",
-      "url": "https://open.spotify.com/track/4X9IBwnP5PPLGM1iUATF5t"
+      "duration_ms": 223916,
+      "name": "There You Go Again",
+      "url": "https://open.spotify.com/track/5AgdgC0dY1rQb5LRUvSIcM"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -795,22 +771,6 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "Love & Devotion",
-        "url": "https://open.spotify.com/album/42fhlB5f4z7LhWlOevlwXy"
-      },
-      "artists": [
-        {
-          "name": "Sam and Louise Sullivan",
-          "url": "https://open.spotify.com/artist/2pI9qPV311bnXUoJHhdtqF"
-        }
-      ],
-      "duration_ms": 223916,
-      "name": "There You Go Again",
-      "url": "https://open.spotify.com/track/5AgdgC0dY1rQb5LRUvSIcM"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
         "name": "Bottled Lightning",
         "url": "https://open.spotify.com/album/0191j6u78CGQJ7XErkUzSW"
       },
@@ -823,70 +783,6 @@
       "duration_ms": 159720,
       "name": "Bottled Lightning",
       "url": "https://open.spotify.com/track/0DRFBtJ166YLVrLGRhuwlS"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Outontouragain",
-        "url": "https://open.spotify.com/album/69XZ7GXmTSUVKLmSKhM8Bm"
-      },
-      "artists": [
-        {
-          "name": "Joe Glass",
-          "url": "https://open.spotify.com/artist/1mg79COT50QueA0iS9oQo5"
-        }
-      ],
-      "duration_ms": 222897,
-      "name": "Outontouragain",
-      "url": "https://open.spotify.com/track/4YYzQjOabjYTEy7M12YOmq"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Suffocation",
-        "url": "https://open.spotify.com/album/0PQfpd8vI06v6BHbQw58MA"
-      },
-      "artists": [
-        {
-          "name": "Peepland",
-          "url": "https://open.spotify.com/artist/3pwtP6E1rAtlc6ovpcNkHW"
-        }
-      ],
-      "duration_ms": 242289,
-      "name": "Shy Girl",
-      "url": "https://open.spotify.com/track/7DS2fjBBBe6AZidIXfkR6T"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Blue Tin Can",
-        "url": "https://open.spotify.com/album/2z5IfrgbAr84xlxuMOc8QP"
-      },
-      "artists": [
-        {
-          "name": "Sam.Ellia",
-          "url": "https://open.spotify.com/artist/7tGc9ZOCrVdRd9cXFnQ7qs"
-        }
-      ],
-      "duration_ms": 277782,
-      "name": "Blue Tin Can",
-      "url": "https://open.spotify.com/track/4oUWTvyt8zwvksOho66t8h"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Sad Disco (Cover Song)",
-        "url": "https://open.spotify.com/album/61vIcmRGYpOkrXZoV0BVvz"
-      },
-      "artists": [
-        {
-          "name": "julius belair",
-          "url": "https://open.spotify.com/artist/4Us1CmRZOhLJp9UFcA2y1g"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "Sad Disco - Cover Song",
-      "url": "https://open.spotify.com/track/5PjA3Frk5avplcpcuMOQJ2"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -1539,22 +1435,6 @@
       "duration_ms": 209353,
       "name": "'Tis the Season",
       "url": "https://open.spotify.com/track/30P29fE0pdNtKc3msqHSFr"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Meguri Love I: The Magical Mystery City",
-        "url": "https://open.spotify.com/album/2EMls0yps9Vj9tuxxtcPgc"
-      },
-      "artists": [
-        {
-          "name": "Meguri Love",
-          "url": "https://open.spotify.com/artist/43vRH0v5vdgNA7B2Fjt1GV"
-        }
-      ],
-      "duration_ms": 206293,
-      "name": "Christmas Tree",
-      "url": "https://open.spotify.com/track/0Zt3xh7O81Ua20VpiOBvl4"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -3967,22 +3847,6 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "High Society",
-        "url": "https://open.spotify.com/album/1t6QNkpyZLlTf8aX5HPhCl"
-      },
-      "artists": [
-        {
-          "name": "Enon",
-          "url": "https://open.spotify.com/artist/3jJxGc6wl7xvZHSg8tg61V"
-        }
-      ],
-      "duration_ms": 169533,
-      "name": "Natural Disasters",
-      "url": "https://open.spotify.com/track/2Q6QyI9G48Et2mIBs13gTW"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
         "name": "BF 4-EVER",
         "url": "https://open.spotify.com/album/22J9lok2tSIvKdTtjMTxKp"
       },
@@ -4015,22 +3879,6 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "Pleasure",
-        "url": "https://open.spotify.com/album/6ptq54Rir1SMejOKgRqOS4"
-      },
-      "artists": [
-        {
-          "name": "Pure X",
-          "url": "https://open.spotify.com/artist/1jofoMyHK5JjLIESpm991n"
-        }
-      ],
-      "duration_ms": 219052,
-      "name": "Dream Over",
-      "url": "https://open.spotify.com/track/76fpIiXKnHkLNRvf8xNsgB"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
         "name": "Redspencer",
         "url": "https://open.spotify.com/album/72vWQHaAcFtx4QLsIoLjjn"
       },
@@ -4047,42 +3895,6 @@
     {
       "added_at": "2026-12-21 07:02:11",
       "album": {
-        "name": "Smiling, Laughing",
-        "url": "https://open.spotify.com/album/00uS4WW1W6DymZNuuq5ITl"
-      },
-      "artists": [
-        {
-          "name": "Gorgeous Bully",
-          "url": "https://open.spotify.com/artist/2rTfAlIGCbL5KEsonGRCnt"
-        },
-        {
-          "name": "Whorish Boorish",
-          "url": "https://open.spotify.com/artist/3YJNxbXN5pBCS1QRkd2WYo"
-        }
-      ],
-      "duration_ms": 223921,
-      "name": "Kidding",
-      "url": "https://open.spotify.com/track/77GYSGvxJEtwlODDUqXVUo"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "It's Only You",
-        "url": "https://open.spotify.com/album/0TQcSdhm9DVgGm1sgqOSy4"
-      },
-      "artists": [
-        {
-          "name": "Better Person",
-          "url": "https://open.spotify.com/artist/0PbRHFtbXsxQfOHl6m86dd"
-        }
-      ],
-      "duration_ms": 257055,
-      "name": "Somebody Cares",
-      "url": "https://open.spotify.com/track/3GqyO2fb33N5jzWdVmZUtr"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
         "name": "Mother of My Children",
         "url": "https://open.spotify.com/album/1bJK2qA6dQqvjUQzsVH2zp"
       },
@@ -4095,22 +3907,6 @@
       "duration_ms": 270871,
       "name": "Indians Never Die",
       "url": "https://open.spotify.com/track/1vjnA1cJXjOiuFe4bnXXaS"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Sidetracked",
-        "url": "https://open.spotify.com/album/1rGHRGyvPpLgSrBdTk3oGC"
-      },
-      "artists": [
-        {
-          "name": "Velvet Lune",
-          "url": "https://open.spotify.com/artist/45yugUxewOf2OzZh1jfe5g"
-        }
-      ],
-      "duration_ms": 236307,
-      "name": "Sidetracked",
-      "url": "https://open.spotify.com/track/4kspD5YHpBeJgXR3XceX7d"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -4351,22 +4147,6 @@
       "duration_ms": 144000,
       "name": "Movie",
       "url": "https://open.spotify.com/track/2x22ZRKObgHWnUo76jyMFs"
-    },
-    {
-      "added_at": "2026-12-21 07:02:11",
-      "album": {
-        "name": "Kiss the Sun",
-        "url": "https://open.spotify.com/album/1hRKn5DrlF0YPrOveJVpbg"
-      },
-      "artists": [
-        {
-          "name": "Asal",
-          "url": "https://open.spotify.com/artist/2CPDwyokR2lgqu0yNGe2cU"
-        }
-      ],
-      "duration_ms": 252001,
-      "name": "winters gonna come",
-      "url": "https://open.spotify.com/track/1W90gq2Ce9ZLkcP7iidopS"
     },
     {
       "added_at": "2026-12-21 07:02:11",
@@ -5491,6 +5271,30 @@
       "duration_ms": 256000,
       "name": "Boom Hop Diggy",
       "url": "https://open.spotify.com/track/2gqYg6ivjvFTCLX9ZcCTTt"
+    },
+    {
+      "added_at": "2026-12-21 07:02:11",
+      "album": {
+        "name": "We Emit A Visible Light That Vanishes When We Die.",
+        "url": "https://open.spotify.com/album/3a1e4JGZq476DE4MLRvmU1"
+      },
+      "artists": [
+        {
+          "name": "Nelson Comes To Visit",
+          "url": "https://open.spotify.com/artist/1ODxdL5aSmVFGJk7QsiCCG"
+        },
+        {
+          "name": "Superdestroyer",
+          "url": "https://open.spotify.com/artist/1BKoL492av00bPb9Vwb4HY"
+        },
+        {
+          "name": "Leave Nelson B",
+          "url": "https://open.spotify.com/artist/38qRQG1qLJ6nfK9xo8Om3R"
+        }
+      ],
+      "duration_ms": 119798,
+      "name": "Owning Nothing Will Cost You",
+      "url": "https://open.spotify.com/track/75Ti3zq2JBvhYZMgYNJ4fB"
     },
     {
       "added_at": "2026-12-21 07:02:11",

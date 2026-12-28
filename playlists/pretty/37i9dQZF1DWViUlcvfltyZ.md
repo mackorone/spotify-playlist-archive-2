@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 
 > Rock, indie e punk dall'Italia 🎸clauscalmo in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,941 likes - 100 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,938 likes - 100 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 | 43 | [Last Nite](https://open.spotify.com/track/0xR1ZeYHPeVDFbHPf0rWve) | [Baseball Gregg](https://open.spotify.com/artist/7MXsu694gc1X8K6s7XPmw4), [Sleap\-e](https://open.spotify.com/artist/0zaHskaZiKsAmGMPWp0iNS) | [Last Nite](https://open.spotify.com/album/1VykN7CebtLugEAv3KxDTC) | 3:54 |
 | 44 | [Uomini e topi](https://open.spotify.com/track/6lKXnuiYBXLTPvoULB1GtQ) | [Gli Ultimi](https://open.spotify.com/artist/1lp30zHy5eE7oZARdUC9cC) | [Canzoni per Uomini e Topi](https://open.spotify.com/album/6ds1EU5lkDZGXVQE3xGeRU) | 3:24 |
 | 45 | [senza retorica](https://open.spotify.com/track/6iZ2XgaftjDbnHJBH77005) | [Julie Ant](https://open.spotify.com/artist/2ecKh1gxMGEkFqC18Q0njR) | [SPIRITO ALTO!](https://open.spotify.com/album/2lJV64J9CrFJvNkn25zYWS) | 3:13 |
-| 46 | [midsummer boredom](https://open.spotify.com/track/4wJmKTNsTP3NHpbhb153I7) | [The Spoiled](https://open.spotify.com/artist/3owvNX05xMoxA4Y9viEpMz), [ultrasaturated](https://open.spotify.com/artist/5jzmHcHM6la5EEnffjdOrC) | [midsummer boredom](https://open.spotify.com/album/1coYnomPHBR9VUDbJetxXk) | 3:10 |
+| 46 | [midsummer boredom](https://open.spotify.com/track/4wJmKTNsTP3NHpbhb153I7) | [The Spoiled](https://open.spotify.com/artist/3owvNX05xMoxA4Y9viEpMz), [ultrasaturated](https://open.spotify.com/artist/5jzmHcHM6la5EEnffjdOrC) | [midsummer boredom](https://open.spotify.com/album/1coYnomPHBR9VUDbJetxXk) | 3:02 |
 | 47 | [Mu](https://open.spotify.com/track/1j4LVUbquMhZ0MpndnoaqU) | [ONDAKEIKI](https://open.spotify.com/artist/2sb3erMdYBN1W2jGtL14BG) | [Mu](https://open.spotify.com/album/6G3KfvfTWjg8fj5f2sNQuX) | 5:06 |
 | 48 | [Cotton Candy High](https://open.spotify.com/track/6YgXjunSAhhLR3dmejOXTc) | [Marta Vega](https://open.spotify.com/artist/7KtHuw3e8j6LnA4PIHyhAr) | [Cotton Candy High](https://open.spotify.com/album/4w21zpb3NW2eITUnZFJLtG) | 3:07 |
 | 49 | [Ghost](https://open.spotify.com/track/5P3HvwF1t1t3CtLf4RSCpK) | [Envelope](https://open.spotify.com/artist/692su3wp3EhhRlrpNUB0n1) | [Ghost](https://open.spotify.com/album/140Fx394gRFhGJwwxT0zKF) | 4:09 |

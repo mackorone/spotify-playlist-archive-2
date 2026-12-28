@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 26923,
+  "num_followers": 26947,
   "original_name": "This Is Jasiel Nu\u00f1ez",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAARHwrQ+ALD6Cw4OJ3RoLxn",
+  "snapshot_id": "ay8DgAAAAADKEjoR2GoTWcIiasRe8WZW",
   "tracks": [
     {
       "added_at": null,
@@ -271,26 +271,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Las Que Te Escrib\u00ed y Nunca Te Cant\u00e9",
-        "url": "https://open.spotify.com/album/2LaGANWLbDpG6A1Mcpj6SB"
+        "name": "Sobredosis de Amor",
+        "url": "https://open.spotify.com/album/1Z3myZsKrsxeqOBxAYLbEP"
       },
       "artists": [
         {
-          "name": "Gera MX",
-          "url": "https://open.spotify.com/artist/2hejA1Dkf8v8R0koF44FvW"
-        },
-        {
           "name": "Jasiel Nu\u00f1ez",
           "url": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy"
-        },
-        {
-          "name": "Dany Calvario",
-          "url": "https://open.spotify.com/artist/7hieapEQgIf8bO2eadP1MS"
         }
       ],
-      "duration_ms": 273200,
-      "name": "Jugando a Perder",
-      "url": "https://open.spotify.com/track/2HCBHEC5GOevDnWTIP7OH3"
+      "duration_ms": 185529,
+      "name": "Sobredosis de Amor",
+      "url": "https://open.spotify.com/track/4CRJSwY9BuzjxMHT2x9CzH"
     },
     {
       "added_at": null,
@@ -311,18 +303,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sobredosis de Amor",
-        "url": "https://open.spotify.com/album/1Z3myZsKrsxeqOBxAYLbEP"
+        "name": "Las Que Te Escrib\u00ed y Nunca Te Cant\u00e9",
+        "url": "https://open.spotify.com/album/2LaGANWLbDpG6A1Mcpj6SB"
       },
       "artists": [
         {
+          "name": "Gera MX",
+          "url": "https://open.spotify.com/artist/2hejA1Dkf8v8R0koF44FvW"
+        },
+        {
           "name": "Jasiel Nu\u00f1ez",
           "url": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy"
+        },
+        {
+          "name": "Dany Calvario",
+          "url": "https://open.spotify.com/artist/7hieapEQgIf8bO2eadP1MS"
         }
       ],
-      "duration_ms": 185529,
-      "name": "Sobredosis de Amor",
-      "url": "https://open.spotify.com/track/4CRJSwY9BuzjxMHT2x9CzH"
+      "duration_ms": 273200,
+      "name": "Jugando a Perder",
+      "url": "https://open.spotify.com/track/2HCBHEC5GOevDnWTIP7OH3"
     },
     {
       "added_at": null,

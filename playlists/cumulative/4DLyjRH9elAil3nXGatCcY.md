@@ -4,7 +4,7 @@
 
 > 
 
-602 songs - 1 day 15 hr 17 min
+604 songs - 1 day 15 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -254,6 +254,7 @@
 | [Introduction](https://open.spotify.com/track/6QxU5bolzbNZTxUihxnbqc) | [Solar Fields](https://open.spotify.com/artist/7GyhmlEy51sGUE09A5AWzc) | [Mirror's Edge Original Videogame Score](https://open.spotify.com/album/7fS5tGixMNR7s3G5Eh515y) | 5:34 | 2022-05-09 |  |
 | [It Makes You Forget \(Itgehane\)](https://open.spotify.com/track/6GRos6Klc30XItsQtGUcak) | [Peggy Gou](https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN) | [It Makes You Forget \(Itgehane\)](https://open.spotify.com/album/6KQHrwJdcPIUx1mb97b1Nj) | 6:35 | 2022-05-09 |  |
 | [It's Alive](https://open.spotify.com/track/5f3DeK86Zn8GUmMzRDq3PN) | [CHROMERA](https://open.spotify.com/artist/4cAX0NsvfsbmiSy4uFEUMx) | [It's Alive](https://open.spotify.com/album/0O6wOaHPMbyJoer27VBHcn) | 3:08 | 2026-09-15 |  |
+| [It's Dangerous to Go Alone](https://open.spotify.com/track/15NZOot78g0uXpgf4ZacZW) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Starbomb Ex Plus Alpha](https://open.spotify.com/album/2R3kcBGdsR1Ep6aXbUwfI3) | 2:41 | 2026-12-27 |  |
 | [I’m Ready](https://open.spotify.com/track/1uHAvl4MdI8zbobFG9FueP) | [CHUNG HA](https://open.spotify.com/artist/2PSJ6YriU7JsFucxACpU7Y) | [EENIE MEENIE](https://open.spotify.com/album/1q2RNzz09Vx3bOKK1yTyyg) | 3:12 | 2025-12-25 |  |
 | [I’m So](https://open.spotify.com/track/6fHs0oTEL87savGV1pLRmh) | [MIYAVI](https://open.spotify.com/artist/7sBtBCNVRujQhaHDODkfTN), [NVDES](https://open.spotify.com/artist/5L6tkH3jDmFBX9dYdFFQXy), [Seann Bowe](https://open.spotify.com/artist/4hgt99SPkxLoBYMVHs88uz) | [SAMURAI SESSIONS vol.3 \- Worlds Collide \-](https://open.spotify.com/album/4H9oh7fZrr6GBH1SWSNYsR) | 2:57 | 2022-05-09 |  |
 | [Jabtak](https://open.spotify.com/track/1ukyIxYBLI6mbpUsCJRWex) | [Nanku](https://open.spotify.com/artist/1ZBspcSxfWh6GuxjGr5u0p) | [YATI](https://open.spotify.com/album/2ncuahZvIMxjxLYP24cCdL) | 4:44 | 2022-05-09 |  |
@@ -516,6 +517,7 @@
 | [The Concept of Love](https://open.spotify.com/track/2Kq32mFta7WWEy2fu7fvsc) | [Hideki Naganuma](https://open.spotify.com/artist/3ULvi5IjU8vjBJW3e8EPLz) | [Jet Set Radio Future SEGA Original Tracks](https://open.spotify.com/album/0WaAcd3t5hKurXiQ3IqmhT) | 3:42 | 2025-10-15 |  |
 | [The Fall](https://open.spotify.com/track/7IKwkNZzI8Xtazydcl1rEF) | [NOMARKMORE](https://open.spotify.com/artist/2MWLcIknPfRiaIktptiPil) | [Exhibition Number Zero](https://open.spotify.com/album/7oeji3p37n2WRtP3bZZc7X) | 3:14 | 2026-03-20 |  |
 | [The Government Knows](https://open.spotify.com/track/0NcYJeUQMTvVIZGGduJWX3) | [KNOWER](https://open.spotify.com/artist/7fVp0A6oCMfiQJihMnY0SZ) | [Life](https://open.spotify.com/album/4SVxz8yqIymDrdiX2YBeQe) | 3:43 | 2020-03-11 |  |
+| [The Hero of Rhyme](https://open.spotify.com/track/6VqDlTqw5zsuJ4GJ34s5fT) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Player Select](https://open.spotify.com/album/6y8858Db8Mr8ufCBlhaXxO) | 1:57 | 2026-12-27 |  |
 | [The Kilburn High Road](https://open.spotify.com/track/3kPWuXl41B8wll96RicCVT) | [Flogging Molly](https://open.spotify.com/artist/5kQGFREO5FzMBMsAO3cEtj) | [Drunken Lullabies](https://open.spotify.com/album/3jxE2q2CnasR5WTE7a6oSs) | 3:43 | 2026-09-18 |  |
 | [The Mandalorian](https://open.spotify.com/track/2FY93l5c1DcYyp9ixVOXIx) | [YSSY](https://open.spotify.com/artist/3S67AiOcQCDuSrqt2OA5tw) | [The Mandalorian](https://open.spotify.com/album/5g2c35jGZzEkfO4zeesuVH) | 3:25 | 2020-03-11 |  |
 | [The Moment](https://open.spotify.com/track/1UYj8qTWjneZJDVjUMwMub) | [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | [Currents](https://open.spotify.com/album/79dL7FLiJFOO0EoehUHQBv) | 4:15 | 2025-10-15 |  |

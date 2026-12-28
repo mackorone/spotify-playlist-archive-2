@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-76 songs - 5 hr 17 min
+77 songs - 5 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | [GO! GO! MANIAC](https://open.spotify.com/track/1wstHd1OmAsH1Sy9qcPhrk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [GO! GO! MANIAC](https://open.spotify.com/album/0t5SvO8PbUct9yZLE38Fbl) | 4:11 | 2025-05-30 | 2026-12-12 |
 | [Gohan Wa Okazu](https://open.spotify.com/track/3adL1XTTgzjLIrdwAHrFUh) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Gohan Wa Okazu / U&I \(From "K\-On!!"\)](https://open.spotify.com/album/3wyL7XPob6Y2i0pQ0G9667) | 3:11 | 2026-12-25 |  |
 | [Gohan Wa Okazu](https://open.spotify.com/track/1i8sVUbbbSaFqRDDb7GRSN) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 3:11 | 2025-05-30 | 2026-12-25 |
-| [Honey Sweet Tea Time](https://open.spotify.com/track/3QorgDH1Ki58nQi2Y5trem) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:12 | 2026-01-24 | 2026-02-03 |
+| [Honey Sweet Tea Time](https://open.spotify.com/track/3QorgDH1Ki58nQi2Y5trem) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:12 | 2026-01-24 |  |
 | [Ichiban Ippai](https://open.spotify.com/track/10Uf2SzhDSvGqrlZXAFV9s) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Unmei wa Endless ! \(Standard Edition\)](https://open.spotify.com/album/03p8Ie6s6YpabTablotOS5) | 4:10 | 2026-11-20 |  |
 | [Ichiban Ippai](https://open.spotify.com/track/2DaJnL4Ft02CKChufZ0Zlt) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Unmei♪wa♪Endless! \(Standard Edition\)](https://open.spotify.com/album/4eBODZZwujpwz63E3L1D5W) | 4:10 | 2025-05-30 | 2026-11-09 |
 | [Kirakira Days](https://open.spotify.com/track/3FbAbMs3dRcRnNuu73jqhN) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Utauyo!! Miracle \(From "K\-On!!\)](https://open.spotify.com/album/40G9iBvRwyHRUQUBdLpjoA) | 3:40 | 2025-05-30 | 2026-11-14 |
@@ -43,7 +43,8 @@
 | [Our Magic](https://open.spotify.com/track/2C4cBlEihsTH3rF5ZL83UK) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Listen!! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/1lEAF1meUXsVmwL9rToTCH) | 4:11 | 2026-11-25 |  |
 | [Our MAGIC](https://open.spotify.com/track/4DciuSUF1bihdDilux3vrl) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Listen!!](https://open.spotify.com/album/6T1lz7BuuqQLntnnjAbAT8) | 4:11 | 2026-11-08 | 2026-11-25 |
 | [Our Never Ending Days](https://open.spotify.com/track/5bq916OQMbGubWT2IE5JjB) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/0wMNgEjMMy1M1ppAfqUiPo) | [Always Here for You](https://open.spotify.com/album/1mPj1VmKQzWyCZ0yyJ1bYM) | 2:35 | 2026-11-01 | 2026-11-02 |
-| [Pure Pure Heart](https://open.spotify.com/track/36XSn3wjamiIH4kydEEuyk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:34 | 2025-05-30 |  |
+| [Pure Pure Heart](https://open.spotify.com/track/36XSn3wjamiIH4kydEEuyk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:34 | 2025-05-30 | 2026-12-28 |
+| [Pure Pure Heart](https://open.spotify.com/track/6jrELu8jLr3EBESOzF2Mgc) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time Ⅱ \(From "K\-On!!"\) \[Standard Edition\]](https://open.spotify.com/album/3xAD4FqHiFTNzLPb1Z2fqG) | 4:34 | 2026-12-28 |  |
 | [Samidare 20 Love](https://open.spotify.com/track/3cbGituXoCkNUN9mYz1Egh) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:03 | 2025-05-30 |  |
 | [Singing !](https://open.spotify.com/track/0KY5u0to6yfXcKVmpPekYe) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing ! \(Standard Edition\)](https://open.spotify.com/album/5iquB2OdwoxklXGmbv0LIv) | 3:54 | 2026-11-15 |  |
 | [Singing!](https://open.spotify.com/track/5FX7TJwGrNFasrv5D6ldz0) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing!\(通常盤\)](https://open.spotify.com/album/7vKfQj5ruSo8YXWx3Lhu8F) | 3:54 | 2026-11-05 | 2026-11-15 |
@@ -58,7 +59,7 @@
 | [Unmei♪wa♪Endless!](https://open.spotify.com/track/0LoGJrS5kTRw9w1lQUiVPz) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Unmei♪wa♪Endless!\(通常盤\)](https://open.spotify.com/album/6Pfm579mk6dFBnhzLq64xd) | 3:52 | 2025-05-30 | 2026-12-11 |
 | [Utauyo !! Miracle \- From "K \- On !!"](https://open.spotify.com/track/36Q1INTG2K8VjGXSiKVXY9) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Utauyo!! Miracle \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/1OqjoBtQ5Zm0lMkMoOrMAT) | 4:02 | 2026-12-11 |  |
 | [Utauyo!!MIRACLE](https://open.spotify.com/track/2JmZ0T4edkqdthYVlDuGxg) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Utauyo!!MIRACLE](https://open.spotify.com/album/67IFBceF1jRdBYhNLPhUng) | 4:02 | 2025-05-30 | 2026-12-11 |
-| [Watashi No Koi Wa Hotchkiss \- Ep\. 23 "Ho\-Kago!" Mix](https://open.spotify.com/track/7fdpODuvpQx7HFflEx2iL2) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 5:40 | 2026-12-25 |  |
+| [Watashi No Koi Wa Hotchkiss \- Ep\. 23 "Ho\-Kago!" Mix](https://open.spotify.com/track/7fdpODuvpQx7HFflEx2iL2) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 5:40 | 2026-12-25 | 2026-12-28 |
 | [いちごパフェが止まらない\(ライブイベント \~Come with Me!!\~Ver.\)](https://open.spotify.com/track/0zOsX8PfKTHxBoNo7o4AjE) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント \~Come with Me!!\~』LIVE!\(通常盤\)](https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9) | 4:14 | 2026-12-04 | 2026-12-06 |
 | [いちばんいっぱい](https://open.spotify.com/track/6Ffx9tsy2pT4RsCmKhrKYN) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Unmei♪wa♪Endless!\(通常盤\)](https://open.spotify.com/album/6Pfm579mk6dFBnhzLq64xd) | 4:10 | 2026-11-09 | 2026-11-20 |
 | [おはよう、またあした](https://open.spotify.com/track/7muCHjqFypRcRiZhtZziV3) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing!\(通常盤\)](https://open.spotify.com/album/7vKfQj5ruSo8YXWx3Lhu8F) | 4:55 | 2026-11-14 | 2026-11-15 |

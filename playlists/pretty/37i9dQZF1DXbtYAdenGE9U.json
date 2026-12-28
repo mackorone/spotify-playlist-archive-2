@@ -1,6 +1,6 @@
 {
   "description": "Lasers, lights & euphoric beats - all your favorite trance anthems!",
-  "num_followers": 851388,
+  "num_followers": 851618,
   "original_name": "Trance Classics",
   "owner": {
     "name": "Spotify",
@@ -187,18 +187,18 @@
     {
       "added_at": "2024-07-23 09:55:55",
       "album": {
-        "name": "Seven Days and One Week",
-        "url": "https://open.spotify.com/album/1WJ0SZdrAvouJXwp6I5Gs5"
+        "name": "Before the Storm, Special Edition",
+        "url": "https://open.spotify.com/album/0Xks5v0dve8Gh2tRHIekjo"
       },
       "artists": [
         {
-          "name": "BBE",
-          "url": "https://open.spotify.com/artist/1Jz17Vwjc2WYOT2MfYG5GO"
+          "name": "Darude",
+          "url": "https://open.spotify.com/artist/0LhHRmSd1EYM5QdNeNnCoQ"
         }
       ],
-      "duration_ms": 271568,
-      "name": "Seven Days and One Week - Radio Edit",
-      "url": "https://open.spotify.com/track/47BPp5TPDpl0wCXB0FWXvg"
+      "duration_ms": 259200,
+      "name": "Feel the Beat",
+      "url": "https://open.spotify.com/track/5BZx0wikkFZF2BnaIo2qTy"
     },
     {
       "added_at": "2024-07-23 09:55:55",
@@ -223,18 +223,18 @@
     {
       "added_at": "2024-07-23 09:55:55",
       "album": {
-        "name": "Before the Storm, Special Edition",
-        "url": "https://open.spotify.com/album/0Xks5v0dve8Gh2tRHIekjo"
+        "name": "Seven Days and One Week",
+        "url": "https://open.spotify.com/album/1WJ0SZdrAvouJXwp6I5Gs5"
       },
       "artists": [
         {
-          "name": "Darude",
-          "url": "https://open.spotify.com/artist/0LhHRmSd1EYM5QdNeNnCoQ"
+          "name": "BBE",
+          "url": "https://open.spotify.com/artist/1Jz17Vwjc2WYOT2MfYG5GO"
         }
       ],
-      "duration_ms": 259200,
-      "name": "Feel the Beat",
-      "url": "https://open.spotify.com/track/5BZx0wikkFZF2BnaIo2qTy"
+      "duration_ms": 271568,
+      "name": "Seven Days and One Week - Radio Edit",
+      "url": "https://open.spotify.com/track/47BPp5TPDpl0wCXB0FWXvg"
     },
     {
       "added_at": "2024-07-23 09:55:55",
@@ -255,26 +255,6 @@
     {
       "added_at": "2024-07-23 09:55:55",
       "album": {
-        "name": "Trance Classics, Vol. 01",
-        "url": "https://open.spotify.com/album/12WxRPHrbNqPR9MXOrAMtC"
-      },
-      "artists": [
-        {
-          "name": "Ayla",
-          "url": "https://open.spotify.com/artist/190nhOwQKuDEOv7YKOgnzq"
-        },
-        {
-          "name": "Taucher",
-          "url": "https://open.spotify.com/artist/0LTOhhlPSPjhOamlAhbYfa"
-        }
-      ],
-      "duration_ms": 238466,
-      "name": "Ayla - DJ Taucher Radio Edit",
-      "url": "https://open.spotify.com/track/4acv9cybr3QdBcQ5WpyiI1"
-    },
-    {
-      "added_at": "2024-07-23 09:55:55",
-      "album": {
         "name": "Caf\u00e9 Del Mar: The Best of the Remixes",
         "url": "https://open.spotify.com/album/6ovkQXabRgialkTUgF3Jun"
       },
@@ -291,6 +271,26 @@
       "duration_ms": 229600,
       "name": "Caf\u00e9 Del Mar - Three 'N One Radio Edit",
       "url": "https://open.spotify.com/track/791WQUn8PePLamJVPgGKZC"
+    },
+    {
+      "added_at": "2024-07-23 09:55:55",
+      "album": {
+        "name": "Trance Classics, Vol. 01",
+        "url": "https://open.spotify.com/album/12WxRPHrbNqPR9MXOrAMtC"
+      },
+      "artists": [
+        {
+          "name": "Ayla",
+          "url": "https://open.spotify.com/artist/190nhOwQKuDEOv7YKOgnzq"
+        },
+        {
+          "name": "Taucher",
+          "url": "https://open.spotify.com/artist/0LTOhhlPSPjhOamlAhbYfa"
+        }
+      ],
+      "duration_ms": 238466,
+      "name": "Ayla - DJ Taucher Radio Edit",
+      "url": "https://open.spotify.com/track/4acv9cybr3QdBcQ5WpyiI1"
     },
     {
       "added_at": "2024-07-23 09:55:55",

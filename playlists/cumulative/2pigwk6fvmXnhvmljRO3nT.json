@@ -169777,6 +169777,28 @@
     },
     {
       "album": {
+        "name": "RESONANCE",
+        "url": "https://open.spotify.com/album/2ArHDGgrMbxIsxsRTacsLt"
+      },
+      "artists": [
+        {
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
+        },
+        {
+          "name": "Emi Okamoto",
+          "url": "https://open.spotify.com/artist/20RZYpmOiZTCdkl4c5u4li"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209299,
+      "name": "\u7532\u5dde\u8857\u9053\u306f\u3082\u3046\u590f\u306a\u306e\u3055",
+      "url": "https://open.spotify.com/track/5kGhyr90pSevi5rXE0JDEg"
+    },
+    {
+      "album": {
         "name": "MORE MORE JUMP\uff01 SEKAI ALBUM vol.3",
         "url": "https://open.spotify.com/album/4NuYzGoA9Bi40OUvdbNCUO"
       },

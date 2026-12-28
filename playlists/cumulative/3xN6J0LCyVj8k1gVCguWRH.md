@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,831 songs - 15 day 22 hr 26 min
+6,832 songs - 15 day 22 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1446,6 +1446,7 @@
 | [Demonstrate](https://open.spotify.com/track/3AhPHUV4waXnrtIe9ZTCd9) | [Justelle](https://open.spotify.com/artist/5jKZa3GZPDDmC0QFBMMK6Q) | [Demonstrate](https://open.spotify.com/album/0J54r6P8fuCcQfHJnqtN3l) | 2:44 | 2024-07-02 | 2024-07-14 |
 | [Depth](https://open.spotify.com/track/4i3g5rgdrOp78Fm4QmOfrq) | [Idow](https://open.spotify.com/artist/5wfp7hjVYwUUfEIWWyFnNf) | [Depth](https://open.spotify.com/album/3I3QXEvXSYQq872cn0AUwh) | 3:04 | 2021-12-31 | 2022-01-15 |
 | [Desafio](https://open.spotify.com/track/5E3I81vw58gWWR6Xowx0n4) | [Jay Plain](https://open.spotify.com/artist/0dg0In1dYkzAcZT13mNIYX) | [Desafio](https://open.spotify.com/album/5WydAm8bML1Qi3utjHxklT) | 2:40 | 2024-09-16 | 2024-09-27 |
+| [Descontrol](https://open.spotify.com/track/6TwlGHtWMQv2rwL56qLXvi) | [MAIIKO](https://open.spotify.com/artist/4kK3HndXbeVnzdBHGqRA96) | [Descontrol](https://open.spotify.com/album/6eQK0mh3KM6NoLF9pdxqgF) | 3:37 | 2026-12-28 |  |
 | [Desde Cero](https://open.spotify.com/track/3uHyfqpfIquDj2Nw8DnrJ9) | [Nathalie Hazim](https://open.spotify.com/artist/1pgJnLaz9qEnErUwC0Tm16) | [Desde Cero](https://open.spotify.com/album/7vS0RoVRfmLx1cgEtatChB) | 3:17 | 2022-11-12 | 2022-12-05 |
 | [Deseo](https://open.spotify.com/track/54yKrhdisdyWco1CbKe8cp) | [CVMILLE](https://open.spotify.com/artist/5Lz2Klao37ArvAt73yMqNv) | [Deseo](https://open.spotify.com/album/30k9pkQ53NcF43bln2PV32) | 3:04 | 2021-10-23 | 2021-11-07 |
 | [Desert Bloom](https://open.spotify.com/track/4Q03tgBgVmoJa4LV2UGogX) | [Earthquake Lights](https://open.spotify.com/artist/1ZhXMVV5iZrnrKUIMEhuFW) | [Desert Bloom](https://open.spotify.com/album/7lSNxyFatEEw7J5907sxYE) | 3:20 | 2023-02-10 | 2023-03-11 |

@@ -2705,6 +2705,24 @@
     },
     {
       "album": {
+        "name": "Eloquently Aggressive",
+        "url": "https://open.spotify.com/album/5c4wVbOikXsC6TJPQldCvV"
+      },
+      "artists": [
+        {
+          "name": "Aura Davis",
+          "url": "https://open.spotify.com/artist/7phDlcL0THknSVzXipd3Vf"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205295,
+      "name": "Gone Away",
+      "url": "https://open.spotify.com/track/2PDumeUwrnTGOUQXRbrR4S"
+    },
+    {
+      "album": {
         "name": "Gone Awry",
         "url": "https://open.spotify.com/album/5b50EagpfyNurHOndqK3v5"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wB72P2sVsT.md) - [plain]
 
 > Ofenbach x Norma Jean Martine au top des bangers dance/electro du moment !
 
-[Spotify](https://open.spotify.com/user/spotify) - 427,656 likes - 40 songs - 1 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 427,607 likes - 40 songs - 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wB72P2sVsT.md) - [plain]
 | 39 | [Dance Dance Dance!](https://open.spotify.com/track/6O23Yf2GSRMunBn3j1eQCJ) | [Barry Can't Swim](https://open.spotify.com/artist/0vTVU0KH0CVzijsoKGsTPl) | [Dance Dance Dance!](https://open.spotify.com/album/6MpeEDPVX7DiLigR6rVS2r) | 3:37 |
 | 40 | [Staring At The Sun](https://open.spotify.com/track/7J0kkgb99OIb3a7IJb6SDT) | [FISHER](https://open.spotify.com/artist/1VJ0briNOlXRtJUAzoUJdt), [LAUREL](https://open.spotify.com/artist/6y6iXD929Jqq0xc6lgwhl1) | [Staring At The Sun](https://open.spotify.com/album/4uUYfu9Qtnt5RiTZnPDceK) | 3:21 |
 
-Snapshot ID: `AAAAAN5/JvJVppyJ8f00BQniFZTuj1aH`
+Snapshot ID: `AAAAAEO5pW0e4+WaN203aE0k+oaItleM`

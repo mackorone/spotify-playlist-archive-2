@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 458330,
+  "num_followers": 458417,
   "original_name": "This Is Daniel Caesar",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAADOqLlDLmj1BXTlwVyhq1X3",
+  "snapshot_id": "ay8DgAAAAAA+TTO2MHbdblZX4h6SLlXO",
   "tracks": [
     {
       "added_at": null,
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
         }
       ],
-      "duration_ms": 169004,
-      "name": "Call On Me",
-      "url": "https://open.spotify.com/track/7ctROU9Cit8yXawvYQgkIh"
+      "duration_ms": 231800,
+      "name": "Sign Of The Times",
+      "url": "https://open.spotify.com/track/4idq70ESkXPCPhCCnzBK1y"
     },
     {
       "added_at": null,
@@ -556,9 +556,9 @@
           "url": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
         }
       ],
-      "duration_ms": 231800,
-      "name": "Sign Of The Times",
-      "url": "https://open.spotify.com/track/4idq70ESkXPCPhCCnzBK1y"
+      "duration_ms": 169004,
+      "name": "Call On Me",
+      "url": "https://open.spotify.com/track/7ctROU9Cit8yXawvYQgkIh"
     },
     {
       "added_at": null,

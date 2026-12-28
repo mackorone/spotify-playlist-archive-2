@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,358 likes - 214 songs - 11 hr 29 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,359 likes - 216 songs - 11 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -222,5 +222,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 212 | [HELL](https://open.spotify.com/track/1Jyqw7qifnHGNg61quBvqN) | [Mila Sidhu](https://open.spotify.com/artist/20oJy3JgS9UN5oX9Muirwk) | [HELL](https://open.spotify.com/album/0welM53rfAZ3yba4FQnaqp) | 3:09 |
 | 213 | [Elegantly Poor](https://open.spotify.com/track/4piNOQ7NG6C3M2QXIZhGzO) | [Plektron](https://open.spotify.com/artist/5CWhc67f8ay4offBjgn2tD) | [Elegantly Poor](https://open.spotify.com/album/0tC5hOednfuYDH5XvdgSGH) | 3:50 |
 | 214 | [colours of you](https://open.spotify.com/track/4zty4aEmF0KrTyRjqUwQ9s) | [Bethany Fernihough](https://open.spotify.com/artist/5XWLmej36z0IQPGcT5lf7G) | [colours of you](https://open.spotify.com/album/19V4usny7152dXaY1PURRW) | 2:33 |
+| 215 | [Little bird](https://open.spotify.com/track/5VOzrWTI6KdpnyMlJHWWKZ) | [Matteo Iannella](https://open.spotify.com/artist/0QMPwxfDJEJGZEVA8WRbAj) | [Little bird](https://open.spotify.com/album/7hoAy6f8E0GMrf1b6MXbQ2) | 3:11 |
+| 216 | [Beach Boy Wannabe](https://open.spotify.com/track/1oZogj2DVDowCnDUAeYImK) | [Gene Champagne](https://open.spotify.com/artist/6evp7JYD0YXHUfBuY2ubFW) | [Too Pop For Punk...Too Punk To Care](https://open.spotify.com/album/56R5dt0QDF2mAP3nl5LKFP) | 2:25 |
 
-Snapshot ID: `AAA/NJMUuTEu/PePfI/XVCR+vCQuDzlM`
+Snapshot ID: `AAA/NuylMYJ4up3UK7yvLN0JtiM65Ku3`

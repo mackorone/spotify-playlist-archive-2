@@ -6,7 +6,7 @@
     "name": "deet",
     "url": "https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh"
   },
-  "snapshot_id": "AAAOsjCNXXClOBBsmR+zoXNvmMjHkdOM",
+  "snapshot_id": "AAAOs7gcg2g1E+B88uBjVkOUfjY3dqWo",
   "tracks": [
     {
       "added_at": "2024-12-05 07:59:22",
@@ -151979,6 +151979,26 @@
       "duration_ms": 246040,
       "name": "Guilty Night, Guilty Kiss!",
       "url": "https://open.spotify.com/track/0k1c9E8unkD2FDnJhKMMT2"
+    },
+    {
+      "added_at": "2026-12-28 01:26:00",
+      "album": {
+        "name": "RESONANCE",
+        "url": "https://open.spotify.com/album/2ArHDGgrMbxIsxsRTacsLt"
+      },
+      "artists": [
+        {
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
+        },
+        {
+          "name": "Emi Okamoto",
+          "url": "https://open.spotify.com/artist/20RZYpmOiZTCdkl4c5u4li"
+        }
+      ],
+      "duration_ms": 209299,
+      "name": "\u7532\u5dde\u8857\u9053\u306f\u3082\u3046\u590f\u306a\u306e\u3055",
+      "url": "https://open.spotify.com/track/5kGhyr90pSevi5rXE0JDEg"
     }
   ],
   "unique_name": "Purge",

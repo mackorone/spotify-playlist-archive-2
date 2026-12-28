@@ -1,6 +1,6 @@
 {
   "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Maui",
-  "num_followers": 288418,
+  "num_followers": 288413,
   "original_name": "brisa",
   "owner": {
     "name": "Spotify",
@@ -375,6 +375,26 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
+        "name": "Chegou o Ver\u00e3o",
+        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
+      },
+      "artists": [
+        {
+          "name": "Voraz",
+          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
+        },
+        {
+          "name": "Tx\u00e9llo",
+          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
+        }
+      ],
+      "duration_ms": 161216,
+      "name": "Chegou o Ver\u00e3o",
+      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
         "name": "N\u00e3o Sei Lidar",
         "url": "https://open.spotify.com/album/5Qo8KTueq978fxx186j7wk"
       },
@@ -395,26 +415,6 @@
       "duration_ms": 159000,
       "name": "N\u00e3o Sei Lidar",
       "url": "https://open.spotify.com/track/7JCZoa3kdK7D5AJAYjiut8"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
-        "name": "Chegou o Ver\u00e3o",
-        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
-      },
-      "artists": [
-        {
-          "name": "Voraz",
-          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
-        },
-        {
-          "name": "Tx\u00e9llo",
-          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
-        }
-      ],
-      "duration_ms": 161216,
-      "name": "Chegou o Ver\u00e3o",
-      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
     },
     {
       "added_at": "2026-12-18 15:45:05",
@@ -735,26 +735,6 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
-        "name": "Rua 39",
-        "url": "https://open.spotify.com/album/4ykQSZJKyvxwkVoJwIPZla"
-      },
-      "artists": [
-        {
-          "name": "JUNIOR",
-          "url": "https://open.spotify.com/artist/1bAP6GCtWKawdfTHyWm0QT"
-        },
-        {
-          "name": "Luccas Carlos",
-          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
-        }
-      ],
-      "duration_ms": 233468,
-      "name": "Rua 39",
-      "url": "https://open.spotify.com/track/07bayNoPDwf8uvNq5WxbyU"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
         "name": "Volta",
         "url": "https://open.spotify.com/album/0AWr8uIIcdzrFknOPlTzys"
       },
@@ -775,6 +755,26 @@
       "duration_ms": 158709,
       "name": "Volta",
       "url": "https://open.spotify.com/track/5bfjq8yAzbjZ4ReAA3Cdre"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
+        "name": "Rua 39",
+        "url": "https://open.spotify.com/album/4ykQSZJKyvxwkVoJwIPZla"
+      },
+      "artists": [
+        {
+          "name": "JUNIOR",
+          "url": "https://open.spotify.com/artist/1bAP6GCtWKawdfTHyWm0QT"
+        },
+        {
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+        }
+      ],
+      "duration_ms": 233468,
+      "name": "Rua 39",
+      "url": "https://open.spotify.com/track/07bayNoPDwf8uvNq5WxbyU"
     },
     {
       "added_at": "2026-12-18 15:45:05",
@@ -1559,30 +1559,6 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
-        "name": "Pra todo mundo que \u00e9 emocionado",
-        "url": "https://open.spotify.com/album/46UjoeZym2PUuLTmIZc1tg"
-      },
-      "artists": [
-        {
-          "name": "Nairo",
-          "url": "https://open.spotify.com/artist/1D8czLMHw5DiZCQGd6xHXa"
-        },
-        {
-          "name": "EXQUE\u00c7A TUDO PAPAI",
-          "url": "https://open.spotify.com/artist/5jNs5i0CPbgCqc2ns08z3D"
-        },
-        {
-          "name": "Drew",
-          "url": "https://open.spotify.com/artist/2EkRaXpsAuICiUioDcvkhV"
-        }
-      ],
-      "duration_ms": 171585,
-      "name": "Pra todo mundo que \u00e9 emocionado",
-      "url": "https://open.spotify.com/track/6Hedc0amuGreddUN16w30s"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
         "name": "Me Lambuza",
         "url": "https://open.spotify.com/album/36JyRntWIUUFRegvNWav8N"
       },
@@ -1603,6 +1579,30 @@
       "duration_ms": 138823,
       "name": "Me Lambuza",
       "url": "https://open.spotify.com/track/6LiaxE7yvTeFgYq7QsNMcU"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
+        "name": "Pra todo mundo que \u00e9 emocionado",
+        "url": "https://open.spotify.com/album/46UjoeZym2PUuLTmIZc1tg"
+      },
+      "artists": [
+        {
+          "name": "Nairo",
+          "url": "https://open.spotify.com/artist/1D8czLMHw5DiZCQGd6xHXa"
+        },
+        {
+          "name": "EXQUE\u00c7A TUDO PAPAI",
+          "url": "https://open.spotify.com/artist/5jNs5i0CPbgCqc2ns08z3D"
+        },
+        {
+          "name": "Drew",
+          "url": "https://open.spotify.com/artist/2EkRaXpsAuICiUioDcvkhV"
+        }
+      ],
+      "duration_ms": 171585,
+      "name": "Pra todo mundo que \u00e9 emocionado",
+      "url": "https://open.spotify.com/track/6Hedc0amuGreddUN16w30s"
     },
     {
       "added_at": "2026-12-18 15:45:05",

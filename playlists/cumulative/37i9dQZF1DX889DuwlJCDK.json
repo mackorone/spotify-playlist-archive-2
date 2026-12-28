@@ -25625,6 +25625,24 @@
     },
     {
       "album": {
+        "name": "\u30df\u30b6\u30fc\u30eb",
+        "url": "https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j"
+      },
+      "artists": [
+        {
+          "name": "Gum-9",
+          "url": "https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267808,
+      "name": "\u30df\u30b6\u30fc\u30eb",
+      "url": "https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5"
+    },
+    {
+      "album": {
         "name": "CHOSYOKU",
         "url": "https://open.spotify.com/album/4oal4axj41REAu9bIHvsXF"
       },
@@ -28680,7 +28698,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 197142,
       "name": "\u53e3\u7b1b",
       "url": "https://open.spotify.com/track/6uokerjdzAIjWNJbyL9Sy6"

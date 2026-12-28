@@ -1,6 +1,6 @@
 {
   "description": "The best Indie sounds from South Africa and beyond. Cover: HONEYMOAN",
-  "num_followers": 42,
+  "num_followers": 45,
   "original_name": "Indie GO",
   "owner": {
     "name": "Spotify",
@@ -1145,22 +1145,6 @@
       "url": "https://open.spotify.com/track/60jhw0sIOSTjVmb9SkuA4s"
     },
     {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "Tomorrow's Plans",
-        "url": "https://open.spotify.com/album/1Cej2VUVeBpXlzVBehqxXV"
-      },
-      "artists": [
-        {
-          "name": "Louis Island",
-          "url": "https://open.spotify.com/artist/6rJfoutBvVApGcMV0FNIft"
-        }
-      ],
-      "duration_ms": 207406,
-      "name": "Tomorrow's Plans",
-      "url": "https://open.spotify.com/track/3GSS3rkfnWs2t7P5a6P4t7"
-    },
-    {
       "added_at": "2025-06-26 22:00:34",
       "album": {
         "name": "Spotify Live Room",
@@ -1175,6 +1159,22 @@
       "duration_ms": 214538,
       "name": "Sky (Live) - Spotify Live Room",
       "url": "https://open.spotify.com/track/2GjcxrXrRZD1DwqDRNti89"
+    },
+    {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "Tomorrow's Plans",
+        "url": "https://open.spotify.com/album/1Cej2VUVeBpXlzVBehqxXV"
+      },
+      "artists": [
+        {
+          "name": "Louis Island",
+          "url": "https://open.spotify.com/artist/6rJfoutBvVApGcMV0FNIft"
+        }
+      ],
+      "duration_ms": 207406,
+      "name": "Tomorrow's Plans",
+      "url": "https://open.spotify.com/track/3GSS3rkfnWs2t7P5a6P4t7"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -1311,18 +1311,18 @@
     {
       "added_at": "2025-06-19 22:00:57",
       "album": {
-        "name": "On My Mind EP",
-        "url": "https://open.spotify.com/album/4EILRqcx2eCnfNmyj2G87v"
+        "name": "Falter",
+        "url": "https://open.spotify.com/album/6lzkQ9IjpbhF58gQLDthCc"
       },
       "artists": [
         {
-          "name": "Justin Lee",
-          "url": "https://open.spotify.com/artist/5lSVCLx0jJ09fPhHS2fRTQ"
+          "name": "Acopia",
+          "url": "https://open.spotify.com/artist/276EHqxzrJ8QJKoluzYjFr"
         }
       ],
-      "duration_ms": 182637,
-      "name": "Wandering Stars",
-      "url": "https://open.spotify.com/track/6LnDdThBWIYltGk4bBWOrN"
+      "duration_ms": 161813,
+      "name": "Falter",
+      "url": "https://open.spotify.com/track/4XA4JcVAs6IQZZYhg8iEPa"
     }
   ],
   "unique_name": "Indie GO",

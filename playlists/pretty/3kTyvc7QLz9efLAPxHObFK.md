@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,330 songs - 7 day 2 hr 50 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,332 songs - 7 day 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3338,5 +3338,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3328 | [So Damn Good](https://open.spotify.com/track/6wq2HK2UQLR7NnEHRmVMkE) | [Joey Riot](https://open.spotify.com/artist/3xKGhixeP24bKwHQ7yPyXF), [Soundstream](https://open.spotify.com/artist/4BPyoxNvQEt7IDhV5hYJfq) | [So Damn Good](https://open.spotify.com/album/2jAN4CobZYYjMhyBmg3cLQ) | 3:01 |
 | 3329 | [Dougal's Diner](https://open.spotify.com/track/2st0cg1KHWyxtpeZl0f9QK) | [Dougal](https://open.spotify.com/artist/4Dn8TwLoOeWtznIg0LLWFL) | [Dougal's Diner](https://open.spotify.com/album/0r07O7JRWknyV9SPEMIvc7) | 2:06 |
 | 3330 | [BLACKOUT](https://open.spotify.com/track/7A43cv71Lt64Uc3FTJminD) | [Redhot](https://open.spotify.com/artist/3YnnRFY9QQ9F91WEnvTILG), [XVI](https://open.spotify.com/artist/44jGsWlVqvuo7rn9muh2Th) | [BLACKOUT](https://open.spotify.com/album/5etmprp3grNrLn5UMulPgc) | 3:15 |
+| 3331 | [KONNICHIWA!](https://open.spotify.com/track/6FdiSRPavuSbeASTNTGkNo) | [Lupage](https://open.spotify.com/artist/5MazkeVWAqayflCjldHhs3), [Purple Mash](https://open.spotify.com/artist/2Po6TKX26z4qPxiXEBCl88) | [KONNICHIWA!](https://open.spotify.com/album/1vvRdmjYJ0qsttduZTDM6r) | 2:21 |
+| 3332 | [Rauch](https://open.spotify.com/track/5Eqq5cZHkHQN8vcDJ83oRa) | [POLTERGST](https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM) | [Nacht EP](https://open.spotify.com/album/4hqhoyVgFmxiG6mkm9o0LJ) | 4:06 |
 
-Snapshot ID: `AAANf3Dl20+pqN6d+OfUo5th6ALpAotc`
+Snapshot ID: `AAANgYKdSJefrCqTGTqfut3al87GjnKT`

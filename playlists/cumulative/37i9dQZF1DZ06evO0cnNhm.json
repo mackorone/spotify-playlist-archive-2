@@ -793,6 +793,24 @@
     },
     {
       "album": {
+        "name": "The Secret Garden (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/03XlNLfzDj3wjAc4iQlTK3"
+      },
+      "artists": [
+        {
+          "name": "Dario Marianelli",
+          "url": "https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227613,
+      "name": "The Garden",
+      "url": "https://open.spotify.com/track/6oGTx2gxQHBcqGrN7PXrN7"
+    },
+    {
+      "album": {
         "name": "Wildwood: Original Motion Picture Soundtrack",
         "url": "https://open.spotify.com/album/4QEB0kfFzFgXUX8AxH39De"
       },

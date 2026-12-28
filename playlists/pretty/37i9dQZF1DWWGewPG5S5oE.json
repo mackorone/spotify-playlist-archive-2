@@ -1,6 +1,6 @@
 {
   "description": "\u65e5\u672c\u306e\u73fe\u4ee3\u30b8\u30e3\u30ba\u30b7\u30fc\u30f3\u3067\u6d3b\u8e8d\u3059\u308b\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u30d4\u30c3\u30af\u30a2\u30c3\u30d7\u3002 cover: \u5c0f\u66fd\u6839\u771f",
-  "num_followers": 51933,
+  "num_followers": 51934,
   "original_name": "Modern Jazz Japan",
   "owner": {
     "name": "Spotify",
@@ -625,6 +625,22 @@
       "url": "https://open.spotify.com/track/4y91NCwOXl4y3wM9S40N3v"
     },
     {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "A Gift for You",
+        "url": "https://open.spotify.com/album/5Nlj7ixqkpgloUZZWFdOKM"
+      },
+      "artists": [
+        {
+          "name": "YoYo the \"Pianoman\"",
+          "url": "https://open.spotify.com/artist/13JV96EGwDoC6yn9h2HIl7"
+        }
+      ],
+      "duration_ms": 362551,
+      "name": "Beautiful Smile - \"Pianoman\" Album Full ver.",
+      "url": "https://open.spotify.com/track/16tAecK1qfWKagmzFIYG30"
+    },
+    {
       "added_at": "2026-09-23 00:01:49",
       "album": {
         "name": "PYRAMID 6",
@@ -647,18 +663,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "A Gift for You",
-        "url": "https://open.spotify.com/album/5Nlj7ixqkpgloUZZWFdOKM"
+        "name": "\u96e8\u306b\u307b\u3069\u3051\u308b",
+        "url": "https://open.spotify.com/album/0kmFuNPkvdVH2d1kNQiw6K"
       },
       "artists": [
         {
-          "name": "YoYo the \"Pianoman\"",
-          "url": "https://open.spotify.com/artist/13JV96EGwDoC6yn9h2HIl7"
+          "name": "H ZETTRIO",
+          "url": "https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY"
         }
       ],
-      "duration_ms": 362551,
-      "name": "Beautiful Smile - \"Pianoman\" Album Full ver.",
-      "url": "https://open.spotify.com/track/16tAecK1qfWKagmzFIYG30"
+      "duration_ms": 147000,
+      "name": "\u96e8\u306b\u307b\u3069\u3051\u308b",
+      "url": "https://open.spotify.com/track/23W2GyzpuPaoMYqKq4CGYa"
     },
     {
       "added_at": "2026-11-10 15:00:23",
@@ -679,22 +695,6 @@
       "duration_ms": 255473,
       "name": "\u4e0a\u3092\u5411\u3044\u3066\u6b69\u3053\u3046",
       "url": "https://open.spotify.com/track/1SJP72r5jUG78GnTyGdh7u"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "\u96e8\u306b\u307b\u3069\u3051\u308b",
-        "url": "https://open.spotify.com/album/0kmFuNPkvdVH2d1kNQiw6K"
-      },
-      "artists": [
-        {
-          "name": "H ZETTRIO",
-          "url": "https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY"
-        }
-      ],
-      "duration_ms": 147000,
-      "name": "\u96e8\u306b\u307b\u3069\u3051\u308b",
-      "url": "https://open.spotify.com/track/23W2GyzpuPaoMYqKq4CGYa"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Supersonic (from \"Butterfly\" 2026 Take)",
-        "url": "https://open.spotify.com/album/7E7FU0KadMPcmKZWEMxxQP"
-      },
-      "artists": [
-        {
-          "name": "fox capture plan",
-          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
-        }
-      ],
-      "duration_ms": 232666,
-      "name": "Supersonic - from \"Butterfly\" 2026 Take",
-      "url": "https://open.spotify.com/track/3D1rtLG5MdPuWQLkzfpK2j"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Sue Ann \uff5e\u30a2\u30f3\u30c8\u30cb\u30aa\u30fb\u30ab\u30eb\u30ed\u30b9\u30fb\u30b8\u30e7\u30d3\u30f3\u3078\u306e\u30aa\u30de\u30fc\u30b8\u30e5 (Deluxe)",
         "url": "https://open.spotify.com/album/7hKAowNMFPIFXqXkxUWab3"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 284006,
       "name": "\u5f7c\u5973\u306f\u30ab\u30ea\u30aa\u30ab",
       "url": "https://open.spotify.com/track/4vWgtzAjtLWKXPncsEBuwz"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Supersonic (from \"Butterfly\" 2026 Take)",
+        "url": "https://open.spotify.com/album/7E7FU0KadMPcmKZWEMxxQP"
+      },
+      "artists": [
+        {
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
+        }
+      ],
+      "duration_ms": 232666,
+      "name": "Supersonic - from \"Butterfly\" 2026 Take",
+      "url": "https://open.spotify.com/track/3D1rtLG5MdPuWQLkzfpK2j"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Cross View (from \"UNTITLED\" 2026 Take)",
-        "url": "https://open.spotify.com/album/5IMFC9Jhz7q5hzq5wpct0U"
-      },
-      "artists": [
-        {
-          "name": "fox capture plan",
-          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
-        }
-      ],
-      "duration_ms": 286501,
-      "name": "Cross View - from \"UNTITLED\" 2026 Take",
-      "url": "https://open.spotify.com/track/4V8gkmFZCgI0T3Vz0u40Vd"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "DANSE MACABRE",
         "url": "https://open.spotify.com/album/3wiRd5fP0VKdPR7xGRTMmg"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 261799,
       "name": "TIGER MARCH",
       "url": "https://open.spotify.com/track/6Oclj8mALO4Qt1apY6X37T"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Cross View (from \"UNTITLED\" 2026 Take)",
+        "url": "https://open.spotify.com/album/5IMFC9Jhz7q5hzq5wpct0U"
+      },
+      "artists": [
+        {
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
+        }
+      ],
+      "duration_ms": 286501,
+      "name": "Cross View - from \"UNTITLED\" 2026 Take",
+      "url": "https://open.spotify.com/track/4V8gkmFZCgI0T3Vz0u40Vd"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Spatial Boundary",
-        "url": "https://open.spotify.com/album/0rXKJZIoKZumEHDF6BrT12"
-      },
-      "artists": [
-        {
-          "name": "\u6e05\u6c34\u662d\u597d",
-          "url": "https://open.spotify.com/artist/1vMmONE6vxygeHbM7ABFrK"
-        }
-      ],
-      "duration_ms": 365694,
-      "name": "Spatial Boundary",
-      "url": "https://open.spotify.com/track/4ERuth2KWan8j5CbWXQcEA"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Looking Back, Looking Forward",
         "url": "https://open.spotify.com/album/6w0M77ojQG15lyvKfwNsBq"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 369506,
       "name": "Fuji",
       "url": "https://open.spotify.com/track/5RCinVhZYDE08L3TF4OW1R"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Spatial Boundary",
+        "url": "https://open.spotify.com/album/0rXKJZIoKZumEHDF6BrT12"
+      },
+      "artists": [
+        {
+          "name": "\u6e05\u6c34\u662d\u597d",
+          "url": "https://open.spotify.com/artist/1vMmONE6vxygeHbM7ABFrK"
+        }
+      ],
+      "duration_ms": 365694,
+      "name": "Spatial Boundary",
+      "url": "https://open.spotify.com/track/4ERuth2KWan8j5CbWXQcEA"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Blood But Blues",
-        "url": "https://open.spotify.com/album/5aUhK30kDj2pXn31qT634w"
-      },
-      "artists": [
-        {
-          "name": "Okazaki Brothers",
-          "url": "https://open.spotify.com/artist/01qkwx0gz2UsuCR9iTTi1d"
-        }
-      ],
-      "duration_ms": 433586,
-      "name": "Gotta Decent Shoes?",
-      "url": "https://open.spotify.com/track/5QKHJtbjIt9kKGmVmVvTDq"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Cross Again",
         "url": "https://open.spotify.com/album/5PLuPCKFm8xyJGdYqs22Zf"
       },
@@ -1083,6 +1067,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Blood But Blues",
+        "url": "https://open.spotify.com/album/5aUhK30kDj2pXn31qT634w"
+      },
+      "artists": [
+        {
+          "name": "Okazaki Brothers",
+          "url": "https://open.spotify.com/artist/01qkwx0gz2UsuCR9iTTi1d"
+        }
+      ],
+      "duration_ms": 433586,
+      "name": "Gotta Decent Shoes?",
+      "url": "https://open.spotify.com/track/5QKHJtbjIt9kKGmVmVvTDq"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "All Will Be Fine",
         "url": "https://open.spotify.com/album/5xNbQPNTdNhtZ7Kmon2IgB"
       },
@@ -1095,42 +1095,6 @@
       "duration_ms": 291000,
       "name": "All Will Be Fine",
       "url": "https://open.spotify.com/track/0ysvcp1D8gwqMYBPZrzceW"
-    },
-    {
-      "added_at": "2026-10-06 15:00:35",
-      "album": {
-        "name": "Six As One",
-        "url": "https://open.spotify.com/album/7BjLEOtf0fPrC0ELeM0UJW"
-      },
-      "artists": [
-        {
-          "name": "TRUE VACANCES",
-          "url": "https://open.spotify.com/artist/3qv4DY6NavWy8kQH3Jmngn"
-        }
-      ],
-      "duration_ms": 212000,
-      "name": "Six As One",
-      "url": "https://open.spotify.com/track/1eZPE692vJ6f6QSXIxBk0j"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Into My System",
-        "url": "https://open.spotify.com/album/44TqGExh3o6ucPOPsokHRt"
-      },
-      "artists": [
-        {
-          "name": "Sara Wakui",
-          "url": "https://open.spotify.com/artist/6VololcSI4D0XFNG5OaDC9"
-        },
-        {
-          "name": "ermhoi",
-          "url": "https://open.spotify.com/artist/3kabIShRaQYKg8afAZ1kIc"
-        }
-      ],
-      "duration_ms": 337173,
-      "name": "IDEA",
-      "url": "https://open.spotify.com/track/5MZ9qKKkXY4yekcGDyCuyh"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1167,6 +1131,42 @@
       "duration_ms": 376853,
       "name": "\u3086\u3089\u3086\u3089",
       "url": "https://open.spotify.com/track/1OocGOgbwij2A8tLxPVqeS"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Into My System",
+        "url": "https://open.spotify.com/album/44TqGExh3o6ucPOPsokHRt"
+      },
+      "artists": [
+        {
+          "name": "Sara Wakui",
+          "url": "https://open.spotify.com/artist/6VololcSI4D0XFNG5OaDC9"
+        },
+        {
+          "name": "ermhoi",
+          "url": "https://open.spotify.com/artist/3kabIShRaQYKg8afAZ1kIc"
+        }
+      ],
+      "duration_ms": 337173,
+      "name": "IDEA",
+      "url": "https://open.spotify.com/track/5MZ9qKKkXY4yekcGDyCuyh"
+    },
+    {
+      "added_at": "2026-10-06 15:00:35",
+      "album": {
+        "name": "Six As One",
+        "url": "https://open.spotify.com/album/7BjLEOtf0fPrC0ELeM0UJW"
+      },
+      "artists": [
+        {
+          "name": "TRUE VACANCES",
+          "url": "https://open.spotify.com/artist/3qv4DY6NavWy8kQH3Jmngn"
+        }
+      ],
+      "duration_ms": 212000,
+      "name": "Six As One",
+      "url": "https://open.spotify.com/track/1eZPE692vJ6f6QSXIxBk0j"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Trionfi",
-        "url": "https://open.spotify.com/album/4oyzrmSkOa7yHrLV0mqyaJ"
-      },
-      "artists": [
-        {
-          "name": "\u8349\u7530\u4e00\u99ff",
-          "url": "https://open.spotify.com/artist/2aQPh8oulkkCiOeqRwSlCh"
-        }
-      ],
-      "duration_ms": 446882,
-      "name": "Stargazer",
-      "url": "https://open.spotify.com/track/4bTuXikreX9vQTcs69vgyS"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Rainbow's End",
         "url": "https://open.spotify.com/album/0BpHSTSKw2IdCoMfTbKhdQ"
       },
@@ -1355,6 +1339,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Trionfi",
+        "url": "https://open.spotify.com/album/4oyzrmSkOa7yHrLV0mqyaJ"
+      },
+      "artists": [
+        {
+          "name": "\u8349\u7530\u4e00\u99ff",
+          "url": "https://open.spotify.com/artist/2aQPh8oulkkCiOeqRwSlCh"
+        }
+      ],
+      "duration_ms": 446882,
+      "name": "Stargazer",
+      "url": "https://open.spotify.com/track/4bTuXikreX9vQTcs69vgyS"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Morning Bread",
         "url": "https://open.spotify.com/album/6N2j5KkTBIEtq8IrdJa0BA"
       },
@@ -1375,22 +1375,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Relativity",
-        "url": "https://open.spotify.com/album/1QpQgtUdTzW2ythTOV0AWG"
-      },
-      "artists": [
-        {
-          "name": "Soundtype",
-          "url": "https://open.spotify.com/artist/0IDzcMfdL7OKZNhFjjH4Te"
-        }
-      ],
-      "duration_ms": 268660,
-      "name": "Relativity",
-      "url": "https://open.spotify.com/track/0aXrbIWN1d1HeTpUeGypAT"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Kazumi Tateishi Trio meets Beautiful Standards",
         "url": "https://open.spotify.com/album/0eEfR2lSeW2SaYZ4BEFXUH"
       },
@@ -1403,6 +1387,22 @@
       "duration_ms": 290933,
       "name": "Raindrops Keep Fallin' On My Head",
       "url": "https://open.spotify.com/track/2O4uIdTdn1JPC9DtnQpefK"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Relativity",
+        "url": "https://open.spotify.com/album/1QpQgtUdTzW2ythTOV0AWG"
+      },
+      "artists": [
+        {
+          "name": "Soundtype",
+          "url": "https://open.spotify.com/artist/0IDzcMfdL7OKZNhFjjH4Te"
+        }
+      ],
+      "duration_ms": 268660,
+      "name": "Relativity",
+      "url": "https://open.spotify.com/track/0aXrbIWN1d1HeTpUeGypAT"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1423,18 +1423,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Friends",
-        "url": "https://open.spotify.com/album/7Bl9aIDEdyIU2jtOqI34mw"
+        "name": "Bird Of Beauty",
+        "url": "https://open.spotify.com/album/0qvKH6LujY8DPBZXRzeVAI"
       },
       "artists": [
         {
-          "name": "Makoto Ozone",
-          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
+          "name": "\u77f3\u5ddd\u7d05\u5948",
+          "url": "https://open.spotify.com/artist/3UPdKdHrWLHKDMWIMVk5kz"
         }
       ],
-      "duration_ms": 390000,
-      "name": "Friends",
-      "url": "https://open.spotify.com/track/5AHCGY9OE9ZxsqVrXrmyfc"
+      "duration_ms": 362559,
+      "name": "Bird Of Beauty",
+      "url": "https://open.spotify.com/track/5OmSzWSzMLHpTK1tp4zm95"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1455,18 +1455,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Bird Of Beauty",
-        "url": "https://open.spotify.com/album/0qvKH6LujY8DPBZXRzeVAI"
+        "name": "Friends",
+        "url": "https://open.spotify.com/album/7Bl9aIDEdyIU2jtOqI34mw"
       },
       "artists": [
         {
-          "name": "\u77f3\u5ddd\u7d05\u5948",
-          "url": "https://open.spotify.com/artist/3UPdKdHrWLHKDMWIMVk5kz"
+          "name": "Makoto Ozone",
+          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
         }
       ],
-      "duration_ms": 362559,
-      "name": "Bird Of Beauty",
-      "url": "https://open.spotify.com/track/5OmSzWSzMLHpTK1tp4zm95"
+      "duration_ms": 390000,
+      "name": "Friends",
+      "url": "https://open.spotify.com/track/5AHCGY9OE9ZxsqVrXrmyfc"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1579,22 +1579,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "LOST AND FOUND",
-        "url": "https://open.spotify.com/album/6gAE7QWM0Ry10n1qoMrgvz"
-      },
-      "artists": [
-        {
-          "name": "Ryoko Moriyama",
-          "url": "https://open.spotify.com/artist/1nw3JzV7O0FpOLcwmZ2IMP"
-        }
-      ],
-      "duration_ms": 451509,
-      "name": "LOST AND FOUND",
-      "url": "https://open.spotify.com/track/6XFmI9JrepfB54inQuA5c1"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "My Samba (feat. Skaai)",
         "url": "https://open.spotify.com/album/53Y6SKRMpcTFjHDavqEyV6"
       },
@@ -1611,6 +1595,22 @@
       "duration_ms": 195000,
       "name": "My Samba (feat. Skaai)",
       "url": "https://open.spotify.com/track/22vlyrI5cI6bnyCg2suFFs"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "LOST AND FOUND",
+        "url": "https://open.spotify.com/album/6gAE7QWM0Ry10n1qoMrgvz"
+      },
+      "artists": [
+        {
+          "name": "Ryoko Moriyama",
+          "url": "https://open.spotify.com/artist/1nw3JzV7O0FpOLcwmZ2IMP"
+        }
+      ],
+      "duration_ms": 451509,
+      "name": "LOST AND FOUND",
+      "url": "https://open.spotify.com/track/6XFmI9JrepfB54inQuA5c1"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1655,6 +1655,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Lithium",
+        "url": "https://open.spotify.com/album/2FT4ZcvJeEJbhDGWdpoS4f"
+      },
+      "artists": [
+        {
+          "name": "BIGYUKI",
+          "url": "https://open.spotify.com/artist/5bQhICu3eC2RFDr4OPRQHq"
+        }
+      ],
+      "duration_ms": 238939,
+      "name": "Lithium",
+      "url": "https://open.spotify.com/track/3z6bcFNsj7eZNzMuYgCYDV"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Frames",
         "url": "https://open.spotify.com/album/7tDTqHUZiN1exzi6bhrsI5"
       },
@@ -1671,22 +1687,6 @@
       "duration_ms": 537057,
       "name": "Rondo",
       "url": "https://open.spotify.com/track/2sZ3Fa7Y4w0qlQdEWAfI8v"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Lithium",
-        "url": "https://open.spotify.com/album/2FT4ZcvJeEJbhDGWdpoS4f"
-      },
-      "artists": [
-        {
-          "name": "BIGYUKI",
-          "url": "https://open.spotify.com/artist/5bQhICu3eC2RFDr4OPRQHq"
-        }
-      ],
-      "duration_ms": 238939,
-      "name": "Lithium",
-      "url": "https://open.spotify.com/track/3z6bcFNsj7eZNzMuYgCYDV"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1723,22 +1723,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Serenade",
-        "url": "https://open.spotify.com/album/6SZzZyniZk9pAT53fV7110"
-      },
-      "artists": [
-        {
-          "name": "epice",
-          "url": "https://open.spotify.com/artist/2f6reHCYI5amWOdl5sIPBy"
-        }
-      ],
-      "duration_ms": 604607,
-      "name": "Serenade",
-      "url": "https://open.spotify.com/track/7LDzhQDvT8HcGw1faHEBBU"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "YELLOW",
         "url": "https://open.spotify.com/album/5KAYYjNX5y00ARgTjI2kVN"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 135139,
       "name": "Child's eye",
       "url": "https://open.spotify.com/track/72CKhZXYJbieI0Rzy3I8wq"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Serenade",
+        "url": "https://open.spotify.com/album/6SZzZyniZk9pAT53fV7110"
+      },
+      "artists": [
+        {
+          "name": "epice",
+          "url": "https://open.spotify.com/artist/2f6reHCYI5amWOdl5sIPBy"
+        }
+      ],
+      "duration_ms": 604607,
+      "name": "Serenade",
+      "url": "https://open.spotify.com/track/7LDzhQDvT8HcGw1faHEBBU"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1815,22 +1815,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Just to Cross the Night",
-        "url": "https://open.spotify.com/album/45GTMxoZYY0I8VJxKTaFtV"
-      },
-      "artists": [
-        {
-          "name": "epice",
-          "url": "https://open.spotify.com/artist/2f6reHCYI5amWOdl5sIPBy"
-        }
-      ],
-      "duration_ms": 253314,
-      "name": "Just to Cross the Night",
-      "url": "https://open.spotify.com/track/5gmyYTTxpKg3k5KPjVJtyS"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Zig-Zag",
         "url": "https://open.spotify.com/album/2uB686S8OuIgQ3QZHbJxyy"
       },
@@ -1843,6 +1827,22 @@
       "duration_ms": 266000,
       "name": "Zig-Zag",
       "url": "https://open.spotify.com/track/2TtrLyX6HKHCZPX0mebwEw"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Just to Cross the Night",
+        "url": "https://open.spotify.com/album/45GTMxoZYY0I8VJxKTaFtV"
+      },
+      "artists": [
+        {
+          "name": "epice",
+          "url": "https://open.spotify.com/artist/2f6reHCYI5amWOdl5sIPBy"
+        }
+      ],
+      "duration_ms": 253314,
+      "name": "Just to Cross the Night",
+      "url": "https://open.spotify.com/track/5gmyYTTxpKg3k5KPjVJtyS"
     },
     {
       "added_at": "2026-09-15 15:00:14",

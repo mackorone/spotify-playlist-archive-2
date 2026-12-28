@@ -1,6 +1,6 @@
 {
   "description": "Our favourite electronic songs from around the world this year. Cover: KI/KI",
-  "num_followers": 78816,
+  "num_followers": 78815,
   "original_name": "Editors' picks: Best Electronic Songs of 2025",
   "owner": {
     "name": "Spotify",
@@ -347,22 +347,6 @@
     {
       "added_at": "2025-12-03 12:15:55",
       "album": {
-        "name": "BR3ATH3",
-        "url": "https://open.spotify.com/album/4IjgjKh1QcQyx1K7xr2MKR"
-      },
-      "artists": [
-        {
-          "name": "KOBOSIL",
-          "url": "https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC"
-        }
-      ],
-      "duration_ms": 289000,
-      "name": "BR3ATH3",
-      "url": "https://open.spotify.com/track/55mBen1aWkKJC9W3Mzjo5J"
-    },
-    {
-      "added_at": "2025-12-03 12:15:55",
-      "album": {
         "name": "Through The Wall",
         "url": "https://open.spotify.com/album/1vTquD47VNHtfuc5tVLI98"
       },
@@ -375,6 +359,22 @@
       "duration_ms": 214026,
       "name": "The Boy",
       "url": "https://open.spotify.com/track/71opuLWkFhYlqcYYKPkkQw"
+    },
+    {
+      "added_at": "2025-12-03 12:15:55",
+      "album": {
+        "name": "BR3ATH3",
+        "url": "https://open.spotify.com/album/4IjgjKh1QcQyx1K7xr2MKR"
+      },
+      "artists": [
+        {
+          "name": "KOBOSIL",
+          "url": "https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC"
+        }
+      ],
+      "duration_ms": 289000,
+      "name": "BR3ATH3",
+      "url": "https://open.spotify.com/track/55mBen1aWkKJC9W3Mzjo5J"
     },
     {
       "added_at": "2025-12-03 12:15:55",
@@ -735,22 +735,6 @@
     {
       "added_at": "2025-12-03 12:15:55",
       "album": {
-        "name": "132 TECHNO",
-        "url": "https://open.spotify.com/album/0aXbjkmx97z1wdTCbf79WY"
-      },
-      "artists": [
-        {
-          "name": "Kelly Lee Owens",
-          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
-        }
-      ],
-      "duration_ms": 334584,
-      "name": "132 TECHNO",
-      "url": "https://open.spotify.com/track/13thxVYAfM7IGa4HLWGjI1"
-    },
-    {
-      "added_at": "2025-12-03 12:15:55",
-      "album": {
         "name": "Music Can Hear Us",
         "url": "https://open.spotify.com/album/6Jq7lj2FjFmUuTjQllSTL0"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 516815,
       "name": "Buschtaxi",
       "url": "https://open.spotify.com/track/1GLWfcqdlEedcZ0KywSrf9"
+    },
+    {
+      "added_at": "2025-12-03 12:15:55",
+      "album": {
+        "name": "132 TECHNO",
+        "url": "https://open.spotify.com/album/0aXbjkmx97z1wdTCbf79WY"
+      },
+      "artists": [
+        {
+          "name": "Kelly Lee Owens",
+          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
+        }
+      ],
+      "duration_ms": 334584,
+      "name": "132 TECHNO",
+      "url": "https://open.spotify.com/track/13thxVYAfM7IGa4HLWGjI1"
     },
     {
       "added_at": "2025-12-03 12:15:55",
@@ -1331,6 +1331,22 @@
     {
       "added_at": "2025-12-03 12:15:55",
       "album": {
+        "name": "Drifting",
+        "url": "https://open.spotify.com/album/49kc12hoXV2SNlWV4URmrj"
+      },
+      "artists": [
+        {
+          "name": "Megra",
+          "url": "https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok"
+        }
+      ],
+      "duration_ms": 222089,
+      "name": "Drifting",
+      "url": "https://open.spotify.com/track/6x1Jhg9iL48RDdsqPvqibR"
+    },
+    {
+      "added_at": "2025-12-03 12:15:55",
+      "album": {
         "name": "Relentless",
         "url": "https://open.spotify.com/album/2E55tzIeMiNScqBLX7rF9T"
       },
@@ -1359,22 +1375,6 @@
       "duration_ms": 266486,
       "name": "L F G",
       "url": "https://open.spotify.com/track/3oaDqABHAzKwOXdLbuPdgd"
-    },
-    {
-      "added_at": "2025-12-03 12:15:55",
-      "album": {
-        "name": "Drifting",
-        "url": "https://open.spotify.com/album/49kc12hoXV2SNlWV4URmrj"
-      },
-      "artists": [
-        {
-          "name": "Megra",
-          "url": "https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok"
-        }
-      ],
-      "duration_ms": 222089,
-      "name": "Drifting",
-      "url": "https://open.spotify.com/track/6x1Jhg9iL48RDdsqPvqibR"
     }
   ],
   "unique_name": "Editors' picks: Best Electronic Songs of 2025",

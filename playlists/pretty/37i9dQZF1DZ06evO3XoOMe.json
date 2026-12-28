@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAB8pvFhG+EmMkpoWOSic7pf",
+  "snapshot_id": "ay8DgAAAAAAnIh+2NEDQ2+O/NbrlTFb9",
   "tracks": [
     {
       "added_at": null,
@@ -320,9 +320,9 @@
           "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
         }
       ],
-      "duration_ms": 235014,
-      "name": "Alone",
-      "url": "https://open.spotify.com/track/7BF1cr6h98dIWhdXrBnRox"
+      "duration_ms": 169198,
+      "name": "The Other Side",
+      "url": "https://open.spotify.com/track/59VW8y8ag9vwNNGrztCsMd"
     },
     {
       "added_at": null,
@@ -368,9 +368,9 @@
           "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
         }
       ],
-      "duration_ms": 169198,
-      "name": "The Other Side",
-      "url": "https://open.spotify.com/track/59VW8y8ag9vwNNGrztCsMd"
+      "duration_ms": 235014,
+      "name": "Alone",
+      "url": "https://open.spotify.com/track/7BF1cr6h98dIWhdXrBnRox"
     },
     {
       "added_at": null,

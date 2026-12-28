@@ -11716,7 +11716,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 184581,
       "name": "Sen Neredesin?",
       "url": "https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu"
@@ -14722,6 +14722,28 @@
       "duration_ms": 170224,
       "name": "yaz\u0131k ettin",
       "url": "https://open.spotify.com/track/2bdngNxumON7IUnZe6Wada"
+    },
+    {
+      "album": {
+        "name": "Ya\u011fmur 2.0",
+        "url": "https://open.spotify.com/album/1of3LPX9c08fOlMzpJiB4o"
+      },
+      "artists": [
+        {
+          "name": "Do\u00e7end",
+          "url": "https://open.spotify.com/artist/6Jn6KXd0JB8BKedEf92fpX"
+        },
+        {
+          "name": "Sancak",
+          "url": "https://open.spotify.com/artist/3IiSjfHNSsynS08uC6w9u3"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173571,
+      "name": "Ya\u011fmur 2.0",
+      "url": "https://open.spotify.com/track/559Frov8ypgigGHfBjRllE"
     },
     {
       "album": {

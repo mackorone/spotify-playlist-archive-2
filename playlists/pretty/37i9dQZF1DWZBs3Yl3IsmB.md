@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZBs3Yl3IsmB.md) - [plain]
 
 > \(no lyrics\) ✨ soft and chill instrumentals to relax, focus, or anything in between
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,875 likes - 50 songs - 1 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,701 likes - 50 songs - 1 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZBs3Yl3IsmB.md) - [plain]
 | 49 | [Contemplation](https://open.spotify.com/track/2EAPaYvSuOQd4zCUTIyJc1) | [A Howard](https://open.spotify.com/artist/4Wn0X2hBSyW6qZNbOFztcO) | [Contemplation](https://open.spotify.com/album/2jG0rJUN43JPLZJdPuqoCf) | 2:25 |
 | 50 | [Through the Whispering Trees](https://open.spotify.com/track/42NQphnmJaNTvzfD57IFTI) | [Taylor S Brooks](https://open.spotify.com/artist/4hsODnHwgqmRM8ym63GA3S) | [Through the Whispering Trees](https://open.spotify.com/album/3h0lm1G0XOd7Ew4lLmudOZ) | 3:05 |
 
-Snapshot ID: `AAAAADAkcRCLmOHuXlKXSt/5YbPVWYyf`
+Snapshot ID: `AAAAACbHd17ymJB4G77JG0eFMXQu0V3V`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 93747,
+  "num_followers": 93758,
   "original_name": "This Is Architects",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAABBzOmOvqv4M51o+H/VzGSz",
+  "snapshot_id": "ay8DgAAAAAAUH0g8f03s8oLu+gjrgHBh",
   "tracks": [
     {
       "added_at": null,
@@ -399,22 +399,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Holy Hell",
-        "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 225040,
-      "name": "Death Is Not Defeat",
-      "url": "https://open.spotify.com/track/7xpfgUe2sxoBx7CFygbTPg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 261568,
       "name": "doomscrolling",
       "url": "https://open.spotify.com/track/7rlzstow91FQCA9EQX0d61"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Holy Hell",
+        "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 225040,
+      "name": "Death Is Not Defeat",
+      "url": "https://open.spotify.com/track/7xpfgUe2sxoBx7CFygbTPg"
     },
     {
       "added_at": null,
@@ -463,22 +463,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Holy Hell",
-        "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 219773,
-      "name": "Mortal After All",
-      "url": "https://open.spotify.com/track/1rMGbnh7zWGs8ME0mbuVai"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 257903,
       "name": "tear gas",
       "url": "https://open.spotify.com/track/2HmF04zfCoAQEGmhEhMhf2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Holy Hell",
+        "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 219773,
+      "name": "Mortal After All",
+      "url": "https://open.spotify.com/track/1rMGbnh7zWGs8ME0mbuVai"
     },
     {
       "added_at": null,
@@ -527,22 +527,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Daybreaker (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/6rvoCczjq9prDGSoxQr1Xq"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 241386,
-      "name": "These Colours Don't Run",
-      "url": "https://open.spotify.com/track/564qvXssjJM1BkMm4FgPzA"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 211848,
       "name": "a new moral low ground",
       "url": "https://open.spotify.com/track/12wfWxVOLJSDBOSYecB7Fh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Daybreaker (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6rvoCczjq9prDGSoxQr1Xq"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 241386,
+      "name": "These Colours Don't Run",
+      "url": "https://open.spotify.com/track/564qvXssjJM1BkMm4FgPzA"
     },
     {
       "added_at": null,

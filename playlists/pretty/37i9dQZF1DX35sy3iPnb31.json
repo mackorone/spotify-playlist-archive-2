@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3932,
+  "num_followers": 3944,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "No Hard Feelings (Deluxe)",
-        "url": "https://open.spotify.com/album/0FMucdda0oSSMZndaJR8Uc"
-      },
-      "artists": [
-        {
-          "name": "The Beaches",
-          "url": "https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy"
-        }
-      ],
-      "duration_ms": 171067,
-      "name": "Perfect 10",
-      "url": "https://open.spotify.com/track/6yhUgDXbFmmzKyET26xsqE"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Qui je suis",
         "url": "https://open.spotify.com/album/4GUr2nwOgVYxFAslKpFlw1"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 135275,
       "name": "Le bon choix",
       "url": "https://open.spotify.com/track/0V2DYyeSvQeiMfq10ED6M6"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "No Hard Feelings (Deluxe)",
+        "url": "https://open.spotify.com/album/0FMucdda0oSSMZndaJR8Uc"
+      },
+      "artists": [
+        {
+          "name": "The Beaches",
+          "url": "https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy"
+        }
+      ],
+      "duration_ms": 171067,
+      "name": "Perfect 10",
+      "url": "https://open.spotify.com/track/6yhUgDXbFmmzKyET26xsqE"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "QWERTY III",
-        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
-      },
-      "artists": [
-        {
-          "name": "Saya Gray",
-          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
-        }
-      ],
-      "duration_ms": 159618,
-      "name": "FERAL CHILD ;-0",
-      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Greyhound",
         "url": "https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 211669,
       "name": "Disappear",
       "url": "https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "QWERTY III",
+        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
+      },
+      "artists": [
+        {
+          "name": "Saya Gray",
+          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
+        }
+      ],
+      "duration_ms": 159618,
+      "name": "FERAL CHILD ;-0",
+      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Angel So Bad",
-        "url": "https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u"
-      },
-      "artists": [
-        {
-          "name": "True Mountain Laurel",
-          "url": "https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU"
-        }
-      ],
-      "duration_ms": 171460,
-      "name": "East of Anything",
-      "url": "https://open.spotify.com/track/0HS4WzoaC3k2Ets6rjjA0n"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Feels Like Home",
         "url": "https://open.spotify.com/album/374CWbM43yweqsdvTEn2oS"
       },
@@ -1047,6 +1031,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Angel So Bad",
+        "url": "https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u"
+      },
+      "artists": [
+        {
+          "name": "True Mountain Laurel",
+          "url": "https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU"
+        }
+      ],
+      "duration_ms": 171460,
+      "name": "East of Anything",
+      "url": "https://open.spotify.com/track/0HS4WzoaC3k2Ets6rjjA0n"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "Two Roads",
         "url": "https://open.spotify.com/album/0Vc48CANIrBcl0VBDy1TTX"
       },
@@ -1059,22 +1059,6 @@
       "duration_ms": 240000,
       "name": "Two Roads",
       "url": "https://open.spotify.com/track/4lckDin71amXXS9UdhLFMu"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Under the Same Sky",
-        "url": "https://open.spotify.com/album/0rXmFmuQm7cbb2NuPHF8lS"
-      },
-      "artists": [
-        {
-          "name": "Zenesoul",
-          "url": "https://open.spotify.com/artist/4fjVBrdMkkYdfJ3bL6lhKX"
-        }
-      ],
-      "duration_ms": 161525,
-      "name": "You Found Her",
-      "url": "https://open.spotify.com/track/5JSyd3ormliZCoveePc63H"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1095,6 +1079,22 @@
       "duration_ms": 202980,
       "name": "Cowboy Dreams (feat. Cat Clyde)",
       "url": "https://open.spotify.com/track/30VE5CVb8ByqM1HcU28hOK"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Under the Same Sky",
+        "url": "https://open.spotify.com/album/0rXmFmuQm7cbb2NuPHF8lS"
+      },
+      "artists": [
+        {
+          "name": "Zenesoul",
+          "url": "https://open.spotify.com/artist/4fjVBrdMkkYdfJ3bL6lhKX"
+        }
+      ],
+      "duration_ms": 161525,
+      "name": "You Found Her",
+      "url": "https://open.spotify.com/track/5JSyd3ormliZCoveePc63H"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1179,6 +1179,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Le X du Y",
+        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
+      },
+      "artists": [
+        {
+          "name": "Thierry Larose",
+          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+        }
+      ],
+      "duration_ms": 229466,
+      "name": "Si j'avais un clou",
+      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "In the Hour of Chaos",
         "url": "https://open.spotify.com/album/3kscpGV3VPWFFX7lPf0DuL"
       },
@@ -1199,22 +1215,6 @@
       "duration_ms": 200373,
       "name": "No Springtime (ft. Joy Oladokun & Julie Williams)",
       "url": "https://open.spotify.com/track/2rpLXFeQau14IYHqPDqGcw"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Le X du Y",
-        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
-      },
-      "artists": [
-        {
-          "name": "Thierry Larose",
-          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
-        }
-      ],
-      "duration_ms": 229466,
-      "name": "Si j'avais un clou",
-      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1395,22 +1395,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Always",
-        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
-      },
-      "artists": [
-        {
-          "name": "Valley",
-          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
-        }
-      ],
-      "duration_ms": 211204,
-      "name": "Vending Machine",
-      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Sd-3",
         "url": "https://open.spotify.com/album/1zKvlBFE8d9zNjcBjzitcS"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 158709,
       "name": "Elktorn",
       "url": "https://open.spotify.com/track/3AUP3FpNi8ORH8HyPZsq6f"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Always",
+        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
+      },
+      "artists": [
+        {
+          "name": "Valley",
+          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
+        }
+      ],
+      "duration_ms": 211204,
+      "name": "Vending Machine",
+      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
     },
     {
       "added_at": "2026-12-02 12:18:43",

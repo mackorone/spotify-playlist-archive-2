@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 53963,
+  "num_followers": 53968,
   "original_name": "This Is Koe Wetzel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAABvfEyCdWYIvHFXYIGBN9E",
+  "snapshot_id": "ay8DgAAAAAB8Dm6xjSA0PhLu+mE0G2p0",
   "tracks": [
     {
       "added_at": null,
@@ -203,6 +203,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Sellout",
+        "url": "https://open.spotify.com/album/5lbVCoz3kk3ITB6BRBfBMy"
+      },
+      "artists": [
+        {
+          "name": "Koe Wetzel",
+          "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
+        }
+      ],
+      "duration_ms": 165699,
+      "name": "Good Die Young",
+      "url": "https://open.spotify.com/track/6vBbirJ0n9L0j1XPtWlG6T"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Heartland Rock and Roll",
         "url": "https://open.spotify.com/album/46qlIReV4tCN219W2QYova"
       },
@@ -219,22 +235,6 @@
       "duration_ms": 168706,
       "name": "Rocky Mountain Low - feat. Koe Wetzel",
       "url": "https://open.spotify.com/track/5I89k6a94JRQ1d6c8Z0u5o"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sellout",
-        "url": "https://open.spotify.com/album/5lbVCoz3kk3ITB6BRBfBMy"
-      },
-      "artists": [
-        {
-          "name": "Koe Wetzel",
-          "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
-        }
-      ],
-      "duration_ms": 165699,
-      "name": "Good Die Young",
-      "url": "https://open.spotify.com/track/6vBbirJ0n9L0j1XPtWlG6T"
     },
     {
       "added_at": null,

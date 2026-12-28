@@ -1,6 +1,6 @@
 {
   "description": "lay back. chill out. ",
-  "num_followers": 229956,
+  "num_followers": 229953,
   "original_name": "floating",
   "owner": {
     "name": "Spotify",
@@ -327,22 +327,6 @@
     {
       "added_at": "2026-12-11 17:25:21",
       "album": {
-        "name": "K.T.S.E.",
-        "url": "https://open.spotify.com/album/0mwf6u9KVhZDCNVyIi6JuU"
-      },
-      "artists": [
-        {
-          "name": "Teyana Taylor",
-          "url": "https://open.spotify.com/artist/4ULO7IGI3M2bo0Ap7B9h8a"
-        }
-      ],
-      "duration_ms": 166997,
-      "name": "Gonna Love Me",
-      "url": "https://open.spotify.com/track/3nXrCAE44KlevAkQB2XWcN"
-    },
-    {
-      "added_at": "2026-12-11 17:25:21",
-      "album": {
         "name": "It's About Time",
         "url": "https://open.spotify.com/album/2BBrAtWY0c6dPio5b2JYFK"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 291906,
       "name": "Weak",
       "url": "https://open.spotify.com/track/71EHOyEOhNx1SzTebRRyng"
+    },
+    {
+      "added_at": "2026-12-11 17:25:21",
+      "album": {
+        "name": "K.T.S.E.",
+        "url": "https://open.spotify.com/album/0mwf6u9KVhZDCNVyIi6JuU"
+      },
+      "artists": [
+        {
+          "name": "Teyana Taylor",
+          "url": "https://open.spotify.com/artist/4ULO7IGI3M2bo0Ap7B9h8a"
+        }
+      ],
+      "duration_ms": 166997,
+      "name": "Gonna Love Me",
+      "url": "https://open.spotify.com/track/3nXrCAE44KlevAkQB2XWcN"
     },
     {
       "added_at": "2026-12-11 17:25:21",
@@ -1203,6 +1203,26 @@
     {
       "added_at": "2026-12-11 17:25:21",
       "album": {
+        "name": "Bloom (feat. Strings From Paris)",
+        "url": "https://open.spotify.com/album/06hyNaRnnj4Byzh8IqyZQW"
+      },
+      "artists": [
+        {
+          "name": "Aqyila",
+          "url": "https://open.spotify.com/artist/4cXLEhsZ1W4T6qBiDYVih4"
+        },
+        {
+          "name": "Strings From Paris",
+          "url": "https://open.spotify.com/artist/4c520eahgQwzeJopRch4k4"
+        }
+      ],
+      "duration_ms": 199643,
+      "name": "Bloom (feat. Strings From Paris)",
+      "url": "https://open.spotify.com/track/1zmm0RJr87jNbbLR08eaLV"
+    },
+    {
+      "added_at": "2026-12-11 17:25:21",
+      "album": {
         "name": "$ome $exy $ongs 4 U",
         "url": "https://open.spotify.com/album/6Rl6YoCarF2GHPSQmmFjuR"
       },
@@ -1223,26 +1243,6 @@
       "duration_ms": 195431,
       "name": "DIE TRYING",
       "url": "https://open.spotify.com/track/0NUqi0ps17YpLUC3kgsZq0"
-    },
-    {
-      "added_at": "2026-12-11 17:25:21",
-      "album": {
-        "name": "Bloom (feat. Strings From Paris)",
-        "url": "https://open.spotify.com/album/06hyNaRnnj4Byzh8IqyZQW"
-      },
-      "artists": [
-        {
-          "name": "Aqyila",
-          "url": "https://open.spotify.com/artist/4cXLEhsZ1W4T6qBiDYVih4"
-        },
-        {
-          "name": "Strings From Paris",
-          "url": "https://open.spotify.com/artist/4c520eahgQwzeJopRch4k4"
-        }
-      ],
-      "duration_ms": 199643,
-      "name": "Bloom (feat. Strings From Paris)",
-      "url": "https://open.spotify.com/track/1zmm0RJr87jNbbLR08eaLV"
     },
     {
       "added_at": "2026-12-11 17:25:21",
@@ -1371,18 +1371,22 @@
     {
       "added_at": "2026-12-11 17:25:21",
       "album": {
-        "name": "Comin\u2019 Around Again",
-        "url": "https://open.spotify.com/album/1wzwhaqsrOEoLZxYjA2fIv"
+        "name": "\"You hate Jazz?\"",
+        "url": "https://open.spotify.com/album/6JgmJqUrH4dlIHuwu2e6YF"
       },
       "artists": [
         {
-          "name": "Amber Mark",
-          "url": "https://open.spotify.com/artist/0tbeZu9lv8YEKSQ9tZSslu"
+          "name": "Harrison",
+          "url": "https://open.spotify.com/artist/0IbD9X6mgxyaIKT3aqzioT"
+        },
+        {
+          "name": "Jaleel Shaw",
+          "url": "https://open.spotify.com/artist/6z1JfePZKsClonbknZiSKv"
         }
       ],
-      "duration_ms": 186900,
-      "name": "Comin\u2019 Around Again",
-      "url": "https://open.spotify.com/track/6If1Aw9BpAtmnP1GByGjfr"
+      "duration_ms": 160000,
+      "name": "\"You hate Jazz?\"",
+      "url": "https://open.spotify.com/track/3tq1hLwEtiAJ7Cr9ghjshV"
     }
   ],
   "unique_name": "floating",

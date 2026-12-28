@@ -1,6 +1,6 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151294,
+  "num_followers": 151293,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
@@ -467,26 +467,18 @@
     {
       "added_at": "2026-12-24 15:45:32",
       "album": {
-        "name": "QUEM \u00c9 BANDIDO N\u00c3O FALA!",
-        "url": "https://open.spotify.com/album/2Qwhae5mBLsaPJ63W6Jbha"
+        "name": "Um Novo Dya",
+        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
       },
       "artists": [
         {
-          "name": "MD Chefe",
-          "url": "https://open.spotify.com/artist/6yZKPB8eRoJesHjtxPxSLs"
-        },
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        },
-        {
-          "name": "ProdbyFp",
-          "url": "https://open.spotify.com/artist/3ZvLD1r68ljiKAmPP399fK"
+          "name": "Phl Notunrboy",
+          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
         }
       ],
-      "duration_ms": 141290,
-      "name": "QUEM \u00c9 BANDIDO N\u00c3O FALA!",
-      "url": "https://open.spotify.com/track/1HR4dYh0FSrkkBOIkW8Twj"
+      "duration_ms": 128450,
+      "name": "Respire",
+      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
     },
     {
       "added_at": "2026-12-24 15:45:32",
@@ -527,18 +519,26 @@
     {
       "added_at": "2026-12-24 15:45:32",
       "album": {
-        "name": "Um Novo Dya",
-        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
+        "name": "QUEM \u00c9 BANDIDO N\u00c3O FALA!",
+        "url": "https://open.spotify.com/album/2Qwhae5mBLsaPJ63W6Jbha"
       },
       "artists": [
         {
-          "name": "Phl Notunrboy",
-          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
+          "name": "MD Chefe",
+          "url": "https://open.spotify.com/artist/6yZKPB8eRoJesHjtxPxSLs"
+        },
+        {
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+        },
+        {
+          "name": "ProdbyFp",
+          "url": "https://open.spotify.com/artist/3ZvLD1r68ljiKAmPP399fK"
         }
       ],
-      "duration_ms": 128450,
-      "name": "Respire",
-      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
+      "duration_ms": 141290,
+      "name": "QUEM \u00c9 BANDIDO N\u00c3O FALA!",
+      "url": "https://open.spotify.com/track/1HR4dYh0FSrkkBOIkW8Twj"
     },
     {
       "added_at": "2026-12-24 15:45:32",
@@ -955,30 +955,6 @@
     {
       "added_at": "2026-12-24 15:45:32",
       "album": {
-        "name": "IMP\u00c9RIO",
-        "url": "https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S"
-      },
-      "artists": [
-        {
-          "name": "M'DEP",
-          "url": "https://open.spotify.com/artist/15kozB9dePAB5UgN0umJcS"
-        },
-        {
-          "name": "Zion",
-          "url": "https://open.spotify.com/artist/4mzvw0V6YE2OkbXZmIXnh6"
-        },
-        {
-          "name": "CASA 11",
-          "url": "https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy"
-        }
-      ],
-      "duration_ms": 150794,
-      "name": "IMP\u00c9RIO",
-      "url": "https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L"
-    },
-    {
-      "added_at": "2026-12-24 15:45:32",
-      "album": {
         "name": "Spliff",
         "url": "https://open.spotify.com/album/0sssgcz8dkkpIF54LCUf0C"
       },
@@ -999,6 +975,30 @@
       "duration_ms": 137142,
       "name": "Spliff",
       "url": "https://open.spotify.com/track/3FlS1FD5u18ovrbxcAVkfs"
+    },
+    {
+      "added_at": "2026-12-24 15:45:32",
+      "album": {
+        "name": "IMP\u00c9RIO",
+        "url": "https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S"
+      },
+      "artists": [
+        {
+          "name": "M'DEP",
+          "url": "https://open.spotify.com/artist/15kozB9dePAB5UgN0umJcS"
+        },
+        {
+          "name": "Zion",
+          "url": "https://open.spotify.com/artist/4mzvw0V6YE2OkbXZmIXnh6"
+        },
+        {
+          "name": "CASA 11",
+          "url": "https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy"
+        }
+      ],
+      "duration_ms": 150794,
+      "name": "IMP\u00c9RIO",
+      "url": "https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L"
     },
     {
       "added_at": "2026-12-24 15:45:32",

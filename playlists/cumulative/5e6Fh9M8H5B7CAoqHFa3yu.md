@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,993 songs - 7 day 6 hr 16 min
+2,997 songs - 7 day 6 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1641,6 +1641,7 @@
 | [Mil Flores](https://open.spotify.com/track/2rBIXntuy2GF2Q1CeQlPlf) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Futuro de ayer](https://open.spotify.com/album/7lUdUvmdDdK2mdysOuo5xn) | 3:04 | 2026-04-12 |  |
 | [Mil historias](https://open.spotify.com/track/4zrvkZ2lWDtkE2eptSMTNa) | [Carmen Medina](https://open.spotify.com/artist/6ZLUv9UIr1MenBK4LPGIee) | [Mil historias](https://open.spotify.com/album/77n6l3YxN57Dj9LfNuxfAU) | 2:55 | 2025-10-26 |  |
 | [Milk, Coffee, and My Chair](https://open.spotify.com/track/1OIqs0fVHdVSGe6NRwvElD) | [Stellartree](https://open.spotify.com/artist/4m8q3QfxJRXSWpm4lDw2TS) | [Milk, Coffee, and My Chair](https://open.spotify.com/album/5thv3iezEFyT0C70JyOjpw) | 1:42 | 2026-12-08 |  |
+| [Mille Segni, Una Sola Casella](https://open.spotify.com/track/7jGQWAlwJvyTI40IYC58E4) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Mille Segni, Una Sola Casella](https://open.spotify.com/album/6F9BaXuWDNO7fxrkWKy8sI) | 3:21 | 2026-12-27 |  |
 | [Milonga RAP](https://open.spotify.com/track/5NgksNuDrs6zXjUA5bxTtZ) | [BRazznRAP](https://open.spotify.com/artist/0opoUWwLkyZY9V0p5yXkFc) | [BRazznRAP](https://open.spotify.com/album/1d17c5fo22LLQ9NWSAY6kP) | 2:46 | 2026-05-27 |  |
 | [Minds Eye Dub](https://open.spotify.com/track/3mjVDhtVAT5UKwxFS3Vd2F) | [Foshan Roots](https://open.spotify.com/artist/0Erm3ZsKDZVUF4NdUMfYtj) | [The Wing Chun Album](https://open.spotify.com/album/4Ev2WLIu3iZJp3rWGYVh5m) | 4:36 | 2024-03-25 |  |
 | [Minuana](https://open.spotify.com/track/61hfnG3sWitCGTEGqnr28F) | [Ayllu Project](https://open.spotify.com/artist/3KNIsls78ngMH4muPLQEeW), [Pablo Despeyroux](https://open.spotify.com/artist/5PIQKptSn7b9KGsMrK296N) | [Minuana](https://open.spotify.com/album/7MqjhzkQIN1ce0JIMeOfz5) | 3:29 | 2026-11-01 |  |
@@ -1801,6 +1802,7 @@
 | [No Alto do Morro](https://open.spotify.com/track/6KDYoFFNyhV6tvqJlPUiRU) | [BRazznRAP](https://open.spotify.com/artist/0opoUWwLkyZY9V0p5yXkFc) | [BRazznRAP](https://open.spotify.com/album/1d17c5fo22LLQ9NWSAY6kP) | 3:09 | 2026-05-27 |  |
 | [No Bad Decisions Just Directions](https://open.spotify.com/track/3SesERLCdGBXWrXiVbxJC6) | [Alex Boillat](https://open.spotify.com/artist/7ss7dQcXWlSTOsFQO0p1EL) | [No Bad Decisions Just Directions](https://open.spotify.com/album/6uYr2dmxDTcVkBjlgltzvC) | 3:49 | 2025-06-02 |  |
 | [No Brake Pedal](https://open.spotify.com/track/7mk4Q08Q8FVOb3cNM5EA67) | [Caspa Clark](https://open.spotify.com/artist/0Ox3FqXrE6J3mdEgVHKCO7), [Pridemore](https://open.spotify.com/artist/6Vt7zKY1hEPx4Cglkiq2Mc) | [No Brake Pedal](https://open.spotify.com/album/3OHVBloqHBCukG9cVZRh16) | 2:43 | 2025-10-07 | 2026-06-20 |
+| [no disco \- Special Version](https://open.spotify.com/track/3ieWyIIRH3xUsENJtax6ta) | [melosplash](https://open.spotify.com/artist/7tNLfsX6FHlUMR7b9hnR14) | [no disco \(Special Version\)](https://open.spotify.com/album/43hvMVFWtMV7azehRfV48p) | 3:10 | 2026-12-27 |  |
 | [No era amor](https://open.spotify.com/track/7tvmnvzxQP2fkP4jIgoSib) | [Music Meets Tourism](https://open.spotify.com/artist/3Z8OU3bxIjEmNkZug9hrto), [DREA ELIS](https://open.spotify.com/artist/4igsB2sYA6iIu8eq4FPDU8) | [No era amor](https://open.spotify.com/album/5H0jzVGhifrWTYgpMY7rnS) | 3:02 | 2026-03-23 |  |
 | [No Estas Cerca](https://open.spotify.com/track/6wJgxcP6uexZ65xhyk2vyk) | [Dany.Love](https://open.spotify.com/artist/3U04HRDLdtNVBZnEE6Y3le) | [No Estas Cerca](https://open.spotify.com/album/2FYr0svN8acYaK0wID61rT) | 3:17 | 2026-03-30 |  |
 | [No Games](https://open.spotify.com/track/2PpdIACVUpJabH75OIaL5v) | [Mista Kleen](https://open.spotify.com/artist/26gVCMDXeuZSguWMLxkAVi) | [Level Up](https://open.spotify.com/album/0Ubri8H2HsxSycDhMS7sY0) | 4:24 | 2025-10-07 |  |
@@ -2157,6 +2159,7 @@
 | [Rootsman Dub Version](https://open.spotify.com/track/2o9S2V7Bm1Dz2h6Pca3a6K) | [Culture Horn](https://open.spotify.com/artist/2YIGsoR46Dn9gnVTnDTScd) | [I Am A Rootsman](https://open.spotify.com/album/07Qo8ZIa2tFvdjSkCF7kFk) | 3:30 | 2024-05-04 |  |
 | [Rootsman Junglist](https://open.spotify.com/track/0fblJEBxXBYQs7gqmwgh7b) | [Red Star Martyrs](https://open.spotify.com/artist/7mkHyAZeueFBhPFEe0EJoO), [Zion Irie](https://open.spotify.com/artist/5noXAEZH9V1X7qtOSjM2Aw) | [Rootsman](https://open.spotify.com/album/5hYDWq4CjyBHe5OQfV5POc) | 4:22 | 2024-03-25 |  |
 | [Rootsman Skanking](https://open.spotify.com/track/5uD8UQHCkd3zdpaRw0GVKw) | [Soul Fire](https://open.spotify.com/artist/7pqC9YBhVcQk75OWWkuLjc) | [Wake Up Your Lion](https://open.spotify.com/album/14G1h8BQAZu5Dfa6T7UKNl) | 4:09 | 2024-05-01 |  |
+| [Rose Rosse](https://open.spotify.com/track/3ln0ShPe4atmjUnkIrx12y) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 2:44 | 2026-12-27 |  |
 | [Rosebird](https://open.spotify.com/track/7LQFVQLOw7L5mHDUpg2Mg1) | [Larkspur Vega](https://open.spotify.com/artist/5teFor75xkx1AdZqv8RGSY) | [Neptune](https://open.spotify.com/album/2cRoPoLL4sSYw9ZxkOUh0L) | 4:46 | 2025-08-17 |  |
 | [Roseblood](https://open.spotify.com/track/2qV5Ce0sMlFsrseRO5CTMU) | [Mazzy Star](https://open.spotify.com/artist/37w38cCSGgKLdayTRjna4W) | [Among My Swan](https://open.spotify.com/album/4mhpbf7jYc0L1nBceoebIE) | 4:51 | 2024-03-04 |  |
 | [Rosemary](https://open.spotify.com/track/4FEr6dIdH6EqLKR0jB560J) | [Deftones](https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH) | [Koi No Yokan](https://open.spotify.com/album/4PIVdqvL1Rc7T7Vfsr8n8Q) | 6:53 | 2024-03-04 |  |
@@ -2732,6 +2735,7 @@
 | [V Prozu Nie Leziet](https://open.spotify.com/track/2ELl7HbOCi279oJ2mBntx5) | [ANTY\-DOTE](https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW) | [V Prozu Nie Leziet](https://open.spotify.com/album/1Bb35YX1lZYnNoovFIyLsR) | 1:45 | 2026-05-09 |  |
 | [V1be](https://open.spotify.com/track/5JX5JRwufsmdNQEbFLSn11) | [S4HIB](https://open.spotify.com/artist/1WAijlfiS2rmiMlOOLboWY) | [V1be](https://open.spotify.com/album/0a6p8ndVUTZxmjbpEciSW2) | 5:34 | 2025-03-30 |  |
 | [Vacant \(Speed Up\)](https://open.spotify.com/track/0VW5Bt2TGWD1QsVl6fRJPz) | [WM Neto](https://open.spotify.com/artist/7F6oqDJ8jQybip3xgfaIgp) | [Vacant \(Speed Up\)](https://open.spotify.com/album/3Omc7jeA2xXV72r2ncAZ3S) | 2:04 | 2026-10-01 |  |
+| [Vacuefazione](https://open.spotify.com/track/1F0lXncYBkcrvLW7owEpSJ) | [Silfurium](https://open.spotify.com/artist/56VhxFjoJLMqYk2Ixmrmq5) | [Vacuefazione](https://open.spotify.com/album/6jxpGVw4wkOiPDoedoQidR) | 4:22 | 2026-12-27 |  |
 | [Vado su](https://open.spotify.com/track/6QWZWZXDLl2QNwACeGrZdD) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Amaroamore](https://open.spotify.com/album/4YRkPuAuBGSCFzD4Inbum7) | 3:30 | 2023-03-15 |  |
 | [Valkoinen](https://open.spotify.com/track/0Ed4f1QilCHbOayselkx2X) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Dörf](https://open.spotify.com/album/7qBnyrXwtdNaGiv3PHh9QO) | 1:29 | 2026-09-28 |  |
 | [VAMOS](https://open.spotify.com/track/23yd0tixP0NzMFdEGSdsKz) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [VAMOS](https://open.spotify.com/album/2ZGsr50sVh5wUciaoTbVrz) | 2:15 | 2025-09-19 |  |

@@ -712,10 +712,28 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 200226,
       "name": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off",
       "url": "https://open.spotify.com/track/5eB7w8UZJKjL5XmnC6Pctg"
+    },
+    {
+      "album": {
+        "name": "A Fever You Can't Sweat Out (20th Anniversary Deluxe)",
+        "url": "https://open.spotify.com/album/1pDZThfhTaBQRa2yDMOr1H"
+      },
+      "artists": [
+        {
+          "name": "Panic! At The Disco",
+          "url": "https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200226,
+      "name": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off - 2025 Remaster",
+      "url": "https://open.spotify.com/track/4V9UHgbaP7tXRFJ0y86507"
     },
     {
       "album": {
@@ -1192,7 +1210,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-27",
+      "date_removed": null,
       "duration_ms": 196653,
       "name": "There's a Good Reason These Tables Are Numbered Honey, You Just Haven't Thought of It Yet",
       "url": "https://open.spotify.com/track/4xSVkbqCz1xaevkjP8xXL5"

@@ -1,6 +1,6 @@
 {
   "description": "Artistas LGBTQIA+ que brillan e inspiran.\nCover: Lichi",
-  "num_followers": 133043,
+  "num_followers": 133036,
   "original_name": "BRILLO",
   "owner": {
     "name": "Spotify",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-11-20 03:00:22",
       "album": {
-        "name": "escrita",
-        "url": "https://open.spotify.com/album/41DOXn1SuBBmm57gPTyb5E"
-      },
-      "artists": [
-        {
-          "name": "nic",
-          "url": "https://open.spotify.com/artist/3wvB1waB73AEUljz3Gl5Ph"
-        }
-      ],
-      "duration_ms": 202282,
-      "name": "m\u00e1s y menos",
-      "url": "https://open.spotify.com/track/5RxXLXdfznLfRGMfEPyt0a"
-    },
-    {
-      "added_at": "2026-11-20 03:00:22",
-      "album": {
         "name": "Secretos",
         "url": "https://open.spotify.com/album/2anoc6bJ4VPsGZQxrWZTOD"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 187640,
       "name": "Cartagena",
       "url": "https://open.spotify.com/track/1ZgCfe0fYlgjvbRpJYp2hV"
+    },
+    {
+      "added_at": "2026-11-20 03:00:22",
+      "album": {
+        "name": "escrita",
+        "url": "https://open.spotify.com/album/41DOXn1SuBBmm57gPTyb5E"
+      },
+      "artists": [
+        {
+          "name": "nic",
+          "url": "https://open.spotify.com/artist/3wvB1waB73AEUljz3Gl5Ph"
+        }
+      ],
+      "duration_ms": 202282,
+      "name": "m\u00e1s y menos",
+      "url": "https://open.spotify.com/track/5RxXLXdfznLfRGMfEPyt0a"
     },
     {
       "added_at": "2026-11-20 03:00:22",
@@ -1423,22 +1423,18 @@
     {
       "added_at": "2026-11-20 03:00:22",
       "album": {
-        "name": "Nada seguro (MABEL Remix)",
-        "url": "https://open.spotify.com/album/5goGkrBBw3YKUciikwOJxY"
+        "name": "He Venido al Mar",
+        "url": "https://open.spotify.com/album/1qv5Iknhk3yL2GYS8AWsI4"
       },
       "artists": [
         {
-          "name": "Vera Frod",
-          "url": "https://open.spotify.com/artist/2ffhBFNgQMHzaJt0v4A8fX"
-        },
-        {
-          "name": "MABEL",
-          "url": "https://open.spotify.com/artist/5dZr4nEoc25hEzyh21nhBT"
+          "name": "Lido Pimienta",
+          "url": "https://open.spotify.com/artist/1IdkKQ9CM1i0wygfxYV4Z3"
         }
       ],
-      "duration_ms": 232941,
-      "name": "Nada seguro - MABEL Remix",
-      "url": "https://open.spotify.com/track/4wLNiwolLjjo46QqAVkKPb"
+      "duration_ms": 340934,
+      "name": "He Venido al Mar - short mix",
+      "url": "https://open.spotify.com/track/5IYgKrYcxbCzM2PQCtA7X8"
     },
     {
       "added_at": "2026-11-20 03:00:22",
@@ -1475,18 +1471,22 @@
     {
       "added_at": "2026-11-20 03:00:22",
       "album": {
-        "name": "He Venido al Mar",
-        "url": "https://open.spotify.com/album/1qv5Iknhk3yL2GYS8AWsI4"
+        "name": "Nada seguro (MABEL Remix)",
+        "url": "https://open.spotify.com/album/5goGkrBBw3YKUciikwOJxY"
       },
       "artists": [
         {
-          "name": "Lido Pimienta",
-          "url": "https://open.spotify.com/artist/1IdkKQ9CM1i0wygfxYV4Z3"
+          "name": "Vera Frod",
+          "url": "https://open.spotify.com/artist/2ffhBFNgQMHzaJt0v4A8fX"
+        },
+        {
+          "name": "MABEL",
+          "url": "https://open.spotify.com/artist/5dZr4nEoc25hEzyh21nhBT"
         }
       ],
-      "duration_ms": 340934,
-      "name": "He Venido al Mar - short mix",
-      "url": "https://open.spotify.com/track/5IYgKrYcxbCzM2PQCtA7X8"
+      "duration_ms": 232941,
+      "name": "Nada seguro - MABEL Remix",
+      "url": "https://open.spotify.com/track/4wLNiwolLjjo46QqAVkKPb"
     },
     {
       "added_at": "2026-11-20 03:00:22",

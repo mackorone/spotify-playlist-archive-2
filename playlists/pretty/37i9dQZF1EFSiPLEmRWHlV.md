@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/7m9p3l6oKvnMHJyEDsQvyA">Clementine Douglas</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 333 likes - 164 songs - 9 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 332 likes - 164 songs - 9 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -173,4 +173,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 | 163 | [Falling](https://open.spotify.com/track/7i95fZDQo6DIIMpbI3YxV5) | [Mandyngo](https://open.spotify.com/artist/7GPVVWlYgHMHha6F86wfxQ), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Falling](https://open.spotify.com/album/7L29duYYvRaVbGg2oBidYV) | 7:13 |
 | 164 | [Something To Hold On To](https://open.spotify.com/track/399skmHomnkN8OjT5LkksR) | [Novacloud](https://open.spotify.com/artist/1DQ2eWExbkRIVws95wkAoQ) | [Something To Hold On To](https://open.spotify.com/album/1eZhQKJiyepf5SXl1s6Dxq) | 3:02 |
 
-Snapshot ID: `AclX7AAAAAD139f/BMQi27dD7D4+yZyO`
+Snapshot ID: `AcldqgAAAACP8XWEfdtr90nVZPTUp1Q6`

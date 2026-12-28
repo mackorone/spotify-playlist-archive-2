@@ -1,6 +1,6 @@
 {
   "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: girlhood, Indigo, laurie.",
-  "num_followers": 17290,
+  "num_followers": 17294,
   "original_name": "Nemazapop",
   "owner": {
     "name": "Spotify",
@@ -527,6 +527,26 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "Jazzbois Around The World",
+        "url": "https://open.spotify.com/album/0NckwWyCO69wyU3JM7v3PN"
+      },
+      "artists": [
+        {
+          "name": "Jazzbois",
+          "url": "https://open.spotify.com/artist/0jq1z5MQSlFtvpbnLzeEul"
+        },
+        {
+          "name": "Cr\u00e1neo",
+          "url": "https://open.spotify.com/artist/05aVtfDzBvg9eVu9MAZPGD"
+        }
+      ],
+      "duration_ms": 152984,
+      "name": "Escondites",
+      "url": "https://open.spotify.com/track/3eaTbDqn8wAbKvhbK2j0Nd"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "SZINTIPOP",
         "url": "https://open.spotify.com/album/76HGfnlgAvUzsBnd7z77ou"
       },
@@ -547,26 +567,6 @@
       "duration_ms": 204923,
       "name": "MEGTAL\u00c1LLAK M\u00c9G (feat. Lil Frakk & FLM)",
       "url": "https://open.spotify.com/track/2Uc4wbnLvtDu9jLvYg96fs"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "Jazzbois Around The World",
-        "url": "https://open.spotify.com/album/0NckwWyCO69wyU3JM7v3PN"
-      },
-      "artists": [
-        {
-          "name": "Jazzbois",
-          "url": "https://open.spotify.com/artist/0jq1z5MQSlFtvpbnLzeEul"
-        },
-        {
-          "name": "Cr\u00e1neo",
-          "url": "https://open.spotify.com/artist/05aVtfDzBvg9eVu9MAZPGD"
-        }
-      ],
-      "duration_ms": 152984,
-      "name": "Escondites",
-      "url": "https://open.spotify.com/track/3eaTbDqn8wAbKvhbK2j0Nd"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -887,6 +887,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "SZ\u00d3LNI KELL",
+        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
+      },
+      "artists": [
+        {
+          "name": "HIPERKARMA",
+          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
+        }
+      ],
+      "duration_ms": 223386,
+      "name": "KICSIKE F\u00c9NY",
+      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "T\u00e9lbe \u00e1t",
         "url": "https://open.spotify.com/album/1zXzbm4fRPft8o8rJBruSQ"
       },
@@ -915,22 +931,6 @@
       "duration_ms": 231948,
       "name": "\u00c9n vagyok az aki nem j\u00f3",
       "url": "https://open.spotify.com/track/01P21N3rbuulKkskjgDXCI"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "SZ\u00d3LNI KELL",
-        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
-      },
-      "artists": [
-        {
-          "name": "HIPERKARMA",
-          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
-        }
-      ],
-      "duration_ms": 223386,
-      "name": "KICSIKE F\u00c9NY",
-      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
-      },
-      "artists": [
-        {
-          "name": "Blahalouisiana",
-          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
-        }
-      ],
-      "duration_ms": 259624,
-      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Portug\u00edzer",
         "url": "https://open.spotify.com/album/05V71VFk9C52HFiLSLt1Mx"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 242899,
       "name": "Portug\u00edzer",
       "url": "https://open.spotify.com/track/0lnVWY8vppgZX8rfw3twUg"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
+      },
+      "artists": [
+        {
+          "name": "Blahalouisiana",
+          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+        }
+      ],
+      "duration_ms": 259624,
+      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1211,26 +1211,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Egy ezer\u00e9ves orsz\u00e1g hangjegyzetei",
-        "url": "https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9"
-      },
-      "artists": [
-        {
-          "name": "\u0414eva",
-          "url": "https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ"
-        },
-        {
-          "name": "Zagar",
-          "url": "https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I"
-        }
-      ],
-      "duration_ms": 228571,
-      "name": "Szikra - Zagar Revision",
-      "url": "https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Tiszta",
         "url": "https://open.spotify.com/album/3GPnAcSz02JpmbzwkewUdS"
       },
@@ -1247,6 +1227,26 @@
       "duration_ms": 175488,
       "name": "Tiszta",
       "url": "https://open.spotify.com/track/4f0RLuiRxRbXPQ2R24NZ4O"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Egy ezer\u00e9ves orsz\u00e1g hangjegyzetei",
+        "url": "https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9"
+      },
+      "artists": [
+        {
+          "name": "\u0414eva",
+          "url": "https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ"
+        },
+        {
+          "name": "Zagar",
+          "url": "https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I"
+        }
+      ],
+      "duration_ms": 228571,
+      "name": "Szikra - Zagar Revision",
+      "url": "https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1315,18 +1315,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "AK\u00c1RKIFIA",
-        "url": "https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7"
+        "name": "H\u00e9ra",
+        "url": "https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc"
       },
       "artists": [
         {
-          "name": "Bohemian Betyars",
-          "url": "https://open.spotify.com/artist/2ezYPSKWBfnFTobN9puCow"
+          "name": "H\u00e9ra Barnab\u00e1s",
+          "url": "https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR"
         }
       ],
-      "duration_ms": 197511,
-      "name": "Ak\u00e1rkifia",
-      "url": "https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD"
+      "duration_ms": 206829,
+      "name": "4 akkordos sz\u00e1mok",
+      "url": "https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1347,18 +1347,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "H\u00e9ra",
-        "url": "https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc"
+        "name": "AK\u00c1RKIFIA",
+        "url": "https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7"
       },
       "artists": [
         {
-          "name": "H\u00e9ra Barnab\u00e1s",
-          "url": "https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR"
+          "name": "Bohemian Betyars",
+          "url": "https://open.spotify.com/artist/2ezYPSKWBfnFTobN9puCow"
         }
       ],
-      "duration_ms": 206829,
-      "name": "4 akkordos sz\u00e1mok",
-      "url": "https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m"
+      "duration_ms": 197511,
+      "name": "Ak\u00e1rkifia",
+      "url": "https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1399,24 +1399,28 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Magam sem tudom",
-        "url": "https://open.spotify.com/album/6k6hfT293PG9NduWzLC55r"
+        "name": "disco maffia",
+        "url": "https://open.spotify.com/album/6ZVls0oLr3Quxr0PtysJUJ"
       },
       "artists": [
         {
-          "name": "Bohemian Betyars",
-          "url": "https://open.spotify.com/artist/2ezYPSKWBfnFTobN9puCow"
+          "name": "Duckshell",
+          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
+        },
+        {
+          "name": "V\u00e1rkonyi Csib\u00e9szek",
+          "url": "https://open.spotify.com/artist/1RoqJqUGdtcjnKyGARoWF3"
         }
       ],
-      "duration_ms": 190335,
-      "name": "Magam sem tudom",
-      "url": "https://open.spotify.com/track/22xCahAMd6iR2r7AsVqnvk"
+      "duration_ms": 245531,
+      "name": "disco maffia",
+      "url": "https://open.spotify.com/track/6c7Kt8odjYaFktvT1DeCPR"
     },
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00f6szt\u00f6nl\u00e9ny",
-        "url": "https://open.spotify.com/album/004wN5oBtLrQXu2aG81bpp"
+        "name": "Lassan, kocsis",
+        "url": "https://open.spotify.com/album/53VbZsC8lQjXTXi3GSduEA"
       },
       "artists": [
         {
@@ -1424,9 +1428,9 @@
           "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
         }
       ],
-      "duration_ms": 255804,
-      "name": "\u00f6szt\u00f6nl\u00e9ny",
-      "url": "https://open.spotify.com/track/4QTDgBwVECjKz17iMlTCN0"
+      "duration_ms": 248761,
+      "name": "Lassan, kocsis",
+      "url": "https://open.spotify.com/track/16VjYN80sz5SaoAGUcBhqa"
     }
   ],
   "unique_name": "Nemazapop",

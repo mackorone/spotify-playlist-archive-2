@@ -2470,7 +2470,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 189102,
       "name": "Anti-Crush",
       "url": "https://open.spotify.com/track/2ETU6How5u68dwlF6sittW"
@@ -8328,7 +8328,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 141428,
       "name": "CHAINS",
       "url": "https://open.spotify.com/track/43bZ6OtbHpKQ84DAh2vMPA"
@@ -9670,7 +9670,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 195415,
       "name": "Colourwaves",
       "url": "https://open.spotify.com/track/4tHWeVoxkZYHPP9tnVHF4h"
@@ -14534,7 +14534,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 183643,
       "name": "Ed \u00e8 COS\u00ec",
       "url": "https://open.spotify.com/track/3OQXHV5tIFnXAwjIm7L4tt"
@@ -28964,7 +28964,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 292693,
       "name": "Lost in Silence",
       "url": "https://open.spotify.com/track/4A4zKrXW2f7FWUqUG0Y0Er"
@@ -44388,7 +44388,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 238364,
       "name": "Speed Limit",
       "url": "https://open.spotify.com/track/6Q4yej8PTmLIZBAqNzt3MQ"
@@ -45448,6 +45448,24 @@
       "duration_ms": 242993,
       "name": "Strategy",
       "url": "https://open.spotify.com/track/58hNEzmVnNBvsMlq7LhyTe"
+    },
+    {
+      "album": {
+        "name": "STRAWBERRY CREAM",
+        "url": "https://open.spotify.com/album/3hIZvRYc7PrSRf6REsC8qg"
+      },
+      "artists": [
+        {
+          "name": "Vlads",
+          "url": "https://open.spotify.com/artist/25yl7NIlTYP3f3p2R6mG0R"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117949,
+      "name": "STRAWBERRY CREAM",
+      "url": "https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU"
     },
     {
       "album": {
@@ -47387,7 +47405,7 @@
     },
     {
       "album": {
-        "name": "Ten Seconds till Yesturday",
+        "name": "Ten Seconds till Yesterday",
         "url": "https://open.spotify.com/album/5gv1TliUeo2jXqcduwmtvu"
       },
       "artists": [
@@ -50780,7 +50798,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 295714,
       "name": "To Go",
       "url": "https://open.spotify.com/track/1SMn5C50IET0J0jHyIsQi6"
@@ -51418,6 +51436,24 @@
       "duration_ms": 188373,
       "name": "Truth To Enemy",
       "url": "https://open.spotify.com/track/48DCPjVrVasG7ylib12Qko"
+    },
+    {
+      "album": {
+        "name": "TU FINAL",
+        "url": "https://open.spotify.com/album/5zTfeXnQ5PHZvOgZijwXDK"
+      },
+      "artists": [
+        {
+          "name": "Luna DS",
+          "url": "https://open.spotify.com/artist/2iLq71fzT6baEAACvjvmvB"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159767,
+      "name": "TU FINAL",
+      "url": "https://open.spotify.com/track/4Ngbz66NFJIWn0obLgKW3F"
     },
     {
       "album": {
@@ -54090,7 +54126,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 228548,
       "name": "What Does It Take?",
       "url": "https://open.spotify.com/track/7HgqNJd29Blhn6TBHGC0a1"
@@ -55878,7 +55914,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 213600,
       "name": "YOU ARE THE LAMB",
       "url": "https://open.spotify.com/track/1DDs3RXFL3KyUEKO1a28XK"

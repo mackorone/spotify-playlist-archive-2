@@ -1,6 +1,6 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1776027,
+  "num_followers": 1775758,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
@@ -519,6 +519,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Qu\u00edmica",
+        "url": "https://open.spotify.com/album/4pt3YzSijT0QJBowxRd7Jm"
+      },
+      "artists": [
+        {
+          "name": "Johnny Sky",
+          "url": "https://open.spotify.com/artist/3EVZsBWq5KqdtS6eVNHN8d"
+        }
+      ],
+      "duration_ms": 188677,
+      "name": "Qu\u00edmica",
+      "url": "https://open.spotify.com/track/3Gq7jBOYcn2SsbTdfEFWtU"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "Ya No Queda Nada",
         "url": "https://open.spotify.com/album/7dTbYW1mLWMgnBM7QBdizE"
       },
@@ -535,22 +551,6 @@
       "duration_ms": 194430,
       "name": "Ya No Queda Nada",
       "url": "https://open.spotify.com/track/3GuJ8gUo2a81wxCVHyUL0w"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "Qu\u00edmica",
-        "url": "https://open.spotify.com/album/4pt3YzSijT0QJBowxRd7Jm"
-      },
-      "artists": [
-        {
-          "name": "Johnny Sky",
-          "url": "https://open.spotify.com/artist/3EVZsBWq5KqdtS6eVNHN8d"
-        }
-      ],
-      "duration_ms": 188677,
-      "name": "Qu\u00edmica",
-      "url": "https://open.spotify.com/track/3Gq7jBOYcn2SsbTdfEFWtU"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -871,6 +871,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "1ra. Cita",
+        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
+      },
+      "artists": [
+        {
+          "name": "Henry Santos",
+          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "1ra. Cita",
+      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "Mismo Error",
         "url": "https://open.spotify.com/album/0PwT45LwSSgOk93unwJGxz"
       },
@@ -887,22 +903,6 @@
       "duration_ms": 199247,
       "name": "Mismo Error",
       "url": "https://open.spotify.com/track/0R2wIS2XiKpiSz9RubneBP"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "1ra. Cita",
-        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
-      },
-      "artists": [
-        {
-          "name": "Henry Santos",
-          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "1ra. Cita",
-      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
     }
   ],
   "unique_name": "Bachata Lovers",

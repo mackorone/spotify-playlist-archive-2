@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,526 songs - 7 day 17 hr 5 min
+3,528 songs - 7 day 17 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -276,6 +276,7 @@
 | [Be the Star That You Are](https://open.spotify.com/track/48hhpEl3Q2f4sL4kMsHC8R) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Be the Star That You Are](https://open.spotify.com/album/1QcGdYC268jeVW185uD1L0) | 3:09 | 2026-03-18 | 2026-04-19 |
 | [Be with Me](https://open.spotify.com/track/6h1dXjEWMCvpyMo2fsLymz) | [LuumixX](https://open.spotify.com/artist/0YM7PRuqPpBZUzqnD5Wh6n), [Chris Ceee](https://open.spotify.com/artist/3xvbsexUenyFLSigMZ42fq) | [Be with Me](https://open.spotify.com/album/3ap94Bhl9PyCvKspkRkOJh) | 3:21 | 2026-10-23 | 2026-11-26 |
 | [Be Yours](https://open.spotify.com/track/0ZfdAcF5Zfz4gcbIcCTGZn) | [ilzworld](https://open.spotify.com/artist/2I9yuzxB5QtGRHA5TJl0wh) | [Be Yours](https://open.spotify.com/album/12cDfkQvFUDgcQvPuMY15f) | 2:36 | 2026-09-11 | 2026-10-12 |
+| [Beach Boy Wannabe](https://open.spotify.com/track/1oZogj2DVDowCnDUAeYImK) | [Gene Champagne](https://open.spotify.com/artist/6evp7JYD0YXHUfBuY2ubFW) | [Too Pop For Punk...Too Punk To Care](https://open.spotify.com/album/56R5dt0QDF2mAP3nl5LKFP) | 2:25 | 2026-12-27 |  |
 | [Beach Bum of Manasota Key](https://open.spotify.com/track/4lLFS7PjxK4OvktXivDrgt) | [Alex Hutchinson](https://open.spotify.com/artist/0qzOSbk3s9TNXYp3ZsKI5c) | [Beach Bum of Manasota Key](https://open.spotify.com/album/6iRIDkjLwjMxC34WDnIh7D) | 2:22 | 2026-06-12 | 2026-07-13 |
 | [Beach Days](https://open.spotify.com/track/3Mk68hb4DOv74ktJZytJ17) | [Driftøne](https://open.spotify.com/artist/0HYbhaDuJid2WF8MLT7eDq) | [Beach Days](https://open.spotify.com/album/1s7nKlvs1fNm8skMtH2R5y) | 2:56 | 2026-04-08 | 2026-05-10 |
 | [Beach Dripper](https://open.spotify.com/track/5D4Zr7QLpsH1sHYbOwbiMQ) | [Max Hixon](https://open.spotify.com/artist/6re1c6RENl1HLndE5iiUHM) | [Beach Dripper](https://open.spotify.com/album/226CDxJbEmHz5Mk6acf2jh) | 1:55 | 2026-10-20 | 2026-11-21 |
@@ -1740,6 +1741,7 @@
 | [Lisa](https://open.spotify.com/track/04iAtfM5oQS6wvrido4xDY) | [BEVIxPlanett](https://open.spotify.com/artist/0QgxDZ9yAoGgSRfxipFOtM) | [Lisa](https://open.spotify.com/album/0p6GGF380E8EIMoBEeNcBs) | 2:37 | 2026-01-16 | 2026-02-17 |
 | [Lisbon at Night](https://open.spotify.com/track/3ZdIbKEU7r8hbpskRCHuXE) | [Guillem S\. Benet](https://open.spotify.com/artist/762webPEr6n5L8HYICFiOG) | [Lisbon at Night](https://open.spotify.com/album/0TvG1Omk1NgDvtJPXxY06R) | 2:47 | 2026-02-28 | 2026-04-01 |
 | [List of Your Mistakes](https://open.spotify.com/track/4odxmjlkCQM1wUwXPD6SfH) | [Sneha Panthary](https://open.spotify.com/artist/3RCy44BSoeCo4zUkXnvHfB) | [List of Your Mistakes](https://open.spotify.com/album/6NL1Oc5CTaccFHDXYiQx1z) | 3:13 | 2025-11-28 | 2025-12-31 |
+| [Little bird](https://open.spotify.com/track/5VOzrWTI6KdpnyMlJHWWKZ) | [Matteo Iannella](https://open.spotify.com/artist/0QMPwxfDJEJGZEVA8WRbAj) | [Little bird](https://open.spotify.com/album/7hoAy6f8E0GMrf1b6MXbQ2) | 3:11 | 2026-12-27 |  |
 | [Little Bitty](https://open.spotify.com/track/123vbFZtmN7bn8EQsoxBfW) | [LeRoy Stoltzfus](https://open.spotify.com/artist/5Q7K5GJiNLRz7L056UpwYf), [Amanda Joy](https://open.spotify.com/artist/3W9ZsmdVmIpe7T0km4MCqI) | [Little Bitty](https://open.spotify.com/album/2ohLcM5lkoGYpRswGhONQl) | 2:33 | 2026-05-26 | 2026-06-27 |
 | [Little Blizzard](https://open.spotify.com/track/1Rpuz7TJ0MD0NzMAZPwyUQ) | [DeerFriend](https://open.spotify.com/artist/7qt8U6Pl7TlBvPFmjE92tB) | [DFM\-01](https://open.spotify.com/album/2ezlKGwaTn4hXyTzTWVoq6) | 3:26 | 2025-11-12 | 2025-12-13 |
 | [Little By Little I Fall For You](https://open.spotify.com/track/0NIIHYfDKHKmyWzLTbsz0m) | [Ketan Shah](https://open.spotify.com/artist/4I3NAsMT2ReFdGiioOYRhn) | [Little By Little I Fall For You](https://open.spotify.com/album/4FuhBVblQX3uPlzXeKFU7X) | 2:49 | 2026-09-08 | 2026-10-11 |

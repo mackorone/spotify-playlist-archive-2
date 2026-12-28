@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ZJWBxAfzpO.md) - [plain]
 
 > Fresh voices, bold stories — mga podcast na dapat nasa Radar mo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 101 likes - 10 songs - 8 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 102 likes - 10 songs - 8 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,4 +19,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ZJWBxAfzpO.md) - [plain]
 | 9 | [Raquel Verzosa on Mom Guilt, Putting Her Dreams on Hold, and Chasing Them Later with Kylie Verzosa](https://open.spotify.com/episode/6hTHslkQwPnC7BxEk9pdFv) | [Almost Honest with Kylie Verzosa](https://open.spotify.com/show/5rfh5YY0dcz5YMnm7W1aMe) | [Almost Honest with Kylie Verzosa](https://open.spotify.com/album/5rfh5YY0dcz5YMnm7W1aMe) | 1:32:48 |
 | 10 | [BOOKED: DELIVERY BOIS' SECRETS REVEALED!](https://open.spotify.com/episode/0MZUNz6ThYsVEpGq7O39Gb) | [TRGGRD!](https://open.spotify.com/show/68xpDC1URcU61dxl3eByZU) | [TRGGRD!](https://open.spotify.com/album/68xpDC1URcU61dxl3eByZU) | 53:42 |
 
-Snapshot ID: `AAAAAFTL1lpCAY2tvhe4h/ytnV8gfoz6`
+Snapshot ID: `AAAAAJD3gPTQ1DHRiB7vIoSxfYQLntC2`

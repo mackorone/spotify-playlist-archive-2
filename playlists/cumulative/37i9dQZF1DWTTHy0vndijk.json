@@ -2786,7 +2786,7 @@
       ],
       "date_added": "2022-03-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 210253,
       "name": "Feel My Rhythm",
       "url": "https://open.spotify.com/track/2oBMZYteeO8DyXV9gDx6Za"
@@ -4724,6 +4724,24 @@
       "duration_ms": 210711,
       "name": "Listen to my word(A-ing)",
       "url": "https://open.spotify.com/track/3jxoRPeed8f84PLTuKJeR7"
+    },
+    {
+      "album": {
+        "name": "<Lit Pop>",
+        "url": "https://open.spotify.com/album/2n5kHnfoPkzAhW2Br8Hf79"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Lit Pop",
+      "url": "https://open.spotify.com/track/0ZQwQjmbOxlBxSOi747nTt"
     },
     {
       "album": {

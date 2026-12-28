@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-47 songs - 2 hr 12 min
+48 songs - 2 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@
 | [The Cottage On The Beach](https://open.spotify.com/track/4RucPE8g2neo6onDXLEjQr) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg), [Jean\-Yves Thibaudet](https://open.spotify.com/artist/1Dot4uMsJMx8n1Xi7gAdV6), [Benjamin Wallfisch](https://open.spotify.com/artist/2xOp0rCDPAmYqnL2UFbaDY), [English Chamber Orchestra](https://open.spotify.com/artist/2DO4p3CPDnInsJfg0jFfaF) | [Atonement OST](https://open.spotify.com/album/08LLwEtgyMST8wRsKaZiLZ) | 3:24 | 2026-11-03 |  |
 | [The Coyotes](https://open.spotify.com/track/0wfR9v0nTnjj8K99ApMnMW) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Wildwood: Original Motion Picture Soundtrack](https://open.spotify.com/album/4QEB0kfFzFgXUX8AxH39De) | 0:56 | 2026-11-03 |  |
 | [The End of Childhood \(feat\. Jack Liebeck\)](https://open.spotify.com/track/4acmzQsAeMJa5sGFSog7fu) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg), [Jack Liebeck](https://open.spotify.com/artist/4PwrerouUXvowe3ynAOWSP), [Benjamin Wallfisch](https://open.spotify.com/artist/2xOp0rCDPAmYqnL2UFbaDY) | [Jane Eyre \- Original Motion Picture Soundtrack](https://open.spotify.com/album/4EHO6nIhB0OCyOY2vQ8yqX) | 1:13 | 2026-11-03 |  |
+| [The Garden](https://open.spotify.com/track/6oGTx2gxQHBcqGrN7PXrN7) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [The Secret Garden \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/03XlNLfzDj3wjAc4iQlTK3) | 3:47 | 2026-12-28 |  |
 | [The Impassable Wilderness](https://open.spotify.com/track/2TigcD0r541URMdxuGc4fQ) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Wildwood: Original Motion Picture Soundtrack](https://open.spotify.com/album/4QEB0kfFzFgXUX8AxH39De) | 2:37 | 2026-11-03 |  |
 | [The Pop\-Up Book](https://open.spotify.com/track/6CLncfsxo0cZWhy2nONFlH) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Paddington 2 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0I02Py2xStavRaa5vG0KmS) | 1:29 | 2026-11-03 |  |
 | [Three Armies](https://open.spotify.com/track/70MKF5xoldAUeuwxX4YuRb) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Wildwood: Original Motion Picture Soundtrack](https://open.spotify.com/album/4QEB0kfFzFgXUX8AxH39De) | 2:04 | 2026-11-03 |  |

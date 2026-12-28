@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYN9NBqvY7Tx.md) - [plain]
 
 > Dance, bass, EDM, trap, phonk: the perfect gaming mix.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,248,029 likes - 100 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,248,048 likes - 100 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -93,8 +93,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYN9NBqvY7Tx.md) - [plain]
 | 83 | [Wildfire](https://open.spotify.com/track/0bqnisRuU2P52pXp3vXWol) | [Sub Focus](https://open.spotify.com/artist/0QaSiI5TLA4N7mcsdxShDO) | [Wildfire](https://open.spotify.com/album/5G64NG1cJVftgUuEk7ox0n) | 3:35 |
 | 84 | [Heaven](https://open.spotify.com/track/7Ei2LsA34MJPITPv72dvZw) | [Alison Wonderland](https://open.spotify.com/artist/11gWrKZMBsGQWmobv3oNfW), [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR) | [GHOST WORLD](https://open.spotify.com/album/5TPfEvaVw0vhEniifuxLeK) | 3:25 |
 | 85 | [MONTAGEM XONADA](https://open.spotify.com/track/2Gs0iF27my40p0dANv2rAg) | [MXZI](https://open.spotify.com/artist/7kk9ucvRJim0NMM89Lml2Y), [Dj Samir](https://open.spotify.com/artist/6U0dJxYVB41L8WDZ02Nwuk), [DJ Javi26](https://open.spotify.com/artist/0JGZRsRtFTQ0ZVBq9b2ZEj) | [MONTAGEM XONADA](https://open.spotify.com/album/3JsABNfp6sTjgcawWxzmj7) | 1:15 |
-| 86 | [MATADORA](https://open.spotify.com/track/7jqxHXlu3Ya7WF7lD7tIXj) | [DJ Asul](https://open.spotify.com/artist/3Tfh86fepXglotJQCWkOGe) | [MATADORA](https://open.spotify.com/album/3quyIGy1dBWUoEVK7BWY9c) | 1:28 |
-| 87 | [In My Arms](https://open.spotify.com/track/6nJiqVmR1SyAu50GuDenIJ) | [ILLENIUM](https://open.spotify.com/artist/45eNHdiiabvmbp4erw26rg), [HAYLA](https://open.spotify.com/artist/4yX6mpMyBGf9UfvBB8JJrc) | [In My Arms](https://open.spotify.com/album/5QWkS6NoS33Nf3N0FomUzy) | 3:28 |
+| 86 | [In My Arms](https://open.spotify.com/track/6nJiqVmR1SyAu50GuDenIJ) | [ILLENIUM](https://open.spotify.com/artist/45eNHdiiabvmbp4erw26rg), [HAYLA](https://open.spotify.com/artist/4yX6mpMyBGf9UfvBB8JJrc) | [In My Arms](https://open.spotify.com/album/5QWkS6NoS33Nf3N0FomUzy) | 3:28 |
+| 87 | [MATADORA](https://open.spotify.com/track/7jqxHXlu3Ya7WF7lD7tIXj) | [DJ Asul](https://open.spotify.com/artist/3Tfh86fepXglotJQCWkOGe) | [MATADORA](https://open.spotify.com/album/3quyIGy1dBWUoEVK7BWY9c) | 1:28 |
 | 88 | [I Remember \- John Summit Remix](https://open.spotify.com/track/7EroGeDg1uteOaQ45Ftfiz) | [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [John Summit](https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205) | [I Remember \(John Summit Remix\)](https://open.spotify.com/album/5lCL6lNKV2GPQM5uIgDm03) | 4:00 |
 | 89 | [Angel Music](https://open.spotify.com/track/42oFAKZp13nkMiEkDVGu7Q) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [MGNA Crrrta](https://open.spotify.com/artist/1pNs3qwMBJ0q4lyASth9Ye) | [girl EDM \(disc 1\)](https://open.spotify.com/album/25y6RQ7kNtXfELXhT4QfjN) | 2:07 |
 | 90 | [ACELERADA](https://open.spotify.com/track/5R9FQXymzyhxjAYAkdbq5Q) | [sma$her](https://open.spotify.com/artist/1Fl1fc7bZfRVUCffh9Uudx), [MXZI](https://open.spotify.com/artist/7kk9ucvRJim0NMM89Lml2Y) | [ACELERADA](https://open.spotify.com/album/4QfLTUyV4lZPxoEt0BykuQ) | 1:01 |
@@ -107,6 +107,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYN9NBqvY7Tx.md) - [plain]
 | 97 | [Energy](https://open.spotify.com/track/3nnimZotOr3KofQvYYdIev) | [Flava D](https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ), [Stush](https://open.spotify.com/artist/3lR9sktAKCI2eJeTEHBcTT) | [Energy](https://open.spotify.com/album/6ETSzMC6O7buksXUr1GPaU) | 3:32 |
 | 98 | [Electrify](https://open.spotify.com/track/6GqRZMF2nCtYakIrnkpith) | [Eli Brown](https://open.spotify.com/artist/5lVNSw2GPci8kebrAQpZqU) | [Electrify](https://open.spotify.com/album/2BllKa75Mt0XF59p9xd0bs) | 2:36 |
 | 99 | [this is where it starts](https://open.spotify.com/track/3HzXjkgqOz8ng1noy0Rouk) | [Gareth Emery](https://open.spotify.com/artist/0hprEC0nsWuQPSHag1O2Vi), [LSR/CITY](https://open.spotify.com/artist/0YQ22xAzgefaKw8vKCAEp2), [Annabel](https://open.spotify.com/artist/4zR2t8bagib4ozydVgb93l) | [this is where it starts](https://open.spotify.com/album/2PcCRRJUUdtomTylskcyXE) | 4:56 |
-| 100 | [NUNCA MUDA?](https://open.spotify.com/track/3VFySvZMSn4z4X4YDDQb0H) | [Scythermane](https://open.spotify.com/artist/5dDNNq04RjKXFOADdHd6VX), [NXGHT!](https://open.spotify.com/artist/7lAaAGxYxk2GH8cMbTEwAL), [MC Fabinho da Osk](https://open.spotify.com/artist/14hsjenLEdvafsGkk2CEiF) | [NUNCA MUDA?](https://open.spotify.com/album/6JN8NKdUyRGqT2xc4qhIQ2) | 1:21 |
+| 100 | [Visualize](https://open.spotify.com/track/1MttZtFQZkkCWbkeFfdKVQ) | [Mary Droppinz](https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS), [Finnuh](https://open.spotify.com/artist/3YLDaKhikm7TdqKUUejjzA) | [Visualize](https://open.spotify.com/album/57b5uW1BNSl2EfR4CjswEz) | 3:18 |
 
-Snapshot ID: `AAAAAKsZ3zDz2/iaXSONpL3jlssIPLV6`
+Snapshot ID: `AAAAAEs8Px1kzEFKL49K2U5m0xTF/dIw`

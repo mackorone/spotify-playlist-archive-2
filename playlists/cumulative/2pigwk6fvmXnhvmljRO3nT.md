@@ -4,7 +4,7 @@
 
 > 
 
-9,071 songs - 23 day 1 hr 30 min
+9,072 songs - 23 day 1 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -8562,6 +8562,7 @@
 | [猫](https://open.spotify.com/track/6sIx7Cn37DGEhjy9hBP8Gx) | [DISH//](https://open.spotify.com/artist/0jJmZHZHNe8n24Y33z5Nil) | [僕たちがやりました](https://open.spotify.com/album/0jf58OGRFXs8NG5hcUCJb0) | 4:36 | 2025-01-03 |  |
 | [猫 〜THE FIRST TAKE ver.〜](https://open.spotify.com/track/38qQqIxE80HGZWbhCfN7hp) | [DISH//](https://open.spotify.com/artist/0jJmZHZHNe8n24Y33z5Nil) | [猫 〜THE FIRST TAKE ver.〜](https://open.spotify.com/album/6WSd8Dg4VqFhLMrrm0fLtm) | 4:33 | 2025-01-03 |  |
 | [生業](https://open.spotify.com/track/58KGAtwfY66hOMKJdK51Le) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [よふかしのうた](https://open.spotify.com/album/6peWfaCCNUTETgugcpNHed) | 3:52 | 2025-05-26 |  |
+| [甲州街道はもう夏なのさ](https://open.spotify.com/track/5kGhyr90pSevi5rXE0JDEg) | [fox capture plan](https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo), [Emi Okamoto](https://open.spotify.com/artist/20RZYpmOiZTCdkl4c5u4li) | [RESONANCE](https://open.spotify.com/album/2ArHDGgrMbxIsxsRTacsLt) | 3:29 | 2026-12-28 |  |
 | [白い雪のプリンセスは \(feat\. 花里みのり&桐谷遥&桃井愛莉&日野森雫&初音ミク\)](https://open.spotify.com/track/5lPTlQVsVBLe5Eok1hjvBY) | [MORE MORE JUMP!](https://open.spotify.com/artist/1yorjq7rihYVC8Se7eRKps) | [MORE MORE JUMP！ SEKAI ALBUM vol.3](https://open.spotify.com/album/4NuYzGoA9Bi40OUvdbNCUO) | 4:22 | 2025-12-27 |  |
 | [白日](https://open.spotify.com/track/4wel6DQu0dMVBRVn2ZTPoy) | [King Gnu](https://open.spotify.com/artist/6wxfx1yhyqjCPYwwxJktR2) | [Ceremony](https://open.spotify.com/album/68tQVyw4TQvodYX9HFF1Wu) | 4:36 | 2025-01-03 |  |
 | [白昼夢](https://open.spotify.com/track/2E6PG98682N48a7oSTpGDY) | [Lamp](https://open.spotify.com/artist/0rFHElzeddB9ymDjgpBENX) | [ランプ幻想](https://open.spotify.com/album/7b55VfUk2Vpuqnac9NDREc) | 4:02 | 2025-01-03 |  |

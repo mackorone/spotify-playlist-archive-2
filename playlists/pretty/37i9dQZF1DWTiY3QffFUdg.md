@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiY3QffFUdg.md) - [plain]
 
 > <a href="spotify:genre:techno">techno</a> starter pack
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,979 likes - 100 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,994 likes - 100 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,8 +91,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiY3QffFUdg.md) - [plain]
 | 81 | [Stumblin' In \(Sonny Wern Remix\)](https://open.spotify.com/track/4NNgwJCoAROKsP6b9Outvs) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [Sonny Wern](https://open.spotify.com/artist/2m8ROV7jEwm66LBxUNhUMt) | [Stumblin' In \(Sonny Wern Remix\)](https://open.spotify.com/album/4eJ2IuNXx5vnIKS6tYV3PY) | 2:32 |
 | 82 | [Naughty](https://open.spotify.com/track/0vInsMdMmLOCrAQkwlymyO) | [Marie Vaunt](https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5) | [Naughty](https://open.spotify.com/album/0yEEruerpgU6vBbZlQ9QjA) | 2:54 |
 | 83 | [Young Forever](https://open.spotify.com/track/2aAjWdZ7TsQYvyRUzAFXmB) | [Amelie Lens](https://open.spotify.com/artist/5Ho1vKl1Uz8bJlk4vbmvmf) | [Young Forever](https://open.spotify.com/album/4BOWZWwm6WVWmco0HKt80s) | 3:47 |
-| 84 | [Energy](https://open.spotify.com/track/5ZRJhwwzvgK5iDGtxFRECM) | [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Stisema](https://open.spotify.com/artist/3zXtPNCNWggzI962k6qxF1), [Lulu Voxx](https://open.spotify.com/artist/1keBRPzdIKuZBH5z074dBu) | [Energy](https://open.spotify.com/album/7tZwMkGiFKw9ZZWijnaV2O) | 2:48 |
-| 85 | [Country Roads](https://open.spotify.com/track/5zCEzQtMVqQPnjua0Orfyc) | [Timmy Trumpet](https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ), [3 Are Legend](https://open.spotify.com/artist/6w0JXd2nT27GXVTbsuQ2II) | [Country Roads](https://open.spotify.com/album/3qP68dpdi9QrNjYKNTsBP3) | 3:10 |
+| 84 | [Country Roads](https://open.spotify.com/track/5zCEzQtMVqQPnjua0Orfyc) | [Timmy Trumpet](https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ), [3 Are Legend](https://open.spotify.com/artist/6w0JXd2nT27GXVTbsuQ2II) | [Country Roads](https://open.spotify.com/album/3qP68dpdi9QrNjYKNTsBP3) | 3:10 |
+| 85 | [Energy](https://open.spotify.com/track/5ZRJhwwzvgK5iDGtxFRECM) | [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Stisema](https://open.spotify.com/artist/3zXtPNCNWggzI962k6qxF1), [Lulu Voxx](https://open.spotify.com/artist/1keBRPzdIKuZBH5z074dBu) | [Energy](https://open.spotify.com/album/7tZwMkGiFKw9ZZWijnaV2O) | 2:48 |
 | 86 | [In My Mind](https://open.spotify.com/track/1xDoxgBWey42TdlfUMQvof) | [Sonny Wern](https://open.spotify.com/artist/2m8ROV7jEwm66LBxUNhUMt) | [In My Mind](https://open.spotify.com/album/73NqmT9ULMEra22oCQYeNd) | 2:06 |
 | 87 | [I Wanna Go Bang](https://open.spotify.com/track/7cpQ1J9ODJBZPCJJttgCLR) | [NIKOLINA](https://open.spotify.com/artist/3d0OOhNi5k69JBZ5BVV8bc) | [I Wanna Go Bang](https://open.spotify.com/album/4MBSs3JI4WMhx4lqqOOGg5) | 4:31 |
 | 88 | [Cover Up My Face](https://open.spotify.com/track/5bad0bmasmpiK5EdAQDXrG) | [southstar](https://open.spotify.com/artist/1GVuCyb4PlArufUZDUnRQi) | [Cover Up My Face](https://open.spotify.com/album/1R0KvMBXz6qzjAEIS57Sz8) | 3:24 |

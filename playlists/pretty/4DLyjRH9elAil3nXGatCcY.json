@@ -1,12 +1,12 @@
 {
   "description": "",
-  "num_followers": 7544,
+  "num_followers": 7545,
   "original_name": "Projekt Melody Official Playlist",
   "owner": {
     "name": "Melody",
     "url": "https://open.spotify.com/user/lemo1sgsji7o3jac2spebn5ih"
   },
-  "snapshot_id": "AAABoYHVhJCXpMALUEnh0GKstLTtPUlf",
+  "snapshot_id": "AAABo/Kaemoq0IwJkOnI/sMdQdLehxdd",
   "tracks": [
     {
       "added_at": "2020-03-11 15:33:22",
@@ -10671,6 +10671,38 @@
       "duration_ms": 167269,
       "name": "Like Honey",
       "url": "https://open.spotify.com/track/2CfOTSCzWFllw51O6oWaP1"
+    },
+    {
+      "added_at": "2026-12-27 21:59:15",
+      "album": {
+        "name": "Player Select",
+        "url": "https://open.spotify.com/album/6y8858Db8Mr8ufCBlhaXxO"
+      },
+      "artists": [
+        {
+          "name": "Starbomb",
+          "url": "https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4"
+        }
+      ],
+      "duration_ms": 117939,
+      "name": "The Hero of Rhyme",
+      "url": "https://open.spotify.com/track/6VqDlTqw5zsuJ4GJ34s5fT"
+    },
+    {
+      "added_at": "2026-12-27 21:59:31",
+      "album": {
+        "name": "Starbomb Ex Plus Alpha",
+        "url": "https://open.spotify.com/album/2R3kcBGdsR1Ep6aXbUwfI3"
+      },
+      "artists": [
+        {
+          "name": "Starbomb",
+          "url": "https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4"
+        }
+      ],
+      "duration_ms": 161436,
+      "name": "It's Dangerous to Go Alone",
+      "url": "https://open.spotify.com/track/15NZOot78g0uXpgf4ZacZW"
     }
   ],
   "unique_name": "Projekt Melody Official Playlist",

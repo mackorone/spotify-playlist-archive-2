@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113036,
+  "num_followers": 113026,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -719,6 +719,22 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
+        "name": "CHODZI MI TYLKO O CIEBIE",
+        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
+      },
+      "artists": [
+        {
+          "name": "Sara James",
+          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "CHODZI MI TYLKO O CIEBIE",
+      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
         "name": "Impuls",
         "url": "https://open.spotify.com/album/0372ps2gXsgCeJEtswrgNa"
       },
@@ -735,22 +751,6 @@
       "duration_ms": 146099,
       "name": "Nie zmieniaj mnie",
       "url": "https://open.spotify.com/track/0OLK4xCLW6LMOtf6Cy3IkG"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
-        "name": "CHODZI MI TYLKO O CIEBIE",
-        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
-      },
-      "artists": [
-        {
-          "name": "Sara James",
-          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "CHODZI MI TYLKO O CIEBIE",
-      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
     },
     {
       "added_at": "2026-12-11 16:56:07",

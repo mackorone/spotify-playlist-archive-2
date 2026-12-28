@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5708,
+  "num_followers": 5713,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAD4vuHiyPFYvsOoy3dhVwSc",
+  "snapshot_id": "ay8DgAAAAADyF7+3sjr5+vDzlCEVGz3n",
   "tracks": [
     {
       "added_at": null,
@@ -455,22 +455,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 134080,
-      "name": "the eternal sky",
-      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Spheres (Ambient Mix)",
         "url": "https://open.spotify.com/album/1IzQgElbT1QJRjMI8KrMrV"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 198400,
       "name": "The Spheres - Ambient Mix",
       "url": "https://open.spotify.com/track/7hvW3ZVzAP47Lb1doqYRtD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 134080,
+      "name": "the eternal sky",
+      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
     },
     {
       "added_at": null,
@@ -520,10 +520,6 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         },
         {
-          "name": "Tenebrae",
-          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
-        },
-        {
           "name": "Thomas Gould",
           "url": "https://open.spotify.com/artist/1Oc8xcaNIQngZs5Daw0zFk"
         },
@@ -540,9 +536,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 215773,
-      "name": "Tundra",
-      "url": "https://open.spotify.com/track/6nHCkJV0B7JxF2KquO0vSd"
+      "duration_ms": 113746,
+      "name": "Reflections",
+      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
     },
     {
       "added_at": null,
@@ -616,6 +612,10 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         },
         {
+          "name": "Tenebrae",
+          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
+        },
+        {
           "name": "Thomas Gould",
           "url": "https://open.spotify.com/artist/1Oc8xcaNIQngZs5Daw0zFk"
         },
@@ -632,9 +632,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 113746,
-      "name": "Reflections",
-      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
+      "duration_ms": 215773,
+      "name": "Tundra",
+      "url": "https://open.spotify.com/track/6nHCkJV0B7JxF2KquO0vSd"
     },
     {
       "added_at": null,

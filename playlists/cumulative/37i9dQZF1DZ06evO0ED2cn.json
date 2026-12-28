@@ -322,7 +322,7 @@
       ],
       "date_added": "2026-01-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-03",
+      "date_removed": null,
       "duration_ms": 252733,
       "name": "Honey Sweet Tea Time",
       "url": "https://open.spotify.com/track/3QorgDH1Ki58nQi2Y5trem"
@@ -646,10 +646,28 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 274680,
       "name": "Pure Pure Heart",
       "url": "https://open.spotify.com/track/36XSn3wjamiIH4kydEEuyk"
+    },
+    {
+      "album": {
+        "name": "Ho-Kago Tea Time \u2161 (From \"K-On!!\") [Standard Edition]",
+        "url": "https://open.spotify.com/album/3xAD4FqHiFTNzLPb1Z2fqG"
+      },
+      "artists": [
+        {
+          "name": "Ho - Kago Tea Time",
+          "url": "https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274680,
+      "name": "Pure Pure Heart",
+      "url": "https://open.spotify.com/track/6jrELu8jLr3EBESOzF2Mgc"
     },
     {
       "album": {
@@ -916,7 +934,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 340226,
       "name": "Watashi No Koi Wa Hotchkiss - Ep. 23 \"Ho-Kago!\" Mix",
       "url": "https://open.spotify.com/track/7fdpODuvpQx7HFflEx2iL2"

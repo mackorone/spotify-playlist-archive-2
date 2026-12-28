@@ -1,6 +1,6 @@
 {
   "description": "Fall in love with the sensual sounds of Kizomba! Cover: Loony Johnson",
-  "num_followers": 254004,
+  "num_followers": 254025,
   "original_name": "Dancing Kizomba",
   "owner": {
     "name": "Spotify",
@@ -503,22 +503,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Coxear",
-        "url": "https://open.spotify.com/album/2S4TSogAs71UCJ3cQh8zS1"
-      },
-      "artists": [
-        {
-          "name": "3 Finer",
-          "url": "https://open.spotify.com/artist/0gGg41vqYrv92MZmSt6pT5"
-        }
-      ],
-      "duration_ms": 177333,
-      "name": "Coxear",
-      "url": "https://open.spotify.com/track/6cKDN7ojnBtVR7b56reJ7a"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Longe de Ti",
         "url": "https://open.spotify.com/album/03wfykCwviZBpxcxcBEaN1"
       },
@@ -531,6 +515,22 @@
       "duration_ms": 248000,
       "name": "Voc\u00ea Me Kuia",
       "url": "https://open.spotify.com/track/4gvDUHpTEiVHhDeeobenz4"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Coxear",
+        "url": "https://open.spotify.com/album/2S4TSogAs71UCJ3cQh8zS1"
+      },
+      "artists": [
+        {
+          "name": "3 Finer",
+          "url": "https://open.spotify.com/artist/0gGg41vqYrv92MZmSt6pT5"
+        }
+      ],
+      "duration_ms": 177333,
+      "name": "Coxear",
+      "url": "https://open.spotify.com/track/6cKDN7ojnBtVR7b56reJ7a"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -615,42 +615,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Lobo da Labo",
-        "url": "https://open.spotify.com/album/2ZFqRM7JIZZWT1awS0NQZ9"
-      },
-      "artists": [
-        {
-          "name": "Labo Music",
-          "url": "https://open.spotify.com/artist/4lpDn6K0BLYyCJExpa9diL"
-        },
-        {
-          "name": "J Levy",
-          "url": "https://open.spotify.com/artist/4dqiY8fEeGgJQmypUXYTcZ"
-        }
-      ],
-      "duration_ms": 204721,
-      "name": "Companhia",
-      "url": "https://open.spotify.com/track/7AD5BM9mGIlaZq6yO6QDMy"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Voc\u00ea Prometeu",
-        "url": "https://open.spotify.com/album/5nS7Ja5m7XfBnT7FIlM02F"
-      },
-      "artists": [
-        {
-          "name": "Button Rose",
-          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
-        }
-      ],
-      "duration_ms": 193043,
-      "name": "Voc\u00ea Prometeu",
-      "url": "https://open.spotify.com/track/5pBB81JzrfWe7Egt34pF59"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Mawa",
         "url": "https://open.spotify.com/album/19CtRy9IijP7sPMIhlW2ul"
       },
@@ -671,6 +635,42 @@
       "duration_ms": 174000,
       "name": "Mawa",
       "url": "https://open.spotify.com/track/5bXvjd7qb3DTgEiHgxPMZH"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Voc\u00ea Prometeu",
+        "url": "https://open.spotify.com/album/5nS7Ja5m7XfBnT7FIlM02F"
+      },
+      "artists": [
+        {
+          "name": "Button Rose",
+          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
+        }
+      ],
+      "duration_ms": 193043,
+      "name": "Voc\u00ea Prometeu",
+      "url": "https://open.spotify.com/track/5pBB81JzrfWe7Egt34pF59"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Lobo da Labo",
+        "url": "https://open.spotify.com/album/2ZFqRM7JIZZWT1awS0NQZ9"
+      },
+      "artists": [
+        {
+          "name": "Labo Music",
+          "url": "https://open.spotify.com/artist/4lpDn6K0BLYyCJExpa9diL"
+        },
+        {
+          "name": "J Levy",
+          "url": "https://open.spotify.com/artist/4dqiY8fEeGgJQmypUXYTcZ"
+        }
+      ],
+      "duration_ms": 204721,
+      "name": "Companhia",
+      "url": "https://open.spotify.com/track/7AD5BM9mGIlaZq6yO6QDMy"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -847,18 +847,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Ado\u00e7are",
-        "url": "https://open.spotify.com/album/2NlRRJjh24MTvK4OTCuCAy"
+        "name": "Grandes Amores N\u00e3o Acabam Juntos",
+        "url": "https://open.spotify.com/album/2JGcylmZI048lOeOjWrVW0"
       },
       "artists": [
         {
-          "name": "Badoxa",
-          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
+          "name": "Landrick",
+          "url": "https://open.spotify.com/artist/0K7M2QEMiMcok8igQeSsRU"
         }
       ],
-      "duration_ms": 218229,
-      "name": "Ado\u00e7are",
-      "url": "https://open.spotify.com/track/19R7zhkc3pex8XOGXPWo06"
+      "duration_ms": 196944,
+      "name": "Grandes Amores N\u00e3o Acabam Juntos",
+      "url": "https://open.spotify.com/track/34FPuGdbO7XYAjmUnVm7aI"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -879,18 +879,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Grandes Amores N\u00e3o Acabam Juntos",
-        "url": "https://open.spotify.com/album/2JGcylmZI048lOeOjWrVW0"
+        "name": "Ado\u00e7are",
+        "url": "https://open.spotify.com/album/2NlRRJjh24MTvK4OTCuCAy"
       },
       "artists": [
         {
-          "name": "Landrick",
-          "url": "https://open.spotify.com/artist/0K7M2QEMiMcok8igQeSsRU"
+          "name": "Badoxa",
+          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
         }
       ],
-      "duration_ms": 196944,
-      "name": "Grandes Amores N\u00e3o Acabam Juntos",
-      "url": "https://open.spotify.com/track/34FPuGdbO7XYAjmUnVm7aI"
+      "duration_ms": 218229,
+      "name": "Ado\u00e7are",
+      "url": "https://open.spotify.com/track/19R7zhkc3pex8XOGXPWo06"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -935,22 +935,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Fica longi bo",
-        "url": "https://open.spotify.com/album/4aWV8TxkTIf0FItHx20cOc"
+        "name": "Ref\u00fagio",
+        "url": "https://open.spotify.com/album/3mlR2ML69miWGHrnyaEySa"
       },
       "artists": [
         {
-          "name": "Jennifer Dias",
-          "url": "https://open.spotify.com/artist/45qwEAGFSoIAhlRJqYZIml"
+          "name": "Landrick",
+          "url": "https://open.spotify.com/artist/0K7M2QEMiMcok8igQeSsRU"
         },
         {
-          "name": "Djodje",
-          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+          "name": "Jord\u00e2nia",
+          "url": "https://open.spotify.com/artist/2c5g1W3OmA7GkOPZSWiwod"
         }
       ],
-      "duration_ms": 198799,
-      "name": "Fica longi bo",
-      "url": "https://open.spotify.com/track/74CP5TIs7o1S14ArcC8Jdz"
+      "duration_ms": 237570,
+      "name": "Ref\u00fagio",
+      "url": "https://open.spotify.com/track/2X340mkvzsLi2xRAIXrQZM"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -979,38 +979,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Ref\u00fagio",
-        "url": "https://open.spotify.com/album/3mlR2ML69miWGHrnyaEySa"
+        "name": "Fica longi bo",
+        "url": "https://open.spotify.com/album/4aWV8TxkTIf0FItHx20cOc"
       },
       "artists": [
         {
-          "name": "Landrick",
-          "url": "https://open.spotify.com/artist/0K7M2QEMiMcok8igQeSsRU"
+          "name": "Jennifer Dias",
+          "url": "https://open.spotify.com/artist/45qwEAGFSoIAhlRJqYZIml"
         },
         {
-          "name": "Jord\u00e2nia",
-          "url": "https://open.spotify.com/artist/2c5g1W3OmA7GkOPZSWiwod"
+          "name": "Djodje",
+          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
         }
       ],
-      "duration_ms": 237570,
-      "name": "Ref\u00fagio",
-      "url": "https://open.spotify.com/track/2X340mkvzsLi2xRAIXrQZM"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Kumpanhero",
-        "url": "https://open.spotify.com/album/4BGeYelRX48gmPxTgPNKQp"
-      },
-      "artists": [
-        {
-          "name": "Dynamo",
-          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
-        }
-      ],
-      "duration_ms": 205000,
-      "name": "Kumpanhero",
-      "url": "https://open.spotify.com/track/7CJpblRFCo10gDzVCpQhEh"
+      "duration_ms": 198799,
+      "name": "Fica longi bo",
+      "url": "https://open.spotify.com/track/74CP5TIs7o1S14ArcC8Jdz"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1031,6 +1015,22 @@
       "duration_ms": 237717,
       "name": "J\u00e1 Te Conhe\u00e7o (feat. Bruna Tatiana) - Remix",
       "url": "https://open.spotify.com/track/2soAp2kfNmLbb22JJIc96y"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Kumpanhero",
+        "url": "https://open.spotify.com/album/4BGeYelRX48gmPxTgPNKQp"
+      },
+      "artists": [
+        {
+          "name": "Dynamo",
+          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
+        }
+      ],
+      "duration_ms": 205000,
+      "name": "Kumpanhero",
+      "url": "https://open.spotify.com/track/7CJpblRFCo10gDzVCpQhEh"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1167,22 +1167,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Dipos di Primavera",
-        "url": "https://open.spotify.com/album/5uygg5s3MGGKMox0euVFHZ"
-      },
-      "artists": [
-        {
-          "name": "Dynamo",
-          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
-        }
-      ],
-      "duration_ms": 204947,
-      "name": "Dipos di Primavera",
-      "url": "https://open.spotify.com/track/2zOReMnHmNM4EnjdoXyrYF"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "BATOTA",
         "url": "https://open.spotify.com/album/3lvCADbf6qOq34TllBbG6L"
       },
@@ -1211,18 +1195,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "\u00c9s Ka Podi",
-        "url": "https://open.spotify.com/album/2dSj38ryuzyezQCpF6CCsZ"
+        "name": "Dipos di Primavera",
+        "url": "https://open.spotify.com/album/5uygg5s3MGGKMox0euVFHZ"
       },
       "artists": [
         {
-          "name": "Soraia Ramos",
-          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
+          "name": "Dynamo",
+          "url": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
         }
       ],
-      "duration_ms": 159230,
-      "name": "\u00c9s Ka Podi",
-      "url": "https://open.spotify.com/track/0OQoXTTyR48ZgFQXLYwxRq"
+      "duration_ms": 204947,
+      "name": "Dipos di Primavera",
+      "url": "https://open.spotify.com/track/2zOReMnHmNM4EnjdoXyrYF"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1243,18 +1227,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Bye Bye",
-        "url": "https://open.spotify.com/album/3N5otHQA5GL3sX9y56xOwt"
+        "name": "\u00c9s Ka Podi",
+        "url": "https://open.spotify.com/album/2dSj38ryuzyezQCpF6CCsZ"
       },
       "artists": [
         {
-          "name": "Avanah",
-          "url": "https://open.spotify.com/artist/4kS6NC6K4IAwuwuaAazVFY"
+          "name": "Soraia Ramos",
+          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
         }
       ],
-      "duration_ms": 186727,
-      "name": "Bye Bye",
-      "url": "https://open.spotify.com/track/3zHqzrkiGN7RR1OFjcS8JZ"
+      "duration_ms": 159230,
+      "name": "\u00c9s Ka Podi",
+      "url": "https://open.spotify.com/track/0OQoXTTyR48ZgFQXLYwxRq"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1271,6 +1255,22 @@
       "duration_ms": 219712,
       "name": "365",
       "url": "https://open.spotify.com/track/0qrad26bbnF71qbebIhV2q"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Bye Bye",
+        "url": "https://open.spotify.com/album/3N5otHQA5GL3sX9y56xOwt"
+      },
+      "artists": [
+        {
+          "name": "Avanah",
+          "url": "https://open.spotify.com/artist/4kS6NC6K4IAwuwuaAazVFY"
+        }
+      ],
+      "duration_ms": 186727,
+      "name": "Bye Bye",
+      "url": "https://open.spotify.com/track/3zHqzrkiGN7RR1OFjcS8JZ"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Amor e \u00c1lcool",
-        "url": "https://open.spotify.com/album/3Ku9k7NhdnPIjSJZjSsZoP"
-      },
-      "artists": [
-        {
-          "name": "Halison Paix\u00e3o",
-          "url": "https://open.spotify.com/artist/1lNVs3gqrX6Qw01FqnP12N"
-        }
-      ],
-      "duration_ms": 207699,
-      "name": "Amor e \u00c1lcool",
-      "url": "https://open.spotify.com/track/4UhAL8G9zn8SzYMtJaDP5z"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Teu Ego",
         "url": "https://open.spotify.com/album/2Q1f06VzUef6eeyAwa4QKa"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 286093,
       "name": "Teu Ego",
       "url": "https://open.spotify.com/track/2ZQdBUpl0oLp97sZ1F5vdQ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Amor e \u00c1lcool",
+        "url": "https://open.spotify.com/album/3Ku9k7NhdnPIjSJZjSsZoP"
+      },
+      "artists": [
+        {
+          "name": "Halison Paix\u00e3o",
+          "url": "https://open.spotify.com/artist/1lNVs3gqrX6Qw01FqnP12N"
+        }
+      ],
+      "duration_ms": 207699,
+      "name": "Amor e \u00c1lcool",
+      "url": "https://open.spotify.com/track/4UhAL8G9zn8SzYMtJaDP5z"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1755,22 +1755,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "CICLOS",
-        "url": "https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc"
-      },
-      "artists": [
-        {
-          "name": "Irina Barros",
-          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
-        }
-      ],
-      "duration_ms": 151579,
-      "name": "14",
-      "url": "https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Longe Daqui",
         "url": "https://open.spotify.com/album/2lV2eLC9oG1zx36I4CO5nS"
       },
@@ -1791,22 +1775,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Menta",
-        "url": "https://open.spotify.com/album/5m12RKdPcPwMzRwb9EIECk"
+        "name": "CICLOS",
+        "url": "https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc"
       },
       "artists": [
         {
-          "name": "David Carreira",
-          "url": "https://open.spotify.com/artist/6tIIe4TjUAUBgebA9j53ch"
-        },
-        {
-          "name": "Djodje",
-          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+          "name": "Irina Barros",
+          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
         }
       ],
-      "duration_ms": 196330,
-      "name": "Menta",
-      "url": "https://open.spotify.com/track/6WXfOiRWXLAPjWGkExCaUj"
+      "duration_ms": 151579,
+      "name": "14",
+      "url": "https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1831,6 +1811,26 @@
       "duration_ms": 227843,
       "name": "S\u00f3 Sodadi",
       "url": "https://open.spotify.com/track/0DVyY8f6620VYX5lH35l9Q"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Menta",
+        "url": "https://open.spotify.com/album/5m12RKdPcPwMzRwb9EIECk"
+      },
+      "artists": [
+        {
+          "name": "David Carreira",
+          "url": "https://open.spotify.com/artist/6tIIe4TjUAUBgebA9j53ch"
+        },
+        {
+          "name": "Djodje",
+          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+        }
+      ],
+      "duration_ms": 196330,
+      "name": "Menta",
+      "url": "https://open.spotify.com/track/6WXfOiRWXLAPjWGkExCaUj"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1867,22 +1867,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Te Amar \u00c9 Bom",
-        "url": "https://open.spotify.com/album/3FUUwC9RIMC13RIijJtr6v"
+        "name": "Marilia Mendon\u00e7a",
+        "url": "https://open.spotify.com/album/6HE6oZIUPnHaoui0RccW8B"
       },
       "artists": [
         {
-          "name": "Dream Boyz",
-          "url": "https://open.spotify.com/artist/2T1cjraXeFGf3neQE2MHmf"
+          "name": "Cleyton David",
+          "url": "https://open.spotify.com/artist/6SjhlmHzqfTKSChQ1k8lzq"
         },
         {
-          "name": "Anair Joelma",
-          "url": "https://open.spotify.com/artist/3moUOjaG93OQ5mGl3JLJZL"
+          "name": "Tamyris Moiane",
+          "url": "https://open.spotify.com/artist/0DcdMBubONMXpTlmcWui2g"
         }
       ],
-      "duration_ms": 201951,
-      "name": "Te Amar \u00c9 Bom",
-      "url": "https://open.spotify.com/track/1Ux9VxTb9105nbrXRFnH2X"
+      "duration_ms": 174342,
+      "name": "Marilia Mendon\u00e7a",
+      "url": "https://open.spotify.com/track/7fi9jQkoaLn4xVvjR4ZoQ1"
     }
   ],
   "unique_name": "Dancing Kizomba",

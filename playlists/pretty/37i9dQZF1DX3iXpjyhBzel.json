@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1224374,
+  "num_followers": 1224394,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -143,22 +143,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Santo Pra Sempre (Ao Vivo no Mineir\u00e3o)",
-        "url": "https://open.spotify.com/album/3hji0VKEnN3DUK2Zydyr0i"
-      },
-      "artists": [
-        {
-          "name": "Fernandinho",
-          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
-        }
-      ],
-      "duration_ms": 409301,
-      "name": "Santo Pra Sempre - Ao Vivo no Mineir\u00e3o",
-      "url": "https://open.spotify.com/track/4fkunTJ8AogdrUHzEtzjCY"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "N\u00e3o Me Deixe Esquecer (Ao Vivo)",
         "url": "https://open.spotify.com/album/1bpa2Hycu9w4xWU6QRKi1r"
       },
@@ -175,6 +159,22 @@
       "duration_ms": 380477,
       "name": "N\u00e3o Me Deixe Esquecer - Ao Vivo",
       "url": "https://open.spotify.com/track/5l8vkQjZJz8EXmo28YoaPr"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Santo Pra Sempre (Ao Vivo no Mineir\u00e3o)",
+        "url": "https://open.spotify.com/album/3hji0VKEnN3DUK2Zydyr0i"
+      },
+      "artists": [
+        {
+          "name": "Fernandinho",
+          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
+        }
+      ],
+      "duration_ms": 409301,
+      "name": "Santo Pra Sempre - Ao Vivo no Mineir\u00e3o",
+      "url": "https://open.spotify.com/track/4fkunTJ8AogdrUHzEtzjCY"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1115,6 +1115,22 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
+        "name": "Avenida do Arrependimento",
+        "url": "https://open.spotify.com/album/20gaQaN1H4v5Y4PSvES6fM"
+      },
+      "artists": [
+        {
+          "name": "Thalles Roberto",
+          "url": "https://open.spotify.com/artist/2Js5EdWOVgL2B2CbtXr5n1"
+        }
+      ],
+      "duration_ms": 323000,
+      "name": "Esp\u00edrito Santo (Inhabit)",
+      "url": "https://open.spotify.com/track/0X3vkwKZwCBP2XCLSvPf1b"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
         "name": "\u00c9 Ele",
         "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
       },
@@ -1131,22 +1147,6 @@
       "duration_ms": 495857,
       "name": "\u00c9 Ele",
       "url": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Avenida do Arrependimento",
-        "url": "https://open.spotify.com/album/20gaQaN1H4v5Y4PSvES6fM"
-      },
-      "artists": [
-        {
-          "name": "Thalles Roberto",
-          "url": "https://open.spotify.com/artist/2Js5EdWOVgL2B2CbtXr5n1"
-        }
-      ],
-      "duration_ms": 323000,
-      "name": "Esp\u00edrito Santo (Inhabit)",
-      "url": "https://open.spotify.com/track/0X3vkwKZwCBP2XCLSvPf1b"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Usa-me (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0ZUliI2PBb9JbzhvwcurZJ"
-      },
-      "artists": [
-        {
-          "name": "Sarah Farias",
-          "url": "https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK"
-        }
-      ],
-      "duration_ms": 312333,
-      "name": "Usa-me (Ao Vivo)",
-      "url": "https://open.spotify.com/track/33fdrDBFhY9Z4HtC2oTy5U"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Leva-me de Volta",
         "url": "https://open.spotify.com/album/5wUxBn5F25Q6fJfNXuhkjn"
       },
@@ -1355,6 +1339,22 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
+        "name": "Usa-me (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0ZUliI2PBb9JbzhvwcurZJ"
+      },
+      "artists": [
+        {
+          "name": "Sarah Farias",
+          "url": "https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK"
+        }
+      ],
+      "duration_ms": 312333,
+      "name": "Usa-me (Ao Vivo)",
+      "url": "https://open.spotify.com/track/33fdrDBFhY9Z4HtC2oTy5U"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
         "name": "Meu Salvador",
         "url": "https://open.spotify.com/album/1HT5eFWLbOO4bR5tNO8il9"
       },
@@ -1375,22 +1375,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Toda Terra (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 519302,
-      "name": "Toda Terra - Ao Vivo",
-      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Aquele que faz (Ao vivo)",
         "url": "https://open.spotify.com/album/023vQlSjsHmOUg40EzSI1M"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 484615,
       "name": "Aquele que faz - Ao vivo",
       "url": "https://open.spotify.com/track/10021uQQwRiEiJzHXnWfMw"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Toda Terra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 519302,
+      "name": "Toda Terra - Ao Vivo",
+      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Deus Est\u00e1 Aqui (Medley)",
-        "url": "https://open.spotify.com/album/4JKl5GeTte3fPKg4sRzO0G"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 283648,
-      "name": "Deus Est\u00e1 Aqui (Medley) - Ao Vivo",
-      "url": "https://open.spotify.com/track/3jbkfF5kFYJiEN1XnCLKcN"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Vivo Est\u00e1",
         "url": "https://open.spotify.com/album/2Iiu5FgoU8zYVqpt1aEtG9"
       },
@@ -1543,6 +1527,50 @@
       "duration_ms": 291285,
       "name": "Consagrado ao Senhor",
       "url": "https://open.spotify.com/track/3H8BCFDnvCgDwDPT1ChC31"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Deus Est\u00e1 Aqui (Medley)",
+        "url": "https://open.spotify.com/album/4JKl5GeTte3fPKg4sRzO0G"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 283648,
+      "name": "Deus Est\u00e1 Aqui (Medley) - Ao Vivo",
+      "url": "https://open.spotify.com/track/3jbkfF5kFYJiEN1XnCLKcN"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Preto no Branco - Sess\u00e3o de Natal",
+        "url": "https://open.spotify.com/album/1lwAIqLN4xXtDQNcQ7gi0G"
+      },
+      "artists": [
+        {
+          "name": "Preto no Branco",
+          "url": "https://open.spotify.com/artist/0JC6R3kbXUHe5QrxqzFwom"
+        },
+        {
+          "name": "Silas Sim\u00f5es",
+          "url": "https://open.spotify.com/artist/0o1MH6PBeBMiZOcbxsNj8r"
+        },
+        {
+          "name": "Lorena Fadi",
+          "url": "https://open.spotify.com/artist/22ar4P0skJmstiB0GPJ3TT"
+        },
+        {
+          "name": "Lu\u00e3 Freitas",
+          "url": "https://open.spotify.com/artist/4UMGppJsc6C4FcmmSle7hY"
+        }
+      ],
+      "duration_ms": 243640,
+      "name": "Seja bem-vindo",
+      "url": "https://open.spotify.com/track/39kewwSyOV4M7gecUvqsh1"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1579,30 +1607,18 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Preto no Branco - Sess\u00e3o de Natal",
-        "url": "https://open.spotify.com/album/1lwAIqLN4xXtDQNcQ7gi0G"
+        "name": "Emanuelles Ao Vivo",
+        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
       },
       "artists": [
         {
-          "name": "Preto no Branco",
-          "url": "https://open.spotify.com/artist/0JC6R3kbXUHe5QrxqzFwom"
-        },
-        {
-          "name": "Silas Sim\u00f5es",
-          "url": "https://open.spotify.com/artist/0o1MH6PBeBMiZOcbxsNj8r"
-        },
-        {
-          "name": "Lorena Fadi",
-          "url": "https://open.spotify.com/artist/22ar4P0skJmstiB0GPJ3TT"
-        },
-        {
-          "name": "Lu\u00e3 Freitas",
-          "url": "https://open.spotify.com/artist/4UMGppJsc6C4FcmmSle7hY"
+          "name": "Emanuelles",
+          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
         }
       ],
-      "duration_ms": 243640,
-      "name": "Seja bem-vindo",
-      "url": "https://open.spotify.com/track/39kewwSyOV4M7gecUvqsh1"
+      "duration_ms": 208442,
+      "name": "Lamento De Israel - Ao Vivo",
+      "url": "https://open.spotify.com/track/3ZPVZqdhmM83XXVb7eQVyJ"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1639,22 +1655,6 @@
       "duration_ms": 317043,
       "name": "Palavras",
       "url": "https://open.spotify.com/track/690ypxquSmzDvvVB9eqhPc"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Emanuelles Ao Vivo",
-        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
-      },
-      "artists": [
-        {
-          "name": "Emanuelles",
-          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
-        }
-      ],
-      "duration_ms": 208442,
-      "name": "Lamento De Israel - Ao Vivo",
-      "url": "https://open.spotify.com/track/3ZPVZqdhmM83XXVb7eQVyJ"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1715,22 +1715,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Poderoso Deus (Medley)",
-        "url": "https://open.spotify.com/album/6inDdpqWMqmciGgui8JUnl"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 455597,
-      "name": "Poderoso Deus (Medley) - Ao Vivo",
-      "url": "https://open.spotify.com/track/3ruNAACfSrIgiZddm3zlmt"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "O Fogo Arder\u00e1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/4rd6xVSZfkwaltIFTmZWNe"
       },
@@ -1743,6 +1727,22 @@
       "duration_ms": 624000,
       "name": "O Fogo Arder\u00e1 - Ao Vivo",
       "url": "https://open.spotify.com/track/6ATNNv8tZF61fa7VwDH89j"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Poderoso Deus (Medley)",
+        "url": "https://open.spotify.com/album/6inDdpqWMqmciGgui8JUnl"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 455597,
+      "name": "Poderoso Deus (Medley) - Ao Vivo",
+      "url": "https://open.spotify.com/track/3ruNAACfSrIgiZddm3zlmt"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1795,22 +1795,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Vou Seguir",
-        "url": "https://open.spotify.com/album/7MKPG8Puatu6YPUCYwUKBy"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 288022,
-      "name": "Vou Seguir",
-      "url": "https://open.spotify.com/track/7HQ4iOLhrrTAna6RuciH5E"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Buscar-Me-Eis e Me Achareis (Ao Vivo)",
         "url": "https://open.spotify.com/album/7g8LWP9eQyiS9YIbziDPV8"
       },
@@ -1823,6 +1807,22 @@
       "duration_ms": 519000,
       "name": "Buscar-Me-Eis e Me Achareis - Ao Vivo",
       "url": "https://open.spotify.com/track/6a5YMnpTVStVqoBwgOhjDi"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Vou Seguir",
+        "url": "https://open.spotify.com/album/7MKPG8Puatu6YPUCYwUKBy"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 288022,
+      "name": "Vou Seguir",
+      "url": "https://open.spotify.com/track/7HQ4iOLhrrTAna6RuciH5E"
     },
     {
       "added_at": "2026-12-22 13:35:34",

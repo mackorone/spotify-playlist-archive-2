@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > We'll be back next week\. Head over to <a href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk">New Music Friday USA</a> for the latest in music\. Merry Christmas and Happy Holidays!
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,515 likes - 100 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,446 likes - 100 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

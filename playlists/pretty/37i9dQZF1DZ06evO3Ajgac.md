@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3Ajgac.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,729 likes - 50 songs - 1 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,774 likes - 50 songs - 1 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3Ajgac.md) - [plain]
 | 49 | [3, 2, 1, Go!](https://open.spotify.com/track/7nqFlrOOEIBJiWaGlKRs2D) | [Elmo](https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R), [Abby Cadabby](https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT), [Cookie Monster](https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r), [Sesame Street](https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT) | [3, 2, 1, Go!](https://open.spotify.com/album/04clncMXkS7xIOjl91UTt5) | 1:05 |
 | 50 | [Feelings](https://open.spotify.com/track/2rEXY5RRWr9z0DxtnQx1Cp) | [Elmo](https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R), [Sesame Street’s Rudy](https://open.spotify.com/artist/0UjD1ag9GatzDn2IbgUoyd), [AM Spider](https://open.spotify.com/artist/74gXg7nqytlJwRZX2sbX36), [Little Jack Horner](https://open.spotify.com/artist/6g9fOZBpdtHZ1Uw3oDODRc) | [So Many Ways to Be Me](https://open.spotify.com/album/2fqxLORpEJViGrvDYsmIo8) | 1:30 |
 
-Snapshot ID: `ay2yAAAAAABc73m5du8UR1rdNbAv812d`
+Snapshot ID: `ay8DgAAAAABOTCnwZBESD5spwU8inhSr`

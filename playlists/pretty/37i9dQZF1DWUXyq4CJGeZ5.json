@@ -1,6 +1,6 @@
 {
   "description": "Piano music for fall vibes and autumnal moods.",
-  "num_followers": 89660,
+  "num_followers": 89654,
   "original_name": "Autumn Piano",
   "owner": {
     "name": "Spotify",
@@ -299,22 +299,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "The Relaxing Gem",
-        "url": "https://open.spotify.com/album/6LM72L5zfSMbFq0LtG3HRs"
-      },
-      "artists": [
-        {
-          "name": "ZenithEcho",
-          "url": "https://open.spotify.com/artist/6kr9ZNAP53oR0jWVt7LJwD"
-        }
-      ],
-      "duration_ms": 118929,
-      "name": "The Relaxing Gem",
-      "url": "https://open.spotify.com/track/5REKUW4QDSYOIeL68o5bUH"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Glimmer",
         "url": "https://open.spotify.com/album/5NwEhz0nDDaEQEBmLXvmLR"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 192291,
       "name": "Glimmer",
       "url": "https://open.spotify.com/track/4gZbGwcZ7FJnRPtGkluln8"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "The Relaxing Gem",
+        "url": "https://open.spotify.com/album/6LM72L5zfSMbFq0LtG3HRs"
+      },
+      "artists": [
+        {
+          "name": "ZenithEcho",
+          "url": "https://open.spotify.com/artist/6kr9ZNAP53oR0jWVt7LJwD"
+        }
+      ],
+      "duration_ms": 118929,
+      "name": "The Relaxing Gem",
+      "url": "https://open.spotify.com/track/5REKUW4QDSYOIeL68o5bUH"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Cul de sac",
-        "url": "https://open.spotify.com/album/6KH73Y6QxFQYaqeiv1fZ9q"
-      },
-      "artists": [
-        {
-          "name": "Oscar Sergel",
-          "url": "https://open.spotify.com/artist/0di12xR3Qca66XeRGBn1z8"
-        }
-      ],
-      "duration_ms": 129250,
-      "name": "Cul de sac",
-      "url": "https://open.spotify.com/track/3P6KxwWTTTcsWPx6Q5T932"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Berceuse",
         "url": "https://open.spotify.com/album/0l8ppwTZQGMJtZEfJKEBBg"
       },
@@ -967,6 +951,22 @@
       "duration_ms": 151750,
       "name": "Berceuse",
       "url": "https://open.spotify.com/track/6tw5ZIanXzO4ufu4abt7Vn"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Cul de sac",
+        "url": "https://open.spotify.com/album/6KH73Y6QxFQYaqeiv1fZ9q"
+      },
+      "artists": [
+        {
+          "name": "Oscar Sergel",
+          "url": "https://open.spotify.com/artist/0di12xR3Qca66XeRGBn1z8"
+        }
+      ],
+      "duration_ms": 129250,
+      "name": "Cul de sac",
+      "url": "https://open.spotify.com/track/3P6KxwWTTTcsWPx6Q5T932"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
+        "name": "Volga",
+        "url": "https://open.spotify.com/album/4E7hFmTDF1eyBIxdXyREiF"
+      },
+      "artists": [
+        {
+          "name": "Ivan Vladusic",
+          "url": "https://open.spotify.com/artist/6RIbBV3sHhVlLi2mPPMjbN"
+        }
+      ],
+      "duration_ms": 169374,
+      "name": "Volga",
+      "url": "https://open.spotify.com/track/5GVo7iQPoQUDOX1xUadS1p"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
         "name": "Soy un p\u00e1jaro",
         "url": "https://open.spotify.com/album/2wjLDuiJO6WeSTwQ6W0s03"
       },
@@ -1099,18 +1115,18 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Volga",
-        "url": "https://open.spotify.com/album/4E7hFmTDF1eyBIxdXyREiF"
+        "name": "In Good Time",
+        "url": "https://open.spotify.com/album/1HtnO7K647z6CXCO1IMY9G"
       },
       "artists": [
         {
-          "name": "Ivan Vladusic",
-          "url": "https://open.spotify.com/artist/6RIbBV3sHhVlLi2mPPMjbN"
+          "name": "Carl Bom",
+          "url": "https://open.spotify.com/artist/4CJJY9yn3HJK7nmGNWVQnb"
         }
       ],
-      "duration_ms": 169374,
-      "name": "Volga",
-      "url": "https://open.spotify.com/track/5GVo7iQPoQUDOX1xUadS1p"
+      "duration_ms": 150250,
+      "name": "In Good Time",
+      "url": "https://open.spotify.com/track/1Txbs0CKME54pDjAffdvi4"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1127,22 +1143,6 @@
       "duration_ms": 167848,
       "name": "Remain",
       "url": "https://open.spotify.com/track/6593N3zd8Z0RlMHngPraq5"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
-        "name": "In Good Time",
-        "url": "https://open.spotify.com/album/1HtnO7K647z6CXCO1IMY9G"
-      },
-      "artists": [
-        {
-          "name": "Carl Bom",
-          "url": "https://open.spotify.com/artist/4CJJY9yn3HJK7nmGNWVQnb"
-        }
-      ],
-      "duration_ms": 150250,
-      "name": "In Good Time",
-      "url": "https://open.spotify.com/track/1Txbs0CKME54pDjAffdvi4"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Absence",
-        "url": "https://open.spotify.com/album/08rFgc0sVCvnbvgA9T5WoF"
-      },
-      "artists": [
-        {
-          "name": "Aldo Talete",
-          "url": "https://open.spotify.com/artist/1kiwy88C2q3l8auoOUMw6W"
-        }
-      ],
-      "duration_ms": 172732,
-      "name": "Absence",
-      "url": "https://open.spotify.com/track/12Nrb9ghhJpD74pO8rj2jz"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "The Past Hasn't Happened Yet",
         "url": "https://open.spotify.com/album/7LtLQkFRQVMm06t6C9XUZO"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 243214,
       "name": "I Tried",
       "url": "https://open.spotify.com/track/4ZEjWfdhgbV5M90h8XMn8N"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Absence",
+        "url": "https://open.spotify.com/album/08rFgc0sVCvnbvgA9T5WoF"
+      },
+      "artists": [
+        {
+          "name": "Aldo Talete",
+          "url": "https://open.spotify.com/artist/1kiwy88C2q3l8auoOUMw6W"
+        }
+      ],
+      "duration_ms": 172732,
+      "name": "Absence",
+      "url": "https://open.spotify.com/track/12Nrb9ghhJpD74pO8rj2jz"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1275,6 +1275,22 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
+        "name": "When The Door Stayed Open",
+        "url": "https://open.spotify.com/album/7gTUhCYushMUDDPjSxe4BR"
+      },
+      "artists": [
+        {
+          "name": "Mijongya",
+          "url": "https://open.spotify.com/artist/7GPrD3dPYED5wENCMHirj7"
+        }
+      ],
+      "duration_ms": 154285,
+      "name": "When The Door Stayed Open",
+      "url": "https://open.spotify.com/track/0wk8IMsUL66CHNr071liIe"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
         "name": "In This Moment",
         "url": "https://open.spotify.com/album/7xjOL0ywVhApq2wdclxrtr"
       },
@@ -1303,22 +1319,6 @@
       "duration_ms": 181043,
       "name": "Peeking Through Clouds",
       "url": "https://open.spotify.com/track/4fmFf8EkmmnHWcYpXWNqSz"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
-        "name": "When The Door Stayed Open",
-        "url": "https://open.spotify.com/album/7gTUhCYushMUDDPjSxe4BR"
-      },
-      "artists": [
-        {
-          "name": "Mijongya",
-          "url": "https://open.spotify.com/artist/7GPrD3dPYED5wENCMHirj7"
-        }
-      ],
-      "duration_ms": 154285,
-      "name": "When The Door Stayed Open",
-      "url": "https://open.spotify.com/track/0wk8IMsUL66CHNr071liIe"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Meadow",
-        "url": "https://open.spotify.com/album/5yg1SkBOvaRaRoZKGomL3Y"
-      },
-      "artists": [
-        {
-          "name": "Damien Jeunet",
-          "url": "https://open.spotify.com/artist/4PLGZc5uRGoXxjzjVDzlPs"
-        }
-      ],
-      "duration_ms": 137000,
-      "name": "Meadow",
-      "url": "https://open.spotify.com/track/2wAIdgeOIqpFr4ARZAWvcB"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Geniality",
         "url": "https://open.spotify.com/album/4NOyOhpuk1kTV8LIXvMRwn"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 170624,
       "name": "Geniality",
       "url": "https://open.spotify.com/track/1vaLaizp9SS2AMyadBtwzL"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Meadow",
+        "url": "https://open.spotify.com/album/5yg1SkBOvaRaRoZKGomL3Y"
+      },
+      "artists": [
+        {
+          "name": "Damien Jeunet",
+          "url": "https://open.spotify.com/artist/4PLGZc5uRGoXxjzjVDzlPs"
+        }
+      ],
+      "duration_ms": 137000,
+      "name": "Meadow",
+      "url": "https://open.spotify.com/track/2wAIdgeOIqpFr4ARZAWvcB"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1679,38 +1679,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Portrait of a shade",
-        "url": "https://open.spotify.com/album/4KKhQ4EM56Fsle0NFsOqIu"
-      },
-      "artists": [
-        {
-          "name": "Mima Renard",
-          "url": "https://open.spotify.com/artist/5hVW03Fp1Lfjuz9VaMmrF4"
-        }
-      ],
-      "duration_ms": 175529,
-      "name": "Portrait of a shade",
-      "url": "https://open.spotify.com/track/1oAET48hdT1Bg9BM0FLIkw"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
-        "name": "Botanical",
-        "url": "https://open.spotify.com/album/4j5uGANP6T2CGeyhKa6BGZ"
-      },
-      "artists": [
-        {
-          "name": "Maru Gomes",
-          "url": "https://open.spotify.com/artist/3c06rwhV9teHblfhGaUqdp"
-        }
-      ],
-      "duration_ms": 143777,
-      "name": "Botanical",
-      "url": "https://open.spotify.com/track/0auGwYryPNa1UIEn3BrIx0"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Paloma",
         "url": "https://open.spotify.com/album/3xRBY4G7wM6zO4tTZapAJ6"
       },
@@ -1727,6 +1695,22 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
+        "name": "Portrait of a shade",
+        "url": "https://open.spotify.com/album/4KKhQ4EM56Fsle0NFsOqIu"
+      },
+      "artists": [
+        {
+          "name": "Mima Renard",
+          "url": "https://open.spotify.com/artist/5hVW03Fp1Lfjuz9VaMmrF4"
+        }
+      ],
+      "duration_ms": 175529,
+      "name": "Portrait of a shade",
+      "url": "https://open.spotify.com/track/1oAET48hdT1Bg9BM0FLIkw"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
         "name": "Oktobervals",
         "url": "https://open.spotify.com/album/40mVqyNnl4FDZyl6Fc1EDS"
       },
@@ -1739,6 +1723,22 @@
       "duration_ms": 148000,
       "name": "Oktobervals",
       "url": "https://open.spotify.com/track/4icmGX5PB2GEVBzE6dDdZD"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Botanical",
+        "url": "https://open.spotify.com/album/4j5uGANP6T2CGeyhKa6BGZ"
+      },
+      "artists": [
+        {
+          "name": "Maru Gomes",
+          "url": "https://open.spotify.com/artist/3c06rwhV9teHblfhGaUqdp"
+        }
+      ],
+      "duration_ms": 143777,
+      "name": "Botanical",
+      "url": "https://open.spotify.com/track/0auGwYryPNa1UIEn3BrIx0"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -1791,6 +1791,22 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
+        "name": "Chrysalis",
+        "url": "https://open.spotify.com/album/4cohq3GCrl8vtb0yB8N0nR"
+      },
+      "artists": [
+        {
+          "name": "Abel Laloux",
+          "url": "https://open.spotify.com/artist/5gt4p9v2Omsd6MVkR5Tm54"
+        }
+      ],
+      "duration_ms": 151000,
+      "name": "Chrysalis",
+      "url": "https://open.spotify.com/track/6dzhIRxruUuzbiLF4gqZAz"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
         "name": "Porcelain Hands",
         "url": "https://open.spotify.com/album/2r70QxdddM0IU6gy6zJHOC"
       },
@@ -1819,22 +1835,6 @@
       "duration_ms": 166064,
       "name": "Agreeing With The Wind",
       "url": "https://open.spotify.com/track/4pWbhXfrNj1aDtcgG6a1Wu"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
-        "name": "Chrysalis",
-        "url": "https://open.spotify.com/album/4cohq3GCrl8vtb0yB8N0nR"
-      },
-      "artists": [
-        {
-          "name": "Abel Laloux",
-          "url": "https://open.spotify.com/artist/5gt4p9v2Omsd6MVkR5Tm54"
-        }
-      ],
-      "duration_ms": 151000,
-      "name": "Chrysalis",
-      "url": "https://open.spotify.com/track/6dzhIRxruUuzbiLF4gqZAz"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -2095,22 +2095,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Natsukashii",
-        "url": "https://open.spotify.com/album/2pzip4UJYJKSM6FpptK3KR"
-      },
-      "artists": [
-        {
-          "name": "Hakone",
-          "url": "https://open.spotify.com/artist/21exwUEFwK59KTe51vTfjI"
-        }
-      ],
-      "duration_ms": 154909,
-      "name": "Natsukashii",
-      "url": "https://open.spotify.com/track/6xPqm3euYPbYVTtCVyD3zM"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Nachtvogel",
         "url": "https://open.spotify.com/album/1ZBeC4dVVod4hgdXU4aij2"
       },
@@ -2123,6 +2107,22 @@
       "duration_ms": 194526,
       "name": "Watzmann",
       "url": "https://open.spotify.com/track/0LTym92HfbaGJLCqYlmK9O"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Natsukashii",
+        "url": "https://open.spotify.com/album/2pzip4UJYJKSM6FpptK3KR"
+      },
+      "artists": [
+        {
+          "name": "Hakone",
+          "url": "https://open.spotify.com/artist/21exwUEFwK59KTe51vTfjI"
+        }
+      ],
+      "duration_ms": 154909,
+      "name": "Natsukashii",
+      "url": "https://open.spotify.com/track/6xPqm3euYPbYVTtCVyD3zM"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -2159,22 +2159,6 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Ciclos de Tiempo",
-        "url": "https://open.spotify.com/album/5yTw2u7HHlEQxGwPiKf1eU"
-      },
-      "artists": [
-        {
-          "name": "Gogo Khoi",
-          "url": "https://open.spotify.com/artist/5Gz6VMJi61el4scZUa9YYb"
-        }
-      ],
-      "duration_ms": 165023,
-      "name": "Ciclos de Tiempo",
-      "url": "https://open.spotify.com/track/6P0XK7PxB4LnG3dQAmzQIe"
-    },
-    {
-      "added_at": "2026-12-25 04:00:25",
-      "album": {
         "name": "Fr\u00fchling",
         "url": "https://open.spotify.com/album/6XqCHvckzJbuOj22CTkcAb"
       },
@@ -2207,18 +2191,18 @@
     {
       "added_at": "2026-12-25 04:00:25",
       "album": {
-        "name": "Free Spirit",
-        "url": "https://open.spotify.com/album/6JAtzQkIz9U7H7sMIztDCs"
+        "name": "Ciclos de Tiempo",
+        "url": "https://open.spotify.com/album/5yTw2u7HHlEQxGwPiKf1eU"
       },
       "artists": [
         {
-          "name": "Thiago Izan",
-          "url": "https://open.spotify.com/artist/0Q0myhwEBVvGaX7xTOpAyt"
+          "name": "Gogo Khoi",
+          "url": "https://open.spotify.com/artist/5Gz6VMJi61el4scZUa9YYb"
         }
       ],
-      "duration_ms": 165483,
-      "name": "Free Spirit",
-      "url": "https://open.spotify.com/track/2dEccAScbDDWh3cqfpy6tz"
+      "duration_ms": 165023,
+      "name": "Ciclos de Tiempo",
+      "url": "https://open.spotify.com/track/6P0XK7PxB4LnG3dQAmzQIe"
     },
     {
       "added_at": "2026-12-25 04:00:25",
@@ -2235,6 +2219,22 @@
       "duration_ms": 130500,
       "name": "Loma Alta",
       "url": "https://open.spotify.com/track/02K5XSjaev4kpxVFfYP7nd"
+    },
+    {
+      "added_at": "2026-12-25 04:00:25",
+      "album": {
+        "name": "Free Spirit",
+        "url": "https://open.spotify.com/album/6JAtzQkIz9U7H7sMIztDCs"
+      },
+      "artists": [
+        {
+          "name": "Thiago Izan",
+          "url": "https://open.spotify.com/artist/0Q0myhwEBVvGaX7xTOpAyt"
+        }
+      ],
+      "duration_ms": 165483,
+      "name": "Free Spirit",
+      "url": "https://open.spotify.com/track/2dEccAScbDDWh3cqfpy6tz"
     },
     {
       "added_at": "2026-12-25 04:00:25",

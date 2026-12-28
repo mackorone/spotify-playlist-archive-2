@@ -1275,6 +1275,36 @@
     },
     {
       "album": {
+        "name": "Beethoven: Piano Concerto No. 5 in E-Flat Major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+        "url": "https://open.spotify.com/album/3JzatOX2oyDdUxaHEPwoTU"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        },
+        {
+          "name": "Gewandhausorchester",
+          "url": "https://open.spotify.com/artist/0SlNRZ8zBLAgyB1lsoYxAa"
+        },
+        {
+          "name": "Andris Nelsons",
+          "url": "https://open.spotify.com/artist/6fkV4LaygxybcMjo4cJLrI"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 517880,
+      "name": "Piano Concerto No. 5 in E-Flat Major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "url": "https://open.spotify.com/track/5x4gReXv18NO1a3G95MoLn"
+    },
+    {
+      "album": {
         "name": "Mozart: Piano Sonata No. 16 in C Major, K. 545 \"Sonata facile\"",
         "url": "https://open.spotify.com/album/2j6Cg49cL6PtyDODubUzGY"
       },
@@ -1722,7 +1752,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 34840,
       "name": "The School of Velocity, Op. 299: No. 1 in C Major. Presto",
       "url": "https://open.spotify.com/track/4Fq2TXNaPkxnFnvLpl6zXk"

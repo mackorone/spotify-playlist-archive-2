@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: EFO, Gökhan Doğanay
 
-854 songs - 1 day 19 hr 38 min
+855 songs - 1 day 19 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -616,7 +616,7 @@
 | [Sen Anlamazsın](https://open.spotify.com/track/0gpRP7BZ3sfNeZb38CJ3QK) | [Gülden](https://open.spotify.com/artist/1aQhhnH3sUteqgE1EbmPec) | [Sen Anlamazsın](https://open.spotify.com/album/3ZoTNMvjTmVSAVt7FOTh3s) | 2:50 | 2025-06-19 | 2025-08-21 |
 | [Sen Ağla](https://open.spotify.com/track/1QTxQQfJjNYzMcOpilX3Bf) | [Sezen Aksu](https://open.spotify.com/artist/64d1rUxfizSAOE9UbMnUZd) | [Paşa Gönül Şarkıları](https://open.spotify.com/album/2oBjfy4PesjgtncSmEaY9T) | 3:06 | 2025-06-26 | 2026-07-03 |
 | [Sen Kalp Ben](https://open.spotify.com/track/36yASDIlHQ3u2KjGPpIahi) | [Tuğba Özerk](https://open.spotify.com/artist/30Lb5Jijp6ynpodpRsrqIX) | [Sen Kalp Ben](https://open.spotify.com/album/2kUoBwwIZAQ3e85ILszLSB) | 2:29 | 2025-09-18 | 2025-09-26 |
-| [Sen Neredesin?](https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D), [Selami Şahin](https://open.spotify.com/artist/4EBYDiIrM8szoEusJsTGak) | [Sen Neredesin?](https://open.spotify.com/album/0Tj4qZdXvxvKjcClMnQSOq) | 3:04 | 2026-11-03 |  |
+| [Sen Neredesin?](https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D), [Selami Şahin](https://open.spotify.com/artist/4EBYDiIrM8szoEusJsTGak) | [Sen Neredesin?](https://open.spotify.com/album/0Tj4qZdXvxvKjcClMnQSOq) | 3:04 | 2026-11-03 | 2026-12-28 |
 | [Sen Orda Yoksun](https://open.spotify.com/track/0xB1twgXnL1hEwLRWdRUIe) | [Göksel](https://open.spotify.com/artist/4i4ALRtQQmFxn3BCIB6iC0) | [Sen Orda Yoksun](https://open.spotify.com/album/3TJcFAQKCaxzQQyw7aSkvD) | 4:01 | 2026-08-12 |  |
 | [Sende De Benden Var](https://open.spotify.com/track/1UoOIt4oT3jLh4waq06wmG) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D) | [Sende De Benden Var](https://open.spotify.com/album/39zwVUxvdqEfPwW0JRg0KP) | 3:08 | 2025-09-25 | 2025-11-18 |
 | [Senden Ayrılsam mı ki](https://open.spotify.com/track/4BmPF4DemQfcNu2zojfrgM) | [Emirhan Cengiz](https://open.spotify.com/artist/5gz4jrVMOCj83jktXXUL1O), [Mavi Gri](https://open.spotify.com/artist/4otJVkrLLqDF8OxFJOigme) | [Senden Ayrılsam mı ki](https://open.spotify.com/album/6yNUDdLbrMUY9oMkAEB1VI) | 3:30 | 2026-11-17 | 2026-12-01 |
@@ -772,6 +772,7 @@
 | [Yaz Yağmuru](https://open.spotify.com/track/6wz7pqHK2buDMeVIWbOGi6) | [Ece Mumay](https://open.spotify.com/artist/5FK1YzcREfjBuxM8i7UtBe) | [Yaz Yağmuru](https://open.spotify.com/album/6Y5c3tlCjqmuD6AEYbHCYz) | 2:55 | 2026-08-13 | 2026-08-28 |
 | [Yazık](https://open.spotify.com/track/1GjtJVlRPkOReKbEGv8yqM) | [Mavi Gri](https://open.spotify.com/artist/4otJVkrLLqDF8OxFJOigme) | [Yazık](https://open.spotify.com/album/1188ZVfe2Bte1RZWKzZChy) | 3:37 | 2024-06-27 | 2024-07-27 |
 | [yazık ettin](https://open.spotify.com/track/2bdngNxumON7IUnZe6Wada) | [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg) | [yazık ettin](https://open.spotify.com/album/3nXqsbUDmDkTv0dXsvBzNF) | 2:50 | 2024-09-12 | 2024-09-27 |
+| [Yağmur 2.0](https://open.spotify.com/track/559Frov8ypgigGHfBjRllE) | [Doçend](https://open.spotify.com/artist/6Jn6KXd0JB8BKedEf92fpX), [Sancak](https://open.spotify.com/artist/3IiSjfHNSsynS08uC6w9u3) | [Yağmur 2.0](https://open.spotify.com/album/1of3LPX9c08fOlMzpJiB4o) | 2:53 | 2026-12-22 |  |
 | [Yağsın](https://open.spotify.com/track/1JifEOO71jJqh8ZGwYvOSW) | [Tekir](https://open.spotify.com/artist/2SqjgMx7edUilMzPosMR1P) | [Yağsın](https://open.spotify.com/album/6e9FLf85yb8DyWFGl6yN1z) | 3:39 | 2026-10-20 | 2026-11-04 |
 | [Yaşama Sebebimsin](https://open.spotify.com/track/0yJswoE9y1lPYnGMfSIfo8) | [Tefo](https://open.spotify.com/artist/5bKfDewWHUg0VqXqRX1low), [Seko](https://open.spotify.com/artist/5ExPDJ7ouyX5oURLZ7VcAh) | [Yaşama Sebebimsin](https://open.spotify.com/album/4CkCrAWHf1cpH3URE6JOo2) | 2:31 | 2026-07-02 | 2026-08-14 |
 | [Yedek Anahtarım](https://open.spotify.com/track/3nB1gam8gNpXkZLWkHlXa3) | [Sena Gül](https://open.spotify.com/artist/5M1xHbIWiKoI6sZpCmeFHq), [Sertab Erener](https://open.spotify.com/artist/4W31XN2JH8mC54NkHdh04s) | [Yedek Anahtarım](https://open.spotify.com/album/1mlD3phxv7BuANLnsvZ74y) | 3:17 | 2026-01-15 | 2026-03-27 |

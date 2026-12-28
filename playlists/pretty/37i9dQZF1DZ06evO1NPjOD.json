@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 40215,
+  "num_followers": 40216,
   "original_name": "This Is City Girls",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAACLLXW1P+k2UX1J1vAE4b4i",
+  "snapshot_id": "ay8DgAAAAAAUS3jwhz3rWes1xB2ltshg",
   "tracks": [
     {
       "added_at": null,
@@ -855,6 +855,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Face Down",
+        "url": "https://open.spotify.com/album/5c1HMH7bxAm1Qd60Ku0Ia1"
+      },
+      "artists": [
+        {
+          "name": "City Girls",
+          "url": "https://open.spotify.com/artist/37hAfseJWi0G3Scife12Il"
+        }
+      ],
+      "duration_ms": 127058,
+      "name": "Face Down",
+      "url": "https://open.spotify.com/track/0DEjFljgDbPjkm5460EJnA"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Three Point Stance (feat. City Girls & Megan Thee Stallion)",
         "url": "https://open.spotify.com/album/3ul0AuKohmiolGCIKrEuly"
       },
@@ -879,22 +895,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Face Down",
-        "url": "https://open.spotify.com/album/5c1HMH7bxAm1Qd60Ku0Ia1"
-      },
-      "artists": [
-        {
-          "name": "City Girls",
-          "url": "https://open.spotify.com/artist/37hAfseJWi0G3Scife12Il"
-        }
-      ],
-      "duration_ms": 127058,
-      "name": "Face Down",
-      "url": "https://open.spotify.com/track/0DEjFljgDbPjkm5460EJnA"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "City On Lock",
         "url": "https://open.spotify.com/album/4VzVHSPoh9MP85THaTfYpN"
       },
@@ -907,6 +907,26 @@
       "duration_ms": 126672,
       "name": "Come Outside",
       "url": "https://open.spotify.com/track/10gO1lQggmecSUP1925juj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "4 1 Nite",
+        "url": "https://open.spotify.com/album/0ZmKE5dS6QIyXHuNkxVgUV"
+      },
+      "artists": [
+        {
+          "name": "Mike Smiff",
+          "url": "https://open.spotify.com/artist/7cothdI1W9TGQXdnzyqXmH"
+        },
+        {
+          "name": "City Girls",
+          "url": "https://open.spotify.com/artist/37hAfseJWi0G3Scife12Il"
+        }
+      ],
+      "duration_ms": 205296,
+      "name": "4 1 Nite",
+      "url": "https://open.spotify.com/track/10iEDtadUnpzEsgohPmATA"
     },
     {
       "added_at": null,
@@ -931,26 +951,6 @@
       "duration_ms": 192000,
       "name": "Act Bad",
       "url": "https://open.spotify.com/track/1Bgga0poKKUZftx5p8b16y"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "4 1 Nite",
-        "url": "https://open.spotify.com/album/0ZmKE5dS6QIyXHuNkxVgUV"
-      },
-      "artists": [
-        {
-          "name": "Mike Smiff",
-          "url": "https://open.spotify.com/artist/7cothdI1W9TGQXdnzyqXmH"
-        },
-        {
-          "name": "City Girls",
-          "url": "https://open.spotify.com/artist/37hAfseJWi0G3Scife12Il"
-        }
-      ],
-      "duration_ms": 205296,
-      "name": "4 1 Nite",
-      "url": "https://open.spotify.com/track/10iEDtadUnpzEsgohPmATA"
     },
     {
       "added_at": null,

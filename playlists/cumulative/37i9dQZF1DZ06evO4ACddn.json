@@ -293,6 +293,24 @@
     },
     {
       "album": {
+        "name": "Diamond Days EP",
+        "url": "https://open.spotify.com/album/0Wq4chx64Msl8lo4Y8nyzG"
+      },
+      "artists": [
+        {
+          "name": "Lonely The Brave",
+          "url": "https://open.spotify.com/artist/7Ks1xbMXEQjy9aQObTJdId"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188106,
+      "name": "Collider",
+      "url": "https://open.spotify.com/track/5ICPR0wAx6AVtZWyeS0KBp"
+    },
+    {
+      "album": {
         "name": "What We Do To Feel",
         "url": "https://open.spotify.com/album/0NnqZDaRYYmaFgIEf7KmQ2"
       },

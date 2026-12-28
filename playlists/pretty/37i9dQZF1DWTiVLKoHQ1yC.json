@@ -1,6 +1,6 @@
 {
   "description": "Come alive with this progressive & melodic house selection.",
-  "num_followers": 266514,
+  "num_followers": 266524,
   "original_name": "Melodic & Euphoric",
   "owner": {
     "name": "Spotify",
@@ -567,6 +567,22 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Strange",
+        "url": "https://open.spotify.com/album/65UJBXpyTmCV1DPVz5dfBY"
+      },
+      "artists": [
+        {
+          "name": "Eli & Fur",
+          "url": "https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4"
+        }
+      ],
+      "duration_ms": 224731,
+      "name": "Strange",
+      "url": "https://open.spotify.com/track/4b0mIhIQikJFdfl3dvvWD6"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "Sunday Sunrise",
         "url": "https://open.spotify.com/album/3BU5kYeGA0c5DvgwP3mryt"
       },
@@ -583,22 +599,6 @@
       "duration_ms": 197618,
       "name": "Sunday Sunrise",
       "url": "https://open.spotify.com/track/3yn9JKlURgymXnZzl7E9ht"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "Strange",
-        "url": "https://open.spotify.com/album/65UJBXpyTmCV1DPVz5dfBY"
-      },
-      "artists": [
-        {
-          "name": "Eli & Fur",
-          "url": "https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4"
-        }
-      ],
-      "duration_ms": 224731,
-      "name": "Strange",
-      "url": "https://open.spotify.com/track/4b0mIhIQikJFdfl3dvvWD6"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -839,26 +839,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Are You Listening?",
-        "url": "https://open.spotify.com/album/6JR1NWD5XSpkqF3eFi6mY5"
-      },
-      "artists": [
-        {
-          "name": "Jerro",
-          "url": "https://open.spotify.com/artist/1WHFu22zN1C6F11Z1rt12K"
-        },
-        {
-          "name": "Afnan Prince",
-          "url": "https://open.spotify.com/artist/0T3J2fxgciLGud2pwqHixZ"
-        }
-      ],
-      "duration_ms": 230731,
-      "name": "Are You Listening?",
-      "url": "https://open.spotify.com/track/2SexQvWdaFwUSneynQe3lF"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Flashes",
         "url": "https://open.spotify.com/album/1kNXd72fsJqBszEM7cmcmK"
       },
@@ -875,6 +855,26 @@
       "duration_ms": 239500,
       "name": "Flashes",
       "url": "https://open.spotify.com/track/584s5UwLH5sCdEUv6z46Xm"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Are You Listening?",
+        "url": "https://open.spotify.com/album/6JR1NWD5XSpkqF3eFi6mY5"
+      },
+      "artists": [
+        {
+          "name": "Jerro",
+          "url": "https://open.spotify.com/artist/1WHFu22zN1C6F11Z1rt12K"
+        },
+        {
+          "name": "Afnan Prince",
+          "url": "https://open.spotify.com/artist/0T3J2fxgciLGud2pwqHixZ"
+        }
+      ],
+      "duration_ms": 230731,
+      "name": "Are You Listening?",
+      "url": "https://open.spotify.com/track/2SexQvWdaFwUSneynQe3lF"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -1051,26 +1051,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Don't Want To Sleep Alone",
-        "url": "https://open.spotify.com/album/3TJqEmqRlPJAqL4WuRFkfq"
-      },
-      "artists": [
-        {
-          "name": "J Ribbon",
-          "url": "https://open.spotify.com/artist/0d3EDVe5qgeW2UnrPgPhsk"
-        },
-        {
-          "name": "Joan & the Giants",
-          "url": "https://open.spotify.com/artist/3qO9p8T3FpAu5OhHV5P0G4"
-        }
-      ],
-      "duration_ms": 228596,
-      "name": "Don't Want To Sleep Alone",
-      "url": "https://open.spotify.com/track/20Yb9MCUGSfv9lsm5LxG77"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "City Reverie",
         "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
       },
@@ -1087,6 +1067,26 @@
       "duration_ms": 212883,
       "name": "Forgive Them",
       "url": "https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Don't Want To Sleep Alone",
+        "url": "https://open.spotify.com/album/3TJqEmqRlPJAqL4WuRFkfq"
+      },
+      "artists": [
+        {
+          "name": "J Ribbon",
+          "url": "https://open.spotify.com/artist/0d3EDVe5qgeW2UnrPgPhsk"
+        },
+        {
+          "name": "Joan & the Giants",
+          "url": "https://open.spotify.com/artist/3qO9p8T3FpAu5OhHV5P0G4"
+        }
+      ],
+      "duration_ms": 228596,
+      "name": "Don't Want To Sleep Alone",
+      "url": "https://open.spotify.com/track/20Yb9MCUGSfv9lsm5LxG77"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Man On Fire",
-        "url": "https://open.spotify.com/album/00FLZ59B8FtGV9IVFuWKlj"
-      },
-      "artists": [
-        {
-          "name": "J Ribbon",
-          "url": "https://open.spotify.com/artist/0d3EDVe5qgeW2UnrPgPhsk"
-        }
-      ],
-      "duration_ms": 186785,
-      "name": "Man On Fire",
-      "url": "https://open.spotify.com/track/1jg9RaPAzIQfOK5GJ0LOs0"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "I Never Want This To End EP",
         "url": "https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 178793,
       "name": "I Never Want This To End",
       "url": "https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Man On Fire",
+        "url": "https://open.spotify.com/album/00FLZ59B8FtGV9IVFuWKlj"
+      },
+      "artists": [
+        {
+          "name": "J Ribbon",
+          "url": "https://open.spotify.com/artist/0d3EDVe5qgeW2UnrPgPhsk"
+        }
+      ],
+      "duration_ms": 186785,
+      "name": "Man On Fire",
+      "url": "https://open.spotify.com/track/1jg9RaPAzIQfOK5GJ0LOs0"
     }
   ],
   "unique_name": "Melodic & Euphoric",

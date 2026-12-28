@@ -1961,6 +1961,24 @@
     },
     {
       "album": {
+        "name": "My Hero Academia: Season 7 (Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/4byfDUJb8WNsQuCnz2elG1"
+      },
+      "artists": [
+        {
+          "name": "Yuki Hayashi",
+          "url": "https://open.spotify.com/artist/3oGVQWQy7lgTMuTnKUZZNZ"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184706,
+      "name": "Thawing",
+      "url": "https://open.spotify.com/track/4kQFy7zsCBiq2ELCpqKwhT"
+    },
+    {
+      "album": {
         "name": "My Hero Academia: Season 7 (Original Pre-Release Soundtrack)",
         "url": "https://open.spotify.com/album/5RWOdk6MQhq7EQYRdbt3cy"
       },
@@ -2942,7 +2960,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 228533,
       "name": "\u30ec\u30c3\u30c4\u30b4\u30fc\u30c8\u30fc\u30ad\u30e7\u30fc!!",
       "url": "https://open.spotify.com/track/4eHPKxLfYpZRkAnv11Q6fg"

@@ -1,6 +1,6 @@
 {
   "description": "Le meilleur des ann\u00e9es 80 en 80 titres.",
-  "num_followers": 1175858,
+  "num_followers": 1175854,
   "original_name": "Ann\u00e9es 80",
   "owner": {
     "name": "Spotify",
@@ -1219,22 +1219,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
-        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
-      },
-      "artists": [
-        {
-          "name": "Bibi Flash",
-          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
-        }
-      ],
-      "duration_ms": 276642,
-      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
-      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Best of Philippe Lafontaine (Le meilleur des ann\u00e9es 80)",
         "url": "https://open.spotify.com/album/58Tata8UTc6gpFBaZeJgYG"
       },
@@ -1247,6 +1231,22 @@
       "duration_ms": 223312,
       "name": "C\u0153ur de loup",
       "url": "https://open.spotify.com/track/0XrmPFVFpZy9ty4Rx6CG6f"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
+        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
+      },
+      "artists": [
+        {
+          "name": "Bibi Flash",
+          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
+        }
+      ],
+      "duration_ms": 276642,
+      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
+      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -1299,18 +1299,22 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Summer: The Original Hits",
-        "url": "https://open.spotify.com/album/2TNGyJVlzMUsD5mry6qsw2"
+        "name": "La collection 81-89",
+        "url": "https://open.spotify.com/album/2iT1EvHl2FccugMI211gnF"
       },
       "artists": [
         {
-          "name": "Donna Summer",
-          "url": "https://open.spotify.com/artist/2eogQKWWoohI3BSnoG7E2U"
+          "name": "Jean-Jacques Goldman",
+          "url": "https://open.spotify.com/artist/2Cx19OTMqa6gpz2l60cGG2"
+        },
+        {
+          "name": "Michael Jones",
+          "url": "https://open.spotify.com/artist/0AF8vOjsrk66ofuPhHCKqW"
         }
       ],
-      "duration_ms": 273906,
-      "name": "She Works Hard For The Money - Single Version",
-      "url": "https://open.spotify.com/track/0WfSc8grEKeHrgxo3stsat"
+      "duration_ms": 262866,
+      "name": "Je te donne",
+      "url": "https://open.spotify.com/track/2i353bK8WrQbJ3wfR6IYWm"
     }
   ],
   "unique_name": "Ann\u00e9es 80",

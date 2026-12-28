@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-[Spotify](https://open.spotify.com/user/spotify) - 813,674 likes - 153 songs - 9 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 813,711 likes - 153 songs - 9 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

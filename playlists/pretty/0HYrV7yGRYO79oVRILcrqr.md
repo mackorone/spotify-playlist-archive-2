@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 247 songs - 15 hr 46 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,092 likes - 254 songs - 16 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -255,5 +255,12 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 245 | [Shine](https://open.spotify.com/track/1htyQcvHWi1aPxGexhPTlg) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Shine](https://open.spotify.com/album/2RY7d9bvpmYDqFgAcCYiqE) | 4:00 |
 | 246 | [Whatever Comes Next](https://open.spotify.com/track/2FgaaSlP5iBnpVpK94wTAN) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [The Singles \(2021\-2025\) Vol:1](https://open.spotify.com/album/59MvXRGgfm9m2geezsyeaH) | 3:31 |
 | 247 | [Starstalker](https://open.spotify.com/track/51Da5ebIdD8e5IQaIxzdil) | [VANYRA X](https://open.spotify.com/artist/3rWPyQgHJ9pvXOK7KtBX1Z) | [Starstalker](https://open.spotify.com/album/1iwvRRGr37KEJiDmRuOd9y) | 4:27 |
+| 248 | [Mama Mama](https://open.spotify.com/track/5tf3bBeEhIKPkcNvBXCBlD) | [Dillen Eaves](https://open.spotify.com/artist/0RebH6Tr1szgWKZnLCXF0r) | [Mama Mama](https://open.spotify.com/album/4J0dBYJjJ4YgAjMsOn2mq1) | 3:21 |
+| 249 | [Can I Live](https://open.spotify.com/track/1QuSUTpldgCeHGKIf9xgtl) | [All Souls Day](https://open.spotify.com/artist/0CnTLNnLUOJGrqDD4i1G9d) | [Can I Live](https://open.spotify.com/album/5VT6rJc0a4qwbWLqLMrK2F) | 3:40 |
+| 250 | [I'm so excited](https://open.spotify.com/track/4SFpqkCoROSKIQOPpCmaQZ) | [Ian Wilde](https://open.spotify.com/artist/4yOTaQ97qA7sOIpjeqDitL), [Linkan Andersson](https://open.spotify.com/artist/0V6z0FPaBJieZGenBKiNSQ) | [I'm so excited](https://open.spotify.com/album/3FaF1pErnQvSn8VdBAc6AK) | 3:44 |
+| 251 | [Wasted Life](https://open.spotify.com/track/3yfvdc2GKU856Et3vKAVAZ) | [Bright Pattern](https://open.spotify.com/artist/69JmH6ShmVrcEL4SV6Io4m) | [Wasted Life](https://open.spotify.com/album/1TlZVmTK7FuNnFBaYUMYcQ) | 4:11 |
+| 252 | [Ink's Dark Stain](https://open.spotify.com/track/0DjZ2CwF3i0nG78Y8h9UrJ) | [Abo Amin](https://open.spotify.com/artist/5U80EwL9c5WyRaRJlQXQhN) | [Ink's Dark Stain](https://open.spotify.com/album/6BzAAdCdpQPcIcOnfzO1kJ) | 2:41 |
+| 253 | [Saltwater Resolve](https://open.spotify.com/track/6ePVSAf3VIwvvFt2zYqmz6) | [Abo Amin](https://open.spotify.com/artist/5U80EwL9c5WyRaRJlQXQhN) | [Saltwater Resolve](https://open.spotify.com/album/6ryHECQG64z3KYvGKVIuMc) | 2:41 |
+| 254 | [Blue Dream](https://open.spotify.com/track/3YryVKKVOW5SH7VV8LlrJz) | [Jay Coop](https://open.spotify.com/artist/3mXpmym0gpX7sGVs6BqKiC) | [Blue Dream](https://open.spotify.com/album/29KIZb6CBCNiuMUYkOuXWI) | 5:04 |
 
-Snapshot ID: `AAAOGN1KomR0ReZdPulsy2yNrL82zpPw`
+Snapshot ID: `AAAOH/nEzVKbUpvQmhsBZPLR+5eNhXag`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 269012,
+  "num_followers": 269013,
   "original_name": "This Is Gabriela Rocha",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAD/zzGH7Fbgbb8wq93mEb84",
+  "snapshot_id": "ay8DgAAAAAC0LUvF9cAEFmG92urroAHQ",
   "tracks": [
     {
       "added_at": null,
@@ -283,22 +283,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "YAHWEH",
-        "url": "https://open.spotify.com/album/3PkDUefjL36K6qtlMvtm0h"
+        "name": "Pequenos Levitas",
+        "url": "https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5"
       },
       "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        },
         {
           "name": "Gabriela Rocha",
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 629133,
-      "name": "Tu \u00e9s Poderoso - Ao vivo",
-      "url": "https://open.spotify.com/track/6SNxSVENSEkLHTDcKJ2Jpk"
+      "duration_ms": 202753,
+      "name": "Bom Bom Pai",
+      "url": "https://open.spotify.com/track/01xcUHBUuOGwYmi8foI61Y"
     },
     {
       "added_at": null,
@@ -335,6 +331,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "YAHWEH",
+        "url": "https://open.spotify.com/album/3PkDUefjL36K6qtlMvtm0h"
+      },
+      "artists": [
+        {
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+        },
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 629133,
+      "name": "Tu \u00e9s Poderoso - Ao vivo",
+      "url": "https://open.spotify.com/track/6SNxSVENSEkLHTDcKJ2Jpk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Pequenos Levitas",
         "url": "https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5"
       },
@@ -344,9 +360,9 @@
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 202753,
-      "name": "Bom Bom Pai",
-      "url": "https://open.spotify.com/track/01xcUHBUuOGwYmi8foI61Y"
+      "duration_ms": 195011,
+      "name": "N\u00e3o Vou Calar Meus L\u00e1bios",
+      "url": "https://open.spotify.com/track/1Oh8XhAKOoqdJRdac0oSVE"
     },
     {
       "added_at": null,
@@ -416,9 +432,9 @@
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 195011,
-      "name": "N\u00e3o Vou Calar Meus L\u00e1bios",
-      "url": "https://open.spotify.com/track/1Oh8XhAKOoqdJRdac0oSVE"
+      "duration_ms": 255297,
+      "name": "A B\u00ean\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/3PoGIF3VwQKqyPOINuOjWR"
     },
     {
       "added_at": null,
@@ -488,9 +504,9 @@
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 255297,
-      "name": "A B\u00ean\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/3PoGIF3VwQKqyPOINuOjWR"
+      "duration_ms": 282081,
+      "name": "Bondade de Deus",
+      "url": "https://open.spotify.com/track/1D446XqMZdTDW2EcGUj9zb"
     },
     {
       "added_at": null,
@@ -511,22 +527,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Presen\u00e7a (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 403538,
-      "name": "\u00c9s o Amor - Ao Vivo",
-      "url": "https://open.spotify.com/track/3bGhsWt7zdmKHgbVZAXCRT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Juntos Em Adora\u00e7\u00e3o (Live 2020)",
         "url": "https://open.spotify.com/album/6vYQjK501SKN1eBix64ZmR"
       },
@@ -543,6 +543,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "A Presen\u00e7a (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 403538,
+      "name": "\u00c9s o Amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/3bGhsWt7zdmKHgbVZAXCRT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Pequenos Levitas",
         "url": "https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5"
       },
@@ -552,9 +568,9 @@
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 282081,
-      "name": "Bondade de Deus",
-      "url": "https://open.spotify.com/track/1D446XqMZdTDW2EcGUj9zb"
+      "duration_ms": 246309,
+      "name": "Meu Respirar",
+      "url": "https://open.spotify.com/track/2lBlUAnI5RnLkHx7JRL98s"
     },
     {
       "added_at": null,
@@ -620,9 +636,9 @@
           "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
         }
       ],
-      "duration_ms": 246309,
-      "name": "Meu Respirar",
-      "url": "https://open.spotify.com/track/2lBlUAnI5RnLkHx7JRL98s"
+      "duration_ms": 302878,
+      "name": "Vim Para Adorar-Te",
+      "url": "https://open.spotify.com/track/1EvX9oPraWjSgEKyvRc6G3"
     },
     {
       "added_at": null,
@@ -675,22 +691,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pequenos Levitas",
-        "url": "https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 302878,
-      "name": "Vim Para Adorar-Te",
-      "url": "https://open.spotify.com/track/1EvX9oPraWjSgEKyvRc6G3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Tuas \u00c1guas",
         "url": "https://open.spotify.com/album/0Zbya7Y1hAjWuvkIe7Id8M"
       },
@@ -711,6 +711,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "\u00c1guas Purificadoras",
+        "url": "https://open.spotify.com/album/3EhzBCJlf11KRBzf8e3Epb"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 342667,
+      "name": "\u00c1guas Purificadoras",
+      "url": "https://open.spotify.com/track/0Hbnt7UblfgFld6mBVjJaQ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ess\u00eancia da Adora\u00e7\u00e3o",
         "url": "https://open.spotify.com/album/1xI0My3Cq8ZQOjHY3YXwmD"
       },
@@ -727,22 +743,6 @@
       "duration_ms": 473955,
       "name": "Ess\u00eancia da Adora\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/4KoQN1sEF0q7AyomRFVjLP"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "\u00c1guas Purificadoras",
-        "url": "https://open.spotify.com/album/3EhzBCJlf11KRBzf8e3Epb"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 342667,
-      "name": "\u00c1guas Purificadoras",
-      "url": "https://open.spotify.com/track/0Hbnt7UblfgFld6mBVjJaQ"
     },
     {
       "added_at": null,

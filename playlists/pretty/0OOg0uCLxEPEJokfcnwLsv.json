@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1599,
+  "num_followers": 1601,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHovw3SUIiMef7wEoOoguzV9LK8nKQ",
+  "snapshot_id": "AAAHpN3OiK2YGM2xwweW2AVbdrWZD0+v",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -1179,6 +1179,38 @@
       "duration_ms": 346373,
       "name": "The Last Time",
       "url": "https://open.spotify.com/track/4kHXUtvpCA25lqJV0yIvCH"
+    },
+    {
+      "added_at": "2026-12-27 20:36:14",
+      "album": {
+        "name": "Love",
+        "url": "https://open.spotify.com/album/2i3PYnVixHjykelYH0sbwN"
+      },
+      "artists": [
+        {
+          "name": "Jason Randall",
+          "url": "https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS"
+        }
+      ],
+      "duration_ms": 237632,
+      "name": "Love",
+      "url": "https://open.spotify.com/track/5CRjbryQiiAc8bsc0PDtyc"
+    },
+    {
+      "added_at": "2026-12-27 21:50:19",
+      "album": {
+        "name": "Burn It Down",
+        "url": "https://open.spotify.com/album/2I8QNGP5MbxETHnUm7o4OL"
+      },
+      "artists": [
+        {
+          "name": "Danatron",
+          "url": "https://open.spotify.com/artist/3c4DCdGb4cbFXFXbQHNYyk"
+        }
+      ],
+      "duration_ms": 171899,
+      "name": "Burn It Down",
+      "url": "https://open.spotify.com/track/6jnwTTqu889eNapNZqQP5A"
     }
   ],
   "unique_name": "Unsigned Rock",

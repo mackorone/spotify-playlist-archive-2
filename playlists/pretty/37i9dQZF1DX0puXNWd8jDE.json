@@ -1,6 +1,6 @@
 {
   "description": "\u5077\u7df4\u4e0d\u662f\u7f6a\u3001\u6700\u65b0\u66f2\u76ee\u8b93\u4f60\u5168\u53f0\u5305\u5ec2\u4efb\u610f\u8d70\u8df3\uff01",
-  "num_followers": 138042,
+  "num_followers": 138048,
   "original_name": "\u6211\u611b K \u6b4c",
   "owner": {
     "name": "Spotify",
@@ -91,22 +91,6 @@
     {
       "added_at": "2026-12-18 09:00:08",
       "album": {
-        "name": "\u5609\u8cd3",
-        "url": "https://open.spotify.com/album/0HaCElSmKQ9J4Ty06CYwvC"
-      },
-      "artists": [
-        {
-          "name": "\u5f20\u8fdc",
-          "url": "https://open.spotify.com/artist/4Q6r8rqOodVCDkbAYm7F18"
-        }
-      ],
-      "duration_ms": 333628,
-      "name": "\u5609\u8cd3",
-      "url": "https://open.spotify.com/track/5jAmIkIpskwu2hRz2YaEHi"
-    },
-    {
-      "added_at": "2026-12-18 09:00:08",
-      "album": {
         "name": "HeartBreakFast \u50b7\u5fc3\u65e9\u9910\u5e97",
         "url": "https://open.spotify.com/album/3B4ldF0a4F6FXi2SB94m4U"
       },
@@ -135,6 +119,22 @@
       "duration_ms": 233882,
       "name": "\u96e2\u958b\u6211\u7684\u4f9d\u8cf4",
       "url": "https://open.spotify.com/track/28VBdtYc5Cpmey4Cpvcrby"
+    },
+    {
+      "added_at": "2026-12-18 09:00:08",
+      "album": {
+        "name": "\u5609\u8cd3",
+        "url": "https://open.spotify.com/album/0HaCElSmKQ9J4Ty06CYwvC"
+      },
+      "artists": [
+        {
+          "name": "\u5f20\u8fdc",
+          "url": "https://open.spotify.com/artist/4Q6r8rqOodVCDkbAYm7F18"
+        }
+      ],
+      "duration_ms": 333628,
+      "name": "\u5609\u8cd3",
+      "url": "https://open.spotify.com/track/5jAmIkIpskwu2hRz2YaEHi"
     },
     {
       "added_at": "2026-12-18 09:00:08",
@@ -187,22 +187,6 @@
     {
       "added_at": "2026-12-18 09:00:08",
       "album": {
-        "name": "\u770b\u7740\u6211\u7684\u773c\u775b\u8bf4",
-        "url": "https://open.spotify.com/album/1QNyyhTWQ72AGuv88AJqOj"
-      },
-      "artists": [
-        {
-          "name": "\u5f20\u8fdc",
-          "url": "https://open.spotify.com/artist/4Q6r8rqOodVCDkbAYm7F18"
-        }
-      ],
-      "duration_ms": 260794,
-      "name": "\u770b\u7740\u6211\u7684\u773c\u775b\u8bf4",
-      "url": "https://open.spotify.com/track/5cOXSOo4olhVLVSpQBvQaP"
-    },
-    {
-      "added_at": "2026-12-18 09:00:08",
-      "album": {
         "name": "\u5982\u679c\u53ef\u4ee5 (\u96fb\u5f71\"\u6708\u8001\"\u4e3b\u984c\u66f2)",
         "url": "https://open.spotify.com/album/6CGKNcn63JbPWljHtQi1L0"
       },
@@ -215,6 +199,22 @@
       "duration_ms": 274400,
       "name": "\u5982\u679c\u53ef\u4ee5 - \u96fb\u5f71\"\u6708\u8001\"\u4e3b\u984c\u66f2",
       "url": "https://open.spotify.com/track/72OVnXDzugvrCU25lMi9au"
+    },
+    {
+      "added_at": "2026-12-18 09:00:08",
+      "album": {
+        "name": "\u770b\u7740\u6211\u7684\u773c\u775b\u8bf4",
+        "url": "https://open.spotify.com/album/1QNyyhTWQ72AGuv88AJqOj"
+      },
+      "artists": [
+        {
+          "name": "\u5f20\u8fdc",
+          "url": "https://open.spotify.com/artist/4Q6r8rqOodVCDkbAYm7F18"
+        }
+      ],
+      "duration_ms": 260794,
+      "name": "\u770b\u7740\u6211\u7684\u773c\u775b\u8bf4",
+      "url": "https://open.spotify.com/track/5cOXSOo4olhVLVSpQBvQaP"
     },
     {
       "added_at": "2026-12-18 09:00:08",
@@ -377,6 +377,22 @@
       "url": "https://open.spotify.com/track/4D0KlK4Fl8lotvsoys1bYQ"
     },
     {
+      "added_at": "2026-12-18 09:00:08",
+      "album": {
+        "name": "Chose one me",
+        "url": "https://open.spotify.com/album/1kWEJnpHB53FdwhXI4qr1z"
+      },
+      "artists": [
+        {
+          "name": "TINY 7",
+          "url": "https://open.spotify.com/artist/3hv4cDl5BwlDtYHrLdmdif"
+        }
+      ],
+      "duration_ms": 186121,
+      "name": "\u96f6\u8ddd\u79bb\u7684\u601d\u5ff5",
+      "url": "https://open.spotify.com/track/0nrODNJGv21FkJN7hHAS3e"
+    },
+    {
       "added_at": "2026-12-25 04:01:20",
       "album": {
         "name": "\u7e31\u6a6b\u56db\u6d77",
@@ -399,18 +415,18 @@
     {
       "added_at": "2026-12-18 09:00:08",
       "album": {
-        "name": "Chose one me",
-        "url": "https://open.spotify.com/album/1kWEJnpHB53FdwhXI4qr1z"
+        "name": "\u5bc2\u5bde\u4e0d\u75db",
+        "url": "https://open.spotify.com/album/5ncMRfP3V96fdb61yB0WKR"
       },
       "artists": [
         {
-          "name": "TINY 7",
-          "url": "https://open.spotify.com/artist/3hv4cDl5BwlDtYHrLdmdif"
+          "name": "A-Lin",
+          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
         }
       ],
-      "duration_ms": 186121,
-      "name": "\u96f6\u8ddd\u79bb\u7684\u601d\u5ff5",
-      "url": "https://open.spotify.com/track/0nrODNJGv21FkJN7hHAS3e"
+      "duration_ms": 285546,
+      "name": "\u7d66\u6211\u4e00\u500b\u7406\u7531\u5fd8\u8a18",
+      "url": "https://open.spotify.com/track/2DcmVSLAg0ZzfOQxDshZHY"
     },
     {
       "added_at": "2026-12-25 04:01:20",
@@ -427,22 +443,6 @@
       "duration_ms": 251501,
       "name": "\u4ece\u524d\u8bf4",
       "url": "https://open.spotify.com/track/3t5edAHbyFEW67wFApp7EO"
-    },
-    {
-      "added_at": "2026-12-18 09:00:08",
-      "album": {
-        "name": "\u5bc2\u5bde\u4e0d\u75db",
-        "url": "https://open.spotify.com/album/5ncMRfP3V96fdb61yB0WKR"
-      },
-      "artists": [
-        {
-          "name": "A-Lin",
-          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
-        }
-      ],
-      "duration_ms": 285546,
-      "name": "\u7d66\u6211\u4e00\u500b\u7406\u7531\u5fd8\u8a18",
-      "url": "https://open.spotify.com/track/2DcmVSLAg0ZzfOQxDshZHY"
     },
     {
       "added_at": "2026-12-18 09:00:08",
@@ -621,22 +621,6 @@
       "url": "https://open.spotify.com/track/3VHi5bCUek6XdiDmqqrirs"
     },
     {
-      "added_at": "2026-12-25 04:01:20",
-      "album": {
-        "name": "\u5361\u901a\u4eba\u7269",
-        "url": "https://open.spotify.com/album/7B2LguQ0x6S32wOkT7QgvD"
-      },
-      "artists": [
-        {
-          "name": "EggPlantEgg",
-          "url": "https://open.spotify.com/artist/6g641431O1Xkl7HAs2yFEg"
-        }
-      ],
-      "duration_ms": 259372,
-      "name": "\u6d6a\u5b50\u56de\u982d",
-      "url": "https://open.spotify.com/track/301mxTHzMyFOVUXl6U22sf"
-    },
-    {
       "added_at": "2026-12-18 09:00:08",
       "album": {
         "name": "\u865b\u83ef\u7684\u5922\u60f3\u662f\u4e00\u652f\u5200",
@@ -651,6 +635,22 @@
       "duration_ms": 219728,
       "name": "\u82e5\u7121\u4f60\u6211\u6b32\u53bb\u4f57\u4f4d",
       "url": "https://open.spotify.com/track/63uBr7KrsE4dUHCjFTzn3W"
+    },
+    {
+      "added_at": "2026-12-25 04:01:20",
+      "album": {
+        "name": "\u5361\u901a\u4eba\u7269",
+        "url": "https://open.spotify.com/album/7B2LguQ0x6S32wOkT7QgvD"
+      },
+      "artists": [
+        {
+          "name": "EggPlantEgg",
+          "url": "https://open.spotify.com/artist/6g641431O1Xkl7HAs2yFEg"
+        }
+      ],
+      "duration_ms": 259372,
+      "name": "\u6d6a\u5b50\u56de\u982d",
+      "url": "https://open.spotify.com/track/301mxTHzMyFOVUXl6U22sf"
     },
     {
       "added_at": "2026-12-18 09:00:08",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-18 09:00:08",
       "album": {
-        "name": "\u70fd\u6708 (\u7535\u89c6\u5267\u300a\u6298\u8170\u300b\u60c5\u611f\u4e3b\u9898\u66f2/\u7247\u5c3e\u66f2)",
-        "url": "https://open.spotify.com/album/0K9RG4W4W63iTSVWJcBJ26"
-      },
-      "artists": [
-        {
-          "name": "\u5218\u5b87\u5b81",
-          "url": "https://open.spotify.com/artist/5k5iMDK1nWLbb0eqMnpuKl"
-        }
-      ],
-      "duration_ms": 265000,
-      "name": "\u70fd\u6708 (\u7535\u89c6\u5267\u300a\u6298\u8170\u300b\u60c5\u611f\u4e3b\u9898\u66f2/\u7247\u5c3e\u66f2)",
-      "url": "https://open.spotify.com/track/0iUdCATYnYIsJLTMlcPGGw"
-    },
-    {
-      "added_at": "2026-12-18 09:00:08",
-      "album": {
         "name": "HeartBreakFast \u50b7\u5fc3\u65e9\u9910\u5e97",
         "url": "https://open.spotify.com/album/3B4ldF0a4F6FXi2SB94m4U"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 228506,
       "name": "\u65e5\u4e0d\u843d",
       "url": "https://open.spotify.com/track/1sfmWlFCr9Dh8ZVlSdup0U"
+    },
+    {
+      "added_at": "2026-12-18 09:00:08",
+      "album": {
+        "name": "\u70fd\u6708 (\u7535\u89c6\u5267\u300a\u6298\u8170\u300b\u60c5\u611f\u4e3b\u9898\u66f2/\u7247\u5c3e\u66f2)",
+        "url": "https://open.spotify.com/album/0K9RG4W4W63iTSVWJcBJ26"
+      },
+      "artists": [
+        {
+          "name": "\u5218\u5b87\u5b81",
+          "url": "https://open.spotify.com/artist/5k5iMDK1nWLbb0eqMnpuKl"
+        }
+      ],
+      "duration_ms": 265000,
+      "name": "\u70fd\u6708 (\u7535\u89c6\u5267\u300a\u6298\u8170\u300b\u60c5\u611f\u4e3b\u9898\u66f2/\u7247\u5c3e\u66f2)",
+      "url": "https://open.spotify.com/track/0iUdCATYnYIsJLTMlcPGGw"
     },
     {
       "added_at": "2026-12-25 04:01:20",

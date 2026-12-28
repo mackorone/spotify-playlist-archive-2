@@ -4,7 +4,7 @@
 
 > 
 
-3,339 songs - 7 day 3 hr 22 min
+3,341 songs - 7 day 3 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1645,6 +1645,7 @@
 | [Know Me Like](https://open.spotify.com/track/1sYXnmfLdX0EtaMm7pphX3) | [Mind Compressor](https://open.spotify.com/artist/04K4XkeDWVLIilcHHAAJ9n), [Rosbeek](https://open.spotify.com/artist/1JBQEf0i8Vl8oPG7iUNzr0) | [Know Me Like](https://open.spotify.com/album/4g6jfqwpgyGh52gQzSdbGO) | 2:39 | 2024-12-06 |  |
 | [KO](https://open.spotify.com/track/1zk0QdUYmguWujXc5T0NJO) | [Bumloco](https://open.spotify.com/artist/7aHh1erN0CVFVwDd7oG26M), [Hickz](https://open.spotify.com/artist/7sLMlmiXlbkdDP7OnEYOCO) | [KO](https://open.spotify.com/album/4dBKKdcHSqZe7j6cKpZD4S) | 3:15 | 2024-05-04 |  |
 | [KOKUSHIMUSOU](https://open.spotify.com/track/3o4ELAID5fuPEJIGC7vJCK) | [Laur](https://open.spotify.com/artist/5fxJUmn4RTMzD0XPkTUpK3) | [KOKUSHIMUSOU](https://open.spotify.com/album/2NsQgw0uNzapLd9rTeguZg) | 3:14 | 2023-05-01 |  |
+| [KONNICHIWA!](https://open.spotify.com/track/6FdiSRPavuSbeASTNTGkNo) | [Lupage](https://open.spotify.com/artist/5MazkeVWAqayflCjldHhs3), [Purple Mash](https://open.spotify.com/artist/2Po6TKX26z4qPxiXEBCl88) | [KONNICHIWA!](https://open.spotify.com/album/1vvRdmjYJ0qsttduZTDM6r) | 2:21 | 2026-12-27 |  |
 | [Krach Is The Noise](https://open.spotify.com/track/2DqfQHMdxvIVJCdDmEUH3e) | [Pacificø](https://open.spotify.com/artist/4AiDOCVVXbCMZ4mEEPTYev), [ABTEQ](https://open.spotify.com/artist/2kEtl9zM0F4sMygDS6ppBa), [Darkside Unleashed](https://open.spotify.com/artist/0L6VAL1gjaX0qWC3MD8OVl), [Oxytocin](https://open.spotify.com/artist/78cGActRYS42LWcaNBXz0h) | [Krach Is The Noise](https://open.spotify.com/album/4QwuDQKUd6CyST6eoKaZJw) | 2:31 | 2026-03-31 |  |
 | [Krank It](https://open.spotify.com/track/0PwQA1lkXr0CwptTjr6yJ0) | [DRS](https://open.spotify.com/artist/3ipAwQsSahvSht3Bb8SpLs), [Sandy Warez](https://open.spotify.com/artist/1oZ7OpE1SHjyUjXgYKaLpM), [NZT](https://open.spotify.com/artist/4pzUQJeEnqrIaeaSJyVpgE) | [Krank It](https://open.spotify.com/album/0huCqk5tqRoWrgGpsm1ezr) | 2:31 | 2025-09-26 |  |
 | [Kryptonite](https://open.spotify.com/track/72WDbQuXZLs3O8oMix7Rhv) | [Aftershock](https://open.spotify.com/artist/6KlY7jizsLWQcXR1F2Sn9j), [DJ Gollum](https://open.spotify.com/artist/1wNmJCRRNn8WpJrRSTKKqT), [Shadow Legacy](https://open.spotify.com/artist/43KI3dStl8f4EJyETnKfiX) | [Kryptonite](https://open.spotify.com/album/1FP2ohanQt2sLwXIz29iT0) | 3:01 | 2026-07-09 |  |
@@ -2366,6 +2367,7 @@
 | [Rampage Rebels](https://open.spotify.com/track/2q0gbXt88ya9ayoKjcCJVG) | [Broken Minds](https://open.spotify.com/artist/0b2rM3fXiBkA4c1SpSkoqE), [Restrained](https://open.spotify.com/artist/2ym6Gwn7qNzgiAm6VA3nsV) | [Rampage Rebels](https://open.spotify.com/album/53dNcV60bUhMYksbtwkrHb) | 2:56 | 2025-04-04 |  |
 | [Rapid Fire](https://open.spotify.com/track/5c7hDErpdoe8O0SCR4DzvQ) | [Astro Blast](https://open.spotify.com/artist/1FyI6MTG6K4XJB7efaCoK4) | [Rapid Fire](https://open.spotify.com/album/2GKdTIMYEawezCoZK7OoS8) | 3:05 | 2024-01-08 |  |
 | [Ratata \- Outsiders Remix](https://open.spotify.com/track/7BZoKv8WjQJ46aBkpIkicg) | [La Fuente](https://open.spotify.com/artist/0vhJymgsCubfAfFjEGVsoD), [Outsiders](https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf) | [Ratata \(Outsiders Remix\)](https://open.spotify.com/album/1B3QlTuhqSsUbp0y1VRaof) | 2:55 | 2024-08-23 |  |
+| [Rauch](https://open.spotify.com/track/5Eqq5cZHkHQN8vcDJ83oRa) | [POLTERGST](https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM) | [Nacht EP](https://open.spotify.com/album/4hqhoyVgFmxiG6mkm9o0LJ) | 4:06 | 2026-12-27 |  |
 | [RAVE ALL NIGHT](https://open.spotify.com/track/3Z9mc4IAFowHlvQRMpoGeg) | [Bradox45](https://open.spotify.com/artist/6V2XX5oLzqV21kpfTwkPDf), [RAV3ART](https://open.spotify.com/artist/5HmYVmjJ20MH8rYysXCsOf) | [RAVE ALL NIGHT](https://open.spotify.com/album/2BchlUcEplRnTKqkLyDnwg) | 2:43 | 2025-10-18 |  |
 | [Rave All Night](https://open.spotify.com/track/16HiZvqAsjYBKWgTkKSQxS) | [DIMMA](https://open.spotify.com/artist/00i9gmQF49LMTtrBzg88aW), [Aalst](https://open.spotify.com/artist/3Zu76XPlKrtaPOJx9AlwtZ) | [Intents Festival 2026 Rise Of Titans](https://open.spotify.com/album/4PcEvnvQV2KZFVnQGcD4Ee) | 2:09 | 2026-06-05 |  |
 | [Rave All Night](https://open.spotify.com/track/6ga7hk7kpZtlj631BgoKLb) | [Massive New Krew](https://open.spotify.com/artist/1D3hV1Gke8LLRSn1aymglN) | [Rave All Night](https://open.spotify.com/album/0ejXeyh7FkoSLKg7hPQLeb) | 2:19 | 2025-10-14 |  |

@@ -4,20 +4,20 @@ pretty - [cumulative](/playlists/cumulative/1GFGwBXuIq1cn2TJ4K1awu.md) - [plain]
 
 > Updated every Sunday\. Ten songs plus a bonus\. Enjoy.
 
-[royva06](https://open.spotify.com/user/royva06) - 39 likes - 11 songs - 47 min 19 sec
+[royva06](https://open.spotify.com/user/royva06) - 39 likes - 11 songs - 37 min 38 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Coast](https://open.spotify.com/track/51qSkFx8D2dyWERxGQ44My) | [Snocaps](https://open.spotify.com/artist/6kYyxNv4xNafn6AMAt6qTE), [Waxahatchee](https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF), [Allison Crutchfield](https://open.spotify.com/artist/1zIiCQLbCV0la5eLdT0FIj) | [Snocaps](https://open.spotify.com/album/1fevi1JMVt1PVIMh5Z80ad) | 2:23 |
-| 2 | [Movie](https://open.spotify.com/track/6pxElwU80zhjbCC77Vn8EI) | [Tom Misch](https://open.spotify.com/artist/1uiEZYehlNivdK3iQyAbye) | [Geography](https://open.spotify.com/album/28enuddLPEA914scE6Drvk) | 5:57 |
-| 3 | [Someday \- triple j Like A Version](https://open.spotify.com/track/2CxLla7i6lur02aOVMHPMK) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g) | [Someday \(triple j Like A Version\)](https://open.spotify.com/album/0GdoJHiw5DpePwcIfPOPHz) | 4:24 |
-| 4 | [Dip Myself in Like an Ice Cream Cone](https://open.spotify.com/track/2xVIBoRnyhbbllb0x2CcHB) | [Florry](https://open.spotify.com/artist/5b1DzFl2lTpE9v5fjAZ9kn) | [Sounds Like...](https://open.spotify.com/album/54WXEOsnZYULedb3Gz7fnr) | 3:11 |
-| 5 | [Dear God \- Remastered 2001](https://open.spotify.com/track/6nFdjV1Ko66O111x74K2kn) | [XTC](https://open.spotify.com/artist/2qT62DYO8Ajb276vUJmvhz) | [Skylarking](https://open.spotify.com/album/3FVsJiQMI7dp0RfTBdWtMW) | 3:39 |
-| 6 | [Garbage Pale Kids](https://open.spotify.com/track/73pz1RTwUBpKO286c9zhzT) | [JPEGMAFIA](https://open.spotify.com/artist/6yJ6QQ3Y5l0s0tn7b0arrO), [Danny Brown](https://open.spotify.com/artist/7aA592KWirLsnfb5ulGWvU) | [SCARING THE HOES](https://open.spotify.com/album/3u20OXh03DjCUzbf8XcGTq) | 2:48 |
-| 7 | [Let Us Break Bread Together](https://open.spotify.com/track/2EwXRN45Is2SVNk7dCK21X) | [Ben Branch & The Operation Breadbasket Orchestra & Choir](https://open.spotify.com/artist/6WRj0nU1KNNSWjJylO0Vod) | [The Last Request](https://open.spotify.com/album/0B4HoKR1ROlmp1WRqLbYVI) | 4:44 |
-| 8 | [Pacific 202](https://open.spotify.com/track/5mvkOONaApbeTziZvLRo86) | [808 State](https://open.spotify.com/artist/7hFdUW64G4iU1tz46ITRfN) | [Ninety](https://open.spotify.com/album/46z1u29jqg6fZA6mAO2E8Y) | 5:36 |
-| 9 | [Hurtin' \(On the Bottle\)](https://open.spotify.com/track/6dkiVg1ijOABfg61lBIMAT) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl) | [Midwest Farmer's Daughter](https://open.spotify.com/album/1RV9pacIcXvkUiAD0EjTdL) | 4:12 |
-| 10 | [Black Summer](https://open.spotify.com/track/2a5cbTg2UIi784t9E2wT35) | [Red Hot Chili Peppers](https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5) | [Unlimited Love](https://open.spotify.com/album/2ITVvrNiINKRiW7wA3w6w6) | 3:52 |
-| 11 | [Bloodless](https://open.spotify.com/track/0lWLMR456FAFjlLIEBLzWf) | [Andrew Bird](https://open.spotify.com/artist/4uSftVc3FPWe6RJuMZNEe9) | [My Finest Work Yet](https://open.spotify.com/album/2xQ1WHVV0MdVSRkpND5P51) | 6:29 |
+| 1 | [Gay Human Bones](https://open.spotify.com/track/6h0JclBmNRcuzFWMJPzOfu) | [Harlem](https://open.spotify.com/artist/4PWqvc4ydEyoyBhXPOxDyy) | [Hippies](https://open.spotify.com/album/32kACISdDQ9wsLfrkk7HIn) | 3:31 |
+| 2 | [Summer of '42](https://open.spotify.com/track/2pvK6rdL5H3fPXwm7Yxio9) | [Kishi Bashi](https://open.spotify.com/artist/3LVPGE5jPPwtbGslx07YR0) | [Omoiyari](https://open.spotify.com/album/1oPXOnszADv8Xe3fzykSdC) | 5:01 |
+| 3 | [Baby I'm Burnin'](https://open.spotify.com/track/2Asiem9O0YGuvvoAkz8aSq) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Heartbreaker](https://open.spotify.com/album/4WQXuQCssnqii801uO1ENh) | 2:37 |
+| 4 | [If Only](https://open.spotify.com/track/60wTHSJ0PxxwZDiSLiFaQX) | [Queens of the Stone Age](https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn) | [Queens of the Stone Age](https://open.spotify.com/album/0PSTqZ8cInMb1Wr68Uqdwp) | 3:22 |
+| 5 | [Fever](https://open.spotify.com/track/0xyMlC1OYdO3JDl8406AEF) | [Little Willie John](https://open.spotify.com/artist/3mOiEPe870jJrahcf2TPYZ) | [Fever](https://open.spotify.com/album/3SHQpsxXZvVIHSbworbxpK) | 2:44 |
+| 6 | [Years](https://open.spotify.com/track/29mTi7k11emagueZvOaXgS) | [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [Years](https://open.spotify.com/album/0zExLXpM3bk85MlCLjrvZs) | 2:59 |
+| 7 | [Map Change](https://open.spotify.com/track/6wqBUUWSTn39vEXVM67avV) | [Every Time I Die](https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM) | [Low Teens \(Deluxe Edition\)](https://open.spotify.com/album/6YIQv7ZD6WRY2NM88FBucx) | 4:56 |
+| 8 | [Quarry](https://open.spotify.com/track/2rQw8ZLhgYDGMS8ijHk6Tr) | [Wednesday](https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe) | [Rat Saw God](https://open.spotify.com/album/1oTR3aC0jYmwUlr9duBi05) | 4:07 |
+| 9 | [Don't You Marry](https://open.spotify.com/track/6rZHzLy1I9TfOx8jSa1Ec2) | [Billy Bragg](https://open.spotify.com/artist/5yXAFDZNUNyO92l5WTImkO), [Wilco](https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM) | [Mermaid Avenue Vol\. III](https://open.spotify.com/album/3XFRcRECMlpP9tYYXFD6bN) | 3:14 |
+| 10 | [Relatin' Dudes To Jazz](https://open.spotify.com/track/288uasQq21cW6eR7bifN19) | [fIREHOSE](https://open.spotify.com/artist/6MIbrfpc9aH6gsEl2yep68) | [Ragin', Full\-On](https://open.spotify.com/album/5le5vGVP95wIXsgezyOSyS) | 1:38 |
+| 11 | [Year of the Tiger \(arr\. Rob Moose\)](https://open.spotify.com/track/2XRHlEDf2l5oZXERi4hH4A) | [Sufjan Stevens](https://open.spotify.com/artist/4MXUO7sVCaFgFjoTI5ox5c), [Osso](https://open.spotify.com/artist/6qYZznj04WYkyqWECol4sl) | [Run Rabbit Run](https://open.spotify.com/album/6KmmERNcwp7h7w0mJ6r6GN) | 3:24 |
 
-Snapshot ID: `AAANbEMhJyTDwk1A2C+ZQQS6YVM49qBT`
+Snapshot ID: `AAANgmk25z/QJjD8VQNMMKFHkyu1zS2I`

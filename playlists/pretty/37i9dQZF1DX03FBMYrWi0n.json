@@ -1,12 +1,12 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10583,
+  "num_followers": 10585,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAB/zwzr7Y2O9wE4P15kYZFYJWUzS",
+  "snapshot_id": "AAAAAILOCfHfF/1opSV6aIdyxMiOE6wV",
   "tracks": [
     {
       "added_at": "2026-12-18 05:02:13",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Le vice et le culte",
-        "url": "https://open.spotify.com/album/4xh2GifjucHWM2RKWbQbQm"
-      },
-      "artists": [
-        {
-          "name": "zouz",
-          "url": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi"
-        }
-      ],
-      "duration_ms": 177212,
-      "name": "Le vice et le culte",
-      "url": "https://open.spotify.com/track/3BM2r7uipntVCC8kLw6ghc"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
         "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 235910,
       "name": "Une version am\u00e9lior\u00e9e de la tristesse",
       "url": "https://open.spotify.com/track/3QpRq1JRHYn4T07ifdtP0S"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Le vice et le culte",
+        "url": "https://open.spotify.com/album/4xh2GifjucHWM2RKWbQbQm"
+      },
+      "artists": [
+        {
+          "name": "zouz",
+          "url": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi"
+        }
+      ],
+      "duration_ms": 177212,
+      "name": "Le vice et le culte",
+      "url": "https://open.spotify.com/track/3BM2r7uipntVCC8kLw6ghc"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -931,22 +931,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "The Flower Is Dying",
-        "url": "https://open.spotify.com/album/4C1AJtcBhRADqRriJhjqH3"
-      },
-      "artists": [
-        {
-          "name": "Grace of Arc",
-          "url": "https://open.spotify.com/artist/7k1Z0Z008CgLqUYMrdtt8t"
-        }
-      ],
-      "duration_ms": 205553,
-      "name": "The Flower Is Dying",
-      "url": "https://open.spotify.com/track/5GDeNuqlcovfVNoai7FtsN"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Machine Machine",
         "url": "https://open.spotify.com/album/7ajRgpHXmtywk7gHERZcKJ"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 160000,
       "name": "Machine Machine",
       "url": "https://open.spotify.com/track/6vSnDfzyexTHZskj0hYJbV"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "The Flower Is Dying",
+        "url": "https://open.spotify.com/album/4C1AJtcBhRADqRriJhjqH3"
+      },
+      "artists": [
+        {
+          "name": "Grace of Arc",
+          "url": "https://open.spotify.com/artist/7k1Z0Z008CgLqUYMrdtt8t"
+        }
+      ],
+      "duration_ms": 205553,
+      "name": "The Flower Is Dying",
+      "url": "https://open.spotify.com/track/5GDeNuqlcovfVNoai7FtsN"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Unessential Oils",
-        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
-      },
-      "artists": [
-        {
-          "name": "Unessential Oils",
-          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
-        }
-      ],
-      "duration_ms": 334333,
-      "name": "Overwhelmed and Unprepared",
-      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Smash Combat",
         "url": "https://open.spotify.com/album/3gRHlB9fJy1hnnMyXDBh5s"
       },
@@ -1095,6 +1079,38 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "Unessential Oils",
+        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
+      },
+      "artists": [
+        {
+          "name": "Unessential Oils",
+          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
+        }
+      ],
+      "duration_ms": 334333,
+      "name": "Overwhelmed and Unprepared",
+      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "M\u00e9t\u00e9ore",
+        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
+      },
+      "artists": [
+        {
+          "name": "Lewis Dice",
+          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
+        }
+      ],
+      "duration_ms": 137379,
+      "name": "M\u00e9t\u00e9ore",
+      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Tastes like Filth",
         "url": "https://open.spotify.com/album/2T7AmwXtrQaIssOzS50HsC"
       },
@@ -1111,22 +1127,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Dans la seconde",
-        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
-      },
-      "artists": [
-        {
-          "name": "Karkwa",
-          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
-        }
-      ],
-      "duration_ms": 168853,
-      "name": "Parfaite \u00e0 l'\u00e9cran",
-      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "L'empire",
         "url": "https://open.spotify.com/album/5CqBu7hPa9060XL0rGgG2X"
       },
@@ -1139,6 +1139,22 @@
       "duration_ms": 205501,
       "name": "L'empire",
       "url": "https://open.spotify.com/track/5UOTnqeoCkIVBAo8jxOkma"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Dans la seconde",
+        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
+      },
+      "artists": [
+        {
+          "name": "Karkwa",
+          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
+        }
+      ],
+      "duration_ms": 168853,
+      "name": "Parfaite \u00e0 l'\u00e9cran",
+      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1191,22 +1207,6 @@
       "duration_ms": 286128,
       "name": "Correct",
       "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "M\u00e9t\u00e9ore",
-        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
-      },
-      "artists": [
-        {
-          "name": "Lewis Dice",
-          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
-        }
-      ],
-      "duration_ms": 137379,
-      "name": "M\u00e9t\u00e9ore",
-      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "400 CROIX",
-        "url": "https://open.spotify.com/album/0F5Oj7Wh8zp1bi8YTmHDWZ"
-      },
-      "artists": [
-        {
-          "name": "Lo\u00efc Lafrance",
-          "url": "https://open.spotify.com/artist/68zsBMMCbmXplV5pBArgwI"
-        }
-      ],
-      "duration_ms": 177468,
-      "name": "400 CROIX",
-      "url": "https://open.spotify.com/track/5dTzRqiv6KkOUzotsqLEhw"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Shura",
         "url": "https://open.spotify.com/album/6aa0g0tsRhD5xOt8QvWYib"
       },
@@ -1343,6 +1327,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "400 CROIX",
+        "url": "https://open.spotify.com/album/0F5Oj7Wh8zp1bi8YTmHDWZ"
+      },
+      "artists": [
+        {
+          "name": "Lo\u00efc Lafrance",
+          "url": "https://open.spotify.com/artist/68zsBMMCbmXplV5pBArgwI"
+        }
+      ],
+      "duration_ms": 177468,
+      "name": "400 CROIX",
+      "url": "https://open.spotify.com/track/5dTzRqiv6KkOUzotsqLEhw"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "WORST PARTY EVER",
         "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
       },
@@ -1355,22 +1355,6 @@
       "duration_ms": 152481,
       "name": "RICH!",
       "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Nir Wactenama",
-        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
-      },
-      "artists": [
-        {
-          "name": "Laura Niquay",
-          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
-        }
-      ],
-      "duration_ms": 245813,
-      "name": "Mikwetc",
-      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1403,6 +1387,22 @@
       "duration_ms": 253741,
       "name": "virer doux",
       "url": "https://open.spotify.com/track/4QRNaONuHp9jlFWQIdR0XK"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Nir Wactenama",
+        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
+      },
+      "artists": [
+        {
+          "name": "Laura Niquay",
+          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
+        }
+      ],
+      "duration_ms": 245813,
+      "name": "Mikwetc",
+      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1559,22 +1559,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "So Smart",
-        "url": "https://open.spotify.com/album/2kiDQxItZBO8QSLZqH6euQ"
-      },
-      "artists": [
-        {
-          "name": "Magi Merlin",
-          "url": "https://open.spotify.com/artist/6uOvQgcFOmdzhunx7n83J2"
-        }
-      ],
-      "duration_ms": 169431,
-      "name": "So Smart",
-      "url": "https://open.spotify.com/track/5rV446j06aqas9T74HHBfE"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "La fin du monde",
         "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
       },
@@ -1591,18 +1575,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Oniromancie",
-        "url": "https://open.spotify.com/album/3qlJTfFLMf536LZ8gUbhKe"
+        "name": "So Smart",
+        "url": "https://open.spotify.com/album/2kiDQxItZBO8QSLZqH6euQ"
       },
       "artists": [
         {
-          "name": "Laurence-Anne",
-          "url": "https://open.spotify.com/artist/0OuxZ5aNvFlurweMR8qq3B"
+          "name": "Magi Merlin",
+          "url": "https://open.spotify.com/artist/6uOvQgcFOmdzhunx7n83J2"
         }
       ],
-      "duration_ms": 216146,
-      "name": "Polymorphe",
-      "url": "https://open.spotify.com/track/1UfDzEfCPcfuZ5lLYKXwIm"
+      "duration_ms": 169431,
+      "name": "So Smart",
+      "url": "https://open.spotify.com/track/5rV446j06aqas9T74HHBfE"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1623,6 +1607,22 @@
       "duration_ms": 257359,
       "name": "Hook IV",
       "url": "https://open.spotify.com/track/1eiiIwFz5JyRzlCaUnbHLP"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Oniromancie",
+        "url": "https://open.spotify.com/album/3qlJTfFLMf536LZ8gUbhKe"
+      },
+      "artists": [
+        {
+          "name": "Laurence-Anne",
+          "url": "https://open.spotify.com/artist/0OuxZ5aNvFlurweMR8qq3B"
+        }
+      ],
+      "duration_ms": 216146,
+      "name": "Polymorphe",
+      "url": "https://open.spotify.com/track/1UfDzEfCPcfuZ5lLYKXwIm"
     },
     {
       "added_at": "2026-12-18 05:02:13",

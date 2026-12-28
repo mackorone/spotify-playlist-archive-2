@@ -1,6 +1,6 @@
 {
   "description": "Underground dance and alternative that went on to define a new millennium.",
-  "num_followers": 179775,
+  "num_followers": 179823,
   "original_name": "Generation Electronica",
   "owner": {
     "name": "Spotify",
@@ -1099,26 +1099,18 @@
     {
       "added_at": "2021-07-14 17:36:34",
       "album": {
-        "name": "The Journey Man",
-        "url": "https://open.spotify.com/album/3Dnjpajk4EWNDi6o62Jgdt"
+        "name": "Dummy (Non UK Version)",
+        "url": "https://open.spotify.com/album/3gxOtUSRzweDWBKlpj7cG6"
       },
       "artists": [
         {
-          "name": "Goldie",
-          "url": "https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M"
-        },
-        {
-          "name": "Ulterior Motive",
-          "url": "https://open.spotify.com/artist/711RACYACplatReI4JGaoa"
-        },
-        {
-          "name": "Natalie Williams",
-          "url": "https://open.spotify.com/artist/6MZnLVb7yS0r1C3CejYIFF"
+          "name": "Portishead",
+          "url": "https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y"
         }
       ],
-      "duration_ms": 366387,
-      "name": "I Adore You",
-      "url": "https://open.spotify.com/track/3m8ERzbjadbhyYjfMb5rDX"
+      "duration_ms": 305560,
+      "name": "Glory Box",
+      "url": "https://open.spotify.com/track/68oUQRwGJGExtkpaSvSbgb"
     },
     {
       "added_at": "2021-07-14 17:36:34",
@@ -1163,18 +1155,26 @@
     {
       "added_at": "2021-07-14 17:36:34",
       "album": {
-        "name": "Dummy (Non UK Version)",
-        "url": "https://open.spotify.com/album/3gxOtUSRzweDWBKlpj7cG6"
+        "name": "The Journey Man",
+        "url": "https://open.spotify.com/album/3Dnjpajk4EWNDi6o62Jgdt"
       },
       "artists": [
         {
-          "name": "Portishead",
-          "url": "https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y"
+          "name": "Goldie",
+          "url": "https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M"
+        },
+        {
+          "name": "Ulterior Motive",
+          "url": "https://open.spotify.com/artist/711RACYACplatReI4JGaoa"
+        },
+        {
+          "name": "Natalie Williams",
+          "url": "https://open.spotify.com/artist/6MZnLVb7yS0r1C3CejYIFF"
         }
       ],
-      "duration_ms": 305560,
-      "name": "Glory Box",
-      "url": "https://open.spotify.com/track/68oUQRwGJGExtkpaSvSbgb"
+      "duration_ms": 366387,
+      "name": "I Adore You",
+      "url": "https://open.spotify.com/track/3m8ERzbjadbhyYjfMb5rDX"
     },
     {
       "added_at": "2021-07-14 17:36:34",

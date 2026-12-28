@@ -1,6 +1,6 @@
 {
   "description": "Listen the 00's best collection of K-Pop dance. (Cover: 2NE1) (2000\ub144\ub300\ub97c \uc218 \ub193\uc558\ub358 \ucf00\uc774\ud31d \ub304\uc2a4\uace1\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694!)",
-  "num_followers": 377456,
+  "num_followers": 377586,
   "original_name": "Millennium K-Pop",
   "owner": {
     "name": "Spotify",
@@ -803,22 +803,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "\uaf43\ubcf4\ub2e4 \ub0a8\uc790 (Original Television Soundtrack) Pt. 2",
-        "url": "https://open.spotify.com/album/02ZevGxNYtV6KqhU942FMq"
-      },
-      "artists": [
-        {
-          "name": "SS501",
-          "url": "https://open.spotify.com/artist/6rmMpoeu2SIV4OLURCOn2e"
-        }
-      ],
-      "duration_ms": 195693,
-      "name": "\uc560\uc778\ub9cc\ub4e4\uae30",
-      "url": "https://open.spotify.com/track/0S5b4F4ZT8EImBRIg9Mxjc"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Bubble Pop!",
         "url": "https://open.spotify.com/album/3ejtzmi1xzQMl8JtJruZPp"
       },
@@ -831,6 +815,22 @@
       "duration_ms": 212244,
       "name": "Bubble Pop!",
       "url": "https://open.spotify.com/track/59JkwCdGIMTZYb0j75vebU"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "\uaf43\ubcf4\ub2e4 \ub0a8\uc790 (Original Television Soundtrack) Pt. 2",
+        "url": "https://open.spotify.com/album/02ZevGxNYtV6KqhU942FMq"
+      },
+      "artists": [
+        {
+          "name": "SS501",
+          "url": "https://open.spotify.com/artist/6rmMpoeu2SIV4OLURCOn2e"
+        }
+      ],
+      "duration_ms": 195693,
+      "name": "\uc560\uc778\ub9cc\ub4e4\uae30",
+      "url": "https://open.spotify.com/track/0S5b4F4ZT8EImBRIg9Mxjc"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1031,18 +1031,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "I Love You",
-        "url": "https://open.spotify.com/album/5O97HxWI6WoqMqVYbXe9qg"
+        "name": "A (Digital Single)",
+        "url": "https://open.spotify.com/album/5NPfKzoi5vz4Z2gz3mS76B"
       },
       "artists": [
         {
-          "name": "2NE1",
-          "url": "https://open.spotify.com/artist/1l0mKo96Jh9HVYONcRl3Yp"
+          "name": "RAINBOW",
+          "url": "https://open.spotify.com/artist/7xDyxRXgFgOZhdtLtkYR1y"
         }
       ],
-      "duration_ms": 237138,
-      "name": "I LOVE YOU",
-      "url": "https://open.spotify.com/track/193m2rJhVvkjr9c8acLoxZ"
+      "duration_ms": 201737,
+      "name": "A",
+      "url": "https://open.spotify.com/track/3LII8A23VIs7pzudea2VSo"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1063,18 +1063,34 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "A (Digital Single)",
-        "url": "https://open.spotify.com/album/5NPfKzoi5vz4Z2gz3mS76B"
+        "name": "Gone not around any longer",
+        "url": "https://open.spotify.com/album/7Jxv3EPhYBh6zevT4eUZQo"
       },
       "artists": [
         {
-          "name": "RAINBOW",
-          "url": "https://open.spotify.com/artist/7xDyxRXgFgOZhdtLtkYR1y"
+          "name": "SISTAR19",
+          "url": "https://open.spotify.com/artist/5Q0U6ogBrMX2oxmxy5OTzU"
         }
       ],
-      "duration_ms": 201737,
-      "name": "A",
-      "url": "https://open.spotify.com/track/3LII8A23VIs7pzudea2VSo"
+      "duration_ms": 212466,
+      "name": "Gone not around any longer",
+      "url": "https://open.spotify.com/track/4TAENzBN2lYuXBF9ZNauwJ"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "I Love You",
+        "url": "https://open.spotify.com/album/5O97HxWI6WoqMqVYbXe9qg"
+      },
+      "artists": [
+        {
+          "name": "2NE1",
+          "url": "https://open.spotify.com/artist/1l0mKo96Jh9HVYONcRl3Yp"
+        }
+      ],
+      "duration_ms": 237138,
+      "name": "I LOVE YOU",
+      "url": "https://open.spotify.com/track/193m2rJhVvkjr9c8acLoxZ"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1091,22 +1107,6 @@
       "duration_ms": 203711,
       "name": "Lucky",
       "url": "https://open.spotify.com/track/546Y4NAdcGBeOpMWOvuJdw"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
-        "name": "Gone not around any longer",
-        "url": "https://open.spotify.com/album/7Jxv3EPhYBh6zevT4eUZQo"
-      },
-      "artists": [
-        {
-          "name": "SISTAR19",
-          "url": "https://open.spotify.com/artist/5Q0U6ogBrMX2oxmxy5OTzU"
-        }
-      ],
-      "duration_ms": 212466,
-      "name": "Gone not around any longer",
-      "url": "https://open.spotify.com/track/4TAENzBN2lYuXBF9ZNauwJ"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "The 1st Album 'XOXO' (Repackage)",
-        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
-      },
-      "artists": [
-        {
-          "name": "EXO",
-          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
-        }
-      ],
-      "duration_ms": 186017,
-      "name": "XOXO",
-      "url": "https://open.spotify.com/track/3Fm1KdUH8FmJOdtFi8MBvx"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Rising Sun - 2nd Album",
         "url": "https://open.spotify.com/album/5AH1QpZf94kaiWuLXbmTIR"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 282066,
       "name": "Rising Sun",
       "url": "https://open.spotify.com/track/4Ak5M4CD9XGkSUmW0loxAl"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "The 1st Album 'XOXO' (Repackage)",
+        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
+      },
+      "artists": [
+        {
+          "name": "EXO",
+          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
+        }
+      ],
+      "duration_ms": 186017,
+      "name": "XOXO",
+      "url": "https://open.spotify.com/track/3Fm1KdUH8FmJOdtFi8MBvx"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1207,22 +1207,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Snow Pink",
-        "url": "https://open.spotify.com/album/19b3lwHo0nKeh11ZL2znNr"
-      },
-      "artists": [
-        {
-          "name": "Apink",
-          "url": "https://open.spotify.com/artist/2uWcrwgWmZcQc3IPBs3tfU"
-        }
-      ],
-      "duration_ms": 234967,
-      "name": "My My",
-      "url": "https://open.spotify.com/track/7lrLDy8ZYL5KLx2Z9GZTaP"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "With L.O.V.E Brown Eyed Girls",
         "url": "https://open.spotify.com/album/4aAT9INUonYUREjOyxDhQl"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 217626,
       "name": "LOVE",
       "url": "https://open.spotify.com/track/6hQZn0khzhIZmMQ2erzx6q"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "Snow Pink",
+        "url": "https://open.spotify.com/album/19b3lwHo0nKeh11ZL2znNr"
+      },
+      "artists": [
+        {
+          "name": "Apink",
+          "url": "https://open.spotify.com/artist/2uWcrwgWmZcQc3IPBs3tfU"
+        }
+      ],
+      "duration_ms": 234967,
+      "name": "My My",
+      "url": "https://open.spotify.com/track/7lrLDy8ZYL5KLx2Z9GZTaP"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "No.1",
-        "url": "https://open.spotify.com/album/7ocKLfx1QN0EBj93uzLzOb"
-      },
-      "artists": [
-        {
-          "name": "TEEN TOP",
-          "url": "https://open.spotify.com/artist/3offPqpKAKmpQkIdWnjzkc"
-        }
-      ],
-      "duration_ms": 197825,
-      "name": "Miss Right",
-      "url": "https://open.spotify.com/track/5hwwVIhxzHvEdQOIvmrmau"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Diva",
         "url": "https://open.spotify.com/album/0ODnOMPVDNZki1DMnh6hwh"
       },
@@ -1299,6 +1283,22 @@
       "duration_ms": 198243,
       "name": "DIVA",
       "url": "https://open.spotify.com/track/7AAyzxwoFaL55IJMJVn2Oh"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "No.1",
+        "url": "https://open.spotify.com/album/7ocKLfx1QN0EBj93uzLzOb"
+      },
+      "artists": [
+        {
+          "name": "TEEN TOP",
+          "url": "https://open.spotify.com/artist/3offPqpKAKmpQkIdWnjzkc"
+        }
+      ],
+      "duration_ms": 197825,
+      "name": "Miss Right",
+      "url": "https://open.spotify.com/track/5hwwVIhxzHvEdQOIvmrmau"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1383,22 +1383,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Every night",
-        "url": "https://open.spotify.com/album/0opK7fhDf6UWIVb4AKEeRo"
-      },
-      "artists": [
-        {
-          "name": "EXID",
-          "url": "https://open.spotify.com/artist/1xs6WFotNQSXweo0GXrS0O"
-        }
-      ],
-      "duration_ms": 231105,
-      "name": "Every night",
-      "url": "https://open.spotify.com/track/4Ux83SOG5vqnbohuijD2Zv"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Lupin",
         "url": "https://open.spotify.com/album/0z3NBMOUlrNI3gLdy1V28s"
       },
@@ -1411,6 +1395,22 @@
       "duration_ms": 192440,
       "name": "Lupin",
       "url": "https://open.spotify.com/track/3RmwOvD5VBSsqSES1GsFX6"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "Every night",
+        "url": "https://open.spotify.com/album/0opK7fhDf6UWIVb4AKEeRo"
+      },
+      "artists": [
+        {
+          "name": "EXID",
+          "url": "https://open.spotify.com/artist/1xs6WFotNQSXweo0GXrS0O"
+        }
+      ],
+      "duration_ms": 231105,
+      "name": "Every night",
+      "url": "https://open.spotify.com/track/4Ux83SOG5vqnbohuijD2Zv"
     },
     {
       "added_at": "2024-03-27 14:24:46",

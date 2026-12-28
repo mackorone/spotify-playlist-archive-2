@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 56800,
+  "num_followers": 56824,
   "original_name": "This Is Turnstile",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAADm8B3WuisgXd9a9h72kfZ4",
+  "snapshot_id": "ay8DgAAAAACS+nt+nmwXZIndbVWdfa7b",
   "tracks": [
     {
       "added_at": null,
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
         }
       ],
-      "duration_ms": 190394,
-      "name": "Gravity",
-      "url": "https://open.spotify.com/track/47BhgqJy3oRTGzjNTgf3hq"
+      "duration_ms": 191737,
+      "name": "Out of Rage",
+      "url": "https://open.spotify.com/track/75Llbj5OAnDnSaob3koB0w"
     },
     {
       "added_at": null,
@@ -532,9 +532,9 @@
           "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
         }
       ],
-      "duration_ms": 96588,
-      "name": "Drop",
-      "url": "https://open.spotify.com/track/2RUlE7rP0oKPQE5fI6nQMk"
+      "duration_ms": 190394,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/47BhgqJy3oRTGzjNTgf3hq"
     },
     {
       "added_at": null,
@@ -564,9 +564,9 @@
           "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
         }
       ],
-      "duration_ms": 191737,
-      "name": "Out of Rage",
-      "url": "https://open.spotify.com/track/75Llbj5OAnDnSaob3koB0w"
+      "duration_ms": 96588,
+      "name": "Drop",
+      "url": "https://open.spotify.com/track/2RUlE7rP0oKPQE5fI6nQMk"
     },
     {
       "added_at": null,

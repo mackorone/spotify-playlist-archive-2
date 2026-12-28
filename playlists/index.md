@@ -1,4 +1,4 @@
-## Playlists \(9409\)
+## Playlists \(9410\)
 
 - ["Suzume" & Songs from Makoto Shinkai's Movies \(\~2022\)](/playlists/pretty/37i9dQZF1DX0KA2LHWBFpC.md)
 - ["Wuthering Heights" Official Playlist](/playlists/pretty/37i9dQZF1DWXeFtiUMSxKD.md)
@@ -5823,6 +5823,7 @@
 - [Soul Revived](/playlists/pretty/37i9dQZF1DWY12BqhkMFW2.md)
 - [Soul Soothers](/playlists/pretty/3TymQFosH9UgfP5jV5mPEe.md)
 - [Soul Workout](/playlists/pretty/37i9dQZF1DWXUtxBFupUW9.md)
+- [Soul Wun's track IDs](/playlists/pretty/37i9dQZF1DXdAUiJNK59G0.md)
 - [Soul in the Background](/playlists/pretty/37i9dQZF1DX8o4J1M0Lk0N.md)
 - [Soulful Blend](/playlists/pretty/37i9dQZF1DX8Md3JnnrexB.md)
 - [Soulful Christmas](/playlists/pretty/37i9dQZF1DWXcOHfWefCtg.md)

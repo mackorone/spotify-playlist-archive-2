@@ -1,6 +1,6 @@
 {
   "description": "Christian & Gospel songs for the whole family.",
-  "num_followers": 153936,
+  "num_followers": 153956,
   "original_name": "Christian & Gospel Kids",
   "owner": {
     "name": "Spotify",
@@ -183,6 +183,22 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
+        "name": "Undefeated",
+        "url": "https://open.spotify.com/album/3RFbBkA8LcMv0ROS56SL1I"
+      },
+      "artists": [
+        {
+          "name": "Elevation Church Kids",
+          "url": "https://open.spotify.com/artist/0ZGQ1XnxB8h4eiAjtIhNx5"
+        }
+      ],
+      "duration_ms": 210586,
+      "name": "For Your Glory",
+      "url": "https://open.spotify.com/track/4gOCIPrqrz8MtSoWIAodOK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
         "name": "Taste and See",
         "url": "https://open.spotify.com/album/0cBPRPvYFRbXEBaiS6HhFY"
       },
@@ -199,22 +215,6 @@
       "duration_ms": 174613,
       "name": "My God Is Number One",
       "url": "https://open.spotify.com/track/7a6ZDg21s7zuuL14q1Q4ir"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
-        "name": "Undefeated",
-        "url": "https://open.spotify.com/album/3RFbBkA8LcMv0ROS56SL1I"
-      },
-      "artists": [
-        {
-          "name": "Elevation Church Kids",
-          "url": "https://open.spotify.com/artist/0ZGQ1XnxB8h4eiAjtIhNx5"
-        }
-      ],
-      "duration_ms": 210586,
-      "name": "For Your Glory",
-      "url": "https://open.spotify.com/track/4gOCIPrqrz8MtSoWIAodOK"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Count It All Joy (James 1:2-4 ESV)",
-        "url": "https://open.spotify.com/album/6JEWNXZqxJpo8mjAZtsvnl"
-      },
-      "artists": [
-        {
-          "name": "Seeds Kids Worship",
-          "url": "https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS"
-        }
-      ],
-      "duration_ms": 149400,
-      "name": "Count It All Joy (James 1:2-4 ESV)",
-      "url": "https://open.spotify.com/track/0h3yPkO8gQSL9e6OpJxPOL"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
         "name": "Prayed for This Day",
         "url": "https://open.spotify.com/album/13Ii0A5r6l30sUK74lMsYS"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 198093,
       "name": "Prayed for This Day",
       "url": "https://open.spotify.com/track/2GZK4aAvR7QYTPuQOoJCVN"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
+        "name": "Count It All Joy (James 1:2-4 ESV)",
+        "url": "https://open.spotify.com/album/6JEWNXZqxJpo8mjAZtsvnl"
+      },
+      "artists": [
+        {
+          "name": "Seeds Kids Worship",
+          "url": "https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS"
+        }
+      ],
+      "duration_ms": 149400,
+      "name": "Count It All Joy (James 1:2-4 ESV)",
+      "url": "https://open.spotify.com/track/0h3yPkO8gQSL9e6OpJxPOL"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Sunday Songs (Deluxe)",
-        "url": "https://open.spotify.com/album/6xKtndZstXtHdLc5hXK9Kd"
-      },
-      "artists": [
-        {
-          "name": "Slugs and Bugs",
-          "url": "https://open.spotify.com/artist/5OqR2VGSqk60tMFN8eINMN"
-        }
-      ],
-      "duration_ms": 159519,
-      "name": "I've Got the Joy",
-      "url": "https://open.spotify.com/track/2iEOzBRKn2GHoAjgJGikSz"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
         "name": "Worship For Your Family (Yellow)",
         "url": "https://open.spotify.com/album/7FVmb7lT2S4FIT30LkAorA"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 194080,
       "name": "Awesome God",
       "url": "https://open.spotify.com/track/4k8xg3hXmatho793UA1DBQ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
+        "name": "Sunday Songs (Deluxe)",
+        "url": "https://open.spotify.com/album/6xKtndZstXtHdLc5hXK9Kd"
+      },
+      "artists": [
+        {
+          "name": "Slugs and Bugs",
+          "url": "https://open.spotify.com/artist/5OqR2VGSqk60tMFN8eINMN"
+        }
+      ],
+      "duration_ms": 159519,
+      "name": "I've Got the Joy",
+      "url": "https://open.spotify.com/track/2iEOzBRKn2GHoAjgJGikSz"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
+        "name": "Top 50 Kids' Praise! Company",
+        "url": "https://open.spotify.com/album/76ydbYVdYIcrk0fvIykacg"
+      },
+      "artists": [
+        {
+          "name": "Kids Praise Co.",
+          "url": "https://open.spotify.com/artist/72GwlC9WENLKUaZiwixp5V"
+        }
+      ],
+      "duration_ms": 240373,
+      "name": "How Great Is Our God",
+      "url": "https://open.spotify.com/track/0QWFvWKOnA9giC28sQnCfy"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
         "name": "Sunday Songs",
         "url": "https://open.spotify.com/album/2Fh0eiGiSGrvPWiV13gy66"
       },
@@ -783,22 +799,6 @@
       "duration_ms": 144890,
       "name": "Jesus Loves Me",
       "url": "https://open.spotify.com/track/6LWGnDS2L4kpxjckKqkgzF"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
-        "name": "Top 50 Kids' Praise! Company",
-        "url": "https://open.spotify.com/album/76ydbYVdYIcrk0fvIykacg"
-      },
-      "artists": [
-        {
-          "name": "Kids Praise Co.",
-          "url": "https://open.spotify.com/artist/72GwlC9WENLKUaZiwixp5V"
-        }
-      ],
-      "duration_ms": 240373,
-      "name": "How Great Is Our God",
-      "url": "https://open.spotify.com/track/0QWFvWKOnA9giC28sQnCfy"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -851,6 +851,22 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
+        "name": "For God So Loved the World (John 3:16)",
+        "url": "https://open.spotify.com/album/0yWn2kyAQUNunfxlgJ3oIq"
+      },
+      "artists": [
+        {
+          "name": "The Wonder Kids",
+          "url": "https://open.spotify.com/artist/7GkPZD0O1btf2e5dtRZyfI"
+        }
+      ],
+      "duration_ms": 125397,
+      "name": "For God So Loved the World (John 3:16)",
+      "url": "https://open.spotify.com/track/144x70vTdHpDTNkRvhgEqB"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
         "name": "This Little Light of Mine",
         "url": "https://open.spotify.com/album/3Eaa14k1FtRd3GpQBoB0Uw"
       },
@@ -867,22 +883,6 @@
       "duration_ms": 166874,
       "name": "This Little Light of Mine",
       "url": "https://open.spotify.com/track/0tBb8VIT8MWo9mGHFOt1Ed"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
-        "name": "For God So Loved the World (John 3:16)",
-        "url": "https://open.spotify.com/album/0yWn2kyAQUNunfxlgJ3oIq"
-      },
-      "artists": [
-        {
-          "name": "The Wonder Kids",
-          "url": "https://open.spotify.com/artist/7GkPZD0O1btf2e5dtRZyfI"
-        }
-      ],
-      "duration_ms": 125397,
-      "name": "For God So Loved the World (John 3:16)",
-      "url": "https://open.spotify.com/track/144x70vTdHpDTNkRvhgEqB"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Let My Light Shine",
-        "url": "https://open.spotify.com/album/6YTSa6nh81zLwXc7SIFIHI"
-      },
-      "artists": [
-        {
-          "name": "KidSpring",
-          "url": "https://open.spotify.com/artist/1Aq18oenssiyNyaK5erdoc"
-        }
-      ],
-      "duration_ms": 166709,
-      "name": "Let My Light Shine",
-      "url": "https://open.spotify.com/track/1kGmEkiS3Xpf48qrfw4HR8"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
         "name": "Toddler 1 Minute Bible Songs",
         "url": "https://open.spotify.com/album/6gZct2nbpNAPIHQiozAjx5"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 266533,
       "name": "Awesome God (Your Voice) - Kids Version",
       "url": "https://open.spotify.com/track/0cmSswi24ufP4W1eqBRyoN"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
+        "name": "Let My Light Shine",
+        "url": "https://open.spotify.com/album/6YTSa6nh81zLwXc7SIFIHI"
+      },
+      "artists": [
+        {
+          "name": "KidSpring",
+          "url": "https://open.spotify.com/artist/1Aq18oenssiyNyaK5erdoc"
+        }
+      ],
+      "duration_ms": 166709,
+      "name": "Let My Light Shine",
+      "url": "https://open.spotify.com/track/1kGmEkiS3Xpf48qrfw4HR8"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "You Amaze Me",
-        "url": "https://open.spotify.com/album/6DiGaD1TK60EsCQjgGVHCY"
-      },
-      "artists": [
-        {
-          "name": "KidSpring",
-          "url": "https://open.spotify.com/artist/1Aq18oenssiyNyaK5erdoc"
-        }
-      ],
-      "duration_ms": 152554,
-      "name": "Be Completely Changed",
-      "url": "https://open.spotify.com/track/0C9hrk2mw80CQoUg3zVaPi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
         "name": "Top 50 Kids' Praise! Company",
         "url": "https://open.spotify.com/album/76ydbYVdYIcrk0fvIykacg"
       },
@@ -1071,6 +1055,22 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
+        "name": "You Amaze Me",
+        "url": "https://open.spotify.com/album/6DiGaD1TK60EsCQjgGVHCY"
+      },
+      "artists": [
+        {
+          "name": "KidSpring",
+          "url": "https://open.spotify.com/artist/1Aq18oenssiyNyaK5erdoc"
+        }
+      ],
+      "duration_ms": 152554,
+      "name": "Be Completely Changed",
+      "url": "https://open.spotify.com/track/0C9hrk2mw80CQoUg3zVaPi"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
         "name": "Prayed for This Day",
         "url": "https://open.spotify.com/album/13Ii0A5r6l30sUK74lMsYS"
       },
@@ -1083,22 +1083,6 @@
       "duration_ms": 157746,
       "name": "When I Talk to God",
       "url": "https://open.spotify.com/track/4XD21YQfW2VO5gXcUe4DiA"
-    },
-    {
-      "added_at": "2026-12-07 12:00:20",
-      "album": {
-        "name": "Kids Worship",
-        "url": "https://open.spotify.com/album/4UJ8RjRSXUu08DahKcivwc"
-      },
-      "artists": [
-        {
-          "name": "Kids Worship Performers",
-          "url": "https://open.spotify.com/artist/5FjG20GrL65IRBtxWMua2I"
-        }
-      ],
-      "duration_ms": 246320,
-      "name": "I Could Sing Of Your Love Forever",
-      "url": "https://open.spotify.com/track/5DitwE7RJ4424F09PUe2xq"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1119,18 +1103,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Praise God: Worship Songs for Kids",
-        "url": "https://open.spotify.com/album/3kENdwPZgcVfdrMK4CiSpA"
+        "name": "Kids Worship",
+        "url": "https://open.spotify.com/album/4UJ8RjRSXUu08DahKcivwc"
       },
       "artists": [
         {
-          "name": "Sticky Kids",
-          "url": "https://open.spotify.com/artist/76vBk1P2JmNY2HSfWZGNjD"
+          "name": "Kids Worship Performers",
+          "url": "https://open.spotify.com/artist/5FjG20GrL65IRBtxWMua2I"
         }
       ],
-      "duration_ms": 177611,
-      "name": "The Arky Arky Song",
-      "url": "https://open.spotify.com/track/6rUOtgCuKhp53kuX6TBhNl"
+      "duration_ms": 246320,
+      "name": "I Could Sing Of Your Love Forever",
+      "url": "https://open.spotify.com/track/5DitwE7RJ4424F09PUe2xq"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1167,6 +1151,22 @@
       "duration_ms": 116000,
       "name": "Love Is Like A Boomerang",
       "url": "https://open.spotify.com/track/30W2CEzQzicMWAs8aTlfpm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:20",
+      "album": {
+        "name": "Praise God: Worship Songs for Kids",
+        "url": "https://open.spotify.com/album/3kENdwPZgcVfdrMK4CiSpA"
+      },
+      "artists": [
+        {
+          "name": "Sticky Kids",
+          "url": "https://open.spotify.com/artist/76vBk1P2JmNY2HSfWZGNjD"
+        }
+      ],
+      "duration_ms": 177611,
+      "name": "The Arky Arky Song",
+      "url": "https://open.spotify.com/track/6rUOtgCuKhp53kuX6TBhNl"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1299,18 +1299,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "I Could Sing Of Your Love Forever Kids",
-        "url": "https://open.spotify.com/album/6M5aMxSlZFxbJtIz2wqzxj"
+        "name": "Top 50 Kids' Praise! Company",
+        "url": "https://open.spotify.com/album/76ydbYVdYIcrk0fvIykacg"
       },
       "artists": [
         {
-          "name": "I Could Sing Kids Performers",
-          "url": "https://open.spotify.com/artist/13sPKIaXpiW7mFr3cgCb02"
+          "name": "Maranatha! Kids",
+          "url": "https://open.spotify.com/artist/40JuNvEnk3vufsyLg9WX5n"
         }
       ],
-      "duration_ms": 257333,
-      "name": "You're Worthy Of My Praise",
-      "url": "https://open.spotify.com/track/18u6SPiW95kfpWTg4zfYvZ"
+      "duration_ms": 230946,
+      "name": "No Greater Love",
+      "url": "https://open.spotify.com/track/2AfFMm3DTsbQ1qvE61uZwM"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1331,18 +1331,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Top 50 Kids' Praise! Company",
-        "url": "https://open.spotify.com/album/76ydbYVdYIcrk0fvIykacg"
+        "name": "I've Got Joy",
+        "url": "https://open.spotify.com/album/4PU0ENPEfHO2x413UT7ZKi"
       },
       "artists": [
         {
-          "name": "Maranatha! Kids",
-          "url": "https://open.spotify.com/artist/40JuNvEnk3vufsyLg9WX5n"
+          "name": "Christ Fellowship Kids Worship",
+          "url": "https://open.spotify.com/artist/1tsylt2Jb4AxlcT3ipBuwt"
         }
       ],
-      "duration_ms": 230946,
-      "name": "No Greater Love",
-      "url": "https://open.spotify.com/track/2AfFMm3DTsbQ1qvE61uZwM"
+      "duration_ms": 206043,
+      "name": "I've Got Joy",
+      "url": "https://open.spotify.com/track/29GSY8mTzYvW15AYTCzYYh"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1379,18 +1379,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "I've Got Joy",
-        "url": "https://open.spotify.com/album/4PU0ENPEfHO2x413UT7ZKi"
+        "name": "I Could Sing Of Your Love Forever Kids",
+        "url": "https://open.spotify.com/album/6M5aMxSlZFxbJtIz2wqzxj"
       },
       "artists": [
         {
-          "name": "Christ Fellowship Kids Worship",
-          "url": "https://open.spotify.com/artist/1tsylt2Jb4AxlcT3ipBuwt"
+          "name": "I Could Sing Kids Performers",
+          "url": "https://open.spotify.com/artist/13sPKIaXpiW7mFr3cgCb02"
         }
       ],
-      "duration_ms": 206043,
-      "name": "I've Got Joy",
-      "url": "https://open.spotify.com/track/29GSY8mTzYvW15AYTCzYYh"
+      "duration_ms": 257333,
+      "name": "You're Worthy Of My Praise",
+      "url": "https://open.spotify.com/track/18u6SPiW95kfpWTg4zfYvZ"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1411,18 +1411,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "Kids Worship",
-        "url": "https://open.spotify.com/album/4UJ8RjRSXUu08DahKcivwc"
+        "name": "100 Songs from the Bible",
+        "url": "https://open.spotify.com/album/7oGhvfmDTZ6ULhIF28Piky"
       },
       "artists": [
         {
-          "name": "Kids Worship Performers",
-          "url": "https://open.spotify.com/artist/5FjG20GrL65IRBtxWMua2I"
+          "name": "The Wonder Kids",
+          "url": "https://open.spotify.com/artist/7GkPZD0O1btf2e5dtRZyfI"
         }
       ],
-      "duration_ms": 292186,
-      "name": "Forever",
-      "url": "https://open.spotify.com/track/3O1PxSSRd6WbhbEAhnE5JZ"
+      "duration_ms": 141746,
+      "name": "I Am the Way (John 14:6)",
+      "url": "https://open.spotify.com/track/76VHEBR3LQ6zYUg0fF09Hd"
     },
     {
       "added_at": "2026-12-07 12:00:20",
@@ -1443,18 +1443,18 @@
     {
       "added_at": "2026-12-07 12:00:20",
       "album": {
-        "name": "100 Songs from the Bible",
-        "url": "https://open.spotify.com/album/7oGhvfmDTZ6ULhIF28Piky"
+        "name": "Kids Worship",
+        "url": "https://open.spotify.com/album/4UJ8RjRSXUu08DahKcivwc"
       },
       "artists": [
         {
-          "name": "The Wonder Kids",
-          "url": "https://open.spotify.com/artist/7GkPZD0O1btf2e5dtRZyfI"
+          "name": "Kids Worship Performers",
+          "url": "https://open.spotify.com/artist/5FjG20GrL65IRBtxWMua2I"
         }
       ],
-      "duration_ms": 141746,
-      "name": "I Am the Way (John 14:6)",
-      "url": "https://open.spotify.com/track/76VHEBR3LQ6zYUg0fF09Hd"
+      "duration_ms": 292186,
+      "name": "Forever",
+      "url": "https://open.spotify.com/track/3O1PxSSRd6WbhbEAhnE5JZ"
     },
     {
       "added_at": "2026-12-07 12:00:20",

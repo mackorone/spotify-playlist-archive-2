@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAAaO1MHaG3qCShV9eW+hM+x",
+  "snapshot_id": "ay8DgAAAAAAKWyWScDaj/aeqQoSZ9EbC",
   "tracks": [
     {
       "added_at": null,
@@ -363,8 +363,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hypercaffium Spazzinate (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2hGGxQXnZpKXPmQJUgLGXS"
+        "name": "I Don't Want to Grow Up",
+        "url": "https://open.spotify.com/album/7pjDCKTmSaK6t1vRA6e0wA"
       },
       "artists": [
         {
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 190924,
-      "name": "Smile",
-      "url": "https://open.spotify.com/track/5bgrq2ys7hfJXEdP6ZlrDR"
+      "duration_ms": 152106,
+      "name": "In Love This Way",
+      "url": "https://open.spotify.com/track/1wvQFyYkXrEAqkR22UugcJ"
     },
     {
       "added_at": null,
@@ -395,8 +395,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "I Don't Want to Grow Up",
-        "url": "https://open.spotify.com/album/7pjDCKTmSaK6t1vRA6e0wA"
+        "name": "Hypercaffium Spazzinate (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2hGGxQXnZpKXPmQJUgLGXS"
       },
       "artists": [
         {
@@ -404,9 +404,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 152106,
-      "name": "In Love This Way",
-      "url": "https://open.spotify.com/track/1wvQFyYkXrEAqkR22UugcJ"
+      "duration_ms": 190924,
+      "name": "Smile",
+      "url": "https://open.spotify.com/track/5bgrq2ys7hfJXEdP6ZlrDR"
     },
     {
       "added_at": null,
@@ -423,38 +423,6 @@
       "duration_ms": 167560,
       "name": "Mass Nerder",
       "url": "https://open.spotify.com/track/0LcMGQZE2nNxgEBdci2X8Y"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hypercaffium Spazzinate (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2hGGxQXnZpKXPmQJUgLGXS"
-      },
-      "artists": [
-        {
-          "name": "Descendents",
-          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
-        }
-      ],
-      "duration_ms": 105864,
-      "name": "On Paper",
-      "url": "https://open.spotify.com/track/7FSV9tYkmQ8VmWSKWKFtHw"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "'Merican",
-        "url": "https://open.spotify.com/album/51iwFQcTRgaklyI04obvSd"
-      },
-      "artists": [
-        {
-          "name": "Descendents",
-          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
-        }
-      ],
-      "duration_ms": 223573,
-      "name": "Here with Me",
-      "url": "https://open.spotify.com/track/5JCnwxjAgEWiKMLTkK6Jt1"
     },
     {
       "added_at": null,
@@ -500,15 +468,15 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 74026,
-      "name": "Feel This",
-      "url": "https://open.spotify.com/track/2xYTsFE2JcJEZFBYfV2x56"
+      "duration_ms": 105864,
+      "name": "On Paper",
+      "url": "https://open.spotify.com/track/7FSV9tYkmQ8VmWSKWKFtHw"
     },
     {
       "added_at": null,
       "album": {
-        "name": "9th & Walnut",
-        "url": "https://open.spotify.com/album/2nWhDLqVYsmlsiw1K2PkFs"
+        "name": "'Merican",
+        "url": "https://open.spotify.com/album/51iwFQcTRgaklyI04obvSd"
       },
       "artists": [
         {
@@ -516,9 +484,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 56958,
-      "name": "Like the Way I Know",
-      "url": "https://open.spotify.com/track/7sAvo8h2WuM87WeVrQxMLA"
+      "duration_ms": 223573,
+      "name": "Here with Me",
+      "url": "https://open.spotify.com/track/5JCnwxjAgEWiKMLTkK6Jt1"
     },
     {
       "added_at": null,
@@ -564,9 +532,25 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 96941,
-      "name": "Victim Of Me",
-      "url": "https://open.spotify.com/track/40ifWLszUQT675PpXGFH4T"
+      "duration_ms": 74026,
+      "name": "Feel This",
+      "url": "https://open.spotify.com/track/2xYTsFE2JcJEZFBYfV2x56"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "9th & Walnut",
+        "url": "https://open.spotify.com/album/2nWhDLqVYsmlsiw1K2PkFs"
+      },
+      "artists": [
+        {
+          "name": "Descendents",
+          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
+        }
+      ],
+      "duration_ms": 56958,
+      "name": "Like the Way I Know",
+      "url": "https://open.spotify.com/track/7sAvo8h2WuM87WeVrQxMLA"
     },
     {
       "added_at": null,
@@ -583,26 +567,6 @@
       "duration_ms": 185045,
       "name": "Cameage",
       "url": "https://open.spotify.com/track/6B9Tw4MFMLCDXEkRY3fcnb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dead Tracks, Vol. 2",
-        "url": "https://open.spotify.com/album/4ErXAsdor9LnNuLW4xyzRI"
-      },
-      "artists": [
-        {
-          "name": "The Bronx",
-          "url": "https://open.spotify.com/artist/7nqSDaZKccpnUqjzedyZF4"
-        },
-        {
-          "name": "Descendents",
-          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
-        }
-      ],
-      "duration_ms": 111000,
-      "name": "Catalina",
-      "url": "https://open.spotify.com/track/5XOFzbdObS7ASc0MFrCHcY"
     },
     {
       "added_at": null,
@@ -632,9 +596,29 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 125140,
-      "name": "Shameless Halo",
-      "url": "https://open.spotify.com/track/5tDHV0T0jLjO5qW5qXb3Pt"
+      "duration_ms": 96941,
+      "name": "Victim Of Me",
+      "url": "https://open.spotify.com/track/40ifWLszUQT675PpXGFH4T"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dead Tracks, Vol. 2",
+        "url": "https://open.spotify.com/album/4ErXAsdor9LnNuLW4xyzRI"
+      },
+      "artists": [
+        {
+          "name": "The Bronx",
+          "url": "https://open.spotify.com/artist/7nqSDaZKccpnUqjzedyZF4"
+        },
+        {
+          "name": "Descendents",
+          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
+        }
+      ],
+      "duration_ms": 111000,
+      "name": "Catalina",
+      "url": "https://open.spotify.com/track/5XOFzbdObS7ASc0MFrCHcY"
     },
     {
       "added_at": null,
@@ -655,22 +639,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All",
-        "url": "https://open.spotify.com/album/0nWME5ZFE3jGnJ1gylIOoR"
-      },
-      "artists": [
-        {
-          "name": "Descendents",
-          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
-        }
-      ],
-      "duration_ms": 185780,
-      "name": "Pep Talk",
-      "url": "https://open.spotify.com/track/7CGRxDsYJS5vBIfDSdKTiF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Enjoy",
         "url": "https://open.spotify.com/album/2eMsYq46TeVMRuxzsUbHQA"
       },
@@ -683,6 +651,38 @@
       "duration_ms": 139792,
       "name": "Wendy",
       "url": "https://open.spotify.com/track/3a7eYPmtZYPKAmo6fX4n5X"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Hypercaffium Spazzinate (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2hGGxQXnZpKXPmQJUgLGXS"
+      },
+      "artists": [
+        {
+          "name": "Descendents",
+          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
+        }
+      ],
+      "duration_ms": 125140,
+      "name": "Shameless Halo",
+      "url": "https://open.spotify.com/track/5tDHV0T0jLjO5qW5qXb3Pt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All",
+        "url": "https://open.spotify.com/album/0nWME5ZFE3jGnJ1gylIOoR"
+      },
+      "artists": [
+        {
+          "name": "Descendents",
+          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
+        }
+      ],
+      "duration_ms": 185780,
+      "name": "Pep Talk",
+      "url": "https://open.spotify.com/track/7CGRxDsYJS5vBIfDSdKTiF"
     },
     {
       "added_at": null,

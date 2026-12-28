@@ -1,6 +1,6 @@
 {
   "description": "Listen to women at full volume. Cover: The Womack Sisters",
-  "num_followers": 65567,
+  "num_followers": 65566,
   "original_name": "EQUAL US",
   "owner": {
     "name": "Spotify",
@@ -243,6 +243,22 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
+        "name": "Bones and All",
+        "url": "https://open.spotify.com/album/1EShGQK7TXutid3iDDZPUS"
+      },
+      "artists": [
+        {
+          "name": "Mckenna Grace",
+          "url": "https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE"
+        }
+      ],
+      "duration_ms": 201666,
+      "name": "Bones and All",
+      "url": "https://open.spotify.com/track/4A0O4CdnSXN7uoao2qCFvG"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
         "name": "Watch Dis!",
         "url": "https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j"
       },
@@ -259,22 +275,6 @@
       "duration_ms": 211180,
       "name": "Just Might Go (feat. Travis Scott)",
       "url": "https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
-        "name": "Bones and All",
-        "url": "https://open.spotify.com/album/1EShGQK7TXutid3iDDZPUS"
-      },
-      "artists": [
-        {
-          "name": "Mckenna Grace",
-          "url": "https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE"
-        }
-      ],
-      "duration_ms": 201666,
-      "name": "Bones and All",
-      "url": "https://open.spotify.com/track/4A0O4CdnSXN7uoao2qCFvG"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "BARAJA BENDITA",
-        "url": "https://open.spotify.com/album/1B8QJFOcpBeycykDaWttDY"
-      },
-      "artists": [
-        {
-          "name": "Becky G",
-          "url": "https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3"
-        }
-      ],
-      "duration_ms": 184793,
-      "name": "BANDERA BLANCA",
-      "url": "https://open.spotify.com/track/2dxpAO137w9TbVnnN4Roo1"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
         "name": "NOT DA 2",
         "url": "https://open.spotify.com/album/3Ntu1axGIlTbDhtAWFIeYi"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 156986,
       "name": "WYO",
       "url": "https://open.spotify.com/track/7y306i1Fyfzapyo0CbeMRp"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "BARAJA BENDITA",
+        "url": "https://open.spotify.com/album/1B8QJFOcpBeycykDaWttDY"
+      },
+      "artists": [
+        {
+          "name": "Becky G",
+          "url": "https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3"
+        }
+      ],
+      "duration_ms": 184793,
+      "name": "BANDERA BLANCA",
+      "url": "https://open.spotify.com/track/2dxpAO137w9TbVnnN4Roo1"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Honest Woman",
-        "url": "https://open.spotify.com/album/17Kqr4VU1U4QiBi9jxZ9ga"
-      },
-      "artists": [
-        {
-          "name": "Carly Pearce",
-          "url": "https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72"
-        }
-      ],
-      "duration_ms": 202833,
-      "name": "Same Circus",
-      "url": "https://open.spotify.com/track/7uanUiwGDy6VbYnrpJc8db"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
         "name": "NO CAP",
         "url": "https://open.spotify.com/album/73fplZaiXzMcXALbVjAYpN"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 141120,
       "name": "NO CAP",
       "url": "https://open.spotify.com/track/1IMJpWsaVVZ2jq2SjVlr3e"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "Honest Woman",
+        "url": "https://open.spotify.com/album/17Kqr4VU1U4QiBi9jxZ9ga"
+      },
+      "artists": [
+        {
+          "name": "Carly Pearce",
+          "url": "https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72"
+        }
+      ],
+      "duration_ms": 202833,
+      "name": "Same Circus",
+      "url": "https://open.spotify.com/track/7uanUiwGDy6VbYnrpJc8db"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -655,6 +655,22 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
+        "name": "I Love You, or Whatever",
+        "url": "https://open.spotify.com/album/5HPRb2tueCP2qFJFbRLHPc"
+      },
+      "artists": [
+        {
+          "name": "Katherine Li",
+          "url": "https://open.spotify.com/artist/6C7CCNJVIGEla8AI1LuBxI"
+        }
+      ],
+      "duration_ms": 173253,
+      "name": "Hate Her Enough",
+      "url": "https://open.spotify.com/track/0oHC9pm1PuEglAIuSByBFD"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
         "name": "Take It Off For You",
         "url": "https://open.spotify.com/album/2yumCPc0yEgORe9X6WRlQ7"
       },
@@ -671,18 +687,18 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "I Love You, or Whatever",
-        "url": "https://open.spotify.com/album/5HPRb2tueCP2qFJFbRLHPc"
+        "name": "Accelerator",
+        "url": "https://open.spotify.com/album/5ewq7Et7TBRwMpfe8isABW"
       },
       "artists": [
         {
-          "name": "Katherine Li",
-          "url": "https://open.spotify.com/artist/6C7CCNJVIGEla8AI1LuBxI"
+          "name": "Kid Sistr",
+          "url": "https://open.spotify.com/artist/7ysZTe2PbCTqmC2tE1dpCk"
         }
       ],
-      "duration_ms": 173253,
-      "name": "Hate Her Enough",
-      "url": "https://open.spotify.com/track/0oHC9pm1PuEglAIuSByBFD"
+      "duration_ms": 179008,
+      "name": "Accelerator",
+      "url": "https://open.spotify.com/track/7gDi0QqxumuoiZDvjtX4et"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -703,22 +719,6 @@
       "duration_ms": 141885,
       "name": "Nothing Into Something",
       "url": "https://open.spotify.com/track/37bpc5BHARugosOjyAqDq2"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
-        "name": "Accelerator",
-        "url": "https://open.spotify.com/album/5ewq7Et7TBRwMpfe8isABW"
-      },
-      "artists": [
-        {
-          "name": "Kid Sistr",
-          "url": "https://open.spotify.com/artist/7ysZTe2PbCTqmC2tE1dpCk"
-        }
-      ],
-      "duration_ms": 179008,
-      "name": "Accelerator",
-      "url": "https://open.spotify.com/track/7gDi0QqxumuoiZDvjtX4et"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Mascara Masquerade",
-        "url": "https://open.spotify.com/album/0pCtKj5fPOStJZqWCLE6t0"
-      },
-      "artists": [
-        {
-          "name": "VANITY",
-          "url": "https://open.spotify.com/artist/5pbQSj4OwloGemk4m3w7S7"
-        }
-      ],
-      "duration_ms": 236527,
-      "name": "LSD (Love, Sex & Diamonds)",
-      "url": "https://open.spotify.com/track/2Im1SpnilgeC7uSHWC9KzG"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
         "name": "You're So Vain - Spotify Singles",
         "url": "https://open.spotify.com/album/1kKcUBgm2zIAirXfgOGzml"
       },
@@ -851,6 +835,22 @@
       "duration_ms": 288707,
       "name": "You're So Vain - Spotify Singles",
       "url": "https://open.spotify.com/track/7sSha1h81udZIjKJgnShkJ"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "Mascara Masquerade",
+        "url": "https://open.spotify.com/album/0pCtKj5fPOStJZqWCLE6t0"
+      },
+      "artists": [
+        {
+          "name": "VANITY",
+          "url": "https://open.spotify.com/artist/5pbQSj4OwloGemk4m3w7S7"
+        }
+      ],
+      "duration_ms": 236527,
+      "name": "LSD (Love, Sex & Diamonds)",
+      "url": "https://open.spotify.com/track/2Im1SpnilgeC7uSHWC9KzG"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -887,22 +887,18 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "God Gotta Afro & Gold Hoops",
-        "url": "https://open.spotify.com/album/73NbJlEaRBWILRfCocwVL4"
+        "name": "My Forever",
+        "url": "https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6"
       },
       "artists": [
         {
-          "name": "Rapsody",
-          "url": "https://open.spotify.com/artist/6NL31G53xThQXkFs7lDpL5"
-        },
-        {
-          "name": "Amanda Reifer",
-          "url": "https://open.spotify.com/artist/1PpDfXOUG7gxUjR1quWnwp"
+          "name": "Sal Ly",
+          "url": "https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ"
         }
       ],
-      "duration_ms": 255162,
-      "name": "Pick A Side",
-      "url": "https://open.spotify.com/track/4AxM1vLPuiroz53mX2PApc"
+      "duration_ms": 249714,
+      "name": "My Forever",
+      "url": "https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO"
     }
   ],
   "unique_name": "EQUAL US",

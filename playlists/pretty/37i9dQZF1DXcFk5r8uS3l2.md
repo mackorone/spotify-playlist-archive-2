@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcFk5r8uS3l2.md) - [plain]
 
 > You've come to the crossroads of soul, folk, and the blues\. Cover: Valerie June
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,065,968 likes - 99 songs - 6 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,065,945 likes - 99 songs - 6 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,8 +78,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcFk5r8uS3l2.md) - [plain]
 | 68 | [Blues Worse Than I Ever Had](https://open.spotify.com/track/5RXTvloOBm9W714kbJU0gQ) | [Marcus King](https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a) | [Blues Worse Than I Ever Had](https://open.spotify.com/album/1nmEVJtFdtgi57jDtmLBUg) | 3:31 |
 | 69 | [Oceans Of Emotions \- The Circle Session, 2023](https://open.spotify.com/track/4LW9XCbPyhnWyshA46rXmF) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [The Circle Session, 2023](https://open.spotify.com/album/3cOhZf6Vi6zK13jFZrPxrs) | 3:36 |
 | 70 | [Let the Music Get Down in Your Soul](https://open.spotify.com/track/3Kt8zwpgfewy0mespQa7Ew) | [Miko Marks](https://open.spotify.com/artist/2pkqyjrPhrzJcdhwN80kAs) | [Let the Music Get Down in Your Soul](https://open.spotify.com/album/1rozu7rLvTKozl701ahTly) | 3:24 |
-| 71 | [Days of Mellow](https://open.spotify.com/track/2gex4j0b22MmEXGqWmt5wx) | [Bad Flamingo](https://open.spotify.com/artist/3Ht7Wd1qVgmFyW63bl5eKE) | [Days of Mellow](https://open.spotify.com/album/60IzFmXwMFetX2JaC9xbeu) | 2:34 |
-| 72 | [The Mule](https://open.spotify.com/track/0lDB3aqhJRIGQw7iwrqcUl) | [The Mystix](https://open.spotify.com/artist/7wRM1dpmB9KREbK1sVqnVZ), [Larry Campbell](https://open.spotify.com/artist/3H4hGe57907k53oCONU1ZR) | [The Mule](https://open.spotify.com/album/6PiulVln1g9IQC3Kmz4u3m) | 3:00 |
+| 71 | [The Mule](https://open.spotify.com/track/0lDB3aqhJRIGQw7iwrqcUl) | [The Mystix](https://open.spotify.com/artist/7wRM1dpmB9KREbK1sVqnVZ), [Larry Campbell](https://open.spotify.com/artist/3H4hGe57907k53oCONU1ZR) | [The Mule](https://open.spotify.com/album/6PiulVln1g9IQC3Kmz4u3m) | 3:00 |
+| 72 | [Days of Mellow](https://open.spotify.com/track/2gex4j0b22MmEXGqWmt5wx) | [Bad Flamingo](https://open.spotify.com/artist/3Ht7Wd1qVgmFyW63bl5eKE) | [Days of Mellow](https://open.spotify.com/album/60IzFmXwMFetX2JaC9xbeu) | 2:34 |
 | 73 | [I'm Done Runnin'](https://open.spotify.com/track/19qNi1II1ih7b1Aq236oPh) | [Samantha Fish](https://open.spotify.com/artist/5HsS48kuvghKcNpwOaAvB5) | [I’m Done Runnin'](https://open.spotify.com/album/4If94wqhZcb8clR5HOT9tt) | 3:05 |
 | 74 | [Take My Heart](https://open.spotify.com/track/4AEUvrnxGomXqK3guvQkt8) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [Take My Heart](https://open.spotify.com/album/5Wh8xD9g7Bu3ToOZCRMbwg) | 4:18 |
 | 75 | [I Could Just Die Right Now](https://open.spotify.com/track/00cOY9F6uYZCjS49sFNVxG) | [Early James](https://open.spotify.com/artist/6fJpluuZmZ2tX2AviJ3bNY) | [Medium Raw](https://open.spotify.com/album/2tSCbF8irTXTQdIMC80THg) | 4:15 |
@@ -98,9 +98,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcFk5r8uS3l2.md) - [plain]
 | 88 | [Love On My Brain](https://open.spotify.com/track/1SifJq6qcWrT6jgpkKAtgD) | [Danielle Nicole](https://open.spotify.com/artist/34mu675oQQ5ZNuK1soZrIn) | [Love On My Brain](https://open.spotify.com/album/4Fdyy95DuFJhaDSzzIuZer) | 4:33 |
 | 89 | [Wheel Inside A Well](https://open.spotify.com/track/7MKADeenxWBDuSVt2sWAov) | [Pressing Strings](https://open.spotify.com/artist/26ZMJzyOeTTQzwImKFsKHR) | [Wheel Inside A Well](https://open.spotify.com/album/2za5hGrgMw3P1NgycTMEWc) | 4:02 |
 | 90 | [pretty baby](https://open.spotify.com/track/5vTvd9aLo9BUm246VFfoMy) | [Jackson Lundy](https://open.spotify.com/artist/4OJCbpgLBwFKH3kvlvylUn) | [pretty baby](https://open.spotify.com/album/5u8K7eavUHwapkTLUAccfO) | 2:30 |
-| 91 | [Cover Me](https://open.spotify.com/track/3BSJNXL0i0hBNNBI8qLMaQ) | [Oh He Dead](https://open.spotify.com/artist/2nLlWcvMIIGHHnDOQMi0h6) | [Ugly](https://open.spotify.com/album/7EfWvQIahrZafZL6xiyBQ3) | 5:35 |
-| 92 | [Hey! You Know You Wanna!](https://open.spotify.com/track/7afo9mIshxqUKPEPALwROk) | [The Delta Bombers](https://open.spotify.com/artist/2QDX87l1pAGzTn0D6tX8fz) | [Neon Sounds](https://open.spotify.com/album/7L8voRP33mE9BUIScs5SIL) | 4:07 |
-| 93 | [Call My Name](https://open.spotify.com/track/2gY5dl6JfG1dTQu6r0aGsK) | [Gitkin](https://open.spotify.com/artist/2vNxFvF7ceoR0WeryGVhxt) | [Call My Name](https://open.spotify.com/album/089nElUHIdo4Olf4N1vC7T) | 3:22 |
+| 91 | [Hey! You Know You Wanna!](https://open.spotify.com/track/7afo9mIshxqUKPEPALwROk) | [The Delta Bombers](https://open.spotify.com/artist/2QDX87l1pAGzTn0D6tX8fz) | [Neon Sounds](https://open.spotify.com/album/7L8voRP33mE9BUIScs5SIL) | 4:07 |
+| 92 | [Call My Name](https://open.spotify.com/track/2gY5dl6JfG1dTQu6r0aGsK) | [Gitkin](https://open.spotify.com/artist/2vNxFvF7ceoR0WeryGVhxt) | [Call My Name](https://open.spotify.com/album/089nElUHIdo4Olf4N1vC7T) | 3:22 |
+| 93 | [Cover Me](https://open.spotify.com/track/3BSJNXL0i0hBNNBI8qLMaQ) | [Oh He Dead](https://open.spotify.com/artist/2nLlWcvMIIGHHnDOQMi0h6) | [Ugly](https://open.spotify.com/album/7EfWvQIahrZafZL6xiyBQ3) | 5:35 |
 | 94 | [Can’t Stand Still](https://open.spotify.com/track/34DP3hpitJRMYp3nUtc2jC) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl) | [Days Of Unrest](https://open.spotify.com/album/48Pi5bbsz8A0ND4rAEfrX1) | 3:55 |
 | 95 | [Muddy Water](https://open.spotify.com/track/02FcRwLxP00Bwx3ZNTIMzw) | [Zach Person](https://open.spotify.com/artist/0lgtMXcZRhFOUU2ZPddLoA) | [Let's Get Loud](https://open.spotify.com/album/3p4c8IRujfvliWsiA0jS8n) | 4:48 |
 | 96 | [Save Me](https://open.spotify.com/track/42AVlAgBlEWwotdT0XAYU6) | [Jovin Webb](https://open.spotify.com/artist/7tPs43oKJNTRvGr6IQ8N9k) | [Save Me](https://open.spotify.com/album/6d7z9jAupJyzUcqU9y7JL6) | 4:38 |

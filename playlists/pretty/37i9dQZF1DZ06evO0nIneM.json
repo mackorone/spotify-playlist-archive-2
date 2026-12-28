@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 96642,
+  "num_followers": 96645,
   "original_name": "This Is BL\u00d8F",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAAAYfKfQwL83Jda+t6FYjdUi",
+  "snapshot_id": "ay8DgAAAAAAJe4QXtSx9aqjCJRMtL1Rv",
   "tracks": [
     {
       "added_at": null,
@@ -151,6 +151,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Zo Stil",
+        "url": "https://open.spotify.com/album/18DX3wMUWFEVCVx0xDOgss"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 240030,
+      "name": "Zo Stil",
+      "url": "https://open.spotify.com/track/6W74Ymk7rKgYBWfoG4tuKk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Glas",
         "url": "https://open.spotify.com/album/0kO81VfsNlgcdp206XgXQx"
       },
@@ -167,22 +183,6 @@
       "duration_ms": 215585,
       "name": "Glas",
       "url": "https://open.spotify.com/track/3Xj9DodEXwgpTho3R9tU3b"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Zo Stil",
-        "url": "https://open.spotify.com/album/18DX3wMUWFEVCVx0xDOgss"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 240030,
-      "name": "Zo Stil",
-      "url": "https://open.spotify.com/track/6W74Ymk7rKgYBWfoG4tuKk"
     },
     {
       "added_at": null,

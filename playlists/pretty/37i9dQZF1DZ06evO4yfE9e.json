@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3019,
+  "num_followers": 3018,
   "original_name": "This Is bludnymph",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay2yAAAAAADsXdUjYNikb0bgVqjNJk+q",
+  "snapshot_id": "ay8DgAAAAACaLNRlOOhhxzuHhW3iikaS",
   "tracks": [
     {
       "added_at": null,
@@ -163,22 +163,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "FEAST",
-        "url": "https://open.spotify.com/album/76l5VtzukIjvfZ28GYdx5n"
-      },
-      "artists": [
-        {
-          "name": "bludnymph",
-          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
-        }
-      ],
-      "duration_ms": 125100,
-      "name": "FEAST (Let\u2019s Eat Yuh Yuh)",
-      "url": "https://open.spotify.com/track/7HZdpMX26OZywTZphD6K3H"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Self Destruction Mode",
         "url": "https://open.spotify.com/album/2freNDhR5KMLOUVIKZExtd"
       },
@@ -199,6 +183,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "FEAST",
+        "url": "https://open.spotify.com/album/76l5VtzukIjvfZ28GYdx5n"
+      },
+      "artists": [
+        {
+          "name": "bludnymph",
+          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
+        }
+      ],
+      "duration_ms": 125100,
+      "name": "FEAST (Let\u2019s Eat Yuh Yuh)",
+      "url": "https://open.spotify.com/track/7HZdpMX26OZywTZphD6K3H"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "nympho",
         "url": "https://open.spotify.com/album/38IvOF1IZn7v8vlWfhlHZK"
       },
@@ -208,9 +208,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 156578,
-      "name": "would you ever?",
-      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
+      "duration_ms": 167291,
+      "name": "2 boys",
+      "url": "https://open.spotify.com/track/6fx0GG75TjPdW8gSW1GrDW"
     },
     {
       "added_at": null,
@@ -272,9 +272,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 167291,
-      "name": "2 boys",
-      "url": "https://open.spotify.com/track/6fx0GG75TjPdW8gSW1GrDW"
+      "duration_ms": 156578,
+      "name": "would you ever?",
+      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
     },
     {
       "added_at": null,

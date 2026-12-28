@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5JjZ15hnHRkAds4ab4BXiz.md) - [plain]
 
 > 
 
-[realARreal](https://open.spotify.com/user/31xvwyg64bdozltzwa4srt72hk6e) - 0 likes - 823 songs - 2 day 5 hr 30 min
+[realARreal](https://open.spotify.com/user/31xvwyg64bdozltzwa4srt72hk6e) - 0 likes - 831 songs - 2 day 6 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -831,5 +831,13 @@ pretty - [cumulative](/playlists/cumulative/5JjZ15hnHRkAds4ab4BXiz.md) - [plain]
 | 821 | [how do you do it](https://open.spotify.com/track/6qvt6jjFCnVdZXqyAjYY7H) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [ep’s 1988\-1991 and rare tracks](https://open.spotify.com/album/3OKQrIvUbcJN9kcFLmycsk) | 3:30 |
 | 822 | [she found now](https://open.spotify.com/track/4g8Hx6Jg0Qf0t0VGl60pT0) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 5:06 |
 | 823 | [only tomorrow](https://open.spotify.com/track/7gjo7CYtOAcm0q8hGEHQ23) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 6:21 |
+| 824 | [who sees you](https://open.spotify.com/track/6MGkqYuQhx5AGMINNj5ZRU) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 6:12 |
+| 825 | [is this and yes](https://open.spotify.com/track/0pKiRUUo88v5lIiSNZwEwj) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 5:06 |
+| 826 | [if i am](https://open.spotify.com/track/4RKalKzz6hvzrLWiQVyItO) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 3:54 |
+| 827 | [new you](https://open.spotify.com/track/7lZIMb2AD7T09fZlqOQJ0q) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 4:58 |
+| 828 | [in another way](https://open.spotify.com/track/06G8mgjP4x4q4ctddKbSNe) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 5:30 |
+| 829 | [nothing is](https://open.spotify.com/track/0WdbwaMNuy2xKt78S9hOCB) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 3:34 |
+| 830 | [wonder 2](https://open.spotify.com/track/1BVb62zJabdiVOpOxheQoX) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 5:51 |
+| 831 | [A Quick One Before the Eternal Worm Devours Connecticut](https://open.spotify.com/track/34dkZZNQJzEJRqPkywYmEY) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 7:52 |
 
-Snapshot ID: `AAAykGfNh8aVowg+bF2qDQkhH70rDwlV`
+Snapshot ID: `AAAymN5zRxA3ts4TCK18qDjEpuJBmfh3`

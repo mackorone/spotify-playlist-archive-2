@@ -232,7 +232,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 80888,
       "name": "Air / Air",
       "url": "https://open.spotify.com/track/1rmAETkfG9OThL9kPKU6yU"
@@ -286,7 +286,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 258000,
       "name": "Air / Water",
       "url": "https://open.spotify.com/track/0lYFtSLs42bCRf8tN7T7u8"
@@ -434,7 +434,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 160000,
       "name": "Earth / Earth",
       "url": "https://open.spotify.com/track/51JXFYjuemyyf0LOYSyJtm"
@@ -452,7 +452,7 @@
       ],
       "date_added": "2026-07-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 191800,
       "name": "Earth / Fire",
       "url": "https://open.spotify.com/track/2qWHBE0IaZvjC2jSemE9xK"
@@ -976,10 +976,28 @@
       ],
       "date_added": "2026-05-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 66000,
       "name": "You Have 3 New Telepathic Messages",
       "url": "https://open.spotify.com/track/3FMu8kzYmpw7pw84FcJY7y"
+    },
+    {
+      "album": {
+        "name": "Recent Futures",
+        "url": "https://open.spotify.com/album/6q4k9ZgXbLJIdowHAnyCVj"
+      },
+      "artists": [
+        {
+          "name": "Celia Hollander",
+          "url": "https://open.spotify.com/artist/0LdvtStWB1M2XlcR9D6IhA"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 66000,
+      "name": "You Have 3 New Telepathic Messages",
+      "url": "https://open.spotify.com/track/7ibQTo0FWkib89h2sJKJLh"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0nVQDo"

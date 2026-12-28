@@ -1,6 +1,6 @@
 {
   "description": "The rule breakers who shaped the punk rock ethos, and the artists who carry it forward today. Cover: Amy Taylor (Amyl and The Sniffers)",
-  "num_followers": 40614,
+  "num_followers": 40706,
   "original_name": "Women of Punk",
   "owner": {
     "name": "Spotify",
@@ -567,6 +567,22 @@
     {
       "added_at": "2026-07-01 16:22:16",
       "album": {
+        "name": "Spend The Night (U.S. Version)",
+        "url": "https://open.spotify.com/album/15wLLULZwFUQ2aDp4PB3nv"
+      },
+      "artists": [
+        {
+          "name": "The Donnas",
+          "url": "https://open.spotify.com/artist/2c0qomdZabcCyqTZ5M9msd"
+        }
+      ],
+      "duration_ms": 161999,
+      "name": "Take It Off",
+      "url": "https://open.spotify.com/track/6QyBIZEvs11K9lKjyLYtv6"
+    },
+    {
+      "added_at": "2026-07-01 16:22:16",
+      "album": {
         "name": "Comfort To Me",
         "url": "https://open.spotify.com/album/1zAAQOVEfxCNmtPDtbLC9c"
       },
@@ -595,22 +611,6 @@
       "duration_ms": 171070,
       "name": "The Bow",
       "url": "https://open.spotify.com/track/50ZE3JmXxdylxW9Kikg07N"
-    },
-    {
-      "added_at": "2026-07-01 16:22:16",
-      "album": {
-        "name": "Spend The Night (U.S. Version)",
-        "url": "https://open.spotify.com/album/15wLLULZwFUQ2aDp4PB3nv"
-      },
-      "artists": [
-        {
-          "name": "The Donnas",
-          "url": "https://open.spotify.com/artist/2c0qomdZabcCyqTZ5M9msd"
-        }
-      ],
-      "duration_ms": 161999,
-      "name": "Take It Off",
-      "url": "https://open.spotify.com/track/6QyBIZEvs11K9lKjyLYtv6"
     },
     {
       "added_at": "2026-07-01 16:22:16",

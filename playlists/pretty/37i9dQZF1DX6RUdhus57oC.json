@@ -1,6 +1,6 @@
 {
   "description": "Le sommeil, c'est la sant\u00e9, alors laissez-vous bercer. Photo : Alain Roche",
-  "num_followers": 35615,
+  "num_followers": 35624,
   "original_name": "Douce nuit",
   "owner": {
     "name": "Spotify",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Flourishing",
-        "url": "https://open.spotify.com/album/2iybo2YjIrMyHuYmhIcbd8"
-      },
-      "artists": [
-        {
-          "name": "Megan Wofford",
-          "url": "https://open.spotify.com/artist/3ac7SLoq4Rbms8XZE0rdkA"
-        }
-      ],
-      "duration_ms": 147817,
-      "name": "Refreshing",
-      "url": "https://open.spotify.com/track/6d4hQC6SMrJQayOCwxffSn"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "L'hiver",
         "url": "https://open.spotify.com/album/0tFUWmFQoy6ATytDer3V66"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 101540,
       "name": "L'hiver",
       "url": "https://open.spotify.com/track/7aK6ta2RLhGEvgWpseGXMY"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
+        "name": "Flourishing",
+        "url": "https://open.spotify.com/album/2iybo2YjIrMyHuYmhIcbd8"
+      },
+      "artists": [
+        {
+          "name": "Megan Wofford",
+          "url": "https://open.spotify.com/artist/3ac7SLoq4Rbms8XZE0rdkA"
+        }
+      ],
+      "duration_ms": 147817,
+      "name": "Refreshing",
+      "url": "https://open.spotify.com/track/6d4hQC6SMrJQayOCwxffSn"
     },
     {
       "added_at": "2026-10-09 13:33:48",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Lupi",
-        "url": "https://open.spotify.com/album/5NMoaa8SgFEwrCKK3gJN68"
-      },
-      "artists": [
-        {
-          "name": "Sayuri Hayashi Egnell",
-          "url": "https://open.spotify.com/artist/1pW8cCL6NXZeIFavTetTVF"
-        }
-      ],
-      "duration_ms": 172482,
-      "name": "Blue Skies Are Coming",
-      "url": "https://open.spotify.com/track/29WaVQCJPqk7thJmKPNhQv"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "Tolerance",
         "url": "https://open.spotify.com/album/6ku1NHwTs2YfITbwRtxgvD"
       },
@@ -859,18 +843,18 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Clear And Calm",
-        "url": "https://open.spotify.com/album/2JUNDwk1OCuOqTLdgbS8zv"
+        "name": "Lupi",
+        "url": "https://open.spotify.com/album/5NMoaa8SgFEwrCKK3gJN68"
       },
       "artists": [
         {
-          "name": "Wolf Keller",
-          "url": "https://open.spotify.com/artist/0nL3okOqVl6PvsOmtzWwkb"
+          "name": "Sayuri Hayashi Egnell",
+          "url": "https://open.spotify.com/artist/1pW8cCL6NXZeIFavTetTVF"
         }
       ],
-      "duration_ms": 130802,
-      "name": "Clear And Calm",
-      "url": "https://open.spotify.com/track/4Gn7QkFfIUdoJnRnmMBIZ7"
+      "duration_ms": 172482,
+      "name": "Blue Skies Are Coming",
+      "url": "https://open.spotify.com/track/29WaVQCJPqk7thJmKPNhQv"
     },
     {
       "added_at": "2026-10-09 13:33:48",
@@ -891,6 +875,22 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
+        "name": "Clear And Calm",
+        "url": "https://open.spotify.com/album/2JUNDwk1OCuOqTLdgbS8zv"
+      },
+      "artists": [
+        {
+          "name": "Wolf Keller",
+          "url": "https://open.spotify.com/artist/0nL3okOqVl6PvsOmtzWwkb"
+        }
+      ],
+      "duration_ms": 130802,
+      "name": "Clear And Calm",
+      "url": "https://open.spotify.com/track/4Gn7QkFfIUdoJnRnmMBIZ7"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
         "name": "Satori",
         "url": "https://open.spotify.com/album/3q8rTx0wU3FaaGwmuhhfcn"
       },
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Stoevsky",
-        "url": "https://open.spotify.com/album/1XoVZDc6TPnu1OOAP5Wvjb"
-      },
-      "artists": [
-        {
-          "name": "Ledetraad",
-          "url": "https://open.spotify.com/artist/1oldJmiOiDyqjCwKYtm16E"
-        }
-      ],
-      "duration_ms": 164000,
-      "name": "Stoevsky",
-      "url": "https://open.spotify.com/track/41s0GDVHUXD0F7uKLAdJFD"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "A Bad Dream That Will Pass Away",
         "url": "https://open.spotify.com/album/4VCzs0bZIXVoNxQq5sGAnm"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 176000,
       "name": "A Bad Dream That Will Pass Away",
       "url": "https://open.spotify.com/track/6XTKYGyydndSUV3OHHDwZU"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
+        "name": "Stoevsky",
+        "url": "https://open.spotify.com/album/1XoVZDc6TPnu1OOAP5Wvjb"
+      },
+      "artists": [
+        {
+          "name": "Ledetraad",
+          "url": "https://open.spotify.com/artist/1oldJmiOiDyqjCwKYtm16E"
+        }
+      ],
+      "duration_ms": 164000,
+      "name": "Stoevsky",
+      "url": "https://open.spotify.com/track/41s0GDVHUXD0F7uKLAdJFD"
     },
     {
       "added_at": "2026-10-09 13:33:48",
@@ -1287,22 +1287,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "She Sleeps",
-        "url": "https://open.spotify.com/album/24fkh13bTwIZ07ERd2XOg9"
-      },
-      "artists": [
-        {
-          "name": "Alvair",
-          "url": "https://open.spotify.com/artist/3wwqxuKPDc2Lce3y94D48e"
-        }
-      ],
-      "duration_ms": 196373,
-      "name": "She Sleeps",
-      "url": "https://open.spotify.com/track/09GlKjOqndkGAXQW6b2YBa"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "Your Breathing Sounds Like a Wave",
         "url": "https://open.spotify.com/album/64Vv3PkNZ8GHwwJ4sEVcAO"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 180226,
       "name": "Your Breathing Sounds Like a Wave",
       "url": "https://open.spotify.com/track/2KmoTSrMgQDI8UIffLTmvj"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
+        "name": "She Sleeps",
+        "url": "https://open.spotify.com/album/24fkh13bTwIZ07ERd2XOg9"
+      },
+      "artists": [
+        {
+          "name": "Alvair",
+          "url": "https://open.spotify.com/artist/3wwqxuKPDc2Lce3y94D48e"
+        }
+      ],
+      "duration_ms": 196373,
+      "name": "She Sleeps",
+      "url": "https://open.spotify.com/track/09GlKjOqndkGAXQW6b2YBa"
     },
     {
       "added_at": "2026-10-09 13:33:48",
@@ -1451,22 +1451,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Someplace Good",
-        "url": "https://open.spotify.com/album/4XjLBRHYd7E66x2pXxaDkB"
-      },
-      "artists": [
-        {
-          "name": "Sounds from a Box",
-          "url": "https://open.spotify.com/artist/7C3BYNKkXzEBEZNMBem36s"
-        }
-      ],
-      "duration_ms": 208340,
-      "name": "Someplace Good",
-      "url": "https://open.spotify.com/track/4l2aLCFBcycKU6Scz2esUs"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "Softly",
         "url": "https://open.spotify.com/album/1hpx4jwuWDg8ey7OujBBi4"
       },
@@ -1479,6 +1463,22 @@
       "duration_ms": 126841,
       "name": "Softly",
       "url": "https://open.spotify.com/track/6zJ2ZTSniD1AA9haATbYf7"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
+        "name": "Someplace Good",
+        "url": "https://open.spotify.com/album/4XjLBRHYd7E66x2pXxaDkB"
+      },
+      "artists": [
+        {
+          "name": "Sounds from a Box",
+          "url": "https://open.spotify.com/artist/7C3BYNKkXzEBEZNMBem36s"
+        }
+      ],
+      "duration_ms": 208340,
+      "name": "Someplace Good",
+      "url": "https://open.spotify.com/track/4l2aLCFBcycKU6Scz2esUs"
     },
     {
       "added_at": "2026-10-09 13:33:48",
@@ -1571,22 +1571,6 @@
     {
       "added_at": "2026-10-09 13:33:48",
       "album": {
-        "name": "Heavens Night",
-        "url": "https://open.spotify.com/album/16wm0WGGZlJbAWqOrAraRF"
-      },
-      "artists": [
-        {
-          "name": "Sean Larson",
-          "url": "https://open.spotify.com/artist/1BSEFOJzY8CtMOSxib4sfZ"
-        }
-      ],
-      "duration_ms": 138797,
-      "name": "Heavens Night",
-      "url": "https://open.spotify.com/track/3Tk6k58gIMjQln4tDhVPQV"
-    },
-    {
-      "added_at": "2026-10-09 13:33:48",
-      "album": {
         "name": "Deux",
         "url": "https://open.spotify.com/album/7b3eeTtobX08kn1qW1ljWb"
       },
@@ -1599,6 +1583,22 @@
       "duration_ms": 183602,
       "name": "Deux",
       "url": "https://open.spotify.com/track/3HZF4X9kNjSDLppU9aw01r"
+    },
+    {
+      "added_at": "2026-10-09 13:33:48",
+      "album": {
+        "name": "Heavens Night",
+        "url": "https://open.spotify.com/album/16wm0WGGZlJbAWqOrAraRF"
+      },
+      "artists": [
+        {
+          "name": "Sean Larson",
+          "url": "https://open.spotify.com/artist/1BSEFOJzY8CtMOSxib4sfZ"
+        }
+      ],
+      "duration_ms": 138797,
+      "name": "Heavens Night",
+      "url": "https://open.spotify.com/track/3Tk6k58gIMjQln4tDhVPQV"
     },
     {
       "added_at": "2026-10-09 13:33:48",

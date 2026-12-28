@@ -1,6 +1,6 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11542,
+  "num_followers": 11541,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
@@ -147,6 +147,30 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "TTHE GRIND (DELUXE)",
+        "url": "https://open.spotify.com/album/6kWghktaGeQtwLswCTSacE"
+      },
+      "artists": [
+        {
+          "name": "Otsochodzi",
+          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
+        },
+        {
+          "name": "OKI",
+          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
+        },
+        {
+          "name": "lohleq",
+          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
+        }
+      ],
+      "duration_ms": 157500,
+      "name": "300 BANIEK",
+      "url": "https://open.spotify.com/track/4laCtGHEZEupZ7uEDQH2Ae"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "Plan B",
         "url": "https://open.spotify.com/album/5ecJS5eNY2SQZnzSOg4jwh"
       },
@@ -175,30 +199,6 @@
       "duration_ms": 192134,
       "name": "Plan B",
       "url": "https://open.spotify.com/track/2S6sxBlNqbxjsGMcSV8wqT"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "TTHE GRIND (DELUXE)",
-        "url": "https://open.spotify.com/album/6kWghktaGeQtwLswCTSacE"
-      },
-      "artists": [
-        {
-          "name": "Otsochodzi",
-          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
-        },
-        {
-          "name": "OKI",
-          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
-        }
-      ],
-      "duration_ms": 157500,
-      "name": "300 BANIEK",
-      "url": "https://open.spotify.com/track/4laCtGHEZEupZ7uEDQH2Ae"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -471,26 +471,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "Kawior",
-        "url": "https://open.spotify.com/album/1GIZyPMXjFNJK7jkXfyVYo"
-      },
-      "artists": [
-        {
-          "name": "Avi",
-          "url": "https://open.spotify.com/artist/5NmRijhUHZnaADekOLcOyl"
-        },
-        {
-          "name": "BL Beatz",
-          "url": "https://open.spotify.com/artist/2B3kmkvUmxESyeXpT2OMH6"
-        }
-      ],
-      "duration_ms": 157826,
-      "name": "Kawior",
-      "url": "https://open.spotify.com/track/5U501QvKEdHNON4LGFAhvj"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "R\u00f3\u017cowe Diamenty",
         "url": "https://open.spotify.com/album/5FRwgkqHl0NWdawXB8m6q4"
       },
@@ -507,6 +487,26 @@
       "duration_ms": 153402,
       "name": "R\u00f3\u017cowe Diamenty",
       "url": "https://open.spotify.com/track/3IXuxsI9ltJw3WpRzVtSPL"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "Kawior",
+        "url": "https://open.spotify.com/album/1GIZyPMXjFNJK7jkXfyVYo"
+      },
+      "artists": [
+        {
+          "name": "Avi",
+          "url": "https://open.spotify.com/artist/5NmRijhUHZnaADekOLcOyl"
+        },
+        {
+          "name": "BL Beatz",
+          "url": "https://open.spotify.com/artist/2B3kmkvUmxESyeXpT2OMH6"
+        }
+      ],
+      "duration_ms": 157826,
+      "name": "Kawior",
+      "url": "https://open.spotify.com/track/5U501QvKEdHNON4LGFAhvj"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -815,34 +815,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "W KONTAKCIE",
-        "url": "https://open.spotify.com/album/1yp7VA7hHf2sOIYeiIkjWI"
-      },
-      "artists": [
-        {
-          "name": "Polska Wersja",
-          "url": "https://open.spotify.com/artist/7jr5OpV6K3nyqwKbbwcYR3"
-        },
-        {
-          "name": "Hinol Polska Wersja",
-          "url": "https://open.spotify.com/artist/7jrtLe4eVfWhYWZn5vsopg"
-        },
-        {
-          "name": "Jano Polska Wersja",
-          "url": "https://open.spotify.com/artist/0BBB9DjvskQV0oReJMxTP1"
-        },
-        {
-          "name": "PSR",
-          "url": "https://open.spotify.com/artist/58HrJf2URKRHTdaB28FcLh"
-        }
-      ],
-      "duration_ms": 203749,
-      "name": "W KONTAKCIE",
-      "url": "https://open.spotify.com/track/4Twi1X2kxlwEYJKNFZVwRs"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "NIE B\u0118D\u0118 ZA NIC PRZEPRASZA\u0106",
         "url": "https://open.spotify.com/album/1BFxG7PJ0ysDn4HAzYwP3f"
       },
@@ -871,6 +843,34 @@
       "duration_ms": 181714,
       "name": "NIE B\u0118D\u0118 ZA NIC PRZEPRASZA\u0106",
       "url": "https://open.spotify.com/track/4HbBiXuK7AMo4M8M9Nnlj1"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "W KONTAKCIE",
+        "url": "https://open.spotify.com/album/1yp7VA7hHf2sOIYeiIkjWI"
+      },
+      "artists": [
+        {
+          "name": "Polska Wersja",
+          "url": "https://open.spotify.com/artist/7jr5OpV6K3nyqwKbbwcYR3"
+        },
+        {
+          "name": "Hinol Polska Wersja",
+          "url": "https://open.spotify.com/artist/7jrtLe4eVfWhYWZn5vsopg"
+        },
+        {
+          "name": "Jano Polska Wersja",
+          "url": "https://open.spotify.com/artist/0BBB9DjvskQV0oReJMxTP1"
+        },
+        {
+          "name": "PSR",
+          "url": "https://open.spotify.com/artist/58HrJf2URKRHTdaB28FcLh"
+        }
+      ],
+      "duration_ms": 203749,
+      "name": "W KONTAKCIE",
+      "url": "https://open.spotify.com/track/4Twi1X2kxlwEYJKNFZVwRs"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1135,6 +1135,22 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "To nie pop (intro) / M\u0142ody Ma Plik",
+        "url": "https://open.spotify.com/album/3vGjPsCJKSSEbZNv2eTR6K"
+      },
+      "artists": [
+        {
+          "name": "NIKO\u015a",
+          "url": "https://open.spotify.com/artist/3iRmsaD6hZKTJJABRJKlCX"
+        }
+      ],
+      "duration_ms": 130455,
+      "name": "To nie pop (intro)",
+      "url": "https://open.spotify.com/track/7Ll9a1sk3cX6w9VmjkpqsH"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "Rajzefiber",
         "url": "https://open.spotify.com/album/1zySj2zrLpCvz5B9ruqpse"
       },
@@ -1155,22 +1171,6 @@
       "duration_ms": 188181,
       "name": "Nie \u015api\u0119",
       "url": "https://open.spotify.com/track/1n8PfVTsFblQrdcWHIRNfC"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "To nie pop (intro) / M\u0142ody Ma Plik",
-        "url": "https://open.spotify.com/album/3vGjPsCJKSSEbZNv2eTR6K"
-      },
-      "artists": [
-        {
-          "name": "NIKO\u015a",
-          "url": "https://open.spotify.com/artist/3iRmsaD6hZKTJJABRJKlCX"
-        }
-      ],
-      "duration_ms": 130455,
-      "name": "To nie pop (intro)",
-      "url": "https://open.spotify.com/track/7Ll9a1sk3cX6w9VmjkpqsH"
     },
     {
       "added_at": "2026-04-09 22:12:46",

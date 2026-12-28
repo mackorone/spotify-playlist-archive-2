@@ -27297,6 +27297,24 @@
     },
     {
       "album": {
+        "name": "Descontrol",
+        "url": "https://open.spotify.com/album/6eQK0mh3KM6NoLF9pdxqgF"
+      },
+      "artists": [
+        {
+          "name": "MAIIKO",
+          "url": "https://open.spotify.com/artist/4kK3HndXbeVnzdBHGqRA96"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217031,
+      "name": "Descontrol",
+      "url": "https://open.spotify.com/track/6TwlGHtWMQv2rwL56qLXvi"
+    },
+    {
+      "album": {
         "name": "Desde Cero",
         "url": "https://open.spotify.com/album/7vS0RoVRfmLx1cgEtatChB"
       },

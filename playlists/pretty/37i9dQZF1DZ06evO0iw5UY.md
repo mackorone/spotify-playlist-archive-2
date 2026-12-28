@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0iw5UY.md) - [plain]
 | 49 | [Play Hard](https://open.spotify.com/track/1fXmeYsGbs8Mtp6ozgzB8r) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [Play Hard EP](https://open.spotify.com/album/5EQQiOF2nQibGXo7a9vZ7m) | 4:26 |
 | 50 | [Bad Liar](https://open.spotify.com/track/1TjeNSGBKsuw2ECOw0MHDW) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [Bad Liar](https://open.spotify.com/album/4H3W9X5UK1ijUNnVMDKvAA) | 3:47 |
 
-Snapshot ID: `ay2yAAAAAADRLgRQ52QHRRrvwqRPNSsD`
+Snapshot ID: `ay8DgAAAAAB99NC5hjQa2/ggc8VaVk9b`

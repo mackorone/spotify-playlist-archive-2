@@ -12976,7 +12976,7 @@
       ],
       "date_added": "2026-02-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 135480,
       "name": "\u05d0\u05d4\u05d1\u05ea \u05d4\u05e9\u05dd",
       "url": "https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z"
@@ -16614,7 +16614,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-28",
       "duration_ms": 187312,
       "name": "\u05d2\u05e0\u05d2\u05e1\u05d8\u05e8\u05d9\u05ea \u05e9\u05dc \u05d4\u05d7\u05d9\u05d9\u05dd",
       "url": "https://open.spotify.com/track/1aCzhdWdkPMLBLqzvY0fEM"
@@ -21091,6 +21091,36 @@
     },
     {
       "album": {
+        "name": "\u05d4\u05d9\u05e1\u05d8\u05e8\u05d9\u05d4 2026 (LIVE)",
+        "url": "https://open.spotify.com/album/4AguH0Ry3vubbjx5pV0imR"
+      },
+      "artists": [
+        {
+          "name": "Rinat Bar",
+          "url": "https://open.spotify.com/artist/4ZX6uAiFiYbKfAkYSPYM5W"
+        },
+        {
+          "name": "Eden Ben Zaken",
+          "url": "https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt"
+        },
+        {
+          "name": "Agam Buhbut",
+          "url": "https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i"
+        },
+        {
+          "name": "\u05d4\u05d9\u05e1\u05d8\u05e8\u05d9\u05d4",
+          "url": "https://open.spotify.com/artist/1gtX7ynxyLfAUMaGy4B9kZ"
+        }
+      ],
+      "date_added": "2026-12-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 419887,
+      "name": "\u05dc\u05d1 \u05e9\u05d1\u05d5\u05e8 & \u05e9\u05de\u05e4\u05e0\u05d9\u05d5\u05ea \u05d5\u05de\u05d0\u05e0\u05d9\u05d5\u05ea & \u05d4\u05d9\u05d9\u05ea\u05d9 \u05d7\u05d5\u05d6\u05e8\u05ea & \u05dc\u05d6\u05d0\u05ea \u05e9\u05e0\u05d9\u05e6\u05d7\u05d4 - LIVE",
+      "url": "https://open.spotify.com/track/5b7v6tKaDrh0GSuMlu8Nx8"
+    },
+    {
+      "album": {
         "name": "\u05d0\u05d9\u05df \u05e2\u05d5\u05dc\u05dd",
         "url": "https://open.spotify.com/album/1k5xdoDTIaEFqo79mvTDFc"
       },
@@ -25178,7 +25208,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 206915,
       "name": "\u05e1\u05ea\u05dd",
       "url": "https://open.spotify.com/track/2l134v4jfDoipHvCfEbhlh"

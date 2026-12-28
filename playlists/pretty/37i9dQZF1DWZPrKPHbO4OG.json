@@ -1,6 +1,6 @@
 {
   "description": "Your ultimate gym playlist featuring upbeat Marathi tracks.",
-  "num_followers": 40517,
+  "num_followers": 40526,
   "original_name": "Marathi Workout",
   "owner": {
     "name": "Spotify",
@@ -523,22 +523,26 @@
     {
       "added_at": "2026-12-15 07:40:38",
       "album": {
-        "name": "Pushpa - The Rise",
-        "url": "https://open.spotify.com/album/7KjTtIqgrorJnFCbG5PxhQ"
+        "name": "Ghotala Ghotala Zala (From \"Partu\")",
+        "url": "https://open.spotify.com/album/5hIPPeiKwlJlVx9oPVWGZK"
       },
       "artists": [
         {
-          "name": "Devi Sri Prasad",
-          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
+          "name": "Janhavi Prabhu Arora",
+          "url": "https://open.spotify.com/artist/0NbtAahNlx9au3aMjEoaOW"
         },
         {
-          "name": "Raagini Kavathekar",
-          "url": "https://open.spotify.com/artist/2a9YrIjX4ApduWiuIO4ijV"
+          "name": "Shashank Powar",
+          "url": "https://open.spotify.com/artist/4mtMl6gbwQAGF9UTggGuCt"
+        },
+        {
+          "name": "Guru Thakur",
+          "url": "https://open.spotify.com/artist/1NKmpPhLjRNBoFoc6TVH25"
         }
       ],
-      "duration_ms": 198490,
-      "name": "Srivalli Marathi Version",
-      "url": "https://open.spotify.com/track/23qDbPM8PDK5K5wJjvu8rA"
+      "duration_ms": 261120,
+      "name": "Ghotala Ghotala Zala - From \"Partu\"",
+      "url": "https://open.spotify.com/track/6OAtCKHAwyxfUK3Jw8ggNw"
     },
     {
       "added_at": "2026-12-15 07:40:38",
@@ -563,26 +567,22 @@
     {
       "added_at": "2026-12-15 07:40:38",
       "album": {
-        "name": "Ghotala Ghotala Zala (From \"Partu\")",
-        "url": "https://open.spotify.com/album/5hIPPeiKwlJlVx9oPVWGZK"
+        "name": "Pushpa - The Rise",
+        "url": "https://open.spotify.com/album/7KjTtIqgrorJnFCbG5PxhQ"
       },
       "artists": [
         {
-          "name": "Janhavi Prabhu Arora",
-          "url": "https://open.spotify.com/artist/0NbtAahNlx9au3aMjEoaOW"
+          "name": "Devi Sri Prasad",
+          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
         },
         {
-          "name": "Shashank Powar",
-          "url": "https://open.spotify.com/artist/4mtMl6gbwQAGF9UTggGuCt"
-        },
-        {
-          "name": "Guru Thakur",
-          "url": "https://open.spotify.com/artist/1NKmpPhLjRNBoFoc6TVH25"
+          "name": "Raagini Kavathekar",
+          "url": "https://open.spotify.com/artist/2a9YrIjX4ApduWiuIO4ijV"
         }
       ],
-      "duration_ms": 261120,
-      "name": "Ghotala Ghotala Zala - From \"Partu\"",
-      "url": "https://open.spotify.com/track/6OAtCKHAwyxfUK3Jw8ggNw"
+      "duration_ms": 198490,
+      "name": "Srivalli Marathi Version",
+      "url": "https://open.spotify.com/track/23qDbPM8PDK5K5wJjvu8rA"
     },
     {
       "added_at": "2026-12-15 07:40:38",

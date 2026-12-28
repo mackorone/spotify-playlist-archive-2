@@ -6,195 +6,191 @@
     "name": "royva06",
     "url": "https://open.spotify.com/user/royva06"
   },
-  "snapshot_id": "AAANbEMhJyTDwk1A2C+ZQQS6YVM49qBT",
+  "snapshot_id": "AAANgmk25z/QJjD8VQNMMKFHkyu1zS2I",
   "tracks": [
     {
-      "added_at": "2026-12-20 17:27:47",
+      "added_at": "2026-12-27 22:32:34",
       "album": {
-        "name": "Snocaps",
-        "url": "https://open.spotify.com/album/1fevi1JMVt1PVIMh5Z80ad"
+        "name": "Hippies",
+        "url": "https://open.spotify.com/album/32kACISdDQ9wsLfrkk7HIn"
       },
       "artists": [
         {
-          "name": "Snocaps",
-          "url": "https://open.spotify.com/artist/6kYyxNv4xNafn6AMAt6qTE"
+          "name": "Harlem",
+          "url": "https://open.spotify.com/artist/4PWqvc4ydEyoyBhXPOxDyy"
+        }
+      ],
+      "duration_ms": 211360,
+      "name": "Gay Human Bones",
+      "url": "https://open.spotify.com/track/6h0JclBmNRcuzFWMJPzOfu"
+    },
+    {
+      "added_at": "2026-12-27 22:32:43",
+      "album": {
+        "name": "Omoiyari",
+        "url": "https://open.spotify.com/album/1oPXOnszADv8Xe3fzykSdC"
+      },
+      "artists": [
+        {
+          "name": "Kishi Bashi",
+          "url": "https://open.spotify.com/artist/3LVPGE5jPPwtbGslx07YR0"
+        }
+      ],
+      "duration_ms": 301720,
+      "name": "Summer of '42",
+      "url": "https://open.spotify.com/track/2pvK6rdL5H3fPXwm7Yxio9"
+    },
+    {
+      "added_at": "2026-12-27 22:32:54",
+      "album": {
+        "name": "Heartbreaker",
+        "url": "https://open.spotify.com/album/4WQXuQCssnqii801uO1ENh"
+      },
+      "artists": [
+        {
+          "name": "Dolly Parton",
+          "url": "https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU"
+        }
+      ],
+      "duration_ms": 157427,
+      "name": "Baby I'm Burnin'",
+      "url": "https://open.spotify.com/track/2Asiem9O0YGuvvoAkz8aSq"
+    },
+    {
+      "added_at": "2026-12-27 22:33:00",
+      "album": {
+        "name": "Queens of the Stone Age",
+        "url": "https://open.spotify.com/album/0PSTqZ8cInMb1Wr68Uqdwp"
+      },
+      "artists": [
+        {
+          "name": "Queens of the Stone Age",
+          "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
+        }
+      ],
+      "duration_ms": 202680,
+      "name": "If Only",
+      "url": "https://open.spotify.com/track/60wTHSJ0PxxwZDiSLiFaQX"
+    },
+    {
+      "added_at": "2026-12-27 22:33:07",
+      "album": {
+        "name": "Fever",
+        "url": "https://open.spotify.com/album/3SHQpsxXZvVIHSbworbxpK"
+      },
+      "artists": [
+        {
+          "name": "Little Willie John",
+          "url": "https://open.spotify.com/artist/3mOiEPe870jJrahcf2TPYZ"
+        }
+      ],
+      "duration_ms": 164680,
+      "name": "Fever",
+      "url": "https://open.spotify.com/track/0xyMlC1OYdO3JDl8406AEF"
+    },
+    {
+      "added_at": "2026-12-27 22:33:17",
+      "album": {
+        "name": "Years",
+        "url": "https://open.spotify.com/album/0zExLXpM3bk85MlCLjrvZs"
+      },
+      "artists": [
+        {
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+        }
+      ],
+      "duration_ms": 179012,
+      "name": "Years",
+      "url": "https://open.spotify.com/track/29mTi7k11emagueZvOaXgS"
+    },
+    {
+      "added_at": "2026-12-27 22:33:25",
+      "album": {
+        "name": "Low Teens (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6YIQv7ZD6WRY2NM88FBucx"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 296934,
+      "name": "Map Change",
+      "url": "https://open.spotify.com/track/6wqBUUWSTn39vEXVM67avV"
+    },
+    {
+      "added_at": "2026-12-27 22:33:31",
+      "album": {
+        "name": "Rat Saw God",
+        "url": "https://open.spotify.com/album/1oTR3aC0jYmwUlr9duBi05"
+      },
+      "artists": [
+        {
+          "name": "Wednesday",
+          "url": "https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe"
+        }
+      ],
+      "duration_ms": 247520,
+      "name": "Quarry",
+      "url": "https://open.spotify.com/track/2rQw8ZLhgYDGMS8ijHk6Tr"
+    },
+    {
+      "added_at": "2026-12-27 22:33:40",
+      "album": {
+        "name": "Mermaid Avenue Vol. III",
+        "url": "https://open.spotify.com/album/3XFRcRECMlpP9tYYXFD6bN"
+      },
+      "artists": [
+        {
+          "name": "Billy Bragg",
+          "url": "https://open.spotify.com/artist/5yXAFDZNUNyO92l5WTImkO"
         },
         {
-          "name": "Waxahatchee",
-          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+          "name": "Wilco",
+          "url": "https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM"
+        }
+      ],
+      "duration_ms": 194493,
+      "name": "Don't You Marry",
+      "url": "https://open.spotify.com/track/6rZHzLy1I9TfOx8jSa1Ec2"
+    },
+    {
+      "added_at": "2026-12-27 22:33:45",
+      "album": {
+        "name": "Ragin', Full-On",
+        "url": "https://open.spotify.com/album/5le5vGVP95wIXsgezyOSyS"
+      },
+      "artists": [
+        {
+          "name": "fIREHOSE",
+          "url": "https://open.spotify.com/artist/6MIbrfpc9aH6gsEl2yep68"
+        }
+      ],
+      "duration_ms": 98333,
+      "name": "Relatin' Dudes To Jazz",
+      "url": "https://open.spotify.com/track/288uasQq21cW6eR7bifN19"
+    },
+    {
+      "added_at": "2026-12-27 22:33:53",
+      "album": {
+        "name": "Run Rabbit Run",
+        "url": "https://open.spotify.com/album/6KmmERNcwp7h7w0mJ6r6GN"
+      },
+      "artists": [
+        {
+          "name": "Sufjan Stevens",
+          "url": "https://open.spotify.com/artist/4MXUO7sVCaFgFjoTI5ox5c"
         },
         {
-          "name": "Allison Crutchfield",
-          "url": "https://open.spotify.com/artist/1zIiCQLbCV0la5eLdT0FIj"
+          "name": "Osso",
+          "url": "https://open.spotify.com/artist/6qYZznj04WYkyqWECol4sl"
         }
       ],
-      "duration_ms": 143415,
-      "name": "Coast",
-      "url": "https://open.spotify.com/track/51qSkFx8D2dyWERxGQ44My"
-    },
-    {
-      "added_at": "2026-12-20 17:28:01",
-      "album": {
-        "name": "Geography",
-        "url": "https://open.spotify.com/album/28enuddLPEA914scE6Drvk"
-      },
-      "artists": [
-        {
-          "name": "Tom Misch",
-          "url": "https://open.spotify.com/artist/1uiEZYehlNivdK3iQyAbye"
-        }
-      ],
-      "duration_ms": 357357,
-      "name": "Movie",
-      "url": "https://open.spotify.com/track/6pxElwU80zhjbCC77Vn8EI"
-    },
-    {
-      "added_at": "2026-12-20 17:28:09",
-      "album": {
-        "name": "Someday (triple j Like A Version)",
-        "url": "https://open.spotify.com/album/0GdoJHiw5DpePwcIfPOPHz"
-      },
-      "artists": [
-        {
-          "name": "Julia Jacklin",
-          "url": "https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g"
-        }
-      ],
-      "duration_ms": 264908,
-      "name": "Someday - triple j Like A Version",
-      "url": "https://open.spotify.com/track/2CxLla7i6lur02aOVMHPMK"
-    },
-    {
-      "added_at": "2026-12-20 17:28:15",
-      "album": {
-        "name": "Sounds Like...",
-        "url": "https://open.spotify.com/album/54WXEOsnZYULedb3Gz7fnr"
-      },
-      "artists": [
-        {
-          "name": "Florry",
-          "url": "https://open.spotify.com/artist/5b1DzFl2lTpE9v5fjAZ9kn"
-        }
-      ],
-      "duration_ms": 191093,
-      "name": "Dip Myself in Like an Ice Cream Cone",
-      "url": "https://open.spotify.com/track/2xVIBoRnyhbbllb0x2CcHB"
-    },
-    {
-      "added_at": "2026-12-20 17:28:21",
-      "album": {
-        "name": "Skylarking",
-        "url": "https://open.spotify.com/album/3FVsJiQMI7dp0RfTBdWtMW"
-      },
-      "artists": [
-        {
-          "name": "XTC",
-          "url": "https://open.spotify.com/artist/2qT62DYO8Ajb276vUJmvhz"
-        }
-      ],
-      "duration_ms": 219506,
-      "name": "Dear God - Remastered 2001",
-      "url": "https://open.spotify.com/track/6nFdjV1Ko66O111x74K2kn"
-    },
-    {
-      "added_at": "2026-12-20 17:28:27",
-      "album": {
-        "name": "SCARING THE HOES",
-        "url": "https://open.spotify.com/album/3u20OXh03DjCUzbf8XcGTq"
-      },
-      "artists": [
-        {
-          "name": "JPEGMAFIA",
-          "url": "https://open.spotify.com/artist/6yJ6QQ3Y5l0s0tn7b0arrO"
-        },
-        {
-          "name": "Danny Brown",
-          "url": "https://open.spotify.com/artist/7aA592KWirLsnfb5ulGWvU"
-        }
-      ],
-      "duration_ms": 168022,
-      "name": "Garbage Pale Kids",
-      "url": "https://open.spotify.com/track/73pz1RTwUBpKO286c9zhzT"
-    },
-    {
-      "added_at": "2026-12-20 17:28:43",
-      "album": {
-        "name": "The Last Request",
-        "url": "https://open.spotify.com/album/0B4HoKR1ROlmp1WRqLbYVI"
-      },
-      "artists": [
-        {
-          "name": "Ben Branch & The Operation Breadbasket Orchestra & Choir",
-          "url": "https://open.spotify.com/artist/6WRj0nU1KNNSWjJylO0Vod"
-        }
-      ],
-      "duration_ms": 284773,
-      "name": "Let Us Break Bread Together",
-      "url": "https://open.spotify.com/track/2EwXRN45Is2SVNk7dCK21X"
-    },
-    {
-      "added_at": "2026-12-20 17:28:52",
-      "album": {
-        "name": "Ninety",
-        "url": "https://open.spotify.com/album/46z1u29jqg6fZA6mAO2E8Y"
-      },
-      "artists": [
-        {
-          "name": "808 State",
-          "url": "https://open.spotify.com/artist/7hFdUW64G4iU1tz46ITRfN"
-        }
-      ],
-      "duration_ms": 336400,
-      "name": "Pacific 202",
-      "url": "https://open.spotify.com/track/5mvkOONaApbeTziZvLRo86"
-    },
-    {
-      "added_at": "2026-12-20 17:28:59",
-      "album": {
-        "name": "Midwest Farmer's Daughter",
-        "url": "https://open.spotify.com/album/1RV9pacIcXvkUiAD0EjTdL"
-      },
-      "artists": [
-        {
-          "name": "Margo Price",
-          "url": "https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl"
-        }
-      ],
-      "duration_ms": 252506,
-      "name": "Hurtin' (On the Bottle)",
-      "url": "https://open.spotify.com/track/6dkiVg1ijOABfg61lBIMAT"
-    },
-    {
-      "added_at": "2026-12-20 17:29:08",
-      "album": {
-        "name": "Unlimited Love",
-        "url": "https://open.spotify.com/album/2ITVvrNiINKRiW7wA3w6w6"
-      },
-      "artists": [
-        {
-          "name": "Red Hot Chili Peppers",
-          "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
-        }
-      ],
-      "duration_ms": 232412,
-      "name": "Black Summer",
-      "url": "https://open.spotify.com/track/2a5cbTg2UIi784t9E2wT35"
-    },
-    {
-      "added_at": "2026-12-20 17:29:16",
-      "album": {
-        "name": "My Finest Work Yet",
-        "url": "https://open.spotify.com/album/2xQ1WHVV0MdVSRkpND5P51"
-      },
-      "artists": [
-        {
-          "name": "Andrew Bird",
-          "url": "https://open.spotify.com/artist/4uSftVc3FPWe6RJuMZNEe9"
-        }
-      ],
-      "duration_ms": 389160,
-      "name": "Bloodless",
-      "url": "https://open.spotify.com/track/0lWLMR456FAFjlLIEBLzWf"
+      "duration_ms": 204160,
+      "name": "Year of the Tiger (arr. Rob Moose)",
+      "url": "https://open.spotify.com/track/2XRHlEDf2l5oZXERi4hH4A"
     }
   ],
   "unique_name": "Songs of the Week by Roy",

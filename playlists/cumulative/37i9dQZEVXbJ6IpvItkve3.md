@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Israel.
 
-1,541 songs - 3 day 15 hr 0 min
+1,542 songs - 3 day 15 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -672,7 +672,7 @@
 | [אהבה ראשונה](https://open.spotify.com/track/6JPlSTk7mpboMx3VRxiFTC) | [נדב חנציס](https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9) | [שירים בפתקים](https://open.spotify.com/album/3W7rpLDKrMVpNR0UwINLb2) | 3:01 | 2026-02-10 |  |
 | [אהבות ליום אחד](https://open.spotify.com/track/5N9I2p1Z9K4hi6Rs6FmgNF) | [Noam Bettan](https://open.spotify.com/artist/0RzO7EUuiJ1urqHiJecPdn) | [מעל המים](https://open.spotify.com/album/6Q3omzaKTo5xT39LJqUEfb) | 3:05 | 2026-01-25 | 2026-01-27 |
 | [אהבת אותי](https://open.spotify.com/track/1hPyp13B8rWWxAduMcPsdM) | [Tuna](https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL), [Ravid Plotnik](https://open.spotify.com/artist/2JQK9mzxqKz16lSgICHDTx) | [רובים ותלתלים](https://open.spotify.com/album/2IUqqrHhooIUMDoSHvSknW) | 2:44 | 2025-05-31 | 2025-07-20 |
-| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 |  |
+| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 | 2026-12-28 |
 | [אהבת חיי](https://open.spotify.com/track/4T87Z2bkvgdLI9sECWYF7i) | [חנן בן ארי](https://open.spotify.com/artist/343YYaA5MSjiZZ5cGyTr4u) | [אהבת חיי](https://open.spotify.com/album/74pNigP1FQzmaxpCt5cOxq) | 3:27 | 2025-12-06 | 2025-12-12 |
 | [אהבת חיי](https://open.spotify.com/track/0A1D1YYzOJjpqUTImCkIgA) | [רואי אדם](https://open.spotify.com/artist/0UaHRQkfX3cJ90fsXYvjjG) | [אהבת חיי](https://open.spotify.com/album/6MCx3UTuwxqibfwN5QCtrf) | 3:01 | 2026-02-13 |  |
 | [אהובי](https://open.spotify.com/track/1FbTqrNXhdbrqyCfwQQ4yb) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 4FM](https://open.spotify.com/album/0l8TkW3OM88I8OpzkdA4f1) | 3:19 | 2026-01-02 | 2026-03-15 |
@@ -865,7 +865,7 @@
 | [גן עדן](https://open.spotify.com/track/1qavga0IqdclZ5l21FC821) | [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i) | [גן עדן](https://open.spotify.com/album/2M7a0WjH1ZmKdFw0TJYxjM) | 2:43 | 2025-07-13 | 2026-01-01 |
 | [גן עדן של משוגעים](https://open.spotify.com/track/16HcSqHWoJn7Be4T2MOCZ4) | [ששון איפרם שאולוב](https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc) | [גן עדן של משוגעים](https://open.spotify.com/album/0zrqcKGEm0xrlDAegqgXUG) | 2:42 | 2023-12-22 | 2024-05-19 |
 | [גן עדן של משוגעים](https://open.spotify.com/track/3pvBB4oPXTaHV403msHYF0) | [ששון איפרם שאולוב](https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc) | [גן עדן של משוגעים](https://open.spotify.com/album/1z4NNBMaEcckhcPQLcAZwZ) | 2:42 | 2024-11-22 | 2025-10-10 |
-| [גנגסטרית של החיים](https://open.spotify.com/track/1aCzhdWdkPMLBLqzvY0fEM) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [אחרית הימים](https://open.spotify.com/album/1CmY07deQtz15YytKtU3P1) | 3:07 | 2026-12-24 |  |
+| [גנגסטרית של החיים](https://open.spotify.com/track/1aCzhdWdkPMLBLqzvY0fEM) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [אחרית הימים](https://open.spotify.com/album/1CmY07deQtz15YytKtU3P1) | 3:07 | 2026-12-24 | 2026-12-28 |
 | [גנזב](https://open.spotify.com/track/0TNpCF1hyufMCwuJUyfyzd) | [Balishag](https://open.spotify.com/artist/1zZ8q7ULCRLJDqRN2kMxC2) | [גנזב](https://open.spotify.com/album/2eCDM7Y3XlIxxHF2HErwam) | 3:18 | 2023-05-01 | 2023-05-05 |
 | [גנזב](https://open.spotify.com/track/6JaYJTrZMTlITIKWaGGY6h) | [Balishag](https://open.spotify.com/artist/1zZ8q7ULCRLJDqRN2kMxC2) | [גנזב](https://open.spotify.com/album/6Hk5tOX8lYZ74aIP56iUbq) | 3:18 | 2023-03-21 | 2023-05-02 |
 | [גשם](https://open.spotify.com/track/0ckd54NpB6QU3NIBdbkddf) | [Osher Cohen](https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN) | [אושר כהן](https://open.spotify.com/album/1a8ERuwhbeXpbFF7TKReFX) | 3:04 | 2025-04-10 | 2025-11-06 |
@@ -1097,6 +1097,7 @@
 | [לאן](https://open.spotify.com/track/3CA8eNZ0qIeWovaCt226ui) | [Vibe Ish](https://open.spotify.com/artist/29AFXzlGto8fiywTMqEYHj) | [לאן](https://open.spotify.com/album/2Astj81vCDTSvoRRE0nAuL) | 3:01 | 2026-04-22 | 2026-04-24 |
 | [לב יפה](https://open.spotify.com/track/79frUUdqTcE1Qll6Twt8Ds) | [Ron Buhnik](https://open.spotify.com/artist/0mFHr7lwZmiRqsuy6JCS2K) | [לב יפה](https://open.spotify.com/album/43hoL0qqcYUMrYhccu6VvF) | 2:44 | 2023-01-13 | 2023-01-22 |
 | [לב לבן](https://open.spotify.com/track/6MG1IJFvf8OoZRRUTFMEAa) | [Shuli Rand](https://open.spotify.com/artist/7CgBEyXbjOjFX3HiysHtXN) | [לב לבן](https://open.spotify.com/album/1pnTnL2hmSg8xd5tOrbyEk) | 3:04 | 2026-01-16 | 2026-12-19 |
+| [לב שבור & שמפניות ומאניות & הייתי חוזרת & לזאת שניצחה \- LIVE](https://open.spotify.com/track/5b7v6tKaDrh0GSuMlu8Nx8) | [Rinat Bar](https://open.spotify.com/artist/4ZX6uAiFiYbKfAkYSPYM5W), [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt), [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i), [היסטריה](https://open.spotify.com/artist/1gtX7ynxyLfAUMaGy4B9kZ) | [היסטריה 2026 \(LIVE\)](https://open.spotify.com/album/4AguH0Ry3vubbjx5pV0imR) | 6:59 | 2026-12-27 |  |
 | [לבד במדבר](https://open.spotify.com/track/2LjK33xiNA8BA4U1ndj2bO) | [Jasmin Moallem](https://open.spotify.com/artist/3cDi1D2FHMVgljfdB1QVgr) | [אין עולם](https://open.spotify.com/album/1k5xdoDTIaEFqo79mvTDFc) | 2:39 | 2023-06-02 | 2023-06-06 |
 | [לבד על המיטה](https://open.spotify.com/track/05KQMm1vL6MnJkgobUtwft) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [לבד על המיטה](https://open.spotify.com/album/18m2Yfw0d6ceN5UUmY273m) | 2:35 | 2022-02-10 | 2023-12-17 |
 | [לבחור נכון & פוליטיקה וסקס](https://open.spotify.com/track/2EpdcPssADDCCMeOQ9GVtv) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL), [Amir Dadon](https://open.spotify.com/artist/398u4UqbG8yzv4H08Mc1Eq) | [לבחור נכון & פוליטיקה וסקס](https://open.spotify.com/album/3vZff9NFFWmvMO7jqVUg6h) | 5:44 | 2022-10-01 | 2022-12-31 |
@@ -1309,7 +1310,7 @@
 | [סן דייגו](https://open.spotify.com/track/6uWUsqSzbYxGhRJHNI7xPE) | [Elisha Banai](https://open.spotify.com/artist/0Bm0XFIxlatSU7sjwwxrgV) | [Elisha Banai & the Forty Thieves](https://open.spotify.com/album/2Mz2L0lkainrFMsuLlrrxQ) | 3:31 | 2022-09-17 | 2022-09-19 |
 | [ספרי להם הכל](https://open.spotify.com/track/2O1af1DbXF7paOr7O5CRst) | [Avi Aburomi](https://open.spotify.com/artist/6vAJpFtiQ7xPtkArtCnHfr) | [ספרי להם הכל](https://open.spotify.com/album/6sKxDJudUsYnswoXSJmJb6) | 3:00 | 2022-05-31 | 2022-12-09 |
 | [סתלבט בקיבוץ](https://open.spotify.com/track/2G1o9Mq8KpamOwJPZLuJc7) | [Full Trunk](https://open.spotify.com/artist/1CD5WWtF6AFUq6BTY20I4k), [Jimbo J](https://open.spotify.com/artist/6ltKIf1bortd0DQbpgKdQu) | [ממותה](https://open.spotify.com/album/0F59OTwMP1IRvvX3CzeO9G) | 3:36 | 2022-05-22 | 2025-08-18 |
-| [סתם](https://open.spotify.com/track/2l134v4jfDoipHvCfEbhlh) | [ששון איפרם שאולוב](https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc) | [הכל עליי](https://open.spotify.com/album/1dWxgNMrfyq52yZ5SDjZgj) | 3:26 | 2026-11-08 | 2026-12-27 |
+| [סתם](https://open.spotify.com/track/2l134v4jfDoipHvCfEbhlh) | [ששון איפרם שאולוב](https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc) | [הכל עליי](https://open.spotify.com/album/1dWxgNMrfyq52yZ5SDjZgj) | 3:26 | 2026-11-08 |  |
 | [עבד כי ימלוך](https://open.spotify.com/track/0VgQrZgWmIDO20EqbVCiLX) | [Tamir Bar](https://open.spotify.com/artist/1UpRHyPDQSJ3qKmRb45d1L), [שם טוב האבי](https://open.spotify.com/artist/5eqZ0thqANZTXbAXqt0MY2), [Michael Swissa](https://open.spotify.com/artist/2oTKVerbNO0kejs87fV4jA), [Yishay Swissa](https://open.spotify.com/artist/5nFs4FcGSYufpaoEVpNbEW) | [שם טוב האבי 2](https://open.spotify.com/album/5o7E8eXdJOMiEGG07OFHIM) | 3:40 | 2025-11-13 | 2025-12-04 |
 | [עברו חודשיים / שחור לבן \- Live](https://open.spotify.com/track/0t582uQTn3RevdsczzVMVk) | [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i), [young buta](https://open.spotify.com/artist/7eDcihyzgwCbWXFRJFc0MB) | [עברו חודשיים / שחור לבן \(Live\)](https://open.spotify.com/album/7tnATgRcvlqVu9dezxyqT2) | 5:57 | 2026-12-03 | 2026-12-17 |
 | [עברנו הכל](https://open.spotify.com/track/4L5Uj4Dt6rjFL0H7hl2qHF) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [עברנו הכל](https://open.spotify.com/album/3PIMlTzSQFaYRYcsD2pwPn) | 3:15 | 2024-09-16 | 2025-08-12 |

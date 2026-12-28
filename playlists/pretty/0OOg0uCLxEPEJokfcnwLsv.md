@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,599 likes - 73 songs - 4 hr 38 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,601 likes - 75 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,5 +81,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 71 | [Today](https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H) | [Whisky Sugar](https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6) | [Today](https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu) | 6:05 |
 | 72 | [Ghost in the Machine](https://open.spotify.com/track/4FpzYZW8n0ACFuqPbgYVHY) | [Dan Folland](https://open.spotify.com/artist/0LCVaqmDMsBXKbN8JINKFu) | [Ghost in the Machine](https://open.spotify.com/album/4odVoAJovnpjem0S5Fx0Oy) | 3:10 |
 | 73 | [The Last Time](https://open.spotify.com/track/4kHXUtvpCA25lqJV0yIvCH) | [Queen Bitch](https://open.spotify.com/artist/6s02q1DQMb0of0tBTxgeZj) | [The Last Time](https://open.spotify.com/album/2WPiK809Jwr8xMkcFmfmkP) | 5:46 |
+| 74 | [Love](https://open.spotify.com/track/5CRjbryQiiAc8bsc0PDtyc) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [Love](https://open.spotify.com/album/2i3PYnVixHjykelYH0sbwN) | 3:57 |
+| 75 | [Burn It Down](https://open.spotify.com/track/6jnwTTqu889eNapNZqQP5A) | [Danatron](https://open.spotify.com/artist/3c4DCdGb4cbFXFXbQHNYyk) | [Burn It Down](https://open.spotify.com/album/2I8QNGP5MbxETHnUm7o4OL) | 2:51 |
 
-Snapshot ID: `AAAHovw3SUIiMef7wEoOoguzV9LK8nKQ`
+Snapshot ID: `AAAHpN3OiK2YGM2xwweW2AVbdrWZD0+v`

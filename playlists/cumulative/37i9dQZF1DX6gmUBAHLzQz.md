@@ -4,7 +4,7 @@
 
 > Music from "Aikatsu!", a story of young girls dreaming of becoming a top idol\. \(C\)BNP/BANDAI, DENTSU, TV TOKYO
 
-156 songs - 11 hr 28 min
+157 songs - 11 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@
 | [Take Me Higher](https://open.spotify.com/track/0X34ynIDpWWxsupsnnnyY6) | [りすこ・もえ・ゆな from STAR☆ANIS](https://open.spotify.com/artist/6hU7pWoYqtdww2Xb5LL0jv) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS7](https://open.spotify.com/album/2Sem3JWBAq2Mj07a7WMQD2) | 4:05 | 2022-07-26 | 2024-04-19 |
 | [Thrilling Dream](https://open.spotify.com/track/3s972Dllx2jZNSgOS5YEnx) | [すなお・りすこfrom STAR☆ANIS](https://open.spotify.com/artist/3XmQQZyJfQs7F0IBjgrkx5) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目②](https://open.spotify.com/album/1i7eKjaA0dNEBcKz3nisHZ) | 5:12 | 2022-07-26 | 2026-12-05 |
 | [Trap of Love](https://open.spotify.com/track/7cl73M0uTgcab4JlcIRxjj) | [すなお](https://open.spotify.com/artist/683epNpqSgpv0KiISycISW), [わか](https://open.spotify.com/artist/0BLxMRkaiGWM51JVDT3whG), [ふうり](https://open.spotify.com/artist/2iHEDs0E5ZEvtrWzFqsAMw), [STAR☆ANIS](https://open.spotify.com/artist/6AoELdE5lI3gQXrF1HOegI) | [Second Show!](https://open.spotify.com/album/2GIyKggEXijBqB7UqGeLmh) | 3:51 | 2026-11-19 |  |
-| [Trap of Love](https://open.spotify.com/track/60kngDFK7Nm65hx1Wtep9L) | [すなお・わか・ふうりfrom STAR☆ANIS](https://open.spotify.com/artist/6RpwpNe7IKfyiPrEaw0FhA) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目①](https://open.spotify.com/album/4m4sqRHHpPhSXtocfoCWvM) | 3:51 | 2022-07-26 |  |
+| [Trap of Love](https://open.spotify.com/track/60kngDFK7Nm65hx1Wtep9L) | [すなお・わか・ふうりfrom STAR☆ANIS](https://open.spotify.com/artist/6RpwpNe7IKfyiPrEaw0FhA) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目①](https://open.spotify.com/album/4m4sqRHHpPhSXtocfoCWvM) | 3:51 | 2022-07-26 | 2026-12-28 |
 | [Wake up my music](https://open.spotify.com/track/3OVwHeQ4KQsiuQ6FZ8InRT) | [りさ](https://open.spotify.com/artist/5KMsWXtjbLgcWv2FE2YdZs), [えいみ](https://open.spotify.com/artist/5QUf1ZhF7He39fZEghu6pv) | [FOURTH PARTY!](https://open.spotify.com/album/23I7hBORj95SZeneAwmaj8) | 4:52 | 2026-11-19 |  |
 | [Wake up my music](https://open.spotify.com/track/2TCyIWaUaYr31xlfHr3DZo) | [りさ・えいみ](https://open.spotify.com/artist/7k7X1Vy4PP8XQBf8pSq2Ey) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目②](https://open.spotify.com/album/1i7eKjaA0dNEBcKz3nisHZ) | 4:52 | 2022-07-26 |  |
 | [Wake up my music](https://open.spotify.com/track/4IuSgys1ZA2p7MycdBBF6W) | [りさ・えいみ](https://open.spotify.com/artist/7k7X1Vy4PP8XQBf8pSq2Ey) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS6](https://open.spotify.com/album/3A3hNMSWlGtOWnN5OeAyYw) | 4:53 | 2022-07-26 | 2024-04-19 |
@@ -116,6 +116,7 @@
 | [オリジナルスター☆彡](https://open.spotify.com/track/49H75OFzOhGIlhbI9qA1Ph) | [わか・ふうり・すなお・れみ・もえ・えり・ゆな・りすこ from STAR☆ANIS](https://open.spotify.com/artist/5hwNeskygEMGhykhX2ngk1) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 2年目1](https://open.spotify.com/album/2cVQpyIVCOscg2MCdgWpRT) | 4:37 | 2022-07-26 |  |
 | [オリジナルスター☆彡](https://open.spotify.com/track/0IefsVfeq3sJZJnkROKi3z) | [わか・ふうり・すなお・れみ・もえ・えり・ゆな・りすこ from STAR☆ANIS](https://open.spotify.com/artist/5hwNeskygEMGhykhX2ngk1) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS12](https://open.spotify.com/album/6oGCfLrXyvdxGPqE16cqgk) | 4:37 | 2022-07-26 | 2024-04-19 |
 | [オーロラプリンセス](https://open.spotify.com/track/6vut41R1vnrzu0qsXcejbd) | [えり・わか from STAR☆ANIS](https://open.spotify.com/artist/62Ocd4DfIsITd9yH8sbAOV) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS8](https://open.spotify.com/album/532eAwNEHArrJe9zqLgawh) | 5:44 | 2022-07-26 | 2024-01-08 |
+| [オーロラプリンセス](https://open.spotify.com/track/70gJnOiSDNuxvs3Cng6MeK) | [えり・わか from STAR☆ANIS](https://open.spotify.com/artist/62Ocd4DfIsITd9yH8sbAOV) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 2年目1](https://open.spotify.com/album/2cVQpyIVCOscg2MCdgWpRT) | 5:45 | 2026-11-19 |  |
 | [カメレオントーク★](https://open.spotify.com/track/39hnsBygzsSwWXbSATEtEp) | [わか・ふうり from STAR☆ANIS](https://open.spotify.com/artist/0PZJ3espREBVEYDIypZoBI) | [スマホアプリ『アイカツ!フォトonステージ!!』コレクション](https://open.spotify.com/album/6BW54hyXnbexvC8DvpUmD6) | 3:52 | 2022-07-26 | 2022-07-29 |
 | [カレンダーガール](https://open.spotify.com/track/4Cf4ulFswvA9OdrL8wPrWt) | [わか](https://open.spotify.com/artist/0BLxMRkaiGWM51JVDT3whG), [ふうり](https://open.spotify.com/artist/2iHEDs0E5ZEvtrWzFqsAMw), [すなお](https://open.spotify.com/artist/683epNpqSgpv0KiISycISW), [STAR☆ANIS](https://open.spotify.com/artist/6AoELdE5lI3gQXrF1HOegI) | [Calendar Girls](https://open.spotify.com/album/2IIP8D9IjBiwJOWXyqkTS3) | 4:23 | 2026-11-19 |  |
 | [カレンダーガール](https://open.spotify.com/track/5PQYHtF4blOQZCgv3D2g6O) | [わか・ふうり・すなお from STAR☆ANIS](https://open.spotify.com/artist/0xzkx0ukfziouCZGRJ54Tx) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS12](https://open.spotify.com/album/6oGCfLrXyvdxGPqE16cqgk) | 4:24 | 2022-07-26 | 2024-04-19 |

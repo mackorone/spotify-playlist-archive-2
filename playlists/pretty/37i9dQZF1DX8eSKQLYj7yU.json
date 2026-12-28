@@ -1,6 +1,6 @@
 {
   "description": "Take a walk through the holiday holler with your favorite pickers ",
-  "num_followers": 14823,
+  "num_followers": 14843,
   "original_name": "Bluegrass Christmas",
   "owner": {
     "name": "Spotify",
@@ -319,22 +319,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Christmas Grass - The Collection",
-        "url": "https://open.spotify.com/album/2D2t6OQacfD3XgKM2HlGOp"
-      },
-      "artists": [
-        {
-          "name": "Bryan Sutton",
-          "url": "https://open.spotify.com/artist/1LFHqGsLJjUP2jqIAznlLm"
-        }
-      ],
-      "duration_ms": 173706,
-      "name": "God Rest Ye Merry Gentlemen",
-      "url": "https://open.spotify.com/track/5n3GX3UK2p5GZAamvGUcRD"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "The First Snowfall",
         "url": "https://open.spotify.com/album/5LKDWGgTXkzyXSdUCo2tld"
       },
@@ -347,6 +331,22 @@
       "duration_ms": 202452,
       "name": "The First Snowfall",
       "url": "https://open.spotify.com/track/3tplqkvkt8ucxYkIg1lEOL"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Christmas Grass - The Collection",
+        "url": "https://open.spotify.com/album/2D2t6OQacfD3XgKM2HlGOp"
+      },
+      "artists": [
+        {
+          "name": "Bryan Sutton",
+          "url": "https://open.spotify.com/artist/1LFHqGsLJjUP2jqIAznlLm"
+        }
+      ],
+      "duration_ms": 173706,
+      "name": "God Rest Ye Merry Gentlemen",
+      "url": "https://open.spotify.com/track/5n3GX3UK2p5GZAamvGUcRD"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -635,18 +635,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Holiday Favorites, Vol. 1",
-        "url": "https://open.spotify.com/album/44GpvHR3xiFQeSEcGJz3rd"
+        "name": "Frozen In Time",
+        "url": "https://open.spotify.com/album/1kNKZoWQpw93UtwWWOf1z0"
       },
       "artists": [
         {
-          "name": "Sierra Hull",
-          "url": "https://open.spotify.com/artist/0JGGxsAD1Eg4X9AcKNcxEB"
+          "name": "Stephen Mougin",
+          "url": "https://open.spotify.com/artist/4D7CQP2rjJJMajovIOE6Su"
+        },
+        {
+          "name": "Jana Mougin",
+          "url": "https://open.spotify.com/artist/5N2V3JO6Le4Vu2sKeHRfPS"
         }
       ],
-      "duration_ms": 151320,
-      "name": "Country Christmas",
-      "url": "https://open.spotify.com/track/2mzMt5gDXzQNliZhDMe93f"
+      "duration_ms": 220853,
+      "name": "Frozen In Time",
+      "url": "https://open.spotify.com/track/7nS3cOYWfmvSVCBGS3r0QY"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -667,22 +671,18 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Frozen In Time",
-        "url": "https://open.spotify.com/album/1kNKZoWQpw93UtwWWOf1z0"
+        "name": "Holiday Favorites, Vol. 1",
+        "url": "https://open.spotify.com/album/44GpvHR3xiFQeSEcGJz3rd"
       },
       "artists": [
         {
-          "name": "Stephen Mougin",
-          "url": "https://open.spotify.com/artist/4D7CQP2rjJJMajovIOE6Su"
-        },
-        {
-          "name": "Jana Mougin",
-          "url": "https://open.spotify.com/artist/5N2V3JO6Le4Vu2sKeHRfPS"
+          "name": "Sierra Hull",
+          "url": "https://open.spotify.com/artist/0JGGxsAD1Eg4X9AcKNcxEB"
         }
       ],
-      "duration_ms": 220853,
-      "name": "Frozen In Time",
-      "url": "https://open.spotify.com/track/7nS3cOYWfmvSVCBGS3r0QY"
+      "duration_ms": 151320,
+      "name": "Country Christmas",
+      "url": "https://open.spotify.com/track/2mzMt5gDXzQNliZhDMe93f"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -723,6 +723,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "We Don't Need Anything This Year",
+        "url": "https://open.spotify.com/album/5lg3pk6wZv6G5nK2vIAf1W"
+      },
+      "artists": [
+        {
+          "name": "The Petersens",
+          "url": "https://open.spotify.com/artist/4w24LztUUIkgw11zx3KrQx"
+        }
+      ],
+      "duration_ms": 226522,
+      "name": "Silver Bells",
+      "url": "https://open.spotify.com/track/1FOWovx26AjwVoT90MtVVD"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "Dancing in the Snow",
         "url": "https://open.spotify.com/album/3RMKDkTFPSpI1FZQuU20O3"
       },
@@ -739,22 +755,6 @@
       "duration_ms": 145678,
       "name": "Dancing in the Snow",
       "url": "https://open.spotify.com/track/36Qz1rKJepEWooyyhI42aN"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "We Don't Need Anything This Year",
-        "url": "https://open.spotify.com/album/5lg3pk6wZv6G5nK2vIAf1W"
-      },
-      "artists": [
-        {
-          "name": "The Petersens",
-          "url": "https://open.spotify.com/artist/4w24LztUUIkgw11zx3KrQx"
-        }
-      ],
-      "duration_ms": 226522,
-      "name": "Silver Bells",
-      "url": "https://open.spotify.com/track/1FOWovx26AjwVoT90MtVVD"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -831,6 +831,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "Christmas Time Is Here",
+        "url": "https://open.spotify.com/album/3nGf4nBY4pk0w3OCebZMeC"
+      },
+      "artists": [
+        {
+          "name": "Authentic Unlimited",
+          "url": "https://open.spotify.com/artist/5jZqMnM9mgPBcqLPx1tXqO"
+        }
+      ],
+      "duration_ms": 146840,
+      "name": "Let It Snow",
+      "url": "https://open.spotify.com/track/5Iu1vgWhgK7qWemJMpoJNB"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "The Holly and the Ivy",
         "url": "https://open.spotify.com/album/6T1sk0GrAb5KF9eI019MsD"
       },
@@ -847,22 +863,6 @@
       "duration_ms": 175493,
       "name": "The Holly and the Ivy",
       "url": "https://open.spotify.com/track/4qE4NPTb1CKIPXhP3ef7sR"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "Christmas Time Is Here",
-        "url": "https://open.spotify.com/album/3nGf4nBY4pk0w3OCebZMeC"
-      },
-      "artists": [
-        {
-          "name": "Authentic Unlimited",
-          "url": "https://open.spotify.com/artist/5jZqMnM9mgPBcqLPx1tXqO"
-        }
-      ],
-      "duration_ms": 146840,
-      "name": "Let It Snow",
-      "url": "https://open.spotify.com/track/5Iu1vgWhgK7qWemJMpoJNB"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -915,6 +915,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "Beautiful Star: A Christmas Collection",
+        "url": "https://open.spotify.com/album/45vZd5IDIVTC6y04fs7ZM3"
+      },
+      "artists": [
+        {
+          "name": "Rhonda Vincent",
+          "url": "https://open.spotify.com/artist/6tLMZjo5mp3G1FmrARUaVT"
+        }
+      ],
+      "duration_ms": 256853,
+      "name": "Twelve Days of Christmas",
+      "url": "https://open.spotify.com/track/2jO2D01qSmlEhwUM8cbz58"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "A Christmas Duo",
         "url": "https://open.spotify.com/album/1tI35OZ9XNPiL0Pec46adV"
       },
@@ -931,22 +947,6 @@
       "duration_ms": 260680,
       "name": "The First Noel",
       "url": "https://open.spotify.com/track/24QCJuqjDR0DmVSZPGOXsh"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "Beautiful Star: A Christmas Collection",
-        "url": "https://open.spotify.com/album/45vZd5IDIVTC6y04fs7ZM3"
-      },
-      "artists": [
-        {
-          "name": "Rhonda Vincent",
-          "url": "https://open.spotify.com/artist/6tLMZjo5mp3G1FmrARUaVT"
-        }
-      ],
-      "duration_ms": 256853,
-      "name": "Twelve Days of Christmas",
-      "url": "https://open.spotify.com/track/2jO2D01qSmlEhwUM8cbz58"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1015,18 +1015,18 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "The Perfect Gift",
-        "url": "https://open.spotify.com/album/5uzJk08meRVvXltVLcDfaS"
+        "name": "Tinsel Tunes - More Holiday Treats From Sugar Hill",
+        "url": "https://open.spotify.com/album/1r9igVbo3vaHZcYp93Zdei"
       },
       "artists": [
         {
-          "name": "Becky Buller",
-          "url": "https://open.spotify.com/artist/51GVpccMzO5rZqCEaePGBv"
+          "name": "The Nashville Bluegrass Band",
+          "url": "https://open.spotify.com/artist/60PxSDzeNfdNALOPi5oe7b"
         }
       ],
-      "duration_ms": 197280,
-      "name": "The Savior Is Born",
-      "url": "https://open.spotify.com/track/22H9q1me1rQMniB7ey1lOG"
+      "duration_ms": 174426,
+      "name": "Christmas Story",
+      "url": "https://open.spotify.com/track/6IKLAS8zI1a8Pj8xOGA9X4"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1063,18 +1063,18 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Tinsel Tunes - More Holiday Treats From Sugar Hill",
-        "url": "https://open.spotify.com/album/1r9igVbo3vaHZcYp93Zdei"
+        "name": "The Perfect Gift",
+        "url": "https://open.spotify.com/album/5uzJk08meRVvXltVLcDfaS"
       },
       "artists": [
         {
-          "name": "The Nashville Bluegrass Band",
-          "url": "https://open.spotify.com/artist/60PxSDzeNfdNALOPi5oe7b"
+          "name": "Becky Buller",
+          "url": "https://open.spotify.com/artist/51GVpccMzO5rZqCEaePGBv"
         }
       ],
-      "duration_ms": 174426,
-      "name": "Christmas Story",
-      "url": "https://open.spotify.com/track/6IKLAS8zI1a8Pj8xOGA9X4"
+      "duration_ms": 197280,
+      "name": "The Savior Is Born",
+      "url": "https://open.spotify.com/track/22H9q1me1rQMniB7ey1lOG"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1275,22 +1275,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "It's The Most Wonderful Time of The Year",
-        "url": "https://open.spotify.com/album/7mfH9Dtk2szE2dnyrJBZdY"
-      },
-      "artists": [
-        {
-          "name": "Allen & Bright",
-          "url": "https://open.spotify.com/artist/4hf2dZmXqgZML1pmYbvf4y"
-        }
-      ],
-      "duration_ms": 196451,
-      "name": "It's The Most Wonderful Time of The Year",
-      "url": "https://open.spotify.com/track/3RRX56GEJCVKShHsSwnT4m"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Christmas Bluegrass",
         "url": "https://open.spotify.com/album/6gfNkEMoBEGL6epuMxbBnT"
       },
@@ -1303,6 +1287,22 @@
       "duration_ms": 160160,
       "name": "Christmas Is Coming to Town",
       "url": "https://open.spotify.com/track/1CKLz7JtKGLg34bImla0Cp"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "It's The Most Wonderful Time of The Year",
+        "url": "https://open.spotify.com/album/7mfH9Dtk2szE2dnyrJBZdY"
+      },
+      "artists": [
+        {
+          "name": "Allen & Bright",
+          "url": "https://open.spotify.com/artist/4hf2dZmXqgZML1pmYbvf4y"
+        }
+      ],
+      "duration_ms": 196451,
+      "name": "It's The Most Wonderful Time of The Year",
+      "url": "https://open.spotify.com/track/3RRX56GEJCVKShHsSwnT4m"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1587,22 +1587,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Sleepy Town of Bethlehem",
-        "url": "https://open.spotify.com/album/6wz0G8fJv6fVJtcqmfIr8B"
-      },
-      "artists": [
-        {
-          "name": "Troy Engle",
-          "url": "https://open.spotify.com/artist/4y1vRzdktqutcpNoKscVBz"
-        }
-      ],
-      "duration_ms": 209013,
-      "name": "Sleepy Town of Bethlehem",
-      "url": "https://open.spotify.com/track/5pf7hSG7DIiAYRZCnr3YXI"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "O Holy Night",
         "url": "https://open.spotify.com/album/5yQucWWwtzOp4BBCJv5oIt"
       },
@@ -1619,6 +1603,22 @@
       "duration_ms": 131708,
       "name": "O Holy Night",
       "url": "https://open.spotify.com/track/2PeXeSsWOeIHaFt4r4jxc3"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Sleepy Town of Bethlehem",
+        "url": "https://open.spotify.com/album/6wz0G8fJv6fVJtcqmfIr8B"
+      },
+      "artists": [
+        {
+          "name": "Troy Engle",
+          "url": "https://open.spotify.com/artist/4y1vRzdktqutcpNoKscVBz"
+        }
+      ],
+      "duration_ms": 209013,
+      "name": "Sleepy Town of Bethlehem",
+      "url": "https://open.spotify.com/track/5pf7hSG7DIiAYRZCnr3YXI"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1671,22 +1671,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Here in the Country",
-        "url": "https://open.spotify.com/album/3Zky4A4I8Ju17jbj4oFbmA"
-      },
-      "artists": [
-        {
-          "name": "Terry Baucom's Dukes of Drive",
-          "url": "https://open.spotify.com/artist/0tsVNQUZHevy6tt3i5jBki"
-        }
-      ],
-      "duration_ms": 167986,
-      "name": "Christmas at the Old Homeplace",
-      "url": "https://open.spotify.com/track/2uOlxKf6Yda9owdLgM7cld"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Coal for Christmas",
         "url": "https://open.spotify.com/album/7bDe23NzxebQp9t52aVrk1"
       },
@@ -1699,6 +1683,22 @@
       "duration_ms": 188244,
       "name": "Coal for Christmas",
       "url": "https://open.spotify.com/track/2sGgEfGwPODKVZDaxg4Y6g"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Here in the Country",
+        "url": "https://open.spotify.com/album/3Zky4A4I8Ju17jbj4oFbmA"
+      },
+      "artists": [
+        {
+          "name": "Terry Baucom's Dukes of Drive",
+          "url": "https://open.spotify.com/artist/0tsVNQUZHevy6tt3i5jBki"
+        }
+      ],
+      "duration_ms": 167986,
+      "name": "Christmas at the Old Homeplace",
+      "url": "https://open.spotify.com/track/2uOlxKf6Yda9owdLgM7cld"
     }
   ],
   "unique_name": "Bluegrass Christmas",

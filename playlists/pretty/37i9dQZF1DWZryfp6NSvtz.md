@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: mercury
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,856 likes - 206 songs - 11 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,857 likes - 206 songs - 11 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
