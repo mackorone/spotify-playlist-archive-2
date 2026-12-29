@@ -34705,6 +34705,88 @@
     },
     {
       "album": {
+        "name": "Resenha 081",
+        "url": "https://open.spotify.com/album/0LowqNH4rakqVgYGmulrHX"
+      },
+      "artists": [
+        {
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        },
+        {
+          "name": "Mc Livinho",
+          "url": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
+        },
+        {
+          "name": "Jo\u00e3o Gomes",
+          "url": "https://open.spotify.com/artist/4JNo6Q5KdcRf1vtSX9mB0S"
+        },
+        {
+          "name": "Tarc\u00edsio do Acordeon",
+          "url": "https://open.spotify.com/artist/48HORs6F9P7IgdyKrk4MZC"
+        },
+        {
+          "name": "Sofia Reis",
+          "url": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+        },
+        {
+          "name": "Camila Miranda",
+          "url": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
+        },
+        {
+          "name": "Mc Don Juan",
+          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
+        },
+        {
+          "name": "MC Mari",
+          "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
+        },
+        {
+          "name": "Davi Motta",
+          "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "name": "Iguzin",
+          "url": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        },
+        {
+          "name": "J. Eskine",
+          "url": "https://open.spotify.com/artist/4gKSUeHW82tGBeJsJSB1JC"
+        },
+        {
+          "name": "Luan Pereira",
+          "url": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
+        },
+        {
+          "name": "Iguinho e Lulinha",
+          "url": "https://open.spotify.com/artist/45MLFvHRAGIOvnslTnzS8C"
+        },
+        {
+          "name": "Vitor Fernandes",
+          "url": "https://open.spotify.com/artist/3TJGVUkSJzk5ZPixMFczZX"
+        },
+        {
+          "name": "Du Love",
+          "url": "https://open.spotify.com/artist/72If6psEDQCurs068vHOlI"
+        },
+        {
+          "name": "Mc Elvis",
+          "url": "https://open.spotify.com/artist/1CFhifYnc1SnQc4ilM6aWe"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 825758,
+      "name": "Resenha 081",
+      "url": "https://open.spotify.com/track/2fWc9Gfyq0XPGjr092DBNl"
+    },
+    {
+      "album": {
         "name": "Resenha 085",
         "url": "https://open.spotify.com/album/6drKzUUN8HZWJXk0DgEiGW"
       },
@@ -34866,7 +34948,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 472244,
       "name": "Resenha Das Resenhas",
       "url": "https://open.spotify.com/track/5D4mgWYLkjqnHFKpplVMMf"

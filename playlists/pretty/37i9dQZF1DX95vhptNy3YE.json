@@ -1,6 +1,6 @@
 {
   "description": "Diggo e mais artistas da cultura preta brasileira, puxando o bonde pra geral ganhar o mund\u00e3o.",
-  "num_followers": 441116,
+  "num_followers": 441090,
   "original_name": "AMPLIFIKA",
   "owner": {
     "name": "Spotify",
@@ -355,18 +355,22 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
-        "name": "S\u00f3 VVamo Sunset (Ao Vivo)",
-        "url": "https://open.spotify.com/album/552JgFjFaUfcDdx8Kx4SdN"
+        "name": "Original",
+        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo"
       },
       "artists": [
         {
-          "name": "Marvvila",
-          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
+          "name": "Teto",
+          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
+        },
+        {
+          "name": "L\u00e9o Santana",
+          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
         }
       ],
-      "duration_ms": 168688,
-      "name": "Foto - Ao Vivo",
-      "url": "https://open.spotify.com/track/3POrgCwqQq9JNfUR7OZCnV"
+      "duration_ms": 128724,
+      "name": "J\u00f6go",
+      "url": "https://open.spotify.com/track/69Q0BWJWaLDN07GtGy8omW"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -391,22 +395,18 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
-        "name": "Original",
-        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo"
+        "name": "S\u00f3 VVamo Sunset (Ao Vivo)",
+        "url": "https://open.spotify.com/album/552JgFjFaUfcDdx8Kx4SdN"
       },
       "artists": [
         {
-          "name": "Teto",
-          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
-        },
-        {
-          "name": "L\u00e9o Santana",
-          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
+          "name": "Marvvila",
+          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
         }
       ],
-      "duration_ms": 128724,
-      "name": "J\u00f6go",
-      "url": "https://open.spotify.com/track/69Q0BWJWaLDN07GtGy8omW"
+      "duration_ms": 168688,
+      "name": "Foto - Ao Vivo",
+      "url": "https://open.spotify.com/track/3POrgCwqQq9JNfUR7OZCnV"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -443,6 +443,30 @@
       "duration_ms": 264000,
       "name": "Postura",
       "url": "https://open.spotify.com/track/0MFPSiMpPXv0KSvA1bMqiZ"
+    },
+    {
+      "added_at": "2026-12-24 15:45:49",
+      "album": {
+        "name": "Original",
+        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo"
+      },
+      "artists": [
+        {
+          "name": "Teto",
+          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
+        },
+        {
+          "name": "Amabbi",
+          "url": "https://open.spotify.com/artist/6mMeUqEclPBXPIoffsneGV"
+        },
+        {
+          "name": "Kawe",
+          "url": "https://open.spotify.com/artist/1TYJOhNSxMOODWiDVhuyZb"
+        }
+      ],
+      "duration_ms": 255000,
+      "name": "Primeiro Amor",
+      "url": "https://open.spotify.com/track/4Wf50LySEvp4nQNXJ8xbo7"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -487,30 +511,6 @@
       "duration_ms": 221538,
       "name": "s\u00f3 penso em tu garota",
       "url": "https://open.spotify.com/track/3uLf4claXiAxMOy1w2cgvW"
-    },
-    {
-      "added_at": "2026-12-24 15:45:49",
-      "album": {
-        "name": "Original",
-        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo"
-      },
-      "artists": [
-        {
-          "name": "Teto",
-          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
-        },
-        {
-          "name": "Amabbi",
-          "url": "https://open.spotify.com/artist/6mMeUqEclPBXPIoffsneGV"
-        },
-        {
-          "name": "Kawe",
-          "url": "https://open.spotify.com/artist/1TYJOhNSxMOODWiDVhuyZb"
-        }
-      ],
-      "duration_ms": 255000,
-      "name": "Primeiro Amor",
-      "url": "https://open.spotify.com/track/4Wf50LySEvp4nQNXJ8xbo7"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -615,6 +615,26 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
+        "name": "Os Pagodes Que a Gente Gosta, Vol. 3 (Pt. 1) [Ao Vivo]",
+        "url": "https://open.spotify.com/album/4oi2zmGerpieJeZQoBgNUc"
+      },
+      "artists": [
+        {
+          "name": "Renan Oliveira",
+          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
+        },
+        {
+          "name": "Mumuzinho",
+          "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
+        }
+      ],
+      "duration_ms": 221739,
+      "name": "Playlist / Combinado - Ao Vivo",
+      "url": "https://open.spotify.com/track/35SQSBJadIMuzgY5fXDpUP"
+    },
+    {
+      "added_at": "2026-12-24 15:45:49",
+      "album": {
         "name": "SIX.",
         "url": "https://open.spotify.com/album/0ulBRtM6uEMBKFbq1NI9mr"
       },
@@ -635,22 +655,6 @@
       "duration_ms": 152158,
       "name": "Number One",
       "url": "https://open.spotify.com/track/72han37EfWVjoOVJbHKdfe"
-    },
-    {
-      "added_at": "2026-12-24 15:45:49",
-      "album": {
-        "name": "\u00c9 Demais",
-        "url": "https://open.spotify.com/album/3w0QlSP1zXOfnWItpSyTb6"
-      },
-      "artists": [
-        {
-          "name": "Renan Oliveira",
-          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
-        }
-      ],
-      "duration_ms": 197653,
-      "name": "\u00c9 Demais",
-      "url": "https://open.spotify.com/track/1KpEmpouOXgxavYYmYtXaZ"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -723,6 +727,22 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
+        "name": "\u00c9 Demais",
+        "url": "https://open.spotify.com/album/3w0QlSP1zXOfnWItpSyTb6"
+      },
+      "artists": [
+        {
+          "name": "Renan Oliveira",
+          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
+        }
+      ],
+      "duration_ms": 197653,
+      "name": "\u00c9 Demais",
+      "url": "https://open.spotify.com/track/1KpEmpouOXgxavYYmYtXaZ"
+    },
+    {
+      "added_at": "2026-12-24 15:45:49",
+      "album": {
         "name": "Me Deixa Dan\u00e7ar",
         "url": "https://open.spotify.com/album/4uZ5vN5LCCMZxxU3193aga"
       },
@@ -751,26 +771,6 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
-        "name": "Os Pagodes Que a Gente Gosta, Vol. 3 (Pt. 1) [Ao Vivo]",
-        "url": "https://open.spotify.com/album/4oi2zmGerpieJeZQoBgNUc"
-      },
-      "artists": [
-        {
-          "name": "Renan Oliveira",
-          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
-        },
-        {
-          "name": "Mumuzinho",
-          "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
-        }
-      ],
-      "duration_ms": 221739,
-      "name": "Playlist / Combinado - Ao Vivo",
-      "url": "https://open.spotify.com/track/35SQSBJadIMuzgY5fXDpUP"
-    },
-    {
-      "added_at": "2026-12-24 15:45:49",
-      "album": {
         "name": "CHTC?",
         "url": "https://open.spotify.com/album/1vEV2f6XN0j4hhDHIXf5I4"
       },
@@ -791,6 +791,30 @@
       "duration_ms": 158400,
       "name": "PIR\u00c2MIDE",
       "url": "https://open.spotify.com/track/0Ncw19NyVuxNsKaQmUnNg6"
+    },
+    {
+      "added_at": "2026-12-24 15:45:49",
+      "album": {
+        "name": "Como Descobrir",
+        "url": "https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra"
+      },
+      "artists": [
+        {
+          "name": "Pitiko",
+          "url": "https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn"
+        },
+        {
+          "name": "OfcNgtl",
+          "url": "https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU"
+        },
+        {
+          "name": "Pedro Apoema",
+          "url": "https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "Como Descobrir",
+      "url": "https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -823,30 +847,6 @@
       "duration_ms": 138591,
       "name": "Yeezy Slide \"REMIX\"",
       "url": "https://open.spotify.com/track/3BdG3O9MCiJEWTJDIevhXi"
-    },
-    {
-      "added_at": "2026-12-24 15:45:49",
-      "album": {
-        "name": "Como Descobrir",
-        "url": "https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra"
-      },
-      "artists": [
-        {
-          "name": "Pitiko",
-          "url": "https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn"
-        },
-        {
-          "name": "OfcNgtl",
-          "url": "https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU"
-        },
-        {
-          "name": "Pedro Apoema",
-          "url": "https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "Como Descobrir",
-      "url": "https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8"
     },
     {
       "added_at": "2026-12-24 15:45:49",
@@ -999,6 +999,26 @@
     {
       "added_at": "2026-12-24 15:45:49",
       "album": {
+        "name": "MINA QUENTE",
+        "url": "https://open.spotify.com/album/5pBQJ5z4tz9sjBAjOOTVvE"
+      },
+      "artists": [
+        {
+          "name": "Ci\u00e7a",
+          "url": "https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4"
+        },
+        {
+          "name": "Bruce Slim Beats",
+          "url": "https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD"
+        }
+      ],
+      "duration_ms": 151889,
+      "name": "MINA QUENTE",
+      "url": "https://open.spotify.com/track/3B17U5VJdLG72jwJVbhUsW"
+    },
+    {
+      "added_at": "2026-12-24 15:45:49",
+      "album": {
         "name": "ALFA",
         "url": "https://open.spotify.com/album/57wEbqqEigzEjG2YV1t6z9"
       },
@@ -1047,26 +1067,6 @@
       "duration_ms": 117954,
       "name": "No Meu Club",
       "url": "https://open.spotify.com/track/7K9SL09rkjRVbORQULf2Qq"
-    },
-    {
-      "added_at": "2026-12-24 15:45:49",
-      "album": {
-        "name": "MINA QUENTE",
-        "url": "https://open.spotify.com/album/5pBQJ5z4tz9sjBAjOOTVvE"
-      },
-      "artists": [
-        {
-          "name": "Ci\u00e7a",
-          "url": "https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4"
-        },
-        {
-          "name": "Bruce Slim Beats",
-          "url": "https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD"
-        }
-      ],
-      "duration_ms": 151889,
-      "name": "MINA QUENTE",
-      "url": "https://open.spotify.com/track/3B17U5VJdLG72jwJVbhUsW"
     },
     {
       "added_at": "2026-12-24 15:45:49",

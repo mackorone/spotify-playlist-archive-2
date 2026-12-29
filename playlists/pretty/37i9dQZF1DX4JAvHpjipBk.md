@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Frost Children & Kim Petras, Myke Towers, SAULT, Beéle and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,664,332 likes - 90 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,663,978 likes - 90 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 | 89 | [fairy tales](https://open.spotify.com/track/5lS8us9RtxcMd2QgDcIT46) | [BRANNY](https://open.spotify.com/artist/3gZJfRZ6PFi512WVutjb1r) | [fairy tales](https://open.spotify.com/album/5lrNRhe36OqfqOI50LWUkj) | 2:37 |
 | 90 | [PB GLOCK](https://open.spotify.com/track/6k8aTd0QCQjRKPFcySOmRO) | [notcam](https://open.spotify.com/artist/2abD02FtMdcpzcRGOw8F5Z) | [PB GLOCK](https://open.spotify.com/album/4LqwJmn4hf3P1VNbqI1s3T) | 1:46 |
 
-Snapshot ID: `AAAAAItX+79Rz8oU/4VqfXBh45Cte1Va`
+Snapshot ID: `AAAAAI49vtVlgYX9fFbKcjYt+JkSeFGd`

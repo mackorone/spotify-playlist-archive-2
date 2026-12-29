@@ -437,6 +437,24 @@
     },
     {
       "album": {
+        "name": "Chromatic Glow",
+        "url": "https://open.spotify.com/album/4oOh7Jxl4Kweru3VxtxAVO"
+      },
+      "artists": [
+        {
+          "name": "Restrictor",
+          "url": "https://open.spotify.com/artist/2ZzGwXfhhBq51Tfqwnu8Bp"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262125,
+      "name": "Chromatic Glow",
+      "url": "https://open.spotify.com/track/4KXZ3DjvUX2GPpEk9nzBy2"
+    },
+    {
+      "album": {
         "name": "Coastal",
         "url": "https://open.spotify.com/album/0wT3ziRgHYI5Q8UBdCiLgk"
       },
@@ -1860,6 +1878,24 @@
       "duration_ms": 215608,
       "name": "Tension",
       "url": "https://open.spotify.com/track/41ciVjJq42Y0gPhmqCAGHZ"
+    },
+    {
+      "album": {
+        "name": "Teresa Falls up the Stairs",
+        "url": "https://open.spotify.com/album/02RjonJrsGzbQGd5oM5cxt"
+      },
+      "artists": [
+        {
+          "name": "Johnatron",
+          "url": "https://open.spotify.com/artist/0fcTxZvZ6NBUI8Cye4Db8k"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182400,
+      "name": "Teresa Falls up the Stairs",
+      "url": "https://open.spotify.com/track/6HX7QXpcFBWJPyrvIuv1Gp"
     },
     {
       "album": {

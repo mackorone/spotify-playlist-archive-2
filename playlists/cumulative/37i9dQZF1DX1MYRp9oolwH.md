@@ -4,7 +4,7 @@
 
 > Bringing out the best of latest love tracks<br/>Cover : Alias Rukmini
 
-508 songs - 1 day 8 hr 38 min
+509 songs - 1 day 8 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -304,6 +304,7 @@
 | [Nanne Nanne \(From "The Maze"\)](https://open.spotify.com/track/6kPBFJVML1tuYOTtqwtzQo) | [Kapil Kapilan](https://open.spotify.com/artist/0nMjhemqRwrboQGcs92fh2), [Shravan Bharadwaj](https://open.spotify.com/artist/3T0lUjLJ29ApjVCaVxdLfx), [Chirravuri Vijay Kumar](https://open.spotify.com/artist/3dyf9l89FvH8qq5nUdLVIW) | [Nanne Nanne \(From "The Maze"\)](https://open.spotify.com/album/3CiimeOSrIMmGWHeU5EBpJ) | 3:50 | 2026-07-30 | 2026-11-07 |
 | [Ne Ikapai \(From "Oka Brundavanam"\)](https://open.spotify.com/track/7xk3RmxMrbivRAi7nyKgJr) | [Sunny \- Saketh](https://open.spotify.com/artist/7qzn1c3XJY3qcW3RdQQfRS), [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD), [Saraswati Putra Ramajogayya Sastry](https://open.spotify.com/artist/4qVlHvud9UIJTJZsRL27kk) | [Ne Ikapai \(From "Oka Brundavanam"\)](https://open.spotify.com/album/1NC9wF9fQwH4H342581Ygd) | 4:10 | 2025-06-03 | 2026-02-25 |
 | [Nee Chaaredu kalle](https://open.spotify.com/track/1c1FhPiSotMM5Rnte5jEdd) | [Armaan Malik](https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs), [Sanjana Kalmanje](https://open.spotify.com/artist/4zQpCebYLmlfG8Cw43xdtZ) | [Swathimuthyam](https://open.spotify.com/album/0Ur0R1pFXsqQmXh5sJ2TJS) | 3:46 | 2022-10-06 | 2023-04-25 |
+| [Nee Chirunavvu \(From "KING 100"\)](https://open.spotify.com/track/371S6XXnuxGRkmS04GJcnw) | [Devi Sri Prasad](https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU), [Shankar Mahadevan](https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a), [Haripriya](https://open.spotify.com/artist/1CUAEnzS0hidDnH66AUS3h), [Ramajogayya Sastry](https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W) | [Nee Chirunavvu \(From "KING 100"\)](https://open.spotify.com/album/6eLAm28zjKAAZ3Gys0nYyQ) | 3:43 | 2026-12-28 |  |
 | [Nee Jathai](https://open.spotify.com/track/3vl82UXmY4KEk8cYc8Qq8i) | [Mickey J\. Meyer](https://open.spotify.com/artist/0WiZi3Q419nMpAQEqfBCbk), [Nakul Abhyankar](https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD), [Elvya](https://open.spotify.com/artist/7nsHwDfvq2CVqfC2jt3Z9N) | [Gandeevadhari Arjuna \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5AeyZe923QisS2s9VyDIs3) | 3:54 | 2023-09-21 | 2024-11-29 |
 | [Nee Jathai](https://open.spotify.com/track/5tnfQ6duDT5puWQgXdM3iu) | [Nakul Abhyankar](https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD), [Elvya](https://open.spotify.com/artist/7nsHwDfvq2CVqfC2jt3Z9N), [Rehman](https://open.spotify.com/artist/6rcVCXZM8jdsftTbGBSec9) | [Gandeevadhari Arjuna \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4GEBKVxYcebjsTSQOndDym) | 3:54 | 2023-07-31 | 2024-04-19 |
 | [Nee Jathai \(From "Gandeevadhari Arjuna"\)](https://open.spotify.com/track/0ry4f3o6KJepgV4h0Gk0uU) | [Nakul Abhyankar](https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD), [Elvya](https://open.spotify.com/artist/7nsHwDfvq2CVqfC2jt3Z9N), [Mickey J\. Meyer](https://open.spotify.com/artist/0WiZi3Q419nMpAQEqfBCbk) | [Nee Jathai \(From "Gandeevadhari Arjuna"\)](https://open.spotify.com/album/5ltlurSDn7vHYxW38jpZQX) | 3:54 | 2023-07-31 | 2023-08-02 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2aGYZW.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,791 likes - 49 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,793 likes - 49 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2aGYZW.md) - [plain]
 | 9 | [NO BAD DAYS \(feat\. Collett\)](https://open.spotify.com/track/5C8ySsx3AT121g24uYR823) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY), [Collett](https://open.spotify.com/artist/6u079TgFSFrxtv8iqq0Zn9) | [BEN](https://open.spotify.com/album/6K5RX7xasf8WdeQjapsThS) | 2:53 |
 | 10 | [White Walls \(feat\. ScHoolboy Q & Hollis\)](https://open.spotify.com/track/1o1Pny4JcE3LdUBeBedbm6) | [Macklemore & Ryan Lewis](https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC), [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY), [Ryan Lewis](https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1), [Hollis](https://open.spotify.com/artist/28KOnhhvUnyvgRNXEQ41WL), [ScHoolboy Q](https://open.spotify.com/artist/5IcR3N7QB1j6KBL8eImZ8m) | [The Heist](https://open.spotify.com/album/5QWHes9ODwn42DHTifGkXd) | 3:40 |
 | 11 | [These Days \(feat\. Jess Glynne, Macklemore & Dan Caplen\) \- Acoustic](https://open.spotify.com/track/0qynC1yRTNWI7JEsKV9dwg) | [Rudimental](https://open.spotify.com/artist/4WN5naL3ofxrVBgFpguzKo), [Jess Glynne](https://open.spotify.com/artist/4ScCswdRlyA23odg9thgIO), [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY), [Dan Caplen](https://open.spotify.com/artist/2U3FuHYvL3vhkbDAXm24Ep) | [These Days \(feat\. Jess Glynne, Macklemore & Dan Caplen\) \[Acoustic\]](https://open.spotify.com/album/5Q41hlQpul1txWWurdTHtY) | 3:32 |
-| 12 | [Where's our love](https://open.spotify.com/track/6AY5CGFIlmUSFGhz3b7rXX) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [Where's our love](https://open.spotify.com/album/6ooTcopS5BYCcQjakxP3O5) | 3:57 |
-| 13 | [And We Danced \(feat\. Ziggy Stardust\)](https://open.spotify.com/track/1FCQEg7wOK9IIBuxx63krr) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [The Unplanned Mixtape](https://open.spotify.com/album/0Oy5pcr8Ijx4TqNn9AbC2k) | 4:06 |
+| 12 | [And We Danced \(feat\. Ziggy Stardust\)](https://open.spotify.com/track/1FCQEg7wOK9IIBuxx63krr) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [The Unplanned Mixtape](https://open.spotify.com/album/0Oy5pcr8Ijx4TqNn9AbC2k) | 4:06 |
+| 13 | [Where's our love](https://open.spotify.com/track/6AY5CGFIlmUSFGhz3b7rXX) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [Where's our love](https://open.spotify.com/album/6ooTcopS5BYCcQjakxP3O5) | 3:57 |
 | 14 | [Wing$](https://open.spotify.com/track/2NywFcoD8G4U5SyIh8CWQ3) | [Macklemore & Ryan Lewis](https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC), [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY), [Ryan Lewis](https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1) | [The Heist](https://open.spotify.com/album/5QWHes9ODwn42DHTifGkXd) | 4:59 |
 | 15 | [CHANT \(feat\. Tones And I\)](https://open.spotify.com/track/7ICMhHYyv1vM3S1XzcEFIq) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY), [Tones And I](https://open.spotify.com/artist/2NjfBq1NflQcKSeiDooVjY) | [BEN](https://open.spotify.com/album/6K5RX7xasf8WdeQjapsThS) | 4:30 |
 | 16 | [HIND'S HALL](https://open.spotify.com/track/1zOgXnODZUp87IGbF3b8YB) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [HIND'S HALL](https://open.spotify.com/album/5sufLQAlJG3TnaZ1EgfqzB) | 2:48 |
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2aGYZW.md) - [plain]
 | 48 | [FDT \- Pt\. 2](https://open.spotify.com/track/6ZcCLhMqQEZEzsDhhS767O) | [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY), [G\-Eazy](https://open.spotify.com/artist/02kJSzxNuaWGqwubyUba0Z), [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [FDT \(Pt\. 2\)](https://open.spotify.com/album/7It7smBGs7Ie1KS2iYtKP5) | 3:42 |
 | 49 | [American](https://open.spotify.com/track/5m4X2HQ0eiviwuKPoREanT) | [Macklemore](https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY) | [The Unplanned Mixtape](https://open.spotify.com/album/0Oy5pcr8Ijx4TqNn9AbC2k) | 4:13 |
 
-Snapshot ID: `ay8DgAAAAACSudkfUi8hbn/myaFLkTn3`
+Snapshot ID: `azBVAAAAAABdPhoxm+N+NrLpJEGfi/rk`

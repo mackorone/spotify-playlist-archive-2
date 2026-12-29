@@ -2301,6 +2301,24 @@
     },
     {
       "album": {
+        "name": "Forgive",
+        "url": "https://open.spotify.com/album/5QzSB5uPwVyO4p1rWIcJWK"
+      },
+      "artists": [
+        {
+          "name": "Steve Savona",
+          "url": "https://open.spotify.com/artist/6rAe22PokGFy56zGwBJOfj"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194791,
+      "name": "Forgive",
+      "url": "https://open.spotify.com/track/2Sfru67sEk1B2lT7nGDL0M"
+    },
+    {
+      "album": {
         "name": "Fragile Prism",
         "url": "https://open.spotify.com/album/1kTkMQGBdJIakc60LY1PBK"
       },

@@ -1763,6 +1763,24 @@
     },
     {
       "album": {
+        "name": "\u9280\u6cb3\u9244\u9053999",
+        "url": "https://open.spotify.com/album/2nkL2KXEMdQOaxJOOmJdAm"
+      },
+      "artists": [
+        {
+          "name": "Godiego",
+          "url": "https://open.spotify.com/artist/7agr01GMFpbX5ie9UsTGxe"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209373,
+      "name": "\u9280\u6cb3\u9244\u9053999",
+      "url": "https://open.spotify.com/track/2eTFeq3uicvq8wzG00JMQx"
+    },
+    {
+      "album": {
         "name": "\u9650\u754c\u7a81\u7834\u00d7\u30b5\u30d0\u30a4\u30d0\u30fc",
         "url": "https://open.spotify.com/album/2W0ziDXUUQ3FLV54fR5Vtd"
       },
@@ -1918,7 +1936,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 255906,
       "name": "\uff0a\u301c\u30a2\u30b9\u30bf\u30ea\u30b9\u30af\u301c",
       "url": "https://open.spotify.com/track/6MKOd8KDFzwpu8Vz6ccZU5"

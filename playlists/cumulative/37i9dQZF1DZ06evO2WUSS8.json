@@ -460,10 +460,32 @@
       ],
       "date_added": "2026-03-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 184653,
       "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]",
       "url": "https://open.spotify.com/track/25jdAC3wA5yiwKkGD1n7t2"
+    },
+    {
+      "album": {
+        "name": "HOPE!!",
+        "url": "https://open.spotify.com/album/1ANlmz2IgU9ZlPbCy3tjze"
+      },
+      "artists": [
+        {
+          "name": "Angelique Kidjo",
+          "url": "https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M"
+        },
+        {
+          "name": "Ayra Starr",
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184653,
+      "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]",
+      "url": "https://open.spotify.com/track/2jSymbvzDmLL8shgGheyHe"
     },
     {
       "album": {
@@ -486,6 +508,24 @@
     {
       "album": {
         "name": "Oremi",
+        "url": "https://open.spotify.com/album/7954GVHRRQXpjKh57sSyg6"
+      },
+      "artists": [
+        {
+          "name": "Angelique Kidjo",
+          "url": "https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270800,
+      "name": "Babalao",
+      "url": "https://open.spotify.com/track/1MSOWFEvwQUqHASkzBpzAv"
+    },
+    {
+      "album": {
+        "name": "Oremi",
         "url": "https://open.spotify.com/album/5qmp5Q8tcg2VIJ5mVctnAC"
       },
       "artists": [
@@ -496,7 +536,7 @@
       ],
       "date_added": "2024-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 271600,
       "name": "Babalao",
       "url": "https://open.spotify.com/track/4CF0LLqXowkZNTEgqT4Bbp"
@@ -2856,10 +2896,28 @@
       ],
       "date_added": "2021-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 253373,
       "name": "Olofoofo",
       "url": "https://open.spotify.com/track/394xrmhtbDhnh682wbPJgk"
+    },
+    {
+      "album": {
+        "name": "Black Ivory Soul",
+        "url": "https://open.spotify.com/album/0emSHfQ64wlmh1ziOAw11K"
+      },
+      "artists": [
+        {
+          "name": "Angelique Kidjo",
+          "url": "https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253640,
+      "name": "Olofoofo",
+      "url": "https://open.spotify.com/track/6wUNTB1CG8XgqlWJBD1lZd"
     },
     {
       "album": {
@@ -4106,6 +4164,24 @@
     {
       "album": {
         "name": "Oremi",
+        "url": "https://open.spotify.com/album/7954GVHRRQXpjKh57sSyg6"
+      },
+      "artists": [
+        {
+          "name": "Angelique Kidjo",
+          "url": "https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229273,
+      "name": "Voodoo Child (Slight Return)",
+      "url": "https://open.spotify.com/track/4pLoLxP6NkiLxF2o6g80yI"
+    },
+    {
+      "album": {
+        "name": "Oremi",
         "url": "https://open.spotify.com/album/5qmp5Q8tcg2VIJ5mVctnAC"
       },
       "artists": [
@@ -4116,7 +4192,7 @@
       ],
       "date_added": "2021-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 229293,
       "name": "Voodoo Child (Slight Return)",
       "url": "https://open.spotify.com/track/58dd55dzYZDoXVZgBlHbIR"

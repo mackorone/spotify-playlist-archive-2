@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KAyJZfh4Qa.md) - [plain]
 
 > it's just one of those days w/ Holidays in United States
 
-[Spotify](https://open.spotify.com/user/spotify) - 88,629 likes - 100 songs - 5 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 88,656 likes - 100 songs - 5 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,18 +42,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KAyJZfh4Qa.md) - [plain]
 | 32 | [☆](https://open.spotify.com/track/5tzeDjeYABVIID080J7n48) | [midwest post death](https://open.spotify.com/artist/1G4lauWpAdJZAfRsNkBh6h) | [past curfew](https://open.spotify.com/album/0PNzzDbgIV0CjDtx9WJamZ) | 1:22 |
 | 33 | [And a Big Load](https://open.spotify.com/track/5mxDaiHCQ4btY3slwG5l5b) | [Hot Mulligan](https://open.spotify.com/artist/1lKZzN2d4IqiEYxyECIEHI) | [And a Big Load](https://open.spotify.com/album/6johubE9tj9mVKstuoxUtx) | 2:53 |
 | 34 | [My Chair](https://open.spotify.com/track/3fb9f1lEBgOBE8rQcl5V44) | [Racecourse](https://open.spotify.com/artist/3kqBqarOm3KKPkElP9yPAB) | [July, December](https://open.spotify.com/album/6czdZb41UZqY7bP7IGEGpq) | 3:46 |
-| 35 | [maybe it's me](https://open.spotify.com/track/3IQ6lvRicxZpI3AhQaGPI5) | [Four Year Strong](https://open.spotify.com/artist/0qqxspZOkbN00bu6DaRIrn) | [analysis paralysis](https://open.spotify.com/album/2jzXbszHtup7moVaOEbjU4) | 3:38 |
+| 35 | [some kind of necromancer](https://open.spotify.com/track/713LDNkag733I6sKVT49p4) | [Tiger Really](https://open.spotify.com/artist/7v1sBydqFkxYzy93nQpqJx) | [mayfly daydream](https://open.spotify.com/album/10RI1a4An0kJObybZBHyu1) | 3:20 |
 | 36 | [I Only Let You Down Now](https://open.spotify.com/track/2paGtGSGmvg24yEf6z4rVX) | [Ben Quad](https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE) | [I Only Let You Down Now](https://open.spotify.com/album/54jVCGB1tNcY9LGIPLWKQD) | 3:18 |
-| 37 | [some kind of necromancer](https://open.spotify.com/track/713LDNkag733I6sKVT49p4) | [Tiger Really](https://open.spotify.com/artist/7v1sBydqFkxYzy93nQpqJx) | [mayfly daydream](https://open.spotify.com/album/10RI1a4An0kJObybZBHyu1) | 3:20 |
+| 37 | [maybe it's me](https://open.spotify.com/track/3IQ6lvRicxZpI3AhQaGPI5) | [Four Year Strong](https://open.spotify.com/artist/0qqxspZOkbN00bu6DaRIrn) | [analysis paralysis](https://open.spotify.com/album/2jzXbszHtup7moVaOEbjU4) | 3:38 |
 | 38 | [Ghost](https://open.spotify.com/track/4GqHGnx1MqL8z1KyTIIwW4) | [Tigers Jaw](https://open.spotify.com/artist/0tLaqkKW7K6tc3QF9SM0M8) | [Lost on You](https://open.spotify.com/album/7cK2pTXJcIC0j12IqTSip2) | 2:29 |
 | 39 | [know you know me better](https://open.spotify.com/track/70pWmkmNaqWlguxTrj2vrU) | [Oso Oso](https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD) | [an exchange of information](https://open.spotify.com/album/6dBqqCPNxtdUOJQHfYOycU) | 4:14 |
 | 40 | [Am I Dumb?](https://open.spotify.com/track/3jQP2YaMf5Euju537LIUEJ) | [Leisure Hour](https://open.spotify.com/artist/6vkFadDv74nN00rZRrVbrN) | [Am I Dumb?](https://open.spotify.com/album/2MHch5irOV6VDuAMUmGGNT) | 2:29 |
 | 41 | [Where Blue Light Blooms](https://open.spotify.com/track/5JK1baqYwbfNQaLkwaLEdX) | [Origami Angel](https://open.spotify.com/artist/0cmSXx965Hnm6fP42oW6vY) | [Feeling Not Found](https://open.spotify.com/album/4tljXNTOiaHaXiKMhqLdyj) | 3:20 |
 | 42 | [Pinhole Blanket Sun](https://open.spotify.com/track/5JaWbRRqylF6OeBHlLymla) | [gingerbee](https://open.spotify.com/artist/4Qbxl6JsnUViVB7QmNjoH0) | [Apiary](https://open.spotify.com/album/09cVN2phRh84MiWZ7lszU4) | 2:57 |
 | 43 | [Sleep Paralysis](https://open.spotify.com/track/4N1KOZPKP7cOHaIE2YguCa) | [Palette Knife](https://open.spotify.com/artist/2NjNeRA9xtah9fJGCQOxNf) | [Keyframe](https://open.spotify.com/album/0KOUxstr7lkocrk2Rq0LVr) | 3:04 |
-| 44 | [Stressed Out](https://open.spotify.com/track/2Y6HzhgSjYWeTO61VSHpl5) | [Savings](https://open.spotify.com/artist/0rwySd43RW6Pq9QDfaGeLb) | [Stressed Out](https://open.spotify.com/album/2YG4p63IcJhVJgnkwEdq2u) | 3:08 |
-| 45 | [No Control](https://open.spotify.com/track/1o80CRxx5nH0SlzMaTBuUF) | [Sweet Pill](https://open.spotify.com/artist/0fNyhBvhR5Xw6s0EYQewUa) | [Still There’s a Glow](https://open.spotify.com/album/6Xx2GugbRprNzLpleBpepd) | 3:01 |
-| 46 | [Guitar Center](https://open.spotify.com/track/5ytEXPu0bAHSiOImV7t6Gg) | [cutting up the elephant](https://open.spotify.com/artist/1GcsFGc8TWpvMzFqCkthEA) | [cutting up the elephant](https://open.spotify.com/album/1Of85FKx9Ph5oyU9olWTVp) | 2:53 |
+| 44 | [Guitar Center](https://open.spotify.com/track/5ytEXPu0bAHSiOImV7t6Gg) | [cutting up the elephant](https://open.spotify.com/artist/1GcsFGc8TWpvMzFqCkthEA) | [cutting up the elephant](https://open.spotify.com/album/1Of85FKx9Ph5oyU9olWTVp) | 2:53 |
+| 45 | [Stressed Out](https://open.spotify.com/track/2Y6HzhgSjYWeTO61VSHpl5) | [Savings](https://open.spotify.com/artist/0rwySd43RW6Pq9QDfaGeLb) | [Stressed Out](https://open.spotify.com/album/2YG4p63IcJhVJgnkwEdq2u) | 3:08 |
+| 46 | [No Control](https://open.spotify.com/track/1o80CRxx5nH0SlzMaTBuUF) | [Sweet Pill](https://open.spotify.com/artist/0fNyhBvhR5Xw6s0EYQewUa) | [Still There’s a Glow](https://open.spotify.com/album/6Xx2GugbRprNzLpleBpepd) | 3:01 |
 | 47 | [Pretty](https://open.spotify.com/track/3ukA6PpqkEgQIJqXiNsOJp) | [Harrison Gordon](https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV) | [BLISS](https://open.spotify.com/album/1pJwxjT7wAcMaDa62sKHJ9) | 3:00 |
 | 48 | [24\-03\-04\_Birthday\_B4](https://open.spotify.com/track/47EzUBmFHiOMOKI4iPexxJ) | [Prince Daddy & the Hyena](https://open.spotify.com/artist/3EYgeLZ0vtVHKkUL26Eu49) | [Hotwire Trip Switch](https://open.spotify.com/album/5z68AQ3ZBayUARBTox2qk1) | 2:01 |
 | 49 | [Best of Me](https://open.spotify.com/track/7MTxtfO118TI2mEVvajOAR) | [Slow Joy](https://open.spotify.com/artist/5p119sPXEyp2exxbpInGqL) | [Esteban Flores](https://open.spotify.com/album/2FXxV895d9eOptfxtZsidl) | 3:10 |
@@ -77,8 +77,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KAyJZfh4Qa.md) - [plain]
 | 67 | [Taking Inventory Of A Frozen Lake](https://open.spotify.com/track/6qEhqLzsiYzipyTdOR0YKe) | [Thursday](https://open.spotify.com/artist/61awhbNK16ku1uQyXRsQj5) | [Taking Inventory Of A Frozen Lake](https://open.spotify.com/album/0UvHCTESDa8zKUFDIDsW8u) | 4:17 |
 | 68 | [Dusty](https://open.spotify.com/track/6ixVpkrFvgd7EPVTLVXwwn) | [TRSH](https://open.spotify.com/artist/5Sc8WcS3n1oX5iSGlXD2j9) | [Dusty](https://open.spotify.com/album/0aQlTOObqjOaKo7FYopRi5) | 2:33 |
 | 69 | [Dirty Mirror Selfie](https://open.spotify.com/track/0k51vsfx9ard3xN3dXyzQI) | [Origami Angel](https://open.spotify.com/artist/0cmSXx965Hnm6fP42oW6vY) | [Dirty Mirror Selfie / Where Blue Light Blooms](https://open.spotify.com/album/2l8tR5Q0mToBh2I2U6D0w4) | 3:37 |
-| 70 | [Goodbye, Columbus](https://open.spotify.com/track/2qtbSxZOoJyoxZSfnlCM4V) | [Form Affinity](https://open.spotify.com/artist/0orFu8YKJg9dqJRyVFxU1Z) | [Needling](https://open.spotify.com/album/68oGDNFhfrLaMXBpWEaYUs) | 2:55 |
-| 71 | [Easily Undone](https://open.spotify.com/track/6AgYRZ8emI2qW25JAS3vPA) | [Macseal](https://open.spotify.com/artist/1b1pwTnc2DJVXGy8pniShT) | [Permanent Repeat](https://open.spotify.com/album/3q7K3RDedlfLfHZAxGJCLK) | 3:39 |
+| 70 | [Easily Undone](https://open.spotify.com/track/6AgYRZ8emI2qW25JAS3vPA) | [Macseal](https://open.spotify.com/artist/1b1pwTnc2DJVXGy8pniShT) | [Permanent Repeat](https://open.spotify.com/album/3q7K3RDedlfLfHZAxGJCLK) | 3:39 |
+| 71 | [Goodbye, Columbus](https://open.spotify.com/track/2qtbSxZOoJyoxZSfnlCM4V) | [Form Affinity](https://open.spotify.com/artist/0orFu8YKJg9dqJRyVFxU1Z) | [Needling](https://open.spotify.com/album/68oGDNFhfrLaMXBpWEaYUs) | 2:55 |
 | 72 | [Now Yr Calling Me Baby](https://open.spotify.com/track/6nOrl4RgyvPCaF6ZWiNx4V) | [Alien Boy](https://open.spotify.com/artist/65vqyT3OjG2zvb3cO1s44j) | [Rearrange My Mind](https://open.spotify.com/album/58WYQfF84BzVY18WH2TTbn) | 4:09 |
 | 73 | [It Was Real To Me](https://open.spotify.com/track/0frCZbVGC6kdgLGYOewWMz) | [Mokita](https://open.spotify.com/artist/3sKeaby6GMSJWgYueZaSjE), [Dashboard Confessional](https://open.spotify.com/artist/4ERtgeBbWRkFzIz6LaFCeY) | [It Was Real To Me](https://open.spotify.com/album/2VMwISn56z1TKDg8Yti2k4) | 2:46 |
 | 74 | [little pieces](https://open.spotify.com/track/6edMmG3Ru1pfHSheSYVuha) | [Have Mercy](https://open.spotify.com/artist/2UvzehEVGcYTPKNwJSZ2kM) | [the loneliest place i've ever been](https://open.spotify.com/album/48BSCKNHfBxveLMd2KtSSO) | 4:02 |
@@ -92,9 +92,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KAyJZfh4Qa.md) - [plain]
 | 82 | [Mike Nolan’s Long Weekend ft\. Dom Fox](https://open.spotify.com/track/2lTwwQcnBQlh0d4Ipshbkl) | [Free Throw](https://open.spotify.com/artist/49b68DLRK5eCbtJf7Xx4Cc), [Bad Luck.](https://open.spotify.com/artist/4Hjb6XIYNt5Qkokl30luY9) | [Mike Nolan’s Long Weekend ft\. Dom Fox](https://open.spotify.com/album/1jvuSRYOav8yv5GndOekAJ) | 3:34 |
 | 83 | [Cooler](https://open.spotify.com/track/2cdoxlerkmCNrwfCpxtXHj) | [Sincere Engineer](https://open.spotify.com/artist/5l1QyUoZFlqTKJ1NrbCTu1) | [Cooler](https://open.spotify.com/album/09u6OZ2HbGNibfg7IaYb2V) | 3:17 |
 | 84 | [the CIA](https://open.spotify.com/track/71VFHN459tdGGWOLpMdYMi) | [glass beach](https://open.spotify.com/artist/4gHs8pWsgZpndQZKs6QVRH) | [the CIA](https://open.spotify.com/album/1zGMd5eXQY9rPrXL0tVeEe) | 4:42 |
-| 85 | [One Day At A Time](https://open.spotify.com/track/4sOe8FOLNFEYrP3u4xEpsq) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [One Day At A Time](https://open.spotify.com/album/5oEivM3tC7p1dcF133azNT) | 3:13 |
-| 86 | [I Can't Buy You Flowers](https://open.spotify.com/track/4LgPvTelc3Ic4Rt7XKENmi) | [Have Mercy](https://open.spotify.com/artist/2UvzehEVGcYTPKNwJSZ2kM) | [I Can't Buy You Flowers](https://open.spotify.com/album/30aNU2tE49KbrgCV0ZhpoD) | 3:24 |
-| 87 | [D.R.E.A.M\. \(Depression Ruins Everything Around Me\)](https://open.spotify.com/track/4PIdO6b98egzf3nTFDWjRI) | [Tired Radio](https://open.spotify.com/artist/6im3GUuYNQtmULnJgTuEpk) | [D.R.E.A.M\. \(Depression Ruins Everything Around Me\)](https://open.spotify.com/album/0Fx8RE2nenb0q2EPGpPMWm) | 3:27 |
+| 85 | [D.R.E.A.M\. \(Depression Ruins Everything Around Me\)](https://open.spotify.com/track/4PIdO6b98egzf3nTFDWjRI) | [Tired Radio](https://open.spotify.com/artist/6im3GUuYNQtmULnJgTuEpk) | [D.R.E.A.M\. \(Depression Ruins Everything Around Me\)](https://open.spotify.com/album/0Fx8RE2nenb0q2EPGpPMWm) | 3:27 |
+| 86 | [One Day At A Time](https://open.spotify.com/track/4sOe8FOLNFEYrP3u4xEpsq) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [One Day At A Time](https://open.spotify.com/album/5oEivM3tC7p1dcF133azNT) | 3:13 |
+| 87 | [I Can't Buy You Flowers](https://open.spotify.com/track/4LgPvTelc3Ic4Rt7XKENmi) | [Have Mercy](https://open.spotify.com/artist/2UvzehEVGcYTPKNwJSZ2kM) | [I Can't Buy You Flowers](https://open.spotify.com/album/30aNU2tE49KbrgCV0ZhpoD) | 3:24 |
 | 88 | [Big\-Box Store Heart](https://open.spotify.com/track/1bsQdpUK4Br6sWYC08iRmZ) | [Prince Daddy & the Hyena](https://open.spotify.com/artist/3EYgeLZ0vtVHKkUL26Eu49) | [Big\-Box Store Heart](https://open.spotify.com/album/75mVfcdDcjhv79ZfZcc8MM) | 3:35 |
 | 89 | [Nobody’s](https://open.spotify.com/track/609A6oa4P6iD0YY8cxNeMU) | [Touché Amoré](https://open.spotify.com/artist/16QCJENzcdhwka9bTKYMVB) | [Nobody’s](https://open.spotify.com/album/46e2HEQghpFuXNVHTNz6hT) | 2:15 |
 | 90 | [the country club](https://open.spotify.com/track/3XZzkDZH6p4VjJU0qmxsgl) | [Oso Oso](https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD) | [life till bones](https://open.spotify.com/album/3vT9PayicuM9sEo0tONUmS) | 2:59 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KAyJZfh4Qa.md) - [plain]
 | 99 | [Absolute Bloom](https://open.spotify.com/track/2J2NIgMvtnIStg1ZfCiEjm) | [Higher Power](https://open.spotify.com/artist/6yv0Vd63iiAaW4665Cs9vT) | [Absolute Bloom](https://open.spotify.com/album/5b6msyAHAio8tzWXOaYQsW) | 3:25 |
 | 100 | [C.A.S.E.Y](https://open.spotify.com/track/4ntOjUIBQDpFURoAv7FSPR) | [Kaonashi](https://open.spotify.com/artist/60Zpxsk0QxhPEyyvWfSv0I) | [A Second Chance At Forever: The Brilliant Lies From Casey Diamond](https://open.spotify.com/album/1MIEzJjXjy2drjNZSU48Nc) | 3:11 |
 
-Snapshot ID: `AAAAAAFqloVkz2fKnJAD8MFmgn5/bjUI`
+Snapshot ID: `AAAAAEvG46yRCtWrJZ9WEilUUjOmZ30r`

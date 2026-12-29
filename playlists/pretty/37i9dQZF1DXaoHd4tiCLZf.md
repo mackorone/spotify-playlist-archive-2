@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaoHd4tiCLZf.md) - [plain]
 
 > 'We'll always have Emily in Paris.’ Listen to the music from Emily in Paris, now streaming on Netflix.
 
-[Spotify](https://open.spotify.com/user/spotify) - 278,112 likes - 286 songs - 16 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 278,808 likes - 286 songs - 16 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -295,4 +295,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaoHd4tiCLZf.md) - [plain]
 | 285 | [Good for Me \- Radio Edit](https://open.spotify.com/track/1NLLRTfUS2cBwkQ6ErGJh0) | [Pallace](https://open.spotify.com/artist/1W0VIll9eNi5EiZTRcyYFk), [Emma Hoet](https://open.spotify.com/artist/2XPd4InVAVACQRNm6DLIz9) | [Good for Me](https://open.spotify.com/album/1R2XcZUtTZZrrQTifxFRb7) | 2:44 |
 | 286 | [Dynamite \- from "Emily in Paris" Soundtrack](https://open.spotify.com/track/2kWMnHc8iORF5b8BctKxpU) | [Ashley Park](https://open.spotify.com/artist/59QZR94fPLVcOx2sWEk7xn) | [Dynamite \(from "Emily in Paris" Soundtrack\)](https://open.spotify.com/album/2XEBvWxf5c5LQwAJTINM7Q) | 2:02 |
 
-Snapshot ID: `AAAAAIVkXiBBbhI+vxDCVfjvJZYL9lRM`
+Snapshot ID: `AAAAAIltiY7B3er3BG5mY+XSBm+cV0rN`

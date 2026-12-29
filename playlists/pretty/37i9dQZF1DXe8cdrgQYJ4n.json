@@ -1,12 +1,12 @@
 {
   "description": "Single and thriving. Confidence-boosting K-pop tracks for loving yourself. \ud63c\uc790\uc5ec\ub3c4 \ube5b\ub098\ub294 \ub098\ub97c \uc704\ud574, \uc790\uc2e0\uac10\uc744 \ub192\uc5ec\uc8fc\ub294 \uc74c\uc545\uc744 \ub4e4\uc5b4\ubcf4\uc138\uc694.",
-  "num_followers": 21377,
+  "num_followers": 21381,
   "original_name": "self-love club",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP/26qgDkhONoNfWz/120D+pfjAA",
+  "snapshot_id": "AAAAAGHzmVwgs297zeRIX3/+oHXUt9v/",
   "tracks": [
     {
       "added_at": "2026-12-09 04:32:18",
@@ -383,22 +383,6 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
-        "name": "CRAZY",
-        "url": "https://open.spotify.com/album/538vEfAgLJ6g2I8ubuOlap"
-      },
-      "artists": [
-        {
-          "name": "LE SSERAFIM",
-          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
-        }
-      ],
-      "duration_ms": 170315,
-      "name": "Pierrot",
-      "url": "https://open.spotify.com/track/411fZBnpfU4eIDIZmDKswx"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
         "name": "Hello Bitches",
         "url": "https://open.spotify.com/album/1pu6aEuAKBdTdQLSbfBNTG"
       },
@@ -411,6 +395,22 @@
       "duration_ms": 178177,
       "name": "Hello Bitches",
       "url": "https://open.spotify.com/track/72ysGFB4mZTgQsPqN9PzPS"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
+        "name": "CRAZY",
+        "url": "https://open.spotify.com/album/538vEfAgLJ6g2I8ubuOlap"
+      },
+      "artists": [
+        {
+          "name": "LE SSERAFIM",
+          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
+        }
+      ],
+      "duration_ms": 170315,
+      "name": "Pierrot",
+      "url": "https://open.spotify.com/track/411fZBnpfU4eIDIZmDKswx"
     },
     {
       "added_at": "2026-12-09 04:32:18",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
-        "name": "ANTIFRAGILE",
-        "url": "https://open.spotify.com/album/3u0ggfmK0vjuHMNdUbtaa9"
-      },
-      "artists": [
-        {
-          "name": "LE SSERAFIM",
-          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
-        }
-      ],
-      "duration_ms": 156354,
-      "name": "Good Parts (when the quality is bad but I am)",
-      "url": "https://open.spotify.com/track/1sZBzYhrQG40zcSuKkI93c"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
         "name": "Rich Man - The 6th Mini Album",
         "url": "https://open.spotify.com/album/7Frk59MgpJw7bDixiMCr49"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 197578,
       "name": "Rich Man",
       "url": "https://open.spotify.com/track/53xn9j8QEj4RBJa1MlYqFy"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
+        "name": "ANTIFRAGILE",
+        "url": "https://open.spotify.com/album/3u0ggfmK0vjuHMNdUbtaa9"
+      },
+      "artists": [
+        {
+          "name": "LE SSERAFIM",
+          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
+        }
+      ],
+      "duration_ms": 156354,
+      "name": "Good Parts (when the quality is bad but I am)",
+      "url": "https://open.spotify.com/track/1sZBzYhrQG40zcSuKkI93c"
     },
     {
       "added_at": "2026-12-09 04:32:18",

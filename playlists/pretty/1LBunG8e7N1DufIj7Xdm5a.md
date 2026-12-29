@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,645 songs - 13 day 3 hr 47 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,650 songs - 13 day 4 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5653,5 +5653,10 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5643 | [MY DREAMS WILL COME ALIVE](https://open.spotify.com/track/5PPIvRA04iTHMXoADgL6cl) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [MY DREAMS WILL COME ALIVE](https://open.spotify.com/album/5d39HcG7pY6PCRELcGYUUY) | 2:32 |
 | 5644 | [Ventitré](https://open.spotify.com/track/1euMTXxnz8cdUwnLKnJRn1) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Ventitré](https://open.spotify.com/album/2qItIzqXnnT3dW4Iiv0Au1) | 3:06 |
 | 5645 | [Este Diciembre](https://open.spotify.com/track/15j6SljYTq9jGRWM6SOUIQ) | [The Samu](https://open.spotify.com/artist/1hyzQSk08cK1aPlEKx5dOP) | [Este Diciembre](https://open.spotify.com/album/06VgVIcwXUb0EAZtKemwtG) | 2:28 |
+| 5646 | [Este Diciembre](https://open.spotify.com/track/15j6SljYTq9jGRWM6SOUIQ) | [The Samu](https://open.spotify.com/artist/1hyzQSk08cK1aPlEKx5dOP) | [Este Diciembre](https://open.spotify.com/album/06VgVIcwXUb0EAZtKemwtG) | 2:28 |
+| 5647 | [Chica Saudade](https://open.spotify.com/track/351XciqTe9cQ26gglBEXNI) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 2:55 |
+| 5648 | [Splash\-And\-Go](https://open.spotify.com/track/71nNzoqyPKuyrICMTbaXnH) | [George Bacan](https://open.spotify.com/artist/1hsiZ1ezoIGPu8BdXX0MX0) | [Splash\-And\-Go](https://open.spotify.com/album/5qAN1MuaNNNGz7xJO6Cj65) | 3:31 |
+| 5649 | [Don\`t Leave](https://open.spotify.com/track/27tjYtnlcNJx1mEUBNIW89) | [Frode Møller](https://open.spotify.com/artist/5r3LiRT8ytsGdckgx8hJwo) | [Don\`t Leave](https://open.spotify.com/album/5gOMmKWx1ximfBeKyr6Q9j) | 3:43 |
+| 5650 | [Sconosciuto](https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sconosciuto](https://open.spotify.com/album/6EDEJE0Eu5VKG71RI14REb) | 4:24 |
 
-Snapshot ID: `AAALdyTzQ+4JC03cjADQsb7Xh4c9U4Pk`
+Snapshot ID: `AAALfI+Cv2jYoT/WYsKoPXWqQS3IG22B`

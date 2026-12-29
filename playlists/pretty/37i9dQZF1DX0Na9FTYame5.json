@@ -1,12 +1,12 @@
 {
   "description": "Deutschrap f\u00fcr die emotions. Cover: Mucco",
-  "num_followers": 567535,
+  "num_followers": 567516,
   "original_name": "Rap in deep",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHSVeEhyxkBjL1BoVs3aZxH2x+pO",
+  "snapshot_id": "AAAAAPwPJ65b/aQ2At9qEBOHqGIQCHbf",
   "tracks": [
     {
       "added_at": "2026-12-21 15:50:44",
@@ -183,8 +183,8 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Deine Schuld",
-        "url": "https://open.spotify.com/album/6HdGRqIKZb8ewfktYPKpvC"
+        "name": "LICHTER AUS",
+        "url": "https://open.spotify.com/album/2QwVedRQawAlOOhPPWUNoS"
       },
       "artists": [
         {
@@ -192,13 +192,13 @@
           "url": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
         },
         {
-          "name": "Farin Urlaub",
-          "url": "https://open.spotify.com/artist/1MfMEINKi23iSLoLcLVGRy"
+          "name": "Miksu / Macloud",
+          "url": "https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU"
         }
       ],
-      "duration_ms": 203921,
-      "name": "Deine Schuld",
-      "url": "https://open.spotify.com/track/1pTJbkfmL8TLVJoClM9vHB"
+      "duration_ms": 203066,
+      "name": "LICHTER AUS",
+      "url": "https://open.spotify.com/track/4mVhmpRtHuzMFJlU3an4eG"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -275,8 +275,8 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "LICHTER AUS",
-        "url": "https://open.spotify.com/album/2QwVedRQawAlOOhPPWUNoS"
+        "name": "Deine Schuld",
+        "url": "https://open.spotify.com/album/6HdGRqIKZb8ewfktYPKpvC"
       },
       "artists": [
         {
@@ -284,13 +284,13 @@
           "url": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
         },
         {
-          "name": "Miksu / Macloud",
-          "url": "https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU"
+          "name": "Farin Urlaub",
+          "url": "https://open.spotify.com/artist/1MfMEINKi23iSLoLcLVGRy"
         }
       ],
-      "duration_ms": 203066,
-      "name": "LICHTER AUS",
-      "url": "https://open.spotify.com/track/4mVhmpRtHuzMFJlU3an4eG"
+      "duration_ms": 203921,
+      "name": "Deine Schuld",
+      "url": "https://open.spotify.com/track/1pTJbkfmL8TLVJoClM9vHB"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -451,6 +451,26 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Haus ohne Fenster",
+        "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD"
+      },
+      "artists": [
+        {
+          "name": "Mucco",
+          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
+        },
+        {
+          "name": "Niyas",
+          "url": "https://open.spotify.com/artist/3vsudk9aA5Cx5JHEqpNY6k"
+        }
+      ],
+      "duration_ms": 201030,
+      "name": "Haus ohne Fenster",
+      "url": "https://open.spotify.com/track/2K8L2sCt1mUqFLA6CkitDz"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "WOKE",
         "url": "https://open.spotify.com/album/55CiMJcX0f7ry0OMs4f818"
       },
@@ -503,26 +523,6 @@
       "duration_ms": 176492,
       "name": "Wunder",
       "url": "https://open.spotify.com/track/16f4ZN6XOfrIO8fJkm28HM"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Haus ohne Fenster",
-        "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD"
-      },
-      "artists": [
-        {
-          "name": "Mucco",
-          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
-        },
-        {
-          "name": "Niyas",
-          "url": "https://open.spotify.com/artist/3vsudk9aA5Cx5JHEqpNY6k"
-        }
-      ],
-      "duration_ms": 201030,
-      "name": "Haus ohne Fenster",
-      "url": "https://open.spotify.com/track/2K8L2sCt1mUqFLA6CkitDz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -771,38 +771,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Erinnerung",
-        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        }
-      ],
-      "duration_ms": 184093,
-      "name": "Erinnerung",
-      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Lautlos",
-        "url": "https://open.spotify.com/album/1RufCOYft4nmhYXpYZQKmW"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        }
-      ],
-      "duration_ms": 173000,
-      "name": "Lautlos",
-      "url": "https://open.spotify.com/track/2Y0jnnVN1KDg8On65Rw2Hk"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "gotham",
         "url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ"
       },
@@ -823,18 +791,34 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Loser",
-        "url": "https://open.spotify.com/album/4q6XOYZLyDrLOexWA8wEWu"
+        "name": "Lautlos",
+        "url": "https://open.spotify.com/album/1RufCOYft4nmhYXpYZQKmW"
       },
       "artists": [
         {
-          "name": "Apache 207",
-          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
         }
       ],
-      "duration_ms": 216201,
-      "name": "Loser",
-      "url": "https://open.spotify.com/track/5f3DCz8dOQdTLxzh8QQuvV"
+      "duration_ms": 173000,
+      "name": "Lautlos",
+      "url": "https://open.spotify.com/track/2Y0jnnVN1KDg8On65Rw2Hk"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Erinnerung",
+        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
+      },
+      "artists": [
+        {
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
+        }
+      ],
+      "duration_ms": 184093,
+      "name": "Erinnerung",
+      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -851,6 +835,22 @@
       "duration_ms": 168000,
       "name": "weil ich anders bin.",
       "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Loser",
+        "url": "https://open.spotify.com/album/4q6XOYZLyDrLOexWA8wEWu"
+      },
+      "artists": [
+        {
+          "name": "Apache 207",
+          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
+        }
+      ],
+      "duration_ms": 216201,
+      "name": "Loser",
+      "url": "https://open.spotify.com/track/5f3DCz8dOQdTLxzh8QQuvV"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Morgen",
-        "url": "https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY"
-      },
-      "artists": [
-        {
-          "name": "KC Rebell",
-          "url": "https://open.spotify.com/artist/5p7mWeX4RlvqBCxylfiXdE"
-        }
-      ],
-      "duration_ms": 126315,
-      "name": "Morgen",
-      "url": "https://open.spotify.com/track/5AWpJyzbmfpMzJKIdTqiyk"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "ich brauch dich",
         "url": "https://open.spotify.com/album/1tpnNdKuNwIIL3AlTGWo6Q"
       },
@@ -943,6 +927,38 @@
       "duration_ms": 155357,
       "name": "ich brauch dich",
       "url": "https://open.spotify.com/track/5B7FCEtCFOyFK9OPSWilmd"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "L\u00e4cheln (Wenn ich wein)",
+        "url": "https://open.spotify.com/album/6hCpPMG7xE161VOeyWTC1r"
+      },
+      "artists": [
+        {
+          "name": "Katy B Diamond",
+          "url": "https://open.spotify.com/artist/0LZIINuynL1bpxyMFmQCq4"
+        }
+      ],
+      "duration_ms": 129705,
+      "name": "L\u00e4cheln (Wenn ich wein)",
+      "url": "https://open.spotify.com/track/6og1RW6aAL3yvikwDZry2s"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Morgen",
+        "url": "https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY"
+      },
+      "artists": [
+        {
+          "name": "KC Rebell",
+          "url": "https://open.spotify.com/artist/5p7mWeX4RlvqBCxylfiXdE"
+        }
+      ],
+      "duration_ms": 126315,
+      "name": "Morgen",
+      "url": "https://open.spotify.com/track/5AWpJyzbmfpMzJKIdTqiyk"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -971,18 +987,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "L\u00e4cheln (Wenn ich wein)",
-        "url": "https://open.spotify.com/album/6hCpPMG7xE161VOeyWTC1r"
+        "name": "Ruf mich an",
+        "url": "https://open.spotify.com/album/6TM3R2oTalQXhQ4PovMvhK"
       },
       "artists": [
         {
-          "name": "Katy B Diamond",
-          "url": "https://open.spotify.com/artist/0LZIINuynL1bpxyMFmQCq4"
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
         }
       ],
-      "duration_ms": 129705,
-      "name": "L\u00e4cheln (Wenn ich wein)",
-      "url": "https://open.spotify.com/track/6og1RW6aAL3yvikwDZry2s"
+      "duration_ms": 180000,
+      "name": "Ruf mich an",
+      "url": "https://open.spotify.com/track/2irNEyuG8VTKYnPkWcGgzi"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1003,22 +1019,6 @@
       "duration_ms": 174026,
       "name": "Die Sonne",
       "url": "https://open.spotify.com/track/1TqC60H8LMZc4Gi4M56t6m"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Ruf mich an",
-        "url": "https://open.spotify.com/album/6TM3R2oTalQXhQ4PovMvhK"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Ruf mich an",
-      "url": "https://open.spotify.com/track/2irNEyuG8VTKYnPkWcGgzi"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1231,22 +1231,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Kinder mit Kippen",
-        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
-      },
-      "artists": [
-        {
-          "name": "Paula Hartmann",
-          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
-        }
-      ],
-      "duration_ms": 213649,
-      "name": "Kinder mit Kippen",
-      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Geboren um zu leben",
         "url": "https://open.spotify.com/album/4ouPGR0UfyUeDqb56e4ray"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 168727,
       "name": "Geboren um zu leben",
       "url": "https://open.spotify.com/track/0KHSvFopZcVxNuAB7oQPDv"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Kinder mit Kippen",
+        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
+      },
+      "artists": [
+        {
+          "name": "Paula Hartmann",
+          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
+        }
+      ],
+      "duration_ms": 213649,
+      "name": "Kinder mit Kippen",
+      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1355,6 +1355,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Liebe ist ein Dieb",
+        "url": "https://open.spotify.com/album/0YF2mwA3MHC6McbmPCIhxW"
+      },
+      "artists": [
+        {
+          "name": "Kontra K",
+          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+        }
+      ],
+      "duration_ms": 191640,
+      "name": "Liebe ist ein Dieb",
+      "url": "https://open.spotify.com/track/01LYfVauZ0LlK5gok0HdTO"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "Proud",
         "url": "https://open.spotify.com/album/0VFreRGO2Az7FnMXJqxaXt"
       },
@@ -1375,22 +1391,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Liebe ist ein Dieb",
-        "url": "https://open.spotify.com/album/0YF2mwA3MHC6McbmPCIhxW"
-      },
-      "artists": [
-        {
-          "name": "Kontra K",
-          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
-        }
-      ],
-      "duration_ms": 191640,
-      "name": "Liebe ist ein Dieb",
-      "url": "https://open.spotify.com/track/01LYfVauZ0LlK5gok0HdTO"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Meilen",
         "url": "https://open.spotify.com/album/04I4jarsRUw4i2yM1dFIR0"
       },
@@ -1407,22 +1407,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Universum regelt",
-        "url": "https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh"
-      },
-      "artists": [
-        {
-          "name": "Schmyt",
-          "url": "https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb"
-        }
-      ],
-      "duration_ms": 147852,
-      "name": "H\u00f6henangst",
-      "url": "https://open.spotify.com/track/1esUHh1CO18DH1gZlrr4BO"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Brauch nur dich",
         "url": "https://open.spotify.com/album/72BKfRKueMPQ4QBYLNhtiq"
       },
@@ -1435,6 +1419,22 @@
       "duration_ms": 144926,
       "name": "Brauch nur dich",
       "url": "https://open.spotify.com/track/5LNWlJBv0K98uz22LwkHY5"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Universum regelt",
+        "url": "https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh"
+      },
+      "artists": [
+        {
+          "name": "Schmyt",
+          "url": "https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb"
+        }
+      ],
+      "duration_ms": 147852,
+      "name": "H\u00f6henangst",
+      "url": "https://open.spotify.com/track/1esUHh1CO18DH1gZlrr4BO"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1539,6 +1539,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Checkout",
+        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
+      },
+      "artists": [
+        {
+          "name": "Eddin",
+          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
+        }
+      ],
+      "duration_ms": 135957,
+      "name": "Checkout",
+      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "Nur Mailbox",
         "url": "https://open.spotify.com/album/4ilDdqTIkZk1FjB4IDCghU"
       },
@@ -1555,22 +1571,6 @@
       "duration_ms": 156000,
       "name": "Nur Mailbox",
       "url": "https://open.spotify.com/track/5InwXfb7WnudjoHEdmRLVy"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Checkout",
-        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
-      },
-      "artists": [
-        {
-          "name": "Eddin",
-          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
-        }
-      ],
-      "duration_ms": 135957,
-      "name": "Checkout",
-      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1815,26 +1815,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Wenn der Himmel weint",
-        "url": "https://open.spotify.com/album/32JXAbcmBvvZRJSCSsKQwJ"
-      },
-      "artists": [
-        {
-          "name": "Bausa",
-          "url": "https://open.spotify.com/artist/13bDjug9N0pyv3ZUINjkDV"
-        },
-        {
-          "name": "Jazeek",
-          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
-        }
-      ],
-      "duration_ms": 128641,
-      "name": "Wenn der Himmel weint",
-      "url": "https://open.spotify.com/track/6yT1Qf1EKbUfiROeOWtzeN"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "NICHT PERFEKT",
         "url": "https://open.spotify.com/album/2iSwZs9gVVvnEo9ms2EqH8"
       },
@@ -1859,6 +1839,26 @@
       "duration_ms": 147895,
       "name": "NICHT PERFEKT",
       "url": "https://open.spotify.com/track/6vDOXReG8oIfhsrdKT6eQN"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Wenn der Himmel weint",
+        "url": "https://open.spotify.com/album/32JXAbcmBvvZRJSCSsKQwJ"
+      },
+      "artists": [
+        {
+          "name": "Bausa",
+          "url": "https://open.spotify.com/artist/13bDjug9N0pyv3ZUINjkDV"
+        },
+        {
+          "name": "Jazeek",
+          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+        }
+      ],
+      "duration_ms": 128641,
+      "name": "Wenn der Himmel weint",
+      "url": "https://open.spotify.com/track/6yT1Qf1EKbUfiROeOWtzeN"
     }
   ],
   "unique_name": "Rap in deep",

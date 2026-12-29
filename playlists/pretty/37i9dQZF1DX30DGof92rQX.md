@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Omar Mukhtar
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,439 likes - 99 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,444 likes - 99 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 98 | [Khata](https://open.spotify.com/track/6VOujvFOuyhQj01UqocGN8) | [Hassan Sheikh](https://open.spotify.com/artist/6rCIl3FfI0CUJQAWPO6GTc), [Zoha Waseem](https://open.spotify.com/artist/20DlRoUeIcVHGEEgYuvvZ8), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Khata](https://open.spotify.com/album/6Ax0B5Jm5wkZYiumd41g5k) | 2:34 |
 | 99 | [WITCHES \(feat\. Anzela Abbasi\)](https://open.spotify.com/track/1ihFpqY7tM2bNYupbArZZV) | [Danny Zee](https://open.spotify.com/artist/70qZujn9S3knvDBUOJBYXP), [Anzela Abbasi](https://open.spotify.com/artist/3hcFhUkdCCHxvXN7BDAlqL) | [WITCHES \(feat\. Anzela Abbasi\)](https://open.spotify.com/album/79JULu1O5haAXGfp5RWDG2) | 4:25 |
 
-Snapshot ID: `AAAAAGCgXf+wBNnyvRpD02chemltNkhC`
+Snapshot ID: `AAAAAJNXoGIB44SVz+dMB8KW6vmOTMjX`

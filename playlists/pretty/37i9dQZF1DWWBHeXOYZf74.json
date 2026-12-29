@@ -1,12 +1,12 @@
 {
   "description": "Genre-less. Quality first always. Cover: Lancer",
-  "num_followers": 1324980,
+  "num_followers": 1324956,
   "original_name": "POLLEN",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOuk9F1auIjSvodmuwrlm5oM4l4C",
+  "snapshot_id": "AAAAANPY/SHfSH09giuBm+GCRExLUezU",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:41",
@@ -55,6 +55,22 @@
       "duration_ms": 302887,
       "name": "Great Dreams",
       "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
+    },
+    {
+      "added_at": "2026-12-28 22:32:33",
+      "album": {
+        "name": "UNTITLED (Courage)",
+        "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW"
+      },
+      "artists": [
+        {
+          "name": "SAULT",
+          "url": "https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR"
+        }
+      ],
+      "duration_ms": 384313,
+      "name": "Courage",
+      "url": "https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV"
     },
     {
       "added_at": "2026-12-04 05:01:36",

@@ -1,12 +1,12 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: LUSILLON.",
-  "num_followers": 23067,
+  "num_followers": 23065,
   "original_name": "GLOW Espa\u00f1a",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKo/v6ShawB3OJiL39+qk0ySAL6R",
+  "snapshot_id": "AAAAAEFa9cYa9yZPI75ifMbKwDe631Qi",
   "tracks": [
     {
       "added_at": "2026-12-07 23:00:31",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
-        "name": "Primavera",
-        "url": "https://open.spotify.com/album/15sj9DWaanj1WbtHnvcYbn"
-      },
-      "artists": [
-        {
-          "name": "Joanna Crass",
-          "url": "https://open.spotify.com/artist/5NH7AZYpUjd9UL1vR3KMzD"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "Primavera",
-      "url": "https://open.spotify.com/track/4idzZPbOKWkdaCK5yljYXP"
-    },
-    {
-      "added_at": "2026-12-07 23:00:31",
-      "album": {
         "name": "Mocatriz",
         "url": "https://open.spotify.com/album/5yxi46mo07ZvsIYSHpcYHe"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 237228,
       "name": "Mocatriz",
       "url": "https://open.spotify.com/track/4FpRhJ7lOtetHL1zwZSYuP"
+    },
+    {
+      "added_at": "2026-12-07 23:00:31",
+      "album": {
+        "name": "Primavera",
+        "url": "https://open.spotify.com/album/15sj9DWaanj1WbtHnvcYbn"
+      },
+      "artists": [
+        {
+          "name": "Joanna Crass",
+          "url": "https://open.spotify.com/artist/5NH7AZYpUjd9UL1vR3KMzD"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "Primavera",
+      "url": "https://open.spotify.com/track/4idzZPbOKWkdaCK5yljYXP"
     },
     {
       "added_at": "2026-12-07 23:00:31",
@@ -839,6 +839,22 @@
     {
       "added_at": "2026-12-07 23:00:31",
       "album": {
+        "name": "Soulost",
+        "url": "https://open.spotify.com/album/1UJ9oErOGqOrtQuFuZLrxE"
+      },
+      "artists": [
+        {
+          "name": "Alice Wonder",
+          "url": "https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi"
+        }
+      ],
+      "duration_ms": 240498,
+      "name": "iii. LaDrogaM\u00e1sSuaveDelMundo(!) \u00b7 enamoramiento",
+      "url": "https://open.spotify.com/track/25sS3mU6hQC2FtgSf0oB1v"
+    },
+    {
+      "added_at": "2026-12-07 23:00:31",
+      "album": {
         "name": "A\u00c9REO",
         "url": "https://open.spotify.com/album/6PEgDdQksRav7vosjgAxtl"
       },
@@ -855,22 +871,6 @@
       "duration_ms": 161100,
       "name": "A\u00c9REO",
       "url": "https://open.spotify.com/track/6ZxC73SVxO8BmDMqYwuESq"
-    },
-    {
-      "added_at": "2026-12-07 23:00:31",
-      "album": {
-        "name": "Soulost",
-        "url": "https://open.spotify.com/album/1UJ9oErOGqOrtQuFuZLrxE"
-      },
-      "artists": [
-        {
-          "name": "Alice Wonder",
-          "url": "https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi"
-        }
-      ],
-      "duration_ms": 240498,
-      "name": "iii. LaDrogaM\u00e1sSuaveDelMundo(!) \u00b7 enamoramiento",
-      "url": "https://open.spotify.com/track/25sS3mU6hQC2FtgSf0oB1v"
     }
   ],
   "unique_name": "GLOW Espa\u00f1a",

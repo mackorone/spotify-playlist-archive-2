@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5vMTfJy5XKE.md) - [plain]
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-[Spotify](https://open.spotify.com/user/spotify) - 291,644 likes - 176 songs - 9 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 291,586 likes - 176 songs - 9 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -185,4 +185,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5vMTfJy5XKE.md) - [plain]
 | 175 | [Lit Up!](https://open.spotify.com/track/1eEjJ47DfDOM65C5H3zwBX) | [Debbie Gibson](https://open.spotify.com/artist/18jZvCsW1PJ4FDQ5gEXuKp) | [Winterlicious D'Luxe](https://open.spotify.com/album/09NIcvyuOhd1aRfFA8F5nt) | 3:25 |
 | 176 | [O Come All Ye Faithful \- Spotify Singles Holiday](https://open.spotify.com/track/6iO6ZLKaJF13fuF5HUFSEM) | [Jordan Davis](https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI) | [O Come All Ye Faithful \(Spotify Singles Holiday\)](https://open.spotify.com/album/6oBl2LRITtZjDTPBYCnuWK) | 3:05 |
 
-Snapshot ID: `AAAAAHZhc17t29Ep0mDAgSYwFq+TY4SH`
+Snapshot ID: `AAAAACn8nDqrTD/YtP9UcQwUXa2i/uug`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1JHAMXPtau2.md) - [plain]
 
 > Soft and cozy piano versions of all your favourite Christmas songs.
 
-[Spotify](https://open.spotify.com/user/spotify) - 30,863 likes - 44 songs - 1 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 30,867 likes - 44 songs - 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1JHAMXPtau2.md) - [plain]
 | 43 | [White Christmas](https://open.spotify.com/track/2NoCS1RUsHGnf2eqhfQdFi) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [This Time of Year](https://open.spotify.com/album/6yqggFiP0bNnqd8iHz4cvr) | 1:53 |
 | 44 | [Aud Lang Syne](https://open.spotify.com/track/6dTnaFiYUyIedK1HruGkd3) | [Elijah Shepherd](https://open.spotify.com/artist/3g1YRMovikK5MHYJJ1KuMh) | [Aud Lang Syne](https://open.spotify.com/album/2T39fk4I0OJW5htvra8Jlw) | 2:34 |
 
-Snapshot ID: `AAAAAOLHxlf983hI2UHlY/0DfRgNzqUm`
+Snapshot ID: `AAAAAMSJe2VodwuDSQAdoOM7jlkDhh56`

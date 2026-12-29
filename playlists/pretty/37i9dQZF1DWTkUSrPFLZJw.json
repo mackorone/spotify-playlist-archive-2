@@ -1,12 +1,12 @@
 {
   "description": "atopa risers",
-  "num_followers": 25509,
+  "num_followers": 25523,
   "original_name": "Soloku ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPr4vK14dlkqOSfLYFkmWgnXerDK",
+  "snapshot_id": "AAAAAH4DIAIwWCbWqTUFzvWNMludK9Lw",
   "tracks": [
     {
       "added_at": "2026-12-18 00:02:00",
@@ -177,6 +177,22 @@
       "url": "https://open.spotify.com/track/6NKuW3yaNXtloGw1RB8WUi"
     },
     {
+      "added_at": "2026-12-28 13:05:31",
+      "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "duration_ms": 156116,
+      "name": "Kotomoshi",
+      "url": "https://open.spotify.com/track/6uZFetamYGtBa4iV0qARB0"
+    },
+    {
       "added_at": "2026-12-18 00:02:00",
       "album": {
         "name": "Xtra Cool",
@@ -275,26 +291,6 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
-        "name": "Lomo Lomo",
-        "url": "https://open.spotify.com/album/4MTFOFZPAkcVKhnk76J6EK"
-      },
-      "artists": [
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
-        },
-        {
-          "name": "Black Sherif",
-          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
-        }
-      ],
-      "duration_ms": 175130,
-      "name": "Lomo Lomo",
-      "url": "https://open.spotify.com/track/12jJRu9yInIX7oTxoXtM0S"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
         "name": "Liquor Store",
         "url": "https://open.spotify.com/album/3f7yVbV4DWziHiUBzcD0Pq"
       },
@@ -311,6 +307,26 @@
       "duration_ms": 149836,
       "name": "Liquor Store",
       "url": "https://open.spotify.com/track/1V4oNBR2e0bSWcRldWYK7S"
+    },
+    {
+      "added_at": "2026-12-18 00:02:00",
+      "album": {
+        "name": "Lomo Lomo",
+        "url": "https://open.spotify.com/album/4MTFOFZPAkcVKhnk76J6EK"
+      },
+      "artists": [
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        },
+        {
+          "name": "Black Sherif",
+          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
+        }
+      ],
+      "duration_ms": 175130,
+      "name": "Lomo Lomo",
+      "url": "https://open.spotify.com/track/12jJRu9yInIX7oTxoXtM0S"
     },
     {
       "added_at": "2026-12-18 00:02:00",
@@ -359,26 +375,6 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
-        "name": "EVERLASTING",
-        "url": "https://open.spotify.com/album/5Njh7ar58d0Ola8L7Shp0q"
-      },
-      "artists": [
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "Shatta Wale",
-          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
-        }
-      ],
-      "duration_ms": 139487,
-      "name": "EVERLASTING",
-      "url": "https://open.spotify.com/track/7J9ZeLEDIQuSSy6TNWN10G"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
         "name": "Darkest Style",
         "url": "https://open.spotify.com/album/7GvXEXzV1KzVVicSTLcge3"
       },
@@ -395,6 +391,26 @@
       "duration_ms": 138053,
       "name": "Darkest Style",
       "url": "https://open.spotify.com/track/1PcHLgffCAgtPcHjFkIM0W"
+    },
+    {
+      "added_at": "2026-12-18 00:02:00",
+      "album": {
+        "name": "EVERLASTING",
+        "url": "https://open.spotify.com/album/5Njh7ar58d0Ola8L7Shp0q"
+      },
+      "artists": [
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "duration_ms": 139487,
+      "name": "EVERLASTING",
+      "url": "https://open.spotify.com/track/7J9ZeLEDIQuSSy6TNWN10G"
     },
     {
       "added_at": "2026-12-18 00:02:00",
@@ -447,6 +463,22 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
+        "name": "This Is Not the Tape III",
+        "url": "https://open.spotify.com/album/6LyLd9gp7xoOKaFtPxI7PI"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
+        }
+      ],
+      "duration_ms": 168346,
+      "name": "Fefe Ne Fe",
+      "url": "https://open.spotify.com/track/2NQwFpvbOhJVVxm4Y4grEV"
+    },
+    {
+      "added_at": "2026-12-18 00:02:00",
+      "album": {
         "name": "Signature (with Lasmid)",
         "url": "https://open.spotify.com/album/38jBpb68a3lHX3yDkJvKoO"
       },
@@ -463,22 +495,6 @@
       "duration_ms": 162935,
       "name": "Signature (with Lasmid)",
       "url": "https://open.spotify.com/track/5lvBgJ7NIq4XTchoRJX4FJ"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
-        "name": "This Is Not the Tape III",
-        "url": "https://open.spotify.com/album/6LyLd9gp7xoOKaFtPxI7PI"
-      },
-      "artists": [
-        {
-          "name": "Kwesi Arthur",
-          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
-        }
-      ],
-      "duration_ms": 168346,
-      "name": "Fefe Ne Fe",
-      "url": "https://open.spotify.com/track/2NQwFpvbOhJVVxm4Y4grEV"
     },
     {
       "added_at": "2026-12-18 00:02:00",
@@ -547,6 +563,26 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
+        "name": "ASANA",
+        "url": "https://open.spotify.com/album/1IX1PCNExmr3K5ExB8faqK"
+      },
+      "artists": [
+        {
+          "name": "Mr Blayy",
+          "url": "https://open.spotify.com/artist/2wmlFVbnzQl8344TDxdAiZ"
+        },
+        {
+          "name": "Fahim Dumba",
+          "url": "https://open.spotify.com/artist/3rQMvcltVUru8FC92uY56R"
+        }
+      ],
+      "duration_ms": 89620,
+      "name": "ASANA",
+      "url": "https://open.spotify.com/track/3unkTgCb5VBehD5EBcNgB5"
+    },
+    {
+      "added_at": "2026-12-18 00:02:00",
+      "album": {
         "name": "Gymnastic",
         "url": "https://open.spotify.com/album/4vIBy4r7qrMAJDCCSLqVkT"
       },
@@ -571,26 +607,6 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
-        "name": "ASANA",
-        "url": "https://open.spotify.com/album/1IX1PCNExmr3K5ExB8faqK"
-      },
-      "artists": [
-        {
-          "name": "Mr Blayy",
-          "url": "https://open.spotify.com/artist/2wmlFVbnzQl8344TDxdAiZ"
-        },
-        {
-          "name": "Fahim Dumba",
-          "url": "https://open.spotify.com/artist/3rQMvcltVUru8FC92uY56R"
-        }
-      ],
-      "duration_ms": 89620,
-      "name": "ASANA",
-      "url": "https://open.spotify.com/track/3unkTgCb5VBehD5EBcNgB5"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
         "name": "Sweet Boy",
         "url": "https://open.spotify.com/album/5bemAcOU06NptwvjYE3lLs"
       },
@@ -611,6 +627,22 @@
     {
       "added_at": "2026-12-18 00:02:00",
       "album": {
+        "name": "Wonda Boy",
+        "url": "https://open.spotify.com/album/5l2xTNnn4n0UxyFJvbViQP"
+      },
+      "artists": [
+        {
+          "name": "Olivetheboy",
+          "url": "https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1"
+        }
+      ],
+      "duration_ms": 174349,
+      "name": "Wonda Boy",
+      "url": "https://open.spotify.com/track/6qY996418IU4NbyI0ibC8U"
+    },
+    {
+      "added_at": "2026-12-18 00:02:00",
+      "album": {
         "name": "Steeze",
         "url": "https://open.spotify.com/album/39sKfVQm4sKLL9mAflMvKR"
       },
@@ -627,22 +659,6 @@
       "duration_ms": 126857,
       "name": "Steeze",
       "url": "https://open.spotify.com/track/3m9lU6rU5orvK504eviiIU"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
-        "name": "Wonda Boy",
-        "url": "https://open.spotify.com/album/5l2xTNnn4n0UxyFJvbViQP"
-      },
-      "artists": [
-        {
-          "name": "Olivetheboy",
-          "url": "https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1"
-        }
-      ],
-      "duration_ms": 174349,
-      "name": "Wonda Boy",
-      "url": "https://open.spotify.com/track/6qY996418IU4NbyI0ibC8U"
     },
     {
       "added_at": "2026-12-18 00:02:00",
@@ -955,22 +971,6 @@
       "duration_ms": 176000,
       "name": "Monica",
       "url": "https://open.spotify.com/track/5gL8d9dzG8wU4BYgJOGy0B"
-    },
-    {
-      "added_at": "2026-12-18 00:02:00",
-      "album": {
-        "name": "Awurade Aye",
-        "url": "https://open.spotify.com/album/0iMv1LDtzvVJWrZ1nBAjs4"
-      },
-      "artists": [
-        {
-          "name": "R2Bees",
-          "url": "https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4"
-        }
-      ],
-      "duration_ms": 219428,
-      "name": "Awurade Aye",
-      "url": "https://open.spotify.com/track/5MO3ZW5mDhQiUmrYoYfitt"
     }
   ],
   "unique_name": "Soloku ",

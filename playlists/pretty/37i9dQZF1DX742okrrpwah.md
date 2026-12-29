@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Rsko x Mauvais Djo, David Guetta x Seth Hills, Loïc Nottet  et Lous and The Yakuza au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,116 likes - 63 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,081 likes - 63 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,4 +72,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 62 | [Garçon sauvage](https://open.spotify.com/track/2UR6FyYYFNzF35o9mcl1b8) | [Nina André](https://open.spotify.com/artist/4spUut9QVTMOwfvBD5FNrm) | [Cœur envolé](https://open.spotify.com/album/3Z4aMqHCsugfeWpdLNDtrt) | 2:01 |
 | 63 | [Something Good](https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP) | [Obongjayar](https://open.spotify.com/artist/6l7R1jntPahGxwJt7Tky8h), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [Something Good](https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw) | 3:56 |
 
-Snapshot ID: `AAAAAGh+NnnI1dgmPkpF5Bjbq+nQF/h4`
+Snapshot ID: `AAAAAHeVfKpQIk3QqldrT9w9RQH5CfUZ`

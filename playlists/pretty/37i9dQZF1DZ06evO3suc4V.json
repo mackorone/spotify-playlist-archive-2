@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 11646,
+  "num_followers": 11648,
   "original_name": "This Is Ravyn Lenae",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAABMRx0agsXrbiihsLuyuhQj",
+  "snapshot_id": "azBVAAAAAAAJkCgmn7ht/e7VHCA/X6vi",
   "tracks": [
     {
       "added_at": null,
@@ -236,9 +236,9 @@
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 217440,
-      "name": "Saturday Night",
-      "url": "https://open.spotify.com/track/7gSPJdd7ZcmLmTOWqzlZG3"
+      "duration_ms": 200400,
+      "name": "In & Out",
+      "url": "https://open.spotify.com/track/6KLLoGHAIYPfNYfRo4U1Ql"
     },
     {
       "added_at": null,
@@ -304,9 +304,9 @@
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 200400,
-      "name": "In & Out",
-      "url": "https://open.spotify.com/track/6KLLoGHAIYPfNYfRo4U1Ql"
+      "duration_ms": 217440,
+      "name": "Saturday Night",
+      "url": "https://open.spotify.com/track/7gSPJdd7ZcmLmTOWqzlZG3"
     },
     {
       "added_at": null,
@@ -383,18 +383,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Love Sick (from the Netflix Series \"Nobody Wants This\" Season 3)",
-        "url": "https://open.spotify.com/album/2l7dOY9oiOln2Ln4osavpP"
+        "name": "blkswn",
+        "url": "https://open.spotify.com/album/3bTjPEgPzm1XwXsNlMVHhs"
       },
       "artists": [
+        {
+          "name": "Smino",
+          "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
+        },
         {
           "name": "Ravyn Lenae",
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 187853,
-      "name": "Love Sick (from the Netflix Series \"Nobody Wants This\" Season 3)",
-      "url": "https://open.spotify.com/track/760I6OX8k9KkzleuigUcc2"
+      "duration_ms": 188209,
+      "name": "Glass Flows",
+      "url": "https://open.spotify.com/track/06BLANboqUEnvBHJH0aViQ"
     },
     {
       "added_at": null,
@@ -459,22 +463,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "blkswn",
-        "url": "https://open.spotify.com/album/3bTjPEgPzm1XwXsNlMVHhs"
+        "name": "Love Sick (from the Netflix Series \"Nobody Wants This\" Season 3)",
+        "url": "https://open.spotify.com/album/2l7dOY9oiOln2Ln4osavpP"
       },
       "artists": [
-        {
-          "name": "Smino",
-          "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
-        },
         {
           "name": "Ravyn Lenae",
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 188209,
-      "name": "Glass Flows",
-      "url": "https://open.spotify.com/track/06BLANboqUEnvBHJH0aViQ"
+      "duration_ms": 187853,
+      "name": "Love Sick (from the Netflix Series \"Nobody Wants This\" Season 3)",
+      "url": "https://open.spotify.com/track/760I6OX8k9KkzleuigUcc2"
     },
     {
       "added_at": null,
@@ -571,8 +571,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Luv 4 Rent",
-        "url": "https://open.spotify.com/album/6dtDTbVBQ9QwsNaqEnjsOT"
+        "name": "NOIR",
+        "url": "https://open.spotify.com/album/5rVlqi2fHOmWB764N8PsWF"
       },
       "artists": [
         {
@@ -580,17 +580,13 @@
           "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
         },
         {
-          "name": "Cory Henry",
-          "url": "https://open.spotify.com/artist/21SOnTj5ECwVXeBUTRcP3s"
-        },
-        {
           "name": "Ravyn Lenae",
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 183337,
-      "name": "Settle Down (with Cory Henry, Ravyn Lenae)",
-      "url": "https://open.spotify.com/track/48FaBfZfSV5i3PjEqtDNzs"
+      "duration_ms": 246960,
+      "name": "MF GROOVE (with Ravyn Lenae)",
+      "url": "https://open.spotify.com/track/3f0wlG15mXf22WOraAYwJ7"
     },
     {
       "added_at": null,
@@ -611,8 +607,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "NOIR",
-        "url": "https://open.spotify.com/album/5rVlqi2fHOmWB764N8PsWF"
+        "name": "Luv 4 Rent",
+        "url": "https://open.spotify.com/album/6dtDTbVBQ9QwsNaqEnjsOT"
       },
       "artists": [
         {
@@ -620,13 +616,17 @@
           "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
         },
         {
+          "name": "Cory Henry",
+          "url": "https://open.spotify.com/artist/21SOnTj5ECwVXeBUTRcP3s"
+        },
+        {
           "name": "Ravyn Lenae",
           "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
         }
       ],
-      "duration_ms": 246960,
-      "name": "MF GROOVE (with Ravyn Lenae)",
-      "url": "https://open.spotify.com/track/3f0wlG15mXf22WOraAYwJ7"
+      "duration_ms": 183337,
+      "name": "Settle Down (with Cory Henry, Ravyn Lenae)",
+      "url": "https://open.spotify.com/track/48FaBfZfSV5i3PjEqtDNzs"
     },
     {
       "added_at": null,

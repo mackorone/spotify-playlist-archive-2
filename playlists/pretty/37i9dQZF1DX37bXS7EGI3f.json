@@ -1,12 +1,12 @@
 {
   "description": "Symphonic and power metal at its most epic. Cover: Beast In Black \n",
-  "num_followers": 825404,
+  "num_followers": 825412,
   "original_name": "Epic & Melodic",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABBiBNiUTwV4mFv7H37wovIAYXBa",
+  "snapshot_id": "AAAAAMC5vrF7bbShVrB0r+ik46Hebg+6",
   "tracks": [
     {
       "added_at": "2026-09-22 01:57:25",
@@ -947,6 +947,38 @@
     {
       "added_at": "2026-09-22 01:57:25",
       "album": {
+        "name": "Queen of Shadow",
+        "url": "https://open.spotify.com/album/0Zn0cFk7LKXL6R5M9bXDku"
+      },
+      "artists": [
+        {
+          "name": "Delain",
+          "url": "https://open.spotify.com/artist/6pIRdCtSE5hLFfIfcTAicI"
+        }
+      ],
+      "duration_ms": 247349,
+      "name": "Moth to a Flame",
+      "url": "https://open.spotify.com/track/3nRzfRi5pdXe2aA9rbE0S8"
+    },
+    {
+      "added_at": "2026-09-22 01:57:25",
+      "album": {
+        "name": "One Of Us Will Be Next",
+        "url": "https://open.spotify.com/album/3CZHmf17F6Q58OMiMaA2u9"
+      },
+      "artists": [
+        {
+          "name": "Lord Of The Lost",
+          "url": "https://open.spotify.com/artist/28eLrVsohdXynlnIzQ2VvI"
+        }
+      ],
+      "duration_ms": 261240,
+      "name": "One Of Us Will Be Next",
+      "url": "https://open.spotify.com/track/35bKgNh5mdHvtOsHUBHgEW"
+    },
+    {
+      "added_at": "2026-09-22 01:57:25",
+      "album": {
         "name": "The Hanging Tree",
         "url": "https://open.spotify.com/album/3pl0dKJfqQ5GajM2Mvp2TG"
       },
@@ -979,38 +1011,6 @@
       "duration_ms": 202706,
       "name": "The North Will Rise (feat. Sonata Arctica)",
       "url": "https://open.spotify.com/track/3NfKh2juPFmKxdNeDJSzAX"
-    },
-    {
-      "added_at": "2026-09-22 01:57:25",
-      "album": {
-        "name": "Queen of Shadow",
-        "url": "https://open.spotify.com/album/0Zn0cFk7LKXL6R5M9bXDku"
-      },
-      "artists": [
-        {
-          "name": "Delain",
-          "url": "https://open.spotify.com/artist/6pIRdCtSE5hLFfIfcTAicI"
-        }
-      ],
-      "duration_ms": 247349,
-      "name": "Moth to a Flame",
-      "url": "https://open.spotify.com/track/3nRzfRi5pdXe2aA9rbE0S8"
-    },
-    {
-      "added_at": "2026-09-22 01:57:25",
-      "album": {
-        "name": "One Of Us Will Be Next",
-        "url": "https://open.spotify.com/album/3CZHmf17F6Q58OMiMaA2u9"
-      },
-      "artists": [
-        {
-          "name": "Lord Of The Lost",
-          "url": "https://open.spotify.com/artist/28eLrVsohdXynlnIzQ2VvI"
-        }
-      ],
-      "duration_ms": 261240,
-      "name": "One Of Us Will Be Next",
-      "url": "https://open.spotify.com/track/35bKgNh5mdHvtOsHUBHgEW"
     },
     {
       "added_at": "2026-09-22 01:57:25",

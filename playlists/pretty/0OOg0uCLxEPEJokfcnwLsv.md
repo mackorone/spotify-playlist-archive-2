@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,601 likes - 75 songs - 4 hr 44 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,614 likes - 81 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -83,5 +83,11 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 73 | [The Last Time](https://open.spotify.com/track/4kHXUtvpCA25lqJV0yIvCH) | [Queen Bitch](https://open.spotify.com/artist/6s02q1DQMb0of0tBTxgeZj) | [The Last Time](https://open.spotify.com/album/2WPiK809Jwr8xMkcFmfmkP) | 5:46 |
 | 74 | [Love](https://open.spotify.com/track/5CRjbryQiiAc8bsc0PDtyc) | [Jason Randall](https://open.spotify.com/artist/5dR0BUkILQBtWfrCaCdRFS) | [Love](https://open.spotify.com/album/2i3PYnVixHjykelYH0sbwN) | 3:57 |
 | 75 | [Burn It Down](https://open.spotify.com/track/6jnwTTqu889eNapNZqQP5A) | [Danatron](https://open.spotify.com/artist/3c4DCdGb4cbFXFXbQHNYyk) | [Burn It Down](https://open.spotify.com/album/2I8QNGP5MbxETHnUm7o4OL) | 2:51 |
+| 76 | [The Day That I Died](https://open.spotify.com/track/1ETSCjEOji86GAuzg0USVC) | [Lena Oganesyan](https://open.spotify.com/artist/0tvBxSpyaBX8ajh3ogu7BO) | [The Day That I Died](https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo) | 3:49 |
+| 77 | [Woe Is Me](https://open.spotify.com/track/7qqceY3SeIYNMujzaXziOa) | [Airi's](https://open.spotify.com/artist/5QJZKOS0azSGPJXoqPcm12) | [Woe Is Me](https://open.spotify.com/album/4dcAXykHMtw0y8pjsgqnq1) | 4:45 |
+| 78 | [Summer is Over](https://open.spotify.com/track/6zhCb7ORzAVxsWY2aQDhTv) | [Mare E Sheehan](https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW) | [Summer is Over](https://open.spotify.com/album/6BrMAdVQZBDjYpzEhDBYJz) | 5:46 |
+| 79 | [Open The Door](https://open.spotify.com/track/5qr22MeX8dHZ32E96Smt3E) | [Silverbird](https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW) | [Open The Door](https://open.spotify.com/album/5UNLAuQ47JNZZkuA6DRNYS) | 5:23 |
+| 80 | [No Lessons Learnt](https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9) | [Ashstone](https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG) | [Where There's Smoke](https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0) | 2:41 |
+| 81 | [A Perfect Stranger](https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [All Over You](https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe) | 4:08 |
 
-Snapshot ID: `AAAHpN3OiK2YGM2xwweW2AVbdrWZD0+v`
+Snapshot ID: `AAAHqoKc8911hGF2j2iS31YmYdWr6xOM`

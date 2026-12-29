@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,092 likes - 254 songs - 16 hr 12 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 260 songs - 16 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -262,5 +262,11 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 252 | [Ink's Dark Stain](https://open.spotify.com/track/0DjZ2CwF3i0nG78Y8h9UrJ) | [Abo Amin](https://open.spotify.com/artist/5U80EwL9c5WyRaRJlQXQhN) | [Ink's Dark Stain](https://open.spotify.com/album/6BzAAdCdpQPcIcOnfzO1kJ) | 2:41 |
 | 253 | [Saltwater Resolve](https://open.spotify.com/track/6ePVSAf3VIwvvFt2zYqmz6) | [Abo Amin](https://open.spotify.com/artist/5U80EwL9c5WyRaRJlQXQhN) | [Saltwater Resolve](https://open.spotify.com/album/6ryHECQG64z3KYvGKVIuMc) | 2:41 |
 | 254 | [Blue Dream](https://open.spotify.com/track/3YryVKKVOW5SH7VV8LlrJz) | [Jay Coop](https://open.spotify.com/artist/3mXpmym0gpX7sGVs6BqKiC) | [Blue Dream](https://open.spotify.com/album/29KIZb6CBCNiuMUYkOuXWI) | 5:04 |
+| 255 | [Work Not Work](https://open.spotify.com/track/4HeHxxGeQI1G3fVT6aExR0) | [Ricky Maddocks](https://open.spotify.com/artist/4m2aXkdPBsDw6J3R53BEQd) | [Work Not Work](https://open.spotify.com/album/0jxnmtxkVl6vYLruDRnA76) | 3:33 |
+| 256 | [Gen X Tough](https://open.spotify.com/track/5QUy8rSDi9M6Ey0VKK9A3T) | [Sunken Hook](https://open.spotify.com/artist/36NFsxdj1A4p8Xi8kaWNB3) | [Gen X Tough](https://open.spotify.com/album/1K6qApgbMy4Gz2Mp6Xd54y) | 4:44 |
+| 257 | [Wicked Man](https://open.spotify.com/track/0Xe1itjkpsgs2yOXEydpKG) | [MVNCH](https://open.spotify.com/artist/5UdO5rtdCxkfoLywiwlP5c) | [Wicked Man](https://open.spotify.com/album/2M4aKpPCejebH3d3eBrHfE) | 3:13 |
+| 258 | [Sword Out of Sight](https://open.spotify.com/track/2qy1n1N25PrphptyTeCq8q) | [Elliot Ford](https://open.spotify.com/artist/0APDuRfZrZ7lbKsF0BKU1b) | [Sword Out of Sight](https://open.spotify.com/album/0OsVOESgkWgaFt6PgwiWnn) | 5:08 |
+| 259 | [Solang mein Herz noch schlägt](https://open.spotify.com/track/7Gfbyu63rxHBlkWLF3lvzp) | [Christian White](https://open.spotify.com/artist/6ZMB1u2JiGufgwjzbLqvPN) | [Solang mein Herz noch schlägt](https://open.spotify.com/album/0B35wALmgQsgEM2F26qJ2r) | 3:47 |
+| 260 | [Bus](https://open.spotify.com/track/0Ax6XQssVurvOi67mqW8db) | [Ricky Maddocks](https://open.spotify.com/artist/4m2aXkdPBsDw6J3R53BEQd) | [Bus](https://open.spotify.com/album/7I4Hs31e4qPVIIUwNOsVBZ) | 3:00 |
 
-Snapshot ID: `AAAOH/nEzVKbUpvQmhsBZPLR+5eNhXag`
+Snapshot ID: `AAAOJR/Aoubx9Gxiw30fGCFqTdQW1//R`

@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1015925,
+  "num_followers": 1015841,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -455,22 +455,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Pair of Dice",
-        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
-      },
-      "artists": [
-        {
-          "name": "Sierra Ferrell",
-          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
-        }
-      ],
-      "duration_ms": 269833,
-      "name": "Pair of Dice",
-      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "B",
         "url": "https://open.spotify.com/album/7is4lQft9LA35zqfkE6YQE"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 258500,
       "name": "LET IT B",
       "url": "https://open.spotify.com/track/75W4r7XzGhlgSWSRbVO3oa"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Pair of Dice",
+        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
+      },
+      "artists": [
+        {
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+        }
+      ],
+      "duration_ms": 269833,
+      "name": "Pair of Dice",
+      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -747,30 +747,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "PORNOGRAFIA AUDITIVA",
-        "url": "https://open.spotify.com/album/0nRwEFPONzItt3VjqLzq2Q"
-      },
-      "artists": [
-        {
-          "name": "Bia Soull",
-          "url": "https://open.spotify.com/artist/0VYAyZttWMdlpWDl07itbd"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        },
-        {
-          "name": "DJ CARLOZS",
-          "url": "https://open.spotify.com/artist/1tdUkusb60eDS6p0fgXexU"
-        }
-      ],
-      "duration_ms": 210000,
-      "name": "Putinho piru rodado",
-      "url": "https://open.spotify.com/track/1jBBiD8yyKuWggjR4H2t2z"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "17",
         "url": "https://open.spotify.com/album/1NwCnD52aKO3isV3Zgqnqn"
       },
@@ -791,6 +767,30 @@
       "duration_ms": 165692,
       "name": "17",
       "url": "https://open.spotify.com/track/1H3ognNITW8bmuYl2BEdf1"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "PORNOGRAFIA AUDITIVA",
+        "url": "https://open.spotify.com/album/0nRwEFPONzItt3VjqLzq2Q"
+      },
+      "artists": [
+        {
+          "name": "Bia Soull",
+          "url": "https://open.spotify.com/artist/0VYAyZttWMdlpWDl07itbd"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "DJ CARLOZS",
+          "url": "https://open.spotify.com/artist/1tdUkusb60eDS6p0fgXexU"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "Putinho piru rodado",
+      "url": "https://open.spotify.com/track/1jBBiD8yyKuWggjR4H2t2z"
     },
     {
       "added_at": "2026-12-02 12:15:35",

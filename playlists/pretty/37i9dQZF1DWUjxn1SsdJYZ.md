@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUjxn1SsdJYZ.md) - [plain]
 
 > The best new AUS & NZ Rap\. Cover: Youngn Lipz
 
-[Spotify](https://open.spotify.com/user/spotify) - 142,656 likes - 100 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 142,646 likes - 100 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUjxn1SsdJYZ.md) - [plain]
 | 99 | [Resilient Ones](https://open.spotify.com/track/5H99tFNCPVIZ6lEdUz9ch4) | [B Wise](https://open.spotify.com/artist/0NgUGQAd79J00Nf7o2tgkg) | [Resilient Ones](https://open.spotify.com/album/4sOztx40sEbdQNqhhKCv8K) | 3:22 |
 | 100 | [MOLOTOV \(feat\. Terror Reid\)](https://open.spotify.com/track/0xvhfqxN1vTzgvHkVk8O23) | [SXMPRA](https://open.spotify.com/artist/14uo609t1MvRGZcskySt9R), [Terror Reid](https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA) | [MOLOTOV \(feat\. Terror Reid\)](https://open.spotify.com/album/5QewxUTw1iZOqUjA8TVTvL) | 2:07 |
 
-Snapshot ID: `AAAAAKusmitNfPuTyI3UYOTW5mYZZdL9`
+Snapshot ID: `AAAAACujCikNVxIs54oygZPIiKhEx4xG`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0r3x8OtiwEM.md) - [plain]
 
 > Chill techno, melodic house and tech house.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,080,260 likes - 60 songs - 3 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,080,328 likes - 60 songs - 3 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0r3x8OtiwEM.md) - [plain]
 | 22 | [Eyes On Me](https://open.spotify.com/track/3pXKGIgJ9tLCDIplmLdGHj) | [Nicole Moudaber](https://open.spotify.com/artist/7ixDtqtITfqx5lZQGh5gKe), [Space 92](https://open.spotify.com/artist/6TVdVlY6irsNPkMHT2HkfD) | [Eyes On Me](https://open.spotify.com/album/3fZj8YWdyRjx5Zuk79BhRU) | 3:38 |
 | 23 | [Keep Up](https://open.spotify.com/track/61hNFGvYnfrlEVdQ6xNN8a) | [Argy](https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI), [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Adam Beyer](https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu) | [Keep Up](https://open.spotify.com/album/3kOlNcliOtOJDT4R5XLS4k) | 2:38 |
 | 24 | [Lost In Music \- Edit](https://open.spotify.com/track/1uuqdYGOuPfBqQA5YhxT76) | [Oliver Heldens](https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p), [Will Clarke](https://open.spotify.com/artist/1OmOdgwIzub8DYPxQYbbbi) | [Lost In Music](https://open.spotify.com/album/1mevpy036HSDdm5oJydjKt) | 2:35 |
-| 25 | [ENERGY](https://open.spotify.com/track/0uctQM22xBeaklsxCtOcrk) | [Gordo](https://open.spotify.com/artist/4Ge9GwmWnOQsohwPTrXyHc), [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM) | [ENERGY](https://open.spotify.com/album/3NcLjhT0XNhY6NmMgjFL8P) | 3:35 |
-| 26 | [Annihilation](https://open.spotify.com/track/42qH7RSRQBvrMiKfKNkUto) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [Korolova](https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx) | [Annihilation](https://open.spotify.com/album/6y9alfpegbSRAG98P91Nk0) | 3:07 |
+| 25 | [Annihilation](https://open.spotify.com/track/42qH7RSRQBvrMiKfKNkUto) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [Korolova](https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx) | [Annihilation](https://open.spotify.com/album/6y9alfpegbSRAG98P91Nk0) | 3:07 |
+| 26 | [ENERGY](https://open.spotify.com/track/0uctQM22xBeaklsxCtOcrk) | [Gordo](https://open.spotify.com/artist/4Ge9GwmWnOQsohwPTrXyHc), [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM) | [ENERGY](https://open.spotify.com/album/3NcLjhT0XNhY6NmMgjFL8P) | 3:35 |
 | 27 | [Clown Shoes](https://open.spotify.com/track/3PfdD5fDE4tIF1qU6y60a9) | [Brunello](https://open.spotify.com/artist/7FZIk8RSha4GBa4ZEPuytU) | [Clown Shoes](https://open.spotify.com/album/4PSgcmIAvZn0x642mqrXPi) | 6:21 |
 | 28 | [Slow Motion](https://open.spotify.com/track/1wF9Iw4lkksoUg55kCsiPm) | [Lynnic](https://open.spotify.com/artist/1jpObIFmNOGfBc93WowfkT), [ItsArius](https://open.spotify.com/artist/6ObJnVTLETeHSeKhYreB27), [Lilly](https://open.spotify.com/artist/4d6vYcZhMIvOLuCHA7Y6Wb) | [Slow Motion](https://open.spotify.com/album/7b2xbeiyfj5UsT4G06ac8G) | 2:46 |
 | 29 | [ABOUT YOU](https://open.spotify.com/track/3WtsCUlsCUhmhHRY7gh97V) | [AVAION](https://open.spotify.com/artist/5oJvmyeWzyeahRtjup3Oys) | [ABOUT YOU](https://open.spotify.com/album/4EisehMLZwMwc8lgLU3mWE) | 3:31 |

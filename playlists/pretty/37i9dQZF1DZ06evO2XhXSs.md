@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2XhXSs.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 482 likes - 21 songs - 1 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 481 likes - 21 songs - 1 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,11 +18,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2XhXSs.md) - [plain]
 | 8 | [What Is Going On?](https://open.spotify.com/track/6Q6hbVnOGeJP0CtBH1mPnj) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [What Is Going On?](https://open.spotify.com/album/2Jxjy37xVzXTJVgIDriV4q) | 3:27 |
 | 9 | [Pollen](https://open.spotify.com/track/3nI7nsdOYItMJzNCqKmTkN) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Pollen](https://open.spotify.com/album/2ixshzDxGer6B0TumcUWTJ) | 3:44 |
 | 10 | [Lose](https://open.spotify.com/track/23Suz2um7Wp2WULUePemCv) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Aperture](https://open.spotify.com/album/3TqG6PvryjXqG4OplypY9A) | 3:16 |
-| 11 | [Normal Today](https://open.spotify.com/track/2VXzlbmIWTVQsKyQFnrJpT) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:13 |
+| 11 | [Doing Now](https://open.spotify.com/track/6aIlwBpWSRmUkvdbRs78wU) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:11 |
 | 12 | [Sundown](https://open.spotify.com/track/0lTQrcDZtbH0GbsUN3Nvl0) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [What Is Going On?](https://open.spotify.com/album/2Jxjy37xVzXTJVgIDriV4q) | 3:36 |
 | 13 | [Unending](https://open.spotify.com/track/2zSNMDuYTuFWvbTUkdZs6r) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Unending](https://open.spotify.com/album/3OqBICekeD89OwRyWZmiC6) | 3:53 |
 | 14 | [Admit It](https://open.spotify.com/track/3Y5EzAUdmAHl73HWLVba12) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Aperture](https://open.spotify.com/album/3TqG6PvryjXqG4OplypY9A) | 3:38 |
-| 15 | [Doing Now](https://open.spotify.com/track/6aIlwBpWSRmUkvdbRs78wU) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:11 |
+| 15 | [Normal Today](https://open.spotify.com/track/2VXzlbmIWTVQsKyQFnrJpT) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:13 |
 | 16 | [My Bones](https://open.spotify.com/track/10PZkDsZgIziek73hpqrsT) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [What Is Going On?](https://open.spotify.com/album/2Jxjy37xVzXTJVgIDriV4q) | 2:18 |
 | 17 | [Dreaming](https://open.spotify.com/track/6DSAVooUUNbLeiOAtCQyaV) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Aperture](https://open.spotify.com/album/3TqG6PvryjXqG4OplypY9A) | 2:55 |
 | 18 | [More](https://open.spotify.com/track/2E6NaE4gzmWhdMbmjlLvQ7) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:21 |
@@ -30,4 +30,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2XhXSs.md) - [plain]
 | 20 | [What You Did](https://open.spotify.com/track/3sfWGFNBEY1tCOabYwVcZ1) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Aperture](https://open.spotify.com/album/3TqG6PvryjXqG4OplypY9A) | 3:02 |
 | 21 | [D.I.A.A.](https://open.spotify.com/track/2br6kFxlzynYGelWXkNLt8) | [Hannah Jadagu](https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj) | [Describe](https://open.spotify.com/album/6MZlKkSCbG2A5HhmKpsAOI) | 3:32 |
 
-Snapshot ID: `ay8DgAAAAAB+480sTR0YhlCpAlQCDsxl`
+Snapshot ID: `azBVAAAAAABCxgU4SZQGbHz5OohQERbU`

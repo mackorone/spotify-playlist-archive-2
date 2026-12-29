@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 
 > Wekelijkse update! Cover: Franky Rizardo
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,246 likes - 100 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,230 likes - 100 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 | 99 | [Smoke & Lazers](https://open.spotify.com/track/01cObaMJGaLj0UMPfm9OgD) | [Lavern](https://open.spotify.com/artist/03y4yOxhLk6MDJ1bV424uO), [EV](https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX), [Izzy Bizu](https://open.spotify.com/artist/6b5YOgXIliAozdo49vUCJQ) | [Moments We Hold](https://open.spotify.com/album/03PxzKfIvQUibSXYyP7rWv) | 2:56 |
 | 100 | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
 
-Snapshot ID: `AAAAAEY6a45PnLiWaE2kCZc6myTLh7kt`
+Snapshot ID: `AAAAAI9vYvSV4izQo7wVxG46PsSh9O86`

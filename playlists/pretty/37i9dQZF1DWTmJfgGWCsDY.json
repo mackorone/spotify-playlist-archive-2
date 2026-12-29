@@ -1,12 +1,12 @@
 {
   "description": "This is Singeli. High energy dance music echoing throughout the streets of Tanzania. Cover: Dayoo",
-  "num_followers": 13789,
+  "num_followers": 13806,
   "original_name": "Singeli Sounds",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACtW+BAF7kK2aXkusluGocRACdZO",
+  "snapshot_id": "AAAAAAXX2QhzWYZ5thIeGMTsO6ZLLP7u",
   "tracks": [
     {
       "added_at": "2026-12-11 14:44:12",
@@ -599,22 +599,18 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Wewe Hapo",
-        "url": "https://open.spotify.com/album/5DUQwTD3jaPFr02UKR2Ejl"
+        "name": "Tisheti Yangu",
+        "url": "https://open.spotify.com/album/6sZB5jceGSqVR78JEoRiBy"
       },
       "artists": [
         {
-          "name": "Msomali",
-          "url": "https://open.spotify.com/artist/7xEje04IIu5vqqhKLVufFc"
-        },
-        {
-          "name": "Mr Blue",
-          "url": "https://open.spotify.com/artist/68II63kR4auffzAj6s4Mrf"
+          "name": "D Voice",
+          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
         }
       ],
-      "duration_ms": 148036,
-      "name": "Wewe Hapo",
-      "url": "https://open.spotify.com/track/4lYawUXlGMUMRB75BiuXGf"
+      "duration_ms": 220807,
+      "name": "Tisheti Yangu",
+      "url": "https://open.spotify.com/track/1WaC2LufvvoGNDCZ75Ozej"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -647,18 +643,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Tisheti Yangu",
-        "url": "https://open.spotify.com/album/6sZB5jceGSqVR78JEoRiBy"
+        "name": "Wewe Hapo",
+        "url": "https://open.spotify.com/album/5DUQwTD3jaPFr02UKR2Ejl"
       },
       "artists": [
         {
-          "name": "D Voice",
-          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
+          "name": "Msomali",
+          "url": "https://open.spotify.com/artist/7xEje04IIu5vqqhKLVufFc"
+        },
+        {
+          "name": "Mr Blue",
+          "url": "https://open.spotify.com/artist/68II63kR4auffzAj6s4Mrf"
         }
       ],
-      "duration_ms": 220807,
-      "name": "Tisheti Yangu",
-      "url": "https://open.spotify.com/track/1WaC2LufvvoGNDCZ75Ozej"
+      "duration_ms": 148036,
+      "name": "Wewe Hapo",
+      "url": "https://open.spotify.com/track/4lYawUXlGMUMRB75BiuXGf"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Twende",
-        "url": "https://open.spotify.com/album/24H1AVBF6gLoAljBGn3LgU"
-      },
-      "artists": [
-        {
-          "name": "DJ Travella",
-          "url": "https://open.spotify.com/artist/0PD7wCo7ybcKXouWDCWgfW"
-        }
-      ],
-      "duration_ms": 140971,
-      "name": "TRUST",
-      "url": "https://open.spotify.com/track/5gI8Ik5plCd1mK6FTMaswu"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Nalimwaga",
         "url": "https://open.spotify.com/album/4fj0mCIiFzHQxMRqVcrf97"
       },
@@ -1123,6 +1107,38 @@
       "duration_ms": 224906,
       "name": "Nalimwaga",
       "url": "https://open.spotify.com/track/604PZOHyzFTv8ySybcmGox"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Twende",
+        "url": "https://open.spotify.com/album/24H1AVBF6gLoAljBGn3LgU"
+      },
+      "artists": [
+        {
+          "name": "DJ Travella",
+          "url": "https://open.spotify.com/artist/0PD7wCo7ybcKXouWDCWgfW"
+        }
+      ],
+      "duration_ms": 140971,
+      "name": "TRUST",
+      "url": "https://open.spotify.com/track/5gI8Ik5plCd1mK6FTMaswu"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Kidebe",
+        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
+      },
+      "artists": [
+        {
+          "name": "Dogo Janja",
+          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
+        }
+      ],
+      "duration_ms": 219408,
+      "name": "Kidebe",
+      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1167,18 +1183,18 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Kidebe",
-        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
+        "name": "Nikizipata",
+        "url": "https://open.spotify.com/album/6zk14RHkGJfDvxWw1rtuy4"
       },
       "artists": [
         {
-          "name": "Dogo Janja",
-          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
+          "name": "Dulla Makabila",
+          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
         }
       ],
-      "duration_ms": 219408,
-      "name": "Kidebe",
-      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
+      "duration_ms": 180000,
+      "name": "Nikizipata",
+      "url": "https://open.spotify.com/track/5Q2aW3Deb1Kis2JdodvlCa"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1199,22 +1215,6 @@
       "duration_ms": 298358,
       "name": "Sina",
       "url": "https://open.spotify.com/track/3nuVeMmA0MqApgbpDDz58n"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Nikizipata",
-        "url": "https://open.spotify.com/album/6zk14RHkGJfDvxWw1rtuy4"
-      },
-      "artists": [
-        {
-          "name": "Dulla Makabila",
-          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Nikizipata",
-      "url": "https://open.spotify.com/track/5Q2aW3Deb1Kis2JdodvlCa"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1331,6 +1331,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Dar Es Salaam",
+        "url": "https://open.spotify.com/album/1zbJ41YdrJ9WuOjxcgH4hJ"
+      },
+      "artists": [
+        {
+          "name": "Harmonize",
+          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
+        }
+      ],
+      "duration_ms": 153281,
+      "name": "Dar Es Salaam",
+      "url": "https://open.spotify.com/track/5ilkB8b305bzKh3zzgs5cB"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Natafuta Hela",
         "url": "https://open.spotify.com/album/1R7nqRuAyCeoox1AAo7zAp"
       },
@@ -1355,22 +1371,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Dar Es Salaam",
-        "url": "https://open.spotify.com/album/1zbJ41YdrJ9WuOjxcgH4hJ"
-      },
-      "artists": [
-        {
-          "name": "Harmonize",
-          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
-        }
-      ],
-      "duration_ms": 153281,
-      "name": "Dar Es Salaam",
-      "url": "https://open.spotify.com/track/5ilkB8b305bzKh3zzgs5cB"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "BELIEVE",
         "url": "https://open.spotify.com/album/0XampDY52VBFjRFWxuJOOB"
       },
@@ -1383,26 +1383,6 @@
       "duration_ms": 101009,
       "name": "BELIEVE",
       "url": "https://open.spotify.com/track/1uUsDhq9xqnpH97Hb6BmAi"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Cheusi Cheupe (feat. Meja Kunta)",
-        "url": "https://open.spotify.com/album/7AVAEgdwX6CcoqzWksPPeR"
-      },
-      "artists": [
-        {
-          "name": "Ommy Dimpoz",
-          "url": "https://open.spotify.com/artist/3xf0XXmoiUgVVyZBYYjpt6"
-        },
-        {
-          "name": "Meja Kunta",
-          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
-        }
-      ],
-      "duration_ms": 279000,
-      "name": "Cheusi Cheupe (feat. Meja Kunta)",
-      "url": "https://open.spotify.com/track/6tyNhUeTa66PcE5Mn7HjTu"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1447,6 +1427,26 @@
       "duration_ms": 272933,
       "name": "Chura",
       "url": "https://open.spotify.com/track/5NsYl2TsHcS8C68i9hiO7g"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Cheusi Cheupe (feat. Meja Kunta)",
+        "url": "https://open.spotify.com/album/7AVAEgdwX6CcoqzWksPPeR"
+      },
+      "artists": [
+        {
+          "name": "Ommy Dimpoz",
+          "url": "https://open.spotify.com/artist/3xf0XXmoiUgVVyZBYYjpt6"
+        },
+        {
+          "name": "Meja Kunta",
+          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+        }
+      ],
+      "duration_ms": 279000,
+      "name": "Cheusi Cheupe (feat. Meja Kunta)",
+      "url": "https://open.spotify.com/track/6tyNhUeTa66PcE5Mn7HjTu"
     },
     {
       "added_at": "2026-12-11 14:44:12",

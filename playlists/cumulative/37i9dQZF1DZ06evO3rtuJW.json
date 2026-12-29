@@ -525,6 +525,28 @@
     },
     {
       "album": {
+        "name": "For Entertainment Purposes Only",
+        "url": "https://open.spotify.com/album/5wkXOi3QiISf9h5AKZZ7ZJ"
+      },
+      "artists": [
+        {
+          "name": "BIG30",
+          "url": "https://open.spotify.com/artist/4nZmMrwH6LxHnCzQv4IFUE"
+        },
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222993,
+      "name": "BLOW YO SWITCHY",
+      "url": "https://open.spotify.com/track/7ayjVfezXgpwhK6suiO0t9"
+    },
+    {
+      "album": {
         "name": "Blues",
         "url": "https://open.spotify.com/album/7yf3T5Ga0DpWFjqzoMkXK2"
       },
@@ -1064,7 +1086,7 @@
       ],
       "date_added": "2024-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 195457,
       "name": "Dead N****s (feat. Polo G & G Herbo)",
       "url": "https://open.spotify.com/track/5GxamRUDAXk0vjM8ymt0K6"

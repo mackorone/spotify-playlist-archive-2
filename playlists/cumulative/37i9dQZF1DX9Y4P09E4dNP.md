@@ -4,7 +4,7 @@
 
 > The big Hip\-Life hits rn\. Cover: Sarkodie
 
-398 songs - 23 hr 28 min
+399 songs - 23 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | [Ajei](https://open.spotify.com/track/5OlnZD8XkWh0LLBf3j7YUI) | [Kuami Eugene](https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl) | [Ajei](https://open.spotify.com/album/5hITjNQOr2jg5EeIykEydK) | 2:41 | 2026-10-23 | 2026-12-11 |
 | [Aketesia](https://open.spotify.com/track/6D4DkmGGCliXAlqsZVgRkA) | [Kontihene](https://open.spotify.com/artist/0uKjsrSxXWqfWF2mFyehs7) | [Nyankonton](https://open.spotify.com/album/3Nu5sSuQWQX7QcZ80GD7vc) | 5:11 | 2020-02-20 | 2024-03-05 |
 | [Akokoa](https://open.spotify.com/track/6u8RmxbRi5u1hSoF9XcBVR) | [Safo Newman](https://open.spotify.com/artist/1XygOZOkRxWKr0vEKgZxFl) | [Akokoa](https://open.spotify.com/album/1WVgSHOlo68eFdXWe3eVwD) | 3:22 | 2024-03-04 | 2024-06-15 |
-| [Akosua Broni](https://open.spotify.com/track/5lVoi1WVhCUHJuerWt6Kyf) | [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ), [Bosom P\-Yung](https://open.spotify.com/artist/394xOVuImKoT7jJtWkWNyQ) | [Sexy Highlife](https://open.spotify.com/album/1rAaxsX5aLqoay5bIQIXvi) | 2:07 | 2026-06-12 |  |
+| [Akosua Broni](https://open.spotify.com/track/5lVoi1WVhCUHJuerWt6Kyf) | [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ), [Bosom P\-Yung](https://open.spotify.com/artist/394xOVuImKoT7jJtWkWNyQ) | [Sexy Highlife](https://open.spotify.com/album/1rAaxsX5aLqoay5bIQIXvi) | 2:07 | 2026-06-12 | 2026-12-29 |
 | [Akua Broni](https://open.spotify.com/track/06qbJEpg6a4HTPYS8nSqMN) | [Moon Byni](https://open.spotify.com/artist/3qfpTiMILzhUEZWlQaM229), [Olivetheboy](https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1) | [Akua Broni](https://open.spotify.com/album/0DL4sDESnkZXriFwYpvjVb) | 2:36 | 2026-05-08 |  |
 | [Akua Donkor](https://open.spotify.com/track/0Hm30HuXmfm4IwO5Vrcho6) | [Strongman](https://open.spotify.com/artist/4ISHXrztVcONj4mQCnwCs9), [DarkoVibes](https://open.spotify.com/artist/5a3kizlLAxR0P6qZEti8T8) | [Akua Donkor](https://open.spotify.com/album/2Gbr6jdBQgRk2rmnBpJpvd) | 3:08 | 2026-05-01 | 2026-12-11 |
 | [Alaba](https://open.spotify.com/track/4Fz91Pk8VsyL9GIweeiDru) | [E.L](https://open.spotify.com/artist/3mUnqlNBdoohi6s287lxel) | [Alaba](https://open.spotify.com/album/0xrC1JurZg5HadykKZrsXm) | 3:11 | 2025-08-22 | 2025-09-02 |
@@ -128,7 +128,7 @@
 | [Eboso](https://open.spotify.com/track/0l0aDiPRoexmDiJum6ZycI) | [R2Bees](https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4) | [Eboso](https://open.spotify.com/album/7m5MA1XE7UUn2eoRBIWHzP) | 3:06 | 2021-11-18 | 2024-04-04 |
 | [Effiakuma Broken Heart](https://open.spotify.com/track/3ebcYH7mX3q6muQUBiWhNT) | [Kofi Kinaata](https://open.spotify.com/artist/6TQW172m1l4Tf4Hp55ZdDm) | [Effiakuma Broken Heart](https://open.spotify.com/album/4lpN5pNVf6HDWpIrBFd3aC) | 3:09 | 2024-04-19 | 2025-11-28 |
 | [Emotional](https://open.spotify.com/track/2tDYu64ZvvrKhkbIPUaz1w) | [Kuami Eugene](https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl) | [Emotional](https://open.spotify.com/album/7Fotsa6opC9g2cIQwK5FVw) | 2:28 | 2025-08-22 | 2026-03-27 |
-| [ENO ABENA](https://open.spotify.com/track/1Urtl4qtTaQGm81oYFJa7x) | [Samini](https://open.spotify.com/artist/10Cql6DpInZY5O6TBw2m4l) | [ENO ABENA](https://open.spotify.com/album/4VfMh9oZ8wi8smZgDT4NS8) | 2:52 | 2026-12-11 |  |
+| [ENO ABENA](https://open.spotify.com/track/1Urtl4qtTaQGm81oYFJa7x) | [Samini](https://open.spotify.com/artist/10Cql6DpInZY5O6TBw2m4l) | [ENO ABENA](https://open.spotify.com/album/4VfMh9oZ8wi8smZgDT4NS8) | 2:52 | 2026-12-11 | 2026-12-29 |
 | [EVERLASTING](https://open.spotify.com/track/7J9ZeLEDIQuSSy6TNWN10G) | [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8), [Shatta Wale](https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI) | [EVERLASTING](https://open.spotify.com/album/5Njh7ar58d0Ola8L7Shp0q) | 2:19 | 2026-06-12 |  |
 | [Excellent](https://open.spotify.com/track/3Xa0qIUcRBZgOCs4XBqJdC) | [KOJO BLAK](https://open.spotify.com/artist/6h7BNyws6Z0ISo5JfgdCnW), [Kelvyn Boy](https://open.spotify.com/artist/5Oq2X3BjCbFKPex2GVSDpy) | [Excellent](https://open.spotify.com/album/4HPBUH9zzG24I7ggx8f2P4) | 2:40 | 2025-03-31 |  |
 | [Exopa](https://open.spotify.com/track/74A0vehdP6e2ccKt7SRiRb) | [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ), [Odunsi \(The Engine\)](https://open.spotify.com/artist/3QAWvRmq1TMLuNtDKVyRaW) | [Exopa](https://open.spotify.com/album/1VPdhKOOdHoiDI7OGoFZS9) | 3:10 | 2026-05-29 |  |
@@ -193,6 +193,7 @@
 | [Kilos Milos](https://open.spotify.com/track/4PPjesO0Xyf0unsdHAL4h8) | [Black Sherif](https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ) | [Kilos Milos](https://open.spotify.com/album/2GWGoafnaAHShlzm6oICnL) | 2:37 | 2024-06-21 | 2025-05-24 |
 | [Knees & Bend II \- Remix](https://open.spotify.com/track/2TRpqKAo2M1uSPzjKaBfy9) | [RCEE](https://open.spotify.com/artist/5aMc9Z99UvAnSOGYAlZsHb), [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ) | [Knees & Bend II \(Remix\)](https://open.spotify.com/album/7a2XiDYe5XYoZXBLBEKoAv) | 3:39 | 2025-04-07 | 2025-06-20 |
 | [Konkontiba \(feat\. Batman\)](https://open.spotify.com/track/53Y4oaiD8nykrG6pT6pUaQ) | [Obour](https://open.spotify.com/artist/3gPfj7Ur5rEUNRNd8kPjRv), [Batman](https://open.spotify.com/artist/2bIsPQ3pIRDs0nx8JZGCpc) | [Ghana Old School HipLife Essentials](https://open.spotify.com/album/21puoieJiYxAfxXcjQtGmG) | 5:41 | 2020-02-20 | 2022-03-16 |
+| [Kotomoshi](https://open.spotify.com/track/6uZFetamYGtBa4iV0qARB0) | [MANAMEPEE](https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk) | [TRAPEEZIUM](https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD) | 2:36 | 2026-12-28 |  |
 | [Kotosa](https://open.spotify.com/track/3mBRt8Ca7OhCew1X1tac0G) | [Wutah](https://open.spotify.com/artist/15YvgMGSsybKVkZIIqOheJ) | [Ghana Old School HipLife Essentials](https://open.spotify.com/album/21puoieJiYxAfxXcjQtGmG) | 6:04 | 2020-02-20 | 2022-07-25 |
 | [Kwaku Ananse](https://open.spotify.com/track/2N9w3FacGQIN18o0DeFO1X) | [Amerado](https://open.spotify.com/artist/4vNCRfPa5uflWbtrBxEZew) | [Kwaku Ananse](https://open.spotify.com/album/67z5ZW6Se4NBjtP4ju4sOw) | 3:26 | 2024-03-04 | 2024-12-13 |
 | [Kwesi Arthur II](https://open.spotify.com/track/1PxzVVP6W9zkcdZsd8zukW) | [Cojo Rae](https://open.spotify.com/artist/2cyI5iIzdXOeUWRWBzfNlC), [Quamina Mp](https://open.spotify.com/artist/7lv12RUXorFKjX5hKtNwUw) | [Kwesi Arthur II](https://open.spotify.com/album/5S03i4bznJ31ubq9pvS73V) | 2:38 | 2026-03-19 | 2026-05-01 |

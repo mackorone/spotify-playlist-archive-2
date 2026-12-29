@@ -5783,6 +5783,24 @@
     },
     {
       "album": {
+        "name": "GIFT (Original Television Soundtrack), Pt. 7",
+        "url": "https://open.spotify.com/album/2OvhzB2H4tWXXYCj86isxq"
+      },
+      "artists": [
+        {
+          "name": "N.Flying",
+          "url": "https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233000,
+      "name": "Firework",
+      "url": "https://open.spotify.com/track/2I96y75gg9MNhpDM4qi2d7"
+    },
+    {
+      "album": {
         "name": "Teach You A Lesson (Soundtrack from the Netflix Series)",
         "url": "https://open.spotify.com/album/2tMSvfXtqaFfMKWMPUbTXc"
       },
@@ -11624,7 +11642,7 @@
       ],
       "date_added": "2026-01-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 185547,
       "name": "Love Language",
       "url": "https://open.spotify.com/track/6w9SgpKIzB54R2xHml1UPP"
@@ -17830,7 +17848,7 @@
       ],
       "date_added": "2026-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 173732,
       "name": "Still In Time",
       "url": "https://open.spotify.com/track/2AId5fDE2y1UUbagfZVzIQ"
@@ -19168,6 +19186,24 @@
       "duration_ms": 252000,
       "name": "The Shape of Memories",
       "url": "https://open.spotify.com/track/2R2wug3uKoJ636aSUpTiF4"
+    },
+    {
+      "album": {
+        "name": "Tantara (Soundtrack from Netflix Series)",
+        "url": "https://open.spotify.com/album/6gRxCx8C9OT2tnS3iIUcaP"
+      },
+      "artists": [
+        {
+          "name": "MINHUI",
+          "url": "https://open.spotify.com/artist/5EM095P1iiamURyxOVh64u"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "The Stars Are Falling",
+      "url": "https://open.spotify.com/track/4h1F0EB4FX9e1mBCBMSfeD"
     },
     {
       "album": {

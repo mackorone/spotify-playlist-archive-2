@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Pxrge Trxxxper, Masato Hayashi / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,311 likes - 125 songs - 6 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,316 likes - 125 songs - 6 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 | 124 | [Still Bay](https://open.spotify.com/track/3jPu3FJ6L8tJ4EIaIDycS6) | [RINDOU](https://open.spotify.com/artist/6jmZUFrtQra0NPY9DIRpYu), [D\-RAM](https://open.spotify.com/artist/6fPFcDd394Ozh1s8WdMCtk), [Yvv$](https://open.spotify.com/artist/0ZUyIxBJa2YLm6GPoDu9sA) | [Still Bay](https://open.spotify.com/album/5zWRZSMdjYKZcgtZxw7UCW) | 3:16 |
 | 125 | [KANGAERERU](https://open.spotify.com/track/1Wqbcwiy28EhVW23pMzrZ9) | [hyunis1000](https://open.spotify.com/artist/5kg1VfX43k7uJ1mLHXmkRF) | [I CAN THINK EP](https://open.spotify.com/album/6gEvn7LzGvw9Ggxqx6EJQW) | 2:43 |
 
-Snapshot ID: `AAAAAOciNXAEFcKcgBlv/mpHrIEswv5v`
+Snapshot ID: `AAAAAOHkFKvfBddonPDElDfhSr0s+c4o`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 6337,
+  "num_followers": 6336,
   "original_name": "This Is Juliana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAAA1Dq3cQRsNxIcEz7ZdO05X",
+  "snapshot_id": "azBVAAAAAAC4TkCm3BtQBxvLA1xQs+3+",
   "tracks": [
     {
       "added_at": null,
@@ -415,8 +415,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sin medir distancias",
-        "url": "https://open.spotify.com/album/0NqLWiJ5IfOUFUDTBdxGaA"
+        "name": "24 Horas",
+        "url": "https://open.spotify.com/album/4SHVF6pqNpYoWjYeROe5le"
       },
       "artists": [
         {
@@ -424,9 +424,9 @@
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 256759,
-      "name": "Sin medir distancias",
-      "url": "https://open.spotify.com/track/3JM3WhGaWoAZ6JCsH6T1zx"
+      "duration_ms": 218972,
+      "name": "24 Horas",
+      "url": "https://open.spotify.com/track/6dOZaQaueSGM05NdOczDFE"
     },
     {
       "added_at": null,
@@ -451,8 +451,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "24 Horas",
-        "url": "https://open.spotify.com/album/4SHVF6pqNpYoWjYeROe5le"
+        "name": "Sin medir distancias",
+        "url": "https://open.spotify.com/album/0NqLWiJ5IfOUFUDTBdxGaA"
       },
       "artists": [
         {
@@ -460,9 +460,9 @@
           "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
         }
       ],
-      "duration_ms": 218972,
-      "name": "24 Horas",
-      "url": "https://open.spotify.com/track/6dOZaQaueSGM05NdOczDFE"
+      "duration_ms": 256759,
+      "name": "Sin medir distancias",
+      "url": "https://open.spotify.com/track/3JM3WhGaWoAZ6JCsH6T1zx"
     },
     {
       "added_at": null,

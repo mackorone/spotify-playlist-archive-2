@@ -1,12 +1,12 @@
 {
   "description": "A mix of new and classic melodic punk songs.",
-  "num_followers": 1119553,
+  "num_followers": 1119618,
   "original_name": "Skatepark Punks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHzDxFNrjZb4oQYw2J2Kf34AYsKn",
+  "snapshot_id": "AAAAAMvgtNS+jggo1mMrhXzJm1HLTxwg",
   "tracks": [
     {
       "added_at": "2022-07-26 16:46:12",
@@ -459,22 +459,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Brain Invaders",
-        "url": "https://open.spotify.com/album/6raNo19l2GfDMaquJmYAVr"
-      },
-      "artists": [
-        {
-          "name": "zebrahead",
-          "url": "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
-        }
-      ],
-      "duration_ms": 183242,
-      "name": "All My Friends Are Nobodies",
-      "url": "https://open.spotify.com/track/451h1BW2NaOBnMXnbRJhkG"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "New Wave (U.S. Version)",
         "url": "https://open.spotify.com/album/08IrBeiM2LU3HAqAaHQcQq"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 254200,
       "name": "Thrash Unreal",
       "url": "https://open.spotify.com/track/3c3XnCPwxGhQEHFxxjQcWe"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Brain Invaders",
+        "url": "https://open.spotify.com/album/6raNo19l2GfDMaquJmYAVr"
+      },
+      "artists": [
+        {
+          "name": "zebrahead",
+          "url": "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
+        }
+      ],
+      "duration_ms": 183242,
+      "name": "All My Friends Are Nobodies",
+      "url": "https://open.spotify.com/track/451h1BW2NaOBnMXnbRJhkG"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -699,22 +699,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Still Not Getting Any...",
-        "url": "https://open.spotify.com/album/7l3v1MPa9GlbxbVJmaVrVd"
-      },
-      "artists": [
-        {
-          "name": "Simple Plan",
-          "url": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
-        }
-      ],
-      "duration_ms": 182986,
-      "name": "Shut Up!",
-      "url": "https://open.spotify.com/track/2SMYQhVrLA7NRjUxAVghSH"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Nervous Breakdown",
         "url": "https://open.spotify.com/album/4jBYjoYLD7GOHzVQ8olPlV"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 129173,
       "name": "Nervous Breakdown",
       "url": "https://open.spotify.com/track/3NoOwvxhI2yMYknxqnFUVx"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Still Not Getting Any...",
+        "url": "https://open.spotify.com/album/7l3v1MPa9GlbxbVJmaVrVd"
+      },
+      "artists": [
+        {
+          "name": "Simple Plan",
+          "url": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
+        }
+      ],
+      "duration_ms": 182986,
+      "name": "Shut Up!",
+      "url": "https://open.spotify.com/track/2SMYQhVrLA7NRjUxAVghSH"
     },
     {
       "added_at": "2022-07-26 16:46:12",

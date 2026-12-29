@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,570 songs - 21 day 18 hr 11 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,573 songs - 21 day 18 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8578,5 +8578,8 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8568 | [Strawberry Trapper](https://open.spotify.com/track/4ApmNv5aFTqOmRAvbyBAqe) | [Guilty Kiss](https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8) | [Shooting Star Warrior](https://open.spotify.com/album/3AURhSm8JEItARJf4vVTlg) | 3:55 |
 | 8569 | [Guilty Night, Guilty Kiss!](https://open.spotify.com/track/0k1c9E8unkD2FDnJhKMMT2) | [Guilty Kiss](https://open.spotify.com/artist/7gKNDpetmXrzHZuLdo9tv8) | [Shooting Star Warrior](https://open.spotify.com/album/3AURhSm8JEItARJf4vVTlg) | 4:06 |
 | 8570 | [甲州街道はもう夏なのさ](https://open.spotify.com/track/5kGhyr90pSevi5rXE0JDEg) | [fox capture plan](https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo), [Emi Okamoto](https://open.spotify.com/artist/20RZYpmOiZTCdkl4c5u4li) | [RESONANCE](https://open.spotify.com/album/2ArHDGgrMbxIsxsRTacsLt) | 3:29 |
+| 8571 | [Angles](https://open.spotify.com/track/1bQY4fbYAqyPAElVWhgLjG) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Angles](https://open.spotify.com/album/0GKkMWMD83dHJNK3oEIMr4) | 4:35 |
+| 8572 | [The Whole Blue World](https://open.spotify.com/track/4OwLwl4VyFQGBQ3ApJ7ayA) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Ave Música](https://open.spotify.com/album/0KlDdHrrXKJdYgdEJbFy3F) | 4:20 |
+| 8573 | [Choir ‘S’ Choir](https://open.spotify.com/track/33EDjZLj4c0Y6ZrA1qLftP) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Ave Música](https://open.spotify.com/album/0KlDdHrrXKJdYgdEJbFy3F) | 4:39 |
 
-Snapshot ID: `AAAOs7gcg2g1E+B88uBjVkOUfjY3dqWo`
+Snapshot ID: `AAAOtkfzggYEJ4TLy+dBF6Jf+lR+tQG/`

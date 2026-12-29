@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167679,
+  "num_followers": 167684,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -883,26 +883,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Blackout (Voltage Remix)",
-        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
-      },
-      "artists": [
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        },
-        {
-          "name": "Todd Terry",
-          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
-        }
-      ],
-      "duration_ms": 312938,
-      "name": "Blackout (Voltage Remix)",
-      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Revival",
         "url": "https://open.spotify.com/album/3bWQuWVizOR2XxzSDJRWeX"
       },
@@ -943,6 +923,26 @@
       "duration_ms": 193103,
       "name": "Who Do You Run To",
       "url": "https://open.spotify.com/track/336qwnx84ZYM0hnxvSLb6K"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Blackout (Voltage Remix)",
+        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
+      },
+      "artists": [
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        },
+        {
+          "name": "Todd Terry",
+          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
+        }
+      ],
+      "duration_ms": 312938,
+      "name": "Blackout (Voltage Remix)",
+      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "R UMAD? Volume 2",
-        "url": "https://open.spotify.com/album/4Sr9mMTNf1IDlHofg8EyDd"
-      },
-      "artists": [
-        {
-          "name": "Document One",
-          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
-        }
-      ],
-      "duration_ms": 174000,
-      "name": "Pick Up The Tempo",
-      "url": "https://open.spotify.com/track/2w90RUZjjQMxtCzFyVXgXD"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Haikyo",
         "url": "https://open.spotify.com/album/5OyANYoISRsIV9AV7NfokZ"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 243000,
       "name": "Haikyo",
       "url": "https://open.spotify.com/track/6qSFTOezPOJPIAxupNqNqr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "R UMAD? Volume 2",
+        "url": "https://open.spotify.com/album/4Sr9mMTNf1IDlHofg8EyDd"
+      },
+      "artists": [
+        {
+          "name": "Document One",
+          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
+        }
+      ],
+      "duration_ms": 174000,
+      "name": "Pick Up The Tempo",
+      "url": "https://open.spotify.com/track/2w90RUZjjQMxtCzFyVXgXD"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1227,6 +1227,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Diamonds",
+        "url": "https://open.spotify.com/album/2eZH1iX2yegT5rtfqf8mIc"
+      },
+      "artists": [
+        {
+          "name": "QZB",
+          "url": "https://open.spotify.com/artist/7DrL4NTd8JcbCpxOvdCnV9"
+        },
+        {
+          "name": "Sydney Bryce",
+          "url": "https://open.spotify.com/artist/57wU47pYKEcHOfb97oeSy6"
+        }
+      ],
+      "duration_ms": 204255,
+      "name": "Diamonds",
+      "url": "https://open.spotify.com/track/4IgHjm0DQwnxoOryCeU6aK"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Dubstep Proper",
         "url": "https://open.spotify.com/album/6XmeIexKCT3lBWies2fvDM"
       },
@@ -1247,26 +1267,6 @@
       "duration_ms": 185242,
       "name": "Dubstep Proper",
       "url": "https://open.spotify.com/track/06hW3CBqIcAQjlJsLLZM33"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Diamonds",
-        "url": "https://open.spotify.com/album/2eZH1iX2yegT5rtfqf8mIc"
-      },
-      "artists": [
-        {
-          "name": "QZB",
-          "url": "https://open.spotify.com/artist/7DrL4NTd8JcbCpxOvdCnV9"
-        },
-        {
-          "name": "Sydney Bryce",
-          "url": "https://open.spotify.com/artist/57wU47pYKEcHOfb97oeSy6"
-        }
-      ],
-      "duration_ms": 204255,
-      "name": "Diamonds",
-      "url": "https://open.spotify.com/track/4IgHjm0DQwnxoOryCeU6aK"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1411,26 +1411,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Outta Control",
-        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
-      },
-      "artists": [
-        {
-          "name": "Eskei83",
-          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
-        },
-        {
-          "name": "Gourski",
-          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Outta Control",
-      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Send Dem Out (feat. Capo Lee)",
         "url": "https://open.spotify.com/album/0zXNPqzgO9ZLI6R2n89XO5"
       },
@@ -1451,6 +1431,26 @@
       "duration_ms": 126500,
       "name": "Send Dem Out (feat. Capo Lee)",
       "url": "https://open.spotify.com/track/3L9fvHsAThgCBjfHaPcohn"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Outta Control",
+        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
+      },
+      "artists": [
+        {
+          "name": "Eskei83",
+          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
+        },
+        {
+          "name": "Gourski",
+          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Outta Control",
+      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Lick Off Ya Head",
-        "url": "https://open.spotify.com/album/73xXKbDjHBRLANaky1sx4N"
-      },
-      "artists": [
-        {
-          "name": "Virus Syndicate",
-          "url": "https://open.spotify.com/artist/0NV5eY4Jzg4ldg2ikGnV4n"
-        }
-      ],
-      "duration_ms": 209142,
-      "name": "Lick Off Ya Head",
-      "url": "https://open.spotify.com/track/4DVCFRW7FHlzUKPA7pKxqW"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Our Story",
         "url": "https://open.spotify.com/album/1lRk8O907WP5hTvhCa68UL"
       },
@@ -1547,6 +1531,22 @@
       "duration_ms": 206296,
       "name": "Our Story",
       "url": "https://open.spotify.com/track/1TgHTZxYU6lFBF07Zd4Snx"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Lick Off Ya Head",
+        "url": "https://open.spotify.com/album/73xXKbDjHBRLANaky1sx4N"
+      },
+      "artists": [
+        {
+          "name": "Virus Syndicate",
+          "url": "https://open.spotify.com/artist/0NV5eY4Jzg4ldg2ikGnV4n"
+        }
+      ],
+      "duration_ms": 209142,
+      "name": "Lick Off Ya Head",
+      "url": "https://open.spotify.com/track/4DVCFRW7FHlzUKPA7pKxqW"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1619,6 +1619,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "STALLION",
+        "url": "https://open.spotify.com/album/1aht1Q3CF4styPTPjyuPJU"
+      },
+      "artists": [
+        {
+          "name": "Suray Sertin",
+          "url": "https://open.spotify.com/artist/4Fne9Gai1GmN22jvAENRtP"
+        }
+      ],
+      "duration_ms": 195223,
+      "name": "STALLION",
+      "url": "https://open.spotify.com/track/07ARWPEEBOKrSdBRIJBNau"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "On Sight",
         "url": "https://open.spotify.com/album/07Jcx9In4WdY7GjugmLQG2"
       },
@@ -1635,22 +1651,6 @@
       "duration_ms": 198000,
       "name": "On Sight",
       "url": "https://open.spotify.com/track/0ijGlidUPwYb4m7rrzAhmn"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "STALLION",
-        "url": "https://open.spotify.com/album/1aht1Q3CF4styPTPjyuPJU"
-      },
-      "artists": [
-        {
-          "name": "Suray Sertin",
-          "url": "https://open.spotify.com/artist/4Fne9Gai1GmN22jvAENRtP"
-        }
-      ],
-      "duration_ms": 195223,
-      "name": "STALLION",
-      "url": "https://open.spotify.com/track/07ARWPEEBOKrSdBRIJBNau"
     },
     {
       "added_at": "2026-12-04 00:00:23",

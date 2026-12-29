@@ -1,12 +1,12 @@
 {
   "description": "Bringing out the best of latest love tracks\nCover : Alias Rukmini",
-  "num_followers": 173164,
+  "num_followers": 173169,
   "original_name": "Latest Romance Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFPc1woqk/ojCuny0bAYDaTtFk0+",
+  "snapshot_id": "AAAAACGyvcFbr0Axfodl58J31C1gRyvT",
   "tracks": [
     {
       "added_at": "2026-11-16 13:55:21",
@@ -31,6 +31,34 @@
       "duration_ms": 226517,
       "name": "Pichhi Premalo (From \"Alias Rukmini\")",
       "url": "https://open.spotify.com/track/73AkUdGok62HheWsuood0t"
+    },
+    {
+      "added_at": "2026-12-28 06:17:01",
+      "album": {
+        "name": "Nee Chirunavvu (From \"KING 100\")",
+        "url": "https://open.spotify.com/album/6eLAm28zjKAAZ3Gys0nYyQ"
+      },
+      "artists": [
+        {
+          "name": "Devi Sri Prasad",
+          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
+        },
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        },
+        {
+          "name": "Haripriya",
+          "url": "https://open.spotify.com/artist/1CUAEnzS0hidDnH66AUS3h"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+        }
+      ],
+      "duration_ms": 223040,
+      "name": "Nee Chirunavvu (From \"KING 100\")",
+      "url": "https://open.spotify.com/track/371S6XXnuxGRkmS04GJcnw"
     },
     {
       "added_at": "2026-11-13 04:06:37",

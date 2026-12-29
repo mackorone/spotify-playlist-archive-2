@@ -7533,6 +7533,24 @@
     },
     {
       "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156116,
+      "name": "Kotomoshi",
+      "url": "https://open.spotify.com/track/6uZFetamYGtBa4iV0qARB0"
+    },
+    {
+      "album": {
         "name": "KPONKPO",
         "url": "https://open.spotify.com/album/6WRZb4GyZBhtylB9aEe4d7"
       },

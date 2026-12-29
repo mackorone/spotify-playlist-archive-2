@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV7EzJMK2FUI.md) - [plain]
 
 > Calm jazz instrumentals for working, reading, focusing, or simply winding down.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,378,189 likes - 223 songs - 12 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,379,493 likes - 223 songs - 12 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -232,4 +232,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV7EzJMK2FUI.md) - [plain]
 | 222 | [Innermost Thoughts](https://open.spotify.com/track/4zY3QV67ENb4FRfDrT1BS5) | [Neil Dunker](https://open.spotify.com/artist/0tJbegEI1Xa3pUnlGhwph8) | [Innermost Thoughts](https://open.spotify.com/album/2Q9MPtCw8j2InrIqdWpZtm) | 3:08 |
 | 223 | [What's New?](https://open.spotify.com/track/7IekZIkU2wD5Kz2B1VeO2n) | [Francis Graden](https://open.spotify.com/artist/2oImW6t3VIxRmM8DdwEH4w) | [What's New?](https://open.spotify.com/album/1hUaTxytV1XZvWFzogfoIa) | 3:04 |
 
-Snapshot ID: `AAAAANb2AYJnu+7EwX+dQQm/iEGn7nsy`
+Snapshot ID: `AAAAAOuYirQ8vA43lGGKzUujz7KODV9v`

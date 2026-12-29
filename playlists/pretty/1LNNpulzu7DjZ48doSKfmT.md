@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LNNpulzu7DjZ48doSKfmT.md) - [plain]
 
 > beautiful music that you can put on repeat
 
-[Exquisite Playlists](https://open.spotify.com/user/31ty44uwsenduyvuaurbtajf7azi) - 479 likes - 443 songs - 23 hr 9 min
+[Exquisite Playlists](https://open.spotify.com/user/31ty44uwsenduyvuaurbtajf7azi) - 479 likes - 449 songs - 23 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -451,5 +451,11 @@ pretty - [cumulative](/playlists/cumulative/1LNNpulzu7DjZ48doSKfmT.md) - [plain]
 | 441 | [Walk Different](https://open.spotify.com/track/5dI2QQQGggILTH2M8dMiiy) | [Versifyer](https://open.spotify.com/artist/5ZDvjyF3mOHhZtQenm9Pqp) | [Modern Masterpiece](https://open.spotify.com/album/0g5vBBkc0hSeuYAhU5IKfT) | 2:36 |
 | 442 | [Keep Talking](https://open.spotify.com/track/5ntORZ2kCJhmf7BUUkewH6) | [Ashstone](https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG) | [Keep Talking](https://open.spotify.com/album/3uAUaQHNI4Y3tBt5dNRqpd) | 3:33 |
 | 443 | [Tender Is the Measure of Everything](https://open.spotify.com/track/5Wg04ajcAlCxB8PvfLzXIe) | [Oscar Salguero](https://open.spotify.com/artist/2HeIyb1sLJQoDPGLQmDNBo) | [Tender Is the Measure of Everything](https://open.spotify.com/album/0KmOPTp9Zs0cpU2W0P1Ff9) | 4:10 |
+| 444 | [Duffle](https://open.spotify.com/track/2tVWilirBj0HQD825tUNqa) | [YKTV Mast3rMind](https://open.spotify.com/artist/2dzJUqxtfo7dWNL3uOS4Pb) | [The World Is Ours](https://open.spotify.com/album/14w3HF19o0mnlozW9f13Lq) | 2:58 |
+| 445 | [Better Just Relax](https://open.spotify.com/track/3IVYIsdtWlJ55ikYEZvDYa) | [Max King](https://open.spotify.com/artist/2pRzdE3d9WKYHEQFLsGXYR) | [Better Just Relax](https://open.spotify.com/album/27vTQbtzfTvs2LHSow67pY) | 1:44 |
+| 446 | [X Plata](https://open.spotify.com/track/2hsmD1g0NlRY6Q6zVkfeUQ) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [Tre60 "The Rookie"](https://open.spotify.com/artist/5xwdvA3lc7Q00PMrqLIjV6) | [X Plata](https://open.spotify.com/album/2PaGccDLVJ1ZF3Vq7VWljk) | 2:10 |
+| 447 | [Pile Up](https://open.spotify.com/track/63wYJEG9BZziVnWYOWfosc) | [Nathaniel Bawden](https://open.spotify.com/artist/2Bqs2btB0esnZVHqHYU2aA) | [The Cost of Loving](https://open.spotify.com/album/2VBq7c4lL5qXbceQpCQiCD) | 2:42 |
+| 448 | [Wake Up](https://open.spotify.com/track/6BcIaxL00slwaVD1dmpU5W) | [Loco Mic](https://open.spotify.com/artist/5H9nGuCUsuQmKDtXHnY5FN), [Ghetto\-T.](https://open.spotify.com/artist/1wDpUIG9nc3sIFevt6h5Pp) | [Wake Up](https://open.spotify.com/album/3K25d0k9NQTFWBdWUyQhaA) | 2:57 |
+| 449 | [Moon Walking](https://open.spotify.com/track/5WP6vP6vQwAHIG29iXNYsc) | [YKTV Mast3rMind](https://open.spotify.com/artist/2dzJUqxtfo7dWNL3uOS4Pb), [YKTV Maj3sty](https://open.spotify.com/artist/1dRv4MxJk1laMCYVFiTZhP) | [The World Is Ours 2](https://open.spotify.com/album/63uRLn9sZFkrJ91NVEjYy0) | 2:51 |
 
-Snapshot ID: `AAAe1IKS8Vp6/ZLXO88RfqBezdL6p5/Q`
+Snapshot ID: `AAAe2qdV4976Ff/GfZYTTBP+1TfmEmZX`

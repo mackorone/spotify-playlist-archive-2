@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5CWXyjHfBmLsy0Cm7g20uO.md) - [plain]
 
 > Dive into the heart of indie and alternative rock with our handpicked playlist\. Discover raw energy, powerful riffs, and the soulful essence of independent rock music\. Rock on!
 
-[Indie Music](https://open.spotify.com/user/eqiomkuuw0lc4nplre0xyx9dg) - 824 likes - 134 songs - 8 hr 25 min
+[Indie Music](https://open.spotify.com/user/eqiomkuuw0lc4nplre0xyx9dg) - 824 likes - 135 songs - 8 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -142,5 +142,6 @@ pretty - [cumulative](/playlists/cumulative/5CWXyjHfBmLsy0Cm7g20uO.md) - [plain]
 | 132 | [Disappointment](https://open.spotify.com/track/2hVGmS8Ghk82rXU5q543dj) | [1POINT5](https://open.spotify.com/artist/4PPHoRT5RMRHTbMGeQXiA3) | [Disappointment](https://open.spotify.com/album/0XHhbFHM5TQYB3O5VerbuX) | 4:31 |
 | 133 | [You Don't Know Me](https://open.spotify.com/track/6dM7waRbFfsjNeATYqehYA) | [The Castaways](https://open.spotify.com/artist/4ewY1VD6VLTTNTjYabMfKZ) | [You Don't Know Me](https://open.spotify.com/album/4Gh5QsJW3oebWvFnwfRtAq) | 4:59 |
 | 134 | [Glimpse](https://open.spotify.com/track/6gLTJWbw0uEtvQi128RsdR) | [Field of View](https://open.spotify.com/artist/77F2OeJqiPVTeAwBeu2gxG) | [In My Own Way](https://open.spotify.com/album/5eBSKHjtj9mFF6QwkKYYBi) | 2:30 |
+| 135 | [STRAWBERRY CREAM](https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU) | [Vlads](https://open.spotify.com/artist/25yl7NIlTYP3f3p2R6mG0R) | [STRAWBERRY CREAM](https://open.spotify.com/album/3hIZvRYc7PrSRf6REsC8qg) | 1:57 |
 
-Snapshot ID: `AAAF75HjeuGVonijBeDQcLejddqfwDvM`
+Snapshot ID: `AAAF8JoKinyR4Lfc5gocFuYdKQOm7YGW`

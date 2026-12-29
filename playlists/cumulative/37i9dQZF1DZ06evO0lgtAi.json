@@ -1775,6 +1775,36 @@
     },
     {
       "album": {
+        "name": "HOMELESS",
+        "url": "https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ"
+      },
+      "artists": [
+        {
+          "name": "STILLZ",
+          "url": "https://open.spotify.com/artist/5U2OgD5Qd1SgfCP7swmDnI"
+        },
+        {
+          "name": "enzocerobulto",
+          "url": "https://open.spotify.com/artist/50AgI9ZGvGksnc7XcVmpSx"
+        },
+        {
+          "name": "Bizarrap",
+          "url": "https://open.spotify.com/artist/716NhGYqD1jl2wI1Qkgq36"
+        },
+        {
+          "name": "Tainy",
+          "url": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163413,
+      "name": "que malas",
+      "url": "https://open.spotify.com/track/1JiMenVpwUORZHMtWIKHSY"
+    },
+    {
+      "album": {
         "name": "CAPIC\u00da",
         "url": "https://open.spotify.com/album/14nxqQmgXadFt4KHCLxf4s"
       },

@@ -1,6 +1,6 @@
 {
   "description": "150%",
-  "num_followers": 1902083,
+  "num_followers": 1901920,
   "original_name": "sped up songs",
   "owner": {
     "name": "Spotify",
@@ -115,6 +115,22 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
+        "name": "Those Eyes (Alternate Versions)",
+        "url": "https://open.spotify.com/album/55J0IqFDDMrc9v672IDED2"
+      },
+      "artists": [
+        {
+          "name": "New West",
+          "url": "https://open.spotify.com/artist/69bG9tC62d8oTFC9aTTosn"
+        }
+      ],
+      "duration_ms": 167658,
+      "name": "Those Eyes - Sped Up",
+      "url": "https://open.spotify.com/track/6XDBohkvajOwoqr8jHPjzQ"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
         "name": "Lights (Sped Up Version)",
         "url": "https://open.spotify.com/album/3UE88cPSfoh6NTK5xhBGtR"
       },
@@ -131,22 +147,6 @@
       "duration_ms": 190053,
       "name": "Lights - Sped Up Version",
       "url": "https://open.spotify.com/track/4TZ2Ub8bZh4LTs06eANDXa"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
-        "name": "Those Eyes (Alternate Versions)",
-        "url": "https://open.spotify.com/album/55J0IqFDDMrc9v672IDED2"
-      },
-      "artists": [
-        {
-          "name": "New West",
-          "url": "https://open.spotify.com/artist/69bG9tC62d8oTFC9aTTosn"
-        }
-      ],
-      "duration_ms": 167658,
-      "name": "Those Eyes - Sped Up",
-      "url": "https://open.spotify.com/track/6XDBohkvajOwoqr8jHPjzQ"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Shameless (Sped Up)",
-        "url": "https://open.spotify.com/album/4ED5qxUpAgtOk8CIkoRFi6"
-      },
-      "artists": [
-        {
-          "name": "Lewis Hanton",
-          "url": "https://open.spotify.com/artist/7C2uVXwFKLlwHteHGnMLhZ"
-        }
-      ],
-      "duration_ms": 193961,
-      "name": "Shameless - Sped Up",
-      "url": "https://open.spotify.com/track/5x3AF6IPLYPLbymfZV82Kh"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "I Know (PR1SVX Edit)",
         "url": "https://open.spotify.com/album/0U2gygUYvl2y1aPQiQZg1h"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 124015,
       "name": "I Know - PR1SVX Edit Sped Up",
       "url": "https://open.spotify.com/track/1CHGJtIsl2TcoWUR42jxjS"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Shameless (Sped Up)",
+        "url": "https://open.spotify.com/album/4ED5qxUpAgtOk8CIkoRFi6"
+      },
+      "artists": [
+        {
+          "name": "Lewis Hanton",
+          "url": "https://open.spotify.com/artist/7C2uVXwFKLlwHteHGnMLhZ"
+        }
+      ],
+      "duration_ms": 193961,
+      "name": "Shameless - Sped Up",
+      "url": "https://open.spotify.com/track/5x3AF6IPLYPLbymfZV82Kh"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1163,6 +1163,22 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
+        "name": "Mama's Boy (Sped up)",
+        "url": "https://open.spotify.com/album/1Zd2LdHbIG34x4HfhNQTGU"
+      },
+      "artists": [
+        {
+          "name": "Lewis Hanton",
+          "url": "https://open.spotify.com/artist/7C2uVXwFKLlwHteHGnMLhZ"
+        }
+      ],
+      "duration_ms": 74815,
+      "name": "Mama's Boy - Sped up",
+      "url": "https://open.spotify.com/track/01lTSn2mrimc9wSl2EG4F8"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
         "name": "Teenage Dream",
         "url": "https://open.spotify.com/album/1UH6aVsmnWRjsB5Tq0qUhF"
       },
@@ -1179,22 +1195,6 @@
       "duration_ms": 143433,
       "name": "Teenage Dream - Sped Up",
       "url": "https://open.spotify.com/track/2V2tFg96o8qj7hUPLhSF6F"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
-        "name": "Mama's Boy (Sped up)",
-        "url": "https://open.spotify.com/album/1Zd2LdHbIG34x4HfhNQTGU"
-      },
-      "artists": [
-        {
-          "name": "Lewis Hanton",
-          "url": "https://open.spotify.com/artist/7C2uVXwFKLlwHteHGnMLhZ"
-        }
-      ],
-      "duration_ms": 74815,
-      "name": "Mama's Boy - Sped up",
-      "url": "https://open.spotify.com/track/01lTSn2mrimc9wSl2EG4F8"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Wasted Summers (Sped Up)",
-        "url": "https://open.spotify.com/album/4P0oxvMiZmCAnbkb6iWxLx"
-      },
-      "artists": [
-        {
-          "name": "juju<3",
-          "url": "https://open.spotify.com/artist/496w0Fyed8J7IRzn5Ffb6x"
-        }
-      ],
-      "duration_ms": 118280,
-      "name": "Wasted Summers - Sped Up",
-      "url": "https://open.spotify.com/track/3D68y3ta9qkxpSdjLjPOoS"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "XIII SORROWS (ODECORE MIX)",
         "url": "https://open.spotify.com/album/6wrKIZQJP4vyo7eIsAv5vE"
       },
@@ -1287,6 +1271,22 @@
       "duration_ms": 117034,
       "name": "HYPNOTIC DATA - Sped Up",
       "url": "https://open.spotify.com/track/3iLEjZtu5Za0ZR35lYIDeu"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Wasted Summers (Sped Up)",
+        "url": "https://open.spotify.com/album/4P0oxvMiZmCAnbkb6iWxLx"
+      },
+      "artists": [
+        {
+          "name": "juju<3",
+          "url": "https://open.spotify.com/artist/496w0Fyed8J7IRzn5Ffb6x"
+        }
+      ],
+      "duration_ms": 118280,
+      "name": "Wasted Summers - Sped Up",
+      "url": "https://open.spotify.com/track/3D68y3ta9qkxpSdjLjPOoS"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1347,26 +1347,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "just wanna rock (Lil Uzi Vert) [Sped Up Version]",
-        "url": "https://open.spotify.com/album/7u8Cd4sL0qRPr48vGjI5Ji"
-      },
-      "artists": [
-        {
-          "name": "sped up nightcore",
-          "url": "https://open.spotify.com/artist/0M2CO5ijP35MDhNwvpgxTV"
-        },
-        {
-          "name": "Lil Uzi Vert",
-          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        }
-      ],
-      "duration_ms": 100383,
-      "name": "just wanna rock - Sped Up Version",
-      "url": "https://open.spotify.com/track/5BDZ8atcxq0QHGn66YwTwh"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "XIII SORROWS (ODECORE MIX)",
         "url": "https://open.spotify.com/album/6wrKIZQJP4vyo7eIsAv5vE"
       },
@@ -1403,6 +1383,26 @@
       "duration_ms": 165811,
       "name": "Gabriela - Sped Up Version",
       "url": "https://open.spotify.com/track/1hWWXZQFr0jAdnZaSLZYqG"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "just wanna rock (Lil Uzi Vert) [Sped Up Version]",
+        "url": "https://open.spotify.com/album/7u8Cd4sL0qRPr48vGjI5Ji"
+      },
+      "artists": [
+        {
+          "name": "sped up nightcore",
+          "url": "https://open.spotify.com/artist/0M2CO5ijP35MDhNwvpgxTV"
+        },
+        {
+          "name": "Lil Uzi Vert",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
+        }
+      ],
+      "duration_ms": 100383,
+      "name": "just wanna rock - Sped Up Version",
+      "url": "https://open.spotify.com/track/5BDZ8atcxq0QHGn66YwTwh"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1671,26 +1671,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Memory Reboot",
-        "url": "https://open.spotify.com/album/38leU2pvDRxNx2u59BENZb"
-      },
-      "artists": [
-        {
-          "name": "V\u00d8J",
-          "url": "https://open.spotify.com/artist/4KRllJ2dEeoqvxOQLOgOsI"
-        },
-        {
-          "name": "Narvent",
-          "url": "https://open.spotify.com/artist/3QZtwiUoyaXbl1JssMPIQ7"
-        }
-      ],
-      "duration_ms": 166174,
-      "name": "Memory Reboot - Sped Up",
-      "url": "https://open.spotify.com/track/0rSRw7Okw0PdZk7ASyggQV"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "LOVELY BASTARDS (Sped Up)",
         "url": "https://open.spotify.com/album/4z7xwDTQ64UQFqWaNPo9Ax"
       },
@@ -1707,6 +1687,26 @@
       "duration_ms": 91941,
       "name": "LOVELY BASTARDS - Sped Up",
       "url": "https://open.spotify.com/track/4poYPBU99S1ffLaSPzEk4u"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Memory Reboot",
+        "url": "https://open.spotify.com/album/38leU2pvDRxNx2u59BENZb"
+      },
+      "artists": [
+        {
+          "name": "V\u00d8J",
+          "url": "https://open.spotify.com/artist/4KRllJ2dEeoqvxOQLOgOsI"
+        },
+        {
+          "name": "Narvent",
+          "url": "https://open.spotify.com/artist/3QZtwiUoyaXbl1JssMPIQ7"
+        }
+      ],
+      "duration_ms": 166174,
+      "name": "Memory Reboot - Sped Up",
+      "url": "https://open.spotify.com/track/0rSRw7Okw0PdZk7ASyggQV"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1795,22 +1795,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "if u think i'm pretty",
-        "url": "https://open.spotify.com/album/1sfetA5cWBhbBdIP6qstHo"
-      },
-      "artists": [
-        {
-          "name": "Artemas",
-          "url": "https://open.spotify.com/artist/0PCCGZ0wGLizHt2KZ7hhA2"
-        }
-      ],
-      "duration_ms": 100450,
-      "name": "if u think i'm pretty - sped up",
-      "url": "https://open.spotify.com/track/1E7s51zCgiSqJhHnFvonAI"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Perfume",
         "url": "https://open.spotify.com/album/3uPWYkXGsureGGnZeDSvZL"
       },
@@ -1827,18 +1811,38 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Her Way (Sped Up)",
-        "url": "https://open.spotify.com/album/1uYvJPQzUytNlcAIHSQPI0"
+        "name": "if u think i'm pretty",
+        "url": "https://open.spotify.com/album/1sfetA5cWBhbBdIP6qstHo"
       },
       "artists": [
         {
-          "name": "PARTYNEXTDOOR",
-          "url": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+          "name": "Artemas",
+          "url": "https://open.spotify.com/artist/0PCCGZ0wGLizHt2KZ7hhA2"
         }
       ],
-      "duration_ms": 182164,
-      "name": "Her Way (Sped Up)",
-      "url": "https://open.spotify.com/track/0T7dLau2Ccr9CbeXtOB4vU"
+      "duration_ms": 100450,
+      "name": "if u think i'm pretty - sped up",
+      "url": "https://open.spotify.com/track/1E7s51zCgiSqJhHnFvonAI"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "DOOR TO DUSK (ODECORE MIX)",
+        "url": "https://open.spotify.com/album/0lzxP3FqDyCvbEL8jER5kX"
+      },
+      "artists": [
+        {
+          "name": "ODECORE",
+          "url": "https://open.spotify.com/artist/3GMH7ApqfVpvBM1MuToQR7"
+        },
+        {
+          "name": "Odetari",
+          "url": "https://open.spotify.com/artist/7ITMCzIU9uII8gwRg8JAhc"
+        }
+      ],
+      "duration_ms": 99388,
+      "name": "YOU'RE TOO SLOW - Sped Up",
+      "url": "https://open.spotify.com/track/28IsqKmZQyl6eGiIapyUNm"
     }
   ],
   "unique_name": "sped up songs",

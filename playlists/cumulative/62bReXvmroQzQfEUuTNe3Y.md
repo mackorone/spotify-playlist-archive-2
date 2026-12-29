@@ -4,7 +4,7 @@
 
 > Chill tracks to vibe or relax to in 2027\. Updated weekly!
 
-618 songs - 1 day 9 hr 37 min
+619 songs - 1 day 9 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -562,6 +562,7 @@
 | [Two Things](https://open.spotify.com/track/30f8OoQXsRG13P03b896Ub) | [MIND](https://open.spotify.com/artist/0HWNrAbt6scbsPPgcIgrZ5) | [First Contact](https://open.spotify.com/album/0zlZOM02nHtKzCLWDBBVDb) | 2:04 | 2025-12-19 | 2026-08-22 |
 | [U.](https://open.spotify.com/track/64NGjHW1w5Kl42xEKdqi6o) | [Coco & Breezy](https://open.spotify.com/artist/0Adbm5kzcPUxFybf9fhjgG), [Dawn Richard](https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9) | [U.](https://open.spotify.com/album/2LNOZyp2FX1ARZXc5gf3hB) | 2:37 | 2021-03-06 | 2021-05-11 |
 | [under current](https://open.spotify.com/track/3VA9FVtgZyHaxQm8dtMwpl) | [i.am.u.](https://open.spotify.com/artist/2ikhrwYSd90KMYRIIS8Iju) | [under current](https://open.spotify.com/album/2TlFGaRgddV6pDExBGBb8A) | 2:53 | 2026-01-05 | 2026-08-22 |
+| [underwater](https://open.spotify.com/track/0XOdxP9jka5gsmZSfDjJAx) | [i.am.u.](https://open.spotify.com/artist/2ikhrwYSd90KMYRIIS8Iju) | [underwater](https://open.spotify.com/album/6WQ9VDwSSpUZq11RtgEW3W) | 3:22 | 2026-12-28 |  |
 | [Underwater](https://open.spotify.com/track/6qnULXVFGfFqPj0Hpj0tIG) | [Le Youth](https://open.spotify.com/artist/1Zz6NBe8UIZjm88TvehFtx) | [Underwater / Other Voices](https://open.spotify.com/album/3p1vQf7Y8BSHiUVCGR2NtG) | 4:57 | 2021-12-17 | 2024-02-24 |
 | [Until the Sun Needs to Rise](https://open.spotify.com/track/4UbwXGInqdJMM28GOEUSvZ) | [RÜFÜS DU SOL](https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj) | [Bloom](https://open.spotify.com/album/6EGK4tLQTEj8mnfTh0nqa5) | 4:52 | 2025-07-30 | 2026-08-22 |
 | [Until We Leave the Ground \- Steve James Remix](https://open.spotify.com/track/1qcxoSRrWRDxvOCHVit2of) | [Emmit Fenn](https://open.spotify.com/artist/3VVLqeEqQQqTgT8YhfY9Z6), [Steve James](https://open.spotify.com/artist/7k8z1Z8hQqKnLLMQ5Ihzjk) | [Far from Here \(The Remix Album\)](https://open.spotify.com/album/0wi2YmWEKfm2g0YuvCMcUH) | 3:17 | 2022-03-11 |  |

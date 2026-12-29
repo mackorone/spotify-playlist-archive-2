@@ -4,7 +4,7 @@
 
 > 
 
-9,072 songs - 23 day 1 hr 33 min
+9,075 songs - 23 day 1 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -508,6 +508,7 @@
 | [Angelz \- Cold Blooded Soul Version](https://open.spotify.com/track/2Z5QRBCb1VZk35fkqkrskL) | [Denzel Curry](https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV) | [Melt My Eyez See Your Future \(The Extended Edition\)](https://open.spotify.com/album/5eXL40WFKPjdCw0NZrRcJI) | 3:20 | 2025-01-03 |  |
 | [Angelz \[Feat\. Karriem Riggins\]](https://open.spotify.com/track/1N1lP4bMU7tOwOfY9XOzBl) | [Denzel Curry](https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV), [Karriem Riggins](https://open.spotify.com/artist/6e7BQ0gM6o8ecMXRZkXxlZ) | [Melt My Eyez See Your Future \(The Extended Edition\)](https://open.spotify.com/album/5eXL40WFKPjdCw0NZrRcJI) | 3:51 | 2025-01-03 |  |
 | [Angelz \[Feat\. Karriem Riggins\]](https://open.spotify.com/track/4ssI3CWZrlBJYBjK8jGO5f) | [Denzel Curry](https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV), [Karriem Riggins](https://open.spotify.com/artist/6e7BQ0gM6o8ecMXRZkXxlZ) | [Melt My Eyez See Your Future](https://open.spotify.com/album/7KtyUeiJidoZO0ybxBXw0Q) | 3:51 | 2025-03-09 |  |
+| [Angles](https://open.spotify.com/track/1bQY4fbYAqyPAElVWhgLjG) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Angles](https://open.spotify.com/album/0GKkMWMD83dHJNK3oEIMr4) | 4:35 | 2026-12-28 |  |
 | [ANIMA](https://open.spotify.com/track/2j1r3ubqqxuoTFaPVnTV1j) | [ReoNa](https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C) | [unknown](https://open.spotify.com/album/0IDNAr9hNxxTC8dBwcsvhW) | 4:29 | 2026-02-22 |  |
 | [Animals](https://open.spotify.com/track/2bL2gyO6kBdLkNSkxXNh6x) | [Maroon 5](https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP) | [V](https://open.spotify.com/album/2Auw0pTT6EcQdvHNimhLQI) | 3:51 | 2025-01-10 |  |
 | [Animals \(Pt\. I\) \[with Eminem\]](https://open.spotify.com/track/3QKXo5IoMxnVwNm2bMRiVc) | [JID](https://open.spotify.com/artist/6U3ybJ9UHNKEdsH7ktGBZ7), [Eminem](https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR) | [GDLU \(Preluxe\)](https://open.spotify.com/album/1IoU1S5bHioUnI88sSJJHZ) | 5:48 | 2025-07-18 | 2026-12-10 |
@@ -1279,6 +1280,7 @@
 | [CHILLAX](https://open.spotify.com/track/4TsOQZGMRCVUhS7cNzhdVF) | [TWICE](https://open.spotify.com/artist/7n2Ycct7Beij7Dj7meI4X0) | [Summer Nights](https://open.spotify.com/album/2GKTroaa4ysyhEdvzpvUoM) | 3:06 | 2025-01-15 |  |
 | [Chilling at the Cafe](https://open.spotify.com/track/0bAnMjBZEqlj39SpHB1omj) | [毎日甘いもの食べたい](https://open.spotify.com/artist/1GctxKMcdLc0FwcbpYJqrL) | [Chilling at the Cafe](https://open.spotify.com/album/74ad0BSaRnowjUARYYoxkr) | 1:24 | 2025-03-29 |  |
 | [Chinese Arithmetic](https://open.spotify.com/track/6Y21fOnNPCGQ5w5SSW0qlH) | [Eric B\. & Rakim](https://open.spotify.com/artist/6jHG1YQkqgojdEzerwvrVv) | [Paid In Full](https://open.spotify.com/album/3miZDfDnP7SmOXAJXWdFmz) | 4:06 | 2025-01-03 | 2026-10-30 |
+| [Choir ‘S’ Choir](https://open.spotify.com/track/33EDjZLj4c0Y6ZrA1qLftP) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Ave Música](https://open.spotify.com/album/0KlDdHrrXKJdYgdEJbFy3F) | 4:39 | 2026-12-28 |  |
 | [Choir's Cypher](https://open.spotify.com/track/3D8pUkq4XyI8nfB9gftbP8) | [HOYO\-MiX](https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg) | [Genshin Impact \- Eternal Sun, Eternal Want \(Original Game Soundtrack\)](https://open.spotify.com/album/5gN0v5NOhLheE2m6ci6K5J) | 1:40 | 2025-11-29 |  |
 | [Choose the latter](https://open.spotify.com/track/28pc8L2UVMdbh4XN0DRqBR) | [Finn Wolfhard](https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG) | [Happy Birthday](https://open.spotify.com/album/5uQ0e1loxV2LcIIQRw0crF) | 2:42 | 2026-12-15 |  |
 | [Choppa Won't Miss \(feat\. Young Thug\)](https://open.spotify.com/track/5O9zs6G6RcB6yP1OKwnwiM) | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD), [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn) | [Die Lit](https://open.spotify.com/album/7dAm8ShwJLFm9SaJ6Yc58O) | 3:37 | 2025-01-15 |  |
@@ -6866,6 +6868,7 @@
 | [The Weekend \- Funk Wav Remix](https://open.spotify.com/track/0P6AWOA4LG1XOctzaVu5tt) | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Calvin Harris](https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY), [Funk Wav](https://open.spotify.com/artist/4A0TivfinfALCAMJqqjZIk) | [The Weekend \(Funk Wav Remix\)](https://open.spotify.com/album/5enEsi887wD3qGoMCK4jLr) | 2:51 | 2025-01-15 |  |
 | [The Western Sky](https://open.spotify.com/track/2wCnHd6L4If1fpzm2qxnOY) | [Lee Seung Chul](https://open.spotify.com/artist/5Ecf8RR2UWFAvyeItabffF) | [Blue Swallow](https://open.spotify.com/album/0Ol0tgrwEquh83GrYvvyXK) | 4:03 | 2025-04-20 |  |
 | [The Whims of Fate](https://open.spotify.com/track/73DCreJgfFdFxVnjsMSeo4) | [Lyn](https://open.spotify.com/artist/5qEtLvXzYdv0G7c7rR6irX), [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN), [ATLUS GAME MUSIC](https://open.spotify.com/artist/7tUDDR0lAc9PLMPHPfzaqI) | [PERSONA5 ORIGINAL SOUNDTRACK](https://open.spotify.com/album/4pJT0WKggr4xk149X8A6KC) | 3:13 | 2025-01-04 |  |
+| [The Whole Blue World](https://open.spotify.com/track/4OwLwl4VyFQGBQ3ApJ7ayA) | [Ave Mujica](https://open.spotify.com/artist/5BKIH2Kwc6LbetG04Boai7) | [Ave Música](https://open.spotify.com/album/0KlDdHrrXKJdYgdEJbFy3F) | 4:20 | 2026-12-28 |  |
 | [The woman](https://open.spotify.com/track/1vmmxE7jK0En2iqyVObSkG) | [Baek Z Young](https://open.spotify.com/artist/3l0MJ9LCiBlMyOMaz485Q5) | [SECRET GARDEN DRAMA OST Part.1](https://open.spotify.com/album/0xx6WGRw1BRxcU8zwUTyFM) | 4:33 | 2024-12-10 |  |
 | [The Woo \(feat\. 50 Cent & Roddy Ricch\)](https://open.spotify.com/track/1H7KnK26kc1YyellpbINEn) | [Pop Smoke](https://open.spotify.com/artist/0eDvMgVFoNV3TpwtrVCoTj), [50 Cent](https://open.spotify.com/artist/3q7HBObVc0L8jNeTe5Gofh), [Roddy Ricch](https://open.spotify.com/artist/757aE44tKEUQEqRuT6GnEB) | [Shoot For The Stars Aim For The Moon](https://open.spotify.com/album/7e7t0MCrNDcJZsPwUKjmOc) | 3:21 | 2025-01-15 |  |
 | [The World Is Yours](https://open.spotify.com/track/7G3lxTsMfSx4yarMkfgnTC) | [Nas](https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q) | [Illmatic](https://open.spotify.com/album/3kEtdS2pH6hKcMU9Wioob1) | 4:50 | 2025-01-04 |  |

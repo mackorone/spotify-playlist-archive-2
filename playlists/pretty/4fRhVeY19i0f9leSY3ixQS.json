@@ -1,12 +1,12 @@
 {
   "description": "The NEW radio! Huge playlist to brighten long days, from all genres. Shuffle it! New music added daily :) www.aradio.stream",
-  "num_followers": 2244,
+  "num_followers": 2243,
   "original_name": "Aradio",
   "owner": {
     "name": "Avondale Records",
     "url": "https://open.spotify.com/user/317vs7ugwv5emnvlszsut7p7hsxq"
   },
-  "snapshot_id": "AABAxUE/CKenyqVg6XCRZ/C6fHt/MsQP",
+  "snapshot_id": "AABAyoH7z4IfCr6tQov38IXeoQnEJK/u",
   "tracks": [
     {
       "added_at": "2026-11-26 06:18:38",
@@ -1623,6 +1623,22 @@
       "duration_ms": 120000,
       "name": "goblins (nosebleed edit)",
       "url": "https://open.spotify.com/track/2uQFUzUxYVXveO2FF9cpRX"
+    },
+    {
+      "added_at": "2026-12-29 05:34:37",
+      "album": {
+        "name": "Voyage 909",
+        "url": "https://open.spotify.com/album/3NWtxPhUG7oeXoJLSyNvQt"
+      },
+      "artists": [
+        {
+          "name": "Solauw",
+          "url": "https://open.spotify.com/artist/32fq84FQHHht4oj0vfSnGe"
+        }
+      ],
+      "duration_ms": 224890,
+      "name": "Eclipse",
+      "url": "https://open.spotify.com/track/2ORTxOyjrnqkPgBA1gne7V"
     },
     {
       "added_at": "2026-12-27 11:43:30",
@@ -4493,74 +4509,6 @@
       "url": "https://open.spotify.com/track/377SxV5ASn3lLp1Uj0F471"
     },
     {
-      "added_at": "2026-11-28 14:22:49",
-      "album": {
-        "name": "Ready For The Fury",
-        "url": "https://open.spotify.com/album/6OarGADFeaPBsHB0FpZ3WQ"
-      },
-      "artists": [
-        {
-          "name": "Matchday",
-          "url": "https://open.spotify.com/artist/7uU3f8AWNdip1slc2aYHY1"
-        },
-        {
-          "name": "The Dunwells",
-          "url": "https://open.spotify.com/artist/7D0V1JYNXvhpxHDoP3zu0x"
-        }
-      ],
-      "duration_ms": 194999,
-      "name": "Ready For The Fury",
-      "url": "https://open.spotify.com/track/2nPrmAfZSzVUGo7X6ZsUM9"
-    },
-    {
-      "added_at": "2026-11-28 14:21:27",
-      "album": {
-        "name": "Free Doom",
-        "url": "https://open.spotify.com/album/47jRLoLgebN07iPeLshD44"
-      },
-      "artists": [
-        {
-          "name": "Dystopian X Vision",
-          "url": "https://open.spotify.com/artist/4dzYz9IgWJQApnTmbBiGQM"
-        }
-      ],
-      "duration_ms": 175237,
-      "name": "Free Doom",
-      "url": "https://open.spotify.com/track/5TfYVrJkpTGWVvzqPlJJQ2"
-    },
-    {
-      "added_at": "2026-11-28 14:19:07",
-      "album": {
-        "name": "Great Lakes Vibemasters, Vol. 1",
-        "url": "https://open.spotify.com/album/2JZxzYZM6KisZobaQa7LhA"
-      },
-      "artists": [
-        {
-          "name": "Great Lakes Vibemasters",
-          "url": "https://open.spotify.com/artist/69cI8rxBhaXGwDGSzej4zo"
-        }
-      ],
-      "duration_ms": 149565,
-      "name": "Girl with an Attitude",
-      "url": "https://open.spotify.com/track/2fFjgABW56hPGkhNeJqtfs"
-    },
-    {
-      "added_at": "2026-11-28 14:17:13",
-      "album": {
-        "name": "Parking Lot Comp",
-        "url": "https://open.spotify.com/album/0qvu53jPAZlwU9oQ3VeOHg"
-      },
-      "artists": [
-        {
-          "name": "August Winters",
-          "url": "https://open.spotify.com/artist/509JKebBr9DpKeLTBLGq8h"
-        }
-      ],
-      "duration_ms": 235501,
-      "name": "My Heart Is Buried in Venice",
-      "url": "https://open.spotify.com/track/33UCjflEDaHHhdJrpoA152"
-    },
-    {
       "added_at": "2026-12-24 07:47:42",
       "album": {
         "name": "Best dressed",
@@ -4707,22 +4655,6 @@
       "duration_ms": 127153,
       "name": "The Patient",
       "url": "https://open.spotify.com/track/3QS3iNNv2hatvYTvyoXiSW"
-    },
-    {
-      "added_at": "2026-11-28 14:24:49",
-      "album": {
-        "name": "The Black, the White, the Green",
-        "url": "https://open.spotify.com/album/1XU67x1xFFVGy9EKoYvxg9"
-      },
-      "artists": [
-        {
-          "name": "Smackbeat",
-          "url": "https://open.spotify.com/artist/1srtCzLZjsSPqB5chHqvGY"
-        }
-      ],
-      "duration_ms": 135258,
-      "name": "Bad Luck",
-      "url": "https://open.spotify.com/track/4h8VLcBQs0na68t1qKeohA"
     },
     {
       "added_at": "2026-12-12 20:48:31",
@@ -5307,6 +5239,54 @@
       "duration_ms": 117949,
       "name": "STRAWBERRY CREAM",
       "url": "https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU"
+    },
+    {
+      "added_at": "2026-12-28 05:55:37",
+      "album": {
+        "name": "3:33",
+        "url": "https://open.spotify.com/album/3DzVS3AL9kdjzh7hBk7pRV"
+      },
+      "artists": [
+        {
+          "name": "Jessica Thompson",
+          "url": "https://open.spotify.com/artist/5eU7kA2IqMRdzbM0x62XXH"
+        }
+      ],
+      "duration_ms": 159680,
+      "name": "3:33",
+      "url": "https://open.spotify.com/track/5i1vfaP89M3ywTHSRkLLl0"
+    },
+    {
+      "added_at": "2026-12-29 05:41:14",
+      "album": {
+        "name": "Good Times In Blame Valley",
+        "url": "https://open.spotify.com/album/2mkDz69PgatGvObrk64Ilk"
+      },
+      "artists": [
+        {
+          "name": "Dez Dare",
+          "url": "https://open.spotify.com/artist/1elbB348tXNuC92QkZlHLF"
+        }
+      ],
+      "duration_ms": 233965,
+      "name": "Good Times In Blame Valley",
+      "url": "https://open.spotify.com/track/4rJav3hhEyEpcZUpDXdSg6"
+    },
+    {
+      "added_at": "2026-12-29 05:51:13",
+      "album": {
+        "name": "Back of the Line",
+        "url": "https://open.spotify.com/album/3lrXPAA6ssASXpdZQTXapY"
+      },
+      "artists": [
+        {
+          "name": "Cennedy Craven",
+          "url": "https://open.spotify.com/artist/67BsRiAfA7OlgG5FuJrzk7"
+        }
+      ],
+      "duration_ms": 244000,
+      "name": "Back of the Line",
+      "url": "https://open.spotify.com/track/6iTrnxS0o7RP65gbu7xzil"
     }
   ],
   "unique_name": "Aradio",

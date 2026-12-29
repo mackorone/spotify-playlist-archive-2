@@ -1,12 +1,12 @@
 {
   "description": "Para honrar a los muertos con el m\u00e1s sublime placer terrenal.",
-  "num_followers": 230791,
+  "num_followers": 230779,
   "original_name": "D\u00eda de Muertos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE4uoSgs5inr/ICW1fLH5f8e/ukD",
+  "snapshot_id": "AAAAALogZKJakZHFlOnI9OG4AdYB2Kmq",
   "tracks": [
     {
       "added_at": "2026-06-24 20:03:44",
@@ -583,22 +583,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "El Diablito Loco",
-        "url": "https://open.spotify.com/album/3IYh2snfaDTZY9GO0UKnWP"
-      },
-      "artists": [
-        {
-          "name": "Leda Moreno",
-          "url": "https://open.spotify.com/artist/5zwnyjAYKiyVoXPMtfdcXd"
-        }
-      ],
-      "duration_ms": 147906,
-      "name": "El Diablito Loco",
-      "url": "https://open.spotify.com/track/1VrjnASRwJ4MTHz5HtyGAq"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "Hecho a Mano",
         "url": "https://open.spotify.com/album/58RU5pUqiS7098vJ5gJlIn"
       },
@@ -611,6 +595,22 @@
       "duration_ms": 256058,
       "name": "La Muerte",
       "url": "https://open.spotify.com/track/6JbuWmDTkDWKD7L5uN0Jyv"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "El Diablito Loco",
+        "url": "https://open.spotify.com/album/3IYh2snfaDTZY9GO0UKnWP"
+      },
+      "artists": [
+        {
+          "name": "Leda Moreno",
+          "url": "https://open.spotify.com/artist/5zwnyjAYKiyVoXPMtfdcXd"
+        }
+      ],
+      "duration_ms": 147906,
+      "name": "El Diablito Loco",
+      "url": "https://open.spotify.com/track/1VrjnASRwJ4MTHz5HtyGAq"
     },
     {
       "added_at": "2026-06-24 20:03:44",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Caribe Mar Sincopado",
-        "url": "https://open.spotify.com/album/2hCmmR9twhWkwWAm3vgGfx"
-      },
-      "artists": [
-        {
-          "name": "Son De Madera",
-          "url": "https://open.spotify.com/artist/5IjDhtfKUReD5VeIeynKme"
-        }
-      ],
-      "duration_ms": 448000,
-      "name": "Mujer Antigua, La Bruja",
-      "url": "https://open.spotify.com/track/7rEBX9KE26h09AjNX75LGM"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "La Llorona",
         "url": "https://open.spotify.com/album/1UdavcEuofRFCq2Mq2278f"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 511333,
       "name": "La llorona",
       "url": "https://open.spotify.com/track/45rQqSqb95p5lkZy13Tl1u"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Caribe Mar Sincopado",
+        "url": "https://open.spotify.com/album/2hCmmR9twhWkwWAm3vgGfx"
+      },
+      "artists": [
+        {
+          "name": "Son De Madera",
+          "url": "https://open.spotify.com/artist/5IjDhtfKUReD5VeIeynKme"
+        }
+      ],
+      "duration_ms": 448000,
+      "name": "Mujer Antigua, La Bruja",
+      "url": "https://open.spotify.com/track/7rEBX9KE26h09AjNX75LGM"
     },
     {
       "added_at": "2026-06-24 20:03:44",

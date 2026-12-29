@@ -4,13 +4,14 @@
 
 > The essential tracks, all in one playlist.
 
-171 songs - 12 hr 49 min
+172 songs - 12 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [29 Ways \- Live 1969](https://open.spotify.com/track/2ya4PKaywBGAyIABt6LblA) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Festival International De Jazz \(Antibes Live 1969\)](https://open.spotify.com/album/57ZYLAwaLjSe9SmBMWjq5u) | 3:17 | 2022-08-26 | 2023-02-13 |
 | [A New Leaf](https://open.spotify.com/track/6EdBagK4kqITdw34mBzTof) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Burnin'](https://open.spotify.com/album/3H0HdocoAAEEfiDfcRZauz) | 2:30 | 2022-08-14 | 2024-11-18 |
-| [Ali D'Oro](https://open.spotify.com/track/0U2g0D3nV8oS6qdEAqYZqT) | [Zucchero](https://open.spotify.com/artist/2KftmGt9sk1yLjsAoloC3M), [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Shake](https://open.spotify.com/album/7iW0lg3yMzmO47L2yjCBHn) | 4:56 | 2022-08-05 |  |
+| [Ali D'Oro](https://open.spotify.com/track/3jcZEmknArfFuRVcnhmKYR) | [Zucchero](https://open.spotify.com/artist/2KftmGt9sk1yLjsAoloC3M), [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Shake](https://open.spotify.com/album/2owPtiZonn6Ndj7XY8IByg) | 4:55 | 2026-12-29 |  |
+| [Ali D'Oro](https://open.spotify.com/track/0U2g0D3nV8oS6qdEAqYZqT) | [Zucchero](https://open.spotify.com/artist/2KftmGt9sk1yLjsAoloC3M), [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Shake](https://open.spotify.com/album/7iW0lg3yMzmO47L2yjCBHn) | 4:56 | 2022-08-05 | 2026-12-29 |
 | [Annie Mae](https://open.spotify.com/track/2zpDRicyt7YqxFVJ2S3uc7) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Chill Out](https://open.spotify.com/album/6iOdCnIfgJBuFcg3KAyBAE) | 5:19 | 2022-08-05 | 2024-02-07 |
 | [Annie Mae \- 2007 \- Remaster](https://open.spotify.com/track/4L7cUoSuj5zjZ96x9YcUYI) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Chill Out](https://open.spotify.com/album/1gHlGo1eKQl5ppd7pdihNy) | 5:19 | 2024-02-06 |  |
 | [Baby Lee](https://open.spotify.com/track/1WvDNX2WrUppAFBKO7aYA5) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x), [Robert Cray](https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj) | [The Healer](https://open.spotify.com/album/2jKj2prskANfjyo13navEs) | 3:45 | 2022-08-05 | 2024-02-07 |
@@ -21,7 +22,7 @@
 | [Bang Bang Bang Bang](https://open.spotify.com/track/5UnmgwcLKjJI4HXt2loSNv) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x), [Earl Hooker](https://open.spotify.com/artist/3Ev1WS21x5Jav9j214A19O) | [If You Miss 'Im \. \. \. I Got 'Im](https://open.spotify.com/album/1yrXO83AmT3Q4O5Y7ZhqrW) | 4:47 | 2026-05-22 |  |
 | [Big Legs, Tight Skirt](https://open.spotify.com/track/1RjsFNsXnkFETdkLNRpAg0) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Whiskey & Wimmen: John Lee Hooker's Finest](https://open.spotify.com/album/2IREyf1bkFTWuZMCayQ5V7) | 2:17 | 2024-02-03 |  |
 | [Big Legs, Tight Skirt](https://open.spotify.com/track/7iVRdJkeJPDIDAqy7ExRYu) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [King Of The Boogie](https://open.spotify.com/album/397nqvmmvM4MhJwL3Opf9F) | 2:18 | 2022-08-05 | 2024-02-02 |
-| [Bluebird](https://open.spotify.com/track/5kcBIsJ9XsVruGUfkssgjF) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Free Beer And Chicken](https://open.spotify.com/album/1MIaKSLBaOAHsPliPEcnut) | 5:25 | 2026-11-06 |  |
+| [Bluebird](https://open.spotify.com/track/5kcBIsJ9XsVruGUfkssgjF) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Free Beer And Chicken](https://open.spotify.com/album/1MIaKSLBaOAHsPliPEcnut) | 5:25 | 2026-11-06 | 2026-12-29 |
 | [Blues Before Sunrise](https://open.spotify.com/track/0gHeDEGKk5Pnm3LfgrY9tG) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Burnin'](https://open.spotify.com/album/3H0HdocoAAEEfiDfcRZauz) | 3:49 | 2022-08-06 |  |
 | [Boogie Chillen](https://open.spotify.com/track/7mNFrf8IfgaWMFCz64CtK4) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [King Of The Boogie](https://open.spotify.com/album/397nqvmmvM4MhJwL3Opf9F) | 3:09 | 2022-08-08 | 2024-02-05 |
 | [Boogie Chillen'](https://open.spotify.com/track/4Ra0IrmzAPudI6QMvNF8cg) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [The Legendary Modern Recordings](https://open.spotify.com/album/67llnTO6Ghb25v89UHQLlB) | 3:10 | 2024-02-08 |  |
@@ -119,7 +120,7 @@
 | [No Shoes](https://open.spotify.com/track/5hKvkvpH0vd3NyuCuTbZf1) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Travelin'](https://open.spotify.com/album/3a9R9D77P7YMCG24vpsulQ) | 2:25 | 2024-02-02 | 2026-10-21 |
 | [No Shoes](https://open.spotify.com/track/5Zcg5ltKPWOaxvwtRTBk4S) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [King Of The Boogie](https://open.spotify.com/album/397nqvmmvM4MhJwL3Opf9F) | 2:27 | 2022-08-06 | 2024-02-01 |
 | [One Bourbon, One Scotch, One Beer](https://open.spotify.com/track/2dp14VWbIxOVNmaWKkVB1r) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [The Real Folk Blues](https://open.spotify.com/album/6AToTGNfNIiOSMcl6xGJTY) | 3:04 | 2022-08-05 |  |
-| [Peace Lovin' Man](https://open.spotify.com/track/2rcqFSD81SzmYig0a06rLr) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [The Real Folk Blues](https://open.spotify.com/album/6AToTGNfNIiOSMcl6xGJTY) | 3:53 | 2022-08-05 | 2026-12-28 |
+| [Peace Lovin' Man](https://open.spotify.com/track/2rcqFSD81SzmYig0a06rLr) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [The Real Folk Blues](https://open.spotify.com/album/6AToTGNfNIiOSMcl6xGJTY) | 3:53 | 2022-08-05 |  |
 | [Please Don't Go](https://open.spotify.com/track/2kbHzR8Ac2a7sBk1uErIE5) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Plays & Sings The Blues](https://open.spotify.com/album/32WLhVCgqsFqFj4HRs1rbL) | 2:27 | 2023-12-13 | 2023-12-26 |
 | [Process](https://open.spotify.com/track/7CMDV19vm31ihLvqZUHLAu) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Burnin'](https://open.spotify.com/album/3H0HdocoAAEEfiDfcRZauz) | 3:46 | 2022-08-06 | 2025-02-22 |
 | [Red House](https://open.spotify.com/track/2al9nseOuULjTfe6GqInU1) | [John Lee Hooker](https://open.spotify.com/artist/1yNOfXGQNGjAynk77wv85x) | [Don't Look Back](https://open.spotify.com/album/6R6gJ4JjmHEeUdimoHpIHE) | 4:04 | 2022-10-06 | 2022-10-08 |

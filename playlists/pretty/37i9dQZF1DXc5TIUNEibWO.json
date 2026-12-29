@@ -1,12 +1,12 @@
 {
   "description": "Ghanaian Highlife Classics",
-  "num_followers": 11530,
+  "num_followers": 11544,
   "original_name": " Ghana Highlife Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC4JeJZ4aVRSTqcUlYkeDGnPxpTd",
+  "snapshot_id": "AAAAANAvnYwkbkkoEd9fCj9BmIlLvlFY",
   "tracks": [
     {
       "added_at": "2026-02-20 08:28:52",
@@ -20,9 +20,9 @@
           "url": "https://open.spotify.com/artist/5yeOizI77ma33LNac9KiZr"
         }
       ],
-      "duration_ms": 310666,
-      "name": "Aben Wo Aha",
-      "url": "https://open.spotify.com/track/1sw1Ahq16MtmeFIwEgXxKm"
+      "duration_ms": 359173,
+      "name": "Dangerous",
+      "url": "https://open.spotify.com/track/31SKMNN49ZSMu3IrtW8V1e"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -100,9 +100,9 @@
           "url": "https://open.spotify.com/artist/5yeOizI77ma33LNac9KiZr"
         }
       ],
-      "duration_ms": 359173,
-      "name": "Dangerous",
-      "url": "https://open.spotify.com/track/31SKMNN49ZSMu3IrtW8V1e"
+      "duration_ms": 310666,
+      "name": "Aben Wo Aha",
+      "url": "https://open.spotify.com/track/1sw1Ahq16MtmeFIwEgXxKm"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -507,22 +507,6 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
-        "name": "FREMA",
-        "url": "https://open.spotify.com/album/6iRsYXPs64Wy76Ci0He8w2"
-      },
-      "artists": [
-        {
-          "name": "Akosua Adjepong",
-          "url": "https://open.spotify.com/artist/1t71kdQ7yWIwiMlsgSy08t"
-        }
-      ],
-      "duration_ms": 288716,
-      "name": "K\u0254k\u0254\u0254k\u0254",
-      "url": "https://open.spotify.com/track/5qgU9btg2VcakTumfiLbQ8"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
         "name": "Asew",
         "url": "https://open.spotify.com/album/6gGbScQPeTSBSsytwrzmD5"
       },
@@ -535,6 +519,22 @@
       "duration_ms": 362173,
       "name": "Asew",
       "url": "https://open.spotify.com/track/7LK9ricpfETVGSvMIKbmWZ"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
+        "name": "FREMA",
+        "url": "https://open.spotify.com/album/6iRsYXPs64Wy76Ci0He8w2"
+      },
+      "artists": [
+        {
+          "name": "Akosua Adjepong",
+          "url": "https://open.spotify.com/artist/1t71kdQ7yWIwiMlsgSy08t"
+        }
+      ],
+      "duration_ms": 288716,
+      "name": "K\u0254k\u0254\u0254k\u0254",
+      "url": "https://open.spotify.com/track/5qgU9btg2VcakTumfiLbQ8"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
-        "name": "The Best of Charles Amoah Vol.1",
-        "url": "https://open.spotify.com/album/0xeXbvlBdcG1qeZVkHlP5O"
-      },
-      "artists": [
-        {
-          "name": "Charles Amoah",
-          "url": "https://open.spotify.com/artist/6waDJroPCatiAwrSPCATkg"
-        }
-      ],
-      "duration_ms": 359955,
-      "name": "Mene Wo Begoro",
-      "url": "https://open.spotify.com/track/2IC7ISC96MlZhBBCcnRXT7"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
         "name": "Mewura",
         "url": "https://open.spotify.com/album/0AVLP4eqJJpUpv5WS5lTTG"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 301766,
       "name": "Cdc Mu Aniqyee Bi",
       "url": "https://open.spotify.com/track/5w3rcInBjwIsOmKhGxm0Sv"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
+        "name": "The Best of Charles Amoah Vol.1",
+        "url": "https://open.spotify.com/album/0xeXbvlBdcG1qeZVkHlP5O"
+      },
+      "artists": [
+        {
+          "name": "Charles Amoah",
+          "url": "https://open.spotify.com/artist/6waDJroPCatiAwrSPCATkg"
+        }
+      ],
+      "duration_ms": 359955,
+      "name": "Mene Wo Begoro",
+      "url": "https://open.spotify.com/track/2IC7ISC96MlZhBBCcnRXT7"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
-        "name": "Ghana Special 2: Electronic Highlife & Afro Sounds in the Diaspora, 1980-93",
-        "url": "https://open.spotify.com/album/1LSTqJhdSVLvkxWpzwkYPv"
-      },
-      "artists": [
-        {
-          "name": "Charles Amoah",
-          "url": "https://open.spotify.com/artist/6waDJroPCatiAwrSPCATkg"
-        }
-      ],
-      "duration_ms": 381408,
-      "name": "Fre Me (Call Me)",
-      "url": "https://open.spotify.com/track/4OzHHEYS58Afw2CUch9mAX"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
         "name": "FREMA",
         "url": "https://open.spotify.com/album/6iRsYXPs64Wy76Ci0He8w2"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 307687,
       "name": "Asiwa",
       "url": "https://open.spotify.com/track/4jOv7ddkv3hg11w4V2389q"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
+        "name": "Ghana Special 2: Electronic Highlife & Afro Sounds in the Diaspora, 1980-93",
+        "url": "https://open.spotify.com/album/1LSTqJhdSVLvkxWpzwkYPv"
+      },
+      "artists": [
+        {
+          "name": "Charles Amoah",
+          "url": "https://open.spotify.com/artist/6waDJroPCatiAwrSPCATkg"
+        }
+      ],
+      "duration_ms": 381408,
+      "name": "Fre Me (Call Me)",
+      "url": "https://open.spotify.com/track/4OzHHEYS58Afw2CUch9mAX"
     },
     {
       "added_at": "2026-02-20 08:28:52",

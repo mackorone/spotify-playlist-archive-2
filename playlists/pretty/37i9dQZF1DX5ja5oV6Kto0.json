@@ -1,6 +1,6 @@
 {
   "description": "The new wave of alternative, genre-bending and creative afro fusion music: Zaylevelten",
-  "num_followers": 115298,
+  "num_followers": 115312,
   "original_name": "Alt\u00e9 Cruise",
   "owner": {
     "name": "Spotify",
@@ -27,22 +27,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Starrgirl",
-        "url": "https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma"
+        "name": "ROCKSTAR/RANGE ROVER",
+        "url": "https://open.spotify.com/album/1MLN8g8GoaLGy3jWXMypcc"
       },
       "artists": [
         {
-          "name": "Ayra Starr",
-          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
-        },
-        {
-          "name": "Theodora",
-          "url": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
         }
       ],
-      "duration_ms": 168331,
-      "name": "Ms. Paper (feat. Theodora)",
-      "url": "https://open.spotify.com/track/0e6cXkbHc57qMSN3DwmfSI"
+      "duration_ms": 130000,
+      "name": "ROCKSTAR/RANGE ROVER",
+      "url": "https://open.spotify.com/track/3TETMQQq4YICpp0pKzwrFa"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -71,6 +67,26 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "Starrgirl",
+        "url": "https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma"
+      },
+      "artists": [
+        {
+          "name": "Ayra Starr",
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
+          "name": "Theodora",
+          "url": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+        }
+      ],
+      "duration_ms": 168331,
+      "name": "Ms. Paper (feat. Theodora)",
+      "url": "https://open.spotify.com/track/0e6cXkbHc57qMSN3DwmfSI"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "NOMADINHO: 4TH PRIME",
         "url": "https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3"
       },
@@ -83,22 +99,6 @@
       "duration_ms": 156610,
       "name": "CA$H OUT",
       "url": "https://open.spotify.com/track/0wPfrIdkJq1w6oQX3h6mdi"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "YES",
-        "url": "https://open.spotify.com/album/0FiarOgpwaZ18ZvTy7dlXc"
-      },
-      "artists": [
-        {
-          "name": "Internet Girl",
-          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
-        }
-      ],
-      "duration_ms": 190285,
-      "name": "YES",
-      "url": "https://open.spotify.com/track/00AOxFmaoLC1ZCVm3GGx9z"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -167,18 +167,42 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "ROCKSTAR/RANGE ROVER",
-        "url": "https://open.spotify.com/album/1MLN8g8GoaLGy3jWXMypcc"
+        "name": "GLACIER GIRL / FAAJI",
+        "url": "https://open.spotify.com/album/7aV7yb4bhdcAzeBDo0bC5w"
       },
       "artists": [
         {
           "name": "scottyolorin",
           "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        },
+        {
+          "name": "DaveTheOracle",
+          "url": "https://open.spotify.com/artist/5KbCVC6DvprtEp30AA093z"
+        },
+        {
+          "name": "Kobilou",
+          "url": "https://open.spotify.com/artist/2DL38TZNK8x8hxvnxNkQB5"
         }
       ],
-      "duration_ms": 130000,
-      "name": "ROCKSTAR/RANGE ROVER",
-      "url": "https://open.spotify.com/track/3TETMQQq4YICpp0pKzwrFa"
+      "duration_ms": 137142,
+      "name": "GLACIER GIRL",
+      "url": "https://open.spotify.com/track/7DjCte93Dk2YIVMixhUqHO"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "YES",
+        "url": "https://open.spotify.com/album/0FiarOgpwaZ18ZvTy7dlXc"
+      },
+      "artists": [
+        {
+          "name": "Internet Girl",
+          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
+        }
+      ],
+      "duration_ms": 190285,
+      "name": "YES",
+      "url": "https://open.spotify.com/track/00AOxFmaoLC1ZCVm3GGx9z"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -207,6 +231,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "B4SAVEME",
+        "url": "https://open.spotify.com/album/6ZcMtQFLlwsSwZaQe2MOLt"
+      },
+      "artists": [
+        {
+          "name": "Zaylevelten",
+          "url": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
+        }
+      ],
+      "duration_ms": 120302,
+      "name": "Tease Me",
+      "url": "https://open.spotify.com/track/1VjiMQA4ZnBQpgXE1yTs4A"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Big Drop (feat. Zaylevelten)",
         "url": "https://open.spotify.com/album/02G39lYZMBp1WZLzoPZpVz"
       },
@@ -227,18 +267,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "B4SAVEME",
-        "url": "https://open.spotify.com/album/6ZcMtQFLlwsSwZaQe2MOLt"
+        "name": "BIZA X2",
+        "url": "https://open.spotify.com/album/6Q5P0OJfnEEMUcTDkHjD7S"
       },
       "artists": [
         {
-          "name": "Zaylevelten",
-          "url": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
+          "name": "YKB",
+          "url": "https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE"
         }
       ],
-      "duration_ms": 120302,
-      "name": "Tease Me",
-      "url": "https://open.spotify.com/track/1VjiMQA4ZnBQpgXE1yTs4A"
+      "duration_ms": 109714,
+      "name": "BIZA X2",
+      "url": "https://open.spotify.com/track/0S9z1ThJHWXE4nIjXSsvF1"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -259,46 +299,6 @@
       "duration_ms": 167882,
       "name": "4 by 4!",
       "url": "https://open.spotify.com/track/5j6r3cRdrrY4mz9yI186mf"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "BIZA X2",
-        "url": "https://open.spotify.com/album/6Q5P0OJfnEEMUcTDkHjD7S"
-      },
-      "artists": [
-        {
-          "name": "YKB",
-          "url": "https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE"
-        }
-      ],
-      "duration_ms": 109714,
-      "name": "BIZA X2",
-      "url": "https://open.spotify.com/track/0S9z1ThJHWXE4nIjXSsvF1"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "GLACIER GIRL / FAAJI",
-        "url": "https://open.spotify.com/album/7aV7yb4bhdcAzeBDo0bC5w"
-      },
-      "artists": [
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        },
-        {
-          "name": "DaveTheOracle",
-          "url": "https://open.spotify.com/artist/5KbCVC6DvprtEp30AA093z"
-        },
-        {
-          "name": "Kobilou",
-          "url": "https://open.spotify.com/artist/2DL38TZNK8x8hxvnxNkQB5"
-        }
-      ],
-      "duration_ms": 137142,
-      "name": "GLACIER GIRL",
-      "url": "https://open.spotify.com/track/7DjCte93Dk2YIVMixhUqHO"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -779,26 +779,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "BUR$KI",
-        "url": "https://open.spotify.com/album/7hQUzHnLLcpqeFjULcp5PJ"
-      },
-      "artists": [
-        {
-          "name": "Zichy",
-          "url": "https://open.spotify.com/artist/7lerxyv3L51n6LVW9afakL"
-        },
-        {
-          "name": "Suono Sai",
-          "url": "https://open.spotify.com/artist/14sJMBcF035eGzDwdxEcSX"
-        }
-      ],
-      "duration_ms": 130393,
-      "name": "BUR$KI",
-      "url": "https://open.spotify.com/track/2Xp4kFOcPKfSbrguqGW2xN"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "2 l1t",
         "url": "https://open.spotify.com/album/4auxhB5qT1Wsp2CqYvV3E4"
       },
@@ -815,6 +795,26 @@
       "duration_ms": 117410,
       "name": "ar1gato 2 you",
       "url": "https://open.spotify.com/track/0F6r2VkKSiHn9i8p3tZJJS"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "BUR$KI",
+        "url": "https://open.spotify.com/album/7hQUzHnLLcpqeFjULcp5PJ"
+      },
+      "artists": [
+        {
+          "name": "Zichy",
+          "url": "https://open.spotify.com/artist/7lerxyv3L51n6LVW9afakL"
+        },
+        {
+          "name": "Suono Sai",
+          "url": "https://open.spotify.com/artist/14sJMBcF035eGzDwdxEcSX"
+        }
+      ],
+      "duration_ms": 130393,
+      "name": "BUR$KI",
+      "url": "https://open.spotify.com/track/2Xp4kFOcPKfSbrguqGW2xN"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -995,18 +995,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "ALL THE SAME",
-        "url": "https://open.spotify.com/album/6DLx8JF06WFoQ0oQjFDcB3"
+        "name": "Diamond in a Process",
+        "url": "https://open.spotify.com/album/5DJMJRwCb46P2lo5Nf2O1n"
       },
       "artists": [
         {
-          "name": "Internet Girl",
-          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
+          "name": "Jiire Smith",
+          "url": "https://open.spotify.com/artist/0VX3LwYsAeOKY4sKXLp9Nc"
         }
       ],
-      "duration_ms": 220756,
-      "name": "ALL THE SAME",
-      "url": "https://open.spotify.com/track/2Jr9woS8t3WFcZXx3uEotE"
+      "duration_ms": 145426,
+      "name": "Yapa Yapa",
+      "url": "https://open.spotify.com/track/7ksVRiH1HIMc9HbUO6qNH0"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1023,6 +1023,22 @@
       "duration_ms": 148269,
       "name": "Uche Jumbo",
       "url": "https://open.spotify.com/track/7bRUMiDGOuaVamLrq52rSW"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "ALL THE SAME",
+        "url": "https://open.spotify.com/album/6DLx8JF06WFoQ0oQjFDcB3"
+      },
+      "artists": [
+        {
+          "name": "Internet Girl",
+          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
+        }
+      ],
+      "duration_ms": 220756,
+      "name": "ALL THE SAME",
+      "url": "https://open.spotify.com/track/2Jr9woS8t3WFcZXx3uEotE"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1047,22 +1063,6 @@
       "duration_ms": 102240,
       "name": "the yabz .",
       "url": "https://open.spotify.com/track/7CX8ZUiOx53CbMtEH52E5S"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Diamond in a Process",
-        "url": "https://open.spotify.com/album/5DJMJRwCb46P2lo5Nf2O1n"
-      },
-      "artists": [
-        {
-          "name": "Jiire Smith",
-          "url": "https://open.spotify.com/artist/0VX3LwYsAeOKY4sKXLp9Nc"
-        }
-      ],
-      "duration_ms": 145426,
-      "name": "Yapa Yapa",
-      "url": "https://open.spotify.com/track/7ksVRiH1HIMc9HbUO6qNH0"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "+LETS GO!\u00b0",
-        "url": "https://open.spotify.com/album/5y9KYOZZ5XBapozn4TtL7I"
-      },
-      "artists": [
-        {
-          "name": "Monochrome",
-          "url": "https://open.spotify.com/artist/5CuyARGesDksvuWHiMQdX2"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "My Ski",
-      "url": "https://open.spotify.com/track/59Zu9YKXZrmcwfNFcp3Z8z"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Ten Ten",
         "url": "https://open.spotify.com/album/2S3DHXubpBKKAdlpz6VfCz"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 141250,
       "name": "Ten Ten",
       "url": "https://open.spotify.com/track/6o2i6XRwvtcan3Harp04Jw"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "+LETS GO!\u00b0",
+        "url": "https://open.spotify.com/album/5y9KYOZZ5XBapozn4TtL7I"
+      },
+      "artists": [
+        {
+          "name": "Monochrome",
+          "url": "https://open.spotify.com/artist/5CuyARGesDksvuWHiMQdX2"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "My Ski",
+      "url": "https://open.spotify.com/track/59Zu9YKXZrmcwfNFcp3Z8z"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1475,6 +1475,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "FRIENDS",
+        "url": "https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS"
+      },
+      "artists": [
+        {
+          "name": "Bolu Ajibade",
+          "url": "https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg"
+        }
+      ],
+      "duration_ms": 158537,
+      "name": "ROCK & SLIDE",
+      "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "CHECK AM",
         "url": "https://open.spotify.com/album/5wKWzih2rHgBJnqEBXVKkW"
       },
@@ -1495,22 +1511,6 @@
       "duration_ms": 175921,
       "name": "CHECK AM",
       "url": "https://open.spotify.com/track/6BUtPd1sLRb50AmsCgIpX1"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "FRIENDS",
-        "url": "https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS"
-      },
-      "artists": [
-        {
-          "name": "Bolu Ajibade",
-          "url": "https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg"
-        }
-      ],
-      "duration_ms": 158537,
-      "name": "ROCK & SLIDE",
-      "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"
     },
     {
       "added_at": "2026-12-11 00:01:36",

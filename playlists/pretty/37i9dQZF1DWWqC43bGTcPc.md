@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 
 > 最新最 HITO 的華語流行歌曲就在這！Cover: 王菲
 
-[Spotify](https://open.spotify.com/user/spotify) - 513,810 likes - 50 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 513,823 likes - 50 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 | 49 | [過了](https://open.spotify.com/track/549PXEwNb1n9lVgF2A20ve) | [Yisa Yu](https://open.spotify.com/artist/75CM5fojYdKYD0xYSFh22Z) | [平原](https://open.spotify.com/album/7neaG3H7pBR5suFQQqiqkV) | 4:49 |
 | 50 | [微醺的愛 \- 影集《微醺大飯店1980s》插曲](https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH) | [Joanna Wang](https://open.spotify.com/artist/1km0aro5NJuoX5dE0Mub5C) | [微醺的愛 \(影集《微醺大飯店1980s》插曲\)](https://open.spotify.com/album/56xhRnJNjl16fCxkCuSERi) | 3:04 |
 
-Snapshot ID: `AAAAAA0j92KMjZ7GuSVZ4c8flrAdEVV7`
+Snapshot ID: `AAAAAPS5669pM/Yu+Z1hTtWf3BY4gxvN`

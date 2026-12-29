@@ -1,12 +1,12 @@
 {
   "description": "Allerbeste songs van de 80's! Cover: U2",
-  "num_followers": 148676,
+  "num_followers": 148700,
   "original_name": "80's Allerbeste",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACcnFY6yXRWxzcnJy9Hva3+i0hLB",
+  "snapshot_id": "AAAAAD7rxL/G7omoQTK+Mugl7ONGqGAi",
   "tracks": [
     {
       "added_at": "2024-07-09 16:44:07",
@@ -107,22 +107,6 @@
     {
       "added_at": "2024-07-09 16:44:07",
       "album": {
-        "name": "Tracy Chapman",
-        "url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8"
-      },
-      "artists": [
-        {
-          "name": "Tracy Chapman",
-          "url": "https://open.spotify.com/artist/7oPgCQqMMXEXrNau5vxYZP"
-        }
-      ],
-      "duration_ms": 296800,
-      "name": "Fast Car",
-      "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo"
-    },
-    {
-      "added_at": "2024-07-09 16:44:07",
-      "album": {
         "name": "Uprising",
         "url": "https://open.spotify.com/album/321q9p7PELvzcFAWxml7VX"
       },
@@ -135,6 +119,22 @@
       "duration_ms": 237000,
       "name": "Could You Be Loved",
       "url": "https://open.spotify.com/track/5O4erNlJ74PIF6kGol1ZrC"
+    },
+    {
+      "added_at": "2024-07-09 16:44:07",
+      "album": {
+        "name": "Tracy Chapman",
+        "url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8"
+      },
+      "artists": [
+        {
+          "name": "Tracy Chapman",
+          "url": "https://open.spotify.com/artist/7oPgCQqMMXEXrNau5vxYZP"
+        }
+      ],
+      "duration_ms": 296800,
+      "name": "Fast Car",
+      "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo"
     },
     {
       "added_at": "2024-07-09 16:44:07",
@@ -743,22 +743,6 @@
     {
       "added_at": "2024-07-09 16:44:07",
       "album": {
-        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 267426,
-      "name": "The Reflex - Single Version; 2010 Remaster",
-      "url": "https://open.spotify.com/track/4sz1Ng2Cgidfqqiy0pNL6R"
-    },
-    {
-      "added_at": "2024-07-09 16:44:07",
-      "album": {
         "name": "The Best Of The 80's",
         "url": "https://open.spotify.com/album/1WNKfSND9D7t30sBPDo1gr"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 228120,
       "name": "Girls Just Want to Have Fun",
       "url": "https://open.spotify.com/track/7sMGwiS4vOMcz86ZY3vKYM"
+    },
+    {
+      "added_at": "2024-07-09 16:44:07",
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 267426,
+      "name": "The Reflex - Single Version; 2010 Remaster",
+      "url": "https://open.spotify.com/track/4sz1Ng2Cgidfqqiy0pNL6R"
     },
     {
       "added_at": "2024-07-09 16:44:07",
@@ -1231,22 +1231,6 @@
     {
       "added_at": "2024-07-09 16:44:07",
       "album": {
-        "name": "Fortune Fairytales",
-        "url": "https://open.spotify.com/album/0zruE1rfLXfU4MG2SSWrZn"
-      },
-      "artists": [
-        {
-          "name": "Lo\u00efs Lane",
-          "url": "https://open.spotify.com/artist/6XtqgoAYl2mXQhn9ZmDEdt"
-        }
-      ],
-      "duration_ms": 238360,
-      "name": "It's The First Time - Bonus Track",
-      "url": "https://open.spotify.com/track/654dt49Xo0k44VF0xUhypy"
-    },
-    {
-      "added_at": "2024-07-09 16:44:07",
-      "album": {
         "name": "Ik Weet Niet Hoe",
         "url": "https://open.spotify.com/album/6Emyi23IU3uRiPajFYyZG4"
       },
@@ -1259,6 +1243,22 @@
       "duration_ms": 208733,
       "name": "Ik Weet Niet Hoe",
       "url": "https://open.spotify.com/track/17tJLDBm76LdZoHG2t587G"
+    },
+    {
+      "added_at": "2024-07-09 16:44:07",
+      "album": {
+        "name": "Fortune Fairytales",
+        "url": "https://open.spotify.com/album/0zruE1rfLXfU4MG2SSWrZn"
+      },
+      "artists": [
+        {
+          "name": "Lo\u00efs Lane",
+          "url": "https://open.spotify.com/artist/6XtqgoAYl2mXQhn9ZmDEdt"
+        }
+      ],
+      "duration_ms": 238360,
+      "name": "It's The First Time - Bonus Track",
+      "url": "https://open.spotify.com/track/654dt49Xo0k44VF0xUhypy"
     },
     {
       "added_at": "2024-07-09 16:44:07",

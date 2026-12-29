@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2TvuFmg5Ep8sodlGHVo1DI">Daniel Nigro</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,802 likes - 200 songs - 11 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,805 likes - 200 songs - 11 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -153,8 +153,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 143 | [The City](https://open.spotify.com/track/7C7W7eWJj5UEGhNtBMmJ0k) | [Grace VanderWaal](https://open.spotify.com/artist/3YdT8QvV4QvY4DfVJhxdcZ) | [LETTERS: VOL\. 1](https://open.spotify.com/album/7M0VWIMZXsm2RKtHYHHkaQ) | 4:10 |
 | 144 | [Dig Your Grave](https://open.spotify.com/track/31wd0My7ANep0T6zpt0qWL) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Dig Your Grave](https://open.spotify.com/album/3WGaNKg1QtHq61s8FA5WVn) | 3:12 |
 | 145 | [Stay Young, Get Stoned](https://open.spotify.com/track/2beFkfKUo9dcyQVarQToWD) | [White Sea](https://open.spotify.com/artist/5WzsdqnI9jOwLrW9YuXI4t) | [Tropical Odds](https://open.spotify.com/album/1OMgkvWjom9RKCLWx8Ba7S) | 3:15 |
-| 146 | [Low](https://open.spotify.com/track/3K8NjgFk8pG7b1K5UwCN7Y) | [JR JR](https://open.spotify.com/artist/3VAxb3UskTNiHAKh4UeOEv) | [Invocations, Conversations](https://open.spotify.com/album/4noglgV789j293sJ3ZHgG1) | 3:18 |
-| 147 | [Better Than You](https://open.spotify.com/track/7c21X5QuDM9IgbVmH5QN31) | [Briston Maroney](https://open.spotify.com/artist/7vtSUU3zpHeYJfX6BPNrJd) | [JIMMY](https://open.spotify.com/album/6arrf9ns34fhkAgAba64Ml) | 2:53 |
+| 146 | [Better Than You](https://open.spotify.com/track/7c21X5QuDM9IgbVmH5QN31) | [Briston Maroney](https://open.spotify.com/artist/7vtSUU3zpHeYJfX6BPNrJd) | [JIMMY](https://open.spotify.com/album/6arrf9ns34fhkAgAba64Ml) | 2:53 |
+| 147 | [Low](https://open.spotify.com/track/3K8NjgFk8pG7b1K5UwCN7Y) | [JR JR](https://open.spotify.com/artist/3VAxb3UskTNiHAKh4UeOEv) | [Invocations, Conversations](https://open.spotify.com/album/4noglgV789j293sJ3ZHgG1) | 3:18 |
 | 148 | [Real Love](https://open.spotify.com/track/0zoHmWUzlAdihPSEiDlnSl) | [Lo Moon](https://open.spotify.com/artist/2XcWfmG3wclCLfTJb7mFeg) | [Lo Moon](https://open.spotify.com/album/5eXawQsp0P0EssDYFYPrUO) | 4:18 |
 | 149 | [You’re Not The One \- Cid Rim Remix](https://open.spotify.com/track/1UM5dsU3hdqpVwzkJgkBST) | [Sky Ferreira](https://open.spotify.com/artist/7pyhre5oEEFMqcgMEvJY7q), [Cid Rim](https://open.spotify.com/artist/1qsa20MWDjV9QI93zn2i2s) | [You’re Not The One \(Remixes\)](https://open.spotify.com/album/3Yj38WfiMzUCKI7tGpw4vu) | 4:06 |
 | 150 | [If Only](https://open.spotify.com/track/1c4yHqkY1pYXGN32w1rw8h) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [Kiss Me Once \(Special Edition\)](https://open.spotify.com/album/6RCOAR93Gi157qwW771xFG) | 3:21 |
@@ -206,7 +206,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 196 | [Generator](https://open.spotify.com/track/6tvjTn0q9m66V7oGD0Q6Kv) | [Lily Elise](https://open.spotify.com/artist/0vXCJClmVVEuhh3o28O56r) | [Generator](https://open.spotify.com/album/76sydf6HTFcKPI8B1oTN2o) | 3:49 |
 | 197 | [Salvation](https://open.spotify.com/track/2QQyxofXB1WaqFhV7rE3jz) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Salvation](https://open.spotify.com/album/5MvYiJQTOGadv3hKXvxD7U) | 3:10 |
 | 198 | [Keep Holding on to Me](https://open.spotify.com/track/61xiEXr9n59BtEsyL87Wmi) | [The Darling Minds](https://open.spotify.com/artist/5kBJ9pNTc8v7ErSPY3ZMnI) | [Degrassi: Music from Season 13, Vol\. 2](https://open.spotify.com/album/2aJqsS3r76WrInYk8nd3aI) | 3:27 |
-| 199 | [True Colors](https://open.spotify.com/track/2gCCBKCqTMaWjt367MDSJR) | [Emi Secrest](https://open.spotify.com/artist/1bDakkWepyTf2HyB4ePueW) | [Blue](https://open.spotify.com/album/0BsInjENVZOfJq7DLdJBrn) | 2:38 |
-| 200 | [Room Full of Mirrors](https://open.spotify.com/track/575owOjbSHWq3uMcDNGGWa) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Room Full of Mirrors](https://open.spotify.com/album/0glMPgDt0hUuMU3pE042BN) | 2:59 |
+| 199 | [Room Full of Mirrors](https://open.spotify.com/track/575owOjbSHWq3uMcDNGGWa) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Room Full of Mirrors](https://open.spotify.com/album/0glMPgDt0hUuMU3pE042BN) | 2:59 |
+| 200 | [True Colors](https://open.spotify.com/track/2gCCBKCqTMaWjt367MDSJR) | [Emi Secrest](https://open.spotify.com/artist/1bDakkWepyTf2HyB4ePueW) | [Blue](https://open.spotify.com/album/0BsInjENVZOfJq7DLdJBrn) | 2:38 |
 
-Snapshot ID: `AcldqgAAAACEWbG5aivpqT6zE3HxLaqj`
+Snapshot ID: `AcljhgAAAAD0H8i+zqKvbOaHYYVzwThH`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,190 likes - 100 songs - 11 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,233 likes - 100 songs - 11 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 | 99 | [Opening \- Ivangeli \- Live](https://open.spotify.com/track/5T5hF7TJrKEd2xB2MlYZ3a) | [Spirit Of Praise](https://open.spotify.com/artist/4WN1JAeUnvBiLteTeFSwUa), [Spirit of Praise Choir](https://open.spotify.com/artist/598iFL4vIXJNBPQHcB8jDG), [Nhlanhla Sibisi](https://open.spotify.com/artist/0IVAeXQr9He3cUd2QTdsHK) | [Spirit Of Praise 12 \(Live\)](https://open.spotify.com/album/6xddYB6RyT68q0yavezJ0d) | 5:25 |
 | 100 | [Igama \- Live](https://open.spotify.com/track/6ZeNlcvvavBblx4GccCGDp) | [Thando M Damba](https://open.spotify.com/artist/2MSr3hC02F6SJ3KTgES5Xz) | [Igama \(Live\)](https://open.spotify.com/album/7zypZaaN9TCAlWG8clyL1N) | 11:01 |
 
-Snapshot ID: `AAAAAJT86axzUIr+uVbtaHC13RK3aqPF`
+Snapshot ID: `AAAAADWHNFs0EAY6KvQFhl0Pg3eUXhXX`

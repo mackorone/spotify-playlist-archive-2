@@ -1,6 +1,6 @@
 {
   "description": "Relaxe com hinos ac\u00fasticos. Foto: Fernandinho",
-  "num_followers": 391892,
+  "num_followers": 391965,
   "original_name": "Gospel Ac\u00fastico",
   "owner": {
     "name": "Spotify",
@@ -1091,6 +1091,26 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
+        "name": "O Cheiro das \u00c1guas (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/2aVbKLcYX6fptI7DcuhOuX"
+      },
+      "artists": [
+        {
+          "name": "Ventania",
+          "url": "https://open.spotify.com/artist/4ZgHby6oTRKwiGbf38dPs1"
+        },
+        {
+          "name": "Giovanna Carneiro",
+          "url": "https://open.spotify.com/artist/5e27uFpgsSwhEoVAVWHRVZ"
+        }
+      ],
+      "duration_ms": 246967,
+      "name": "O Cheiro das \u00c1guas - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/2ur9nCvBknnewKtN5FJSvn"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
         "name": "Medley Ac\u00fastico: Pra Sempre Vou Te Amar Jesus / Dna de Maria (Ao Vivo)",
         "url": "https://open.spotify.com/album/6bpS7bdLRXW7NIVNQOLJCW"
       },
@@ -1111,26 +1131,6 @@
       "duration_ms": 261936,
       "name": "Medley Ac\u00fastico: Pra Sempre Vou Te Amar Jesus / Dna de Maria - Ao Vivo",
       "url": "https://open.spotify.com/track/3Plrwm0cuHif9e4FfA8Y3g"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
-        "name": "O Cheiro das \u00c1guas (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/2aVbKLcYX6fptI7DcuhOuX"
-      },
-      "artists": [
-        {
-          "name": "Ventania",
-          "url": "https://open.spotify.com/artist/4ZgHby6oTRKwiGbf38dPs1"
-        },
-        {
-          "name": "Giovanna Carneiro",
-          "url": "https://open.spotify.com/artist/5e27uFpgsSwhEoVAVWHRVZ"
-        }
-      ],
-      "duration_ms": 246967,
-      "name": "O Cheiro das \u00c1guas - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/2ur9nCvBknnewKtN5FJSvn"
     },
     {
       "added_at": "2026-11-20 13:09:55",

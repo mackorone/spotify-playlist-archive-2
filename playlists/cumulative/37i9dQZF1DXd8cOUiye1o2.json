@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-01",
-  "description": "'Daddy Cool' is here to make the entire nation groove on his tunes! Cover - King",
+  "description": "Fresh from the recording to your ears. Latest Hindi music, right here. Cover - King",
   "name": "New Music Hindi",
   "tracks": [
     {
@@ -6056,7 +6056,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 215000,
       "name": "Dard/Pain",
       "url": "https://open.spotify.com/track/4sLIHXUaJ4JSjSCRo7BC6j"
@@ -6172,7 +6172,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 131134,
       "name": "Dastak",
       "url": "https://open.spotify.com/track/2X5LMiqyqny8ltBN13NE5y"
@@ -16968,7 +16968,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 287999,
       "name": "Lost",
       "url": "https://open.spotify.com/track/23whafpNaSRl9j7Kyo4WKi"
@@ -25835,6 +25835,28 @@
     },
     {
       "album": {
+        "name": "Satya Hai (From \"Golmaal 5\")",
+        "url": "https://open.spotify.com/album/75d1SjNrsFDwOCcYdc07XG"
+      },
+      "artists": [
+        {
+          "name": "Yashraj Mukhate",
+          "url": "https://open.spotify.com/artist/1Ki1jGLoZSYLza3HnudAhI"
+        },
+        {
+          "name": "Alok Ranjan Srivastava",
+          "url": "https://open.spotify.com/artist/5DexCXOx7knvTPNU8KBYep"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141067,
+      "name": "Satya Hai (From \"Golmaal 5\")",
+      "url": "https://open.spotify.com/track/3hF1y53xdtgYVP0XXpy4Yw"
+    },
+    {
+      "album": {
         "name": "Tasam (Hindi)",
         "url": "https://open.spotify.com/album/4AO56sgXoc63h1kwJOdAq8"
       },
@@ -26760,7 +26782,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 198000,
       "name": "Subah",
       "url": "https://open.spotify.com/track/455Ogi2VThAWwkrkAnVI2a"
@@ -28784,7 +28806,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 175116,
       "name": "Teri Yaad",
       "url": "https://open.spotify.com/track/4yew8afuXniyw8fSzBoLG7"

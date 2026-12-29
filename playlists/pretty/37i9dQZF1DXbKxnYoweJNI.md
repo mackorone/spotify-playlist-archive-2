@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 
 > 無論風格氣味廠牌出身，唱作表現清清楚楚！Cover: BZARCO
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,334 likes - 50 songs - 3 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,335 likes - 50 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 | 49 | [In My Mind](https://open.spotify.com/track/6M1rdMgZjNNC1WfV0394Bu) | [我夢見長頸鹿對我說](https://open.spotify.com/artist/5QfFcgiiDqsrl6CUPOYkvn) | [Far Motor Luminescence](https://open.spotify.com/album/0tRTJvW0i72fVWatAUaekd) | 4:52 |
 | 50 | [但](https://open.spotify.com/track/54hpc7UxPBdpcsC7xFKEWB) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 2:22 |
 
-Snapshot ID: `AAAAAK0Y/nVtMcY6gFMuuGkNyVtFltRv`
+Snapshot ID: `AAAAAGJIIHZJY9df4WdbQtkZZnco2Cnl`

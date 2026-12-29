@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT0HmsQ8GzI0.md) - [plain]
 
 > Zenék, amik félreugranak a műfaji határok elől\. Cover: girlhood, Indigo, laurie.
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,294 likes - 80 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,298 likes - 80 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,18 +75,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT0HmsQ8GzI0.md) - [plain]
 | 65 | [ALL\-IN](https://open.spotify.com/track/2y4F6BLHSKnwfaML1PVWk0) | [Duckshell](https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9), [Várkonyi Csibészek](https://open.spotify.com/artist/1RoqJqUGdtcjnKyGARoWF3) | [ALL\-IN](https://open.spotify.com/album/5OBtMgai6IIIudhnm0hGBz) | 3:38 |
 | 66 | [Utcasarki fény](https://open.spotify.com/track/4hXUyPaRvIleZ0kyxfFw8R) | [Artūr Rambo](https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe) | [Utcasarki fény](https://open.spotify.com/album/1V3e1jy9kToUikxhzK7Ges) | 3:10 |
 | 67 | [DONEKIRK](https://open.spotify.com/track/019GjG59HXJGly9yuhDb7n) | [cibi](https://open.spotify.com/artist/3e1iDJzrvTCdGOzTCjuiuf), [ROSE MAY](https://open.spotify.com/artist/3xAMdoZgV5uPPm6qeZl08I) | [LAKKATLAN SZEEGET](https://open.spotify.com/album/5AtXdTEllUA0nbKhC1iyQI) | 2:45 |
-| 68 | [Tiszta](https://open.spotify.com/track/4f0RLuiRxRbXPQ2R24NZ4O) | [Czeglady](https://open.spotify.com/artist/6uTpA5i7V2IfR8FOOZiLWm), [sosehol](https://open.spotify.com/artist/69McIb2evNk4IXDj7pipai) | [Tiszta](https://open.spotify.com/album/3GPnAcSz02JpmbzwkewUdS) | 2:55 |
-| 69 | [Szikra \- Zagar Revision](https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa) | [Дeva](https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ), [Zagar](https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I) | [Egy ezeréves ország hangjegyzetei](https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9) | 3:48 |
-| 70 | [Csillagból fény](https://open.spotify.com/track/4gWLzsy21pYAa5mxUo0zLQ) | [Aurevoir.](https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw) | [Csillagból fény](https://open.spotify.com/album/75ehWIPCih0JSCRexiIm0V) | 4:11 |
+| 68 | [Csillagból fény](https://open.spotify.com/track/4gWLzsy21pYAa5mxUo0zLQ) | [Aurevoir.](https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw) | [Csillagból fény](https://open.spotify.com/album/75ehWIPCih0JSCRexiIm0V) | 4:11 |
+| 69 | [Tiszta](https://open.spotify.com/track/4f0RLuiRxRbXPQ2R24NZ4O) | [Czeglady](https://open.spotify.com/artist/6uTpA5i7V2IfR8FOOZiLWm), [sosehol](https://open.spotify.com/artist/69McIb2evNk4IXDj7pipai) | [Tiszta](https://open.spotify.com/album/3GPnAcSz02JpmbzwkewUdS) | 2:55 |
+| 70 | [Szikra \- Zagar Revision](https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa) | [Дeva](https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ), [Zagar](https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I) | [Egy ezeréves ország hangjegyzetei](https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9) | 3:48 |
 | 71 | [leszarom](https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw) | [Artūr Rambo](https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe) | [leszarom](https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT) | 2:41 |
 | 72 | [Sosem elég](https://open.spotify.com/track/2iu6Nf7YsIknHMCs09pxEI) | [Máklikőr](https://open.spotify.com/artist/1mEClPszmbqTkgnBgQ57Ui) | [Hulljanak rám az évek](https://open.spotify.com/album/4M6yJbeE626gvo8PcKg77C) | 4:18 |
-| 73 | [Itt vagyok](https://open.spotify.com/track/3tGFVeJHq4t13lBsaq0Q94) | [Zaporozsec](https://open.spotify.com/artist/6sCNFSN1IvhWtxSEjPk4vP) | [Itt vagyok](https://open.spotify.com/album/7CEFNw5QYzZRW57p2gV15q) | 2:44 |
-| 74 | [4 akkordos számok](https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m) | [Héra Barnabás](https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR) | [Héra](https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc) | 3:26 |
-| 75 | [Menj](https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9) | [Aurevoir.](https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw) | [Menj](https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9) | 3:47 |
+| 73 | [Menj](https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9) | [Aurevoir.](https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw) | [Menj](https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9) | 3:47 |
+| 74 | [Itt vagyok](https://open.spotify.com/track/3tGFVeJHq4t13lBsaq0Q94) | [Zaporozsec](https://open.spotify.com/artist/6sCNFSN1IvhWtxSEjPk4vP) | [Itt vagyok](https://open.spotify.com/album/7CEFNw5QYzZRW57p2gV15q) | 2:44 |
+| 75 | [4 akkordos számok](https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m) | [Héra Barnabás](https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR) | [Héra](https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc) | 3:26 |
 | 76 | [Akárkifia](https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD) | [Bohemian Betyars](https://open.spotify.com/artist/2ezYPSKWBfnFTobN9puCow) | [AKÁRKIFIA](https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7) | 3:17 |
 | 77 | [Matrjoska](https://open.spotify.com/track/1RvB8t84KFXebj9o1mYWhx) | [Fiúk](https://open.spotify.com/artist/18sTF3DgwshbIZU9vdghG7), [WaTa](https://open.spotify.com/artist/0y4UlAL3MRNRaPWGzZrmT0) | [MATRJOSKA](https://open.spotify.com/album/5TK0OmjzbTpWStQMKQMVAo) | 3:43 |
 | 78 | [i was wrong](https://open.spotify.com/track/6YMgZe04qLOXyc84DCyTHN) | [The Anahit](https://open.spotify.com/artist/1MaK1Vfc104UBALiVspffb) | [i was wrong](https://open.spotify.com/album/7EXMGa3bhTuRvarlYcGI05) | 2:58 |
 | 79 | [disco maffia](https://open.spotify.com/track/6c7Kt8odjYaFktvT1DeCPR) | [Duckshell](https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9), [Várkonyi Csibészek](https://open.spotify.com/artist/1RoqJqUGdtcjnKyGARoWF3) | [disco maffia](https://open.spotify.com/album/6ZVls0oLr3Quxr0PtysJUJ) | 4:05 |
 | 80 | [Lassan, kocsis](https://open.spotify.com/track/16VjYN80sz5SaoAGUcBhqa) | [Aurevoir.](https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw) | [Lassan, kocsis](https://open.spotify.com/album/53VbZsC8lQjXTXi3GSduEA) | 4:08 |
 
-Snapshot ID: `AAAAAAC610wjz4zlMeA4DGUChoQmLS3Z`
+Snapshot ID: `AAAAAH4P7+mzgWxe3eqvvjhxh2kzGQ9J`

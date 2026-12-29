@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4fidS28dvfw5PquLev6xtQ.md) - [plain]
 
 > it&\#x27;s a Xmas miracle I didn&\#x27;t delete this playlist yet\. let&\#x27;s get it! 🎅🏿
 
-[jimmyswagz](https://open.spotify.com/user/jimmyswagz) - 51 likes - 99 songs - 13 hr 2 min
+[jimmyswagz](https://open.spotify.com/user/jimmyswagz) - 53 likes - 99 songs - 13 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

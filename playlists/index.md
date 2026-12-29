@@ -5030,7 +5030,7 @@
 - [Pure Sunshine](/playlists/pretty/37i9dQZF1DXaSYtampkg5n.md)
 - [Purge](/playlists/pretty/2pigwk6fvmXnhvmljRO3nT.md)
 - [Puro Perreo](/playlists/pretty/37i9dQZF1DWX5ZOsG2Ogi1.md)
-- [Puro Suco do Brasil](/playlists/pretty/37i9dQZF1DWUSHGSJhLype.md)
+- [Puro Suco do Verão](/playlists/pretty/37i9dQZF1DWUSHGSJhLype.md)
 - [Putte i Parken 2013](/playlists/pretty/3JqYduMX06DjhsJRBG4kN5.md)
 - [Putte i parken 2012](/playlists/pretty/5eRHTcvWyEU0MEzNOiR2j1.md)
 - [Pátria Rock](/playlists/pretty/37i9dQZF1DX2nd8BSnFnzT.md)

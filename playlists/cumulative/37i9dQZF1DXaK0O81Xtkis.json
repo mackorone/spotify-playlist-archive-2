@@ -2469,6 +2469,28 @@
     },
     {
       "album": {
+        "name": "Beautiful Stranger",
+        "url": "https://open.spotify.com/album/0UWVrDzo8ed5Xd06z5GV82"
+      },
+      "artists": [
+        {
+          "name": "ballerina",
+          "url": "https://open.spotify.com/artist/1wW6y6ZkWaqmkWUYIVkaDv"
+        },
+        {
+          "name": "Slush Puppy",
+          "url": "https://open.spotify.com/artist/58eJhHRICp87T2IFcP0bYh"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195386,
+      "name": "Beautiful Stranger",
+      "url": "https://open.spotify.com/track/2CvyPRon2VgRV010tPwHnO"
+    },
+    {
+      "album": {
         "name": "Dream Ride",
         "url": "https://open.spotify.com/album/0jLgfhtSr2LTdQFWfi4VB0"
       },
@@ -5864,6 +5886,24 @@
       "duration_ms": 179078,
       "name": "Cool Kids",
       "url": "https://open.spotify.com/track/6w9kwKYCCL2YapGsXLasxq"
+    },
+    {
+      "album": {
+        "name": "cool mf !",
+        "url": "https://open.spotify.com/album/0Ll4TkmvSzKWihtDWzCR1z"
+      },
+      "artists": [
+        {
+          "name": "Leafboy",
+          "url": "https://open.spotify.com/artist/755Ifa3ySXmYaeMumgLS55"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152967,
+      "name": "cool mf !",
+      "url": "https://open.spotify.com/track/7bmk72vhwBwh7WIFLfNEc9"
     },
     {
       "album": {
@@ -9306,7 +9346,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 195770,
       "name": "Fickle",
       "url": "https://open.spotify.com/track/0UryFuTgfEwvpM6A7jIOG7"
@@ -18454,7 +18494,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 175777,
       "name": "Miss You Till the Morning",
       "url": "https://open.spotify.com/track/21J2ss4musuN0Q9coFPTKg"
@@ -25775,6 +25815,24 @@
     },
     {
       "album": {
+        "name": "sun glitter",
+        "url": "https://open.spotify.com/album/0eOTtyJhPNbVcbfXIUeuZF"
+      },
+      "artists": [
+        {
+          "name": "Some Sprouts",
+          "url": "https://open.spotify.com/artist/41g2y82Z8CADYGlzujOzKp"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171597,
+      "name": "sun glitter",
+      "url": "https://open.spotify.com/track/5z0usctSvPXitRpNAhOYs0"
+    },
+    {
+      "album": {
         "name": "sun keeps on shining",
         "url": "https://open.spotify.com/album/4LBGeeTC8GUcMSTM8Aesm8"
       },
@@ -30410,7 +30468,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 169548,
       "name": "will you be coming around?",
       "url": "https://open.spotify.com/track/1nsj01MrKqdLb0dVPUqTG2"

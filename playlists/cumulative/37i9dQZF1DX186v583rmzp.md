@@ -4,7 +4,7 @@
 
 > Real rap music from the golden era.
 
-239 songs - 17 hr 2 min
+240 songs - 17 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [Check the Rhime](https://open.spotify.com/track/4HfxDJ0uLHTLe0fZrx0MbQ) | [A Tribe Called Quest](https://open.spotify.com/artist/09hVIj6vWgoCDtT03h8ZCa) | [The Low End Theory](https://open.spotify.com/album/1p12OAWwudgMqfMzjMvl2a) | 3:36 | 2021-12-16 |  |
 | [Check Yo Self \- Remix](https://open.spotify.com/track/3NGT0Td7H4Is1qrlDQJxma) | [Ice Cube](https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA), [Das EFX](https://open.spotify.com/artist/0auu2itHTxEdAMRHvx7CyG) | [Bootlegs And B\-Sides](https://open.spotify.com/album/5WMLlQk7xLN9A40jipd3xo) | 4:33 | 2021-12-16 |  |
 | [Chief Rocka](https://open.spotify.com/track/34MRi5GRWHFUa731JBxFEl) | [Lords Of The Underground](https://open.spotify.com/artist/17Q9sCBpIyS6yM2YyaI6R4) | [Here Come The Lords](https://open.spotify.com/album/15nPVESpZNf0QBRwu2sMbI) | 4:07 | 2022-10-13 |  |
+| [Cold Rock a Party](https://open.spotify.com/track/1iVdwLsbPsKnqUoZOWlEqv) | [MC Lyte](https://open.spotify.com/artist/2ZbWlThDW0qSbI3hinpl0w) | [Bad As I Wanna B](https://open.spotify.com/album/1E3ssiuLLWw9OqRYQ59UjK) | 4:07 | 2024-06-28 |  |
 | [Coolie High](https://open.spotify.com/track/6yZAdQyPJtXjATvAT8ERQg) | [Camp Lo](https://open.spotify.com/artist/4oLZx5FplbgfM8DEe9U8LB) | [Uptown Saturday Night](https://open.spotify.com/album/21EglTSwzUorpiXpMBNW2E) | 4:01 | 2021-12-16 | 2022-07-29 |
 | [Crooklyn \- Crooklyn/Soundtrack Version](https://open.spotify.com/track/3RxF3Mz5wprRMopI8fp9uF) | [Crooklyn Dodgers](https://open.spotify.com/artist/4FjR5GmNXYr2RKHVOXTP7e), [Buck Shot](https://open.spotify.com/artist/6ijixrIqFhfUjpfNLzniAT), [Special Ed](https://open.spotify.com/artist/3vIFTM70CYTYr122vTVpzx), [Master Ace](https://open.spotify.com/artist/2ZhH7S3zJIy2cTb8rFPJEz) | [Crooklyn Volume 1 \(Music From The Motion Picture\)](https://open.spotify.com/album/0H3alcRRmLP9P5lHLTqEJB) | 4:33 | 2022-01-06 | 2022-05-17 |
 | [Crush on You](https://open.spotify.com/track/1bb6bROP3OXMHcPw84MtmN) | [Lil' Kim](https://open.spotify.com/artist/5tth2a3v0sWwV1C7bApBdX) | [Hard Core](https://open.spotify.com/album/39xHAZmTUSQJyXt6ebpjKT) | 4:35 | 2021-12-16 | 2024-10-10 |
@@ -246,6 +247,6 @@
 | [You Know How We Do It \- Remastered](https://open.spotify.com/track/3jFTsobEff1Cz8DlIAisYY) | [Ice Cube](https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA) | [Lethal Injection](https://open.spotify.com/album/4dxnWKpvkpcDgakCRX6jT1) | 3:52 | 2021-12-16 | 2022-07-29 |
 | [You Know My Steez](https://open.spotify.com/track/6loNZHKeeNUjrUkjXdCwiZ) | [Gang Starr](https://open.spotify.com/artist/5cMgGlA1xGyeAB2ctYlRdZ) | [Moment Of Truth](https://open.spotify.com/album/4J9Y1PwqwZ1cQEcJNsApDB) | 4:07 | 2021-12-16 | 2022-07-29 |
 | [You Never Knew](https://open.spotify.com/track/3Dh10QBwBWVQAMJNNhLRq4) | [Hieroglyphics](https://open.spotify.com/artist/0XTSrpKEUhzQ5aiYswppxh) | [3rd Eye Vision](https://open.spotify.com/album/0NzbSqyQ70uJyPRep1Yg6L) | 4:33 | 2022-01-06 | 2022-07-19 |
-| [Young G's \(feat\. The Notorious B.I.G\. & Jay\-Z\)](https://open.spotify.com/track/1z1btB03Hw1gYwSLPlt67z) | [Diddy](https://open.spotify.com/artist/59wfkuBoNyhDMQGCljbUbA), [The Notorious B.I.G.](https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb), [JAŸ\-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB) | [No Way Out](https://open.spotify.com/album/4OGaOZUHLhSeiicZB909aL) | 5:25 | 2021-12-16 |  |
+| [Young G's \(feat\. The Notorious B.I.G\. & Jay\-Z\)](https://open.spotify.com/track/1z1btB03Hw1gYwSLPlt67z) | [Diddy](https://open.spotify.com/artist/59wfkuBoNyhDMQGCljbUbA), [The Notorious B.I.G.](https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb), [JAŸ\-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB) | [No Way Out](https://open.spotify.com/album/4OGaOZUHLhSeiicZB909aL) | 5:25 | 2021-12-16 | 2026-12-29 |
 
 \*This playlist was first scraped on 2021-12-21. Prior content cannot be recovered.

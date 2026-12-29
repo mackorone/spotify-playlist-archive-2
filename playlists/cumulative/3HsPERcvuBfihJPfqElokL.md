@@ -4,7 +4,7 @@
 
 > New Synthwave, Retrowave &amp; Chillwave releases selected by Synthbuster\. Fresh discoveries, independent artists and new music added regularly\. Submit your track → https:&\#x2F;&\#x2F;sbmt.to&\#x2F;synthbuster
 
-117 songs - 7 hr 5 min
+119 songs - 7 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [Can't Stop Lovin'](https://open.spotify.com/track/4KEzDTFYLrUwU0UHmcrA5M) | [The Knockaround Band](https://open.spotify.com/artist/1v7noBwWQRp6qdJTHWlTMg) | [Can't Stop Lovin'](https://open.spotify.com/album/4NuAszxU9XDpCZ751CkmQt) | 4:20 | 2026-10-31 |  |
 | [Castaways](https://open.spotify.com/track/05AlxyICu1vXznvgMmLLYi) | [Rogue VHS](https://open.spotify.com/artist/55DhV9I8VahoWvpa3QMPP5), [Stux.Io](https://open.spotify.com/artist/5OmqY8dwR6GFMocNY3ph68) | [Castaways](https://open.spotify.com/album/22XjGYzeE6vECipJElmOrV) | 4:04 | 2026-10-16 | 2026-12-22 |
 | [Chains of silence \- LightSource Remix](https://open.spotify.com/track/3q2W7uiHse5488Mu0MamU7) | [Jessy Mach](https://open.spotify.com/artist/1TQlkahZRIbzxA02tAeCCK), [Oceanside85](https://open.spotify.com/artist/3BP9p3Mo2O2Pa59J2joz86), [LightSource](https://open.spotify.com/artist/0RMRGQ2phcTLUUM5xssYwL) | [Redrive](https://open.spotify.com/album/1gNdXsg6BWtvH5YPIAqhw9) | 4:15 | 2026-12-04 |  |
+| [Chromatic Glow](https://open.spotify.com/track/4KXZ3DjvUX2GPpEk9nzBy2) | [Restrictor](https://open.spotify.com/artist/2ZzGwXfhhBq51Tfqwnu8Bp) | [Chromatic Glow](https://open.spotify.com/album/4oOh7Jxl4Kweru3VxtxAVO) | 4:22 | 2026-12-28 |  |
 | [Coastal](https://open.spotify.com/track/68x7e4kZXQL0roeOGyiNpw) | [Neologisticism](https://open.spotify.com/artist/3xbD7wzBaXIOMz7Zc6VftW) | [Coastal](https://open.spotify.com/album/0wT3ziRgHYI5Q8UBdCiLgk) | 3:37 | 2026-11-16 |  |
 | [Confetti](https://open.spotify.com/track/47IEgiNq7NJh8QsXfBkb8K) | [The Last Concorde](https://open.spotify.com/artist/2KUatsujkauMbv3nhBQzbY) | [Confetti](https://open.spotify.com/album/3FvQc8iFELFQrwF6vvVjt1) | 3:50 | 2026-12-19 |  |
 | [Coyote](https://open.spotify.com/track/0Czsf4QCQvwPNg3sFhY6sc) | [Polar Baron](https://open.spotify.com/artist/498ofTX2WGSFiQNSfTJGLN) | [Coyote](https://open.spotify.com/album/1ymuD1z91sfNNQXdPkUskl) | 4:06 | 2026-11-28 |  |
@@ -105,6 +106,7 @@
 | [Synth Heaven](https://open.spotify.com/track/4VyekTCTlxZ3pEsn230NKn) | [Synthbuster](https://open.spotify.com/artist/7LMD5usbr7L9Gla1lthUSl) | [Synth Heaven](https://open.spotify.com/album/22F4Z20GvYTa8dnaEpvJvk) | 4:37 | 2026-09-24 |  |
 | [Technological](https://open.spotify.com/track/4dGdRl5EIQ5ssTdbapUQ91) | [Dreamkid](https://open.spotify.com/artist/0603X4AUnZec4wiHJNsynF) | [Technological](https://open.spotify.com/album/72V8YUVlAbk1zBIP6nDLxK) | 3:19 | 2026-10-09 |  |
 | [Tension](https://open.spotify.com/track/41ciVjJq42Y0gPhmqCAGHZ) | [ONobelfaik](https://open.spotify.com/artist/2ep47f2knTwatoE0OlILST) | [Tension](https://open.spotify.com/album/0vm5dwDqRnSoMgCcvkIoRj) | 3:35 | 2026-12-13 |  |
+| [Teresa Falls up the Stairs](https://open.spotify.com/track/6HX7QXpcFBWJPyrvIuv1Gp) | [Johnatron](https://open.spotify.com/artist/0fcTxZvZ6NBUI8Cye4Db8k) | [Teresa Falls up the Stairs](https://open.spotify.com/album/02RjonJrsGzbQGd5oM5cxt) | 3:02 | 2026-12-28 |  |
 | [The Crossing](https://open.spotify.com/track/1YZTGPGkddjcnTPA8C0K9T) | [Harry Bertora](https://open.spotify.com/artist/0V13wPjbDVmeAOrHYo8zlw) | [Goodbye](https://open.spotify.com/album/3m8I3QsVLGcSwCwJWdmmhF) | 3:42 | 2026-10-23 | 2026-12-22 |
 | [The next step](https://open.spotify.com/track/4mvrtGcwiXi9llxV5u9Oqi) | [P R O U D](https://open.spotify.com/artist/2lqKqk7l83aLPCPYExDGiJ) | [The next step](https://open.spotify.com/album/60FYZt0eK1GnsDkO7Fa5hG) | 4:19 | 2026-11-06 |  |
 | [The Passenger](https://open.spotify.com/track/23Is24joS2wzaKJ38A7yi4) | [Trackstorm](https://open.spotify.com/artist/29L3W44q7pd0UOtfgAmCtd) | [The Passenger](https://open.spotify.com/album/2HqHMNIMD7KWzlbGnIFCnC) | 2:50 | 2026-11-22 |  |

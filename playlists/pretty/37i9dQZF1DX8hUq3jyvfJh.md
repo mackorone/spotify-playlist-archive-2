@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 195,980 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 195,973 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,12 +37,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 27 | [Pra Lembrar De Mim No Fone](https://open.spotify.com/track/39SHvIYTLxto33v3guCsMh) | [GIANA](https://open.spotify.com/artist/4qB4n69ENaMdCb37AYd6wk) | [Pra Lembrar De Mim No Fone](https://open.spotify.com/album/3n5liuavttAKEBhVjPExHv) | 2:39 |
 | 28 | [Sua Vez De Terminar \- Ao Vivo](https://open.spotify.com/track/4zs2OiwpfrNUvuObP9Bjgl) | [Priscila Senna](https://open.spotify.com/artist/44F6hbmusaHQR96WFbo6Lv) | [Sua Vez De Terminar \(Ao Vivo\)](https://open.spotify.com/album/5gCT5DQ1zZFdQWGIMkXVd1) | 3:06 |
 | 29 | [Taiobeiras \(folha grande\)](https://open.spotify.com/track/2oAU8wm9DjY0hAXD2gH2lY) | [Marina Sena](https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L) | [Taiobeiras \(folha grande\)](https://open.spotify.com/album/4CQt7a2x2cDrZEuygB2IHC) | 3:31 |
-| 30 | [Reza Braba](https://open.spotify.com/track/05IQB3ByghBrhl1U0hYA6a) | [Mari Froes](https://open.spotify.com/artist/60oAQJsBmykZP3GwjbSL6S) | [Esquina do Sol](https://open.spotify.com/album/5X30ATquawvTC3sySlEtMv) | 3:24 |
-| 31 | [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 |
+| 30 | [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 |
+| 31 | [Reza Braba](https://open.spotify.com/track/05IQB3ByghBrhl1U0hYA6a) | [Mari Froes](https://open.spotify.com/artist/60oAQJsBmykZP3GwjbSL6S) | [Esquina do Sol](https://open.spotify.com/album/5X30ATquawvTC3sySlEtMv) | 3:24 |
 | 32 | [Tropical Paradise](https://open.spotify.com/track/1aOo5rg36qqtvFllrGbOT5) | [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d) | [BRUTAL PARAÍSO](https://open.spotify.com/album/3MhU6GRGIRgdjoDgltogAQ) | 1:52 |
 | 33 | [7X7 \- Remix](https://open.spotify.com/track/6aMB9PkXiPm4HCL7UNz8N0) | [Majis](https://open.spotify.com/artist/3lnLNnaT6xGvLdXcy1QjeX), [Maff](https://open.spotify.com/artist/0HxREqsT9C0VjgsedbsfNL) | [MAJ'IS'ROCK](https://open.spotify.com/album/7zFKjRfx7HDXa49ameoNIX) | 1:27 |
-| 34 | [Ai, Que Ciúme](https://open.spotify.com/track/715HUkc9npkx00kT8MsbCB) | [Ana Laura Lopes](https://open.spotify.com/artist/0uGD30yANzeWbNUAQoiJF2) | [Ai, Que Ciúme](https://open.spotify.com/album/6UMzCWpCuNe9vVJH48ZvG4) | 2:40 |
-| 35 | [Melhores Estranhos \- Ao Vivo](https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V) | [Cristinas](https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3) | [NOSSOS PASSOS \- Parte 1 \(Ao Vivo\)](https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0) | 2:54 |
+| 34 | [Melhores Estranhos \- Ao Vivo](https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V) | [Cristinas](https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3) | [NOSSOS PASSOS \- Parte 1 \(Ao Vivo\)](https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0) | 2:54 |
+| 35 | [Ai, Que Ciúme](https://open.spotify.com/track/715HUkc9npkx00kT8MsbCB) | [Ana Laura Lopes](https://open.spotify.com/artist/0uGD30yANzeWbNUAQoiJF2) | [Ai, Que Ciúme](https://open.spotify.com/album/6UMzCWpCuNe9vVJH48ZvG4) | 2:40 |
 | 36 | [Jurerê \(Volta pro Teu Dengo\)](https://open.spotify.com/track/3g3Ae1LiAPOjGDhh8oAd0o) | [Manu](https://open.spotify.com/artist/0CdnnCbbKD4oIzBmxi2o7r) | [Cachaça e Paredão, Vol\. 1](https://open.spotify.com/album/6mB4QDkNr8JBKVMnFdElsT) | 2:31 |
 | 37 | [Abelha Rainha](https://open.spotify.com/track/2hls78NLsCkgmAkq2UoH3u) | [Claudia Leitte](https://open.spotify.com/artist/2OjoIDVPQKT9B7loZbPEfp) | [REIMAGINÁRIO](https://open.spotify.com/album/23jlk5jfOi5avX1JVZWF5v) | 2:56 |
 | 38 | [Feitiço](https://open.spotify.com/track/29wwUpwmxfcQEg8hWyQIvd) | [Mariana Volker](https://open.spotify.com/artist/0L8NDdn0V7vaqvUyibKLmq), [Rachel Reis](https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR) | [Feitiço](https://open.spotify.com/album/3GRJF0oBM0ZPUgdoAyCjtJ) | 3:16 |
@@ -55,8 +55,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 45 | [É Falta Sua \- Ao Vivo](https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc) | [Bruna Lipiani](https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK) | [É Falta Sua \(Ao Vivo\)](https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip) | 2:12 |
 | 46 | [escapismo](https://open.spotify.com/track/5iT4Hmll1xk9eEiGg6zrTS) | [Gabi Melim](https://open.spotify.com/artist/4FrPUH8ZkNnw9DPpqts5OM), [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d) | [escapismo](https://open.spotify.com/album/4GeMvdIy9pvdgujgRmjavJ) | 3:00 |
 | 47 | [Foca em mim \- Spotify Singles](https://open.spotify.com/track/3H6MZFtzwidLB7bKKaDZe7) | [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Bruce Slim Beats](https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD) | [Foca em mim \- Spotify Singles](https://open.spotify.com/album/4Use2gMU5KB1uVS2Ejl6XN) | 2:11 |
-| 48 | [Copacabana](https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71) | [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh), [Luedji Luna](https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc), [Malibu](https://open.spotify.com/artist/0PMk31f9Log4ixwUUY40p6) | [Copacabana](https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic) | 3:22 |
-| 49 | [Tira Meu Nome da Boca](https://open.spotify.com/track/2qQ4MOfz8ncY43DdtNMOAj) | [Mc Luanna](https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6), [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB) | [IRREFREÁVEL \(EPÍLOGO\)](https://open.spotify.com/album/5n6TkcQDHprWUoPPiZE5Y0) | 2:08 |
+| 48 | [Tira Meu Nome da Boca](https://open.spotify.com/track/2qQ4MOfz8ncY43DdtNMOAj) | [Mc Luanna](https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6), [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB) | [IRREFREÁVEL \(EPÍLOGO\)](https://open.spotify.com/album/5n6TkcQDHprWUoPPiZE5Y0) | 2:08 |
+| 49 | [Copacabana](https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71) | [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh), [Luedji Luna](https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc), [Malibu](https://open.spotify.com/artist/0PMk31f9Log4ixwUUY40p6) | [Copacabana](https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic) | 3:22 |
 | 50 | [Coisa De Pele \- Ao Vivo](https://open.spotify.com/track/3jiiKkspnb3OVLKPxocjwE) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Fragmentos – A Experiência \(Ao Vivo\)](https://open.spotify.com/album/3vYeDMqdfmPRURnvr2dEM7) | 3:33 |
 
-Snapshot ID: `AAAAAGf7gr2uORYd3Vbt8hCgjv9X2NvU`
+Snapshot ID: `AAAAAOg0VxdAvKoNxTF/xTl0z5ZLIvXS`

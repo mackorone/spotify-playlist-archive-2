@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,927 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,914 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,8 +37,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 27 | [TOP TIER](https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ) | [OLGA](https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub) | [\#YOLO \(DELUXE\)](https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht) | 3:07 |
 | 28 | [Spotlight](https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu) | [Lage](https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c) | [Spotlight](https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq) | 2:38 |
 | 29 | [Tähtisilmä](https://open.spotify.com/track/0MwgWoQUWx96OBvaS6LRKX) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [Aali](https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf) | [Tähtisilmä](https://open.spotify.com/album/58OzpAaGLpBGvyHNaZOogK) | 3:03 |
-| 30 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
-| 31 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 30 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 31 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
 | 32 | [Is It Time?](https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi) | [Samuell](https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV), [Jesse Puljujärvi](https://open.spotify.com/artist/1gJhzSCdDYBR3d9OJMD9vM) | [Is It Time?](https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB) | 2:29 |
 | 33 | [Ne varotti sust](https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF) | [jambo](https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0) | [Ne varotti sust](https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK) | 2:57 |
 | 34 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |

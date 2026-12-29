@@ -1,12 +1,12 @@
 {
   "description": "Selections of North Indian classical music.",
-  "num_followers": 93017,
+  "num_followers": 93023,
   "original_name": "Hindustani Classical",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFsfOvYeXQkUAfTA+dz33bQdIUUD",
+  "snapshot_id": "AAAAAFsQC2NWJxzY7YiH/kqQYp+4Q8xU",
   "tracks": [
     {
       "added_at": "2026-12-15 07:43:30",
@@ -447,18 +447,18 @@
     {
       "added_at": "2026-12-15 07:43:30",
       "album": {
-        "name": "Shringar: The Many Moods of Love - Volume 3",
-        "url": "https://open.spotify.com/album/61cPFAeHlRQz4lQFIBZ1zr"
+        "name": "Sangeet Sartaj Vol. 1 & 2",
+        "url": "https://open.spotify.com/album/2HSvyuPBF5HSdz4zxS5SGO"
       },
       "artists": [
         {
-          "name": "Lakshmi Shankar, Aneesh Pradhan",
-          "url": "https://open.spotify.com/artist/3C4TFbL0xDifxWQv1Xkq0I"
+          "name": "Pandit Bhimsen Joshi",
+          "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk"
         }
       ],
-      "duration_ms": 764526,
-      "name": "Jadoo Bharey Torey Nain",
-      "url": "https://open.spotify.com/track/5eCIqqupfqS0o6zzbIQbDo"
+      "duration_ms": 1947364,
+      "name": "Raga Asavari Todi",
+      "url": "https://open.spotify.com/track/6L8tXG8hFllYNNjnyrbuOF"
     },
     {
       "added_at": "2026-12-15 07:43:30",
@@ -507,18 +507,18 @@
     {
       "added_at": "2026-12-15 07:43:30",
       "album": {
-        "name": "Sangeet Sartaj Vol. 1 & 2",
-        "url": "https://open.spotify.com/album/2HSvyuPBF5HSdz4zxS5SGO"
+        "name": "Shringar: The Many Moods of Love - Volume 3",
+        "url": "https://open.spotify.com/album/61cPFAeHlRQz4lQFIBZ1zr"
       },
       "artists": [
         {
-          "name": "Pandit Bhimsen Joshi",
-          "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk"
+          "name": "Lakshmi Shankar, Aneesh Pradhan",
+          "url": "https://open.spotify.com/artist/3C4TFbL0xDifxWQv1Xkq0I"
         }
       ],
-      "duration_ms": 1947364,
-      "name": "Raga Asavari Todi",
-      "url": "https://open.spotify.com/track/6L8tXG8hFllYNNjnyrbuOF"
+      "duration_ms": 764526,
+      "name": "Jadoo Bharey Torey Nain",
+      "url": "https://open.spotify.com/track/5eCIqqupfqS0o6zzbIQbDo"
     },
     {
       "added_at": "2026-12-15 07:43:30",
@@ -927,18 +927,22 @@
     {
       "added_at": "2026-12-15 07:43:30",
       "album": {
-        "name": "Lifestory of a Legend",
-        "url": "https://open.spotify.com/album/4Fk777rcuGlOspuSEdGkSh"
+        "name": "Celebrating the Legend - Ghulam Mustafa Khan",
+        "url": "https://open.spotify.com/album/691DZT9asfZ8GFcdBBY3uK"
       },
       "artists": [
         {
-          "name": "Pandit Bhimsen Joshi",
-          "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk"
+          "name": "Ustad Ghulam Mustafa Khan",
+          "url": "https://open.spotify.com/artist/1V7f6RsGUdBFGODotFuirg"
+        },
+        {
+          "name": "Sultan Niyaz",
+          "url": "https://open.spotify.com/artist/0h4dsnJqrhwxiHbhMU0wLx"
         }
       ],
-      "duration_ms": 1937347,
-      "name": "Raga Jog",
-      "url": "https://open.spotify.com/track/3NPx1Llm6Ys8lK77BzcLeI"
+      "duration_ms": 1287773,
+      "name": "Raga Megh - Tala Jhaptala and Teentala",
+      "url": "https://open.spotify.com/track/1Q0uVQIGVRmsqlTJqC7qVJ"
     }
   ],
   "unique_name": "Hindustani Classical",

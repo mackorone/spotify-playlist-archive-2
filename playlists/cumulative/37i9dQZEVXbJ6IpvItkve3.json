@@ -88,7 +88,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 184883,
       "name": "03",
       "url": "https://open.spotify.com/track/3US82sqZ2NBqiS1odRwU8f"
@@ -182,7 +182,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 162895,
       "name": "148 BPM",
       "url": "https://open.spotify.com/track/7nmVVjNvXa2VoltfI8drT9"
@@ -2920,6 +2920,24 @@
       "duration_ms": 185625,
       "name": "Cute Boy",
       "url": "https://open.spotify.com/track/7DS5SpsWS7rtKeAfe9rbfn"
+    },
+    {
+      "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169099,
+      "name": "Dai Bella",
+      "url": "https://open.spotify.com/track/6x9ff8dOAn8ODX8V0MY3AY"
     },
     {
       "album": {
@@ -12918,7 +12936,7 @@
       ],
       "date_added": "2026-02-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 181395,
       "name": "\u05d0\u05d4\u05d1\u05d4 \u05e8\u05d0\u05e9\u05d5\u05e0\u05d4",
       "url": "https://open.spotify.com/track/6JPlSTk7mpboMx3VRxiFTC"
@@ -14271,6 +14289,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176162,
+      "name": "\u05d0\u05dc\u05e7\u05e0\u05d8\u05e8\u05d4",
+      "url": "https://open.spotify.com/track/5FDk6dOKHkoQ2EcATD7QL5"
+    },
+    {
+      "album": {
         "name": "\u05d1 \u05d7 \u05d5 \u05e5",
         "url": "https://open.spotify.com/album/0xeoXJIwaRfOeOTQW03vPF"
       },
@@ -14318,7 +14354,7 @@
       ],
       "date_added": "2026-01-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 205000,
       "name": "\u05d0\u05dd \u05d0\u05ea \u05db\u05d1\u05e8 \u05d4\u05d5\u05dc\u05db\u05ea",
       "url": "https://open.spotify.com/track/7rU2eldvcR7Iwu07Z9A8w3"
@@ -15779,6 +15815,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164072,
+      "name": "\u05d1\u05d9\u05df \u05d4\u05d1\u05d9\u05d8\u05dc\u05e1 \u05dc\u05de\u05d3\u05d5\u05e0\u05d4",
+      "url": "https://open.spotify.com/track/7I7RlotTZx8OFMLmH4mnmN"
+    },
+    {
+      "album": {
         "name": "\u05d1\u05d9\u05df \u05d4\u05e2\u05d9\u05e8 \u05dc\u05e4\u05e8\u05d3\u05e1",
         "url": "https://open.spotify.com/album/3hWlgKqZUnCC38e1FuGZSU"
       },
@@ -16614,7 +16668,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 187312,
       "name": "\u05d2\u05e0\u05d2\u05e1\u05d8\u05e8\u05d9\u05ea \u05e9\u05dc \u05d4\u05d7\u05d9\u05d9\u05dd",
       "url": "https://open.spotify.com/track/1aCzhdWdkPMLBLqzvY0fEM"
@@ -17001,6 +17055,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158055,
+      "name": "\u05d4\u05d0\u05e8\u05d9 \u05e4\u05d5\u05d8\u05e8",
+      "url": "https://open.spotify.com/track/6IGt7uT55KUBu2Pb9KQ3z0"
+    },
+    {
+      "album": {
         "name": "\u05d4\u05d2\u05d9\u05e2 \u05d4\u05d6\u05de\u05df \u05dc\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d1\u05d9\u05ea\u05d4",
         "url": "https://open.spotify.com/album/20JwqS4aBptp2GF8eQK1TL"
       },
@@ -17132,6 +17204,28 @@
       "duration_ms": 198605,
       "name": "\u05d4\u05d7\u05d3\u05e8 \u05de\u05e1\u05ea\u05d5\u05d1\u05d1",
       "url": "https://open.spotify.com/track/6kbhnbcZeYz8RvsFlLkhNH"
+    },
+    {
+      "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        },
+        {
+          "name": "Osher Cohen",
+          "url": "https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232241,
+      "name": "\u05d4\u05d7\u05d9\u05d1\u05d5\u05e7 \u05d4\u05d0\u05d7\u05e8\u05d5\u05df",
+      "url": "https://open.spotify.com/track/3VQiQ8vLrhBkQLwnV4wqym"
     },
     {
       "album": {
@@ -17626,7 +17720,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 229166,
       "name": "\u05d4\u05dc\u05d5\u05d5\u05d0\u05d9",
       "url": "https://open.spotify.com/track/6MwsuFL115vgX9mCHlTZyU"
@@ -17644,7 +17738,7 @@
       ],
       "date_added": "2025-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 188591,
       "name": "\u05d4\u05de\u05d1\u05d8 \u05d1\u05e2\u05d9\u05e0\u05d9\u05da",
       "url": "https://open.spotify.com/track/6VYbnnpUYShqFn22MERtmP"
@@ -18901,6 +18995,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179738,
+      "name": "\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05d5\u05d7\u05dc\u05d5\u05e0\u05d5\u05ea \u05e9\u05d7\u05d5\u05e8\u05d9\u05dd",
+      "url": "https://open.spotify.com/track/6KP0uqskqToOypGXpMwBEl"
+    },
+    {
+      "album": {
         "name": "\u05d7\u05dc\u05e7 \u05de\u05d4\u05d6\u05de\u05df",
         "url": "https://open.spotify.com/album/2S2e0HzH9GpeLouWR1ctCB"
       },
@@ -19204,6 +19316,24 @@
       "duration_ms": 161966,
       "name": "\u05d8\u05d5\u05de\u05d9",
       "url": "https://open.spotify.com/track/0ED1Yt2Lu6l9VOPDNfPkVV"
+    },
+    {
+      "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171874,
+      "name": "\u05d8\u05d9\u05d6\u05d9\u05e0\u05d2",
+      "url": "https://open.spotify.com/track/4q4veRUNBYiMNlUnk4mhoa"
     },
     {
       "album": {
@@ -20285,6 +20415,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203597,
+      "name": "\u05db\u05dc \u05d4\u05d9\u05d5\u05e4\u05d9 \u05e9\u05dc\u05da",
+      "url": "https://open.spotify.com/track/1VspXUp6AEBvwFLv8AiDJb"
+    },
+    {
+      "album": {
         "name": "\u05de\u05d6\u05e8\u05d7 \u05e4\u05e8\u05d5\u05e2",
         "url": "https://open.spotify.com/album/5VBiqJQPgR2j6ZpiAzwI4y"
       },
@@ -20528,6 +20676,24 @@
       "duration_ms": 210666,
       "name": "\u05db\u05e9\u05d0\u05ea \u05d4\u05d5\u05dc\u05db\u05ea",
       "url": "https://open.spotify.com/track/2TE9K4A2YjHxkw7Um4Mudu"
+    },
+    {
+      "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187277,
+      "name": "\u05db\u05e9\u05d4\u05d2\u05dc\u05d2\u05dc \u05d9\u05e1\u05ea\u05d5\u05d1\u05d1",
+      "url": "https://open.spotify.com/track/5XK64IWkJUkEdOMOzNNtwS"
     },
     {
       "album": {
@@ -21055,6 +21221,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167400,
+      "name": "\u05dc\u05d1",
+      "url": "https://open.spotify.com/track/2emdpu4jdoPfx3yhsHsX1W"
+    },
+    {
+      "album": {
         "name": "\u05dc\u05d1 \u05d9\u05e4\u05d4",
         "url": "https://open.spotify.com/album/43hoL0qqcYUMrYhccu6VvF"
       },
@@ -21114,7 +21298,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 419887,
       "name": "\u05dc\u05d1 \u05e9\u05d1\u05d5\u05e8 & \u05e9\u05de\u05e4\u05e0\u05d9\u05d5\u05ea \u05d5\u05de\u05d0\u05e0\u05d9\u05d5\u05ea & \u05d4\u05d9\u05d9\u05ea\u05d9 \u05d7\u05d5\u05d6\u05e8\u05ea & \u05dc\u05d6\u05d0\u05ea \u05e9\u05e0\u05d9\u05e6\u05d7\u05d4 - LIVE",
       "url": "https://open.spotify.com/track/5b7v6tKaDrh0GSuMlu8Nx8"
@@ -22690,7 +22874,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 223413,
       "name": "\u05de\u05d5\u05e0\u05d5\u05dc\u05d5\u05d2",
       "url": "https://open.spotify.com/track/5hPTcSI1Hq8pSZxTXShzp6"
@@ -23230,6 +23414,24 @@
       "duration_ms": 205900,
       "name": "\u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e2\u05e0\u05e0\u05d9\u05dd",
       "url": "https://open.spotify.com/track/0EaBbv2U2r7GUxO6YCvTjW"
+    },
+    {
+      "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156495,
+      "name": "\u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e4\u05e2\u05dd",
+      "url": "https://open.spotify.com/track/5bMIwUwEHRePQWVt0A0Cem"
     },
     {
       "album": {
@@ -24325,6 +24527,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190110,
+      "name": "\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 \u05e2\u05d3 \u05d7\u05d9\u05e4\u05d4",
+      "url": "https://open.spotify.com/track/4FCsg5oyXNmdLftj8ZeP63"
+    },
+    {
+      "album": {
         "name": "\u05d4\u05e9\u05dd \u05e2\u05d6\u05e8",
         "url": "https://open.spotify.com/album/7s7ovfU2W7jxVGyEAusG19"
       },
@@ -25208,7 +25428,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 206915,
       "name": "\u05e1\u05ea\u05dd",
       "url": "https://open.spotify.com/track/2l134v4jfDoipHvCfEbhlh"
@@ -25936,7 +26156,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 246064,
       "name": "\u05e2\u05d9\u05e8 \u05de\u05d3\u05d1\u05e8",
       "url": "https://open.spotify.com/track/4z2obbB1iIX1y6emsgayFj"
@@ -26102,7 +26322,7 @@
       ],
       "date_added": "2026-05-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 160000,
       "name": "\u05e2\u05e9\u05e8 \u05e8\u05de\u05d5\u05ea \u05de\u05e2\u05dc\u05d9\u05d5",
       "url": "https://open.spotify.com/track/7MIg6zwmb0jYX7B7Z3kl9c"
@@ -26709,6 +26929,24 @@
     },
     {
       "album": {
+        "name": "\u05db\u05dc \u05e7\u05e9\u05e8 \u05d1\u05d9\u05df \u05d4\u05de\u05ea\u05d5\u05d0\u05e8 \u05d1\u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4 \u05dc\u05d1\u05d9\u05df \u05d4\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e7\u05e8\u05d9 \u05d1\u05d4\u05d7\u05dc\u05d8",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW"
+      },
+      "artists": [
+        {
+          "name": "Omer Adam",
+          "url": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167935,
+      "name": "\u05e6'\u05d0\u05d5 \u05d0\u05de\u05d5\u05e8\u05d4",
+      "url": "https://open.spotify.com/track/4q1AC6XDzf8F23XHHUwNxz"
+    },
+    {
+      "album": {
         "name": "\u05e6'\u05d9\u05e7 \u05e6'\u05e7",
         "url": "https://open.spotify.com/album/6CPaapRNDzWiDB80rxJ2cn"
       },
@@ -27158,7 +27396,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 162925,
       "name": "\u05e7\u05d9\u05dc\u05d5\u05de\u05d8\u05e8 \u05e7\u05d3\u05d9\u05de\u05d4",
       "url": "https://open.spotify.com/track/0YYA86n3btGsJW17IFuJAi"
@@ -27662,7 +27900,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 158789,
       "name": "\u05e8\u05d5\u05e7\u05d3 \u05e2\u05dd \u05d4\u05dc\u05d1",
       "url": "https://open.spotify.com/track/1xYAEkDL152PK4q7Fu9t1O"
@@ -29570,7 +29808,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 243257,
       "name": "\u05ea\u05e7\u05d5\u05e4\u05d4 \u05d7\u05e8\u05d0",
       "url": "https://open.spotify.com/track/3tT0AuW2Xjykbx5TcYv64j"

@@ -1,6 +1,6 @@
 {
   "description": "Soaring soundscapes from the most epic Post-Rock artists.",
-  "num_followers": 130646,
+  "num_followers": 130660,
   "original_name": "Ambient Post-Rock",
   "owner": {
     "name": "Spotify",
@@ -91,18 +91,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Lifted",
-        "url": "https://open.spotify.com/album/67DIiGJPzKG3HdqPPhm3B6"
+        "name": "As Far As I Can",
+        "url": "https://open.spotify.com/album/37jHTi2jF8UhyBp0QGO4Pg"
       },
       "artists": [
         {
           "name": "From Somewhere Quiet",
           "url": "https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ"
+        },
+        {
+          "name": "Adam Dodson",
+          "url": "https://open.spotify.com/artist/0me95qZRAj797NaS72KUCZ"
         }
       ],
-      "duration_ms": 127240,
-      "name": "Lifted",
-      "url": "https://open.spotify.com/track/4tEdMG485b8naFRVOasiKD"
+      "duration_ms": 251538,
+      "name": "As Far As I Can",
+      "url": "https://open.spotify.com/track/64AjWmxkyMWRoBwKtvjQRr"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -171,22 +175,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "As Far As I Can",
-        "url": "https://open.spotify.com/album/37jHTi2jF8UhyBp0QGO4Pg"
+        "name": "Lifted",
+        "url": "https://open.spotify.com/album/67DIiGJPzKG3HdqPPhm3B6"
       },
       "artists": [
         {
           "name": "From Somewhere Quiet",
           "url": "https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ"
-        },
-        {
-          "name": "Adam Dodson",
-          "url": "https://open.spotify.com/artist/0me95qZRAj797NaS72KUCZ"
         }
       ],
-      "duration_ms": 251538,
-      "name": "As Far As I Can",
-      "url": "https://open.spotify.com/track/64AjWmxkyMWRoBwKtvjQRr"
+      "duration_ms": 127240,
+      "name": "Lifted",
+      "url": "https://open.spotify.com/track/4tEdMG485b8naFRVOasiKD"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -239,22 +239,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
-        "url": "https://open.spotify.com/album/21VrxPnP7nLv1HBkADECZH"
-      },
-      "artists": [
-        {
-          "name": "Hammock",
-          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
-        }
-      ],
-      "duration_ms": 246360,
-      "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
-      "url": "https://open.spotify.com/track/2oiRwJLnviQy6syhxbLc8V"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Cluster & Eno",
         "url": "https://open.spotify.com/album/0VSmGsL1RtyjE7bdAaSAvy"
       },
@@ -271,6 +255,22 @@
       "duration_ms": 311600,
       "name": "Ho Renomo",
       "url": "https://open.spotify.com/track/2nBtV4NSZJiarMBMpsn6UH"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
+        "url": "https://open.spotify.com/album/21VrxPnP7nLv1HBkADECZH"
+      },
+      "artists": [
+        {
+          "name": "Hammock",
+          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
+        }
+      ],
+      "duration_ms": 246360,
+      "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
+      "url": "https://open.spotify.com/track/2oiRwJLnviQy6syhxbLc8V"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -323,6 +323,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "Leaving Home",
+        "url": "https://open.spotify.com/album/7iP6jNk2gT0aqwdvc5D3IB"
+      },
+      "artists": [
+        {
+          "name": "Yo La Tengo",
+          "url": "https://open.spotify.com/artist/5hAhrnb0Ch4ODwWu4tsbpi"
+        }
+      ],
+      "duration_ms": 332704,
+      "name": "Leaving Home",
+      "url": "https://open.spotify.com/track/3kDyaL2JNysNRmJoQDHlHG"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "A Moonrise Was the Second Coming",
         "url": "https://open.spotify.com/album/5k0Xl7zwM8V6jVJqCJOzbi"
       },
@@ -339,18 +355,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Leaving Home",
-        "url": "https://open.spotify.com/album/7iP6jNk2gT0aqwdvc5D3IB"
+        "name": "Drifting",
+        "url": "https://open.spotify.com/album/5NgsejOQl60B4vHYoKHO5y"
       },
       "artists": [
         {
-          "name": "Yo La Tengo",
-          "url": "https://open.spotify.com/artist/5hAhrnb0Ch4ODwWu4tsbpi"
+          "name": "From Somewhere Quiet",
+          "url": "https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ"
         }
       ],
-      "duration_ms": 332704,
-      "name": "Leaving Home",
-      "url": "https://open.spotify.com/track/3kDyaL2JNysNRmJoQDHlHG"
+      "duration_ms": 87240,
+      "name": "Drifting",
+      "url": "https://open.spotify.com/track/7yfUPnUe3VUDCah5xwvwI7"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -371,18 +387,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Drifting",
-        "url": "https://open.spotify.com/album/5NgsejOQl60B4vHYoKHO5y"
+        "name": "Timewave Zero",
+        "url": "https://open.spotify.com/album/6MGQlAscBNKcBRX3VqkrvZ"
       },
       "artists": [
         {
-          "name": "From Somewhere Quiet",
-          "url": "https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ"
+          "name": "Blood Incantation",
+          "url": "https://open.spotify.com/artist/6FGv87WQ3mJWn3cmLUww6x"
         }
       ],
-      "duration_ms": 87240,
-      "name": "Drifting",
-      "url": "https://open.spotify.com/track/7yfUPnUe3VUDCah5xwvwI7"
+      "duration_ms": 441386,
+      "name": "Ea: First Movement",
+      "url": "https://open.spotify.com/track/2tbGBZ6TpqSVnk0TTOMsTP"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -415,22 +431,6 @@
       "duration_ms": 442386,
       "name": "The Second Coming Was a Moonrise",
       "url": "https://open.spotify.com/track/7IE5JeGJPetjc67VHnsWXz"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Timewave Zero",
-        "url": "https://open.spotify.com/album/6MGQlAscBNKcBRX3VqkrvZ"
-      },
-      "artists": [
-        {
-          "name": "Blood Incantation",
-          "url": "https://open.spotify.com/artist/6FGv87WQ3mJWn3cmLUww6x"
-        }
-      ],
-      "duration_ms": 441386,
-      "name": "Ea: First Movement",
-      "url": "https://open.spotify.com/track/2tbGBZ6TpqSVnk0TTOMsTP"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Dusk/Dawn",
-        "url": "https://open.spotify.com/album/3lnSqrokikM7TF5tIhnle0"
-      },
-      "artists": [
-        {
-          "name": "Illuminine",
-          "url": "https://open.spotify.com/artist/2JgcaYYHEGDqrKKJzuVda5"
-        }
-      ],
-      "duration_ms": 182760,
-      "name": "Tear Trails",
-      "url": "https://open.spotify.com/track/6FpXTmp13c5NyUCv1XBwIU"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Blurring",
         "url": "https://open.spotify.com/album/1JvlqLOBMVJZm0jGSYM3WB"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 216237,
       "name": "Fog",
       "url": "https://open.spotify.com/track/6FuTWOqsTYwGvjRxqcwdEU"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Dusk/Dawn",
+        "url": "https://open.spotify.com/album/3lnSqrokikM7TF5tIhnle0"
+      },
+      "artists": [
+        {
+          "name": "Illuminine",
+          "url": "https://open.spotify.com/artist/2JgcaYYHEGDqrKKJzuVda5"
+        }
+      ],
+      "duration_ms": 182760,
+      "name": "Tear Trails",
+      "url": "https://open.spotify.com/track/6FpXTmp13c5NyUCv1XBwIU"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -927,6 +927,22 @@
       "duration_ms": 254000,
       "name": "Keep The Orange Sun",
       "url": "https://open.spotify.com/track/40rVSnon5rqxnNbZoyMwWG"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Those Winter Sundays",
+        "url": "https://open.spotify.com/album/70WVA0g1iS6nFjOk7KSGNP"
+      },
+      "artists": [
+        {
+          "name": "Have a Cigar",
+          "url": "https://open.spotify.com/artist/3UN9aDpa6YerR53G9MB73H"
+        }
+      ],
+      "duration_ms": 229333,
+      "name": "Those Winter Sundays",
+      "url": "https://open.spotify.com/track/5SwqHpKZdlWOBGsAUdg1me"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -959,22 +975,6 @@
       "duration_ms": 176015,
       "name": "The Weight of It All",
       "url": "https://open.spotify.com/track/1VL1t8ydGcgCDW21B2bUIZ"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Those Winter Sundays",
-        "url": "https://open.spotify.com/album/70WVA0g1iS6nFjOk7KSGNP"
-      },
-      "artists": [
-        {
-          "name": "Have a Cigar",
-          "url": "https://open.spotify.com/artist/3UN9aDpa6YerR53G9MB73H"
-        }
-      ],
-      "duration_ms": 229333,
-      "name": "Those Winter Sundays",
-      "url": "https://open.spotify.com/track/5SwqHpKZdlWOBGsAUdg1me"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1051,6 +1051,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "Blowback",
+        "url": "https://open.spotify.com/album/7qalD6mlYYh5lFxaEQ5qS5"
+      },
+      "artists": [
+        {
+          "name": "Marconi Union",
+          "url": "https://open.spotify.com/artist/3nZ3ed6p4CKc1McTLypr6H"
+        }
+      ],
+      "duration_ms": 309200,
+      "name": "Blowback - Edit",
+      "url": "https://open.spotify.com/track/4sARF0lHRj1dnK7twhxSJy"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "Sakura In Blossom",
         "url": "https://open.spotify.com/album/08KQ0Ga7FFrIg1V3CH6QRE"
       },
@@ -1067,22 +1083,6 @@
       "duration_ms": 141428,
       "name": "Sakura In Blossom",
       "url": "https://open.spotify.com/track/3APiPBmfAeo2sUwaBOwUKH"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Blowback",
-        "url": "https://open.spotify.com/album/7qalD6mlYYh5lFxaEQ5qS5"
-      },
-      "artists": [
-        {
-          "name": "Marconi Union",
-          "url": "https://open.spotify.com/artist/3nZ3ed6p4CKc1McTLypr6H"
-        }
-      ],
-      "duration_ms": 309200,
-      "name": "Blowback - Edit",
-      "url": "https://open.spotify.com/track/4sARF0lHRj1dnK7twhxSJy"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "VIII",
-        "url": "https://open.spotify.com/album/4GZGWKhIii0zxZZWOnBQB5"
-      },
-      "artists": [
-        {
-          "name": "Not Enough Silence",
-          "url": "https://open.spotify.com/artist/19o1RzxXWl4YpcZ3rX6B1Y"
-        }
-      ],
-      "duration_ms": 123000,
-      "name": "VIII",
-      "url": "https://open.spotify.com/track/5iucxdKLbKZG3Q5KbjQpBK"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "(not) alone",
         "url": "https://open.spotify.com/album/51dQuuCnhq9ofFbktytfSx"
       },
@@ -1163,6 +1147,22 @@
       "duration_ms": 279197,
       "name": "(not) alone",
       "url": "https://open.spotify.com/track/5H160uvDJVx2e0kfVu4s9u"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "VIII",
+        "url": "https://open.spotify.com/album/4GZGWKhIii0zxZZWOnBQB5"
+      },
+      "artists": [
+        {
+          "name": "Not Enough Silence",
+          "url": "https://open.spotify.com/artist/19o1RzxXWl4YpcZ3rX6B1Y"
+        }
+      ],
+      "duration_ms": 123000,
+      "name": "VIII",
+      "url": "https://open.spotify.com/track/5iucxdKLbKZG3Q5KbjQpBK"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Love in the Void",
-        "url": "https://open.spotify.com/album/1zlinQtrWot4RrBtxB4UTX"
-      },
-      "artists": [
-        {
-          "name": "Hammock",
-          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
-        }
-      ],
-      "duration_ms": 392374,
-      "name": "I Would Stare into the Sun with You Forever",
-      "url": "https://open.spotify.com/track/4KS0VLY87D2eHBhuvYoUDc"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "The Blurred Horizon",
         "url": "https://open.spotify.com/album/5dV6WbZFE6pFBDty0iSHLi"
       },
@@ -1227,6 +1211,22 @@
       "duration_ms": 236792,
       "name": "The Blurred Horizon",
       "url": "https://open.spotify.com/track/3VabinWYofsmVNxaqwEtaM"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Love in the Void",
+        "url": "https://open.spotify.com/album/1zlinQtrWot4RrBtxB4UTX"
+      },
+      "artists": [
+        {
+          "name": "Hammock",
+          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
+        }
+      ],
+      "duration_ms": 392374,
+      "name": "I Would Stare into the Sun with You Forever",
+      "url": "https://open.spotify.com/track/4KS0VLY87D2eHBhuvYoUDc"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1247,22 +1247,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Volcan",
-        "url": "https://open.spotify.com/album/1oeoW3Ucs6A2zSMMgMS0UW"
-      },
-      "artists": [
-        {
-          "name": "From Overseas",
-          "url": "https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV"
-        }
-      ],
-      "duration_ms": 284000,
-      "name": "Deliveries",
-      "url": "https://open.spotify.com/track/2fwzxX1uakYBKc5cT0kFN3"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Lifelike",
         "url": "https://open.spotify.com/album/3I0Vuo5qaEIKB5OL6KIIRL"
       },
@@ -1279,6 +1263,22 @@
       "duration_ms": 278067,
       "name": "Lifelike",
       "url": "https://open.spotify.com/track/0YODMi7BpALFBJFGeydCDN"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Volcan",
+        "url": "https://open.spotify.com/album/1oeoW3Ucs6A2zSMMgMS0UW"
+      },
+      "artists": [
+        {
+          "name": "From Overseas",
+          "url": "https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV"
+        }
+      ],
+      "duration_ms": 284000,
+      "name": "Deliveries",
+      "url": "https://open.spotify.com/track/2fwzxX1uakYBKc5cT0kFN3"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Meteor Shower",
-        "url": "https://open.spotify.com/album/14UMhTcpV3uhQoWzyOZ9GH"
-      },
-      "artists": [
-        {
-          "name": "Alyas",
-          "url": "https://open.spotify.com/artist/0RRYSk01k1iJQbsi83Oh2S"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "Meteor Shower",
-      "url": "https://open.spotify.com/track/2hzgNLpTcKF81lhU6SJz4E"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Momentary Ghosts",
         "url": "https://open.spotify.com/album/7sAHthUnnbu2lpLkzDdqiI"
       },
@@ -1347,6 +1331,22 @@
       "duration_ms": 283200,
       "name": "A Letter from the Past",
       "url": "https://open.spotify.com/track/2Da5dLkBzADcZ0qcTOuiYk"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Meteor Shower",
+        "url": "https://open.spotify.com/album/14UMhTcpV3uhQoWzyOZ9GH"
+      },
+      "artists": [
+        {
+          "name": "Alyas",
+          "url": "https://open.spotify.com/artist/0RRYSk01k1iJQbsi83Oh2S"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "Meteor Shower",
+      "url": "https://open.spotify.com/track/2hzgNLpTcKF81lhU6SJz4E"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1651,22 +1651,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Translucent",
-        "url": "https://open.spotify.com/album/1gp8VXsI71AekAP145JVeB"
-      },
-      "artists": [
-        {
-          "name": "The Choir",
-          "url": "https://open.spotify.com/artist/34ZMg5ojlqNAPlWyeYxqcu"
-        }
-      ],
-      "duration_ms": 366000,
-      "name": "Watching Feathers Float",
-      "url": "https://open.spotify.com/track/5pod4sYGbicg7UDiH6wO1g"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "As She Bends Towards the Sun",
         "url": "https://open.spotify.com/album/0QAn5hfWiRk6VqAAmp8sF7"
       },
@@ -1679,6 +1663,26 @@
       "duration_ms": 287388,
       "name": "As She Bends Towards the Sun",
       "url": "https://open.spotify.com/track/4cOjEjKJjIefvdz66ejMOc"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "In a Sad Red Dusk, We Were Finally Leaving",
+        "url": "https://open.spotify.com/album/5kaGO4pw3kdASdMgve60vR"
+      },
+      "artists": [
+        {
+          "name": "Carlos Ferreira",
+          "url": "https://open.spotify.com/artist/7J6KXAg6cV2B2BKGYZJhEB"
+        },
+        {
+          "name": "deer meadow",
+          "url": "https://open.spotify.com/artist/7IjTtPufpIvS5zpffa9FXr"
+        }
+      ],
+      "duration_ms": 318240,
+      "name": "Secret Colours",
+      "url": "https://open.spotify.com/track/1NMCxRadb4KO7Kjosst5lA"
     }
   ],
   "unique_name": "Ambient Post-Rock",

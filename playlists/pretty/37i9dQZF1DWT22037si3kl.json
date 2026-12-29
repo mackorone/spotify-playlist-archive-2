@@ -1,12 +1,12 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151293,
+  "num_followers": 151288,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL/ZDVoW34r/o3oual9DpI7YlaLq",
+  "snapshot_id": "AAAAANStknitV0s1bp+6zJYNpQW5n2nG",
   "tracks": [
     {
       "added_at": "2026-12-24 15:45:32",
@@ -955,30 +955,6 @@
     {
       "added_at": "2026-12-24 15:45:32",
       "album": {
-        "name": "Spliff",
-        "url": "https://open.spotify.com/album/0sssgcz8dkkpIF54LCUf0C"
-      },
-      "artists": [
-        {
-          "name": "Oklin",
-          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
-        },
-        {
-          "name": "Prod. 2t'",
-          "url": "https://open.spotify.com/artist/2odDxuVA7vqMK2Mrrf7uRN"
-        },
-        {
-          "name": "Vertigo",
-          "url": "https://open.spotify.com/artist/7CSCYgC7CofoVB57eCeI5j"
-        }
-      ],
-      "duration_ms": 137142,
-      "name": "Spliff",
-      "url": "https://open.spotify.com/track/3FlS1FD5u18ovrbxcAVkfs"
-    },
-    {
-      "added_at": "2026-12-24 15:45:32",
-      "album": {
         "name": "IMP\u00c9RIO",
         "url": "https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S"
       },
@@ -999,6 +975,30 @@
       "duration_ms": 150794,
       "name": "IMP\u00c9RIO",
       "url": "https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L"
+    },
+    {
+      "added_at": "2026-12-24 15:45:32",
+      "album": {
+        "name": "Spliff",
+        "url": "https://open.spotify.com/album/0sssgcz8dkkpIF54LCUf0C"
+      },
+      "artists": [
+        {
+          "name": "Oklin",
+          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
+        },
+        {
+          "name": "Prod. 2t'",
+          "url": "https://open.spotify.com/artist/2odDxuVA7vqMK2Mrrf7uRN"
+        },
+        {
+          "name": "Vertigo",
+          "url": "https://open.spotify.com/artist/7CSCYgC7CofoVB57eCeI5j"
+        }
+      ],
+      "duration_ms": 137142,
+      "name": "Spliff",
+      "url": "https://open.spotify.com/track/3FlS1FD5u18ovrbxcAVkfs"
     },
     {
       "added_at": "2026-12-24 15:45:32",

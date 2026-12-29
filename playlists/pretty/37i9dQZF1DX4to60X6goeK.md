@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 
 > Go hard or go home\. Cover: SOTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,593 likes - 55 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,608 likes - 55 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,8 +52,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 | 42 | [LOUDER](https://open.spotify.com/track/6yWCx32ltE7Kcoq6k4hJqX) | [Mozey](https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0), [Circadian](https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE) | [LOUDER](https://open.spotify.com/album/4BlHJap7UWIyvT0ZdsrwoD) | 3:42 |
 | 43 | [Rhythm & Gash VIP](https://open.spotify.com/track/7HJufiWVirU6D6kHgqmmRF) | [Phibes](https://open.spotify.com/artist/21VZgcYa29ZVvRQzmUNakx) | [Rhythm & Gash VIP](https://open.spotify.com/album/4G3ulwIvimf6PqAXIBN2wg) | 2:44 |
 | 44 | [Medication](https://open.spotify.com/track/2xryqZ3f5NMyWVheVwBUj3) | [Rendah](https://open.spotify.com/artist/2DD20dIAwiGrP8DFKoFGdX), [B Live](https://open.spotify.com/artist/5Dyi0c3gAWXi520W10rX1U) | [Medication](https://open.spotify.com/album/0yqXYikDslo1kMqOHcQJ9h) | 2:56 |
-| 45 | [Go Hard](https://open.spotify.com/track/5wzjPaLjmAshBs0oT4SOaQ) | [T\-Lex](https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL) | [Go Hard / Wednesday](https://open.spotify.com/album/6E3kaGfskdiO3Z6N08RDVB) | 4:27 |
-| 46 | [Do You](https://open.spotify.com/track/3yoykYiHLZk6fc0jN6rz9q) | [Upgrade \(UK\)](https://open.spotify.com/artist/1j95lMtVC9QwnVbifoVy60), [Basstripper](https://open.spotify.com/artist/1tSiIyp5dxfbEaS0nZGMEl) | [Do You](https://open.spotify.com/album/1IC8acDFeKsGmfhwiFsk64) | 3:42 |
+| 45 | [Do You](https://open.spotify.com/track/3yoykYiHLZk6fc0jN6rz9q) | [Upgrade \(UK\)](https://open.spotify.com/artist/1j95lMtVC9QwnVbifoVy60), [Basstripper](https://open.spotify.com/artist/1tSiIyp5dxfbEaS0nZGMEl) | [Do You](https://open.spotify.com/album/1IC8acDFeKsGmfhwiFsk64) | 3:42 |
+| 46 | [Go Hard](https://open.spotify.com/track/5wzjPaLjmAshBs0oT4SOaQ) | [T\-Lex](https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL) | [Go Hard / Wednesday](https://open.spotify.com/album/6E3kaGfskdiO3Z6N08RDVB) | 4:27 |
 | 47 | [Good Times \(feat\. ellen lynch\)](https://open.spotify.com/track/5YrrUGwh8YgQCnj2sMRMEf) | [Tsuki](https://open.spotify.com/artist/2yJbiseBZFvrCK5GueLnk7), [Sub Zero](https://open.spotify.com/artist/3kMQ0Gx56mVysMT3fqyneR), [ellen lynch](https://open.spotify.com/artist/4l2D4sguBSSAKbLk68ACGi) | [Good Times \(feat\. ellen lynch\)](https://open.spotify.com/album/53fbG8wV8ADsa1iIc2ZeAu) | 3:21 |
 | 48 | [OH YEAH](https://open.spotify.com/track/6rLnHm0RX103kSIcmcC5qN) | [Killer Hertz](https://open.spotify.com/artist/3ZP1ehx2m4N4ne5pwR70ih), [Macky Gee](https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx), [Virus Syndicate](https://open.spotify.com/artist/0NV5eY4Jzg4ldg2ikGnV4n) | [OH YEAH](https://open.spotify.com/album/5EIY9fUDOnTPZeZaDoObYP) | 3:47 |
 | 49 | [Bad Boy Horns](https://open.spotify.com/track/3aAPSZ94zVWGPWcjDUjze8) | [Kelvin 373](https://open.spotify.com/artist/2dfy5XzFykgcuyOaUhMlrD), [Waeys](https://open.spotify.com/artist/2I5WzC6NbIiTydDnvGGTu9), [Selecta J\-Man](https://open.spotify.com/artist/25UCJWhCAOcXmm7i4hLyNP) | [Bad Boy Horns](https://open.spotify.com/album/3W8GgxqEIZyiE4sOdGbCCt) | 4:12 |

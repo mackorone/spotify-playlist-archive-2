@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 207965,
+  "num_followers": 208056,
   "original_name": "This Is Edicion Especial",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAAAbDElty49GHkqMEu/cGa/5",
+  "snapshot_id": "azBVAAAAAACJ+Iw//G4TXLH0sF/sAHER",
   "tracks": [
     {
       "added_at": null,
@@ -519,22 +519,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "S\u00f3lo T\u00fa (En Vivo)",
-        "url": "https://open.spotify.com/album/4FxPlZ5Sj1gz2hZnDQxAqq"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 188035,
-      "name": "S\u00f3lo T\u00fa - En Vivo",
-      "url": "https://open.spotify.com/track/11TIPsRs6xpSAqlYkttZq1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Qu\u00e9date Conmigo",
         "url": "https://open.spotify.com/album/2ecO4JampVxMRviNZzCAPE"
       },
@@ -551,6 +535,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "S\u00f3lo T\u00fa (En Vivo)",
+        "url": "https://open.spotify.com/album/4FxPlZ5Sj1gz2hZnDQxAqq"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 188035,
+      "name": "S\u00f3lo T\u00fa - En Vivo",
+      "url": "https://open.spotify.com/track/11TIPsRs6xpSAqlYkttZq1"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "El Del Ice (Live)",
         "url": "https://open.spotify.com/album/5QReoPrXR4ND1cgFg7q9b3"
       },
@@ -563,6 +563,22 @@
       "duration_ms": 216977,
       "name": "El Del Ice (Live)",
       "url": "https://open.spotify.com/track/2vZp1YjSsiKqQv2pgWfZ1o"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 167114,
+      "name": "Lonche",
+      "url": "https://open.spotify.com/track/2DWZndLFkTTG1YGIc4DpMF"
     },
     {
       "added_at": null,
@@ -635,6 +651,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 224885,
+      "name": "Suerte Para Todos",
+      "url": "https://open.spotify.com/track/6B5lNf3e5nL9t470IWzBlE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "El Pocho (En Vivo)",
         "url": "https://open.spotify.com/album/7eSm5HJazbVWs2NRjOTE5v"
       },
@@ -647,22 +679,6 @@
       "duration_ms": 168344,
       "name": "El Pocho - En Vivo",
       "url": "https://open.spotify.com/track/3JbmQUutdkiOrW70mN6yUj"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Que Te Vaya Bien",
-        "url": "https://open.spotify.com/album/6GHd359vpc5mjD3kiAa1fi"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 238780,
-      "name": "Que Te Vaya Bien",
-      "url": "https://open.spotify.com/track/3YQATpvpO7hgbOoY8YW4gG"
     },
     {
       "added_at": null,
@@ -683,6 +699,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Que Te Vaya Bien",
+        "url": "https://open.spotify.com/album/6GHd359vpc5mjD3kiAa1fi"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 238780,
+      "name": "Que Te Vaya Bien",
+      "url": "https://open.spotify.com/track/3YQATpvpO7hgbOoY8YW4gG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 198037,
+      "name": "Manzana",
+      "url": "https://open.spotify.com/track/4yAPdhHmSzzqGEao5nl5B2"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Fuentes De Ortiz",
         "url": "https://open.spotify.com/album/2BqFybANgMFE2Tm1tBOSKS"
       },
@@ -695,38 +743,6 @@
       "duration_ms": 232216,
       "name": "Fuentes De Ortiz",
       "url": "https://open.spotify.com/track/3C1ew8imuOUAMc6JEL5EO1"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El Chico (En Vivo)",
-        "url": "https://open.spotify.com/album/539mS8jw1CrlMx4KhKqNpR"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 147609,
-      "name": "El Chico - En Vivo",
-      "url": "https://open.spotify.com/track/6FMVf1GwLaSdR3x7KNMzh2"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Corridos",
-        "url": "https://open.spotify.com/album/4KL4KUntyx980R5Lix6Jc5"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 219147,
-      "name": "El 3",
-      "url": "https://open.spotify.com/track/4rTn8d1MKx0306cqiKrOlM"
     },
     {
       "added_at": null,
@@ -747,6 +763,54 @@
     {
       "added_at": null,
       "album": {
+        "name": "Corridos",
+        "url": "https://open.spotify.com/album/4KL4KUntyx980R5Lix6Jc5"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 219147,
+      "name": "El 3",
+      "url": "https://open.spotify.com/track/4rTn8d1MKx0306cqiKrOlM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "El Chico (En Vivo)",
+        "url": "https://open.spotify.com/album/539mS8jw1CrlMx4KhKqNpR"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 147609,
+      "name": "El Chico - En Vivo",
+      "url": "https://open.spotify.com/track/6FMVf1GwLaSdR3x7KNMzh2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "En Honor Al Viejo, Vol.1 (En Vivo)",
+        "url": "https://open.spotify.com/album/27Sg2LNjTVIrndEkYnngxE"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "duration_ms": 212480,
+      "name": "Se Encienden las Turbinas - En Vivo",
+      "url": "https://open.spotify.com/track/5rEC9znv3gjNRto6xo5t2L"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Suerte Para Todos",
         "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
       },
@@ -756,9 +820,9 @@
           "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
         }
       ],
-      "duration_ms": 167114,
-      "name": "Lonche",
-      "url": "https://open.spotify.com/track/2DWZndLFkTTG1YGIc4DpMF"
+      "duration_ms": 174930,
+      "name": "Gallo Fino",
+      "url": "https://open.spotify.com/track/3TTLY2hCdZKRNms0R9GYPJ"
     },
     {
       "added_at": null,
@@ -775,74 +839,6 @@
       "duration_ms": 338511,
       "name": "Promesa Cumplida",
       "url": "https://open.spotify.com/track/4VVOYB5LhGMIhXQ2Noj5mo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Playball",
-        "url": "https://open.spotify.com/album/5QO74wVxf1sYdJQUP8pmZR"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 160946,
-      "name": "Amarte",
-      "url": "https://open.spotify.com/track/6YSaa2DOow4nMXj6zPiDqt"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Gracias",
-        "url": "https://open.spotify.com/album/1sJUoP1CZBV6O5Ee19W6mE"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 265901,
-      "name": "Gracias",
-      "url": "https://open.spotify.com/track/1pBoAagFm4bc2Thz3OspOg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Suerte Para Todos",
-        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
-      },
-      "artists": [
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 224885,
-      "name": "Suerte Para Todos",
-      "url": "https://open.spotify.com/track/6B5lNf3e5nL9t470IWzBlE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sigan Hablando",
-        "url": "https://open.spotify.com/album/7JH7pr10sJV9caUhk3ORyK"
-      },
-      "artists": [
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        },
-        {
-          "name": "Edicion Especial",
-          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
-        }
-      ],
-      "duration_ms": 218750,
-      "name": "Nunca Se Imagin\u00f3",
-      "url": "https://open.spotify.com/track/6at5CSe9grrC30rQwdI0bQ"
     }
   ],
   "unique_name": "This Is Edicion Especial",

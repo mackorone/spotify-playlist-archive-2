@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 
 > 独自の進化を遂げる日本のポップ文化。「キラキラポップ」なナンバーをひとつのプレイリストに。Curated by ふくりゅう（音楽コンシェルジュ）Cover: CLAN QUEEN
 
-[Spotify](https://open.spotify.com/user/spotify) - 114 likes - 80 songs - 4 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 118 likes - 80 songs - 4 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 | 79 | [日々](https://open.spotify.com/track/4BwkDoJGYz8j7xVWqCoyVZ) | [sleepy.ab](https://open.spotify.com/artist/6K5m40eGoEYPBOg7hSLjwy) | [日々](https://open.spotify.com/album/3tQKURIzUjgkfiH8TodfNx) | 4:34 |
 | 80 | [アローン・アゲイン](https://open.spotify.com/track/6CTES5aCgNK9u9WG12Nk8n) | [Uchoten](https://open.spotify.com/artist/7rgZMhVJOeH4NVbUEWnsJk) | [カラフルメリィが降った街](https://open.spotify.com/album/1rlypHUV2hE2AtkEZ75ZN5) | 3:12 |
 
-Snapshot ID: `AAAAACWldDTlyJ+Sh7J5XU1slbSg9aH2`
+Snapshot ID: `AAAAAJ877XgYZ0+1dY2ZlMRWyuazL+eP`

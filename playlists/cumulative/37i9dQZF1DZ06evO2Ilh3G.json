@@ -42,7 +42,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 222649,
       "name": "5 Star",
       "url": "https://open.spotify.com/track/7qFo4kUGHTa64yQTFsXmx4"
@@ -1222,6 +1222,28 @@
       "duration_ms": 168000,
       "name": "Girls Gone Wild",
       "url": "https://open.spotify.com/track/2D7diy0xyUWvXZCQGoTqNu"
+    },
+    {
+      "album": {
+        "name": "Keep God First (10 Year Anniversary)",
+        "url": "https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS"
+      },
+      "artists": [
+        {
+          "name": "Murda Beatz",
+          "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
+        },
+        {
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174616,
+      "name": "Growth (feat. Offset)",
+      "url": "https://open.spotify.com/track/5plS0rpfzabzQJWFqFBeT2"
     },
     {
       "album": {
@@ -2491,6 +2513,24 @@
     },
     {
       "album": {
+        "name": "GMFU",
+        "url": "https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp"
+      },
+      "artists": [
+        {
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144924,
+      "name": "Something I Need",
+      "url": "https://open.spotify.com/track/117xoW3r7fGTvwTkTiEV3Z"
+    },
+    {
+      "album": {
         "name": "Something I Need",
         "url": "https://open.spotify.com/album/3fFbtQSZPuTZRTlghImWcQ"
       },
@@ -2502,7 +2542,7 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 145754,
       "name": "Something I Need",
       "url": "https://open.spotify.com/track/7CLcUDZNAIEJVmQOFqMON8"

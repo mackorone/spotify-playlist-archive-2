@@ -2,7 +2,7 @@
 
 ### [Most Necessary](https://open.spotify.com/playlist/37i9dQZF1DX2RxBh64BHjQ)
 
-> The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
+> The official voice of the next generation\. Cover: <a href="spotify:artist:3HzHfusJQBmpNKkTzqqC2N">Baby Osamaa</a>
 
 3,165 songs - 5 day 18 hr 21 min
 

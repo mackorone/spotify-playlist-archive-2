@@ -1,12 +1,12 @@
 {
   "description": "Unwind and relax to the soft sound of jazz piano. ",
-  "num_followers": 372080,
+  "num_followers": 372077,
   "original_name": "Relaxing Jazz Piano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHH8VsQi84EFyqG7uK++lxGIXZ+z",
+  "snapshot_id": "AAAAAMqiui3CcqhWycr3GGoqdj3fZiXd",
   "tracks": [
     {
       "added_at": "2026-10-23 08:02:52",
@@ -587,6 +587,22 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
+        "name": "An Evening Walk",
+        "url": "https://open.spotify.com/album/4PYXwB3FNXLepaBLOpXr7V"
+      },
+      "artists": [
+        {
+          "name": "Uno Blanket",
+          "url": "https://open.spotify.com/artist/6V1Pk0mCdVkx6StOttWcev"
+        }
+      ],
+      "duration_ms": 133390,
+      "name": "An Evening Walk",
+      "url": "https://open.spotify.com/track/7cj4cJfK1juIXTuNviu9XB"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
         "name": "Evening Stillness",
         "url": "https://open.spotify.com/album/21ilrSeAMjosU30MpOoa0v"
       },
@@ -635,22 +651,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "An Evening Walk",
-        "url": "https://open.spotify.com/album/4PYXwB3FNXLepaBLOpXr7V"
-      },
-      "artists": [
-        {
-          "name": "Uno Blanket",
-          "url": "https://open.spotify.com/artist/6V1Pk0mCdVkx6StOttWcev"
-        }
-      ],
-      "duration_ms": 133390,
-      "name": "An Evening Walk",
-      "url": "https://open.spotify.com/track/7cj4cJfK1juIXTuNviu9XB"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Nothing Like Home",
         "url": "https://open.spotify.com/album/2EfUCSCnXzADrYxMfT1oy6"
       },
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Quite a dilemma",
-        "url": "https://open.spotify.com/album/0SWqBR8eqW0LqgJXrPUQcI"
-      },
-      "artists": [
-        {
-          "name": "Camille Blanche",
-          "url": "https://open.spotify.com/artist/6AaWDcxoX78PME15nCCMoa"
-        }
-      ],
-      "duration_ms": 175833,
-      "name": "Quite a dilemma",
-      "url": "https://open.spotify.com/track/0pqVwU2Qh0DqWtCM2Z34R0"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Bewitched",
         "url": "https://open.spotify.com/album/2Q5XyVFJf8Lloo3zLhltgJ"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 159615,
       "name": "Bewitched",
       "url": "https://open.spotify.com/track/1cnHFlrnkjFcXA7np39uAd"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Quite a dilemma",
+        "url": "https://open.spotify.com/album/0SWqBR8eqW0LqgJXrPUQcI"
+      },
+      "artists": [
+        {
+          "name": "Camille Blanche",
+          "url": "https://open.spotify.com/artist/6AaWDcxoX78PME15nCCMoa"
+        }
+      ],
+      "duration_ms": 175833,
+      "name": "Quite a dilemma",
+      "url": "https://open.spotify.com/track/0pqVwU2Qh0DqWtCM2Z34R0"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -763,22 +763,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "At Joe's",
-        "url": "https://open.spotify.com/album/1ZIYs9PhTWTBD4bFfBPBma"
-      },
-      "artists": [
-        {
-          "name": "Ivan Blois",
-          "url": "https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp"
-        }
-      ],
-      "duration_ms": 146550,
-      "name": "At Joe's",
-      "url": "https://open.spotify.com/track/2mPY4uyeDlGNnaflZHejum"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Here with Me",
         "url": "https://open.spotify.com/album/5zn6x74Z6tctMhmWTHBxHf"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 197190,
       "name": "Here with Me",
       "url": "https://open.spotify.com/track/1Ea4Xe2SCtPJmdeJk4bI17"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "At Joe's",
+        "url": "https://open.spotify.com/album/1ZIYs9PhTWTBD4bFfBPBma"
+      },
+      "artists": [
+        {
+          "name": "Ivan Blois",
+          "url": "https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp"
+        }
+      ],
+      "duration_ms": 146550,
+      "name": "At Joe's",
+      "url": "https://open.spotify.com/track/2mPY4uyeDlGNnaflZHejum"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -939,18 +939,18 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "A Clear Sky",
-        "url": "https://open.spotify.com/album/3X6zukY7hjJlhMW4TcbxFY"
+        "name": "A Few Horizons",
+        "url": "https://open.spotify.com/album/4mx4n0shq5AdIy5TfFNaGP"
       },
       "artists": [
         {
-          "name": "Leah Lambert",
-          "url": "https://open.spotify.com/artist/6VFXRWtRRS8jLEs1ISJXs4"
+          "name": "Harper Avery",
+          "url": "https://open.spotify.com/artist/6wkcjnTRQKVK4YoRcWgy8L"
         }
       ],
-      "duration_ms": 170686,
-      "name": "A clear sky",
-      "url": "https://open.spotify.com/track/1DSNkvCQFJEIgVpiuzwmTN"
+      "duration_ms": 140997,
+      "name": "A Few Horizons",
+      "url": "https://open.spotify.com/track/2s2stQDViffflCkrdkC8MD"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -971,34 +971,18 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "A Few Horizons",
-        "url": "https://open.spotify.com/album/4mx4n0shq5AdIy5TfFNaGP"
+        "name": "A Clear Sky",
+        "url": "https://open.spotify.com/album/3X6zukY7hjJlhMW4TcbxFY"
       },
       "artists": [
         {
-          "name": "Harper Avery",
-          "url": "https://open.spotify.com/artist/6wkcjnTRQKVK4YoRcWgy8L"
+          "name": "Leah Lambert",
+          "url": "https://open.spotify.com/artist/6VFXRWtRRS8jLEs1ISJXs4"
         }
       ],
-      "duration_ms": 140997,
-      "name": "A Few Horizons",
-      "url": "https://open.spotify.com/track/2s2stQDViffflCkrdkC8MD"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
-        "name": "Moonlit Moods",
-        "url": "https://open.spotify.com/album/75mZ4x4uJIz5pdvOpvdjls"
-      },
-      "artists": [
-        {
-          "name": "Lecce Mchano",
-          "url": "https://open.spotify.com/artist/0KHaLdxI5krYRoJtHFlLbR"
-        }
-      ],
-      "duration_ms": 132264,
-      "name": "Moonlit Moods",
-      "url": "https://open.spotify.com/track/1l3zd90ouLAM4yEwmRSQUK"
+      "duration_ms": 170686,
+      "name": "A clear sky",
+      "url": "https://open.spotify.com/track/1DSNkvCQFJEIgVpiuzwmTN"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -1015,6 +999,22 @@
       "duration_ms": 165666,
       "name": "For One Night Only",
       "url": "https://open.spotify.com/track/0HOhMMTzxpW8xygjVSxgpt"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Moonlit Moods",
+        "url": "https://open.spotify.com/album/75mZ4x4uJIz5pdvOpvdjls"
+      },
+      "artists": [
+        {
+          "name": "Lecce Mchano",
+          "url": "https://open.spotify.com/artist/0KHaLdxI5krYRoJtHFlLbR"
+        }
+      ],
+      "duration_ms": 132264,
+      "name": "Moonlit Moods",
+      "url": "https://open.spotify.com/track/1l3zd90ouLAM4yEwmRSQUK"
     },
     {
       "added_at": "2026-10-23 08:02:52",

@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: NENE
 
-3,974 songs - 10 day 12 hr 50 min
+3,975 songs - 10 day 12 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -202,7 +202,7 @@
 | [Awai](https://open.spotify.com/track/1scMMQdI3nl4KNPgQxMUWM) | [Yuga](https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT) | [Awai](https://open.spotify.com/album/7qyKHmwWzINwpk7a6f0xCb) | 4:32 | 2025-11-25 | 2025-12-03 |
 | [AWAKE](https://open.spotify.com/track/0lOPDqavtEWpK9UboRlqZb) | [RUNG HYANG](https://open.spotify.com/artist/2g6WKZC8HgvOmNWzP6WflQ), [Shin Sakiura](https://open.spotify.com/artist/43NKdJzrtzg9rAzmbIUdW8) | [AWAKE](https://open.spotify.com/album/2WpgZRtJa8DwLesBsf9HSR) | 3:19 | 2022-07-28 | 2022-08-03 |
 | [AWAKE](https://open.spotify.com/track/3eJTT6plyhDEypChdjkE30) | [RUNG HYANG](https://open.spotify.com/artist/2g6WKZC8HgvOmNWzP6WflQ), [Shin Sakiura](https://open.spotify.com/artist/43NKdJzrtzg9rAzmbIUdW8) | [AWAKE](https://open.spotify.com/album/0lQ38d2emYOwQneyn2WY03) | 3:19 | 2022-07-26 | 2022-07-29 |
-| [AXEL](https://open.spotify.com/track/2ZxNr28k5ey6M0HnGecyJF) | [OddRe:](https://open.spotify.com/artist/2bBPaMYH2SDOH3jBRjU8fr) | [AXEL](https://open.spotify.com/album/2R8luQ7gaj5iKHQKcLlnSD) | 3:32 | 2026-11-03 |  |
+| [AXEL](https://open.spotify.com/track/2ZxNr28k5ey6M0HnGecyJF) | [OddRe:](https://open.spotify.com/artist/2bBPaMYH2SDOH3jBRjU8fr) | [AXEL](https://open.spotify.com/album/2R8luQ7gaj5iKHQKcLlnSD) | 3:32 | 2026-11-03 | 2026-12-29 |
 | [Ayatsunagi](https://open.spotify.com/track/5grQQK8iCsqDuwj2IgvQtf) | [harha](https://open.spotify.com/artist/5V4VtQwk2WtMZd93CdYxvh) | [Ayatsunagi](https://open.spotify.com/album/7en1OvDGyIYuTeL6OIyjYI) | 4:30 | 2026-02-11 | 2026-02-18 |
 | [A・O・U](https://open.spotify.com/track/0gI1ym4ItvaBBJLSoYnqRS) | [Chara](https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp) | [A・O・U](https://open.spotify.com/album/5NuI5LXmwn2i7O7gPbABDF) | 3:19 | 2022-10-18 | 2022-10-20 |
 | [B.S.M.F \- \[Vocal : どんぐりず\]](https://open.spotify.com/track/1g5Y16ZaTPVoexsW8v4Qpt) | [Mondo Grosso](https://open.spotify.com/artist/4d2zOuYJHBPJTpVblHEKJb), [DONGURIZU](https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v) | [BIG WORLD](https://open.spotify.com/album/1n0hYqLgR7wHK8AKi3SaCx) | 4:00 | 2022-06-16 | 2022-06-20 |
@@ -2741,6 +2741,7 @@
 | [ケダモノのフレンズ](https://open.spotify.com/track/6WUytTGUVFHTVGOqty1UPs) | [にしな](https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70) | [odds and ends](https://open.spotify.com/album/4T0USknu2Yz9mhoB6enHH0) | 3:37 | 2022-05-29 | 2022-09-01 |
 | [ゲレンデ・ファンキー・ラブ](https://open.spotify.com/track/1K1N1YbraoGs49S38gPIjj) | [Philosophy no Dance](https://open.spotify.com/artist/2DUhXuCbn5RWAkRaKh8qaA) | [ゲレンデ・ファンキー・ラブ](https://open.spotify.com/album/4ZKWJQ6jlQtNgHD78F0Q8S) | 5:06 | 2025-12-02 | 2025-12-10 |
 | [ゲームオーバー](https://open.spotify.com/track/7wX4lU05mPcLejQXPhh4Gk) | [mei ehara](https://open.spotify.com/artist/7501C4PyvqS1BWbmrYq3LF) | [ゲームオーバー](https://open.spotify.com/album/1W2ALpoA6PjU52mkFj2JwS) | 4:26 | 2022-11-22 | 2022-12-07 |
+| [コアラ抱っこしたい](https://open.spotify.com/track/00TIKHOjoystRusbr0qdpm) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [コアラ抱っこしたい](https://open.spotify.com/album/4rPqZvo5iAzRct4kF4tmM6) | 4:10 | 2026-12-22 |  |
 | [コイスルオトメ](https://open.spotify.com/track/3geDOcJIAEV9kNvtLtBOPP) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [いきものがかり meets 2](https://open.spotify.com/album/0RodoOXPrLGPK89Ohbof9j) | 3:51 | 2026-03-10 | 2026-03-18 |
 | [コイスルオトメ](https://open.spotify.com/track/34g411TDhSV2KQiCbWoK6v) | [竹渕慶](https://open.spotify.com/artist/2BXz3nKvKeJfnaj3bkVsnf) | [コイスルオトメ](https://open.spotify.com/album/4lhgWVTwGCxvtYNP9bufxQ) | 4:39 | 2025-04-15 | 2025-04-23 |
 | [コエ](https://open.spotify.com/track/7qf3u0gGC2tWVdHzY38g07) | [IS:SUE](https://open.spotify.com/artist/4lhRqhIMRnKrmZkEAlxkCw), [☆Taku Takahashi](https://open.spotify.com/artist/13FGWDOwAoQyIBuZLtCjN9) | [コエ](https://open.spotify.com/album/0unDKK70GJLloyM4jJEueD) | 5:01 | 2025-07-08 | 2025-10-03 |

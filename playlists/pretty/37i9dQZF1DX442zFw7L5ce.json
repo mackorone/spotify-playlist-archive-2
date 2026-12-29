@@ -1,12 +1,12 @@
 {
   "description": "Get ready to these songs that'll make you feel like you're the QUEEEEN! \nCover : Sreeleela",
-  "num_followers": 65861,
+  "num_followers": 65890,
   "original_name": "#GRWM Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM6pWKSFACUvjmYKPztdxMPTLN2C",
+  "snapshot_id": "AAAAAO8PxDCn+y7iZQbEq6yiR6pIGjF5",
   "tracks": [
     {
       "added_at": "2022-10-13 05:39:22",
@@ -985,6 +985,34 @@
       "url": "https://open.spotify.com/track/6obKaXHU2avqfLZFPjGm4K"
     },
     {
+      "added_at": "2024-10-04 05:05:53",
+      "album": {
+        "name": "Sarrainodu",
+        "url": "https://open.spotify.com/album/4mEGRZ1RRS2Y58wW8ECPF4"
+      },
+      "artists": [
+        {
+          "name": "Vishal Dadlani",
+          "url": "https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k"
+        },
+        {
+          "name": "Karthik",
+          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
+        },
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+        }
+      ],
+      "duration_ms": 254399,
+      "name": "Athiloka Sundari",
+      "url": "https://open.spotify.com/track/1dV7KaJKMVIBCrHdmCAdyA"
+    },
+    {
       "added_at": "2022-10-13 05:39:22",
       "album": {
         "name": "Life Is Beautiful",
@@ -1015,22 +1043,6 @@
       "duration_ms": 316656,
       "name": "Vayari Bhama",
       "url": "https://open.spotify.com/track/4K4gYMKbZFMKh4ePHzXTQu"
-    },
-    {
-      "added_at": "2023-02-02 11:15:02",
-      "album": {
-        "name": "Govindudu Andarivaadele",
-        "url": "https://open.spotify.com/album/6IKZJLQIyKWHYk9iarEI0W"
-      },
-      "artists": [
-        {
-          "name": "Javed Ali",
-          "url": "https://open.spotify.com/artist/4W91bbPB2CTSsHwt7eqNl7"
-        }
-      ],
-      "duration_ms": 264000,
-      "name": "Gulabi Kallu Rendu Mullu",
-      "url": "https://open.spotify.com/track/7Kd2C4NcmMRk0N7M3LRvLS"
     },
     {
       "added_at": "2022-10-13 05:39:22",

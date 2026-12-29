@@ -4,7 +4,7 @@
 
 > We Outsideeeee!
 
-177 songs - 8 hr 33 min
+178 songs - 8 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -98,6 +98,7 @@
 | [KELEBU](https://open.spotify.com/track/6aoKNOL481xVNuqeayQjPj) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [KELEBU](https://open.spotify.com/album/0dTlxJzKKFaUdPoW7aIQIa) | 2:52 | 2025-10-24 | 2026-05-22 |
 | [Knees & Bend II \- Remix](https://open.spotify.com/track/2TRpqKAo2M1uSPzjKaBfy9) | [RCEE](https://open.spotify.com/artist/5aMc9Z99UvAnSOGYAlZsHb), [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ) | [Knees & Bend II \(Remix\)](https://open.spotify.com/album/7a2XiDYe5XYoZXBLBEKoAv) | 3:39 | 2026-05-22 | 2026-05-24 |
 | [Koto Na Gye \(Bend & Take\)](https://open.spotify.com/track/16iHMC9kNIyMG5n1rYRNam) | [Mr Drew](https://open.spotify.com/artist/4pW48O5XBTgEEJWfr8btdK) | [Koto Na Gye \(Bend & Take\)](https://open.spotify.com/album/1V8YoEmXIlGmgXa1r4CTPY) | 2:03 | 2026-06-25 | 2026-07-27 |
+| [Kotomoshi](https://open.spotify.com/track/6uZFetamYGtBa4iV0qARB0) | [MANAMEPEE](https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk) | [TRAPEEZIUM](https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD) | 2:36 | 2026-12-28 |  |
 | [Kyekyere Me](https://open.spotify.com/track/5kSLwrX3DptO1p4II5yjCJ) | [Ess thee Legend](https://open.spotify.com/artist/16ouaa6tZ9jk1hm82V2HaA), [RCEE](https://open.spotify.com/artist/5aMc9Z99UvAnSOGYAlZsHb) | [Kyekyere Me](https://open.spotify.com/album/4mYhORV8LXSMUw7jW1WUiy) | 2:36 | 2026-03-13 | 2026-03-27 |
 | [La vida Loca](https://open.spotify.com/track/4Hxx6KY9Hrq6q3NFZkR1gV) | [King Paluta](https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT) | [La vida Loca](https://open.spotify.com/album/5SJvtKjcD4LmZ564pD24Rm) | 4:26 | 2025-10-24 | 2025-12-19 |
 | [Laho II](https://open.spotify.com/track/4DREBgUie15tAPq9KQqe2c) | [Shallipopi](https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Laho II](https://open.spotify.com/album/5lpaf3GuS3ig1yXv56OLRR) | 2:39 | 2025-10-24 |  |
@@ -149,7 +150,7 @@
 | [SAVE ME](https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0) | [O'Kenneth](https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM) | [CAME OF AGE: DELUXE EDITION](https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH) | 2:12 | 2026-11-20 |  |
 | [See What We've Done](https://open.spotify.com/track/3lwmzgzAU2IS0GLPGNdZ4b) | [King Promise](https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf), [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [See What We've Done](https://open.spotify.com/album/5joD3BWyBtdMgOWX0HfT42) | 3:05 | 2025-10-24 |  |
 | [Shakabulizzy](https://open.spotify.com/track/1Yf58S4QQwxqYSJZm5JxmA) | [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Shakabulizzy](https://open.spotify.com/album/3C9TWb7MPEM0gOJOmEk54s) | 2:45 | 2025-10-24 | 2026-05-22 |
-| [Shame On Dem](https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw) | [Bankulli](https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS), [Shatta Wale](https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI) | [Shame On Dem](https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7) | 3:10 | 2026-12-09 |  |
+| [Shame On Dem](https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw) | [Bankulli](https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS), [Shatta Wale](https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI) | [Shame On Dem](https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7) | 3:10 | 2026-12-09 | 2026-12-29 |
 | [Shoday Kilode](https://open.spotify.com/track/2yXFYJfxL0TwzvN34OO9Hp) | [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [Shoday Kilode](https://open.spotify.com/album/3aeIvHjzG9IxWaqRZVGWXF) | 2:11 | 2025-10-24 | 2026-05-22 |
 | [Signature \(with Lasmid\)](https://open.spotify.com/track/5lvBgJ7NIq4XTchoRJX4FJ) | [KiDi](https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V), [Lasmid](https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI) | [Signature \(with Lasmid\)](https://open.spotify.com/album/38jBpb68a3lHX3yDkJvKoO) | 2:42 | 2026-05-01 |  |
 | [Sneaky](https://open.spotify.com/track/6m71O5AaaMUJoqbIGfnILk) | [Mr Drew](https://open.spotify.com/artist/4pW48O5XBTgEEJWfr8btdK) | [Sneaky](https://open.spotify.com/album/4AaZnGqzpA2o47uXxrHt0o) | 2:46 | 2026-05-22 | 2026-10-09 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 574679,
+  "num_followers": 574683,
   "original_name": "This Is Five Finger Death Punch",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAACcRqdA7Pds+EBZ8su71AXP",
+  "snapshot_id": "azBVAAAAAAAyYVzM9T4AleLYaAq+Cm4h",
   "tracks": [
     {
       "added_at": null,
@@ -747,22 +747,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Got Your Six",
-        "url": "https://open.spotify.com/album/0naP00nq9MrCSrLDdhqmI0"
-      },
-      "artists": [
-        {
-          "name": "Five Finger Death Punch",
-          "url": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
-        }
-      ],
-      "duration_ms": 215871,
-      "name": "My Nemesis",
-      "url": "https://open.spotify.com/track/3BiVm4R19pMCkRslcmHE9U"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "And Justice for None (Deluxe)",
         "url": "https://open.spotify.com/album/2CcgOtkMZJpm8CnKIbMz8X"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 227309,
       "name": "When the Seasons Change",
       "url": "https://open.spotify.com/track/7w0VXWwbgA2a7si5E3k7Yp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Got Your Six",
+        "url": "https://open.spotify.com/album/0naP00nq9MrCSrLDdhqmI0"
+      },
+      "artists": [
+        {
+          "name": "Five Finger Death Punch",
+          "url": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
+        }
+      ],
+      "duration_ms": 215871,
+      "name": "My Nemesis",
+      "url": "https://open.spotify.com/track/3BiVm4R19pMCkRslcmHE9U"
     },
     {
       "added_at": null,

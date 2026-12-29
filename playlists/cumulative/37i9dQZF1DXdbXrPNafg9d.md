@@ -4,7 +4,7 @@
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Helena Deland
 
-11,228 songs - 27 day 6 hr 9 min
+11,230 songs - 27 day 6 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -7896,6 +7896,7 @@
 | [Real Good Swimmer](https://open.spotify.com/track/1HmyIhCGcpRZX8KiBhNOwJ) | [Briston Maroney](https://open.spotify.com/artist/7vtSUU3zpHeYJfX6BPNrJd) | [Real Good Swimmer](https://open.spotify.com/album/5pnOGPKxLLHFdwXduv24V0) | 2:22 | 2025-02-21 | 2025-03-29 |
 | [Real Here Now](https://open.spotify.com/track/4sUUqLfVKhX3DGnT1CyFHI) | [Nick Hakim](https://open.spotify.com/artist/1Goe2NezNnym45kco2xTk6) | [Real Here Now / Water](https://open.spotify.com/album/3bFNjFl0eSYs6ne5MaM5kp) | 5:00 | 2026-05-15 | 2026-07-18 |
 | [Real Life](https://open.spotify.com/track/2R1GNetV5KogQx7h1b8tgg) | [Acopia](https://open.spotify.com/artist/276EHqxzrJ8QJKoluzYjFr) | [Real Life](https://open.spotify.com/album/1h0kymvYAK3TSZyFHztqtX) | 3:30 | 2025-08-08 | 2025-09-06 |
+| [Real Life](https://open.spotify.com/track/3KHYDjvqboySAnyLNIsAqT) | [SAULT](https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR) | [UNTITLED \(Courage\)](https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW) | 5:25 | 2026-12-28 |  |
 | [REAL LOVE](https://open.spotify.com/track/1Ke3l9Xg0oZJANurjySmBN) | [Whitney](https://open.spotify.com/artist/32aUoW94mJ7xTJI7fG0V1G) | [REAL LOVE](https://open.spotify.com/album/7i4NU1t0CZEoTrW4BgbXF4) | 2:56 | 2022-06-17 | 2022-07-16 |
 | [Real Magic](https://open.spotify.com/track/5qi6vF2iHAcLJth9XdsTYC) | [Ricky Reed](https://open.spotify.com/artist/5Q7Fmn2aPAdijQIUzobRdZ), [Terrace Martin](https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz), [St\. Panther](https://open.spotify.com/artist/5rvubrGTRPAX7N3RZZ9wS0) | [Real Magic](https://open.spotify.com/album/6PaZ9EoIwmLnXtYjJMgoXy) | 4:02 | 2020-07-03 | 2020-08-14 |
 | [Real Nice \(H.C.T.F.\) \(feat\. Nerve\)](https://open.spotify.com/track/7IcfiG6VRJYZMvRxRYlYGp) | [Young Franco](https://open.spotify.com/artist/6mK0vAO13gT8jWYANyoXAl), [Tkay Maidza](https://open.spotify.com/artist/1kMPdZQVdUhMDKDWOJM5iK), [Nerve](https://open.spotify.com/artist/7BJleNy6CWKzS3nKtrsNuN) | [Real Nice \(H.C.T.F.\)](https://open.spotify.com/album/1J8pqICACP8NoLgHxUPUMR) | 2:40 | 2021-11-20 | 2021-12-18 |
@@ -8592,6 +8593,7 @@
 | [simply obsessed](https://open.spotify.com/track/1HMgMam4jMOEchMY1BGtA4) | [Field Medic](https://open.spotify.com/artist/4wMfqR1EZagrSlYndItxGQ) | [simply obsessed](https://open.spotify.com/album/5BqfhSsJzWVyHQqKC2y2ji) | 2:58 | 2025-08-08 | 2025-09-06 |
 | [Simply Paradise](https://open.spotify.com/track/1EKpwGoisV5nUOqqMZ7gAJ) | [Mac DeMarco](https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM), [Ryan Paris](https://open.spotify.com/artist/3nRifdQMP5925XSkIN07oC) | [Simply Paradise](https://open.spotify.com/album/4NKglcnKOsi2uFYJOSGkUM) | 2:35 | 2023-10-06 | 2023-11-11 |
 | [Simulation Swarm](https://open.spotify.com/track/0kVBi81VO9ewtpOlSvRLOV) | [Big Thief](https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ) | [Simulation Swarm](https://open.spotify.com/album/7sI35CBhFIbUwNYeiKxcO2) | 4:12 | 2022-01-21 | 2022-04-16 |
+| [sin mirar atrás](https://open.spotify.com/track/5fmQbRN7SGGARXXSsCyz1E) | [STILLZ](https://open.spotify.com/artist/5U2OgD5Qd1SgfCP7swmDnI), [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Helado Negro](https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ) | [HOMELESS](https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ) | 2:51 | 2026-12-28 |  |
 | [Since April](https://open.spotify.com/track/11hTGnist3szhkE1yWAcWk) | [girlpuppy](https://open.spotify.com/artist/2dV0D4uKMB4c8VhYHzt360) | [Since April](https://open.spotify.com/album/5Qr0ATirEQjY31oFkyvhsw) | 2:35 | 2025-03-07 | 2025-04-19 |
 | [Sincerely](https://open.spotify.com/track/3OnSXB53ZJJpjvyPJOgawp) | [Haruomi Hosono](https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak) | [Sincerely](https://open.spotify.com/album/4baDwYsoKb6oVIftkoQGn1) | 1:52 | 2026-08-14 | 2026-10-02 |
 | [Sincerely Yours](https://open.spotify.com/track/681yJhwlkfzPd4ZRc9SUAF) | [Omni](https://open.spotify.com/artist/4MY2CPEoIHvbM8DGcbMi2m) | [Sincerely Yours](https://open.spotify.com/album/0r4IxuVq1zWj9VFdF79LcW) | 2:45 | 2019-08-16 | 2019-09-06 |

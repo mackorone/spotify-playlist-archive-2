@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8025,
+  "num_followers": 8027,
   "original_name": "This Is Linked Horizon",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAADjSnWwrRnWfrpD1RS70h9e",
+  "snapshot_id": "azBVAAAAAABrA/jc7qJeUe6PzWQxl3fz",
   "tracks": [
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 270355,
-      "name": "\u6765\u8a2a\u8005 - Long Version",
-      "url": "https://open.spotify.com/track/32ynSFkhOvdbkJYvpl05Hd"
+      "duration_ms": 166033,
+      "name": "\u98a8\u304c\u5439\u3044\u305f\u65e5 - Piano Solo Version",
+      "url": "https://open.spotify.com/track/10SGVlzlZ9dKycZWz4XNH6"
     },
     {
       "added_at": null,
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 166033,
-      "name": "\u98a8\u304c\u5439\u3044\u305f\u65e5 - Piano Solo Version",
-      "url": "https://open.spotify.com/track/10SGVlzlZ9dKycZWz4XNH6"
+      "duration_ms": 270355,
+      "name": "\u6765\u8a2a\u8005 - Long Version",
+      "url": "https://open.spotify.com/track/32ynSFkhOvdbkJYvpl05Hd"
     },
     {
       "added_at": null,

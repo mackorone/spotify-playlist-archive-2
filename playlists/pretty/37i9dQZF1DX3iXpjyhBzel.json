@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1224394,
+  "num_followers": 1224418,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -839,26 +839,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Fogo Que Consome (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4r2EH8PtKXYgPv6OWme1wj"
-      },
-      "artists": [
-        {
-          "name": "Carol Braga",
-          "url": "https://open.spotify.com/artist/62tR4thbBmrAuprUoUVgGA"
-        },
-        {
-          "name": "BRASAS",
-          "url": "https://open.spotify.com/artist/5PNsJHfFejQHph4pQPGENg"
-        }
-      ],
-      "duration_ms": 348181,
-      "name": "Paz Sem Fim (Nada Quebrado) - Ao Vivo",
-      "url": "https://open.spotify.com/track/2mXl01XyGFBLmZEv4M1dzf"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Estou Te Esperando (Ao Vivo)",
         "url": "https://open.spotify.com/album/2jqC5FdUeldwV44b8RmS0V"
       },
@@ -875,6 +855,26 @@
       "duration_ms": 411745,
       "name": "Estou Te Esperando (Ao Vivo)",
       "url": "https://open.spotify.com/track/3tncKGFUEBYpgO5P8Iwckz"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Fogo Que Consome (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4r2EH8PtKXYgPv6OWme1wj"
+      },
+      "artists": [
+        {
+          "name": "Carol Braga",
+          "url": "https://open.spotify.com/artist/62tR4thbBmrAuprUoUVgGA"
+        },
+        {
+          "name": "BRASAS",
+          "url": "https://open.spotify.com/artist/5PNsJHfFejQHph4pQPGENg"
+        }
+      ],
+      "duration_ms": 348181,
+      "name": "Paz Sem Fim (Nada Quebrado) - Ao Vivo",
+      "url": "https://open.spotify.com/track/2mXl01XyGFBLmZEv4M1dzf"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1131,26 +1131,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "\u00c9 Ele",
-        "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
-      },
-      "artists": [
-        {
-          "name": "Drops INA",
-          "url": "https://open.spotify.com/artist/0KKcTiB0jc5ZWK1a0JfuUh"
-        },
-        {
-          "name": "Paulo Vicente",
-          "url": "https://open.spotify.com/artist/1kKEkCw8fhGuPOWI2JYDFO"
-        }
-      ],
-      "duration_ms": 495857,
-      "name": "\u00c9 Ele",
-      "url": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "No Secreto (Ao Vivo)",
         "url": "https://open.spotify.com/album/4ImEIgbOdSt9wmtXyZUmkM"
       },
@@ -1171,26 +1151,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Messias (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1yaEBtVZ5GtJW7xKIor9Iu"
-      },
-      "artists": [
-        {
-          "name": "Bruna Karla",
-          "url": "https://open.spotify.com/artist/0YdeGzSneJdP1NEKY3EFlR"
-        },
-        {
-          "name": "Averly Morillo",
-          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
-        }
-      ],
-      "duration_ms": 489442,
-      "name": "Messias - Ao Vivo",
-      "url": "https://open.spotify.com/track/4mIyeVe11htVAzz2gVNmJk"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Tem Que Haver Mais",
         "url": "https://open.spotify.com/album/4lCsMCf35JYOVVtJZHbxXj"
       },
@@ -1207,6 +1167,46 @@
       "duration_ms": 336923,
       "name": "Deus Poderoso",
       "url": "https://open.spotify.com/track/7A2O5Hmk5EFnACgg9l3k5g"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "\u00c9 Ele",
+        "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
+      },
+      "artists": [
+        {
+          "name": "Drops INA",
+          "url": "https://open.spotify.com/artist/0KKcTiB0jc5ZWK1a0JfuUh"
+        },
+        {
+          "name": "Paulo Vicente",
+          "url": "https://open.spotify.com/artist/1kKEkCw8fhGuPOWI2JYDFO"
+        }
+      ],
+      "duration_ms": 495857,
+      "name": "\u00c9 Ele",
+      "url": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Messias (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1yaEBtVZ5GtJW7xKIor9Iu"
+      },
+      "artists": [
+        {
+          "name": "Bruna Karla",
+          "url": "https://open.spotify.com/artist/0YdeGzSneJdP1NEKY3EFlR"
+        },
+        {
+          "name": "Averly Morillo",
+          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
+        }
+      ],
+      "duration_ms": 489442,
+      "name": "Messias - Ao Vivo",
+      "url": "https://open.spotify.com/track/4mIyeVe11htVAzz2gVNmJk"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1475,30 +1475,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Fiel \u00e9 Deus",
-        "url": "https://open.spotify.com/album/2DxTfnkSxyNWz6PfsQUZKb"
-      },
-      "artists": [
-        {
-          "name": "Isaias Saad",
-          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
-        },
-        {
-          "name": "Julliany Souza",
-          "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
-        },
-        {
-          "name": "L\u00e9o Brand\u00e3o",
-          "url": "https://open.spotify.com/artist/7Hy3BcTukq6HpDzVFrnJ8L"
-        }
-      ],
-      "duration_ms": 503584,
-      "name": "Fiel \u00e9 Deus",
-      "url": "https://open.spotify.com/track/1EzlXvFPrQ8d7Ar4L9kOSx"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Vivo Est\u00e1",
         "url": "https://open.spotify.com/album/2Iiu5FgoU8zYVqpt1aEtG9"
       },
@@ -1531,18 +1507,26 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Deus Est\u00e1 Aqui (Medley)",
-        "url": "https://open.spotify.com/album/4JKl5GeTte3fPKg4sRzO0G"
+        "name": "Fiel \u00e9 Deus",
+        "url": "https://open.spotify.com/album/2DxTfnkSxyNWz6PfsQUZKb"
       },
       "artists": [
         {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+          "name": "Isaias Saad",
+          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
+        },
+        {
+          "name": "Julliany Souza",
+          "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
+        },
+        {
+          "name": "L\u00e9o Brand\u00e3o",
+          "url": "https://open.spotify.com/artist/7Hy3BcTukq6HpDzVFrnJ8L"
         }
       ],
-      "duration_ms": 283648,
-      "name": "Deus Est\u00e1 Aqui (Medley) - Ao Vivo",
-      "url": "https://open.spotify.com/track/3jbkfF5kFYJiEN1XnCLKcN"
+      "duration_ms": 503584,
+      "name": "Fiel \u00e9 Deus",
+      "url": "https://open.spotify.com/track/1EzlXvFPrQ8d7Ar4L9kOSx"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1571,6 +1555,22 @@
       "duration_ms": 243640,
       "name": "Seja bem-vindo",
       "url": "https://open.spotify.com/track/39kewwSyOV4M7gecUvqsh1"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Deus Est\u00e1 Aqui (Medley)",
+        "url": "https://open.spotify.com/album/4JKl5GeTte3fPKg4sRzO0G"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 283648,
+      "name": "Deus Est\u00e1 Aqui (Medley) - Ao Vivo",
+      "url": "https://open.spotify.com/track/3jbkfF5kFYJiEN1XnCLKcN"
     },
     {
       "added_at": "2026-12-22 13:35:34",

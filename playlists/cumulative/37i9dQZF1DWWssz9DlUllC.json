@@ -1987,6 +1987,28 @@
     },
     {
       "album": {
+        "name": "Gazo (Trap Dreams)",
+        "url": "https://open.spotify.com/album/6yRyqG0ge0sKL01dbi8QUV"
+      },
+      "artists": [
+        {
+          "name": "Teee Dollar",
+          "url": "https://open.spotify.com/artist/5oOifbswnej7XvdPuZ9ktd"
+        },
+        {
+          "name": "Kpee",
+          "url": "https://open.spotify.com/artist/0R0U0reEPZrIBPCu9dp1Jf"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128987,
+      "name": "Gazo - Trap Dreams",
+      "url": "https://open.spotify.com/track/1hRuogsc4wKZ5Voipr64zz"
+    },
+    {
+      "album": {
         "name": "KING COAL",
         "url": "https://open.spotify.com/album/6KPqebNAhpIVGeDzjaATxr"
       },
@@ -3070,7 +3092,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 204159,
       "name": "Laye Mi",
       "url": "https://open.spotify.com/track/5X8ZK1cZ57LxyJ66pbH0Co"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 
 > afrobeats: best served chill
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,796 likes - 80 songs - 3 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,811 likes - 80 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,8 +77,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 | 67 | [Don't Want](https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at) | [Solana](https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR) | [Girl From The West](https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2) | 2:37 |
 | 68 | [POSITION](https://open.spotify.com/track/0oQt33z06qIMUrFPO8C5Nw) | [Juls](https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic), [Projexx](https://open.spotify.com/artist/2DFzMI8SSWPYBBSxVF7b2N), [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT) | [POSITION](https://open.spotify.com/album/42ikWw4ao2NoG6OdGBF8Vu) | 2:51 |
 | 69 | [One Life](https://open.spotify.com/track/09RRj9cKEMp3Os2ED0t3pZ) | [KAESTYLE](https://open.spotify.com/artist/0o4t6y0LBJWs76vvuuzg50), [Ajebo Hustlers](https://open.spotify.com/artist/7oVwzvvrXEC8LbXhaNjTi4) | [Stylish](https://open.spotify.com/album/3LJtOTCierH7NQUhOubKvk) | 2:38 |
-| 70 | [Santorini Greece](https://open.spotify.com/track/1fg5ukTu4VOdFecN1LCDsa) | [BKO](https://open.spotify.com/artist/3ZZlaq6tv1IcMjNtrZpsLd), [Joshua Baraka](https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW), [Smallgod](https://open.spotify.com/artist/4qgwPhVCW359a62QYueaVP) | [Santorini Greece](https://open.spotify.com/album/2C3fvdn3jCcvqa31CnH5Gz) | 2:55 |
-| 71 | [All You Need](https://open.spotify.com/track/5gPkTBrIBBiLvP56xgDf5Q) | [MURPHY](https://open.spotify.com/artist/7fuOjHjKRKBlYUz1lTZ7WQ), [Ayo Maff](https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6), [Muyeez](https://open.spotify.com/artist/58JKLeDfIeeOYujvF1UMQS), [Smallgod](https://open.spotify.com/artist/4qgwPhVCW359a62QYueaVP) | [All You Need](https://open.spotify.com/album/681fiILmrmzJzZDWmvVpnF) | 2:43 |
+| 70 | [All You Need](https://open.spotify.com/track/5gPkTBrIBBiLvP56xgDf5Q) | [MURPHY](https://open.spotify.com/artist/7fuOjHjKRKBlYUz1lTZ7WQ), [Ayo Maff](https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6), [Muyeez](https://open.spotify.com/artist/58JKLeDfIeeOYujvF1UMQS), [Smallgod](https://open.spotify.com/artist/4qgwPhVCW359a62QYueaVP) | [All You Need](https://open.spotify.com/album/681fiILmrmzJzZDWmvVpnF) | 2:43 |
+| 71 | [Santorini Greece](https://open.spotify.com/track/1fg5ukTu4VOdFecN1LCDsa) | [BKO](https://open.spotify.com/artist/3ZZlaq6tv1IcMjNtrZpsLd), [Joshua Baraka](https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW), [Smallgod](https://open.spotify.com/artist/4qgwPhVCW359a62QYueaVP) | [Santorini Greece](https://open.spotify.com/album/2C3fvdn3jCcvqa31CnH5Gz) | 2:55 |
 | 72 | [Ginga Fever II](https://open.spotify.com/track/2ferxsbMbEnPrpQ8EEs5m4) | [Gingaman](https://open.spotify.com/artist/5xVp58jgk6nrQvtsdeS9s3), [Terry Apala](https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM) | [Ginga Fever II](https://open.spotify.com/album/2rCHV6u5CmzamcJKfwA755) | 2:27 |
 | 73 | [cease & desist](https://open.spotify.com/track/4Del9gOGUGuxbkVaHRkTjv) | [Osé](https://open.spotify.com/artist/31iLIUM0MeqrkbswnUpUaj) | [Feels Like Home](https://open.spotify.com/album/374CWbM43yweqsdvTEn2oS) | 3:07 |
 | 74 | [Signs](https://open.spotify.com/track/6LyFvZ6wvb6nac7WaO2bLC) | [Mavins](https://open.spotify.com/artist/5JWBXFlYkBy3n2oN1To790), [Sevn](https://open.spotify.com/artist/31oth0hCsj7X96TO2FBBlo), [Lovn](https://open.spotify.com/artist/7yzmckMWwaSZdJQC5QZ7ws), [Egertton](https://open.spotify.com/artist/4Hz1UttsadDCW4xA41XKoV), [TAR1Q](https://open.spotify.com/artist/33KPqwPnEKJY6Tm9WfJQKq) | [Signs](https://open.spotify.com/album/6Cc8Wz02Yz6fOdk7myVXT4) | 3:06 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 | 79 | [5AM](https://open.spotify.com/track/3GA5aR1yTKcIylPurPCpB5) | [Kunmie](https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF), [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl) | [5AM](https://open.spotify.com/album/2BXUnadEqbiwqy5OUUUAdN) | 3:01 |
 | 80 | [PRESSURE](https://open.spotify.com/track/6aRUdMoZ5iNZrisubVw0SC) | [K\-Trap](https://open.spotify.com/artist/39XT9gMoNmMCOlvTTR273m), [Oxlade](https://open.spotify.com/artist/3WTrdbZU99dgTtt3ZkyamT) | [PRESSURE](https://open.spotify.com/album/5rdwzI9gxT5QsDkGHJtwv4) | 2:16 |
 
-Snapshot ID: `AAAAAF3V4kzFc4qAgbrHzvHwgUMVd4bk`
+Snapshot ID: `AAAAANq+uMs4BlsZeswjkDRUy2IZ+uoe`

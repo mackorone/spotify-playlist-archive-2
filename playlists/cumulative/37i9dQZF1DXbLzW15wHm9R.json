@@ -329,6 +329,24 @@
     },
     {
       "album": {
+        "name": "Back In Black",
+        "url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh"
+      },
+      "artists": [
+        {
+          "name": "AC/DC",
+          "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256000,
+      "name": "Back In Black",
+      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj"
+    },
+    {
+      "album": {
         "name": "Wednesday: Season 2, Vol. 1 (Original Soundtrack from the Netflix Series)",
         "url": "https://open.spotify.com/album/78ToM82qjizHnfqLWHozBJ"
       },
@@ -2314,7 +2332,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 238472,
       "name": "Inside Out",
       "url": "https://open.spotify.com/track/5kPp1bLqpCNDokPBDsDWhN"
@@ -4116,7 +4134,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 270800,
       "name": "Sunday Mornin' Comin' Down",
       "url": "https://open.spotify.com/track/4mLo5ouQ9giUdWSAOtn5TK"
@@ -4587,6 +4605,28 @@
     },
     {
       "album": {
+        "name": "Nosy Neighbors (From \"The Debut\")",
+        "url": "https://open.spotify.com/album/53hqD9NgxL2lEJCUzMIG3r"
+      },
+      "artists": [
+        {
+          "name": "Nosy Neighbors",
+          "url": "https://open.spotify.com/artist/2JDAUeLx7MiOoxMBKLU2un"
+        },
+        {
+          "name": "Julianne Moore",
+          "url": "https://open.spotify.com/artist/3EfckbQgT7FlzG8pwAkbqd"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190957,
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - From \"The Debut\"",
+      "url": "https://open.spotify.com/track/6P1FIhVaf3v5NYvxZuhFGA"
+    },
+    {
+      "album": {
         "name": "This Wish (From \"Wish\")",
         "url": "https://open.spotify.com/album/123gDnj9pBl8GNRLyOViC9"
       },
@@ -4650,6 +4690,24 @@
       "duration_ms": 218000,
       "name": "TONIGHT (Bad Boys: Ride Or Die) (feat. Becky G)",
       "url": "https://open.spotify.com/track/237t7ZswmEnZChpNZ0zscx"
+    },
+    {
+      "album": {
+        "name": "Too Much to Ask (from the Netflix Film by Skydance Animation \"Ray Gunn\")",
+        "url": "https://open.spotify.com/album/0B5zmqB0RnBOSGHbrIKEzY"
+      },
+      "artists": [
+        {
+          "name": "Scarlett Johansson",
+          "url": "https://open.spotify.com/artist/2KAaJOwfu8n93byx6YPRPa"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240422,
+      "name": "Too Much to Ask (from the Netflix Film by Skydance Animation \"Ray Gunn\")",
+      "url": "https://open.spotify.com/track/2ZcihYAHPD8Y9y3z3Auqfq"
     },
     {
       "album": {

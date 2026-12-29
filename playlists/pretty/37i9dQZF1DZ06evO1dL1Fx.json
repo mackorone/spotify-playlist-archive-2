@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5713,
+  "num_followers": 5714,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAADyF7+3sjr5+vDzlCEVGz3n",
+  "snapshot_id": "azBVAAAAAAA1isPWl8dj0VrZryI6CoBE",
   "tracks": [
     {
       "added_at": null,
@@ -39,6 +39,30 @@
       "duration_ms": 178085,
       "name": "Daybreak - Ambient Mix",
       "url": "https://open.spotify.com/track/0iq7zuXUhZPKHQNJNRaREv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Winter Songs",
+        "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "The Choir of Royal Holloway",
+          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
+        },
+        {
+          "name": "12 Ensemble",
+          "url": "https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj"
+        }
+      ],
+      "duration_ms": 205346,
+      "name": "The Rose",
+      "url": "https://open.spotify.com/track/1Asz0xznBL1uDU2eMZP2wR"
     },
     {
       "added_at": null,
@@ -79,30 +103,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Winter Songs",
-        "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "The Choir of Royal Holloway",
-          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
-        },
-        {
-          "name": "12 Ensemble",
-          "url": "https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj"
-        }
-      ],
-      "duration_ms": 205346,
-      "name": "The Rose",
-      "url": "https://open.spotify.com/track/1Asz0xznBL1uDU2eMZP2wR"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gjeilo: Manhattan Sunrise",
         "url": "https://open.spotify.com/album/0N8AvE66Yxl0NLaqx6vcDl"
       },
@@ -135,22 +135,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 122440,
-      "name": "Homebound",
-      "url": "https://open.spotify.com/track/1YC73UseIZ9AjZ3bkh7YoM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -171,6 +155,22 @@
       "duration_ms": 166000,
       "name": "Dawn",
       "url": "https://open.spotify.com/track/3IkF0kp8biS7hiURt6aqwL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 122440,
+      "name": "Homebound",
+      "url": "https://open.spotify.com/track/1YC73UseIZ9AjZ3bkh7YoM"
     },
     {
       "added_at": null,
@@ -215,26 +215,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "January",
-        "url": "https://open.spotify.com/album/7F8W8iX7Vddunbq8P3LwYM"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Kristian Kvalvaag",
-          "url": "https://open.spotify.com/artist/2gWimrrYeCW2NMr5yE8Xvh"
-        }
-      ],
-      "duration_ms": 177466,
-      "name": "January",
-      "url": "https://open.spotify.com/track/4hAPJblcXnHnJgfkxncY9e"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -255,6 +235,26 @@
       "duration_ms": 205973,
       "name": "The Rose II",
       "url": "https://open.spotify.com/track/2WZFATvI3w5MAO7bLg5uD4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "January",
+        "url": "https://open.spotify.com/album/7F8W8iX7Vddunbq8P3LwYM"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Kristian Kvalvaag",
+          "url": "https://open.spotify.com/artist/2gWimrrYeCW2NMr5yE8Xvh"
+        }
+      ],
+      "duration_ms": 177466,
+      "name": "January",
+      "url": "https://open.spotify.com/track/4hAPJblcXnHnJgfkxncY9e"
     },
     {
       "added_at": null,
@@ -291,22 +291,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Spring (Ambient Mix)",
-        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 163000,
-      "name": "Spring - Ambient Mix",
-      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 278560,
       "name": "Across The Vast, Eternal Sky",
       "url": "https://open.spotify.com/track/3OUNB3V7H1XmiWqGoRHFwv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Spring (Ambient Mix)",
+        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 163000,
+      "name": "Spring - Ambient Mix",
+      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
     },
     {
       "added_at": null,
@@ -479,22 +479,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 134080,
-      "name": "the eternal sky",
-      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Night",
         "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
@@ -507,6 +491,34 @@
       "duration_ms": 223866,
       "name": "Crystal Sky",
       "url": "https://open.spotify.com/track/1P4Q58XP3aNYwcaT487iWG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Northern Lights - Choral Works by Ola Gjeilo",
+        "url": "https://open.spotify.com/album/67ZCybnl9GMahj58zgqftg"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Phoenix Chorale",
+          "url": "https://open.spotify.com/artist/33YCmNkqNaxaGlCMisYKCd"
+        },
+        {
+          "name": "Charles Bruffy",
+          "url": "https://open.spotify.com/artist/2ai9WL8wYLTiYqg1QFHQyT"
+        },
+        {
+          "name": "Ted Belledin",
+          "url": "https://open.spotify.com/artist/2fFcxBnyH1VltckObEyTDy"
+        }
+      ],
+      "duration_ms": 354880,
+      "name": "Evening Prayer",
+      "url": "https://open.spotify.com/track/2d0ris3JbOVszQuAJuGzb0"
     },
     {
       "added_at": null,
@@ -543,30 +555,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Northern Lights - Choral Works by Ola Gjeilo",
-        "url": "https://open.spotify.com/album/67ZCybnl9GMahj58zgqftg"
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Phoenix Chorale",
-          "url": "https://open.spotify.com/artist/33YCmNkqNaxaGlCMisYKCd"
-        },
-        {
-          "name": "Charles Bruffy",
-          "url": "https://open.spotify.com/artist/2ai9WL8wYLTiYqg1QFHQyT"
-        },
-        {
-          "name": "Ted Belledin",
-          "url": "https://open.spotify.com/artist/2fFcxBnyH1VltckObEyTDy"
         }
       ],
-      "duration_ms": 354880,
-      "name": "Evening Prayer",
-      "url": "https://open.spotify.com/track/2d0ris3JbOVszQuAJuGzb0"
+      "duration_ms": 134080,
+      "name": "the eternal sky",
+      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
     },
     {
       "added_at": null,
@@ -587,18 +587,38 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Grace Davidson",
+          "url": "https://open.spotify.com/artist/1J87mxfzE58rZLrRIOx5I5"
+        },
+        {
+          "name": "The Choir of Royal Holloway",
+          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Duncan Riddell",
+          "url": "https://open.spotify.com/artist/6xKwhcvmdKIDdEGbSwh1gh"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 151440,
-      "name": "red letter days",
-      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
+      "duration_ms": 206426,
+      "name": "Dreamweaver: 5. Paradise",
+      "url": "https://open.spotify.com/track/0D9j7R2wBuy7Lnfpc74eXB"
     },
     {
       "added_at": null,
@@ -639,38 +659,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dreamweaver",
-        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Grace Davidson",
-          "url": "https://open.spotify.com/artist/1J87mxfzE58rZLrRIOx5I5"
-        },
-        {
-          "name": "The Choir of Royal Holloway",
-          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
-        },
-        {
-          "name": "Royal Philharmonic Orchestra",
-          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
-        },
-        {
-          "name": "Duncan Riddell",
-          "url": "https://open.spotify.com/artist/6xKwhcvmdKIDdEGbSwh1gh"
-        },
-        {
-          "name": "Rupert Gough",
-          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 206426,
-      "name": "Dreamweaver: 5. Paradise",
-      "url": "https://open.spotify.com/track/0D9j7R2wBuy7Lnfpc74eXB"
+      "duration_ms": 151440,
+      "name": "red letter days",
+      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
     },
     {
       "added_at": null,
@@ -986,23 +986,11 @@
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "The Choir of Royal Holloway",
-          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
-        },
-        {
-          "name": "Royal Philharmonic Orchestra",
-          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
-        },
-        {
-          "name": "Rupert Gough",
-          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 200813,
-      "name": "The Road: 4. Hardangervidda II",
-      "url": "https://open.spotify.com/track/70vSLDMuw53qW5fottjiyK"
+      "duration_ms": 168826,
+      "name": "The North",
+      "url": "https://open.spotify.com/track/3KkC6YdLYNHRBnJouZpxoP"
     },
     {
       "added_at": null,

@@ -2676,7 +2676,7 @@
       ],
       "date_added": "2021-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -13167,6 +13167,28 @@
     },
     {
       "album": {
+        "name": "Losa",
+        "url": "https://open.spotify.com/album/1teNie7q2r9ik9SHyPkHJn"
+      },
+      "artists": [
+        {
+          "name": "Bramsito",
+          "url": "https://open.spotify.com/artist/1WDkNp8Duv9QhO246S4dDa"
+        },
+        {
+          "name": "Niska",
+          "url": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196653,
+      "name": "Criminel",
+      "url": "https://open.spotify.com/track/6JAezQjLfd5CopZ5klhzHu"
+    },
+    {
+      "album": {
         "name": "OMERTA",
         "url": "https://open.spotify.com/album/6GBLnzPmNPkumYGkHBEzDQ"
       },
@@ -13942,7 +13964,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 223448,
       "name": "Dai Dai",
       "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL"
@@ -21816,7 +21838,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 193072,
       "name": "Habiba",
       "url": "https://open.spotify.com/track/1ixnGkLXZJuEueqJioIjmm"
@@ -25098,7 +25120,7 @@
       ],
       "date_added": "2025-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 192432,
       "name": "Jalouse",
       "url": "https://open.spotify.com/track/5M6bU1A2VHwWoKmHiYjrdU"
@@ -28808,7 +28830,7 @@
       ],
       "date_added": "2021-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -30240,7 +30262,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 157766,
       "name": "Lettre \u00e0 une femme",
       "url": "https://open.spotify.com/track/10rwyGbKAWZ8JZbL7uHl28"
@@ -48750,7 +48772,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
@@ -49568,6 +49590,24 @@
       "duration_ms": 190013,
       "name": "SPOTLIGHTS",
       "url": "https://open.spotify.com/track/4KKynk7hZkvTZ9tBFlouRd"
+    },
+    {
+      "album": {
+        "name": "MANNSCHAFT",
+        "url": "https://open.spotify.com/album/5K2r7yCXWwPn4zGWZHuQFC"
+      },
+      "artists": [
+        {
+          "name": "JKSN",
+          "url": "https://open.spotify.com/artist/7IHsnK4J6QJQTjFNAxwERE"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Spow",
+      "url": "https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R"
     },
     {
       "album": {
@@ -54878,7 +54918,7 @@
       ],
       "date_added": "2025-05-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-24",
+      "date_removed": null,
       "duration_ms": 188080,
       "name": "Un Poco",
       "url": "https://open.spotify.com/track/3MVTefqbeNX5yHFOmnHy3X"

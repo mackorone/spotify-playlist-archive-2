@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,846 songs - 4 day 12 hr 4 min
+1,850 songs - 4 day 12 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -552,6 +552,7 @@
 | [Frequency Rising](https://open.spotify.com/track/2Ixz3zGp3oSOz0XaCwKQzG) | [VANYRA X](https://open.spotify.com/artist/3rWPyQgHJ9pvXOK7KtBX1Z) | [Frequency Rising](https://open.spotify.com/album/7h1P6bCGqQYfrpu6kNGLfJ) | 3:09 | 2026-01-26 | 2026-02-28 |
 | [From First Day To Forever \(I'm Falling\) \- Acoustic](https://open.spotify.com/track/6eQWBtXs1IOUgCsVbeLBMk) | [Lyric official](https://open.spotify.com/artist/2i8zdGO7nanhaZfFKxWME4), [Kota](https://open.spotify.com/artist/2vI7jKFWv3dxJGfEd1roTC) | [From First Day To Forever \(I'm Falling\) \[Acoustic\]](https://open.spotify.com/album/5Er68t74OiZGRSSEZa4jlF) | 3:40 | 2026-03-05 | 2026-03-25 |
 | [Frostbite](https://open.spotify.com/track/0E5iAOwABvC7vqjl6CcWo7) | [Mckai](https://open.spotify.com/artist/4emtw8l93u2ub1FdLdnm5X) | [Frostbite](https://open.spotify.com/album/4JLphJ1oIPpfp4A6wgUNzk) | 2:14 | 2026-02-17 | 2026-03-25 |
+| [Fucked](https://open.spotify.com/track/2pUa5HdVBe9j8GqgpysqN9) | [Raven Note](https://open.spotify.com/artist/1NRJEUIwnBQBbxRGei4NOi) | [Fucked](https://open.spotify.com/album/3wy0IsJiFLfE5eHVPbbPWq) | 4:11 | 2026-12-28 |  |
 | [Fuiste de Viaje](https://open.spotify.com/track/2CbJGe8IetHy4H4Qv1TIEq) | [Melany Cubero](https://open.spotify.com/artist/4OrIEJHh24oAbE1evJRR7c) | [Invisible](https://open.spotify.com/album/26CgmwfJA3HjUE9A8SBZ47) | 3:12 | 2026-03-23 | 2026-04-22 |
 | [Fumble](https://open.spotify.com/track/1SQufToTrFMKonHw9xmfFy) | [Ben Carringer](https://open.spotify.com/artist/5Xs7la5VzfvqDJD2KfVhL6) | [Fumble](https://open.spotify.com/album/6ucAkjjQKfWa3n83odFH7P) | 4:02 | 2025-12-15 | 2026-01-15 |
 | [fun fiction](https://open.spotify.com/track/56uH5sVVh4rCJEd1k00ZqX) | [Kiey](https://open.spotify.com/artist/5EUXxplcFbismt2ccPQNHd), [CeCe Trương](https://open.spotify.com/artist/0We6FybaRNC3InZwnhiH2J) | [fun fiction](https://open.spotify.com/album/6BN0EwEZ1QrC9aFplflHj9) | 3:15 | 2026-06-16 | 2026-07-19 |
@@ -702,6 +703,7 @@
 | [I Said Goodbye](https://open.spotify.com/track/0OSdywXcwlIN6q5P4glJJS) | [Burton Badman](https://open.spotify.com/artist/1kSiVL0AysDQHiEFuhk3dm) | [Crazy Chemistry](https://open.spotify.com/album/0J23Fv2L7xHyQ8TyKJamHc) | 3:51 | 2026-12-12 |  |
 | [I See Scared](https://open.spotify.com/track/4mx6MPSWrSJT6QD9IqS0BJ) | [Carl Schonbeck](https://open.spotify.com/artist/64G455sXZCInt8gPhAe7mF) | [I See Scared](https://open.spotify.com/album/6QIiAKhYUUATIqKNQt0zV3) | 3:53 | 2026-10-08 | 2026-11-12 |
 | [I See You Once More](https://open.spotify.com/track/0KuDa1TMoMh9jEYV0gtEzR) | [Zaem Music](https://open.spotify.com/artist/6CAVaVhGT7vBdU8t03ISdJ) | [Burning in Silence](https://open.spotify.com/album/33xilSeFnzEolLFgF0RFTA) | 3:29 | 2026-03-14 | 2026-04-12 |
+| [I think I Like You](https://open.spotify.com/track/41UuAHFRC4c9mzOzWAgmTs) | [MIGYO](https://open.spotify.com/artist/6MMlmK7TkMzkyMfWXoIkFS) | [NONOL VOL 86\. MIGYO ‘ I think I Like You ’](https://open.spotify.com/album/5WBzUMqfeOX9q4VfMXR2n6) | 3:52 | 2026-12-28 |  |
 | [I Trust U](https://open.spotify.com/track/1do4St6MSCxSaBMzSn3mGA) | [Crisisbeatzz](https://open.spotify.com/artist/4477MF4pLmodsnC5bLBM4x), [FIM Collective](https://open.spotify.com/artist/4xnxBgPdai9dvDkY4DehaK), [Prod\. MyKey](https://open.spotify.com/artist/5EihbHGDf7x0IUptnEGvFm), [m3gatron](https://open.spotify.com/artist/6dKmSxQAjW9bjedEGhsIzj) | [I Trust U](https://open.spotify.com/album/0qDdkShB7WLExUZhL0rNK7) | 2:52 | 2025-09-11 | 2025-11-29 |
 | [I Want It, I Need It](https://open.spotify.com/track/4bxyJNeHP6Vs7lMpCH7S8L) | [ARIE](https://open.spotify.com/artist/6dA76J841h4udyGQEoxnng) | [I Want It, I Need It](https://open.spotify.com/album/0nNZkPn5WAnal2swOTDrSw) | 2:56 | 2026-04-20 | 2026-06-05 |
 | [I Want You Back](https://open.spotify.com/track/7q4Iqyw5CAs1aNKDpoIPrn) | [Max Cooper III](https://open.spotify.com/artist/5VwbADUdH8ryktypdkpX06) | [I Want You Back](https://open.spotify.com/album/1aiRCxVwHHvX14A8RtAD2D) | 1:40 | 2026-03-03 | 2026-03-25 |
@@ -769,6 +771,7 @@
 | [Iza Bella](https://open.spotify.com/track/2m33TemOMBEDzRpw1TsLhd) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Haze](https://open.spotify.com/album/0UWOt7EEXl2rOz7YPynmmn) | 3:24 | 2026-04-25 | 2026-06-05 |
 | [J'aimais mieux](https://open.spotify.com/track/1zfU5vCjRw8sh4GUrFLOni) | [VOOVANT](https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW) | [J'aimais mieux](https://open.spotify.com/album/4vDlE1ydyzP7gX1gEcCQny) | 4:02 | 2026-12-24 |  |
 | [J'veux du cash](https://open.spotify.com/track/0sXb1kv3MuS4o0ae1ElGlB) | [Glad](https://open.spotify.com/artist/02JizfSPTHzoiZUJDRXjIf) | [J'veux du cash](https://open.spotify.com/album/1cQU8FPCKoQC1s0OfySyQk) | 2:40 | 2025-12-29 | 2026-01-24 |
+| [Jab Tootta Hai Dil](https://open.spotify.com/track/6AjDXhmX3jtMysqO8l13RG) | [Shoonya Vibes](https://open.spotify.com/artist/0zmYJou0egLKPqoMrJHgBJ) | [Jab Tootta Hai Dil](https://open.spotify.com/album/7jj11Bf1nHOPfO2uP7Kf5d) | 1:56 | 2026-12-28 |  |
 | [James](https://open.spotify.com/track/27auLUTUz5zzFjkuffOEAN) | [James Sebastian](https://open.spotify.com/artist/6IX76Xz04QnJdDtcDIfoD6) | [James](https://open.spotify.com/album/03LbkbBHfZ90TWp9uUXl3R) | 2:25 | 2026-02-25 | 2026-03-25 |
 | [Jamie](https://open.spotify.com/track/2EMUuE86w3SIcmOLNAUm21) | [Lucas Emmanuel](https://open.spotify.com/artist/10Mtm0jM6uJHKLISzaVLqK) | [Jamie](https://open.spotify.com/album/5gmc8C7lR0X5x9yORfSYbv) | 4:42 | 2026-08-18 | 2026-09-17 |
 | [Jane E\. \- Piano solo](https://open.spotify.com/track/7BSf8jEEVwaILkwMFgojua) | [Beato Angelico](https://open.spotify.com/artist/5CJ0yEhrvURVrFstPuxFdG) | [Jane E\. \(Piano solo\)](https://open.spotify.com/album/1yqNwUK4HmHSRoX3FOgey5) | 2:50 | 2024-04-11 | 2025-12-28 |
@@ -1854,5 +1857,6 @@
 | [你眼中的伤痕 • The Scars in Your Eyes](https://open.spotify.com/track/5kGIPlGN99k3tUXKSjrirF) | [彭俐客](https://open.spotify.com/artist/3h1LgXnjamZJ2YBk36REGe) | [献给 AI 的思考 • Thoughts for AI](https://open.spotify.com/album/4K4lChy5piyec9S6EN9gLj) | 3:46 | 2026-01-30 | 2026-02-28 |
 | [僕らが深淵を見つめる時](https://open.spotify.com/track/26qirU9CiQOA6Zn9TBEH8f) | [the knowlus](https://open.spotify.com/artist/70vlgJquNhdPuT4wxA4ZK0) | [Discovery Age](https://open.spotify.com/album/05ZegbnowJljzfzXxV9WOD) | 4:13 | 2025-10-23 | 2025-11-29 |
 | [原來發現](https://open.spotify.com/track/7MNkxlV4Oj4OgEOS0RfQRs) | [Relic](https://open.spotify.com/artist/3didQr0Ljzt9uzRsSSynXO) | [原來發現](https://open.spotify.com/album/0w8ZelBC2rT1qa58kwWu2S) | 3:50 | 2025-12-09 | 2026-01-05 |
+| [빈칸](https://open.spotify.com/track/0BeTCe6eHEKjHTRjdI0naS) | [조군](https://open.spotify.com/artist/6psqRa2muDUV0lOpvpFXXl) | [빈칸](https://open.spotify.com/album/50vJ8d2vSJB1xUV015gGHW) | 3:17 | 2026-12-28 |  |
 
 \*This playlist was first scraped on 2025-11-19. Prior content cannot be recovered.

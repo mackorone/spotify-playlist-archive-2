@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 
 > The best Canadian songs of the year, handpicked by Spotify Canada editors\. Cover: Angine de Poitrine
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,944 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,963 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,8 +65,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 55 | [Time Is A Bomb](https://open.spotify.com/track/2hrTEv28VPdDPnwbFMokyz) | [Metric](https://open.spotify.com/artist/1rCIEwPp5OnXW0ornlSsRl) | [Romanticize The Dive](https://open.spotify.com/album/75oefoG5Cn2MbBc32uNPnu) | 4:24 |
 | 56 | [Dodge](https://open.spotify.com/track/0vNVin6XAa7EU6SGABR1gc) | [Baby Nova](https://open.spotify.com/artist/2dvThKiNFqpd5CVFCtJuFf) | [Shhugar](https://open.spotify.com/album/52ktymYrZxeaE07TNU39yk) | 3:33 |
 | 57 | [Chokehold](https://open.spotify.com/track/7jQxbk2thKFe0PzgjKLE2J) | [Natek](https://open.spotify.com/artist/7fkpO0QrLpyYAhCr7jKpSh) | [In search of ocean](https://open.spotify.com/album/6AUU4IBSYYS4Sx2TcY8tJd) | 3:45 |
-| 58 | [black entertaiNMENT \(feat\. Serious Klein\)](https://open.spotify.com/track/2RJ4mLwL01w14jLt4zSKR6) | [Skip Waiters](https://open.spotify.com/artist/4VarNqx7kH5tBCBQwtixav), [Shann Aberdeen](https://open.spotify.com/artist/6nCWqG1NbQWzSZ1gmk8s3O), [Serious Klein](https://open.spotify.com/artist/118HlFjDgUCku033j3YD81) | [Piks.](https://open.spotify.com/album/12sbriQIi8xgJLyfpzKiCa) | 3:15 |
-| 59 | [Steady](https://open.spotify.com/track/42Ux4Cb5iR6prDveFvLNv9) | [Shaina Hayes](https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ) | [Steady](https://open.spotify.com/album/2baQtWqbXN5xXxUHJ0GwaV) | 4:12 |
+| 58 | [Steady](https://open.spotify.com/track/42Ux4Cb5iR6prDveFvLNv9) | [Shaina Hayes](https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ) | [Steady](https://open.spotify.com/album/2baQtWqbXN5xXxUHJ0GwaV) | 4:12 |
+| 59 | [black entertaiNMENT \(feat\. Serious Klein\)](https://open.spotify.com/track/2RJ4mLwL01w14jLt4zSKR6) | [Skip Waiters](https://open.spotify.com/artist/4VarNqx7kH5tBCBQwtixav), [Shann Aberdeen](https://open.spotify.com/artist/6nCWqG1NbQWzSZ1gmk8s3O), [Serious Klein](https://open.spotify.com/artist/118HlFjDgUCku033j3YD81) | [Piks.](https://open.spotify.com/album/12sbriQIi8xgJLyfpzKiCa) | 3:15 |
 | 60 | [Bother Me \(feat\. Victony\)](https://open.spotify.com/track/2iCACF8DfUmEZFyLgrbm3e) | [Osé](https://open.spotify.com/artist/31iLIUM0MeqrkbswnUpUaj), [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [Feels Like Home](https://open.spotify.com/album/374CWbM43yweqsdvTEn2oS) | 3:00 |
 | 61 | [East of Anything](https://open.spotify.com/track/0HS4WzoaC3k2Ets6rjjA0n) | [True Mountain Laurel](https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU) | [Angel So Bad](https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u) | 2:51 |
 | 62 | [Two Roads](https://open.spotify.com/track/4lckDin71amXXS9UdhLFMu) | [Majid Jordan](https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk) | [Two Roads](https://open.spotify.com/album/0Vc48CANIrBcl0VBDy1TTX) | 4:00 |

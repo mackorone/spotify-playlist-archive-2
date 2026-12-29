@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 1022,
+  "num_followers": 1033,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAETPTpZ2S5sWvtKVkgTa+MFtx/QSml",
+  "snapshot_id": "AAAEUC0PUhVVm7r8znT4BBWXuVMFIgmZ",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1175,6 +1175,70 @@
       "duration_ms": 205295,
       "name": "Gone Away",
       "url": "https://open.spotify.com/track/2PDumeUwrnTGOUQXRbrR4S"
+    },
+    {
+      "added_at": "2026-12-28 20:04:47",
+      "album": {
+        "name": "The Day That I Died",
+        "url": "https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo"
+      },
+      "artists": [
+        {
+          "name": "Lena Oganesyan",
+          "url": "https://open.spotify.com/artist/0tvBxSpyaBX8ajh3ogu7BO"
+        }
+      ],
+      "duration_ms": 229764,
+      "name": "The Day That I Died",
+      "url": "https://open.spotify.com/track/1ETSCjEOji86GAuzg0USVC"
+    },
+    {
+      "added_at": "2026-12-29 00:32:22",
+      "album": {
+        "name": "Anodyne",
+        "url": "https://open.spotify.com/album/311pBnAltbzA9g6kL2VYNO"
+      },
+      "artists": [
+        {
+          "name": "Karoline Kaminski",
+          "url": "https://open.spotify.com/artist/6SlRxi3Z0XFaiMFoedX96M"
+        }
+      ],
+      "duration_ms": 250324,
+      "name": "Hard Times",
+      "url": "https://open.spotify.com/track/6zWq0D2Q20a3nescM5kel7"
+    },
+    {
+      "added_at": "2026-12-29 00:54:46",
+      "album": {
+        "name": "All Over You",
+        "url": "https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe"
+      },
+      "artists": [
+        {
+          "name": "moberod",
+          "url": "https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd"
+        }
+      ],
+      "duration_ms": 248538,
+      "name": "A Perfect Stranger",
+      "url": "https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis"
+    },
+    {
+      "added_at": "2026-12-29 01:21:00",
+      "album": {
+        "name": "Verus",
+        "url": "https://open.spotify.com/album/6yCCyLtibjser8qw0sdzvb"
+      },
+      "artists": [
+        {
+          "name": "Eden Roze",
+          "url": "https://open.spotify.com/artist/4GghHLohPHrzB04jas3TIr"
+        }
+      ],
+      "duration_ms": 200000,
+      "name": "Circles",
+      "url": "https://open.spotify.com/track/1Vh1EqodtaXy2NEzfKXMVO"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

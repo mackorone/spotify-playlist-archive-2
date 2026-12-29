@@ -4,7 +4,7 @@
 
 > Dive into the heart of indie and alternative rock with our handpicked playlist\. Discover raw energy, powerful riffs, and the soulful essence of independent rock music\. Rock on!
 
-146 songs - 9 hr 6 min
+147 songs - 9 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -120,6 +120,7 @@
 | [Stars Align](https://open.spotify.com/track/4FhPpakes0g6M04Vi4O8Kc) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [Stars Align](https://open.spotify.com/album/25js2Ko44rO4pOvU5nfr0S) | 3:36 | 2025-11-03 |  |
 | [Stereowide: a Phenomenological Esquisse \(2025 Remaster\)](https://open.spotify.com/track/6kL7WAxYbbIq6dZKGSBDyW) | [Denis Sanlevsky](https://open.spotify.com/artist/3hVy3jR2sY6BMurVikXkvf) | [Stereowide: a Phenomenological Esquisse \(2025 Remaster\)](https://open.spotify.com/album/1SVtCSJ1dVxLeud8g7nsDi) | 6:28 | 2025-11-11 |  |
 | [Strange Addiction](https://open.spotify.com/track/1J1SHqJbS4ejLSvjdJph5W) | [Taylor D](https://open.spotify.com/artist/6EYjKhsmEVEBEvyvtta5sg) | [Strange Addiction](https://open.spotify.com/album/0dWEaFnP8w5QS60vyeBm2R) | 4:15 | 2025-11-20 |  |
+| [STRAWBERRY CREAM](https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU) | [Vlads](https://open.spotify.com/artist/25yl7NIlTYP3f3p2R6mG0R) | [STRAWBERRY CREAM](https://open.spotify.com/album/3hIZvRYc7PrSRf6REsC8qg) | 1:57 | 2026-12-28 |  |
 | [Suerte](https://open.spotify.com/track/3Ep75XNkKEz3meQlzCjJ3M) | [Los de Marte](https://open.spotify.com/artist/3IswqnIMsJKqBzGplTP91r) | [Suerte](https://open.spotify.com/album/0BX5xTASG4jk84rbv4Y1Pr) | 2:47 | 2025-10-06 |  |
 | [Sun Clock](https://open.spotify.com/track/0md1eE3fJwGkXU3RYodEIX) | [The Allusionist](https://open.spotify.com/artist/2xSTKvNUJ7aVBvgX15l1pb), [ann moonton](https://open.spotify.com/artist/08lAwCZa3Ytl8zMx3gJNrM) | [Sun Clock](https://open.spotify.com/album/5x7F7RwSXjaWrNPaiMNcMo) | 3:48 | 2025-09-19 |  |
 | [Symptoms](https://open.spotify.com/track/5hc8GGmxu3BgKXSniNkrSP) | [Ms\. Black](https://open.spotify.com/artist/1mBBTF4wjXjlIDbXN77rxi) | [Symptoms](https://open.spotify.com/album/3irfLhqD8GeOS4rExK08EI) | 2:51 | 2025-10-03 | 2026-01-15 |

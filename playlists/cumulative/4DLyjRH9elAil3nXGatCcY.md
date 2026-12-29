@@ -4,7 +4,7 @@
 
 > 
 
-604 songs - 1 day 15 hr 22 min
+605 songs - 1 day 15 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [Capheine \- Original Mix](https://open.spotify.com/track/3j9V3ZPOJYBFR3UkQCEUJy) | [Pheeno](https://open.spotify.com/artist/4C1Mbwae9oliXTKjl8vzbD) | [Installation 01](https://open.spotify.com/album/7ttvluLJvTbL8eAiihEt9u) | 4:12 | 2020-04-15 |  |
 | [Carnal Desire](https://open.spotify.com/track/19GWsgJMNzXMIoDVI0cSG9) | [GHOST DATA](https://open.spotify.com/artist/042mLfOBpH8OoX8A6sUYhf) | [The Occulus Occult](https://open.spotify.com/album/55KBxtYKk2WcvS9Z0DQDq7) | 5:10 | 2025-10-15 |  |
 | [Catch The Fact Outro](https://open.spotify.com/track/7qHUeGoQolNlk2CtWoeMrJ) | [Quasimode](https://open.spotify.com/artist/5vLyvkGLk9d9hp9LRQ8RqD) | [Oneself Likeness](https://open.spotify.com/album/5gN1A4s7Rb7CSnLzMQ77dG) | 1:45 | 2025-10-15 |  |
+| [Chain of the Abyss](https://open.spotify.com/track/7KPJaB1GIlaATN9U5yA606) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y), [Mori Calliope](https://open.spotify.com/artist/1PhE6rv0146ZTQosoPDjk8) | [MADE IN ABYSS ORIGINAL SOUNDTRACK \(4\)](https://open.spotify.com/album/0wXOClGXifI5tihHGFSAXU) | 4:08 | 2026-12-28 |  |
 | [Champagne & Sunshine](https://open.spotify.com/track/77U6kcldLRFl9vCfaw11Sr) | [PLVTINUM](https://open.spotify.com/artist/4V2pR2iSd1g0RZCglrP3jn), [Tarro](https://open.spotify.com/artist/0SXgKLNtpIrH29F1vMRWzj) | [Champagne & Sunshine](https://open.spotify.com/album/0ypRXml4YrjqnfL4D4S7qg) | 3:16 | 2026-06-11 |  |
 | [Changes](https://open.spotify.com/track/5NolEMcA7mmw27vpyzvzIT) | [Empire Of The Sun](https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c) | [Ask That God](https://open.spotify.com/album/5iEtQfZATfimid3Ogvce5m) | 3:38 | 2026-06-18 |  |
 | [Channel 43 \- Radio Edit](https://open.spotify.com/track/2m9ryxnEcVoQNr22KRxe09) | [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Wolfgang Gartner](https://open.spotify.com/artist/3534yWWzmxx8NbKVoNolsK) | [Channel 43](https://open.spotify.com/album/6GTPauuGqd0apuW1moW6dD) | 3:04 | 2021-01-26 |  |

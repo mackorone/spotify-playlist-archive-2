@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3dC34O2dxyM.md) - [plain]
 
 > Canciones de cuna relajantes con arpa y guitarra.
 
-[Spotify](https://open.spotify.com/user/spotify) - 94,016 likes - 75 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 94,098 likes - 75 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3dC34O2dxyM.md) - [plain]
 | 74 | [Dear teddy](https://open.spotify.com/track/4McgjQHfTD9NkXCOOKhIcn) | [Karl Schintz](https://open.spotify.com/artist/1nsmmigdcrwlaJE81ebiun) | [Dear teddy](https://open.spotify.com/album/3ZbPpGwQi06bp9PofzISBF) | 1:37 |
 | 75 | [Autumn Joy](https://open.spotify.com/track/6N72VsDHQL9QPe2XDY3YaQ) | [Thomas Scheller](https://open.spotify.com/artist/26Dtv4a7haiHQI10e0mDJg) | [Autumn Joy](https://open.spotify.com/album/1997Gm8TX9mrOZWi6At4K8) | 1:41 |
 
-Snapshot ID: `AAAAAO8ZPh/i6UJEh2TeLH9ukCxHa9e+`
+Snapshot ID: `AAAAAOJ98ZbSAru/1yj+/sesjfXcytJl`

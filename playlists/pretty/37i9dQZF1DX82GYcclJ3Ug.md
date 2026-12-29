@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Carrie Okay
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,244,869 likes - 176 songs - 10 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,244,915 likes - 176 songs - 10 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -185,4 +185,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 | 175 | [FERAL CHILD ;\-0](https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 2:39 |
 | 176 | [Day One](https://open.spotify.com/track/3gm5NScTs2JFzfoDbfUD1e) | [Panchiko](https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [Cotillon](https://open.spotify.com/artist/0yeQiKm1Prh60QcQuDCoUK) | [Day One](https://open.spotify.com/album/5CGYYkjkcsYQHhYjrLNQ5x) | 2:46 |
 
-Snapshot ID: `AAAAAPTgZiegrHa55Fsgixog/yVLMwYw`
+Snapshot ID: `AAAAAH7CJEkWUBw39HEFyuRjslAnDEpe`

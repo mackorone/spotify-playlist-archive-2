@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0Q9BpF.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,146 likes - 50 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,145 likes - 50 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,8 +35,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0Q9BpF.md) - [plain]
 | 25 | [Ahí Estás Tú](https://open.spotify.com/track/4woe9G6U1MYJw5EOkJ0izZ) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Sofía Mancipe](https://open.spotify.com/artist/13JxTQpXz8TBhXjOjYDioQ) | [Ahí Estás Tú](https://open.spotify.com/album/0pM8CYyLNaNS40GftOEWxt) | 5:56 |
 | 26 | [Sana Nuestra Nación \- En Vivo](https://open.spotify.com/track/54JLF5PHpMTt0TmbjhNmEW) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Daniel Calveti](https://open.spotify.com/artist/4lZXpKLxWjMDFeNmiU4H1h), [Stefy Espinosa](https://open.spotify.com/artist/7aKFNdsCUdhI3JKByk8Gm8), [Johan Manjarrés](https://open.spotify.com/artist/1jsU0SifGEeNfwJyIS4qc7) | [Sana Nuestra Nación](https://open.spotify.com/album/21FcQ9b3whbOUi5m7opU4p) | 12:29 |
 | 27 | [Todo Lo Haces Nuevo](https://open.spotify.com/track/5IYKwuRkJ0xiorPxu0PBqV) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Christine D'Clario](https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9) | [Todo Lo Haces Nuevo](https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn) | 10:12 |
-| 28 | [Nada Más](https://open.spotify.com/track/3Df2s0wuEI8nu1NGTEIKuh) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C) | [Esto Es Un Avivamiento](https://open.spotify.com/album/5PEWSHeJJcpVJ62xlnhpVL) | 5:45 |
-| 29 | [Dios Incomparable 1.2 \(feat\. Marco Barrientos\)](https://open.spotify.com/track/4j1U05Xiu0gq8IRHH9c0Fa) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Marco Barrientos](https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ) | [Remix 1.2](https://open.spotify.com/album/5JLK5HU0Hg1DlhgssLwC11) | 3:41 |
+| 28 | [Dios Incomparable 1.2 \(feat\. Marco Barrientos\)](https://open.spotify.com/track/4j1U05Xiu0gq8IRHH9c0Fa) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Marco Barrientos](https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ) | [Remix 1.2](https://open.spotify.com/album/5JLK5HU0Hg1DlhgssLwC11) | 3:41 |
+| 29 | [Nada Más](https://open.spotify.com/track/3Df2s0wuEI8nu1NGTEIKuh) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C) | [Esto Es Un Avivamiento](https://open.spotify.com/album/5PEWSHeJJcpVJ62xlnhpVL) | 5:45 |
 | 30 | [Somos Tu Iglesia \- En Vivo](https://open.spotify.com/track/4Zt6DdmiRE5JNIxrx4cQq5) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [d.nyl](https://open.spotify.com/artist/6RgPTfxsFtycQgzm9rLOU5), [Lorena Gamba Castellanos](https://open.spotify.com/artist/2BbfuuUGnzw9r4BFTN7iT6), [Julian Gamba](https://open.spotify.com/artist/10a3kp2IK6PTgCAYH6BuSh) | [Sana Nuestra Nación](https://open.spotify.com/album/21FcQ9b3whbOUi5m7opU4p) | 7:52 |
 | 31 | [Bautízame \(feat\. Fernandinho\)](https://open.spotify.com/track/2XvUUgMxDna4uC9tRko6Eu) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Johan Manjarrés](https://open.spotify.com/artist/1jsU0SifGEeNfwJyIS4qc7), [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY) | [Seamos Luz](https://open.spotify.com/album/2vx7at7h5SV4Oqz8cLNQUm) | 7:13 |
 | 32 | [Lo Perdí Todo \- En Vivo](https://open.spotify.com/track/1CiN6OT93p98d1DOcvgoJ0) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C) | [Tu Reino Está Aquí \(En Vivo\)](https://open.spotify.com/album/4HCRXhbFIH2jaY45Yf9Lfk) | 3:34 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0Q9BpF.md) - [plain]
 | 49 | [Eres Santo](https://open.spotify.com/track/5iAwfqjibYBtfWFI5K8lmW) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C) | [Somos Uno](https://open.spotify.com/album/6OKeF4mXTQ5NWKYF5ORGLb) | 6:51 |
 | 50 | [Adonai \- En Vivo](https://open.spotify.com/track/0Dd7gc3pVumkdrC6oUA7WP) | [Generación 12](https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C), [Lead](https://open.spotify.com/artist/5pyTY6jmdDNfKmmlo92Vfd), [Stefy Espinosa](https://open.spotify.com/artist/7aKFNdsCUdhI3JKByk8Gm8), [Lorena Gamba Castellanos](https://open.spotify.com/artist/2BbfuuUGnzw9r4BFTN7iT6), [Daniela Quintero](https://open.spotify.com/artist/3Oiu7Wp2lqFqkoRkcZCcWi) | [Obra de Tu Amor](https://open.spotify.com/album/6XYbEcqn7QcbLlJbfwdbS2) | 5:51 |
 
-Snapshot ID: `ay8DgAAAAAB5RjpIuvu9BoaeBDY7LeAW`
+Snapshot ID: `azBVAAAAAAAk0/ltgI/Z3H1foqmYK1UI`

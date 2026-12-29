@@ -191,4 +191,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 181 | [Go Tell It On The Mountain](https://open.spotify.com/track/2ymu2s7R2zrLvulm3pCb1K) | [RED Hands](https://open.spotify.com/artist/71NpTPgQYCxTExcd2n6UT4) | [Go Tell It On The Mountain](https://open.spotify.com/album/6U0evaoCMhk2gsaA3BxCiL) | 5:23 |
 | 182 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/4CY7nKvfckFRnWRzSeMbdp) | [Kylie Odetta](https://open.spotify.com/artist/2meUQKRm9yos5hbsWl9TRq), [Steven Galloway](https://open.spotify.com/artist/76l7a6vAKAEugVy6ZlG3lJ), [Kmo](https://open.spotify.com/artist/4x6EerCYqfV4TAEaE386ly) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/1y5VyfXvdE1IRNKhMByOCE) | 4:23 |
 
-Snapshot ID: `AAAAAOHHwz565NbgUdvvUueu0XSpWPUk`
+Snapshot ID: `AAAAABFCCagpZcwN8I4C9MjJmfQe6Mpp`

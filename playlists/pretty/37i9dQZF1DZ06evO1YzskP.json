@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 72948,
+  "num_followers": 72957,
   "original_name": "This Is La Receta",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAADDzyqVNgg8IGyfYvyYJMbO",
+  "snapshot_id": "azBVAAAAAACo3Pk9X1BjmTLJ338dr5O8",
   "tracks": [
     {
       "added_at": null,
@@ -235,26 +235,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "S\u00f3lo Un D\u00eda",
-        "url": "https://open.spotify.com/album/1QxspiuEU6PfmiUyboMSPv"
-      },
-      "artists": [
-        {
-          "name": "Cornelio Vega y su Dinastia",
-          "url": "https://open.spotify.com/artist/3xNhaqwvNIAP57dWgMTP1d"
-        },
-        {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
-        }
-      ],
-      "duration_ms": 201600,
-      "name": "S\u00f3lo Un D\u00eda",
-      "url": "https://open.spotify.com/track/47GXXBeBf5Sn4URZCrN1t3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ojal\u00e1 Quiten la \u00d1 del abecedario",
         "url": "https://open.spotify.com/album/5niTpXG51RrSUwstqTpjJZ"
       },
@@ -275,6 +255,26 @@
       "duration_ms": 156096,
       "name": "OJAL\u00c1 QUITEN LA \u00d1 DEL ABECEDARIO",
       "url": "https://open.spotify.com/track/715OEJvMTorH7SYrVs8Xr3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "S\u00f3lo Un D\u00eda",
+        "url": "https://open.spotify.com/album/1QxspiuEU6PfmiUyboMSPv"
+      },
+      "artists": [
+        {
+          "name": "Cornelio Vega y su Dinastia",
+          "url": "https://open.spotify.com/artist/3xNhaqwvNIAP57dWgMTP1d"
+        },
+        {
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+        }
+      ],
+      "duration_ms": 201600,
+      "name": "S\u00f3lo Un D\u00eda",
+      "url": "https://open.spotify.com/track/47GXXBeBf5Sn4URZCrN1t3"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaCACvgOVs5K.md) - [plain]
 
 > Get ready for Ibiza season 2026\. See you on the dancefloor.
 
-[Spotify](https://open.spotify.com/user/spotify) - 915,480 likes - 100 songs - 5 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 915,507 likes - 100 songs - 5 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaCACvgOVs5K.md) - [plain]
 | 10 | [Marido Dansa](https://open.spotify.com/track/1wceODcNiRPq4kwo9vh3oE) | [Franky Rizardo](https://open.spotify.com/artist/2UgphhGSlC9QWgaZWUOCkl) | [Marido Dansa EP](https://open.spotify.com/album/02sORmDFuuqhc9JLzUJT6p) | 2:34 |
 | 11 | [Baby](https://open.spotify.com/track/5q6QXK4K3DvIlwGEtElny3) | [Prospa](https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb), [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC) | [Baby](https://open.spotify.com/album/4MbyPhOldP6NLm1CZf8Oxo) | 3:13 |
 | 12 | [Call It What You Like](https://open.spotify.com/track/0o92pLHQhjyP2FdieF7xqw) | [Robbie Doherty](https://open.spotify.com/artist/2WuXRwEjXIjW5uVZOSxqYS) | [Bass Electronic](https://open.spotify.com/album/0YzPt9qBgevGuh1BWGZ6Dr) | 5:25 |
-| 13 | [MYSTERY OF RAW](https://open.spotify.com/track/2v4NP088R6LUgFBDF9JqBg) | [Michael Bibi](https://open.spotify.com/artist/4cvdQRyHmkSQSakUrW2oxv), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Wu\-Tang Clan](https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk) | [MYSTERY OF RAW](https://open.spotify.com/album/4bIsm7G40iX21BGY567Xaw) | 3:48 |
-| 14 | [Silver Lines \(feat\. Emily Warren\)](https://open.spotify.com/track/2qpkcHxt9Kc5RLf4f7HokU) | [ANOTR](https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf), [CircoLoco Records](https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf), [Emily Warren](https://open.spotify.com/artist/1oKdM70mJD8VvDOTKeS8t1) | [Silver Lines \(feat\. Emily Warren\)](https://open.spotify.com/album/0cDWfAk9fRIvcdeITJmUF1) | 3:21 |
+| 13 | [Silver Lines \(feat\. Emily Warren\)](https://open.spotify.com/track/2qpkcHxt9Kc5RLf4f7HokU) | [ANOTR](https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf), [CircoLoco Records](https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf), [Emily Warren](https://open.spotify.com/artist/1oKdM70mJD8VvDOTKeS8t1) | [Silver Lines \(feat\. Emily Warren\)](https://open.spotify.com/album/0cDWfAk9fRIvcdeITJmUF1) | 3:21 |
+| 14 | [MYSTERY OF RAW](https://open.spotify.com/track/2v4NP088R6LUgFBDF9JqBg) | [Michael Bibi](https://open.spotify.com/artist/4cvdQRyHmkSQSakUrW2oxv), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Wu\-Tang Clan](https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk) | [MYSTERY OF RAW](https://open.spotify.com/album/4bIsm7G40iX21BGY567Xaw) | 3:48 |
 | 15 | [What You Talking 'Bout](https://open.spotify.com/track/0Yy0Yb5VThQOYiBfNEzssi) | [Arielle Free](https://open.spotify.com/artist/3hHvAP73aCKQMbcn2SQZ9d), [Airwolf Paradise](https://open.spotify.com/artist/0c3I7EPZUCCG7khbUwQDjl), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [What You Talking 'Bout](https://open.spotify.com/album/6JNZofZ1bRcmHh3lmpmNhZ) | 2:51 |
 | 16 | [Out of My Mind](https://open.spotify.com/track/2FFwFlkKjKBSCdVpPf38Gj) | [Joshwa](https://open.spotify.com/artist/1PzAgFVk9v8cxn9flrqrv5) | [Out of My Mind EP](https://open.spotify.com/album/7ESPqDltGcBM5c01aH1prU) | 3:24 |
 | 17 | [How Ya Feelin’](https://open.spotify.com/track/6HTDX4qgjY6usYjtx18eWf) | [L.P\. Rhythm](https://open.spotify.com/artist/3K5qBiy5EHwb270817Cy6e) | [How Ya Feelin’](https://open.spotify.com/album/0XdbLaKmYsKg0AmDLWo2yV) | 2:36 |
@@ -100,8 +100,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaCACvgOVs5K.md) - [plain]
 | 90 | [Dream or Fantasy](https://open.spotify.com/track/6FBIbzR5uSJdoVtMzfGuD5) | [Gaskin](https://open.spotify.com/artist/17uIxPZilMlZt3g31mL4sm), [Ellia Jaya](https://open.spotify.com/artist/1TFsdiO28p3pTXN1iwvAAO) | [Energy Crew Pt\. 2](https://open.spotify.com/album/6IjmCOnZfPF1fsyxV2hDkQ) | 3:14 |
 | 91 | [IBIZA](https://open.spotify.com/track/2UWGoFGAYstslkTzLnHLXq) | [Tom & Collins](https://open.spotify.com/artist/1XU5MjR4kex9BGyY4UMtta), [JADED](https://open.spotify.com/artist/6tCJN1fQNdFCEaOa8Da9Wf), [CRCLE](https://open.spotify.com/artist/0XDbOisy0qfOYDjqLLftvS) | [IBIZA](https://open.spotify.com/album/31czGIdxfoex2L6hGzZGy8) | 3:02 |
 | 92 | [Tell Me \(feat\. Pollena\)](https://open.spotify.com/track/1EtcVqPyMdcT9EhSeXxaqJ) | [TSHA](https://open.spotify.com/artist/2kLa7JZu4Ijdz1Gle2khZh), [Pollena](https://open.spotify.com/artist/6jLF65ZDRDiQCnTvs7O7CF) | [Tell Me \(feat\. Pollena\)](https://open.spotify.com/album/4rCZGeJjFeAo3iKRHZVA3Y) | 3:32 |
-| 93 | [Me Sabe Bien](https://open.spotify.com/track/0rKn7ZEDCE3rNIiQwfkO0i) | [Us Two](https://open.spotify.com/artist/4zTMBc60g05ykRN18LqIlN) | [Me Sabe Bien](https://open.spotify.com/album/7aeKdx0et8QAQCtovgaHuU) | 3:43 |
-| 94 | [Bubbling](https://open.spotify.com/track/6GvfH6m9biXR8bL6WW8YX7) | [Dennis Cruz](https://open.spotify.com/artist/27mWOSZjlpmtoqsRjRwQyu), [Patrick Luna](https://open.spotify.com/artist/7KEMfmb4M0f0H9vOwqzgAy) | [Bubbling](https://open.spotify.com/album/7oFs9LZzoW0DD3eaitu1Jz) | 3:29 |
+| 93 | [Bubbling](https://open.spotify.com/track/6GvfH6m9biXR8bL6WW8YX7) | [Dennis Cruz](https://open.spotify.com/artist/27mWOSZjlpmtoqsRjRwQyu), [Patrick Luna](https://open.spotify.com/artist/7KEMfmb4M0f0H9vOwqzgAy) | [Bubbling](https://open.spotify.com/album/7oFs9LZzoW0DD3eaitu1Jz) | 3:29 |
+| 94 | [Me Sabe Bien](https://open.spotify.com/track/0rKn7ZEDCE3rNIiQwfkO0i) | [Us Two](https://open.spotify.com/artist/4zTMBc60g05ykRN18LqIlN) | [Me Sabe Bien](https://open.spotify.com/album/7aeKdx0et8QAQCtovgaHuU) | 3:43 |
 | 95 | [Just Like That](https://open.spotify.com/track/3eMVersNz99DsD0vvv3Bk6) | [SOSA](https://open.spotify.com/artist/3JlN0MeWVJq0vjvsvWCRZ5) | [Just Like That EP](https://open.spotify.com/album/6HyNLK9f5wrFumqmGfDeO3) | 3:23 |
 | 96 | [In Da Jungle](https://open.spotify.com/track/1Dya7Lh8cLYg6t1q100xpY) | [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR) | [In Da Jungle](https://open.spotify.com/album/6dplcmwBqhMrO1dKJw1qyz) | 2:44 |
 | 97 | [Insane](https://open.spotify.com/track/07ke5nx6iwoBo2ERqCK1Xl) | [Shermanology](https://open.spotify.com/artist/4Siyzg8kWayQfPQsPSl6JI) | [Insane](https://open.spotify.com/album/1nLo5LHl02hV58v4PZhyQp) | 3:44 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaCACvgOVs5K.md) - [plain]
 | 99 | [Close 2 U](https://open.spotify.com/track/4KR4fvzuBru2PNqqhAZGk0) | [Paperwater](https://open.spotify.com/artist/4enJurkJhWYJxokouQ02ky) | [Close 2 U](https://open.spotify.com/album/0G3fLBXfhn2bpDXc11F00s) | 2:09 |
 | 100 | [People 2 Dance](https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [People 2 Dance](https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw) | 3:39 |
 
-Snapshot ID: `AAAAACils4T1tGJ5r0R/5C3/VEuDSK6n`
+Snapshot ID: `AAAAAIYCfyRh2tRkL+nX7CQyRb03Sxnb`

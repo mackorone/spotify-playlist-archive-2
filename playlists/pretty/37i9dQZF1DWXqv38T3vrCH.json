@@ -1,12 +1,12 @@
 {
   "description": "Hard rock and hair-raising tracks for a head-banging halloween ",
-  "num_followers": 329351,
+  "num_followers": 329329,
   "original_name": "Headbanger Halloween",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPbzA6B5GeJr+BC2hTQWdD9D7Cw/",
+  "snapshot_id": "AAAAAIDWR059L8czl05j73NL4gLrI/z1",
   "tracks": [
     {
       "added_at": "2025-10-27 20:26:25",
@@ -1275,6 +1275,22 @@
     {
       "added_at": "2025-10-27 20:26:25",
       "album": {
+        "name": "Ritual",
+        "url": "https://open.spotify.com/album/787iiwJUZgZLZzRIZWzNeK"
+      },
+      "artists": [
+        {
+          "name": "The Black Dahlia Murder",
+          "url": "https://open.spotify.com/artist/4xTDPgk4jHCF0qui3dH6BS"
+        }
+      ],
+      "duration_ms": 280973,
+      "name": "A Shrine to Madness",
+      "url": "https://open.spotify.com/track/0VEk1PEMmFPb0dwoAK30sk"
+    },
+    {
+      "added_at": "2025-10-27 20:26:25",
+      "album": {
         "name": "This is Halloween (From \"The Nightmare Before Christmas\")",
         "url": "https://open.spotify.com/album/5C6iWCCQRzsofOnqMsVpGo"
       },
@@ -1295,22 +1311,6 @@
       "duration_ms": 199946,
       "name": "This is Halloween (From \"The Nightmare Before Christmas\")",
       "url": "https://open.spotify.com/track/2R6BwqVhAZOdz0NzUQAEh5"
-    },
-    {
-      "added_at": "2025-10-27 20:26:25",
-      "album": {
-        "name": "Ritual",
-        "url": "https://open.spotify.com/album/787iiwJUZgZLZzRIZWzNeK"
-      },
-      "artists": [
-        {
-          "name": "The Black Dahlia Murder",
-          "url": "https://open.spotify.com/artist/4xTDPgk4jHCF0qui3dH6BS"
-        }
-      ],
-      "duration_ms": 280973,
-      "name": "A Shrine to Madness",
-      "url": "https://open.spotify.com/track/0VEk1PEMmFPb0dwoAK30sk"
     },
     {
       "added_at": "2025-10-27 20:26:25",

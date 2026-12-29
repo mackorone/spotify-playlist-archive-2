@@ -1,12 +1,12 @@
 {
   "description": "Hits, repackaged by Bollywood. Cover - Dhurandhar The Revenge",
-  "num_followers": 292350,
+  "num_followers": 292510,
   "original_name": "Bollywood 2.O",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI8eivSb8UgkET5Sn7gW3zN+tF2e",
+  "snapshot_id": "AAAAAGMdAqc1lFbr4LKSDkGIOz/q12UY",
   "tracks": [
     {
       "added_at": "2026-12-22 12:45:20",
@@ -55,8 +55,8 @@
     {
       "added_at": "2026-12-22 12:45:20",
       "album": {
-        "name": "KING",
-        "url": "https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si"
+        "name": "Daddy Cool - KING Version (From \"KING\")",
+        "url": "https://open.spotify.com/album/1XokkwDBuyzSHwcKNqvAeX"
       },
       "artists": [
         {
@@ -64,29 +64,25 @@
           "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
         },
         {
-          "name": "Nusrat Fateh Ali Khan",
-          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+          "name": "Boney M.",
+          "url": "https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb"
         },
         {
-          "name": "Jyoti Nooran",
-          "url": "https://open.spotify.com/artist/7ezZ4ix4QBrKkvxanGClFB"
+          "name": "Arijit Singh",
+          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
         },
         {
-          "name": "Divya Kumar",
-          "url": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
-        },
-        {
-          "name": "Raja Kumari",
-          "url": "https://open.spotify.com/artist/5cBFMoMgcAt03YL2r0tS25"
+          "name": "Shilpa Rao",
+          "url": "https://open.spotify.com/artist/19LIHDDSHBD5NyYHI3gpzB"
         },
         {
           "name": "Kumaar",
           "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
         }
       ],
-      "duration_ms": 182053,
-      "name": "Phambad",
-      "url": "https://open.spotify.com/track/16Q7a7lVG5fNOc5qNGwGsh"
+      "duration_ms": 200024,
+      "name": "Daddy Cool - KING Version (From \"KING\")",
+      "url": "https://open.spotify.com/track/5sKxTjr1XdLH3CoJHflVC5"
     },
     {
       "added_at": "2026-12-22 12:45:20",
@@ -167,62 +163,6 @@
     {
       "added_at": "2026-12-22 12:45:20",
       "album": {
-        "name": "Bandhu 2.0 (From \"Cocktail 2\")",
-        "url": "https://open.spotify.com/album/5830mF41OEgnX3twGqEzSL"
-      },
-      "artists": [
-        {
-          "name": "Pritam",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
-        },
-        {
-          "name": "Kavita Seth",
-          "url": "https://open.spotify.com/artist/3nQ125TJobosBH446Dsvvv"
-        },
-        {
-          "name": "Neeraj Shridhar",
-          "url": "https://open.spotify.com/artist/3tHD07u1ON4uHxmnT9rwqZ"
-        },
-        {
-          "name": "Irshad Kamil",
-          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
-        }
-      ],
-      "duration_ms": 221777,
-      "name": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "url": "https://open.spotify.com/track/4qnFfsCaMe2Nsg1VfFPxq9"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
-        "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-        "url": "https://open.spotify.com/album/1k6iLkZUwx883YvGNAj0ZP"
-      },
-      "artists": [
-        {
-          "name": "Vikram Montrose",
-          "url": "https://open.spotify.com/artist/0aXLGxJ65wok0y1bVG6flg"
-        },
-        {
-          "name": "Dev Negi",
-          "url": "https://open.spotify.com/artist/4AGic6fJ1gkc8R73iq1rax"
-        },
-        {
-          "name": "Meggha Bali",
-          "url": "https://open.spotify.com/artist/7oGJfQzTX3UMsN098bd5mF"
-        },
-        {
-          "name": "Raamlaxman",
-          "url": "https://open.spotify.com/artist/3NrBdnoJXea3CcD3RKv2iv"
-        }
-      ],
-      "duration_ms": 240457,
-      "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-      "url": "https://open.spotify.com/track/2gTb4vhHu8vFT7PeXrbrA7"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
         "name": "Golmaal 5 Title Track (From \"Golmaal 5\")",
         "url": "https://open.spotify.com/album/3SLL61sC2AP2nJSTvigwWT"
       },
@@ -255,6 +195,86 @@
     {
       "added_at": "2026-12-22 12:45:20",
       "album": {
+        "name": "Bandhu 2.0 (From \"Cocktail 2\")",
+        "url": "https://open.spotify.com/album/5830mF41OEgnX3twGqEzSL"
+      },
+      "artists": [
+        {
+          "name": "Pritam",
+          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+        },
+        {
+          "name": "Kavita Seth",
+          "url": "https://open.spotify.com/artist/3nQ125TJobosBH446Dsvvv"
+        },
+        {
+          "name": "Neeraj Shridhar",
+          "url": "https://open.spotify.com/artist/3tHD07u1ON4uHxmnT9rwqZ"
+        },
+        {
+          "name": "Irshad Kamil",
+          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+        }
+      ],
+      "duration_ms": 221777,
+      "name": "Bandhu 2.0 (From \"Cocktail 2\")",
+      "url": "https://open.spotify.com/track/4qnFfsCaMe2Nsg1VfFPxq9"
+    },
+    {
+      "added_at": "2026-12-22 12:45:20",
+      "album": {
+        "name": "Fanney Khan",
+        "url": "https://open.spotify.com/album/1z7NW9uaQiS8aFlRjoYjPT"
+      },
+      "artists": [
+        {
+          "name": "Sunidhi Chauhan",
+          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+        },
+        {
+          "name": "Divya Kumar",
+          "url": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
+        },
+        {
+          "name": "Amit Trivedi",
+          "url": "https://open.spotify.com/artist/7HCqGPJcQTyGJ2yqntbuyr"
+        }
+      ],
+      "duration_ms": 247381,
+      "name": "Halka Halka",
+      "url": "https://open.spotify.com/track/3DbNXniRprbs23Vlmy4roM"
+    },
+    {
+      "added_at": "2026-12-22 12:45:20",
+      "album": {
+        "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+        "url": "https://open.spotify.com/album/1k6iLkZUwx883YvGNAj0ZP"
+      },
+      "artists": [
+        {
+          "name": "Vikram Montrose",
+          "url": "https://open.spotify.com/artist/0aXLGxJ65wok0y1bVG6flg"
+        },
+        {
+          "name": "Dev Negi",
+          "url": "https://open.spotify.com/artist/4AGic6fJ1gkc8R73iq1rax"
+        },
+        {
+          "name": "Meggha Bali",
+          "url": "https://open.spotify.com/artist/7oGJfQzTX3UMsN098bd5mF"
+        },
+        {
+          "name": "Raamlaxman",
+          "url": "https://open.spotify.com/artist/3NrBdnoJXea3CcD3RKv2iv"
+        }
+      ],
+      "duration_ms": 240457,
+      "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+      "url": "https://open.spotify.com/track/2gTb4vhHu8vFT7PeXrbrA7"
+    },
+    {
+      "added_at": "2026-12-22 12:45:20",
+      "album": {
         "name": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3Strc5WebWKsRXuN4bl6qH"
       },
@@ -275,54 +295,6 @@
       "duration_ms": 188139,
       "name": "Sanson Ki Mala - From \u201cMirzapur The Movie\u201d",
       "url": "https://open.spotify.com/track/3en2lZzcpnsHSFFWDErrll"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
-        "name": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-        "url": "https://open.spotify.com/album/7o9kh02FoXGiC9VgzBXRzL"
-      },
-      "artists": [
-        {
-          "name": "Vishal Mishra",
-          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
-        }
-      ],
-      "duration_ms": 154144,
-      "name": "Janiye 2.0 - From \"Chor Nikal Ke Bhaga 2\"",
-      "url": "https://open.spotify.com/track/198yxZRZ4mMUdlmpQlGQGa"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
-        "name": "Daddy Cool - KING Version (From \"KING\")",
-        "url": "https://open.spotify.com/album/1XokkwDBuyzSHwcKNqvAeX"
-      },
-      "artists": [
-        {
-          "name": "Sachin-Jigar",
-          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
-        },
-        {
-          "name": "Boney M.",
-          "url": "https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb"
-        },
-        {
-          "name": "Arijit Singh",
-          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
-        },
-        {
-          "name": "Shilpa Rao",
-          "url": "https://open.spotify.com/artist/19LIHDDSHBD5NyYHI3gpzB"
-        },
-        {
-          "name": "Kumaar",
-          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
-        }
-      ],
-      "duration_ms": 200024,
-      "name": "Daddy Cool - KING Version (From \"KING\")",
-      "url": "https://open.spotify.com/track/5sKxTjr1XdLH3CoJHflVC5"
     },
     {
       "added_at": "2026-12-22 12:45:20",
@@ -459,6 +431,42 @@
       "duration_ms": 165375,
       "name": "Chunnari Chunnari - Let\u2019s Go! (From \"Hai Jawani Toh Ishq Hona Hai\")",
       "url": "https://open.spotify.com/track/7d4TNquNa91thANgxrD8h2"
+    },
+    {
+      "added_at": "2026-12-22 12:45:20",
+      "album": {
+        "name": "KING",
+        "url": "https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si"
+      },
+      "artists": [
+        {
+          "name": "Sachin-Jigar",
+          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+        },
+        {
+          "name": "Nusrat Fateh Ali Khan",
+          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+        },
+        {
+          "name": "Jyoti Nooran",
+          "url": "https://open.spotify.com/artist/7ezZ4ix4QBrKkvxanGClFB"
+        },
+        {
+          "name": "Divya Kumar",
+          "url": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
+        },
+        {
+          "name": "Raja Kumari",
+          "url": "https://open.spotify.com/artist/5cBFMoMgcAt03YL2r0tS25"
+        },
+        {
+          "name": "Kumaar",
+          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
+        }
+      ],
+      "duration_ms": 182053,
+      "name": "Phambad",
+      "url": "https://open.spotify.com/track/16Q7a7lVG5fNOc5qNGwGsh"
     },
     {
       "added_at": "2026-12-22 12:45:20",
@@ -783,50 +791,6 @@
     {
       "added_at": "2026-12-22 12:45:20",
       "album": {
-        "name": "Ishq Kameena 2.0 (From \"Baby Do Die Do\")",
-        "url": "https://open.spotify.com/album/5bJKlwB9v2RIxk7Qicn7P9"
-      },
-      "artists": [
-        {
-          "name": "Alka Yagnik",
-          "url": "https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz"
-        },
-        {
-          "name": "Lijo George",
-          "url": "https://open.spotify.com/artist/4VS3XraXs2LRsowQnQ7VFh"
-        },
-        {
-          "name": "Anu Malik",
-          "url": "https://open.spotify.com/artist/71hjb5G92mGoKRSAW3Cj00"
-        },
-        {
-          "name": "Dee MC",
-          "url": "https://open.spotify.com/artist/21x3ja7RPjkjLoaJhQmw9C"
-        },
-        {
-          "name": "Sonu Nigam",
-          "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
-        },
-        {
-          "name": "AKASA",
-          "url": "https://open.spotify.com/artist/4mRPyvdSBxARQIFeXXM13s"
-        },
-        {
-          "name": "Sameer Anjaan",
-          "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
-        },
-        {
-          "name": "Mohsin Shaikh",
-          "url": "https://open.spotify.com/artist/1iIb9xv4HoY94O9IJWAFUj"
-        }
-      ],
-      "duration_ms": 188144,
-      "name": "Ishq Kameena 2.0 (From \"Baby Do Die Do\")",
-      "url": "https://open.spotify.com/track/7qi9PyWVq0Rt0eaVdiS8hg"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
         "name": "Dhurandhar",
         "url": "https://open.spotify.com/album/2aWjBAXX37Wxwfw9cbAXSb"
       },
@@ -935,30 +899,6 @@
       "duration_ms": 181911,
       "name": "Chor Bazari Phir Se (From \"Bhool Chuk Maaf\")",
       "url": "https://open.spotify.com/track/00Ydicbcw4f2bp1Yh9SAVG"
-    },
-    {
-      "added_at": "2026-12-22 12:45:20",
-      "album": {
-        "name": "Fanney Khan",
-        "url": "https://open.spotify.com/album/1z7NW9uaQiS8aFlRjoYjPT"
-      },
-      "artists": [
-        {
-          "name": "Sunidhi Chauhan",
-          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
-        },
-        {
-          "name": "Divya Kumar",
-          "url": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
-        },
-        {
-          "name": "Amit Trivedi",
-          "url": "https://open.spotify.com/artist/7HCqGPJcQTyGJ2yqntbuyr"
-        }
-      ],
-      "duration_ms": 247381,
-      "name": "Halka Halka",
-      "url": "https://open.spotify.com/track/3DbNXniRprbs23Vlmy4roM"
     },
     {
       "added_at": "2026-12-22 12:45:20",

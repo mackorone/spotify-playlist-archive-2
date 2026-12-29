@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1601,
+  "num_followers": 1614,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHpN3OiK2YGM2xwweW2AVbdrWZD0+v",
+  "snapshot_id": "AAAHqoKc8911hGF2j2iS31YmYdWr6xOM",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -1211,6 +1211,102 @@
       "duration_ms": 171899,
       "name": "Burn It Down",
       "url": "https://open.spotify.com/track/6jnwTTqu889eNapNZqQP5A"
+    },
+    {
+      "added_at": "2026-12-28 20:04:31",
+      "album": {
+        "name": "The Day That I Died",
+        "url": "https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo"
+      },
+      "artists": [
+        {
+          "name": "Lena Oganesyan",
+          "url": "https://open.spotify.com/artist/0tvBxSpyaBX8ajh3ogu7BO"
+        }
+      ],
+      "duration_ms": 229764,
+      "name": "The Day That I Died",
+      "url": "https://open.spotify.com/track/1ETSCjEOji86GAuzg0USVC"
+    },
+    {
+      "added_at": "2026-12-28 20:29:52",
+      "album": {
+        "name": "Woe Is Me",
+        "url": "https://open.spotify.com/album/4dcAXykHMtw0y8pjsgqnq1"
+      },
+      "artists": [
+        {
+          "name": "Airi's",
+          "url": "https://open.spotify.com/artist/5QJZKOS0azSGPJXoqPcm12"
+        }
+      ],
+      "duration_ms": 285648,
+      "name": "Woe Is Me",
+      "url": "https://open.spotify.com/track/7qqceY3SeIYNMujzaXziOa"
+    },
+    {
+      "added_at": "2026-12-29 00:36:37",
+      "album": {
+        "name": "Summer is Over",
+        "url": "https://open.spotify.com/album/6BrMAdVQZBDjYpzEhDBYJz"
+      },
+      "artists": [
+        {
+          "name": "Mare E Sheehan",
+          "url": "https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW"
+        }
+      ],
+      "duration_ms": 346748,
+      "name": "Summer is Over",
+      "url": "https://open.spotify.com/track/6zhCb7ORzAVxsWY2aQDhTv"
+    },
+    {
+      "added_at": "2026-12-29 00:37:41",
+      "album": {
+        "name": "Open The Door",
+        "url": "https://open.spotify.com/album/5UNLAuQ47JNZZkuA6DRNYS"
+      },
+      "artists": [
+        {
+          "name": "Silverbird",
+          "url": "https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW"
+        }
+      ],
+      "duration_ms": 323047,
+      "name": "Open The Door",
+      "url": "https://open.spotify.com/track/5qr22MeX8dHZ32E96Smt3E"
+    },
+    {
+      "added_at": "2026-12-29 00:50:25",
+      "album": {
+        "name": "Where There's Smoke",
+        "url": "https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0"
+      },
+      "artists": [
+        {
+          "name": "Ashstone",
+          "url": "https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG"
+        }
+      ],
+      "duration_ms": 161904,
+      "name": "No Lessons Learnt",
+      "url": "https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9"
+    },
+    {
+      "added_at": "2026-12-29 00:54:30",
+      "album": {
+        "name": "All Over You",
+        "url": "https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe"
+      },
+      "artists": [
+        {
+          "name": "moberod",
+          "url": "https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd"
+        }
+      ],
+      "duration_ms": 248538,
+      "name": "A Perfect Stranger",
+      "url": "https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis"
     }
   ],
   "unique_name": "Unsigned Rock",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 
 > Songs of faith, hope, and the greatest of these, LOVE.
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,556 likes - 100 songs - 5 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,557 likes - 100 songs - 5 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,8 +28,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 | 18 | [Different Kinda Love](https://open.spotify.com/track/2Nqx0Fafw3AtgU0XSKRt2N) | [Ryan Stevenson](https://open.spotify.com/artist/1rxhmvc4pue9A2fEXnLT97) | [Different Kinda Love](https://open.spotify.com/album/32gsKasYr9PP9ciQsOTR4q) | 3:11 |
 | 19 | [Loves Got a Way](https://open.spotify.com/track/3kL6SvzZTi4vweT6KWy8GH) | [Andrew Ripp](https://open.spotify.com/artist/7oAskcd3mX9ZzxMPFHYqoN) | [Loves Got a Way](https://open.spotify.com/album/0UunxdCwAG58nS7UQp2n2x) | 3:18 |
 | 20 | [Man I Was Made to Be](https://open.spotify.com/track/4fFj0XIZvqJxuE1BsR5Ltd) | [Conner Smith](https://open.spotify.com/artist/0y2FPygoi6LVc75pxCgsMk) | [Man I Was Made to Be](https://open.spotify.com/album/32LxXkyg4zBtxvS7KhnwTf) | 3:43 |
-| 21 | [Forever Until Forever](https://open.spotify.com/track/0Mf4caPiO7DjOEcRgMldfO) | [Cody Towell](https://open.spotify.com/artist/4zY7rbMHMO7gNlZh2Qk7Us) | [Forever Until Forever](https://open.spotify.com/album/01MhOhJqh54tWrqofYfu9Y) | 4:07 |
-| 22 | [Turbulent Skies](https://open.spotify.com/track/42QA59YtaWyuRu3H94SUXY) | [Lauren Daigle](https://open.spotify.com/artist/40LHVA5BTQp9RxHOQ9JPYj) | [Lauren Daigle](https://open.spotify.com/album/2XzIFrXnYFapaT2sNJ1LQQ) | 3:33 |
+| 21 | [Turbulent Skies](https://open.spotify.com/track/42QA59YtaWyuRu3H94SUXY) | [Lauren Daigle](https://open.spotify.com/artist/40LHVA5BTQp9RxHOQ9JPYj) | [Lauren Daigle](https://open.spotify.com/album/2XzIFrXnYFapaT2sNJ1LQQ) | 3:33 |
+| 22 | [Forever Until Forever](https://open.spotify.com/track/0Mf4caPiO7DjOEcRgMldfO) | [Cody Towell](https://open.spotify.com/artist/4zY7rbMHMO7gNlZh2Qk7Us) | [Forever Until Forever](https://open.spotify.com/album/01MhOhJqh54tWrqofYfu9Y) | 4:07 |
 | 23 | [Vulnerable](https://open.spotify.com/track/1BBmpZequI1IykpN0KddLe) | [Elle Limebear](https://open.spotify.com/artist/7MCV4p3QmcYDMTfiE0ZWMD), [Samm Henshaw](https://open.spotify.com/artist/1Q2mS59tFYLm2KGFoCgWN4) | [Vulnerable](https://open.spotify.com/album/37C8CqGiLPZ1gBD7tZjyQU) | 3:32 |
 | 24 | [Rich](https://open.spotify.com/track/7AW0IE4g25VZwzi6FbJ93O) | [Henrik](https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC) | [Rich](https://open.spotify.com/album/5BcnWrFlAMw6xKQTcZsYLd) | 2:17 |
 | 25 | [Love Me Like I Am](https://open.spotify.com/track/1VksnwIqgJrUEIDXVunSzt) | [for KING & COUNTRY](https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC) | [Love Me Like I Am](https://open.spotify.com/album/7gfQHc3E7j48nKf70PBeJR) | 3:04 |
@@ -72,16 +72,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 | 62 | [You Are My Love](https://open.spotify.com/track/2a7DHOlWYlXf9jVkT8LV54) | [Jervis Campbell](https://open.spotify.com/artist/31Bh5G3Q9JzwqPpHDLIQtW) | [You Are My Love](https://open.spotify.com/album/6zfH3FOHE3dDog2yUZRBJx) | 3:23 |
 | 63 | [true love](https://open.spotify.com/track/53NBKYQU6gkojWBCYmJcfT) | [Sarah Nathalié](https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni) | [nine things & true love](https://open.spotify.com/album/0fsCenVJIamz57SgY5b17z) | 2:59 |
 | 64 | [True Love](https://open.spotify.com/track/15sUz7bGOhdxcHa81JPgDf) | [Drakeford](https://open.spotify.com/artist/5M7hCkA0s91a3BqfktxLfK) | [True Love](https://open.spotify.com/album/5Tj0xdWEsfhFfI5rTJ2J8d) | 2:38 |
-| 65 | [The Magic](https://open.spotify.com/track/7oEJPqNQeua9kk37UXQ74c) | [The Gray Havens](https://open.spotify.com/artist/4gzyIFii6fWdCiLsP0bocC) | [The Magic](https://open.spotify.com/album/3KUvXGaYgZqlFzGlq3Y4os) | 3:09 |
+| 65 | [PASSIONATE](https://open.spotify.com/track/1xWNuAcLnTnAxc9eWcdjVA) | [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [PASSIONATE](https://open.spotify.com/album/2clEdPUvgRj9Gqy043PLAj) | 2:32 |
 | 66 | [SHOW ME LOVE AGAIN](https://open.spotify.com/track/0r3fryvorHwYl4pPIJilco) | [Anike](https://open.spotify.com/artist/0GdzQJqgRL5SHp7kXOKba0), [Lee Vasi](https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf), [1K Phew](https://open.spotify.com/artist/6CQGrt3AJ2gx5oMSR0mwbl) | [With Love, Anike](https://open.spotify.com/album/0LHtU4Hcv2OEfW3xaBHX4p) | 3:36 |
-| 67 | [PASSIONATE](https://open.spotify.com/track/1xWNuAcLnTnAxc9eWcdjVA) | [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [PASSIONATE](https://open.spotify.com/album/2clEdPUvgRj9Gqy043PLAj) | 2:32 |
+| 67 | [The Magic](https://open.spotify.com/track/7oEJPqNQeua9kk37UXQ74c) | [The Gray Havens](https://open.spotify.com/artist/4gzyIFii6fWdCiLsP0bocC) | [The Magic](https://open.spotify.com/album/3KUvXGaYgZqlFzGlq3Y4os) | 3:09 |
 | 68 | [Divine Romance \- Wedding Version](https://open.spotify.com/track/4Yt5PN919kn34LcG7G1fLU) | [Brian Nhira](https://open.spotify.com/artist/7D9JzM95gIe11f6L3h1w1L), [Gracie Binion](https://open.spotify.com/artist/0ZDuCmctvivaIwQuHrg48n) | [Divine Romance \(Wedding Version\)](https://open.spotify.com/album/4iu7mcCQ3SehrMlDJlBOML) | 5:24 |
 | 69 | [Cortado](https://open.spotify.com/track/7CN1TLlARavoQZLUBm42xF) | [Dan Bremnes](https://open.spotify.com/artist/235ZVf4thM2FFfyE4ACwB3) | [Cortado](https://open.spotify.com/album/5cO0gKE8gcyAypB1fH7iaq) | 2:40 |
 | 70 | [The One Out The Friendzone \- Kevin Aleksander Remix](https://open.spotify.com/track/25EsAdUP8d3ENGnlKsKcOc) | [Social Club Misfits](https://open.spotify.com/artist/0wnsM0ziqToBwQeEbH0akL), [Tommy Royale](https://open.spotify.com/artist/0gqbW7Uf6BAWiAh5C6jlPs), [Kevin Aleksander](https://open.spotify.com/artist/2i22RHQ7v8dY9xiNtC9ADZ) | [The One Out The Friendzone \(Kevin Aleksander Remix\)](https://open.spotify.com/album/34iEy5I9vJ3BUvYgbs9tiC) | 3:00 |
 | 71 | [Only Time Will Tell](https://open.spotify.com/track/6CsOh6j4ETwA9a5QbeueFf) | [JJ Heller](https://open.spotify.com/artist/7dq8KEwf0kQXJhM79iwcPh) | [Only Time Will Tell](https://open.spotify.com/album/2acvVPamPgjj5OV08LTHtG) | 3:18 |
 | 72 | [fall \(when we fell in love\)](https://open.spotify.com/track/36d1svoAknjikN8IgUXSbD) | [Xander Sallows](https://open.spotify.com/artist/1qkNJ1IgevMh0GG9rMEh8F) | [fall \(when we fell in love\)](https://open.spotify.com/album/10n7mUKnfNJKUWcm6Bu6jm) | 2:37 |
-| 73 | [Forever With You \(Freestyle Session\)](https://open.spotify.com/track/434WFp5IK0hnp2df22hdOv) | [ZOE Music](https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q) | [Forever With You \(Freestyle Session\)](https://open.spotify.com/album/6d3pB44ez3TsJ7ZShjP72R) | 2:03 |
-| 74 | [Forever the Love of My Life](https://open.spotify.com/track/2p6K4Am9Izdgv2t73Kasog) | [Steven Curtis Chapman](https://open.spotify.com/artist/3vcFXwLEUdfWMu7gTQKyot) | [Forever the Love of My Life](https://open.spotify.com/album/4CcwJrmuGoIuKvsBt6HRIq) | 2:51 |
+| 73 | [Forever the Love of My Life](https://open.spotify.com/track/2p6K4Am9Izdgv2t73Kasog) | [Steven Curtis Chapman](https://open.spotify.com/artist/3vcFXwLEUdfWMu7gTQKyot) | [Forever the Love of My Life](https://open.spotify.com/album/4CcwJrmuGoIuKvsBt6HRIq) | 2:51 |
+| 74 | [Forever With You \(Freestyle Session\)](https://open.spotify.com/track/434WFp5IK0hnp2df22hdOv) | [ZOE Music](https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q) | [Forever With You \(Freestyle Session\)](https://open.spotify.com/album/6d3pB44ez3TsJ7ZShjP72R) | 2:03 |
 | 75 | [Always](https://open.spotify.com/track/75SLBVHHOA1nA3h3De0bZx) | [Charles Jenkins](https://open.spotify.com/artist/5h4u0QejAgubhvzjt3KWlO) | [Always](https://open.spotify.com/album/2LeiPPv6ZUAl7JuRLXrHXQ) | 4:02 |
 | 76 | [Here for You](https://open.spotify.com/track/04D4ANfSUYYOZQqYjwt2ae) | [JJ Heller](https://open.spotify.com/artist/7dq8KEwf0kQXJhM79iwcPh) | [Here for You](https://open.spotify.com/album/460gb1Qn7I9OwESRjiXrHl) | 2:32 |
 | 77 | [If It Wasn't You](https://open.spotify.com/track/1a6Se5IcVFKWdqyVayKPRW) | [Airr](https://open.spotify.com/artist/0DLfOrQvWzfwx0DWmSY8dz) | [If It Wasn't You](https://open.spotify.com/album/6Y1mcYfavUoOKSjygq1O4N) | 3:06 |
@@ -97,8 +97,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 | 87 | [Ride or Die](https://open.spotify.com/track/1MDYOI1rPyR0BfrS7E8eMv) | [LOVKN](https://open.spotify.com/artist/2bEFxVGVlzEIEdDAaQZCrc) | [Ride or Die](https://open.spotify.com/album/2jcpIxfkydmBZ0tdF8F7St) | 2:52 |
 | 88 | [Breathe Life](https://open.spotify.com/track/6jYStiz3SkwOHSfBApVxTA) | [Nu Tone](https://open.spotify.com/artist/4FWnJfV0P82pAx3nD0ZarA), [Marie Love](https://open.spotify.com/artist/5K9zbxy7ezNSd4Jj5DUR2h), [Matthew Grant](https://open.spotify.com/artist/1TtBULEnLbpIrXCrpcO4Di) | [Breathe Life](https://open.spotify.com/album/5zy0vbCV0XwCKHUizHAesy) | 3:06 |
 | 89 | [SAFE](https://open.spotify.com/track/2UZf3nuTmbp4hgG3vluLRs) | [Ki Alexis](https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch) | [SAFE](https://open.spotify.com/album/74yE9s61cJjwygLpdW7gQq) | 3:51 |
-| 90 | [Free Fallin](https://open.spotify.com/track/0EWgI9kJgjGOlmfFkvbR2c) | [Marvin Sapp](https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo) | [If I Were an R&B Singer](https://open.spotify.com/album/5Q7MUqwtF2LsoFCU0ZogH2) | 3:19 |
-| 91 | [I Do](https://open.spotify.com/track/23lQIH97ocBAw1cOJmZigq) | [Jordan May](https://open.spotify.com/artist/0lx6baQe1oEBLm8jkDWI8v) | [I Do](https://open.spotify.com/album/3RsemeJwb8I1PebI8Y2tW8) | 3:34 |
+| 90 | [I Do](https://open.spotify.com/track/23lQIH97ocBAw1cOJmZigq) | [Jordan May](https://open.spotify.com/artist/0lx6baQe1oEBLm8jkDWI8v) | [I Do](https://open.spotify.com/album/3RsemeJwb8I1PebI8Y2tW8) | 3:34 |
+| 91 | [Free Fallin](https://open.spotify.com/track/0EWgI9kJgjGOlmfFkvbR2c) | [Marvin Sapp](https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo) | [If I Were an R&B Singer](https://open.spotify.com/album/5Q7MUqwtF2LsoFCU0ZogH2) | 3:19 |
 | 92 | [SURREAL](https://open.spotify.com/track/2aWCddpZS2rHZyXlqpHt4H) | [Phil J.](https://open.spotify.com/artist/5D2KHBBywjO32ifLVWSci9) | [SURREAL](https://open.spotify.com/album/3gEUKNl13U2UbK5kkpPEkf) | 2:54 |
 | 93 | [On This Special Day \(Wedding Song\)](https://open.spotify.com/track/1mwVdUrh672eGb7rxnxgfm) | [Dave Kull](https://open.spotify.com/artist/1oYZ5B6SKUsakDOAjeA1wu) | [Love Songs](https://open.spotify.com/album/5v7DRYCe759w9lZ6zHN2Tt) | 3:05 |
 | 94 | [Wait](https://open.spotify.com/track/3TCpsf91CVlCMEHiOkYG8H) | [Derek Minor](https://open.spotify.com/artist/3fn8lZLy7Q61AXCWWPYC4B) | [Nobody's Perfect](https://open.spotify.com/album/7vT6SPfaNYXMPS26KZETHJ) | 2:31 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 | 99 | [Boo](https://open.spotify.com/track/2VtzylTht013sVNsLS9HVv) | [Bachi](https://open.spotify.com/artist/0UxLIXwTMV2w2a28RJqRAK) | [Boo](https://open.spotify.com/album/10EcjUCmjAYuZwcVrAVAgl) | 2:20 |
 | 100 | [Laughter In The Rain](https://open.spotify.com/track/4iDZKkjeZQEWFigMdMSZMa) | [Gaither Vocal Band](https://open.spotify.com/artist/0pjLiK5qb4Zr0PWRNkdd2o) | [Let Me Be There](https://open.spotify.com/album/6YY0XIec51PuwdYo1Gp5tW) | 3:05 |
 
-Snapshot ID: `AAAAAEZyOIxMQAYTl5/Pj5Z95iik8rWV`
+Snapshot ID: `AAAAAB5Zee2gKfQm7Fc0uVyeby8C2+Rb`

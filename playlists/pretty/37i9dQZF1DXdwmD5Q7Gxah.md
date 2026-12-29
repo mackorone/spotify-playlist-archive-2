@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,185,318 likes - 160 songs - 9 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,185,383 likes - 160 songs - 9 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,17 +15,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 | 5 | [It Is What It Is](https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 4:18 |
 | 6 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
 | 7 | [Not Likely](https://open.spotify.com/track/1eJ2ADk4tZPXpS4cVXoY2k) | [Alana Markel](https://open.spotify.com/artist/6PC5HPcQCXiidE2DKTAwoY) | [Not Likely](https://open.spotify.com/album/4tzPkWNXFukd4VVJgeb32X) | 2:34 |
-| 8 | [CROSSWALK](https://open.spotify.com/track/0C4FuozkM5gh0DL8uvHDpD) | [sierra soldier](https://open.spotify.com/artist/1PDh4WdSUoCqg66v74iDv8) | [CROSSWALK](https://open.spotify.com/album/2FSLwgmn0rnwRinuFzZEZF) | 2:50 |
-| 9 | [mourning dove](https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [mourning dove](https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R) | 3:24 |
-| 10 | [Takin' Advantage of Me](https://open.spotify.com/track/7e0acbavxBxH53dC2wRRsG) | [Sasha Cee](https://open.spotify.com/artist/4vhO32tbkt2HLcENE65OX5) | [Takin' Advantage of Me](https://open.spotify.com/album/16TKOapEY2UXCfVY3Gss6H) | 3:21 |
-| 11 | [the governor’s waltz](https://open.spotify.com/track/2eWD0PuREc4jtTEiIiAv8K) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [lost demos](https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0) | 3:12 |
+| 8 | [hardly here](https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [hardly here](https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc) | 3:14 |
+| 9 | [CROSSWALK](https://open.spotify.com/track/0C4FuozkM5gh0DL8uvHDpD) | [sierra soldier](https://open.spotify.com/artist/1PDh4WdSUoCqg66v74iDv8) | [CROSSWALK](https://open.spotify.com/album/2FSLwgmn0rnwRinuFzZEZF) | 2:50 |
+| 10 | [mourning dove](https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [mourning dove](https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R) | 3:24 |
+| 11 | [Takin' Advantage of Me](https://open.spotify.com/track/7e0acbavxBxH53dC2wRRsG) | [Sasha Cee](https://open.spotify.com/artist/4vhO32tbkt2HLcENE65OX5) | [Takin' Advantage of Me](https://open.spotify.com/album/16TKOapEY2UXCfVY3Gss6H) | 3:21 |
 | 12 | [Today \- 2011 Remaster](https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak) | [The Smashing Pumpkins](https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i) | [Siamese Dream \(Deluxe Edition\)](https://open.spotify.com/album/0bQglEvsHphrS19FGODEGo) | 3:21 |
 | 13 | [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) | [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [FC vs\. KP](https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG) | 2:44 |
-| 14 | [但願人長久](https://open.spotify.com/track/4fOZMijXjFGOkcwS25fpE6) | [Teresa Teng](https://open.spotify.com/artist/3ienC90A5I1X3irDyQoqWZ) | [環球2000超巨星系列\-鄧麗君](https://open.spotify.com/album/5OW6OXv6AEwHcaZnSeCJAM) | 4:03 |
-| 15 | [Are You Happy Now?](https://open.spotify.com/track/5B7XIcS5T76NJZFOHX30Io) | [Michelle Branch](https://open.spotify.com/artist/5rScKX1Sh1U67meeUyTGwk) | [Hotel Paper](https://open.spotify.com/album/5cMMHA3CyA21eRXP1pnm0Z) | 3:50 |
-| 16 | [Mistletoe](https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Mistletoe](https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0) | 3:39 |
-| 17 | [bedroom eyes](https://open.spotify.com/track/0XI04CeMe4ewt0EE3WQeyo) | [horse laugh](https://open.spotify.com/artist/782d2c3U9RvIwEvl4Xxzt8) | [bedroom eyes](https://open.spotify.com/album/4A7ON7gxXCVXFoueP0f8zs) | 2:15 |
-| 18 | [marine](https://open.spotify.com/track/68KYpknCDRpUXPQTn771kE) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:42 |
+| 14 | [marine](https://open.spotify.com/track/68KYpknCDRpUXPQTn771kE) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:42 |
+| 15 | [但願人長久](https://open.spotify.com/track/4fOZMijXjFGOkcwS25fpE6) | [Teresa Teng](https://open.spotify.com/artist/3ienC90A5I1X3irDyQoqWZ) | [環球2000超巨星系列\-鄧麗君](https://open.spotify.com/album/5OW6OXv6AEwHcaZnSeCJAM) | 4:03 |
+| 16 | [Are You Happy Now?](https://open.spotify.com/track/5B7XIcS5T76NJZFOHX30Io) | [Michelle Branch](https://open.spotify.com/artist/5rScKX1Sh1U67meeUyTGwk) | [Hotel Paper](https://open.spotify.com/album/5cMMHA3CyA21eRXP1pnm0Z) | 3:50 |
+| 17 | [the governor’s waltz](https://open.spotify.com/track/2eWD0PuREc4jtTEiIiAv8K) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [lost demos](https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0) | 3:12 |
+| 18 | [bedroom eyes](https://open.spotify.com/track/0XI04CeMe4ewt0EE3WQeyo) | [horse laugh](https://open.spotify.com/artist/782d2c3U9RvIwEvl4Xxzt8) | [bedroom eyes](https://open.spotify.com/album/4A7ON7gxXCVXFoueP0f8zs) | 2:15 |
 | 19 | [lying](https://open.spotify.com/track/6cpFZMtkNZRFSlUyEhOdbI) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [lost demos](https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0) | 2:01 |
 | 20 | [Sure Gets Old](https://open.spotify.com/track/5Vj4GkHCDZBcBoPtBKOPdr) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [Sure Gets Old](https://open.spotify.com/album/368yGCKFGnMeKYDt3ZYIeW) | 2:02 |
 | 21 | [Is This Real?](https://open.spotify.com/track/3y5iS5K4WmAxyef2bcCSAM) | [lisahall](https://open.spotify.com/artist/1aei8PxijKaruwMWAI114u) | [Is This Real?](https://open.spotify.com/album/3euX7CDNamv6pwz6fY1jCd) | 4:53 |
@@ -169,4 +169,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 | 159 | [Eternal Summer](https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [The New Abnormal](https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN) | 6:15 |
 | 160 | [closing day](https://open.spotify.com/track/1KLeZg9uoUd0PxCeJUOm6Q) | [lustr](https://open.spotify.com/artist/58hki6fDZRnymwgCSwmwNY), [Babe Dylan](https://open.spotify.com/artist/0xd16ai4mtpBCnoaAHCw1a) | [closing day](https://open.spotify.com/album/6A5HhjrEuaDOBVzQu7ZwD6) | 2:10 |
 
-Snapshot ID: `AAAAAFoh/+gZ12i0H0rimxjwm/zGOZ0H`
+Snapshot ID: `AAAAAJPON93RRLawHP1oEnCSQZ7SZ/Vc`

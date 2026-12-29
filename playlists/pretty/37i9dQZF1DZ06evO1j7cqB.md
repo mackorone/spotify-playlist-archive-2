@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 11,791 likes - 50 songs - 2 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,793 likes - 50 songs - 2 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,10 +53,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 | 43 | [An Fhìdeag Airgid \(feat\. Gillebride MacMillan\)](https://open.spotify.com/track/1HBRYkdOLAxiP1D06hmqCC) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Gillebrìde Macmillan](https://open.spotify.com/artist/19zK5vFzvXwUb65RRuoIg4), [Raya Yarbrough](https://open.spotify.com/artist/0REVpmwvmt8Mc9rHPJTsV2) | [Outlander: Season 1, Vol\. 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/2tYOFTmwwQydlHFksksO87) | 1:35 |
 | 44 | [Remembering Faye \(From "God of War Ragnarök" Soundtrack\) \(feat\. Eivør\)](https://open.spotify.com/track/4o4b7iMmstPFwnvkuT3Ngy) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Eivør](https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H) | [God of War Ragnarök \(Original Soundtrack\)](https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA) | 2:40 |
 | 45 | [Insurrection in Númenor](https://open.spotify.com/track/7epy2gQm1fEyF7hHMKCKrj) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [The Lord of the Rings: The Rings of Power \(Season 3: Prime Original Series Soundtrack\)](https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea) | 5:12 |
-| 46 | [For Hearth and Home](https://open.spotify.com/track/0aw2UoWCwLexLfbYUAYg2y) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Blood of my Blood \(Season 2 Original Series Soundtrack\)](https://open.spotify.com/album/1MzzczScFfaoZ8G0JQWyMh) | 3:56 |
-| 47 | [Brianna and Roger Theme](https://open.spotify.com/track/7HvFEJxUMSKnfcZVJcRtur) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 4 \(Original Television Soundtrack\)](https://open.spotify.com/album/5txUaOE0Skafk1JBkyzc7V) | 3:24 |
-| 48 | [The Day Will Come](https://open.spotify.com/track/4tjeF7cfcy4q5vN1Yu7IAo) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [The Walking Dead \(Original Television Soundtrack\)](https://open.spotify.com/album/5VDBnlsmkyOlotpdRGn88D) | 2:57 |
+| 46 | [Brianna and Roger Theme](https://open.spotify.com/track/7HvFEJxUMSKnfcZVJcRtur) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 4 \(Original Television Soundtrack\)](https://open.spotify.com/album/5txUaOE0Skafk1JBkyzc7V) | 3:24 |
+| 47 | [For Hearth and Home](https://open.spotify.com/track/0aw2UoWCwLexLfbYUAYg2y) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Blood of my Blood \(Season 2 Original Series Soundtrack\)](https://open.spotify.com/album/1MzzczScFfaoZ8G0JQWyMh) | 3:56 |
+| 48 | [Moch Sa Mhadainn \(feat\. Griogair Labhruidh\)](https://open.spotify.com/track/5XVjOZngVlrBqIQghPpvNb) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Griogair](https://open.spotify.com/artist/0a7CuqmpmugDCpDgIRoqwK) | [Outlander: Season 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/07aDYYURSMys73g1b0u6pU) | 4:35 |
 | 49 | [Nazgnagôl \(feat\. Jens Kidman and Morgan Sorne\)](https://open.spotify.com/track/5tOQjPDTLC6F1Kjy3rM75t) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Jens Kidman](https://open.spotify.com/artist/0iTaLLCMTSi9pO4TE8sZTh), [Morgan Sorne](https://open.spotify.com/artist/2OyHgTrHx5XKFb1oTRpDa3) | [The Lord of the Rings: The Rings of Power \(Season 3: Prime Original Series Soundtrack\)](https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea) | 3:38 |
-| 50 | [Moch Sa Mhadainn \(feat\. Griogair Labhruidh\)](https://open.spotify.com/track/5XVjOZngVlrBqIQghPpvNb) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Griogair](https://open.spotify.com/artist/0a7CuqmpmugDCpDgIRoqwK) | [Outlander: Season 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/07aDYYURSMys73g1b0u6pU) | 4:35 |
+| 50 | [The Summoning \(feat\. Raya Yarbrough\)](https://open.spotify.com/track/1xnNYxFwlKOkZRRrGvc9Xq) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Raya Yarbrough](https://open.spotify.com/artist/0REVpmwvmt8Mc9rHPJTsV2) | [Outlander: Season 1, Vol\. 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/2tYOFTmwwQydlHFksksO87) | 3:21 |
 
-Snapshot ID: `ay8DgAAAAAAKi/4KK/IIENdewl6LqIZ2`
+Snapshot ID: `azBVAAAAAACTup4jZnuvOE0t3o76OonZ`

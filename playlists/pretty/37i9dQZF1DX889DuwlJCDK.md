@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX889DuwlJCDK.md) - [plain]
 
 > 新進気鋭の邦ロックサウンドをひとつのプレイリストに。cover: なきごと
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,498 likes - 100 songs - 6 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,499 likes - 100 songs - 6 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX889DuwlJCDK.md) - [plain]
 | 37 | [泣きぼくろ](https://open.spotify.com/track/3tp97fHO15tZfMX3UZORBN) | [乃紫](https://open.spotify.com/artist/2rUfBClgdqQ4Svcg0A6gIl) | [泣きぼくろ](https://open.spotify.com/album/5OLB0PflGDiANk6yh9Mpxy) | 3:24 |
 | 38 | [トリックスター](https://open.spotify.com/track/3IB0BJE9hybJMOxufysBpu) | [CLAN QUEEN](https://open.spotify.com/artist/7MDWmWGdcgGcxawAnA1FUY) | [トリックスター](https://open.spotify.com/album/2mpJQNIjm5czakxjOb5cIZ) | 2:27 |
 | 39 | [Super shine](https://open.spotify.com/track/4lx1WJXGO3CvrpHaScGOy0) | [クレイジーウォウウォ！！](https://open.spotify.com/artist/7GSqiihDPb6AjoK8lh40fh) | [Super shine](https://open.spotify.com/album/6w4Oanqtit79jEPHPGosSN) | 3:54 |
-| 40 | [声](https://open.spotify.com/track/38cU4PG2LQD6Qz1UbpnTpl) | [yutori](https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0) | [声](https://open.spotify.com/album/6Cy3gstnCNBhwpmqZTqCJT) | 3:00 |
-| 41 | [ニンゲン失格](https://open.spotify.com/track/4ug9QI2ELixkWIebJ7dfYT) | [Dannie May](https://open.spotify.com/artist/1ZUDSRNUUa69sTk4pMiyp7) | [ニンゲン失格](https://open.spotify.com/album/4IwxRULuVBBPNBFDIYsgj1) | 3:11 |
+| 40 | [ニンゲン失格](https://open.spotify.com/track/4ug9QI2ELixkWIebJ7dfYT) | [Dannie May](https://open.spotify.com/artist/1ZUDSRNUUa69sTk4pMiyp7) | [ニンゲン失格](https://open.spotify.com/album/4IwxRULuVBBPNBFDIYsgj1) | 3:11 |
+| 41 | [声](https://open.spotify.com/track/38cU4PG2LQD6Qz1UbpnTpl) | [yutori](https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0) | [声](https://open.spotify.com/album/6Cy3gstnCNBhwpmqZTqCJT) | 3:00 |
 | 42 | [AMANO\-JAKU?](https://open.spotify.com/track/6VJhmMpFarGlye7JgHmGO5) | [RETRORIRON](https://open.spotify.com/artist/47MRpWYlFaneZAlaXrt9bu) | [AMANO\-JAKU?](https://open.spotify.com/album/2x13fvNwgTlaV6vjIH7efT) | 4:24 |
 | 43 | [無花果](https://open.spotify.com/track/0cRQm7cakITTEtdl9FEAYJ) | [CLAN QUEEN](https://open.spotify.com/artist/7MDWmWGdcgGcxawAnA1FUY) | [無花果](https://open.spotify.com/album/28pLgFhi7pTzRKFbdBoXzB) | 3:15 |
 | 44 | [B612](https://open.spotify.com/track/4p6STIdv2VISb6uGqFI1Sp) | [Chevon](https://open.spotify.com/artist/5eOzdoFyAe6ugv5bhf1wQr) | [B612](https://open.spotify.com/album/4T4ITdzwImSVt8rZKygoe1) | 3:54 |
@@ -62,10 +62,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX889DuwlJCDK.md) - [plain]
 | 52 | [SWEET AND SOUR](https://open.spotify.com/track/7as2oLEK0etzCt2d3hXpUD) | [WurtS](https://open.spotify.com/artist/6oued35Hkg7GIEXqVfBrQK) | [SWEET AND SOUR](https://open.spotify.com/album/27qRVeCalrcCi8BQHrSBLm) | 2:59 |
 | 53 | [SATISFY](https://open.spotify.com/track/1v7QtylS70C0DA2zyxLEvV) | [Re:name](https://open.spotify.com/artist/2AX1Mxvl5RSF13svt7n4wa) | [SATISFY](https://open.spotify.com/album/5h85Z1TUWEOqd2hsRDBMDY) | 4:11 |
 | 54 | [夜のトバリ](https://open.spotify.com/track/10a6a4aqSlMjxX0yzmYR46) | [Cloudy](https://open.spotify.com/artist/1ZNbVSp7OXMnTNXJ3MmGUH) | [夜のトバリ](https://open.spotify.com/album/5TdzL1PjsrWjI0VPgOdt8Z) | 3:32 |
-| 55 | [lost child](https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU) | [chilldspot](https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4) | [lost child](https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd) | 3:41 |
-| 56 | [エゴ](https://open.spotify.com/track/40kJCdBL13f2chrKdn8oXP) | [RETRORIRON](https://open.spotify.com/artist/47MRpWYlFaneZAlaXrt9bu) | [エゴ](https://open.spotify.com/album/4vc1Ncw9rr38JhtzAKUrkc) | 4:06 |
-| 57 | [YOROSHIKU!!!](https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp) | [jo0ji](https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk) | [I\-BULL](https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi) | 2:56 |
-| 58 | [猫とスーサイド](https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC) | [Junkie Machine](https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg) | [猫とスーサイド](https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC) | 4:04 |
+| 55 | [エゴ](https://open.spotify.com/track/40kJCdBL13f2chrKdn8oXP) | [RETRORIRON](https://open.spotify.com/artist/47MRpWYlFaneZAlaXrt9bu) | [エゴ](https://open.spotify.com/album/4vc1Ncw9rr38JhtzAKUrkc) | 4:06 |
+| 56 | [lost child](https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU) | [chilldspot](https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4) | [lost child](https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd) | 3:41 |
+| 57 | [猫とスーサイド](https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC) | [Junkie Machine](https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg) | [猫とスーサイド](https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC) | 4:04 |
+| 58 | [YOROSHIKU!!!](https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp) | [jo0ji](https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk) | [I\-BULL](https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi) | 2:56 |
 | 59 | [Greedy!!](https://open.spotify.com/track/5wcuIVeXEFUb8uDIKIr8CA) | [NELKE](https://open.spotify.com/artist/0hLfZOfwBDMejvKITJksrG) | [Greedy!!](https://open.spotify.com/album/4tFQ0Z0lMpqFxDT686LEWy) | 3:37 |
 | 60 | [GAS](https://open.spotify.com/track/6sYnWowrAVvpO7SIW2qXVa) | [CLAN QUEEN](https://open.spotify.com/artist/7MDWmWGdcgGcxawAnA1FUY) | [WARNING!!](https://open.spotify.com/album/21IHsbAl4PmQj391BoOkQq) | 4:47 |
 | 61 | [しあわせの定義](https://open.spotify.com/track/645sb4fKvMlk6jTrreR2oy) | [バチカン市国に愛されたい](https://open.spotify.com/artist/1TEvVC6sabCl9knRndyHKu) | [しあわせの定義](https://open.spotify.com/album/1ivoFMGpUfaSdAjJxAhXxp) | 4:05 |
@@ -94,10 +94,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX889DuwlJCDK.md) - [plain]
 | 84 | [ひらがな](https://open.spotify.com/track/6RgJD1QdbKJe3TIkjrXhnR) | [おとなりにぎんが計画](https://open.spotify.com/artist/2Rr3uZOnxVH4KoAOeu6MWg) | [感情をサボらない](https://open.spotify.com/album/65sTDix4ktQYAST6Ez5iVV) | 5:41 |
 | 85 | [君に会いたくて死にそう](https://open.spotify.com/track/2hpNl3k1IUMK3inbfSzFmQ) | [Centimillimental](https://open.spotify.com/artist/0aRqEPPTtQd3pGuB4tJxVw) | [かなわない、 / 君に会いたくて死にそう](https://open.spotify.com/album/5p1gklZpUPtNGkob9w4G67) | 3:38 |
 | 86 | [Hand in Hand](https://open.spotify.com/track/4MfADFL9ImYAJHOzOxHpJl) | [TRACK15](https://open.spotify.com/artist/2yBeBpGsS9sgRa4rlJldIT) | [Hand in Hand](https://open.spotify.com/album/2WTKHM5iLiFxfhDMfSSKie) | 3:34 |
-| 87 | [Life With You](https://open.spotify.com/track/2e4Fl44zY5wnX7IafDtzHV) | [マルシィ](https://open.spotify.com/artist/7oQ6zxSp4eQjvVkk9rGIDV) | [Life With You](https://open.spotify.com/album/50Gzgpp2JK8tZVYvCzCFlZ) | 3:47 |
-| 88 | [すきになる](https://open.spotify.com/track/0eDvi7H4cgkYldH6Kvg1tX) | [さらば帝国](https://open.spotify.com/artist/5T2tJY3Aot8SKA5K9SYwW7) | [すきになる](https://open.spotify.com/album/3xqFO82nn6BXgBhDZIBRJD) | 2:13 |
-| 89 | [スカート](https://open.spotify.com/track/3Jpu2Q2R3yDTfxIx9017AA) | [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN) | [スカート](https://open.spotify.com/album/1Q5FyWZa1KXdx2gh6Hp43X) | 3:12 |
-| 90 | [ナイスガイ](https://open.spotify.com/track/7vt0Ihx3ny7v1yTTttARNt) | [JIJIM](https://open.spotify.com/artist/19bbi8caiWMuBlqhv6ZOgA) | [ナイスガイ](https://open.spotify.com/album/71UfO8ZStLV5wOQL6IbRpk) | 2:32 |
+| 87 | [スカート](https://open.spotify.com/track/3Jpu2Q2R3yDTfxIx9017AA) | [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN) | [スカート](https://open.spotify.com/album/1Q5FyWZa1KXdx2gh6Hp43X) | 3:12 |
+| 88 | [Life With You](https://open.spotify.com/track/2e4Fl44zY5wnX7IafDtzHV) | [マルシィ](https://open.spotify.com/artist/7oQ6zxSp4eQjvVkk9rGIDV) | [Life With You](https://open.spotify.com/album/50Gzgpp2JK8tZVYvCzCFlZ) | 3:47 |
+| 89 | [ナイスガイ](https://open.spotify.com/track/7vt0Ihx3ny7v1yTTttARNt) | [JIJIM](https://open.spotify.com/artist/19bbi8caiWMuBlqhv6ZOgA) | [ナイスガイ](https://open.spotify.com/album/71UfO8ZStLV5wOQL6IbRpk) | 2:32 |
+| 90 | [すきになる](https://open.spotify.com/track/0eDvi7H4cgkYldH6Kvg1tX) | [さらば帝国](https://open.spotify.com/artist/5T2tJY3Aot8SKA5K9SYwW7) | [すきになる](https://open.spotify.com/album/3xqFO82nn6BXgBhDZIBRJD) | 2:13 |
 | 91 | [届け！](https://open.spotify.com/track/16pdB58b45qS54Q6TVTIdG) | [ねぎ塩豚丼](https://open.spotify.com/artist/6oV6Z93crY9rgbJtOyKE0X) | [kiRoku](https://open.spotify.com/album/7287odJQ7OEyiSFvWQi5Mf) | 3:29 |
 | 92 | [Storm](https://open.spotify.com/track/39b1lskwYk9W0POCnYQufy) | [chilldspot](https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4) | [Storm](https://open.spotify.com/album/47iRBYcv98NUzTP9IIJ2eI) | 4:02 |
 | 93 | [City Lights](https://open.spotify.com/track/5ydJSSgj2A3ccGQvpmMYsw) | [らそんぶる](https://open.spotify.com/artist/7b5qmQwKzZMoSDpRDvpU6j) | [City Lights](https://open.spotify.com/album/3QM7lk1YAI10zJNrv1mfkQ) | 3:18 |
@@ -105,8 +105,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX889DuwlJCDK.md) - [plain]
 | 95 | [Mukougawa](https://open.spotify.com/track/1mfr1MIHnXVquUJVCiRwTT) | [Sezko](https://open.spotify.com/artist/23nBdACF9zHkfIGpuTNshj) | [Mukougawa](https://open.spotify.com/album/4g55kolplN0smLsrahw1SY) | 2:40 |
 | 96 | [花言葉](https://open.spotify.com/track/774RhEeVmvXHB7HF9ZcAeI) | [Broken my toybox](https://open.spotify.com/artist/029Mw3yRazj0XYdWr72c61) | [花言葉](https://open.spotify.com/album/1WrvwqwzqPECWvjBJMRPtq) | 3:48 |
 | 97 | [変身](https://open.spotify.com/track/3uNJ9D0sA2lwpGHmRepL1Z) | [KAMO](https://open.spotify.com/artist/51pdU9QwwwV2DTALhm5r7S) | [変身](https://open.spotify.com/album/1CDH9lLnJZbcQJyoBNKnjH) | 3:15 |
-| 98 | [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/track/5vlKQu7UcXnDTndinUniF5) | [KUZIRA](https://open.spotify.com/artist/3BPlRvUsbJdNM0nM8wqmbV) | [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC) | 3:28 |
-| 99 | [光](https://open.spotify.com/track/2loQacScMV2AD7gsiR4JCk) | [三四少女](https://open.spotify.com/artist/5vvyC8VELrIam8i6hKfyBS) | [光](https://open.spotify.com/album/7164p8emSekXHOtgGC6cxc) | 3:09 |
-| 100 | [ミザール](https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5) | [Gum\-9](https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn) | [ミザール](https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j) | 4:27 |
+| 98 | [ミザール](https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5) | [Gum\-9](https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn) | [ミザール](https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j) | 4:27 |
+| 99 | [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/track/5vlKQu7UcXnDTndinUniF5) | [KUZIRA](https://open.spotify.com/artist/3BPlRvUsbJdNM0nM8wqmbV) | [I Don't Care About Christmas \(Anymore\)](https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC) | 3:28 |
+| 100 | [光](https://open.spotify.com/track/2loQacScMV2AD7gsiR4JCk) | [三四少女](https://open.spotify.com/artist/5vvyC8VELrIam8i6hKfyBS) | [光](https://open.spotify.com/album/7164p8emSekXHOtgGC6cxc) | 3:09 |
 
 Snapshot ID: `AAAAABTLNmRrxbfquJ0hSTz0MPxkwazd`

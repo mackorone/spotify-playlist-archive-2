@@ -1,6 +1,6 @@
 {
   "description": "\u65b0\u9032\u6c17\u92ed\u306e\u90a6\u30ed\u30c3\u30af\u30b5\u30a6\u30f3\u30c9\u3092\u3072\u3068\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002cover: \u306a\u304d\u3054\u3068",
-  "num_followers": 23498,
+  "num_followers": 23499,
   "original_name": "\u9752\u6625\u3068\u4e00\u77ac",
   "owner": {
     "name": "Spotify",
@@ -635,22 +635,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u58f0",
-        "url": "https://open.spotify.com/album/6Cy3gstnCNBhwpmqZTqCJT"
-      },
-      "artists": [
-        {
-          "name": "yutori",
-          "url": "https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0"
-        }
-      ],
-      "duration_ms": 180192,
-      "name": "\u58f0",
-      "url": "https://open.spotify.com/track/38cU4PG2LQD6Qz1UbpnTpl"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u30cb\u30f3\u30b2\u30f3\u5931\u683c",
         "url": "https://open.spotify.com/album/4IwxRULuVBBPNBFDIYsgj1"
       },
@@ -663,6 +647,22 @@
       "duration_ms": 191133,
       "name": "\u30cb\u30f3\u30b2\u30f3\u5931\u683c",
       "url": "https://open.spotify.com/track/4ug9QI2ELixkWIebJ7dfYT"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u58f0",
+        "url": "https://open.spotify.com/album/6Cy3gstnCNBhwpmqZTqCJT"
+      },
+      "artists": [
+        {
+          "name": "yutori",
+          "url": "https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0"
+        }
+      ],
+      "duration_ms": 180192,
+      "name": "\u58f0",
+      "url": "https://open.spotify.com/track/38cU4PG2LQD6Qz1UbpnTpl"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -875,22 +875,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "lost child",
-        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
-      },
-      "artists": [
-        {
-          "name": "chilldspot",
-          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
-        }
-      ],
-      "duration_ms": 221250,
-      "name": "lost child",
-      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u30a8\u30b4",
         "url": "https://open.spotify.com/album/4vc1Ncw9rr38JhtzAKUrkc"
       },
@@ -907,18 +891,18 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "I-BULL",
-        "url": "https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi"
+        "name": "lost child",
+        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
       },
       "artists": [
         {
-          "name": "jo0ji",
-          "url": "https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk"
+          "name": "chilldspot",
+          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
         }
       ],
-      "duration_ms": 176386,
-      "name": "YOROSHIKU!!!",
-      "url": "https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp"
+      "duration_ms": 221250,
+      "name": "lost child",
+      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -935,6 +919,22 @@
       "duration_ms": 244714,
       "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
       "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "I-BULL",
+        "url": "https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi"
+      },
+      "artists": [
+        {
+          "name": "jo0ji",
+          "url": "https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk"
+        }
+      ],
+      "duration_ms": 176386,
+      "name": "YOROSHIKU!!!",
+      "url": "https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1387,38 +1387,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "Life With You",
-        "url": "https://open.spotify.com/album/50Gzgpp2JK8tZVYvCzCFlZ"
-      },
-      "artists": [
-        {
-          "name": "\u30de\u30eb\u30b7\u30a3",
-          "url": "https://open.spotify.com/artist/7oQ6zxSp4eQjvVkk9rGIDV"
-        }
-      ],
-      "duration_ms": 227546,
-      "name": "Life With You",
-      "url": "https://open.spotify.com/track/2e4Fl44zY5wnX7IafDtzHV"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
-        "name": "\u3059\u304d\u306b\u306a\u308b",
-        "url": "https://open.spotify.com/album/3xqFO82nn6BXgBhDZIBRJD"
-      },
-      "artists": [
-        {
-          "name": "\u3055\u3089\u3070\u5e1d\u56fd",
-          "url": "https://open.spotify.com/artist/5T2tJY3Aot8SKA5K9SYwW7"
-        }
-      ],
-      "duration_ms": 133462,
-      "name": "\u3059\u304d\u306b\u306a\u308b",
-      "url": "https://open.spotify.com/track/0eDvi7H4cgkYldH6Kvg1tX"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u30b9\u30ab\u30fc\u30c8",
         "url": "https://open.spotify.com/album/1Q5FyWZa1KXdx2gh6Hp43X"
       },
@@ -1435,6 +1403,22 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
+        "name": "Life With You",
+        "url": "https://open.spotify.com/album/50Gzgpp2JK8tZVYvCzCFlZ"
+      },
+      "artists": [
+        {
+          "name": "\u30de\u30eb\u30b7\u30a3",
+          "url": "https://open.spotify.com/artist/7oQ6zxSp4eQjvVkk9rGIDV"
+        }
+      ],
+      "duration_ms": 227546,
+      "name": "Life With You",
+      "url": "https://open.spotify.com/track/2e4Fl44zY5wnX7IafDtzHV"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
         "name": "\u30ca\u30a4\u30b9\u30ac\u30a4",
         "url": "https://open.spotify.com/album/71UfO8ZStLV5wOQL6IbRpk"
       },
@@ -1447,6 +1431,22 @@
       "duration_ms": 152365,
       "name": "\u30ca\u30a4\u30b9\u30ac\u30a4",
       "url": "https://open.spotify.com/track/7vt0Ihx3ny7v1yTTttARNt"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u3059\u304d\u306b\u306a\u308b",
+        "url": "https://open.spotify.com/album/3xqFO82nn6BXgBhDZIBRJD"
+      },
+      "artists": [
+        {
+          "name": "\u3055\u3089\u3070\u5e1d\u56fd",
+          "url": "https://open.spotify.com/artist/5T2tJY3Aot8SKA5K9SYwW7"
+        }
+      ],
+      "duration_ms": 133462,
+      "name": "\u3059\u304d\u306b\u306a\u308b",
+      "url": "https://open.spotify.com/track/0eDvi7H4cgkYldH6Kvg1tX"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1563,6 +1563,22 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
+        "name": "\u30df\u30b6\u30fc\u30eb",
+        "url": "https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j"
+      },
+      "artists": [
+        {
+          "name": "Gum-9",
+          "url": "https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn"
+        }
+      ],
+      "duration_ms": 267808,
+      "name": "\u30df\u30b6\u30fc\u30eb",
+      "url": "https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
         "name": "I Don't Care About Christmas (Anymore)",
         "url": "https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC"
       },
@@ -1591,22 +1607,6 @@
       "duration_ms": 189600,
       "name": "\u5149",
       "url": "https://open.spotify.com/track/2loQacScMV2AD7gsiR4JCk"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
-        "name": "\u30df\u30b6\u30fc\u30eb",
-        "url": "https://open.spotify.com/album/2D5NuSYcePmtTJlmgGsc5j"
-      },
-      "artists": [
-        {
-          "name": "Gum-9",
-          "url": "https://open.spotify.com/artist/1YSj6FRViBXAzCzoKKaoGn"
-        }
-      ],
-      "duration_ms": 267808,
-      "name": "\u30df\u30b6\u30fc\u30eb",
-      "url": "https://open.spotify.com/track/1rJRjNfcr5CQB6QFW9hcL5"
     }
   ],
   "unique_name": "\u9752\u6625\u3068\u4e00\u77ac",

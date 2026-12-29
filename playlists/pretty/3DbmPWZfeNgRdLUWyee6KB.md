@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,350 likes - 181 songs - 10 hr 54 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,350 likes - 185 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -189,5 +189,9 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 179 | [Wieder klein](https://open.spotify.com/track/3l1RV9Vb2bqk5SLlYozid2) | [DJ Ku\_shi](https://open.spotify.com/artist/1m1Gk4KnJpaZgZuoYo5p60) | [Wieder klein](https://open.spotify.com/album/5UtmpPVtDNiglNO30WgvBE) | 3:18 |
 | 180 | [Resurrection](https://open.spotify.com/track/30MIExzeIEg9qO0qctaVc6) | [Gabri\-Chily](https://open.spotify.com/artist/3vyUjKsXYCureiYWGU3u8k) | [Resurrection](https://open.spotify.com/album/4lB1KoH3ibE5kNSowTWazJ) | 4:04 |
 | 181 | [Gli sbranati](https://open.spotify.com/track/3tnLdxQ8oou8ghXcADnQEr) | [VonDatty](https://open.spotify.com/artist/7uY2pBXQqjFoIoFRMdsB4I) | [Gli sbranati](https://open.spotify.com/album/6wV78NKLPQePX1tABeBiqi) | 4:56 |
+| 182 | [Fucked](https://open.spotify.com/track/2pUa5HdVBe9j8GqgpysqN9) | [Raven Note](https://open.spotify.com/artist/1NRJEUIwnBQBbxRGei4NOi) | [Fucked](https://open.spotify.com/album/3wy0IsJiFLfE5eHVPbbPWq) | 4:11 |
+| 183 | [I think I Like You](https://open.spotify.com/track/41UuAHFRC4c9mzOzWAgmTs) | [MIGYO](https://open.spotify.com/artist/6MMlmK7TkMzkyMfWXoIkFS) | [NONOL VOL 86\. MIGYO ‘ I think I Like You ’](https://open.spotify.com/album/5WBzUMqfeOX9q4VfMXR2n6) | 3:52 |
+| 184 | [빈칸](https://open.spotify.com/track/0BeTCe6eHEKjHTRjdI0naS) | [조군](https://open.spotify.com/artist/6psqRa2muDUV0lOpvpFXXl) | [빈칸](https://open.spotify.com/album/50vJ8d2vSJB1xUV015gGHW) | 3:17 |
+| 185 | [Jab Tootta Hai Dil](https://open.spotify.com/track/6AjDXhmX3jtMysqO8l13RG) | [Shoonya Vibes](https://open.spotify.com/artist/0zmYJou0egLKPqoMrJHgBJ) | [Jab Tootta Hai Dil](https://open.spotify.com/album/7jj11Bf1nHOPfO2uP7Kf5d) | 1:56 |
 
-Snapshot ID: `AAAapbNGcgQkAQmmlo1i5kjcsGg3FHN3`
+Snapshot ID: `AAAaqf8riK1TsVK8THBjGMz2C0N7Z13Y`

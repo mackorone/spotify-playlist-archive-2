@@ -7273,6 +7273,24 @@
     },
     {
       "album": {
+        "name": "cool mf !",
+        "url": "https://open.spotify.com/album/0Ll4TkmvSzKWihtDWzCR1z"
+      },
+      "artists": [
+        {
+          "name": "Leafboy",
+          "url": "https://open.spotify.com/artist/755Ifa3ySXmYaeMumgLS55"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152967,
+      "name": "cool mf !",
+      "url": "https://open.spotify.com/track/7bmk72vhwBwh7WIFLfNEc9"
+    },
+    {
+      "album": {
         "name": "Dance Vault Mixes - Copacabana (At The Copa)",
         "url": "https://open.spotify.com/album/52Ho5XgGwrNrPARqqXhJ5P"
       },
@@ -14738,7 +14756,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 176486,
       "name": "Hi My Love",
       "url": "https://open.spotify.com/track/5ZHRKtrosRwOzUHv7WmyGK"
@@ -30082,7 +30100,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 167630,
       "name": "Santa Mouse",
       "url": "https://open.spotify.com/track/0lZUswRofcxSHpKfs2j3vZ"
@@ -36318,6 +36336,24 @@
       "duration_ms": 203894,
       "name": "TOO MUCH",
       "url": "https://open.spotify.com/track/0rKWJnmo6Q0ovoPOLoLm0t"
+    },
+    {
+      "album": {
+        "name": "Too Much to Ask (from the Netflix Film by Skydance Animation \"Ray Gunn\")",
+        "url": "https://open.spotify.com/album/0B5zmqB0RnBOSGHbrIKEzY"
+      },
+      "artists": [
+        {
+          "name": "Scarlett Johansson",
+          "url": "https://open.spotify.com/artist/2KAaJOwfu8n93byx6YPRPa"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240422,
+      "name": "Too Much to Ask (from the Netflix Film by Skydance Animation \"Ray Gunn\")",
+      "url": "https://open.spotify.com/track/2ZcihYAHPD8Y9y3z3Auqfq"
     },
     {
       "album": {

@@ -1593,6 +1593,24 @@
     },
     {
       "album": {
+        "name": "Going On A Date",
+        "url": "https://open.spotify.com/album/0oGLfwIncmSRR4OM0zMuFq"
+      },
+      "artists": [
+        {
+          "name": "Ninja Sex Party",
+          "url": "https://open.spotify.com/artist/3jsyANBBy6gOZUSQhiGclx"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173156,
+      "name": "Going On A Date",
+      "url": "https://open.spotify.com/track/2gmaQ4lJVRzfMvPQlJXEGv"
+    },
+    {
+      "album": {
         "name": "Worlds",
         "url": "https://open.spotify.com/album/7AJPV0L05IyIBid97AvwVD"
       },

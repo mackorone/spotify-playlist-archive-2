@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-169 songs - 8 hr 45 min
+170 songs - 8 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [Billetes Verdes \- Live](https://open.spotify.com/track/496qqEB2xvMZWf2paWmzTO) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Billetes Verdes \(Live\)](https://open.spotify.com/album/3AsUuUspzDF9ZEUnkPjVw2) | 1:59 | 2025-04-29 | 2026-08-15 |
 | [Bodega de Cartón](https://open.spotify.com/track/1341aVsl7J8XE7vMohTvZF) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:12 | 2026-12-06 | 2026-12-07 |
 | [Boleto Arrugado](https://open.spotify.com/track/7MXW4dW3kScs9YNT3ESjf9) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:37 | 2026-12-07 |  |
+| [Camiones Bajo la Lluvia](https://open.spotify.com/track/5AttOjm65G7zn6Z33IX3Vg) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:11 | 2026-12-29 |  |
 | [Cemento y Madrugada](https://open.spotify.com/track/4q019SxyXdA9s9xl7H6LDt) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:14 | 2026-12-08 | 2026-12-19 |
 | [CHARTiANDO](https://open.spotify.com/track/5FQku4nE0zRYSg2tnPo4XW) | [Latinnites Music](https://open.spotify.com/artist/0c0Yh1P4gMYmDwebhyzIDv), [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Diamond la Mafia](https://open.spotify.com/artist/5rlinmh5Y0p4zfMY5qngpX) | [CHARTiANDO](https://open.spotify.com/album/5oQb5xuVZSmrgRfCR0v1G7) | 2:52 | 2025-05-07 | 2025-06-12 |
 | [CHARTiANDO](https://open.spotify.com/track/6nl1So5HXqWRuNwBrjafow) | [Latinnites Music](https://open.spotify.com/artist/0c0Yh1P4gMYmDwebhyzIDv), [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Diamond la Mafia](https://open.spotify.com/artist/5rlinmh5Y0p4zfMY5qngpX) | [CHARTiANDO](https://open.spotify.com/album/0vriCqEMGkaIbDamRDi7MG) | 2:52 | 2025-06-12 |  |
@@ -47,7 +48,7 @@
 | [Después de la Tormenta](https://open.spotify.com/track/12SQpnN1B37begYT3P3XDk) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:13 | 2026-12-07 | 2026-12-22 |
 | [El Callejón de las Bicicletas](https://open.spotify.com/track/0LFtvd7pAsKA3u2DVftwGP) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:16 | 2026-12-06 | 2026-12-07 |
 | [El Cuarto de los Medidores](https://open.spotify.com/track/3RpBVqCtEdHIyogkZeBzMB) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:27 | 2026-12-07 | 2026-12-22 |
-| [El Hombre del Chaleco Naranja](https://open.spotify.com/track/5XeuI2QcipKXVydXuQxzG2) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:11 | 2026-12-07 |  |
+| [El Hombre del Chaleco Naranja](https://open.spotify.com/track/5XeuI2QcipKXVydXuQxzG2) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:11 | 2026-12-07 | 2026-12-29 |
 | [El Puto Amo](https://open.spotify.com/track/2cE8NFkwGrPBUwChlpkqaG) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [El Puto Amo](https://open.spotify.com/album/2Kz1M3efVHHJ9f4azQ14zA) | 2:06 | 2025-04-08 |  |
 | [El Puto Amo](https://open.spotify.com/track/1WLIqSVfUhrcgguFW7fgLp) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [DJ 22](https://open.spotify.com/artist/34awN2WoMVzgNPPjD1UgNT) | [El Puto Amo](https://open.spotify.com/album/1xMFZBrLV4pHPRg9c035ig) | 2:06 | 2024-10-08 | 2025-04-08 |
 | [El Puto Amo](https://open.spotify.com/track/2hviRulzUw0GzrMUmNsYcx) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Kuv507](https://open.spotify.com/artist/0kwa5ELbi8xm7vbwywoLtg), [Latinnites Music](https://open.spotify.com/artist/0c0Yh1P4gMYmDwebhyzIDv), [DJ 22](https://open.spotify.com/artist/34awN2WoMVzgNPPjD1UgNT) | [El Puto Amo](https://open.spotify.com/album/4ngKdCMeTk0YiwvN0AF73F) | 2:06 | 2024-06-19 | 2024-10-08 |

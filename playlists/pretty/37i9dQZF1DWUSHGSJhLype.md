@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUSHGSJhLype.md) - [plain](/playlists/plain/37i9dQZF1DWUSHGSJhLype) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWUSHGSJhLype)
 
-### [Puro Suco do Brasil](https://open.spotify.com/playlist/37i9dQZF1DWUSHGSJhLype)
+### [Puro Suco do Verão](https://open.spotify.com/playlist/37i9dQZF1DWUSHGSJhLype)
 
 > aqui tem feijoada hot dog com purê sushi moqueca açaí cm peixe frito mta coisa / Foto: LUDMILLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 766,781 likes - 59 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 766,793 likes - 59 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,8 +39,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUSHGSJhLype.md) - [plain]
 | 29 | [Clima de Verão \- Ao Vivo](https://open.spotify.com/track/7i6IRw4aYlAYou5aUgaD7P) | [Henry Freitas](https://open.spotify.com/artist/6wduHvHCH5QZtWs6ULilDM) | [Terapia de Verão 4.0 \(Ao Vivo\)](https://open.spotify.com/album/2iIscghO2BHoIzGRfgpXnQ) | 1:48 |
 | 30 | [Jejum de Amor / Caixa Postal / Vida Vazia \- Ao Vivo](https://open.spotify.com/track/2je7f5dovpUabOqTSfyD5V) | [Grupo Menos É Mais](https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi) | [Churrasquinho 3 \(Ao Vivo\)](https://open.spotify.com/album/4o4fRzbvBpmoiSpkr68mmC) | 5:11 |
 | 31 | [Primeiro Eu \- Ao Vivo](https://open.spotify.com/track/1k4bRloLYGUwotE4HU7Ktv) | [Léo Foguete](https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08) | [Primeiro Eu \(Ao Vivo\)](https://open.spotify.com/album/3GhlmZe2NZdVEVEsaxSInl) | 2:05 |
-| 32 | [Na Imaginação](https://open.spotify.com/track/1sWx8hqMdjT3Gc7F9BSbUY) | [Eric Land](https://open.spotify.com/artist/007FXgr0jLBJxhPJjacXQH), [Mc Livinho](https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3), [DJ TOPO](https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP) | [Na Imaginação](https://open.spotify.com/album/6AXA2rbQCaAJfCcqgYPHcE) | 1:54 |
-| 33 | [Quase Foi \- Ao Vivo](https://open.spotify.com/track/5EibUIcUpw6CnkSk2sVFns) | [Netto Brito](https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU), [Kamisa 10](https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs) | [Ilha do Arrocha \(Ao Vivo\)](https://open.spotify.com/album/4pwSZHx7ecBtj2vDuL9OuI) | 2:22 |
+| 32 | [Quase Foi \- Ao Vivo](https://open.spotify.com/track/5EibUIcUpw6CnkSk2sVFns) | [Netto Brito](https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU), [Kamisa 10](https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs) | [Ilha do Arrocha \(Ao Vivo\)](https://open.spotify.com/album/4pwSZHx7ecBtj2vDuL9OuI) | 2:22 |
+| 33 | [Na Imaginação](https://open.spotify.com/track/1sWx8hqMdjT3Gc7F9BSbUY) | [Eric Land](https://open.spotify.com/artist/007FXgr0jLBJxhPJjacXQH), [Mc Livinho](https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3), [DJ TOPO](https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP) | [Na Imaginação](https://open.spotify.com/album/6AXA2rbQCaAJfCcqgYPHcE) | 1:54 |
 | 34 | [Hipnotiza](https://open.spotify.com/track/55PclCORPD6GpFEUva4MOX) | [Diggo](https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu), [Léo Santana](https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR) | [Hipnotiza](https://open.spotify.com/album/5STRX5pctUIuJJZ4eVFSNS) | 2:04 |
 | 35 | [Pela Última Vez \- Ao Vivo](https://open.spotify.com/track/4bxyHku6rNffRealVxu30p) | [Grupo Menos É Mais](https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi), [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT) | [Pela Última Vez \(Ao Vivo\)](https://open.spotify.com/album/5QVFS3TZhg8te5X8Eq20zV) | 2:42 |
 | 36 | [Última Noite \- Solo](https://open.spotify.com/track/2Doe6AaIpyDy4JvFTsxSDn) | [Léo Foguete](https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08), [Acertei](https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H) | [Última Noite \(Solo\)](https://open.spotify.com/album/1kvxwru59TxOAvrRUIPTG5) | 2:34 |
@@ -68,4 +68,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUSHGSJhLype.md) - [plain]
 | 58 | [Biquini de Crochê \- Ao Vivo](https://open.spotify.com/track/1eAlbcVnD9Eld8KOgccocD) | [Matheus Fernandes](https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c), [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT) | [Biquini de Crochê \(Ao Vivo\)](https://open.spotify.com/album/2EK55FfUlkMsuYBFxEwV1x) | 2:22 |
 | 59 | [Ousadia](https://open.spotify.com/track/1UNezHIcQAseXvNm4oj7F1) | [Japãozin](https://open.spotify.com/artist/7bDY7ck0pXuKESZtEt1X5d), [Ramon no Beat](https://open.spotify.com/artist/6QgjsRpJsdeFhDV5SG42Vu), [Ronaldinho Gaúcho](https://open.spotify.com/artist/5AJWGh9NGtTwzTCVq7zFbe), [Tu Musica](https://open.spotify.com/artist/32d1598Me1o3dH5vJriexa) | [Verão com R10](https://open.spotify.com/album/5zFAjygtZpsNZQdgDMdhW9) | 2:33 |
 
-Snapshot ID: `AAAAAB/YL3bqgO52IhO0MbECYfmiBVmG`
+Snapshot ID: `AAAAAI2WBMo8heqAOzA74gu5DPYr03SA`

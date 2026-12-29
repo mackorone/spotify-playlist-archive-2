@@ -2053,6 +2053,24 @@
     },
     {
       "album": {
+        "name": "STRAWBERRY CREAM",
+        "url": "https://open.spotify.com/album/3hIZvRYc7PrSRf6REsC8qg"
+      },
+      "artists": [
+        {
+          "name": "Vlads",
+          "url": "https://open.spotify.com/artist/25yl7NIlTYP3f3p2R6mG0R"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117949,
+      "name": "STRAWBERRY CREAM",
+      "url": "https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU"
+    },
+    {
+      "album": {
         "name": "Suerte",
         "url": "https://open.spotify.com/album/0BX5xTASG4jk84rbv4Y1Pr"
       },

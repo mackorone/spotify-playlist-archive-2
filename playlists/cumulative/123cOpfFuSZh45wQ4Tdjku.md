@@ -4,7 +4,7 @@
 
 > mostly furry
 
-622 songs - 1 day 7 hr 16 min
+623 songs - 1 day 7 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -77,6 +77,7 @@
 | [calling for me](https://open.spotify.com/track/0Lw1s61I2yeWo1m8JKcGVz) | [Rebzyyx](https://open.spotify.com/artist/6FfFBKjNgYYhHBiot04z1I) | [calling for me](https://open.spotify.com/album/1ml5QYCSD3DQ2cejb6Yanj) | 1:35 | 2026-07-17 |  |
 | [CAN'T STOP](https://open.spotify.com/track/2TMC4JYz0pD8nJlm65IBKN) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [CAN'T STOP](https://open.spotify.com/album/2FElMr0pH6TSfOt1g78IjT) | 2:58 | 2026-09-30 |  |
 | [Candlelight](https://open.spotify.com/track/4rYjeNrjGCXRLpMcLmFZOY) | [Bardic](https://open.spotify.com/artist/5G4QNDP33DfiOnwft13JtB) | [Candlelight](https://open.spotify.com/album/2XvwA3Qv4G9Rx58TZUlhHz) | 2:48 | 2023-12-07 |  |
+| [Caramelldansen](https://open.spotify.com/track/7MwwPyZJ7UKFROj2oVnH6R) | [Caramella Girls](https://open.spotify.com/artist/73r19TWxqEnnFf6O1u1e92) | [Supergott \(Speedy Mixes\)](https://open.spotify.com/album/5zvb76rGpvP8oDE2n3tytx) | 2:55 | 2026-12-29 |  |
 | [Cat Chase](https://open.spotify.com/track/042ImWHeDEIWwx9ZEBQSF6) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 0:19 | 2024-12-24 |  |
 | [Catdelions IIS](https://open.spotify.com/track/6TROIvKbmnmfIZhuN2v3Vj) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh), [Artifyber](https://open.spotify.com/artist/41B16M5LFJKcwUW3L75PVh) | [Catdelions IIS](https://open.spotify.com/album/1QX1Z2oES9tANgs5iE5sq6) | 2:52 | 2026-08-07 |  |
 | [Cats In Pink](https://open.spotify.com/track/1aseoGehQTvL6vnOqfAmTr) | [Studi01](https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3), [CrescentIsCat](https://open.spotify.com/artist/2INmFI2oKynS6EbQED1AAd) | [Our Summer Dreams](https://open.spotify.com/album/1lBRF308MyR8tggVA9Qw6M) | 2:39 | 2026-08-05 |  |

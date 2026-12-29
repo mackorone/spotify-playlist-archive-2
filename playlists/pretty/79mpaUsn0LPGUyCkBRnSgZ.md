@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 832 songs - 2 day 5 hr 45 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 835 songs - 2 day 5 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -840,5 +840,8 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 830 | [At Seventeen // werewolf with impulsive borderline personality disorder cracks logic to produce @ the instrument store // mUsIc\_wIlL\_Be\_mY\_PrOfEsSiOn](https://open.spotify.com/track/0IEz1XnqrToyvQ3tRAmoPz) | [friends&](https://open.spotify.com/artist/4KOymwZptTkgXMSg0veycG) | [folx \(abridged\)](https://open.spotify.com/album/5IppWFUBLgU8yaFNY8T9yS) | 2:20 |
 | 831 | [Rowan and Gabriella Present: The Femcels ft\. Explosions](https://open.spotify.com/track/5BdLC7rx26tXy53glMuVNv) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [I Have To Get Hotter](https://open.spotify.com/album/7EA0BJIxzjox8bBpMXSvqF) | 0:40 |
 | 832 | [Airforce](https://open.spotify.com/track/2IYmPvpzbZ18yNSajBHStB) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [The Velvet Underground & Rowan](https://open.spotify.com/album/49DyveBbRwP91OrmnVosdf) | 1:59 |
+| 833 | [09](https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3) | [Doja Cat](https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5) | [GIRLJUNK MIXTAPE](https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd) | 2:35 |
+| 834 | [Am I Awake, Man?](https://open.spotify.com/track/37dMwLYIlT6u2GG0rr6jmA) | [Cat Mountain](https://open.spotify.com/artist/6omjSTF161xrWCodW1OLGY) | [House for the Ready](https://open.spotify.com/album/1Idrjh2N9qtHEJwhgD5cfG) | 3:15 |
+| 835 | [Black Box](https://open.spotify.com/track/45c2puZgmaC23MaKgeHda2) | [Automatic](https://open.spotify.com/artist/3uX1tstdmFJyxW9b5mSNlU) | [Is It Now?](https://open.spotify.com/album/2jliA7qOg03hZjRqumKssq) | 4:05 |
 
-Snapshot ID: `AAAKMZefG/ModHHwsXzwaQxKa7kFCVww`
+Snapshot ID: `AAAKNZneRJlQjDJpoCiMabnnusvKXZYB`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 
 > Music from “A3!”, Japan’s top anime style mobile games.©Liber Entertainment Inc\. All Rights Reserved.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,857 likes - 50 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,859 likes - 50 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,8 +37,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 | 27 | [夏って☆パリパリ!](https://open.spotify.com/track/1fUqgxAGojE1ujirUKbNnW) | [Summer Troupe](https://open.spotify.com/artist/7wLIjyiaTCF6Cl72GzZuKk) | [A3! VIVID SUMMER EP](https://open.spotify.com/album/4HKVLKLzSJ6JYik9Bw8b5j) | 3:50 |
 | 28 | [Spring has come!](https://open.spotify.com/track/2RRBQEw3laesyrXApTgWnV) | [春組](https://open.spotify.com/artist/7iRNvnpkgbo91eiIabx1aJ), [佐久間咲也\(CV:酒井広大\)](https://open.spotify.com/artist/6rPornlr337BSL4cfY3dTC), [茅ヶ崎至\(CV:浅沼晋太郎\)](https://open.spotify.com/artist/1bspajJhduKH7NOdfQPaRE), [シトロン\(CV:五十嵐雅\)](https://open.spotify.com/artist/0pU543iZpOQwuwXK19t3SX), [碓氷真澄\(CV:白井悠介\)](https://open.spotify.com/artist/70038mflhvWOF3fhpXCFBf), [皆木綴\(CV:西山宏太朗\)](https://open.spotify.com/artist/5cstQE5eMNhvkVsJmOJz3N) | [A3! First SPRING EP](https://open.spotify.com/album/3cucE119BiMAbKSLh0DE1M) | 4:18 |
 | 29 | [UNMASK](https://open.spotify.com/track/0CxxlKX5LEiMCWAoeaWOmY) | [クリス\[月岡紬\(CV:田丸篤志\)\]](https://open.spotify.com/artist/0qlkTWpx1ivSasGIPeEsD5), [ファントム\[ガイ\(CV:日野聡\)\]](https://open.spotify.com/artist/48WdEWBpzmX5LEMulJobvm) | [A3! VIVID WINTER EP](https://open.spotify.com/album/5kbcl1xM717EyFyXNiFhb5) | 5:02 |
-| 30 | [SEEDS](https://open.spotify.com/track/6vrucKEjf6fvdJIZ5b8u13) | [卯木千景\(CV:羽多野渉\)](https://open.spotify.com/artist/2q1iYBonWHVaAKjA7RgzYO) | [A3! SUNNY SPRING EP](https://open.spotify.com/album/7MSradvQRYj5JgmZ78h96e) | 4:14 |
-| 31 | [嘘つきは魔法のはじまり](https://open.spotify.com/track/7Lhy1ymBdiPwAquSf6pn05) | [オズワルド \[卯木千景 \(CV: 羽多野渉\)\]](https://open.spotify.com/artist/5OX5gf7ZcZ4jZUMaNO9bCI), [リック\[佐久間咲也 \(CV: 酒井広大\)\]](https://open.spotify.com/artist/37PJ0FdW8NE0Muyx8zY1Cp) | [A3! VIVID SPRING EP](https://open.spotify.com/album/4c25HmOFJqSRpmD9sBbKJC) | 3:56 |
+| 30 | [嘘つきは魔法のはじまり](https://open.spotify.com/track/7Lhy1ymBdiPwAquSf6pn05) | [オズワルド \[卯木千景 \(CV: 羽多野渉\)\]](https://open.spotify.com/artist/5OX5gf7ZcZ4jZUMaNO9bCI), [リック\[佐久間咲也 \(CV: 酒井広大\)\]](https://open.spotify.com/artist/37PJ0FdW8NE0Muyx8zY1Cp) | [A3! VIVID SPRING EP](https://open.spotify.com/album/4c25HmOFJqSRpmD9sBbKJC) | 3:56 |
+| 31 | [SEEDS](https://open.spotify.com/track/6vrucKEjf6fvdJIZ5b8u13) | [卯木千景\(CV:羽多野渉\)](https://open.spotify.com/artist/2q1iYBonWHVaAKjA7RgzYO) | [A3! SUNNY SPRING EP](https://open.spotify.com/album/7MSradvQRYj5JgmZ78h96e) | 4:14 |
 | 32 | [Living The Dream](https://open.spotify.com/track/7v0vmIUV1PLRpFQqHicMag) | [七尾太一\(CV:濱健人\)](https://open.spotify.com/artist/6rjV7hrqfg15EH17MGttU1) | [A3! Blooming AUTUMN EP](https://open.spotify.com/album/65f9bBqVmfy9fIfJUffUsb) | 4:47 |
 | 33 | [Act! Addict! Actors!](https://open.spotify.com/track/71bCzyoEyJYw2A7qN1FBk7) | [A3ders!](https://open.spotify.com/artist/4mAab1tXVGXGgmqt4Sbbkv) | [Act! Addict! Actors!](https://open.spotify.com/album/1FsYzmUDEFHOmAoymlGDZK) | 3:44 |
 | 34 | [一夜限りの相棒](https://open.spotify.com/track/7E8qHny0LQOQ37mxhlQzeU) | [ルチアーノ［摂津万里（ＣＶ：沢城千春）］](https://open.spotify.com/artist/5whda5r4G4TbH4Noy9OAQo), [Lansky \[Hyodo Juza \(CV: Shunsuke Takeuchi\)\]](https://open.spotify.com/artist/0eeldwSQXjHIxiIIlxnu3Q) | [A3! First AUTUMN EP](https://open.spotify.com/album/3Z9ByrJdBMKn4jQVMq7CEn) | 3:06 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 | 49 | [BUZAMA](https://open.spotify.com/track/3d6wr2kLwOwhDXIWSLHl8i) | [風間銀二\[古市左京\(CV:帆世雄一\)\]](https://open.spotify.com/artist/6fEhmrBjmw2ykFBNewJgkL), [龍田謙\[兵頭十座\(CV:武内駿輔\)\]](https://open.spotify.com/artist/7KVKrsSzpHqKPm6FAJHtga) | [A3! Blooming AUTUMN EP](https://open.spotify.com/album/65f9bBqVmfy9fIfJUffUsb) | 4:54 |
 | 50 | [The Contract](https://open.spotify.com/track/5IcQkN0mvtQSl8Txoky4WI) | [ルキフェル&マルク](https://open.spotify.com/artist/4uH0qemDJMBCm8XBC0h5fq), [月岡紬\(CV:田丸篤志\)](https://open.spotify.com/artist/4VaShRsxkpIJRszVDJAXpt), [七尾太一\(CV:濱健人\)](https://open.spotify.com/artist/6rjV7hrqfg15EH17MGttU1) | [A3! EVER LASTING LP](https://open.spotify.com/album/6FM2TzRFLqEvgjEvxJ6BcA) | 3:40 |
 
-Snapshot ID: `AAAAAMcgSArP5jb6zL/aM2EXN5xNyGsU`
+Snapshot ID: `AAAAAApyEpvmRb4RAFAH7RjFqrWszHOh`

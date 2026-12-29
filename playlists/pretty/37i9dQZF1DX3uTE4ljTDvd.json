@@ -1,12 +1,12 @@
 {
   "description": "Ou\u00e7a e conhe\u00e7a as revela\u00e7\u00f5es da m\u00fasica gospel. Foto: Larissa Santos",
-  "num_followers": 135225,
+  "num_followers": 135236,
   "original_name": "Revela\u00e7\u00e3o Gospel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANq/HjdUWahRwKpdxsbKCRUF0HB7",
+  "snapshot_id": "AAAAAPzdoiN70HoAt91H/AKIU/ORufNd",
   "tracks": [
     {
       "added_at": "2026-03-02 15:12:51",
@@ -475,22 +475,6 @@
     {
       "added_at": "2026-03-02 15:12:51",
       "album": {
-        "name": "Tua Presen\u00e7a",
-        "url": "https://open.spotify.com/album/2Gq7TVxrPPzxKTsc202img"
-      },
-      "artists": [
-        {
-          "name": "Fernanda Tomadon",
-          "url": "https://open.spotify.com/artist/0kAMQVckTudTHpOdDefbvl"
-        }
-      ],
-      "duration_ms": 294918,
-      "name": "Tua Presen\u00e7a",
-      "url": "https://open.spotify.com/track/6XpFcKg5hpOenkF2WNvXlq"
-    },
-    {
-      "added_at": "2026-03-02 15:12:51",
-      "album": {
         "name": "Sou o Teu Altar",
         "url": "https://open.spotify.com/album/2y4aQE5LYe1FSgKGVnbH9g"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 275853,
       "name": "Sou o Teu Altar",
       "url": "https://open.spotify.com/track/3ifjRXZwN56gmTROvagUpx"
+    },
+    {
+      "added_at": "2026-03-02 15:12:51",
+      "album": {
+        "name": "Tua Presen\u00e7a",
+        "url": "https://open.spotify.com/album/2Gq7TVxrPPzxKTsc202img"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Tomadon",
+          "url": "https://open.spotify.com/artist/0kAMQVckTudTHpOdDefbvl"
+        }
+      ],
+      "duration_ms": 294918,
+      "name": "Tua Presen\u00e7a",
+      "url": "https://open.spotify.com/track/6XpFcKg5hpOenkF2WNvXlq"
     },
     {
       "added_at": "2026-03-02 15:12:51",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-03-02 15:12:51",
       "album": {
-        "name": "Redentor (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3dkyvFAOlv1JUz30UPMDx6"
-      },
-      "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        }
-      ],
-      "duration_ms": 349267,
-      "name": "Redentor - Ao Vivo",
-      "url": "https://open.spotify.com/track/1YffYMKpricZh02Sh5nTMK"
-    },
-    {
-      "added_at": "2026-03-02 15:12:51",
-      "album": {
         "name": "Quanto Amor",
         "url": "https://open.spotify.com/album/4K7OG0Y812Xl9UlpyNjJbj"
       },
@@ -723,18 +707,18 @@
     {
       "added_at": "2026-03-02 15:12:51",
       "album": {
-        "name": "Algo Novo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6G0oDvXL16kzbgrMh0Hdxh"
+        "name": "Redentor (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3dkyvFAOlv1JUz30UPMDx6"
       },
       "artists": [
         {
-          "name": "Sophia Vit\u00f3ria",
-          "url": "https://open.spotify.com/artist/47neBS9tvIdGta1S3aq08v"
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
         }
       ],
-      "duration_ms": 310746,
-      "name": "Algo Novo (Ao Vivo)",
-      "url": "https://open.spotify.com/track/0rXkY5mbbgVzyu1CyNh9Pr"
+      "duration_ms": 349267,
+      "name": "Redentor - Ao Vivo",
+      "url": "https://open.spotify.com/track/1YffYMKpricZh02Sh5nTMK"
     },
     {
       "added_at": "2026-03-02 15:12:51",
@@ -751,6 +735,22 @@
       "duration_ms": 290222,
       "name": "Quando o Eterno For Real",
       "url": "https://open.spotify.com/track/78lt1qOfZEjpZPv7JVfunA"
+    },
+    {
+      "added_at": "2026-03-02 15:12:51",
+      "album": {
+        "name": "Algo Novo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6G0oDvXL16kzbgrMh0Hdxh"
+      },
+      "artists": [
+        {
+          "name": "Sophia Vit\u00f3ria",
+          "url": "https://open.spotify.com/artist/47neBS9tvIdGta1S3aq08v"
+        }
+      ],
+      "duration_ms": 310746,
+      "name": "Algo Novo (Ao Vivo)",
+      "url": "https://open.spotify.com/track/0rXkY5mbbgVzyu1CyNh9Pr"
     },
     {
       "added_at": "2026-03-02 15:12:51",

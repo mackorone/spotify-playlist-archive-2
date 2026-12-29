@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6EQe4DjJNfI.md) - [plain]
 
 > O R&B com tempero e gostinho brasileiro para você ouvir\. Foto: Yan Cloud, Ryan Fidelis
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,521 likes - 75 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,522 likes - 75 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,8 +68,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6EQe4DjJNfI.md) - [plain]
 | 58 | [MergulhoFundo](https://open.spotify.com/track/4L9LVdgCBNM16NWUOwooog) | [Alt Niss](https://open.spotify.com/artist/4UKDR0VnScWEJFCmtdEjC6), [Nill](https://open.spotify.com/artist/2Ig1qV7rQGQtBWKa8mynIl) | [Al\-Kimiya, Ato I](https://open.spotify.com/album/4JDMKjOO4UvoOof9WhJx5s) | 4:16 |
 | 59 | [Sem ter que me explicar](https://open.spotify.com/track/4l3PInS0V5wgzbkoI3Ofcu) | [Bebé](https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu) | [Dissolução](https://open.spotify.com/album/7m90r6b0oCcJlMPMzW9NXB) | 1:59 |
 | 60 | [FORA DA LEI](https://open.spotify.com/track/5icVJ94721IikUq0hEDvnv) | [BIAB](https://open.spotify.com/artist/3bPBp07Uj7QylER7i6VOuF) | [FORA DA LEI](https://open.spotify.com/album/2cV1oGBot85ZGwuTqOVz2E) | 3:06 |
-| 61 | [Rude](https://open.spotify.com/track/739VBGTCWvOJ0zxCtWkX9W) | [Don](https://open.spotify.com/artist/3hAwxMO9sRsHbjS8w5uWAA), [Monrabeatz](https://open.spotify.com/artist/4wbHi5ZR4MGw5jRvMCB75C), [Juce Rock](https://open.spotify.com/artist/0536dOi2J2UZ7GBMx0O4Gv) | [Dublê](https://open.spotify.com/album/792fMLb4bXAmhS9pQMcEBh) | 2:38 |
-| 62 | [SEM AR](https://open.spotify.com/track/1aqyJwn9vx6WMV6h8RfhM9) | [Gustavvo](https://open.spotify.com/artist/1g7ecQxDIGyHBz8lGGexH8), [Guiggow](https://open.spotify.com/artist/5EQOHqyIiNMSVwndMmZRuN), [Zuchini](https://open.spotify.com/artist/7Kydl65dvmuhcxPgG3WTKZ) | [SEM AR//CAOS](https://open.spotify.com/album/2x3AutqIh3CMYwiC3A1ZQl) | 2:40 |
+| 61 | [SEM AR](https://open.spotify.com/track/1aqyJwn9vx6WMV6h8RfhM9) | [Gustavvo](https://open.spotify.com/artist/1g7ecQxDIGyHBz8lGGexH8), [Guiggow](https://open.spotify.com/artist/5EQOHqyIiNMSVwndMmZRuN), [Zuchini](https://open.spotify.com/artist/7Kydl65dvmuhcxPgG3WTKZ) | [SEM AR//CAOS](https://open.spotify.com/album/2x3AutqIh3CMYwiC3A1ZQl) | 2:40 |
+| 62 | [Rude](https://open.spotify.com/track/739VBGTCWvOJ0zxCtWkX9W) | [Don](https://open.spotify.com/artist/3hAwxMO9sRsHbjS8w5uWAA), [Monrabeatz](https://open.spotify.com/artist/4wbHi5ZR4MGw5jRvMCB75C), [Juce Rock](https://open.spotify.com/artist/0536dOi2J2UZ7GBMx0O4Gv) | [Dublê](https://open.spotify.com/album/792fMLb4bXAmhS9pQMcEBh) | 2:38 |
 | 63 | [Te Faria](https://open.spotify.com/track/2fp1et9og5rgwuT7osCkxo) | [Ellen Oléria](https://open.spotify.com/artist/2Lw4xNNXMrVhYWLNTmBo7B), [Rincon Sapiência](https://open.spotify.com/artist/6syQjkQSMIrzw5cFnNRheo) | [Te Faria](https://open.spotify.com/album/7fj562PkAXglCzk3v3B2vW) | 3:04 |
 | 64 | [não vou parar](https://open.spotify.com/track/4alEl0SGua9H6t5waKGwyd) | [MARINA NA VOZ](https://open.spotify.com/artist/5FXyRWk0BmDfBJ5XKz8A1G), [Los Brasileros](https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW) | [não vou parar](https://open.spotify.com/album/0drLMm4wYVMOZBl3kp0QrB) | 2:25 |
 | 65 | [Tudo Que Eu Sempre Quis](https://open.spotify.com/track/4fKDzsmTnCqFiRBZpReHiE) | [JovemBlues](https://open.spotify.com/artist/2ZHImurdtryvP7qUCFdDZH), [Dos Anjos](https://open.spotify.com/artist/1082w5hRcoRGY04f8T2Tmn) | [Tudo Que Eu Sempre Quis](https://open.spotify.com/album/5T2DVfz1CJguGF8AYiAOm5) | 2:33 |

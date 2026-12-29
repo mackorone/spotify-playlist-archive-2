@@ -52,7 +52,7 @@
       ],
       "date_added": "2026-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 160946,
       "name": "Amarte",
       "url": "https://open.spotify.com/track/6YSaa2DOow4nMXj6zPiDqt"
@@ -953,6 +953,24 @@
     },
     {
       "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174930,
+      "name": "Gallo Fino",
+      "url": "https://open.spotify.com/track/3TTLY2hCdZKRNms0R9GYPJ"
+    },
+    {
+      "album": {
         "name": "Gracias",
         "url": "https://open.spotify.com/album/0Jzq42fDyl8JrXRlhSfPIj"
       },
@@ -1000,7 +1018,7 @@
       ],
       "date_added": "2026-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 265901,
       "name": "Gracias",
       "url": "https://open.spotify.com/track/1pBoAagFm4bc2Thz3OspOg"
@@ -1300,6 +1318,24 @@
       "duration_ms": 214738,
       "name": "Luna",
       "url": "https://open.spotify.com/track/2Na64BFiR2dNfvqbFdhixX"
+    },
+    {
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198037,
+      "name": "Manzana",
+      "url": "https://open.spotify.com/track/4yAPdhHmSzzqGEao5nl5B2"
     },
     {
       "album": {
@@ -1610,7 +1646,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 218750,
       "name": "Nunca Se Imagin\u00f3",
       "url": "https://open.spotify.com/track/6at5CSe9grrC30rQwdI0bQ"
@@ -1852,6 +1888,24 @@
       "duration_ms": 203480,
       "name": "Recuerdos Del 1",
       "url": "https://open.spotify.com/track/3W79DIintC1GZeDs010tLa"
+    },
+    {
+      "album": {
+        "name": "En Honor Al Viejo, Vol.1 (En Vivo)",
+        "url": "https://open.spotify.com/album/27Sg2LNjTVIrndEkYnngxE"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212480,
+      "name": "Se Encienden las Turbinas - En Vivo",
+      "url": "https://open.spotify.com/track/5rEC9znv3gjNRto6xo5t2L"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXafb0IuPwJyF.md) - [plain]
 
 > 日本のポップシーンを彩る最新ベスト50。The hottest hits in Japan right now\. Cover: BE:FIRST
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,016,467 likes - 50 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,016,465 likes - 50 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXafb0IuPwJyF.md) - [plain]
 | 49 | [BUGS LIFE](https://open.spotify.com/track/3o9jxRsczWG6Juy1KTDNuG) | [Number\_i](https://open.spotify.com/artist/4XFkDALFTsSHVnRtJSsaMN) | [BUGS LIFE](https://open.spotify.com/album/00iL5SyEZfu0gxcnN6Py4t) | 2:59 |
 | 50 | [IRIS](https://open.spotify.com/track/30mhOAmweHrN5TU8JHhoby) | [ME:I](https://open.spotify.com/artist/0wsE3L0l083t6bxC8jJefC) | [Rock & Roll Pretty](https://open.spotify.com/album/5wy9SirQaTETBWFgfxegg7) | 2:47 |
 
-Snapshot ID: `AAAAAHZcymM8snQfdQbos1SiSN9GM3uB`
+Snapshot ID: `AAAAAMteUXdN3QqMrhCS0mKJYcAzPXVR`

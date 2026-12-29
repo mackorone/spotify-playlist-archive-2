@@ -113,6 +113,24 @@
     },
     {
       "album": {
+        "name": "All Over You",
+        "url": "https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe"
+      },
+      "artists": [
+        {
+          "name": "moberod",
+          "url": "https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248538,
+      "name": "A Perfect Stranger",
+      "url": "https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis"
+    },
+    {
+      "album": {
         "name": "Addressed To Me",
         "url": "https://open.spotify.com/album/3i69gB3JO3RUfKcTiLxdV6"
       },
@@ -1350,6 +1368,24 @@
       "duration_ms": 182601,
       "name": "Cindy Lee, Forever",
       "url": "https://open.spotify.com/track/1vu2V0n5tuSKODQWwzIJwv"
+    },
+    {
+      "album": {
+        "name": "Verus",
+        "url": "https://open.spotify.com/album/6yCCyLtibjser8qw0sdzvb"
+      },
+      "artists": [
+        {
+          "name": "Eden Roze",
+          "url": "https://open.spotify.com/artist/4GghHLohPHrzB04jas3TIr"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Circles",
+      "url": "https://open.spotify.com/track/1Vh1EqodtaXy2NEzfKXMVO"
     },
     {
       "album": {
@@ -2904,6 +2940,24 @@
       "duration_ms": 181438,
       "name": "Happy Pills",
       "url": "https://open.spotify.com/track/6aB6cq6abx0aYTTQsoXbo3"
+    },
+    {
+      "album": {
+        "name": "Anodyne",
+        "url": "https://open.spotify.com/album/311pBnAltbzA9g6kL2VYNO"
+      },
+      "artists": [
+        {
+          "name": "Karoline Kaminski",
+          "url": "https://open.spotify.com/artist/6SlRxi3Z0XFaiMFoedX96M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250324,
+      "name": "Hard Times",
+      "url": "https://open.spotify.com/track/6zWq0D2Q20a3nescM5kel7"
     },
     {
       "album": {
@@ -7374,6 +7428,24 @@
       "duration_ms": 245647,
       "name": "The Best I Ever Had",
       "url": "https://open.spotify.com/track/4kN0Ubypez9j3PwRsigim4"
+    },
+    {
+      "album": {
+        "name": "The Day That I Died",
+        "url": "https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo"
+      },
+      "artists": [
+        {
+          "name": "Lena Oganesyan",
+          "url": "https://open.spotify.com/artist/0tvBxSpyaBX8ajh3ogu7BO"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229764,
+      "name": "The Day That I Died",
+      "url": "https://open.spotify.com/track/1ETSCjEOji86GAuzg0USVC"
     },
     {
       "album": {

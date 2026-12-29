@@ -1,12 +1,12 @@
 {
   "description": "We Outsideeeee!",
-  "num_followers": 24571,
+  "num_followers": 24597,
   "original_name": "Abonten ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPKJ9o17TQt7ShaUZoifb34eE9Y2",
+  "snapshot_id": "AAAAAKJQ7x44kaerGTfLUNN4U6trxWsg",
   "tracks": [
     {
       "added_at": "2026-12-09 14:13:27",
@@ -403,6 +403,78 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
+        "name": "Darkest Style",
+        "url": "https://open.spotify.com/album/7GvXEXzV1KzVVicSTLcge3"
+      },
+      "artists": [
+        {
+          "name": "D Global",
+          "url": "https://open.spotify.com/artist/4FQzUw5iPegRxTuJyKphkY"
+        },
+        {
+          "name": "Lasmid",
+          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
+        }
+      ],
+      "duration_ms": 138053,
+      "name": "Darkest Style",
+      "url": "https://open.spotify.com/track/1PcHLgffCAgtPcHjFkIM0W"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "EVERLASTING",
+        "url": "https://open.spotify.com/album/5Njh7ar58d0Ola8L7Shp0q"
+      },
+      "artists": [
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "duration_ms": 139487,
+      "name": "EVERLASTING",
+      "url": "https://open.spotify.com/track/7J9ZeLEDIQuSSy6TNWN10G"
+    },
+    {
+      "added_at": "2026-12-28 13:07:48",
+      "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "duration_ms": 156116,
+      "name": "Kotomoshi",
+      "url": "https://open.spotify.com/track/6uZFetamYGtBa4iV0qARB0"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "PopStar",
+        "url": "https://open.spotify.com/album/7KZIeyxwBz47w5bWbAF7XL"
+      },
+      "artists": [
+        {
+          "name": "Black Sherif",
+          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
+        }
+      ],
+      "duration_ms": 156781,
+      "name": "PopStar",
+      "url": "https://open.spotify.com/track/2LO82nA2HMBbwqs0KNUeMx"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
         "name": "GEN Z II",
         "url": "https://open.spotify.com/album/4CGQr0Z1cqAtvLRiKXwL51"
       },
@@ -431,58 +503,18 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "EVERLASTING",
-        "url": "https://open.spotify.com/album/5Njh7ar58d0Ola8L7Shp0q"
+        "name": "Redemption Valley",
+        "url": "https://open.spotify.com/album/5yrqs9rxblxjsZL7FEniJw"
       },
       "artists": [
         {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "Shatta Wale",
-          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
         }
       ],
-      "duration_ms": 139487,
-      "name": "EVERLASTING",
-      "url": "https://open.spotify.com/track/7J9ZeLEDIQuSSy6TNWN10G"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "PopStar",
-        "url": "https://open.spotify.com/album/7KZIeyxwBz47w5bWbAF7XL"
-      },
-      "artists": [
-        {
-          "name": "Black Sherif",
-          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
-        }
-      ],
-      "duration_ms": 156781,
-      "name": "PopStar",
-      "url": "https://open.spotify.com/track/2LO82nA2HMBbwqs0KNUeMx"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "Darkest Style",
-        "url": "https://open.spotify.com/album/7GvXEXzV1KzVVicSTLcge3"
-      },
-      "artists": [
-        {
-          "name": "D Global",
-          "url": "https://open.spotify.com/artist/4FQzUw5iPegRxTuJyKphkY"
-        },
-        {
-          "name": "Lasmid",
-          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
-        }
-      ],
-      "duration_ms": 138053,
-      "name": "Darkest Style",
-      "url": "https://open.spotify.com/track/1PcHLgffCAgtPcHjFkIM0W"
+      "duration_ms": 165981,
+      "name": "Yawa (Hosanna)",
+      "url": "https://open.spotify.com/track/6z8ar5d1V3YMtpa5KBWIAP"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -499,22 +531,6 @@
       "duration_ms": 166034,
       "name": "FAMAME",
       "url": "https://open.spotify.com/track/2Q914tFk8OwSG9GLUQ9peL"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "Redemption Valley",
-        "url": "https://open.spotify.com/album/5yrqs9rxblxjsZL7FEniJw"
-      },
-      "artists": [
-        {
-          "name": "Kwesi Arthur",
-          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
-        }
-      ],
-      "duration_ms": 165981,
-      "name": "Yawa (Hosanna)",
-      "url": "https://open.spotify.com/track/6z8ar5d1V3YMtpa5KBWIAP"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -699,6 +715,22 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
+        "name": "Wonda Boy",
+        "url": "https://open.spotify.com/album/5l2xTNnn4n0UxyFJvbViQP"
+      },
+      "artists": [
+        {
+          "name": "Olivetheboy",
+          "url": "https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1"
+        }
+      ],
+      "duration_ms": 174349,
+      "name": "Wonda Boy",
+      "url": "https://open.spotify.com/track/6qY996418IU4NbyI0ibC8U"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
         "name": "Steeze",
         "url": "https://open.spotify.com/album/39sKfVQm4sKLL9mAflMvKR"
       },
@@ -715,22 +747,6 @@
       "duration_ms": 126857,
       "name": "Steeze",
       "url": "https://open.spotify.com/track/3m9lU6rU5orvK504eviiIU"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "Wonda Boy",
-        "url": "https://open.spotify.com/album/5l2xTNnn4n0UxyFJvbViQP"
-      },
-      "artists": [
-        {
-          "name": "Olivetheboy",
-          "url": "https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1"
-        }
-      ],
-      "duration_ms": 174349,
-      "name": "Wonda Boy",
-      "url": "https://open.spotify.com/track/6qY996418IU4NbyI0ibC8U"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -847,6 +863,22 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "duration_ms": 131094,
+      "name": "Aba Jane",
+      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
         "name": "Wish I Had a Girlfriend",
         "url": "https://open.spotify.com/album/5JwvAk323bdKjwnSNiAwJw"
       },
@@ -867,22 +899,6 @@
       "duration_ms": 168663,
       "name": "Wish I Had a Girlfriend",
       "url": "https://open.spotify.com/track/7lONsH3aDoLHCBkAB3Pa4L"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "TRAPEEZIUM",
-        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
-      },
-      "artists": [
-        {
-          "name": "MANAMEPEE",
-          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
-        }
-      ],
-      "duration_ms": 131094,
-      "name": "Aba Jane",
-      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1035,22 +1051,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "CAME OF AGE: DELUXE EDITION",
-        "url": "https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH"
-      },
-      "artists": [
-        {
-          "name": "O'Kenneth",
-          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
-        }
-      ],
-      "duration_ms": 132592,
-      "name": "SAVE ME",
-      "url": "https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "LOVE AND CHAOS",
         "url": "https://open.spotify.com/album/0lpxbiuXWT5ofEGgo3Yh9h"
       },
@@ -1063,6 +1063,22 @@
       "duration_ms": 176000,
       "name": "Monica",
       "url": "https://open.spotify.com/track/5gL8d9dzG8wU4BYgJOGy0B"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "CAME OF AGE: DELUXE EDITION",
+        "url": "https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH"
+      },
+      "artists": [
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        }
+      ],
+      "duration_ms": 132592,
+      "name": "SAVE ME",
+      "url": "https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1099,18 +1115,22 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Awurade Aye",
-        "url": "https://open.spotify.com/album/0iMv1LDtzvVJWrZ1nBAjs4"
+        "name": "Goldigga",
+        "url": "https://open.spotify.com/album/4MUkSTaa9xxyeXdAB6geiO"
       },
       "artists": [
         {
-          "name": "R2Bees",
-          "url": "https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4"
+          "name": "Samsney",
+          "url": "https://open.spotify.com/artist/1RaVe8wzZ1DnL6fcAf1x2g"
+        },
+        {
+          "name": "Black Sherif",
+          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
         }
       ],
-      "duration_ms": 219428,
-      "name": "Awurade Aye",
-      "url": "https://open.spotify.com/track/5MO3ZW5mDhQiUmrYoYfitt"
+      "duration_ms": 182265,
+      "name": "Goldigga",
+      "url": "https://open.spotify.com/track/3pPxul1nGW600lvqFdBcLg"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1135,22 +1155,18 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Goldigga",
-        "url": "https://open.spotify.com/album/4MUkSTaa9xxyeXdAB6geiO"
+        "name": "Awurade Aye",
+        "url": "https://open.spotify.com/album/0iMv1LDtzvVJWrZ1nBAjs4"
       },
       "artists": [
         {
-          "name": "Samsney",
-          "url": "https://open.spotify.com/artist/1RaVe8wzZ1DnL6fcAf1x2g"
-        },
-        {
-          "name": "Black Sherif",
-          "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
+          "name": "R2Bees",
+          "url": "https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4"
         }
       ],
-      "duration_ms": 182265,
-      "name": "Goldigga",
-      "url": "https://open.spotify.com/track/3pPxul1nGW600lvqFdBcLg"
+      "duration_ms": 219428,
+      "name": "Awurade Aye",
+      "url": "https://open.spotify.com/track/5MO3ZW5mDhQiUmrYoYfitt"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1179,26 +1195,6 @@
       "duration_ms": 176770,
       "name": "Oh Ma Linda",
       "url": "https://open.spotify.com/track/28aDl6G202ZZeynzYIZRDb"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "Shame On Dem",
-        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
-      },
-      "artists": [
-        {
-          "name": "Bankulli",
-          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
-        },
-        {
-          "name": "Shatta Wale",
-          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
-        }
-      ],
-      "duration_ms": 190107,
-      "name": "Shame On Dem",
-      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
     },
     {
       "added_at": "2026-12-09 14:13:27",

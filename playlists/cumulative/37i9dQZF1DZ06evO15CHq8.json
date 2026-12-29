@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "Gray/Grey",
+        "url": "https://open.spotify.com/album/3uOjCKXJFyF5hbWz7mGYrr"
+      },
+      "artists": [
+        {
+          "name": "$uicideboy$",
+          "url": "https://open.spotify.com/artist/1VPmR4DJC1PlOtd0IADAO0"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161703,
+      "name": "#1 Stunna",
+      "url": "https://open.spotify.com/track/0DB5hjYLs8uL9KtE0immhi"
+    },
+    {
+      "album": {
         "name": "High Tide in the Snake's Nest",
         "url": "https://open.spotify.com/album/7gMzKwKAsbooGeKgDlX2TL"
       },
@@ -1332,7 +1350,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 185725,
       "name": "Sarcophagus II",
       "url": "https://open.spotify.com/track/2vaciFbhcEWGr8loxKyWSp"

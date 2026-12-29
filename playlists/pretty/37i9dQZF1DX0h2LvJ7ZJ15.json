@@ -1,6 +1,6 @@
 {
   "description": "slowed, reverbed, chopped and screwed.",
-  "num_followers": 1680822,
+  "num_followers": 1681037,
   "original_name": "slowed and reverbed",
   "owner": {
     "name": "Spotify",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-08-04 14:05:45",
       "album": {
-        "name": "drowning (remixes)",
-        "url": "https://open.spotify.com/album/5DOv3as7WaM0yGmCYthyHd"
-      },
-      "artists": [
-        {
-          "name": "Vague003",
-          "url": "https://open.spotify.com/artist/6dJ1iY51ZgNt93gelvdF3k"
-        }
-      ],
-      "duration_ms": 132576,
-      "name": "drowning (slowed + reverb)",
-      "url": "https://open.spotify.com/track/59xqg5ECo9VHh9L6CKL3Fs"
-    },
-    {
-      "added_at": "2026-08-04 14:05:45",
-      "album": {
         "name": "House Of Memories",
         "url": "https://open.spotify.com/album/3R6ZYq94MaeYKEMtPsj2hj"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 285062,
       "name": "House of Memories - Slowed Down Version",
       "url": "https://open.spotify.com/track/7CGf0Sw8s7m3bDllqSmPfL"
+    },
+    {
+      "added_at": "2026-08-04 14:05:45",
+      "album": {
+        "name": "drowning (remixes)",
+        "url": "https://open.spotify.com/album/5DOv3as7WaM0yGmCYthyHd"
+      },
+      "artists": [
+        {
+          "name": "Vague003",
+          "url": "https://open.spotify.com/artist/6dJ1iY51ZgNt93gelvdF3k"
+        }
+      ],
+      "duration_ms": 132576,
+      "name": "drowning (slowed + reverb)",
+      "url": "https://open.spotify.com/track/59xqg5ECo9VHh9L6CKL3Fs"
     },
     {
       "added_at": "2026-08-04 14:05:45",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-08-04 14:05:45",
       "album": {
-        "name": "3:15 (OG, Slowed Down + Reverb, Sped Up)",
-        "url": "https://open.spotify.com/album/1RZQkYI9bib46kpfH9qSZV"
-      },
-      "artists": [
-        {
-          "name": "Russ",
-          "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
-        }
-      ],
-      "duration_ms": 195428,
-      "name": "3:15 - Slowed Down + Reverb",
-      "url": "https://open.spotify.com/track/4ooAEchlO6o6WL301WqIkP"
-    },
-    {
-      "added_at": "2026-08-04 14:05:45",
-      "album": {
         "name": "Where's My Love (Slowed)",
         "url": "https://open.spotify.com/album/7dwAeKkbpzA4ELMDiacfcR"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 289536,
       "name": "Where's My Love - Slowed",
       "url": "https://open.spotify.com/track/7gCMZGYUvujTe4OF64uvN3"
+    },
+    {
+      "added_at": "2026-08-04 14:05:45",
+      "album": {
+        "name": "3:15 (OG, Slowed Down + Reverb, Sped Up)",
+        "url": "https://open.spotify.com/album/1RZQkYI9bib46kpfH9qSZV"
+      },
+      "artists": [
+        {
+          "name": "Russ",
+          "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
+        }
+      ],
+      "duration_ms": 195428,
+      "name": "3:15 - Slowed Down + Reverb",
+      "url": "https://open.spotify.com/track/4ooAEchlO6o6WL301WqIkP"
     },
     {
       "added_at": "2026-08-04 14:05:45",
@@ -911,18 +911,22 @@
     {
       "added_at": "2026-08-04 14:05:45",
       "album": {
-        "name": "Goth (Slowed + Reverb)",
-        "url": "https://open.spotify.com/album/2cu8b9WLmyDoK0mLwfhysh"
+        "name": "No Idea (DJ Purpberry Chopped and Screwed)",
+        "url": "https://open.spotify.com/album/2npABxi9tLhYZym5NtWubO"
       },
       "artists": [
         {
-          "name": "Sidewalks and Skeletons",
-          "url": "https://open.spotify.com/artist/48nHO1cuTbpx4ELhChsxX1"
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "DJ Purpberry",
+          "url": "https://open.spotify.com/artist/4WsNup6PgOM2MedSclPPL0"
         }
       ],
-      "duration_ms": 252628,
-      "name": "Goth (Slowed + Reverb)",
-      "url": "https://open.spotify.com/track/2AoXXli5UxkavZn7QweHsz"
+      "duration_ms": 195573,
+      "name": "No Idea - Dj Purpberry Chopped and Screwed",
+      "url": "https://open.spotify.com/track/3PEwQ1uaMwg0ehoTeVm7Yq"
     }
   ],
   "unique_name": "slowed and reverbed",

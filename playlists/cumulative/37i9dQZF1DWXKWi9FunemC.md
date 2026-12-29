@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-641 songs - 1 day 15 hr 34 min
+642 songs - 1 day 15 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@
 | [Amazing Grace](https://open.spotify.com/track/76LGi5nwlRwu6ixb1VxtJr) | [Kings Kaleidoscope](https://open.spotify.com/artist/6P9fFbQ875B2bnmdiYwN9A), [Kings Kaleidoscope Hymns](https://open.spotify.com/artist/0phpMB8IBPaSPxDtz95eG7) | [Amazing Grace](https://open.spotify.com/album/4k07IjVvBgN8RUdTKZlKkY) | 2:56 | 2025-08-06 | 2026-03-24 |
 | [Another In The Fire \- Acoustic](https://open.spotify.com/track/77yuZSTyvX71hl5ip4SRfd) | [Hillsong UNITED](https://open.spotify.com/artist/74cb3MG0x0BOnYNW1uXYnM), [Joel Houston](https://open.spotify.com/artist/4VJSN1kOmlYi5A6FEmGu64) | [People \(Live\)](https://open.spotify.com/album/5tLfBSUv5KGNNOqbyKo1rD) | 5:37 | 2020-08-31 | 2024-06-24 |
 | [Anywhere](https://open.spotify.com/track/3ttUhmMipgjIBjfp0TatCm) | [The Gray Havens](https://open.spotify.com/artist/4gzyIFii6fWdCiLsP0bocC) | [Anywhere](https://open.spotify.com/album/2nj79DhXjioJcFbp6L93WD) | 4:57 | 2024-06-23 | 2025-10-11 |
-| [Arizona](https://open.spotify.com/track/6O6s8Ozp1qHdbAJvlEirMN) | [IMRSQD](https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc) | [Arizona](https://open.spotify.com/album/5oYnJgSK8BTQR1AwUzgF6z) | 2:22 | 2026-12-07 |  |
+| [Arizona](https://open.spotify.com/track/6O6s8Ozp1qHdbAJvlEirMN) | [IMRSQD](https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc) | [Arizona](https://open.spotify.com/album/5oYnJgSK8BTQR1AwUzgF6z) | 2:22 | 2026-12-07 | 2026-12-29 |
 | [Ashes to Skies](https://open.spotify.com/track/4aJF4yZ2bTfeHjuDiDD1ix) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ) | [Ashes to Skies](https://open.spotify.com/album/7v4PeeSV3foDa4GFnIqdwX) | 4:34 | 2020-08-31 | 2024-06-24 |
 | [At The Table](https://open.spotify.com/track/0bKJZa5lv1KsL6UKiDAdJK) | [Tekoa](https://open.spotify.com/artist/7Fqu2gBrthnYE53IGOltaI), [Antoine Bradford](https://open.spotify.com/artist/1FYE37rOHOrxO1lHAQUkCl) | [At The Table](https://open.spotify.com/album/4V1Evh0o7deYLAKbKbuWn3) | 1:34 | 2025-10-10 | 2026-12-08 |
 | [At Your Side](https://open.spotify.com/track/2we6DrxIY3fD5oBgj0tqPE) | [Madison Ryann Ward](https://open.spotify.com/artist/6eAUAR4N9NOpirukqdIzVI), [Bianca Silver](https://open.spotify.com/artist/5pGOCZ0PkA35ZGyOxgBeHL) | [At Your Side](https://open.spotify.com/album/6UcD2nUlPwJGW4Kz8MzQDI) | 2:38 | 2026-04-17 | 2026-07-30 |
@@ -338,6 +338,7 @@
 | [Living Miracle](https://open.spotify.com/track/0Hys9jXYn0TuGgw9kQpagc) | [Megan Woods](https://open.spotify.com/artist/5FCdZItP2SRoMCb3QNVFIl) | [Megan Woods](https://open.spotify.com/album/2MOwa0x1Psg4xMQPntR4Hw) | 3:12 | 2026-12-07 |  |
 | [Living Room Floor](https://open.spotify.com/track/3AP4jRZHwh2mmFJvSz9riQ) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf) | [Living Room Floor](https://open.spotify.com/album/2TnsBQiuT5RJe7W4jmsScO) | 4:19 | 2026-07-29 |  |
 | [Living Water](https://open.spotify.com/track/53eAz1xAe54QMFBr1zjein) | [CAIN](https://open.spotify.com/artist/2XDaX0gxzE4eCXjPPAREEq) | [Living Water](https://open.spotify.com/album/0oBPRWV1lYq0Z4vnpQt6se) | 3:33 | 2026-07-29 | 2026-12-08 |
+| [Long as I Live \(I Won't Forget\)](https://open.spotify.com/track/2stBAVpfvOIYb8wSyLLSDx) | [YMBBA](https://open.spotify.com/artist/1MEye2cSB2o3nYgaNIgrcw) | [Long as I Live \(I Won't Forget\)](https://open.spotify.com/album/1gDBEkpI621ZrsJaCiwhGE) | 6:26 | 2026-12-07 |  |
 | [Long Gone](https://open.spotify.com/track/4Hsjt3ANT8B2saagrW6wig) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Long Gone](https://open.spotify.com/album/2qWxWWa2jYTMPwA15YwShN) | 3:44 | 2026-07-29 |  |
 | [Looking Down](https://open.spotify.com/track/7klzGbf2WFUbgbPqBrLk0G) | [Joseph O'Brien](https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa) | [Looking Down](https://open.spotify.com/album/5ggdoBEQwcMETb6puPq0CH) | 2:59 | 2026-07-29 |  |
 | [Lord I Wanna Know Ya](https://open.spotify.com/track/61H6t76DxfwkJmUpsqy8If) | [Sondae](https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp) | [Lord I Wanna Know Ya](https://open.spotify.com/album/6PPPEHQY7KkK4ThnKCdp14) | 2:37 | 2026-12-07 |  |

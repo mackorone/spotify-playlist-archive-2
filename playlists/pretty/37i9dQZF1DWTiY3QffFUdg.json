@@ -1,12 +1,12 @@
 {
   "description": "<a href=\"spotify:genre:techno\">techno</a> starter pack",
-  "num_followers": 607994,
+  "num_followers": 608002,
   "original_name": "techno party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD8jKnwCp2RyGZCHNqmW9BtjX0bt",
+  "snapshot_id": "AAAAAOk/gZGn8aI/hKyZaMf6/2UQivFT",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:36",
@@ -467,22 +467,18 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
-        "name": "Tarantella",
-        "url": "https://open.spotify.com/album/0nxNoLQWFwsRqTfLh7R0sq"
+        "name": "OIIA OIIA (Spinning Cat)",
+        "url": "https://open.spotify.com/album/3ZNqC34ZCpbvFW4Z4mR5bm"
       },
       "artists": [
         {
-          "name": "Gabry Ponte",
-          "url": "https://open.spotify.com/artist/5ENS85nZShljwNgg4wFD7D"
-        },
-        {
-          "name": "KEL",
-          "url": "https://open.spotify.com/artist/7tYjk2vuV96DmlpEHLlw05"
+          "name": "W&W",
+          "url": "https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4"
         }
       ],
-      "duration_ms": 145553,
-      "name": "Tarantella",
-      "url": "https://open.spotify.com/track/4pBuhoBxgwBpkkOhfT6p6N"
+      "duration_ms": 133600,
+      "name": "OIIA OIIA (Spinning Cat)",
+      "url": "https://open.spotify.com/track/5fr7VBuNTiXAq4rH1e3v3q"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -511,18 +507,22 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
-        "name": "OIIA OIIA (Spinning Cat)",
-        "url": "https://open.spotify.com/album/3ZNqC34ZCpbvFW4Z4mR5bm"
+        "name": "Tarantella",
+        "url": "https://open.spotify.com/album/0nxNoLQWFwsRqTfLh7R0sq"
       },
       "artists": [
         {
-          "name": "W&W",
-          "url": "https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4"
+          "name": "Gabry Ponte",
+          "url": "https://open.spotify.com/artist/5ENS85nZShljwNgg4wFD7D"
+        },
+        {
+          "name": "KEL",
+          "url": "https://open.spotify.com/artist/7tYjk2vuV96DmlpEHLlw05"
         }
       ],
-      "duration_ms": 133600,
-      "name": "OIIA OIIA (Spinning Cat)",
-      "url": "https://open.spotify.com/track/5fr7VBuNTiXAq4rH1e3v3q"
+      "duration_ms": 145553,
+      "name": "Tarantella",
+      "url": "https://open.spotify.com/track/4pBuhoBxgwBpkkOhfT6p6N"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -551,6 +551,22 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
+        "name": "Blah Blah Blah",
+        "url": "https://open.spotify.com/album/79F4pbwzCRq38AF5feQziU"
+      },
+      "artists": [
+        {
+          "name": "R2",
+          "url": "https://open.spotify.com/artist/3xhbIC0yb4Q7J6MWOiXxUa"
+        }
+      ],
+      "duration_ms": 100851,
+      "name": "Blah Blah Blah",
+      "url": "https://open.spotify.com/track/6jeQXCVFBVAKHiTMsKbXj1"
+    },
+    {
+      "added_at": "2026-12-18 05:00:36",
+      "album": {
         "name": "Mamma Mia (feat. Mentissa) [Techno Mix]",
         "url": "https://open.spotify.com/album/19w0jhRAHEnurkWpsKQFTf"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 200683,
       "name": "Mamma Mia (feat. Mentissa) - Techno Mix",
       "url": "https://open.spotify.com/track/3qpsSAfHgTdTwkaraJLe0V"
-    },
-    {
-      "added_at": "2026-12-18 05:00:36",
-      "album": {
-        "name": "Blah Blah Blah",
-        "url": "https://open.spotify.com/album/79F4pbwzCRq38AF5feQziU"
-      },
-      "artists": [
-        {
-          "name": "R2",
-          "url": "https://open.spotify.com/artist/3xhbIC0yb4Q7J6MWOiXxUa"
-        }
-      ],
-      "duration_ms": 100851,
-      "name": "Blah Blah Blah",
-      "url": "https://open.spotify.com/track/6jeQXCVFBVAKHiTMsKbXj1"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -859,26 +859,6 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
-        "name": "FULL POWER",
-        "url": "https://open.spotify.com/album/36RDtwdFZp3c1E7yZ74QzD"
-      },
-      "artists": [
-        {
-          "name": "Creeds",
-          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
-        },
-        {
-          "name": "Gonzi",
-          "url": "https://open.spotify.com/artist/5QahAoa4CrRbxmriKGacoe"
-        }
-      ],
-      "duration_ms": 159750,
-      "name": "FULL POWER",
-      "url": "https://open.spotify.com/track/1lVOsllJHEsO9YIfzAaCmm"
-    },
-    {
-      "added_at": "2026-12-18 05:00:36",
-      "album": {
         "name": "Don't You Want Me (KI/KI Remix)",
         "url": "https://open.spotify.com/album/7xADCLcpIhA57Qc1sW8SmJ"
       },
@@ -895,6 +875,26 @@
       "duration_ms": 227006,
       "name": "Don't You Want Me - KI/KI Remix",
       "url": "https://open.spotify.com/track/2HcD8DL6fVvASQWRFzmIVG"
+    },
+    {
+      "added_at": "2026-12-18 05:00:36",
+      "album": {
+        "name": "FULL POWER",
+        "url": "https://open.spotify.com/album/36RDtwdFZp3c1E7yZ74QzD"
+      },
+      "artists": [
+        {
+          "name": "Creeds",
+          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
+        },
+        {
+          "name": "Gonzi",
+          "url": "https://open.spotify.com/artist/5QahAoa4CrRbxmriKGacoe"
+        }
+      ],
+      "duration_ms": 159750,
+      "name": "FULL POWER",
+      "url": "https://open.spotify.com/track/1lVOsllJHEsO9YIfzAaCmm"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -1387,26 +1387,6 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
-        "name": "FCK CRITICS",
-        "url": "https://open.spotify.com/album/4o1visIS7XVbValWJA0Vqi"
-      },
-      "artists": [
-        {
-          "name": "Coone",
-          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
-        },
-        {
-          "name": "Warface",
-          "url": "https://open.spotify.com/artist/1wuQQfTDZhgNb4GJyhThUs"
-        }
-      ],
-      "duration_ms": 165000,
-      "name": "FCK CRITICS",
-      "url": "https://open.spotify.com/track/3PR6RhAYORq1c7GdQVRgq5"
-    },
-    {
-      "added_at": "2026-12-18 05:00:36",
-      "album": {
         "name": "Rave Mozart",
         "url": "https://open.spotify.com/album/2uOKEJY6YVITAumYlV35n8"
       },
@@ -1423,6 +1403,26 @@
       "duration_ms": 126000,
       "name": "Rave Mozart",
       "url": "https://open.spotify.com/track/2LthmFrSphvy9i4ZbCOvrw"
+    },
+    {
+      "added_at": "2026-12-18 05:00:36",
+      "album": {
+        "name": "FCK CRITICS",
+        "url": "https://open.spotify.com/album/4o1visIS7XVbValWJA0Vqi"
+      },
+      "artists": [
+        {
+          "name": "Coone",
+          "url": "https://open.spotify.com/artist/1Wt63OMKtv6v2ivHuQLm2C"
+        },
+        {
+          "name": "Warface",
+          "url": "https://open.spotify.com/artist/1wuQQfTDZhgNb4GJyhThUs"
+        }
+      ],
+      "duration_ms": 165000,
+      "name": "FCK CRITICS",
+      "url": "https://open.spotify.com/track/3PR6RhAYORq1c7GdQVRgq5"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -1643,6 +1643,22 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
+        "name": "Naughty",
+        "url": "https://open.spotify.com/album/0yEEruerpgU6vBbZlQ9QjA"
+      },
+      "artists": [
+        {
+          "name": "Marie Vaunt",
+          "url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5"
+        }
+      ],
+      "duration_ms": 174375,
+      "name": "Naughty",
+      "url": "https://open.spotify.com/track/0vInsMdMmLOCrAQkwlymyO"
+    },
+    {
+      "added_at": "2026-12-18 05:00:36",
+      "album": {
         "name": "Stumblin' In (Sonny Wern Remix)",
         "url": "https://open.spotify.com/album/4eJ2IuNXx5vnIKS6tYV3PY"
       },
@@ -1659,22 +1675,6 @@
       "duration_ms": 152400,
       "name": "Stumblin' In (Sonny Wern Remix)",
       "url": "https://open.spotify.com/track/4NNgwJCoAROKsP6b9Outvs"
-    },
-    {
-      "added_at": "2026-12-18 05:00:36",
-      "album": {
-        "name": "Naughty",
-        "url": "https://open.spotify.com/album/0yEEruerpgU6vBbZlQ9QjA"
-      },
-      "artists": [
-        {
-          "name": "Marie Vaunt",
-          "url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5"
-        }
-      ],
-      "duration_ms": 174375,
-      "name": "Naughty",
-      "url": "https://open.spotify.com/track/0vInsMdMmLOCrAQkwlymyO"
     },
     {
       "added_at": "2026-12-18 05:00:36",
@@ -1995,22 +1995,18 @@
     {
       "added_at": "2026-12-18 05:00:36",
       "album": {
-        "name": "ONE LIFE",
-        "url": "https://open.spotify.com/album/1KWmIGhbweDzk3R7RUlHBW"
+        "name": "Promise",
+        "url": "https://open.spotify.com/album/7BUxsv49YApxUBSwfYgG0e"
       },
       "artists": [
         {
-          "name": "Krewella",
-          "url": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr"
-        },
-        {
-          "name": "Manila Killa",
-          "url": "https://open.spotify.com/artist/4EukMPjtYsdi87lkU1hIxN"
+          "name": "Somewhen",
+          "url": "https://open.spotify.com/artist/0k47nZgznsmnNkSIJvjbVy"
         }
       ],
-      "duration_ms": 220689,
-      "name": "ONE LIFE",
-      "url": "https://open.spotify.com/track/20Ng8SVSE2LJi9jfqgCJ88"
+      "duration_ms": 244755,
+      "name": "Promise",
+      "url": "https://open.spotify.com/track/02iid7jLIDPuI4JyHTtyBz"
     }
   ],
   "unique_name": "techno party",

@@ -2,23 +2,23 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 ### [Most Necessary](https://open.spotify.com/playlist/37i9dQZF1DX2RxBh64BHjQ)
 
-> The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
+> The official voice of the next generation\. Cover: <a href="spotify:artist:3HzHfusJQBmpNKkTzqqC2N">Baby Osamaa</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,676,535 likes - 112 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,676,178 likes - 112 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Black Bandana](https://open.spotify.com/track/655CvpZ5IlPksoSNS6V4qq) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Che](https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:38 |
-| 2 | [Too Fast 4 You!](https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C) | [OsamaSon](https://open.spotify.com/artist/0uj6QiPsPfK8ywLC7uwBE1), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [Too Fast 4 You!](https://open.spotify.com/album/4gSlsZZZxyBkpXR2KjTbVd) | 2:24 |
-| 3 | [GTA](https://open.spotify.com/track/2hKgDLF3MSsZQ081R0NObj) | [PayGotti](https://open.spotify.com/artist/0LGKNkqCNnflIi35z00rGu) | [Can Y'all Hear Me Now?](https://open.spotify.com/album/4baagbo1DFP6xwup5lX2QP) | 3:10 |
-| 4 | [Color Blind](https://open.spotify.com/track/2l0xrqyddj2Wh6oSKitN1v) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI) | [GOOD DOPE SELL ITSELF](https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm) | 2:42 |
-| 5 | [Good At It \- Remix](https://open.spotify.com/track/48EdoqkFOn31NXvuHYPQmf) | [Tafia](https://open.spotify.com/artist/75s3jBhtUyWmQLLqzhIub4), [Kevin Gates](https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe), [T.I.](https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT) | [Good At It \(Remix\)](https://open.spotify.com/album/2RB4NANGpbuyxZM1TCOOgd) | 3:38 |
-| 6 | [Be On](https://open.spotify.com/track/2ykcSjGvHFFGEmbZqoqUd6) | [Da Getta](https://open.spotify.com/artist/6qGobCRXLoUuJ0LoH6zKQV), [Enphamus](https://open.spotify.com/artist/1YuG9W2X7E1yLwM0qDeGUb) | [Be On](https://open.spotify.com/album/62ja5vKGzjq26hFxWNzEEJ) | 1:58 |
-| 7 | [Body](https://open.spotify.com/track/5fDAoJnVBnhg9FRuH8CtjB) | [Bfb Da Packman](https://open.spotify.com/artist/3C1bStPNVIPmGIrORT5OlF) | [Body](https://open.spotify.com/album/2A4a8hGbwfDLgMfkl9LVKV) | 1:53 |
-| 8 | [WHAT YA NAME IS?](https://open.spotify.com/track/5uFhUrzLEiSM7AbtMVE1EG) | [Eem Triplin](https://open.spotify.com/artist/5kxnZh8gXyXdIvCWbDMevT), [Smino](https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD) | [WHAT YA NAME IS?](https://open.spotify.com/album/20VHi42zYP9TQjbTWMMXsa) | 2:52 |
-| 9 | [NIL](https://open.spotify.com/track/4tP24sHsA5SKwVUE0XO76A) | [Hurricane Wisdom](https://open.spotify.com/artist/4PooHx6BstbetDtBMrLyV7) | [NIL](https://open.spotify.com/album/2BABUgyaxTnkEFWVJ43o1O) | 1:59 |
-| 10 | [I LIKE IT \(feat\. Loe Shimmy\)](https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T) | [BigXthaPlug](https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [BETTER OVER TIME](https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA) | 2:03 |
-| 11 | [Pop It For Me](https://open.spotify.com/track/4ONuSfrDwO8oqNj6MzxTDu) | [PlaqueBoyMax](https://open.spotify.com/artist/79NDEw5QWlDC9KaIbogNhS), [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [Pop It For Me](https://open.spotify.com/album/0IzppllXbV6Cc9XdstTsQc) | 3:11 |
+| 1 | [Pop It For Me](https://open.spotify.com/track/4ONuSfrDwO8oqNj6MzxTDu) | [PlaqueBoyMax](https://open.spotify.com/artist/79NDEw5QWlDC9KaIbogNhS), [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [Pop It For Me](https://open.spotify.com/album/0IzppllXbV6Cc9XdstTsQc) | 3:11 |
+| 2 | [Black Bandana](https://open.spotify.com/track/655CvpZ5IlPksoSNS6V4qq) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Che](https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:38 |
+| 3 | [Too Fast 4 You!](https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C) | [OsamaSon](https://open.spotify.com/artist/0uj6QiPsPfK8ywLC7uwBE1), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [Too Fast 4 You!](https://open.spotify.com/album/4gSlsZZZxyBkpXR2KjTbVd) | 2:24 |
+| 4 | [GTA](https://open.spotify.com/track/2hKgDLF3MSsZQ081R0NObj) | [PayGotti](https://open.spotify.com/artist/0LGKNkqCNnflIi35z00rGu) | [Can Y'all Hear Me Now?](https://open.spotify.com/album/4baagbo1DFP6xwup5lX2QP) | 3:10 |
+| 5 | [Color Blind](https://open.spotify.com/track/2l0xrqyddj2Wh6oSKitN1v) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI) | [GOOD DOPE SELL ITSELF](https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm) | 2:42 |
+| 6 | [Good At It \- Remix](https://open.spotify.com/track/48EdoqkFOn31NXvuHYPQmf) | [Tafia](https://open.spotify.com/artist/75s3jBhtUyWmQLLqzhIub4), [Kevin Gates](https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe), [T.I.](https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT) | [Good At It \(Remix\)](https://open.spotify.com/album/2RB4NANGpbuyxZM1TCOOgd) | 3:38 |
+| 7 | [Be On](https://open.spotify.com/track/2ykcSjGvHFFGEmbZqoqUd6) | [Da Getta](https://open.spotify.com/artist/6qGobCRXLoUuJ0LoH6zKQV), [Enphamus](https://open.spotify.com/artist/1YuG9W2X7E1yLwM0qDeGUb) | [Be On](https://open.spotify.com/album/62ja5vKGzjq26hFxWNzEEJ) | 1:58 |
+| 8 | [Body](https://open.spotify.com/track/5fDAoJnVBnhg9FRuH8CtjB) | [Bfb Da Packman](https://open.spotify.com/artist/3C1bStPNVIPmGIrORT5OlF) | [Body](https://open.spotify.com/album/2A4a8hGbwfDLgMfkl9LVKV) | 1:53 |
+| 9 | [WHAT YA NAME IS?](https://open.spotify.com/track/5uFhUrzLEiSM7AbtMVE1EG) | [Eem Triplin](https://open.spotify.com/artist/5kxnZh8gXyXdIvCWbDMevT), [Smino](https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD) | [WHAT YA NAME IS?](https://open.spotify.com/album/20VHi42zYP9TQjbTWMMXsa) | 2:52 |
+| 10 | [NIL](https://open.spotify.com/track/4tP24sHsA5SKwVUE0XO76A) | [Hurricane Wisdom](https://open.spotify.com/artist/4PooHx6BstbetDtBMrLyV7) | [NIL](https://open.spotify.com/album/2BABUgyaxTnkEFWVJ43o1O) | 1:59 |
+| 11 | [I LIKE IT \(feat\. Loe Shimmy\)](https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T) | [BigXthaPlug](https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [BETTER OVER TIME](https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA) | 2:03 |
 | 12 | [Break It](https://open.spotify.com/track/1AYIJAuUmEbyBfq5UvUQSh) | [B Jack$](https://open.spotify.com/artist/2bnV4zuMP2tBXzsGbPmkuo), [BabyChiefDoit](https://open.spotify.com/artist/1J1pGfTqp5ReVIX8Z1Wzsg) | [Break It](https://open.spotify.com/album/1JfbCMlcWBE2fHaoZX9QIV) | 2:54 |
 | 13 | [Shake Sum](https://open.spotify.com/track/57EKvjqPEIqFpQMwCFmXY6) | [YKNIECE](https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog), [ZEDDY WILL](https://open.spotify.com/artist/1alf4P7GDe5aNpALBzWIGf), [ATL Jacob](https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq) | [Shake Sum](https://open.spotify.com/album/1DUmKCReqkQIu0zZTzorQA) | 2:01 |
 | 14 | [Murda Bend](https://open.spotify.com/track/5TF2lc59nHMCrIDaACcrQo) | [jhonniedamnd](https://open.spotify.com/artist/7qWZ7Mw71hkXKztqoEy727) | [The Day Hell Broke Loose](https://open.spotify.com/album/3w1wdrwxbyD4i75KyQrIrh) | 2:29 |
@@ -121,4 +121,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 | 111 | [Griddlë](https://open.spotify.com/track/1VvXLOfkv1zxa3LZ0zBXt2) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [ADL](https://open.spotify.com/album/6sKe2lWmQxRYhhUnN7dln3) | 2:37 |
 | 112 | [idk idk](https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA) | [Jim Legxacy](https://open.spotify.com/artist/7IrBqZo6diq3hV3GpUhrs2) | [idk idk](https://open.spotify.com/album/1ovpuKaHI7hSKSUTQtLfJ1) | 2:26 |
 
-Snapshot ID: `AAAAAEzlMDsmjPf8ONhneFj+iGlBOXb2`
+Snapshot ID: `AAAAANpp3/gAa8RqXl2MGWywep1a5m8Y`

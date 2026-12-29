@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 > 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351442">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 256,868 likes - 65 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 256,863 likes - 65 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 64 | [恋は突然](https://open.spotify.com/track/3zaLJ2GMqUt0qnS66hrExz) | [ハシリコミーズ](https://open.spotify.com/artist/4NVdO6VBd0AiwHr1byOcmP) | [恋は突然](https://open.spotify.com/album/1kziblQjQZCsyKjgw7BwVU) | 3:14 |
 | 65 | [f \(r\) iction](https://open.spotify.com/track/6u4ZZzAr6ZYwyJstReL6uO) | [ナナジュウハチ](https://open.spotify.com/artist/1ob5ucPtn4jVgjmYOaWRGe) | [f \(r\) iction](https://open.spotify.com/album/0cM120LQquy3EFmtbYAM3J) | 3:04 |
 
-Snapshot ID: `AAAAAPGNunuxgziX+cibLfU/z4LF+lB+`
+Snapshot ID: `AAAAAJNwo5De0CDShhYLBb1YzXOutBE5`

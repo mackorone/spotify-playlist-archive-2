@@ -6742,7 +6742,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 201406,
       "name": "Another Day",
       "url": "https://open.spotify.com/track/3W1612CBqwEhngTAFGrNGm"
@@ -15998,7 +15998,7 @@
       ],
       "date_added": "2024-08-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 214465,
       "name": "Burn",
       "url": "https://open.spotify.com/track/3JAYHcnclTb4oabgQdEMgy"
@@ -30270,7 +30270,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 125426,
       "name": "don't you",
       "url": "https://open.spotify.com/track/2oazkde4Z9v5TQCNSq9cZK"
@@ -42770,7 +42770,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 190833,
       "name": "Get Hot",
       "url": "https://open.spotify.com/track/0AbJcZxhwoCzOhRhojLGu5"
@@ -53824,7 +53824,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 283500,
       "name": "I Was Falling in Love With You",
       "url": "https://open.spotify.com/track/3ycsbxz2afSY6eOHdTsWKc"
@@ -60312,7 +60312,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 238500,
       "name": "Kind",
       "url": "https://open.spotify.com/track/6BDzmTTipNEHd6or0i6iR9"
@@ -71426,7 +71426,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 233595,
       "name": "Meet Me In Berlin",
       "url": "https://open.spotify.com/track/2ZDfQVxkECqhZYOReOkR3Y"
@@ -102394,7 +102394,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 164025,
       "name": "Spinning",
       "url": "https://open.spotify.com/track/7ocJ1nolaxivjoghA1JSv5"
@@ -104616,7 +104616,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 144910,
       "name": "Sturdy",
       "url": "https://open.spotify.com/track/1HMRm5TwO7uVRkO00U8MPb"
@@ -121735,6 +121735,24 @@
     },
     {
       "album": {
+        "name": "YOU",
+        "url": "https://open.spotify.com/album/5DLBw2193VwYNkrQGmJa3b"
+      },
+      "artists": [
+        {
+          "name": "Mista Ponyo",
+          "url": "https://open.spotify.com/artist/4BEcntZUHnVaTRlwTzCJ3v"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162792,
+      "name": "Watodo",
+      "url": "https://open.spotify.com/track/65kbENu4BE9DaQPFzUcq7Q"
+    },
+    {
+      "album": {
         "name": "Better Part of the Year",
         "url": "https://open.spotify.com/album/42kLu4f2e3uu9nXfha3FUG"
       },
@@ -125582,7 +125600,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 246971,
       "name": "Wild",
       "url": "https://open.spotify.com/track/34Har4LOZqdUUFQYE3VKaq"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcd2Vmhfon1w.md) - [plain]
 
 > Lo mejor del hip hop español\. Feat\. Hijos de la Ruina
 
-[Spotify](https://open.spotify.com/user/spotify) - 532,429 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 532,426 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcd2Vmhfon1w.md) - [plain]
 | 49 | [Pa Devorarte Lento](https://open.spotify.com/track/4X3sxnfj2oYwnNSAAvnRuy) | [Cocco Lexa](https://open.spotify.com/artist/5WMoWNq8DuL9pob4qu7mau) | [Pa Devorarte Lento](https://open.spotify.com/album/5wb1ifHsgGy8fYI0PwmCiT) | 2:25 |
 | 50 | [Rayito de luz](https://open.spotify.com/track/7yIlHa3Wa45snxPGK9zYtg) | [Dirty Porko](https://open.spotify.com/artist/4JjXXU4m428s8xODTaVuNV), [Folss](https://open.spotify.com/artist/2gOv3zIMMi4v0O4QQ66Kzj) | [Rayito de luz](https://open.spotify.com/album/1faxCgqzf1WwbBJynevHmU) | 2:49 |
 
-Snapshot ID: `AAAAAEyRhFigOlYxyUqYs4jKeykAa6Cj`
+Snapshot ID: `AAAAALy7mAvTteTJ3ThENFS7rMqPol++`

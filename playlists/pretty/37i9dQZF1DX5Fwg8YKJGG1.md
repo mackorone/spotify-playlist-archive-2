@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 
 > Christmas favourites played on music box and glockenspiel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,191 likes - 48 songs - 1 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,188 likes - 48 songs - 1 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 | 47 | [O Christmas Tree](https://open.spotify.com/track/6iccLu0T8SySpIwgVPMpg3) | [Santa & Claus](https://open.spotify.com/artist/12C7JQrNqstNDcqar6C8Er) | [Christmas Songs](https://open.spotify.com/album/4HlI3DW2yprj5MamhPSXRn) | 1:43 |
 | 48 | [Christmas Without You](https://open.spotify.com/track/2VTLco8szRFo2yolyk6Gy6) | [Pauline Poncelet](https://open.spotify.com/artist/73ujyZVgl0cLkBj6CPI8JM) | [Christmas Without You](https://open.spotify.com/album/2CT9S9oGnq4GJ2e4yadCOl) | 3:01 |
 
-Snapshot ID: `AAAAAMWZ6nGLgC2OsDXvBlNYEugNynXb`
+Snapshot ID: `AAAAAK6SYvII1gbhCHg6rFoJ10ObqZlk`

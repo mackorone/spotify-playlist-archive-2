@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 90's! Cover: Acda en de Munnik",
-  "num_followers": 86668,
+  "num_followers": 86683,
   "original_name": "90's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -319,22 +319,6 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Niets te verliezen",
-        "url": "https://open.spotify.com/album/432zDZZ4qvY2MJxIYruxg8"
-      },
-      "artists": [
-        {
-          "name": "De Kast",
-          "url": "https://open.spotify.com/artist/0X6CDvMiFMeLxVnKUq9oWy"
-        }
-      ],
-      "duration_ms": 298400,
-      "name": "In Nije Dei (Live)",
-      "url": "https://open.spotify.com/track/6ckD6hc0JylXs6xHuwKx3b"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
         "name": "15 Jaar Hits",
         "url": "https://open.spotify.com/album/0aHzVXees4v4iEK5LIbX5H"
       },
@@ -347,6 +331,22 @@
       "duration_ms": 219480,
       "name": "Ik Zing Dit Lied Voor Jou Alleen",
       "url": "https://open.spotify.com/track/5B8eDgLd2vpOA8hBbtCq3u"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Niets te verliezen",
+        "url": "https://open.spotify.com/album/432zDZZ4qvY2MJxIYruxg8"
+      },
+      "artists": [
+        {
+          "name": "De Kast",
+          "url": "https://open.spotify.com/artist/0X6CDvMiFMeLxVnKUq9oWy"
+        }
+      ],
+      "duration_ms": 298400,
+      "name": "In Nije Dei (Live)",
+      "url": "https://open.spotify.com/track/6ckD6hc0JylXs6xHuwKx3b"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -399,22 +399,6 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Onvoorspelbaar",
-        "url": "https://open.spotify.com/album/222CHh4D7v0n6vgyYOz67w"
-      },
-      "artists": [
-        {
-          "name": "De Kast",
-          "url": "https://open.spotify.com/artist/0X6CDvMiFMeLxVnKUq9oWy"
-        }
-      ],
-      "duration_ms": 268866,
-      "name": "Hart Van Mijn Gevoel",
-      "url": "https://open.spotify.com/track/75og56sR5lahWgyRyhag5w"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
         "name": "Verse Vis En Lingerie",
         "url": "https://open.spotify.com/album/0DvNs9Ozl7viPlteEZ3D0Q"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 227066,
       "name": "Dans Je De Hele Nacht Met Mij",
       "url": "https://open.spotify.com/track/0kd4Br1X9dw2lZxeHQl7Wj"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Onvoorspelbaar",
+        "url": "https://open.spotify.com/album/222CHh4D7v0n6vgyYOz67w"
+      },
+      "artists": [
+        {
+          "name": "De Kast",
+          "url": "https://open.spotify.com/artist/0X6CDvMiFMeLxVnKUq9oWy"
+        }
+      ],
+      "duration_ms": 268866,
+      "name": "Hart Van Mijn Gevoel",
+      "url": "https://open.spotify.com/track/75og56sR5lahWgyRyhag5w"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -915,18 +915,18 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Het Beste Uit De Q Music Top 500 Van Het Foute Uur",
-        "url": "https://open.spotify.com/album/2EbhHZgmdy362RoEAE3Rbt"
+        "name": "Clouseau30",
+        "url": "https://open.spotify.com/album/5jy4Ndvb4aJcbt9Cy8LDFJ"
       },
       "artists": [
         {
-          "name": "Henk Westbroek",
-          "url": "https://open.spotify.com/artist/178yD2iAVWr5qYldTaWBA2"
+          "name": "Clouseau",
+          "url": "https://open.spotify.com/artist/1aK4CAEPdOJS3wBL0OnQts"
         }
       ],
-      "duration_ms": 268723,
-      "name": "Zelfs Je Naam Is Mooi",
-      "url": "https://open.spotify.com/track/0BGiXFcfWNE1ZOJYwtbWbX"
+      "duration_ms": 229466,
+      "name": "Daar Gaat Ze",
+      "url": "https://open.spotify.com/track/7kMPC3vgXk3o9xUP3GWAJ0"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -947,6 +947,22 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
+        "name": "Het Beste Uit De Q Music Top 500 Van Het Foute Uur",
+        "url": "https://open.spotify.com/album/2EbhHZgmdy362RoEAE3Rbt"
+      },
+      "artists": [
+        {
+          "name": "Henk Westbroek",
+          "url": "https://open.spotify.com/artist/178yD2iAVWr5qYldTaWBA2"
+        }
+      ],
+      "duration_ms": 268723,
+      "name": "Zelfs Je Naam Is Mooi",
+      "url": "https://open.spotify.com/track/0BGiXFcfWNE1ZOJYwtbWbX"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
         "name": "Lief",
         "url": "https://open.spotify.com/album/7DLAUjfxtg8iADMhPjGhbP"
       },
@@ -959,22 +975,6 @@
       "duration_ms": 284093,
       "name": "'k Heb Je Lief",
       "url": "https://open.spotify.com/track/0lhD98JGwGzR16lJTERuO3"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
-        "name": "Hazes 100",
-        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
-      },
-      "artists": [
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 219293,
-      "name": "Zomer",
-      "url": "https://open.spotify.com/track/7n6IVz6fc1yGRi1DSmkRom"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -995,6 +995,22 @@
       "duration_ms": 210666,
       "name": "Verliefd Zijn",
       "url": "https://open.spotify.com/track/2wLPPLc2mNOskEOtpwgqX8"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Hazes 100",
+        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 219293,
+      "name": "Zomer",
+      "url": "https://open.spotify.com/track/7n6IVz6fc1yGRi1DSmkRom"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -1051,22 +1067,6 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Manen Kweken",
-        "url": "https://open.spotify.com/album/7vs2r7qK6Tuf55tzqBmDHK"
-      },
-      "artists": [
-        {
-          "name": "Marcel De Groot",
-          "url": "https://open.spotify.com/artist/1ODOlb645fdLv99x5uzYkk"
-        }
-      ],
-      "duration_ms": 261200,
-      "name": "Mag Ik Naar Je Kijken?",
-      "url": "https://open.spotify.com/track/6nqMWzjqiJCn8VdkwNsuet"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
         "name": "Verbazing",
         "url": "https://open.spotify.com/album/6hqBbsWRFC9Mh1Z2YdYDNQ"
       },
@@ -1083,6 +1083,22 @@
       "duration_ms": 214733,
       "name": "Zo Ver Weg",
       "url": "https://open.spotify.com/track/0NdeYpnRgbzT30Inci6LZL"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Manen Kweken",
+        "url": "https://open.spotify.com/album/7vs2r7qK6Tuf55tzqBmDHK"
+      },
+      "artists": [
+        {
+          "name": "Marcel De Groot",
+          "url": "https://open.spotify.com/artist/1ODOlb645fdLv99x5uzYkk"
+        }
+      ],
+      "duration_ms": 261200,
+      "name": "Mag Ik Naar Je Kijken?",
+      "url": "https://open.spotify.com/track/6nqMWzjqiJCn8VdkwNsuet"
     },
     {
       "added_at": "2024-07-09 16:41:04",
@@ -1151,26 +1167,6 @@
       "duration_ms": 284266,
       "name": "Liefdesliedjes",
       "url": "https://open.spotify.com/track/0wD43UCEku61GIZB89O0vP"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
-        "name": "Mooi Weer Een CD",
-        "url": "https://open.spotify.com/album/2SqhO69ScHJePoFmMesQs6"
-      },
-      "artists": [
-        {
-          "name": "Paul de Leeuw",
-          "url": "https://open.spotify.com/artist/2UWFwMXUXbEs79qbI4NdTT"
-        },
-        {
-          "name": "Simone Kleinsma",
-          "url": "https://open.spotify.com/artist/7xNISTVPefpc5iesdJQqz0"
-        }
-      ],
-      "duration_ms": 236373,
-      "name": "Zonder Jou",
-      "url": "https://open.spotify.com/track/7dIuHfrJskIy7ynwRkptkb"
     }
   ],
   "unique_name": "90's Nederlandstalig",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU0r6G8OGirN.md) - [plain]
 
 > Warm instrumental versions of your favorite Christmas songs.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,179,248 likes - 102 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,178,952 likes - 102 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU0r6G8OGirN.md) - [plain]
 | 101 | [Christmas Tears of Joy](https://open.spotify.com/track/1dweHzLGsaeytVROAiRNv5) | [Baxter Williams](https://open.spotify.com/artist/10yIBprceJrz7GP0BkENlg) | [Christmas Tears of Joy](https://open.spotify.com/album/32Ak4BmOAFlBVNAhGOy1NF) | 2:42 |
 | 102 | [Good King Wenceslas](https://open.spotify.com/track/2ZSUAGIAUGFRBifcs0SuNt) | [The Mill Basin Band](https://open.spotify.com/artist/4lMgo5IwaCdF1fRSdubcUU) | [Good King Wenceslas](https://open.spotify.com/album/3hgjaTTBTZVIHuXLbUN5my) | 2:24 |
 
-Snapshot ID: `AAAAAPzm0ZbbnVwt53agmFNXQmMfpJ2p`
+Snapshot ID: `AAAAADAGlsOtbmRuHR0nVn9ckc/dH9Yz`

@@ -1,12 +1,12 @@
 {
   "description": "the best of the deep end. cover: Saint\u00e9",
-  "num_followers": 108871,
+  "num_followers": 108864,
   "original_name": "lofi rap",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ1sdnASqo82pkoqwHJw2SFVbCJM",
+  "snapshot_id": "AAAAAB830iRbIi0xrxNQZlPc8xnsjw9u",
   "tracks": [
     {
       "added_at": "2025-10-10 12:01:08",
@@ -403,22 +403,6 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
-        "name": "Hearts Get Numb",
-        "url": "https://open.spotify.com/album/0Pw0po45XgvwYkZe6G1XBG"
-      },
-      "artists": [
-        {
-          "name": "Kay9ine",
-          "url": "https://open.spotify.com/artist/0SJsXjUcebfEVuPf3zQ8QJ"
-        }
-      ],
-      "duration_ms": 175774,
-      "name": "Hearts Get Numb",
-      "url": "https://open.spotify.com/track/0zB4jA0h3PQuc0gD0ltE89"
-    },
-    {
-      "added_at": "2025-10-10 12:01:08",
-      "album": {
         "name": "Love Me",
         "url": "https://open.spotify.com/album/74RU62iSSe3neoBz4z5nXe"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 190615,
       "name": "Love Me",
       "url": "https://open.spotify.com/track/3LQpbD8HlWyQV3X7Ie6sEj"
+    },
+    {
+      "added_at": "2025-10-10 12:01:08",
+      "album": {
+        "name": "Hearts Get Numb",
+        "url": "https://open.spotify.com/album/0Pw0po45XgvwYkZe6G1XBG"
+      },
+      "artists": [
+        {
+          "name": "Kay9ine",
+          "url": "https://open.spotify.com/artist/0SJsXjUcebfEVuPf3zQ8QJ"
+        }
+      ],
+      "duration_ms": 175774,
+      "name": "Hearts Get Numb",
+      "url": "https://open.spotify.com/track/0zB4jA0h3PQuc0gD0ltE89"
     },
     {
       "added_at": "2025-10-10 12:01:08",
@@ -783,22 +783,6 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
-        "name": "Meditation",
-        "url": "https://open.spotify.com/album/1bySgamJXd0xVQVS0UcnBi"
-      },
-      "artists": [
-        {
-          "name": "Stacy N.K.R",
-          "url": "https://open.spotify.com/artist/1UzBibT2gCadoWxVLRlq3U"
-        }
-      ],
-      "duration_ms": 203222,
-      "name": "Meditation",
-      "url": "https://open.spotify.com/track/6FlFQW3SbvKTq2cJImmg8N"
-    },
-    {
-      "added_at": "2025-10-10 12:01:08",
-      "album": {
         "name": "Nothing's Changed",
         "url": "https://open.spotify.com/album/2MkmMQqVCcnXjabrvP77MS"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 159541,
       "name": "Nothing's Changed",
       "url": "https://open.spotify.com/track/6DPeYVuMAkOBfKPxy1cHG5"
+    },
+    {
+      "added_at": "2025-10-10 12:01:08",
+      "album": {
+        "name": "Meditation",
+        "url": "https://open.spotify.com/album/1bySgamJXd0xVQVS0UcnBi"
+      },
+      "artists": [
+        {
+          "name": "Stacy N.K.R",
+          "url": "https://open.spotify.com/artist/1UzBibT2gCadoWxVLRlq3U"
+        }
+      ],
+      "duration_ms": 203222,
+      "name": "Meditation",
+      "url": "https://open.spotify.com/track/6FlFQW3SbvKTq2cJImmg8N"
     },
     {
       "added_at": "2025-10-10 12:01:08",
@@ -1119,22 +1119,6 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
-        "name": "THOUGHTS",
-        "url": "https://open.spotify.com/album/5pI1HI0Xhoayb2zjPzQgTH"
-      },
-      "artists": [
-        {
-          "name": "DEE L",
-          "url": "https://open.spotify.com/artist/7DXKlFKSjotJWRlzaMISCJ"
-        }
-      ],
-      "duration_ms": 178714,
-      "name": "THOUGHTS",
-      "url": "https://open.spotify.com/track/5kLBe7SrtvDoxXDMtjbbCY"
-    },
-    {
-      "added_at": "2025-10-10 12:01:08",
-      "album": {
         "name": "TENTEN",
         "url": "https://open.spotify.com/album/0W0I7u116tCjh2r92AyQFB"
       },
@@ -1147,6 +1131,22 @@
       "duration_ms": 175774,
       "name": "TENTEN",
       "url": "https://open.spotify.com/track/2YvKOyPsGnAQaqwkw5efnM"
+    },
+    {
+      "added_at": "2025-10-10 12:01:08",
+      "album": {
+        "name": "THOUGHTS",
+        "url": "https://open.spotify.com/album/5pI1HI0Xhoayb2zjPzQgTH"
+      },
+      "artists": [
+        {
+          "name": "DEE L",
+          "url": "https://open.spotify.com/artist/7DXKlFKSjotJWRlzaMISCJ"
+        }
+      ],
+      "duration_ms": 178714,
+      "name": "THOUGHTS",
+      "url": "https://open.spotify.com/track/5kLBe7SrtvDoxXDMtjbbCY"
     },
     {
       "added_at": "2025-10-10 12:01:08",

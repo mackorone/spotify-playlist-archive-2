@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX812gZSD3Ky1.md) - [plain]
 
 > เพลงไวรัลและเพลงในกระแสตอนนี้\. ศิลปิน: Peck Palitchoke
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,691 likes - 85 songs - 5 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,701 likes - 85 songs - 5 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX812gZSD3Ky1.md) - [plain]
 | 84 | [รักกันตอนเลิกกัน \(Too Late\)](https://open.spotify.com/track/3J06uWLDn8bNnnQznle5V6) | [PiXXiE](https://open.spotify.com/artist/6HlUN1Md7UT62mNJHOYRsK) | [DUST](https://open.spotify.com/album/2y7x9mZ9M0hWIQL7JhAOGV) | 3:52 |
 | 85 | [1\-100](https://open.spotify.com/track/5IZqeGVtJIdESgYhvixsMN) | [Tattoo Colour](https://open.spotify.com/artist/5pxvW2nJ0a77b9oX24Unwi) | [Fitness Pop](https://open.spotify.com/album/7FGG9gmUa9M9VHCYeX78dl) | 4:08 |
 
-Snapshot ID: `AAAAAMMsGF48YXnJQVy8k2rxNmpqKNmH`
+Snapshot ID: `AAAAAGk8t+UmsxMd9Fc+3lzgndtZbFPD`

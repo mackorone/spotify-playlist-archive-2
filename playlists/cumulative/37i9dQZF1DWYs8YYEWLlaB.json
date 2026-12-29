@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "viral, trend ve y\u00fckselenler. Kapak: Ahiyan",
+  "description": "viral, trend ve y\u00fckselenler. Kapak: EGE!",
   "name": "trend 2026",
   "tracks": [
     {
@@ -973,6 +973,24 @@
     },
     {
       "album": {
+        "name": "bici bici",
+        "url": "https://open.spotify.com/album/45qkCdBME3yXaDnR6yT2Sm"
+      },
+      "artists": [
+        {
+          "name": "EGE!",
+          "url": "https://open.spotify.com/artist/5chlGLYjNChbXjDbojObt5"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158494,
+      "name": "bici bici",
+      "url": "https://open.spotify.com/track/0KXMyMpfDZVbLJIy2LYSqo"
+    },
+    {
+      "album": {
         "name": "Krali\u00e7e",
         "url": "https://open.spotify.com/album/4kHAWGBdk9ZlMAqSKW7LCU"
       },
@@ -1230,7 +1248,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 176590,
       "name": "Bug\u00fcnlerde",
       "url": "https://open.spotify.com/track/7nncjKCKoXepYoonBIX327"
@@ -2694,7 +2712,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 138861,
       "name": "HAALAND & CHERKI",
       "url": "https://open.spotify.com/track/4ftRO5F07OpurXfpqScXe9"
@@ -3796,7 +3814,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 155221,
       "name": "K\u0131skan\u00e7",
       "url": "https://open.spotify.com/track/7d89xmlIognhoDrp3vTosD"
@@ -4322,7 +4340,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 206103,
       "name": "Nerdesin Ey Tanr\u0131m",
       "url": "https://open.spotify.com/track/6meX2fieTgDWAjaCGUb7zx"
@@ -5294,7 +5312,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 160563,
       "name": "SON",
       "url": "https://open.spotify.com/track/0pYQmBtGKPpzKvJgStaIvO"
@@ -6112,7 +6130,7 @@
       ],
       "date_added": "2025-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-21",
+      "date_removed": null,
       "duration_ms": 166425,
       "name": "Ya\u015fanacaksa",
       "url": "https://open.spotify.com/track/4j2rg6pHWZJVpJy1AwRpdl"
@@ -6620,7 +6638,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 138666,
       "name": "\u00d6MERHAYYAM",
       "url": "https://open.spotify.com/track/0MCEEI8LCEUJKi4apujvff"

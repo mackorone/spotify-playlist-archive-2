@@ -961,6 +961,24 @@
     },
     {
       "album": {
+        "name": "Yours Truly Live",
+        "url": "https://open.spotify.com/album/4w6ou8YZqGW3H3Ys9diTbN"
+      },
+      "artists": [
+        {
+          "name": "The Three Degrees",
+          "url": "https://open.spotify.com/artist/2zpFG5cvw00QmrYTUsjApa"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211600,
+      "name": "I'll Be Around - Live",
+      "url": "https://open.spotify.com/track/1lIhAOYmsVBbUrC23KMtyh"
+    },
+    {
+      "album": {
         "name": "Feel Good 70s",
         "url": "https://open.spotify.com/album/5OlvCPGbAd7AmkdbHTkg7P"
       },
@@ -1816,7 +1834,7 @@
       ],
       "date_added": "2025-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 274240,
       "name": "Set Me Free",
       "url": "https://open.spotify.com/track/5nrIgDAuImXGnBLQGrZxQt"

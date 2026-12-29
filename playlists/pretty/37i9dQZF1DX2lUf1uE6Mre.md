@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2lUf1uE6Mre.md) - [plain]
 
 > Die Playlist zur Wasserpfeife\. Cover: Shirin David, Summer Cem
 
-[Spotify](https://open.spotify.com/user/spotify) - 903,696 likes - 100 songs - 4 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 903,651 likes - 100 songs - 4 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,8 +91,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2lUf1uE6Mre.md) - [plain]
 | 81 | [AKRAPOVIC](https://open.spotify.com/track/3GUEKLXKqmyOFDdyv57B5o) | [Kurdo](https://open.spotify.com/artist/1yIifIA91WgmfzBcjbQB8i), [MERO](https://open.spotify.com/artist/5wyWp867LWGjFmYZXVSFnZ) | [AKRAPOVIC](https://open.spotify.com/album/1XWTn78hAVxuVT3W41LoAI) | 2:19 |
 | 82 | [BRITNEY SPEARS](https://open.spotify.com/track/2k7TcgDkB97syfrMfJZiFW) | [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [BRITNEY SPEARS](https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1) | 2:49 |
 | 83 | [KODEX](https://open.spotify.com/track/4UkBELRYYTMUwyNl5PXSOU) | [Cave](https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9) | [Kodex](https://open.spotify.com/album/7o0nZVcmciQEMApCgzwRkE) | 2:10 |
-| 84 | [so einfach](https://open.spotify.com/track/251CNLucRbRn7EjAYuXCgd) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [so einfach](https://open.spotify.com/album/79YJNmJTtvOclU8oCkTg7M) | 2:07 |
-| 85 | [GTS](https://open.spotify.com/track/3VKn4mxdxaQNm5Hc5h20BW) | [CANEY030](https://open.spotify.com/artist/0ZqNAlpzFTJI4tyK4UwJE2), [MERO](https://open.spotify.com/artist/5wyWp867LWGjFmYZXVSFnZ) | [GTS](https://open.spotify.com/album/41BMJrVVmLUwZ3uAtUv27D) | 1:59 |
+| 84 | [GTS](https://open.spotify.com/track/3VKn4mxdxaQNm5Hc5h20BW) | [CANEY030](https://open.spotify.com/artist/0ZqNAlpzFTJI4tyK4UwJE2), [MERO](https://open.spotify.com/artist/5wyWp867LWGjFmYZXVSFnZ) | [GTS](https://open.spotify.com/album/41BMJrVVmLUwZ3uAtUv27D) | 1:59 |
+| 85 | [so einfach](https://open.spotify.com/track/251CNLucRbRn7EjAYuXCgd) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [so einfach](https://open.spotify.com/album/79YJNmJTtvOclU8oCkTg7M) | 2:07 |
 | 86 | [Bend Over 2](https://open.spotify.com/track/0xdCOXFgnKNBFmhVGyDJjl) | [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J), [Sosa La M](https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC) | [Bend Over 2](https://open.spotify.com/album/74xSrHtoKbfwUx6flF0GjA) | 2:11 |
 | 87 | [Highlight](https://open.spotify.com/track/1ivw4hEEh8sUHcqjmuYnZ6) | [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp), [Jamin](https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9) | [Highlight](https://open.spotify.com/album/60XndUjPqFimUaGzaKmlgS) | 3:04 |
 | 88 | [To The Sky](https://open.spotify.com/track/6vHWANJBLPKJLxo3hc4JlA) | [Luciano](https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [To The Sky](https://open.spotify.com/album/0thEH6s5KK3D4yJz1ss6Ep) | 2:49 |

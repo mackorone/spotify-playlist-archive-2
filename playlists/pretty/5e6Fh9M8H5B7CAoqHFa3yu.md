@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,051 songs - 7 day 9 hr 39 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,059 songs - 7 day 10 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3059,5 +3059,13 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3049 | [Rose Rosse](https://open.spotify.com/track/3ln0ShPe4atmjUnkIrx12y) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 2:44 |
 | 3050 | [Vacuefazione](https://open.spotify.com/track/1F0lXncYBkcrvLW7owEpSJ) | [Silfurium](https://open.spotify.com/artist/56VhxFjoJLMqYk2Ixmrmq5) | [Vacuefazione](https://open.spotify.com/album/6jxpGVw4wkOiPDoedoQidR) | 4:22 |
 | 3051 | [no disco \- Special Version](https://open.spotify.com/track/3ieWyIIRH3xUsENJtax6ta) | [melosplash](https://open.spotify.com/artist/7tNLfsX6FHlUMR7b9hnR14) | [no disco \(Special Version\)](https://open.spotify.com/album/43hvMVFWtMV7azehRfV48p) | 3:10 |
+| 3052 | [La Ziminadda Di Dominichinu \- Ranchera](https://open.spotify.com/track/0Z8BWof4VhuaB61mszqdL8) | [Los Amigos](https://open.spotify.com/artist/2tZ5WLSncaSlhmRkBuILPu), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Sozzara](https://open.spotify.com/album/1KyznXLY99tXGFaRcpVf0T) | 3:22 |
+| 3053 | [Maria Giuanna \- Mexico Version](https://open.spotify.com/track/2nHInzG9hsUNksrDEiShjj) | [Los Amigos](https://open.spotify.com/artist/2tZ5WLSncaSlhmRkBuILPu), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Sozzara](https://open.spotify.com/album/1KyznXLY99tXGFaRcpVf0T) | 4:03 |
+| 3054 | [Sozzara](https://open.spotify.com/track/64FiQXpqhpAm9ITSFpVXGp) | [Los Amigos](https://open.spotify.com/artist/2tZ5WLSncaSlhmRkBuILPu), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Sozzara](https://open.spotify.com/album/1KyznXLY99tXGFaRcpVf0T) | 3:07 |
+| 3055 | [Viaggio nel Tempo](https://open.spotify.com/track/3IDOHuZSNYznrM9XCwiBvo) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Viaggio nel Tempo](https://open.spotify.com/album/3rriS09ync5MeiofI8XpYe) | 3:59 |
+| 3056 | [Chica Saudade](https://open.spotify.com/track/351XciqTe9cQ26gglBEXNI) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 2:55 |
+| 3057 | [yor](https://open.spotify.com/track/35YiN0VLFnVopzRRjPejBI) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [yor](https://open.spotify.com/album/66Km6YrlzDH5iSiyYkR5qY) | 2:50 |
+| 3058 | [Quello che non c'è](https://open.spotify.com/track/06ikhxsccrddecIkAT8ftE) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Quello che non c'è](https://open.spotify.com/album/2QbqSdZdLhaUEqm6jdGprn) | 3:34 |
+| 3059 | [Sconosciuto](https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sconosciuto](https://open.spotify.com/album/6EDEJE0Eu5VKG71RI14REb) | 4:24 |
 
-Snapshot ID: `AAAMy/5U03IWSvc9biDVVheK6qbcPchX`
+Snapshot ID: `AAAM068kGI7Yj0kGq4UKZEfmSD4Y/3Qd`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 
 > mostly furry
 
-[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,359 likes - 608 songs - 1 day 6 hr 44 min
+[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,359 likes - 609 songs - 1 day 6 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -616,5 +616,6 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 606 | [LEND A HAND](https://open.spotify.com/track/52s35bRrkuccMPh1m9lkbU) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [LEND A HAND](https://open.spotify.com/album/6bxTosM5SJ2pWfMxacr8d1) | 3:10 |
 | 607 | [Bomb Pop](https://open.spotify.com/track/0FH54Y3UTQg6cvJXAsKZZ5) | [Studi01](https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3), [Saveraedae](https://open.spotify.com/artist/4VWETuX770BlSBar73PmjU), [Fógeti](https://open.spotify.com/artist/7lNxTZX4PrTciRWhLHnkLf) | [Bomb Pop](https://open.spotify.com/album/5QJD30YJswSHp7pZGTtWqQ) | 2:24 |
 | 608 | [Never Look Back](https://open.spotify.com/track/4wFvYIpfJV14V8Feee6sMa) | [Studi01](https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3) | [Never Look Back](https://open.spotify.com/album/3If7o97Mciv8DjpakdIhcw) | 3:13 |
+| 609 | [Caramelldansen](https://open.spotify.com/track/7MwwPyZJ7UKFROj2oVnH6R) | [Caramella Girls](https://open.spotify.com/artist/73r19TWxqEnnFf6O1u1e92) | [Supergott \(Speedy Mixes\)](https://open.spotify.com/album/5zvb76rGpvP8oDE2n3tytx) | 2:55 |
 
-Snapshot ID: `AAACN+H5iuVPi/dl8j+4k7v1Dkgr7Vmg`
+Snapshot ID: `AAACOBvmOS/033LQgPTtiP2iMqM5cgBs`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 
 > Hardcore, Frenchcore and uptempo to get you pumped
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,239 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,244 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 | 49 | [Funk Faker](https://open.spotify.com/track/7LiW603Jdv3P9Jnr07a7zl) | [Noxiouz](https://open.spotify.com/artist/3a898qKIO2UeKsWMKH7R38) | [Funk Faker](https://open.spotify.com/album/2lGHsTPYHpS2SYJreSlxiv) | 2:36 |
 | 50 | [Tequila In My Eyes](https://open.spotify.com/track/0J0zdINlrNtCxTWnyEbwKV) | [Dr\. Peacock](https://open.spotify.com/artist/4RbUYWWjEBb4umwqakOEd3), [The Sickest Squad](https://open.spotify.com/artist/1NGSmZz3W7RduM185NLWdk) | [Tequila In My Eyes](https://open.spotify.com/album/3Nkiil4rkVDYD4oRnCqAPJ) | 3:03 |
 
-Snapshot ID: `AAAAAHAzv2YuSPshH4U/wLiCgrZ4ClsT`
+Snapshot ID: `AAAAACbN41uvsA/q0BVFx+KhOnm0ENHu`

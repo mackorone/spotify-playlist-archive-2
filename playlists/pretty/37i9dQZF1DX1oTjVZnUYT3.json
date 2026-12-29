@@ -1,12 +1,12 @@
 {
   "description": "Grandes hinos da m\u00fasica brasileira para animar sua pista de dan\u00e7a! ",
-  "num_followers": 486774,
+  "num_followers": 486795,
   "original_name": "Festa Brasileira",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAArCB07sBep5mh5E9wUzk4yEYlZA",
+  "snapshot_id": "AAAAAJoYt0JNFP1vJExHznQoxZh3EB28",
   "tracks": [
     {
       "added_at": "2021-11-26 03:18:52",
@@ -279,6 +279,22 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
+        "name": "2 Em 1",
+        "url": "https://open.spotify.com/album/63D15Du0fgLFQzDUKVKq2J"
+      },
+      "artists": [
+        {
+          "name": "Alceu Valen\u00e7a",
+          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
+        }
+      ],
+      "duration_ms": 269426,
+      "name": "La Belle De Jour",
+      "url": "https://open.spotify.com/track/0c8aqUb7e0K9uNhxejfV23"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
         "name": "Sou Teu F\u00e3",
         "url": "https://open.spotify.com/album/1ac0zGT6bhX0IQeQpyOyKd"
       },
@@ -299,22 +315,6 @@
       "duration_ms": 170956,
       "name": "Sou Teu F\u00e3",
       "url": "https://open.spotify.com/track/5sjvZiR2SjOGJimYmHXfzd"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
-        "name": "2 Em 1",
-        "url": "https://open.spotify.com/album/63D15Du0fgLFQzDUKVKq2J"
-      },
-      "artists": [
-        {
-          "name": "Alceu Valen\u00e7a",
-          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
-        }
-      ],
-      "duration_ms": 269426,
-      "name": "La Belle De Jour",
-      "url": "https://open.spotify.com/track/0c8aqUb7e0K9uNhxejfV23"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -387,22 +387,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Sandra de S\u00e1 - 1982",
-        "url": "https://open.spotify.com/album/7wB73SnTyYvV1PV0XNP9ol"
-      },
-      "artists": [
-        {
-          "name": "Sandra S\u00e1",
-          "url": "https://open.spotify.com/artist/5Rxz1EE4Jj08mu40vlrqHv"
-        }
-      ],
-      "duration_ms": 267266,
-      "name": "Olhos Coloridos",
-      "url": "https://open.spotify.com/track/45XopGhwYSgooiewaZNsSd"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "20 Grandes Sucessos De Alceu Valen\u00e7a",
         "url": "https://open.spotify.com/album/5zSPeLOror6UiYeodh4Bs9"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 231000,
       "name": "Tropicana (Morena Tropicana)",
       "url": "https://open.spotify.com/track/54BLy0zSiBUOINjOwMC3M2"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "Sandra de S\u00e1 - 1982",
+        "url": "https://open.spotify.com/album/7wB73SnTyYvV1PV0XNP9ol"
+      },
+      "artists": [
+        {
+          "name": "Sandra S\u00e1",
+          "url": "https://open.spotify.com/artist/5Rxz1EE4Jj08mu40vlrqHv"
+        }
+      ],
+      "duration_ms": 267266,
+      "name": "Olhos Coloridos",
+      "url": "https://open.spotify.com/track/45XopGhwYSgooiewaZNsSd"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -455,22 +455,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Falso Brilhante",
-        "url": "https://open.spotify.com/album/18p3b48JyIK5XY90JmWxET"
-      },
-      "artists": [
-        {
-          "name": "Elis Regina",
-          "url": "https://open.spotify.com/artist/0yFvXd36g5sNKYDi0Kkvl8"
-        }
-      ],
-      "duration_ms": 254200,
-      "name": "Velha Roupa Colorida",
-      "url": "https://open.spotify.com/track/7aQWuNqheTpisZfM0gP2oG"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "Bebadosamba",
         "url": "https://open.spotify.com/album/57x8KvcGMec2o8XTwBYEwf"
       },
@@ -487,18 +471,34 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Umas E Outras",
-        "url": "https://open.spotify.com/album/5OVtTHYvp9qti3AOyjWoVG"
+        "name": "Falso Brilhante",
+        "url": "https://open.spotify.com/album/18p3b48JyIK5XY90JmWxET"
       },
       "artists": [
         {
-          "name": "Chico Buarque",
-          "url": "https://open.spotify.com/artist/6tOsSffQQIXmK8TqsDck8t"
+          "name": "Elis Regina",
+          "url": "https://open.spotify.com/artist/0yFvXd36g5sNKYDi0Kkvl8"
         }
       ],
-      "duration_ms": 220453,
-      "name": "Jorge Maravilha",
-      "url": "https://open.spotify.com/track/6K022fAYR1Q2BQwKfugUi3"
+      "duration_ms": 254200,
+      "name": "Velha Roupa Colorida",
+      "url": "https://open.spotify.com/track/7aQWuNqheTpisZfM0gP2oG"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "E a\u00ed?",
+        "url": "https://open.spotify.com/album/10MHbEofOuI7ELkawl8bSz"
+      },
+      "artists": [
+        {
+          "name": "Jorge Arag\u00e3o",
+          "url": "https://open.spotify.com/artist/2cAooeeHKk2UvzUgIxpS0y"
+        }
+      ],
+      "duration_ms": 257786,
+      "name": "Partido alto",
+      "url": "https://open.spotify.com/track/6y5s9BzDRNWNVgJFeAjOld"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -523,34 +523,18 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "E a\u00ed?",
-        "url": "https://open.spotify.com/album/10MHbEofOuI7ELkawl8bSz"
+        "name": "Umas E Outras",
+        "url": "https://open.spotify.com/album/5OVtTHYvp9qti3AOyjWoVG"
       },
       "artists": [
         {
-          "name": "Jorge Arag\u00e3o",
-          "url": "https://open.spotify.com/artist/2cAooeeHKk2UvzUgIxpS0y"
+          "name": "Chico Buarque",
+          "url": "https://open.spotify.com/artist/6tOsSffQQIXmK8TqsDck8t"
         }
       ],
-      "duration_ms": 257786,
-      "name": "Partido alto",
-      "url": "https://open.spotify.com/track/6y5s9BzDRNWNVgJFeAjOld"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
-        "name": "Retratos",
-        "url": "https://open.spotify.com/album/1zIUnMFn76fpxrrTtAZ4rX"
-      },
-      "artists": [
-        {
-          "name": "Clara Nunes",
-          "url": "https://open.spotify.com/artist/6UKz2oYWzE0ZBnciztCown"
-        }
-      ],
-      "duration_ms": 261733,
-      "name": "Canto Das Tr\u00eas Ra\u00e7as",
-      "url": "https://open.spotify.com/track/06Q1W3dLvNk5Gawy7piDu3"
+      "duration_ms": 220453,
+      "name": "Jorge Maravilha",
+      "url": "https://open.spotify.com/track/6K022fAYR1Q2BQwKfugUi3"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -567,6 +551,22 @@
       "duration_ms": 216866,
       "name": "O Show Tem Que Continuar - Ao Vivo",
       "url": "https://open.spotify.com/track/4IhgFq4UseWi8RNH7OCZmv"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "Retratos",
+        "url": "https://open.spotify.com/album/1zIUnMFn76fpxrrTtAZ4rX"
+      },
+      "artists": [
+        {
+          "name": "Clara Nunes",
+          "url": "https://open.spotify.com/artist/6UKz2oYWzE0ZBnciztCown"
+        }
+      ],
+      "duration_ms": 261733,
+      "name": "Canto Das Tr\u00eas Ra\u00e7as",
+      "url": "https://open.spotify.com/track/06Q1W3dLvNk5Gawy7piDu3"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -619,22 +619,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Conto de Areia",
-        "url": "https://open.spotify.com/album/6NgSgCVVwhRKD1TTwp2vOt"
-      },
-      "artists": [
-        {
-          "name": "Clara Nunes",
-          "url": "https://open.spotify.com/artist/6UKz2oYWzE0ZBnciztCown"
-        }
-      ],
-      "duration_ms": 178613,
-      "name": "O Mar Serenou",
-      "url": "https://open.spotify.com/track/1N10tJPyQ70QcMLxhobSbJ"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "Bis (Dois CDs)",
         "url": "https://open.spotify.com/album/4aqhBQ04DpXEy9PKRKHvrq"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 249960,
       "name": "Lindo Lago Do Amor",
       "url": "https://open.spotify.com/track/2zvTzaa6cOB8YQ8x3GUndf"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "Conto de Areia",
+        "url": "https://open.spotify.com/album/6NgSgCVVwhRKD1TTwp2vOt"
+      },
+      "artists": [
+        {
+          "name": "Clara Nunes",
+          "url": "https://open.spotify.com/artist/6UKz2oYWzE0ZBnciztCown"
+        }
+      ],
+      "duration_ms": 178613,
+      "name": "O Mar Serenou",
+      "url": "https://open.spotify.com/track/1N10tJPyQ70QcMLxhobSbJ"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -935,6 +935,22 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
+        "name": "Sentimento Brasileiro",
+        "url": "https://open.spotify.com/album/5m41zPmVbSbYMcOng63xaP"
+      },
+      "artists": [
+        {
+          "name": "Beth Carvalho",
+          "url": "https://open.spotify.com/artist/56TkPi7rpmU8jTpkcK7FY3"
+        }
+      ],
+      "duration_ms": 171293,
+      "name": "Quando o povo entra na dan\u00e7a",
+      "url": "https://open.spotify.com/track/7zjQUpmz0SkAwYiGbzL40F"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
         "name": "S\u00e9rie Documento - Nelson Cavaquinho",
         "url": "https://open.spotify.com/album/59dgRspqKxqsTOGveMpY7k"
       },
@@ -947,22 +963,6 @@
       "duration_ms": 207786,
       "name": "Quando Eu Me Chamar Saudade",
       "url": "https://open.spotify.com/track/5rcwVk85FLHsELX96A1AJF"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
-        "name": "Minha Historia",
-        "url": "https://open.spotify.com/album/0wNCVCDvgvbf8O5oFe1GtR"
-      },
-      "artists": [
-        {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        }
-      ],
-      "duration_ms": 222693,
-      "name": "Meia Lua Inteira",
-      "url": "https://open.spotify.com/track/3uHnCqpyvmVuEG6XgTdCeP"
     }
   ],
   "unique_name": "Festa Brasileira",

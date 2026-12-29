@@ -1,12 +1,12 @@
 {
   "description": "The BEST new music every Friday, by INDIE EDITORS Cover: Helena Deland",
-  "num_followers": 1284903,
+  "num_followers": 1284861,
   "original_name": "All New Indie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEB6YBZB498VW2MuTrOtT/kAr9EL",
+  "snapshot_id": "AAAAAMMdSAO10VxCZ0wRoNv6CUL1rBtv",
   "tracks": [
     {
       "added_at": "2026-12-18 05:01:38",
@@ -41,36 +41,44 @@
       "url": "https://open.spotify.com/track/1zUzr7zQJnCj3BbfIPAMP6"
     },
     {
-      "added_at": "2026-12-25 05:00:27",
+      "added_at": "2026-12-28 22:33:13",
       "album": {
-        "name": "Chestnut and Dust in the Wine",
-        "url": "https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76"
+        "name": "UNTITLED (Courage)",
+        "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW"
       },
       "artists": [
         {
-          "name": "This Is Lorelei",
-          "url": "https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun"
+          "name": "SAULT",
+          "url": "https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR"
         }
       ],
-      "duration_ms": 237494,
-      "name": "Chestnut",
-      "url": "https://open.spotify.com/track/0hUkNlRs1pnIR4z6UPoxB6"
+      "duration_ms": 325754,
+      "name": "Real Life",
+      "url": "https://open.spotify.com/track/3KHYDjvqboySAnyLNIsAqT"
     },
     {
-      "added_at": "2026-12-18 05:01:38",
+      "added_at": "2026-12-28 22:38:30",
       "album": {
-        "name": "Mistletoe",
-        "url": "https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0"
+        "name": "HOMELESS",
+        "url": "https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ"
       },
       "artists": [
         {
-          "name": "Sophia Stel",
-          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+          "name": "STILLZ",
+          "url": "https://open.spotify.com/artist/5U2OgD5Qd1SgfCP7swmDnI"
+        },
+        {
+          "name": "Milo j",
+          "url": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
+        },
+        {
+          "name": "Helado Negro",
+          "url": "https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ"
         }
       ],
-      "duration_ms": 219200,
-      "name": "Mistletoe",
-      "url": "https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq"
+      "duration_ms": 171653,
+      "name": "sin mirar atr\u00e1s",
+      "url": "https://open.spotify.com/track/5fmQbRN7SGGARXXSsCyz1E"
     },
     {
       "added_at": "2026-12-18 05:01:38",
@@ -167,6 +175,38 @@
       "duration_ms": 194157,
       "name": "hardly here",
       "url": "https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ"
+    },
+    {
+      "added_at": "2026-12-25 05:00:27",
+      "album": {
+        "name": "Chestnut and Dust in the Wine",
+        "url": "https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76"
+      },
+      "artists": [
+        {
+          "name": "This Is Lorelei",
+          "url": "https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun"
+        }
+      ],
+      "duration_ms": 237494,
+      "name": "Chestnut",
+      "url": "https://open.spotify.com/track/0hUkNlRs1pnIR4z6UPoxB6"
+    },
+    {
+      "added_at": "2026-12-18 05:01:38",
+      "album": {
+        "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0"
+      },
+      "artists": [
+        {
+          "name": "Sophia Stel",
+          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+        }
+      ],
+      "duration_ms": 219200,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq"
     },
     {
       "added_at": "2026-12-18 05:01:38",

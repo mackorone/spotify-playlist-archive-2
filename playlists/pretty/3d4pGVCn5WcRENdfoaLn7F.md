@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,022 likes - 72 songs - 4 hr 6 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,033 likes - 76 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,5 +80,9 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 70 | [Be Right Here](https://open.spotify.com/track/5bb4mLHW4JaJjLB7z9Pu38) | [Dave Christen](https://open.spotify.com/artist/3pLpSZzfhqSloT7Cidly8l) | [Be Right Here](https://open.spotify.com/album/5jjjFyrWKTaATTx3P4UtHs) | 4:09 |
 | 71 | [Symptoms of You](https://open.spotify.com/track/2JpOjYurMmAaEZGpM8SFnO) | [Rich Packman](https://open.spotify.com/artist/0QCcrb1f3NFZleDodMIMU7) | [Symptoms of You](https://open.spotify.com/album/3FzbJenoiPOrEzbpIWqNBP) | 3:16 |
 | 72 | [Gone Away](https://open.spotify.com/track/2PDumeUwrnTGOUQXRbrR4S) | [Aura Davis](https://open.spotify.com/artist/7phDlcL0THknSVzXipd3Vf) | [Eloquently Aggressive](https://open.spotify.com/album/5c4wVbOikXsC6TJPQldCvV) | 3:25 |
+| 73 | [The Day That I Died](https://open.spotify.com/track/1ETSCjEOji86GAuzg0USVC) | [Lena Oganesyan](https://open.spotify.com/artist/0tvBxSpyaBX8ajh3ogu7BO) | [The Day That I Died](https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo) | 3:49 |
+| 74 | [Hard Times](https://open.spotify.com/track/6zWq0D2Q20a3nescM5kel7) | [Karoline Kaminski](https://open.spotify.com/artist/6SlRxi3Z0XFaiMFoedX96M) | [Anodyne](https://open.spotify.com/album/311pBnAltbzA9g6kL2VYNO) | 4:10 |
+| 75 | [A Perfect Stranger](https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [All Over You](https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe) | 4:08 |
+| 76 | [Circles](https://open.spotify.com/track/1Vh1EqodtaXy2NEzfKXMVO) | [Eden Roze](https://open.spotify.com/artist/4GghHLohPHrzB04jas3TIr) | [Verus](https://open.spotify.com/album/6yCCyLtibjser8qw0sdzvb) | 3:20 |
 
-Snapshot ID: `AAAETPTpZ2S5sWvtKVkgTa+MFtx/QSml`
+Snapshot ID: `AAAEUC0PUhVVm7r8znT4BBWXuVMFIgmZ`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 
 > Die Playlist, die dich fühlt\. Cover: FINNEAS
 
-[Spotify](https://open.spotify.com/user/spotify) - 472,349 likes - 100 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 472,306 likes - 100 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 | 99 | [Kein Kind von Traurigkeit](https://open.spotify.com/track/1CW7JRNSMvXREclAbROBUJ) | [Miksu / Macloud](https://open.spotify.com/artist/76dRoxKtDwYkgCQePok9cU), [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [Kein Kind von Traurigkeit](https://open.spotify.com/album/2SL8UcT1wiJjs8OvslW13D) | 2:17 |
 | 100 | [Wann hört das auf?](https://open.spotify.com/track/4zd6hJV71lwqZEtAlC54nq) | [Ivo Martin](https://open.spotify.com/artist/4bId6MR2fskVKIeCSEmktg) | [Wann hört das auf?](https://open.spotify.com/album/2iDVZehd5h3O75bSQ9yijt) | 2:23 |
 
-Snapshot ID: `AAAAAEECN8dR/l1HdvFhmAIF79YWk1S5`
+Snapshot ID: `AAAAAJDJJFYwTCEdLxjlcqfK+9QrQZVY`

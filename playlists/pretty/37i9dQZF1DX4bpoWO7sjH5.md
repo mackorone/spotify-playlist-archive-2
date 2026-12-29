@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4bpoWO7sjH5.md) - [plain]
 
 > Música navideña para celebrar el nacimiento de nuestro Salvador\. Portada: Israel & New Breed, Unified Sound, Adrienne Bailon\-Houghton, Claudette Bailon, Diana Marie, Travy Joe, Aaron Moses, & Nate Diaz
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,731 likes - 150 songs - 9 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 41,729 likes - 150 songs - 9 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,8 +25,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4bpoWO7sjH5.md) - [plain]
 | 15 | [El Rey Nació](https://open.spotify.com/track/04rBkKyecPSiIQ0r3UfSxg) | [Sion Nación Santa](https://open.spotify.com/artist/18n57MJEZA9cqdZVYQr1db) | [Huele a Navidad](https://open.spotify.com/album/22iJN3kEGQWQe78XNlhFt1) | 2:52 |
 | 16 | [Al Mundo Paz \(Alégrense\)](https://open.spotify.com/track/6DeyRYoxQKoh8k4yU5Njb1) | [Evan Craft](https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4) | [Al Mundo Paz \(Alégrense\)](https://open.spotify.com/album/0JdUZVJDDu3vQMCU5hQ6Ai) | 4:10 |
 | 17 | [Navidad En Mi País](https://open.spotify.com/track/4DOZ3elu3RrKly1XeEqTh2) | [Lourdes Toledo](https://open.spotify.com/artist/1l0tusoe8gcXNkoA5r5jA3) | [Emanuel](https://open.spotify.com/album/1xuNhRxoVHFRXRG8ZKNW45) | 4:10 |
-| 18 | [Allá en el Pesebre](https://open.spotify.com/track/5Suxa6aEsrt4ejClulSvK7) | [Mas Vida Real](https://open.spotify.com/artist/1E6zJooX4xc8NMCpM2cU6x) | [El Regalo de Jesùs](https://open.spotify.com/album/22N1H1kYux0EHW109AfaYv) | 2:53 |
-| 19 | [Con tu mano arriba](https://open.spotify.com/track/7vMgtbPAKuD9mqfzUG4ZSU) | [Lilly Goodman](https://open.spotify.com/artist/6vetaGijEBK3wfhtCUWRBS) | [Con tu mano arriba](https://open.spotify.com/album/6osGNSuhNh4Ca2pdwsHq3C) | 3:22 |
+| 18 | [Con tu mano arriba](https://open.spotify.com/track/7vMgtbPAKuD9mqfzUG4ZSU) | [Lilly Goodman](https://open.spotify.com/artist/6vetaGijEBK3wfhtCUWRBS) | [Con tu mano arriba](https://open.spotify.com/album/6osGNSuhNh4Ca2pdwsHq3C) | 3:22 |
+| 19 | [Allá en el Pesebre](https://open.spotify.com/track/5Suxa6aEsrt4ejClulSvK7) | [Mas Vida Real](https://open.spotify.com/artist/1E6zJooX4xc8NMCpM2cU6x) | [El Regalo de Jesùs](https://open.spotify.com/album/22N1H1kYux0EHW109AfaYv) | 2:53 |
 | 20 | [Gloria En Las Alturas](https://open.spotify.com/track/3gGoORVKzvGvY7jtlNWnER) | [Free Worship](https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9) | [Our Navidad](https://open.spotify.com/album/6R48GS0xn4M00egWPd8zmO) | 3:19 |
 | 21 | [La Estrella](https://open.spotify.com/track/2bAOPA1ys7TqGTreNb8icO) | [Evan Craft](https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4) | [La Estrella](https://open.spotify.com/album/0TpbxHTKQ1LduJLtlwg2Ze) | 3:41 |
 | 22 | [Llegó La Navidad](https://open.spotify.com/track/4npX3uUcUrafH6E7djKCD4) | [Marcela Gandara](https://open.spotify.com/artist/2zF0KCQEt1O4Z9fWVUVi4T) | [Llegó La Navidad](https://open.spotify.com/album/4LXwKVxOHR0uccOT25B2Hj) | 2:37 |

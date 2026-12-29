@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3zN05ePDN6Q.md) - [plain]
 
 > boom bap renasce todo dia\. Foto: Maru2D
 
-[Spotify](https://open.spotify.com/user/spotify) - 90,278 likes - 75 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 90,294 likes - 75 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3zN05ePDN6Q.md) - [plain]
 | 74 | [Pela Rua](https://open.spotify.com/track/1BohHLkJuUdMPzqukH2d7F) | [RT Mallone](https://open.spotify.com/artist/3R10G1MFkbrhqtyPuCZe9k), [Lis Mc](https://open.spotify.com/artist/5OfwMhn4XgysSIxSxBvTDE), [dubbeatzz](https://open.spotify.com/artist/6OfJeWc6M66ubUsQHNrhMt) | [Malandragem & Mandinga pela Rua](https://open.spotify.com/album/3gDB34F4mTsIOeALjMRWIb) | 2:35 |
 | 75 | [Ainda Bem Que Eu Não Morri](https://open.spotify.com/track/6BC2fPFFlEkq3OhTMJVWXF) | [LAI$ROSA](https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw), [Dukke Beats](https://open.spotify.com/artist/3KNAaZbqoQXjS4omCogmjr), [UM ENT](https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT) | [Ainda Bem Que Eu Não Morri](https://open.spotify.com/album/1iFMtEsYWGh7zPqubXmcBW) | 2:04 |
 
-Snapshot ID: `AAAAAF5R/zZnjZJ7B4k2m8jQLRxnKsB+`
+Snapshot ID: `AAAAAMYazidJSZySuZDW0CdwfBFzOOU5`

@@ -4,7 +4,7 @@
 
 > 
 
-1,030 songs - 2 day 18 hr 18 min
+1,036 songs - 2 day 18 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -117,6 +117,7 @@
 | [Black Hole Sun](https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD) | [Soundgarden](https://open.spotify.com/artist/5xUf6j4upBrXZPg6AI4MRK) | [Superunknown \(Deluxe Edition\)](https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA) | 5:18 | 2024-05-03 | 2025-07-02 |
 | [Black Skinhead](https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x) | [Yeezus](https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK) | 3:08 | 2023-11-14 |  |
 | [Black Star](https://open.spotify.com/track/6UO72VSXEONxdfLyABihs9) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [The Bends](https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg) | 4:07 | 2024-06-10 |  |
+| [Bloodhail](https://open.spotify.com/track/5qZ4c1EBVWpmz1GBaks8Uq) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 5:38 | 2026-12-28 |  |
 | [blown a wish](https://open.spotify.com/track/5RmF2vYpropy4cWNxeSA4O) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [loveless](https://open.spotify.com/album/3USQKOw0se5pBNEndu82Rb) | 3:36 | 2026-12-24 |  |
 | [Blue Demon](https://open.spotify.com/track/1GxaEkfGQrN6cuUOMJ8yqi) | [The Voidz](https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ) | [Blue Demon](https://open.spotify.com/album/4EjU3mNmfEVljQgGbuZz1l) | 3:45 | 2025-03-04 |  |
 | [Blue Fairy](https://open.spotify.com/track/0tTfzkTDrCO9iX5hiBHjl7) | [Clarion](https://open.spotify.com/artist/7KJSk2ytUFik1LGqFGHOLW) | [Blue Fairy](https://open.spotify.com/album/2TtrqrgTpOPInXcj9FmcCl) | 2:39 | 2026-03-13 |  |
@@ -354,6 +355,7 @@
 | [How to Hang a Warhol](https://open.spotify.com/track/0o0Pb9732n8BrPgUbylhzA) | [Little Joy](https://open.spotify.com/artist/0aLsJXIaJ6MMCZIzaGpMaX) | [Little Joy](https://open.spotify.com/album/2SctzR3lb5YN3EJzTf9Kbs) | 2:09 | 2025-12-13 |  |
 | [Human Attire](https://open.spotify.com/track/3PgcvLwiKyWeyCuUDpqbkk) | [Clarion](https://open.spotify.com/artist/7KJSk2ytUFik1LGqFGHOLW) | [Clarion](https://open.spotify.com/album/2gPxxzgdIHdUe9MAivY8Qw) | 3:12 | 2026-03-12 |  |
 | [Human Sadness](https://open.spotify.com/track/3YB9cvd668HXBEq8rbBW8P) | [The Voidz](https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ) | [Tyranny](https://open.spotify.com/album/5LlMvH379KZHgRIL5BrTOg) | 10:56 | 2024-05-19 |  |
+| [Hunter](https://open.spotify.com/track/052QjISGAv9TPgtypVETn1) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 9:43 | 2026-12-28 |  |
 | [Hunting for Witches](https://open.spotify.com/track/64i71pjySnBlA7P46uSGZ7) | [Bloc Party](https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ) | [A Weekend in the City](https://open.spotify.com/album/5qGqM14bpZCa1qQ7jt5W7R) | 3:30 | 2024-12-29 |  |
 | [Hymn for a Scarecrow](https://open.spotify.com/track/5HeOentQ2WtfIbaEf2rry0) | [Tally Hall](https://open.spotify.com/artist/7lqaPghwYv2mE9baz5XQmL) | [Good & Evil](https://open.spotify.com/album/2Vq0Y8wgiZRYtZ1mQ7zOMG) | 4:50 | 2024-05-24 | 2025-12-21 |
 | [i believe](https://open.spotify.com/track/1ots2Slrslc9yU4yqAiFfG) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [feed me with your kiss](https://open.spotify.com/album/32urJuNJoupcMIDo9FRoaD) | 3:02 | 2026-12-24 |  |
@@ -824,6 +826,7 @@
 | [Team A](https://open.spotify.com/track/7feZIKKpQ8egcciU61ITzs) | [Bloc Party](https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ) | [Four](https://open.spotify.com/album/0AGiSBsS2q6BXgfDHNy9kb) | 4:36 | 2025-12-16 |  |
 | [Tear U Out](https://open.spotify.com/track/2hFIcp0BpT3YfR3StLsBzX) | [bēd](https://open.spotify.com/artist/0MjcjbHaIS0PseTlNONipy) | [Tear U Out](https://open.spotify.com/album/2QQM0HEvCgMVPefLsOJbxy) | 2:07 | 2026-03-11 |  |
 | [Telepathy](https://open.spotify.com/track/0dH5YviQd8RBOQxmOeu9cV) | [bēd](https://open.spotify.com/artist/0MjcjbHaIS0PseTlNONipy) | [Bed's Self Titled](https://open.spotify.com/album/3diGGcIaO9StmTXMVBejIe) | 2:09 | 2026-03-11 |  |
+| [Telephony](https://open.spotify.com/track/3tmQWvFXANFgOd6jJgdIVQ) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 4:36 | 2026-12-28 |  |
 | [Television](https://open.spotify.com/track/6VR69242G5jqPCtZLG8fL7) | [benches](https://open.spotify.com/artist/62U36LEen0wpm8L5q68iVu) | [Wishful Thinking \(At Its Best\)](https://open.spotify.com/album/3s8ye09tTmZjV0qbT9bloP) | 3:13 | 2024-07-31 |  |
 | [Television Romantic](https://open.spotify.com/track/7cWzek4Qja03MnuybDGAhg) | [late night drive home](https://open.spotify.com/artist/1muzcpVFKmKSrT7rVNAwBB) | [How Are We Feeling?](https://open.spotify.com/album/7K4MJf0pCkZGoxGvYJebWD) | 4:21 | 2026-03-12 | 2026-07-01 |
 | [Telomere](https://open.spotify.com/track/12iGqMLLcwr5Ou1hg0r278) | [Mystery Jets](https://open.spotify.com/artist/09K1H1DgyIXHsMx2j7KTFX) | [Curve Of The Earth](https://open.spotify.com/album/5gdWHfwu68jqPbxXxMDyL6) | 3:53 | 2025-12-14 |  |
@@ -839,6 +842,7 @@
 | [The Answers](https://open.spotify.com/track/3nBF5LXzycysBGpgapjSRh) | [Bloc Party](https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ) | [Bloc Party EP](https://open.spotify.com/album/4CD1aUh0batIMz8oWc2tpi) | 4:04 | 2025-12-14 |  |
 | [The Bends](https://open.spotify.com/track/7oDFvnqXkXuiZa1sACXobj) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [The Bends](https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg) | 4:06 | 2024-05-12 |  |
 | [The Bidding](https://open.spotify.com/track/0HBrtXJohbIW4IhPZ50GmH) | [Tally Hall](https://open.spotify.com/artist/7lqaPghwYv2mE9baz5XQmL) | [Marvin's Marvelous Mechanical Museum](https://open.spotify.com/album/2TN3NIEBmAOGWmvP96DFs5) | 2:40 | 2024-05-19 | 2025-07-02 |
+| [The Big Gloom](https://open.spotify.com/track/6r4Ux7Szu6ncGMjVh0tmCB) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 8:03 | 2026-12-28 |  |
 | [The Boy with the Thorn in His Side \- 2011 Remaster](https://open.spotify.com/track/6s1lXoCa6EmIGnr0GrwcJp) | [The Smiths](https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8) | [The Queen Is Dead](https://open.spotify.com/album/5Y0p2XCgRRIjna91aQE8q7) | 3:16 | 2025-12-14 |  |
 | [The British Are Coming](https://open.spotify.com/track/4aYvYbxjdcct3z6nx31WZX) | [Weezer](https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu) | [Everything Will Be Alright In The End](https://open.spotify.com/album/4A7hGVYUwbgXaEPuVkRSGJ) | 4:08 | 2024-05-19 | 2024-05-26 |
 | [The Dominoes](https://open.spotify.com/track/5yzT56pVDz2YPO2x49en8U) | [Mustard Service](https://open.spotify.com/artist/7kAZYW5e5hQHYGQ0XHYhns) | [Variety Pack](https://open.spotify.com/album/3pmNLRyXB6nnXYditvGTZD) | 2:13 | 2024-12-28 |  |
@@ -883,6 +887,7 @@
 | [The World's on Fire](https://open.spotify.com/track/6mBlzsPlcPDErLwSF5xk2t) | [The Housemartins](https://open.spotify.com/artist/77D38RDgCtlYNLpayStftL) | [The People Who Grinned Themselves to Death](https://open.spotify.com/album/0cgB5VDCRyma21stuugALG) | 3:15 | 2024-04-08 |  |
 | [Theory](https://open.spotify.com/track/6cudSxxDsUYgqRE0IkV0UZ) | [bēd](https://open.spotify.com/artist/0MjcjbHaIS0PseTlNONipy) | [Into Vastness](https://open.spotify.com/album/52p7pRiQmXD92QG6m4v8CM) | 3:35 | 2026-03-11 |  |
 | [There Is a Light That Never Goes Out \- 2011 Remaster](https://open.spotify.com/track/0WQiDwKJclirSYG9v5tayI) | [The Smiths](https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8) | [The Queen Is Dead](https://open.spotify.com/album/5Y0p2XCgRRIjna91aQE8q7) | 4:04 | 2024-02-10 |  |
+| [There Is No Food](https://open.spotify.com/track/30j2ZsXF9MpdbDrCwYwPNk) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 4:00 | 2026-12-29 |  |
 | [There, There](https://open.spotify.com/track/5h4y42RUKwYKYWgutNwvKP) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [Hail To the Thief](https://open.spotify.com/album/5mzoI3VH0ZWk1pLFR6RoYy) | 5:23 | 2026-03-08 |  |
 | [These Things Take Time \- David Jensen Session 26/06/83](https://open.spotify.com/track/27BNAWiJgEi0anWjNXMaBJ) | [The Smiths](https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8) | [Hatful of Hollow](https://open.spotify.com/album/1j57Q5ntVi7crpibb0h4sv) | 2:33 | 2025-12-14 |  |
 | [Think Before You Drink](https://open.spotify.com/track/7gwuLmdWVfHi35OU07U60N) | [The Voidz](https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ) | [Virtue](https://open.spotify.com/album/2dMmcXlG8xtRJNlsjIrPWe) | 2:46 | 2024-06-06 |  |
@@ -997,6 +1002,7 @@
 | [Where You'll Find Me Now](https://open.spotify.com/track/1c7ZaXMJKgOFXet5W59B8s) | [Neutral Milk Hotel](https://open.spotify.com/artist/2ooIqOf4X2uz4mMptXCtie) | [On Avery Island](https://open.spotify.com/album/3QTmNqASavj7H8DPhFss1r) | 4:04 | 2024-04-19 |  |
 | [White Ceiling](https://open.spotify.com/track/0w5DKGccxr2uWY3pFbVeUS) | [Parannoul](https://open.spotify.com/artist/7eZbNxarrTW4VkRI8u9aDX) | [To See the Next Part of the Dream](https://open.spotify.com/album/5IyHtkKQvafw7bQYFnx4FO) | 10:00 | 2026-05-15 |  |
 | [who sees you](https://open.spotify.com/track/6MGkqYuQhx5AGMINNj5ZRU) | [my bloody valentine](https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5) | [m b v](https://open.spotify.com/album/2SlSnUYW5bgtdWXVymv18a) | 6:12 | 2026-12-27 |  |
+| [Who Would Leave Their Son out in the Sun?](https://open.spotify.com/track/0YyazmHAuu1j8wxSZXSPK4) | [Have A Nice Life](https://open.spotify.com/artist/0FRKTwQSToXpCxYMhyUzYY) | [Deathconsciousness](https://open.spotify.com/album/6MH3CAXp8AN8ELrbex18dM) | 5:17 | 2026-12-29 |  |
 | [Who You Are](https://open.spotify.com/track/2ZY06XwcEDibe5PSXZxyfY) | [Tally Hall](https://open.spotify.com/artist/7lqaPghwYv2mE9baz5XQmL) | [Good & Evil](https://open.spotify.com/album/2Vq0Y8wgiZRYtZ1mQ7zOMG) | 3:40 | 2024-05-24 |  |
 | [Why Are Sundays So Depressing](https://open.spotify.com/track/1aOxOpH4AkGAd8OMrKjyNY) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [The New Abnormal](https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN) | 4:35 | 2024-07-03 |  |
 | [Why Don't You Adore Me?](https://open.spotify.com/track/3DNId7JC9CTVFe8vLeFPxd) | [Orange Dog Club](https://open.spotify.com/artist/7bU64wIvBElELVsQabM3VG) | [Summer is Dying](https://open.spotify.com/album/2eQ0M17EsxSwdotuKIR2uu) | 4:34 | 2026-03-09 | 2026-03-25 |

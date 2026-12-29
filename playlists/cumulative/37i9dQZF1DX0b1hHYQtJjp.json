@@ -35185,6 +35185,24 @@
     },
     {
       "album": {
+        "name": "Racin' to the Grave",
+        "url": "https://open.spotify.com/album/5WHNiSwPhP9Vm75nGk52FS"
+      },
+      "artists": [
+        {
+          "name": "Hunter Root",
+          "url": "https://open.spotify.com/artist/47SbXzs4EiqXQCeZBvUtmh"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216499,
+      "name": "Racin' to the Grave",
+      "url": "https://open.spotify.com/track/6zAyjQvgzLLtwvCbipjN3p"
+    },
+    {
+      "album": {
         "name": "rain",
         "url": "https://open.spotify.com/album/2yxznO5r7m2ut3HjKvgyNA"
       },
@@ -37818,7 +37836,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 166841,
       "name": "She\u2019s Gonna Break My Heart",
       "url": "https://open.spotify.com/track/6FqoCnCIuNXNh4H6V7Aux3"

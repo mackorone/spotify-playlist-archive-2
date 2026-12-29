@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4DLyjRH9elAil3nXGatCcY.md) - [plain]
 
 > 
 
-[Melody](https://open.spotify.com/user/lemo1sgsji7o3jac2spebn5ih) - 7,545 likes - 605 songs - 1 day 15 hr 27 min
+[Melody](https://open.spotify.com/user/lemo1sgsji7o3jac2spebn5ih) - 7,545 likes - 606 songs - 1 day 15 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -613,5 +613,6 @@ pretty - [cumulative](/playlists/cumulative/4DLyjRH9elAil3nXGatCcY.md) - [plain]
 | 603 | [Like Honey](https://open.spotify.com/track/2CfOTSCzWFllw51O6oWaP1) | [Dixon Dallas](https://open.spotify.com/artist/2xmmjD4GfeJ5BRueLvPqec) | [Like Honey](https://open.spotify.com/album/7okzfPuBOWY1q774CvjSfu) | 2:47 |
 | 604 | [The Hero of Rhyme](https://open.spotify.com/track/6VqDlTqw5zsuJ4GJ34s5fT) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Player Select](https://open.spotify.com/album/6y8858Db8Mr8ufCBlhaXxO) | 1:57 |
 | 605 | [It's Dangerous to Go Alone](https://open.spotify.com/track/15NZOot78g0uXpgf4ZacZW) | [Starbomb](https://open.spotify.com/artist/1DLBs2535MM32RYqirYYY4) | [Starbomb Ex Plus Alpha](https://open.spotify.com/album/2R3kcBGdsR1Ep6aXbUwfI3) | 2:41 |
+| 606 | [Chain of the Abyss](https://open.spotify.com/track/7KPJaB1GIlaATN9U5yA606) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y), [Mori Calliope](https://open.spotify.com/artist/1PhE6rv0146ZTQosoPDjk8) | [MADE IN ABYSS ORIGINAL SOUNDTRACK \(4\)](https://open.spotify.com/album/0wXOClGXifI5tihHGFSAXU) | 4:08 |
 
-Snapshot ID: `AAABo/Kaemoq0IwJkOnI/sMdQdLehxdd`
+Snapshot ID: `AAABpPmNLy0xPTVKnMRfr7b+GiRWYzsB`

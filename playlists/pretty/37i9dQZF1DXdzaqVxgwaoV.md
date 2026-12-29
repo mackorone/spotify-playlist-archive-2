@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 
 > Presentando a: Los Tres Reyes Magos y el que se perdió 👑 👑 👑 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 146,735 likes - 80 songs - 4 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 146,907 likes - 80 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,8 +57,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 | 47 | [Tabaco y ron](https://open.spotify.com/track/4Wo82fEZenBEqL4dpn6Bqt) | [Rodolfo y su Típica RA7](https://open.spotify.com/artist/2cHxxmqUJnm5Rc4FqqU1Hy) | [The Afrosound Of Colombia Volume 1](https://open.spotify.com/album/7GuPa60Lh3Wlls5rMGpOJf) | 4:05 |
 | 48 | [Muchacha de 15](https://open.spotify.com/track/3kHLuCDIx0OV1pawSLgarA) | [Nelson Henriquez](https://open.spotify.com/artist/4de5H6yG1hXqYXsL4YHRon) | [A Pulir la Hebilla](https://open.spotify.com/album/2wuO5HVLoQzltbgc5sWF3q) | 3:02 |
 | 49 | [El Negro Picante](https://open.spotify.com/track/5iIE3Qxd7IawB6AbXILRNm) | [Jose A\. Bedoya y Su Conjunto](https://open.spotify.com/artist/6OHqNNrJaoz5qQb5PNGdNh) | [Que Gran Relajo](https://open.spotify.com/album/2RVseF0K75urCaJDlE5QV1) | 2:53 |
-| 50 | [El Raro](https://open.spotify.com/track/0Q5Li0h4YERukj6L9bGMtg) | [El Andariego](https://open.spotify.com/artist/7umWQMinvyqkJIWOdo02OW) | [La Guaro Parranda Con El Andariego](https://open.spotify.com/album/1d8S1uCf9xyoS37aMRyjzn) | 2:32 |
-| 51 | [La Casa De Yagua](https://open.spotify.com/track/1tbePUzdnmWfcq1glFVPlc) | [Celina Y Reutilio](https://open.spotify.com/artist/5vah85L323LvoowZhyAMhD) | [Que Bueno Baila Celina](https://open.spotify.com/album/3WkRkz7KIkA3VY0sezqF5m) | 3:04 |
+| 50 | [La Casa De Yagua](https://open.spotify.com/track/1tbePUzdnmWfcq1glFVPlc) | [Celina Y Reutilio](https://open.spotify.com/artist/5vah85L323LvoowZhyAMhD) | [Que Bueno Baila Celina](https://open.spotify.com/album/3WkRkz7KIkA3VY0sezqF5m) | 3:04 |
+| 51 | [El Raro](https://open.spotify.com/track/0Q5Li0h4YERukj6L9bGMtg) | [El Andariego](https://open.spotify.com/artist/7umWQMinvyqkJIWOdo02OW) | [La Guaro Parranda Con El Andariego](https://open.spotify.com/album/1d8S1uCf9xyoS37aMRyjzn) | 2:32 |
 | 52 | [Palmira Señorial](https://open.spotify.com/track/31l9NOTqNrLZ7ymU5QtnOj) | [Billo's Caracas Boys](https://open.spotify.com/artist/38zyliF0xdJKS7k1BIEuL6) | [Grandes Exitos](https://open.spotify.com/album/2RCsP96Pr5QBxBBRBvuobb) | 2:50 |
 | 53 | [Navidad Negra](https://open.spotify.com/track/0iNxOYzs1DzUL2SUnWD4wr) | [José Barros](https://open.spotify.com/artist/1t23U1IZzKrHHUrHpyUOIL) | [Homenaje a Los Grandes Compositores de la Música Tropical Colombiana Volume 2](https://open.spotify.com/album/7e2UmdoDrz2wZghz9qdjKF) | 3:29 |
 | 54 | [El Perico](https://open.spotify.com/track/6MldduMqXn0aimrEipwtKd) | [Cuarteto Imperial](https://open.spotify.com/artist/4oBHTIwTL6w4QsqBDK0F87) | [Cuarteto Imperial\-Los Elegidos](https://open.spotify.com/album/71ZTW9IlWJcVVo0bXHmpaO) | 3:05 |
@@ -83,10 +83,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 | 73 | [El Santo Cachón](https://open.spotify.com/track/62Dsro7boSt2kTr0YY3OtX) | [Los Embajadores Vallenatos](https://open.spotify.com/artist/7fKNYbN8RoEoPyi6FoGMLf) | [Éxitos los Embajadores Vallenatos](https://open.spotify.com/album/4AcJClSsSiNwBjBAvO67rn) | 4:26 |
 | 74 | [Arbolito de Navidad](https://open.spotify.com/track/2eoR1IW9sS4saeRPlXlxW9) | [Los 50 De Joselito](https://open.spotify.com/artist/0FTkvpgQfrCz3ku0oSbrYU) | [Colección de Éxitos, Vol\. 1](https://open.spotify.com/album/47siIpiLeeKUsz0FBLZyJP) | 2:46 |
 | 75 | [Junto A Tu Corazon](https://open.spotify.com/track/0weoBV2J1VVaNrjD8h4bLx) | [Miguel Moly](https://open.spotify.com/artist/597Qn1wBw1ZwHNIzeRxOm8) | [Y Como Se Mata El Gusano?](https://open.spotify.com/album/4XYaFGWLlnQoOsUanKU4NK) | 3:16 |
-| 76 | [Que Nadie Sepa Mi Sufrir](https://open.spotify.com/track/5UgfYKsfRexKoIMVbVvlBo) | [La Sonora Dinamita](https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw) | [Navidades Con la Sonora Dinamita: 16 Grandes Éxitos Navideños](https://open.spotify.com/album/7Munv9pO6tUGK0XiCpkhSE) | 4:04 |
-| 77 | [Avé Pa Ve](https://open.spotify.com/track/1nleosTUpcplhNd730Ckjk) | [Gabriel Romero](https://open.spotify.com/artist/5X2f5xZkE0nn1b3gjKQH88) | [Éxitos Gabriel Romero](https://open.spotify.com/album/5Ex2svgkWOj06qx1mkoLAb) | 3:14 |
-| 78 | [La Suavecita](https://open.spotify.com/track/0jhIuwmLqjVzknEaezIEqb) | [Alvaro Pava](https://open.spotify.com/artist/5mYiZzPWHHMmGZ4Pl311pu), [La Sonora Dinamita](https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw) | [Historia Musical de la Sonora Dinamita](https://open.spotify.com/album/3Csad1BdWIKnjb5rxzFscE) | 3:54 |
-| 79 | [El Bailador](https://open.spotify.com/track/3bvQnI2iqaGMjDz7e35Kdv) | [Los 50 De Joselito](https://open.spotify.com/artist/0FTkvpgQfrCz3ku0oSbrYU) | [Colección de Éxitos, Vol\. 1](https://open.spotify.com/album/47siIpiLeeKUsz0FBLZyJP) | 2:54 |
-| 80 | [En Mi Pensamiento \(Te Necesito\)](https://open.spotify.com/track/4yXMkjU2NQkF2mFipkTF4q) | [Los Tupamaros](https://open.spotify.com/artist/54gCRV0IGOEsK5iZFjdKXo), [Rochy](https://open.spotify.com/artist/1RGijIKY2cwvBGXrYgFPnf) | [Éxitos los Tupamaros](https://open.spotify.com/album/6LmdmdH4QOVPXNqkdr9RWM) | 4:04 |
+| 76 | [Amparito](https://open.spotify.com/track/4RQ0j2QKEe5gjrFsKriIF5) | [Los Melódicos](https://open.spotify.com/artist/4LdArZAC1QPQdyz8JNOYVW) | [Lo Mejor de los Melodicos Vol\. 1](https://open.spotify.com/album/13evw9mEtB5xBNgUWk89rR) | 3:47 |
+| 77 | [Tierra Mala](https://open.spotify.com/track/5BX4ez5Wz62RdJANkifj3k) | [Los Chiches Vallenatos](https://open.spotify.com/artist/34zJjO7ns1qmMYJxJPF1wP), [Amin Martinez](https://open.spotify.com/artist/607isqlxhVW67C1guzVjCi) | [Historia Musical de los Chiches Vallenatos: Éxitos Originales](https://open.spotify.com/album/2qh8LusIx7ql4E5FGY8DAt) | 4:48 |
+| 78 | [Que Nadie Sepa Mi Sufrir](https://open.spotify.com/track/5UgfYKsfRexKoIMVbVvlBo) | [La Sonora Dinamita](https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw) | [Navidades Con la Sonora Dinamita: 16 Grandes Éxitos Navideños](https://open.spotify.com/album/7Munv9pO6tUGK0XiCpkhSE) | 4:04 |
+| 79 | [El Ron de Vinola](https://open.spotify.com/track/0kyzl82KTVUF6WHpCQ0GpI) | [Los 50 De Joselito](https://open.spotify.com/artist/0FTkvpgQfrCz3ku0oSbrYU) | [Pasado y Presente: 14 Años de Éxitos](https://open.spotify.com/album/2sFskvgiMamk6Uhgowq12F) | 2:42 |
+| 80 | [Avé Pa Ve](https://open.spotify.com/track/1nleosTUpcplhNd730Ckjk) | [Gabriel Romero](https://open.spotify.com/artist/5X2f5xZkE0nn1b3gjKQH88) | [Éxitos Gabriel Romero](https://open.spotify.com/album/5Ex2svgkWOj06qx1mkoLAb) | 3:14 |
 
-Snapshot ID: `AAAAAD8OIq+faADP/HWMOZ69t5jjf3Gs`
+Snapshot ID: `AAAAADg3px7XMrYGkysPr4t5a2jhrHcV`

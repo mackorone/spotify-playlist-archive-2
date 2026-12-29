@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 
 > It&\#x27;s 5 o&\#x27;clock somewhere and best believe there&\#x27;s a local band there ready to rock when the sun goes down.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 675 likes - 64 songs - 4 hr 8 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 676 likes - 65 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,5 +72,6 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 | 62 | [Colliding Into Space](https://open.spotify.com/track/367Pbr28bYyIGqWs93miSd) | [Andreas Gavlén](https://open.spotify.com/artist/3oyWiGnLb2la5YPtEZEeXL), [Burnt Log](https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC) | [Colliding Into Space](https://open.spotify.com/album/1lokk5aTuMMv3qwSCBsZLb) | 3:58 |
 | 63 | [Break the Walls](https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5) | [Eyewonder](https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu) | [Break the Walls](https://open.spotify.com/album/1r8zL7koKiba4nWkhZAOjW) | 3:09 |
 | 64 | [In A Heartbeat](https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [In A Heartbeat](https://open.spotify.com/album/6jxK7RLoeIIim6PU2CgMFt) | 3:00 |
+| 65 | [Forgive](https://open.spotify.com/track/2Sfru67sEk1B2lT7nGDL0M) | [Steve Savona](https://open.spotify.com/artist/6rAe22PokGFy56zGwBJOfj) | [Forgive](https://open.spotify.com/album/5QzSB5uPwVyO4p1rWIcJWK) | 3:14 |
 
-Snapshot ID: `AAACfVLQFI8O2OKl5xwIxw57BIgwq7OX`
+Snapshot ID: `AAACfhxTvIthZIUmKdpYtkuYmzqkgP1R`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9vYRBO9gjDe.md) - [plain]
 
 > Spotify Japanのデイリー急上昇チャート。毎週月〜金曜日更新。12月23日付。
 
-[Spotify](https://open.spotify.com/user/spotify) - 329,468 likes - 50 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 329,459 likes - 50 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9vYRBO9gjDe.md) - [plain]
 | 49 | [誰我為](https://open.spotify.com/track/17H7M64CBIFVld2KcZhl4c) | [LiSA](https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv) | [誰我為](https://open.spotify.com/album/013qNXmYmGysosxpwbBToA) | 4:05 |
 | 50 | [hurry back again](https://open.spotify.com/track/6JJxkXyENhbzgQPyxlGvDl) | [CHANMINA](https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX), [HANA](https://open.spotify.com/artist/7fmXV2O48buswss04YetaN), [ふみの](https://open.spotify.com/artist/5aCs1cmbReUSJ4K9SuOYCx), [TAKARA](https://open.spotify.com/artist/1jud6e6wDZvCfqWeAcEZk0) | [hurry back again](https://open.spotify.com/album/4rGt8akYusvn7d7Ni3S2Nl) | 3:55 |
 
-Snapshot ID: `AAAAAEKdW4ZRsUcm4m59oC2C/3MnFVn4`
+Snapshot ID: `AAAAAPWHnIt0B1mG2Si93F/Sy+qiINuq`

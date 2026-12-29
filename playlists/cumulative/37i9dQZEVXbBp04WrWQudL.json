@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 190281,
       "name": "2.0 (Live at Pier 17) | Presented by Spotify",
       "url": "https://open.spotify.com/track/44dQsteUZzZ5aN1uS8lhRj"
@@ -162,7 +162,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 184960,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
@@ -862,7 +862,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 293876,
       "name": "Beauty And A Beat",
       "url": "https://open.spotify.com/track/3UaxFZPbvtVPWt9HvVemtl"
@@ -924,7 +924,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-10",
+      "date_removed": null,
       "duration_ms": 295850,
       "name": "Billie Jean",
       "url": "https://open.spotify.com/track/6ubVGK4Dvg60vwuLsI2925"
@@ -1398,7 +1398,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 421269,
       "name": "Choosin' Texas",
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
@@ -1416,7 +1416,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 166911,
       "name": "Christmas (Baby Please Come Home)",
       "url": "https://open.spotify.com/track/0hgnoXC6xF6GXsyYRhfne6"
@@ -1980,7 +1980,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 199540,
       "name": "deaf note",
       "url": "https://open.spotify.com/track/4HGzr0CrVgNIKxYptGBBWl"
@@ -2056,7 +2056,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 252302,
       "name": "Die With A Smile",
       "url": "https://open.spotify.com/track/1Ywk7HecwsfJWy2pxaaQZM"
@@ -2132,10 +2132,28 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 293166,
       "name": "DMX (OLIVIA LA FLAKA 2)",
       "url": "https://open.spotify.com/track/6KY5tG2eWXqoGOM3yjvTOk"
+    },
+    {
+      "album": {
+        "name": "Do I Wanna Know?",
+        "url": "https://open.spotify.com/album/4oO01aKtW6qNdFJcjE1TTt"
+      },
+      "artists": [
+        {
+          "name": "Arctic Monkeys",
+          "url": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265685,
+      "name": "Do I Wanna Know?",
+      "url": "https://open.spotify.com/track/70WYrDuy8goeSLe3wNkQiy"
     },
     {
       "album": {
@@ -2570,7 +2588,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 235520,
       "name": "Every Breath You Take",
       "url": "https://open.spotify.com/track/5fTGZbWKEI0PHOpZVcyS68"
@@ -2702,7 +2720,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 242666,
       "name": "Fairytale of New York (feat. Kirsty MacColl)",
       "url": "https://open.spotify.com/track/47F8BybNy7lkEafPW0vMeL"
@@ -3028,7 +3046,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 240042,
       "name": "Geme Baixo",
       "url": "https://open.spotify.com/track/7yVH859v6hRflm15yTdrv0"
@@ -3258,7 +3276,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 272042,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/0fhdfe0xWlLe8z3eHtA8se"
@@ -3338,7 +3356,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 217210,
       "name": "Happy Xmas (War Is Over)",
       "url": "https://open.spotify.com/track/0Md3tMXV3bvLQFJyuMYf8u"
@@ -3610,7 +3628,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 153174,
       "name": "Hootie Frutti",
       "url": "https://open.spotify.com/track/7tN8t1hdcS2VF7aSakMfOT"
@@ -4100,7 +4118,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 156096,
       "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
       "url": "https://open.spotify.com/track/4dIiOFr2QdX2pjbwxxZo68"
@@ -4118,7 +4136,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 146249,
       "name": "It's Me",
       "url": "https://open.spotify.com/track/3cD5mr6KeFMlmgzAWdVZR7"
@@ -4244,7 +4262,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 125166,
       "name": "Jingle Bells",
       "url": "https://open.spotify.com/track/5hntWYz2N1PBDjO9mdKvyS"
@@ -4538,7 +4556,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 158801,
       "name": "Las mas bonitas son p#tas",
       "url": "https://open.spotify.com/track/0cBpT2wN2wxjks14Ln1s1J"
@@ -4610,7 +4628,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 157056,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/01Kq0MRHMXsO3Sq65fHXWn"
@@ -5060,7 +5078,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 201850,
       "name": "Man I Need",
       "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
@@ -5234,7 +5252,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 210751,
       "name": "Merry Christmas",
       "url": "https://open.spotify.com/track/5bJ51ARfjbSp8AI7RcDdHZ"
@@ -5252,7 +5270,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 277290,
       "name": "Merry Christmas Everyone (Snow is Falling)",
       "url": "https://open.spotify.com/track/3ktEWtza0c3phCO0hGZ9j1"
@@ -5412,7 +5430,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 183107,
       "name": "Mistletoe",
       "url": "https://open.spotify.com/track/6jBl1C0kbIXV02ryDWbmQE"
@@ -5590,7 +5608,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 222485,
       "name": "NEON",
       "url": "https://open.spotify.com/track/7jxvTuayRsXvlmh2U0L7yf"
@@ -5656,7 +5674,7 @@
       ],
       "date_added": "2026-09-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 219633,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/4fBnFBSVjHfDv8dqXxKw05"
@@ -5924,7 +5942,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 152318,
       "name": "Olimpo",
       "url": "https://open.spotify.com/track/0CkdeezVG7sqiFlWDnIUhd"
@@ -6774,7 +6792,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 177383,
       "name": "Run Rudolph Run",
       "url": "https://open.spotify.com/track/0uhkvR6x5bCtRGaKRwH8t9"
@@ -6904,7 +6922,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 220357,
       "name": "Santa, Can\u2019t You Hear Me - (from When Christmas Comes Around on NBC)",
       "url": "https://open.spotify.com/track/5J5pYNaaD9OTn5eBpqOStx"
@@ -7552,7 +7570,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 296608,
       "name": "Step Into Christmas",
       "url": "https://open.spotify.com/track/1l6QXpzHbu7UOtUJM6R3RQ"
@@ -7824,7 +7842,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 162163,
       "name": "SWIM (Live at Pier 17) | Presented by Spotify",
       "url": "https://open.spotify.com/track/0KWuWlRY6IRCWUS7IJ2ObH"
@@ -7980,7 +7998,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 210175,
       "name": "The Christmas Song (Merry Christmas To You)",
       "url": "https://open.spotify.com/track/2R4rDMOdyQYirHkjtBsqYG"
@@ -8806,7 +8824,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 203425,
       "name": "White Christmas",
       "url": "https://open.spotify.com/track/4jSfDkPa0XS9aOyfJRWYYE"
@@ -8842,7 +8860,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 226400,
       "name": "Wonderful Christmastime",
       "url": "https://open.spotify.com/track/67SKkrVGH5rkeqFZ1JkaPu"
@@ -8952,7 +8970,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 183433,
       "name": "You Make It Feel Like Christmas",
       "url": "https://open.spotify.com/track/7sWq1qcnvlz7AbT02cayiG"

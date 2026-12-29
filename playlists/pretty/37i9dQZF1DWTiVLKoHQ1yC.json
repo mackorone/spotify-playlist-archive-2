@@ -1,12 +1,12 @@
 {
   "description": "Come alive with this progressive & melodic house selection.",
-  "num_followers": 266524,
+  "num_followers": 266543,
   "original_name": "Melodic & Euphoric",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJz84a2+8frdzjM1LDnB25d3E3Xw",
+  "snapshot_id": "AAAAALYKeaoqX20V/FAQsokex6EeIRK7",
   "tracks": [
     {
       "added_at": "2026-11-06 00:00:40",
@@ -459,18 +459,18 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Feel The Beat Of My Heart",
-        "url": "https://open.spotify.com/album/67TKhqqjMVTO6LJpGRAy10"
+        "name": "Bindweed",
+        "url": "https://open.spotify.com/album/3dS6YTQ6MX7QvmMPRaHFxb"
       },
       "artists": [
         {
-          "name": "Love,Shaun",
-          "url": "https://open.spotify.com/artist/4qvKSBd9PKGZQ7cmWdOllu"
+          "name": "Dusky",
+          "url": "https://open.spotify.com/artist/5gqoUf9vKKv96b1c0GBKwu"
         }
       ],
-      "duration_ms": 130757,
-      "name": "Feel The Beat Of My Heart",
-      "url": "https://open.spotify.com/track/4NVvZMu1g4JijcxDD2puSt"
+      "duration_ms": 222563,
+      "name": "Bindweed",
+      "url": "https://open.spotify.com/track/2nBWNhMPq8yUXMePsq25Ki"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -495,18 +495,18 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Bindweed",
-        "url": "https://open.spotify.com/album/3dS6YTQ6MX7QvmMPRaHFxb"
+        "name": "Feel The Beat Of My Heart",
+        "url": "https://open.spotify.com/album/67TKhqqjMVTO6LJpGRAy10"
       },
       "artists": [
         {
-          "name": "Dusky",
-          "url": "https://open.spotify.com/artist/5gqoUf9vKKv96b1c0GBKwu"
+          "name": "Love,Shaun",
+          "url": "https://open.spotify.com/artist/4qvKSBd9PKGZQ7cmWdOllu"
         }
       ],
-      "duration_ms": 222563,
-      "name": "Bindweed",
-      "url": "https://open.spotify.com/track/2nBWNhMPq8yUXMePsq25Ki"
+      "duration_ms": 130757,
+      "name": "Feel The Beat Of My Heart",
+      "url": "https://open.spotify.com/track/4NVvZMu1g4JijcxDD2puSt"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -527,26 +527,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Spirit Bird",
-        "url": "https://open.spotify.com/album/5MBwoEnKyfli2K1l76HVpZ"
-      },
-      "artists": [
-        {
-          "name": "Joris Voorn",
-          "url": "https://open.spotify.com/artist/4jGpKAmwvU263l0tUh4xKU"
-        },
-        {
-          "name": "Xavier Rudd",
-          "url": "https://open.spotify.com/artist/5lbM4g6bhxjNX7R5QHP2nD"
-        }
-      ],
-      "duration_ms": 248571,
-      "name": "Spirit Bird",
-      "url": "https://open.spotify.com/track/3y5Ufbqnrdpp2wUsaDpPuS"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Blinded By The Lights",
         "url": "https://open.spotify.com/album/4MyxdMHn11T7yNrUVeEuJq"
       },
@@ -563,6 +543,26 @@
       "duration_ms": 166178,
       "name": "Blinded By The Lights",
       "url": "https://open.spotify.com/track/7hrGjo6HMiPQjD0Ruc5yrl"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Spirit Bird",
+        "url": "https://open.spotify.com/album/5MBwoEnKyfli2K1l76HVpZ"
+      },
+      "artists": [
+        {
+          "name": "Joris Voorn",
+          "url": "https://open.spotify.com/artist/4jGpKAmwvU263l0tUh4xKU"
+        },
+        {
+          "name": "Xavier Rudd",
+          "url": "https://open.spotify.com/artist/5lbM4g6bhxjNX7R5QHP2nD"
+        }
+      ],
+      "duration_ms": 248571,
+      "name": "Spirit Bird",
+      "url": "https://open.spotify.com/track/3y5Ufbqnrdpp2wUsaDpPuS"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -991,6 +991,22 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Leaving On",
+        "url": "https://open.spotify.com/album/7LkAToNygMiqJViyOVr5HR"
+      },
+      "artists": [
+        {
+          "name": "SWIM",
+          "url": "https://open.spotify.com/artist/1OxXLWb0AXEgOfTUzlDg3V"
+        }
+      ],
+      "duration_ms": 220597,
+      "name": "Leaving On",
+      "url": "https://open.spotify.com/track/3RwtuFcPUZWm7zDEO3YK4J"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "Down For You (feat. Jyll)",
         "url": "https://open.spotify.com/album/2ZyUqivsK42AcoATdxdUkf"
       },
@@ -1011,18 +1027,22 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Leaving On",
-        "url": "https://open.spotify.com/album/7LkAToNygMiqJViyOVr5HR"
+        "name": "City Reverie",
+        "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
       },
       "artists": [
         {
-          "name": "SWIM",
-          "url": "https://open.spotify.com/artist/1OxXLWb0AXEgOfTUzlDg3V"
+          "name": "Deeparture",
+          "url": "https://open.spotify.com/artist/77jpUdhY3sur4mrNURonho"
+        },
+        {
+          "name": "Lazarusman",
+          "url": "https://open.spotify.com/artist/4Sh3sUk5Pq69gqPHT89aCc"
         }
       ],
-      "duration_ms": 220597,
-      "name": "Leaving On",
-      "url": "https://open.spotify.com/track/3RwtuFcPUZWm7zDEO3YK4J"
+      "duration_ms": 212883,
+      "name": "Forgive Them",
+      "url": "https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -1047,26 +1067,6 @@
       "duration_ms": 230322,
       "name": "Float On",
       "url": "https://open.spotify.com/track/2v46aiL9ot6R6PjjSw6Rp7"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "City Reverie",
-        "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
-      },
-      "artists": [
-        {
-          "name": "Deeparture",
-          "url": "https://open.spotify.com/artist/77jpUdhY3sur4mrNURonho"
-        },
-        {
-          "name": "Lazarusman",
-          "url": "https://open.spotify.com/artist/4Sh3sUk5Pq69gqPHT89aCc"
-        }
-      ],
-      "duration_ms": 212883,
-      "name": "Forgive Them",
-      "url": "https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2"
     },
     {
       "added_at": "2026-11-06 00:00:40",

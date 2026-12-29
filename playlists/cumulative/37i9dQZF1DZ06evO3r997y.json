@@ -690,6 +690,24 @@
     {
       "album": {
         "name": "Luminous",
+        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215146,
+      "name": "Dive to World",
+      "url": "https://open.spotify.com/track/1HrWiTSiesllvIPvc74QzQ"
+    },
+    {
+      "album": {
+        "name": "Luminous",
         "url": "https://open.spotify.com/album/3SxUa56iUcYT2tl1FbNSJg"
       },
       "artists": [
@@ -1186,7 +1204,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 262920,
       "name": "Follow me!",
       "url": "https://open.spotify.com/track/2pCpSAa0TiuqfKR7EN808F"
@@ -1208,6 +1226,24 @@
       "duration_ms": 262920,
       "name": "Follow me!",
       "url": "https://open.spotify.com/track/3zY59yGG3JzTUUr6657zd0"
+    },
+    {
+      "album": {
+        "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262920,
+      "name": "Follow me!",
+      "url": "https://open.spotify.com/track/47btcjhmHRTzTdcy98g9Cy"
     },
     {
       "album": {
@@ -1366,7 +1402,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 277733,
       "name": "Haremachi Note",
       "url": "https://open.spotify.com/track/3V1p1cqJ19Sg8nyndCRSVk"

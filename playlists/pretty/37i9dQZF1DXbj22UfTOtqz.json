@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACd+rK7Kty+Gh5xfcIjns+4twCvu",
+  "snapshot_id": "AAAAANlxF/sYlHns6z/djwvWDWykExlT",
   "tracks": [
     {
       "added_at": "2021-04-21 17:09:31",
@@ -655,6 +655,30 @@
     {
       "added_at": "2021-04-21 17:09:31",
       "album": {
+        "name": "So...How's Your Girl?",
+        "url": "https://open.spotify.com/album/5wB26siHPt7fbEeUoZU5j7"
+      },
+      "artists": [
+        {
+          "name": "Handsome Boy Modeling School",
+          "url": "https://open.spotify.com/artist/3pkmfqaBNsMqnXus05PNfP"
+        },
+        {
+          "name": "R\u00f3is\u00edn",
+          "url": "https://open.spotify.com/artist/6CMypI6g5ox8xYYx5gIrUZ"
+        },
+        {
+          "name": "J-Live",
+          "url": "https://open.spotify.com/artist/5bb5uytW59wDF0gpv8iQbE"
+        }
+      ],
+      "duration_ms": 337200,
+      "name": "The Truth",
+      "url": "https://open.spotify.com/track/2C0Y5RUvreuiElhHuce9Rv"
+    },
+    {
+      "added_at": "2021-04-21 17:09:31",
+      "album": {
         "name": "Ladies First",
         "url": "https://open.spotify.com/album/5KWbm0YELafqxzEmE27J5O"
       },
@@ -687,30 +711,6 @@
       "duration_ms": 234306,
       "name": "004",
       "url": "https://open.spotify.com/track/3WnAJRYtYY0qBX64WF98ah"
-    },
-    {
-      "added_at": "2021-04-21 17:09:31",
-      "album": {
-        "name": "So...How's Your Girl?",
-        "url": "https://open.spotify.com/album/5wB26siHPt7fbEeUoZU5j7"
-      },
-      "artists": [
-        {
-          "name": "Handsome Boy Modeling School",
-          "url": "https://open.spotify.com/artist/3pkmfqaBNsMqnXus05PNfP"
-        },
-        {
-          "name": "R\u00f3is\u00edn",
-          "url": "https://open.spotify.com/artist/6CMypI6g5ox8xYYx5gIrUZ"
-        },
-        {
-          "name": "J-Live",
-          "url": "https://open.spotify.com/artist/5bb5uytW59wDF0gpv8iQbE"
-        }
-      ],
-      "duration_ms": 337200,
-      "name": "The Truth",
-      "url": "https://open.spotify.com/track/2C0Y5RUvreuiElhHuce9Rv"
     },
     {
       "added_at": "2021-04-21 17:09:31",

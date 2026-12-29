@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 
 > Enjoy the freshest K\-Pop new releases \(Cover: DEAN\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,275 likes - 115 songs - 6 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 366,273 likes - 115 songs - 6 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 4 | [CHECKMATE \(feat\. Kid Milli\)](https://open.spotify.com/track/4J2m8ktgWlYDvwGgLVqKV3) | [MATTHEW](https://open.spotify.com/artist/45bThv556KUNX5tJBTIKOU), [Voyvan](https://open.spotify.com/artist/4bxkVzp8593nZcuTiOxapN), [Kid Milli](https://open.spotify.com/artist/7IWshUcKfJyDWrbiF2XT8J) | [ABSTRACT](https://open.spotify.com/album/3czDOqFacnZiBkEGkzU6Fy) | 3:00 |
 | 5 | [Joeun Saram](https://open.spotify.com/track/3AVBR0DmdOqPccomlifydP) | [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6), [sn7](https://open.spotify.com/artist/2uDWYOc4r1uGmlOhaFfR8x) | [Joeun Saram](https://open.spotify.com/album/4xYqelYzq9lWpaWvbihIuU) | 3:17 |
 | 6 | [Tree](https://open.spotify.com/track/7tbBsL0CFyu7tMFVMxPUdi) | [MEENOI](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [NOI MAS 3](https://open.spotify.com/album/6W0X6GK5do0N1UIR0hkxyi) | 3:45 |
-| 7 | [Out of Frame](https://open.spotify.com/track/69QcIUt0I6VnIvs0IJsnu7) | [AVOKID](https://open.spotify.com/artist/1pTg0Tbi7M27AnarCbdGzS) | [Out of Frame](https://open.spotify.com/album/09HhWieEmfthgBZlj0LS8l) | 3:03 |
+| 7 | [Out of Frame](https://open.spotify.com/track/69QcIUt0I6VnIvs0IJsnu7) | [AVOKID](https://open.spotify.com/artist/1pTg0Tbi7M27AnarCbdGzS), [Ra.D](https://open.spotify.com/artist/6zPbaYJp7itQ8p0gPLqf2S) | [Out of Frame](https://open.spotify.com/album/09HhWieEmfthgBZlj0LS8l) | 3:03 |
 | 8 | [DANG](https://open.spotify.com/track/4y1ffsi5RxEdcCmuOSI07Z) | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | [DANG](https://open.spotify.com/album/6AJ93FgnycX07JxowW6uw8) | 2:56 |
 | 9 | [Through the Night](https://open.spotify.com/track/2NwWLtUYVoBMpC91ItDbiN) | [Band Nah](https://open.spotify.com/artist/5td0g0Owd8ZYu7SVb6f9xh) | [Through the Night](https://open.spotify.com/album/237ebmhhhMIRJiJut4dsT7) | 3:14 |
 | 10 | [Green Barley](https://open.spotify.com/track/7w1gIhRO60wLQLtt2DfDXl) | [Jang Beom June](https://open.spotify.com/artist/529ZdRwFoSKtQ0LPwKxGiu) | [My Garden](https://open.spotify.com/album/1kWFqAbKasYKJXqSOxK9O9) | 3:40 |
@@ -124,4 +124,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 114 | [Over The New World](https://open.spotify.com/track/42fgMKagEXKDlAoYx9A0de) | [SAY MY NAME](https://open.spotify.com/artist/1YPfjEiECyLURKu09GfilS), [Beccaberry](https://open.spotify.com/artist/2voDdEXDJcUK3ssByTyGnD) | [Over The New World](https://open.spotify.com/album/1S5GG8N8zSGiX6slhmb9yi) | 2:47 |
 | 115 | [What Planet Are You From?](https://open.spotify.com/track/3wQQsxEdekKanGFQXkmfiA) | [NARSHA](https://open.spotify.com/artist/1OWVHV30ai3o8cgOTBVd72) | [What Planet Are You From?](https://open.spotify.com/album/7wQOxekjdW13t8xAobobXA) | 2:45 |
 
-Snapshot ID: `AAAAAF9YF7ds65NeTgVcEvrxVJTYlVW8`
+Snapshot ID: `AAAAAFdAmuqsHNOqUu/WIkb519YGZ7XF`

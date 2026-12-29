@@ -31167,6 +31167,24 @@
     },
     {
       "album": {
+        "name": "TBKR",
+        "url": "https://open.spotify.com/album/3jkb3t5fUydmNqU2dhRPfG"
+      },
+      "artists": [
+        {
+          "name": "Arish B",
+          "url": "https://open.spotify.com/artist/6uwKdpWSHmcoE5ODUR0XCI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165882,
+      "name": "TBKR",
+      "url": "https://open.spotify.com/track/1JvGWPngYcu8mOc1yZ1BHf"
+    },
+    {
+      "album": {
         "name": "Tedhe Raaste",
         "url": "https://open.spotify.com/album/23lIF0dBtO8vgCNiUl3cjX"
       },
@@ -31190,7 +31208,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 195529,
       "name": "Tedhe Raaste",
       "url": "https://open.spotify.com/track/13uSW33XvOZoVhKOL5MSX7"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 
 > เพลงไทยฮิตล่าสุด ฟังได้ที่นี่เลย! ศิลปิน: 1ST
 
-[Spotify](https://open.spotify.com/user/spotify) - 494,740 likes - 50 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 494,756 likes - 50 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 | 49 | [ได้โปรดอยู่ตรงนี้ \(Upside Down\)](https://open.spotify.com/track/2Lvp0KYwXrU1L9OHQNA5Be) | [BLVCKHEART](https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV), [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [ได้โปรดอยู่ตรงนี้ \(Upside Down\)](https://open.spotify.com/album/3UomWRkUyNpaIbeBxE5wOL) | 4:31 |
 | 50 | [ที่ชอบที่ชอบ \(Grief Eaters\)](https://open.spotify.com/track/62VsUDl6ZUzR8STxeeoXzB) | [Jeff Satur](https://open.spotify.com/artist/5xq3BK55BJmutN0X7eTyQB) | [ที่ชอบที่ชอบ \(Grief Eaters\)](https://open.spotify.com/album/6Xn7mE2Zfgs9Rj8VZl3glo) | 3:44 |
 
-Snapshot ID: `AAAAAFo7c3t3lUi1cc70cOprOIkQXVQk`
+Snapshot ID: `AAAAAAI0jpFsIbiCuINP2mFgqtaGoSuQ`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2477,
+  "num_followers": 2476,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ay8DgAAAAAAdgL0W5Ze5vHWyYiS+NFW3",
+  "snapshot_id": "azBVAAAAAADUMluWriYWQpbzspzCzE/v",
   "tracks": [
     {
       "added_at": null,
@@ -628,10 +628,6 @@
           "url": "https://open.spotify.com/artist/1rV5NNLfWbeGqkDHqpkL5p"
         },
         {
-          "name": "Sergio Tiempo",
-          "url": "https://open.spotify.com/artist/7kIK193iuLPugEvQGoirww"
-        },
-        {
           "name": "Philharmonia Orchestra",
           "url": "https://open.spotify.com/artist/09KZU0NsS7jRa5p0SflmGY"
         },
@@ -640,9 +636,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 431306,
-      "name": "Farewell My Love",
-      "url": "https://open.spotify.com/track/2mmpGyrbEq4NQx61p4kvy1"
+      "duration_ms": 331133,
+      "name": "Tara",
+      "url": "https://open.spotify.com/track/14bPlplOfHlqQlDNSAIdaD"
     },
     {
       "added_at": null,
@@ -695,30 +691,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fiesta",
-        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
-      },
-      "artists": [
-        {
-          "name": "Arturo M\u00e1rquez",
-          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
-        },
-        {
-          "name": "Sim\u00f3n Bol\u00edvar Youth Orchestra of Venezuela",
-          "url": "https://open.spotify.com/artist/2U5rLdZ4ARUFcaSYw0shXn"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        }
-      ],
-      "duration_ms": 293173,
-      "name": "Conga del Fuego - Live",
-      "url": "https://open.spotify.com/track/0UbyYfjUgbB4baKWTlKTvK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Lalo: Symphonie espagnole, Op. 21: I. Allegro non troppo",
         "url": "https://open.spotify.com/album/5EQgHlE2nSD2GCNH7PDwIv"
       },
@@ -743,6 +715,30 @@
       "duration_ms": 504733,
       "name": "Symphonie espagnole, Op. 21: I. Allegro non troppo",
       "url": "https://open.spotify.com/track/1iCkBg993KuHJXRBStcF28"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fiesta",
+        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
+      },
+      "artists": [
+        {
+          "name": "Arturo M\u00e1rquez",
+          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Youth Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/2U5rLdZ4ARUFcaSYw0shXn"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 293173,
+      "name": "Conga del Fuego - Live",
+      "url": "https://open.spotify.com/track/0UbyYfjUgbB4baKWTlKTvK"
     },
     {
       "added_at": null,
@@ -867,26 +863,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
-        "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
+        "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\"",
+        "url": "https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6"
       },
       "artists": [
         {
-          "name": "Anton\u00edn Dvo\u0159\u00e1k",
-          "url": "https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF"
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
         },
         {
-          "name": "Los Angeles Philharmonic",
-          "url": "https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU"
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
         },
         {
           "name": "Gustavo Dudamel",
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 553853,
-      "name": "Symphony No. 7 in D Minor, Op. 70, B. 141: II. Poco adagio",
-      "url": "https://open.spotify.com/track/4O7rrlxcpvmNvBPSiRWQ4N"
+      "duration_ms": 274148,
+      "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
+      "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"
     },
     {
       "added_at": null,
@@ -911,6 +907,30 @@
       "duration_ms": 707000,
       "name": "Symphony No. 9 in E Minor, Op. 95, B. 178, \"From the New World\": II. Largo",
       "url": "https://open.spotify.com/track/51mXEQIsErrBPKyWiEpWqn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
+        "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
+      },
+      "artists": [
+        {
+          "name": "Anton\u00edn Dvo\u0159\u00e1k",
+          "url": "https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF"
+        },
+        {
+          "name": "Los Angeles Philharmonic",
+          "url": "https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 553853,
+      "name": "Symphony No. 7 in D Minor, Op. 70, B. 141: II. Poco adagio",
+      "url": "https://open.spotify.com/track/4O7rrlxcpvmNvBPSiRWQ4N"
     }
   ],
   "unique_name": "This Is Gustavo Dudamel",

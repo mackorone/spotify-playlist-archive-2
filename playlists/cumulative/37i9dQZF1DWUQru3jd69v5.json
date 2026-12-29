@@ -1682,7 +1682,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 192000,
       "name": "4 Ragazze",
       "url": "https://open.spotify.com/track/5TXilflSqMv1kh1OaSPezq"
@@ -9958,7 +9958,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 200314,
       "name": "CAPA",
       "url": "https://open.spotify.com/track/4p7SQ6p5IML6yKnJ3cRaCT"
@@ -11506,7 +11506,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 117818,
       "name": "CHICKEN (feat. twentyone21)",
       "url": "https://open.spotify.com/track/0P7JGugIvZzJLvuOU1WhLW"
@@ -28861,6 +28861,24 @@
     },
     {
       "album": {
+        "name": "L\u2019inferno lontano",
+        "url": "https://open.spotify.com/album/4c3a5bA3FghrMCmyXSS7BF"
+      },
+      "artists": [
+        {
+          "name": "Visino Bianco",
+          "url": "https://open.spotify.com/artist/5k9ftVfZWQvoQkIEqcnTwx"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141030,
+      "name": "L\u2019inferno lontano",
+      "url": "https://open.spotify.com/track/4TIh1R5890vkOOIGLWJUqf"
+    },
+    {
+      "album": {
         "name": "Ma Bella",
         "url": "https://open.spotify.com/album/3flMPRFAjylmTcNq9sfcMT"
       },
@@ -32939,6 +32957,24 @@
     },
     {
       "album": {
+        "name": "Mollare Tutto",
+        "url": "https://open.spotify.com/album/07eu6Z6l9isAAbZQyaYRgJ"
+      },
+      "artists": [
+        {
+          "name": "Anrai",
+          "url": "https://open.spotify.com/artist/2XkfwEdHcgYXqlH9lluPsR"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "Mollare Tutto",
+      "url": "https://open.spotify.com/track/7w84K95XYDGkA2HlO4x1Gc"
+    },
+    {
+      "album": {
         "name": "Molly",
         "url": "https://open.spotify.com/album/71U89HHqx5ETCYvi4kKPcl"
       },
@@ -35952,7 +35988,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 179115,
       "name": "Non Dirmi Di No (feat. Dav\u00ecdd)",
       "url": "https://open.spotify.com/track/6Vl3cYmSTRdnaN5tqareMM"
@@ -39976,7 +40012,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 159344,
       "name": "Perdonami",
       "url": "https://open.spotify.com/track/6P8GrRCdEo2CExCQ2NuilN"

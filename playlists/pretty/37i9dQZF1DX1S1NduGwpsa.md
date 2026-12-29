@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1S1NduGwpsa.md) - [plain]
 
 > The best jazz new releases\. Cover: Jasmine Myra
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,348 likes - 60 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,372 likes - 60 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1S1NduGwpsa.md) - [plain]
 | 59 | [Make it happen.](https://open.spotify.com/track/3hJPYF19ISp9ct7I2fiU5j) | [Bolden.](https://open.spotify.com/artist/4CxK8Xr9IqYUzhTLhdSfp5) | [Make it happen.](https://open.spotify.com/album/36ECaKImuhB7t2nUbjjyDj) | 1:44 |
 | 60 | [Jubilee Feeling](https://open.spotify.com/track/20oKIhNJOY7QemUmqydhDN) | [Ezra Collective](https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W) | [Jubilee Feeling](https://open.spotify.com/album/1w0VJUqClIKvyXDdIqbWxx) | 4:15 |
 
-Snapshot ID: `AAAAAMGbyUxo3hBL9Sb99Pg2U7KKumjH`
+Snapshot ID: `AAAAANA5FGlSYNzJcnABSSI4oo/edHhZ`

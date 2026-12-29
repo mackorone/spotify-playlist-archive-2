@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,603 songs - 13 day 1 hr 37 min
+5,607 songs - 13 day 1 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -802,6 +802,7 @@
 | [Chemical Burn](https://open.spotify.com/track/6bp0vOGq6an2p1LjAm0SsB) | [NASTY LITTLE GREEN MAN](https://open.spotify.com/artist/1BAKYRCjQvS23yWPwCmogy) | [Chemical Burn](https://open.spotify.com/album/50HmYbLbJe2XdTke43VcJU) | 2:23 | 2025-12-04 |  |
 | [Chibo Da Paz](https://open.spotify.com/track/5QGSThpT3sVeE91IySPHBe) | [David Lisboa](https://open.spotify.com/artist/6C1HHrKkNoObr8bS8IrgGG) | [Super\-Heriós](https://open.spotify.com/album/5kVLd6P222EsnzQMNz54bP) | 3:19 | 2026-07-08 |  |
 | [Chibo Da Paz](https://open.spotify.com/track/5YdFeUWIdKNS9CWXkwpFaH) | [David Lisboa](https://open.spotify.com/artist/6C1HHrKkNoObr8bS8IrgGG) | [Chibo Da Paz](https://open.spotify.com/album/2Ly60U1eaASX4ADbkzgv7K) | 3:19 | 2025-07-09 |  |
+| [Chica Saudade](https://open.spotify.com/track/351XciqTe9cQ26gglBEXNI) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 2:55 | 2026-12-28 |  |
 | [Chikondi](https://open.spotify.com/track/4QctHxDeCYTz4Ui41BprWg) | [Massa xrossfyah](https://open.spotify.com/artist/5N5tnA4Nsyxply1JlzKEih) | [Maziko](https://open.spotify.com/album/1pjoMRLCPXS12v8dRh2NiF) | 2:58 | 2025-06-04 |  |
 | [Children’s Party](https://open.spotify.com/track/3K3GKqWpa9ZFWyDTskBI2h) | [murCATolog](https://open.spotify.com/artist/2KoZ9RKRH2ktVlVpDEUoYj) | [Children’s Party](https://open.spotify.com/album/2WBD3o8lG79rrmd3Fmd0la) | 3:37 | 2025-06-04 |  |
 | [Chill Penguin Mega Man X \- Vocal Version](https://open.spotify.com/track/2PzmF4USfHvennD23KZ5DV) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [Chill Penguin Mega Man X \(Vocal Version\)](https://open.spotify.com/album/2N2h8LaoNxbAfq0BKgG9Mb) | 2:55 | 2026-11-06 |  |
@@ -1341,6 +1342,7 @@
 | [Don't You \(Forget About Me\) \- Remastered](https://open.spotify.com/track/0A4PZuepTcIQVvA5m7R0M1) | [Simple Minds](https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj) | [Celebrate \(Greatest Hits\)](https://open.spotify.com/album/7dKQCCQnnkqgRQFxKRDqkJ) | 4:23 | 2026-11-03 |  |
 | [don't you take it far too slow](https://open.spotify.com/track/0IHI9njHfpNnuCK4k5Piu7) | [decede](https://open.spotify.com/artist/4qEnQNYFL7DxFeAqYEoTcc) | [don't you take it far too slow](https://open.spotify.com/album/5WveWAsWPlNaJGXBpzch8u) | 4:09 | 2026-01-04 |  |
 | [Don't You Want Me](https://open.spotify.com/track/3L7RtEcu1Hw3OXrpnthngx) | [The Human League](https://open.spotify.com/artist/1aX2dmV8XoHYCOQRxjPESG) | [Dare!](https://open.spotify.com/album/3ls7tE9D2SIvjTmRuEtsQY) | 3:56 | 2026-11-03 |  |
+| [Don\`t Leave](https://open.spotify.com/track/27tjYtnlcNJx1mEUBNIW89) | [Frode Møller](https://open.spotify.com/artist/5r3LiRT8ytsGdckgx8hJwo) | [Don\`t Leave](https://open.spotify.com/album/5gOMmKWx1ximfBeKyr6Q9j) | 3:43 | 2026-12-28 |  |
 | [Donde estés](https://open.spotify.com/track/56CcoIX1UM98MPz7NzhTkY) | [Duncan Dhu](https://open.spotify.com/artist/2MLHBMApNE5h8wIufiTPs7) | [Piedras](https://open.spotify.com/album/7JPVphExpPOjt0wVBkNBzb) | 4:52 | 2026-03-15 |  |
 | [Donde Tu Estás](https://open.spotify.com/track/5qAcbdIsPj0XTvQN2Jmssc) | [RELUCIENTE](https://open.spotify.com/artist/6CHwkn2hl7YJibB5B52P99) | [Donde Tu Estás](https://open.spotify.com/album/2m3ZWku1vF4jTvv6dyJqZG) | 5:23 | 2026-11-03 |  |
 | [Donna Donna Donna Donna](https://open.spotify.com/track/5vo5Qnq3Ysphvysd8mx1s7) | [The Hong Kong Dollars](https://open.spotify.com/artist/1Gj90JO3ihhhnztQlrnubj) | [Donna Donna Donna Donna](https://open.spotify.com/album/0l6fTsed9N9j8ajoateir6) | 3:20 | 2025-10-08 |  |
@@ -4083,6 +4085,7 @@
 | [School](https://open.spotify.com/track/6en8QbNHIj86NMTnbcprqD) | [The Ineffectuals](https://open.spotify.com/artist/4Z4Qk229QEZ54SSuYUNcUT) | [School](https://open.spotify.com/album/7tNNzwNjVpM1RG8ePFYbTS) | 14:10 | 2026-09-10 |  |
 | [Sciamani](https://open.spotify.com/track/05oavZXg2350kVOWo3VqMM) | [Francesco Ravasco](https://open.spotify.com/artist/6Ge4q9rsG9ahnr1SsBME30) | [Sciamani](https://open.spotify.com/album/03IPNkzYmlnPBjllf2M4oi) | 3:05 | 2025-06-02 |  |
 | [Science Fiction \- Single Version](https://open.spotify.com/track/25Jg6PxIEgjmvtr89RjbkZ) | [The Wedding Present](https://open.spotify.com/artist/4tyCvqG48h4LdcbFfWBjR9) | [Science Fiction](https://open.spotify.com/album/120i1NW38IiNKlyUC1sC41) | 4:30 | 2025-11-05 |  |
+| [Sconosciuto](https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sconosciuto](https://open.spotify.com/album/6EDEJE0Eu5VKG71RI14REb) | 4:24 | 2026-12-28 |  |
 | [Scorze di limone \- Radio Edit](https://open.spotify.com/track/78qwwWK2uQR2ZVPYKXxHws) | [Bumbart Dj](https://open.spotify.com/artist/2Ft53dnGW9FNcHT5rsR2L9) | [Scorze di limone \(Radio Edit\)](https://open.spotify.com/album/0n8xpYtyU6NwDu01S8a3aE) | 3:27 | 2025-03-21 |  |
 | [Screaming in Stereo](https://open.spotify.com/track/6gKpoqiqk4Jz4XCjIYoKB7) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Old school punk](https://open.spotify.com/album/7HRvEw1JJpUpB1CmseoZZQ) | 1:47 | 2025-09-19 |  |
 | [Screen](https://open.spotify.com/track/4EhKad8chQTN4Zv4qCtezw) | [Concourse](https://open.spotify.com/artist/3huqIWF9fBYluGW3Cw1DRe) | [Screen](https://open.spotify.com/album/1SkEaZVIL9la1xOctdrvsH) | 4:54 | 2026-09-21 |  |
@@ -4475,6 +4478,7 @@
 | [Spikes and Surges](https://open.spotify.com/track/4qO6n9JI3KdGE7LhIalQvn) | [Railway Athletic](https://open.spotify.com/artist/4i5DLwG9DeSmYHTgh8rxD9) | [Spikes and Surges](https://open.spotify.com/album/6C7NQgx0lPU80jdVDhR7sh) | 4:21 | 2025-11-05 |  |
 | [Spineless](https://open.spotify.com/track/4Cy5jpUYzDtqJnG92ScMLB) | [Hexe](https://open.spotify.com/artist/3WZaW8fkkvGju9kFx4FeoN) | [Spineless](https://open.spotify.com/album/7sF85MtuTpoUjZRlcdKK4A) | 3:50 | 2026-05-26 |  |
 | [Spirito](https://open.spotify.com/track/02TjmGXQJlFWIjMZHIirkM) | [Bekruud](https://open.spotify.com/artist/5chx6Kbsyug2xjG91C6eay) | [Progressioni](https://open.spotify.com/album/0dGmrzc0FxXhl5PuDPT4sf) | 3:51 | 2025-05-27 |  |
+| [Splash\-And\-Go](https://open.spotify.com/track/71nNzoqyPKuyrICMTbaXnH) | [George Bacan](https://open.spotify.com/artist/1hsiZ1ezoIGPu8BdXX0MX0) | [Splash\-And\-Go](https://open.spotify.com/album/5qAN1MuaNNNGz7xJO6Cj65) | 3:31 | 2026-12-28 |  |
 | [Sports](https://open.spotify.com/track/5aLD8CPaEu3Cj9ZcAqWWA6) | [Viagra Boys](https://open.spotify.com/artist/2nAKP6etu8wXNnezKXgqgg) | [Street Worms](https://open.spotify.com/album/4QDHK085r08dWT1GvXmR6F) | 3:57 | 2025-11-05 |  |
 | [spring rain](https://open.spotify.com/track/66PpBe3vRFM6ySOKrzUi3H) | [JONS](https://open.spotify.com/artist/20MWIi8VytCnumhEUMVCPz) | [spring rain](https://open.spotify.com/album/4juZcD6Yvk47JGEHpJJL08) | 3:13 | 2025-02-27 |  |
 | [spring rain](https://open.spotify.com/track/7Kn3vqCAE27idSOBkIdgxh) | [yogyety](https://open.spotify.com/artist/0eWeSaAWeytNuogll1VxST) | [found the lost sound](https://open.spotify.com/album/09GlCuLN5uIjUFnF9LXpWI) | 6:40 | 2026-02-01 |  |

@@ -4,7 +4,7 @@
 
 > cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-4,132 songs - 9 day 10 hr 51 min
+4,133 songs - 9 day 10 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1516,6 +1516,7 @@
 | [Hard Being Alive \(feat\. chloe moriondo\)](https://open.spotify.com/track/5DlYApPK4CTb6Bkyn68VQf) | [Oscar Scheller](https://open.spotify.com/artist/6BToM88XrzNI6VL5GxazUq), [chloe moriondo](https://open.spotify.com/artist/3P4vW5tzQvmuoNaFQqzy9q) | [Hard Being Alive \(feat\. chloe moriondo\)](https://open.spotify.com/album/0fQy3GCuYkHg7FlSR8Akuq) | 2:56 | 2022-01-14 | 2022-02-26 |
 | [Hard to Believe](https://open.spotify.com/track/0KOUhmRuztZUFOl6QCogLE) | [Wallows](https://open.spotify.com/artist/0NIPkIjTV8mB795yEIiPYL) | [Tell Me That It’s Over](https://open.spotify.com/album/5L6fAzbz2x5oF8l0qluSKm) | 3:41 | 2022-06-15 | 2022-10-26 |
 | [HARDCORE HAPPY](https://open.spotify.com/track/3crc8YzKF41WtRIz1HUmC5) | [THE BLOSSOM](https://open.spotify.com/artist/7lq7hz0Z6rG6v9zbJRRn4K) | [HARDCORE HAPPY](https://open.spotify.com/album/0TEXITHiEK0QnrcwkicZlG) | 2:49 | 2021-02-19 | 2022-01-22 |
+| [hardly here](https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [hardly here](https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc) | 3:14 | 2026-12-28 |  |
 | [Hardy \(feat\. Clairo\)](https://open.spotify.com/track/3XvjG8c27vgui1KDzeMejy) | [Rostam](https://open.spotify.com/artist/04XggbrM51GcFPTxBYtRXT), [Clairo](https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag) | [Hardy \(feat\. Clairo\)](https://open.spotify.com/album/0IDSYykjW6dOkY2SziKUFE) | 3:53 | 2026-05-15 | 2026-07-25 |
 | [Harley](https://open.spotify.com/track/35hgaNam8alvYUy7FHBAJl) | [Master Peace](https://open.spotify.com/artist/4GNHtO2iEJ09r4JNTlqnO9) | [Harley](https://open.spotify.com/album/4Yjouh8baN1M2FvKh9Nt6Z) | 2:41 | 2025-07-17 | 2026-02-07 |
 | [Harmony](https://open.spotify.com/track/37oNvv3Qqse1Hpj0MeSiDG) | [Grumpy](https://open.spotify.com/artist/480FcWBc0dlEZc52noh462), [claire rousay](https://open.spotify.com/artist/24KMaDNklCLuxhzamE6tmq), [Pink Must](https://open.spotify.com/artist/2ugqiyhldi0oFKePKmHIy9) | [Harmony](https://open.spotify.com/album/0MbPCtAJZVJmqGne38mQdF) | 2:53 | 2025-04-18 | 2025-05-31 |
@@ -2361,7 +2362,7 @@
 | [Missing Out](https://open.spotify.com/track/2kAYu8GaEILjHWtqYg83TD) | [Maya Hawke](https://open.spotify.com/artist/4e9vQfyvvDlcQAkjSdFE4x) | [Missing Out](https://open.spotify.com/album/0QKpvLKm47m5FNPmGUwzMH) | 3:37 | 2024-02-14 | 2024-11-16 |
 | [Missing Out](https://open.spotify.com/track/5vvn5HATa05iKVql6oYULV) | [Syd](https://open.spotify.com/artist/3jk39CGeaaSO3FPKNx1RUx) | [Missing Out](https://open.spotify.com/album/1WteYNWIkmmgTfquwV0Mc4) | 3:59 | 2021-02-12 | 2021-03-06 |
 | [mistake](https://open.spotify.com/track/6wjznpOUm54iCCCT6Rgt6R) | [lots of hands](https://open.spotify.com/artist/6sNcyjEVdNlZ0dpgr7EcT9) | [mistake](https://open.spotify.com/album/6xgMu5oVnuyL4zIemZIX6f) | 2:45 | 2025-05-22 | 2025-08-16 |
-| [Mistletoe](https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Mistletoe](https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0) | 3:39 | 2026-12-16 |  |
+| [Mistletoe](https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Mistletoe](https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0) | 3:39 | 2026-12-16 | 2026-12-29 |
 | [mitcham mint](https://open.spotify.com/track/7jxyK4BC5pP4d8oYUpBdJD) | [BEASTIE](https://open.spotify.com/artist/0kxRqPeVVubS6KBRsTG0p1) | [maria](https://open.spotify.com/album/2EG73KOEhUnJlY7FqBKaF5) | 3:40 | 2026-09-25 |  |
 | [Mixer](https://open.spotify.com/track/58pJZsMEPXmYX8gvXWyt3V) | [Amber Mark](https://open.spotify.com/artist/0tbeZu9lv8YEKSQ9tZSslu) | [Mixer](https://open.spotify.com/album/6xPqva9kzYP8usdKOUiHdn) | 3:12 | 2019-07-30\* | 2019-10-03 |
 | [Model Student](https://open.spotify.com/track/0io3G1JEQNfmjZnsu6h3nw) | [Grady](https://open.spotify.com/artist/6FmiNnTXQJTmOMAx4kB38R) | [Model Student](https://open.spotify.com/album/3A6RPevX8tKIQKjT53vQiL) | 2:44 | 2020-05-14 | 2020-07-01 |

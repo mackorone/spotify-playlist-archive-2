@@ -1852,7 +1852,7 @@
       ],
       "date_added": "2024-09-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-03",
+      "date_removed": null,
       "duration_ms": 188423,
       "name": "Amor de Vago",
       "url": "https://open.spotify.com/track/5MKbWaXeSQSmzmo7gPQha1"
@@ -1888,7 +1888,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 198306,
       "name": "Amores como el nuestro",
       "url": "https://open.spotify.com/track/1xEeIdk42RknrOlecaIa17"
@@ -4144,7 +4144,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 153059,
       "name": "BODYPAINTING",
       "url": "https://open.spotify.com/track/5fmF4ElhKPljPIGRY86WSl"
@@ -5008,7 +5008,7 @@
       ],
       "date_added": "2025-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 173858,
       "name": "capaz (merengueton)",
       "url": "https://open.spotify.com/track/2dd3G3ZqEcG2cNS1tp3oEk"
@@ -18080,7 +18080,7 @@
       ],
       "date_added": "2025-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 205714,
       "name": "Me Reh\u00faso",
       "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o"
@@ -23101,6 +23101,28 @@
     },
     {
       "album": {
+        "name": "Perreito 80s (Funk Mode)",
+        "url": "https://open.spotify.com/album/1a8zi2ffNszCBUYCYIDU7e"
+      },
+      "artists": [
+        {
+          "name": "Facu Vazquez",
+          "url": "https://open.spotify.com/artist/0opLd3O5JMgpFv6HEGIMJ8"
+        },
+        {
+          "name": "Facu Infante Ar",
+          "url": "https://open.spotify.com/artist/242irf2QhdYZfmHe1VsUFo"
+        }
+      ],
+      "date_added": "2026-12-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123501,
+      "name": "Perreito 80s (Funk Mode)",
+      "url": "https://open.spotify.com/track/22DODsQIBntWY33ZPoYqkV"
+    },
+    {
+      "album": {
         "name": "Temporada de Reggaet\u00f3n 2",
         "url": "https://open.spotify.com/album/4Sel1lEtGGuCznbBbUg4FA"
       },
@@ -25508,7 +25530,7 @@
       ],
       "date_added": "2026-05-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 362016,
       "name": "Qu\u00e9date / Soy Favela / Lo que hay x aqui - En Vivo",
       "url": "https://open.spotify.com/track/3sfrXcrMPS2KMQmzdmjEmp"
@@ -27372,7 +27394,7 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 196559,
       "name": "Si No Es Muy Tarde - Versi\u00f3n Cumbia",
       "url": "https://open.spotify.com/track/65AR7sjBz1cXjDO0BnnFRp"
@@ -34220,7 +34242,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 242840,
       "name": "ZIZI",
       "url": "https://open.spotify.com/track/5BsvzSvw98mLqpZznMjuLX"
@@ -34264,7 +34286,7 @@
       ],
       "date_added": "2026-08-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-29",
       "duration_ms": 160510,
       "name": "\u00bfQui\u00e9n te dijo? - En Vivo",
       "url": "https://open.spotify.com/track/7D3INyQTrKEkKzWJe4Eigr"

@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 60's! Cover: Boudewijn de Groot",
-  "num_followers": 27006,
+  "num_followers": 27008,
   "original_name": "60's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -95,8 +95,8 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Boudewijn De Groot",
-        "url": "https://open.spotify.com/album/6RWqHflqY4Y5AFmSfvVOiG"
+        "name": "Het Beste Van Boudewijn De Groot",
+        "url": "https://open.spotify.com/album/3jQCW6iuKAnDYZN9j67eiD"
       },
       "artists": [
         {
@@ -104,9 +104,9 @@
           "url": "https://open.spotify.com/artist/3h6rezLYXc5QU08SCKZtyO"
         }
       ],
-      "duration_ms": 152293,
-      "name": "Welterusten Mijnheer De President",
-      "url": "https://open.spotify.com/track/75MBgR1T83zzuYVyuW6B4q"
+      "duration_ms": 178533,
+      "name": "Het Land Van Maas En Waal",
+      "url": "https://open.spotify.com/track/2nk4SnUS6xe1iB5SeIBbgo"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -175,8 +175,8 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste Van Boudewijn De Groot",
-        "url": "https://open.spotify.com/album/3jQCW6iuKAnDYZN9j67eiD"
+        "name": "Boudewijn De Groot",
+        "url": "https://open.spotify.com/album/6RWqHflqY4Y5AFmSfvVOiG"
       },
       "artists": [
         {
@@ -184,9 +184,9 @@
           "url": "https://open.spotify.com/artist/3h6rezLYXc5QU08SCKZtyO"
         }
       ],
-      "duration_ms": 178533,
-      "name": "Het Land Van Maas En Waal",
-      "url": "https://open.spotify.com/track/2nk4SnUS6xe1iB5SeIBbgo"
+      "duration_ms": 152293,
+      "name": "Welterusten Mijnheer De President",
+      "url": "https://open.spotify.com/track/75MBgR1T83zzuYVyuW6B4q"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -291,22 +291,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Die Goeie Ouwe Tijd 2 - Top 100",
-        "url": "https://open.spotify.com/album/5v4ZgunI2ScuGPuTOv90xK"
-      },
-      "artists": [
-        {
-          "name": "Patricia Paay",
-          "url": "https://open.spotify.com/artist/7wSSa5ZhfmxYBMM0LT5lEd"
-        }
-      ],
-      "duration_ms": 161786,
-      "name": "Je Bent Niet Hip",
-      "url": "https://open.spotify.com/track/0658jhE6xvdROR3mYKvn7P"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Warm Is De Liefde - 50 Gouden Herinneringen",
         "url": "https://open.spotify.com/album/4UiNhbNhYlkznyjr85N7im"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 171040,
       "name": "Brandend Zand",
       "url": "https://open.spotify.com/track/1MPsWWqqxot17KwgtMm6Xr"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Die Goeie Ouwe Tijd 2 - Top 100",
+        "url": "https://open.spotify.com/album/5v4ZgunI2ScuGPuTOv90xK"
+      },
+      "artists": [
+        {
+          "name": "Patricia Paay",
+          "url": "https://open.spotify.com/artist/7wSSa5ZhfmxYBMM0LT5lEd"
+        }
+      ],
+      "duration_ms": 161786,
+      "name": "Je Bent Niet Hip",
+      "url": "https://open.spotify.com/track/0658jhE6xvdROR3mYKvn7P"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -455,22 +455,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "De Vertedering - De 60 Mooiste Luisterliedjes",
-        "url": "https://open.spotify.com/album/7wychIhuEA1yc9YClKzR17"
-      },
-      "artists": [
-        {
-          "name": "Jacques Brel",
-          "url": "https://open.spotify.com/artist/4RN2vlFWepLa46qQIU2PHs"
-        }
-      ],
-      "duration_ms": 172653,
-      "name": "Mijn Vlakke Land",
-      "url": "https://open.spotify.com/track/1UlztlUKod6mibYwJEWbsp"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Corry",
         "url": "https://open.spotify.com/album/7HN3yPzTLfJhGf8Ek67H4i"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 173733,
       "name": "De Wereld Is Leeg Zonder Jou",
       "url": "https://open.spotify.com/track/3GWOmCm7y2lobaykZbkjpm"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "De Vertedering - De 60 Mooiste Luisterliedjes",
+        "url": "https://open.spotify.com/album/7wychIhuEA1yc9YClKzR17"
+      },
+      "artists": [
+        {
+          "name": "Jacques Brel",
+          "url": "https://open.spotify.com/artist/4RN2vlFWepLa46qQIU2PHs"
+        }
+      ],
+      "duration_ms": 172653,
+      "name": "Mijn Vlakke Land",
+      "url": "https://open.spotify.com/track/1UlztlUKod6mibYwJEWbsp"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -519,22 +519,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Middellandse Zee",
-        "url": "https://open.spotify.com/album/1yLrPvd8Y5bV2pHkKxjgZz"
-      },
-      "artists": [
-        {
-          "name": "Anita Berry",
-          "url": "https://open.spotify.com/artist/2Lrqb1RPGQ8vXNVTL65uL0"
-        }
-      ],
-      "duration_ms": 188520,
-      "name": "Middellandse Zee",
-      "url": "https://open.spotify.com/track/5VJZNUSVtEntXztFaJWcZt"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "De Regenboog Serie: Cocktail Trio",
         "url": "https://open.spotify.com/album/6O0otUrHvn27olinmbP8bu"
       },
@@ -551,18 +535,34 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "De Regenboog Serie: Tony Bass",
-        "url": "https://open.spotify.com/album/4ZQFsnQhasQM8KjsDa6Uel"
+        "name": "Middellandse Zee",
+        "url": "https://open.spotify.com/album/1yLrPvd8Y5bV2pHkKxjgZz"
       },
       "artists": [
         {
-          "name": "Tony Bass",
-          "url": "https://open.spotify.com/artist/5JK9VxvY6IT6xRJyYjy6Fe"
+          "name": "Anita Berry",
+          "url": "https://open.spotify.com/artist/2Lrqb1RPGQ8vXNVTL65uL0"
         }
       ],
-      "duration_ms": 193068,
-      "name": "Ik Ben Met Jou Niet Getrouwd",
-      "url": "https://open.spotify.com/track/1y44si4CkVBN0CZONzCLIO"
+      "duration_ms": 188520,
+      "name": "Middellandse Zee",
+      "url": "https://open.spotify.com/track/5VJZNUSVtEntXztFaJWcZt"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Het Mooiste Van Willeke Alberti",
+        "url": "https://open.spotify.com/album/4oGOyj6OKbdClBPXjyePzl"
+      },
+      "artists": [
+        {
+          "name": "Willeke Alberti",
+          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
+        }
+      ],
+      "duration_ms": 147640,
+      "name": "Spiegelbeeld",
+      "url": "https://open.spotify.com/track/0dQB5T7YTLhS0jI41u92hP"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -583,18 +583,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Mooiste Van Willeke Alberti",
-        "url": "https://open.spotify.com/album/4oGOyj6OKbdClBPXjyePzl"
+        "name": "De Regenboog Serie: Tony Bass",
+        "url": "https://open.spotify.com/album/4ZQFsnQhasQM8KjsDa6Uel"
       },
       "artists": [
         {
-          "name": "Willeke Alberti",
-          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
+          "name": "Tony Bass",
+          "url": "https://open.spotify.com/artist/5JK9VxvY6IT6xRJyYjy6Fe"
         }
       ],
-      "duration_ms": 147640,
-      "name": "Spiegelbeeld",
-      "url": "https://open.spotify.com/track/0dQB5T7YTLhS0jI41u92hP"
+      "duration_ms": 193068,
+      "name": "Ik Ben Met Jou Niet Getrouwd",
+      "url": "https://open.spotify.com/track/1y44si4CkVBN0CZONzCLIO"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -631,6 +631,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Die Goeie Ouwe Tijd Top 100",
+        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
+      },
+      "artists": [
+        {
+          "name": "Willeke Alberti",
+          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
+        }
+      ],
+      "duration_ms": 200146,
+      "name": "Morgen Ben Ik De Bruid",
+      "url": "https://open.spotify.com/track/78cz0SmR2T67fHKdhGdtfx"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Het Beste van De Heikrekels - Instrumentaal",
         "url": "https://open.spotify.com/album/6FDILW7wS2fySJcupx92JG"
       },
@@ -659,22 +675,6 @@
       "duration_ms": 162475,
       "name": "Gina Lollobrigida",
       "url": "https://open.spotify.com/track/2oTYacs6wS0p79ocNzQkDH"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Die Goeie Ouwe Tijd Top 100",
-        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
-      },
-      "artists": [
-        {
-          "name": "Willeke Alberti",
-          "url": "https://open.spotify.com/artist/7monj8DXxygyUqgx7ncylV"
-        }
-      ],
-      "duration_ms": 200146,
-      "name": "Morgen Ben Ik De Bruid",
-      "url": "https://open.spotify.com/track/78cz0SmR2T67fHKdhGdtfx"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -827,22 +827,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste Van",
-        "url": "https://open.spotify.com/album/1XeTdhNPw6BSdPQrb13TcW"
-      },
-      "artists": [
-        {
-          "name": "Bob Benny",
-          "url": "https://open.spotify.com/artist/4quJ3J41hqATpXNJFYZHUH"
-        }
-      ],
-      "duration_ms": 151200,
-      "name": "Waar En Wanneer",
-      "url": "https://open.spotify.com/track/2zNv1HqUrYRoYCKry4P5bD"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Een Avond Met Wim Sonneveld",
         "url": "https://open.spotify.com/album/3Loxvfv6tOPhOoQBmLBrDI"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 499933,
       "name": "Frater Venantius - Live",
       "url": "https://open.spotify.com/track/7nnjpu2Cbh9DUdSSp8hFJA"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Het Beste Van",
+        "url": "https://open.spotify.com/album/1XeTdhNPw6BSdPQrb13TcW"
+      },
+      "artists": [
+        {
+          "name": "Bob Benny",
+          "url": "https://open.spotify.com/artist/4quJ3J41hqATpXNJFYZHUH"
+        }
+      ],
+      "duration_ms": 151200,
+      "name": "Waar En Wanneer",
+      "url": "https://open.spotify.com/track/2zNv1HqUrYRoYCKry4P5bD"
     },
     {
       "added_at": "2024-07-19 06:41:15",

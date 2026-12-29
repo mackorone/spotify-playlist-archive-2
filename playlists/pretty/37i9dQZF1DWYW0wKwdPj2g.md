@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,200 likes - 100 songs - 14 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,279 likes - 100 songs - 14 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 99 | [You Are Worthy \- Live](https://open.spotify.com/track/6ZTsQQt8hgTLyKH50hvaeS) | [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe) | [We Feel Heaven \(Live\)](https://open.spotify.com/album/2sc99XQsr6JpXx1Iv2pNAn) | 6:09 |
 | 100 | [Amen \- Live](https://open.spotify.com/track/3gcQanI215bf0s6WSiGq3K) | [Apostle Joshua Selman Niemnak](https://open.spotify.com/artist/47g1paufbJM2YHBRd0gdo0) | [Amen \(Live\)](https://open.spotify.com/album/2TJ9siRItVDVBve6PpuxjE) | 22:05 |
 
-Snapshot ID: `AAAAANixuZrT8dTj3a7LMPH0cMhFBJWD`
+Snapshot ID: `AAAAAEWvGDDmJhqe9fsAIt8zYAynqmQ3`
