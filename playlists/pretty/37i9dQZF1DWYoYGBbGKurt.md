@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 
 > Lazy slow lofi beats for laid\-back moments.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,158,762 likes - 205 songs - 7 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,159,000 likes - 205 songs - 7 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 | 204 | [Warm Sheets](https://open.spotify.com/track/5cqIGGT3R7YmvMaHv90x4E) | [Sleepy Titan](https://open.spotify.com/artist/4ehFI3LIUrDNhMXTR1XCdL) | [Warm Sheets](https://open.spotify.com/album/3Lhgkg4N9pQg0TAx4B4H8s) | 2:23 |
 | 205 | [The Shore](https://open.spotify.com/track/6J0AggmWHenT6C8ORVzoPE) | [amies](https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q), [cxlt.](https://open.spotify.com/artist/1TFqjcoVis5TzVQxrHMSfA) | [The Shore](https://open.spotify.com/album/1flHqSiDEz0tnQxONWwzRa) | 2:12 |
 
-Snapshot ID: `AAAAAIwFuuuByQ6WGLCT/u3ZoIDG9KYw`
+Snapshot ID: `AAAAANaT1AkKnss/wBxVmxo/3YqXFwDW`

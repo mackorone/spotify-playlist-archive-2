@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,794 likes - 33 songs - 2 hr 11 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,793 likes - 26 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,12 +34,5 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 24 | [Peace](https://open.spotify.com/track/7aolpToyHvl4mv6FrJWtih) | [Oliver Coates](https://open.spotify.com/artist/2jToqK8MU3rtt0DYrgCIXM) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 3:38 |
 | 25 | [Riding through Drinking Harpo Dine](https://open.spotify.com/track/0xHPlFGit8TZ04EaYbgihz) | [Eliza McCarthy](https://open.spotify.com/artist/41uQGLjYtf7sn7SgRtsTBd) | [Micachu \- Peace & Riding through Drinking Harpo Dine](https://open.spotify.com/album/53tu0irPd3cdbYXRX8gUlw) | 2:21 |
 | 26 | [Sweetest Thing on This Side of Heaven](https://open.spotify.com/track/6O69NGPST8QReoHAplv9OL) | [Papa Bear & His Cubs](https://open.spotify.com/artist/6Q9ErFPYnMBBjqrtxp55Gv) | [You're so Fine](https://open.spotify.com/album/22kWUpDiarfEBR01M9Oei5) | 3:41 |
-| 27 | [Sugar Your Mind](https://open.spotify.com/track/3UdKYpqJkOoNPFjz4Qy23D) | [Swallow](https://open.spotify.com/artist/6HXzAVwfQyS92X8UN6JVAu) | [Blowback](https://open.spotify.com/album/4nuup9NiZaaGN79YzpSZbI) | 4:28 |
-| 28 | [Eejiinhee Hairaar](https://open.spotify.com/track/4KSjhLnOfyEmTPAM5ItYaZ) | [Enji](https://open.spotify.com/artist/5SAQAlJKszQa6PZyp4lT7s) | [Sonor](https://open.spotify.com/album/54jkCzsoLyPGcVAAmLpwdf) | 3:30 |
-| 29 | [White Stupa No\. 1](https://open.spotify.com/track/2zHCMDYp4fINlf6kXuVdd7) | [Morin Khuur Ensemble of Mongolia](https://open.spotify.com/artist/3mkQp6LteRJtG8QfZl8NTQ) | [Let the Mount Burkhan Khaldun Bless You](https://open.spotify.com/album/5sMAgBKGJN361GMNpMmxBV) | 3:13 |
-| 30 | [Angeles \- Live](https://open.spotify.com/track/6Wzz4yyArPK8dCZ9v0hWNd) | [Elliott Smith](https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG) | [Angeles \(Live\)](https://open.spotify.com/album/3QoqAzvYMpao4AFk538mAW) | 3:02 |
-| 31 | [Who Knows Where the Time Goes \- Live](https://open.spotify.com/track/6V486jCRSNHh0tBAMSLwI0) | [Nina Simone](https://open.spotify.com/artist/7G1GBhoKtEPnP86X2PvEYO) | [Just Like A Woman: Nina Simone Sings Classic Songs Of The '60s](https://open.spotify.com/album/5iFgWpYe8TI36apXgwlJlR) | 4:58 |
-| 32 | [Sleep Gets Your Ghost](https://open.spotify.com/track/3Cqacn83MHwqbWyJOtWbIp) | [Buke & Gase](https://open.spotify.com/artist/7rkeuiwd38oOVhBvOtLL1P) | [Riposte](https://open.spotify.com/album/3s5dcB9AV4Rsp7bDRwuBdm) | 4:38 |
-| 33 | [Mysteries](https://open.spotify.com/track/7gyV3wYtZoJIrSdzNLjYvj) | [Beth Gibbons](https://open.spotify.com/artist/6Lt6KFXX3P0v6vfrynQAMo), [Rustin Man](https://open.spotify.com/artist/62NNHMoDbLSbR3THDaFNO7) | [Out Of Season](https://open.spotify.com/album/6nTOCPzj8JiohYlZxW5Zl1) | 4:38 |
 
-Snapshot ID: `AAAPBtbCRzx/ZBhK2+Bea9oyhEJNUySF`
+Snapshot ID: `AAAPFDLv/SN5B67oLI4Ckh9r7YbIt7Kr`

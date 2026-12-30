@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Lucy Blue
 
-[Spotify](https://open.spotify.com/user/spotify) - 365,120 likes - 149 songs - 7 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 365,174 likes - 149 songs - 7 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -158,4 +158,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 | 148 | [Magic](https://open.spotify.com/track/7Mz7gHxxHSlyCsy1yKmeeF) | [Hailee Steinfeld](https://open.spotify.com/artist/5p7f24Rk5HkUZsaS3BLG5F) | [Hexed \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6vzM1pQAny3spDuhLlZ9k2) | 3:47 |
 | 149 | [Everybody's Leaving](https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI) | [December 10](https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr) | [Everybody's Leaving](https://open.spotify.com/album/2V6eJLWNrqr0VVhZeWJSaq) | 3:00 |
 
-Snapshot ID: `AAAAAHR+PetWm4lFiu3bHmXAKcLiOg+g`
+Snapshot ID: `AAAAAH+HflgjYDWq8WdP/18xt+08poHl`

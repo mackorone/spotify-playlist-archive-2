@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 
 > Os lançamentos e melhores sons do rap nacional\. Foto: Sotam
 
-[Spotify](https://open.spotify.com/user/spotify) - 225,985 likes - 75 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 225,972 likes - 75 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 | 74 | [Brilho do Ouro](https://open.spotify.com/track/4ag3VUwpCGnC1oM251J46f) | [Ca$hline](https://open.spotify.com/artist/41QQgOKrnE3i6AQXKqOG1z), [Geninho](https://open.spotify.com/artist/4bLNPnwrhcXfY6RYrPqemy) | [Brilho do Ouro/O Dinheiro Te Muda](https://open.spotify.com/album/5JjQAd5sM3lRppy61K0L6b) | 3:16 |
 | 75 | [Radio Free Abya Yala](https://open.spotify.com/track/05oM5sKd74kynRhEJzal8Y) | [Brisa Flow](https://open.spotify.com/artist/78XNtbcRuW435NYDYV0rWO) | [Free Abya Yala, Vol\. 2](https://open.spotify.com/album/3aHuLp3RAAUmBerlBiQLMp) | 2:34 |
 
-Snapshot ID: `AAAAALaobrtmioMzocuwqihzq+22cCWD`
+Snapshot ID: `AAAAAKhvbCQEomIKa0u2WP87KT9mpw4Z`

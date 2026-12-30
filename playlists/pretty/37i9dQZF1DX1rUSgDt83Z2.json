@@ -1,12 +1,12 @@
 {
   "description": "Fijn voor thuis of op werk. Helemaal van eigen bodem \ud83c\uddf3\ud83c\uddf1",
-  "num_followers": 82341,
+  "num_followers": 82334,
   "original_name": "Helemaal NL",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHOwnZfS//+DHbtV8gTQkRQJG5/P",
+  "snapshot_id": "AAAAAFHNUs6xYVfFDIefq4ET4IqUutgH",
   "tracks": [
     {
       "added_at": "2026-12-22 08:30:41",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-12-22 08:30:41",
       "album": {
-        "name": "We Leven Nu",
-        "url": "https://open.spotify.com/album/5C3EV0dEs7nycg5r0zTxhS"
-      },
-      "artists": [
-        {
-          "name": "Guus Meeuwis",
-          "url": "https://open.spotify.com/artist/72qVrKXRp9GeFQOesj0Pmv"
-        }
-      ],
-      "duration_ms": 190910,
-      "name": "We Leven Nu",
-      "url": "https://open.spotify.com/track/6iwZINFNsfDcfKZFarAsTn"
-    },
-    {
-      "added_at": "2026-12-22 08:30:41",
-      "album": {
         "name": "Alles Wat Ik Zoek (Radio Edit)",
         "url": "https://open.spotify.com/album/5UUFAAiSKelbyEjBLzepjt"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 168871,
       "name": "Alles Wat Ik Zoek - Radio Edit",
       "url": "https://open.spotify.com/track/1XdUtqaf0KdDxgnO8wY1y3"
+    },
+    {
+      "added_at": "2026-12-22 08:30:41",
+      "album": {
+        "name": "We Leven Nu",
+        "url": "https://open.spotify.com/album/5C3EV0dEs7nycg5r0zTxhS"
+      },
+      "artists": [
+        {
+          "name": "Guus Meeuwis",
+          "url": "https://open.spotify.com/artist/72qVrKXRp9GeFQOesj0Pmv"
+        }
+      ],
+      "duration_ms": 190910,
+      "name": "We Leven Nu",
+      "url": "https://open.spotify.com/track/6iwZINFNsfDcfKZFarAsTn"
     },
     {
       "added_at": "2026-12-22 08:30:41",
@@ -1359,22 +1359,6 @@
     {
       "added_at": "2026-12-22 08:30:41",
       "album": {
-        "name": "Dicht Bij Mij",
-        "url": "https://open.spotify.com/album/59iH4HFfZJSLZ0hg3ojNmy"
-      },
-      "artists": [
-        {
-          "name": "Sabien",
-          "url": "https://open.spotify.com/artist/5crEEdqLKMj9sfD2vdeo5o"
-        }
-      ],
-      "duration_ms": 178064,
-      "name": "Hoe Wij Hier Samen Staan",
-      "url": "https://open.spotify.com/track/4KkFOj2t5YBSTjmiE6TYHc"
-    },
-    {
-      "added_at": "2026-12-22 08:30:41",
-      "album": {
         "name": "Seizoenen",
         "url": "https://open.spotify.com/album/6O6pOwgtsdIF0CioNutqV0"
       },
@@ -1387,6 +1371,22 @@
       "duration_ms": 187941,
       "name": "Seizoenen",
       "url": "https://open.spotify.com/track/4GrHcWRKOwq3DWu8F9OryT"
+    },
+    {
+      "added_at": "2026-12-22 08:30:41",
+      "album": {
+        "name": "Dicht Bij Mij",
+        "url": "https://open.spotify.com/album/59iH4HFfZJSLZ0hg3ojNmy"
+      },
+      "artists": [
+        {
+          "name": "Sabien",
+          "url": "https://open.spotify.com/artist/5crEEdqLKMj9sfD2vdeo5o"
+        }
+      ],
+      "duration_ms": 178064,
+      "name": "Hoe Wij Hier Samen Staan",
+      "url": "https://open.spotify.com/track/4KkFOj2t5YBSTjmiE6TYHc"
     }
   ],
   "unique_name": "Helemaal NL",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6AKLu0DKWt5.md) - [plain]
 
 > Music from the nominees of the 84th Golden Globe Awards.
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,294 likes - 60 songs - 3 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,298 likes - 60 songs - 3 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6AKLu0DKWt5.md) - [plain]
 | 59 | [Swings](https://open.spotify.com/track/6RxniGpu7ljMICtizuKEjw) | [Alex Wurman](https://open.spotify.com/artist/4zzIJO16ddwVjGHpafzokr) | [DTF St\. Louis \(Soundtrack from the HBO® Original Limited Series\)](https://open.spotify.com/album/0p5bcndbipZa7xF27QLmMc) | 2:59 |
 | 60 | [East Of Eden](https://open.spotify.com/track/3kgFAeZ4LwcadPq4VWkcsf) | [Laura Karpman](https://open.spotify.com/artist/13eA4oLnDowghtVUqwSZSD) | [East Of Eden \(Soundtrack From The Netflix Series\)](https://open.spotify.com/album/0LbPJsVrXiffnlusQQzadr) | 1:43 |
 
-Snapshot ID: `AAAAAA1ywUCC0muBbBIDkBOp84azs90f`
+Snapshot ID: `AAAAAF6YLGuqX6/QH2Pduq7duQaPnJjd`

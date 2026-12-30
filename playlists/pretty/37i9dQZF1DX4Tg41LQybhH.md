@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 
 > Your personalized GTA San Andreas radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,810 likes - 148 songs - 11 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,881 likes - 148 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 10 | [Children's Story](https://open.spotify.com/track/15HgR9Ht4obJOcMG4wregp) | [Slick Rick](https://open.spotify.com/artist/1W9qOBYRTfP7HcizWN43G1) | [The Great Adventures Of Slick Rick \(Deluxe Edition\)](https://open.spotify.com/album/4TzJROIsnfOkLUWmeOjt2F) | 4:02 |
 | 11 | [Strutter \- Remastered 1997](https://open.spotify.com/track/0UCg6lnG2MXpuEpf8Pk1MV) | [KISS](https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw) | [Kiss \(Remastered 1997\)](https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD) | 3:10 |
 | 12 | [Two Tickets to Paradise \(2022 Remaster\)](https://open.spotify.com/track/22CIOfLZB9z8He7WgHYAgH) | [Eddie Money](https://open.spotify.com/artist/4Tw2N3wdvJPGEU7JqMxFfE) | [Eddie Money \(2022 Remaster\)](https://open.spotify.com/album/5gMrkmI53zEn98WDwU0iye) | 4:00 |
-| 13 | [Fools Gold \- Remastered 2009](https://open.spotify.com/track/2mv6GY70UsHiTCGQZ4JfgC) | [The Stone Roses](https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d) | [The Stone Roses](https://open.spotify.com/album/0um9FI6BLBldL5POP4D4Cw) | 9:54 |
-| 14 | [Midlife Crisis](https://open.spotify.com/track/62HyVeSK4fpxjKj6dsI5MP) | [Faith No More](https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5) | [Angel Dust](https://open.spotify.com/album/59GwovfBk0Kp2HJw1G7E5Q) | 4:19 |
+| 13 | [Midlife Crisis](https://open.spotify.com/track/62HyVeSK4fpxjKj6dsI5MP) | [Faith No More](https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5) | [Angel Dust](https://open.spotify.com/album/59GwovfBk0Kp2HJw1G7E5Q) | 4:19 |
+| 14 | [Fools Gold \- Remastered 2009](https://open.spotify.com/track/2mv6GY70UsHiTCGQZ4JfgC) | [The Stone Roses](https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d) | [The Stone Roses](https://open.spotify.com/album/0um9FI6BLBldL5POP4D4Cw) | 9:54 |
 | 15 | [Louisiana Woman, Mississippi Man](https://open.spotify.com/track/02sENi9ULQ36x9mKo5B7XW) | [Conway Twitty](https://open.spotify.com/artist/7gi3jmwpUpNWdswT8eEprF), [Loretta Lynn](https://open.spotify.com/artist/1FE0rls8gfQT3laAeRYNgl) | [Louisiana Woman, Mississippi Man](https://open.spotify.com/album/1t9NDn6KVCLkj5bD7a2xAS) | 2:31 |
 | 16 | [Pretend We're Dead](https://open.spotify.com/track/3z5ggGtcs4t8pizW521gW9) | [L7](https://open.spotify.com/artist/2zMQOJ4Cyl4BYbw6WqaO3h) | [Bricks Are Heavy](https://open.spotify.com/album/0z7Dc7FRsDH7E4kj32mKyM) | 3:55 |
 | 17 | [Plush](https://open.spotify.com/track/2TAQ9YGehOKWDqDak5DuXc) | [Stone Temple Pilots](https://open.spotify.com/artist/2UazAtjfzqBF0Nho2awK4z) | [Thank You](https://open.spotify.com/album/1fyLNx6wxgDA59wFInnyup) | 5:10 |
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 70 | [I Got The Feeling](https://open.spotify.com/track/5w565nTr2LjqdGVtyGpUbe) | [Today](https://open.spotify.com/artist/3pDK1CHKwrk6hCTqos024e) | [The New Formula](https://open.spotify.com/album/73kkAXFwsfBr2aeTGNH2Vi) | 4:05 |
 | 71 | [Loopzilla \- Broadcast Version; 2000 Digital Remaster](https://open.spotify.com/track/1uDo3aV0mG2SDkSMoPwm0m) | [George Clinton](https://open.spotify.com/artist/2GVBp7QyHckoOg7rYkLvrA) | [Greatest Hits: Straight Up](https://open.spotify.com/album/73RNO2BAAyYy4kq0gP9Szu) | 5:57 |
 | 72 | [Don't Be Afraid](https://open.spotify.com/track/5l6WYGy3di3k8V5QlBMvJ1) | [Aaron Hall](https://open.spotify.com/artist/772SIFJQiXTCfxncTK1UMn), [Chris "Tricky" Stewart](https://open.spotify.com/artist/6TMg7xq0Uhor298sH3lpB4), [Sean "Sep" Hall](https://open.spotify.com/artist/4wkgitKpEsMyAPavkqbVQP) | [90's Soul Number 1's](https://open.spotify.com/album/5VCZ2rE2UGlYY7IFyR4EqF) | 5:15 |
-| 73 | [Funky President \(People It's Bad\)](https://open.spotify.com/track/5NqTTlvWo6S9J1QW0rGLJI) | [James Brown](https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW) | [The Singles: Vol\. 9 1973\-1975](https://open.spotify.com/album/0iQyfK5hgJyt9G9fsfr01X) | 4:02 |
-| 74 | [I Know You Got Soul](https://open.spotify.com/track/3Hkp1WixgTvAYcWs0DARcW) | [Eric B\. & Rakim](https://open.spotify.com/artist/6jHG1YQkqgojdEzerwvrVv) | [The 18th Letter / The Book Of Life](https://open.spotify.com/album/24ukVVKIZapjS6uDgF1qSn) | 4:43 |
+| 73 | [I Know You Got Soul](https://open.spotify.com/track/3Hkp1WixgTvAYcWs0DARcW) | [Eric B\. & Rakim](https://open.spotify.com/artist/6jHG1YQkqgojdEzerwvrVv) | [The 18th Letter / The Book Of Life](https://open.spotify.com/album/24ukVVKIZapjS6uDgF1qSn) | 4:43 |
+| 74 | [Funky President \(People It's Bad\)](https://open.spotify.com/track/5NqTTlvWo6S9J1QW0rGLJI) | [James Brown](https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW) | [The Singles: Vol\. 9 1973\-1975](https://open.spotify.com/album/0iQyfK5hgJyt9G9fsfr01X) | 4:02 |
 | 75 | [Armagideon Time](https://open.spotify.com/track/0d5VDpM5GRcJR9K3G1psQo) | [Willie Williams](https://open.spotify.com/artist/3T5EG3XsFoTCa8ygq5Bujb) | [Armagideon Time](https://open.spotify.com/album/0vQ8J8kKrFND8hbAzK0nC1) | 5:07 |
 | 76 | [Brand Nubian](https://open.spotify.com/track/7KVlqiKOqTfTFByTxv0r3G) | [Brand Nubian](https://open.spotify.com/artist/3YyZFf9ZN2YbkqeZia8zHX) | [Foundation](https://open.spotify.com/album/5O5I3JbBPsODCmghkVr6dg) | 4:01 |
 | 77 | [B.Y.S.](https://open.spotify.com/track/2Qet3QOthYB920A4c6FA3n) | [Gang Starr](https://open.spotify.com/artist/5cMgGlA1xGyeAB2ctYlRdZ) | [Mass Appeal: The Best Of Gang Starr \(Explicit\)](https://open.spotify.com/album/6nGPSCWlm9qQN1xfER6yJR) | 3:05 |
@@ -95,8 +95,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 85 | [Welcome To The Jungle](https://open.spotify.com/track/4fnGw1e3iYLlRqzJjhXUQI) | [Guns N' Roses](https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC) | [Lean On Me \(Original Soundtrack\)](https://open.spotify.com/album/5f4qQxCg1mLFz7qMkGH2tN) | 4:33 |
 | 86 | [Eazy\-er Said Than Dunn](https://open.spotify.com/track/0LuV6XKDFjd3fmfE8MVaM7) | [Eazy\-E](https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX) | [Eazy\-Duz\- It/5150 Home 4 Tha Sick \(World\) \[Explicit\]](https://open.spotify.com/album/0Onvyw9m5nY0TFnFM8dwYF) | 3:41 |
 | 87 | [Free Bird](https://open.spotify.com/track/0wMMEOhwQcbhYNL4KykK9R) | [Lynyrd Skynyrd](https://open.spotify.com/artist/4MVyzYMgTwdP7Z49wAZHx0) | [Lynyrd Skynyrd](https://open.spotify.com/album/4vAJUpmfYPk9YscfJnXG9B) | 9:11 |
-| 88 | [Smokin'](https://open.spotify.com/track/37neU3YM4yysrailQPlMl6) | [Boston](https://open.spotify.com/artist/29kkCKKGXheHuoO829FxWK) | [Boston](https://open.spotify.com/album/01OahkTPRCleDjobtRk7ST) | 4:21 |
-| 89 | [Personal Jesus \- 2006 Remaster](https://open.spotify.com/track/3gv4AhWWneEu2oh1Egz652) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [The Best of Depeche Mode, Volume 1](https://open.spotify.com/album/3PIszA6UT9iI99izK60AdV) | 3:45 |
+| 88 | [Personal Jesus \- 2006 Remaster](https://open.spotify.com/track/3gv4AhWWneEu2oh1Egz652) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [The Best of Depeche Mode, Volume 1](https://open.spotify.com/album/3PIszA6UT9iI99izK60AdV) | 3:45 |
+| 89 | [Smokin'](https://open.spotify.com/track/37neU3YM4yysrailQPlMl6) | [Boston](https://open.spotify.com/artist/29kkCKKGXheHuoO829FxWK) | [Boston](https://open.spotify.com/album/01OahkTPRCleDjobtRk7ST) | 4:21 |
 | 90 | [Rusty Cage](https://open.spotify.com/track/2s53BFN2aKtiBA93tRQtGj) | [Soundgarden](https://open.spotify.com/artist/5xUf6j4upBrXZPg6AI4MRK) | [Badmotorfinger](https://open.spotify.com/album/6xcVSvwLab2mjHMth1Aomp) | 4:25 |
 | 91 | [Rebel Without A Pause](https://open.spotify.com/track/1zONdCQrEJ4t3mlzKQADEN) | [Public Enemy](https://open.spotify.com/artist/6Mo9PoU6svvhgEum7wh2Nd) | [It Takes A Nation Of Millions To Hold Us Back](https://open.spotify.com/album/03Mx6yaV7k4bsEmcTH8J49) | 5:02 |
 | 92 | [Barracuda](https://open.spotify.com/track/27BiHcQDEkxVn69zy1t3Es) | [Heart](https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv) | [Little Queen](https://open.spotify.com/album/2kQfdicVfZex5ngOOLiIDy) | 4:22 |
@@ -157,4 +157,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 147 | [This Is Acid](https://open.spotify.com/track/2v6VDuANDAcH5pm8uUZK87) | [Maurice](https://open.spotify.com/artist/6ji89XTJxUyNUkRXnZuFSZ) | [The House That Trax Built II](https://open.spotify.com/album/2B71OJE2Y3cqyFWxPwFSLP) | 7:25 |
 | 148 | [Twilight](https://open.spotify.com/track/3XTdc6QphkzwgpWDrHHtiQ) | [Maze](https://open.spotify.com/artist/3DvdryKH4O95ZnsUZJKXpt) | [Disco Circus 2](https://open.spotify.com/album/1sC50YC9H4dBEvovcMZExC) | 7:00 |
 
-Snapshot ID: `AAAAAHslQ+pjOwrM7nfVwl0waJFnpXpT`
+Snapshot ID: `AAAAAIltHsfOjO3zQnPAbGcz+PMqPPgv`

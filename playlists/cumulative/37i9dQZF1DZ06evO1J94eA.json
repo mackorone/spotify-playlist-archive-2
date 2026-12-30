@@ -342,10 +342,36 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 448866,
       "name": "Don't give up",
       "url": "https://open.spotify.com/track/6tNodrmrsA206cZ0MTJNFN"
+    },
+    {
+      "album": {
+        "name": "The Imagine Project",
+        "url": "https://open.spotify.com/album/2wKt2UHdXXCUH1tiBIhGTn"
+      },
+      "artists": [
+        {
+          "name": "Herbie Hancock",
+          "url": "https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW"
+        },
+        {
+          "name": "John Legend",
+          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        },
+        {
+          "name": "P!nk",
+          "url": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 446853,
+      "name": "Don't Give Up (feat. P!Nk & John Legend)",
+      "url": "https://open.spotify.com/track/58jLc837rkuMLgnQoofjxY"
     },
     {
       "album": {
@@ -1180,10 +1206,32 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 283706,
       "name": "Tempo de Amor",
       "url": "https://open.spotify.com/track/2sas1gLt9n02iHVKKlXj2s"
+    },
+    {
+      "album": {
+        "name": "The Imagine Project",
+        "url": "https://open.spotify.com/album/2wKt2UHdXXCUH1tiBIhGTn"
+      },
+      "artists": [
+        {
+          "name": "Herbie Hancock",
+          "url": "https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW"
+        },
+        {
+          "name": "C\u00e9u",
+          "url": "https://open.spotify.com/artist/2eFVsaX3yHLPeWpiqvmeFn"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281680,
+      "name": "Tempo De Amor (feat. C\u00e8u)",
+      "url": "https://open.spotify.com/track/4GylzIpt5vI6lOPJ1aRVVX"
     },
     {
       "album": {

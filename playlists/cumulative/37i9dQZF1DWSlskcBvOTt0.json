@@ -9538,7 +9538,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 181000,
       "name": "Hold On",
       "url": "https://open.spotify.com/track/2lXW0WJ1KJG3W870da6xxS"
@@ -21188,6 +21188,24 @@
       "duration_ms": 425409,
       "name": "Silence of Love - Reznik Remix",
       "url": "https://open.spotify.com/track/5PhLhmZG1r1R1YAAUbl2hx"
+    },
+    {
+      "album": {
+        "name": "Singapore EP",
+        "url": "https://open.spotify.com/album/6QikMoe3UUmMKq7HCk82kN"
+      },
+      "artists": [
+        {
+          "name": "Maxim Lany",
+          "url": "https://open.spotify.com/artist/3yGz81qZItOli1RL5vgUeB"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225609,
+      "name": "Singapore - Edit",
+      "url": "https://open.spotify.com/track/2XjnNiNdGLUODiJcOBabDS"
     },
     {
       "album": {

@@ -855,6 +855,24 @@
     },
     {
       "album": {
+        "name": "Banda Rom\u00e1ntica: Amor, Besos y Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/3g3K1SxtxGWPOVznErKcdn"
+      },
+      "artists": [
+        {
+          "name": "Banda Zeta",
+          "url": "https://open.spotify.com/artist/6Vqqu9f1Xjq8qmYUYZr4uL"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172866,
+      "name": "El amor que so\u00f1aba",
+      "url": "https://open.spotify.com/track/0VLYMYoCQELgyhjSI3bgrD"
+    },
+    {
+      "album": {
         "name": "La Chispa",
         "url": "https://open.spotify.com/album/1lLbUAZDU4fR3W8ZXw0B8v"
       },
@@ -924,6 +942,24 @@
       "duration_ms": 145853,
       "name": "El esdr\u00fajulo",
       "url": "https://open.spotify.com/track/595aNIZhkh4pjBGPiigqwW"
+    },
+    {
+      "album": {
+        "name": "Banda & Technobanda \u2013 La Colecci\u00f3n",
+        "url": "https://open.spotify.com/album/6PuCrc3a0Ohh6mrhIMYdTU"
+      },
+      "artists": [
+        {
+          "name": "Banda Zeta",
+          "url": "https://open.spotify.com/artist/6Vqqu9f1Xjq8qmYUYZr4uL"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145853,
+      "name": "El esdr\u00fajulo",
+      "url": "https://open.spotify.com/track/5zewHPsCfmFSNGjM1024pj"
     },
     {
       "album": {

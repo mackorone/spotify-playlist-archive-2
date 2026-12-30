@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4E70bCjqU7KHTsYIvpSy8F.md) - [plain]
 
 > 
 
-[Biggie Cheese](https://open.spotify.com/user/tch._.worthless._.brat) - 0 likes - 79 songs - 4 hr 22 min
+[Biggie Cheese](https://open.spotify.com/user/tch._.worthless._.brat) - 0 likes - 100 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,5 +87,26 @@ pretty - [cumulative](/playlists/cumulative/4E70bCjqU7KHTsYIvpSy8F.md) - [plain]
 | 77 | [Kyrie](https://open.spotify.com/track/4SpUOWlfIzUmYYpnGN1aPp) | [Yoshihisa Hirano](https://open.spotify.com/artist/496DwthDgbHUwWycngajrJ) | [DEATH NOTE Original Soundtrack](https://open.spotify.com/album/1lf2Ys7Ml8zfJ9vY3OdKAH) | 1:23 |
 | 78 | [Vibrant Harriers Aloft in Spring Breeze](https://open.spotify.com/track/3dgUtahfT5cU5y6R49GtNg) | [HOYO\-MiX](https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg) | [Genshin Impact \- Footprints of the Traveler Vol\. 3 \(Original Game Soundtrack\)](https://open.spotify.com/album/3pPqMrF4WgdbneNirGiWwW) | 2:23 |
 | 79 | [Test Drive \- From How To Train Your Dragon Music From The Motion Picture](https://open.spotify.com/track/2QTDuJIGKUjR7E2Q6KupIh) | [John Powell](https://open.spotify.com/artist/3EAHF3jdnHHdko5DBrhRUP) | [How To Train Your Dragon \(Music From The Motion Picture\)](https://open.spotify.com/album/1kTnC045mQqurTQvGMGpmU) | 2:36 |
+| 80 | [Opening Title](https://open.spotify.com/track/3Z17B3Siq8taXCkRneIHLR) | [Stephen Sondheim](https://open.spotify.com/artist/4TbtUt49IMXEIMmNdifHb1) | [Sweeney Todd, The Demon Barber of Fleet Street, The Motion Picture Soundtrack](https://open.spotify.com/album/0CgTKS2HmWc3JeI9Fit2vX) | 3:30 |
+| 81 | [Ghost Processional](https://open.spotify.com/track/1kxwFH3AJqH3iA8KZ85dP5) | [Kevin MacLeod](https://open.spotify.com/artist/4fSMtiyC6lF5BUO1tUMWMs) | [Dark World](https://open.spotify.com/album/4wGwceWJVbAzjD63X1lLkf) | 1:44 |
+| 82 | [Cathedral Ruins](https://open.spotify.com/track/3JQCJPSsCbfluKTRy4Xw5K) | [Midnight Syndicate](https://open.spotify.com/artist/5hgOjk7FGUwJvo1J3oDK9R) | [The Dead Matter: Cemetery Gates](https://open.spotify.com/album/4AUFajLq0MUeRoRVPXckSX) | 3:05 |
+| 83 | [Stolas Speaks](https://open.spotify.com/track/6QRGN3aVR8yGifEdJjBPLu) | [Jefferson Friedman](https://open.spotify.com/artist/1XbVtnn6RYSZLra0kBMInW) | [Stolas Speaks](https://open.spotify.com/album/0FbDkT5hJZvSXvDdtVgIPj) | 1:18 |
+| 84 | [Hearts of Hope](https://open.spotify.com/track/3SwSO2hUIWFuuFIbkB3kYG) | [Simon Groß](https://open.spotify.com/artist/4pQcgEsdyEy5XTd0QMmjvD) | [Hearts of Hope](https://open.spotify.com/album/2n7b0sGNmwztRmGn9pBcp3) | 3:15 |
+| 85 | [Peaceful Village](https://open.spotify.com/track/22BYgeeWfw5qf8Ljn8cJOQ) | [mono.\_](https://open.spotify.com/artist/1zAGw4dlvOQX4P5bhCrSm4) | [Way of Samurai](https://open.spotify.com/album/3kdIQK9oEZrYSVXRpzdoaM) | 1:30 |
+| 86 | [Aruku Kage](https://open.spotify.com/track/39KoO3FDHndzkC7zfzI6f1) | [Saucht](https://open.spotify.com/artist/4LzqMp8gx1EZq7gR7tdKHf), [TonybtM](https://open.spotify.com/artist/5cNLJmvc3RZVNzgEoqxV38), [MyceliumBug](https://open.spotify.com/artist/4Ck1JIZA91251fV2hyHGHK) | [Aruku Kage](https://open.spotify.com/album/22jbyBxVRBI4qC1FErisz2) | 2:19 |
+| 87 | [Serenity](https://open.spotify.com/track/7JsubGmueKhqNhfdAcKXNS) | [Yume.Play](https://open.spotify.com/artist/3ZEK7UZm6y7atorVFe86wE) | [Tales From The Mystical Realm](https://open.spotify.com/album/6Sk2KY2QvoUzmLmDPZWxE3) | 3:42 |
+| 88 | [Mystical Realm](https://open.spotify.com/track/6Z4OfppNqdZup9MWtsc6D3) | [Yume.Play](https://open.spotify.com/artist/3ZEK7UZm6y7atorVFe86wE) | [Tales From The Mystical Realm](https://open.spotify.com/album/6Sk2KY2QvoUzmLmDPZWxE3) | 2:33 |
+| 89 | [Promise of Prosperity](https://open.spotify.com/track/2OI0ClcuXQ6VkXG7yINvxA) | [Yume.Play](https://open.spotify.com/artist/3ZEK7UZm6y7atorVFe86wE) | [Tales From The Mystical Realm](https://open.spotify.com/album/6Sk2KY2QvoUzmLmDPZWxE3) | 2:04 |
+| 90 | [Yasha no Tatakai](https://open.spotify.com/track/01lzzwS4HrwHJGCJnqCbDr) | [Saucht](https://open.spotify.com/artist/4LzqMp8gx1EZq7gR7tdKHf), [MyceliumBug](https://open.spotify.com/artist/4Ck1JIZA91251fV2hyHGHK), [TonybtM](https://open.spotify.com/artist/5cNLJmvc3RZVNzgEoqxV38) | [Yasha no Tatakai](https://open.spotify.com/album/7lTPqwqRLIgQY0eBh7DmWs) | 2:11 |
+| 91 | [Inori](https://open.spotify.com/track/1p9JSrVduc7sIz9fjEX7R6) | [Matteo Imperato](https://open.spotify.com/artist/335cXtGTpyOygSw6e1z4SF), [TonybtM](https://open.spotify.com/artist/5cNLJmvc3RZVNzgEoqxV38), [MyceliumBug](https://open.spotify.com/artist/4Ck1JIZA91251fV2hyHGHK) | [Inori](https://open.spotify.com/album/1QTcNBeXO7qtBT26BGn2FC) | 2:53 |
+| 92 | [Meeting of the Acolytes](https://open.spotify.com/track/5Z3aKDpBAvb5KDhbxJ5nJg) | [Midnight Syndicate](https://open.spotify.com/artist/5hgOjk7FGUwJvo1J3oDK9R) | [The Dead Matter: Cemetery Gates](https://open.spotify.com/album/4AUFajLq0MUeRoRVPXckSX) | 3:22 |
+| 93 | [Eternal Youth](https://open.spotify.com/track/0ytvsZOerGzUWfHXVT2Sgy) | [RŮDE](https://open.spotify.com/artist/4CWpoyuE7e9NvBkUSTmJfq) | [Eternal Youth](https://open.spotify.com/album/6STwjBCu3CTEViSxJChKlV) | 3:25 |
+| 94 | [Rational time](https://open.spotify.com/track/0V8WH5VZGsDe0hOliifI4Q) | [Maretu](https://open.spotify.com/artist/7p1fL0cAuCPDMG6oBswFhM) | [Coin locker Baby](https://open.spotify.com/album/5oPvIsJd6pzjmpvmiSVbjg) | 14:21 |
+| 95 | [江澄驾到](https://open.spotify.com/track/4RjD4ufC8ZepoyRvPW4Mdi) | [魔道祖师动画](https://open.spotify.com/artist/3W0aeROxZPqNoNwU6DmVRE) | [魔道祖师动画原声带](https://open.spotify.com/album/5cBDmeXsf55gC9LAK3nVBi) | 0:54 |
+| 96 | [神魔战](https://open.spotify.com/track/3z3gjADgTUMGgtQbXCLVjg) | [魔道祖师动画](https://open.spotify.com/artist/3W0aeROxZPqNoNwU6DmVRE) | [魔道祖师动画原声带](https://open.spotify.com/album/5cBDmeXsf55gC9LAK3nVBi) | 1:11 |
+| 97 | [无形](https://open.spotify.com/track/0CmCxTChPAmERyXDX3Y2Fo) | [魔道祖师动画](https://open.spotify.com/artist/3W0aeROxZPqNoNwU6DmVRE) | [魔道祖师动画原声带](https://open.spotify.com/album/5cBDmeXsf55gC9LAK3nVBi) | 1:06 |
+| 98 | [天阙万钧（九光寒林·战斗） \- 逆水寒之九光寒林\(游戏《逆水寒》原声专辑\)](https://open.spotify.com/track/2l9sBQr4fLdc0HiekSXfmw) | [Yu\-Peng Chen](https://open.spotify.com/artist/6CY7WNJfd5uZclcS3WeEjx) | [逆水寒之九光寒林 \(游戏《逆水寒》九州飞光版本原声专辑\)](https://open.spotify.com/album/482g4PgZ7eAB6KKAWPD84B) | 2:41 |
+| 99 | [不羡 \- 伴奏](https://open.spotify.com/track/6ATCGZAQeOoB6xs29tYRew) | [SING女团](https://open.spotify.com/artist/33XNmva2VAc7Omwip0BSnl) | [魔道祖师动画原声带](https://open.spotify.com/album/6ShGNJj8JpK1aJYGSeZq8J) | 4:28 |
+| 100 | [Gambit \- Instrumental](https://open.spotify.com/track/2FLQD7GK64O7dIWvCwIglx) | [Sān\-Z](https://open.spotify.com/artist/4Ep9NXSZDTJzz6BIv24p5x), [HOYO\-MiX](https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg) | [Gambit](https://open.spotify.com/album/10POX4i4K3uZY1DMix66bz) | 3:44 |
 
-Snapshot ID: `AAAAQ6ux/6iZWOUmbLCWuoG6jFgtjVlw`
+Snapshot ID: `AAAARGect2R9k7TUFptG9in1I9frBU2H`

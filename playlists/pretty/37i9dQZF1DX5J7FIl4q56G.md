@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-[Spotify](https://open.spotify.com/user/spotify) - 813,742 likes - 153 songs - 9 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 813,783 likes - 153 songs - 9 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -162,4 +162,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 152 | [Get It Done](https://open.spotify.com/track/7yeJKTKEnuiCKFQyFAXLKi) | [Strength](https://open.spotify.com/artist/2bkPuTcAy3e2hSjs9UA7TV), [To The Wire](https://open.spotify.com/artist/3RORlVSx5N1yD7a9z3nbFS), [EYES OF TOMORROW.HC](https://open.spotify.com/artist/6w5uHDkl9mTfNJPuDfY4Ml) | [Schwarzes Herz](https://open.spotify.com/album/5PauhwlRv0aNqPoYgjS5VV) | 2:32 |
 | 153 | [Antarabhūt Prakṛiti](https://open.spotify.com/track/6ZtDQpSlnhSYwM5hIa4FdX) | [Infant Annihilator](https://open.spotify.com/artist/6eSSPyqys0J4j0kdi3hFrR) | [The Tale of The SPICE Begins...](https://open.spotify.com/album/6NYiTLpNnP3QFIcguqOAt2) | 6:27 |
 
-Snapshot ID: `AAAAAOQqsKEHRb7DE33p0ADgzg88RSgu`
+Snapshot ID: `AAAAABGqXLBZVtvfPYJuI2ZrHZF4Oplh`

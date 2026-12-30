@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANY0Ny8ksjVpKrtyagfXzsRDIyxi",
+  "snapshot_id": "AAAAAAxMOewZWMiyasZN5sMv/tfIEM1f",
   "tracks": [
     {
       "added_at": "2026-12-11 02:50:40",
@@ -803,26 +803,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "ITALO MIXTAPE VOL. 3",
-        "url": "https://open.spotify.com/album/2LHWy7BA83xWm1kePTdiMK"
-      },
-      "artists": [
-        {
-          "name": "F\u00e9lix Vestre",
-          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
-        },
-        {
-          "name": "Slow Jamz",
-          "url": "https://open.spotify.com/artist/5OxY89csMbfechtyR7EX4o"
-        }
-      ],
-      "duration_ms": 167462,
-      "name": "AMNESIA",
-      "url": "https://open.spotify.com/track/1ymc98fp75ggtCsQ74uYoT"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "Mi Droga",
         "url": "https://open.spotify.com/album/5RE7nniZDKaiF1WYMcaeiv"
       },
@@ -839,6 +819,26 @@
       "duration_ms": 195389,
       "name": "Magia",
       "url": "https://open.spotify.com/track/6bbTjLQR2TmEApXj8QYhl8"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "ITALO MIXTAPE VOL. 3",
+        "url": "https://open.spotify.com/album/2LHWy7BA83xWm1kePTdiMK"
+      },
+      "artists": [
+        {
+          "name": "F\u00e9lix Vestre",
+          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
+        },
+        {
+          "name": "Slow Jamz",
+          "url": "https://open.spotify.com/artist/5OxY89csMbfechtyR7EX4o"
+        }
+      ],
+      "duration_ms": 167462,
+      "name": "AMNESIA",
+      "url": "https://open.spotify.com/track/1ymc98fp75ggtCsQ74uYoT"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -939,26 +939,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "agora sii",
-        "url": "https://open.spotify.com/album/3pKXD2pQijx2ZKeVVXRfQ3"
-      },
-      "artists": [
-        {
-          "name": "Dinamarca",
-          "url": "https://open.spotify.com/artist/4YFGNIynoM4Kq6f4VcZ7SX"
-        },
-        {
-          "name": "emmi",
-          "url": "https://open.spotify.com/artist/4uKazpOzJICJZ1MU1wwLfC"
-        }
-      ],
-      "duration_ms": 92470,
-      "name": "agora sii",
-      "url": "https://open.spotify.com/track/29FeMQD1iBUXZ7ZpmLSRXM"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "Jenni Rivera",
         "url": "https://open.spotify.com/album/3TxgKrJOzELj9jp06lytkm"
       },
@@ -975,6 +955,26 @@
       "duration_ms": 156466,
       "name": "Jenni Rivera",
       "url": "https://open.spotify.com/track/5iyLTZ1YvtSYMdHsrwzuA3"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "agora sii",
+        "url": "https://open.spotify.com/album/3pKXD2pQijx2ZKeVVXRfQ3"
+      },
+      "artists": [
+        {
+          "name": "Dinamarca",
+          "url": "https://open.spotify.com/artist/4YFGNIynoM4Kq6f4VcZ7SX"
+        },
+        {
+          "name": "emmi",
+          "url": "https://open.spotify.com/artist/4uKazpOzJICJZ1MU1wwLfC"
+        }
+      ],
+      "duration_ms": 92470,
+      "name": "agora sii",
+      "url": "https://open.spotify.com/track/29FeMQD1iBUXZ7ZpmLSRXM"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1159,6 +1159,26 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
+        "name": "no somos iguales",
+        "url": "https://open.spotify.com/album/6lbBaRx5ZVYaMW9zDJodhI"
+      },
+      "artists": [
+        {
+          "name": "FaceBrooklyn",
+          "url": "https://open.spotify.com/artist/0HGYhpDqId26b8YElUubo8"
+        },
+        {
+          "name": "paopao",
+          "url": "https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9"
+        }
+      ],
+      "duration_ms": 171533,
+      "name": "incompatibles",
+      "url": "https://open.spotify.com/track/4UuPW5pNUwY46OhmaxwrvN"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
         "name": "Millonari",
         "url": "https://open.spotify.com/album/6A7j3iU4dHUmnLeRANOpio"
       },
@@ -1179,26 +1199,6 @@
       "duration_ms": 156444,
       "name": "Millonari",
       "url": "https://open.spotify.com/track/4bUZERmbU1gjvQlGv5JKSb"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
-        "name": "no somos iguales",
-        "url": "https://open.spotify.com/album/6lbBaRx5ZVYaMW9zDJodhI"
-      },
-      "artists": [
-        {
-          "name": "FaceBrooklyn",
-          "url": "https://open.spotify.com/artist/0HGYhpDqId26b8YElUubo8"
-        },
-        {
-          "name": "paopao",
-          "url": "https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9"
-        }
-      ],
-      "duration_ms": 171533,
-      "name": "incompatibles",
-      "url": "https://open.spotify.com/track/4UuPW5pNUwY46OhmaxwrvN"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1299,26 +1299,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "T.V ADDICT",
-        "url": "https://open.spotify.com/album/6KfTjOfKY3UKBHeonlTH8K"
-      },
-      "artists": [
-        {
-          "name": "GRLS",
-          "url": "https://open.spotify.com/artist/6hH7QHJ88Vy6KKiWANlIam"
-        },
-        {
-          "name": "RIXXIA",
-          "url": "https://open.spotify.com/artist/3hYqpAsKi9wuhkkFNwdihn"
-        }
-      ],
-      "duration_ms": 161657,
-      "name": "cash cash",
-      "url": "https://open.spotify.com/track/6EzomjCdOsOBJna2gFxJ6Q"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "Ricota",
         "url": "https://open.spotify.com/album/0IBSOQFCbrtAMcfjygozLN"
       },
@@ -1339,18 +1319,22 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "So what we get drunk? (Extended Version)",
-        "url": "https://open.spotify.com/album/2fDTcmDkz4D0LAzbUNdeCy"
+        "name": "T.V ADDICT",
+        "url": "https://open.spotify.com/album/6KfTjOfKY3UKBHeonlTH8K"
       },
       "artists": [
         {
-          "name": "FLVCKKA",
-          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+          "name": "GRLS",
+          "url": "https://open.spotify.com/artist/6hH7QHJ88Vy6KKiWANlIam"
+        },
+        {
+          "name": "RIXXIA",
+          "url": "https://open.spotify.com/artist/3hYqpAsKi9wuhkkFNwdihn"
         }
       ],
-      "duration_ms": 424615,
-      "name": "So what we get drunk? - Extended Version",
-      "url": "https://open.spotify.com/track/7zFPAd3w2ca2QD8syuo7D5"
+      "duration_ms": 161657,
+      "name": "cash cash",
+      "url": "https://open.spotify.com/track/6EzomjCdOsOBJna2gFxJ6Q"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1391,6 +1375,22 @@
       "duration_ms": 156764,
       "name": "mineminemine",
       "url": "https://open.spotify.com/track/5LspgGqZ9jI2JNSfTShgoL"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "So what we get drunk? (Extended Version)",
+        "url": "https://open.spotify.com/album/2fDTcmDkz4D0LAzbUNdeCy"
+      },
+      "artists": [
+        {
+          "name": "FLVCKKA",
+          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+        }
+      ],
+      "duration_ms": 424615,
+      "name": "So what we get drunk? - Extended Version",
+      "url": "https://open.spotify.com/track/7zFPAd3w2ca2QD8syuo7D5"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1475,6 +1475,30 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
+        "name": "DOGGYSTYLE",
+        "url": "https://open.spotify.com/album/5ey1vcVV7IbskYGhA6cu0T"
+      },
+      "artists": [
+        {
+          "name": "Ikoniko",
+          "url": "https://open.spotify.com/artist/2w5RgAOf08UbdF1UG6DySh"
+        },
+        {
+          "name": "FLVCKKA",
+          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+        },
+        {
+          "name": "Fuentes Prod",
+          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
+        }
+      ],
+      "duration_ms": 160408,
+      "name": "DOGGYSTYLE",
+      "url": "https://open.spotify.com/track/1Z9x2cExo980DaCTMONpGL"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
         "name": "nos keremos tanto",
         "url": "https://open.spotify.com/album/5LlYHGpfPOK8WN2TWUmXi1"
       },
@@ -1511,30 +1535,6 @@
       "duration_ms": 107200,
       "name": "LLORAR!",
       "url": "https://open.spotify.com/track/1V7YMVEyPas3JlnphWJ5nf"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
-        "name": "DOGGYSTYLE",
-        "url": "https://open.spotify.com/album/5ey1vcVV7IbskYGhA6cu0T"
-      },
-      "artists": [
-        {
-          "name": "Ikoniko",
-          "url": "https://open.spotify.com/artist/2w5RgAOf08UbdF1UG6DySh"
-        },
-        {
-          "name": "FLVCKKA",
-          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
-        },
-        {
-          "name": "Fuentes Prod",
-          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
-        }
-      ],
-      "duration_ms": 160408,
-      "name": "DOGGYSTYLE",
-      "url": "https://open.spotify.com/track/1Z9x2cExo980DaCTMONpGL"
     },
     {
       "added_at": "2026-12-11 02:50:40",

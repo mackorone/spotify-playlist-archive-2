@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANDjPV4X4HZ8IMYugxG7mow53QLT",
+  "snapshot_id": "AAAAAAVE+b6eojmOZLWg8KTIhdoVQhyO",
   "tracks": [
     {
       "added_at": "2026-12-07 11:24:07",
@@ -207,22 +207,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "v\u00e5gner",
-        "url": "https://open.spotify.com/album/4qkMWKIhCOWFtkVVsRsf0w"
-      },
-      "artists": [
-        {
-          "name": "Mille",
-          "url": "https://open.spotify.com/artist/1WLr84Nec3Bb8xuxgQZGb9"
-        }
-      ],
-      "duration_ms": 150938,
-      "name": "drikker med mig selv",
-      "url": "https://open.spotify.com/track/0i4Tf0W7BdBXBdRO5AfuWI"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "F\u00f8r du siger farvel",
         "url": "https://open.spotify.com/album/0fdDLy5cZ6jo4Tznlibbby"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 185719,
       "name": "F\u00f8r du siger farvel",
       "url": "https://open.spotify.com/track/4jiTmYrDMu2B8DH2Np3o2e"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "v\u00e5gner",
+        "url": "https://open.spotify.com/album/4qkMWKIhCOWFtkVVsRsf0w"
+      },
+      "artists": [
+        {
+          "name": "Mille",
+          "url": "https://open.spotify.com/artist/1WLr84Nec3Bb8xuxgQZGb9"
+        }
+      ],
+      "duration_ms": 150938,
+      "name": "drikker med mig selv",
+      "url": "https://open.spotify.com/track/0i4Tf0W7BdBXBdRO5AfuWI"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -475,18 +475,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "gao dan dan",
-        "url": "https://open.spotify.com/album/79UIu9ToXdjzDmL7GqGZOJ"
+        "name": "Mig Og Min Mund",
+        "url": "https://open.spotify.com/album/08AZxKNYc8cCbqYpBDqi3Q"
       },
       "artists": [
         {
-          "name": "Helena Gao",
-          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+          "name": "APHACA",
+          "url": "https://open.spotify.com/artist/5Ppbc55kNdjvxP8Tw2P8S9"
         }
       ],
-      "duration_ms": 132696,
-      "name": "nan peng you",
-      "url": "https://open.spotify.com/track/3K7wEeOTaJR5IS2LuDzvuY"
+      "duration_ms": 159539,
+      "name": "Mig Og Min Mund",
+      "url": "https://open.spotify.com/track/6zJFMDkfoTGtCW9mUZurqn"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -507,18 +507,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Mig Og Min Mund",
-        "url": "https://open.spotify.com/album/08AZxKNYc8cCbqYpBDqi3Q"
+        "name": "gao dan dan",
+        "url": "https://open.spotify.com/album/79UIu9ToXdjzDmL7GqGZOJ"
       },
       "artists": [
         {
-          "name": "APHACA",
-          "url": "https://open.spotify.com/artist/5Ppbc55kNdjvxP8Tw2P8S9"
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
         }
       ],
-      "duration_ms": 159539,
-      "name": "Mig Og Min Mund",
-      "url": "https://open.spotify.com/track/6zJFMDkfoTGtCW9mUZurqn"
+      "duration_ms": 132696,
+      "name": "nan peng you",
+      "url": "https://open.spotify.com/track/3K7wEeOTaJR5IS2LuDzvuY"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Sweetheart",
-        "url": "https://open.spotify.com/album/4WxyYrADTCr2OOuzX9AURz"
-      },
-      "artists": [
-        {
-          "name": "Lea Romea",
-          "url": "https://open.spotify.com/artist/6wmoRZXV3XJDZkZryNV8Yb"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Bider Det I Mig",
-      "url": "https://open.spotify.com/track/1Dq0FH27wkPeddOo3N57Pc"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Tag Mig Som Jeg Er",
         "url": "https://open.spotify.com/album/5cgv7qdPVxJS9jN50kr3nH"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 195748,
       "name": "Tag Mig Som Jeg Er",
       "url": "https://open.spotify.com/track/7aSvvFYDuR8fCurPx6hqwl"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Sweetheart",
+        "url": "https://open.spotify.com/album/4WxyYrADTCr2OOuzX9AURz"
+      },
+      "artists": [
+        {
+          "name": "Lea Romea",
+          "url": "https://open.spotify.com/artist/6wmoRZXV3XJDZkZryNV8Yb"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Bider Det I Mig",
+      "url": "https://open.spotify.com/track/1Dq0FH27wkPeddOo3N57Pc"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "124",
-        "url": "https://open.spotify.com/album/393ZYZG7kp51f2WPrvPKLc"
-      },
-      "artists": [
-        {
-          "name": "JOSVA",
-          "url": "https://open.spotify.com/artist/40k85G0FYRLzZnHmfUc2mr"
-        }
-      ],
-      "duration_ms": 175605,
-      "name": "124",
-      "url": "https://open.spotify.com/track/5hzSuUxi6XVerUeVhKmQp5"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "verden er blaa (feat. ozzy)",
         "url": "https://open.spotify.com/album/6gfzN6qpkN9Z6S6VdxdEM9"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 229000,
       "name": "Hvis jeg ku'",
       "url": "https://open.spotify.com/track/74eJCVzPl499tMbiD8FpRM"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "124",
+        "url": "https://open.spotify.com/album/393ZYZG7kp51f2WPrvPKLc"
+      },
+      "artists": [
+        {
+          "name": "JOSVA",
+          "url": "https://open.spotify.com/artist/40k85G0FYRLzZnHmfUc2mr"
+        }
+      ],
+      "duration_ms": 175605,
+      "name": "124",
+      "url": "https://open.spotify.com/track/5hzSuUxi6XVerUeVhKmQp5"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Band",
-        "url": "https://open.spotify.com/album/2MmlbUxJqM7FC49KIURRsq"
-      },
-      "artists": [
-        {
-          "name": "haloplus+",
-          "url": "https://open.spotify.com/artist/224oiUpyCYmxo3WJQW3EPB"
-        }
-      ],
-      "duration_ms": 158959,
-      "name": "Band",
-      "url": "https://open.spotify.com/track/2Gz4c8wVrfpIq0eJHXz91p"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Septembersol",
         "url": "https://open.spotify.com/album/2zGAvHYfKm6dHMx31A8FoU"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 251903,
       "name": "Memo",
       "url": "https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Band",
+        "url": "https://open.spotify.com/album/2MmlbUxJqM7FC49KIURRsq"
+      },
+      "artists": [
+        {
+          "name": "haloplus+",
+          "url": "https://open.spotify.com/artist/224oiUpyCYmxo3WJQW3EPB"
+        }
+      ],
+      "duration_ms": 158959,
+      "name": "Band",
+      "url": "https://open.spotify.com/track/2Gz4c8wVrfpIq0eJHXz91p"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -1143,6 +1143,38 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
+        "name": "eeelluminagee",
+        "url": "https://open.spotify.com/album/5z0tTAvea9bCu1yO6g6VXM"
+      },
+      "artists": [
+        {
+          "name": "eee gee",
+          "url": "https://open.spotify.com/artist/7wwdO3koJONTrS5TtFJ8RN"
+        }
+      ],
+      "duration_ms": 208216,
+      "name": "eeelluminagee",
+      "url": "https://open.spotify.com/track/3CNH1O6Yxyw9Hx9ewlSRdy"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Nogen skal jo sige det h\u00f8jt",
+        "url": "https://open.spotify.com/album/5cJkA9fx8dPRgrdaQyN9Ho"
+      },
+      "artists": [
+        {
+          "name": "Loui Henderson",
+          "url": "https://open.spotify.com/artist/6rkkXp7EUJhyE9K4jDFuc0"
+        }
+      ],
+      "duration_ms": 229705,
+      "name": "Brune kr\u00f8ller",
+      "url": "https://open.spotify.com/track/2NjiHCc5hLLT90qIQDGGee"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
         "name": "Infrar\u00f8d",
         "url": "https://open.spotify.com/album/5Hi0UdVPpFA4xLlnH7Rngj"
       },
@@ -1155,38 +1187,6 @@
       "duration_ms": 160941,
       "name": "Infrar\u00f8d",
       "url": "https://open.spotify.com/track/0vMQPo3QV3i1jAKGkhg9tK"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "Somebody Else",
-        "url": "https://open.spotify.com/album/5ixLrST22xz2PcqTsHb6zu"
-      },
-      "artists": [
-        {
-          "name": "Brimheim",
-          "url": "https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J"
-        }
-      ],
-      "duration_ms": 178213,
-      "name": "Somebody Else",
-      "url": "https://open.spotify.com/track/42TZ8v1FCmjONt811taDFA"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "Ekkoer",
-        "url": "https://open.spotify.com/album/0iVMwoK9qjCMMFDariqDVa"
-      },
-      "artists": [
-        {
-          "name": "Laura Vejlby",
-          "url": "https://open.spotify.com/artist/4V4WZwkKxV8Y2u5GVF3cIJ"
-        }
-      ],
-      "duration_ms": 161195,
-      "name": "Ekkoer",
-      "url": "https://open.spotify.com/track/48JWAZ5llPwoW51EdYKrYO"
     }
   ],
   "unique_name": "ung kniv ",

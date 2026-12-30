@@ -1,12 +1,12 @@
 {
   "description": "darf man so ?? (in den tag starten, kurz leben leben, bisschen pause machen) ",
-  "num_followers": 613106,
+  "num_followers": 613034,
   "original_name": "morning glow",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACB5HNVijPDL6JbMhbAedE4Xjx1Z",
+  "snapshot_id": "AAAAABZ1fv7+iDoiNlUfNxSyWjq4PsBL",
   "tracks": [
     {
       "added_at": "2026-12-17 23:01:18",
@@ -387,22 +387,6 @@
     {
       "added_at": "2026-12-17 23:01:18",
       "album": {
-        "name": "arm um mich",
-        "url": "https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr"
-      },
-      "artists": [
-        {
-          "name": "CEDDO",
-          "url": "https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG"
-        }
-      ],
-      "duration_ms": 150153,
-      "name": "arm um mich",
-      "url": "https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN"
-    },
-    {
-      "added_at": "2026-12-17 23:01:18",
-      "album": {
         "name": "The Great Divide",
         "url": "https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 272084,
       "name": "American Cars",
       "url": "https://open.spotify.com/track/3WRgRy12YW4I9mjodKXWwy"
+    },
+    {
+      "added_at": "2026-12-17 23:01:18",
+      "album": {
+        "name": "arm um mich",
+        "url": "https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr"
+      },
+      "artists": [
+        {
+          "name": "CEDDO",
+          "url": "https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG"
+        }
+      ],
+      "duration_ms": 150153,
+      "name": "arm um mich",
+      "url": "https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN"
     },
     {
       "added_at": "2026-12-17 23:01:18",
@@ -731,26 +731,6 @@
     {
       "added_at": "2026-12-17 23:01:18",
       "album": {
-        "name": "VERSPRICH MIR",
-        "url": "https://open.spotify.com/album/2NSdnjLWEHhZmQqaOJlZlg"
-      },
-      "artists": [
-        {
-          "name": "FAYAN",
-          "url": "https://open.spotify.com/artist/3YTQuQvO2DwiO3AId4yjCF"
-        },
-        {
-          "name": "Dalton",
-          "url": "https://open.spotify.com/artist/4ccC3e6gKs6Yp7rZ9oKQMk"
-        }
-      ],
-      "duration_ms": 144049,
-      "name": "VERSPRICH MIR",
-      "url": "https://open.spotify.com/track/6R9psIh9BwAhJmeVTK7Ipg"
-    },
-    {
-      "added_at": "2026-12-17 23:01:18",
-      "album": {
         "name": "Memo",
         "url": "https://open.spotify.com/album/0AEULDFYipP4rXzgSQyz1H"
       },
@@ -783,6 +763,26 @@
       "duration_ms": 115459,
       "name": "Nur ein Wort",
       "url": "https://open.spotify.com/track/0dIb1x3ilFtfprAfbfOEKm"
+    },
+    {
+      "added_at": "2026-12-17 23:01:18",
+      "album": {
+        "name": "VERSPRICH MIR",
+        "url": "https://open.spotify.com/album/2NSdnjLWEHhZmQqaOJlZlg"
+      },
+      "artists": [
+        {
+          "name": "FAYAN",
+          "url": "https://open.spotify.com/artist/3YTQuQvO2DwiO3AId4yjCF"
+        },
+        {
+          "name": "Dalton",
+          "url": "https://open.spotify.com/artist/4ccC3e6gKs6Yp7rZ9oKQMk"
+        }
+      ],
+      "duration_ms": 144049,
+      "name": "VERSPRICH MIR",
+      "url": "https://open.spotify.com/track/6R9psIh9BwAhJmeVTK7Ipg"
     },
     {
       "added_at": "2026-12-17 23:01:18",

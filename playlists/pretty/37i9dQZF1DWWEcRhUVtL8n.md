@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEcRhUVtL8n.md) - [plain]
 
 > New and approved indie pop\. Cover: Remi Wolf
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,654,571 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,654,468 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,15 +53,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEcRhUVtL8n.md) - [plain]
 | 43 | [I WANNA LOVE YOU BABE](https://open.spotify.com/track/3jNgp0vOXGqd0Dy9V4KdsB) | [LAUNDRY DAY](https://open.spotify.com/artist/0SwK6bwzmGkViNoxSbJ5Mk) | [I WANNA LOVE YOU BABE](https://open.spotify.com/album/2bMNH52yTI8iJczEutL43W) | 4:34 |
 | 44 | [missing person](https://open.spotify.com/track/5kAoEEASRwkLd2EjxfBfJ9) | [girl in red](https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9) | [BLUE](https://open.spotify.com/album/5mutH6AczN5onZ1binwkvO) | 3:00 |
 | 45 | [in the middle of the night](https://open.spotify.com/track/4jmJRk8jb4hH4cmEXFhBET) | [Dev Lemons](https://open.spotify.com/artist/5zbFRbEu3FDkqN4j1awLLO) | [hunting what we already killed](https://open.spotify.com/album/2TXvLJ7iH63RwKGUFjypjM) | 3:36 |
-| 46 | [PANGEA](https://open.spotify.com/track/0BA0Gdyz3UK8PJC7c44lK7) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [PANGEA](https://open.spotify.com/album/7F0wEfyBPyUlHyCnXHQwiG) | 2:25 |
-| 47 | [underneath](https://open.spotify.com/track/17fYcNeZOig9908CA4paoO) | [Amie Blu](https://open.spotify.com/artist/3WWvqxymB3Nypxej8XcQKC) | [underneath](https://open.spotify.com/album/3Ef5QxE08ZcBYp7ruQDAhU) | 3:29 |
+| 46 | [underneath](https://open.spotify.com/track/17fYcNeZOig9908CA4paoO) | [Amie Blu](https://open.spotify.com/artist/3WWvqxymB3Nypxej8XcQKC) | [underneath](https://open.spotify.com/album/3Ef5QxE08ZcBYp7ruQDAhU) | 3:29 |
+| 47 | [PANGEA](https://open.spotify.com/track/0BA0Gdyz3UK8PJC7c44lK7) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [PANGEA](https://open.spotify.com/album/7F0wEfyBPyUlHyCnXHQwiG) | 2:25 |
 | 48 | [Blood Brothers](https://open.spotify.com/track/7aMdmpShbYFRbdJigosY7C) | [Bleachers](https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI) | [Blood Brothers](https://open.spotify.com/album/14y4V2QHlAI2bQeznVe97z) | 3:46 |
 | 49 | [Twiggy](https://open.spotify.com/track/2gbtCFGn2CKKguwx6PnQ2G) | [Remi Wolf](https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d) | [Twiggy](https://open.spotify.com/album/0Li2DcGKH5ZriWY7WROywb) | 3:29 |
 | 50 | [Red Car](https://open.spotify.com/track/1iZsQ8JtDEjZojlFOBrDRi) | [Slow Pulp](https://open.spotify.com/artist/2JFTRDi5v7JtqoouVe1z5D) | [Melodie](https://open.spotify.com/album/3pCuWK1YLBdu96F3wIGqjy) | 3:28 |
 | 51 | [Do You Really Love Her](https://open.spotify.com/track/0taitulsqplmFbqzO8GEqa) | [Spacey Jane](https://open.spotify.com/artist/6V70yeZQCoSR2M3fyW8qiA) | [Do You Really Love Her](https://open.spotify.com/album/574rsOAjtvMf9Y8DuYl0HN) | 3:48 |
 | 52 | [The Look That Never Ends](https://open.spotify.com/track/7bcZ24jO8abgqDP7zQ2Vm5) | [Sarah Kinsley](https://open.spotify.com/artist/34A8vV1MCxGpA14KspqQuC) | [Fleeting \(Forever\)](https://open.spotify.com/album/38bYf23dSJeJqPwHWXQkyD) | 4:07 |
-| 53 | [Feel It All Again](https://open.spotify.com/track/4tcLxWZs2YYmggQRWGsYTZ) | [adore](https://open.spotify.com/artist/7ofG5BaSiQp8WeL4YCYDhF) | [Feel It All Again](https://open.spotify.com/album/6gCprK5FOgT9z0OZQBSd3W) | 2:53 |
-| 54 | [Eden](https://open.spotify.com/track/4AhOCTJYtVcCkftroo64VF) | [Sofia and the Antoinettes](https://open.spotify.com/artist/2Wmot0sq6wOOjvcYD4NRD7) | [Eden](https://open.spotify.com/album/5pPx1xu0kLg6SLP6RvXona) | 3:11 |
+| 53 | [Eden](https://open.spotify.com/track/4AhOCTJYtVcCkftroo64VF) | [Sofia and the Antoinettes](https://open.spotify.com/artist/2Wmot0sq6wOOjvcYD4NRD7) | [Eden](https://open.spotify.com/album/5pPx1xu0kLg6SLP6RvXona) | 3:11 |
+| 54 | [Feel It All Again](https://open.spotify.com/track/4tcLxWZs2YYmggQRWGsYTZ) | [adore](https://open.spotify.com/artist/7ofG5BaSiQp8WeL4YCYDhF) | [Feel It All Again](https://open.spotify.com/album/6gCprK5FOgT9z0OZQBSd3W) | 2:53 |
 | 55 | [Carried Away](https://open.spotify.com/track/50ASFow3YrVJJpqdzaM1YD) | [Men I Trust](https://open.spotify.com/artist/3zmfs9cQwzJl575W1ZYXeT) | [Equus Caballus](https://open.spotify.com/album/7dJPDPUi94jA91VxG4vZb3) | 3:27 |
 | 56 | [collagen](https://open.spotify.com/track/2oD5n6V9bhvyUEdwFGvnu0) | [livingthing](https://open.spotify.com/artist/4DSxrJMbWwzezTooMm0ZTt) | [juniper ring](https://open.spotify.com/album/37SvCCNjOG3zMe2OH6xPVw) | 3:28 |
 | 57 | [In Twos](https://open.spotify.com/track/4RlKJvvNZGrzZtupp8C2ap) | [Esha Tewari](https://open.spotify.com/artist/45W0uOq0sDCediEA9i8VJt) | [In Twos](https://open.spotify.com/album/69T3NDWI9uysXn3tsMfPLW) | 2:46 |
@@ -90,18 +90,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEcRhUVtL8n.md) - [plain]
 | 80 | [cranberry](https://open.spotify.com/track/6NXm804iftHe3VKuKHSH4O) | [girlsweetvoiced](https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT) | [Lovesweet](https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa) | 3:14 |
 | 81 | [Vampire at the Beach](https://open.spotify.com/track/4nDtxG33WsZKY34taNrgOR) | [Luvcat](https://open.spotify.com/artist/2IprcYDAYTYzCl4AJH3AuT) | [Vampire at the Beach](https://open.spotify.com/album/2oiYk3sjV14nv6vukULSv5) | 3:41 |
 | 82 | [Crush On You](https://open.spotify.com/track/1DbYXCbGZe3xR8N1nVdhgH) | [cikho](https://open.spotify.com/artist/3K5lshiZhzx2bvme3n4hTz) | [Crush On You](https://open.spotify.com/album/3GHaB9uuOC97efCTFZnEhP) | 2:49 |
-| 83 | [One song away from crying](https://open.spotify.com/track/7EzqmGOTlrzy1NxZRjeuVV) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP) | [One song away from crying](https://open.spotify.com/album/5xQgMsnL5a1SmABhKGhtN3) | 3:39 |
-| 84 | [Mad World](https://open.spotify.com/track/14KGUFscWsUeUNC1haqOji) | [Oh Wonder](https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9) | [Mad World](https://open.spotify.com/album/2e5kH92PPkO8xnAnXX4PU6) | 2:55 |
+| 83 | [Mad World](https://open.spotify.com/track/14KGUFscWsUeUNC1haqOji) | [Oh Wonder](https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9) | [Mad World](https://open.spotify.com/album/2e5kH92PPkO8xnAnXX4PU6) | 2:55 |
+| 84 | [One song away from crying](https://open.spotify.com/track/7EzqmGOTlrzy1NxZRjeuVV) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP) | [One song away from crying](https://open.spotify.com/album/5xQgMsnL5a1SmABhKGhtN3) | 3:39 |
 | 85 | [Miyazaki](https://open.spotify.com/track/4VdqXAgfC79LeweD9qVgVZ) | [Paris Paloma](https://open.spotify.com/artist/2EXpthNgSeTDeX8nGwxppp) | [Miyazaki](https://open.spotify.com/album/1UOlu9Gxe7HFYg3Ifsolp9) | 3:24 |
 | 86 | [Movie Star](https://open.spotify.com/track/3MA12tbX1avdc0ljdqLOdI) | [Syd Taylor](https://open.spotify.com/artist/3dZ1fTizrmY5jfkf0jrvav) | [After the Fact \(Deluxe\)](https://open.spotify.com/album/07jLvT3K1q3uUTy2OzU7uC) | 2:57 |
-| 87 | [What we want and need from love](https://open.spotify.com/track/6KoBqazoogdxoa2fs42ktF) | [Mila Bea](https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm) | [What we want and need from love](https://open.spotify.com/album/6vr03B0AIqHXL597wAroV2) | 4:13 |
-| 88 | [Already Low](https://open.spotify.com/track/4ZiuC55hl9Jg4sCVhm8oFi) | [Anna Shoemaker](https://open.spotify.com/artist/3STjhKc10jr3X60mDRpHV4) | [Back to Pennsylvania](https://open.spotify.com/album/5knLtpvnr1rjcL7u7dbjzy) | 2:46 |
+| 87 | [Already Low](https://open.spotify.com/track/4ZiuC55hl9Jg4sCVhm8oFi) | [Anna Shoemaker](https://open.spotify.com/artist/3STjhKc10jr3X60mDRpHV4) | [Back to Pennsylvania](https://open.spotify.com/album/5knLtpvnr1rjcL7u7dbjzy) | 2:46 |
+| 88 | [What we want and need from love](https://open.spotify.com/track/6KoBqazoogdxoa2fs42ktF) | [Mila Bea](https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm) | [What we want and need from love](https://open.spotify.com/album/6vr03B0AIqHXL597wAroV2) | 4:13 |
 | 89 | [gloria!](https://open.spotify.com/track/0JvxCw2L2ChMeVpIfSwvqN) | [hemlocke springs](https://open.spotify.com/artist/52PdgUJOjvS6Mpmjy1SAlx) | [gloria!](https://open.spotify.com/album/7lasq7rFh5mygtWV08BOqh) | 3:21 |
 | 90 | [Tell Him](https://open.spotify.com/track/48OQwFBixhT1hfocKYRDOW) | [Romy Mars](https://open.spotify.com/artist/6cJxlOHcaXLNUUKYkSecTd) | [Tell Him](https://open.spotify.com/album/4xBplgdBasQJe7XBEaFhmH) | 2:37 |
 | 91 | [girls will be girls \(feat\. WILLOW\)](https://open.spotify.com/track/27CMx2IQna3TPFhFtPih5p) | [flowerovlove](https://open.spotify.com/artist/1JspXUvEv3D9ddMeLNqYWj), [WILLOW](https://open.spotify.com/artist/3rWZHrfrsPBxVy692yAIxF) | [MINI SKIRT WARRIOR](https://open.spotify.com/album/7Kmhb7ZghaugEnZ4ne8gyB) | 3:22 |
-| 92 | [Belle Of The Ball](https://open.spotify.com/track/4BMSTla2bxnKi2GV3DnWSg) | [Liang Lawrence](https://open.spotify.com/artist/3nMWhKVpR0rMn7WFZ0XQoQ) | [Wishing In Reverse](https://open.spotify.com/album/2uvbVlvIRKK5sljHcWDD2h) | 3:08 |
-| 93 | [Lucy, When You Wake Up](https://open.spotify.com/track/6zQxRQTscqIdvvi7C5JhX5) | [Alfie Jukes](https://open.spotify.com/artist/06qfcPQQZ3AplWOg3KxsQ9) | [Lucy, When You Wake Up](https://open.spotify.com/album/22jM2Q6r740ZFQOqJwnMs0) | 3:34 |
-| 94 | [Fall In Love With Me](https://open.spotify.com/track/0jXng1BPR8uiwt4v0rb16F) | [Basia Małecka](https://open.spotify.com/artist/6ORk5XjNPdW5mPj04Ac5XY) | [Fall In Love With Me](https://open.spotify.com/album/0ubfpcm64JcRxzcswazYdj) | 2:48 |
+| 92 | [Fall In Love With Me](https://open.spotify.com/track/0jXng1BPR8uiwt4v0rb16F) | [Basia Małecka](https://open.spotify.com/artist/6ORk5XjNPdW5mPj04Ac5XY) | [Fall In Love With Me](https://open.spotify.com/album/0ubfpcm64JcRxzcswazYdj) | 2:48 |
+| 93 | [Belle Of The Ball](https://open.spotify.com/track/4BMSTla2bxnKi2GV3DnWSg) | [Liang Lawrence](https://open.spotify.com/artist/3nMWhKVpR0rMn7WFZ0XQoQ) | [Wishing In Reverse](https://open.spotify.com/album/2uvbVlvIRKK5sljHcWDD2h) | 3:08 |
+| 94 | [Lucy, When You Wake Up](https://open.spotify.com/track/6zQxRQTscqIdvvi7C5JhX5) | [Alfie Jukes](https://open.spotify.com/artist/06qfcPQQZ3AplWOg3KxsQ9) | [Lucy, When You Wake Up](https://open.spotify.com/album/22jM2Q6r740ZFQOqJwnMs0) | 3:34 |
 | 95 | [Mr\. Smith](https://open.spotify.com/track/3A2D2pJfhSwD7WoGbFe8Fj) | [Sofia and the Antoinettes](https://open.spotify.com/artist/2Wmot0sq6wOOjvcYD4NRD7) | [Existential in High Heels Pt.1](https://open.spotify.com/album/6SCBo5KntBBfe2pVLXqEOH) | 3:35 |
 | 96 | [Take It Off For You](https://open.spotify.com/track/5brhefwMpr2H1E9UaBo3ix) | [Stevie Bill](https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv) | [Take It Off For You](https://open.spotify.com/album/2yumCPc0yEgORe9X6WRlQ7) | 2:36 |
 | 97 | [Worse Not Better](https://open.spotify.com/track/0UDI6eEnA1fB31FuxTC5T9) | [Beeson](https://open.spotify.com/artist/2x2B1ZRBmx1TTzvPuKj0I8) | [Worse Not Better](https://open.spotify.com/album/2nlKF1A5HmgJMZTZ3q73na) | 3:08 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEcRhUVtL8n.md) - [plain]
 | 99 | [All I See Is The Sky](https://open.spotify.com/track/2tyfn5zPNpAa8IyF0sszGj) | [Susannah Joffe](https://open.spotify.com/artist/3JGxLjd5coSPknSlbYyNLw) | [Dust Settles and So Will I](https://open.spotify.com/album/4f9ajG7yABePyI59OhmRQH) | 2:53 |
 | 100 | [Nothing's Accidental](https://open.spotify.com/track/3kY3wfC4Z6hzYxLS3mb0EH) | [After Louise](https://open.spotify.com/artist/6tjPtIeNLFkHlDQG2mRy3W) | [Nothing's Accidental](https://open.spotify.com/album/5H2Ax7Hf3CXwmVjLYGpQGh) | 3:19 |
 
-Snapshot ID: `AAAAAFtEa/Fw65XZzmEW2w/nFQqngIAX`
+Snapshot ID: `AAAAAAFpKMffzHCIPMroGAFKH/J8kP26`

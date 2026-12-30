@@ -1,12 +1,12 @@
 {
   "description": "Let\u2019s get it on....",
-  "num_followers": 388507,
+  "num_followers": 388593,
   "original_name": "Sexy R&B",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAODgHunRa4ngXRNSdkaNhis3avgt",
+  "snapshot_id": "AAAAAHxMxY2aIsm4JrjY49yzu8QVk437",
   "tracks": [
     {
       "added_at": "2024-09-02 12:32:28",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2024-09-02 12:32:28",
       "album": {
-        "name": "idc bout the club, i just want you",
-        "url": "https://open.spotify.com/album/5bZYHqlS13XZOdLAWMS01M"
-      },
-      "artists": [
-        {
-          "name": "Kalin White",
-          "url": "https://open.spotify.com/artist/49ygis4xkYsXbHMGCD7ajq"
-        }
-      ],
-      "duration_ms": 164101,
-      "name": "idc bout the club, i just want you",
-      "url": "https://open.spotify.com/track/6VZzikzN98UdBhTyGhczBK"
-    },
-    {
-      "added_at": "2024-09-02 12:32:28",
-      "album": {
         "name": "Sexpectations",
         "url": "https://open.spotify.com/album/7uLUbZc2ImAYcGnPYJ1e21"
       },
@@ -1327,6 +1311,22 @@
       "duration_ms": 224546,
       "name": "Sexpectations",
       "url": "https://open.spotify.com/track/2k4m30eHE9biBFaez21JBG"
+    },
+    {
+      "added_at": "2024-09-02 12:32:28",
+      "album": {
+        "name": "idc bout the club, i just want you",
+        "url": "https://open.spotify.com/album/5bZYHqlS13XZOdLAWMS01M"
+      },
+      "artists": [
+        {
+          "name": "Kalin White",
+          "url": "https://open.spotify.com/artist/49ygis4xkYsXbHMGCD7ajq"
+        }
+      ],
+      "duration_ms": 164101,
+      "name": "idc bout the club, i just want you",
+      "url": "https://open.spotify.com/track/6VZzikzN98UdBhTyGhczBK"
     },
     {
       "added_at": "2024-09-02 12:32:28",
@@ -1347,26 +1347,6 @@
     {
       "added_at": "2024-09-02 12:32:28",
       "album": {
-        "name": "Pain Is Love",
-        "url": "https://open.spotify.com/album/2wMavIKnu6feFNOeQ1hVwf"
-      },
-      "artists": [
-        {
-          "name": "Ja Rule",
-          "url": "https://open.spotify.com/artist/1J2VVASYAamtQ3Bt8wGgA6"
-        },
-        {
-          "name": "Ashanti",
-          "url": "https://open.spotify.com/artist/5rkVyNGXEgeUqKkB5ccK83"
-        }
-      ],
-      "duration_ms": 245133,
-      "name": "Always On Time",
-      "url": "https://open.spotify.com/track/4hrae8atte6cRlSC9a7VCO"
-    },
-    {
-      "added_at": "2024-09-02 12:32:28",
-      "album": {
         "name": "Freudian",
         "url": "https://open.spotify.com/album/3xybjP7r2VsWzwvDQipdM0"
       },
@@ -1383,6 +1363,26 @@
       "duration_ms": 278179,
       "name": "Get You (feat. Kali Uchis)",
       "url": "https://open.spotify.com/track/7zFXmv6vqI4qOt4yGf3jYZ"
+    },
+    {
+      "added_at": "2024-09-02 12:32:28",
+      "album": {
+        "name": "Pain Is Love",
+        "url": "https://open.spotify.com/album/2wMavIKnu6feFNOeQ1hVwf"
+      },
+      "artists": [
+        {
+          "name": "Ja Rule",
+          "url": "https://open.spotify.com/artist/1J2VVASYAamtQ3Bt8wGgA6"
+        },
+        {
+          "name": "Ashanti",
+          "url": "https://open.spotify.com/artist/5rkVyNGXEgeUqKkB5ccK83"
+        }
+      ],
+      "duration_ms": 245133,
+      "name": "Always On Time",
+      "url": "https://open.spotify.com/track/4hrae8atte6cRlSC9a7VCO"
     }
   ],
   "unique_name": "Sexy R&B",

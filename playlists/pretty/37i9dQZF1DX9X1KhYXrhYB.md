@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9X1KhYXrhYB.md) - [plain]
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-[Spotify](https://open.spotify.com/user/spotify) - 189,315 likes - 168 songs - 10 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 189,451 likes - 168 songs - 10 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -177,4 +177,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9X1KhYXrhYB.md) - [plain]
 | 167 | [Only Time](https://open.spotify.com/track/6FLwmdmW77N1Pxb1aWsZmO) | [Enya](https://open.spotify.com/artist/6uothxMWeLWIhsGeF7cyo4) | [A Day Without Rain](https://open.spotify.com/album/2ioso1tqQ5zABQDVYyiUi5) | 3:38 |
 | 168 | [No Return \(Extended Version\)](https://open.spotify.com/track/26asZ6eCAQqJByZD4eVTJa) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [Blood Hive \(Original Score from the Showtime Series Yellowjackets\)](https://open.spotify.com/album/5s3QZqajwEsenbqMDNsgcr) | 3:00 |
 
-Snapshot ID: `AAAAAEo5atS349XVmseCp8MKFB3phrSX`
+Snapshot ID: `AAAAAJL/KsvQQMf8ZQXIdRm2n5CS/c2Q`

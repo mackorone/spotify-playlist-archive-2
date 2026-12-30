@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Las mujeres de la M\u00fasica Mexicana! Rosalia Le\u00f3n en portada \ud83c\udf39",
-  "num_followers": 192737,
+  "num_followers": 192748,
   "original_name": "Reinas del Mariachi",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE192PJsWsm5Y6Mk+nhCNKD3owL9",
+  "snapshot_id": "AAAAAEK49OfDKJ+yQOBSIcpt2TfWphMN",
   "tracks": [
     {
       "added_at": "2026-02-13 06:00:00",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2026-02-13 06:00:00",
       "album": {
+        "name": "Que Hare Sin Ti",
+        "url": "https://open.spotify.com/album/4VFA5nTJcmgbXQPOPrCSVn"
+      },
+      "artists": [
+        {
+          "name": "Mirla Avila",
+          "url": "https://open.spotify.com/artist/5ZO4Fg66pphCa8wrFzm9Kd"
+        }
+      ],
+      "duration_ms": 167231,
+      "name": "Que Hare Sin Ti",
+      "url": "https://open.spotify.com/track/7senB1xXn6ii7Q2TmadqOT"
+    },
+    {
+      "added_at": "2026-02-13 06:00:00",
+      "album": {
         "name": "Vu\u00e9lveme a Querer",
         "url": "https://open.spotify.com/album/7ebsAIjaxazDs1R6IXdpzq"
       },
@@ -1127,26 +1143,6 @@
     {
       "added_at": "2026-02-13 06:00:00",
       "album": {
-        "name": "Tengo Ganas De Olvidarte",
-        "url": "https://open.spotify.com/album/2VTuVSJ6mock6liZb5NuD0"
-      },
-      "artists": [
-        {
-          "name": "Erika Vidrio",
-          "url": "https://open.spotify.com/artist/4psSCgqhwgjY16plPhSw9P"
-        },
-        {
-          "name": "Cynthia Yolanda",
-          "url": "https://open.spotify.com/artist/1Llt3kcKErOoHO9Ez8SjWU"
-        }
-      ],
-      "duration_ms": 218061,
-      "name": "Tengo Ganas De Olvidarte",
-      "url": "https://open.spotify.com/track/7EJzVmKWei8WNDRkqmPWrE"
-    },
-    {
-      "added_at": "2026-02-13 06:00:00",
-      "album": {
         "name": "Las Rejas No Matan",
         "url": "https://open.spotify.com/album/2HbREHvhYxmjUuWGFys3M9"
       },
@@ -1163,18 +1159,22 @@
     {
       "added_at": "2026-02-13 06:00:00",
       "album": {
-        "name": "Que Hare Sin Ti",
-        "url": "https://open.spotify.com/album/4VFA5nTJcmgbXQPOPrCSVn"
+        "name": "Tengo Ganas De Olvidarte",
+        "url": "https://open.spotify.com/album/2VTuVSJ6mock6liZb5NuD0"
       },
       "artists": [
         {
-          "name": "Mirla Avila",
-          "url": "https://open.spotify.com/artist/5ZO4Fg66pphCa8wrFzm9Kd"
+          "name": "Erika Vidrio",
+          "url": "https://open.spotify.com/artist/4psSCgqhwgjY16plPhSw9P"
+        },
+        {
+          "name": "Cynthia Yolanda",
+          "url": "https://open.spotify.com/artist/1Llt3kcKErOoHO9Ez8SjWU"
         }
       ],
-      "duration_ms": 167231,
-      "name": "Que Hare Sin Ti",
-      "url": "https://open.spotify.com/track/7senB1xXn6ii7Q2TmadqOT"
+      "duration_ms": 218061,
+      "name": "Tengo Ganas De Olvidarte",
+      "url": "https://open.spotify.com/track/7EJzVmKWei8WNDRkqmPWrE"
     },
     {
       "added_at": "2026-02-13 06:00:00",

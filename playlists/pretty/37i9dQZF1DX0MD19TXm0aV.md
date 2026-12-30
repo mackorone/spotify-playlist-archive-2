@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MD19TXm0aV.md) - [plain]
 
 > Switzerland's biggest hits right now\. Cover: L2B
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,666 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,663 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MD19TXm0aV.md) - [plain]
 | 49 | [Burn This Shit Down](https://open.spotify.com/track/53pabicUMt71nzAQ8kw7uF) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs) | 4:20 |
 | 50 | [Shotta's.](https://open.spotify.com/track/43yprMxePR9BXo1DZg0vwY) | [Season 25](https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat) | [Shotta's.](https://open.spotify.com/album/7ANxNZQm8jpjNH6nER0M2I) | 2:22 |
 
-Snapshot ID: `AAAAAM06c+A/2LFqk5ir1zKJFv4Lkii3`
+Snapshot ID: `AAAAAFcm8HhE/xD3MsFCd5CcVdnHCq1Q`

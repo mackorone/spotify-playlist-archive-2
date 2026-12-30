@@ -1,12 +1,12 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 58914,
+  "num_followers": 58908,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALFl2oy4gce59v5iwzLlUi6Zcfj5",
+  "snapshot_id": "AAAAAKE34D1G/maovgFvfPqVNPhu4BNQ",
   "tracks": [
     {
       "added_at": "2026-12-17 22:00:05",
@@ -479,18 +479,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Spotlight",
-        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+        "name": "BRATZIT",
+        "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
       },
       "artists": [
         {
-          "name": "Lage",
-          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+          "name": "Victor Nordis",
+          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
+        },
+        {
+          "name": "S4RA",
+          "url": "https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB"
         }
       ],
-      "duration_ms": 158833,
-      "name": "Spotlight",
-      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+      "duration_ms": 141101,
+      "name": "BRATZIT",
+      "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -515,22 +519,18 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "BRATZIT",
-        "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
+        "name": "Spotlight",
+        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
       },
       "artists": [
         {
-          "name": "Victor Nordis",
-          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
-        },
-        {
-          "name": "S4RA",
-          "url": "https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB"
+          "name": "Lage",
+          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
         }
       ],
-      "duration_ms": 141101,
-      "name": "BRATZIT",
-      "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
+      "duration_ms": 158833,
+      "name": "Spotlight",
+      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -551,6 +551,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "Ne varotti sust",
+        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
+      },
+      "artists": [
+        {
+          "name": "jambo",
+          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
+        }
+      ],
+      "duration_ms": 177194,
+      "name": "Ne varotti sust",
+      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Is It Time?",
         "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 149095,
       "name": "Is It Time?",
       "url": "https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "Ne varotti sust",
-        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
-      },
-      "artists": [
-        {
-          "name": "jambo",
-          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
-        }
-      ],
-      "duration_ms": 177194,
-      "name": "Ne varotti sust",
-      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -655,26 +655,6 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "DJ sai mut rakastumaan",
-        "url": "https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL"
-      },
-      "artists": [
-        {
-          "name": "AB",
-          "url": "https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm"
-        },
-        {
-          "name": "Karri Koira",
-          "url": "https://open.spotify.com/artist/1sQJfOZnTxWUPFb2wjgba5"
-        }
-      ],
-      "duration_ms": 174217,
-      "name": "DJ sai mut rakastumaan",
-      "url": "https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
         "name": "Ei rakastuta ikin\u00e4",
         "url": "https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn"
       },
@@ -695,6 +675,26 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "DJ sai mut rakastumaan",
+        "url": "https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL"
+      },
+      "artists": [
+        {
+          "name": "AB",
+          "url": "https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm"
+        },
+        {
+          "name": "Karri Koira",
+          "url": "https://open.spotify.com/artist/1sQJfOZnTxWUPFb2wjgba5"
+        }
+      ],
+      "duration_ms": 174217,
+      "name": "DJ sai mut rakastumaan",
+      "url": "https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Gelateria",
         "url": "https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq"
       },
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Titanic",
-        "url": "https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW"
-      },
-      "artists": [
-        {
-          "name": "Vilma Alina",
-          "url": "https://open.spotify.com/artist/5zmBbgxO5dvb4sbsX6dL19"
-        }
-      ],
-      "duration_ms": 189132,
-      "name": "Titanic",
-      "url": "https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
         "name": "Dancing Alone",
         "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 136000,
       "name": "Dancing Alone",
       "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Titanic",
+        "url": "https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW"
+      },
+      "artists": [
+        {
+          "name": "Vilma Alina",
+          "url": "https://open.spotify.com/artist/5zmBbgxO5dvb4sbsX6dL19"
+        }
+      ],
+      "duration_ms": 189132,
+      "name": "Titanic",
+      "url": "https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp"
     },
     {
       "added_at": "2026-12-17 22:00:05",

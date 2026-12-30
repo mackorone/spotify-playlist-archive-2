@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 886,770 likes - 205 songs - 12 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 886,755 likes - 205 songs - 12 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 | 204 | [Loser's Prize](https://open.spotify.com/track/4D0rf55hqEL8PjxHJuDCo2) | [Greg Freeman](https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ) | [Loser's Prize](https://open.spotify.com/album/6fqTyj0rpCM3oUd7IafzZl) | 4:42 |
 | 205 | [Bindlestiff](https://open.spotify.com/track/5ISZ5PHuaHMbRTLdwden0M) | [Lily Seabird](https://open.spotify.com/artist/1ZIjaMq0dyU2CZaI6GFxBd) | [Lightspheres on Their Way](https://open.spotify.com/album/4raaYds0i8Z9Ai0njZ9Dwf) | 3:06 |
 
-Snapshot ID: `AAAAAPPKlJJc+g7TqATvS5qw7QBseZB3`
+Snapshot ID: `AAAAAIjLWh0q/uwZrMsYSSLSUf04thA5`

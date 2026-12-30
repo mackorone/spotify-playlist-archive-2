@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9tPFwDMOaN1.md) - [plain]
 
 > The new & hottest K\-Pop is here! \(Cover: Stray Kids\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,112,865 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,112,362 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9tPFwDMOaN1.md) - [plain]
 | 49 | [Kick Off The Wall \(Feat\. iann dior\)](https://open.spotify.com/track/22roUAQiFGI1Gug73QMHzl) | [KickFlip](https://open.spotify.com/artist/6F4yXjmhQBqo6HVr6K234k), [iann dior](https://open.spotify.com/artist/6ASri4ePR7RlsvIQgWPJpS) | [KICK OFF THE WALL Pt\. 1](https://open.spotify.com/album/6D1GOWHUaPAJpbRuHnGiH9) | 3:00 |
 | 50 | [This & That](https://open.spotify.com/track/5fpxAkg76WAje8y1RPNEQ3) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [THIS & THAT](https://open.spotify.com/album/1iiy1LLzQC0HPFmhWyWyhl) | 3:05 |
 
-Snapshot ID: `AAAAAKbx2aM3aZDG5h5ld9wDH+s7PmzH`
+Snapshot ID: `AAAAANCc5VIfJmKbwpIR4N3Bf7jbAcBR`

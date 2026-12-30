@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 硬地主流都在開花！Cover: 竇靖童 Leah Dou
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,743 likes - 65 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,755 likes - 65 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 64 | [A Scorpio Affair](https://open.spotify.com/track/3y7yzGfRJ2uFmhzfAqnXY8) | [Yufu](https://open.spotify.com/artist/4lq7hzzPRSVIU1bvThHpPj) | [A Scorpio Affair](https://open.spotify.com/album/4tnYg45aPO561e6HxnLDuN) | 3:32 |
 | 65 | [The March](https://open.spotify.com/track/6KydUqN346lqqY2nBx7y6j) | [連亞喆](https://open.spotify.com/artist/429U9T2kTbizvwpXBclX33) | [And Another Lake](https://open.spotify.com/album/3uAGGDNAvWsGTf9G4KHId9) | 3:52 |
 
-Snapshot ID: `AAAAAOm+9FUySCzQcamz+IMdRZinsoVS`
+Snapshot ID: `AAAAACtSa2+kCGFUT2htbhySitqTWuBd`

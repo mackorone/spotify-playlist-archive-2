@@ -1185,6 +1185,24 @@
     },
     {
       "album": {
+        "name": "N001",
+        "url": "https://open.spotify.com/album/6uHdPehfuo9Es9tWGatg8c"
+      },
+      "artists": [
+        {
+          "name": "Rain",
+          "url": "https://open.spotify.com/artist/5L4EafeXwZ0stGuPtGr5Tz"
+        }
+      ],
+      "date_added": "2024-08-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220000,
+      "name": "Instead of Saying Goodbye",
+      "url": "https://open.spotify.com/track/7HEWe82C9vZep6rxBIR8tD"
+    },
+    {
+      "album": {
         "name": "It's Raining",
         "url": "https://open.spotify.com/album/45ngiRidCweoSOwjcSsj0A"
       },
@@ -2412,7 +2430,7 @@
       ],
       "date_added": "2021-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 212960,
       "name": "Valenti",
       "url": "https://open.spotify.com/track/1GaP1ryepyxPvnYiu5xhEa"

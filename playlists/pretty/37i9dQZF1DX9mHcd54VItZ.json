@@ -1,12 +1,12 @@
 {
   "description": "The best new and classic South African Rock. Cover: Vreemd",
-  "num_followers": 29139,
+  "num_followers": 29148,
   "original_name": "SA Rock ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKjZAMrmbN50NnE6FeaJTHrFEHUY",
+  "snapshot_id": "AAAAACqBMlIwngpsQ2eetmaPRIrTGcGs",
   "tracks": [
     {
       "added_at": "2026-12-10 22:00:26",
@@ -305,20 +305,24 @@
       "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
     },
     {
-      "added_at": "2026-10-08 22:02:27",
+      "added_at": "2026-08-27 22:01:29",
       "album": {
-        "name": "not your wife",
-        "url": "https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA"
+        "name": "Vanfokkingtasties Akoesties",
+        "url": "https://open.spotify.com/album/4OaB5LtEhBtOBycsi2a5BH"
       },
       "artists": [
         {
-          "name": "Coasters",
-          "url": "https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep"
+          "name": "Vanfokkingtasties",
+          "url": "https://open.spotify.com/artist/27JfNPJM3KuEAK7AWH6fHD"
+        },
+        {
+          "name": "Fokofpolisiekar",
+          "url": "https://open.spotify.com/artist/7JL8PgOQe05PjPZtwBfR8x"
         }
       ],
-      "duration_ms": 225116,
-      "name": "not your wife",
-      "url": "https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC"
+      "duration_ms": 210520,
+      "name": "Dagdronk",
+      "url": "https://open.spotify.com/track/7MaLgpnWJbSYO4LhS2k0ex"
     },
     {
       "added_at": "2026-12-03 22:00:16",
@@ -369,24 +373,20 @@
       "url": "https://open.spotify.com/track/7GNaA2fTrWArAos25hjnvZ"
     },
     {
-      "added_at": "2026-08-27 22:01:29",
+      "added_at": "2026-10-08 22:02:27",
       "album": {
-        "name": "Vanfokkingtasties Akoesties",
-        "url": "https://open.spotify.com/album/4OaB5LtEhBtOBycsi2a5BH"
+        "name": "not your wife",
+        "url": "https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA"
       },
       "artists": [
         {
-          "name": "Vanfokkingtasties",
-          "url": "https://open.spotify.com/artist/27JfNPJM3KuEAK7AWH6fHD"
-        },
-        {
-          "name": "Fokofpolisiekar",
-          "url": "https://open.spotify.com/artist/7JL8PgOQe05PjPZtwBfR8x"
+          "name": "Coasters",
+          "url": "https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep"
         }
       ],
-      "duration_ms": 210520,
-      "name": "Dagdronk",
-      "url": "https://open.spotify.com/track/7MaLgpnWJbSYO4LhS2k0ex"
+      "duration_ms": 225116,
+      "name": "not your wife",
+      "url": "https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC"
     },
     {
       "added_at": "2026-08-27 22:01:29",

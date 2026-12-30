@@ -10134,7 +10134,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-10",
+      "date_removed": null,
       "duration_ms": 176738,
       "name": "Bang for My Buck",
       "url": "https://open.spotify.com/track/5kZave3UFTYTiakx89uye1"
@@ -49831,6 +49831,24 @@
     },
     {
       "album": {
+        "name": "For Di Gyal Dem",
+        "url": "https://open.spotify.com/album/5nnJmuyoYCykWPuhZ5GU4V"
+      },
+      "artists": [
+        {
+          "name": "Malik English",
+          "url": "https://open.spotify.com/artist/3gpBRVLHl7p8aMQ0IWPbjV"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 91250,
+      "name": "Hold Yuh",
+      "url": "https://open.spotify.com/track/2V5F0Lp5UJG5IYS9GnxmcM"
+    },
+    {
+      "album": {
         "name": "Picture Book (Expanded Version)",
         "url": "https://open.spotify.com/album/4pk3tltFMVlT06MLJfmWTT"
       },
@@ -69123,6 +69141,24 @@
     },
     {
       "album": {
+        "name": "Luv Circus",
+        "url": "https://open.spotify.com/album/0oSCLsj1y9wNPWRkDXs6Uq"
+      },
+      "artists": [
+        {
+          "name": "Tai Marie",
+          "url": "https://open.spotify.com/artist/07i0uVYl2pVjNe7lOpVbbw"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180706,
+      "name": "Luv Circus",
+      "url": "https://open.spotify.com/track/5FgJkHCRdouJ3St24VYZvL"
+    },
+    {
+      "album": {
         "name": "Luv U Luv U Back",
         "url": "https://open.spotify.com/album/0fxrTskYVPzDv0kNCkOxKv"
       },
@@ -75639,6 +75675,24 @@
     },
     {
       "album": {
+        "name": "My Kinda Christmas",
+        "url": "https://open.spotify.com/album/6fogaZTc5hLGDbKD8JPhQn"
+      },
+      "artists": [
+        {
+          "name": "LOCASH",
+          "url": "https://open.spotify.com/artist/5IcGbIAgdns0R5EJKHMjCQ"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181230,
+      "name": "My Kinda Christmas",
+      "url": "https://open.spotify.com/track/4r7LYpDFEOAS46qdjHwbfW"
+    },
+    {
+      "album": {
         "name": "Man on the Corner",
         "url": "https://open.spotify.com/album/0YbnlU8rBkn26beErml8Zv"
       },
@@ -77390,6 +77444,24 @@
       "duration_ms": 385619,
       "name": "Next Year (Alive) - Full Band",
       "url": "https://open.spotify.com/track/4kD0qcwf9enAWnWAUGGP7m"
+    },
+    {
+      "album": {
+        "name": "Ne\u00f3n",
+        "url": "https://open.spotify.com/album/2EHCCUF01u2K4fVs2cqzB3"
+      },
+      "artists": [
+        {
+          "name": "FiK Nach\u00edn",
+          "url": "https://open.spotify.com/artist/32f7e2qjkJMgvtSSdInlll"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220754,
+      "name": "Ne\u00f3n",
+      "url": "https://open.spotify.com/track/5HRD214dJt2BIMSR3ygxis"
     },
     {
       "album": {

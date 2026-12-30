@@ -6,7 +6,7 @@
     "name": "Nuvora",
     "url": "https://open.spotify.com/user/11141650175"
   },
-  "snapshot_id": "AAADxoWW4LvtcjofFbpQnY+xz4zi+epp",
+  "snapshot_id": "AAADyo405fhoz3JpqdHIXbGTlzc+BSBz",
   "tracks": [
     {
       "added_at": "2026-10-07 15:07:55",
@@ -887,22 +887,6 @@
       "duration_ms": 168364,
       "name": "This Year",
       "url": "https://open.spotify.com/track/2LMu07B1arHDz7BnE7KxPb"
-    },
-    {
-      "added_at": "2026-12-08 21:22:58",
-      "album": {
-        "name": "Waistline",
-        "url": "https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr"
-      },
-      "artists": [
-        {
-          "name": "Maintain",
-          "url": "https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi"
-        }
-      ],
-      "duration_ms": 151405,
-      "name": "Waistline",
-      "url": "https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM"
     },
     {
       "added_at": "2026-12-09 22:00:08",
@@ -1855,6 +1839,54 @@
       "duration_ms": 172311,
       "name": "In My Lowrider",
       "url": "https://open.spotify.com/track/7ilcS2AzP2fJbRqRlD8WS6"
+    },
+    {
+      "added_at": "2026-12-29 17:27:48",
+      "album": {
+        "name": "You Can't Break Me",
+        "url": "https://open.spotify.com/album/6a0ncY68Y60soVB2f9YYK3"
+      },
+      "artists": [
+        {
+          "name": "Rayki Tai",
+          "url": "https://open.spotify.com/artist/3XixTuDv5yEin1Rf8HvKK6"
+        }
+      ],
+      "duration_ms": 155000,
+      "name": "Taking My Power Back",
+      "url": "https://open.spotify.com/track/5vLbFMNDP1dTKLBPpmedQW"
+    },
+    {
+      "added_at": "2026-12-29 23:20:53",
+      "album": {
+        "name": "Untitled 1986 Areknuteknyterne Yecch Tapes",
+        "url": "https://open.spotify.com/album/69NPnio6NCp24sAey9DiOA"
+      },
+      "artists": [
+        {
+          "name": "Slowed Prince",
+          "url": "https://open.spotify.com/artist/6ITwvWcT8hC2fF1XUvAdYV"
+        }
+      ],
+      "duration_ms": 479168,
+      "name": "Untitled 1986 Areknuteknyterne Yecch Tapes",
+      "url": "https://open.spotify.com/track/6PuXxQw9B6z271A30ZYtDg"
+    },
+    {
+      "added_at": "2026-12-29 23:21:35",
+      "album": {
+        "name": "#GDDM (Going Deeper & Doing More)",
+        "url": "https://open.spotify.com/album/6pbcHm8WsRImHIJQYSxja4"
+      },
+      "artists": [
+        {
+          "name": "Jesse_Evangelist01",
+          "url": "https://open.spotify.com/artist/2e4PRBXnugpF5lKvCN09iP"
+        }
+      ],
+      "duration_ms": 209162,
+      "name": "#GDDM ''Going Deeper & Doing More''",
+      "url": "https://open.spotify.com/track/7euo1w49BJaaksZibpgPCh"
     }
   ],
   "unique_name": "Top Hits 2026 \ud83d\udd25 Best Songs Right Now, Chart Hits, Pop & R&B Hits",

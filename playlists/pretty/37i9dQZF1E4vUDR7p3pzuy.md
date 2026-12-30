@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4vUDR7p3pzuy.md) - [plain]
 
 ### [DePitcha Radio](https://open.spotify.com/playlist/37i9dQZF1E4vUDR7p3pzuy)
 
-> With Vampire Moon, Whispergun, Visonia and more
+> With Vampire Moon, Visonia, Whispergun and more
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 3 hr 2 min
 
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4vUDR7p3pzuy.md) - [plain]
 | 49 | [Vampire Desire](https://open.spotify.com/track/7G4G4Dmpok1ptnbXRGSMKq) | [Lilinanna](https://open.spotify.com/artist/6WREtOqRWCZYQrT5wlJBXY) | [Vampire Desire](https://open.spotify.com/album/1Nu7D2XJaD3dqRoKQ0TRVq) | 3:05 |
 | 50 | [Trust the Pain](https://open.spotify.com/track/1mx38pvy0aNRdig8o3NRko) | [Witch of the Vale](https://open.spotify.com/artist/7axp614rqaTEKnaeQJ8F3V) | [Commemorate](https://open.spotify.com/album/2MBYk2ZANUFYsexjD0hs6i) | 3:19 |
 
-Snapshot ID: `AAAAAMIUx90qourIIqzWRB2s5Ni8Sjo/`
+Snapshot ID: `AAAAACr3Jd3q59xVz8whvQkU+8kUbOd0`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbRLJPSmnyq.md) - [plain]
 
 > All the J\-Pop tunes you love in one playlist\. Cover: Kenshi Yonezu
 
-[Spotify](https://open.spotify.com/user/spotify) - 425,472 likes - 100 songs - 5 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 425,467 likes - 100 songs - 5 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbRLJPSmnyq.md) - [plain]
 | 99 | [Vivarium](https://open.spotify.com/track/0HKYeAArIodGWKWwaQieJL) | [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [Vivarium](https://open.spotify.com/album/3oyndt1RMCFGQLnZMYPmML) | 4:03 |
 | 100 | [I Don't Need To Be In Your Strike Zone](https://open.spotify.com/track/6pfgiW3ugfx2gSv1H9WY5W) | [Otoboke Beaver](https://open.spotify.com/artist/0HutkALC7kq2L8b9bnZUkq) | [I Don't Need To Be In Your Strike Zone](https://open.spotify.com/album/7BnvuF6WrkoduRc86hI0Ff) | 1:04 |
 
-Snapshot ID: `AAAAAD08+4yaDM0rEWCO/ptkAZtvewpn`
+Snapshot ID: `AAAAALvHOR4iSkP25lHMy4HANo5NPzZH`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUcClkEWm327.md) - [plain]
 
 > ディズニーの名曲をオルゴール・サウンドで。
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,713 likes - 165 songs - 10 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,715 likes - 165 songs - 10 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -174,4 +174,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUcClkEWm327.md) - [plain]
 | 164 | [Glide and Joy](https://open.spotify.com/track/4CHRkWLNphrdsH4u9fTwmf) | [Disney Orgel](https://open.spotify.com/artist/2NiGKii6cldvRKyHjVxRH8) | [Disney Orgel/Oyasumi BGM Vol.4](https://open.spotify.com/album/6k2ESfcW7ytNsVoj7kIJ4g) | 2:48 |
 | 165 | [Le Festin](https://open.spotify.com/track/4DjQwMLBH1xuh0vaUNYnoV) | [Disney Orgel](https://open.spotify.com/artist/2NiGKii6cldvRKyHjVxRH8) | [Disney Orgel/Oyasumi BGM Vol.4](https://open.spotify.com/album/6k2ESfcW7ytNsVoj7kIJ4g) | 4:51 |
 
-Snapshot ID: `AAAAAPT1oB06rpgVzFLkSy6AAi7as5/H`
+Snapshot ID: `AAAAALTpkPZRnQ6YhQ7duo8PadqEN88J`

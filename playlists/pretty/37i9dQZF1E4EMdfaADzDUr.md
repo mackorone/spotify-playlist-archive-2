@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4EMdfaADzDUr.md) - [plain]
 
 ### [Klangphonics Radio](https://open.spotify.com/playlist/37i9dQZF1E4EMdfaADzDUr)
 
-> With BIRRD, winterburn, Douran and more
+> With BIRRD, Douran, Traf and more
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 4 hr 6 min
 
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4EMdfaADzDUr.md) - [plain]
 | 49 | [Kodama](https://open.spotify.com/track/4KDXL0KG6GZviMFMhosthB) | [Makoto San](https://open.spotify.com/artist/5q59mwaDz1bIPUdymI1Qvr) | [Heian](https://open.spotify.com/album/4SqKEZuNlWXKh0muLXS1Al) | 5:25 |
 | 50 | [Euphoria \- Jan Blomqvist Remix Edit](https://open.spotify.com/track/77XYcWypukNOCbRw8yhlfc) | [Pretty Pink](https://open.spotify.com/artist/78GHS9zWXcj8tBke222g5N), [Jan Blomqvist](https://open.spotify.com/artist/5wMlMjOLeJfS5DfxqGfm83) | [Euphoria \(Jan Blomqvist Remix Edit\)](https://open.spotify.com/album/5m5ULfpL5r7gKdey90SX3u) | 3:34 |
 
-Snapshot ID: `AAAAAJFjh8yAUCKP8OSvsmuPdmqFkDNI`
+Snapshot ID: `AAAAANn1qTLyTVdX/1FW8r1CjWopbSn1`

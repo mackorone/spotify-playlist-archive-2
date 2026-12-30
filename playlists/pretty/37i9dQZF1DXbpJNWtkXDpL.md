@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbpJNWtkXDpL.md) - [plain]
 
 > Descubre el futuro de la música en México en compañía de Pepe Walker
 
-[Spotify](https://open.spotify.com/user/spotify) - 93,775 likes - 75 songs - 3 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 93,773 likes - 75 songs - 3 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -62,16 +62,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbpJNWtkXDpL.md) - [plain]
 | 52 | [Tempestad](https://open.spotify.com/track/26MgGRiHVchclnV6kR4jLL) | [Wuicho kun](https://open.spotify.com/artist/5WXiEvcwEw6bgiPBg7Eo2E), [Arroba Nat](https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4) | [Tempestad](https://open.spotify.com/album/3ROgzkUpea1ABUTLIVgtuE) | 4:15 |
 | 53 | [Mirando desde afuera](https://open.spotify.com/track/4OMlNCvyT33krYLAtFy1Rx) | [Damaris Bojor](https://open.spotify.com/artist/611RCawF857UVjTN5ttzup), [Agley](https://open.spotify.com/artist/610h9Z4AAchvlW9qbE3hrY) | [Mirando desde afuera](https://open.spotify.com/album/6P6Vgi6tDT8ZbOVwSTsiyN) | 3:23 |
 | 54 | [Cadena Nacional](https://open.spotify.com/track/4VoIHa5TY0wvY3jwmrxRM5) | [Marissa Mur](https://open.spotify.com/artist/5kt4v3JNtP8svtTI8PDFOT) | [Cadena Nacional](https://open.spotify.com/album/4P0TbN0tnLHdJVR6bMmGK6) | 2:28 |
-| 55 | [CAMINO](https://open.spotify.com/track/7HrQQQeBpXAaZkvdeX24yU) | [Reyna Tropical](https://open.spotify.com/artist/7i6bx5ASeX99tjQYqahDXL), [Xiuhtezcatl](https://open.spotify.com/artist/56bZk5ODMBjqUQm1z44gBE) | [CAMINO](https://open.spotify.com/album/0vUAfMyeqlXI2vHy22oKSw) | 3:04 |
-| 56 | [CADENAS](https://open.spotify.com/track/349Ydk9bqg7hrbQHgJRTUF) | [Gloory Hole](https://open.spotify.com/artist/3iq1MFUd7NXDXWChm0E2mO) | [QUE SE JODAN SI NO PUEDEN ASUMIR UNA BROMA](https://open.spotify.com/album/1jf7Es2JD1smxFfXjH1X2f) | 3:33 |
+| 55 | [CADENAS](https://open.spotify.com/track/349Ydk9bqg7hrbQHgJRTUF) | [Gloory Hole](https://open.spotify.com/artist/3iq1MFUd7NXDXWChm0E2mO) | [QUE SE JODAN SI NO PUEDEN ASUMIR UNA BROMA](https://open.spotify.com/album/1jf7Es2JD1smxFfXjH1X2f) | 3:33 |
+| 56 | [CAMINO](https://open.spotify.com/track/7HrQQQeBpXAaZkvdeX24yU) | [Reyna Tropical](https://open.spotify.com/artist/7i6bx5ASeX99tjQYqahDXL), [Xiuhtezcatl](https://open.spotify.com/artist/56bZk5ODMBjqUQm1z44gBE) | [CAMINO](https://open.spotify.com/album/0vUAfMyeqlXI2vHy22oKSw) | 3:04 |
 | 57 | [los quiero de verdad](https://open.spotify.com/track/6mhuq822JPDG5gEp5Ey2KF) | [1702](https://open.spotify.com/artist/01qP45vTj8wyA2YllLfzfS), [Mi Compa el Chino](https://open.spotify.com/artist/2DdimmphdLA00UsduU3SX4) | [hoy les digo que](https://open.spotify.com/album/6ArPxheUgUkE5lfXli0vxA) | 3:56 |
-| 58 | [Me acuerdo](https://open.spotify.com/track/62W6Q8f8xdxRQQAjdCh0yZ) | [Synthxsis](https://open.spotify.com/artist/0bz4yo7STKjcaQ3qf8MQPB), [Arox](https://open.spotify.com/artist/10RZK1JWHbfs5KXLlsl7Rn) | [Me acuerdo](https://open.spotify.com/album/4YAcD058WkYrsW9SI1xqxS) | 3:47 |
-| 59 | [Cereza](https://open.spotify.com/track/2VGS9wYeryfMENNEbdD2jy) | [Mosmo](https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr) | [Cereza](https://open.spotify.com/album/7cLLmRt2PwNs66wbjtuxiR) | 3:18 |
+| 58 | [Cereza](https://open.spotify.com/track/2VGS9wYeryfMENNEbdD2jy) | [Mosmo](https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr) | [Cereza](https://open.spotify.com/album/7cLLmRt2PwNs66wbjtuxiR) | 3:18 |
+| 59 | [Me acuerdo](https://open.spotify.com/track/62W6Q8f8xdxRQQAjdCh0yZ) | [Synthxsis](https://open.spotify.com/artist/0bz4yo7STKjcaQ3qf8MQPB), [Arox](https://open.spotify.com/artist/10RZK1JWHbfs5KXLlsl7Rn) | [Me acuerdo](https://open.spotify.com/album/4YAcD058WkYrsW9SI1xqxS) | 3:47 |
 | 60 | [Pingüinos](https://open.spotify.com/track/6vmzWzScqJ70yumSCoNa3y) | [Agris](https://open.spotify.com/artist/29ZfC3Kiw2GkCo5IMI7m9q) | [Pingüinos](https://open.spotify.com/album/3V79Llwk7Lb9EUbsYd3wiG) | 3:16 |
 | 61 | [GUÁRDAME.](https://open.spotify.com/track/7n8UU4gGWIaPfKaoXjwQUx) | [Yukun](https://open.spotify.com/artist/4ov9qGZvnL4JWyKXDYSCPB) | [GUÁRDAME.](https://open.spotify.com/album/2Oc768ixeMZuYm1N6oxOJ0) | 2:15 |
 | 62 | [En el sur \- REMIX](https://open.spotify.com/track/7h31UFRcfMvKgBKIWDWVFg) | [¡Carly](https://open.spotify.com/artist/0K8Zo9AanUegE8ld2OLkHd), [FLVCKKA](https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN), [Glorygl0ck](https://open.spotify.com/artist/4BKfnmgVx0UB6a7tzD4AfL), [Dj Subaru](https://open.spotify.com/artist/3X81ZyCCECcL69zUcqrtJu) | [En el sur//Flakita \(REMIX\)](https://open.spotify.com/album/77xAgVySzn76nQ2fNNYLac) | 3:06 |
-| 63 | [Todavía No](https://open.spotify.com/track/43QyjSix5vl6eoSLyDBbiq) | [Karlo](https://open.spotify.com/artist/4XAeQuunl5LfJ0T0oldlnL), [Ivana](https://open.spotify.com/artist/5AXxk4cxkMNsTb4TtwLAQJ) | [Todavía No](https://open.spotify.com/album/5ysZfMbmco9uRHe98XPiZq) | 4:05 |
-| 64 | [Dirty Money](https://open.spotify.com/track/63olBLnupdKLRaOfbqFmco) | [Mosmo](https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr), [Grupo Maximo Grado](https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ) | [Dirty Money](https://open.spotify.com/album/6ZY90lysSyNJyRZbLrRQyo) | 2:34 |
+| 63 | [Dirty Money](https://open.spotify.com/track/63olBLnupdKLRaOfbqFmco) | [Mosmo](https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr), [Grupo Maximo Grado](https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ) | [Dirty Money](https://open.spotify.com/album/6ZY90lysSyNJyRZbLrRQyo) | 2:34 |
+| 64 | [Todavía No](https://open.spotify.com/track/43QyjSix5vl6eoSLyDBbiq) | [Karlo](https://open.spotify.com/artist/4XAeQuunl5LfJ0T0oldlnL), [Ivana](https://open.spotify.com/artist/5AXxk4cxkMNsTb4TtwLAQJ) | [Todavía No](https://open.spotify.com/album/5ysZfMbmco9uRHe98XPiZq) | 4:05 |
 | 65 | [La Culpable](https://open.spotify.com/track/3LcfsnsxE0AsUtry81FxsU) | [eydrey](https://open.spotify.com/artist/084shETK0ucyuDz0qpCxV4) | [La Culpable](https://open.spotify.com/album/5XMBK8fMW1S1oto6Qmyl6R) | 3:57 |
 | 66 | [No Perdí La Fe](https://open.spotify.com/track/1E0Ok2WEsRmm93n9xNo3wg) | [8Uno](https://open.spotify.com/artist/1gU9Z8jrVFnrCBauoWv2Eh) | [Cumbia y Calle](https://open.spotify.com/album/5SDPeLlYTq1lEW0uaPKnP3) | 2:29 |
 | 67 | [ati!](https://open.spotify.com/track/0k4pnNwerwfq20JsDqVjqF) | [Plastikboy](https://open.spotify.com/artist/3VN7GXEjDqW4IyEO3HgLYp) | [ati!](https://open.spotify.com/album/7gXPJM8yYWrp9kqZZasOvc) | 2:28 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbpJNWtkXDpL.md) - [plain]
 | 74 | [Vasito en mano](https://open.spotify.com/track/04hKVjDuQZIKo1svV7JpLJ) | [Mosmo](https://open.spotify.com/artist/72VOLmKfTw3AbBg4Nc7Inr) | [Vasito en mano](https://open.spotify.com/album/0jVXNWFQvnJZG79v2YEDTw) | 2:32 |
 | 75 | [Bexos](https://open.spotify.com/track/2mMDB5gmG6lNtxe1LDhmMO) | [Ezzlaer](https://open.spotify.com/artist/71M8VO0bmKsiQHcO8VFr83), [Loveudani](https://open.spotify.com/artist/5x3BsMh9dAVENBP83VKVW9), [CELTAA](https://open.spotify.com/artist/1V5J3XP9OqwdwhPLFoHJW9) | [Bexos](https://open.spotify.com/album/2g91cAXqHmVJyEb3pO9rod) | 2:40 |
 
-Snapshot ID: `AAAAAFYzItF4yphxt29HiCeqyzkbhwPD`
+Snapshot ID: `AAAAAI2m/mOnH0jHDUE5njBLrTfocLcF`

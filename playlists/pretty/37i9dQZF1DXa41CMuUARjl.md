@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa41CMuUARjl.md) - [plain]
 
 > This week's best new <a href="spotify:genre:edm\_dance">dance and electronic releases</a> from Nora En Pure, Frost Children & Kim Petras, M\-High and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 578,468 likes - 40 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 578,446 likes - 40 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa41CMuUARjl.md) - [plain]
 | 39 | [Beyond The Edge](https://open.spotify.com/track/2u8KuczU06Betm7MCGdke0) | [Christian Smith](https://open.spotify.com/artist/0Z2EpubIhxnq4B6PV0I8n3), [D\-SHIFT](https://open.spotify.com/artist/4JO6Iz03v0JYRheoNbs2jF) | [Beyond The Edge EP](https://open.spotify.com/album/5aCgfCDJpAMm2fSBpzFTTr) | 6:02 |
 | 40 | [We Are The World](https://open.spotify.com/track/0pnOcLtvf4L85KnCJB8QYc) | [Braaheim](https://open.spotify.com/artist/5yczwlOmRZG3wUEtvLiGBg) | [We Are The World](https://open.spotify.com/album/4vnWk3qKZy73xocA584jXW) | 2:48 |
 
-Snapshot ID: `AAAAAGxYbKT4gC9kmv5INHXQ8h61xZwI`
+Snapshot ID: `AAAAAE6iuNHpChBWftOn6Vk+002efXRC`

@@ -4,7 +4,7 @@
 
 > \#fyp
 
-1,289 songs - 2 day 18 hr 35 min
+1,290 songs - 2 day 18 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1113,6 +1113,7 @@
 | [Sousou](https://open.spotify.com/track/3dyoo6UNb2VlMTISBqrDb1) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Sousou](https://open.spotify.com/album/7qnvemXgw7u0S44VFLgXcH) | 3:57 | 2025-08-28 | 2025-12-31 |
 | [SPIDER](https://open.spotify.com/track/2fFTn0f94EopgZyfSGQuyK) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [DYSTINCT](https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG) | [SPIDER](https://open.spotify.com/album/5stpXgOAVPkVA7WDPB4IZf) | 3:08 | 2024-05-17 | 2024-09-14 |
 | [Sponsor](https://open.spotify.com/track/2eFdz9mNw2D2SrZDDcD4sm) | [Skima](https://open.spotify.com/artist/5r2YHdPg2immGqpgMbA3ov) | [Sponsor](https://open.spotify.com/album/40ygXfAn1eeUBqFYm4uml5) | 2:32 | 2026-10-16 | 2026-11-07 |
+| [Spow](https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R) | [JKSN](https://open.spotify.com/artist/7IHsnK4J6QJQTjFNAxwERE) | [MANNSCHAFT](https://open.spotify.com/album/5K2r7yCXWwPn4zGWZHuQFC) | 2:40 | 2026-12-29 |  |
 | [Squale \(feat\. Chich\)](https://open.spotify.com/track/7DdyIz0ujbWhkCHtgvCiBh) | [Jok'air](https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua), [Chich](https://open.spotify.com/artist/66t9jFMMHlihDiM2urzKHs) | [Big Daddy Jok](https://open.spotify.com/album/3wZd1qJ3yWNVDUiDPOgrMG) | 3:54 | 2024-11-29 | 2025-02-01 |
 | [SRT FULL NWAR](https://open.spotify.com/track/3NaM8jq5zSHdAa0idhBAmA) | [MINUISKI](https://open.spotify.com/artist/1FfPeHlceaZLaDaN7SMxdZ) | [SRT FULL NWAR](https://open.spotify.com/album/10S8OLvQhSmtF2tmk5Nr0g) | 3:07 | 2026-02-20 | 2026-02-26 |
 | [Stabilise Rentabilise](https://open.spotify.com/track/2eWccbKpAmZxMMGCzaaD42) | [Arii](https://open.spotify.com/artist/62QwKcRFb9gwWH5YsUTY5N), [Toto le Banzou](https://open.spotify.com/artist/6biltZdfZXfwvPkrKQItmh) | [Stabilise Rentabilise](https://open.spotify.com/album/3zaAJIDFp3sd1KP4X6L6ZJ) | 1:34 | 2025-02-27 | 2025-03-22 |
@@ -1157,7 +1158,7 @@
 | [Temps en temps](https://open.spotify.com/track/4RJ4yw4211nR1ggAved18G) | [Zola](https://open.spotify.com/artist/54kCbQZaZWHnwwj9VP2hn4), [Koba LaD](https://open.spotify.com/artist/1q7T9rFQ2a2ukA1PU51fo3) | [Temps en temps](https://open.spotify.com/album/5aD9BWFO8RxAX5yt4RXMUb) | 2:33 | 2024-02-02 | 2024-09-07 |
 | [Tequila](https://open.spotify.com/track/2Gjo07U5JJAbcHBSmwduhd) | [Keeqaid](https://open.spotify.com/artist/7oqEDe1XrV6BFP26onyUMo) | [Tequila](https://open.spotify.com/album/09lmmLTt8qdFWsyzhT7QzZ) | 3:04 | 2025-04-18 | 2025-06-12 |
 | [Terrain](https://open.spotify.com/track/3yLPYSbBd4aFGFYcazyzJZ) | [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [Terrain](https://open.spotify.com/album/1wtuEji0aUk9FjSPFytFEo) | 2:42 | 2025-09-11 | 2026-03-28 |
-| [TERRIBLE MAN](https://open.spotify.com/track/0LM9OoiHTImJotTo0jMeeE) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [TERRIBLE MAN](https://open.spotify.com/album/6FIfctGFvpjIrg13gzObEv) | 3:01 | 2026-08-19 |  |
+| [TERRIBLE MAN](https://open.spotify.com/track/0LM9OoiHTImJotTo0jMeeE) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [TERRIBLE MAN](https://open.spotify.com/album/6FIfctGFvpjIrg13gzObEv) | 3:01 | 2026-08-19 | 2026-12-30 |
 | [TEXAS HOLD 'EM](https://open.spotify.com/track/0Z7nGFVCLfixWctgePsRk9) | [Beyoncé](https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m) | [TEXAS HOLD 'EM](https://open.spotify.com/album/6cBlaud5JVmPjkjxnwIMLx) | 3:53 | 2024-02-23 | 2024-04-20 |
 | [texto](https://open.spotify.com/track/2QYzsRBgtTsZpiHgQqX1DP) | [aupinard](https://open.spotify.com/artist/33U9I7yBy34UXqKYObItne) | [texto](https://open.spotify.com/album/40Bso5re6Os8Xjz9MMb1pA) | 2:22 | 2023-04-07 | 2023-10-11 |
 | [TGIF](https://open.spotify.com/track/56qiAh3R5y85Ng26tkAUD3) | [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG) | [TGIF \(Alternate Versions\)](https://open.spotify.com/album/14BMAk9z4NPb7j59jQnhRD) | 2:44 | 2024-07-12 | 2024-08-09 |

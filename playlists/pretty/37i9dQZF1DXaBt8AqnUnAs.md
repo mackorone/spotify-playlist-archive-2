@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaBt8AqnUnAs.md) - [plain]
 
 > aqueles papo de amor tlgd não?
 
-[Spotify](https://open.spotify.com/user/spotify) - 187,255 likes - 75 songs - 4 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 187,273 likes - 75 songs - 4 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaBt8AqnUnAs.md) - [plain]
 | 74 | [Não Lembro Seu Nome](https://open.spotify.com/track/0oKP6P0duCxBYNjp6wskOL) | [Clara Ribeiro](https://open.spotify.com/artist/0PiQOK3GdjNdhHVxYc7SiG), [Taleko](https://open.spotify.com/artist/1YMyvUKZLJeBYhN9nmJhyz) | [Não Lembro Seu Nome](https://open.spotify.com/album/2k2C41QjbbPF24MIEO1iMg) | 2:44 |
 | 75 | [Taças pro alto](https://open.spotify.com/track/3PcPPYeya24Br6KO6Kerze) | [NID4](https://open.spotify.com/artist/6bQ2LmPXQBukr21rUgOJXd), [FYE](https://open.spotify.com/artist/6YT21JiusfFSCdZoBSb9Jp), [Babidi](https://open.spotify.com/artist/1S2Wiv7Swqnnvp1ktoWaul) | [Taças pro alto](https://open.spotify.com/album/6VgFSjNr4HuYxfdnuZP4q1) | 3:38 |
 
-Snapshot ID: `AAAAAHKZ2JnO1HjUTeOuhlFZlJ9SXlj7`
+Snapshot ID: `AAAAAD8QxIjVtZbCE/7PhBUHNK/qvh6s`

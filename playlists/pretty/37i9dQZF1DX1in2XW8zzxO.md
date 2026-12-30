@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1in2XW8zzxO.md) - [plain]
 
 > Amapiano tracks to fuel your beast mode!
 
-[Spotify](https://open.spotify.com/user/spotify) - 110,970 likes - 50 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 111,048 likes - 50 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1in2XW8zzxO.md) - [plain]
 | 49 | [Sweety My Loving \(feat\. Ndibo Ndibs & Djy Zan SA\)](https://open.spotify.com/track/42C3ZqhZ08eCsIOwmW3xZJ) | [Mellow & Sleazy](https://open.spotify.com/artist/5MJ5f1XKD9yu7aWfG8OGjz), [Tman Xpress](https://open.spotify.com/artist/6Wqpl1YTjgy5TiTluzFzjx), [Ndibo Ndibs](https://open.spotify.com/artist/6rEdZVv3UyRT6jibugZN9x), [Djy Zan SA](https://open.spotify.com/artist/6G8cF1dY05cxy99pzEdGya) | [Sweety My Loving \(feat\. Ndibo Ndibs & Djy Zan SA\)](https://open.spotify.com/album/24HHO3WJUHveNkQF5gfOmL) | 7:38 |
 | 50 | [Manzi Nte \(feat\. Masterpiece YVK, Ceeka RSA, M.J, Silas Africa & Al Xapo\) \- Edit](https://open.spotify.com/track/1eLmNFlt2oupiPivtzZyd7) | [Tyler ICU](https://open.spotify.com/artist/2oIQCM7hRZI9tS5b9S8rj4), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi), [Masterpiece YVK](https://open.spotify.com/artist/5wVRDS1b9ZMXN6VKEl8f9b), [Ceeka RSA](https://open.spotify.com/artist/5DuhT9Ix9p7qvE42w9liWY), [M.J](https://open.spotify.com/artist/7bbakrxOYa3yL8DDzjU98P), [Silas Africa](https://open.spotify.com/artist/6a4F8FONY3tD2Jidnm4bIG), [Al Xapo](https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y) | [Manzi Nte \(feat\. Masterpiece YVK, Ceeka RSA, M.J, Silas Africa & Al Xapo\) \[Edit\]](https://open.spotify.com/album/2cdf1yQGKMbpgOcKmRIIaI) | 3:28 |
 
-Snapshot ID: `AAAAACySzpJ7Ta/dPk2k5eLaY5NriDOS`
+Snapshot ID: `AAAAAGS9a9DycHPX0Wsy0k3219hvMCil`

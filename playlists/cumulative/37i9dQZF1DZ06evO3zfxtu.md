@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-129 songs - 6 hr 27 min
+130 songs - 6 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [F IT, I MADE IT](https://open.spotify.com/track/1bG5ACvGTilKYj1QKGkrjP) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [BTK Villeion](https://open.spotify.com/artist/2Mumdj049Bt1TtGicOw9gc), [G Milla](https://open.spotify.com/artist/50UcvA9EhQUMxHRMLggZnW) | [SOLO](https://open.spotify.com/album/0C1rCiWg2VxcAH7SKdG55B) | 2:52 | 2023-12-26 | 2026-07-21 |
 | [Fantasy](https://open.spotify.com/track/11iD3CoX0BKKpBH9lMo6Af) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [Fantasy](https://open.spotify.com/album/3o2l9vFx5QY1ltPv8t3Rlo) | 3:43 | 2026-08-09 | 2026-09-06 |
 | [Fantasy](https://open.spotify.com/track/6aZyDJHarwUitVfP1kGEGM) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [Fantasy](https://open.spotify.com/album/7wSpa0DrNqGM7DROca0t7n) | 3:43 | 2026-09-06 |  |
+| [Free](https://open.spotify.com/track/3LSK9PfMbOqrWNOr7hlQef) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [booka banks](https://open.spotify.com/artist/4l1ILapGYe8Zuf6wTv4FLV) | [Free](https://open.spotify.com/album/39ga5zTqBxCiDhh39Octvd) | 2:25 | 2026-12-30 |  |
 | [GANG](https://open.spotify.com/track/7kR9xrw56D3GpHKsF585fE) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [BAINS.](https://open.spotify.com/artist/1k1UhxIjS2zMahE8gK3a0g), [RIZ](https://open.spotify.com/artist/0jqnXN5T2fcibfVJOY1G3N) | [SOLO](https://open.spotify.com/album/0C1rCiWg2VxcAH7SKdG55B) | 2:40 | 2024-01-05 |  |
 | [Get Down](https://open.spotify.com/track/0yeQpFHYNyn4sv5PSeLyvu) | [Hard Rock Sofa](https://open.spotify.com/artist/6iBOcuDTJKItKor6YfzZa9), [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [Get Down](https://open.spotify.com/album/1jZHbGZ1LpaqDZYFTZ4jtN) | 5:45 | 2023-12-13 |  |
 | [HAMSTRING](https://open.spotify.com/track/7I6a5VT0By9U6n8cIewPaY) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [Lord Afrixana](https://open.spotify.com/artist/2MfKVXjjRUAUEeh4b4y8Sc), [City Fidelia](https://open.spotify.com/artist/04IRs1NjfLU4BHyNDUDMsB) | [SOLO](https://open.spotify.com/album/0C1rCiWg2VxcAH7SKdG55B) | 3:03 | 2024-02-26 | 2024-03-13 |
@@ -81,7 +82,7 @@
 | [no excuses.](https://open.spotify.com/track/2YL9pWLTElsDxUrgoS9JpF) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [TwoTiime](https://open.spotify.com/artist/6M8FnwmGSiVizi80SrS07p) | [no excuses.](https://open.spotify.com/album/2J01FmovA4Nfe4nUITIOIm) | 3:50 | 2024-05-05 | 2025-11-23 |
 | [no excuses.](https://open.spotify.com/track/7cJVmsTsKKPV9Sq7iEG2So) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [TwoTiime](https://open.spotify.com/artist/6M8FnwmGSiVizi80SrS07p) | [no excuses.](https://open.spotify.com/album/26KUocOfxMKdpasnXjz5kL) | 3:50 | 2026-03-21 | 2026-10-22 |
 | [Not Local \(with Eva Shaw\)](https://open.spotify.com/track/4mDwhFVqeLzz2NSAckm8ne) | [BTK Villeion](https://open.spotify.com/artist/2Mumdj049Bt1TtGicOw9gc), [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [Not Local \(with Eva Shaw\)](https://open.spotify.com/album/0T7I9jx3kYN2NJJgGCoz4O) | 3:00 | 2025-07-06 | 2025-08-19 |
-| [NT NT](https://open.spotify.com/track/6tZRPnnrTjaxg1o6AgufSe) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [Omar Kadir](https://open.spotify.com/artist/1dZdd4uleOGer6HoYZq62D), [City Fidelia](https://open.spotify.com/artist/04IRs1NjfLU4BHyNDUDMsB) | [NT NT](https://open.spotify.com/album/104hydtO8pzeBqrrzpc8xi) | 3:31 | 2025-03-20 |  |
+| [NT NT](https://open.spotify.com/track/6tZRPnnrTjaxg1o6AgufSe) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [Omar Kadir](https://open.spotify.com/artist/1dZdd4uleOGer6HoYZq62D), [City Fidelia](https://open.spotify.com/artist/04IRs1NjfLU4BHyNDUDMsB) | [NT NT](https://open.spotify.com/album/104hydtO8pzeBqrrzpc8xi) | 3:31 | 2025-03-20 | 2026-12-30 |
 | [On Lock](https://open.spotify.com/track/4d83ufXO8iX3B2gEX1rg2E) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c), [Nate Husser](https://open.spotify.com/artist/5o4gKYJ99ROV1yye1v9Sh4), [Just John](https://open.spotify.com/artist/5yJAfyfCn2mE6q9GeYrKWb) | [On Lock](https://open.spotify.com/album/4qHjVCl0BSeb5CAbofzfvw) | 2:18 | 2024-01-15 | 2024-06-17 |
 | [On the DAW\. \(intro\)](https://open.spotify.com/track/18CxDa8k8zjvhIF1ACuMra) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [On the DAW \- The EP](https://open.spotify.com/album/25W8gBDZ3XOfSRvvBevf5C) | 0:32 | 2026-12-26 | 2026-12-28 |
 | [On the DAW\. \(intro\)](https://open.spotify.com/track/3BO7356oNhBT8za4fdKhAW) | [Eva Shaw](https://open.spotify.com/artist/638CPU1xRHUo6AmfZe3F2c) | [On the DAW \- The EP](https://open.spotify.com/album/3N79JSXQixMXkreH8EaAgJ) | 0:32 | 2024-10-20 | 2024-11-18 |

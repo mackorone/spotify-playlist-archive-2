@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-3,005 songs - 7 day 6 hr 58 min
+3,009 songs - 7 day 7 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,6 +84,7 @@
 | [Afghan méditation \(Phaz\-M Dub\) \- Bonus Remix](https://open.spotify.com/track/3GPC3dRA6tbBmW72p3KB2d) | [Tokiboun in Dub](https://open.spotify.com/artist/4Zd57im34ghqIM6ddkHCgt) | [Back To Roots](https://open.spotify.com/album/3QidxNN8JpX0ttlGDXWeYa) | 4:27 | 2024-03-25 |  |
 | [After Everyone](https://open.spotify.com/track/6gXpJUV7mz3BhPDs0ItnxI) | [Apex89](https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ) | [After Everyone](https://open.spotify.com/album/3FPDHmZs7VnOTxhReQi7QZ) | 5:34 | 2026-11-02 |  |
 | [After the Dust Settles](https://open.spotify.com/track/7IbNQFyIa84ruIy43ZH4t5) | [Audio Horizon](https://open.spotify.com/artist/47qNLH4a0GEX5etLDPPCyz) | [Glass After the Fall: Cinematic Melodic House for Rooftop Nights \(Vol\. 1\)](https://open.spotify.com/album/50EZegdviixgmt6ZpGYj78) | 4:57 | 2026-07-15 |  |
+| [After the Heavy Rain](https://open.spotify.com/track/6rvYdvdEwzqnDBcYBHhmic) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [RAIN SERIES, Vol\. 1](https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn) | 2:37 | 2026-12-29 |  |
 | [After the Storm \- Original](https://open.spotify.com/track/5Go15EVaITaamtyyudMbJJ) | [Eufrocina Manigos and Eyvind Bilstad](https://open.spotify.com/artist/31q4JP429LpIl1OEibwldo) | [After the Storm \(Original\)](https://open.spotify.com/album/3o4Ag0hDx39GlHxsv09smM) | 3:14 | 2025-06-13 |  |
 | [After Us](https://open.spotify.com/track/54KzWxkfywCM1cWPFh6Uhb) | [nwmhb](https://open.spotify.com/artist/1MJR8Z36dtmgxMjwqwTsxl) | [After Us](https://open.spotify.com/album/3C6v5BaV8srOBwaNLh5FgF) | 2:52 | 2026-02-07 |  |
 | [After You](https://open.spotify.com/track/6pH5wINAKInCg1OxE6QY0I) | [Ash](https://open.spotify.com/artist/2UEvPFghxa2unrXspMoZN7) | [After You](https://open.spotify.com/album/08mW2ftkRYULnuRXLMlk2C) | 3:10 | 2025-10-14 |  |
@@ -601,6 +602,7 @@
 | [Demain](https://open.spotify.com/track/3ZhOMic5JGdJf0X0ClXwYR) | [Frédéric Renaudin](https://open.spotify.com/artist/50oDqf8QRyhzA8QjPaxz3N), [Mao Blanc](https://open.spotify.com/artist/7bwYogO36xfUsDH0GZBO2C) | [AOD](https://open.spotify.com/album/2azp6JVpR9edczNJZ8yJOG) | 4:23 | 2025-11-20 |  |
 | [Dementia](https://open.spotify.com/track/5IHb39NmNczAve6KhtAVrX) | [Sunshine Riot Commune](https://open.spotify.com/artist/1sAEqe2vPCiXX10D3wI6HE), [Mia Grace](https://open.spotify.com/artist/5AECGqaYMI5T8p1DOa4TRS) | [Dementia](https://open.spotify.com/album/3KY2uEhWMJchHmNo5Vae84) | 4:03 | 2026-01-14 |  |
 | [Dentro quell'ora](https://open.spotify.com/track/6J5X0qtjRQKgKCgcAPvuWU) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Amaroamore](https://open.spotify.com/album/4YRkPuAuBGSCFzD4Inbum7) | 4:09 | 2022-08-13 |  |
+| [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 | 2026-12-29 |  |
 | [Depression](https://open.spotify.com/track/1FHWsaLGj8qKas3ls13fa3) | [Karina Litty](https://open.spotify.com/artist/2oXbwQ0NVGHzaId5BdgqT1) | [Depression](https://open.spotify.com/album/3bA2qBzcz7wO7NsEIMwXcl) | 2:52 | 2026-11-15 |  |
 | [Derinde](https://open.spotify.com/track/22kKuc4HcxEtU7t9JMfXnD) | [YASİN ÖZDEMİR](https://open.spotify.com/artist/5OknPaDVzjTvvAtZhckoIi) | [Derinde](https://open.spotify.com/album/7elLpvQRFM6jBDOoxOGyEt) | 3:17 | 2025-11-18 |  |
 | [DEROGATORY](https://open.spotify.com/track/6vFNlT9rxihG5ey0gxUkJo) | [YungBart](https://open.spotify.com/artist/3Zp9dPmBEhieo5EJa9RE1x) | [BIG BREAK](https://open.spotify.com/album/4d1jBtNusVXgO5K3Cun1IM) | 3:08 | 2026-06-26 |  |
@@ -836,6 +838,7 @@
 | [Falling apart](https://open.spotify.com/track/0kaquCDfPWtM0b1gIlQbIG) | [Air Vibration](https://open.spotify.com/artist/3ScG84iDoG9YBdTg4tFVDu) | [Falling apart](https://open.spotify.com/album/3vbbpDIYDONanBiUc2cg6k) | 3:15 | 2025-11-16 |  |
 | [Falling Grace](https://open.spotify.com/track/27D8Fi43gYbj0cB4VeK8xH) | [Johnny Starling](https://open.spotify.com/artist/4nuskpmtHrxzx3VHP04x3C) | [Falling Grace](https://open.spotify.com/album/6iag63XnO4dK9wU2WVLxrf) | 2:18 | 2025-06-23 |  |
 | [Falling To Pieces](https://open.spotify.com/track/5n7Oc3LwAqWMgu8IQyeHXc) | [Edren](https://open.spotify.com/artist/60dVRzJKHt26v1lJLTszSG) | [Falling To Pieces](https://open.spotify.com/album/20LFGgV0EBPFBgSV0f7Ib3) | 2:22 | 2025-08-01 |  |
+| [Famine](https://open.spotify.com/track/1PzyiYgHMlj2Esq1WGhlM2) | [Angeliferous](https://open.spotify.com/artist/0q79XPF0tihxxHMKKRr6qg) | [Rotation](https://open.spotify.com/album/28RHd7GLjkq20xYnll14Sf) | 2:43 | 2026-12-29 |  |
 | [Fantasía del quarto tono](https://open.spotify.com/track/2BLotoMViT9U2uwvcAwiLY) | [Luis de Narváez](https://open.spotify.com/artist/4JMUY8vz7lmJsI6oaQ8G6Q), [Pablo Despeyroux](https://open.spotify.com/artist/5PIQKptSn7b9KGsMrK296N) | [Música Antigua Para Cítola Y Vihuela](https://open.spotify.com/album/03xRLo5mXY5KsALtg92jCh) | 1:26 | 2025-08-12 |  |
 | [Far Away](https://open.spotify.com/track/7AC0F6xJ4HYUnU4ODupDMO) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1), [Real YUNG\-J](https://open.spotify.com/artist/0AKep9NdQTcR7rLgWxdQOE) | [Far Away](https://open.spotify.com/album/4uAI2bxqT7NlQFPY2ugedr) | 2:40 | 2026-11-26 |  |
 | [Far From Over](https://open.spotify.com/track/7tLLM09fZgZ5f7vAaHgJf5) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Far From Over](https://open.spotify.com/album/0tIj1O8tWnU9xggBHiFGw7) | 2:44 | 2025-11-19 |  |
@@ -1443,6 +1446,7 @@
 | [Lazy Dog Danglin' Afternoon](https://open.spotify.com/track/5dJefkjbEmBYYcW5antHU7) | [Radio Relaxo](https://open.spotify.com/artist/04ikqcraU8yaaY1xYhRJB5) | [Dead Beat Permanent Record](https://open.spotify.com/album/2vzlrpdDN8ggDkUKpk8EjS) | 3:45 | 2026-01-15 |  |
 | [Lazy Horizon \- Original Version](https://open.spotify.com/track/0zO4JbFcUsi1GhKSUt22BP) | [Roberto Senchiu](https://open.spotify.com/artist/6YOzBCyZMjxlDtQmpYvgoC) | [Lazy Horizon \(Original Version\)](https://open.spotify.com/album/283SVcDeLYWgp0qH4o8Yrm) | 2:47 | 2026-03-23 |  |
 | [Le Lacrime al Sale](https://open.spotify.com/track/1SbLbL6GMqVIVgwR8CU0Kc) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [Le Lacrime al Sale](https://open.spotify.com/album/5kp3VIueUreQP4JD7maaUY) | 4:38 | 2025-06-14 |  |
+| [Le Moi d'autrefois](https://open.spotify.com/track/3wak3plhPyP7zoItmZBfAR) | [Machteld](https://open.spotify.com/artist/48eLdz267LScWSBrQNaphw) | [Le Moi d'autrefois](https://open.spotify.com/album/70r7k6C6dzMSalmFh86bt2) | 4:01 | 2026-12-29 |  |
 | [Le Parapluie](https://open.spotify.com/track/1og48AOvKt4JGcarqnem76) | [Chach'](https://open.spotify.com/artist/5zoGbldAsgbeYrOW4Zt0c2) | [Le Parapluie](https://open.spotify.com/album/5fwY9R5pySznHMN2SYq56x) | 3:26 | 2026-05-24 |  |
 | [leaf](https://open.spotify.com/track/4LjIbStGdsEOFp8DBz86ua) | [Mimi Moon](https://open.spotify.com/artist/6fViq5ClIf7k9q4G8dqfy2) | [My aloe](https://open.spotify.com/album/31fmpUtgv2ChGWG3lbEJ57) | 2:49 | 2026-09-02 |  |
 | [Leaving Babylon Behind](https://open.spotify.com/track/7BTgabbcnStUyObdMD5rbF) | [dub cmd](https://open.spotify.com/artist/0rmgh8IDlWiipBDcm51cPw), [SistaSara](https://open.spotify.com/artist/5FlVmD8yus10fruwtb3jFg) | [Leaving Babylon Behind](https://open.spotify.com/album/4AnzOMT8dJ11pxrIx09IqG) | 3:25 | 2024-03-10 |  |

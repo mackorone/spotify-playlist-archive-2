@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 646102,
+  "num_followers": 646110,
   "original_name": "This Is Selena",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAADqucWgUe5BAHX8KbEJliiM",
+  "snapshot_id": "azGmgAAAAADosZ3SWh7dhFJw3lXAe3Gb",
   "tracks": [
     {
       "added_at": null,
@@ -508,9 +508,9 @@
           "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
         }
       ],
-      "duration_ms": 243000,
-      "name": "I'm Getting Used To You",
-      "url": "https://open.spotify.com/track/1OxqCSTvWrCwoS413r9xel"
+      "duration_ms": 140226,
+      "name": "El Toro Relajo",
+      "url": "https://open.spotify.com/track/5t1POWyhbKw2U24reBLfO1"
     },
     {
       "added_at": null,
@@ -572,9 +572,9 @@
           "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
         }
       ],
-      "duration_ms": 140226,
-      "name": "El Toro Relajo",
-      "url": "https://open.spotify.com/track/5t1POWyhbKw2U24reBLfO1"
+      "duration_ms": 243000,
+      "name": "I'm Getting Used To You",
+      "url": "https://open.spotify.com/track/1OxqCSTvWrCwoS413r9xel"
     },
     {
       "added_at": null,

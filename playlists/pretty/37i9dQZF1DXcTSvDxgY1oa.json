@@ -1,12 +1,12 @@
 {
   "description": "Popronde is een jaarlijks reizend festival in NL met de grootste talenten. Cover: Wilson A.",
-  "num_followers": 2204,
+  "num_followers": 2203,
   "original_name": "Popronde 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPK5kiAtJzOqJ0GQr4s/dBUTE7vE",
+  "snapshot_id": "AAAAALZM1YL40dqgrdBIGoDB7MC8TaBD",
   "tracks": [
     {
       "added_at": "2026-10-20 11:45:56",
@@ -263,6 +263,26 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "Healing",
+        "url": "https://open.spotify.com/album/2avYOcdmUpfxXIQcdcJUs4"
+      },
+      "artists": [
+        {
+          "name": "Jada Faith",
+          "url": "https://open.spotify.com/artist/1Y1heq4pqZt7bF5lKZCDfL"
+        },
+        {
+          "name": "Mael",
+          "url": "https://open.spotify.com/artist/3jTFwkFtPm70r8cAIVFsT7"
+        }
+      ],
+      "duration_ms": 163960,
+      "name": "Healing",
+      "url": "https://open.spotify.com/track/4GVbsI3QSEfA3zFukkGJu8"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Money Rain",
         "url": "https://open.spotify.com/album/7vskvCoVOcvR6UN9kIkW4M"
       },
@@ -327,22 +347,18 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Healing",
-        "url": "https://open.spotify.com/album/2avYOcdmUpfxXIQcdcJUs4"
+        "name": "Snelle Planga",
+        "url": "https://open.spotify.com/album/1DnQAKM1LkDyrWZAUGwLSQ"
       },
       "artists": [
         {
-          "name": "Jada Faith",
-          "url": "https://open.spotify.com/artist/1Y1heq4pqZt7bF5lKZCDfL"
-        },
-        {
-          "name": "Mael",
-          "url": "https://open.spotify.com/artist/3jTFwkFtPm70r8cAIVFsT7"
+          "name": "Trackvogels",
+          "url": "https://open.spotify.com/artist/0wft784NSfDoJMXbm729Tu"
         }
       ],
-      "duration_ms": 163960,
-      "name": "Healing",
-      "url": "https://open.spotify.com/track/4GVbsI3QSEfA3zFukkGJu8"
+      "duration_ms": 307414,
+      "name": "Snelle Planga",
+      "url": "https://open.spotify.com/track/5lyCknaiX131J9SFbgLEGB"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -359,22 +375,6 @@
       "duration_ms": 160440,
       "name": "Overdosis",
       "url": "https://open.spotify.com/track/2mJYFELDxg8soMNjagghDC"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "Snelle Planga",
-        "url": "https://open.spotify.com/album/1DnQAKM1LkDyrWZAUGwLSQ"
-      },
-      "artists": [
-        {
-          "name": "Trackvogels",
-          "url": "https://open.spotify.com/artist/0wft784NSfDoJMXbm729Tu"
-        }
-      ],
-      "duration_ms": 307414,
-      "name": "Snelle Planga",
-      "url": "https://open.spotify.com/track/5lyCknaiX131J9SFbgLEGB"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -411,22 +411,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Low",
-        "url": "https://open.spotify.com/album/2jnvto8G5FF2mHPkuSBYmo"
-      },
-      "artists": [
-        {
-          "name": "HOOFS",
-          "url": "https://open.spotify.com/artist/4QjLwd8IdqEMvKdkoSE5Bp"
-        }
-      ],
-      "duration_ms": 135836,
-      "name": "Low",
-      "url": "https://open.spotify.com/track/7AyD9W8RCisCNUJKj14gSH"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Bad Mood",
         "url": "https://open.spotify.com/album/0s7FGOz0lzMPPFqpeK8rlU"
       },
@@ -439,6 +423,22 @@
       "duration_ms": 186400,
       "name": "Bad Mood",
       "url": "https://open.spotify.com/track/2Vpd1LXBwRVKoeL6d1rZb3"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Low",
+        "url": "https://open.spotify.com/album/2jnvto8G5FF2mHPkuSBYmo"
+      },
+      "artists": [
+        {
+          "name": "HOOFS",
+          "url": "https://open.spotify.com/artist/4QjLwd8IdqEMvKdkoSE5Bp"
+        }
+      ],
+      "duration_ms": 135836,
+      "name": "Low",
+      "url": "https://open.spotify.com/track/7AyD9W8RCisCNUJKj14gSH"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -727,6 +727,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "swim (play me the deep cut) (Deleted)",
+        "url": "https://open.spotify.com/album/5G871464XFiXsCzwJczt4X"
+      },
+      "artists": [
+        {
+          "name": "Faradays",
+          "url": "https://open.spotify.com/artist/7pY3f9cvVm9WNZNGJuohjD"
+        }
+      ],
+      "duration_ms": 184624,
+      "name": "swim (play me the deep cut)",
+      "url": "https://open.spotify.com/track/4JDW9ypwDDopsSk8ZXZz8D"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Comfort on its Knees",
         "url": "https://open.spotify.com/album/09VUFdPP1EKvhNHVZ5oRvm"
       },
@@ -739,22 +755,6 @@
       "duration_ms": 288952,
       "name": "Brother Please",
       "url": "https://open.spotify.com/track/6hnYOM7IWCuKnbInSrY6jY"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "swim (play me the deep cut)",
-        "url": "https://open.spotify.com/album/5G871464XFiXsCzwJczt4X"
-      },
-      "artists": [
-        {
-          "name": "Faradays",
-          "url": "https://open.spotify.com/artist/7pY3f9cvVm9WNZNGJuohjD"
-        }
-      ],
-      "duration_ms": 184624,
-      "name": "swim (play me the deep cut)",
-      "url": "https://open.spotify.com/track/4JDW9ypwDDopsSk8ZXZz8D"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -839,22 +839,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Heart on the line",
-        "url": "https://open.spotify.com/album/5IvnZ499ApL1dYRQLkc76W"
-      },
-      "artists": [
-        {
-          "name": "LAHAYE",
-          "url": "https://open.spotify.com/artist/2JsVoXX032R5atSaQo23rH"
-        }
-      ],
-      "duration_ms": 215485,
-      "name": "Heart on the line",
-      "url": "https://open.spotify.com/track/0ZnPblbkeUfMFNFx2Juh2E"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "deadbeat (how long)",
         "url": "https://open.spotify.com/album/5I59rSj4lUsrpoam0Ae23c"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 240233,
       "name": "deadbeat (how long)",
       "url": "https://open.spotify.com/track/48F4w5Wxe5jCpjv2pl9bep"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Heart on the line",
+        "url": "https://open.spotify.com/album/5IvnZ499ApL1dYRQLkc76W"
+      },
+      "artists": [
+        {
+          "name": "LAHAYE",
+          "url": "https://open.spotify.com/artist/2JsVoXX032R5atSaQo23rH"
+        }
+      ],
+      "duration_ms": 215485,
+      "name": "Heart on the line",
+      "url": "https://open.spotify.com/track/0ZnPblbkeUfMFNFx2Juh2E"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -903,6 +903,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "Consistent",
+        "url": "https://open.spotify.com/album/3rky6jOE8ShaBsHz1ss3yh"
+      },
+      "artists": [
+        {
+          "name": "Gilly",
+          "url": "https://open.spotify.com/artist/5P6kllyzE7PLpjJECO5LnN"
+        }
+      ],
+      "duration_ms": 175483,
+      "name": "Consistent",
+      "url": "https://open.spotify.com/track/78osRJwEcLUAuauxZb9MBT"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Something to Lose",
         "url": "https://open.spotify.com/album/5XQIG5emze3Wqs82FVzSBC"
       },
@@ -919,22 +935,6 @@
       "duration_ms": 546499,
       "name": "Acid to Fascists",
       "url": "https://open.spotify.com/track/7J38jvMFpESlnq2sEmg9gH"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "Consistent",
-        "url": "https://open.spotify.com/album/3rky6jOE8ShaBsHz1ss3yh"
-      },
-      "artists": [
-        {
-          "name": "Gilly",
-          "url": "https://open.spotify.com/artist/5P6kllyzE7PLpjJECO5LnN"
-        }
-      ],
-      "duration_ms": 175483,
-      "name": "Consistent",
-      "url": "https://open.spotify.com/track/78osRJwEcLUAuauxZb9MBT"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1003,6 +1003,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "Life",
+        "url": "https://open.spotify.com/album/3OtdgROQDSxVNJOPeTLX2y"
+      },
+      "artists": [
+        {
+          "name": "JAH",
+          "url": "https://open.spotify.com/artist/5Mtx1K2I4k44IIlsCSf659"
+        }
+      ],
+      "duration_ms": 129333,
+      "name": "Life",
+      "url": "https://open.spotify.com/track/0oYLbiAgKfmqB4PWUMumg1"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Machine (Radio Edit)",
         "url": "https://open.spotify.com/album/30sf8e2RiUehhuLlgkvWP1"
       },
@@ -1031,22 +1047,6 @@
       "duration_ms": 234633,
       "name": "Kan Ik Zoveel?",
       "url": "https://open.spotify.com/track/2OETcNMac8rz2i8DTk6MV2"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "Life",
-        "url": "https://open.spotify.com/album/3OtdgROQDSxVNJOPeTLX2y"
-      },
-      "artists": [
-        {
-          "name": "JAH",
-          "url": "https://open.spotify.com/artist/5Mtx1K2I4k44IIlsCSf659"
-        }
-      ],
-      "duration_ms": 129333,
-      "name": "Life",
-      "url": "https://open.spotify.com/track/0oYLbiAgKfmqB4PWUMumg1"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1259,22 +1259,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "\u0130kimiz Bir Fidan\u0131z",
-        "url": "https://open.spotify.com/album/6u2vTsJZKwSqvtc1QPJBk5"
-      },
-      "artists": [
-        {
-          "name": "Duygu Alkan",
-          "url": "https://open.spotify.com/artist/2s3KgqITgw54THeZStF6MP"
-        }
-      ],
-      "duration_ms": 194925,
-      "name": "\u0130kimiz Bir Fidan\u0131z",
-      "url": "https://open.spotify.com/track/1GbgUy28jOenqqC5oFOgXb"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "ep1",
         "url": "https://open.spotify.com/album/6iBPEwVuaVaFOHMbSSCjq0"
       },
@@ -1287,6 +1271,22 @@
       "duration_ms": 144000,
       "name": "fornow",
       "url": "https://open.spotify.com/track/480gKBqtmTwVhwexz1how7"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "\u0130kimiz Bir Fidan\u0131z",
+        "url": "https://open.spotify.com/album/6u2vTsJZKwSqvtc1QPJBk5"
+      },
+      "artists": [
+        {
+          "name": "Duygu Alkan",
+          "url": "https://open.spotify.com/artist/2s3KgqITgw54THeZStF6MP"
+        }
+      ],
+      "duration_ms": 194925,
+      "name": "\u0130kimiz Bir Fidan\u0131z",
+      "url": "https://open.spotify.com/track/1GbgUy28jOenqqC5oFOgXb"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1371,22 +1371,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Warm Light",
-        "url": "https://open.spotify.com/album/6muYDkSY3YNgBlq7UX4ovU"
-      },
-      "artists": [
-        {
-          "name": "Amelie Spinks",
-          "url": "https://open.spotify.com/artist/2msCn66H8nedyo0JqNg9aH"
-        }
-      ],
-      "duration_ms": 189000,
-      "name": "Waiting",
-      "url": "https://open.spotify.com/track/73OObOaztvXbVA4kgYukXK"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Snakes and Heartbreak(er)s",
         "url": "https://open.spotify.com/album/5xDpr5R9HyJMRqTlwgn2mC"
       },
@@ -1403,6 +1387,22 @@
       "duration_ms": 298693,
       "name": "Snakes and Heartbreak(er)s",
       "url": "https://open.spotify.com/track/3D7n0y3XWg2GKlGrR4Gxw0"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Warm Light",
+        "url": "https://open.spotify.com/album/6muYDkSY3YNgBlq7UX4ovU"
+      },
+      "artists": [
+        {
+          "name": "Amelie Spinks",
+          "url": "https://open.spotify.com/artist/2msCn66H8nedyo0JqNg9aH"
+        }
+      ],
+      "duration_ms": 189000,
+      "name": "Waiting",
+      "url": "https://open.spotify.com/track/73OObOaztvXbVA4kgYukXK"
     },
     {
       "added_at": "2026-10-20 11:45:56",

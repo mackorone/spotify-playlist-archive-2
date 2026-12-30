@@ -4,7 +4,7 @@
 
 > Laid back cratedigger hip\-hop from around the world.
 
-581 songs - 1 day 8 hr 5 min
+582 songs - 1 day 8 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@
 | [Blue Skies](https://open.spotify.com/track/09udibRKZh5eQWyb90JHy8) | [Summers Sons](https://open.spotify.com/artist/6dX4na3KWr3yMTLU4l1W7z) | [Blue Skies](https://open.spotify.com/album/6eCXenxHKuxdl6Q9XuGSuy) | 2:37 | 2021-12-16 | 2022-07-29 |
 | [Blue Skies](https://open.spotify.com/track/30qvk9d9puwUPqklbQG3KT) | [Summers Sons](https://open.spotify.com/artist/6dX4na3KWr3yMTLU4l1W7z) | [The Rain](https://open.spotify.com/album/60DtiPQbSHleBcigjwztG9) | 2:37 | 2022-10-13 | 2024-04-19 |
 | [Blue Skies](https://open.spotify.com/track/4sw0pibcfTp63iRctT7Fnk) | [Summers Sons](https://open.spotify.com/artist/6dX4na3KWr3yMTLU4l1W7z) | [The Rain](https://open.spotify.com/album/6BtyNPQCLIJAsKVw5mojjn) | 2:37 | 2022-07-28 | 2022-11-20 |
-| [Blueberry](https://open.spotify.com/track/7GMLETHBUF8ZndeSvi99Uc) | [Harrison](https://open.spotify.com/artist/0IbD9X6mgxyaIKT3aqzioT) | [Quiet Miles](https://open.spotify.com/album/0I2NptQ0tO8IWotNVN8qOQ) | 2:33 | 2026-01-16 |  |
+| [Blueberry](https://open.spotify.com/track/7GMLETHBUF8ZndeSvi99Uc) | [Harrison](https://open.spotify.com/artist/0IbD9X6mgxyaIKT3aqzioT) | [Quiet Miles](https://open.spotify.com/album/0I2NptQ0tO8IWotNVN8qOQ) | 2:33 | 2026-01-16 | 2026-12-30 |
 | [Boiler Room \(feat\. Benny The Butcher\)](https://open.spotify.com/track/7CFvLWcbqNUlHto2sOuJgE) | [Stalley](https://open.spotify.com/artist/1wUmdemiR9Dxw8A2el365A), [Benny The Butcher](https://open.spotify.com/artist/5Matrg5du62bXwer29cU5T) | [Peerless](https://open.spotify.com/album/2maCyX9Ug03EyMtdia3j0T) | 2:41 | 2024-07-05 | 2025-10-25 |
 | [BOOM BAP](https://open.spotify.com/track/0YErMMQzy2co60WoollZ9D) | [Doechii](https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB) | [BOOM BAP](https://open.spotify.com/album/0oMwaQKCvm89EnMMrNfwlA) | 2:14 | 2024-08-23 | 2024-09-21 |
 | [Bowl of Ramen](https://open.spotify.com/track/7ihA0OZAAftQpOGTnFnN4s) | [J\-Tek](https://open.spotify.com/artist/1lSGNvxefF3baOOG9mQtUj), [Cap Kendricks](https://open.spotify.com/artist/3Nc3vycu3NLmfOLxGKPXLj) | [Bowl of Ramen](https://open.spotify.com/album/6tQAWwBl1bZe9A4T0TmJv0) | 2:48 | 2021-12-16 | 2022-12-28 |
@@ -582,6 +582,7 @@
 | [Why Don't You Come on Over](https://open.spotify.com/track/0MA7jVFmvHbQGlRECTPx3v) | [love\-sadKID](https://open.spotify.com/artist/75AKgMMrk1CG5sURNvyX9s), [Garrett.](https://open.spotify.com/artist/1OgLpkhh88FmT6Jyx7eDHY) | [Why Don't You Come on Over](https://open.spotify.com/album/4FiwzM6P4Ov32AqDjuluEp) | 2:32 | 2022-10-13 | 2023-01-21 |
 | [Why Don't You Come on Over](https://open.spotify.com/track/7tHUHp55jbBVKFKso8W0Mv) | [love\-sadKID](https://open.spotify.com/artist/75AKgMMrk1CG5sURNvyX9s), [Garrett.](https://open.spotify.com/artist/1OgLpkhh88FmT6Jyx7eDHY) | [Why Don't You Come on Over](https://open.spotify.com/album/0UAvsBD8DugnnebvLBwpRv) | 2:32 | 2022-04-11 | 2022-10-13 |
 | [Win](https://open.spotify.com/track/4X4EtnTuuVY0QMZroFVwHY) | [IDK](https://open.spotify.com/artist/6aiFCgyKNwF9Rv5TOxnE8E) | [Win](https://open.spotify.com/album/5bncDKF5dQRBc1Ze0GbGUf) | 3:55 | 2023-06-21 | 2024-05-08 |
+| [WIZARD KELLY](https://open.spotify.com/track/7GBOhViYoMRuE8HtLBi8Y9) | [A$AP Twelvyy](https://open.spotify.com/artist/0tPjSrb43a58uznKru1k2P) | [WIZARD KELLY](https://open.spotify.com/album/56d0QKzzP7bDekhrAqNC93) | 2:47 | 2026-12-04 |  |
 | [Yesterday](https://open.spotify.com/track/0pRyOQjr12h9RBEFmhbTQc) | [Loyle Carner](https://open.spotify.com/artist/4oDjh8wNW5vDHyFRrDYC4k) | [Yesterday](https://open.spotify.com/album/2VZolgD2RKzb5F4gSNkx1Y) | 2:48 | 2021-12-16 |  |
 | [You Don't Know](https://open.spotify.com/track/6qCPW6pWrUNIESY7fp34D9) | [Loyle Carner](https://open.spotify.com/artist/4oDjh8wNW5vDHyFRrDYC4k), [Rebel Kleff](https://open.spotify.com/artist/4IZnj59pur7nfqpdGzuPF6), [Kiko Bun](https://open.spotify.com/artist/7yMruV2Y0a7ib9RLj9mLQQ) | [You Don’t Know](https://open.spotify.com/album/4NAKerTspkqyqopTNwT82Q) | 4:10 | 2021-12-16 |  |
 | [You Know \- Remix](https://open.spotify.com/track/2i8rrMSIt0k9mj4ZxKrebq) | [Showbiz & A.G.](https://open.spotify.com/artist/1U0EFT6jsUpEXAaWesmxAz) | [Rare & Unreleased](https://open.spotify.com/album/799MZNbFZ6Lgrqs8sJ6T6i) | 3:43 | 2022-04-11 | 2022-04-21 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 207099,
+  "num_followers": 207258,
   "original_name": "This Is Black Coffee",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAABCf3Tf9rW0PUYl5JSZlIZu",
+  "snapshot_id": "azGmgAAAAAD58TRx5Laqkgqjk9rmQaeH",
   "tracks": [
     {
       "added_at": null,
@@ -511,26 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Africa Rising",
-        "url": "https://open.spotify.com/album/1GdL8XkbVTTVQPORBzmcMp"
-      },
-      "artists": [
-        {
-          "name": "Black Coffee",
-          "url": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc"
-        },
-        {
-          "name": "Toshi",
-          "url": "https://open.spotify.com/artist/6G621T2CmHyx5LCvd8QE63"
-        }
-      ],
-      "duration_ms": 445453,
-      "name": "Buya",
-      "url": "https://open.spotify.com/track/7qP4NNGSSJEDL0rXplo2vZ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Your Eyes (feat. Shekhinah)",
         "url": "https://open.spotify.com/album/0HnnOQnucn7fZMlZuQKhNf"
       },
@@ -547,6 +527,26 @@
       "duration_ms": 250175,
       "name": "Your Eyes (feat. Shekhinah)",
       "url": "https://open.spotify.com/track/2vaVwhktMuNE2jcM2j1RxJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Africa Rising",
+        "url": "https://open.spotify.com/album/1GdL8XkbVTTVQPORBzmcMp"
+      },
+      "artists": [
+        {
+          "name": "Black Coffee",
+          "url": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc"
+        },
+        {
+          "name": "Toshi",
+          "url": "https://open.spotify.com/artist/6G621T2CmHyx5LCvd8QE63"
+        }
+      ],
+      "duration_ms": 445453,
+      "name": "Buya",
+      "url": "https://open.spotify.com/track/7qP4NNGSSJEDL0rXplo2vZ"
     },
     {
       "added_at": null,

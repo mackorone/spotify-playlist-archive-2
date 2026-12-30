@@ -1,12 +1,12 @@
 {
   "description": "Kick back and relax with a collection of eclectic and unexpected reimaginings. Cover:  Joy Oladokun",
-  "num_followers": 527050,
+  "num_followers": 527039,
   "original_name": "Chill Covers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOlSGA5m00+Z2WSZpkbvALGbAvoZ",
+  "snapshot_id": "AAAAALUklXRBmSExV+paJTz29qPr5z7B",
   "tracks": [
     {
       "added_at": "2022-03-22 14:40:29",
@@ -395,22 +395,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Whatever You Like [Digital 45]",
-        "url": "https://open.spotify.com/album/16AnLWE6Js4hmXqumUFJjv"
-      },
-      "artists": [
-        {
-          "name": "Anya Marina",
-          "url": "https://open.spotify.com/artist/6xYBLeSMu1AqPsnUzEvx5n"
-        }
-      ],
-      "duration_ms": 228907,
-      "name": "Whatever You Like - Single Version",
-      "url": "https://open.spotify.com/track/5qX2ZJoLEyFCTAdaCqUo7s"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "It Must Have Been Love",
         "url": "https://open.spotify.com/album/7D04exNEkGPr1ciErDGijB"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 247426,
       "name": "It Must Have Been Love",
       "url": "https://open.spotify.com/track/7fQ9Yffz8VAT0rVvo0h98b"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Whatever You Like [Digital 45]",
+        "url": "https://open.spotify.com/album/16AnLWE6Js4hmXqumUFJjv"
+      },
+      "artists": [
+        {
+          "name": "Anya Marina",
+          "url": "https://open.spotify.com/artist/6xYBLeSMu1AqPsnUzEvx5n"
+        }
+      ],
+      "duration_ms": 228907,
+      "name": "Whatever You Like - Single Version",
+      "url": "https://open.spotify.com/track/5qX2ZJoLEyFCTAdaCqUo7s"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -775,22 +775,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Take on Me",
-        "url": "https://open.spotify.com/album/5bwhlXoiRJorQ0bCavednq"
-      },
-      "artists": [
-        {
-          "name": "Lia Rose",
-          "url": "https://open.spotify.com/artist/5c1Ag67oqsK5rOUtOmK9J0"
-        }
-      ],
-      "duration_ms": 208345,
-      "name": "Take on Me",
-      "url": "https://open.spotify.com/track/5idADky7mHihopJGObd4hf"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "I Can't Make You Love Me",
         "url": "https://open.spotify.com/album/4QtMn2R7ATbWQYXxSVcQHx"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 291000,
       "name": "I Can't Make You Love Me",
       "url": "https://open.spotify.com/track/34APO7yezS12jRpPaUAv8A"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Take on Me",
+        "url": "https://open.spotify.com/album/5bwhlXoiRJorQ0bCavednq"
+      },
+      "artists": [
+        {
+          "name": "Lia Rose",
+          "url": "https://open.spotify.com/artist/5c1Ag67oqsK5rOUtOmK9J0"
+        }
+      ],
+      "duration_ms": 208345,
+      "name": "Take on Me",
+      "url": "https://open.spotify.com/track/5idADky7mHihopJGObd4hf"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -839,22 +839,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Lost",
-        "url": "https://open.spotify.com/album/0zjop7Z7ewP36d0dBidpnJ"
-      },
-      "artists": [
-        {
-          "name": "b\u00fclow",
-          "url": "https://open.spotify.com/artist/5vBrKGOjN10BMwB0cJADj4"
-        }
-      ],
-      "duration_ms": 237876,
-      "name": "Lost",
-      "url": "https://open.spotify.com/track/3WPYHZy8f7KIS5fVTUmliT"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "Listen, Judas / Fade into You",
         "url": "https://open.spotify.com/album/59X6lUes7LbwYH4HbbD9jq"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 348455,
       "name": "Fade into You",
       "url": "https://open.spotify.com/track/5xkEkPxG9GkoxxcacT2cXW"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Lost",
+        "url": "https://open.spotify.com/album/0zjop7Z7ewP36d0dBidpnJ"
+      },
+      "artists": [
+        {
+          "name": "b\u00fclow",
+          "url": "https://open.spotify.com/artist/5vBrKGOjN10BMwB0cJADj4"
+        }
+      ],
+      "duration_ms": 237876,
+      "name": "Lost",
+      "url": "https://open.spotify.com/track/3WPYHZy8f7KIS5fVTUmliT"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -919,22 +919,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Say You'll Be There",
-        "url": "https://open.spotify.com/album/5AyQKsPpZ0WK6shtBDZGOw"
-      },
-      "artists": [
-        {
-          "name": "M\u00d8",
-          "url": "https://open.spotify.com/artist/0bdfiayQAKewqEvaU6rXCv"
-        }
-      ],
-      "duration_ms": 233413,
-      "name": "Say You'll Be There",
-      "url": "https://open.spotify.com/track/6OwDUCgzQOIVcjHA5PBb15"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "Country Roads",
         "url": "https://open.spotify.com/album/2htGdWsy7NuxdwLs0tA3Y4"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 193208,
       "name": "Country Roads",
       "url": "https://open.spotify.com/track/2ETA67aCemVtQj2nS4TWaM"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Say You'll Be There",
+        "url": "https://open.spotify.com/album/5AyQKsPpZ0WK6shtBDZGOw"
+      },
+      "artists": [
+        {
+          "name": "M\u00d8",
+          "url": "https://open.spotify.com/artist/0bdfiayQAKewqEvaU6rXCv"
+        }
+      ],
+      "duration_ms": 233413,
+      "name": "Say You'll Be There",
+      "url": "https://open.spotify.com/track/6OwDUCgzQOIVcjHA5PBb15"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Delicate",
-        "url": "https://open.spotify.com/album/0YQHlteoWyLWbbmxwRi4Lk"
-      },
-      "artists": [
-        {
-          "name": "Hanne Leland",
-          "url": "https://open.spotify.com/artist/0bpp6ZhXQogfVnZHiWYNX0"
-        }
-      ],
-      "duration_ms": 275820,
-      "name": "Delicate",
-      "url": "https://open.spotify.com/track/0xU1zG3u6s1UpfkG8XkZ2w"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "Holy / Intentions",
         "url": "https://open.spotify.com/album/3wDta94k75Sd6BBgoWpvKy"
       },
@@ -1219,6 +1203,22 @@
       "duration_ms": 180845,
       "name": "Holy / Intentions",
       "url": "https://open.spotify.com/track/2tZ2yDNuqzmv14TnmM0evQ"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Delicate",
+        "url": "https://open.spotify.com/album/0YQHlteoWyLWbbmxwRi4Lk"
+      },
+      "artists": [
+        {
+          "name": "Hanne Leland",
+          "url": "https://open.spotify.com/artist/0bpp6ZhXQogfVnZHiWYNX0"
+        }
+      ],
+      "duration_ms": 275820,
+      "name": "Delicate",
+      "url": "https://open.spotify.com/track/0xU1zG3u6s1UpfkG8XkZ2w"
     },
     {
       "added_at": "2022-03-22 14:40:29",
@@ -1287,22 +1287,6 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Kuhzoo",
-        "url": "https://open.spotify.com/album/3WJi7Dj2IQ1g8UgaayEg5r"
-      },
-      "artists": [
-        {
-          "name": "Bella Ruse",
-          "url": "https://open.spotify.com/artist/3CY9C8A6FB0Oz1No32iRUd"
-        }
-      ],
-      "duration_ms": 173906,
-      "name": "Like Spinning Plates",
-      "url": "https://open.spotify.com/track/1K6bvVleOIMX5SEuXphEKu"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
         "name": "Trauma - Chansons de la s\u00e9rie t\u00e9l\u00e9 (Saison No. 5)",
         "url": "https://open.spotify.com/album/21sYyp0tQfjcIwiu0ULknn"
       },
@@ -1315,6 +1299,22 @@
       "duration_ms": 218133,
       "name": "Last Kiss",
       "url": "https://open.spotify.com/track/27H7ftAZmkbROLZuqHZ4QD"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
+        "name": "Kuhzoo",
+        "url": "https://open.spotify.com/album/3WJi7Dj2IQ1g8UgaayEg5r"
+      },
+      "artists": [
+        {
+          "name": "Bella Ruse",
+          "url": "https://open.spotify.com/artist/3CY9C8A6FB0Oz1No32iRUd"
+        }
+      ],
+      "duration_ms": 173906,
+      "name": "Like Spinning Plates",
+      "url": "https://open.spotify.com/track/1K6bvVleOIMX5SEuXphEKu"
     },
     {
       "added_at": "2022-03-22 14:40:29",

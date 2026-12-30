@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFv7OdXyO4kStt0I25ynnY11uNic",
+  "snapshot_id": "AAAAANhpNJRPt2n4L2J+7zfBJUsEdD/P",
   "tracks": [
     {
       "added_at": "2026-12-17 22:00:22",
@@ -431,18 +431,22 @@
     {
       "added_at": "2026-12-17 22:00:22",
       "album": {
-        "name": "PRINCESS",
-        "url": "https://open.spotify.com/album/4b8B5zfTZ9mBIZoMchHa5G"
+        "name": "ANGELINA JOLIE",
+        "url": "https://open.spotify.com/album/6b6tDxSxIkIf8XP6p3PUNQ"
       },
       "artists": [
         {
           "name": "NOUA UNSPE",
           "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
+        },
+        {
+          "name": "Oscar",
+          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
         }
       ],
-      "duration_ms": 139333,
-      "name": "PRINCESS",
-      "url": "https://open.spotify.com/track/2ZNB1QNtHS0bUqqUfIiTqz"
+      "duration_ms": 187659,
+      "name": "ANGELINA JOLIE",
+      "url": "https://open.spotify.com/track/14NwdA5jpFrLI4LCs2GBtp"
     },
     {
       "added_at": "2026-12-17 22:00:22",
@@ -527,22 +531,18 @@
     {
       "added_at": "2026-12-17 22:00:22",
       "album": {
-        "name": "ANGELINA JOLIE",
-        "url": "https://open.spotify.com/album/6b6tDxSxIkIf8XP6p3PUNQ"
+        "name": "PRINCESS",
+        "url": "https://open.spotify.com/album/4b8B5zfTZ9mBIZoMchHa5G"
       },
       "artists": [
         {
           "name": "NOUA UNSPE",
           "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
-        },
-        {
-          "name": "Oscar",
-          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
         }
       ],
-      "duration_ms": 187659,
-      "name": "ANGELINA JOLIE",
-      "url": "https://open.spotify.com/track/14NwdA5jpFrLI4LCs2GBtp"
+      "duration_ms": 139333,
+      "name": "PRINCESS",
+      "url": "https://open.spotify.com/track/2ZNB1QNtHS0bUqqUfIiTqz"
     },
     {
       "added_at": "2026-12-17 22:00:22",

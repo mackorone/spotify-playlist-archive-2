@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6UtIGMQFGmU.md) - [plain]
 
 > Gamma waves at 40 Hz and above\. For concentration and studying.
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,014 likes - 100 songs - 4 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,084 likes - 100 songs - 4 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6UtIGMQFGmU.md) - [plain]
 | 33 | [Equal Rings Gamma \(86\-121hz\)](https://open.spotify.com/track/3yZ5X4I6LMeZnlAlx2Zrv5) | [Dream State](https://open.spotify.com/artist/1luJRbb6O7s7dczdofVIVs) | [Equal Rings Gamma \(86\-121hz\)](https://open.spotify.com/album/4M99t6xTWvj3e9VNomogZm) | 2:33 |
 | 34 | [Gamma Sinus 300 Hz \- 350 Hz](https://open.spotify.com/track/2whrohScJBjvhmwQZBsMR4) | [Ampinomene](https://open.spotify.com/artist/2gJIRzMe4S1gOOpV5G6pc4) | [Ampinomene](https://open.spotify.com/album/7K1iVbSGN6L22Ci3NiBm75) | 3:07 |
 | 35 | [Easy Night In Gamma \(124\-167hz\)](https://open.spotify.com/track/519HqA8mHVmxdGB08NQthk) | [Dream State](https://open.spotify.com/artist/1luJRbb6O7s7dczdofVIVs) | [Easy Night In Gamma \(124\-167hz\)](https://open.spotify.com/album/0Q2pJVMvunoteeKFzjGpo7) | 2:34 |
-| 36 | [DayBreak Gamma \(50\-91hz\)](https://open.spotify.com/track/5luQFP6SsN6laD9dHtc4cP) | [Nebula Repose](https://open.spotify.com/artist/3pdN6aRp5WxNByN5vSzvzT) | [DayBreak Gamma \(50\-91hz\)](https://open.spotify.com/album/0IIEmsdrEMNKhgz5YDmmpy) | 2:35 |
+| 36 | [DayBreak Gamma \(50\-91hz\)](https://open.spotify.com/track/5luQFP6SsN6laD9dHtc4cP) | [Nebula Repose](https://open.spotify.com/artist/5J994dkqwhF7Yt1W0m57LF) | [DayBreak Gamma \(50\-91hz\)](https://open.spotify.com/album/0IIEmsdrEMNKhgz5YDmmpy) | 2:35 |
 | 37 | [40 Hz Cognitive Lift \- Binaural Beats](https://open.spotify.com/track/3YgdZiAs2yiZNdC85YrI99) | [Neuroflow](https://open.spotify.com/artist/4RtDf6OIY3QQLxVv5wLA5C) | [Gamma Waves: Processing \(Binaural Beats\)](https://open.spotify.com/album/6T5l6dt69QGlCxi4oMWhQA) | 2:06 |
 | 38 | [70 Hz Memory Recall](https://open.spotify.com/track/39D06qmwQEHLOAYLfNx9rt) | [Miracle Waves](https://open.spotify.com/artist/6Olo3ndJO668ISIF22Vv9F), [Miracle Wake](https://open.spotify.com/artist/5uD6Sej9GUPI0EOyXOjNZ6), [Binaural Beats MW](https://open.spotify.com/artist/5OfkCyNjqZG9oqF9dqb5kR) | [Gamma Waves: Activate Brain to 100% Potential](https://open.spotify.com/album/4rg2FyZfrMvDFbJJhIP5Yo) | 2:31 |
 | 39 | [50 Hz Gamma Waves \- Information Processing](https://open.spotify.com/track/0o6GLWkBkdtvNxBC5hqDvB) | [Spiritual Frequencies](https://open.spotify.com/artist/5gUJK8QwnYlsLRnxepd7A5) | [Binaural Beats \- Gamma Waves for Peak Performance \(32\-100 Hz\)](https://open.spotify.com/album/4qhkcErFgWT96cmYaBcKQY) | 1:33 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6UtIGMQFGmU.md) - [plain]
 | 99 | [Breaking Walls Gamma \(60\-107hz\)](https://open.spotify.com/track/2gc4HYHB0UYE18cAC7Pddc) | [Misted Minds](https://open.spotify.com/artist/0OKqDI3WyLeYdZA5xd6hdU) | [Breaking Walls Gamma \(60\-107hz\)](https://open.spotify.com/album/0VSo867aIqwHSoRfiQYeaT) | 2:44 |
 | 100 | [Moving Forward Gamma 87\-117hz](https://open.spotify.com/track/2XSpSm9vdIgLWppjR5SGit) | [Dream State](https://open.spotify.com/artist/1luJRbb6O7s7dczdofVIVs) | [Moving Forward Gamma 87\-117hz](https://open.spotify.com/album/5ovGinFpNl1gOg9RFkuOAI) | 2:48 |
 
-Snapshot ID: `AAAAAPlG4SsSmFq1hS/mmQz0t80Ykh7F`
+Snapshot ID: `AAAAAMkof9wP3qv+wX4fU68090RlYq7G`

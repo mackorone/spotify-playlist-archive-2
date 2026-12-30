@@ -4,11 +4,12 @@
 
 > Frequências calmantes para relaxamento
 
-126 songs - 6 hr 11 min
+127 songs - 6 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [A Dampened Rumble](https://open.spotify.com/track/3LTXCe2HwYDRCE1D96KlMO) | [Inside Rest](https://open.spotify.com/artist/63hZGAk9B5wnxqgrAxQX1m) | [A Dampened Rumble](https://open.spotify.com/album/3lxXN8Kx8rz6fPd9PGmZzT) | 3:28 | 2026-03-31 |  |
+| [Afterglow Brown Noise](https://open.spotify.com/track/77wcO3KloI9napz6magYSz) | [Spacetiming](https://open.spotify.com/artist/5eFO9GqXr6CFXygAtUlxGa) | [Afterglow Brown Noise](https://open.spotify.com/album/2FAv8SqVtUsZfdTLCrQoid) | 2:52 | 2026-03-31 |  |
 | [Amber Dusk](https://open.spotify.com/track/4oOMOC0aKnS1KdyljjwjQk) | [Caelestis Nati](https://open.spotify.com/artist/5FYjMehrDmyDkbZqpYP1j8) | [Amber Dusk](https://open.spotify.com/album/3VYJLM1oXQV0o9RTlVSrfA) | 3:06 | 2026-03-31 |  |
 | [Atmosphere Brown Noise](https://open.spotify.com/track/4Bq6IdY33YoyM2OWogdywx) | [Noise Gravity](https://open.spotify.com/artist/5Qd5aYgxNuzurvHmSbHRa5) | [Nighttime Brown Noise](https://open.spotify.com/album/7bOwzgHmf9neP2ApwS6xEO) | 2:40 | 2026-03-31 |  |
 | [Baby Sleep Brown Noise 1](https://open.spotify.com/track/1mqr6bjL9YvaGTsqTzOKlT) | [Exodar](https://open.spotify.com/artist/2UcCR6cHxb3YL473Q7KKZJ) | [Baby Sleep Brown Noise](https://open.spotify.com/album/1T3WPPZ67s9fVzdfpjruR9) | 2:28 | 2026-03-31 |  |
@@ -20,7 +21,7 @@
 | [Brown Brown Noise](https://open.spotify.com/track/0Y9jvky5xqVxHeS4IhhMiv) | [Vita Nova](https://open.spotify.com/artist/73NuuIXGeBU7AyknDXY5A2) | [Brown Brown Noise](https://open.spotify.com/album/3q7P9BXRKCP81Awwy6USj5) | 2:48 | 2026-03-31 |  |
 | [Brown Gravity](https://open.spotify.com/track/1ZHIYOrGgX0gVs9cYKe5ce) | [Symphony of Noises](https://open.spotify.com/artist/0gju4pLAHiP2XhvPXy5Irj) | [Brown Gravity](https://open.spotify.com/album/31kzdebZ1Qd8nINxEMLlKq) | 2:42 | 2026-03-31 |  |
 | [Brown Heavenly Noise](https://open.spotify.com/track/0SSchGW5zpdFghrt6pcVff) | [Natura Ferox](https://open.spotify.com/artist/4pxwvJBcr1c7RBwb1sZ2pH) | [Brown Heavenly Noise](https://open.spotify.com/album/0iBBk21u80JLwr4TO0tRGk) | 3:08 | 2026-03-31 |  |
-| [Brown Noise \(200 Hz\)](https://open.spotify.com/track/0cGQpeLYa5Q0nbAlJah5UJ) | [The Floating Mind](https://open.spotify.com/artist/6RQp0xCGTdNkcTUhHvrtd8) | [Brown Noise For Relaxation](https://open.spotify.com/album/5lK8PAZsfA1l0muiYOjeos) | 3:32 | 2026-03-31 |  |
+| [Brown Noise \(200 Hz\)](https://open.spotify.com/track/0cGQpeLYa5Q0nbAlJah5UJ) | [The Floating Mind](https://open.spotify.com/artist/6RQp0xCGTdNkcTUhHvrtd8) | [Brown Noise For Relaxation](https://open.spotify.com/album/5lK8PAZsfA1l0muiYOjeos) | 3:32 | 2026-03-31 | 2026-12-30 |
 | [Brown Noise Ambiance](https://open.spotify.com/track/2FD3wA24usVLyaEqgCCCx6) | [Relaxed Skies](https://open.spotify.com/artist/7MuuwHQrVsCg68uvZHK35x) | [Brown Noise Wind Chimes](https://open.spotify.com/album/59vAlFFbnLg9r6hN9Rmdo6) | 2:45 | 2026-03-31 |  |
 | [Brown Noise Baby](https://open.spotify.com/track/32jLpAriwqWXQu7uRFQPDF) | [Science Noise](https://open.spotify.com/artist/21rKXFXyX0IWKpYmoOaP8Q) | [Ambient Brown Noise](https://open.spotify.com/album/6QYNjdZuKZYigTitGT38bG) | 2:21 | 2026-03-31 |  |
 | [Brown Noise Calm Body](https://open.spotify.com/track/5Oc4kS5WF1SBSBenn3gcOu) | [Picturesque Sound](https://open.spotify.com/artist/4kmwcaEZw9Xs2GMUGKaR3D) | [Brown Noise Sleep Escape](https://open.spotify.com/album/3viNE5LfYfm1fgehifXmyE) | 3:12 | 2026-03-31 |  |

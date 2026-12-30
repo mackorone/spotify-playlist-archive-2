@@ -95,6 +95,24 @@
     },
     {
       "album": {
+        "name": "Abia River",
+        "url": "https://open.spotify.com/album/1Pv2vFjRkpAbfzwvtCxSe4"
+      },
+      "artists": [
+        {
+          "name": "The Afronaut",
+          "url": "https://open.spotify.com/artist/0RcAEaIg21iTmK6ru4WS9U"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153900,
+      "name": "Abia River",
+      "url": "https://open.spotify.com/track/188Zszn8QJdBAlpjVntIoW"
+    },
+    {
+      "album": {
         "name": "Adventure",
         "url": "https://open.spotify.com/album/1UqFZkMhZyQdSkwiI9pY2l"
       },
@@ -272,6 +290,24 @@
       "duration_ms": 194750,
       "name": "All The Time",
       "url": "https://open.spotify.com/track/7areG6AVvNYVYevmKCfPui"
+    },
+    {
+      "album": {
+        "name": "Amalfi",
+        "url": "https://open.spotify.com/album/63qg3tJpNVJ0nK0mgP2OSv"
+      },
+      "artists": [
+        {
+          "name": "Elvio Park",
+          "url": "https://open.spotify.com/artist/0IQPKFpWkTdY4RyuQh6F22"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133846,
+      "name": "Amalfi",
+      "url": "https://open.spotify.com/track/2IusQJ0kk2MHTpkgX622Pe"
     },
     {
       "album": {
@@ -538,7 +574,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 126759,
       "name": "Barefoot",
       "url": "https://open.spotify.com/track/6MBUGQCYBFQBKZLkk0DhHQ"
@@ -812,6 +848,24 @@
       "duration_ms": 168545,
       "name": "bonny",
       "url": "https://open.spotify.com/track/4HhE9O3Qp2lm0tZSRTG7SU"
+    },
+    {
+      "album": {
+        "name": "Botanical",
+        "url": "https://open.spotify.com/album/66TGMQ0L4NaKRt1s2lPfUK"
+      },
+      "artists": [
+        {
+          "name": "Peqasus",
+          "url": "https://open.spotify.com/artist/6zwjU6yj8bnYp4w6QblQYD"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124444,
+      "name": "Botanical",
+      "url": "https://open.spotify.com/track/7DkDa7D6kJD0b2inpd0Afy"
     },
     {
       "album": {
@@ -1478,10 +1532,28 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 185660,
       "name": "Downtown",
       "url": "https://open.spotify.com/track/25z8HDuPwKsXoFyqpyuyvk"
+    },
+    {
+      "album": {
+        "name": "Dream about us",
+        "url": "https://open.spotify.com/album/7HufHka466JcOtJXSGlbE5"
+      },
+      "artists": [
+        {
+          "name": "Cedar Room",
+          "url": "https://open.spotify.com/artist/1Wew13xlDH4ylTaJI75vw8"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153962,
+      "name": "Dream about us",
+      "url": "https://open.spotify.com/track/1vpvFDx2fhhL8JSsFei0UT"
     },
     {
       "album": {
@@ -1554,6 +1626,24 @@
       "duration_ms": 237362,
       "name": "drift",
       "url": "https://open.spotify.com/track/15bdg1OPg7Se0f5aIYWUxR"
+    },
+    {
+      "album": {
+        "name": "Drive On",
+        "url": "https://open.spotify.com/album/0aFoPsDZDLjumXfxPyzdrv"
+      },
+      "artists": [
+        {
+          "name": "Adryax",
+          "url": "https://open.spotify.com/artist/76qsIqzQFtCTQizpttVZOo"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146529,
+      "name": "Drive On",
+      "url": "https://open.spotify.com/track/58AcicbIip8ukGcgiFCVeg"
     },
     {
       "album": {
@@ -1968,6 +2058,24 @@
       "duration_ms": 163753,
       "name": "Feelin' Good",
       "url": "https://open.spotify.com/track/0wuL0yacecXr7gpFu6OZOV"
+    },
+    {
+      "album": {
+        "name": "Feeling Alive",
+        "url": "https://open.spotify.com/album/06pYdbowEPjVDMEqldmdzN"
+      },
+      "artists": [
+        {
+          "name": "Aneto",
+          "url": "https://open.spotify.com/artist/2NN1Bm3UcCgDZEjXPt3ACs"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174265,
+      "name": "Feeling Alive",
+      "url": "https://open.spotify.com/track/3oY0S0T5t7B6S9QDsPuNIE"
     },
     {
       "album": {
@@ -2684,7 +2792,7 @@
       ],
       "date_added": "2025-01-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 157454,
       "name": "Haze",
       "url": "https://open.spotify.com/track/1t1LV5GROdzRNTwAhPAfz9"
@@ -3466,6 +3574,24 @@
       "duration_ms": 130169,
       "name": "Lacando",
       "url": "https://open.spotify.com/track/7FzrMqCONRlc3twQKA3ldI"
+    },
+    {
+      "album": {
+        "name": "Lake Como",
+        "url": "https://open.spotify.com/album/49q60BoJlSCgbl1hLqc0jZ"
+      },
+      "artists": [
+        {
+          "name": "apparater",
+          "url": "https://open.spotify.com/artist/5KQgYUEYCLvjLZge7PLlZW"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151520,
+      "name": "Lake Como",
+      "url": "https://open.spotify.com/track/0tv5EUIQfIWc0z6saP1sEL"
     },
     {
       "album": {
@@ -4805,6 +4931,24 @@
     },
     {
       "album": {
+        "name": "Open Flow",
+        "url": "https://open.spotify.com/album/4tDnez9FC1bjw2OGLJbrLm"
+      },
+      "artists": [
+        {
+          "name": "s\u016bnd\u0101nce",
+          "url": "https://open.spotify.com/artist/5GdalImrE0VPFNtWqvDrGV"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158448,
+      "name": "Open Flow",
+      "url": "https://open.spotify.com/track/5BklN7Mske5rD4Z24eRT3Y"
+    },
+    {
+      "album": {
         "name": "Open Mind",
         "url": "https://open.spotify.com/album/6c8xQJlUXuI1nwK0mMtFXg"
       },
@@ -4967,6 +5111,24 @@
     },
     {
       "album": {
+        "name": "Palm Shadows",
+        "url": "https://open.spotify.com/album/7DV0P4Bz9lq5yWPj0lrhfQ"
+      },
+      "artists": [
+        {
+          "name": "Mare",
+          "url": "https://open.spotify.com/artist/37VYyGD4iL6inSd3jluhV8"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134579,
+      "name": "Palm Shadows",
+      "url": "https://open.spotify.com/track/46ZDcENA1bVbwsfq7uX57J"
+    },
+    {
+      "album": {
         "name": "Panorama View",
         "url": "https://open.spotify.com/album/67ltP2yFDwGRxrFZsezUXq"
       },
@@ -5039,6 +5201,24 @@
     },
     {
       "album": {
+        "name": "Perfect Timing",
+        "url": "https://open.spotify.com/album/6LBNM9rofr3QMLBU9CuFI1"
+      },
+      "artists": [
+        {
+          "name": "Yelloo Hill",
+          "url": "https://open.spotify.com/artist/7H0V1WLSqhcvm772huQ8ke"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133333,
+      "name": "Perfect Timing",
+      "url": "https://open.spotify.com/track/5KlQUkAK22yBmoTYKNIzf4"
+    },
+    {
+      "album": {
         "name": "Petros",
         "url": "https://open.spotify.com/album/1DnZaKmshbDzxzzhaBc1vH"
       },
@@ -5108,6 +5288,24 @@
       "duration_ms": 134237,
       "name": "Play My Heart - Instrumental Dub",
       "url": "https://open.spotify.com/track/7dND9Gm3abCQZNkWBnU5kp"
+    },
+    {
+      "album": {
+        "name": "Poolside Glistening",
+        "url": "https://open.spotify.com/album/1Dk41fmmpkcdvFF84GJxhG"
+      },
+      "artists": [
+        {
+          "name": "Monte Delfino",
+          "url": "https://open.spotify.com/artist/4utg6IBfiRPB1zBE5VHHJQ"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124955,
+      "name": "Poolside Glistening",
+      "url": "https://open.spotify.com/track/6mGHlfpHIBdbA9nPForxwf"
     },
     {
       "album": {
@@ -6206,7 +6404,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 121071,
       "name": "Solace",
       "url": "https://open.spotify.com/track/5CPoi1q5vX1togeJvVwv2L"
@@ -7149,6 +7347,24 @@
     },
     {
       "album": {
+        "name": "The Long Climb",
+        "url": "https://open.spotify.com/album/0LTIFFoeXldqAl1OYIhzwP"
+      },
+      "artists": [
+        {
+          "name": "Aurove",
+          "url": "https://open.spotify.com/artist/5mZ3zJnbcuCLfBWUoBRFdA"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143831,
+      "name": "The Long Climb",
+      "url": "https://open.spotify.com/track/4hKgZbXRjAyOz4fYLPFftB"
+    },
+    {
+      "album": {
         "name": "The Outrun",
         "url": "https://open.spotify.com/album/2DZ5ia8JEtemE7RlZ8ytav"
       },
@@ -7689,6 +7905,24 @@
     },
     {
       "album": {
+        "name": "Water Cooler",
+        "url": "https://open.spotify.com/album/1T4RdB15pMwJ4Z2adPXcfY"
+      },
+      "artists": [
+        {
+          "name": "crayg",
+          "url": "https://open.spotify.com/artist/2V6p3TuP6FqZBVpnbmfvHg"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161727,
+      "name": "Water Cooler",
+      "url": "https://open.spotify.com/track/6gu7VroI4esmQQTB3cqqAT"
+    },
+    {
+      "album": {
         "name": "Waves",
         "url": "https://open.spotify.com/album/4bSGU58KwhgotZ3SETiZso"
       },
@@ -7830,6 +8064,24 @@
       "duration_ms": 144181,
       "name": "wide spaces",
       "url": "https://open.spotify.com/track/73Sd1obtawgEnUTtWKCRiw"
+    },
+    {
+      "album": {
+        "name": "Wine Time",
+        "url": "https://open.spotify.com/album/3TbcehRTBkZozoNmtgzqEW"
+      },
+      "artists": [
+        {
+          "name": "Red Waterline",
+          "url": "https://open.spotify.com/artist/6g2i27X6GxecyuNpFq6wP3"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120000,
+      "name": "Wine Time",
+      "url": "https://open.spotify.com/track/1mgP6PrcQ64OzB5ynWJh90"
     },
     {
       "album": {

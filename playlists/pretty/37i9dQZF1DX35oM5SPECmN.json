@@ -1,12 +1,12 @@
 {
   "description": "Uplifting and uptempo indie folk and roots rock, guaranteed to open your stride.",
-  "num_followers": 2049365,
+  "num_followers": 2049052,
   "original_name": "Run Wild",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHH5JNmWKacJ0/xlELK07e9NxNmE",
+  "snapshot_id": "AAAAAJDX/mD2YBe+B6lC1qK6yLPN6eHu",
   "tracks": [
     {
       "added_at": "2024-07-05 20:00:34",
@@ -1195,6 +1195,22 @@
     {
       "added_at": "2024-07-05 20:00:34",
       "album": {
+        "name": "River Run",
+        "url": "https://open.spotify.com/album/7gIRb5ZR8tGJfPqruJgfjJ"
+      },
+      "artists": [
+        {
+          "name": "Cereus Bright",
+          "url": "https://open.spotify.com/artist/3zt4I5TLIb0Z9RigaiHe5G"
+        }
+      ],
+      "duration_ms": 257640,
+      "name": "River Run",
+      "url": "https://open.spotify.com/track/2nGlee89fbRa03FsCsY7hp"
+    },
+    {
+      "added_at": "2024-07-05 20:00:34",
+      "album": {
         "name": "Classic",
         "url": "https://open.spotify.com/album/2gHoyHYnaGEctKR8kysOAU"
       },
@@ -1207,26 +1223,6 @@
       "duration_ms": 194000,
       "name": "Awake",
       "url": "https://open.spotify.com/track/47ed9eO66cBHvWteLlF7C0"
-    },
-    {
-      "added_at": "2024-07-05 20:00:34",
-      "album": {
-        "name": "Going In",
-        "url": "https://open.spotify.com/album/4g7qJhcnulLDRNqhtolo6X"
-      },
-      "artists": [
-        {
-          "name": "Wild Child",
-          "url": "https://open.spotify.com/artist/1xLMexpeeTKQ20SwGMaGSK"
-        },
-        {
-          "name": "The Song Confessional",
-          "url": "https://open.spotify.com/artist/3zM0frH8HgM7cK5OXpHu4E"
-        }
-      ],
-      "duration_ms": 161324,
-      "name": "Going In",
-      "url": "https://open.spotify.com/track/2ZJ1cbWdNlBjMlWPnpSvYT"
     }
   ],
   "unique_name": "Run Wild",

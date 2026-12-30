@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,604 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,595 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 49 | [Chiquita Pero Picosa \- Versión Pop](https://open.spotify.com/track/5sUkfv8Bhpv82qTmHPrC7X) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Canciones para Niños](https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N) | 3:28 |
 | 50 | [A Kind Of Magic \(Coke Studio Mix for the FIFA World Cup 2022™\)](https://open.spotify.com/track/02YjMLYnFepAd4eqmKuOEr) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Felukah](https://open.spotify.com/artist/0nmukaO2zzwRPEevPJph1F), [Tamtam](https://open.spotify.com/artist/0L8dLj3QGxHctqkzapPfio) | [Soccer World Championship 2022](https://open.spotify.com/album/0B3B9TOLKZ4qKAEQvly6vg) | 2:20 |
 
-Snapshot ID: `azBVAAAAAAAmRecRiNV7CTTL52C5hg58`
+Snapshot ID: `azGmgAAAAADAuaSGBvh+HcvgJSPLnerm`

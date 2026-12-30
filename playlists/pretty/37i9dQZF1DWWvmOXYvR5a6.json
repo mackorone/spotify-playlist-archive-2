@@ -1,12 +1,12 @@
 {
   "description": "Trendy x Chill K-Hip Hop.  (Cover: OSUN) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
-  "num_followers": 220959,
+  "num_followers": 220967,
   "original_name": "TrenChill K-Hip Hop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAErT/wcbSTVHq+KHCUvkNaOFCNIh",
+  "snapshot_id": "AAAAAIhyndlqqyIjVsU/he8pK0QXxdpe",
   "tracks": [
     {
       "added_at": "2026-12-22 09:20:32",
@@ -999,6 +999,22 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
+        "name": "SAKOPAK: Birth Mother OST",
+        "url": "https://open.spotify.com/album/1SXGzIIVzpvW4qf2XGKCWb"
+      },
+      "artists": [
+        {
+          "name": "CAMO",
+          "url": "https://open.spotify.com/artist/2YkhzcYyxJvtl5W6pY0PuF"
+        }
+      ],
+      "duration_ms": 106000,
+      "name": "Breathe",
+      "url": "https://open.spotify.com/track/3Aj54sKKwEk90NqwXC0SOe"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
         "name": "365&7",
         "url": "https://open.spotify.com/album/1qBuIFkfE3IWiWSiwMqiuL"
       },
@@ -1015,22 +1031,6 @@
       "duration_ms": 169133,
       "name": "365&7 (Feat. JAMIE)",
       "url": "https://open.spotify.com/track/6VYY26Wws3jIS1DdqeOsXZ"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
-        "name": "SAKOPAK: Birth Mother OST",
-        "url": "https://open.spotify.com/album/1SXGzIIVzpvW4qf2XGKCWb"
-      },
-      "artists": [
-        {
-          "name": "CAMO",
-          "url": "https://open.spotify.com/artist/2YkhzcYyxJvtl5W6pY0PuF"
-        }
-      ],
-      "duration_ms": 106000,
-      "name": "Breathe",
-      "url": "https://open.spotify.com/track/3Aj54sKKwEk90NqwXC0SOe"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "SEOUL DRIFT",
-        "url": "https://open.spotify.com/album/1nG8Wxn3f3buiaDg5rGzpC"
-      },
-      "artists": [
-        {
-          "name": "ZICO",
-          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
-        }
-      ],
-      "duration_ms": 199626,
-      "name": "SEOUL DRIFT",
-      "url": "https://open.spotify.com/track/26ZVy8n9X8K59DXFyZtkT0"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
         "name": "ISLAND",
         "url": "https://open.spotify.com/album/5FyZZQnOzCUzAMWmeWbQhO"
       },
@@ -1091,22 +1075,18 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "HBK",
-        "url": "https://open.spotify.com/album/54I8EMKaexbDnKWnf0wKnr"
+        "name": "SEOUL DRIFT",
+        "url": "https://open.spotify.com/album/1nG8Wxn3f3buiaDg5rGzpC"
       },
       "artists": [
         {
-          "name": "Coogie",
-          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
-        },
-        {
-          "name": "CODE KUNST",
-          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+          "name": "ZICO",
+          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
         }
       ],
-      "duration_ms": 121000,
-      "name": "Heartfall",
-      "url": "https://open.spotify.com/track/4WiQs8PBO76tHBaGMQ5jms"
+      "duration_ms": 199626,
+      "name": "SEOUL DRIFT",
+      "url": "https://open.spotify.com/track/26ZVy8n9X8K59DXFyZtkT0"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1123,6 +1103,26 @@
       "duration_ms": 144000,
       "name": "Tell Me",
       "url": "https://open.spotify.com/track/7zfAThc6oj1bgtmOMHqmwO"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
+        "name": "HBK",
+        "url": "https://open.spotify.com/album/54I8EMKaexbDnKWnf0wKnr"
+      },
+      "artists": [
+        {
+          "name": "Coogie",
+          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+        },
+        {
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+        }
+      ],
+      "duration_ms": 121000,
+      "name": "Heartfall",
+      "url": "https://open.spotify.com/track/4WiQs8PBO76tHBaGMQ5jms"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1231,6 +1231,22 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
+        "name": "empty",
+        "url": "https://open.spotify.com/album/5GVGYvxH32r4o5joFOFBW8"
+      },
+      "artists": [
+        {
+          "name": "nafla",
+          "url": "https://open.spotify.com/artist/3Zn6C68VCosoQrxu4D2Btr"
+        }
+      ],
+      "duration_ms": 211000,
+      "name": "empty",
+      "url": "https://open.spotify.com/track/5lb3dtX5ewbyEvDaBr7bLX"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
         "name": "FRIENDS",
         "url": "https://open.spotify.com/album/15qT5zhGXLx7Oz725k8aZV"
       },
@@ -1263,22 +1279,6 @@
       "duration_ms": 181629,
       "name": "MELODY",
       "url": "https://open.spotify.com/track/259wZqRoiqkrRMosDDnnOX"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
-        "name": "empty",
-        "url": "https://open.spotify.com/album/5GVGYvxH32r4o5joFOFBW8"
-      },
-      "artists": [
-        {
-          "name": "nafla",
-          "url": "https://open.spotify.com/artist/3Zn6C68VCosoQrxu4D2Btr"
-        }
-      ],
-      "duration_ms": 211000,
-      "name": "empty",
-      "url": "https://open.spotify.com/track/5lb3dtX5ewbyEvDaBr7bLX"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1579,22 +1579,6 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "NANGMAN",
-        "url": "https://open.spotify.com/album/2hBJR1SQ4cGDjGTCY6eV8m"
-      },
-      "artists": [
-        {
-          "name": "BIG Naughty",
-          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
-        }
-      ],
-      "duration_ms": 216293,
-      "name": "Vancouver",
-      "url": "https://open.spotify.com/track/0gFCY62s8BCy6x0Q3gxczc"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
         "name": "Show Must Go On",
         "url": "https://open.spotify.com/album/7ltbcQigXrafN9CNgi3AdC"
       },
@@ -1615,6 +1599,22 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
+        "name": "NANGMAN",
+        "url": "https://open.spotify.com/album/2hBJR1SQ4cGDjGTCY6eV8m"
+      },
+      "artists": [
+        {
+          "name": "BIG Naughty",
+          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
+        }
+      ],
+      "duration_ms": 216293,
+      "name": "Vancouver",
+      "url": "https://open.spotify.com/track/0gFCY62s8BCy6x0Q3gxczc"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
         "name": "Push (Feat. REI (IVE))",
         "url": "https://open.spotify.com/album/5XNTbNuayqWJ94jZDTGeav"
       },
@@ -1631,30 +1631,6 @@
       "duration_ms": 178000,
       "name": "Push (Feat. REI (IVE))",
       "url": "https://open.spotify.com/track/3Ubi9wmq741iwTtMjYM1kP"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
-        "name": "YOONI",
-        "url": "https://open.spotify.com/album/6RX0AX00gXEeFxPJghGNyZ"
-      },
-      "artists": [
-        {
-          "name": "moonpil",
-          "url": "https://open.spotify.com/artist/3kMj3OAPRWh7VU4bmcX7ha"
-        },
-        {
-          "name": "TWLV",
-          "url": "https://open.spotify.com/artist/7hKH0uNhhgWJCumCtKMYey"
-        },
-        {
-          "name": "Sii",
-          "url": "https://open.spotify.com/artist/0X9TIFzB6y6kA2pZBcRmLu"
-        }
-      ],
-      "duration_ms": 163000,
-      "name": "YOONI",
-      "url": "https://open.spotify.com/track/2wES7nQnbzh7wcFUHv9uPu"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1695,6 +1671,30 @@
       "duration_ms": 138280,
       "name": "Over You",
       "url": "https://open.spotify.com/track/53Ck0tEqxMbgP9GpBSN1cl"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
+        "name": "YOONI",
+        "url": "https://open.spotify.com/album/6RX0AX00gXEeFxPJghGNyZ"
+      },
+      "artists": [
+        {
+          "name": "moonpil",
+          "url": "https://open.spotify.com/artist/3kMj3OAPRWh7VU4bmcX7ha"
+        },
+        {
+          "name": "TWLV",
+          "url": "https://open.spotify.com/artist/7hKH0uNhhgWJCumCtKMYey"
+        },
+        {
+          "name": "Sii",
+          "url": "https://open.spotify.com/artist/0X9TIFzB6y6kA2pZBcRmLu"
+        }
+      ],
+      "duration_ms": 163000,
+      "name": "YOONI",
+      "url": "https://open.spotify.com/track/2wES7nQnbzh7wcFUHv9uPu"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1767,18 +1767,18 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "I Am Yours",
-        "url": "https://open.spotify.com/album/2GQO2VkYtJUR3bqXN2dm6L"
+        "name": "white",
+        "url": "https://open.spotify.com/album/5lroZllM3sostWwkwgMcyi"
       },
       "artists": [
         {
-          "name": "OVAN",
-          "url": "https://open.spotify.com/artist/4FuRHFtCeoYaeeVDKyyvbS"
+          "name": "0WAVE",
+          "url": "https://open.spotify.com/artist/1nxCRfWuzM4GSCVfrqtlxz"
         }
       ],
-      "duration_ms": 211640,
-      "name": "I Am Yours",
-      "url": "https://open.spotify.com/track/7kt9DWBdhxw9pABN5M3NjE"
+      "duration_ms": 188437,
+      "name": "white",
+      "url": "https://open.spotify.com/track/0QH2lA610rMNV0mordasIH"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1803,18 +1803,38 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "white",
-        "url": "https://open.spotify.com/album/5lroZllM3sostWwkwgMcyi"
+        "name": "I Am Yours",
+        "url": "https://open.spotify.com/album/2GQO2VkYtJUR3bqXN2dm6L"
       },
       "artists": [
         {
-          "name": "0WAVE",
-          "url": "https://open.spotify.com/artist/1nxCRfWuzM4GSCVfrqtlxz"
+          "name": "OVAN",
+          "url": "https://open.spotify.com/artist/4FuRHFtCeoYaeeVDKyyvbS"
         }
       ],
-      "duration_ms": 188437,
-      "name": "white",
-      "url": "https://open.spotify.com/track/0QH2lA610rMNV0mordasIH"
+      "duration_ms": 211640,
+      "name": "I Am Yours",
+      "url": "https://open.spotify.com/track/7kt9DWBdhxw9pABN5M3NjE"
+    },
+    {
+      "added_at": "2026-12-22 09:20:32",
+      "album": {
+        "name": "24h",
+        "url": "https://open.spotify.com/album/36NgDal7pscMttM70g4ipi"
+      },
+      "artists": [
+        {
+          "name": "Paul Blanco",
+          "url": "https://open.spotify.com/artist/2fiGm496AG7ePURQiSSJIw"
+        },
+        {
+          "name": "ri",
+          "url": "https://open.spotify.com/artist/34K2OHkOiP1KsshAqxf7lS"
+        }
+      ],
+      "duration_ms": 221000,
+      "name": "Sexy (feat. ri)",
+      "url": "https://open.spotify.com/track/4IJiTMJnH9YP2axFjBgAsK"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1859,26 +1879,6 @@
       "duration_ms": 150967,
       "name": "INSTAGRAM",
       "url": "https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe"
-    },
-    {
-      "added_at": "2026-12-22 09:20:32",
-      "album": {
-        "name": "24h",
-        "url": "https://open.spotify.com/album/36NgDal7pscMttM70g4ipi"
-      },
-      "artists": [
-        {
-          "name": "Paul Blanco",
-          "url": "https://open.spotify.com/artist/2fiGm496AG7ePURQiSSJIw"
-        },
-        {
-          "name": "ri",
-          "url": "https://open.spotify.com/artist/34K2OHkOiP1KsshAqxf7lS"
-        }
-      ],
-      "duration_ms": 221000,
-      "name": "Sexy (feat. ri)",
-      "url": "https://open.spotify.com/track/4IJiTMJnH9YP2axFjBgAsK"
     },
     {
       "added_at": "2026-12-22 09:20:32",
@@ -1979,26 +1979,26 @@
     {
       "added_at": "2026-12-22 09:20:32",
       "album": {
-        "name": "BUZZIN (Feat. Coogie, GRAY)",
-        "url": "https://open.spotify.com/album/2kutfq6QtMm6ZYyF6QktXd"
+        "name": "VISTA",
+        "url": "https://open.spotify.com/album/6jghSUiZlBVm7isqJfYqtG"
       },
       "artists": [
         {
-          "name": "B.I",
-          "url": "https://open.spotify.com/artist/0UntV1Bw2hk3fbRrm9eMP6"
+          "name": "John Park",
+          "url": "https://open.spotify.com/artist/4mbvd7ZJ2goftjy1L33LiB"
         },
         {
-          "name": "Coogie",
-          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+          "name": "Gaeko",
+          "url": "https://open.spotify.com/artist/0tkHE1pQ5ZCgQb8WZ0ba79"
         },
         {
-          "name": "GRAY",
-          "url": "https://open.spotify.com/artist/3kPEBSt7qgVoRZSbIXMr7W"
+          "name": "THAMA",
+          "url": "https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld"
         }
       ],
-      "duration_ms": 176371,
-      "name": "BUZZIN (Feat. Coogie, GRAY)",
-      "url": "https://open.spotify.com/track/2xaQzu6vkA5SUNrJUTFuJI"
+      "duration_ms": 239259,
+      "name": "VISTA (feat. gaeko, THAMA)",
+      "url": "https://open.spotify.com/track/7dBgD0N3hnFq8euHEryShz"
     }
   ],
   "unique_name": "TrenChill K-Hip Hop",

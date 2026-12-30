@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 63267,
+  "num_followers": 63281,
   "original_name": "This Is Nick Drake",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAAlD7r2jRIfl23T6/MGHTmI",
+  "snapshot_id": "azGmgAAAAACTFvqy+52SaIC+4ao5gqSs",
   "tracks": [
     {
       "added_at": null,
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/5c3GLXai8YOMid29ZEuR9y"
         }
       ],
-      "duration_ms": 207653,
-      "name": "Black Eyed Dog",
-      "url": "https://open.spotify.com/track/1ORNDo58BSH2uP0nNXJTT1"
+      "duration_ms": 151400,
+      "name": "Clothes Of Sand",
+      "url": "https://open.spotify.com/track/6YRcClEQPYq3yGOOgabbn3"
     },
     {
       "added_at": null,
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/5c3GLXai8YOMid29ZEuR9y"
         }
       ],
-      "duration_ms": 151400,
-      "name": "Clothes Of Sand",
-      "url": "https://open.spotify.com/track/6YRcClEQPYq3yGOOgabbn3"
+      "duration_ms": 207653,
+      "name": "Black Eyed Dog",
+      "url": "https://open.spotify.com/track/1ORNDo58BSH2uP0nNXJTT1"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,810 likes - 50 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,828 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,8 +46,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 36 | [GIVE IT ALL UP \(feat\. Tove Lo\)](https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:07 |
 | 37 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 |
 | 38 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
-| 39 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
-| 40 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 39 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 40 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
 | 41 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
 | 42 | [Violence of Summer \(Love's Taking Over\)](https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:22 |
 | 43 | [What Are the Chances?](https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Paper Gods](https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP) | 4:55 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 49 | [BLACK MOONLIGHT](https://open.spotify.com/track/4NaR2d7KJd0q9l73nf33yS) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE](https://open.spotify.com/album/0KisxbRkcWcpSLtjioptif) | 3:06 |
 | 50 | [WING](https://open.spotify.com/track/1ho6oMAuDoJ6r0mopG360r) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:19 |
 
-Snapshot ID: `azBVAAAAAADsu8HFhF8zVf5cm5AZsHGy`
+Snapshot ID: `azGmgAAAAAARYX0QVYuJzqek5LlBT2hA`

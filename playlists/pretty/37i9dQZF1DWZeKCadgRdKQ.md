@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZeKCadgRdKQ.md) - [plain]
 
 > Keep calm and focus with ambient electric guitar.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,029,798 likes - 265 songs - 10 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,030,544 likes - 265 songs - 10 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -274,4 +274,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZeKCadgRdKQ.md) - [plain]
 | 264 | [Near to Home](https://open.spotify.com/track/4qwon6fjE46SvSkjBR7zdN) | [Perseus](https://open.spotify.com/artist/4blTYEYufm69zg2U7ruiDm) | [Near to Home](https://open.spotify.com/album/3lGLsJOWkrZAYi22elnfJ0) | 2:27 |
 | 265 | [No Limits](https://open.spotify.com/track/4lrFgtRpnsM6g6UMvlBNWX) | [The Still Hour](https://open.spotify.com/artist/5R94UWYAFjIr63RarbNjoV) | [No Limits](https://open.spotify.com/album/1MApPz5oY2AnrZyw2z6dXG) | 2:13 |
 
-Snapshot ID: `AAAAAPCcQ44RzvnreCeH8sKQGqlFckpd`
+Snapshot ID: `AAAAANJ3zy8ljR2mrsJhTtAWz38NvoB9`

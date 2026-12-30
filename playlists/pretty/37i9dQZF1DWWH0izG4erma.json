@@ -1,12 +1,12 @@
 {
   "description": "Country music that rocks. Cover: Chris Stapleton",
-  "num_followers": 687179,
+  "num_followers": 687253,
   "original_name": "Country Rocks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL5lL4yLNRmuORBp74SVMnGhICDk",
+  "snapshot_id": "AAAAAH4GM8gCgmJeV9HYCDvYhr2krEvh",
   "tracks": [
     {
       "added_at": "2026-10-16 04:01:41",
@@ -1695,18 +1695,18 @@
     {
       "added_at": "2026-10-16 04:01:41",
       "album": {
-        "name": "Dirt Road When I Die - EP",
-        "url": "https://open.spotify.com/album/1pCDzPe1mHuVikUpLzXsCM"
+        "name": "From Me",
+        "url": "https://open.spotify.com/album/4xLZVz9xvzTqlfj3oFXgsZ"
       },
       "artists": [
         {
-          "name": "Dylan Marlowe",
-          "url": "https://open.spotify.com/artist/0ZZLr8EH3aNFzYpXtaTIax"
+          "name": "Pecos & the Rooftops",
+          "url": "https://open.spotify.com/artist/5KbiLoVLLIHM5vZ0RM9WMU"
         }
       ],
-      "duration_ms": 174280,
-      "name": "Dirt Road When I Die",
-      "url": "https://open.spotify.com/track/4s6FIcKkm95fsxCJEXZfBk"
+      "duration_ms": 170157,
+      "name": "Back in the Bottle",
+      "url": "https://open.spotify.com/track/2wcCdp73IiOnFlQxPnmIMF"
     }
   ],
   "unique_name": "Country Rocks",

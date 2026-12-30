@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 
 > Our editors' picks of the best <a href="spotify:genre:0JQ5DAqbMKFImHYGo3eTSg">Fresh Finds</a>  tracks around the world this year\. Cover: Stevie Bill
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,506 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,564 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 | 22 | [FAIR DINKUM](https://open.spotify.com/track/22je5kAHjwf98UwKbLUfh8) | [Sollyy](https://open.spotify.com/artist/3HokwUmCzY9bqzFrnOIVWf), [Breakfast Road](https://open.spotify.com/artist/444KERNPfWuFIVw7TxEev6), [Zion Garcia](https://open.spotify.com/artist/3CAMrIAp5DB3k5HS8lXowX), [Church](https://open.spotify.com/artist/0XNPcxBkBpkd4MIa8DWuYQ) | [FAIR DINKUM](https://open.spotify.com/album/4pyxnGUHJvDanfdvtgduqO) | 2:36 |
 | 23 | [As You Are](https://open.spotify.com/track/0tGhQm627q0UTFXCwkgrJg) | [KDAY](https://open.spotify.com/artist/1KKKcBrYzcNamS31OMPGFC) | [The Arrival](https://open.spotify.com/album/1sHYTZjj6zi02moVuuJkwl) | 3:31 |
 | 24 | [Autosmile](https://open.spotify.com/track/4fa9hbgHebwlnKIhH1uSDN) | [@](https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3) | [Autosmile](https://open.spotify.com/album/53a19c7TkUcgvZ1lnPLQCr) | 6:39 |
-| 25 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Ahmya](https://open.spotify.com/artist/5W3BgWdl8Glvaf5xmVLtyh) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
+| 25 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Ahmya](https://open.spotify.com/artist/7uhhz6hbxdJlbHIbmqvAAT) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
 | 26 | [París \(Junto a Ti\)](https://open.spotify.com/track/2Yl99fhgZMxtRuAauSDZuS) | [Sofish](https://open.spotify.com/artist/2RDGc14pPXYlnN55kzJYeB) | [FEMME ILLUSTRÉE](https://open.spotify.com/album/091PkcGyMZboUIuVl8w8qW) | 2:36 |
 | 27 | [Gimme my gun \- Single version](https://open.spotify.com/track/1c33sjmn4KY8e2X8lvPNpu) | [Standing On The Corner](https://open.spotify.com/artist/5yD3wA48IGUoCVboe0LdHx) | [Gimme my gun](https://open.spotify.com/album/5vfvHFxKCgsXn5JAfwyZCF) | 3:39 |
 | 28 | [TIME](https://open.spotify.com/track/0yGXheydoHP4EKZpfAs9zk) | [Sofia D'Angelo](https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5) | [TIME](https://open.spotify.com/album/0Z6GDq6vic09cDKt4LVoKR) | 3:15 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 | 99 | [LASTDAYS](https://open.spotify.com/track/7qeSBpGkbrcCCYJUNdQ4yQ) | [maja matusiak](https://open.spotify.com/artist/6wr9tdybLl2G2w164luQxS) | [LASTDAYS](https://open.spotify.com/album/5ZFiU6VVfb3knfFvIBTLZX) | 2:57 |
 | 100 | [My Forever](https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO) | [Sal Ly](https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ) | [My Forever](https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6) | 4:09 |
 
-Snapshot ID: `AAAAAAybNiqRturnyePWASXc/7Ph28NY`
+Snapshot ID: `AAAAAB4urQ11S96lWFu+dpMdLkLwu5N3`

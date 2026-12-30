@@ -1,12 +1,12 @@
 {
   "description": "Relaxing music with soft nature sounds for meditation, sleep or to just enjoy. ",
-  "num_followers": 229247,
+  "num_followers": 229573,
   "original_name": "Calming Nature Music",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ/jJj9Ehmb7JwSI1tnCXLoZychW",
+  "snapshot_id": "AAAAADrfc8BcQSkfDrbCyBecPtP+e7RR",
   "tracks": [
     {
       "added_at": "2026-12-07 18:02:00",
@@ -411,18 +411,18 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Veil of Sylva",
-        "url": "https://open.spotify.com/album/2pvacHIi2kDaYoIxREZo79"
+        "name": "Morning Spring",
+        "url": "https://open.spotify.com/album/4x0WU6pozeMkcND1zJlifI"
       },
       "artists": [
         {
-          "name": "Far North",
-          "url": "https://open.spotify.com/artist/5PsHx1QHRwGpw7tIvFVI9P"
+          "name": "Solfjord",
+          "url": "https://open.spotify.com/artist/01Lia3RrLFYftxXx5DgHG0"
         }
       ],
-      "duration_ms": 142000,
-      "name": "Veil of Sylva",
-      "url": "https://open.spotify.com/track/0deuii5DgfxodJswCQicZb"
+      "duration_ms": 150000,
+      "name": "Morning Spring",
+      "url": "https://open.spotify.com/track/2z8607a6qDX2eUFsjI4LM4"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -443,18 +443,18 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Morning Spring",
-        "url": "https://open.spotify.com/album/4x0WU6pozeMkcND1zJlifI"
+        "name": "Veil of Sylva",
+        "url": "https://open.spotify.com/album/2pvacHIi2kDaYoIxREZo79"
       },
       "artists": [
         {
-          "name": "Solfjord",
-          "url": "https://open.spotify.com/artist/01Lia3RrLFYftxXx5DgHG0"
+          "name": "Far North",
+          "url": "https://open.spotify.com/artist/5PsHx1QHRwGpw7tIvFVI9P"
         }
       ],
-      "duration_ms": 150000,
-      "name": "Morning Spring",
-      "url": "https://open.spotify.com/track/2z8607a6qDX2eUFsjI4LM4"
+      "duration_ms": 142000,
+      "name": "Veil of Sylva",
+      "url": "https://open.spotify.com/track/0deuii5DgfxodJswCQicZb"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Morning Birds",
-        "url": "https://open.spotify.com/album/1sxlE0lCbIN8n7ssEcgvZV"
-      },
-      "artists": [
-        {
-          "name": "\u00d8rlund",
-          "url": "https://open.spotify.com/artist/04GfF0rgqx1W3w7yaKsE6y"
-        }
-      ],
-      "duration_ms": 168889,
-      "name": "Morning Birds",
-      "url": "https://open.spotify.com/track/4MBvcwYaIfUY3Hf662LtzG"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Temple of Wisdom",
         "url": "https://open.spotify.com/album/77K6oTNgMz5Q6LOfF7Lysx"
       },
@@ -727,22 +711,6 @@
       "duration_ms": 182500,
       "name": "Temple of Wisdom",
       "url": "https://open.spotify.com/track/422zAkZWnFYsYBKBEz4ETV"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
-        "name": "Floe",
-        "url": "https://open.spotify.com/album/7KeNkCZ64bAfBaRXgUa0IU"
-      },
-      "artists": [
-        {
-          "name": "Inner Purpose",
-          "url": "https://open.spotify.com/artist/5Oy46V4li9PKCzp6bBxxd7"
-        }
-      ],
-      "duration_ms": 160077,
-      "name": "Floe",
-      "url": "https://open.spotify.com/track/2mdsmyXRZGdzogMfDmTnf4"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -763,6 +731,22 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
+        "name": "Morning Birds",
+        "url": "https://open.spotify.com/album/1sxlE0lCbIN8n7ssEcgvZV"
+      },
+      "artists": [
+        {
+          "name": "\u00d8rlund",
+          "url": "https://open.spotify.com/artist/04GfF0rgqx1W3w7yaKsE6y"
+        }
+      ],
+      "duration_ms": 168889,
+      "name": "Morning Birds",
+      "url": "https://open.spotify.com/track/4MBvcwYaIfUY3Hf662LtzG"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
         "name": "Forest Harmonies",
         "url": "https://open.spotify.com/album/6obYCVTwZFsqvyxtNUqSy0"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 190336,
       "name": "Forest Harmonies",
       "url": "https://open.spotify.com/track/5EGbkycj0Lblt69clO8vTM"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Floe",
+        "url": "https://open.spotify.com/album/7KeNkCZ64bAfBaRXgUa0IU"
+      },
+      "artists": [
+        {
+          "name": "Inner Purpose",
+          "url": "https://open.spotify.com/artist/5Oy46V4li9PKCzp6bBxxd7"
+        }
+      ],
+      "duration_ms": 160077,
+      "name": "Floe",
+      "url": "https://open.spotify.com/track/2mdsmyXRZGdzogMfDmTnf4"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Sun Warmed",
-        "url": "https://open.spotify.com/album/2YcsfJ8pux4NLSJQla2pha"
-      },
-      "artists": [
-        {
-          "name": "Collected Dreams",
-          "url": "https://open.spotify.com/artist/663shNr1wUnWbD1TQ5v8Sx"
-        }
-      ],
-      "duration_ms": 170100,
-      "name": "Sun Warmed",
-      "url": "https://open.spotify.com/track/6wvxwPHGB3cUOZbjc7IZFH"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Echoes Amass",
         "url": "https://open.spotify.com/album/6G8XGEcxhunLWlY2hiJnET"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 161538,
       "name": "Echoes Amass",
       "url": "https://open.spotify.com/track/6dgWBAnWRwD6Qi6vQAsVuL"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Sun Warmed",
+        "url": "https://open.spotify.com/album/2YcsfJ8pux4NLSJQla2pha"
+      },
+      "artists": [
+        {
+          "name": "Collected Dreams",
+          "url": "https://open.spotify.com/artist/663shNr1wUnWbD1TQ5v8Sx"
+        }
+      ],
+      "duration_ms": 170100,
+      "name": "Sun Warmed",
+      "url": "https://open.spotify.com/track/6wvxwPHGB3cUOZbjc7IZFH"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1067,22 +1067,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Held in the Jungle's Sleep",
-        "url": "https://open.spotify.com/album/5YqsYVMj3qJD8rCTEwhVR1"
-      },
-      "artists": [
-        {
-          "name": "Aura Veil",
-          "url": "https://open.spotify.com/artist/0N1zbTaCXUJXZBmAiILWl6"
-        }
-      ],
-      "duration_ms": 164999,
-      "name": "Held in the Jungle's Sleep",
-      "url": "https://open.spotify.com/track/08DivxvdYawXBq4C63a2VI"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Quietness",
         "url": "https://open.spotify.com/album/4y60HWhCkoGRfZXs143fYy"
       },
@@ -1095,6 +1079,22 @@
       "duration_ms": 185399,
       "name": "Passing Landscapes",
       "url": "https://open.spotify.com/track/3rR1OWiX1rRf0iBmYNP5iX"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Held in the Jungle's Sleep",
+        "url": "https://open.spotify.com/album/5YqsYVMj3qJD8rCTEwhVR1"
+      },
+      "artists": [
+        {
+          "name": "Aura Veil",
+          "url": "https://open.spotify.com/artist/0N1zbTaCXUJXZBmAiILWl6"
+        }
+      ],
+      "duration_ms": 164999,
+      "name": "Held in the Jungle's Sleep",
+      "url": "https://open.spotify.com/track/08DivxvdYawXBq4C63a2VI"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1243,6 +1243,22 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
+        "name": "Silver Linen Note",
+        "url": "https://open.spotify.com/album/4dqvUtMRYaUvocHdEPz8ca"
+      },
+      "artists": [
+        {
+          "name": "Classy Moon",
+          "url": "https://open.spotify.com/artist/18XF0GkyaRiReG48B4UGJI"
+        }
+      ],
+      "duration_ms": 194782,
+      "name": "Fading Petals",
+      "url": "https://open.spotify.com/track/3IJKGZ3iz4kdBcUru29Ucw"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
         "name": "Eden's Twilight",
         "url": "https://open.spotify.com/album/644DxTa0f7DUPilf8u2wRQ"
       },
@@ -1271,22 +1287,6 @@
       "duration_ms": 147200,
       "name": "Thoughts Outside My Window",
       "url": "https://open.spotify.com/track/0nM5PzquYJRtbWEwnc0q2t"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
-        "name": "Silver Linen Note",
-        "url": "https://open.spotify.com/album/4dqvUtMRYaUvocHdEPz8ca"
-      },
-      "artists": [
-        {
-          "name": "Classy Moon",
-          "url": "https://open.spotify.com/artist/18XF0GkyaRiReG48B4UGJI"
-        }
-      ],
-      "duration_ms": 194782,
-      "name": "Fading Petals",
-      "url": "https://open.spotify.com/track/3IJKGZ3iz4kdBcUru29Ucw"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1339,22 +1339,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Contemplation",
-        "url": "https://open.spotify.com/album/1xwUmPFLJZ2VTD41BFm459"
-      },
-      "artists": [
-        {
-          "name": "Are Morica",
-          "url": "https://open.spotify.com/artist/4c9U2okyrbpYWuXm9u5PXg"
-        }
-      ],
-      "duration_ms": 160800,
-      "name": "Contemplation",
-      "url": "https://open.spotify.com/track/1M4RzQJfVDzWNfUV0VopiF"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Sunsetting",
         "url": "https://open.spotify.com/album/3a1PQuzVvnrHnRRGCwVcuy"
       },
@@ -1367,6 +1351,22 @@
       "duration_ms": 164549,
       "name": "Sunsetting",
       "url": "https://open.spotify.com/track/04vrvXLHpkdb1D99CAhNf6"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Contemplation",
+        "url": "https://open.spotify.com/album/1xwUmPFLJZ2VTD41BFm459"
+      },
+      "artists": [
+        {
+          "name": "Are Morica",
+          "url": "https://open.spotify.com/artist/4c9U2okyrbpYWuXm9u5PXg"
+        }
+      ],
+      "duration_ms": 160800,
+      "name": "Contemplation",
+      "url": "https://open.spotify.com/track/1M4RzQJfVDzWNfUV0VopiF"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Mystic Nature",
-        "url": "https://open.spotify.com/album/0usPS2WBOfWdn02mP1VAQP"
-      },
-      "artists": [
-        {
-          "name": "Dawe Natauk",
-          "url": "https://open.spotify.com/artist/00NPHtzaWdG0VAOQjPi0ou"
-        }
-      ],
-      "duration_ms": 202789,
-      "name": "Mystic Nature",
-      "url": "https://open.spotify.com/track/1YBIHgT1xJHKStUYLhCeag"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Blue Spruce",
         "url": "https://open.spotify.com/album/2yQbp9WEyvRS2YUGfEAvNY"
       },
@@ -1415,6 +1399,22 @@
       "duration_ms": 187472,
       "name": "Blue Spruce",
       "url": "https://open.spotify.com/track/64pSoTFsckMZnV691Ya4wJ"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Mystic Nature",
+        "url": "https://open.spotify.com/album/0usPS2WBOfWdn02mP1VAQP"
+      },
+      "artists": [
+        {
+          "name": "Dawe Natauk",
+          "url": "https://open.spotify.com/artist/00NPHtzaWdG0VAOQjPi0ou"
+        }
+      ],
+      "duration_ms": 202789,
+      "name": "Mystic Nature",
+      "url": "https://open.spotify.com/track/1YBIHgT1xJHKStUYLhCeag"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Forest Spirit",
-        "url": "https://open.spotify.com/album/64vyJvHWV9plaEJVxim8pH"
-      },
-      "artists": [
-        {
-          "name": "The Aural Healer",
-          "url": "https://open.spotify.com/artist/5aS55avvX9UAYN3LVTRwyr"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Forest Spirit",
-      "url": "https://open.spotify.com/track/5QOdsZG6wlMBNnAMvmJ1IU"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "surfaces",
         "url": "https://open.spotify.com/album/11wR9RSmuKkz5tWY4iUnZL"
       },
@@ -1575,6 +1559,22 @@
       "duration_ms": 130285,
       "name": "surfaces",
       "url": "https://open.spotify.com/track/31kWLkOYI74S9vAua9Ufh8"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Forest Spirit",
+        "url": "https://open.spotify.com/album/64vyJvHWV9plaEJVxim8pH"
+      },
+      "artists": [
+        {
+          "name": "The Aural Healer",
+          "url": "https://open.spotify.com/artist/5aS55avvX9UAYN3LVTRwyr"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Forest Spirit",
+      "url": "https://open.spotify.com/track/5QOdsZG6wlMBNnAMvmJ1IU"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1611,22 +1611,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Live from Nature",
-        "url": "https://open.spotify.com/album/7LZsm151E7Nj3W74AIsw9p"
-      },
-      "artists": [
-        {
-          "name": "Center of Attention",
-          "url": "https://open.spotify.com/artist/4xp0qN8C2Og0QbD3GxxfCs"
-        }
-      ],
-      "duration_ms": 133428,
-      "name": "The Breathing Woods",
-      "url": "https://open.spotify.com/track/72xNutGVljPsyIjn0GiODR"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "Glass Canopy",
         "url": "https://open.spotify.com/album/4kLnbqTJu0kWPK9RJv4dLj"
       },
@@ -1643,18 +1627,18 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Stargazing at Dawn",
-        "url": "https://open.spotify.com/album/22WWcPFrv829QyTjjHU0aY"
+        "name": "Live from Nature",
+        "url": "https://open.spotify.com/album/7LZsm151E7Nj3W74AIsw9p"
       },
       "artists": [
         {
-          "name": "Sorth",
-          "url": "https://open.spotify.com/artist/5r7HLWLaJMF1MsqUVWveyG"
+          "name": "Center of Attention",
+          "url": "https://open.spotify.com/artist/4xp0qN8C2Og0QbD3GxxfCs"
         }
       ],
-      "duration_ms": 160000,
-      "name": "Stargazing at Dawn",
-      "url": "https://open.spotify.com/track/51WFbZpYir2eZGtXXrJDSY"
+      "duration_ms": 133428,
+      "name": "The Breathing Woods",
+      "url": "https://open.spotify.com/track/72xNutGVljPsyIjn0GiODR"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1671,6 +1655,22 @@
       "duration_ms": 144137,
       "name": "softly softly",
       "url": "https://open.spotify.com/track/6QHbTSoQOh8VRwt56OWuNK"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Stargazing at Dawn",
+        "url": "https://open.spotify.com/album/22WWcPFrv829QyTjjHU0aY"
+      },
+      "artists": [
+        {
+          "name": "Sorth",
+          "url": "https://open.spotify.com/artist/5r7HLWLaJMF1MsqUVWveyG"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Stargazing at Dawn",
+      "url": "https://open.spotify.com/track/51WFbZpYir2eZGtXXrJDSY"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1719,38 +1719,6 @@
       "duration_ms": 173000,
       "name": "Life on Earth",
       "url": "https://open.spotify.com/track/1D7zlFA2wwlx9uKmhK9bGJ"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
-        "name": "Lyricon",
-        "url": "https://open.spotify.com/album/38HetolTHRgUmozgeyGgb1"
-      },
-      "artists": [
-        {
-          "name": "Gleework",
-          "url": "https://open.spotify.com/artist/7mpVI32uln65a45ny7L1Pc"
-        }
-      ],
-      "duration_ms": 192075,
-      "name": "Lyricon",
-      "url": "https://open.spotify.com/track/58bpuOIVh1z048wxmryOv1"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
-        "name": "Drift",
-        "url": "https://open.spotify.com/album/4ZqueC3T3NXWi1k0Ci2ax0"
-      },
-      "artists": [
-        {
-          "name": "Soulstr\u00f6m",
-          "url": "https://open.spotify.com/artist/2H7U5wNVjayzK341jIHaM6"
-        }
-      ],
-      "duration_ms": 200347,
-      "name": "Drift",
-      "url": "https://open.spotify.com/track/6g6auewdiUaGKvGa8pKoQu"
     },
     {
       "added_at": "2026-12-07 18:02:00",
@@ -1819,6 +1787,38 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
+        "name": "Drift",
+        "url": "https://open.spotify.com/album/4ZqueC3T3NXWi1k0Ci2ax0"
+      },
+      "artists": [
+        {
+          "name": "Soulstr\u00f6m",
+          "url": "https://open.spotify.com/artist/2H7U5wNVjayzK341jIHaM6"
+        }
+      ],
+      "duration_ms": 200347,
+      "name": "Drift",
+      "url": "https://open.spotify.com/track/6g6auewdiUaGKvGa8pKoQu"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Lyricon",
+        "url": "https://open.spotify.com/album/38HetolTHRgUmozgeyGgb1"
+      },
+      "artists": [
+        {
+          "name": "Gleework",
+          "url": "https://open.spotify.com/artist/7mpVI32uln65a45ny7L1Pc"
+        }
+      ],
+      "duration_ms": 192075,
+      "name": "Lyricon",
+      "url": "https://open.spotify.com/track/58bpuOIVh1z048wxmryOv1"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
         "name": "Soulbound",
         "url": "https://open.spotify.com/album/3R0mMCObv6Ou93GFSv0BHZ"
       },
@@ -1867,22 +1867,6 @@
     {
       "added_at": "2026-12-07 18:02:00",
       "album": {
-        "name": "Blue Hour",
-        "url": "https://open.spotify.com/album/3XS37goKOizx2EzOLi6567"
-      },
-      "artists": [
-        {
-          "name": "Luca Kerr",
-          "url": "https://open.spotify.com/artist/2jhFEyMpycPOddBCSQYjap"
-        }
-      ],
-      "duration_ms": 132466,
-      "name": "Blue Hour",
-      "url": "https://open.spotify.com/track/4KBuYJzWLsUfWLyukShOab"
-    },
-    {
-      "added_at": "2026-12-07 18:02:00",
-      "album": {
         "name": "A Shared Pulse",
         "url": "https://open.spotify.com/album/3zRf7QZeQV2QWFb7kUZP6F"
       },
@@ -1903,6 +1887,22 @@
       "duration_ms": 145624,
       "name": "Forest Morning",
       "url": "https://open.spotify.com/track/15fQ0VWN2bXSJFUWgSyeUz"
+    },
+    {
+      "added_at": "2026-12-07 18:02:00",
+      "album": {
+        "name": "Blue Hour",
+        "url": "https://open.spotify.com/album/3XS37goKOizx2EzOLi6567"
+      },
+      "artists": [
+        {
+          "name": "Luca Kerr",
+          "url": "https://open.spotify.com/artist/2jhFEyMpycPOddBCSQYjap"
+        }
+      ],
+      "duration_ms": 132466,
+      "name": "Blue Hour",
+      "url": "https://open.spotify.com/track/4KBuYJzWLsUfWLyukShOab"
     },
     {
       "added_at": "2026-12-07 18:02:00",

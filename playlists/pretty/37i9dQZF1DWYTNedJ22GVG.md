@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYTNedJ22GVG.md) - [plain]
 
 > Tinsel! Lights! Yelling! These family\-friendly Christmas songs will get the party started.
 
-[Spotify](https://open.spotify.com/user/spotify) - 217,328 likes - 82 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 217,488 likes - 82 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,4 +91,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYTNedJ22GVG.md) - [plain]
 | 81 | [Merry Christmas Baby](https://open.spotify.com/track/1BTB6sWAbvXjdDzauL2Ndh) | [Hanson](https://open.spotify.com/artist/0SdiiPkr02EUdekHZJkt58) | [MmmBop : The Collection](https://open.spotify.com/album/0IaT8AWtzOSAzWB1KXoTD8) | 3:12 |
 | 82 | [Little Drummer Boy](https://open.spotify.com/track/0eiFwEYsRxsNzPBHLwAMaJ) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53) | [PTXmas \(Deluxe Edition\)](https://open.spotify.com/album/3eJ3HI0rEodDcOF3NpbHXH) | 4:15 |
 
-Snapshot ID: `AAAAAOLNc4zHEJTUVtdGahgKHDKmygu+`
+Snapshot ID: `AAAAAIhcazY5lDSMFg2rhxxnxTQbUQw9`

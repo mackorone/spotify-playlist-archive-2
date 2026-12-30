@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9j444F9NCBa.md) - [plain]
 
 > Soft instrumental piano covers of hit songs to relax and unwind.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,321,659 likes - 140 songs - 6 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,321,833 likes - 140 songs - 6 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -149,4 +149,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9j444F9NCBa.md) - [plain]
 | 139 | [Soda Pop](https://open.spotify.com/track/4Byaf0NF3quI8QAQYwzuCL) | [Dawn Huntley](https://open.spotify.com/artist/6uyCGuIi7ItiVD9zVFaa4s) | [Soda Pop](https://open.spotify.com/album/09fSR7YkR0XoSW4JBtxgkB) | 2:36 |
 | 140 | [Apologize](https://open.spotify.com/track/51q9sjxT1PNjgRTPWBRuha) | [Samuel Kahn](https://open.spotify.com/artist/2kgaihMoGZ9AeL17aug2Fb) | [Apologize](https://open.spotify.com/album/7bYf0q4qmq29ylK2wIWFkc) | 3:43 |
 
-Snapshot ID: `AAAAAFqssiqUWyF+Eb86bIDjICHNLkZx`
+Snapshot ID: `AAAAAB7c/m69Kls/1TjeyG/4RR8Dzutx`

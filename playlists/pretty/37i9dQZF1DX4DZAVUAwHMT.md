@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 
 > The UK's biggest rock playlist\. Cover: Gallows
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,448,409 likes - 80 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,448,307 likes - 80 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 | 79 | [Dying To Stay](https://open.spotify.com/track/6g4MSDNFmPCOBuhKNfMi4x) | [Mouth Culture](https://open.spotify.com/artist/4Fc4GqcYwYnTePiW3nggrd) | [Dying To Stay](https://open.spotify.com/album/5hJuzRvH2exRfDnA3a5Qds) | 4:30 |
 | 80 | [Poor Advice](https://open.spotify.com/track/2TyulpJQppDMPYgUd9F8PO) | [Basht.](https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE) | [Poor Advice](https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB) | 3:34 |
 
-Snapshot ID: `AAAAAEWTYzGH45/w27c2LDECLB8ivDcP`
+Snapshot ID: `AAAAAETrayCbfgx85+cLlhNZLBRFed/V`

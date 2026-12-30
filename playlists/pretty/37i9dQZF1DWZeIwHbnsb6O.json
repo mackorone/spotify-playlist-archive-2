@@ -1,12 +1,12 @@
 {
   "description": "Recuerda la d\u00e9cada de los acampanados, patillas y cuellos picudos. Juan Gabriel en portada.",
-  "num_followers": 362900,
+  "num_followers": 362940,
   "original_name": "Los 70 M\u00e9xico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAkOF7k3tMdMJy7TalWz3nNN5GJO",
+  "snapshot_id": "AAAAAPpN1KJPRKbOWTaXFU/F41edfXfM",
   "tracks": [
     {
       "added_at": "2019-09-04 23:38:38",
@@ -571,22 +571,6 @@
     {
       "added_at": "2019-09-04 23:38:38",
       "album": {
-        "name": "Que Alegre Va Mar\u00eda",
-        "url": "https://open.spotify.com/album/5TD73XKSMfhNHWIBPCE4zN"
-      },
-      "artists": [
-        {
-          "name": "Imelda Miller",
-          "url": "https://open.spotify.com/artist/2oVaeCKi0RspvgUjWxil4J"
-        }
-      ],
-      "duration_ms": 292506,
-      "name": "Que Alegre Va Mar\u00eda",
-      "url": "https://open.spotify.com/track/23c3BqMJumqqXFTjmVoMeF"
-    },
-    {
-      "added_at": "2019-09-04 23:38:38",
-      "album": {
         "name": "Imprescindibles",
         "url": "https://open.spotify.com/album/34FPXkANKuTO0ZixD9fqrm"
       },
@@ -599,6 +583,22 @@
       "duration_ms": 144933,
       "name": "De Vez En Vez",
       "url": "https://open.spotify.com/track/49crz2PzxM5sy8aFeVIWDM"
+    },
+    {
+      "added_at": "2019-09-04 23:38:38",
+      "album": {
+        "name": "Que Alegre Va Mar\u00eda",
+        "url": "https://open.spotify.com/album/5TD73XKSMfhNHWIBPCE4zN"
+      },
+      "artists": [
+        {
+          "name": "Imelda Miller",
+          "url": "https://open.spotify.com/artist/2oVaeCKi0RspvgUjWxil4J"
+        }
+      ],
+      "duration_ms": 292506,
+      "name": "Que Alegre Va Mar\u00eda",
+      "url": "https://open.spotify.com/track/23c3BqMJumqqXFTjmVoMeF"
     },
     {
       "added_at": "2019-09-04 23:38:38",

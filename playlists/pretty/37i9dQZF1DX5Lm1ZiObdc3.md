@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Lm1ZiObdc3.md) - [plain]
 
 > Classical tunes to make you feel good.
 
-[Spotify](https://open.spotify.com/user/spotify) - 284,050 likes - 117 songs - 8 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 284,114 likes - 117 songs - 8 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -126,4 +126,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Lm1ZiObdc3.md) - [plain]
 | 116 | [Pièces de clavecin, Troisième Suite: I\. Le Coucou](https://open.spotify.com/track/0w6emNz3YMox5C8weh33k0) | [Louis\-Claude Daquin](https://open.spotify.com/artist/35eG5pVUcUcmYLmWBlNTpN), [Tiffany Poon](https://open.spotify.com/artist/6GoYLHh7cVvUyGjXbFKlDS) | [Daquin: Pièces de clavecin, Troisième Suite: I\. Le Coucou](https://open.spotify.com/album/0d4aHxU8kwQcalq2r7rEUD) | 1:49 |
 | 117 | [Julie\-O](https://open.spotify.com/track/36JkWJ7xUPQXqGUOcnL05o) | [Mark Summer](https://open.spotify.com/artist/4dFOqKphNlCG3nR7J6WYx4), [Sharon Grigoryan](https://open.spotify.com/artist/1V7VCZHLtMbbG4CGitP9nq), [Slava Grigoryan](https://open.spotify.com/artist/77wkuxKkegWzlyPxnX2dtG) | [Julie\-O](https://open.spotify.com/album/1YyVWc7cAsrxh57bw6mbOi) | 4:43 |
 
-Snapshot ID: `AAAAAG9nlHrXWFg+QmyUH/MZXZmBTh4n`
+Snapshot ID: `AAAAAAhV3X9duHbUmaWzXMu59lmyzr7+`

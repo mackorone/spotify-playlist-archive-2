@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Feid, Alvaro Diaz
 
-[Spotify](https://open.spotify.com/user/spotify) - 822,143 likes - 62 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 822,024 likes - 62 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 18 | [Solução \- Ao Vivo](https://open.spotify.com/track/5BqkppdADXBCgOx8OsbnHs) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento em Brasília Vol\. 2 \(Ao Vivo\)](https://open.spotify.com/album/3SAqWv4ugmAemxbnFemoXz) | 2:44 |
 | 19 | [Eu Ligo Pra Você \- Ao Vivo](https://open.spotify.com/track/0OkOY7dBu8x1Eh5BNVcG1A) | [Zé Neto & Cristiano](https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs) | [15 Anos \(Ao Vivo Em Brasília\)](https://open.spotify.com/album/23BwGFcxhq10gQeC4K1Jh9) | 2:53 |
 | 20 | [MÍA MÍA](https://open.spotify.com/track/1y9neLNVtmlNH2AArBwSks) | [Marca MP](https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa) | [ARCHIVOS](https://open.spotify.com/album/7Afx0fBg25YENAGXAIPHPB) | 3:30 |
-| 21 | [Estoy Loca \- Lewis OfMan Remix](https://open.spotify.com/track/0LQh1RFBZ7nky0XHfQ8nHR) | [MissLupe](https://open.spotify.com/artist/4PRzyAvNqlYKSMhsKl2e0j), [Lewis OfMan](https://open.spotify.com/artist/1hkRfKGoJisJDbo6eSf1pg) | [Estoy Loca \(Lewis OfMan Remix\)](https://open.spotify.com/album/2qrnaNOKTCsERHyIpu3vj5) | 5:03 |
+| 21 | [Estoy Loca \- Remix](https://open.spotify.com/track/0LQh1RFBZ7nky0XHfQ8nHR) | [MissLupe](https://open.spotify.com/artist/4PRzyAvNqlYKSMhsKl2e0j), [Lewis OfMan](https://open.spotify.com/artist/1hkRfKGoJisJDbo6eSf1pg) | [Estoy Loca \(Remix\)](https://open.spotify.com/album/2qrnaNOKTCsERHyIpu3vj5) | 5:03 |
 | 22 | [FUERA DEL MARCO "B"](https://open.spotify.com/track/5LeLjppzjzGLyoXUPRGoWQ) | [Juseph](https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0) | [LA GALERÍA](https://open.spotify.com/album/2gmiGlq4IrMhyyRqDPts14) | 2:32 |
 | 23 | [Mi Soledad](https://open.spotify.com/track/1L3cJtAP6Tka62eEofQxVb) | [Valen](https://open.spotify.com/artist/4OpKA1Qx8VYnSmrhKQ4zJz), [Valentino Merlo](https://open.spotify.com/artist/55ru5B05MMBunM1tvH7Di6) | [Mi Soledad](https://open.spotify.com/album/56HvWMfnQs3f3EHLfZdNI5) | 2:31 |
 | 24 | [Mamá Tu Loco](https://open.spotify.com/track/47n2oozRxAzi1vByHgxHMG) | [Julianno Sosa](https://open.spotify.com/artist/4IC2X34tZmHG3VfTbpzvwL), [Benjaki](https://open.spotify.com/artist/1Gx4WkTOlNiI8GEY2n5FVW) | [Mamá Tu Loco](https://open.spotify.com/album/4bm799XDwbTMdoHCkKXbiu) | 3:09 |
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 61 | [Y Si Vuelves](https://open.spotify.com/track/3tqAl4dwpQaLXWavs9rNvC) | [Johan Sanabria](https://open.spotify.com/artist/1K3jKSzJRcwgOMJBgMxqdn) | [Y Si Vuelves](https://open.spotify.com/album/4LFMA5QM4a7tO6Ta1GfNLJ) | 2:21 |
 | 62 | [kanelita kafÉ](https://open.spotify.com/track/3lEvFHncX7F3cK5I1cK79T) | [MAKKENZIE](https://open.spotify.com/artist/0IseeeAVefGRffCnAkMYPH) | [ENERGIA del SUNSET](https://open.spotify.com/album/4BI2wCkIvoA10JlnuYwezc) | 2:41 |
 
-Snapshot ID: `AAAAAFVCyLHYxzdSB888sSbqo037u9Uz`
+Snapshot ID: `AAAAAPZ8W0CsdmKHJlZOFbyY0vn5h0Mp`

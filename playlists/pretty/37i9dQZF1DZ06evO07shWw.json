@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 9395,
+  "num_followers": 9397,
   "original_name": "This Is Ingrid Andress",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAAudWQZgEfUh9zq35aF3k9z",
+  "snapshot_id": "azGmgAAAAABP4EDyeO1Rf/jej8+fE/d2",
   "tracks": [
     {
       "added_at": null,
@@ -582,11 +582,15 @@
         {
           "name": "Ingrid Andress",
           "url": "https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii"
+        },
+        {
+          "name": "JP Saxe",
+          "url": "https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe"
         }
       ],
-      "duration_ms": 258827,
-      "name": "Wish You Would",
-      "url": "https://open.spotify.com/track/7lYLGVuVHQBfuaElYAqPpD"
+      "duration_ms": 206760,
+      "name": "Runnin (with JP Saxe)",
+      "url": "https://open.spotify.com/track/2SaQRVlA0qJNvV8CQxX7AX"
     },
     {
       "added_at": null,
@@ -650,15 +654,11 @@
         {
           "name": "Ingrid Andress",
           "url": "https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii"
-        },
-        {
-          "name": "JP Saxe",
-          "url": "https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe"
         }
       ],
-      "duration_ms": 206760,
-      "name": "Runnin (with JP Saxe)",
-      "url": "https://open.spotify.com/track/2SaQRVlA0qJNvV8CQxX7AX"
+      "duration_ms": 258827,
+      "name": "Wish You Would",
+      "url": "https://open.spotify.com/track/7lYLGVuVHQBfuaElYAqPpD"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "when you decide societal constructs just aren\u2019t the vibe anymore. \n",
-  "num_followers": 1000148,
+  "num_followers": 1000090,
   "original_name": "wanderlust",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAmrp6yjahP4nE6BNz9KqBbX/SGh",
+  "snapshot_id": "AAAAAELsArbb/fDJ3mBmCKWhbQcDZC+5",
   "tracks": [
     {
       "added_at": "2025-01-10 05:00:40",
@@ -1471,22 +1471,6 @@
     {
       "added_at": "2025-01-10 05:00:40",
       "album": {
-        "name": "Country",
-        "url": "https://open.spotify.com/album/6DUyohk95eun9LArJtHyF7"
-      },
-      "artists": [
-        {
-          "name": "Medium Build",
-          "url": "https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn"
-        }
-      ],
-      "duration_ms": 204276,
-      "name": "Cutting Thru The Country",
-      "url": "https://open.spotify.com/track/01g05Ii7fj7F8V1UlYFf1q"
-    },
-    {
-      "added_at": "2025-01-10 05:00:40",
-      "album": {
         "name": "Stranger",
         "url": "https://open.spotify.com/album/4bJsDQSbvSYfjku0kz83oF"
       },
@@ -1499,6 +1483,22 @@
       "duration_ms": 234288,
       "name": "Stranger",
       "url": "https://open.spotify.com/track/1xn1htwSeRr3HhOlYToFEx"
+    },
+    {
+      "added_at": "2025-01-10 05:00:40",
+      "album": {
+        "name": "Country",
+        "url": "https://open.spotify.com/album/6DUyohk95eun9LArJtHyF7"
+      },
+      "artists": [
+        {
+          "name": "Medium Build",
+          "url": "https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn"
+        }
+      ],
+      "duration_ms": 204276,
+      "name": "Cutting Thru The Country",
+      "url": "https://open.spotify.com/track/01g05Ii7fj7F8V1UlYFf1q"
     },
     {
       "added_at": "2025-01-10 05:00:40",

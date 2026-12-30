@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,833 songs - 15 day 22 hr 33 min
+6,837 songs - 15 day 22 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -539,7 +539,7 @@
 | [Balloon](https://open.spotify.com/track/2nqaiaUUonSNcuNlcpSUsu) | [Hang Ten](https://open.spotify.com/artist/7LxAasrYADIsYsRyyzSN7i) | [Balloon](https://open.spotify.com/album/32zNKWHt0ew1Hw26DfMJVy) | 3:26 | 2022-07-19 | 2022-08-05 |
 | [BAND4BAND \(feat\. Lil Baby\)](https://open.spotify.com/track/7iabz12vAuVQYyekFIWJxD) | [Central Cee](https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [BAND4BAND \(feat\. Lil Baby\)](https://open.spotify.com/album/4AzPr5SUpNF553eC1d3aRy) | 2:20 | 2024-07-18 | 2025-02-09 |
 | [Bang Bang](https://open.spotify.com/track/5McxrH9QchSnoc9ixcGZne) | [BRITEVOID](https://open.spotify.com/artist/12mPy5ilUS7tx0sshnEkzt) | [Bang Bang](https://open.spotify.com/album/5HItM6rBJUf9t5k5tmsE1G) | 3:02 | 2026-02-04 | 2026-02-16 |
-| [Bang for My Buck](https://open.spotify.com/track/5kZave3UFTYTiakx89uye1) | [The Heels](https://open.spotify.com/artist/6RVPa0femL24thwjQe0yr1) | [Bang for My Buck](https://open.spotify.com/album/5VOFiNyW6JaabjLefxP54c) | 2:56 | 2026-10-28 | 2026-11-10 |
+| [Bang for My Buck](https://open.spotify.com/track/5kZave3UFTYTiakx89uye1) | [The Heels](https://open.spotify.com/artist/6RVPa0femL24thwjQe0yr1) | [Bang for My Buck](https://open.spotify.com/album/5VOFiNyW6JaabjLefxP54c) | 2:56 | 2026-10-28 |  |
 | [Bang! Bang!](https://open.spotify.com/track/3zMXiZPlIRRsMhfgRfNrqr) | [Sophie Hunter](https://open.spotify.com/artist/3L2gl8O5cKVCbAnSWUFZxf) | [Bang! Bang!](https://open.spotify.com/album/3VKuTq3oTUGGoDu215APwR) | 2:18 | 2021-10-30 | 2021-11-14 |
 | [Banks of the Guadalupe](https://open.spotify.com/track/4K8CDTJFiJYQKusQi6axSL) | [Pauline Reese](https://open.spotify.com/artist/458WvwHtGkJd5CuSGlVSjv) | [Rolling Stone](https://open.spotify.com/album/1PdEKrzCgRyNgOA4LG64Ej) | 4:59 | 2024-06-28 | 2024-07-10 |
 | [Bar Again](https://open.spotify.com/track/3xcZgDjZVYTtldGyJ064po) | [Preston Ary Band](https://open.spotify.com/artist/1AOaWc4sYenHJu16fembz0) | [Bar Again](https://open.spotify.com/album/0bMgvDDrTPaP6GGPQVQaWd) | 3:19 | 2026-05-16 | 2026-05-28 |
@@ -2631,6 +2631,7 @@
 | [Hold You](https://open.spotify.com/track/0X5obnBCTtXdhJgTwuJ1L5) | [Savannah Ré](https://open.spotify.com/artist/3qfqqDpGv4XNfa3G0EfP9s) | [Hold You](https://open.spotify.com/album/7spbRt9SqbU9ixAhhTGMyW) | 3:05 | 2025-11-17 | 2025-12-19 |
 | [Hold Your Hand](https://open.spotify.com/track/4o6KYfWpdb3Sgm1YCGL0HV) | [Tala Silva](https://open.spotify.com/artist/2WW3NQReKL2aFlel3xBL4J) | [Hold Your Hand](https://open.spotify.com/album/6rTMg67z65cJh1Q2WSz5ku) | 3:09 | 2026-06-19 | 2026-07-24 |
 | [Hold Your Lights Up](https://open.spotify.com/track/2BaoHGdwp5JVfqD9se6Un8) | [Kugman](https://open.spotify.com/artist/1KznfqgZOIhm5NpIC3IbzK) | [In My Way](https://open.spotify.com/album/4P7Xx3jrgtmrfsBU5ZFNFZ) | 4:24 | 2020-12-04 | 2020-12-19 |
+| [Hold Yuh](https://open.spotify.com/track/2V5F0Lp5UJG5IYS9GnxmcM) | [Malik English](https://open.spotify.com/artist/3gpBRVLHl7p8aMQ0IWPbjV) | [For Di Gyal Dem](https://open.spotify.com/album/5nnJmuyoYCykWPuhZ5GU4V) | 1:31 | 2026-12-30 |  |
 | [Holding Back the Years \- 2008 Remaster](https://open.spotify.com/track/1yg7fwwYmx9DQ2TdXUmfpJ) | [Simply Red](https://open.spotify.com/artist/1fa0cOhromAZdq2xRA4vv8) | [Picture Book \(Expanded Version\)](https://open.spotify.com/album/4pk3tltFMVlT06MLJfmWTT) | 4:29 | 2021-07-11 | 2024-04-21 |
 | [Holiday](https://open.spotify.com/track/0aF6uG5TmGKHdw3npNzoYm) | [Arianna Tsar](https://open.spotify.com/artist/62cSPuCVcFqdRrMMyguEC0) | [Holiday](https://open.spotify.com/album/0YhuSxNLbuesVoHZ4mgLQk) | 4:06 | 2023-12-01 | 2023-12-19 |
 | [Hollywood \(2016\)](https://open.spotify.com/track/3nmLlu0hSmoCRyBWoYwcGn) | [Frankie June](https://open.spotify.com/artist/1iJ065eotbYnz0VTjgZnwX) | [Hollywood \(2016\)](https://open.spotify.com/album/6Dvu7imdw7bwohZ1TpdJqQ) | 4:16 | 2026-04-17 | 2026-05-18 |
@@ -3645,6 +3646,7 @@
 | [Lush Life](https://open.spotify.com/track/26NqjphYzU4JSx2xJUpKO0) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz), [Oscar Peterson](https://open.spotify.com/artist/6zkX5fhrSD4tdVOmimR9wB) | [Ella Fitzgerald Sings The Duke Ellington Song Book](https://open.spotify.com/album/2VgS17fUEsUer5nCbM2juj) | 3:40 | 2021-07-11 | 2024-04-21 |
 | [luther \(with sza\)](https://open.spotify.com/track/2CGNAOSuO1MEFCbBRgUzjd) | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [GNX](https://open.spotify.com/album/1Ss0ArMRr91m83mOgRBjSZ) | 2:57 | 2025-12-18 | 2026-04-15 |
 | [luther \(with sza\)](https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ) | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [GNX](https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW) | 2:57 | 2025-03-10 | 2025-12-19 |
+| [Luv Circus](https://open.spotify.com/track/5FgJkHCRdouJ3St24VYZvL) | [Tai Marie](https://open.spotify.com/artist/07i0uVYl2pVjNe7lOpVbbw) | [Luv Circus](https://open.spotify.com/album/0oSCLsj1y9wNPWRkDXs6Uq) | 3:00 | 2026-12-29 |  |
 | [Luv U Luv U Back](https://open.spotify.com/track/54y2U5I8ow66QvPVokAWhj) | [Trashy Annie](https://open.spotify.com/artist/1NE5iw2eDd0kgUlO23m1GV) | [Luv U Luv U Back](https://open.spotify.com/album/0fxrTskYVPzDv0kNCkOxKv) | 3:38 | 2022-09-23 | 2022-10-09 |
 | [Luxury](https://open.spotify.com/track/3QNtHXt8AW9tyseIuoHTlb) | [Jeff Fein](https://open.spotify.com/artist/3uVoMuOCBhrtX2zVN1XayK) | [Luxury](https://open.spotify.com/album/6X3Wi7Vq6JPFQe2Ye8B30r) | 4:10 | 2024-05-20 | 2024-06-01 |
 | [Lychee](https://open.spotify.com/track/3ZlskCxtcYiXoontSQuQWw) | [Frankie Fame](https://open.spotify.com/artist/1n6mGzCvv5VzvZWFVAnnKl) | [Lychee](https://open.spotify.com/album/2LziAojWN3rhFFIywoM6dd) | 2:49 | 2023-08-18 | 2023-09-01 |
@@ -3991,6 +3993,7 @@
 | [My Head](https://open.spotify.com/track/4HC480g0BPfdzlbk3DEgE3) | [Piper\-Grace](https://open.spotify.com/artist/7EB0xNGHxFCHYgE5NZHFuj) | [My Head](https://open.spotify.com/album/2pPpQd5PLRiJ8QprZiYlFZ) | 2:16 | 2022-06-22 | 2022-07-16 |
 | [My Intuition](https://open.spotify.com/track/3jAQPM5lfaWjxNSpgEuxyd) | [Joy Bogat](https://open.spotify.com/artist/4W9ZAgvkctnqPK6BftsaQg) | [My Intuition](https://open.spotify.com/album/2whk6YfnjmBZrx1fhr6bHM) | 2:59 | 2025-04-08 | 2025-04-20 |
 | [My Kind](https://open.spotify.com/track/1av0KbWB2vOVxkRKsrESna) | [Estella Dawn](https://open.spotify.com/artist/00SIMc8XBD6NezPkMpkMcL) | [My Kind](https://open.spotify.com/album/4pZhWXgxao6lAEwb1k3yfY) | 2:16 | 2024-01-26 | 2024-02-07 |
+| [My Kinda Christmas](https://open.spotify.com/track/4r7LYpDFEOAS46qdjHwbfW) | [LOCASH](https://open.spotify.com/artist/5IcGbIAgdns0R5EJKHMjCQ) | [My Kinda Christmas](https://open.spotify.com/album/6fogaZTc5hLGDbKD8JPhQn) | 3:01 | 2026-12-29 |  |
 | [My Kinda Cowgirl](https://open.spotify.com/track/1kkdyp5T1aYjCnUeOyEFVz) | [TT](https://open.spotify.com/artist/4KNXuX5qorQkvQDDQ0A0L0) | [Man on the Corner](https://open.spotify.com/album/0YbnlU8rBkn26beErml8Zv) | 3:27 | 2025-03-25 | 2025-04-06 |
 | [My Lemon](https://open.spotify.com/track/5CyLs247oECJpKHqei2oRW) | [Lynndigo](https://open.spotify.com/artist/1AFlJFCgGkFiqjZBtRuZvY) | [My Lemon](https://open.spotify.com/album/2UceK89NU5F2AK6xJInhsn) | 4:02 | 2025-07-08 | 2025-07-20 |
 | [My lil friend](https://open.spotify.com/track/22HFcU0WBxr8kaIljPiyOf) | [Dav3 Mack](https://open.spotify.com/artist/09e6yrrxhZPdQn4WcESkyU) | [Vibrations](https://open.spotify.com/album/6CXx3AgTexIOiMJXUYey6p) | 2:38 | 2024-05-31 | 2024-06-11 |
@@ -4084,6 +4087,7 @@
 | [News](https://open.spotify.com/track/1hTL4WF495hDNKRfUocUiN) | [Pano](https://open.spotify.com/artist/2xvpNrwAVmdK1EIfA3ckzw) | [News](https://open.spotify.com/album/6GXJokdZZnTBSzI5E0JUXA) | 2:20 | 2024-03-18 | 2024-04-01 |
 | [Next to Me](https://open.spotify.com/track/3aBbfb6nFESIovlact1wLe) | [Braunsy](https://open.spotify.com/artist/6NtI2LVlpaN2PryOeSF13u) | [Next to Me](https://open.spotify.com/album/7fbRpZXZ9I7ek2hLDU317k) | 3:23 | 2023-08-12 | 2023-08-28 |
 | [Next Year \(Alive\) \- Full Band](https://open.spotify.com/track/4kD0qcwf9enAWnWAUGGP7m) | [Hal Savar](https://open.spotify.com/artist/7eZVNet4Adu0k1xJZG2QiN) | [Next Year \(Revisited\)](https://open.spotify.com/album/47QNVSeT5B1EQguwiDTSCS) | 6:25 | 2025-02-13 | 2025-02-25 |
+| [Neón](https://open.spotify.com/track/5HRD214dJt2BIMSR3ygxis) | [FiK Nachín](https://open.spotify.com/artist/32f7e2qjkJMgvtSSdInlll) | [Neón](https://open.spotify.com/album/2EHCCUF01u2K4fVs2cqzB3) | 3:40 | 2026-12-30 |  |
 | [Ngiyanikela konke](https://open.spotify.com/track/64i5OtK2X4DHZQWTDiWHOW) | [Dr\. Deus](https://open.spotify.com/artist/5Lp4nPhu0eRwXxiGqq4L8s) | [Ngiyanikela konke](https://open.spotify.com/album/5Lr9UEozytrR2fkfyOe85f) | 5:01 | 2026-02-12 | 2026-02-24 |
 | [Nice & Easy](https://open.spotify.com/track/5s8h82AKGENJg9biAFagw5) | [Saticöy](https://open.spotify.com/artist/0bPmDeoQM8FjVu86QqVLkO), [Tammy Infusino](https://open.spotify.com/artist/3fSJyDHLgJcNNZNdAyb2sX) | [Nice & Easy](https://open.spotify.com/album/1zzrPzrLhJKoyp77hZxK1B) | 3:41 | 2021-11-05 | 2021-11-21 |
 | [Nice Guy](https://open.spotify.com/track/6qieKbqOJfOcj5y2Jbbpiw) | [Byron Juane](https://open.spotify.com/artist/4UMCjCFEBDWVqw9tTrfxkb) | [A Little Crazy](https://open.spotify.com/album/0LBh1y6QL1c3ChY53Y3mK0) | 3:06 | 2022-08-26 | 2022-09-11 |

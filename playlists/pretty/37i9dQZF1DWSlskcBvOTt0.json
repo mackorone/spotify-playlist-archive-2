@@ -1,12 +1,12 @@
 {
   "description": "Hypnotic melodic and afro <a href=\"spotify:genre:house\">house</a> to light up the night.",
-  "num_followers": 595961,
+  "num_followers": 595960,
   "original_name": "Tantra",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMci4rgWvGe9OA2kF558vs8saydO",
+  "snapshot_id": "AAAAAL2Q5LIOyMdow6i3bXXWI4yB6AUT",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:55",
@@ -975,26 +975,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Faded Eyes",
-        "url": "https://open.spotify.com/album/7unDB3yK0Z2tlam1P4MzwE"
-      },
-      "artists": [
-        {
-          "name": "Zerb",
-          "url": "https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy"
-        },
-        {
-          "name": "Khalid",
-          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
-        }
-      ],
-      "duration_ms": 177713,
-      "name": "Faded Eyes",
-      "url": "https://open.spotify.com/track/6xO2IVnHMQ8szZq67ctTSM"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "Solar Skin (feat. jasper.wav)",
         "url": "https://open.spotify.com/album/5T7NY9l3JB9erPtdG5wZx7"
       },
@@ -1015,6 +995,26 @@
       "duration_ms": 148571,
       "name": "Solar Skin (feat. jasper.wav)",
       "url": "https://open.spotify.com/track/3cH1FROo7Q1lC0N8SmdQJ1"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Faded Eyes",
+        "url": "https://open.spotify.com/album/7unDB3yK0Z2tlam1P4MzwE"
+      },
+      "artists": [
+        {
+          "name": "Zerb",
+          "url": "https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy"
+        },
+        {
+          "name": "Khalid",
+          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
+        }
+      ],
+      "duration_ms": 177713,
+      "name": "Faded Eyes",
+      "url": "https://open.spotify.com/track/6xO2IVnHMQ8szZq67ctTSM"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1259,18 +1259,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Loca",
-        "url": "https://open.spotify.com/album/7hTjR05Pb3Fa4ON3utHbAP"
+        "name": "1886",
+        "url": "https://open.spotify.com/album/4GhszaamQc07XObJxJYbMM"
       },
       "artists": [
         {
-          "name": "SHADU",
-          "url": "https://open.spotify.com/artist/6H8SLujG7SG0QxrMoi9V7C"
+          "name": "Orsay",
+          "url": "https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4"
+        },
+        {
+          "name": "Koti\u0113r",
+          "url": "https://open.spotify.com/artist/6yiQLc8QqofCG6ob7D1Rcu"
         }
       ],
-      "duration_ms": 184222,
-      "name": "Loca",
-      "url": "https://open.spotify.com/track/1IlcOpEu12FsBFXeSOrJbM"
+      "duration_ms": 222828,
+      "name": "1886",
+      "url": "https://open.spotify.com/track/3PQ4wjwohaHHUsp1o4CaL3"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1295,22 +1299,18 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "1886",
-        "url": "https://open.spotify.com/album/4GhszaamQc07XObJxJYbMM"
+        "name": "Loca",
+        "url": "https://open.spotify.com/album/7hTjR05Pb3Fa4ON3utHbAP"
       },
       "artists": [
         {
-          "name": "Orsay",
-          "url": "https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4"
-        },
-        {
-          "name": "Koti\u0113r",
-          "url": "https://open.spotify.com/artist/6yiQLc8QqofCG6ob7D1Rcu"
+          "name": "SHADU",
+          "url": "https://open.spotify.com/artist/6H8SLujG7SG0QxrMoi9V7C"
         }
       ],
-      "duration_ms": 222828,
-      "name": "1886",
-      "url": "https://open.spotify.com/track/3PQ4wjwohaHHUsp1o4CaL3"
+      "duration_ms": 184222,
+      "name": "Loca",
+      "url": "https://open.spotify.com/track/1IlcOpEu12FsBFXeSOrJbM"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1551,6 +1551,26 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "Prins Henrik",
+        "url": "https://open.spotify.com/album/3mt7JRIMCRDzjfNG0tnf9S"
+      },
+      "artists": [
+        {
+          "name": "Tripolism",
+          "url": "https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp"
+        },
+        {
+          "name": "Orsay",
+          "url": "https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4"
+        }
+      ],
+      "duration_ms": 238643,
+      "name": "Prins Henrik",
+      "url": "https://open.spotify.com/track/7zbnYpdUt9dNyHwVrrwGls"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "Gaia",
         "url": "https://open.spotify.com/album/7qZc8wlaQ6NqffIGwDNDeC"
       },
@@ -1571,26 +1591,6 @@
       "duration_ms": 193425,
       "name": "Gaia",
       "url": "https://open.spotify.com/track/01bXsqzSqUMAcXLwm6xTVw"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "Prins Henrik",
-        "url": "https://open.spotify.com/album/3mt7JRIMCRDzjfNG0tnf9S"
-      },
-      "artists": [
-        {
-          "name": "Tripolism",
-          "url": "https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp"
-        },
-        {
-          "name": "Orsay",
-          "url": "https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4"
-        }
-      ],
-      "duration_ms": 238643,
-      "name": "Prins Henrik",
-      "url": "https://open.spotify.com/track/7zbnYpdUt9dNyHwVrrwGls"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1683,26 +1683,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Jingo",
-        "url": "https://open.spotify.com/album/71SPavyVb5rk56A8wRx2xy"
-      },
-      "artists": [
-        {
-          "name": "Ginton",
-          "url": "https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy"
-        },
-        {
-          "name": "Austin Millz",
-          "url": "https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k"
-        }
-      ],
-      "duration_ms": 200000,
-      "name": "Jingo",
-      "url": "https://open.spotify.com/track/3BXDFXG7Reepaek3iJxmwG"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "YELE",
         "url": "https://open.spotify.com/album/6YAcuaZ4lkpoqnDAeBmWZ8"
       },
@@ -1719,6 +1699,26 @@
       "duration_ms": 230550,
       "name": "YELE",
       "url": "https://open.spotify.com/track/1J8bQco6ywLX4RcstnqZEx"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Jingo",
+        "url": "https://open.spotify.com/album/71SPavyVb5rk56A8wRx2xy"
+      },
+      "artists": [
+        {
+          "name": "Ginton",
+          "url": "https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy"
+        },
+        {
+          "name": "Austin Millz",
+          "url": "https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k"
+        }
+      ],
+      "duration_ms": 200000,
+      "name": "Jingo",
+      "url": "https://open.spotify.com/track/3BXDFXG7Reepaek3iJxmwG"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1783,26 +1783,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Work Song (Antdot Remix)",
-        "url": "https://open.spotify.com/album/4rtLeriOTnRjTePF31HuUI"
-      },
-      "artists": [
-        {
-          "name": "Nina Simone",
-          "url": "https://open.spotify.com/artist/7G1GBhoKtEPnP86X2PvEYO"
-        },
-        {
-          "name": "Antdot",
-          "url": "https://open.spotify.com/artist/3of9b8iUxyXtfnwwahfUNx"
-        }
-      ],
-      "duration_ms": 218499,
-      "name": "Work Song - Antdot Remix",
-      "url": "https://open.spotify.com/track/07sLGxT6i39BRp26pTSIkg"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "AHA",
         "url": "https://open.spotify.com/album/2FOImmUNbKLQ0h6PHZCAni"
       },
@@ -1819,6 +1799,26 @@
       "duration_ms": 192250,
       "name": "AHA",
       "url": "https://open.spotify.com/track/6qL1lMdzVr9Gdz2VoZoCLy"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Work Song (Antdot Remix)",
+        "url": "https://open.spotify.com/album/4rtLeriOTnRjTePF31HuUI"
+      },
+      "artists": [
+        {
+          "name": "Nina Simone",
+          "url": "https://open.spotify.com/artist/7G1GBhoKtEPnP86X2PvEYO"
+        },
+        {
+          "name": "Antdot",
+          "url": "https://open.spotify.com/artist/3of9b8iUxyXtfnwwahfUNx"
+        }
+      ],
+      "duration_ms": 218499,
+      "name": "Work Song - Antdot Remix",
+      "url": "https://open.spotify.com/track/07sLGxT6i39BRp26pTSIkg"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1875,6 +1875,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "Doin' It All For The Culture",
+        "url": "https://open.spotify.com/album/4pCW6biKpm6hJbQUwVMD2w"
+      },
+      "artists": [
+        {
+          "name": "Luch",
+          "url": "https://open.spotify.com/artist/0Jp7EXwEqkmsUO7eu9kbbp"
+        }
+      ],
+      "duration_ms": 343414,
+      "name": "Doin' It All For The Culture",
+      "url": "https://open.spotify.com/track/40fHcs9WzWosKvLO0dq3O8"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "2 This",
         "url": "https://open.spotify.com/album/39YiPEbLFmOgliiXBJ63zi"
       },
@@ -1903,22 +1919,6 @@
       "duration_ms": 187083,
       "name": "2 This",
       "url": "https://open.spotify.com/track/2KRkXR3I8mHGeQjZYALfHK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "Doin' It All For The Culture",
-        "url": "https://open.spotify.com/album/4pCW6biKpm6hJbQUwVMD2w"
-      },
-      "artists": [
-        {
-          "name": "Luch",
-          "url": "https://open.spotify.com/artist/0Jp7EXwEqkmsUO7eu9kbbp"
-        }
-      ],
-      "duration_ms": 343414,
-      "name": "Doin' It All For The Culture",
-      "url": "https://open.spotify.com/track/40fHcs9WzWosKvLO0dq3O8"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2211,6 +2211,26 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "Flow",
+        "url": "https://open.spotify.com/album/4qw8nqSwg9rA04sPxxCdJf"
+      },
+      "artists": [
+        {
+          "name": "&friends",
+          "url": "https://open.spotify.com/artist/0Z7zcsIphrPDnfZj9Ppqw0"
+        },
+        {
+          "name": "Stevie Appleton",
+          "url": "https://open.spotify.com/artist/5qMHOzLlXeOEjOncWYtRfZ"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "Flow",
+      "url": "https://open.spotify.com/track/5IpD0DMUjcvsIeVwWCdZR5"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "Rodopiado (Veneno)",
         "url": "https://open.spotify.com/album/0ohxkzSQSYIXIVxHicSu2H"
       },
@@ -2239,22 +2259,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Flow",
-        "url": "https://open.spotify.com/album/4qw8nqSwg9rA04sPxxCdJf"
+        "name": "This Is How",
+        "url": "https://open.spotify.com/album/4MxMklhEbl1N3aN6kOrRhT"
       },
       "artists": [
         {
-          "name": "&friends",
-          "url": "https://open.spotify.com/artist/0Z7zcsIphrPDnfZj9Ppqw0"
+          "name": "David Mackay",
+          "url": "https://open.spotify.com/artist/2eiBRWD2o9Q99ehtKoL2qt"
         },
         {
-          "name": "Stevie Appleton",
-          "url": "https://open.spotify.com/artist/5qMHOzLlXeOEjOncWYtRfZ"
+          "name": "Meloko",
+          "url": "https://open.spotify.com/artist/59FM2BoNHA8kpDnPwELvIg"
         }
       ],
-      "duration_ms": 210000,
-      "name": "Flow",
-      "url": "https://open.spotify.com/track/5IpD0DMUjcvsIeVwWCdZR5"
+      "duration_ms": 164516,
+      "name": "This Is How",
+      "url": "https://open.spotify.com/track/0zpUgJ8lVd8ZD0AsX8iI6B"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2307,26 +2327,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "This Is How",
-        "url": "https://open.spotify.com/album/4MxMklhEbl1N3aN6kOrRhT"
-      },
-      "artists": [
-        {
-          "name": "David Mackay",
-          "url": "https://open.spotify.com/artist/2eiBRWD2o9Q99ehtKoL2qt"
-        },
-        {
-          "name": "Meloko",
-          "url": "https://open.spotify.com/artist/59FM2BoNHA8kpDnPwELvIg"
-        }
-      ],
-      "duration_ms": 164516,
-      "name": "This Is How",
-      "url": "https://open.spotify.com/track/0zpUgJ8lVd8ZD0AsX8iI6B"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "Blower",
         "url": "https://open.spotify.com/album/2pK3RhDVE9XvD12aZGJJUE"
       },
@@ -2343,26 +2343,6 @@
       "duration_ms": 208524,
       "name": "Blower",
       "url": "https://open.spotify.com/track/0fC67A99zxU0gzhLibyTsK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "Nite Rite Eta",
-        "url": "https://open.spotify.com/album/50PrKUstFCre7bm7nqWY14"
-      },
-      "artists": [
-        {
-          "name": "Mason",
-          "url": "https://open.spotify.com/artist/307erl4VjT1dZDMYpneZqd"
-        },
-        {
-          "name": "Tigerlight",
-          "url": "https://open.spotify.com/artist/01vSmhUgSriqhRCQOYTad4"
-        }
-      ],
-      "duration_ms": 161250,
-      "name": "Nite Rite Eta",
-      "url": "https://open.spotify.com/track/0oA8zIzpY4XTsQxztvpEEu"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2391,18 +2371,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "M\u00e1s Tiempo Vol. 2",
-        "url": "https://open.spotify.com/album/60CFP8wv84lLr2QHBbaraA"
+        "name": "Nite Rite Eta",
+        "url": "https://open.spotify.com/album/50PrKUstFCre7bm7nqWY14"
       },
       "artists": [
         {
-          "name": "Skepta",
-          "url": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
+          "name": "Mason",
+          "url": "https://open.spotify.com/artist/307erl4VjT1dZDMYpneZqd"
+        },
+        {
+          "name": "Tigerlight",
+          "url": "https://open.spotify.com/artist/01vSmhUgSriqhRCQOYTad4"
         }
       ],
-      "duration_ms": 380625,
-      "name": "The Whistle Tune",
-      "url": "https://open.spotify.com/track/5P51136ZswyO6Qp6HCOUqx"
+      "duration_ms": 161250,
+      "name": "Nite Rite Eta",
+      "url": "https://open.spotify.com/track/0oA8zIzpY4XTsQxztvpEEu"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2427,6 +2411,22 @@
       "duration_ms": 197546,
       "name": "I Don\u2019t Want To Go (feat. Bloody Civilian & The Joy)",
       "url": "https://open.spotify.com/track/7buuOG83BDx2R8dc36WAYn"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "M\u00e1s Tiempo Vol. 2",
+        "url": "https://open.spotify.com/album/60CFP8wv84lLr2QHBbaraA"
+      },
+      "artists": [
+        {
+          "name": "Skepta",
+          "url": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
+        }
+      ],
+      "duration_ms": 380625,
+      "name": "The Whistle Tune",
+      "url": "https://open.spotify.com/track/5P51136ZswyO6Qp6HCOUqx"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2467,26 +2467,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Common Ground",
-        "url": "https://open.spotify.com/album/7itzZ1nCtkAh5tQ7HBhNBs"
-      },
-      "artists": [
-        {
-          "name": "Thakzin",
-          "url": "https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE"
-        },
-        {
-          "name": "Jinger Stone",
-          "url": "https://open.spotify.com/artist/0zuvB6HALKZ3cUfyzfq6Y2"
-        }
-      ],
-      "duration_ms": 280688,
-      "name": "Ake Tsabe",
-      "url": "https://open.spotify.com/track/0VsfEtKqtkLuT1csgVTomO"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "The Drum",
         "url": "https://open.spotify.com/album/6NmhZ8znJbCvIg3N2zEqYp"
       },
@@ -2503,6 +2483,26 @@
       "duration_ms": 197829,
       "name": "The Drum",
       "url": "https://open.spotify.com/track/6kidZ88sGNXXFI1GzOlUL0"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Common Ground",
+        "url": "https://open.spotify.com/album/7itzZ1nCtkAh5tQ7HBhNBs"
+      },
+      "artists": [
+        {
+          "name": "Thakzin",
+          "url": "https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE"
+        },
+        {
+          "name": "Jinger Stone",
+          "url": "https://open.spotify.com/artist/0zuvB6HALKZ3cUfyzfq6Y2"
+        }
+      ],
+      "duration_ms": 280688,
+      "name": "Ake Tsabe",
+      "url": "https://open.spotify.com/track/0VsfEtKqtkLuT1csgVTomO"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2611,30 +2611,18 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Hold On",
-        "url": "https://open.spotify.com/album/6ZmkTBzNMZxlCROMjiIVXA"
+        "name": "Singapore EP",
+        "url": "https://open.spotify.com/album/6QikMoe3UUmMKq7HCk82kN"
       },
       "artists": [
         {
-          "name": "\u00dcDOR\u0100",
-          "url": "https://open.spotify.com/artist/4opfpihhGD63A38XX6s9lq"
-        },
-        {
-          "name": "Sico Vox",
-          "url": "https://open.spotify.com/artist/2pNk2cveUVPedNtESA1PsP"
-        },
-        {
-          "name": "Naji Arun",
-          "url": "https://open.spotify.com/artist/6D4iLrobSbnjNEriFsP6lG"
-        },
-        {
-          "name": "Kali Mija",
-          "url": "https://open.spotify.com/artist/6hMmznEAGabh8UiGkQIuvP"
+          "name": "Maxim Lany",
+          "url": "https://open.spotify.com/artist/3yGz81qZItOli1RL5vgUeB"
         }
       ],
-      "duration_ms": 181000,
-      "name": "Hold On",
-      "url": "https://open.spotify.com/track/2lXW0WJ1KJG3W870da6xxS"
+      "duration_ms": 225609,
+      "name": "Singapore - Edit",
+      "url": "https://open.spotify.com/track/2XjnNiNdGLUODiJcOBabDS"
     }
   ],
   "unique_name": "Tantra",

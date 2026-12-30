@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ROcoR0cTZM.md) - [plain]
 
 > Are you 'Happy' with Jin? 💜
 
-[Spotify](https://open.spotify.com/user/spotify) - 179,988 likes - 36 songs - 1 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 180,059 likes - 36 songs - 1 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ROcoR0cTZM.md) - [plain]
 | 20 | [Super Tuna](https://open.spotify.com/track/4pygz13A6EcLL6ti7kqGaf) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Super Tuna](https://open.spotify.com/album/7urG1JarAksXgoLSp5OfnT) | 1:54 |
 | 21 | [Tonight](https://open.spotify.com/track/2P6PLe4ojigLUp4CWMkcAI) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Tonight](https://open.spotify.com/album/4CwQ2ExjGm91njJC8dWWiv) | 2:58 |
 | 22 | [Abyss](https://open.spotify.com/track/40BomFCBuJok3OjxM9oG7e) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Abyss](https://open.spotify.com/album/0vyG4FyBIHURVJjQT0RDvG) | 2:35 |
-| 23 | [Yours](https://open.spotify.com/track/66sBTYlkaiyBwf4fhbIHlZ) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Jirisan \(Original Television Soundtrack\) Pt\. 4](https://open.spotify.com/album/145FYiluHlYCPGO2MOLhU4) | 4:24 |
-| 24 | [It's Definitely You](https://open.spotify.com/track/2LowwiemmGMzzNSH1PJprK) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK), [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [HWARANG, Pt\. 2 \(Music from the Original TV Series\)](https://open.spotify.com/album/0sL76PXbgRh97MTzadqEMa) | 3:50 |
+| 23 | [Yours](https://open.spotify.com/track/5NLIIwf9UPaT04xU9aaZyr) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [智異山 オリジナル・サウンドトラック Part.4](https://open.spotify.com/album/0qK9PxAMNAwc4fPqsCyxwj) | 4:24 |
+| 24 | [It′s Definitely You](https://open.spotify.com/track/4CW75mEldEGBIm2JXzqAPf) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK), [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [HWARANG, Pt\. 2 \(Music from the Original TV Series\)](https://open.spotify.com/album/7mtURh8ifC6RNEQ13IaOBa) | 3:50 |
 | 25 | [Awake](https://open.spotify.com/track/1GZ4rjIbktlYy1n7zmyCmq) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [You Never Walk Alone](https://open.spotify.com/album/6THpewjqJ15ORBJkh5CEYb) | 3:46 |
 | 26 | [Epiphany](https://open.spotify.com/track/6L88EH68XwlaXwvChlTS41) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Love Yourself 結 'Answer'](https://open.spotify.com/album/43wFM1HquliY3iwKWzPN4y) | 4:00 |
 | 27 | [Moon](https://open.spotify.com/track/6KhAXXgDtEEahVzATvFNcn) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [MAP OF THE SOUL : 7](https://open.spotify.com/album/5W1XY5ucNATjTULERvXx9j) | 3:28 |
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ROcoR0cTZM.md) - [plain]
 | 32 | [Running Wild \- Afropop Remix](https://open.spotify.com/track/7uHAhFnUOfJXlDzfyvRJQD) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Running Wild \(Remixes\)](https://open.spotify.com/album/2qGQ07UX7Vb2Tewoik0QQY) | 2:29 |
 | 33 | [Running Wild \- UK Garage Remix](https://open.spotify.com/track/0K0lpwTATjvexmWWVURaZP) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Running Wild \(Remixes\)](https://open.spotify.com/album/2qGQ07UX7Vb2Tewoik0QQY) | 2:42 |
 | 34 | [Running Wild \- Instrumental](https://open.spotify.com/track/3WBkiZRpmyDBXIHi0o4xjK) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Running Wild \(Remixes\)](https://open.spotify.com/album/2qGQ07UX7Vb2Tewoik0QQY) | 2:31 |
-| 35 | [Yours \- Instrumental](https://open.spotify.com/track/6zSTivatZLiVJ63bRzjIF1) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [Jirisan \(Original Television Soundtrack\) Pt\. 4](https://open.spotify.com/album/145FYiluHlYCPGO2MOLhU4) | 4:24 |
-| 36 | [It's Definitely You \- Instrumental](https://open.spotify.com/track/1bItNehmEre5eCsR5IVUNX) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK), [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [HWARANG, Pt\. 2 \(Music from the Original TV Series\)](https://open.spotify.com/album/0sL76PXbgRh97MTzadqEMa) | 3:50 |
+| 35 | [Yours \(Inst.\)](https://open.spotify.com/track/6iPNzrM4uI8Uj8MHDW95zZ) | [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [智異山 オリジナル・サウンドトラック Part.4](https://open.spotify.com/album/0qK9PxAMNAwc4fPqsCyxwj) | 4:24 |
+| 36 | [It′s Definitely You \- Instrumental](https://open.spotify.com/track/2h7aRNxRrFAyV5S5LvcqbF) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK), [Jin](https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV) | [HWARANG, Pt\. 2 \(Music from the Original TV Series\)](https://open.spotify.com/album/7mtURh8ifC6RNEQ13IaOBa) | 3:50 |
 
-Snapshot ID: `AAAAAKk29k++vs9Ekb4QbfygwCNe9u6s`
+Snapshot ID: `AAAAAIeAjqPfcZrwrerwoPRCi5DzhVDh`

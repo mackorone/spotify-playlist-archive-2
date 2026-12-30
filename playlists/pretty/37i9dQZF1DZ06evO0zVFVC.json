@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 116429,
+  "num_followers": 116431,
   "original_name": "This Is Parkway Drive",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAADy9rsvXUUnao4QjlizLggv",
+  "snapshot_id": "azGmgAAAAAC/wcswr+WJcgRADAsk7mTW",
   "tracks": [
     {
       "added_at": null,
@@ -310,11 +310,15 @@
         {
           "name": "Parkway Drive",
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Jenna McDougall",
+          "url": "https://open.spotify.com/artist/2GlLtFW2NFh16BFIxMvIYC"
         }
       ],
-      "duration_ms": 245713,
-      "name": "The Void - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
+      "duration_ms": 379348,
+      "name": "A Deathless Song - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/39H0Q1h3t8ufj3t4XkhZ2G"
     },
     {
       "added_at": null,
@@ -374,15 +378,11 @@
         {
           "name": "Parkway Drive",
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        },
-        {
-          "name": "Jenna McDougall",
-          "url": "https://open.spotify.com/artist/2GlLtFW2NFh16BFIxMvIYC"
         }
       ],
-      "duration_ms": 379348,
-      "name": "A Deathless Song - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/39H0Q1h3t8ufj3t4XkhZ2G"
+      "duration_ms": 245713,
+      "name": "The Void - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
     },
     {
       "added_at": null,

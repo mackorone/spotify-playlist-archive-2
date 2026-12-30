@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,059 songs - 7 day 10 hr 7 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,063 songs - 7 day 10 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3067,5 +3067,9 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3057 | [yor](https://open.spotify.com/track/35YiN0VLFnVopzRRjPejBI) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [yor](https://open.spotify.com/album/66Km6YrlzDH5iSiyYkR5qY) | 2:50 |
 | 3058 | [Quello che non c'è](https://open.spotify.com/track/06ikhxsccrddecIkAT8ftE) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Quello che non c'è](https://open.spotify.com/album/2QbqSdZdLhaUEqm6jdGprn) | 3:34 |
 | 3059 | [Sconosciuto](https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sconosciuto](https://open.spotify.com/album/6EDEJE0Eu5VKG71RI14REb) | 4:24 |
+| 3060 | [Le Moi d'autrefois](https://open.spotify.com/track/3wak3plhPyP7zoItmZBfAR) | [Machteld](https://open.spotify.com/artist/48eLdz267LScWSBrQNaphw) | [Le Moi d'autrefois](https://open.spotify.com/album/70r7k6C6dzMSalmFh86bt2) | 4:01 |
+| 3061 | [After the Heavy Rain](https://open.spotify.com/track/6rvYdvdEwzqnDBcYBHhmic) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [RAIN SERIES, Vol\. 1](https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn) | 2:37 |
+| 3062 | [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 |
+| 3063 | [Famine](https://open.spotify.com/track/1PzyiYgHMlj2Esq1WGhlM2) | [Angeliferous](https://open.spotify.com/artist/0q79XPF0tihxxHMKKRr6qg) | [Rotation](https://open.spotify.com/album/28RHd7GLjkq20xYnll14Sf) | 2:43 |
 
-Snapshot ID: `AAAM068kGI7Yj0kGq4UKZEfmSD4Y/3Qd`
+Snapshot ID: `AAAM18Uwl6FwW92SlkVbpAxRY5WtKqVP`

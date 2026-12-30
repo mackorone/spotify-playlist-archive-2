@@ -7020,7 +7020,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 170736,
       "name": "Dandy Hats",
       "url": "https://open.spotify.com/track/3XtzisizPzb5ednIuoyVAM"
@@ -8444,6 +8444,24 @@
       "duration_ms": 254705,
       "name": "D\u00e9jame Entrar",
       "url": "https://open.spotify.com/track/5tZgkV8FTe3rtl8OcSeQAb"
+    },
+    {
+      "album": {
+        "name": "D\u00f3nde Andar\u00e1s 2",
+        "url": "https://open.spotify.com/album/72vjwTa4DpfocuqVDG20A2"
+      },
+      "artists": [
+        {
+          "name": "Sandro Malandro",
+          "url": "https://open.spotify.com/artist/40FmJcZFhzbd6P9w4eXqgS"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167755,
+      "name": "D\u00f3nde Andar\u00e1s 2",
+      "url": "https://open.spotify.com/track/3XfOJ3PkCWyuKIKYl13ySJ"
     },
     {
       "album": {
@@ -17762,7 +17780,7 @@
       ],
       "date_added": "2022-03-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 205714,
       "name": "Me Reh\u00faso",
       "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o"
@@ -21406,7 +21424,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 134845,
       "name": "PAYDAY",
       "url": "https://open.spotify.com/track/5PGYX8KoeH4HefRDNWlhoh"

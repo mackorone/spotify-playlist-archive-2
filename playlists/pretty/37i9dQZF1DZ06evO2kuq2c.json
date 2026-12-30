@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 93770,
+  "num_followers": 93778,
   "original_name": "This Is Architects",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAADiI48dARLUHJbrszjjLjnn",
+  "snapshot_id": "azGmgAAAAACLzF4qeOYD/ScrDD9QYyEq",
   "tracks": [
     {
       "added_at": null,
@@ -27,22 +27,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Those That Wish To Exist",
-        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 244364,
-      "name": "Animals",
-      "url": "https://open.spotify.com/track/5ofoB8PFmocBXFBEWVb6Vz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Sky, The Earth & All Between",
         "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
       },
@@ -55,6 +39,22 @@
       "duration_ms": 190566,
       "name": "Broken Mirror",
       "url": "https://open.spotify.com/track/44TUJhvq8ZSoIO1AzpD6X7"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "For Those That Wish To Exist",
+        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 244364,
+      "name": "Animals",
+      "url": "https://open.spotify.com/track/5ofoB8PFmocBXFBEWVb6Vz"
     },
     {
       "added_at": null,
@@ -91,6 +91,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Sky, The Earth & All Between",
+        "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 181134,
+      "name": "Curse",
+      "url": "https://open.spotify.com/track/6DLaYITCfzaNEAj0ZyGRad"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "For Those That Wish To Exist",
         "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
       },
@@ -107,22 +123,6 @@
       "duration_ms": 242356,
       "name": "Impermanence",
       "url": "https://open.spotify.com/track/3p7qbTzPf4jKeEEwy765sI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Sky, The Earth & All Between",
-        "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 181134,
-      "name": "Curse",
-      "url": "https://open.spotify.com/track/6DLaYITCfzaNEAj0ZyGRad"
     },
     {
       "added_at": null,
@@ -159,22 +159,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Those That Wish To Exist",
-        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 231161,
-      "name": "Black Lungs",
-      "url": "https://open.spotify.com/track/06BRkkaJsqM9i6VZKDvUlK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Sky, The Earth & All Between",
         "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
       },
@@ -187,6 +171,22 @@
       "duration_ms": 220575,
       "name": "Seeing Red",
       "url": "https://open.spotify.com/track/65qBr6ToDUjTD1RiE1H4Gl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "For Those That Wish To Exist",
+        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 231161,
+      "name": "Black Lungs",
+      "url": "https://open.spotify.com/track/06BRkkaJsqM9i6VZKDvUlK"
     },
     {
       "added_at": null,
@@ -223,22 +223,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Those That Wish To Exist",
-        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 242407,
-      "name": "Dead Butterflies",
-      "url": "https://open.spotify.com/track/2XdcUAsMCuNMaWLmXIhdjW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Sky, The Earth & All Between",
         "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
       },
@@ -251,6 +235,22 @@
       "duration_ms": 200800,
       "name": "Blackhole",
       "url": "https://open.spotify.com/track/04yjYHGB3aoyS3q7D7LiKy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "For Those That Wish To Exist",
+        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 242407,
+      "name": "Dead Butterflies",
+      "url": "https://open.spotify.com/track/2XdcUAsMCuNMaWLmXIhdjW"
     },
     {
       "added_at": null,
@@ -287,22 +287,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Those That Wish To Exist",
-        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 212063,
-      "name": "Giving Blood",
-      "url": "https://open.spotify.com/track/5OVb8VkoO9ZYG64ngOPZpW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Sky, The Earth & All Between",
         "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 220000,
       "name": "Everything Ends",
       "url": "https://open.spotify.com/track/3yC1soClolbb2jFH7XIPqd"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "For Those That Wish To Exist",
+        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 212063,
+      "name": "Giving Blood",
+      "url": "https://open.spotify.com/track/5OVb8VkoO9ZYG64ngOPZpW"
     },
     {
       "added_at": null,
@@ -351,22 +351,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Those That Wish To Exist",
-        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 241034,
-      "name": "Meteor",
-      "url": "https://open.spotify.com/track/0d2mj7p92bZEckjowsc1a4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Sky, The Earth & All Between",
         "url": "https://open.spotify.com/album/2W82VyyIFAXigJEiLm5TT1"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 226166,
       "name": "Whiplash",
       "url": "https://open.spotify.com/track/5c3Nd8XUPfsO8MLUM1oa7O"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "For Those That Wish To Exist",
+        "url": "https://open.spotify.com/album/7qemUq4n71awwVPOaX7jw4"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 241034,
+      "name": "Meteor",
+      "url": "https://open.spotify.com/track/0d2mj7p92bZEckjowsc1a4"
     },
     {
       "added_at": null,
@@ -399,22 +399,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Forever // Lost Together",
-        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 245299,
-      "name": "Gravedigger",
-      "url": "https://open.spotify.com/track/6n5njQ1hPrRVjBtlYNQtgu"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Holy Hell",
         "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 225040,
       "name": "Death Is Not Defeat",
       "url": "https://open.spotify.com/track/7xpfgUe2sxoBx7CFygbTPg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Forever // Lost Together",
+        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 245299,
+      "name": "Gravedigger",
+      "url": "https://open.spotify.com/track/6n5njQ1hPrRVjBtlYNQtgu"
     },
     {
       "added_at": null,
@@ -463,22 +463,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Forever // Lost Together",
-        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 205663,
-      "name": "Naysayer",
-      "url": "https://open.spotify.com/track/7l1aujAcBQWpG1nHKOxPGe"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Holy Hell",
         "url": "https://open.spotify.com/album/3gh9LlHXtUEPkqsWj60Qy7"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 219773,
       "name": "Mortal After All",
       "url": "https://open.spotify.com/track/1rMGbnh7zWGs8ME0mbuVai"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Forever // Lost Together",
+        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 205663,
+      "name": "Naysayer",
+      "url": "https://open.spotify.com/track/7l1aujAcBQWpG1nHKOxPGe"
     },
     {
       "added_at": null,
@@ -527,22 +527,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Forever // Lost Together",
-        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 232939,
-      "name": "Broken Cross",
-      "url": "https://open.spotify.com/track/4b7oCl6v6kyH10igobXEuy"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Daybreaker (Deluxe Edition)",
         "url": "https://open.spotify.com/album/6rvoCczjq9prDGSoxQr1Xq"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 241386,
       "name": "These Colours Don't Run",
       "url": "https://open.spotify.com/track/564qvXssjJM1BkMm4FgPzA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Forever // Lost Together",
+        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 232939,
+      "name": "Broken Cross",
+      "url": "https://open.spotify.com/track/4b7oCl6v6kyH10igobXEuy"
     },
     {
       "added_at": null,
@@ -591,22 +591,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Forever // Lost Together",
-        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 133370,
-      "name": "Red Hypergiant",
-      "url": "https://open.spotify.com/track/6dYxCJDZtOVSaRAKFe8NRZ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Daybreaker (Deluxe Edition)",
         "url": "https://open.spotify.com/album/6rvoCczjq9prDGSoxQr1Xq"
       },
@@ -619,6 +603,22 @@
       "duration_ms": 235946,
       "name": "Alpha Omega",
       "url": "https://open.spotify.com/track/4Upj7Dz6tu1HBeIZfziOlE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Forever // Lost Together",
+        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 259224,
+      "name": "C.A.N.C.E.R",
+      "url": "https://open.spotify.com/track/0MyPqVDidAoYEpmGl5VHGW"
     },
     {
       "added_at": null,
@@ -655,22 +655,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lost Forever // Lost Together",
-        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 259224,
-      "name": "C.A.N.C.E.R",
-      "url": "https://open.spotify.com/track/0MyPqVDidAoYEpmGl5VHGW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Daybreaker (Deluxe Edition)",
         "url": "https://open.spotify.com/album/6rvoCczjq9prDGSoxQr1Xq"
       },
@@ -696,9 +680,9 @@
           "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
         }
       ],
-      "duration_ms": 244164,
-      "name": "Dead Man Talking",
-      "url": "https://open.spotify.com/track/0r6jN06i84ulsRkf9oSZo4"
+      "duration_ms": 133370,
+      "name": "Red Hypergiant",
+      "url": "https://open.spotify.com/track/6dYxCJDZtOVSaRAKFe8NRZ"
     },
     {
       "added_at": null,
@@ -715,6 +699,22 @@
       "duration_ms": 192640,
       "name": "Even If You Win, You're Still A Rat",
       "url": "https://open.spotify.com/track/1YSmJJ1RRy9pOGgZHwyvhW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Forever // Lost Together",
+        "url": "https://open.spotify.com/album/1j8JsxOsu9e0ChyFO5KOpc"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 244164,
+      "name": "Dead Man Talking",
+      "url": "https://open.spotify.com/track/0r6jN06i84ulsRkf9oSZo4"
     }
   ],
   "unique_name": "This Is Architects",

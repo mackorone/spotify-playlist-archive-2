@@ -15095,6 +15095,24 @@
     },
     {
       "album": {
+        "name": "THE CHRISTMAS COLLECTION 2026",
+        "url": "https://open.spotify.com/album/1M9OkLuz8WugYsI1mr2g0G"
+      },
+      "artists": [
+        {
+          "name": "MELINDA LINDNER",
+          "url": "https://open.spotify.com/artist/0N0lbSVgiewWYgrkej6IL3"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281941,
+      "name": "GROWN UP CHRISTMAS LIST",
+      "url": "https://open.spotify.com/track/4Nw6BwIOwnBqHjks0NGdSi"
+    },
+    {
+      "album": {
         "name": "Guatemalan Sunsets",
         "url": "https://open.spotify.com/album/2dTvmceWdA6mst0tndcOMW"
       },
@@ -15328,7 +15346,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 196190,
       "name": "Happened On Happenstance",
       "url": "https://open.spotify.com/track/3JH79HJCq3CKIOEOTd8O8J"
@@ -17246,7 +17264,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 201386,
       "name": "Hopes Up",
       "url": "https://open.spotify.com/track/04X5sHZzvFu452uh8v1Hjf"

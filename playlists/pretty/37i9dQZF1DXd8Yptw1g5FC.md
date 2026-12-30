@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Madrigal ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 333,327 likes - 116 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 333,347 likes - 116 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 80 | [Nefsi Müdafaa](https://open.spotify.com/track/0bSOHls0AqCGanY6nJZlfG) | [İntizam](https://open.spotify.com/artist/76iFb9a4FN6MWbdRTZbIdo) | [Nefsi Müdafaa](https://open.spotify.com/album/76BQNC7OaIkaMQMC1EnGzB) | 3:30 |
 | 81 | [Üf Üf](https://open.spotify.com/track/4OZU76mWN7vkCJT1nqd5Es) | [ROYAL](https://open.spotify.com/artist/5j5RJN0un51Rike3aBtInp) | [Üf Üf](https://open.spotify.com/album/19vTCL0LD3KXgohz7ns6nX) | 2:01 |
 | 82 | [JESUS MOD](https://open.spotify.com/track/3Ip9VpgMJFPOx1GY9y74tf) | [Sabote](https://open.spotify.com/artist/1xEnYsjo4RFbpdv2P29rma), [Mossatein](https://open.spotify.com/artist/2nzjMFrEVj2XzemUitRZES) | [JESUS MOD](https://open.spotify.com/album/59M9FyW5eyMrT5XfyJoxRF) | 2:58 |
-| 83 | [sen1 dusundum](https://open.spotify.com/track/6CtyDc52HnaQFc8ECIgLCf) | [toco](https://open.spotify.com/artist/06t14dhSBdvA4A4WiiLV0R), [yiidkukidap](https://open.spotify.com/artist/5v3gbnQb2K1mvfotyTLsjC) | [sen1 dusundum](https://open.spotify.com/album/6TCCLdCQtylgPYS8ph942u) | 2:09 |
+| 83 | [sen1 dusundum](https://open.spotify.com/track/6CtyDc52HnaQFc8ECIgLCf) | [toco](https://open.spotify.com/artist/0LlVDXEH3MpZNyUUA9PGlI), [yiidkukidap](https://open.spotify.com/artist/5v3gbnQb2K1mvfotyTLsjC) | [sen1 dusundum](https://open.spotify.com/album/6TCCLdCQtylgPYS8ph942u) | 2:09 |
 | 84 | [Dostların İzi Bile Yok](https://open.spotify.com/track/0Rc2wraZZvmMflkUUpeH17) | [Cem Dogan](https://open.spotify.com/artist/47kA6xAt9OFY3t5YDEYmJL) | [Dostların İzi Bile Yok](https://open.spotify.com/album/7BLF19DlKUHuzSYovKdP6s) | 4:24 |
 | 85 | [GECE](https://open.spotify.com/track/6kwVJBmvG4bWg428D99nqp) | [Barış Aksoy](https://open.spotify.com/artist/3QgtDd74qhT89XCSb6n7VU) | [GECE](https://open.spotify.com/album/2Tjg77zVE6s91HRAJNU9Mf) | 2:40 |
 | 86 | [Yüksek Ayvanlarda Bülbüller Öter \- Gelin Ağlatma Havaları](https://open.spotify.com/track/28EexOW88FnJNZYTUC7SnI) | [Mercan Erzincan](https://open.spotify.com/artist/5JHWavFKQwFyPqaRtyvBzX) | [Yüksek Ayvanlarda Bülbüller Öter \(Gelin Ağlatma Havaları\)](https://open.spotify.com/album/4t3Mww0t4plXsMvzExUQLe) | 4:02 |
@@ -125,4 +125,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 115 | [Kasap](https://open.spotify.com/track/79N5aq0pqQly2s4tYTgSo7) | [Majnoon](https://open.spotify.com/artist/1eeh7aqCuDjuEvPXhQSF1h), [Ali Deniz Kardelen](https://open.spotify.com/artist/1GUfE8P7ufNwfO5GeLKobP) | [Kasap](https://open.spotify.com/album/3fR1vpce27Alz5JtB6yYMF) | 2:16 |
 | 116 | [Kendimden Kendime](https://open.spotify.com/track/01tb7XzgfoLRVw5Jc7wjzM) | [Tuğba Gülyeşil](https://open.spotify.com/artist/4TTu1U0yTzPbhsRXk1wBfI) | [Kendimden Kendime](https://open.spotify.com/album/5U6baMVBSTHBU9jVmFrc1d) | 2:18 |
 
-Snapshot ID: `AAAAAEapYx8cA6EgKECL1Wxq0ctZJF0x`
+Snapshot ID: `AAAAAOmWxdcVZaOcoQI9G18E0RSlmc9M`

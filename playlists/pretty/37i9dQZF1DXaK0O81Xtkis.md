@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaK0O81Xtkis.md) - [plain]
 
 > a little indie, a little pop, soda featuring OK MICKEY
 
-[Spotify](https://open.spotify.com/user/spotify) - 227,065 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 227,051 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaK0O81Xtkis.md) - [plain]
 | 49 | [Reverse Psychology](https://open.spotify.com/track/0SN26lNl4kDUjil8Z7yLjq) | [Temper City](https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz) | [Reverse Psychology](https://open.spotify.com/album/5R7Qfo6NNy7PcVVZye32KE) | 2:58 |
 | 50 | [Kiss](https://open.spotify.com/track/1pDLnWXzXv3RY4UKaWu8SL) | [TogetherEffect](https://open.spotify.com/artist/43O9PYwjSqOaAgz8BQxswm) | [Kiss](https://open.spotify.com/album/3hzCCDSdohSuO1kx3n4mgF) | 2:42 |
 
-Snapshot ID: `AAAAAPzMa7iRxKMc6MTtzUz2oO1hJBKR`
+Snapshot ID: `AAAAADp2rAZlI1kJrdIuduMF9vf1vWJY`

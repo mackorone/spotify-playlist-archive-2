@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY38HTJIe83j.md) - [plain]
 
 > A lovely mix of videos from your favorite indie artists\. Cover: Phoebe Bridgers
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,083 likes - 67 songs - 4 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,096 likes - 67 songs - 4 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -76,4 +76,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY38HTJIe83j.md) - [plain]
 | 66 | [In Violet](https://open.spotify.com/track/0XBBCoLXMKUKmRlYos1e3F) | [Searows](https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It) | [In Violet](https://open.spotify.com/album/5z86TjJAwCzrOGIuRHz7o7) | 4:13 |
 | 67 | [4EVER](https://open.spotify.com/track/59JTquck3mu2kSC5z3BGyb) | [Clairo](https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag) | [4EVER](https://open.spotify.com/album/0wNbkcRbFMoYx93bUyXdXK) | 3:42 |
 
-Snapshot ID: `AAAAAG/UcMsQbLjLJZaQnG52z7G2V7Hy`
+Snapshot ID: `AAAAANK9NIT7M6Cu4syPxO64ci/ZlOJS`

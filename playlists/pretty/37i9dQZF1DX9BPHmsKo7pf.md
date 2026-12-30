@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 
 > Cele mai de succes 50 de hituri în România\. Cover: Aerozen
 
-[Spotify](https://open.spotify.com/user/spotify) - 128,009 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 128,001 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 | 49 | [4 străzi](https://open.spotify.com/track/35S5ZoZVCOZpYrXHqtlZDI) | [Erika Isac](https://open.spotify.com/artist/5ZBJ4rLeQx0IEN3ut3O1fC) | [4 străzi](https://open.spotify.com/album/4Q4oTLmmtqmsGlsI7WKZHY) | 3:03 |
 | 50 | [Picătura chinezească](https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf) | [Irina Rimes](https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj) | [Picătura chinezească](https://open.spotify.com/album/1eM9CGb5d8ymqhMtZ5Nyor) | 4:51 |
 
-Snapshot ID: `AAAAAE53KdUMnbvzc+cIO9QUDYEnwcv+`
+Snapshot ID: `AAAAAJ9ekwqB0BzWLVn0v/nBRZIM4S9n`

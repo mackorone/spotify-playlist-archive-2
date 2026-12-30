@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0FGW2dUyDef.md) - [plain]
 
 > Dinlemekten vazgeçemediklerin ve en yeni hitler\. Kapak: BEGE, Aleina
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,648,857 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,648,840 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0FGW2dUyDef.md) - [plain]
 | 49 | [Sana Rağmen](https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH) | [Eypio](https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ) | [Sana Rağmen](https://open.spotify.com/album/1SG3xUjCDn7gndNJsIvIbv) | 3:30 |
 | 50 | [Elveda Deme Bana](https://open.spotify.com/track/0dohfcBkjGOYJyflGP5Tqh) | [Ercan Demirel](https://open.spotify.com/artist/0cIZqLa1Yoc72MfeewwRz9) | [Elveda Deme Bana](https://open.spotify.com/album/0jMzeCMCaRXMBXiOfOwsQ1) | 4:45 |
 
-Snapshot ID: `AAAAAC/d0tT4wcfZZCwVvuplphFWfE/f`
+Snapshot ID: `AAAAAABRXNvqAf62CiilmZqIOhif4WgM`

@@ -1,12 +1,12 @@
 {
   "description": "A ponerse a tono con los mejores cumbiones. Foto: Coraz\u00f3n Serrano, Maria Becerra",
-  "num_followers": 137877,
+  "num_followers": 137915,
   "original_name": "Cumbias de Oro",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFsF700FXbOvdbwTj3IkGkY1By65",
+  "snapshot_id": "AAAAANWs0WWWGNQSykJxgm8uzbFOY+LH",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:38",
@@ -615,6 +615,22 @@
     {
       "added_at": "2026-12-11 05:02:38",
       "album": {
+        "name": "Viva el Amor",
+        "url": "https://open.spotify.com/album/6eXODfz6udhAGxmRNieHBn"
+      },
+      "artists": [
+        {
+          "name": "Grupo 5",
+          "url": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        }
+      ],
+      "duration_ms": 213577,
+      "name": "Propiedad Privada",
+      "url": "https://open.spotify.com/track/4ryB3aHkRLR6Dao9xf7bCh"
+    },
+    {
+      "added_at": "2026-12-11 05:02:38",
+      "album": {
         "name": "The World Meets Los Mirlos",
         "url": "https://open.spotify.com/album/0WDu5tUg69jIZRrIy9dsLx"
       },
@@ -631,22 +647,6 @@
       "duration_ms": 185051,
       "name": "De Jueves a Jueves",
       "url": "https://open.spotify.com/track/69eH4RW7DqhhOo1zhlGwRG"
-    },
-    {
-      "added_at": "2026-12-11 05:02:38",
-      "album": {
-        "name": "Viva el Amor",
-        "url": "https://open.spotify.com/album/6eXODfz6udhAGxmRNieHBn"
-      },
-      "artists": [
-        {
-          "name": "Grupo 5",
-          "url": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
-        }
-      ],
-      "duration_ms": 213577,
-      "name": "Propiedad Privada",
-      "url": "https://open.spotify.com/track/4ryB3aHkRLR6Dao9xf7bCh"
     },
     {
       "added_at": "2026-12-11 05:02:38",
@@ -703,6 +703,26 @@
     {
       "added_at": "2026-12-11 05:02:38",
       "album": {
+        "name": "Cumbia y Cerveza",
+        "url": "https://open.spotify.com/album/0GOIkDiSw2mghVEF8KF90a"
+      },
+      "artists": [
+        {
+          "name": "Grupo 5",
+          "url": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        },
+        {
+          "name": "Joey Montana",
+          "url": "https://open.spotify.com/artist/3ATyg4fGC9F8trfb0GRWmX"
+        }
+      ],
+      "duration_ms": 186857,
+      "name": "Cumbia y Cerveza",
+      "url": "https://open.spotify.com/track/29NOUJCryPob2OT7mvBAqY"
+    },
+    {
+      "added_at": "2026-12-11 05:02:38",
+      "album": {
         "name": "Chiquitita",
         "url": "https://open.spotify.com/album/1KwqvNN3q7AOsalOiXOGlf"
       },
@@ -723,26 +743,6 @@
       "duration_ms": 209097,
       "name": "Chiquitita",
       "url": "https://open.spotify.com/track/0betY4GqNwj5KrvsUPs0RM"
-    },
-    {
-      "added_at": "2026-12-11 05:02:38",
-      "album": {
-        "name": "Cumbia y Cerveza",
-        "url": "https://open.spotify.com/album/0GOIkDiSw2mghVEF8KF90a"
-      },
-      "artists": [
-        {
-          "name": "Grupo 5",
-          "url": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
-        },
-        {
-          "name": "Joey Montana",
-          "url": "https://open.spotify.com/artist/3ATyg4fGC9F8trfb0GRWmX"
-        }
-      ],
-      "duration_ms": 186857,
-      "name": "Cumbia y Cerveza",
-      "url": "https://open.spotify.com/track/29NOUJCryPob2OT7mvBAqY"
     },
     {
       "added_at": "2026-12-11 05:02:38",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX44dZ4p5QLf4.md) - [plain]
 
 > Hand\-picked releases from the new wave in soul\. Cover: Neema Nekesa
 
-[Spotify](https://open.spotify.com/user/spotify) - 492,963 likes - 90 songs - 4 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 492,954 likes - 90 songs - 4 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX44dZ4p5QLf4.md) - [plain]
 | 89 | [Wayside](https://open.spotify.com/track/1eZswie6InLb8Kj3lXYk5n) | [Sam Akpro](https://open.spotify.com/artist/0gs6n0OYGwA7j4L4HHqKV2), [TYSON](https://open.spotify.com/artist/10SYd6NatYImOQTxA88jdn) | [Wayside](https://open.spotify.com/album/79yM13tZQGF89zfG9Nbyn8) | 3:59 |
 | 90 | [BEAUTIFUL DAY](https://open.spotify.com/track/3BytHPrP6HolL4qFikBs0y) | [Ki Alexis](https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch), [Faith Lofi](https://open.spotify.com/artist/3Mu22Y9BefRhJRYhyfP463) | [BEAUTIFUL DAY](https://open.spotify.com/album/2CRjF7mOcgW1WRPMNMXAye) | 2:00 |
 
-Snapshot ID: `AAAAAPZHTP3MXJeXOLY+Nd9pcSwiLkfI`
+Snapshot ID: `AAAAAPpHsOPglFhg9lZHarRhwZEWfmlz`

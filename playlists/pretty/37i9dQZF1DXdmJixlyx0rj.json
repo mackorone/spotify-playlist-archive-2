@@ -1,12 +1,12 @@
 {
   "description": "New & best K-Electronic music is here. (Cover: YOUNA)",
-  "num_followers": 38598,
+  "num_followers": 38622,
   "original_name": "Electronii[K]",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALq9m4FZEg9X/SvEGkvw//LYnaUa",
+  "snapshot_id": "AAAAAOcF8sjKUaXjQM1gKwlm8yyEgCDK",
   "tracks": [
     {
       "added_at": "2026-12-18 00:49:51",
@@ -623,6 +623,26 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "NO DRUGS",
+        "url": "https://open.spotify.com/album/3UTPtWpVQ8d2IEBNOLQN0M"
+      },
+      "artists": [
+        {
+          "name": "DPR CREAM",
+          "url": "https://open.spotify.com/artist/7bPplWv4cZ1q26UY2Wmcvw"
+        },
+        {
+          "name": "DPR ARTIC",
+          "url": "https://open.spotify.com/artist/6IeQ8QiuP3yQ2MGCsSuIFQ"
+        }
+      ],
+      "duration_ms": 146293,
+      "name": "DRIFT",
+      "url": "https://open.spotify.com/track/0e5xZ1b1Ol2sSSvDvihh9U"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "ferry ey",
         "url": "https://open.spotify.com/album/12WnprlgJu9eL3cT6EZSKJ"
       },
@@ -643,26 +663,6 @@
       "duration_ms": 170000,
       "name": "ferry ey",
       "url": "https://open.spotify.com/track/0zJJvBGGN09GKKGkxmV5tO"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "NO DRUGS",
-        "url": "https://open.spotify.com/album/3UTPtWpVQ8d2IEBNOLQN0M"
-      },
-      "artists": [
-        {
-          "name": "DPR CREAM",
-          "url": "https://open.spotify.com/artist/7bPplWv4cZ1q26UY2Wmcvw"
-        },
-        {
-          "name": "DPR ARTIC",
-          "url": "https://open.spotify.com/artist/6IeQ8QiuP3yQ2MGCsSuIFQ"
-        }
-      ],
-      "duration_ms": 146293,
-      "name": "DRIFT",
-      "url": "https://open.spotify.com/track/0e5xZ1b1Ol2sSSvDvihh9U"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -723,6 +723,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "caffeine withdrawal",
+        "url": "https://open.spotify.com/album/0nJlGYaDlHYfbdRx9NTFe0"
+      },
+      "artists": [
+        {
+          "name": "boksed",
+          "url": "https://open.spotify.com/artist/0XKg116o1q0I9pMa3SqpZZ"
+        }
+      ],
+      "duration_ms": 165169,
+      "name": "caffeine withdrawal",
+      "url": "https://open.spotify.com/track/3xSFpa7tcAXZv1oGPZ0ZsO"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "Mirror ball (feat. Moon Sujin)",
         "url": "https://open.spotify.com/album/74CFvy0bKedlpwjOKzwilo"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 184347,
       "name": "d\u2606ct (soccer banger)",
       "url": "https://open.spotify.com/track/50NbbKgWFbwkTCRP7AkZ6I"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "caffeine withdrawal",
-        "url": "https://open.spotify.com/album/0nJlGYaDlHYfbdRx9NTFe0"
-      },
-      "artists": [
-        {
-          "name": "boksed",
-          "url": "https://open.spotify.com/artist/0XKg116o1q0I9pMa3SqpZZ"
-        }
-      ],
-      "duration_ms": 165169,
-      "name": "caffeine withdrawal",
-      "url": "https://open.spotify.com/track/3xSFpa7tcAXZv1oGPZ0ZsO"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "mysterious boy",
-        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
-      },
-      "artists": [
-        {
-          "name": "iiso",
-          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
-        }
-      ],
-      "duration_ms": 118800,
-      "name": "mysterious boy",
-      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "Mushroom House",
         "url": "https://open.spotify.com/album/6gy4tGYNLSBCWFNvQ7GszG"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 174000,
       "name": "Mushroom House",
       "url": "https://open.spotify.com/track/5jVjqBtRqo7j25txCvZICI"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "mysterious boy",
+        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
+      },
+      "artists": [
+        {
+          "name": "iiso",
+          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
+        }
+      ],
+      "duration_ms": 118800,
+      "name": "mysterious boy",
+      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1247,22 +1247,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "Dogma",
-        "url": "https://open.spotify.com/album/5aKkn0IowVod0wgFIOwCZC"
-      },
-      "artists": [
-        {
-          "name": "Kim Ximya",
-          "url": "https://open.spotify.com/artist/2tB3jPHyyfcxvvor2flc1Q"
-        }
-      ],
-      "duration_ms": 216400,
-      "name": "T-H-I-R-S-T-Y",
-      "url": "https://open.spotify.com/track/1WvaUzdhKHTH5UYmsQwP75"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "eigensinn",
         "url": "https://open.spotify.com/album/5oHPjdcJM6hiYNbFVNAJUg"
       },
@@ -1275,6 +1259,22 @@
       "duration_ms": 261301,
       "name": "homes",
       "url": "https://open.spotify.com/track/0JjEptlop0dcPsCxkcy5As"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "Dogma",
+        "url": "https://open.spotify.com/album/5aKkn0IowVod0wgFIOwCZC"
+      },
+      "artists": [
+        {
+          "name": "Kim Ximya",
+          "url": "https://open.spotify.com/artist/2tB3jPHyyfcxvvor2flc1Q"
+        }
+      ],
+      "duration_ms": 216400,
+      "name": "T-H-I-R-S-T-Y",
+      "url": "https://open.spotify.com/track/1WvaUzdhKHTH5UYmsQwP75"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1491,6 +1491,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "Unstable",
+        "url": "https://open.spotify.com/album/2lp0ashMLchbxZpnu4pDkI"
+      },
+      "artists": [
+        {
+          "name": "Itzel",
+          "url": "https://open.spotify.com/artist/2st3D0ujBWZdRUKJf5jE3O"
+        }
+      ],
+      "duration_ms": 174000,
+      "name": "Unstable",
+      "url": "https://open.spotify.com/track/3r9wYjqmVN43nsJ52DSEpp"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "LOTTO - The 3rd Album Repackage",
         "url": "https://open.spotify.com/album/4e75ohAqqgV3zgLn8qMxki"
       },
@@ -1579,18 +1595,18 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "Unstable",
-        "url": "https://open.spotify.com/album/2lp0ashMLchbxZpnu4pDkI"
+        "name": "Lucky Star",
+        "url": "https://open.spotify.com/album/18CDp77BRitLM2EWJG48OR"
       },
       "artists": [
         {
-          "name": "Itzel",
-          "url": "https://open.spotify.com/artist/2st3D0ujBWZdRUKJf5jE3O"
+          "name": "The Deep",
+          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
         }
       ],
-      "duration_ms": 174000,
-      "name": "Unstable",
-      "url": "https://open.spotify.com/track/3r9wYjqmVN43nsJ52DSEpp"
+      "duration_ms": 162681,
+      "name": "Lucky Star",
+      "url": "https://open.spotify.com/track/3dmcBgER1RS6vTFbQVVVjt"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1611,22 +1627,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "Lucky Star",
-        "url": "https://open.spotify.com/album/18CDp77BRitLM2EWJG48OR"
-      },
-      "artists": [
-        {
-          "name": "The Deep",
-          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
-        }
-      ],
-      "duration_ms": 162681,
-      "name": "Lucky Star",
-      "url": "https://open.spotify.com/track/3dmcBgER1RS6vTFbQVVVjt"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "iScreaM Vol.25 : Red Flavor Remix",
         "url": "https://open.spotify.com/album/10M8ccltzArj4gzfYQu9hn"
       },
@@ -1643,6 +1643,26 @@
       "duration_ms": 216386,
       "name": "Red Flavor - Mar Vista Remix",
       "url": "https://open.spotify.com/track/5yQEgFSwf12O3n5flJjcgX"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
+        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Mount XLR",
+          "url": "https://open.spotify.com/artist/7EwMRcLv8TJpfEsGDc5JwJ"
+        }
+      ],
+      "duration_ms": 224640,
+      "name": "Armageddon (Mount XLR Remix)",
+      "url": "https://open.spotify.com/track/5flRqe1GBBRSyKVbh7GSJy"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1691,42 +1711,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
-        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
-      },
-      "artists": [
-        {
-          "name": "aespa",
-          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
-        },
-        {
-          "name": "Mount XLR",
-          "url": "https://open.spotify.com/artist/7EwMRcLv8TJpfEsGDc5JwJ"
-        }
-      ],
-      "duration_ms": 224640,
-      "name": "Armageddon (Mount XLR Remix)",
-      "url": "https://open.spotify.com/track/5flRqe1GBBRSyKVbh7GSJy"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "firefly",
-        "url": "https://open.spotify.com/album/6POxibMWodpZmXdkkV97Lf"
-      },
-      "artists": [
-        {
-          "name": "Sion",
-          "url": "https://open.spotify.com/artist/2dEBKqLtvdFTnPcwpWEw0r"
-        }
-      ],
-      "duration_ms": 269222,
-      "name": "firefly",
-      "url": "https://open.spotify.com/track/1mdLdKPzoh4MK0CztqySzf"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "MOONLIGHT (MOTi Remix)",
         "url": "https://open.spotify.com/album/4n9rf9FyzaBtH9PvOyPrN2"
       },
@@ -1743,6 +1727,22 @@
       "duration_ms": 163500,
       "name": "MOONLIGHT - MOTi Remix",
       "url": "https://open.spotify.com/track/3N5IHH758ozxFH5Q5QfexW"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "firefly",
+        "url": "https://open.spotify.com/album/6POxibMWodpZmXdkkV97Lf"
+      },
+      "artists": [
+        {
+          "name": "Sion",
+          "url": "https://open.spotify.com/artist/2dEBKqLtvdFTnPcwpWEw0r"
+        }
+      ],
+      "duration_ms": 269222,
+      "name": "firefly",
+      "url": "https://open.spotify.com/track/1mdLdKPzoh4MK0CztqySzf"
     },
     {
       "added_at": "2026-12-18 00:49:51",

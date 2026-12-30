@@ -1,12 +1,12 @@
 {
   "description": "Instrumental Smooth Jazz for relaxing.",
-  "num_followers": 485962,
+  "num_followers": 486255,
   "original_name": "Smooth Jazz Chill",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJnGhDp6fVPe7VN4s6OFTPR2KP4C",
+  "snapshot_id": "AAAAAIPd9OWlTsqarPTDUXzMKspArUR9",
   "tracks": [
     {
       "added_at": "2026-12-21 13:41:22",
@@ -279,22 +279,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "West Coast Coolin'",
-        "url": "https://open.spotify.com/album/5dAlHUk0CgmwKZygPY8ZJx"
-      },
-      "artists": [
-        {
-          "name": "Norman Brown",
-          "url": "https://open.spotify.com/artist/79kOOyVKcrCOKDnzcDHsia"
-        }
-      ],
-      "duration_ms": 270840,
-      "name": "West Coast Coolin'",
-      "url": "https://open.spotify.com/track/07pe7c2ytCutxLyykBo1AX"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Dressed To Chill",
         "url": "https://open.spotify.com/album/19oObbehmZIBxRB0lxfxXg"
       },
@@ -307,6 +291,22 @@
       "duration_ms": 241386,
       "name": "Dressed To Chill",
       "url": "https://open.spotify.com/track/5yEoj9jfZcq2i31RfGIGUk"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "West Coast Coolin'",
+        "url": "https://open.spotify.com/album/5dAlHUk0CgmwKZygPY8ZJx"
+      },
+      "artists": [
+        {
+          "name": "Norman Brown",
+          "url": "https://open.spotify.com/artist/79kOOyVKcrCOKDnzcDHsia"
+        }
+      ],
+      "duration_ms": 270840,
+      "name": "West Coast Coolin'",
+      "url": "https://open.spotify.com/track/07pe7c2ytCutxLyykBo1AX"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -359,22 +359,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Celebration",
-        "url": "https://open.spotify.com/album/017sfmPLIwMa1r0hpgDnLy"
-      },
-      "artists": [
-        {
-          "name": "Norman Brown",
-          "url": "https://open.spotify.com/artist/79kOOyVKcrCOKDnzcDHsia"
-        }
-      ],
-      "duration_ms": 291840,
-      "name": "Out'a Nowhere",
-      "url": "https://open.spotify.com/track/2yyb2V6a0pBKEJxIi6Zqdj"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Force Field",
         "url": "https://open.spotify.com/album/3jjkcG2HphY52n82XNUsTc"
       },
@@ -391,18 +375,18 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "My Inspiration",
-        "url": "https://open.spotify.com/album/1m09qfcyA3T44v7DJq0ibM"
+        "name": "Celebration",
+        "url": "https://open.spotify.com/album/017sfmPLIwMa1r0hpgDnLy"
       },
       "artists": [
         {
-          "name": "Everette Harp",
-          "url": "https://open.spotify.com/artist/7LQBzOrln4d4D5EVAKK7LZ"
+          "name": "Norman Brown",
+          "url": "https://open.spotify.com/artist/79kOOyVKcrCOKDnzcDHsia"
         }
       ],
-      "duration_ms": 266960,
-      "name": "Old School",
-      "url": "https://open.spotify.com/track/2jhvUWjkObuGOJ2caTUIhi"
+      "duration_ms": 291840,
+      "name": "Out'a Nowhere",
+      "url": "https://open.spotify.com/track/2yyb2V6a0pBKEJxIi6Zqdj"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -419,6 +403,22 @@
       "duration_ms": 269573,
       "name": "Vinyl",
       "url": "https://open.spotify.com/track/2q2kwEh9flpSMwwqpPYCC3"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "My Inspiration",
+        "url": "https://open.spotify.com/album/1m09qfcyA3T44v7DJq0ibM"
+      },
+      "artists": [
+        {
+          "name": "Everette Harp",
+          "url": "https://open.spotify.com/artist/7LQBzOrln4d4D5EVAKK7LZ"
+        }
+      ],
+      "duration_ms": 266960,
+      "name": "Old School",
+      "url": "https://open.spotify.com/track/2jhvUWjkObuGOJ2caTUIhi"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -551,18 +551,18 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Love and Paragraphs",
-        "url": "https://open.spotify.com/album/6FQvFmsOaSpmfXFZ2BAJiu"
+        "name": "A Simple Man",
+        "url": "https://open.spotify.com/album/0hcD1R6aZDW8IpSb909GwG"
       },
       "artists": [
         {
-          "name": "Chris Standring",
-          "url": "https://open.spotify.com/artist/1XeMzpgjVKU2dR5xXaZLut"
+          "name": "Boney James",
+          "url": "https://open.spotify.com/artist/1sBRcMH8DDR8Nsk2RoJmjS"
         }
       ],
-      "duration_ms": 243560,
-      "name": "Have Your Cake And Eat It",
-      "url": "https://open.spotify.com/track/52XxdtfUzy5Qqw8i0wKrjD"
+      "duration_ms": 237400,
+      "name": "Things Are Looking Up",
+      "url": "https://open.spotify.com/track/45WnqgBEa96VNsQEktGnM0"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -583,6 +583,22 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
+        "name": "Love and Paragraphs",
+        "url": "https://open.spotify.com/album/6FQvFmsOaSpmfXFZ2BAJiu"
+      },
+      "artists": [
+        {
+          "name": "Chris Standring",
+          "url": "https://open.spotify.com/artist/1XeMzpgjVKU2dR5xXaZLut"
+        }
+      ],
+      "duration_ms": 243560,
+      "name": "Have Your Cake And Eat It",
+      "url": "https://open.spotify.com/track/52XxdtfUzy5Qqw8i0wKrjD"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
         "name": "Playin' Favorites",
         "url": "https://open.spotify.com/album/4qMmo245OuBXcEd52MI6nH"
       },
@@ -595,22 +611,6 @@
       "duration_ms": 269800,
       "name": "D\u00e9j\u00e0 Vu",
       "url": "https://open.spotify.com/track/72UTyIUhjY5ifpZxCzvLmq"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
-        "name": "A Simple Man",
-        "url": "https://open.spotify.com/album/0hcD1R6aZDW8IpSb909GwG"
-      },
-      "artists": [
-        {
-          "name": "Boney James",
-          "url": "https://open.spotify.com/artist/1sBRcMH8DDR8Nsk2RoJmjS"
-        }
-      ],
-      "duration_ms": 237400,
-      "name": "Things Are Looking Up",
-      "url": "https://open.spotify.com/track/45WnqgBEa96VNsQEktGnM0"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Keepin' It Cool",
-        "url": "https://open.spotify.com/album/3w9dctOHUxIF5YRVKycZD7"
-      },
-      "artists": [
-        {
-          "name": "Nick Colionne",
-          "url": "https://open.spotify.com/artist/2sCtM9BmF4hSfiwEwiAm5l"
-        }
-      ],
-      "duration_ms": 249226,
-      "name": "Always Thinkin' Of You",
-      "url": "https://open.spotify.com/track/4KmFtbORBU1svsFSKeA3iT"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Jumpin' Off",
         "url": "https://open.spotify.com/album/5wQf2a11tk7gJcx6GKfCt2"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 325800,
       "name": "All Night",
       "url": "https://open.spotify.com/track/5JNqVpVLKBTo5agOdgh5rO"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "Keepin' It Cool",
+        "url": "https://open.spotify.com/album/3w9dctOHUxIF5YRVKycZD7"
+      },
+      "artists": [
+        {
+          "name": "Nick Colionne",
+          "url": "https://open.spotify.com/artist/2sCtM9BmF4hSfiwEwiAm5l"
+        }
+      ],
+      "duration_ms": 249226,
+      "name": "Always Thinkin' Of You",
+      "url": "https://open.spotify.com/track/4KmFtbORBU1svsFSKeA3iT"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Emily",
-        "url": "https://open.spotify.com/album/0wgPQcFKBG31xcIejomfma"
-      },
-      "artists": [
-        {
-          "name": "Ritchie Everett",
-          "url": "https://open.spotify.com/artist/3cfaaaztlSIVBlM6JIsbVI"
-        }
-      ],
-      "duration_ms": 219752,
-      "name": "Emily",
-      "url": "https://open.spotify.com/track/1THYlGUnGESGfmZWLW11C6"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Can't Stop Now",
         "url": "https://open.spotify.com/album/7ro6nLa2rGHaq4muoXPSJF"
       },
@@ -967,6 +951,22 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
+        "name": "Emily",
+        "url": "https://open.spotify.com/album/0wgPQcFKBG31xcIejomfma"
+      },
+      "artists": [
+        {
+          "name": "Ritchie Everett",
+          "url": "https://open.spotify.com/artist/3cfaaaztlSIVBlM6JIsbVI"
+        }
+      ],
+      "duration_ms": 219752,
+      "name": "Emily",
+      "url": "https://open.spotify.com/track/1THYlGUnGESGfmZWLW11C6"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
         "name": "BeatBack",
         "url": "https://open.spotify.com/album/0eAzf1Udink2LqCREIPuhR"
       },
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Looking Up",
-        "url": "https://open.spotify.com/album/7lHBtSn2hMlubVBTXn8e0y"
-      },
-      "artists": [
-        {
-          "name": "Gregg Karukas",
-          "url": "https://open.spotify.com/artist/5hmQC9wWiUuHCJNRZFBi2V"
-        }
-      ],
-      "duration_ms": 297493,
-      "name": "Show Me The Way",
-      "url": "https://open.spotify.com/track/5CwY4CG4zJ7XezlEnvnWoE"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Golden Hour",
         "url": "https://open.spotify.com/album/54RpcdBLgMwKUGp3gctg8A"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 211124,
       "name": "Golden Hour",
       "url": "https://open.spotify.com/track/4wrtUe9qECKed9kfHXDUIK"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "Looking Up",
+        "url": "https://open.spotify.com/album/7lHBtSn2hMlubVBTXn8e0y"
+      },
+      "artists": [
+        {
+          "name": "Gregg Karukas",
+          "url": "https://open.spotify.com/artist/5hmQC9wWiUuHCJNRZFBi2V"
+        }
+      ],
+      "duration_ms": 297493,
+      "name": "Show Me The Way",
+      "url": "https://open.spotify.com/track/5CwY4CG4zJ7XezlEnvnWoE"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Picante",
-        "url": "https://open.spotify.com/album/0ZHhbsQQI6wFPYU4pClcaw"
-      },
-      "artists": [
-        {
-          "name": "Charles Rudy",
-          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
-        }
-      ],
-      "duration_ms": 302459,
-      "name": "Picante",
-      "url": "https://open.spotify.com/track/3YSonOZutvi9PoFiNxLcrS"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Sea Mist",
         "url": "https://open.spotify.com/album/6fLdKesHkBK25UZ9aMGhf3"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 231215,
       "name": "Sea Mist",
       "url": "https://open.spotify.com/track/20sWNc5wIeri6hAdEUJM6Z"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "Picante",
+        "url": "https://open.spotify.com/album/0ZHhbsQQI6wFPYU4pClcaw"
+      },
+      "artists": [
+        {
+          "name": "Charles Rudy",
+          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
+        }
+      ],
+      "duration_ms": 302459,
+      "name": "Picante",
+      "url": "https://open.spotify.com/track/3YSonOZutvi9PoFiNxLcrS"
     },
     {
       "added_at": "2026-12-21 13:41:22",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Let\u2019s Call It a Day",
-        "url": "https://open.spotify.com/album/5uENW3cnR0CJp5GvU8H1fy"
-      },
-      "artists": [
-        {
-          "name": "Boulevard Pacific",
-          "url": "https://open.spotify.com/artist/6JbSthWVq60iYLhfcOuQnE"
-        }
-      ],
-      "duration_ms": 296913,
-      "name": "Let\u2019s Call It a Day",
-      "url": "https://open.spotify.com/track/2keNZpTW568HvOK445GGQU"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "Brazil Chill",
         "url": "https://open.spotify.com/album/4T8thECArdoVMqYZpWxfHn"
       },
@@ -1191,6 +1175,22 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
+        "name": "Let\u2019s Call It a Day",
+        "url": "https://open.spotify.com/album/5uENW3cnR0CJp5GvU8H1fy"
+      },
+      "artists": [
+        {
+          "name": "Boulevard Pacific",
+          "url": "https://open.spotify.com/artist/6JbSthWVq60iYLhfcOuQnE"
+        }
+      ],
+      "duration_ms": 296913,
+      "name": "Let\u2019s Call It a Day",
+      "url": "https://open.spotify.com/track/2keNZpTW568HvOK445GGQU"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
         "name": "Winning\u2019s Easy (When You Want It To Be)",
         "url": "https://open.spotify.com/album/5uLwe7jvlIH89BInp8tWtu"
       },
@@ -1207,22 +1207,6 @@
     {
       "added_at": "2026-12-21 13:41:22",
       "album": {
-        "name": "Stay Sharp",
-        "url": "https://open.spotify.com/album/02k936MVT6wGk4EHdNEkyC"
-      },
-      "artists": [
-        {
-          "name": "Elastic Union",
-          "url": "https://open.spotify.com/artist/3y5BwMggFMVWZkUDGXWAYr"
-        }
-      ],
-      "duration_ms": 129332,
-      "name": "Stay Sharp",
-      "url": "https://open.spotify.com/track/5sjRxBquao2bRqbUO5AWlf"
-    },
-    {
-      "added_at": "2026-12-21 13:41:22",
-      "album": {
         "name": "What\u2019s The Score?",
         "url": "https://open.spotify.com/album/0popt4iTWZquTjXmVHUc6H"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 264640,
       "name": "What\u2019s The Score?",
       "url": "https://open.spotify.com/track/2Be8e1STQgWtsbYcETqT3L"
+    },
+    {
+      "added_at": "2026-12-21 13:41:22",
+      "album": {
+        "name": "Stay Sharp",
+        "url": "https://open.spotify.com/album/02k936MVT6wGk4EHdNEkyC"
+      },
+      "artists": [
+        {
+          "name": "Elastic Union",
+          "url": "https://open.spotify.com/artist/3y5BwMggFMVWZkUDGXWAYr"
+        }
+      ],
+      "duration_ms": 129332,
+      "name": "Stay Sharp",
+      "url": "https://open.spotify.com/track/5sjRxBquao2bRqbUO5AWlf"
     },
     {
       "added_at": "2026-12-21 13:41:22",

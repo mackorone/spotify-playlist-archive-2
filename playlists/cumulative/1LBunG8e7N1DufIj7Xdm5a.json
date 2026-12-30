@@ -733,6 +733,24 @@
     },
     {
       "album": {
+        "name": "31 October",
+        "url": "https://open.spotify.com/album/7xRGSoJFiqLhrILVcLjovk"
+      },
+      "artists": [
+        {
+          "name": "youthlane",
+          "url": "https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158833,
+      "name": "31 October",
+      "url": "https://open.spotify.com/track/4J49tVLVSaNtYcYgG004GD"
+    },
+    {
+      "album": {
         "name": "Drill Season (Extended)",
         "url": "https://open.spotify.com/album/6daSSJZ16r6AH9gj8bZbWG"
       },
@@ -14833,6 +14851,24 @@
     },
     {
       "album": {
+        "name": "Have Yourself a Youthlane Christmas",
+        "url": "https://open.spotify.com/album/0tTxAEjj5dGN1T34ueJ07x"
+      },
+      "artists": [
+        {
+          "name": "youthlane",
+          "url": "https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203624,
+      "name": "Christmas Cheer",
+      "url": "https://open.spotify.com/track/7ui8Cy78WklFW6eXep9o0X"
+    },
+    {
+      "album": {
         "name": "Chronic Riddim",
         "url": "https://open.spotify.com/album/40TUjTQYpTPlKhBHaHImHb"
       },
@@ -21962,6 +21998,24 @@
       "duration_ms": 249625,
       "name": "Dentro quell'ora",
       "url": "https://open.spotify.com/track/6J5X0qtjRQKgKCgcAPvuWU"
+    },
+    {
+      "album": {
+        "name": "Dentro un Sogno",
+        "url": "https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168759,
+      "name": "Dentro un Sogno",
+      "url": "https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrgs30Ir8ow.md) - [plain]
 
 > Altijd frisse hits! Cover: CHO
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,575 likes - 40 songs - 1 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,573 likes - 40 songs - 1 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrgs30Ir8ow.md) - [plain]
 | 39 | [TOMA](https://open.spotify.com/track/16MvPzav0kCaGCmMtAX6qb) | [Dopebwoy](https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr), [Aitch](https://open.spotify.com/artist/2PJEagPIxaBugeMjIyKVXF) | [Project Flex](https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT) | 2:15 |
 | 40 | [Hey Poes](https://open.spotify.com/track/3or3wODEzHipOyhbn9GBZp) | [Senna](https://open.spotify.com/artist/4oMzH6lIWPhCdx7KADXLJZ), [Monique Smit](https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv) | [Hey Poes](https://open.spotify.com/album/5eKGfJrhNXed8KYrsJAOkp) | 2:21 |
 
-Snapshot ID: `AAAAANlnb2VWyRlGy7hrr6vDOw5zCJzT`
+Snapshot ID: `AAAAAAFutQshMrvY0IcVe18jYBm4fefn`

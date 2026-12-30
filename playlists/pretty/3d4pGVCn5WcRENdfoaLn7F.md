@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,033 likes - 76 songs - 4 hr 21 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,041 likes - 79 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,5 +84,8 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 74 | [Hard Times](https://open.spotify.com/track/6zWq0D2Q20a3nescM5kel7) | [Karoline Kaminski](https://open.spotify.com/artist/6SlRxi3Z0XFaiMFoedX96M) | [Anodyne](https://open.spotify.com/album/311pBnAltbzA9g6kL2VYNO) | 4:10 |
 | 75 | [A Perfect Stranger](https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [All Over You](https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe) | 4:08 |
 | 76 | [Circles](https://open.spotify.com/track/1Vh1EqodtaXy2NEzfKXMVO) | [Eden Roze](https://open.spotify.com/artist/4GghHLohPHrzB04jas3TIr) | [Verus](https://open.spotify.com/album/6yCCyLtibjser8qw0sdzvb) | 3:20 |
+| 77 | [Buckley](https://open.spotify.com/track/1SbmoYmNzZgRNDus2AnYm5) | [Dead Empire](https://open.spotify.com/artist/6dF3dMn5pkOmbhEV1d2B74) | [BUCKLEY](https://open.spotify.com/album/5TnCZSX2ZRaaJhoW2UedDQ) | 3:31 |
+| 78 | [Bruised](https://open.spotify.com/track/6UuPO0N88i85SYd7EMObNz) | [Drawing on Scars](https://open.spotify.com/artist/6cQZAXvhiIhuzJlN7XmeKu), [Jodie Reid](https://open.spotify.com/artist/08oMRYJ7LRlDPN7QXE5l9u) | [Expectations](https://open.spotify.com/album/033LD9aposOxTkMpv8eU9h) | 3:49 |
+| 79 | [In A Heartbeat](https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [In A Heartbeat](https://open.spotify.com/album/6jxK7RLoeIIim6PU2CgMFt) | 3:00 |
 
-Snapshot ID: `AAAEUC0PUhVVm7r8znT4BBWXuVMFIgmZ`
+Snapshot ID: `AAAEU8EdmszV7COFuIJs103ccvUu5qB3`

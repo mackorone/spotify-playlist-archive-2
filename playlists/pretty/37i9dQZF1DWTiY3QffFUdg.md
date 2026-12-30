@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiY3QffFUdg.md) - [plain]
 
 > <a href="spotify:genre:techno">techno</a> starter pack
 
-[Spotify](https://open.spotify.com/user/spotify) - 608,002 likes - 100 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 608,039 likes - 100 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiY3QffFUdg.md) - [plain]
 | 99 | [TRIP ON ACID](https://open.spotify.com/track/3CIoIo3XT3Ocx3X0wOsyjy) | [999999999](https://open.spotify.com/artist/6uD2LjPHUjxrpax0se17Nc), [LYNSY](https://open.spotify.com/artist/5BMrgT9eEWEWWambA5iFjn) | [TRIP ON ACID](https://open.spotify.com/album/5Csvzqt56wamA6EyU7XJCz) | 3:19 |
 | 100 | [Promise](https://open.spotify.com/track/02iid7jLIDPuI4JyHTtyBz) | [Somewhen](https://open.spotify.com/artist/0k47nZgznsmnNkSIJvjbVy) | [Promise](https://open.spotify.com/album/7BUxsv49YApxUBSwfYgG0e) | 4:04 |
 
-Snapshot ID: `AAAAAOk/gZGn8aI/hKyZaMf6/2UQivFT`
+Snapshot ID: `AAAAAEFoIYkP1aG9oykln2H7gAUtSc10`

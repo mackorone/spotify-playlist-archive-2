@@ -1,12 +1,12 @@
 {
   "description": "forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify",
-  "num_followers": 365,
+  "num_followers": 363,
   "original_name": "forever young Playlist Spotify",
   "owner": {
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAM068kGI7Yj0kGq4UKZEfmSD4Y/3Qd",
+  "snapshot_id": "AAAM18Uwl6FwW92SlkVbpAxRY5WtKqVP",
   "tracks": [
     {
       "added_at": "2026-12-25 23:01:56",
@@ -52119,6 +52119,70 @@
       "duration_ms": 264679,
       "name": "Sconosciuto",
       "url": "https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9"
+    },
+    {
+      "added_at": "2026-12-29 08:08:53",
+      "album": {
+        "name": "Le Moi d'autrefois",
+        "url": "https://open.spotify.com/album/70r7k6C6dzMSalmFh86bt2"
+      },
+      "artists": [
+        {
+          "name": "Machteld",
+          "url": "https://open.spotify.com/artist/48eLdz267LScWSBrQNaphw"
+        }
+      ],
+      "duration_ms": 241441,
+      "name": "Le Moi d'autrefois",
+      "url": "https://open.spotify.com/track/3wak3plhPyP7zoItmZBfAR"
+    },
+    {
+      "added_at": "2026-12-29 08:09:11",
+      "album": {
+        "name": "RAIN SERIES, Vol. 1",
+        "url": "https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn"
+      },
+      "artists": [
+        {
+          "name": "Celo Relax",
+          "url": "https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw"
+        }
+      ],
+      "duration_ms": 157280,
+      "name": "After the Heavy Rain",
+      "url": "https://open.spotify.com/track/6rvYdvdEwzqnDBcYBHhmic"
+    },
+    {
+      "added_at": "2026-12-29 13:03:08",
+      "album": {
+        "name": "Dentro un Sogno",
+        "url": "https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 168759,
+      "name": "Dentro un Sogno",
+      "url": "https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS"
+    },
+    {
+      "added_at": "2026-12-29 21:17:53",
+      "album": {
+        "name": "Rotation",
+        "url": "https://open.spotify.com/album/28RHd7GLjkq20xYnll14Sf"
+      },
+      "artists": [
+        {
+          "name": "Angeliferous",
+          "url": "https://open.spotify.com/artist/0q79XPF0tihxxHMKKRr6qg"
+        }
+      ],
+      "duration_ms": 163971,
+      "name": "Famine",
+      "url": "https://open.spotify.com/track/1PzyiYgHMlj2Esq1WGhlM2"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

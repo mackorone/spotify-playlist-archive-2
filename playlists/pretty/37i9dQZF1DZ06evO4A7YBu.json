@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 44245,
+  "num_followers": 44253,
   "original_name": "This Is Static-X",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAD6BF0CmD4ywup4BE+h3lla",
+  "snapshot_id": "azGmgAAAAAClVRH1a6Rupkuh5KcPBd4J",
   "tracks": [
     {
       "added_at": null,
@@ -548,9 +548,9 @@
           "url": "https://open.spotify.com/artist/7JDSHlDdVTo7aZKdQZ53Vf"
         }
       ],
-      "duration_ms": 179586,
-      "name": "Kamikaze",
-      "url": "https://open.spotify.com/track/6mUR4wsbcBvsUoL8vMwbSG"
+      "duration_ms": 191470,
+      "name": "Z0mbie",
+      "url": "https://open.spotify.com/track/3gjxkZ22HCvjdhV06wh4PK"
     },
     {
       "added_at": null,
@@ -612,9 +612,9 @@
           "url": "https://open.spotify.com/artist/7JDSHlDdVTo7aZKdQZ53Vf"
         }
       ],
-      "duration_ms": 191470,
-      "name": "Z0mbie",
-      "url": "https://open.spotify.com/track/3gjxkZ22HCvjdhV06wh4PK"
+      "duration_ms": 179586,
+      "name": "Kamikaze",
+      "url": "https://open.spotify.com/track/6mUR4wsbcBvsUoL8vMwbSG"
     },
     {
       "added_at": null,

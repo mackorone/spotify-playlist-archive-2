@@ -222,7 +222,7 @@
       ],
       "date_added": "2024-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 230693,
       "name": "It's Definitely You",
       "url": "https://open.spotify.com/track/2LowwiemmGMzzNSH1PJprK"
@@ -244,10 +244,54 @@
       ],
       "date_added": "2024-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 230719,
       "name": "It's Definitely You - Instrumental",
       "url": "https://open.spotify.com/track/1bItNehmEre5eCsR5IVUNX"
+    },
+    {
+      "album": {
+        "name": "HWARANG, Pt. 2 (Music from the Original TV Series)",
+        "url": "https://open.spotify.com/album/7mtURh8ifC6RNEQ13IaOBa"
+      },
+      "artists": [
+        {
+          "name": "V",
+          "url": "https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK"
+        },
+        {
+          "name": "Jin",
+          "url": "https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV"
+        }
+      ],
+      "date_added": "2026-03-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230693,
+      "name": "It\u2032s Definitely You",
+      "url": "https://open.spotify.com/track/4CW75mEldEGBIm2JXzqAPf"
+    },
+    {
+      "album": {
+        "name": "HWARANG, Pt. 2 (Music from the Original TV Series)",
+        "url": "https://open.spotify.com/album/7mtURh8ifC6RNEQ13IaOBa"
+      },
+      "artists": [
+        {
+          "name": "V",
+          "url": "https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK"
+        },
+        {
+          "name": "Jin",
+          "url": "https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV"
+        }
+      ],
+      "date_added": "2026-03-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230804,
+      "name": "It\u2032s Definitely You - Instrumental",
+      "url": "https://open.spotify.com/track/2h7aRNxRrFAyV5S5LvcqbF"
     },
     {
       "album": {
@@ -633,8 +677,8 @@
     },
     {
       "album": {
-        "name": "Jirisan (Original Television Soundtrack) Pt. 4",
-        "url": "https://open.spotify.com/album/145FYiluHlYCPGO2MOLhU4"
+        "name": "\u667a\u7570\u5c71 \u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af Part.4",
+        "url": "https://open.spotify.com/album/0qK9PxAMNAwc4fPqsCyxwj"
       },
       "artists": [
         {
@@ -642,12 +686,12 @@
           "url": "https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV"
         }
       ],
-      "date_added": "2024-11-15",
+      "date_added": "2026-03-30",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 264840,
       "name": "Yours",
-      "url": "https://open.spotify.com/track/66sBTYlkaiyBwf4fhbIHlZ"
+      "url": "https://open.spotify.com/track/5NLIIwf9UPaT04xU9aaZyr"
     },
     {
       "album": {
@@ -662,7 +706,43 @@
       ],
       "date_added": "2024-11-15",
       "date_added_asterisk": false,
+      "date_removed": "2026-12-30",
+      "duration_ms": 264840,
+      "name": "Yours",
+      "url": "https://open.spotify.com/track/66sBTYlkaiyBwf4fhbIHlZ"
+    },
+    {
+      "album": {
+        "name": "\u667a\u7570\u5c71 \u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af Part.4",
+        "url": "https://open.spotify.com/album/0qK9PxAMNAwc4fPqsCyxwj"
+      },
+      "artists": [
+        {
+          "name": "Jin",
+          "url": "https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV"
+        }
+      ],
+      "date_added": "2026-03-30",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 264853,
+      "name": "Yours (Inst.)",
+      "url": "https://open.spotify.com/track/6iPNzrM4uI8Uj8MHDW95zZ"
+    },
+    {
+      "album": {
+        "name": "Jirisan (Original Television Soundtrack) Pt. 4",
+        "url": "https://open.spotify.com/album/145FYiluHlYCPGO2MOLhU4"
+      },
+      "artists": [
+        {
+          "name": "Jin",
+          "url": "https://open.spotify.com/artist/5vV3bFXnN6D6N3Nj4xRvaV"
+        }
+      ],
+      "date_added": "2024-11-15",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-30",
       "duration_ms": 264853,
       "name": "Yours - Instrumental",
       "url": "https://open.spotify.com/track/6zSTivatZLiVJ63bRzjIF1"

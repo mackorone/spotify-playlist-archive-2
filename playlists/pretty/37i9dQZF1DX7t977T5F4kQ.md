@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 
 > The hottest and recent Ghana party starters\. Cover:   Kuami Eugene
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,455 likes - 81 songs - 3 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,503 likes - 81 songs - 3 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,4 +90,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 | 80 | [Nipa](https://open.spotify.com/track/0OofSFHrZQA7MhOhJe8gDa) | [Gasmilla](https://open.spotify.com/artist/1Wtzdgd5YfWe0WWm9WN3l3) | [Nipa](https://open.spotify.com/album/00DszoSzFZRbPoX4pI7KO0) | 3:54 |
 | 81 | [Rollercoaster](https://open.spotify.com/track/3sheOIS19VUFC5CxP6jpse) | [Yaw Tog](https://open.spotify.com/artist/2Dqt6WjEca8WcZuGiUcYDd) | [YOUNGRY](https://open.spotify.com/album/2hxFKnjtH89EXLUvIk8QwV) | 2:50 |
 
-Snapshot ID: `AAAAAC4cGwQ6+WsgbNz1j11kolFY2otm`
+Snapshot ID: `AAAAANqkQxQlbNMwr16RDt+mYSj7Du6H`

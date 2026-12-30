@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 
 > Hotpot & HOTPOP 我們都愛！新鮮滾熱辣 Mando\-HOTpop track ! Cover: 王菲 Faye Wong
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,009 likes - 80 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,008 likes - 80 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 | 71 | [有線耳機](https://open.spotify.com/track/2PwNiCR8AbY4OhEVy6jrjh) | [Tr33](https://open.spotify.com/artist/5CkI8NcGv6BgLBOaKtgZws) | [有線耳機](https://open.spotify.com/album/2eysp6bEXcxThekxhZfQip) | 3:34 |
 | 72 | [不是朋友的朋友](https://open.spotify.com/track/1TvfQuwyYmdphgTjHg5rHy) | [鄭馥儀](https://open.spotify.com/artist/0hV47C30VMq4Yi6zAQwPUB) | [不是朋友的朋友](https://open.spotify.com/album/4qoP6vyuEqUQFBR0EMokeL) | 4:00 |
 | 73 | [GO WILD](https://open.spotify.com/track/6QYkBSJAK77MTGuveMnRxV) | [ANDY安哲逸](https://open.spotify.com/artist/5KZ7KYFN2V4fl7RHr7oH0S) | [GO WILD](https://open.spotify.com/album/11nLJAdMIocfua9Y2PFGcz) | 3:20 |
-| 74 | [小牌大耍](https://open.spotify.com/track/17tQ6PZUPDDYVifimFdMwm) | [Billionhappy](https://open.spotify.com/artist/348VulOjvQcgJgL8hBCFZr), [Akemen杀](https://open.spotify.com/artist/13C9C6bk4DDD98Bg2XkdVt) | [小牌大耍](https://open.spotify.com/album/6VRGnZFFwQVynqeSOARaLx) | 2:30 |
+| 74 | [小牌大耍](https://open.spotify.com/track/17tQ6PZUPDDYVifimFdMwm) | [Billionhappy](https://open.spotify.com/artist/348VulOjvQcgJgL8hBCFZr), [Akemen](https://open.spotify.com/artist/6yWFE8yaCUIUR6CLrwHQem) | [小牌大耍](https://open.spotify.com/album/6VRGnZFFwQVynqeSOARaLx) | 2:30 |
 | 75 | [Goodbye Bunny](https://open.spotify.com/track/2mXAnRmVcQZ7LEv5bVRehV) | [Jocelyn 9.4.0](https://open.spotify.com/artist/4xu7XEr8It4loGPeZnJcqZ) | [Goodbye Bunny](https://open.spotify.com/album/5AYN9aIMUctE1FiNeJWpp5) | 2:43 |
 | 76 | [Birdy Fly](https://open.spotify.com/track/1kYQz3ILMz6t6QiEuMeNpQ) | [Vicky Chen](https://open.spotify.com/artist/01u3qI3xMGFvktXyRSMGRZ) | [Birdy Fly](https://open.spotify.com/album/2xZcep5azEozE5BpjnEN0o) | 4:00 |
 | 77 | [Ignore](https://open.spotify.com/track/3lIxpq24g8IJpisCDs9dOH) | [Karencici](https://open.spotify.com/artist/6v6qfXRvTRGGsmGfDvtMIK) | [Loser.](https://open.spotify.com/album/4F1qUMDO9CsA5XtrQ3KyN6) | 2:22 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 | 79 | [我墜落你自由](https://open.spotify.com/track/2NqWjIezRyoERdDH5hupfy) | [Andrew Tan](https://open.spotify.com/artist/5AhK8gDgOZT7lE1UlbyF1c) | [我墜落你自由](https://open.spotify.com/album/3R4kQKu9hP6kQyRUCyWMKQ) | 3:47 |
 | 80 | [原諒我離開](https://open.spotify.com/track/0c7kCBNDlH0xuqg3PPqgAS) | [GBOYSWAG](https://open.spotify.com/artist/2QOj4jFuDei3DWSkDHfWTm) | [原諒我離開](https://open.spotify.com/album/7GoM5D9FmX99yNufCuf8By) | 2:49 |
 
-Snapshot ID: `AAAAAOdqs8qSyzMvZAxn+PVFdnDkqdRR`
+Snapshot ID: `AAAAAG2WEr3vxfgCnbLjqo4V1c0kNQDy`

@@ -2205,6 +2205,24 @@
     },
     {
       "album": {
+        "name": "Somebody's Daughter",
+        "url": "https://open.spotify.com/album/4BUaoFdn5cLzts7gmCKcYM"
+      },
+      "artists": [
+        {
+          "name": "Jasmin Ahrent",
+          "url": "https://open.spotify.com/artist/2ZkozTiOfdofrlkZVWK3WM"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239631,
+      "name": "Somebody's Daughter",
+      "url": "https://open.spotify.com/track/2swXbZxD0orHb9jat4d9bR"
+    },
+    {
+      "album": {
         "name": "Something Better",
         "url": "https://open.spotify.com/album/2bGyHyfbRmdiEazFAZgdyu"
       },

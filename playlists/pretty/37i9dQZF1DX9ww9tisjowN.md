@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ww9tisjowN.md) - [plain]
 
 > What pops out!? Roll the gacha and find your Neo J\-Pop treasure\. cover: Snoop Dogg + Satoshi Fujihara + Ado + Tori Kelly
 
-[Spotify](https://open.spotify.com/user/spotify) - 564,889 likes - 75 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 564,905 likes - 75 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ww9tisjowN.md) - [plain]
 | 74 | [シェルター](https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd) | [紫 今](https://open.spotify.com/artist/0iWST9kIo1KHBRQ5mYAqmY) | [シェルター](https://open.spotify.com/album/2G2xZ48VuL3VqkjL0HDNBy) | 4:06 |
 | 75 | [Pinot noir](https://open.spotify.com/track/2DXknNYBaZlCC7tDM0i23O) | [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc) | [reason for being](https://open.spotify.com/album/0CQJPuVnW2ruQGgBCLvj2R) | 3:12 |
 
-Snapshot ID: `AAAAAElYDyJSilavuugT3EEB6B6B845P`
+Snapshot ID: `AAAAABw19m4JcgcIBJ7YNiIkXfbjY1sT`

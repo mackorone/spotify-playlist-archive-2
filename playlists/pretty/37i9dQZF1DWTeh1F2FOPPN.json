@@ -1,12 +1,12 @@
 {
   "description": "Sophisticated palates only. Curated by: <a href=\"https://www.instagram.com/quintab/\">Quinta Brunson</a>",
-  "num_followers": 97864,
+  "num_followers": 97882,
   "original_name": "Quinta Brunson's Taste",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI8zMtgWU47RvhTg6BsYOdS7Q3MJ",
+  "snapshot_id": "AAAAAFiGMWBAFyMJDzfhUaNjoZu0mPCK",
   "tracks": [
     {
       "added_at": "2022-10-01 16:54:27",
@@ -379,22 +379,6 @@
     {
       "added_at": "2022-10-01 16:54:27",
       "album": {
-        "name": "II",
-        "url": "https://open.spotify.com/album/1IWhZEOwEoXbOB4a40XaR3"
-      },
-      "artists": [
-        {
-          "name": "Boyz II Men",
-          "url": "https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp"
-        }
-      ],
-      "duration_ms": 201400,
-      "name": "Water Runs Dry",
-      "url": "https://open.spotify.com/track/7yhmvQh1JOzbNiNFQo4Tfc"
-    },
-    {
-      "added_at": "2022-10-01 16:54:27",
-      "album": {
         "name": "The New Danger",
         "url": "https://open.spotify.com/album/5v3WMkjb8qzmVLREB2AuQR"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 251213,
       "name": "The Panties",
       "url": "https://open.spotify.com/track/3ewIu3AibUiSiDNS0Ta8Lm"
+    },
+    {
+      "added_at": "2022-10-01 16:54:27",
+      "album": {
+        "name": "II",
+        "url": "https://open.spotify.com/album/1IWhZEOwEoXbOB4a40XaR3"
+      },
+      "artists": [
+        {
+          "name": "Boyz II Men",
+          "url": "https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp"
+        }
+      ],
+      "duration_ms": 201400,
+      "name": "Water Runs Dry",
+      "url": "https://open.spotify.com/track/7yhmvQh1JOzbNiNFQo4Tfc"
     },
     {
       "added_at": "2022-10-01 16:54:27",

@@ -1,12 +1,12 @@
 {
   "description": "As belas novidades da MPB. Foto: Julia Mestre",
-  "num_followers": 352063,
+  "num_followers": 352045,
   "original_name": "Divina MPB",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABduhn8l3WnBNog8ulaJ+itKHyhw",
+  "snapshot_id": "AAAAAMPtTKLDl7knDRSFyFn5TXNmOgO2",
   "tracks": [
     {
       "added_at": "2026-12-18 03:00:13",
@@ -635,22 +635,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "De L\u00e1 Pra C\u00e1",
-        "url": "https://open.spotify.com/album/21BEkYawHAW8nuo0STyp8H"
-      },
-      "artists": [
-        {
-          "name": "Stefano",
-          "url": "https://open.spotify.com/artist/2Bao7Lz3ywa0lvgpwRmAVT"
-        }
-      ],
-      "duration_ms": 181734,
-      "name": "De L\u00e1 Pra C\u00e1",
-      "url": "https://open.spotify.com/track/3xWf70i5iLUDcAJh4h0Qsl"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "Leve Obsess\u00e3o",
         "url": "https://open.spotify.com/album/6WDeyJZcqO9WfdKzb8e9Bc"
       },
@@ -663,6 +647,22 @@
       "duration_ms": 182590,
       "name": "Leve Obsess\u00e3o",
       "url": "https://open.spotify.com/track/7LF2xyKg4vHahf6Dup4WVh"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "De L\u00e1 Pra C\u00e1",
+        "url": "https://open.spotify.com/album/21BEkYawHAW8nuo0STyp8H"
+      },
+      "artists": [
+        {
+          "name": "Stefano",
+          "url": "https://open.spotify.com/artist/2Bao7Lz3ywa0lvgpwRmAVT"
+        }
+      ],
+      "duration_ms": 181734,
+      "name": "De L\u00e1 Pra C\u00e1",
+      "url": "https://open.spotify.com/track/3xWf70i5iLUDcAJh4h0Qsl"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -807,6 +807,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "Desculpe o Au\u00ea",
+        "url": "https://open.spotify.com/album/1Enxf1GkO9hGUOszxHFCP0"
+      },
+      "artists": [
+        {
+          "name": "Ana Ca\u00f1as",
+          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
+        }
+      ],
+      "duration_ms": 199690,
+      "name": "Desculpe o Au\u00ea",
+      "url": "https://open.spotify.com/track/0AaKcnzMnTmK4646nPOYR4"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Viver At\u00e9 os 100",
         "url": "https://open.spotify.com/album/6LSWKrMYSXtzeeunXVCpaV"
       },
@@ -823,22 +839,6 @@
       "duration_ms": 201501,
       "name": "Viver At\u00e9 os 100",
       "url": "https://open.spotify.com/track/4qu5ZZDGgOhcnz3DdUwdVs"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "Desculpe o Au\u00ea",
-        "url": "https://open.spotify.com/album/1Enxf1GkO9hGUOszxHFCP0"
-      },
-      "artists": [
-        {
-          "name": "Ana Ca\u00f1as",
-          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
-        }
-      ],
-      "duration_ms": 199690,
-      "name": "Desculpe o Au\u00ea",
-      "url": "https://open.spotify.com/track/0AaKcnzMnTmK4646nPOYR4"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -879,26 +879,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "N\u00e3o Resisto",
-        "url": "https://open.spotify.com/album/11UAPwO6V0XwUxs0cd5Dhm"
-      },
-      "artists": [
-        {
-          "name": "Mamacita",
-          "url": "https://open.spotify.com/artist/0zd6LHxak21D37nMKpT4k2"
-        },
-        {
-          "name": "Filhos De Jorge",
-          "url": "https://open.spotify.com/artist/2V9RQWP2Dk6IEauL7D14vE"
-        }
-      ],
-      "duration_ms": 241097,
-      "name": "N\u00e3o Resisto",
-      "url": "https://open.spotify.com/track/2H2GJZLJokgrgvtYKTSMbv"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "Viva Donato",
         "url": "https://open.spotify.com/album/1NDiIYFG9wXz1U1FUlegRl"
       },
@@ -915,6 +895,26 @@
       "duration_ms": 170450,
       "name": "Falta de Ar",
       "url": "https://open.spotify.com/track/58myXg6RN7eUBst4LhmZKj"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "N\u00e3o Resisto",
+        "url": "https://open.spotify.com/album/11UAPwO6V0XwUxs0cd5Dhm"
+      },
+      "artists": [
+        {
+          "name": "Mamacita",
+          "url": "https://open.spotify.com/artist/0zd6LHxak21D37nMKpT4k2"
+        },
+        {
+          "name": "Filhos De Jorge",
+          "url": "https://open.spotify.com/artist/2V9RQWP2Dk6IEauL7D14vE"
+        }
+      ],
+      "duration_ms": 241097,
+      "name": "N\u00e3o Resisto",
+      "url": "https://open.spotify.com/track/2H2GJZLJokgrgvtYKTSMbv"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -975,22 +975,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Dez Vidas",
-        "url": "https://open.spotify.com/album/6d4sMgo6fDkPxnDPuj2fX5"
-      },
-      "artists": [
-        {
-          "name": "Tuyo",
-          "url": "https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj"
-        }
-      ],
-      "duration_ms": 189668,
-      "name": "N\u00e3o Importa",
-      "url": "https://open.spotify.com/track/24wejC7yyV0EjHoeJeGtZw"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "A Paz",
         "url": "https://open.spotify.com/album/7bplnsf0SiATd2ttUgTaxo"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 273031,
       "name": "A Paz",
       "url": "https://open.spotify.com/track/3ouuEgaeWNHBQQFDjZcG4l"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "Dez Vidas",
+        "url": "https://open.spotify.com/album/6d4sMgo6fDkPxnDPuj2fX5"
+      },
+      "artists": [
+        {
+          "name": "Tuyo",
+          "url": "https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj"
+        }
+      ],
+      "duration_ms": 189668,
+      "name": "N\u00e3o Importa",
+      "url": "https://open.spotify.com/track/24wejC7yyV0EjHoeJeGtZw"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -1103,6 +1103,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "MATUMBI (Ao vivo)",
+        "url": "https://open.spotify.com/album/5yIrL1L2legY3ZrqyWjQlg"
+      },
+      "artists": [
+        {
+          "name": "Lazzo Matumbi",
+          "url": "https://open.spotify.com/artist/5dW7bJXFalrMehazA9L2yV"
+        }
+      ],
+      "duration_ms": 183680,
+      "name": "MATUMBI - Ao vivo",
+      "url": "https://open.spotify.com/track/647qGJzdQnsazCgAz95c5Z"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Tantos Amores",
         "url": "https://open.spotify.com/album/6L0Jz9YcrAXBgw1auErWFf"
       },
@@ -1131,22 +1147,6 @@
       "duration_ms": 173056,
       "name": "Breu",
       "url": "https://open.spotify.com/track/112E78h3Bj4s2bW4EqlYSL"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "MATUMBI (Ao vivo)",
-        "url": "https://open.spotify.com/album/5yIrL1L2legY3ZrqyWjQlg"
-      },
-      "artists": [
-        {
-          "name": "Lazzo Matumbi",
-          "url": "https://open.spotify.com/artist/5dW7bJXFalrMehazA9L2yV"
-        }
-      ],
-      "duration_ms": 183680,
-      "name": "MATUMBI - Ao vivo",
-      "url": "https://open.spotify.com/track/647qGJzdQnsazCgAz95c5Z"
     },
     {
       "added_at": "2026-12-18 03:00:13",

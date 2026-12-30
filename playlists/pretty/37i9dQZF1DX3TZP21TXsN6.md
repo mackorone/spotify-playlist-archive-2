@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 
 > LangeSB, SKO, LV, Josbros en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,955 likes - 76 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,943 likes - 76 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 | 75 | [STARBOY](https://open.spotify.com/track/1RYdA6CCYMTFXRi96gLH9B) | [Rocher](https://open.spotify.com/artist/2gVPi9fTLuumDLlkRn2G5j) | [STARBOY](https://open.spotify.com/album/30qt4tWxkOtDw11x3BP8st) | 2:53 |
 | 76 | [Bad Days](https://open.spotify.com/track/4h51We2f8EnxKURcxIsWOB) | [Benaja](https://open.spotify.com/artist/04hhcLaopGwW5RJB9pwEgU) | [Bad Days](https://open.spotify.com/album/3en7tGViT2FCIWcuImGTuq) | 2:46 |
 
-Snapshot ID: `AAAAAFn1RQoUflG+GKJtQeu97rCEKE8Q`
+Snapshot ID: `AAAAAI1IJlSVuoERNuNXQQzdYS2TwO1r`

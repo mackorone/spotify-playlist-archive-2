@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 
 > A calm and relaxing Christmas piano soundtrack for the Holidays
 
-[Spotify](https://open.spotify.com/user/spotify) - 764,281 likes - 109 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 764,172 likes - 109 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -118,4 +118,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 | 108 | [I'll Send You a Letter](https://open.spotify.com/track/5kRFyS1djRYnDQfIf9gZBY) | [Johannes Bornlöf](https://open.spotify.com/artist/1yLIaxyVkZnLMXhfRSYEjV) | [I'll Send You a Letter](https://open.spotify.com/album/7M5nfPmJ94z1NlhlNRond9) | 2:15 |
 | 109 | [The Wexford Carol 2024 version](https://open.spotify.com/track/5CiW6ybF3sPkaU3rORji2F) | [Closed Lids](https://open.spotify.com/artist/3Ikd9nfnykzwJ0f189yHtg) | [The Wexford Carol 2024 version](https://open.spotify.com/album/3UySU1aGsZGdZkUzproFBG) | 2:13 |
 
-Snapshot ID: `AAAAAJpS/AAjkQojEHY/pwb44QvWO0HF`
+Snapshot ID: `AAAAAF3Ewkg285LoWvqmXASNfp21IJWb`

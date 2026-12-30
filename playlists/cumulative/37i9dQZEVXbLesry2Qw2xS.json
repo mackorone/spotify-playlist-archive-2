@@ -2052,7 +2052,7 @@
       ],
       "date_added": "2022-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 270853,
       "name": "Ainult unustamiseks",
       "url": "https://open.spotify.com/track/7KLuj2JJaEnnO6ldrwPSw2"
@@ -2422,7 +2422,7 @@
       ],
       "date_added": "2021-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -5758,7 +5758,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-13",
+      "date_removed": null,
       "duration_ms": 227986,
       "name": "Beauty And A Beat",
       "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7"
@@ -10322,6 +10322,24 @@
       "duration_ms": 130370,
       "name": "COW",
       "url": "https://open.spotify.com/track/6fXXTZSGyJoh95USbtFW7U"
+    },
+    {
+      "album": {
+        "name": "Listen Without Prejudice Vol. 1 (Remastered)",
+        "url": "https://open.spotify.com/album/3wefJju6OeLfLCd5KJWi7o"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 434733,
+      "name": "Cowboys and Angels - Remastered",
+      "url": "https://open.spotify.com/track/1TDzHrMyt99Ey8IB72i7u9"
     },
     {
       "album": {
@@ -26198,7 +26216,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 215280,
       "name": "Jenny (I Wanna Ruin Our Friendship)",
       "url": "https://open.spotify.com/track/4JLBDUYSaOMPYND0iWeSWQ"
@@ -26216,7 +26234,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 215280,
       "name": "Jenny (I Wanna Ruin Our Friendship)",
       "url": "https://open.spotify.com/track/7lgA34nFXxjqQgyLkPUcLv"
@@ -26310,7 +26328,7 @@
       ],
       "date_added": "2021-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 130973,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
@@ -28394,7 +28412,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 183145,
       "name": "kissitavad silmad",
       "url": "https://open.spotify.com/track/1mhoxxHE4U8k0fI242VRWF"
@@ -30556,7 +30574,7 @@
       ],
       "date_added": "2024-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 317293,
       "name": "Les",
       "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4"
@@ -38364,7 +38382,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 181000,
       "name": "n u g a . s e l g a",
       "url": "https://open.spotify.com/track/0OacuGWQf2mjW1gS3Bv9o6"
@@ -41916,7 +41934,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 201217,
       "name": "paar pilve taevas",
       "url": "https://open.spotify.com/track/09vY4XUpIGR0WUMiyCO7uf"
@@ -46916,7 +46934,7 @@
       ],
       "date_added": "2021-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 126266,
       "name": "Rockin' Around The Christmas Tree",
       "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
@@ -53534,7 +53552,7 @@
       ],
       "date_added": "2021-03-27",
       "date_added_asterisk": true,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 240400,
       "name": "Sweater Weather",
       "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
@@ -53850,7 +53868,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 224758,
       "name": "s\u00f5idame",
       "url": "https://open.spotify.com/track/0DzmDwCX9oO3Ov0VEwOFoY"
@@ -54578,7 +54596,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 193333,
       "name": "Talve\u00f5rn",
       "url": "https://open.spotify.com/track/467cwoTEwDr2ES19LOaYsK"
@@ -55014,7 +55032,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 160137,
       "name": "teineteiseta",
       "url": "https://open.spotify.com/track/0kosK9Z5RhcLrua0KM9zmM"
@@ -65509,6 +65527,28 @@
     },
     {
       "album": {
+        "name": "I AM 2",
+        "url": "https://open.spotify.com/album/3qlvAeKLG1MTdXSrHF2ktU"
+      },
+      "artists": [
+        {
+          "name": "MACAN",
+          "url": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+        },
+        {
+          "name": "Kiliana",
+          "url": "https://open.spotify.com/artist/1EDrjPOlEjmbzjbet1DxTN"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168750,
+      "name": "\u041d\u0430\u0441 \u0443\u043a\u0440\u043e\u0435\u0442 \u043d\u043e\u0447\u044c",
+      "url": "https://open.spotify.com/track/5TEH5CbkyeHzPYrtsKIS04"
+    },
+    {
+      "album": {
         "name": "\u041d\u0415 **\u041b\u0410\u041d\u042c",
         "url": "https://open.spotify.com/album/7tJxUPbMweTaebBw6sSwE1"
       },
@@ -65542,7 +65582,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 164571,
       "name": "\u041d\u0435 \u0432\u0438\u043d\u043e\u0432\u0435\u043d",
       "url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG"

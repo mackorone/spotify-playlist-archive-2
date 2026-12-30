@@ -1908,10 +1908,32 @@
       ],
       "date_added": "2022-02-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 224028,
       "name": "Money",
       "url": "https://open.spotify.com/track/08ukHlIbOzAthGktxveTSi"
+    },
+    {
+      "album": {
+        "name": "God over Everything",
+        "url": "https://open.spotify.com/album/2QjkqxcuMfmYNpSHtdVNQK"
+      },
+      "artists": [
+        {
+          "name": "Patoranking",
+          "url": "https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq"
+        },
+        {
+          "name": "Phyno",
+          "url": "https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224028,
+      "name": "Money",
+      "url": "https://open.spotify.com/track/45r2uBFRPn2hj2cmZ76365"
     },
     {
       "album": {

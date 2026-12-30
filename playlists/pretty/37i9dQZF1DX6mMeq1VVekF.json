@@ -1,12 +1,12 @@
 {
   "description": "No tags, no labels - just free form. Cover: Alewya",
-  "num_followers": 180864,
+  "num_followers": 180873,
   "original_name": "Free Form",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJB5RJ4HbFmJrj807TqEj3JPGHOv",
+  "snapshot_id": "AAAAALC/DZjXVYLsw66iAJ4c9UvIaDHv",
   "tracks": [
     {
       "added_at": "2026-05-28 23:00:52",
@@ -587,22 +587,6 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "The Way I Love You",
-        "url": "https://open.spotify.com/album/30XJtJhtrYMbsBnSmMS8iA"
-      },
-      "artists": [
-        {
-          "name": "Jorja Smith",
-          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
-        }
-      ],
-      "duration_ms": 203813,
-      "name": "The Way I Love You",
-      "url": "https://open.spotify.com/track/1OZI3RisxFgtx2IdZB7i4X"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
         "name": "Chameleon",
         "url": "https://open.spotify.com/album/5ME2rABxMciklKhCnrWYaY"
       },
@@ -619,6 +603,22 @@
       "duration_ms": 146719,
       "name": "Chameleon",
       "url": "https://open.spotify.com/track/1EcXdrJ3qgbgHiPR2wZyRe"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "The Way I Love You",
+        "url": "https://open.spotify.com/album/30XJtJhtrYMbsBnSmMS8iA"
+      },
+      "artists": [
+        {
+          "name": "Jorja Smith",
+          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+        }
+      ],
+      "duration_ms": 203813,
+      "name": "The Way I Love You",
+      "url": "https://open.spotify.com/track/1OZI3RisxFgtx2IdZB7i4X"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -755,62 +755,6 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "Azimuth",
-        "url": "https://open.spotify.com/album/7ICY4AzOwrAx2WkPYZmSrA"
-      },
-      "artists": [
-        {
-          "name": "Nubiyan Twist",
-          "url": "https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO"
-        },
-        {
-          "name": "eniola",
-          "url": "https://open.spotify.com/artist/5EsMaB2W2psSvdrcbWkhDY"
-        }
-      ],
-      "duration_ms": 266719,
-      "name": "Azimuth",
-      "url": "https://open.spotify.com/track/0IbfVp3NAjPFW5NpA9e2I3"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
-        "name": "Moved On",
-        "url": "https://open.spotify.com/album/3hzx6bvmFZq9GQGFu4bNWT"
-      },
-      "artists": [
-        {
-          "name": "KhakiKid",
-          "url": "https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp"
-        }
-      ],
-      "duration_ms": 111352,
-      "name": "Moved On",
-      "url": "https://open.spotify.com/track/1j7tAy1YjVd5pNwQDqU9pc"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
-        "name": "BLACKS LAW",
-        "url": "https://open.spotify.com/album/3JG5TTWwvr0IEtb5OyKxWe"
-      },
-      "artists": [
-        {
-          "name": "Bricknasty",
-          "url": "https://open.spotify.com/artist/3BcbwxzJm5f0yppgo2Vatd"
-        },
-        {
-          "name": "F3miii",
-          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
-        }
-      ],
-      "duration_ms": 223846,
-      "name": "i hope you're ready",
-      "url": "https://open.spotify.com/track/5aG0VbqVEE7Egpdc2YLBzZ"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
         "name": "To Be Found",
         "url": "https://open.spotify.com/album/4BtnAuulML7FN3rALzq7sr"
       },
@@ -835,18 +779,38 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "Figure It Out",
-        "url": "https://open.spotify.com/album/6hXhIGninvkhV0kOOFZuMD"
+        "name": "Moved On",
+        "url": "https://open.spotify.com/album/3hzx6bvmFZq9GQGFu4bNWT"
       },
       "artists": [
         {
-          "name": "MOIO",
-          "url": "https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb"
+          "name": "KhakiKid",
+          "url": "https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp"
         }
       ],
-      "duration_ms": 191706,
-      "name": "Figure It Out",
-      "url": "https://open.spotify.com/track/1rCx6JsPW5DP31O5DoVN3C"
+      "duration_ms": 111352,
+      "name": "Moved On",
+      "url": "https://open.spotify.com/track/1j7tAy1YjVd5pNwQDqU9pc"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "Azimuth",
+        "url": "https://open.spotify.com/album/7ICY4AzOwrAx2WkPYZmSrA"
+      },
+      "artists": [
+        {
+          "name": "Nubiyan Twist",
+          "url": "https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO"
+        },
+        {
+          "name": "eniola",
+          "url": "https://open.spotify.com/artist/5EsMaB2W2psSvdrcbWkhDY"
+        }
+      ],
+      "duration_ms": 266719,
+      "name": "Azimuth",
+      "url": "https://open.spotify.com/track/0IbfVp3NAjPFW5NpA9e2I3"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -863,6 +827,42 @@
       "duration_ms": 339560,
       "name": "All the Way Down (unplugged)",
       "url": "https://open.spotify.com/track/6fGNH1hGQdo1ZH2MaKaVIc"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "Figure It Out",
+        "url": "https://open.spotify.com/album/6hXhIGninvkhV0kOOFZuMD"
+      },
+      "artists": [
+        {
+          "name": "MOIO",
+          "url": "https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb"
+        }
+      ],
+      "duration_ms": 191706,
+      "name": "Figure It Out",
+      "url": "https://open.spotify.com/track/1rCx6JsPW5DP31O5DoVN3C"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "BLACKS LAW",
+        "url": "https://open.spotify.com/album/3JG5TTWwvr0IEtb5OyKxWe"
+      },
+      "artists": [
+        {
+          "name": "Bricknasty",
+          "url": "https://open.spotify.com/artist/3BcbwxzJm5f0yppgo2Vatd"
+        },
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 223846,
+      "name": "i hope you're ready",
+      "url": "https://open.spotify.com/track/5aG0VbqVEE7Egpdc2YLBzZ"
     },
     {
       "added_at": "2026-05-28 23:00:52",

@@ -241,8 +241,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 231 | [Aliança Invisível](https://open.spotify.com/track/6OxCJnjt0N2QaPvuYNQm84) | [Tayrone](https://open.spotify.com/artist/2T1se5h5FRkw7ZfR7yxdlm), [Naiara Azevedo](https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l) | [Aliança Invisível](https://open.spotify.com/album/3DgQfXjPUypCPgmhSFh7vP) | 2:47 |
 | 232 | [Três Vidas](https://open.spotify.com/track/33bIJYreoid0DFvvqAFcpD) | [Edy Britto & Samuel](https://open.spotify.com/artist/6UWCS7TrQo1V96jomn1k8U) | [Três Vidas](https://open.spotify.com/album/27oYsg8thAUOs4BelNOpXK) | 3:37 |
 | 233 | [Se Cuida Juízo](https://open.spotify.com/track/4KJMh9Ca98UoMywlSdGWZS) | [Leo & Junior](https://open.spotify.com/artist/5fPYgkuPrNbPxyjGXGSCKn) | [Se Cuida Juízo](https://open.spotify.com/album/1w5GqK6lq2E8s71iwn9YLv) | 2:20 |
-| 234 | [Logo Agora](https://open.spotify.com/track/27IEL0ePPW3MTGGFRrH6Au) | [Fátima Leão](https://open.spotify.com/artist/2d7EIdqRpKN43NEeyDzN83) | [Minha Loucura de Amor](https://open.spotify.com/album/4wTpCdqGoBIg8TlvFcZCh5) | 2:35 |
-| 235 | [Porta\-Retrato \- Ao Vivo](https://open.spotify.com/track/59htmpSHhAFNPAzb8ozGeF) | [Edson & Hudson](https://open.spotify.com/artist/6zpNfYJcPavd1pqLXKiSvl) | [Faço um Circo pra Você \(Ao Vivo\)](https://open.spotify.com/album/1OpUEFDbMYs9hVizdVtQfy) | 3:31 |
+| 234 | [Porta\-Retrato \- Ao Vivo](https://open.spotify.com/track/59htmpSHhAFNPAzb8ozGeF) | [Edson & Hudson](https://open.spotify.com/artist/6zpNfYJcPavd1pqLXKiSvl) | [Faço um Circo pra Você \(Ao Vivo\)](https://open.spotify.com/album/1OpUEFDbMYs9hVizdVtQfy) | 3:31 |
+| 235 | [Logo Agora](https://open.spotify.com/track/27IEL0ePPW3MTGGFRrH6Au) | [Fátima Leão](https://open.spotify.com/artist/2d7EIdqRpKN43NEeyDzN83) | [Minha Loucura de Amor](https://open.spotify.com/album/4wTpCdqGoBIg8TlvFcZCh5) | 2:35 |
 | 236 | [Seu Fã](https://open.spotify.com/track/2CDJmsUEuKdILRxi2B5P2s) | [Luciano](https://open.spotify.com/artist/393U4fED3zDAdZRXZ1IWWT) | [Dois Tempos, Pt\. 2](https://open.spotify.com/album/4qsjL0Fi1XFyW9ag7Mmdmk) | 3:18 |
 | 237 | [Laudo \- Ao Vivo](https://open.spotify.com/track/06Ne37N1tmN256lUSwVPlR) | [Edson & Hudson](https://open.spotify.com/artist/6zpNfYJcPavd1pqLXKiSvl) | [Foi Deus \(Ao Vivo\)](https://open.spotify.com/album/28UTRNOqAZr7QrowFlqQAA) | 2:20 |
 | 238 | [Enquanto Ele Dorme](https://open.spotify.com/track/68wAihrDvEPukfpO02f1jp) | [Allanzinho](https://open.spotify.com/artist/73qBqoOL5FnxUSdtTl5JQ0) | [O Repertório Que Você Confia!](https://open.spotify.com/album/3F1W8aNkBgOVkjHZFiDwUr) | 2:22 |
@@ -494,4 +494,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 484 | [Atriz](https://open.spotify.com/track/1MQpRk7UufrJcbGaZz0bAO) | [Raffaow](https://open.spotify.com/artist/0sKN6JacROezQegp6odXKB), [DJ mussa](https://open.spotify.com/artist/2pCvidAw5BIyIdpaYJose1) | [Atriz](https://open.spotify.com/album/2nhQW4WrGNgKN9XIhbLEY4) | 2:16 |
 | 485 | [Empatado](https://open.spotify.com/track/2R2VmRrz86KaWp8bfXFXVQ) | [João Barreto Oficial](https://open.spotify.com/artist/7bTjPVV03uXGSwNaumEmtY) | [Arrochando no São João](https://open.spotify.com/album/21yJnJ6IuFwiDLSD10CiAX) | 2:27 |
 
-Snapshot ID: `AcljhgAAAAAw3pNSO2yR0nk+fpIjCRWt`
+Snapshot ID: `AclpCAAAAAA3gDPWcUbopH2NW2WtTatR`

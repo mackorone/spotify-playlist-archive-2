@@ -2,7 +2,7 @@
 
 ### [Klangphonics Radio](https://open.spotify.com/playlist/37i9dQZF1E4EMdfaADzDUr)
 
-> With BIRRD, winterburn, Douran and more
+> With BIRRD, Douran, Traf and more
 
 433 songs - 1 day 9 hr 21 min
 

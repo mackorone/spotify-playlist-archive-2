@@ -4,7 +4,7 @@
 
 > Enjoy the wonderful holiday season with K\-Pop! \(Cover: george\)
 
-280 songs - 16 hr 11 min
+281 songs - 16 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -140,6 +140,7 @@
 | [Love Again \(feat\. ZENA of RESCENE\)](https://open.spotify.com/track/5J3GBqhDMPqY2u1VRe2xPz) | [Hanhae](https://open.spotify.com/artist/1CjHzclPOS2unF1vRtgurF), [Moon Se Yoon](https://open.spotify.com/artist/0xD8ZN47ERtuZEbmCkwZ05), [ZENA of RESCENE](https://open.spotify.com/artist/06SRXHPbXeyZ3mrpomD6ta) | [Love Again](https://open.spotify.com/album/0Xdlxm89ccLUmnJBSAFdRZ) | 3:15 | 2026-11-23 |  |
 | [Love Wishes](https://open.spotify.com/track/7rHnD8s71BcgDebwESWAKG) | [Junggigo](https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb), [Mad Clown](https://open.spotify.com/artist/0dX6tgZKWpamoFHFuXFhwd), [Yu Seung Woo](https://open.spotify.com/artist/5ZSPRYslMYdwfwkKNcmBJf), [BrotherSu](https://open.spotify.com/artist/3fmAXFX05DFTaTkreemfxB), [Hyunseong](https://open.spotify.com/artist/77RShpcU6y1y3qy2UyEnU8), [KIHYUN](https://open.spotify.com/artist/52MWHSohXVqTyGhBPRJepS) | [STARSHIP PLANET 2016](https://open.spotify.com/album/5MBIaQm8sMwMdZRw61fJJl) | 3:42 | 2021-12-21 | 2026-12-20 |
 | [Lovin' the Christmas](https://open.spotify.com/track/6Ws8iBdUJWu9XGsTGvQoEa) | [DAY6](https://open.spotify.com/artist/5TnQc2N1iKlFjYD7CPGvFc) | [Lovin' the Christmas](https://open.spotify.com/album/0n2rbF9KvlhkViJeW0JD8S) | 3:01 | 2025-12-16 |  |
+| [Luv Melody \(Narr.Kian84\)](https://open.spotify.com/track/28csSdW4MtxGIlSPvnyGeX) | [USPEER](https://open.spotify.com/artist/1p7Fm42iZrBEvG2wIaRCoL) | [Luv Melody \(Narr.Kian84\)](https://open.spotify.com/album/6iADHBCTwBS0Za486RFOtk) | 3:17 | 2026-12-29 |  |
 | [Made My Night \- Holiday Remix](https://open.spotify.com/track/32TEHWUAoImaBAQ4sAa3Fn) | [LE SSERAFIM](https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p) | [Made My Night \(Holiday Remix\)](https://open.spotify.com/album/7IiehbeFMdgi1QPxBuS6Yv) | 1:40 | 2026-12-04 |  |
 | [Maybe Christmas \- Orchestra Version](https://open.spotify.com/track/3rFpFKkRZ62lHyRByZbNUj) | [Yiruma](https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz) | [Maybe Christmas \(Orchestra Version\)](https://open.spotify.com/album/45v0kfxliXgedtXPVCtqr2) | 5:03 | 2021-12-21 | 2026-12-20 |
 | [Merry & Happy](https://open.spotify.com/track/4TWi5x9lf6bKPbT182mRr5) | [TWICE](https://open.spotify.com/artist/7n2Ycct7Beij7Dj7meI4X0) | [Merry & Happy](https://open.spotify.com/album/5RT90DQ1cw1jDPmm70UZBq) | 3:12 | 2021-12-21 | 2022-07-29 |
@@ -158,11 +159,11 @@
 | [Merry\-Go\-Round \(Christmas Edition\)](https://open.spotify.com/track/4NMkXBBMEYT7sUFFznBonX) | [ASTRO](https://open.spotify.com/artist/4pz4uzOMpJQyV8UTsDy4H8) | [Merry\-Go\-Round \(Christmas Edition\)](https://open.spotify.com/album/6zsqxahgR6jhSW99Sm7GiM) | 3:53 | 2021-12-21 | 2022-07-29 |
 | [Merry\-Go\-Round \(Christmas Edition\)](https://open.spotify.com/track/67s1NKEYHGfhyGhAgnlg6e) | [ASTRO](https://open.spotify.com/artist/4pz4uzOMpJQyV8UTsDy4H8) | [Merry\-Go\-Round \(Christmas Edition\)](https://open.spotify.com/album/18ZqTGZm6gid6WIsIhH4H7) | 3:53 | 2021-12-21 | 2024-04-19 |
 | [Miracles in December](https://open.spotify.com/track/7HrCnwDvbtCKSZtpNDmII9) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [Miracles in December](https://open.spotify.com/album/7xKAWXGHTlXovWpEVu1csM) | 4:33 | 2021-12-21 | 2024-04-19 |
-| [Misty](https://open.spotify.com/track/3vlOuwLMcALJTmT4nRIQGn) | [Junggigo](https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb) | [Wonderland](https://open.spotify.com/album/0hmv23u8MKRqcKXvwWUePW) | 4:07 | 2026-12-09 |  |
+| [Misty](https://open.spotify.com/track/3vlOuwLMcALJTmT4nRIQGn) | [Junggigo](https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb) | [Wonderland](https://open.spotify.com/album/0hmv23u8MKRqcKXvwWUePW) | 4:07 | 2026-12-09 | 2026-12-30 |
 | [Movie Winter](https://open.spotify.com/track/0P00r0hbz9yKs4DtBCzqVu) | [Tarin](https://open.spotify.com/artist/4UEKXXZ65FBcAJPVerQjtO) | [Movie Winter](https://open.spotify.com/album/34q66uq3KaL6CTlqDmTvyc) | 2:45 | 2023-01-10 | 2025-10-27 |
 | [Mr\. Santa](https://open.spotify.com/track/5sKVq8eZao43FmumueYClP) | [LUNCH](https://open.spotify.com/artist/2UVzzx3MOPYV3l6xW2lzBv) | [Mr\. Santa](https://open.spotify.com/album/1ZJDN26GeLf0BznSW8VBe5) | 3:19 | 2021-12-21 |  |
 | [Mr\. Snowman](https://open.spotify.com/track/1Bo4rmJ5bFUcq03tjJY98H) | [Sarah Kang](https://open.spotify.com/artist/0MBNzfGHTiPYag4DupDXUj), [Sam Ock](https://open.spotify.com/artist/0823FxAYBXOeMTOWPeH9HH) | [Peppermint Tea](https://open.spotify.com/album/4KIcPdqYeP6PIvzGvJGcVZ) | 3:31 | 2022-11-16 |  |
-| [Must Have Love](https://open.spotify.com/track/3fixP4VxUKRRg7i8WeViuL) | [ATBO](https://open.spotify.com/artist/3bwO3gNZVmHwaBttv739g7) | [MUST HAVE](https://open.spotify.com/album/0p1vF2SctjpmMLekoIBEcO) | 3:16 | 2023-11-27 |  |
+| [Must Have Love](https://open.spotify.com/track/3fixP4VxUKRRg7i8WeViuL) | [ATBO](https://open.spotify.com/artist/3bwO3gNZVmHwaBttv739g7) | [MUST HAVE](https://open.spotify.com/album/0p1vF2SctjpmMLekoIBEcO) | 3:16 | 2023-11-27 | 2026-12-30 |
 | [My Christmas Day's For You \- 2021](https://open.spotify.com/track/3IToKKHkdw19GKoZRnc3MY) | [Summer Soul](https://open.spotify.com/artist/6ZDL9IVLcZPApjoBdajrao) | [December](https://open.spotify.com/album/6mUh75sWY6BAfmkfBkXDb4) | 3:40 | 2021-12-21 | 2023-09-08 |
 | [My Christmas Sweet Love](https://open.spotify.com/track/08VCAwA9DAj9ycjNiNyEoy) | [Dreamcatcher](https://open.spotify.com/artist/5V1qsQHdXNm4ZEZHWvFnqQ) | [\[My Christmas Sweet Love\]](https://open.spotify.com/album/2iNdbj46hw67s9CI503nPM) | 3:45 | 2024-12-24 | 2026-07-15 |
 | [My Favorite Winter](https://open.spotify.com/track/4eTFVwwrGhIeS8NqwEBWZP) | [Jung Seung Hwan](https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng) | [My Favorite Winter](https://open.spotify.com/album/6zF9RvcFJOgl4GV4ySUmUp) | 3:49 | 2022-12-15 | 2026-12-04 |

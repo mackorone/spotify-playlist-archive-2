@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2023-06-14",
   "description": "\u00a1\u00danete al party con estos hits! Baila y canta hasta el amanecer",
-  "name": "Fiesta! Fiesta! ",
+  "name": "Fiesta! Fiesta! Feliz 2027",
   "tracks": [
     {
       "album": {
@@ -192,7 +192,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 122323,
       "name": "Acid Pogo (ft. Sofiloud)",
       "url": "https://open.spotify.com/track/14Z3yHe2ZIpKrqWRpOHAoJ"
@@ -1158,7 +1158,7 @@
       ],
       "date_added": "2024-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 192786,
       "name": "CONTIGO (with Ti\u00ebsto)",
       "url": "https://open.spotify.com/track/4UkUxO2WlKLc0Q1iEutGGh"
@@ -1455,6 +1455,28 @@
     },
     {
       "album": {
+        "name": "Dandelion (Femme Illustr\u00e9e Rework)",
+        "url": "https://open.spotify.com/album/5DYqBrdpX8pmXigS23dZnp"
+      },
+      "artists": [
+        {
+          "name": "New Constellations",
+          "url": "https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9"
+        },
+        {
+          "name": "Sofish",
+          "url": "https://open.spotify.com/artist/2RDGc14pPXYlnN55kzJYeB"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180598,
+      "name": "Dandelion - Femme Illustr\u00e9e Rework",
+      "url": "https://open.spotify.com/track/55NASKdmkb1Jd6oIuINVtg"
+    },
+    {
+      "album": {
         "name": "PRISM (Deluxe)",
         "url": "https://open.spotify.com/album/5MQBzs5YlZlE28mD9yUItn"
       },
@@ -1712,7 +1734,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 106666,
       "name": "Do Or Die",
       "url": "https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S"
@@ -1869,6 +1891,28 @@
     },
     {
       "album": {
+        "name": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
+        "url": "https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Alvaro Diaz",
+          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168987,
+      "name": "Dualingo",
+      "url": "https://open.spotify.com/track/3GCA6V6wYrQYue9snyIAjR"
+    },
+    {
+      "album": {
         "name": "D\u00c1KITI",
         "url": "https://open.spotify.com/album/43dl8hP5uNN9s6YeeJA5fv"
       },
@@ -1954,7 +1998,7 @@
       ],
       "date_added": "2022-10-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 209160,
       "name": "EL MAKINON",
       "url": "https://open.spotify.com/track/2FSGUA0gFgGeQdprjtGM2M"
@@ -5813,6 +5857,24 @@
     },
     {
       "album": {
+        "name": "q el mundo GIRE UNA VEZ M\u00c1S",
+        "url": "https://open.spotify.com/album/0C61aN4PBZ4PuNpoD2NjUs"
+      },
+      "artists": [
+        {
+          "name": "Yeyo",
+          "url": "https://open.spotify.com/artist/5KWQms4jSjzMC3P9cJUP9L"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219840,
+      "name": "q el mundo GIRE UNA VEZ M\u00c1S",
+      "url": "https://open.spotify.com/track/4KriCQ4sa3So0TldpZJRq8"
+    },
+    {
+      "album": {
         "name": "MA\u00d1ANA SER\u00c1 BONITO (BICHOTA SEASON)",
         "url": "https://open.spotify.com/album/0FqAaUEyKCyUNFE1uQPZ7i"
       },
@@ -7224,7 +7286,7 @@
       ],
       "date_added": "2024-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 209361,
       "name": "TOMMY & PAMELA",
       "url": "https://open.spotify.com/track/3GWUv0TDO5E3cHfsxYeptt"

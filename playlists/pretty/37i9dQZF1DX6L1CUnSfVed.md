@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6L1CUnSfVed.md) - [plain]
 
 > Les plus grands standards du rock français\. Photo : Indochine
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,679 likes - 50 songs - 3 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,707 likes - 50 songs - 3 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6L1CUnSfVed.md) - [plain]
 | 44 | [Fils de personne](https://open.spotify.com/track/2IIr96LhAodYJYIpq56vpX) | [Johnny Hallyday](https://open.spotify.com/artist/2HALYSe657tNJ1iKVXP2xA) | [Flagrant délit](https://open.spotify.com/album/4uuzSAae1APZeraHHgEWvw) | 2:50 |
 | 45 | [Nice baie des anges](https://open.spotify.com/track/2Mo6VdN4wo0HsCm2TjePNg) | [Dick Rivers](https://open.spotify.com/artist/7EErtRkIXKEnllrCa1a7xR) | [essentiel 2](https://open.spotify.com/album/5214A9Kkv8poy5ZuKtfAgA) | 3:27 |
 | 46 | [Betsy Party \- Remasterisé en 2010](https://open.spotify.com/track/4lsxE7TLiXz8n7E22yZayg) | [Starshooter](https://open.spotify.com/artist/3JxMeVBFcOpwRTDhmIO1e8) | [Starshooter \[1er Album\]](https://open.spotify.com/album/4Qc2LeP8dRffcyODerNMkt) | 3:13 |
-| 47 | [Je me souviens, je me rappelle](https://open.spotify.com/track/3vgmRlBi986YeWV95UNgJ6) | [Daniel Darc](https://open.spotify.com/artist/7iMdjNroWSI5FqRxeu2G5t) | [Crèvecoeur \(2019 remastered\)](https://open.spotify.com/album/5brOhiGaSGy404g0CaY3Yf) | 3:19 |
+| 47 | [Je me souviens, je me rappelle](https://open.spotify.com/track/3vgmRlBi986YeWV95UNgJ6) | [Daniel Darc](https://open.spotify.com/artist/7iMdjNroWSI5FqRxeu2G5t), [Frédéric Lo](https://open.spotify.com/artist/3S3X6lg99IFE3acTZpzoR9) | [Crèvecoeur \(2019 remastered\)](https://open.spotify.com/album/5brOhiGaSGy404g0CaY3Yf) | 3:19 |
 | 48 | [Elle me voit pas](https://open.spotify.com/track/7uTjj2fiGwxt0SuyipGT7v) | [Stocks](https://open.spotify.com/artist/2eD6rqWtKeSSt7hJjgnAf8) | [Éclats de Rock](https://open.spotify.com/album/5Gyh4RhshQzieUPSSPMFn8) | 3:45 |
 | 49 | [365 jours ouvrables](https://open.spotify.com/track/6fTpKaifOtbqIG1mKQQLbQ) | [Diabologum](https://open.spotify.com/artist/2yctAUiUiOBP52UC77cToq) | [\#3 \(Ce n'est pas perdu pour tout le monde\)](https://open.spotify.com/album/6NlZIFySnMC6ZYXHGt97ZQ) | 3:18 |
 | 50 | [Rock à la radio](https://open.spotify.com/track/0zRRNMUCylMVDpeFqNmOIV) | [Bijou](https://open.spotify.com/artist/3cNIn4o65yBImKGe9lVuRr) | [Pic A Glace](https://open.spotify.com/album/5dPE9TQcvO6oWHy6rqeaQh) | 2:21 |
 
-Snapshot ID: `AAAAALTJwCXscXs77lm6uhLR0XCov7aM`
+Snapshot ID: `AAAAANzXyYXAPdMS6bIJgQRjM0pCbuL3`

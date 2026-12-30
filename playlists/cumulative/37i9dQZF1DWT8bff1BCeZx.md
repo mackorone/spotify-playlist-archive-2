@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,207 songs - 3 day 8 hr 49 min
+1,208 songs - 3 day 8 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -488,6 +488,7 @@
 | [I Pray You Know The Love Of Jesus](https://open.spotify.com/track/6CugPKmjJNGAw18CJnvoRK) | [Circanineti](https://open.spotify.com/artist/32MTX0JRGzSVe8CM158bEn), [Mireya Harris](https://open.spotify.com/artist/1Gn0VXnnCAV6arEb4hjKK5) | [I Pray You Know The Love Of Jesus](https://open.spotify.com/album/5Vbxsn75W3LYBTTyooUjeu) | 2:11 | 2026-07-24 | 2026-10-20 |
 | [I surrender](https://open.spotify.com/track/2vYX9gNqqhWFfOhVJGnlLd) | [Gideon MOG](https://open.spotify.com/artist/0tHJJtTUpS1MyDCVAeMiO6), [Dj Penny](https://open.spotify.com/artist/0m8Pugts84dRwQV3sYSJuY) | [I surrender](https://open.spotify.com/album/0nrwP6PN2SmSa0Ulttccwo) | 2:51 | 2025-07-04 | 2025-09-05 |
 | [I Testify](https://open.spotify.com/track/7AvuYiR2BFdr18GMyM3d5b) | [Minister Prudence](https://open.spotify.com/artist/1nyFNgSDFMVOez6h1v8Ya5) | [I Testify](https://open.spotify.com/album/58BPhnWSytQrC4U7RcXMjm) | 5:17 | 2025-11-14 | 2026-03-06 |
+| [I Will Bless Your Name \(Special Version\)](https://open.spotify.com/track/3Pk03ujUGp0rdIyib5WtYB) | [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r), [Love Abolade](https://open.spotify.com/artist/0LPngDGKomXg8RWKIKumpO), [Steph Ade](https://open.spotify.com/artist/3HqZE7YMwvtMRBUw3GvoGU) | [I Will Bless Your Name \(Special Version\)](https://open.spotify.com/album/6LdvN5KFYx9aFmp1xd4q3D) | 4:33 | 2026-12-25 |  |
 | [I Will Not Keep Silent \(My Matter\)](https://open.spotify.com/track/2OxJdW6Ztl911PEzt14EmG) | [Minister Prudence](https://open.spotify.com/artist/1nyFNgSDFMVOez6h1v8Ya5) | [I Will Not Keep Silent \(My Matter\)](https://open.spotify.com/album/3AY3OLlw3DuQxV8msbm5XL) | 6:48 | 2025-10-24 | 2026-01-30 |
 | [I Worship You](https://open.spotify.com/track/2PIUqpkH9xghJa6gzgq9VJ) | [Ify Benson](https://open.spotify.com/artist/2KiXfF8UiD0qA7kqMvYKBl) | [I Worship You](https://open.spotify.com/album/4VaSGPWwTnxvHvxTiKr2DU) | 3:10 | 2025-04-25 | 2025-05-09 |
 | [I'M BLESSED](https://open.spotify.com/track/4YEafuhU1hLqlyGxP4fF5f) | [Kevin Adams & Voices of Praise](https://open.spotify.com/artist/1gjLvPTniUzZAzokFsuMDV) | [I'M BLESSED](https://open.spotify.com/album/1PNHuxikN3sQWr1LbTOp4u) | 2:56 | 2026-07-10 | 2026-10-14 |
@@ -745,7 +746,7 @@
 | [NO TURNING BACK](https://open.spotify.com/track/6PG6ax7e9yKzZ7whHsfWHJ) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [NO TURNING BACK](https://open.spotify.com/album/0EPrh1j8nCXxkBEcLSRyID) | 2:07 | 2024-08-16 | 2024-09-27 |
 | [No Turning Back II](https://open.spotify.com/track/5VKXfM7SWob2onq118RjYJ) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo), [Lawrence Oyor](https://open.spotify.com/artist/5VjrwmzHaE5YI54qdzIoiI) | [No Turning Back II](https://open.spotify.com/album/4J3JoxIKe3ehKLJ39ABh5C) | 4:59 | 2025-05-16 | 2026-07-31 |
 | [No Wahala](https://open.spotify.com/track/3HFK0ZYbjiw3uL4qTfTkOf) | [Raf Able](https://open.spotify.com/artist/1OMKBhOsAvDvpJRUAty5uO) | [No Wahala](https://open.spotify.com/album/5puPaEjTGSeq87wOYtDtUV) | 3:00 | 2025-10-24 | 2026-02-20 |
-| [No Weapon](https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2) | [B Jazz](https://open.spotify.com/artist/6dK4RRKNrcATMmMySMmU5d), [Moses Akoh](https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT) | [No Weapon](https://open.spotify.com/album/6sQ5B1W2XnQt8NEqXQiC0e) | 9:09 | 2026-11-27 |  |
+| [No Weapon](https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2) | [B Jazz](https://open.spotify.com/artist/6dK4RRKNrcATMmMySMmU5d), [Moses Akoh](https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT) | [No Weapon](https://open.spotify.com/album/6sQ5B1W2XnQt8NEqXQiC0e) | 9:09 | 2026-11-27 | 2026-12-30 |
 | [No words \- Afro Version](https://open.spotify.com/track/2mbaQEarCDmwezPvYXeujb) | [Freke Umoh](https://open.spotify.com/artist/2xImxpkojQWvXi1RR7hhZh) | [No words \(Afro Version\)](https://open.spotify.com/album/6YyKREnnLPTS6gXvOBUXnn) | 3:43 | 2025-03-07 | 2025-08-15 |
 | [Nobody](https://open.spotify.com/track/21tl2FXr8wHd1D3EXuXdst) | [Edem Evangelist](https://open.spotify.com/artist/0PMnq7uQBuRGsQuhMmikYH), [MOGmusic](https://open.spotify.com/artist/0s17P9R9hTZUlgxDnvLBFW) | [Nobody](https://open.spotify.com/album/6zyEAheLcVanETLQ2aDZc6) | 3:40 | 2024-09-20 | 2025-03-14 |
 | [Nobody](https://open.spotify.com/track/21DQSV4ggmET2fI4dxFLxa) | [Festizie](https://open.spotify.com/artist/2uimm8D8LQw4mlFRGWPLQu), [Ajay Asika](https://open.spotify.com/artist/6JTtYSXFQweCccnZnRkVs1) | [Yield](https://open.spotify.com/album/6aCjywAMr9mCKITGSKWHHl) | 2:18 | 2026-07-31 | 2026-09-25 |

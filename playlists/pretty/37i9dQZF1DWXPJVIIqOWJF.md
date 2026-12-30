@@ -9,4 +9,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXPJVIIqOWJF.md) - [plain]
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAFDrH9pEl/u2XKvA22MoKueP6c4o`
+Snapshot ID: `AAAAADuOZ+fBgr86uC9FIZCO0Wnj7EKC`

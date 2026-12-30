@@ -1,12 +1,12 @@
 {
   "description": "Um bom sambinha para acompanhar cada gole.",
-  "num_followers": 233826,
+  "num_followers": 233831,
   "original_name": "Caipirinha",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFv1R+e7JkzUNDwGBDBAQ2ezeOCf",
+  "snapshot_id": "AAAAAI7gUhEajQ7X48QrzcHrhx4wMvWb",
   "tracks": [
     {
       "added_at": "2026-11-27 03:01:39",
@@ -827,26 +827,6 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Fundamental - Teresa Cristina e Grupo Semente",
-        "url": "https://open.spotify.com/album/5SYSqHKFkkeHj6HmjK6Ctv"
-      },
-      "artists": [
-        {
-          "name": "Teresa Cristina",
-          "url": "https://open.spotify.com/artist/2j5unrF80yCu3AF8MPE2VE"
-        },
-        {
-          "name": "Grupo Semente",
-          "url": "https://open.spotify.com/artist/2bp9eOh1MD4xwxUgFQll36"
-        }
-      ],
-      "duration_ms": 156280,
-      "name": "Cora\u00e7\u00e3o Imprudente",
-      "url": "https://open.spotify.com/track/52bhuRTX975WLB5tpGguvL"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
         "name": "S\u00e3o Jos\u00e9 De Madureira / Camar\u00e3o Que Dorme A Onda Leva / \u00c1gua Da Minha Sede (20 anos de Hist\u00f3ria, Ao Vivo)",
         "url": "https://open.spotify.com/album/5yj8udFii2V3sNiakldtPR"
       },
@@ -863,6 +843,26 @@
       "duration_ms": 325812,
       "name": "S\u00e3o Jos\u00e9 De Madureira / Camar\u00e3o Que Dorme A Onda Leva / \u00c1gua Da Minha Sede - 20 anos de Hist\u00f3ria, Ao Vivo",
       "url": "https://open.spotify.com/track/53EczX5FDHoahtjJTy9vVu"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
+        "name": "Fundamental - Teresa Cristina e Grupo Semente",
+        "url": "https://open.spotify.com/album/5SYSqHKFkkeHj6HmjK6Ctv"
+      },
+      "artists": [
+        {
+          "name": "Teresa Cristina",
+          "url": "https://open.spotify.com/artist/2j5unrF80yCu3AF8MPE2VE"
+        },
+        {
+          "name": "Grupo Semente",
+          "url": "https://open.spotify.com/artist/2bp9eOh1MD4xwxUgFQll36"
+        }
+      ],
+      "duration_ms": 156280,
+      "name": "Cora\u00e7\u00e3o Imprudente",
+      "url": "https://open.spotify.com/track/52bhuRTX975WLB5tpGguvL"
     },
     {
       "added_at": "2026-11-27 03:01:39",
@@ -895,6 +895,98 @@
       "duration_ms": 235180,
       "name": "Gente",
       "url": "https://open.spotify.com/track/4N2qVdPVkeBX0d89WflVbc"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
+        "name": "Sambabook Dona Ivone Lara",
+        "url": "https://open.spotify.com/album/69qErPKLHHugsWzOXRB0Ls"
+      },
+      "artists": [
+        {
+          "name": "Dona Ivone Lara",
+          "url": "https://open.spotify.com/artist/6Q1U3z1hge970f3QhrPKcW"
+        },
+        {
+          "name": "Maria Beth\u00e2nia",
+          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+        },
+        {
+          "name": "Aline Calixto",
+          "url": "https://open.spotify.com/artist/3CtqQGt0S8sDVhei9MutSq"
+        },
+        {
+          "name": "Luiza Dionizio",
+          "url": "https://open.spotify.com/artist/6gMrwpIWKyYIk77kZMWwa4"
+        },
+        {
+          "name": "\u00c1urea Martins",
+          "url": "https://open.spotify.com/artist/2IhXQoBqrZnxbQgLlnEQuh"
+        },
+        {
+          "name": "Vanessa Da Mata",
+          "url": "https://open.spotify.com/artist/57pVvBwa3ZCR9LsVlkLXj7"
+        },
+        {
+          "name": "Diogo Nogueira",
+          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
+        },
+        {
+          "name": "Elba Ramalho",
+          "url": "https://open.spotify.com/artist/4ph6Bt1mkDlmf32PSvRa8A"
+        },
+        {
+          "name": "Reinaldo",
+          "url": "https://open.spotify.com/artist/3C46KtMg8M2HXzjSWEq2QE"
+        },
+        {
+          "name": "Criolo",
+          "url": "https://open.spotify.com/artist/37ZflmHTdxkSLQuT8w9NBs"
+        },
+        {
+          "name": "Carminho",
+          "url": "https://open.spotify.com/artist/6I1r8xKn6bCeionvZVdzdR"
+        },
+        {
+          "name": "Hamilton De Holanda",
+          "url": "https://open.spotify.com/artist/5Bn4jYRlfMfbxVwfPDGeL8"
+        },
+        {
+          "name": "Teresa Cristina",
+          "url": "https://open.spotify.com/artist/2j5unrF80yCu3AF8MPE2VE"
+        },
+        {
+          "name": "Zeca Pagodinho",
+          "url": "https://open.spotify.com/artist/3qZ2n5keOAat1SoF6bHwmb"
+        },
+        {
+          "name": "Martinho Da Vila",
+          "url": "https://open.spotify.com/artist/6rM2yY0GnVcOHMU5GD3y9E"
+        },
+        {
+          "name": "Wilson Das Neves",
+          "url": "https://open.spotify.com/artist/0dDz30ZxGRurnghF0Q6Oxn"
+        },
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Grupo Fundo De Quintal",
+          "url": "https://open.spotify.com/artist/1WkZvxuA4zCcFF9GChK6Vr"
+        },
+        {
+          "name": "Arlindo Cruz",
+          "url": "https://open.spotify.com/artist/096an3uS6ZaK2XySae6SqP"
+        },
+        {
+          "name": "Lu Carvalho",
+          "url": "https://open.spotify.com/artist/2Ye9ezvx9sQjOCnkNbzk6O"
+        }
+      ],
+      "duration_ms": 228720,
+      "name": "Sonho Meu",
+      "url": "https://open.spotify.com/track/62hLOAVwp0V2aFuT7sEQC9"
     },
     {
       "added_at": "2026-11-27 03:01:39",
@@ -1003,98 +1095,6 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Sambabook Dona Ivone Lara",
-        "url": "https://open.spotify.com/album/69qErPKLHHugsWzOXRB0Ls"
-      },
-      "artists": [
-        {
-          "name": "Dona Ivone Lara",
-          "url": "https://open.spotify.com/artist/6Q1U3z1hge970f3QhrPKcW"
-        },
-        {
-          "name": "Maria Beth\u00e2nia",
-          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
-        },
-        {
-          "name": "Aline Calixto",
-          "url": "https://open.spotify.com/artist/3CtqQGt0S8sDVhei9MutSq"
-        },
-        {
-          "name": "Luiza Dionizio",
-          "url": "https://open.spotify.com/artist/6gMrwpIWKyYIk77kZMWwa4"
-        },
-        {
-          "name": "\u00c1urea Martins",
-          "url": "https://open.spotify.com/artist/2IhXQoBqrZnxbQgLlnEQuh"
-        },
-        {
-          "name": "Vanessa Da Mata",
-          "url": "https://open.spotify.com/artist/57pVvBwa3ZCR9LsVlkLXj7"
-        },
-        {
-          "name": "Diogo Nogueira",
-          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
-        },
-        {
-          "name": "Elba Ramalho",
-          "url": "https://open.spotify.com/artist/4ph6Bt1mkDlmf32PSvRa8A"
-        },
-        {
-          "name": "Reinaldo",
-          "url": "https://open.spotify.com/artist/3C46KtMg8M2HXzjSWEq2QE"
-        },
-        {
-          "name": "Criolo",
-          "url": "https://open.spotify.com/artist/37ZflmHTdxkSLQuT8w9NBs"
-        },
-        {
-          "name": "Carminho",
-          "url": "https://open.spotify.com/artist/6I1r8xKn6bCeionvZVdzdR"
-        },
-        {
-          "name": "Hamilton De Holanda",
-          "url": "https://open.spotify.com/artist/5Bn4jYRlfMfbxVwfPDGeL8"
-        },
-        {
-          "name": "Teresa Cristina",
-          "url": "https://open.spotify.com/artist/2j5unrF80yCu3AF8MPE2VE"
-        },
-        {
-          "name": "Zeca Pagodinho",
-          "url": "https://open.spotify.com/artist/3qZ2n5keOAat1SoF6bHwmb"
-        },
-        {
-          "name": "Martinho Da Vila",
-          "url": "https://open.spotify.com/artist/6rM2yY0GnVcOHMU5GD3y9E"
-        },
-        {
-          "name": "Wilson Das Neves",
-          "url": "https://open.spotify.com/artist/0dDz30ZxGRurnghF0Q6Oxn"
-        },
-        {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        },
-        {
-          "name": "Grupo Fundo De Quintal",
-          "url": "https://open.spotify.com/artist/1WkZvxuA4zCcFF9GChK6Vr"
-        },
-        {
-          "name": "Arlindo Cruz",
-          "url": "https://open.spotify.com/artist/096an3uS6ZaK2XySae6SqP"
-        },
-        {
-          "name": "Lu Carvalho",
-          "url": "https://open.spotify.com/artist/2Ye9ezvx9sQjOCnkNbzk6O"
-        }
-      ],
-      "duration_ms": 228720,
-      "name": "Sonho Meu",
-      "url": "https://open.spotify.com/track/62hLOAVwp0V2aFuT7sEQC9"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
         "name": "M\u00fasicas Para Churrasco Vol.1 Ao Vivo (Deluxe Edition)",
         "url": "https://open.spotify.com/album/3RnUHSj1pNqVeWvQbEvqzI"
       },
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Bota Pra Tocar Tim Maia",
-        "url": "https://open.spotify.com/album/2EAtqaRZeyW3V4U5FNOWzs"
-      },
-      "artists": [
-        {
-          "name": "Diogo Nogueira",
-          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
-        }
-      ],
-      "duration_ms": 222577,
-      "name": "Bota Pra Tocar Tim Maia",
-      "url": "https://open.spotify.com/track/60a5kYlSisLg8291QSfsh4"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
         "name": "Espiral de Ilus\u00e3o",
         "url": "https://open.spotify.com/album/6IczDBDR1kf2VyLjipgCPT"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 220240,
       "name": "L\u00e1 Vem Voc\u00ea",
       "url": "https://open.spotify.com/track/7n0OAb9pyMzUKCp7LpONFT"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
+        "name": "Bota Pra Tocar Tim Maia",
+        "url": "https://open.spotify.com/album/2EAtqaRZeyW3V4U5FNOWzs"
+      },
+      "artists": [
+        {
+          "name": "Diogo Nogueira",
+          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
+        }
+      ],
+      "duration_ms": 222577,
+      "name": "Bota Pra Tocar Tim Maia",
+      "url": "https://open.spotify.com/track/60a5kYlSisLg8291QSfsh4"
     },
     {
       "added_at": "2026-11-27 03:01:39",
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Mundu\u00ea",
-        "url": "https://open.spotify.com/album/6kJ0JRouLgeP9Pg45kev9v"
-      },
-      "artists": [
-        {
-          "name": "Diogo Nogueira",
-          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
-        }
-      ],
-      "duration_ms": 211059,
-      "name": "Coragem",
-      "url": "https://open.spotify.com/track/1Pt5sw50mjvMMCsN71R1Q9"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
         "name": "Nova Bis - Paulinho da Viola",
         "url": "https://open.spotify.com/album/2QipO0phbQmxu1yiR0TcEa"
       },
@@ -1247,6 +1231,22 @@
       "duration_ms": 238573,
       "name": "Perdoa",
       "url": "https://open.spotify.com/track/3mkd8FiQAr8yxbavwZx6Do"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
+        "name": "Mundu\u00ea",
+        "url": "https://open.spotify.com/album/6kJ0JRouLgeP9Pg45kev9v"
+      },
+      "artists": [
+        {
+          "name": "Diogo Nogueira",
+          "url": "https://open.spotify.com/artist/57xRtfFlssbpntpRQOBodd"
+        }
+      ],
+      "duration_ms": 211059,
+      "name": "Coragem",
+      "url": "https://open.spotify.com/track/1Pt5sw50mjvMMCsN71R1Q9"
     }
   ],
   "unique_name": "Caipirinha",

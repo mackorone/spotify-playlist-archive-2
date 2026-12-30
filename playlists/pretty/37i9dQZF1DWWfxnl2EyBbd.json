@@ -1,12 +1,12 @@
 {
   "description": "Unwind and relax to the soft sound of jazz piano. ",
-  "num_followers": 372077,
+  "num_followers": 372089,
   "original_name": "Relaxing Jazz Piano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMqiui3CcqhWycr3GGoqdj3fZiXd",
+  "snapshot_id": "AAAAAJTcstwIO2ahJQL7oLanZKBAnD0+",
   "tracks": [
     {
       "added_at": "2026-10-23 08:02:52",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Midnight on 5th Avenue",
-        "url": "https://open.spotify.com/album/5e3YlISXye6cegkORKd27J"
-      },
-      "artists": [
-        {
-          "name": "Hans Bukowski",
-          "url": "https://open.spotify.com/artist/3Vc2GbgFE5kQCvG6Td2vDi"
-        }
-      ],
-      "duration_ms": 180259,
-      "name": "Midnight on 5th Avenue",
-      "url": "https://open.spotify.com/track/6qSZ4ntHZPh6FplkbDwOdv"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Everyone Will Know",
         "url": "https://open.spotify.com/album/1c19UtVFYbhGNPIPkAbHL9"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 173318,
       "name": "Everyone Will Know",
       "url": "https://open.spotify.com/track/1ZWDi0dUOje7fcTGS14rzC"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Midnight on 5th Avenue",
+        "url": "https://open.spotify.com/album/5e3YlISXye6cegkORKd27J"
+      },
+      "artists": [
+        {
+          "name": "Hans Bukowski",
+          "url": "https://open.spotify.com/artist/3Vc2GbgFE5kQCvG6Td2vDi"
+        }
+      ],
+      "duration_ms": 180259,
+      "name": "Midnight on 5th Avenue",
+      "url": "https://open.spotify.com/track/6qSZ4ntHZPh6FplkbDwOdv"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -1019,6 +1019,22 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
+        "name": "It's Probably True",
+        "url": "https://open.spotify.com/album/0Txq2OlEdEfyh8eUXpuPz7"
+      },
+      "artists": [
+        {
+          "name": "Kim Lawrence",
+          "url": "https://open.spotify.com/artist/6uRFzRVkhIKxnOohUy45N4"
+        }
+      ],
+      "duration_ms": 172200,
+      "name": "It's Probably True",
+      "url": "https://open.spotify.com/track/5IyPuOrKPiLirp64hEfvG5"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
         "name": "Glimpses",
         "url": "https://open.spotify.com/album/648vxZjA8JRJ27UqggddM3"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 162857,
       "name": "No More Talk",
       "url": "https://open.spotify.com/track/2a2BJiTnJrD0qnf6FtbiMW"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
-        "name": "It's Probably True",
-        "url": "https://open.spotify.com/album/0Txq2OlEdEfyh8eUXpuPz7"
-      },
-      "artists": [
-        {
-          "name": "Kim Lawrence",
-          "url": "https://open.spotify.com/artist/6uRFzRVkhIKxnOohUy45N4"
-        }
-      ],
-      "duration_ms": 172200,
-      "name": "It's Probably True",
-      "url": "https://open.spotify.com/track/5IyPuOrKPiLirp64hEfvG5"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Beneath the Paris Sky",
-        "url": "https://open.spotify.com/album/42uGAxoZa4OG9lQfwihx9e"
-      },
-      "artists": [
-        {
-          "name": "Nimelle",
-          "url": "https://open.spotify.com/artist/0rFMKPWPxL6DpWH4aFDDME"
-        }
-      ],
-      "duration_ms": 168047,
-      "name": "Beneath the Paris Sky",
-      "url": "https://open.spotify.com/track/2rmEd94aBrpFFvMpQag04W"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Staying for Tomorrow",
         "url": "https://open.spotify.com/album/4nACEscwiD9bixym2zCTmc"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 203083,
       "name": "Staying for Tomorrow",
       "url": "https://open.spotify.com/track/61MUfbGgxhdkzlVlgx2ur3"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Beneath the Paris Sky",
+        "url": "https://open.spotify.com/album/42uGAxoZa4OG9lQfwihx9e"
+      },
+      "artists": [
+        {
+          "name": "Nimelle",
+          "url": "https://open.spotify.com/artist/0rFMKPWPxL6DpWH4aFDDME"
+        }
+      ],
+      "duration_ms": 168047,
+      "name": "Beneath the Paris Sky",
+      "url": "https://open.spotify.com/track/2rmEd94aBrpFFvMpQag04W"
     },
     {
       "added_at": "2026-10-23 08:02:52",

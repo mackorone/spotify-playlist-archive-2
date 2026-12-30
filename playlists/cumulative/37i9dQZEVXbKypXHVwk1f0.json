@@ -2030,7 +2030,7 @@
       ],
       "date_added": "2026-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 217779,
       "name": "Altas & Bajas",
       "url": "https://open.spotify.com/track/6vzp6lYI9RG1h7yTqcx7ZQ"
@@ -6434,7 +6434,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 210281,
       "name": "carita linda ;)",
       "url": "https://open.spotify.com/track/3zbvljUN8GNsqgDWVXUpas"
@@ -7676,6 +7676,28 @@
       "duration_ms": 202105,
       "name": "Como Sea",
       "url": "https://open.spotify.com/track/5K42LXYdwB905rlqgDA6Qg"
+    },
+    {
+      "album": {
+        "name": "COMPA COLETO (con_el_cole)",
+        "url": "https://open.spotify.com/album/6QapYFzWDVUPldvHSerNKb"
+      },
+      "artists": [
+        {
+          "name": "ARIA VEGA",
+          "url": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X"
+        },
+        {
+          "name": "Be\u00e9le",
+          "url": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227333,
+      "name": "COMPA COLETO (con_el_cole)",
+      "url": "https://open.spotify.com/track/13hCP6yg9MmfF62qvOgJHG"
     },
     {
       "album": {
@@ -26252,7 +26274,7 @@
       ],
       "date_added": "2025-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 158036,
       "name": "no tiene sentido",
       "url": "https://open.spotify.com/track/1HEwEN64NjgTaHmo7LfkX8"
@@ -39806,7 +39828,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 302253,
       "name": "T\u00fa Con \u00c9l",
       "url": "https://open.spotify.com/track/7DcJXd2xxVcohwehWahFJJ"
@@ -40856,7 +40878,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 240000,
       "name": "VAMO A VEL",
       "url": "https://open.spotify.com/track/10NP7LyY0Hs7p6xqAckosJ"

@@ -1,12 +1,12 @@
 {
   "description": "Snowy days, cozy nights. ",
-  "num_followers": 1614776,
+  "num_followers": 1614617,
   "original_name": "Winter Acoustic",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMkiDDYy9mcQGI5nBqvHdNRcchSK",
+  "snapshot_id": "AAAAAGb9dhv4sfkrXdcWXbr8D5B0vbZg",
   "tracks": [
     {
       "added_at": "2026-12-17 21:58:03",
@@ -171,18 +171,18 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Blue",
-        "url": "https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa"
+        "name": "Every Kingdom",
+        "url": "https://open.spotify.com/album/57PgT4iuDurzlJnkYjrpce"
       },
       "artists": [
         {
-          "name": "Joni Mitchell",
-          "url": "https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve"
+          "name": "Ben Howard",
+          "url": "https://open.spotify.com/artist/5schNIzWdI9gJ1QRK8SBnc"
         }
       ],
-      "duration_ms": 245040,
-      "name": "River",
-      "url": "https://open.spotify.com/track/0DAmSYQW9kq9gQNDI002KP"
+      "duration_ms": 328506,
+      "name": "Old Pine",
+      "url": "https://open.spotify.com/track/3CAX47TnPqTujLIQTw8nwI"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -203,18 +203,18 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Every Kingdom",
-        "url": "https://open.spotify.com/album/57PgT4iuDurzlJnkYjrpce"
+        "name": "Blue",
+        "url": "https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa"
       },
       "artists": [
         {
-          "name": "Ben Howard",
-          "url": "https://open.spotify.com/artist/5schNIzWdI9gJ1QRK8SBnc"
+          "name": "Joni Mitchell",
+          "url": "https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve"
         }
       ],
-      "duration_ms": 328506,
-      "name": "Old Pine",
-      "url": "https://open.spotify.com/track/3CAX47TnPqTujLIQTw8nwI"
+      "duration_ms": 245040,
+      "name": "River",
+      "url": "https://open.spotify.com/track/0DAmSYQW9kq9gQNDI002KP"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -607,6 +607,22 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
+        "name": "New Season",
+        "url": "https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU"
+      },
+      "artists": [
+        {
+          "name": "Sylvie",
+          "url": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ"
+        }
+      ],
+      "duration_ms": 238813,
+      "name": "Not Looking Back Anymore",
+      "url": "https://open.spotify.com/track/1chcjN7TF0uuF3FOnBIGtl"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
         "name": "The Gem",
         "url": "https://open.spotify.com/album/1nkNzpjmKmAOypmfp7a8Ic"
       },
@@ -627,22 +643,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "New Season",
-        "url": "https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU"
-      },
-      "artists": [
-        {
-          "name": "Sylvie",
-          "url": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ"
-        }
-      ],
-      "duration_ms": 238813,
-      "name": "Not Looking Back Anymore",
-      "url": "https://open.spotify.com/track/1chcjN7TF0uuF3FOnBIGtl"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "Beyond the Willow Tree",
         "url": "https://open.spotify.com/album/7ct8EaU4ZsJEYYoZRouzFM"
       },
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Je Ne Bl\u00e2me Personne",
-        "url": "https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH"
-      },
-      "artists": [
-        {
-          "name": "Ben Kweller",
-          "url": "https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn"
-        }
-      ],
-      "duration_ms": 196862,
-      "name": "Je Ne Bl\u00e2me Personne",
-      "url": "https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "Nina Cried Power - EP",
         "url": "https://open.spotify.com/album/78o6vcPIRwoph8a3StqaTU"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 300706,
       "name": "Shrike",
       "url": "https://open.spotify.com/track/5uIYONgpUQ7t0v7D6CTMBt"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "Je Ne Bl\u00e2me Personne",
+        "url": "https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH"
+      },
+      "artists": [
+        {
+          "name": "Ben Kweller",
+          "url": "https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn"
+        }
+      ],
+      "duration_ms": 196862,
+      "name": "Je Ne Bl\u00e2me Personne",
+      "url": "https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Blizzard",
-        "url": "https://open.spotify.com/album/3Brw2Xdmo6VRPWwOBNye0i"
-      },
-      "artists": [
-        {
-          "name": "Dove Ellis",
-          "url": "https://open.spotify.com/artist/6tGT6SMlubqjTWDxBhSgg9"
-        }
-      ],
-      "duration_ms": 267563,
-      "name": "Feathers, Cash",
-      "url": "https://open.spotify.com/track/4pRAniAuecvaZyfHNYo56I"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "If I Am Only My Thoughts",
         "url": "https://open.spotify.com/album/2wnCHhRVZUFVEiAO79F4XO"
       },
@@ -843,6 +827,22 @@
       "duration_ms": 230822,
       "name": "Lately In Another Time",
       "url": "https://open.spotify.com/track/4PQMKd0yOmiJHpas1LdVM6"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "Blizzard",
+        "url": "https://open.spotify.com/album/3Brw2Xdmo6VRPWwOBNye0i"
+      },
+      "artists": [
+        {
+          "name": "Dove Ellis",
+          "url": "https://open.spotify.com/artist/6tGT6SMlubqjTWDxBhSgg9"
+        }
+      ],
+      "duration_ms": 267563,
+      "name": "Feathers, Cash",
+      "url": "https://open.spotify.com/track/4pRAniAuecvaZyfHNYo56I"
     },
     {
       "added_at": "2026-12-17 21:58:03",

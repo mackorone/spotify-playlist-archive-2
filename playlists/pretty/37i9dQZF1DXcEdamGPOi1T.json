@@ -1,12 +1,12 @@
 {
   "description": "De la vitamine D en musique!",
-  "num_followers": 20827,
+  "num_followers": 20822,
   "original_name": "Sp\u00e9cial soleil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE66lq0+F03akaJ0qq1I5g9jttU2",
+  "snapshot_id": "AAAAAF/HZbDjFWaYsq9D3n3CItpHgjNV",
   "tracks": [
     {
       "added_at": "2026-08-28 04:03:37",
@@ -583,18 +583,22 @@
     {
       "added_at": "2026-08-28 04:03:37",
       "album": {
-        "name": "Kingdom of Fear",
-        "url": "https://open.spotify.com/album/6nE9zag2eaoLn58KZSqRVZ"
+        "name": "I Had Some Help",
+        "url": "https://open.spotify.com/album/1woYXxyyxTQJ0E0AhZE6mj"
       },
       "artists": [
         {
-          "name": "Cameron Whitcomb",
-          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
+          "name": "Post Malone",
+          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+        },
+        {
+          "name": "Morgan Wallen",
+          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
         }
       ],
-      "duration_ms": 161075,
-      "name": "Kingdom of Fear",
-      "url": "https://open.spotify.com/track/4Es6f0zquGHCrv9Hespx9W"
+      "duration_ms": 178205,
+      "name": "I Had Some Help (Feat. Morgan Wallen)",
+      "url": "https://open.spotify.com/track/7221xIgOnuakPdLqT0F3nP"
     },
     {
       "added_at": "2026-08-28 04:03:37",
@@ -615,22 +619,18 @@
     {
       "added_at": "2026-08-28 04:03:37",
       "album": {
-        "name": "I Had Some Help",
-        "url": "https://open.spotify.com/album/1woYXxyyxTQJ0E0AhZE6mj"
+        "name": "Kingdom of Fear",
+        "url": "https://open.spotify.com/album/6nE9zag2eaoLn58KZSqRVZ"
       },
       "artists": [
         {
-          "name": "Post Malone",
-          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-        },
-        {
-          "name": "Morgan Wallen",
-          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+          "name": "Cameron Whitcomb",
+          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
         }
       ],
-      "duration_ms": 178205,
-      "name": "I Had Some Help (Feat. Morgan Wallen)",
-      "url": "https://open.spotify.com/track/7221xIgOnuakPdLqT0F3nP"
+      "duration_ms": 161075,
+      "name": "Kingdom of Fear",
+      "url": "https://open.spotify.com/track/4Es6f0zquGHCrv9Hespx9W"
     },
     {
       "added_at": "2026-08-28 04:03:37",
@@ -1503,22 +1503,6 @@
     {
       "added_at": "2026-08-28 04:03:37",
       "album": {
-        "name": "Paradigmes",
-        "url": "https://open.spotify.com/album/1u2Q5MFWptOdPpldjC0xO9"
-      },
-      "artists": [
-        {
-          "name": "La Femme",
-          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
-        }
-      ],
-      "duration_ms": 233706,
-      "name": "Nouvelle-Orl\u00e9ans",
-      "url": "https://open.spotify.com/track/1CCKf8yGsKuVz5cgRwgShM"
-    },
-    {
-      "added_at": "2026-08-28 04:03:37",
-      "album": {
         "name": "Br\u00fbler le feu",
         "url": "https://open.spotify.com/album/7ftWS2YkyqOJvh602ob2l5"
       },
@@ -1531,6 +1515,22 @@
       "duration_ms": 164986,
       "name": "Flamme",
       "url": "https://open.spotify.com/track/0bFRxLr67t3gtavWOVr51y"
+    },
+    {
+      "added_at": "2026-08-28 04:03:37",
+      "album": {
+        "name": "Paradigmes",
+        "url": "https://open.spotify.com/album/1u2Q5MFWptOdPpldjC0xO9"
+      },
+      "artists": [
+        {
+          "name": "La Femme",
+          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
+        }
+      ],
+      "duration_ms": 233706,
+      "name": "Nouvelle-Orl\u00e9ans",
+      "url": "https://open.spotify.com/track/1CCKf8yGsKuVz5cgRwgShM"
     },
     {
       "added_at": "2026-08-28 04:03:37",

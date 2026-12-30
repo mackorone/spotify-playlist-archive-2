@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKrvt1auC30o0azNSUFdz55n7gWU",
+  "snapshot_id": "AAAAANR8emi4hG/LR9j6a6MtN83XRD2Q",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:22",
@@ -519,22 +519,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "Never Find",
-        "url": "https://open.spotify.com/album/7F8fxwQCce2toBYI1NBPxK"
-      },
-      "artists": [
-        {
-          "name": "Victor Thompson",
-          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
-        }
-      ],
-      "duration_ms": 240375,
-      "name": "Never Find",
-      "url": "https://open.spotify.com/track/5tTMstPDIaJhiJfkT6hICS"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "when i lock eyes on you",
         "url": "https://open.spotify.com/album/3uQoqKdfPXkZA6TKGZbYuz"
       },
@@ -555,18 +539,18 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "Hallelujah (Glory to the Lamb)",
-        "url": "https://open.spotify.com/album/3iuG6dnhImXLYdiHx8gXd5"
+        "name": "Never Find",
+        "url": "https://open.spotify.com/album/7F8fxwQCce2toBYI1NBPxK"
       },
       "artists": [
         {
-          "name": "Pastor Courage",
-          "url": "https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf"
+          "name": "Victor Thompson",
+          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
         }
       ],
-      "duration_ms": 456374,
-      "name": "Hallelujah (Glory to the Lamb)",
-      "url": "https://open.spotify.com/track/0S0cgkLr5nPLbOcJ28zQuE"
+      "duration_ms": 240375,
+      "name": "Never Find",
+      "url": "https://open.spotify.com/track/5tTMstPDIaJhiJfkT6hICS"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -583,6 +567,22 @@
       "duration_ms": 153600,
       "name": "I'll Be Okay",
       "url": "https://open.spotify.com/track/6DTVFqZsdQZicxtiVae6lC"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "Hallelujah (Glory to the Lamb)",
+        "url": "https://open.spotify.com/album/3iuG6dnhImXLYdiHx8gXd5"
+      },
+      "artists": [
+        {
+          "name": "Pastor Courage",
+          "url": "https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf"
+        }
+      ],
+      "duration_ms": 456374,
+      "name": "Hallelujah (Glory to the Lamb)",
+      "url": "https://open.spotify.com/track/0S0cgkLr5nPLbOcJ28zQuE"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "Resonance",
-        "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
-      },
-      "artists": [
-        {
-          "name": "Emilie Weiss",
-          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
-        }
-      ],
-      "duration_ms": 356541,
-      "name": "Take Care",
-      "url": "https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "Great Is Thy Faithfulness",
         "url": "https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 170744,
       "name": "Great Is Thy Faithfulness",
       "url": "https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "Resonance",
+        "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
+      },
+      "artists": [
+        {
+          "name": "Emilie Weiss",
+          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
+        }
+      ],
+      "duration_ms": 356541,
+      "name": "Take Care",
+      "url": "https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc"
     },
     {
       "added_at": "2026-12-07 12:00:22",

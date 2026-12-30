@@ -1284,7 +1284,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 217959,
       "name": "Afsurdagi",
       "url": "https://open.spotify.com/track/45CtI088j2t6xdtlKguJt8"
@@ -3223,6 +3223,28 @@
     },
     {
       "album": {
+        "name": "Barkha",
+        "url": "https://open.spotify.com/album/4KV9heE4FMb8nShvopmtyM"
+      },
+      "artists": [
+        {
+          "name": "Prabhakar Raj",
+          "url": "https://open.spotify.com/artist/0J08yGBBZULgzhq1NLvUP3"
+        },
+        {
+          "name": "LarkZ",
+          "url": "https://open.spotify.com/artist/6hil0uAkh5eeRbVd5q2UqY"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193017,
+      "name": "Barkha",
+      "url": "https://open.spotify.com/track/529Fey0JecBOxe1Dg8uAue"
+    },
+    {
+      "album": {
         "name": "Barsaat Lagdi Ae",
         "url": "https://open.spotify.com/album/0DVXVJZHAu4mBhjMxmlN6k"
       },
@@ -3486,6 +3508,32 @@
       "duration_ms": 150044,
       "name": "BEBO",
       "url": "https://open.spotify.com/track/4i4lFfvI3yaA9EqOUbqfO1"
+    },
+    {
+      "album": {
+        "name": "Bedardi",
+        "url": "https://open.spotify.com/album/0WYo3drbD2OElBCrxcZMmg"
+      },
+      "artists": [
+        {
+          "name": "Bhoomi",
+          "url": "https://open.spotify.com/artist/0gMaH5l7qBDky1LyM6ELYS"
+        },
+        {
+          "name": "RK",
+          "url": "https://open.spotify.com/artist/67SWJbjPx8M3562Ewl4Ygx"
+        },
+        {
+          "name": "Manasvi",
+          "url": "https://open.spotify.com/artist/5P346AJzw3n2YbUK9HzE6y"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160017,
+      "name": "Bedardi",
+      "url": "https://open.spotify.com/track/7czDYkDlMTarqY7n5jewaR"
     },
     {
       "album": {
@@ -17314,7 +17362,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 327007,
       "name": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
       "url": "https://open.spotify.com/track/0Bv4VGD3RH8X4bTloA00aL"
@@ -19926,7 +19974,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 190243,
       "name": "Na Mila",
       "url": "https://open.spotify.com/track/1EJOyF6qJT8NzDnQWbli7p"
@@ -28828,6 +28876,32 @@
       "duration_ms": 207096,
       "name": "TEYI",
       "url": "https://open.spotify.com/track/5qxep3UEIsMZoxpU578GuO"
+    },
+    {
+      "album": {
+        "name": "Delhi 2021 (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1UCunCtRAQ4VIwwIkZKfLu"
+      },
+      "artists": [
+        {
+          "name": "Ranajoy Bhattacharjee",
+          "url": "https://open.spotify.com/artist/4Qxt7gRkkvBboWOHlbtSCy"
+        },
+        {
+          "name": "Hussain Haidry",
+          "url": "https://open.spotify.com/artist/2iABRD4RXxrhfiO1TPdFvy"
+        },
+        {
+          "name": "Romy",
+          "url": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275492,
+      "name": "Thaamle Daaman - From \"Delhi 2021\"",
+      "url": "https://open.spotify.com/track/1R3jLFM0gIwnCR7bWqMhgI"
     },
     {
       "album": {

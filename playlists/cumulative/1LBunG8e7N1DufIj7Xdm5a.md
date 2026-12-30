@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,607 songs - 13 day 1 hr 52 min
+5,610 songs - 13 day 2 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [3 Gocce \(Solo un attimo\)](https://open.spotify.com/track/6s4KF5u6wfnRRWdBOeBqyO) | [Iside](https://open.spotify.com/artist/7M52ZML6b1vagpxPL87Ny3) | [3 Gocce \(Solo un attimo\)](https://open.spotify.com/album/6uIYuXIQK0clWBNZhCAabz) | 2:26 | 2025-06-05 |  |
 | [3.32](https://open.spotify.com/track/59mnJcXOSvRZ9ac99Ans7r) | [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [3.32](https://open.spotify.com/album/472ZMnbtlayJCQWlopwf5i) | 2:32 | 2025-05-09 |  |
 | [3.5](https://open.spotify.com/track/6YvCWIlMBJgQEm6i0POVbZ) | [ian](https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef) | [Goodbye Horses](https://open.spotify.com/album/0I3cC1B19vTlERLgrYkeU9) | 2:36 | 2025-07-28 |  |
+| [31 October](https://open.spotify.com/track/4J49tVLVSaNtYcYgG004GD) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [31 October](https://open.spotify.com/album/7xRGSoJFiqLhrILVcLjovk) | 2:38 | 2026-12-29 |  |
 | [32 Freestyle](https://open.spotify.com/track/0obPh9Q2J9vcIFsyhDjDkF) | [BabyDrill](https://open.spotify.com/artist/4Q7FV4mw6Q3va79JwftGRv) | [Drill Season \(Extended\)](https://open.spotify.com/album/6daSSJZ16r6AH9gj8bZbWG) | 2:25 | 2025-07-28 |  |
 | [350 Stories](https://open.spotify.com/track/6xumoSdXNQhXkQsT32Spyd) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [SEMIQUINCENTENNIAL VOICES](https://open.spotify.com/album/4q3D0mA0dP458GXE7Z6NIE) | 2:44 | 2026-04-13 |  |
 | [38 Stitches , Pt\. 1](https://open.spotify.com/track/5HeRTVViZbv8PEfu12Q08E) | [Railway Athletic](https://open.spotify.com/artist/4i5DLwG9DeSmYHTgh8rxD9) | [Alco\-Rhythm](https://open.spotify.com/album/4GO11BTRtDwQANUqmiGqwI) | 1:45 | 2025-11-05 |  |
@@ -814,6 +815,7 @@
 | [Choke](https://open.spotify.com/track/7jm63qwHLmemNcMzORjwfi) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V) | [TRUE POWER](https://open.spotify.com/album/6SjY4WK6VMFYEINGVOHzGa) | 3:02 | 2025-04-09 |  |
 | [Choke On Shame](https://open.spotify.com/track/3Uj9MWSuSluWsAwvLB9r5H) | [Wildchains](https://open.spotify.com/artist/6LTDVLBOAZYAcrn459uQf8) | [Choke On Shame](https://open.spotify.com/album/1PwPl6Nf3pfmr4gVvVu5SM) | 5:15 | 2025-07-10 |  |
 | [Christmas at Mariah's](https://open.spotify.com/track/3jGersy1ZaGwueuf6m7l3j) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Christmas free\. The message of peace to the world](https://open.spotify.com/album/6aLzUz56xxEcM0rZH1TrRg) | 2:32 | 2026-12-03 |  |
+| [Christmas Cheer](https://open.spotify.com/track/7ui8Cy78WklFW6eXep9o0X) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [Have Yourself a Youthlane Christmas](https://open.spotify.com/album/0tTxAEjj5dGN1T34ueJ07x) | 3:23 | 2026-12-29 |  |
 | [Chronic Riddim](https://open.spotify.com/track/5wxJToqppsSE2WHiFQ5AXB) | [Nahlaff](https://open.spotify.com/artist/08VbtbeP8MuixVpC8UA2cb) | [Chronic Riddim](https://open.spotify.com/album/40TUjTQYpTPlKhBHaHImHb) | 2:58 | 2025-06-04 |  |
 | [CHULERIA](https://open.spotify.com/track/4hwOCqPkTCHIuxfXLknt6r) | [Ares King](https://open.spotify.com/artist/3GkOybDIwGRVuBUT2P8SLf), [KID BOY](https://open.spotify.com/artist/1wjmPR7jrYn7AHipvh0EiA) | [CHULERIA](https://open.spotify.com/album/2OR28ltRsFU4HyFzQSAJl3) | 3:06 | 2026-07-10 |  |
 | [Ci risiamo un'altra volta](https://open.spotify.com/track/2OtEmNDqfCcqwafYJ8moiq) | [DreamerWild](https://open.spotify.com/artist/31lDG1hUYSmIw5jYclernj) | [Ci risiamo un'altra volta](https://open.spotify.com/album/6m6CUnDG0Wi5BerxGjWKG8) | 3:10 | 2026-02-13 |  |
@@ -1206,6 +1208,7 @@
 | [DENTRO DI TE](https://open.spotify.com/track/5Ty4yEu6X6L4nmDlkpXtWI) | [DANTILEVRA](https://open.spotify.com/artist/7gCW2s24hjRz8rwsrsU36h) | [DENTRO DI TE](https://open.spotify.com/album/6ZPq9PvhPZlvTky4sAABkw) | 3:42 | 2025-06-01 |  |
 | [Dentro me](https://open.spotify.com/track/0fDz6Mirtj0nx7bN3oRycu) | [Noemi Shy Voice](https://open.spotify.com/artist/45cXKfdtkEgzHryseMpNpW) | [Dentro me](https://open.spotify.com/album/7rlIw2fG0TejaAfW8I3BMH) | 3:16 | 2026-02-13 |  |
 | [Dentro quell'ora](https://open.spotify.com/track/6J5X0qtjRQKgKCgcAPvuWU) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Amaroamore](https://open.spotify.com/album/4YRkPuAuBGSCFzD4Inbum7) | 4:09 | 2021-11-13 |  |
+| [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 | 2026-12-29 |  |
 | [Deny Reality](https://open.spotify.com/track/3GUrEA0NBlyPFqf5Rih34l) | [Andrew Van Garratt](https://open.spotify.com/artist/6VaIdfjQNk9VVojLRHgejA) | [Plausible Deniability](https://open.spotify.com/album/2EmdFHNTV52oVRNXxiSKXb) | 3:00 | 2026-03-29 |  |
 | [Departure to the next level](https://open.spotify.com/track/7cQyydZLW2GlXg1Bz2DxXM) | [EmRysRa](https://open.spotify.com/artist/0Nankvxle3GVZIrXrhbV1m) | [Departure to the next level](https://open.spotify.com/album/0kdJ9sK59U0nv1LUMP2RM4) | 5:55 | 2025-06-04 |  |
 | [Deportivo](https://open.spotify.com/track/24xdHV73sUJcVjN6DPeiJJ) | [Teosngt](https://open.spotify.com/artist/2YMfDulhdav25HLpOXBswU) | [Deportivo](https://open.spotify.com/album/4eRiJw285IDW56Ue9mCDBo) | 2:34 | 2025-12-18 |  |

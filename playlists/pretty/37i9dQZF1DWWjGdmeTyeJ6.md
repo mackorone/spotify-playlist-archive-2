@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 
 > The best new music from independent artists and labels\.  Featuring Lucy Blue\. Curated with love by human Spotify editors.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,232,781 likes - 100 songs - 5 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,232,878 likes - 100 songs - 5 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 | 99 | [REALITY](https://open.spotify.com/track/4VJ6UuQ0IvSbUCjh3JPt79) | [B0YG1RL](https://open.spotify.com/artist/0qhwdD2NFfJ8eCK1hKlAiq) | [B0YG1RL](https://open.spotify.com/album/2lPdkaDRDeLDpzTEXi7iuj) | 3:26 |
 | 100 | [u+me](https://open.spotify.com/track/56Q8ZGzpFWjoO0XMSPxfe9) | [monica.com](https://open.spotify.com/artist/091RYc5KZSMbiaQ2JsfgRe) | [u+me](https://open.spotify.com/album/6QuAbzGiRSChjfCQ8X2xHv) | 2:21 |
 
-Snapshot ID: `AAAAAAwBStbI74UHngKJu0PGC1ZlV+Rj`
+Snapshot ID: `AAAAAKmXv9RXOUZ2gHQWfR9INLIM8hUp`

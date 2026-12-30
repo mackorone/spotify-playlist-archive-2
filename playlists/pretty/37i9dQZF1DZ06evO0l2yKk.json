@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 212778,
+  "num_followers": 212827,
   "original_name": "This Is Cardenales De Nuevo Le\u00f3n",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAABnFa28HOmEYTA7DR5uaFqw",
+  "snapshot_id": "azGmgAAAAADY5dh3kx160XOJpflxgTV3",
   "tracks": [
     {
       "added_at": null,
@@ -479,8 +479,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Espejo De Cantina",
-        "url": "https://open.spotify.com/album/7xo92d1dGj5xkpkXlemwOr"
+        "name": "Paso A La Reina",
+        "url": "https://open.spotify.com/album/6qjq1PeDXd7uuJbMnXFR1K"
       },
       "artists": [
         {
@@ -488,9 +488,9 @@
           "url": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV"
         }
       ],
-      "duration_ms": 199226,
-      "name": "La Baraja",
-      "url": "https://open.spotify.com/track/7aSViAPKH02L542Dzezdg1"
+      "duration_ms": 231706,
+      "name": "Mi Amante",
+      "url": "https://open.spotify.com/track/38KL0tZ65yErYnqS1CoLGz"
     },
     {
       "added_at": null,
@@ -511,8 +511,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Paso A La Reina",
-        "url": "https://open.spotify.com/album/6qjq1PeDXd7uuJbMnXFR1K"
+        "name": "Espejo De Cantina",
+        "url": "https://open.spotify.com/album/7xo92d1dGj5xkpkXlemwOr"
       },
       "artists": [
         {
@@ -520,9 +520,9 @@
           "url": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV"
         }
       ],
-      "duration_ms": 231706,
-      "name": "Mi Amante",
-      "url": "https://open.spotify.com/track/38KL0tZ65yErYnqS1CoLGz"
+      "duration_ms": 199226,
+      "name": "La Baraja",
+      "url": "https://open.spotify.com/track/7aSViAPKH02L542Dzezdg1"
     },
     {
       "added_at": null,

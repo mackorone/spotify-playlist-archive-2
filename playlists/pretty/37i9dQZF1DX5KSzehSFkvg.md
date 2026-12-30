@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KSzehSFkvg.md) - [plain]
 
 > 🇲🇦 أحسن أغاني البوب المغربي
 
-[Spotify](https://open.spotify.com/user/spotify) - 114,949 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 114,973 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KSzehSFkvg.md) - [plain]
 | 49 | [Ach Dani](https://open.spotify.com/track/1MIsomWMkhUQ3HB5x6JrWd) | [Aya Mounfaloti](https://open.spotify.com/artist/1fsGhCmYZIOImaxNJmPH1J) | [Ach Dani](https://open.spotify.com/album/1NV8RX4FjotSe0X3cYFjw7) | 4:12 |
 | 50 | [Darba Darba](https://open.spotify.com/track/1a9hlVgb6t0YoizhheNSuf) | [Mounim Slimani](https://open.spotify.com/artist/2UaKdyrJWdpkRl9KbwcN38), [badr ouabi](https://open.spotify.com/artist/2JYV7Jmi2njyq5FxTK6NFQ) | [Darba Darba](https://open.spotify.com/album/0P72qr4PKTN88LnSn42YCM) | 3:54 |
 
-Snapshot ID: `AAAAAA5XwjPPTFcwHs74tVmSLkvLSfrX`
+Snapshot ID: `AAAAACgZCJCdl+fn6Q7G1hIJvNsUZqcL`

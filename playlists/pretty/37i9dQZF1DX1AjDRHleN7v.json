@@ -1,12 +1,12 @@
 {
   "description": "Um pouco de reggae pra acompanhar a brisa do mar.",
-  "num_followers": 422170,
+  "num_followers": 422264,
   "original_name": "Praiana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADX6b0OBtPqO5M6cVF5Un+LrmlXQ",
+  "snapshot_id": "AAAAAADJky4uA64J08xVL8+awpd9TlY3",
   "tracks": [
     {
       "added_at": "2026-11-20 03:02:02",
@@ -195,22 +195,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Na Calada da Tarde",
-        "url": "https://open.spotify.com/album/7w151uzc6yuG4CnBKYkK6v"
-      },
-      "artists": [
-        {
-          "name": "Lagum",
-          "url": "https://open.spotify.com/artist/5D56dZmhE9DgT01XixdHiD"
-        }
-      ],
-      "duration_ms": 195805,
-      "name": "Na Calada da Tarde",
-      "url": "https://open.spotify.com/track/7zqfsyPXgVQmaVkErptcP5"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Desejo Paz",
         "url": "https://open.spotify.com/album/0xqIXUwcFXolufH3ynFAKa"
       },
@@ -223,6 +207,22 @@
       "duration_ms": 213250,
       "name": "Desejo Paz",
       "url": "https://open.spotify.com/track/1YonaHaWEs6yIP4WErsdHg"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Na Calada da Tarde",
+        "url": "https://open.spotify.com/album/7w151uzc6yuG4CnBKYkK6v"
+      },
+      "artists": [
+        {
+          "name": "Lagum",
+          "url": "https://open.spotify.com/artist/5D56dZmhE9DgT01XixdHiD"
+        }
+      ],
+      "duration_ms": 195805,
+      "name": "Na Calada da Tarde",
+      "url": "https://open.spotify.com/track/7zqfsyPXgVQmaVkErptcP5"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Maneva 20 Anos, Origem - Ao Vivo",
-        "url": "https://open.spotify.com/album/3SIvQGMHVSFFR7br8uCsRr"
-      },
-      "artists": [
-        {
-          "name": "Maneva",
-          "url": "https://open.spotify.com/artist/1OFP2fSFWTfJ80rzUo5AGb"
-        }
-      ],
-      "duration_ms": 152166,
-      "name": "Incenso - Ao Vivo",
-      "url": "https://open.spotify.com/track/7eD9Z1zuAAb45QMAewX1SY"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Brisa e Mar",
         "url": "https://open.spotify.com/album/2ZjUzoMYq0dv7EjTETGNQN"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 192562,
       "name": "Brisa e Mar - Ac\u00fastico",
       "url": "https://open.spotify.com/track/3k24pSrvDTQOuIIOHAQ85q"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Maneva 20 Anos, Origem - Ao Vivo",
+        "url": "https://open.spotify.com/album/3SIvQGMHVSFFR7br8uCsRr"
+      },
+      "artists": [
+        {
+          "name": "Maneva",
+          "url": "https://open.spotify.com/artist/1OFP2fSFWTfJ80rzUo5AGb"
+        }
+      ],
+      "duration_ms": 152166,
+      "name": "Incenso - Ao Vivo",
+      "url": "https://open.spotify.com/track/7eD9Z1zuAAb45QMAewX1SY"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -587,26 +587,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Andei S\u00f3",
-        "url": "https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd"
-      },
-      "artists": [
-        {
-          "name": "Francisco, el Hombre",
-          "url": "https://open.spotify.com/artist/317yGDHMNsNQMfjsNNPYUg"
-        },
-        {
-          "name": "La Delio Valdez",
-          "url": "https://open.spotify.com/artist/3tzacGOmngxUV8W8lU9h3Q"
-        }
-      ],
-      "duration_ms": 357533,
-      "name": "Andei S\u00f3",
-      "url": "https://open.spotify.com/track/3SfD0MD4vj9vRRqxbmvhLI"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Entre Borboletas e Avi\u00f5es",
         "url": "https://open.spotify.com/album/6YnU3FIZ2JZ5dNkU0TkpIC"
       },
@@ -623,6 +603,26 @@
       "duration_ms": 207808,
       "name": "Rede no Coqueiro",
       "url": "https://open.spotify.com/track/4MUJnjOOaAlitUZKduaw3Q"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Andei S\u00f3",
+        "url": "https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd"
+      },
+      "artists": [
+        {
+          "name": "Francisco, el Hombre",
+          "url": "https://open.spotify.com/artist/317yGDHMNsNQMfjsNNPYUg"
+        },
+        {
+          "name": "La Delio Valdez",
+          "url": "https://open.spotify.com/artist/3tzacGOmngxUV8W8lU9h3Q"
+        }
+      ],
+      "duration_ms": 357533,
+      "name": "Andei S\u00f3",
+      "url": "https://open.spotify.com/track/3SfD0MD4vj9vRRqxbmvhLI"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "TUDO VAI SER COMO DEVE SER",
-        "url": "https://open.spotify.com/album/3tP91jB9qEgUbZD5CxSTvD"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Mar",
-          "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
-        }
-      ],
-      "duration_ms": 190026,
-      "name": "Ficar de Leve",
-      "url": "https://open.spotify.com/track/2glwTrVC4Y2DSY3Z9iMOlH"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Aeroporto (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/1Qql9CAJrUhsGnZNyk1NY0"
       },
@@ -883,6 +867,22 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
+        "name": "TUDO VAI SER COMO DEVE SER",
+        "url": "https://open.spotify.com/album/3tP91jB9qEgUbZD5CxSTvD"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Mar",
+          "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
+        }
+      ],
+      "duration_ms": 190026,
+      "name": "Ficar de Leve",
+      "url": "https://open.spotify.com/track/2glwTrVC4Y2DSY3Z9iMOlH"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
         "name": "Tropical",
         "url": "https://open.spotify.com/album/0em8tKAYFmbJuSChPQNRqf"
       },
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "TUDO VAI SER COMO DEVE SER (Deluxe)",
-        "url": "https://open.spotify.com/album/33uSEqj6YybfciJaKJlHsb"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Mar",
-          "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
-        }
-      ],
-      "duration_ms": 202285,
-      "name": "Seu Her\u00f3i",
-      "url": "https://open.spotify.com/track/4fjX60Go7EkJNuUPz2Snqq"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "M\u00edstico",
         "url": "https://open.spotify.com/album/7DhXujQxCEiiTMpfkrnUzX"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 196056,
       "name": "Magn\u00e9tica",
       "url": "https://open.spotify.com/track/558rUxNte2dOz2OXZDT5KX"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "TUDO VAI SER COMO DEVE SER (Deluxe)",
+        "url": "https://open.spotify.com/album/33uSEqj6YybfciJaKJlHsb"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Mar",
+          "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
+        }
+      ],
+      "duration_ms": 202285,
+      "name": "Seu Her\u00f3i",
+      "url": "https://open.spotify.com/track/4fjX60Go7EkJNuUPz2Snqq"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -1003,6 +1003,42 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
+        "name": "Olha Pra Mim",
+        "url": "https://open.spotify.com/album/2XtFi9Q8b9WRNHKTy3I90d"
+      },
+      "artists": [
+        {
+          "name": "Julies",
+          "url": "https://open.spotify.com/artist/6yDip7RMWxdC6beg5POUvN"
+        },
+        {
+          "name": "Hevo 84",
+          "url": "https://open.spotify.com/artist/1WDHJzp45TMMfm9YxVPZTG"
+        }
+      ],
+      "duration_ms": 177535,
+      "name": "Olha Pra Mim",
+      "url": "https://open.spotify.com/track/5qW2lWtDCcADcISlAYY1PP"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Cai\u00e7ara",
+        "url": "https://open.spotify.com/album/7GRtOhtBDFj6jRTFKrgoZK"
+      },
+      "artists": [
+        {
+          "name": "Vitti Romera",
+          "url": "https://open.spotify.com/artist/7tc8zhkjLM3ymqrDmFHajk"
+        }
+      ],
+      "duration_ms": 174622,
+      "name": "Cai\u00e7ara",
+      "url": "https://open.spotify.com/track/348fxaFJRVpt775GjR31aM"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
         "name": "O Amor N\u00e3o Sabe Esperar",
         "url": "https://open.spotify.com/album/2Ua5qCOC8yTBRIPmqBZmnH"
       },
@@ -1027,26 +1063,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Olha Pra Mim",
-        "url": "https://open.spotify.com/album/2XtFi9Q8b9WRNHKTy3I90d"
-      },
-      "artists": [
-        {
-          "name": "Julies",
-          "url": "https://open.spotify.com/artist/6yDip7RMWxdC6beg5POUvN"
-        },
-        {
-          "name": "Hevo 84",
-          "url": "https://open.spotify.com/artist/1WDHJzp45TMMfm9YxVPZTG"
-        }
-      ],
-      "duration_ms": 177535,
-      "name": "Olha Pra Mim",
-      "url": "https://open.spotify.com/track/5qW2lWtDCcADcISlAYY1PP"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Filho do Mar",
         "url": "https://open.spotify.com/album/4ZVhVkoYsJn5ZykZfQGfBO"
       },
@@ -1059,22 +1075,6 @@
       "duration_ms": 215172,
       "name": "Filho do Mar",
       "url": "https://open.spotify.com/track/3kVixQI3JlFiIUPy3jjck9"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
-        "name": "Cai\u00e7ara",
-        "url": "https://open.spotify.com/album/7GRtOhtBDFj6jRTFKrgoZK"
-      },
-      "artists": [
-        {
-          "name": "Vitti Romera",
-          "url": "https://open.spotify.com/artist/7tc8zhkjLM3ymqrDmFHajk"
-        }
-      ],
-      "duration_ms": 174622,
-      "name": "Cai\u00e7ara",
-      "url": "https://open.spotify.com/track/348fxaFJRVpt775GjR31aM"
     },
     {
       "added_at": "2026-11-20 03:02:02",

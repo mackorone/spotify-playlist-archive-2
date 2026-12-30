@@ -1,12 +1,12 @@
 {
   "description": "Calm piano music for enhanced concentration.",
-  "num_followers": 1454855,
+  "num_followers": 1454805,
   "original_name": "Perfect Concentration",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACAttjyPXFvC61UZhViKim4V5duW",
+  "snapshot_id": "AAAAAOK21WkWjdVj4gRvbEoDYqPQFVx8",
   "tracks": [
     {
       "added_at": "2026-12-25 04:00:10",
@@ -347,22 +347,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "The light is there",
-        "url": "https://open.spotify.com/album/4sLCogCSRNefB8zbmhcEj2"
-      },
-      "artists": [
-        {
-          "name": "Eve St. Claire",
-          "url": "https://open.spotify.com/artist/3MSaDulfIzPkitDIJeZxDO"
-        }
-      ],
-      "duration_ms": 123724,
-      "name": "The light is there",
-      "url": "https://open.spotify.com/track/1aHkqLrb44WJtIxXxz93qp"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Lost in your light",
         "url": "https://open.spotify.com/album/4OGR54PPjoNCX3HzqXfYNa"
       },
@@ -375,6 +359,22 @@
       "duration_ms": 150183,
       "name": "Lost in your light",
       "url": "https://open.spotify.com/track/03WCxjmI3kGMf4UPMVcFHp"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "The light is there",
+        "url": "https://open.spotify.com/album/4sLCogCSRNefB8zbmhcEj2"
+      },
+      "artists": [
+        {
+          "name": "Eve St. Claire",
+          "url": "https://open.spotify.com/artist/3MSaDulfIzPkitDIJeZxDO"
+        }
+      ],
+      "duration_ms": 123724,
+      "name": "The light is there",
+      "url": "https://open.spotify.com/track/1aHkqLrb44WJtIxXxz93qp"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Meltwater",
-        "url": "https://open.spotify.com/album/07MG9or18XN9PHa0YsgDHy"
-      },
-      "artists": [
-        {
-          "name": "Ferragno",
-          "url": "https://open.spotify.com/artist/6V5Qb50Rc4RxLMVRgLyD2W"
-        }
-      ],
-      "duration_ms": 124361,
-      "name": "Meltwater",
-      "url": "https://open.spotify.com/track/4BG2ZezVv6JF9Wf8i86Oaz"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Inside A Dream",
         "url": "https://open.spotify.com/album/4fBcXrjPHQBdmeYLJELc0l"
       },
@@ -523,18 +507,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "There Is Light",
-        "url": "https://open.spotify.com/album/6AcZrFuuDEO6AJAOTNM6Jg"
+        "name": "Meltwater",
+        "url": "https://open.spotify.com/album/07MG9or18XN9PHa0YsgDHy"
       },
       "artists": [
         {
-          "name": "Malmkvist",
-          "url": "https://open.spotify.com/artist/1Po25zG3Yrda2a6il6VH8l"
+          "name": "Ferragno",
+          "url": "https://open.spotify.com/artist/6V5Qb50Rc4RxLMVRgLyD2W"
         }
       ],
-      "duration_ms": 178624,
-      "name": "There Is Light",
-      "url": "https://open.spotify.com/track/4ZdgNKRy8OJcuUEAfErHfZ"
+      "duration_ms": 124361,
+      "name": "Meltwater",
+      "url": "https://open.spotify.com/track/4BG2ZezVv6JF9Wf8i86Oaz"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -567,6 +551,22 @@
       "duration_ms": 162116,
       "name": "Time Is a River",
       "url": "https://open.spotify.com/track/6V2bLU0kshksarML59YS4U"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "There Is Light",
+        "url": "https://open.spotify.com/album/6AcZrFuuDEO6AJAOTNM6Jg"
+      },
+      "artists": [
+        {
+          "name": "Malmkvist",
+          "url": "https://open.spotify.com/artist/1Po25zG3Yrda2a6il6VH8l"
+        }
+      ],
+      "duration_ms": 178624,
+      "name": "There Is Light",
+      "url": "https://open.spotify.com/track/4ZdgNKRy8OJcuUEAfErHfZ"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "The Pond",
-        "url": "https://open.spotify.com/album/2ipoCdTtDNjEhFZYBHaPpw"
-      },
-      "artists": [
-        {
-          "name": "Kisane",
-          "url": "https://open.spotify.com/artist/58DEdEFdrIavjVMzUTiWlN"
-        }
-      ],
-      "duration_ms": 148714,
-      "name": "The Pond",
-      "url": "https://open.spotify.com/track/0sP3vS5hPhIRz694UxUJ7w"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Ing\u00e9nue",
         "url": "https://open.spotify.com/album/4VSETamjgx6cwFsdba8N7b"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 147639,
       "name": "Ing\u00e9nue",
       "url": "https://open.spotify.com/track/3eh0aTbpVViZatOcCnSTMW"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "The Pond",
+        "url": "https://open.spotify.com/album/2ipoCdTtDNjEhFZYBHaPpw"
+      },
+      "artists": [
+        {
+          "name": "Kisane",
+          "url": "https://open.spotify.com/artist/58DEdEFdrIavjVMzUTiWlN"
+        }
+      ],
+      "duration_ms": 148714,
+      "name": "The Pond",
+      "url": "https://open.spotify.com/track/0sP3vS5hPhIRz694UxUJ7w"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -699,18 +699,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "somewhere else, together",
-        "url": "https://open.spotify.com/album/1qLrUd6oXUZoNGZAVY8mDX"
+        "name": "Tales of This",
+        "url": "https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66"
       },
       "artists": [
         {
-          "name": "Aquilegia",
-          "url": "https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ"
+          "name": "Andrea Azzola",
+          "url": "https://open.spotify.com/artist/0HPaw3WHFtKOTqUko3e8Nx"
         }
       ],
-      "duration_ms": 189108,
-      "name": "somewhere else, together",
-      "url": "https://open.spotify.com/track/4Pl37bufUvxJOhLJIfLCcl"
+      "duration_ms": 136867,
+      "name": "Tales of This",
+      "url": "https://open.spotify.com/track/75jwRyL9mbp1kMoYiCWoS2"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -731,18 +731,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Tales of This",
-        "url": "https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66"
+        "name": "somewhere else, together",
+        "url": "https://open.spotify.com/album/1qLrUd6oXUZoNGZAVY8mDX"
       },
       "artists": [
         {
-          "name": "Andrea Azzola",
-          "url": "https://open.spotify.com/artist/0HPaw3WHFtKOTqUko3e8Nx"
+          "name": "Aquilegia",
+          "url": "https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ"
         }
       ],
-      "duration_ms": 136867,
-      "name": "Tales of This",
-      "url": "https://open.spotify.com/track/75jwRyL9mbp1kMoYiCWoS2"
+      "duration_ms": 189108,
+      "name": "somewhere else, together",
+      "url": "https://open.spotify.com/track/4Pl37bufUvxJOhLJIfLCcl"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -859,6 +859,22 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
+        "name": "The Only One",
+        "url": "https://open.spotify.com/album/3PMbgWveWWvXDqNl8h8v4m"
+      },
+      "artists": [
+        {
+          "name": "Aron E. Ross",
+          "url": "https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4"
+        }
+      ],
+      "duration_ms": 176137,
+      "name": "The Only One",
+      "url": "https://open.spotify.com/track/6ffWLQVoGsJyXeqkgXSAIg"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
         "name": "Slowly \u6162\u6162\u5730",
         "url": "https://open.spotify.com/album/5gQPws4thKwNUF73TcUGIx"
       },
@@ -875,18 +891,18 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "The Only One",
-        "url": "https://open.spotify.com/album/3PMbgWveWWvXDqNl8h8v4m"
+        "name": "Men At Sea",
+        "url": "https://open.spotify.com/album/5mv6rGTFnZoN2OFqOMZsfp"
       },
       "artists": [
         {
-          "name": "Aron E. Ross",
-          "url": "https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4"
+          "name": "Leon Bonn\u00e9",
+          "url": "https://open.spotify.com/artist/2D3hDe807j7HdaA9XqAYMk"
         }
       ],
-      "duration_ms": 176137,
-      "name": "The Only One",
-      "url": "https://open.spotify.com/track/6ffWLQVoGsJyXeqkgXSAIg"
+      "duration_ms": 109400,
+      "name": "Men At Sea",
+      "url": "https://open.spotify.com/track/3ktwLVjBAskjuquAGlCrvu"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -919,22 +935,6 @@
       "duration_ms": 145566,
       "name": "Prati",
       "url": "https://open.spotify.com/track/7rXBrWGuXfc64IG5gD7Kee"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
-        "name": "Men At Sea",
-        "url": "https://open.spotify.com/album/5mv6rGTFnZoN2OFqOMZsfp"
-      },
-      "artists": [
-        {
-          "name": "Leon Bonn\u00e9",
-          "url": "https://open.spotify.com/artist/2D3hDe807j7HdaA9XqAYMk"
-        }
-      ],
-      "duration_ms": 109400,
-      "name": "Men At Sea",
-      "url": "https://open.spotify.com/track/3ktwLVjBAskjuquAGlCrvu"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Como Nights",
-        "url": "https://open.spotify.com/album/3bZKW7ymUplTt1CDlyfg9F"
-      },
-      "artists": [
-        {
-          "name": "Marcello Fiorenza",
-          "url": "https://open.spotify.com/artist/4tkBlLUThSYUXx9MuDyD5G"
-        }
-      ],
-      "duration_ms": 150854,
-      "name": "Como Nights",
-      "url": "https://open.spotify.com/track/38LK6J6rTadvqkZ2cdYlyc"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "solitude",
         "url": "https://open.spotify.com/album/5o9hDc5y1jfM2NH07QVoWl"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 151124,
       "name": "solitude",
       "url": "https://open.spotify.com/track/6I5VqsFIZMoDtW4Fi3V7tH"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Como Nights",
+        "url": "https://open.spotify.com/album/3bZKW7ymUplTt1CDlyfg9F"
+      },
+      "artists": [
+        {
+          "name": "Marcello Fiorenza",
+          "url": "https://open.spotify.com/artist/4tkBlLUThSYUXx9MuDyD5G"
+        }
+      ],
+      "duration_ms": 150854,
+      "name": "Como Nights",
+      "url": "https://open.spotify.com/track/38LK6J6rTadvqkZ2cdYlyc"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Interim",
-        "url": "https://open.spotify.com/album/1P6PbFhwgTaXXjsl9H6Nh0"
-      },
-      "artists": [
-        {
-          "name": "Nino Carl",
-          "url": "https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2"
-        }
-      ],
-      "duration_ms": 139124,
-      "name": "Interim",
-      "url": "https://open.spotify.com/track/60CfZTCT1iHQdnjNrnvpZP"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Une rivi\u00e8re silencieuse",
         "url": "https://open.spotify.com/album/0pC9sTOjPYLUIJ2yGDpmU0"
       },
@@ -1419,6 +1403,22 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
+        "name": "Interim",
+        "url": "https://open.spotify.com/album/1P6PbFhwgTaXXjsl9H6Nh0"
+      },
+      "artists": [
+        {
+          "name": "Nino Carl",
+          "url": "https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2"
+        }
+      ],
+      "duration_ms": 139124,
+      "name": "Interim",
+      "url": "https://open.spotify.com/track/60CfZTCT1iHQdnjNrnvpZP"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
         "name": "Sogni di Positano",
         "url": "https://open.spotify.com/album/3mdlYi31wx0txhBSKaSP6x"
       },
@@ -1431,22 +1431,6 @@
       "duration_ms": 207111,
       "name": "Sogni di Positano",
       "url": "https://open.spotify.com/track/3tRkhS5byc7Dt4zjwliaWY"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
-        "name": "Melancholy",
-        "url": "https://open.spotify.com/album/7rrwtqNk6EUU4nVsCof0M3"
-      },
-      "artists": [
-        {
-          "name": "Les Moray",
-          "url": "https://open.spotify.com/artist/3oJtOPrahfYye5Ffs05pYR"
-        }
-      ],
-      "duration_ms": 214630,
-      "name": "Melancholy",
-      "url": "https://open.spotify.com/track/0nE4j0wkGn5ijBPguBbZau"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1483,6 +1467,22 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
+        "name": "Melancholy",
+        "url": "https://open.spotify.com/album/7rrwtqNk6EUU4nVsCof0M3"
+      },
+      "artists": [
+        {
+          "name": "Les Moray",
+          "url": "https://open.spotify.com/artist/3oJtOPrahfYye5Ffs05pYR"
+        }
+      ],
+      "duration_ms": 214630,
+      "name": "Melancholy",
+      "url": "https://open.spotify.com/track/0nE4j0wkGn5ijBPguBbZau"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
         "name": "Villa Cortese",
         "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
       },
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "The Magic of a Piano",
-        "url": "https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG"
-      },
-      "artists": [
-        {
-          "name": "Pederosa Calafiori",
-          "url": "https://open.spotify.com/artist/7rSGVYwxF7D59f76uaLaFq"
-        }
-      ],
-      "duration_ms": 167844,
-      "name": "The Magic of a Piano",
-      "url": "https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Affection",
         "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 207219,
       "name": "Affection",
       "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "The Magic of a Piano",
+        "url": "https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG"
+      },
+      "artists": [
+        {
+          "name": "Pederosa Calafiori",
+          "url": "https://open.spotify.com/artist/7rSGVYwxF7D59f76uaLaFq"
+        }
+      ],
+      "duration_ms": 167844,
+      "name": "The Magic of a Piano",
+      "url": "https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1643,22 +1643,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Lik Eit Tre (Ps.1)",
-        "url": "https://open.spotify.com/album/7zLJpFboXTbU17vDakcROE"
-      },
-      "artists": [
-        {
-          "name": "John Vegard Schow",
-          "url": "https://open.spotify.com/artist/00bOFN0VJ7IQqtK3TdRcsN"
-        }
-      ],
-      "duration_ms": 154844,
-      "name": "Lik Eit Tre - Ps.1",
-      "url": "https://open.spotify.com/track/57ps5B261JySHVUUcvwrc3"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Peaceful Ignorance",
         "url": "https://open.spotify.com/album/6BGZkVmgfvJvsHGlK6Ri16"
       },
@@ -1671,6 +1655,22 @@
       "duration_ms": 158750,
       "name": "Peaceful Ignorance",
       "url": "https://open.spotify.com/track/5bGPLVJlI19XA1Oi4XtdEV"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Lik Eit Tre (Ps.1)",
+        "url": "https://open.spotify.com/album/7zLJpFboXTbU17vDakcROE"
+      },
+      "artists": [
+        {
+          "name": "John Vegard Schow",
+          "url": "https://open.spotify.com/artist/00bOFN0VJ7IQqtK3TdRcsN"
+        }
+      ],
+      "duration_ms": 154844,
+      "name": "Lik Eit Tre - Ps.1",
+      "url": "https://open.spotify.com/track/57ps5B261JySHVUUcvwrc3"
     },
     {
       "added_at": "2026-12-25 04:00:10",
@@ -1915,22 +1915,6 @@
     {
       "added_at": "2026-12-25 04:00:10",
       "album": {
-        "name": "Over Quiet Water",
-        "url": "https://open.spotify.com/album/2uq2Cn4Bd5fmboZYmvaeYv"
-      },
-      "artists": [
-        {
-          "name": "B. Isidor",
-          "url": "https://open.spotify.com/artist/1TlpCopNm1IpA2d8mADVzy"
-        }
-      ],
-      "duration_ms": 160062,
-      "name": "Over Quiet Water",
-      "url": "https://open.spotify.com/track/3YiPKS1QLD6Tfnu267SjTv"
-    },
-    {
-      "added_at": "2026-12-25 04:00:10",
-      "album": {
         "name": "Moonlight Image (Reimagined)",
         "url": "https://open.spotify.com/album/7DrsabqxuycaKjjEwBPRzV"
       },
@@ -1943,6 +1927,22 @@
       "duration_ms": 138058,
       "name": "Moonlight Image (Reimagined)",
       "url": "https://open.spotify.com/track/7Dk26pOdc4uWRdWnmn4gGF"
+    },
+    {
+      "added_at": "2026-12-25 04:00:10",
+      "album": {
+        "name": "Over Quiet Water",
+        "url": "https://open.spotify.com/album/2uq2Cn4Bd5fmboZYmvaeYv"
+      },
+      "artists": [
+        {
+          "name": "B. Isidor",
+          "url": "https://open.spotify.com/artist/1TlpCopNm1IpA2d8mADVzy"
+        }
+      ],
+      "duration_ms": 160062,
+      "name": "Over Quiet Water",
+      "url": "https://open.spotify.com/track/3YiPKS1QLD6Tfnu267SjTv"
     },
     {
       "added_at": "2026-12-25 04:00:10",

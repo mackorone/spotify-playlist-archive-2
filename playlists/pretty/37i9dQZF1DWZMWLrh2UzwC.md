@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Faye Wong, Stray Kids,  and more! Back on 8th January 2027\. Happy Holidays!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,571 likes - 85 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,560 likes - 85 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -92,6 +92,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 82 | [好运跟我来](https://open.spotify.com/track/72tFAW6AvxZiS9BRdyjnIi) | [Jestinna Kuan](https://open.spotify.com/artist/35UUUH8eyqBKGB8iS2eXz2), [Mskuan](https://open.spotify.com/artist/2WEeVvBz7MuOGoMrpm55FK), [Perry K](https://open.spotify.com/artist/6cTvfjoGBDGWta3T6GRoNo) | [好运跟我来](https://open.spotify.com/album/7fARXez96fBJDVaFxkG8xC) | 3:01 |
 | 83 | [过年见](https://open.spotify.com/track/1bzYpJv5wAg52bPE8AyOKF) | [Joe Chang](https://open.spotify.com/artist/1sENm3cggtD6H4k546UXdJ), [Mia蔡安廷](https://open.spotify.com/artist/0WSvzWwcyTDKjjao4UDS0t), [Akiyo蔡侒琪](https://open.spotify.com/artist/1ZbSgUmLsJjNWCIXJD8u4d) | [过年见](https://open.spotify.com/album/0duym16IjFAn6v8wGnWWOm) | 3:33 |
 | 84 | [一家團圓福滿屋](https://open.spotify.com/track/1ww8ydsuFtWJuRo7zCqAVs) | [Kopi林国伟](https://open.spotify.com/artist/21nvofwjdiBhGHN9aC419f), [Kopi妈妈](https://open.spotify.com/artist/0TW8WfEpnK8Yp5H6tDRIjV), [Olivia 张家霓](https://open.spotify.com/artist/6A3lAp6LRbhXCFLHnT1NZC) | [一家團圓福滿屋](https://open.spotify.com/album/6uWbRpWsaugRVF5TEHwomB) | 4:39 |
-| 85 | [Money 来来来](https://open.spotify.com/track/7jCDkNU15v9mcMqDnEo369) | [BenRanAway](https://open.spotify.com/artist/7482iudISAsUAS02gNypDp), [TypicalBen](https://open.spotify.com/artist/6nNe3vjeohKK7kDvxODLwc), [Randy Toh](https://open.spotify.com/artist/53bF0rWzFtNhNyztxU3F2D), [Miss Hippo](https://open.spotify.com/artist/78FzXdxq8gXKA4OJDfwwJp), [Hippolaogong](https://open.spotify.com/artist/4rvmQ5ej6wCScYmFMUrCf3) | [Money 来来来](https://open.spotify.com/album/35dhaqQT4b62mHi2NSpOHg) | 2:43 |
+| 85 | [Money 来来来](https://open.spotify.com/track/7jCDkNU15v9mcMqDnEo369) | [BenRanAway](https://open.spotify.com/artist/7482iudISAsUAS02gNypDp), [TypicalBen](https://open.spotify.com/artist/6nNe3vjeohKK7kDvxODLwc), [Randy Toh](https://open.spotify.com/artist/53bF0rWzFtNhNyztxU3F2D), [Miss Hippo](https://open.spotify.com/artist/78FzXdxq8gXKA4OJDfwwJp), [Hippolaogong](https://open.spotify.com/artist/7HHr2tRCUNB0Qxlp4xcUbp) | [Money 来来来](https://open.spotify.com/album/35dhaqQT4b62mHi2NSpOHg) | 2:43 |
 
-Snapshot ID: `AAAAAOu0IIgAnhtXfdBNEQ/b2CCqov7q`
+Snapshot ID: `AAAAAIsyhp0WpdezzdNgh+STr1JIELcp`

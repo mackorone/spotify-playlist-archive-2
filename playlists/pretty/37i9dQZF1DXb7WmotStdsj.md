@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb7WmotStdsj.md) - [plain]
 
 > أفضل أغاني الراي
 
-[Spotify](https://open.spotify.com/user/spotify) - 301,656 likes - 60 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 301,738 likes - 60 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb7WmotStdsj.md) - [plain]
 | 17 | [Na3tik 9achi wa sahrili](https://open.spotify.com/track/5an23n4zcKy6DHlDoXs58o) | [Houari Dauphin](https://open.spotify.com/artist/74QFyYabll2IbzAmHD6cX3), [Tchikou 22](https://open.spotify.com/artist/1PQR1mOLesI2wPJDXcyl7H) | [Na3tik 9achi wa sahrili](https://open.spotify.com/album/2a5xpCLBmilp2qL797NhH8) | 4:29 |
 | 18 | [Atiteha l'amour عطيتها](https://open.spotify.com/track/0iQYnonGw7XG8m7N1tQdDz) | [Cheb Momo](https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM) | [Atiteha l'amour عطيتها](https://open.spotify.com/album/3F7MCxGdT3r1guFLD8fddV) | 2:55 |
 | 19 | [عشق الهالوين](https://open.spotify.com/track/3Bm5cjpmf3o8StNRGhtJmB) | [Sofiane Asla](https://open.spotify.com/artist/2ywplm7qGli4HsGE3SNS8A) | [عشق الهالوين](https://open.spotify.com/album/4qr2UkfLbj2qc94BmDJC4A) | 6:08 |
-| 20 | [Nti T9alchi وانا نخلص كلشي](https://open.spotify.com/track/4iJG6cWUusjhEAE25AmMwu) | [Cheb Hichem TGV](https://open.spotify.com/artist/3EJQjKomRx3gpoYmP1bEIl) | [Nti T9alchi وانا نخلص كلشي](https://open.spotify.com/album/3vjvWe3TFqoAoKYdVoq5m6) | 5:49 |
+| 20 | [Nti T9alchi وانا نخلص كلشي \- live](https://open.spotify.com/track/4iJG6cWUusjhEAE25AmMwu) | [Himo 4k](https://open.spotify.com/artist/0esB38cXaFywWk6GaBUpQa) | [Nti T9alchi وانا نخلص كلشي \(live\)](https://open.spotify.com/album/3vjvWe3TFqoAoKYdVoq5m6) | 5:49 |
 | 21 | [Hala Rani Fiha](https://open.spotify.com/track/5906V9Gvt3VJzJReUsR8cG) | [Abdou Gambetta](https://open.spotify.com/artist/1tK2o8xfVFCjGVs41FWhT2), [Raouf Samourai](https://open.spotify.com/artist/68sGJdtxTd8GgSc9oVcaIK) | [Hala Rani Fiha](https://open.spotify.com/album/4aMCboAxYhNkypniSCeZLZ) | 4:50 |
 | 22 | [Malek Ya Zahri](https://open.spotify.com/track/1J1O8Mnft07pGn8OO08bcJ) | [Cheb Mirou](https://open.spotify.com/artist/39O6tDnyxN5GNWhjHRkjNa) | [Malek Ya Zahri](https://open.spotify.com/album/2AoUR8KBmqLRp5vFbWzhag) | 5:03 |
 | 23 | [Labgha 3Ch9ak Hareb](https://open.spotify.com/track/1w5ZcbVErRFw3JgvzItuFa) | [Cheb Reda Sghir](https://open.spotify.com/artist/0VMu3WU9lEAFyqE1fBvsha), [Yahia Parolier](https://open.spotify.com/artist/3CeDxB4snL6bEuyLhW2LYK) | [Labgha 3Ch9ak Hareb](https://open.spotify.com/album/7iPbc1jPPu6OJi8Ny7Z8NF) | 4:07 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb7WmotStdsj.md) - [plain]
 | 59 | [Chakam Ya Taalam](https://open.spotify.com/track/5RQk0l6vi4W6pxWVmOavS2) | [Cheba Warda](https://open.spotify.com/artist/0c3dDCJfxcT4lYNugbKvJt), [Dj Badro](https://open.spotify.com/artist/6zLeYvpaV3RNnhg9nEbwky) | [Chakam Ya Taalam](https://open.spotify.com/album/4yJLC3h0yIUnf3f2hF0Ovh) | 1:47 |
 | 60 | [Yakarhoni Gololi Limada](https://open.spotify.com/track/1IJKFOm451pPfkBKputTyo) | [Salim Louza](https://open.spotify.com/artist/5eUkzLuoz3r8bzu7Cg44Jj) | [Yakarhoni Gololi Limada](https://open.spotify.com/album/1tcn7HWpvgNAzL9iPLn0hD) | 6:24 |
 
-Snapshot ID: `AAAAAFLyKm2z+JjTlokST52ZcDVM3MaN`
+Snapshot ID: `AAAAAK8fOFloKu3mp2FQ45+bXHX3LmeI`

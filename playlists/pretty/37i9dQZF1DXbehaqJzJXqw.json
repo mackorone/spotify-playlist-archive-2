@@ -1,12 +1,12 @@
 {
   "description": "You are sipping on your coffee in a caf\u00e9 in Paris while a Jazz band plays somewhere in the background. ",
-  "num_followers": 726974,
+  "num_followers": 727113,
   "original_name": "French Jazz Caf\u00e9",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKCKl7JokO9akXMy6HVnKzBuS7Vv",
+  "snapshot_id": "AAAAAA6g40Mt5CxgYID3tyvIFn1wSAG3",
   "tracks": [
     {
       "added_at": "2026-06-30 12:26:56",
@@ -407,22 +407,6 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
-        "name": "Soir\u00e9e",
-        "url": "https://open.spotify.com/album/4lddlOYftwWpttdq2MRpVy"
-      },
-      "artists": [
-        {
-          "name": "Chantal Chamberland",
-          "url": "https://open.spotify.com/artist/1Bkw1ZbvkudC1lY4jTQSpU"
-        }
-      ],
-      "duration_ms": 189026,
-      "name": "Vous Qui Passez Sans Me Voir",
-      "url": "https://open.spotify.com/track/4GMWA6sqYzdDCma6oCBI1D"
-    },
-    {
-      "added_at": "2026-06-30 12:26:56",
-      "album": {
         "name": "Miss Kitt To You",
         "url": "https://open.spotify.com/album/2iWbUYKAbWPRV0XWL3W5IO"
       },
@@ -435,6 +419,22 @@
       "duration_ms": 172333,
       "name": "Je Cherche Un Homme",
       "url": "https://open.spotify.com/track/3dlZQnkxnxZjTV860ixUHx"
+    },
+    {
+      "added_at": "2026-06-30 12:26:56",
+      "album": {
+        "name": "Soir\u00e9e",
+        "url": "https://open.spotify.com/album/4lddlOYftwWpttdq2MRpVy"
+      },
+      "artists": [
+        {
+          "name": "Chantal Chamberland",
+          "url": "https://open.spotify.com/artist/1Bkw1ZbvkudC1lY4jTQSpU"
+        }
+      ],
+      "duration_ms": 189026,
+      "name": "Vous Qui Passez Sans Me Voir",
+      "url": "https://open.spotify.com/track/4GMWA6sqYzdDCma6oCBI1D"
     },
     {
       "added_at": "2026-06-30 12:26:56",
@@ -591,22 +591,6 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
-        "name": "Faites vous des amis",
-        "url": "https://open.spotify.com/album/47mKuDfXeUvPbNQ13GuVCu"
-      },
-      "artists": [
-        {
-          "name": "LES ESCROCS",
-          "url": "https://open.spotify.com/artist/3ZIhqzjKGPBtDlq3iR85N4"
-        }
-      ],
-      "duration_ms": 265426,
-      "name": "Assedic",
-      "url": "https://open.spotify.com/track/6rAH7LYZyxS026YWxYOqvA"
-    },
-    {
-      "added_at": "2026-06-30 12:26:56",
-      "album": {
         "name": "Navega",
         "url": "https://open.spotify.com/album/5L0eCMei56cSPTQnNL0Ipu"
       },
@@ -619,6 +603,22 @@
       "duration_ms": 222800,
       "name": "Comme s'il en pleuvait",
       "url": "https://open.spotify.com/track/1bSsHUOFmxzNARPujtglaH"
+    },
+    {
+      "added_at": "2026-06-30 12:26:56",
+      "album": {
+        "name": "Faites vous des amis",
+        "url": "https://open.spotify.com/album/47mKuDfXeUvPbNQ13GuVCu"
+      },
+      "artists": [
+        {
+          "name": "LES ESCROCS",
+          "url": "https://open.spotify.com/artist/3ZIhqzjKGPBtDlq3iR85N4"
+        }
+      ],
+      "duration_ms": 265426,
+      "name": "Assedic",
+      "url": "https://open.spotify.com/track/6rAH7LYZyxS026YWxYOqvA"
     },
     {
       "added_at": "2026-06-30 12:26:56",
@@ -751,26 +751,6 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
-        "name": "Nord Destin",
-        "url": "https://open.spotify.com/album/6pmNJH43ZyjBR3wOsdCNHZ"
-      },
-      "artists": [
-        {
-          "name": "Nicola S\u00f3n",
-          "url": "https://open.spotify.com/artist/7bdsnZAVc7rztEpxfr7kCM"
-        },
-        {
-          "name": "Jo\u00e3o Donato",
-          "url": "https://open.spotify.com/artist/17wDxPR2GcU3r1dpCoCiUi"
-        }
-      ],
-      "duration_ms": 247292,
-      "name": "Je voudrais me divertir",
-      "url": "https://open.spotify.com/track/0uaVqzoBegeh8lfOzf4uso"
-    },
-    {
-      "added_at": "2026-06-30 12:26:56",
-      "album": {
         "name": "Song, Song, Song",
         "url": "https://open.spotify.com/album/0CNPTCumkfO3xJYWUD7ocd"
       },
@@ -795,6 +775,22 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
+        "name": "No. 8",
+        "url": "https://open.spotify.com/album/5wM7VT1oyFSNxd03PW3IfM"
+      },
+      "artists": [
+        {
+          "name": "Juliette Gr\u00e9co",
+          "url": "https://open.spotify.com/artist/7j237zyOedtfrugnWFJKOJ"
+        }
+      ],
+      "duration_ms": 149986,
+      "name": "La javanaise",
+      "url": "https://open.spotify.com/track/65iTlX5095wn9JwqlDaFt4"
+    },
+    {
+      "added_at": "2026-06-30 12:26:56",
+      "album": {
         "name": "Whisper For You",
         "url": "https://open.spotify.com/album/6bF3D6lN2SkAH0ZGaWccd7"
       },
@@ -811,18 +807,22 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
-        "name": "No. 8",
-        "url": "https://open.spotify.com/album/5wM7VT1oyFSNxd03PW3IfM"
+        "name": "Nord Destin",
+        "url": "https://open.spotify.com/album/6pmNJH43ZyjBR3wOsdCNHZ"
       },
       "artists": [
         {
-          "name": "Juliette Gr\u00e9co",
-          "url": "https://open.spotify.com/artist/7j237zyOedtfrugnWFJKOJ"
+          "name": "Nicola S\u00f3n",
+          "url": "https://open.spotify.com/artist/7bdsnZAVc7rztEpxfr7kCM"
+        },
+        {
+          "name": "Jo\u00e3o Donato",
+          "url": "https://open.spotify.com/artist/17wDxPR2GcU3r1dpCoCiUi"
         }
       ],
-      "duration_ms": 149986,
-      "name": "La javanaise",
-      "url": "https://open.spotify.com/track/65iTlX5095wn9JwqlDaFt4"
+      "duration_ms": 247292,
+      "name": "Je voudrais me divertir",
+      "url": "https://open.spotify.com/track/0uaVqzoBegeh8lfOzf4uso"
     },
     {
       "added_at": "2026-06-30 12:26:56",
@@ -959,22 +959,6 @@
     {
       "added_at": "2026-06-30 12:26:56",
       "album": {
-        "name": "Jamais seule",
-        "url": "https://open.spotify.com/album/4iJ1Vo81qUMRLYKRmrUIRY"
-      },
-      "artists": [
-        {
-          "name": "Loane Coste",
-          "url": "https://open.spotify.com/artist/6WZ9mM5VZI25OL93YiWi8d"
-        }
-      ],
-      "duration_ms": 187280,
-      "name": "Aim\u00e9",
-      "url": "https://open.spotify.com/track/7unsDj1BtTJMsRvkXMCktQ"
-    },
-    {
-      "added_at": "2026-06-30 12:26:56",
-      "album": {
         "name": "My Gentleman Friend",
         "url": "https://open.spotify.com/album/5D5eQmgvrCleIhNPOixTqh"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 186693,
       "name": "Chez Moi",
       "url": "https://open.spotify.com/track/16UdsCC8mjirUrtjA9HaG5"
+    },
+    {
+      "added_at": "2026-06-30 12:26:56",
+      "album": {
+        "name": "Jamais seule",
+        "url": "https://open.spotify.com/album/4iJ1Vo81qUMRLYKRmrUIRY"
+      },
+      "artists": [
+        {
+          "name": "Loane Coste",
+          "url": "https://open.spotify.com/artist/6WZ9mM5VZI25OL93YiWi8d"
+        }
+      ],
+      "duration_ms": 187280,
+      "name": "Aim\u00e9",
+      "url": "https://open.spotify.com/track/7unsDj1BtTJMsRvkXMCktQ"
     },
     {
       "added_at": "2026-06-30 12:26:56",

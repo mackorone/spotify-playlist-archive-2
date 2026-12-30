@@ -20566,7 +20566,7 @@
       ],
       "date_added": "2021-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -28084,7 +28084,7 @@
       ],
       "date_added": "2026-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 212186,
       "name": "On the street (Feat. ASH ISLAND)",
       "url": "https://open.spotify.com/track/7Mmv4tVcaAAM0M9bn6h6zY"
@@ -38051,6 +38051,24 @@
     },
     {
       "album": {
+        "name": "Tantara (Soundtrack from Netflix Series)",
+        "url": "https://open.spotify.com/album/6gRxCx8C9OT2tnS3iIUcaP"
+      },
+      "artists": [
+        {
+          "name": "MINHUI",
+          "url": "https://open.spotify.com/artist/5EM095P1iiamURyxOVh64u"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "The Stars Are Falling",
+      "url": "https://open.spotify.com/track/4h1F0EB4FX9e1mBCBMSfeD"
+    },
+    {
+      "album": {
         "name": "Separation Anxiety",
         "url": "https://open.spotify.com/album/4qQ0t1Feq5AjdT8tw1C73h"
       },
@@ -40732,7 +40750,7 @@
       ],
       "date_added": "2026-03-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 196020,
       "name": "We Are",
       "url": "https://open.spotify.com/track/2SMq0lOqCTHayWa9juoI0d"

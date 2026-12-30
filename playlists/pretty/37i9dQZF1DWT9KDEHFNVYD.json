@@ -1,12 +1,12 @@
 {
   "description": "Endless miles of Krautrock, Motorik Beats, Kosmische Musik, and all infinite deviations. CAN on cover.",
-  "num_followers": 17552,
+  "num_followers": 17554,
   "original_name": "Krautrock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANsBsQDovDuzmJIlzO/Kyq+1siPZ",
+  "snapshot_id": "AAAAAMd2xbQpkKldgxFoKlB9MpgPx4a4",
   "tracks": [
     {
       "added_at": "2021-07-30 14:56:06",
@@ -671,18 +671,18 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "Floating Coffin",
-        "url": "https://open.spotify.com/album/6UpdRU3P0AAMA6MVCzsW3c"
+        "name": "Zuckerzeit",
+        "url": "https://open.spotify.com/album/0g1Qjt5r2u56wtvqXDC0pb"
       },
       "artists": [
         {
-          "name": "Thee Oh Sees",
-          "url": "https://open.spotify.com/artist/3qYfqdVwX0fil71onLpLkh"
+          "name": "Cluster",
+          "url": "https://open.spotify.com/artist/5mNY0NPszdalbrb4ITO3M8"
         }
       ],
-      "duration_ms": 266120,
-      "name": "No Spell",
-      "url": "https://open.spotify.com/track/24vNTDqvAfgKMyDAT6ZFBd"
+      "duration_ms": 189040,
+      "name": "Caramel",
+      "url": "https://open.spotify.com/track/2OqsnTNCy43fwWAVmkiJj8"
     },
     {
       "added_at": "2024-04-09 16:27:14",
@@ -703,18 +703,18 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "Zuckerzeit",
-        "url": "https://open.spotify.com/album/0g1Qjt5r2u56wtvqXDC0pb"
+        "name": "Floating Coffin",
+        "url": "https://open.spotify.com/album/6UpdRU3P0AAMA6MVCzsW3c"
       },
       "artists": [
         {
-          "name": "Cluster",
-          "url": "https://open.spotify.com/artist/5mNY0NPszdalbrb4ITO3M8"
+          "name": "Thee Oh Sees",
+          "url": "https://open.spotify.com/artist/3qYfqdVwX0fil71onLpLkh"
         }
       ],
-      "duration_ms": 189040,
-      "name": "Caramel",
-      "url": "https://open.spotify.com/track/2OqsnTNCy43fwWAVmkiJj8"
+      "duration_ms": 266120,
+      "name": "No Spell",
+      "url": "https://open.spotify.com/track/24vNTDqvAfgKMyDAT6ZFBd"
     },
     {
       "added_at": "2024-04-09 16:27:14",
@@ -735,18 +735,18 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "Autobahn (2009 Remaster)",
-        "url": "https://open.spotify.com/album/5ysfe4Bmv9xLNaPDrXFMBr"
+        "name": "La D\u00fcsseldorf",
+        "url": "https://open.spotify.com/album/4GYlqAkTsHoY55fEq03EPZ"
       },
       "artists": [
         {
-          "name": "Kraftwerk",
-          "url": "https://open.spotify.com/artist/0dmPX6ovclgOy8WWJaFEUU"
+          "name": "La D\u00fcsseldorf",
+          "url": "https://open.spotify.com/artist/3GLAEAmt9FYRZWv8HUYha0"
         }
       ],
-      "duration_ms": 1367093,
-      "name": "Autobahn - 2009 Remaster",
-      "url": "https://open.spotify.com/track/44HjyYf1lYuO7oXRusudHN"
+      "duration_ms": 482773,
+      "name": "Silver Cloud",
+      "url": "https://open.spotify.com/track/5dviL3v73PIFxsAgWTfgSY"
     },
     {
       "added_at": "2024-04-09 16:27:14",
@@ -767,18 +767,18 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "La D\u00fcsseldorf",
-        "url": "https://open.spotify.com/album/4GYlqAkTsHoY55fEq03EPZ"
+        "name": "Autobahn (2009 Remaster)",
+        "url": "https://open.spotify.com/album/5ysfe4Bmv9xLNaPDrXFMBr"
       },
       "artists": [
         {
-          "name": "La D\u00fcsseldorf",
-          "url": "https://open.spotify.com/artist/3GLAEAmt9FYRZWv8HUYha0"
+          "name": "Kraftwerk",
+          "url": "https://open.spotify.com/artist/0dmPX6ovclgOy8WWJaFEUU"
         }
       ],
-      "duration_ms": 482773,
-      "name": "Silver Cloud",
-      "url": "https://open.spotify.com/track/5dviL3v73PIFxsAgWTfgSY"
+      "duration_ms": 1367093,
+      "name": "Autobahn - 2009 Remaster",
+      "url": "https://open.spotify.com/track/44HjyYf1lYuO7oXRusudHN"
     },
     {
       "added_at": "2024-04-09 16:27:14",
@@ -1101,6 +1101,22 @@
       "url": "https://open.spotify.com/track/7gZZfNIWxgA8zs5YxVdiFe"
     },
     {
+      "added_at": "2021-07-30 14:56:06",
+      "album": {
+        "name": "F\u00fcr mich",
+        "url": "https://open.spotify.com/album/54afnNMBOmsGVGXs6yi3rO"
+      },
+      "artists": [
+        {
+          "name": "Thomas Dinger",
+          "url": "https://open.spotify.com/artist/35aFCAq2lreYMf2nrhtgfm"
+        }
+      ],
+      "duration_ms": 566520,
+      "name": "F\u00fcr Dich",
+      "url": "https://open.spotify.com/track/2NpCvpwdrxQ6y6LQ8jQo43"
+    },
+    {
       "added_at": "2022-03-04 01:55:34",
       "album": {
         "name": "Mandatory Enjoyment",
@@ -1119,18 +1135,18 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "F\u00fcr mich",
-        "url": "https://open.spotify.com/album/54afnNMBOmsGVGXs6yi3rO"
+        "name": "Find The Sun",
+        "url": "https://open.spotify.com/album/6aejLD0bE9xQvpFva2zDEI"
       },
       "artists": [
         {
-          "name": "Thomas Dinger",
-          "url": "https://open.spotify.com/artist/35aFCAq2lreYMf2nrhtgfm"
+          "name": "Deradoorian",
+          "url": "https://open.spotify.com/artist/3jLCHiuXBTGEEku37TsobP"
         }
       ],
-      "duration_ms": 566520,
-      "name": "F\u00fcr Dich",
-      "url": "https://open.spotify.com/track/2NpCvpwdrxQ6y6LQ8jQo43"
+      "duration_ms": 426342,
+      "name": "Saturnine Night",
+      "url": "https://open.spotify.com/track/2wYENPm0hSDmwDd8n1TLV3"
     },
     {
       "added_at": "2021-07-30 14:56:06",
@@ -1147,22 +1163,6 @@
       "duration_ms": 546500,
       "name": "Futsu Ni Ikirenai",
       "url": "https://open.spotify.com/track/7w6PcnUzc5cRadoO4DJa1e"
-    },
-    {
-      "added_at": "2021-07-30 14:56:06",
-      "album": {
-        "name": "Find The Sun",
-        "url": "https://open.spotify.com/album/6aejLD0bE9xQvpFva2zDEI"
-      },
-      "artists": [
-        {
-          "name": "Deradoorian",
-          "url": "https://open.spotify.com/artist/3jLCHiuXBTGEEku37TsobP"
-        }
-      ],
-      "duration_ms": 426342,
-      "name": "Saturnine Night",
-      "url": "https://open.spotify.com/track/2wYENPm0hSDmwDd8n1TLV3"
     },
     {
       "added_at": "2021-07-30 14:56:06",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "Silver Apples of the Moon",
-        "url": "https://open.spotify.com/album/6Gn0aaXxQIHZPKPpdf6gnR"
-      },
-      "artists": [
-        {
-          "name": "Laika",
-          "url": "https://open.spotify.com/artist/1ktqCH9OrzelCu4cpUT1oR"
-        }
-      ],
-      "duration_ms": 319560,
-      "name": "If You Miss",
-      "url": "https://open.spotify.com/track/224gSW6JNmlVJJI7FN96bw"
-    },
-    {
-      "added_at": "2021-07-30 14:56:06",
-      "album": {
         "name": "The Secret Cosmic Music of the East German Olympic Program 1972-83, Vol. 1",
         "url": "https://open.spotify.com/album/2hWjO2b5jqAym0JfquVvNQ"
       },
@@ -1523,6 +1507,22 @@
       "duration_ms": 787133,
       "name": "Die lange Gerade",
       "url": "https://open.spotify.com/track/1yrbDZHMtkAi88vp7m5UXU"
+    },
+    {
+      "added_at": "2021-07-30 14:56:06",
+      "album": {
+        "name": "Silver Apples of the Moon",
+        "url": "https://open.spotify.com/album/6Gn0aaXxQIHZPKPpdf6gnR"
+      },
+      "artists": [
+        {
+          "name": "Laika",
+          "url": "https://open.spotify.com/artist/1ktqCH9OrzelCu4cpUT1oR"
+        }
+      ],
+      "duration_ms": 319560,
+      "name": "If You Miss",
+      "url": "https://open.spotify.com/track/224gSW6JNmlVJJI7FN96bw"
     },
     {
       "added_at": "2021-07-30 14:56:06",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2021-07-30 14:56:06",
       "album": {
-        "name": "Blurt + Singles",
-        "url": "https://open.spotify.com/album/0eI7DNGtlzqQfisyB5AJVN"
-      },
-      "artists": [
-        {
-          "name": "Blurt",
-          "url": "https://open.spotify.com/artist/0dkXwqAwKvZUWBI4C3UNFY"
-        }
-      ],
-      "duration_ms": 411653,
-      "name": "Trees",
-      "url": "https://open.spotify.com/track/563KxKAXHndNrUf5mv3vSY"
-    },
-    {
-      "added_at": "2021-07-30 14:56:06",
-      "album": {
         "name": "The Secret Cosmic Music of the East German Olympic Program 1972-83, Vol. 1",
         "url": "https://open.spotify.com/album/2hWjO2b5jqAym0JfquVvNQ"
       },
@@ -1603,6 +1587,22 @@
       "duration_ms": 392320,
       "name": "Tonband Laufspur",
       "url": "https://open.spotify.com/track/2lHk5LW04d246aunZYEPcr"
+    },
+    {
+      "added_at": "2021-07-30 14:56:06",
+      "album": {
+        "name": "Blurt + Singles",
+        "url": "https://open.spotify.com/album/0eI7DNGtlzqQfisyB5AJVN"
+      },
+      "artists": [
+        {
+          "name": "Blurt",
+          "url": "https://open.spotify.com/artist/0dkXwqAwKvZUWBI4C3UNFY"
+        }
+      ],
+      "duration_ms": 411653,
+      "name": "Trees",
+      "url": "https://open.spotify.com/track/563KxKAXHndNrUf5mv3vSY"
     },
     {
       "added_at": "2021-07-30 14:56:06",

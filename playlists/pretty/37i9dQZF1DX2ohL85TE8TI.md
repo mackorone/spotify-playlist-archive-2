@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ohL85TE8TI.md) - [plain]
 
 > Hot & new K\-Drama OSTs are here! \(Cover: 100일의 거짓말\) \(인기 있는 화제의 OST곡들을 즐겨보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,667,346 likes - 100 songs - 5 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,667,147 likes - 100 songs - 5 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ohL85TE8TI.md) - [plain]
 | 99 | [Midnight Glow \(No tail to tell : Original Television Soundtrack\)](https://open.spotify.com/track/2tJPh00tLndW3i8VTYXRMx) | [CHAERYEONG](https://open.spotify.com/artist/73nPXEFs9tGCNmSOcqFHPs) | [No tail to tell, Pt\. 4 \(Original Soundtrack\)](https://open.spotify.com/album/7DDtjiqvZI9c3TlSYaAdRN) | 3:13 |
 | 100 | [The Shape of Memories](https://open.spotify.com/track/2R2wug3uKoJ636aSUpTiF4) | [SONG HA YOUNG \(fromis\_9\)](https://open.spotify.com/artist/4W1tNmyyTGHjTBQpiQWRNr) | [Undercover Miss Hong OST Part.1](https://open.spotify.com/album/3DjVm5kGJZu3yiMPFQle5q) | 4:12 |
 
-Snapshot ID: `AAAAAMmhYuvv2tSjUAu59fbyPMFEtFsz`
+Snapshot ID: `AAAAAEGixXjtC5gAMJt8kiYAvtci89qU`

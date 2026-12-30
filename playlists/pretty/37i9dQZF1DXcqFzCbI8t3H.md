@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcqFzCbI8t3H.md) - [plain]
 
 > Enter at your own risk...
 
-[Spotify](https://open.spotify.com/user/spotify) - 720 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 722 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAABToknARt4shbkp0tFB158TU060F`
+Snapshot ID: `AAAAABmOEte7n/rsc0+k5cKOvKqnR6QS`

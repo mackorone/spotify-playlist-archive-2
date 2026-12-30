@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Alba Morena.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,661 likes - 120 songs - 6 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,649 likes - 120 songs - 6 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 | 119 | [Ciégame](https://open.spotify.com/track/5Sv2IWMxHryKNGcEg7Oclt) | [Johnny Garso](https://open.spotify.com/artist/6zvsUJE9zNUpP3mV3tQsCg), [Luis Fercán](https://open.spotify.com/artist/5zEzsy3xqiIuOBBzHyNeCS) | [Ciégame](https://open.spotify.com/album/0W1MZ6KJWyK0DB1TuQBK11) | 3:40 |
 | 120 | [Madrid](https://open.spotify.com/track/5Y90lidJLTLIvke2duzWcU) | [Hugo Serrano](https://open.spotify.com/artist/2CdZKr2ePuktdkB8BZwrWj) | [Madrid](https://open.spotify.com/album/0aCeOw8EUi7QbCOr182861) | 2:17 |
 
-Snapshot ID: `AAAAAP/JRxsjfJhD59VWAS+MN4kTQGwI`
+Snapshot ID: `AAAAAAZ6MGbapzKsYaYGBvH8j817AR8h`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSVQreDCvFMf.md) - [plain]
 
 > Mga bago at lumilitaw sa mundo ng OPM\. Cover: Wilbert Ross
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,362 likes - 102 songs - 6 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,394 likes - 102 songs - 6 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSVQreDCvFMf.md) - [plain]
 | 101 | [Wag Mag\-Alala](https://open.spotify.com/track/2FXQggZaghOwKFX800eJ55) | [Saikyoutopia](https://open.spotify.com/artist/14zovZ2sy4yjEaNUq0xXbU) | [Wag Mag\-Alala](https://open.spotify.com/album/2aisBptdbNKPwCxbTQcnlQ) | 3:40 |
 | 102 | [Badtrip!](https://open.spotify.com/track/7fSKN7vXvp40ow47RFHFwV) | [CHNDTR](https://open.spotify.com/artist/2mDBfW8JQxZS6GYAAQRnFO) | [Badtrip!](https://open.spotify.com/album/0bBowfpzrqaqft4KjOI3YU) | 3:35 |
 
-Snapshot ID: `AAAAALG9S+q1eBnQaLF1MO6C8CwJL8g0`
+Snapshot ID: `AAAAANNCPLXyKi95qvb9gQroEFTbbGy4`

@@ -4,7 +4,7 @@
 
 > Magic of acoustic poured into your Chai\. Cover \- Bhediya
 
-677 songs - 1 day 13 hr 53 min
+678 songs - 1 day 13 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -326,7 +326,7 @@
 | [Khwaab](https://open.spotify.com/track/7gYbvGRUsUtpmsF5ULBRUX) | [Diesby](https://open.spotify.com/artist/44NMZks2mBwJdeE0vw7xbb), [KavyaKriti](https://open.spotify.com/artist/1DHwrcQWDQhgbRg4BE9rgr) | [Khwaab](https://open.spotify.com/album/7gs9qQzkqTMmB8lT0rE8gQ) | 2:43 | 2025-01-23 | 2025-03-22 |
 | [KHWAAB](https://open.spotify.com/track/2fhybiYw1VyHJV5SeQzlKg) | [Prabhash Joshi](https://open.spotify.com/artist/2AAa9WV0xwMaTKSIRP5vQ0) | [KHWAAB](https://open.spotify.com/album/1VMUJrhAnz4Vur4E6RzvSV) | 3:34 | 2023-05-26 | 2023-06-16 |
 | [Khwaabon Ke Mele Reprise \(Bonus Track from Taaza Khabar\)](https://open.spotify.com/track/1yBfwc8NhusXJlxE9oIE6E) | [Zaman Khan](https://open.spotify.com/artist/4kkympRKuuIfwlYU8nmLOs), [Salman Khan Niazi](https://open.spotify.com/artist/4qa9x64jAm3aGIhQdeLsIz), [Bhuvan Bam](https://open.spotify.com/artist/5lfGXaGmQck7m2077vsKpy) | [Khwaabon Ke Mele Reprise \(Bonus Track from Taaza Khabar\)](https://open.spotify.com/album/3aR1sTvUUW9Nj1KuTY5dGc) | 3:31 | 2023-05-17 | 2023-07-02 |
-| [Khwab](https://open.spotify.com/track/6nOUdHe1Z9tC9VmhgArHOJ) | [Manish Barve](https://open.spotify.com/artist/7DuQyhglkKFX6b6EU6IEm4) | [Khwab](https://open.spotify.com/album/1xqHDZbdItVrVjoiZLIQCD) | 2:32 | 2025-05-16 |  |
+| [Khwab](https://open.spotify.com/track/6nOUdHe1Z9tC9VmhgArHOJ) | [Manish Barve](https://open.spotify.com/artist/7DuQyhglkKFX6b6EU6IEm4) | [Khwab](https://open.spotify.com/album/1xqHDZbdItVrVjoiZLIQCD) | 2:32 | 2025-05-16 | 2026-12-30 |
 | [Khwab \- Reprise](https://open.spotify.com/track/1qPvV2Esdu9oenN7vXzlys) | [Akanksha Bhandari](https://open.spotify.com/artist/2U5K35Kwj0LqkfG3ENnnSL), [Iqlipse Nova](https://open.spotify.com/artist/5tVEtYVMATyQ6OVOetuZlk), [Aditya A](https://open.spotify.com/artist/4wwYGgSpeBtvk5WX6HBqzw) | [Khwab \(Reprise\)](https://open.spotify.com/album/7tuLM0Hbw6XZcMSeRACoMc) | 2:27 | 2023-06-02 | 2023-08-04 |
 | [Khwabeeda](https://open.spotify.com/track/2DXu3ElQkuOW2dNsfgHiHX) | [Yasser Desai](https://open.spotify.com/artist/6RF8hEdlUKoLPQOHmBbHiM), [Anjana Ankur Singh](https://open.spotify.com/artist/3XAfGV9ChPNFOLynwBI2WP) | [Khwabeeda](https://open.spotify.com/album/3rXv41nJdLUIVcTgaOTjuy) | 3:02 | 2024-07-08 | 2024-09-30 |
 | [Khwabon Ka Dariya](https://open.spotify.com/track/3aVO6Znccps9EO6Pv54LWM) | [Ragini Mahajan](https://open.spotify.com/artist/5PA77jWAXN6D1xZ2fcCWpJ) | [Khwabon Ka Dariya](https://open.spotify.com/album/3egpHWgueEBnJO3VbPCIOp) | 2:12 | 2023-12-12 | 2024-01-26 |
@@ -537,7 +537,7 @@
 | [Secrets](https://open.spotify.com/track/5HENJVFTpwo7n8RvXhex2g) | [Andrew KZ](https://open.spotify.com/artist/2mqU4ypOkvjz5TWWtWsOtR) | [Secrets](https://open.spotify.com/album/0Edq37EUIlXNqtfniAWYOa) | 1:58 | 2024-08-01 | 2024-08-31 |
 | [Sehar](https://open.spotify.com/track/1IWXDizuyzuBz7nXI6Wgdn) | [Dream Note](https://open.spotify.com/artist/4o0mCeiUIVdknPUMhpO0bd) | [Sehar](https://open.spotify.com/album/6VUXsat2DolMlpzhSmncd6) | 3:36 | 2025-07-08 | 2025-08-12 |
 | [Sehne Waale Ko](https://open.spotify.com/track/4Xnmp3WWFbHKAiRIfwlb7u) | [MYNK](https://open.spotify.com/artist/1vpBI2qjRp4GXz6s24fIsY) | [Sehne Waale Ko](https://open.spotify.com/album/1FLxMp8DGEBHuAPIjwmAb5) | 2:44 | 2026-09-25 | 2026-10-22 |
-| [September](https://open.spotify.com/track/2fDy9nSilEVvD2AoWL2es7) | [Sukrit Thakur](https://open.spotify.com/artist/3VBJZ7z2qR2hPlMrtAeqLv) | [September](https://open.spotify.com/album/6zVilVx3Xo9yP5xMsoZZ8o) | 2:16 | 2025-04-16 |  |
+| [September](https://open.spotify.com/track/2fDy9nSilEVvD2AoWL2es7) | [Sukrit Thakur](https://open.spotify.com/artist/3VBJZ7z2qR2hPlMrtAeqLv) | [September](https://open.spotify.com/album/6zVilVx3Xo9yP5xMsoZZ8o) | 2:16 | 2025-04-16 | 2026-12-30 |
 | [Shaam](https://open.spotify.com/track/4hckLrzyRR4iRZB6HJhVCF) | [Akash Tripathi](https://open.spotify.com/artist/04QPutAh48ciDXsD7yuzl4), [Timothy Thampy](https://open.spotify.com/artist/516N84Zm8jTFBAIDSK3uLK) | [Shaam](https://open.spotify.com/album/5vw2CBcqLwIG5NkKzQTkxS) | 2:48 | 2026-05-28 | 2026-08-01 |
 | [Shaam O Seher](https://open.spotify.com/track/2oDcHokGFyUid59aiw36DT) | [Bharat Goel](https://open.spotify.com/artist/3gcypsP2mkAyBI3HrIeWnx), [Paresh Pahuja](https://open.spotify.com/artist/0DHOOKfXu4aU7LsWjTdrIN), [Rashmi Virag](https://open.spotify.com/artist/5r2baeTwcCJnuIsDIlxUJo) | [Shaam O Seher](https://open.spotify.com/album/2xHtltGELNqIsy4agezGGA) | 3:03 | 2024-03-05 | 2024-06-01 |
 | [Shaayad](https://open.spotify.com/track/11u7tMgh1sK1P6fUfL8xFO) | [C&A Kalatva](https://open.spotify.com/artist/6vRAO1pNeHHfXC4cHW9sp6) | [Shaayad](https://open.spotify.com/album/4IdxkUdlEQuQ06brPbXaiZ) | 3:29 | 2024-08-29 | 2025-07-05 |
@@ -619,6 +619,7 @@
 | [Tu Shaam aur Chai](https://open.spotify.com/track/4qpvCNIUdfT2ND2HEisUcZ) | [Shadaab Hashmi](https://open.spotify.com/artist/6yNEY8VOMEzsD2bQZJdqEl) | [Tu Shaam aur Chai](https://open.spotify.com/album/6ozGN0Q1iT85gOGAUw3jQU) | 2:31 | 2023-08-08 | 2023-10-14 |
 | [Tu Yaad Aa Gaya](https://open.spotify.com/track/7ExuD1jzzH9cU99TvDdFTV) | [Riju Das](https://open.spotify.com/artist/1ami69Z1o5XYlaAu913go3) | [Tu Yaad Aa Gaya](https://open.spotify.com/album/2F5rOCYov9tKq9lcxHMUrq) | 2:24 | 2024-03-15 | 2024-05-10 |
 | [TU YAHAAN](https://open.spotify.com/track/0bur2QXUMUX8WfiKgtUbL5) | [Raghav & Arjun](https://open.spotify.com/artist/6Q816hDJR1oJMAwQfn2Vot), [Anubha Kaul](https://open.spotify.com/artist/6Uc6gvNu6F0FOnnwU8M0pS) | [TU YAHAAN](https://open.spotify.com/album/6LoXYyDHfa4Gw4EMiVeQFe) | 4:07 | 2025-04-18 |  |
+| [Tujhko Paane Ke Liye Acoustic](https://open.spotify.com/track/25WoQLWMOagciGzqBfysZq) | [Abhijeet Srivastava](https://open.spotify.com/artist/4FJhE5ToBQGzOGf0D5Xd1C), [Shayra Apoorva](https://open.spotify.com/artist/2l6dWCvNtJVgvF2oR7kUg8) | [Tujhko Paane Ke Liye Acoustic](https://open.spotify.com/album/0zdBTuCSKkmPydkHmgIZd3) | 2:35 | 2026-12-29 |  |
 | [Tujhsa Koi](https://open.spotify.com/track/6jaqvNjr73noLIQ9kh29uc) | [Tanzeel Khan](https://open.spotify.com/artist/64Bnlany1OG6esdJyOxyey) | [Tujhsa Koi](https://open.spotify.com/album/6lwcv8iowg548rs9MH0v2p) | 2:51 | 2023-09-21 | 2024-01-31 |
 | [Tujhse Door](https://open.spotify.com/track/5QuROITa16VNpRpTPL7R1z) | [Samaksh](https://open.spotify.com/artist/4sg10DL1H0NZPt5GQSE1UQ) | [Tujhse Door](https://open.spotify.com/album/1vrjhUyEjWMc3poRxC5geZ) | 3:41 | 2024-06-19 | 2024-06-28 |
 | [Tum Aaye Ho Toh](https://open.spotify.com/track/7d2k1S52ohPqOkw2tcreS4) | [Jubin Nautiyal](https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa), [Rocky Khanna](https://open.spotify.com/artist/706HpBx83UlG2Shf6zTnSC) | [Tum Aaye Ho Toh](https://open.spotify.com/album/0qUCgrLRa9JCNVtxq3frR4) | 4:18 | 2023-12-16 | 2024-08-23 |

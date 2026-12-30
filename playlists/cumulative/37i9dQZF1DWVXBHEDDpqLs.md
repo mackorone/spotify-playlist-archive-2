@@ -4,7 +4,7 @@
 
 > the best underground club tracks 🗽 feat Eli Escobar
 
-1,213 songs - 3 day 15 hr 49 min
+1,214 songs - 3 day 15 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -491,7 +491,7 @@
 | [H@ters Anonymous](https://open.spotify.com/track/0NHc281NQMZfmhzFVOTLZy) | [Cookiee Kawaii](https://open.spotify.com/artist/0DbBBj0ScPumRqKXswGQH1) | [Vanice](https://open.spotify.com/album/2FAzRCz0eQhFMUhDPTxIUb) | 1:53 | 2021-12-10 | 2024-07-13 |
 | [HA HA HA](https://open.spotify.com/track/6MePkdJLUWUb6DY3ptvLXx) | [Kuzco](https://open.spotify.com/artist/41gAwOVRxPXax5jUQ3Ub6Q) | [HA HA HA](https://open.spotify.com/album/4NX0ZjSayrZDwRKLu0yDdR) | 4:48 | 2026-05-16 |  |
 | [Habban](https://open.spotify.com/track/4MMyr5urTE4y1yX8IWaBfm) | [ABADIR](https://open.spotify.com/artist/5x4riXfgUdVCXbrOIFxn51) | [Habban](https://open.spotify.com/album/5bA0Ym1qFQUrL1dcdJhQqN) | 5:43 | 2026-08-25 | 2026-11-07 |
-| [Half An Owl And A Full Moon Rising](https://open.spotify.com/track/0JKlN9aw9stNFUepjUeWat) | [Steffi](https://open.spotify.com/artist/644PvPeYIyoq0n0eBP5fxG) | [Half An Owl And A Full Moon Rising](https://open.spotify.com/album/7bHXauY3cYMdIEuGwDKuvW) | 6:09 | 2026-10-09 |  |
+| [Half An Owl And A Full Moon Rising](https://open.spotify.com/track/0JKlN9aw9stNFUepjUeWat) | [Steffi](https://open.spotify.com/artist/644PvPeYIyoq0n0eBP5fxG) | [Half An Owl And A Full Moon Rising](https://open.spotify.com/album/7bHXauY3cYMdIEuGwDKuvW) | 6:09 | 2026-10-09 | 2026-12-30 |
 | [Happy Sunday](https://open.spotify.com/track/3DOKzqHnlAGDVaDT0MVXs7) | [Felipe Gordon](https://open.spotify.com/artist/7rQKvsWUOJgXmInx2JuaXj) | [Happy Sunday](https://open.spotify.com/album/0Qe1zQiE2pGXlp0DOckTEH) | 3:13 | 2024-07-12 | 2024-10-12 |
 | [Hardcore](https://open.spotify.com/track/79mQH1kJ68sO5Wbi98OCtd) | [GRRL](https://open.spotify.com/artist/0JpzRsUcCKSyr44mQiosNg), [Made of Oak](https://open.spotify.com/artist/6dWVt38ueCw46cGnWDbTl8) | [Hardcore](https://open.spotify.com/album/3HmXp7uwiGq5onvbXXPSSs) | 4:39 | 2024-10-30 | 2024-11-27 |
 | [HARIKĒN](https://open.spotify.com/track/3rC44MszjGBcK7gYRHWFDh) | [shndō](https://open.spotify.com/artist/2AGKq9TDZ4m5cuSvFEShjH) | [HARIKĒN](https://open.spotify.com/album/1b7O6M1X2z1ZGv3KbwKw2e) | 2:40 | 2023-08-04 | 2023-12-14 |
@@ -870,6 +870,7 @@
 | [Rainbow Land](https://open.spotify.com/track/5g7JGLNuKlrx30FEeSXOcj) | [Kross Section](https://open.spotify.com/artist/7EvbKwVnle9iJInMVmxA5m) | [Rainbow Land / Lambrusco](https://open.spotify.com/album/5j9fa5xBx0QSh09Fh7jOyD) | 5:57 | 2025-05-16 | 2025-06-07 |
 | [Ramos \(Verraco Reshape\)](https://open.spotify.com/track/2AqkO83vEJOXlw24ZY4GjU) | [Ploy](https://open.spotify.com/artist/3mYbIK47UNTYkexhqoJOBN), [Verraco](https://open.spotify.com/artist/4GfEnw0dFSSzB9M65k0dA1) | [Ramos \(Verraco Reshape\)](https://open.spotify.com/album/4ukk6hHQIcuGvqRjGAkTpB) | 7:05 | 2026-08-07 |  |
 | [Rants & Raves](https://open.spotify.com/track/7Ly4dCVSjUjaky0Xt4Xf1N) | [Eamon Harkin](https://open.spotify.com/artist/2Vjxc2icvsiPPgzPz9nQQC) | [The Place Where We Live](https://open.spotify.com/album/4wabdXMgokOnykK1Mi21z4) | 6:19 | 2026-03-13 | 2026-06-13 |
+| [Rat Race](https://open.spotify.com/track/2gelYZ0siMTzKjTgX1AlGB) | [DJ JM](https://open.spotify.com/artist/3dCXT9CnIfU0JiDiCRmuAh) | [Rat Race](https://open.spotify.com/album/30P6zXyxNJuBEwgTj3NH8T) | 5:55 | 2026-12-30 |  |
 | [Rave Baby](https://open.spotify.com/track/24wPaBQp4ERidcEmeRioSK) | [CINTHIE](https://open.spotify.com/artist/764H8zG8sTf5FPHWHW5bvh) | [Rave Baby](https://open.spotify.com/album/2pGG7wiZCFeI2e5oRoZRbd) | 6:38 | 2024-11-08 | 2025-04-12 |
 | [Rave Down](https://open.spotify.com/track/0DN6z52rCHLU6ilv50VGQ7) | [Populous](https://open.spotify.com/artist/5Uy8Skuxzxf38jMDTndKIU) | [Glitch 2000 / Rave Down](https://open.spotify.com/album/3x18E3lT5HGAp2FLYmqeTG) | 4:37 | 2026-04-10 | 2026-08-26 |
 | [Rave Racer](https://open.spotify.com/track/5vlo9bIXgMJYSBt230OaRP) | [DJ BLIK x DJ POLKOMTEL](https://open.spotify.com/artist/7jxDNdF3eZBJcs9bjHs0Ez), [DJ BLIK](https://open.spotify.com/artist/7xVjiA11JIFZzGlj9AEAgE), [DJ POLKOMTEL](https://open.spotify.com/artist/1VuAnQWU5OzXL7Yf57bn70) | [Rave Racer EP](https://open.spotify.com/album/4U1TXelU5UDSIONwKYlIVP) | 3:44 | 2024-09-13 | 2024-10-12 |

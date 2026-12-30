@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 
 > La banda sonora de tu orgullo\. Foto: LUSILLON.
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,065 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,064 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,12 +26,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 16 | [Ay Amor](https://open.spotify.com/track/7wMmqdopL0YxhFmn6WSStr) | [Ptazeta](https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN), [Juacko](https://open.spotify.com/artist/0LLnP7NEsEQ1pSCfsuYURr) | [Ay Amor](https://open.spotify.com/album/24zbNGOGUKdAzsHIsa7zxL) | 2:11 |
 | 17 | [Haz que merezca la pena](https://open.spotify.com/track/4NuMZzaLsBmzISMgbcKrNh) | [David Rees](https://open.spotify.com/artist/2CQHyfluB4mliyv193Qn2L) | [Haz que merezca la pena](https://open.spotify.com/album/4d1BooM6BlBc1ebduVo8s9) | 3:07 |
 | 18 | [Rompecuellos](https://open.spotify.com/track/7mgmHxoQ4PvdeNYMXKXeLH) | [BAJOCERO X](https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq), [La Wakely](https://open.spotify.com/artist/7FkvzSCG0EBbPSDShM78rl), [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR) | [Rompecuellos](https://open.spotify.com/album/1r0s2KsBpMxgAJGNhzRS4d) | 2:47 |
-| 19 | [Ay!](https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs) | [María Peláe](https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq) | [Ay!](https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5) | 3:03 |
+| 19 | [Estoy Buscona](https://open.spotify.com/track/7mGw95qIFGc6Bb9LajHRVA) | [María Peláe](https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq) | [Estoy Buscona](https://open.spotify.com/album/3RBnIa108gQWHzImhg35Eh) | 3:16 |
 | 20 | [Romántico](https://open.spotify.com/track/56NhDFVZD3GPUDikDtFkEU) | [Cariño](https://open.spotify.com/artist/7fWD0BSDlixbj6YNQyHTLh) | [Romántico](https://open.spotify.com/album/5m9KRPp1ghFcvtJMqf1HeT) | 2:50 |
 | 21 | [Mis crímenes](https://open.spotify.com/track/6q3gTtSDe43RDWOIc30LeR) | [Ruïnosa y las Strippers de Rahola](https://open.spotify.com/artist/6JcoLHQLRlm12My6cACmlT) | [Mis crímenes](https://open.spotify.com/album/3UippZsVfwTpsFHljXqkOw) | 4:07 |
 | 22 | [Putón Verbenero](https://open.spotify.com/track/4J1wiCJoD62Wsibu8We17z) | [Pupi Poisson](https://open.spotify.com/artist/2mgr9vzB7VF10t1S5x20yn) | [Verbenera](https://open.spotify.com/album/0yuUDWK1vVKMzT3ttG4BZh) | 3:11 |
 | 23 | [No Soy Perra Pero Guau](https://open.spotify.com/track/39TtnZsj2gry7ApzpHdfWM) | [Oreiana](https://open.spotify.com/artist/7b1hCTRzkTW2WqSHothS7y) | [No Soy Perra Pero Guau](https://open.spotify.com/album/4pmy8ltvIq3XKZyhVfKjM8) | 3:07 |
-| 24 | [Estoy Buscona](https://open.spotify.com/track/7mGw95qIFGc6Bb9LajHRVA) | [María Peláe](https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq) | [Estoy Buscona](https://open.spotify.com/album/3RBnIa108gQWHzImhg35Eh) | 3:16 |
+| 24 | [Ay!](https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs) | [María Peláe](https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq) | [Ay!](https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5) | 3:03 |
 | 25 | [He sido](https://open.spotify.com/track/4iejnjpuEuh1BDoFNj2h5E) | [Vanesa Martín](https://open.spotify.com/artist/5kSJMVPcTITrSZxTrHllVN) | [He sido](https://open.spotify.com/album/7ePDXhq4qte3UdIJEIhxHh) | 3:19 |
 | 26 | [Tarantino](https://open.spotify.com/track/55ybXSI3ZdbMxRLCl6DGW4) | [SVSTO](https://open.spotify.com/artist/29gR6mmbb1FG5n2AT3fK8P), [Samantha Hudson](https://open.spotify.com/artist/3CsPDmTON8MWK0YXmaru92) | [Tarantino](https://open.spotify.com/album/7b95E5qYqD98usdnTiA2tP) | 3:11 |
 | 27 | [PARA QUÉ](https://open.spotify.com/track/1Yu0uAHAsHnYXMKtoY9rQV) | [Blas Cantó](https://open.spotify.com/artist/3IJtdFn9IKbFvNvZqOJA46) | [PARA QUÉ](https://open.spotify.com/album/5MhOQMyrw34fVfYaTncudp) | 2:41 |
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 44 | [Imagino](https://open.spotify.com/track/26Jvuu9ac1YtM8dG5VaRuF) | [Cariño](https://open.spotify.com/artist/7fWD0BSDlixbj6YNQyHTLh) | [Pop! Magic! Tragedy!](https://open.spotify.com/album/4LAnWZ32gRPhn2PZFle8D4) | 3:11 |
 | 45 | [Un Mundo Feliz](https://open.spotify.com/track/2DYuMgoUq4Dyiz7k2UfCJf) | [Rodrigo Cuevas](https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO), [Massiel](https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T) | [Manual de Belleza](https://open.spotify.com/album/2CgN7GeZdAbOeqsrra7x4b) | 4:31 |
 | 46 | [INEVITABLE](https://open.spotify.com/track/2I3gBMILZCJAfjSsRQ7GpL) | [Blas Cantó](https://open.spotify.com/artist/3IJtdFn9IKbFvNvZqOJA46) | [AQUILES, Vol.1](https://open.spotify.com/album/4oWBIZGmL0mAQI5NAKwNVb) | 2:53 |
-| 47 | [NOIS](https://open.spotify.com/track/2r56sJEcjVH6EFSemjgjQC) | [Ouineta](https://open.spotify.com/artist/3a1trTgNtHPigdFxMGg1e3), [Mushkaa](https://open.spotify.com/artist/3jU5LKRsimuyZjA0lSkdPp) | [Ouineta Verificada](https://open.spotify.com/album/5lMyr087un4jnw6KUKqTus) | 3:01 |
-| 48 | [Mujerón](https://open.spotify.com/track/5vL9Gs5JfUAB0fcwhRJosC) | [Ptazeta](https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN), [Villano Antillano](https://open.spotify.com/artist/1pi7nGhOM7PTHR5YEgXVGq) | [GORGONA](https://open.spotify.com/album/7Ae5Sye34ZPoRJiogQv7LD) | 2:50 |
+| 47 | [Mujerón](https://open.spotify.com/track/5vL9Gs5JfUAB0fcwhRJosC) | [Ptazeta](https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN), [Villano Antillano](https://open.spotify.com/artist/1pi7nGhOM7PTHR5YEgXVGq) | [GORGONA](https://open.spotify.com/album/7Ae5Sye34ZPoRJiogQv7LD) | 2:50 |
+| 48 | [NOIS](https://open.spotify.com/track/2r56sJEcjVH6EFSemjgjQC) | [Ouineta](https://open.spotify.com/artist/3a1trTgNtHPigdFxMGg1e3), [Mushkaa](https://open.spotify.com/artist/3jU5LKRsimuyZjA0lSkdPp) | [Ouineta Verificada](https://open.spotify.com/album/5lMyr087un4jnw6KUKqTus) | 3:01 |
 | 49 | [iii\. LaDrogaMásSuaveDelMundo\(!\) · enamoramiento](https://open.spotify.com/track/25sS3mU6hQC2FtgSf0oB1v) | [Alice Wonder](https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi) | [Soulost](https://open.spotify.com/album/1UJ9oErOGqOrtQuFuZLrxE) | 4:00 |
 | 50 | [AÉREO](https://open.spotify.com/track/6ZxC73SVxO8BmDMqYwuESq) | [Jimena Amarillo](https://open.spotify.com/artist/29cPgYFoxExwmptUrlnYmm), [Richard Houghten](https://open.spotify.com/artist/1CsZ0ihKPWBDUERlQt8ekr) | [AÉREO](https://open.spotify.com/album/6PEgDdQksRav7vosjgAxtl) | 2:41 |
 
-Snapshot ID: `AAAAAEFa9cYa9yZPI75ifMbKwDe631Qi`
+Snapshot ID: `AAAAALudhuO9MXE40VElUgWnHw+cu6Mi`

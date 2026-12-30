@@ -4,10 +4,11 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-549 songs - 1 day 7 hr 18 min
+552 songs - 1 day 7 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [\#GDDM ''Going Deeper & Doing More''](https://open.spotify.com/track/7euo1w49BJaaksZibpgPCh) | [Jesse\_Evangelist01](https://open.spotify.com/artist/2e4PRBXnugpF5lKvCN09iP) | [\#GDDM \(Going Deeper & Doing More\)](https://open.spotify.com/album/6pbcHm8WsRImHIJQYSxja4) | 3:29 | 2026-12-29 |  |
 | [..Grab a Cub...r](https://open.spotify.com/track/0HzhsUyGPszH8U38VVue34) | [Young Ink](https://open.spotify.com/artist/5d9ejTJfd9ddNIPRb5gdeN) | [Young Ink Street Vibes E.P](https://open.spotify.com/album/0vpeV7Eg5Saf6taokpLhhT) | 2:14 | 2026-11-21 | 2026-12-14 |
 | [2K](https://open.spotify.com/track/3rjhhaW7LJDm89QSVYllm9) | [Djcoco](https://open.spotify.com/artist/3S93elFkdnyzRxMVrexWNY) | [2K](https://open.spotify.com/album/6PKujXeSxhINs9eGi1R7cv) | 3:07 | 2026-11-15 | 2026-12-10 |
 | [30 For 30 \(with Kendrick Lamar\)](https://open.spotify.com/track/3aSWXU6owkZeVhh94XxEWO) | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | [SOS Deluxe: LANA](https://open.spotify.com/album/3VQkNrG74QPY4rHBPoyZYZ) | 4:38 | 2025-01-24 | 2026-06-12 |
@@ -465,6 +466,7 @@
 | [SYNONYMZ](https://open.spotify.com/track/6NNfL0Zh41JbaEH9lfAzsO) | [Lab](https://open.spotify.com/artist/4tqwYzTGnf5gnnFKS8Evqh) | [SYNONYMZ](https://open.spotify.com/album/0EuB0hs1i2bwD4D13gZiMT) | 3:44 | 2026-12-22 |  |
 | [SÓ UM PLANO](https://open.spotify.com/track/67nArEz1zeWjbZm62adUzi) | [Real Brutal One](https://open.spotify.com/artist/32bVsNnz2q85tLoFVPns0y), [JOVEM PERCK](https://open.spotify.com/artist/1dVwq8YEqypaAMpNGFNT6U) | [SÓ UM PLANO](https://open.spotify.com/album/0LOaX1D2FfCMpjymf8R5jR) | 3:31 | 2026-11-21 | 2026-12-12 |
 | [T HACE MAL](https://open.spotify.com/track/6K11rw2zA1nR77PBL9YDDj) | [CocoWash](https://open.spotify.com/artist/3zxFr108CK2XWyqPi48cqF), [NABU](https://open.spotify.com/artist/1laHadJeHgkvbIjDEjNx2n), [Roki Fernandez](https://open.spotify.com/artist/2MCfICN62faLf6aDJZhlx6) | [T HACE MAL](https://open.spotify.com/album/2eQ6lXbL5CrfDg1577JEkL) | 2:59 | 2025-03-02 | 2026-04-06 |
+| [Taking My Power Back](https://open.spotify.com/track/5vLbFMNDP1dTKLBPpmedQW) | [Rayki Tai](https://open.spotify.com/artist/3XixTuDv5yEin1Rf8HvKK6) | [You Can't Break Me](https://open.spotify.com/album/6a0ncY68Y60soVB2f9YYK3) | 2:35 | 2026-12-29 |  |
 | [Taking My Time](https://open.spotify.com/track/7f4Y0vSQCVaUaePuR9WI6r) | [Hence.Ratchet](https://open.spotify.com/artist/1RQphzOj5tPrYryBf5aiLN) | [Ode 2 Ratchet](https://open.spotify.com/album/5xY0TiGxpcVstoW8vJuJak) | 2:42 | 2026-12-18 |  |
 | [Tangled Strings](https://open.spotify.com/track/3Xbp9zqzgUUGxIkH9Ihp2k) | [SS.PERSIAN](https://open.spotify.com/artist/0OrIsLM9dCRG7SzGpzlhNJ) | [Secret Garden](https://open.spotify.com/album/3W0fdLKzcf9Ws32WuOzzP8) | 5:08 | 2026-12-14 |  |
 | [Taste](https://open.spotify.com/track/1d7Ptw3qYcfpdLNL5REhtJ) | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [Short n' Sweet](https://open.spotify.com/album/4B4Elma4nNDUyl6D5PvQkj) | 2:37 | 2025-01-24 |  |
@@ -510,6 +512,7 @@
 | [UN RELOJ MUSICAL](https://open.spotify.com/track/6ZxQK33QshWHiMRtFg3t8O) | [TMARTINR](https://open.spotify.com/artist/0JMIUx2GBShP3I9dBtRAgF) | [UN RELOJ MUSICAL](https://open.spotify.com/album/3MIsm17PKoob2wdVpdwl4Z) | 2:10 | 2026-12-09 |  |
 | [Un Tipo de la Calle](https://open.spotify.com/track/5q7Rcp2HTvGBS27LuibYSK) | [Detrapo](https://open.spotify.com/artist/3cjnl4G8EXCdyKkyfYmA60), [Sinaia](https://open.spotify.com/artist/0B1wJktoH76W0tLHB75BTG) | [Un Tipo de la Calle](https://open.spotify.com/album/5SWHYYwZisGEybGTgWkVVJ) | 3:31 | 2025-06-15 | 2026-04-06 |
 | [UNA EN UN MILLÓN](https://open.spotify.com/track/7sMnyzCYsFv3El2UIhBkUz) | [TOKU](https://open.spotify.com/artist/793cwceIIWw25iOeGfCzQV) | [UNA EN UN MILLÓN](https://open.spotify.com/album/0hLiMBlNR6hALD0K3bmjuL) | 2:40 | 2025-06-24 | 2026-04-06 |
+| [Untitled 1986 Areknuteknyterne Yecch Tapes](https://open.spotify.com/track/6PuXxQw9B6z271A30ZYtDg) | [Slowed Prince](https://open.spotify.com/artist/6ITwvWcT8hC2fF1XUvAdYV) | [Untitled 1986 Areknuteknyterne Yecch Tapes](https://open.spotify.com/album/69NPnio6NCp24sAey9DiOA) | 7:59 | 2026-12-29 |  |
 | [Vagancia](https://open.spotify.com/track/0yA2Zlk1BXS5z1gKVJVKWJ) | [Ibarra\_G²](https://open.spotify.com/artist/1FLNaErNKKXdknTGfrSn1R), [Y$A](https://open.spotify.com/artist/19GkuYsnw6xfvhOyIbc1K5) | [Vagancia](https://open.spotify.com/album/2ZAODC156NaMvJaynpP23o) | 2:44 | 2025-04-20 | 2026-04-06 |
 | [Valentine](https://open.spotify.com/track/1dIUemEcQ2i2P0AlC2QXUU) | [Villainelle\-Isobel](https://open.spotify.com/artist/4v3pwuID08km1Ud0za46D1) | [Back from hell](https://open.spotify.com/album/4O0jiozUAlnNEdlJgQBx1l) | 3:21 | 2026-11-23 | 2026-12-14 |
 | [Vapor Girl](https://open.spotify.com/track/0MfaJ4y7ck1zpuweLENxiF) | [Mutant Rebels](https://open.spotify.com/artist/66gPvtIROnMPimZ44r3uRZ), [Urban Stereo](https://open.spotify.com/artist/5242ikehGaZ3qxHMBv5r3B) | [Vapor Girl](https://open.spotify.com/album/43dP9etYMKipaTfgZgqRq5) | 3:52 | 2026-06-13 | 2026-10-08 |
@@ -526,7 +529,7 @@
 | [Voices](https://open.spotify.com/track/0rVgFvhC6Bn1BDFX6BjseZ) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Mystic Daze](https://open.spotify.com/album/2PdHmqqIYXFH8tOJdGSJLF) | 3:45 | 2025-02-01 | 2026-06-12 |
 | [Voltage \- Remix](https://open.spotify.com/track/6tXWPOGIQpvNLaWDmBq6uf) | [BLOODSYNC](https://open.spotify.com/artist/1JWs4C5mewNsMPQEKpacJx), [Mutant Rebels](https://open.spotify.com/artist/66gPvtIROnMPimZ44r3uRZ) | [Voltage](https://open.spotify.com/album/7fK79PgDGNr0PW30unzEWc) | 3:28 | 2026-06-13 | 2026-10-08 |
 | [Vutomi Byitika](https://open.spotify.com/track/3jtxm1yrfr0emQRhX3Syxo) | [Ganda Ganda SA](https://open.spotify.com/artist/6vPwAxAmdz0kkaf5vcTEx0) | [Vutomi Byitika](https://open.spotify.com/album/48EMRkhdd6Fr5Y45CJUPgO) | 3:30 | 2026-12-06 | 2026-12-27 |
-| [Waistline](https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM) | [Maintain](https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi) | [Waistline](https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr) | 2:31 | 2026-12-08 |  |
+| [Waistline](https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM) | [Maintain](https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi) | [Waistline](https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr) | 2:31 | 2026-12-08 | 2026-12-30 |
 | [Wake Up](https://open.spotify.com/track/3Fssjt2iU3o9es02hHG7zU) | [Tim West](https://open.spotify.com/artist/3sFIhAnBDrkqKhA3gpzaiN) | [Wake Up](https://open.spotify.com/album/4zB2XulbZ8AF79LrbbUQ03) | 3:25 | 2025-01-26 | 2026-06-12 |
 | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/track/5wpNGT7mQ1mSSs2HJdfbg5) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/album/7FxLh6BDWM8sunWkhjE9H4) | 3:44 | 2026-08-29 |  |
 | [Waste My Time](https://open.spotify.com/track/0sSSch8UYVzAcbtwOELzAl) | [YogieYo](https://open.spotify.com/artist/0TRG00teI853lKg1tolH8R) | [Waste My Time](https://open.spotify.com/album/04cB9DqVEsWRiFwZDKDxzn) | 1:42 | 2025-01-26 | 2026-06-12 |

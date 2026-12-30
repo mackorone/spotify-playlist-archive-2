@@ -1,12 +1,12 @@
 {
   "description": "Mellow vibrations for green leaves, green thumbs and green ears.",
-  "num_followers": 284580,
+  "num_followers": 284610,
   "original_name": "Music for Plants",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAPm+iEx4Ib2ISOSyk5EtxqFeS9z",
+  "snapshot_id": "AAAAAL+q8MDqsnyLiaLAbIZzWUJUH08M",
   "tracks": [
     {
       "added_at": "2026-11-19 08:37:53",
@@ -331,18 +331,22 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Mother Earth's Plantasia",
-        "url": "https://open.spotify.com/album/0NJRPgK15C8qoLuQv1hChv"
+        "name": "Soft Power",
+        "url": "https://open.spotify.com/album/1cUsfDaLr0anAeEds3t1p5"
       },
       "artists": [
         {
-          "name": "Mort Garson",
-          "url": "https://open.spotify.com/artist/0WmzT6tMLhdST5BfYagbha"
+          "name": "Ezra Feinberg",
+          "url": "https://open.spotify.com/artist/3TR2eEGzLPwTkCIcMXW01J"
+        },
+        {
+          "name": "David Lackner",
+          "url": "https://open.spotify.com/artist/2tVUa3qDGMQQp0Qr3BgDYS"
         }
       ],
-      "duration_ms": 207697,
-      "name": "Rhapsody in Green",
-      "url": "https://open.spotify.com/track/6YWl0uGhdL50JtN63OvO52"
+      "duration_ms": 359480,
+      "name": "Future Sand",
+      "url": "https://open.spotify.com/track/4iURuJPltHSQ8DNaKNc2lS"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -367,22 +371,18 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Soft Power",
-        "url": "https://open.spotify.com/album/1cUsfDaLr0anAeEds3t1p5"
+        "name": "Mother Earth's Plantasia",
+        "url": "https://open.spotify.com/album/0NJRPgK15C8qoLuQv1hChv"
       },
       "artists": [
         {
-          "name": "Ezra Feinberg",
-          "url": "https://open.spotify.com/artist/3TR2eEGzLPwTkCIcMXW01J"
-        },
-        {
-          "name": "David Lackner",
-          "url": "https://open.spotify.com/artist/2tVUa3qDGMQQp0Qr3BgDYS"
+          "name": "Mort Garson",
+          "url": "https://open.spotify.com/artist/0WmzT6tMLhdST5BfYagbha"
         }
       ],
-      "duration_ms": 359480,
-      "name": "Future Sand",
-      "url": "https://open.spotify.com/track/4iURuJPltHSQ8DNaKNc2lS"
+      "duration_ms": 207697,
+      "name": "Rhapsody in Green",
+      "url": "https://open.spotify.com/track/6YWl0uGhdL50JtN63OvO52"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -975,22 +975,6 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "4T Recordings",
-        "url": "https://open.spotify.com/album/1TP8nDCTDUaVGFr6lfQ61r"
-      },
-      "artists": [
-        {
-          "name": "Four Tet",
-          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
-        }
-      ],
-      "duration_ms": 197249,
-      "name": "4T Recordings",
-      "url": "https://open.spotify.com/track/4Apw7hpz0mMcYeNhNZq3ml"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
         "name": "Hornworm Metamorphosis",
         "url": "https://open.spotify.com/album/0mv1O7gvOmPxfHgsgMpguK"
       },
@@ -1003,6 +987,22 @@
       "duration_ms": 104000,
       "name": "Hornworm Metamorphosis",
       "url": "https://open.spotify.com/track/4MCM8icHb3i2vCXEmwpvvq"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
+        "name": "4T Recordings",
+        "url": "https://open.spotify.com/album/1TP8nDCTDUaVGFr6lfQ61r"
+      },
+      "artists": [
+        {
+          "name": "Four Tet",
+          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
+        }
+      ],
+      "duration_ms": 197249,
+      "name": "4T Recordings",
+      "url": "https://open.spotify.com/track/4Apw7hpz0mMcYeNhNZq3ml"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1167,22 +1167,6 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Atlantic Diva",
-        "url": "https://open.spotify.com/album/5oQr6pVVI2D7lpvDM04QbV"
-      },
-      "artists": [
-        {
-          "name": "Malibu",
-          "url": "https://open.spotify.com/artist/3gfV2LBMvIE9gjpvowt11B"
-        }
-      ],
-      "duration_ms": 243921,
-      "name": "Atlantic Diva",
-      "url": "https://open.spotify.com/track/5Rvvv94WBHJ7xBTv4wDqzV"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
         "name": "Meditations for Woods & Winds",
         "url": "https://open.spotify.com/album/6z79twbAshQfUTVxUW8oJH"
       },
@@ -1195,6 +1179,22 @@
       "duration_ms": 172563,
       "name": "Nature Calling",
       "url": "https://open.spotify.com/track/3Wj156M6wtJeAC0DeIuy9h"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
+        "name": "Atlantic Diva",
+        "url": "https://open.spotify.com/album/5oQr6pVVI2D7lpvDM04QbV"
+      },
+      "artists": [
+        {
+          "name": "Malibu",
+          "url": "https://open.spotify.com/artist/3gfV2LBMvIE9gjpvowt11B"
+        }
+      ],
+      "duration_ms": 243921,
+      "name": "Atlantic Diva",
+      "url": "https://open.spotify.com/track/5Rvvv94WBHJ7xBTv4wDqzV"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1231,22 +1231,6 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Pantano Lontano",
-        "url": "https://open.spotify.com/album/1rWoQDBXjsjQ4famyZsqpE"
-      },
-      "artists": [
-        {
-          "name": "Nodes",
-          "url": "https://open.spotify.com/artist/7wr6W82k7PmCoyYgKKxmPv"
-        }
-      ],
-      "duration_ms": 341621,
-      "name": "Sin\u00fa",
-      "url": "https://open.spotify.com/track/3qtKG3CgbZrmMrmPjNk1N6"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
         "name": "Smoke Rings",
         "url": "https://open.spotify.com/album/0C78B0ZoYWpfbNll4f8Wum"
       },
@@ -1263,18 +1247,18 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Good Places",
-        "url": "https://open.spotify.com/album/6HaJzUt3sFd53OmlzOT2P8"
+        "name": "Pantano Lontano",
+        "url": "https://open.spotify.com/album/1rWoQDBXjsjQ4famyZsqpE"
       },
       "artists": [
         {
-          "name": "RUMTUM",
-          "url": "https://open.spotify.com/artist/6RnzEFYNyKinHv6r86yeBI"
+          "name": "Nodes",
+          "url": "https://open.spotify.com/artist/7wr6W82k7PmCoyYgKKxmPv"
         }
       ],
-      "duration_ms": 266526,
-      "name": "Good Places",
-      "url": "https://open.spotify.com/track/1Apv5AFp7kIsRwKJYCCY2g"
+      "duration_ms": 341621,
+      "name": "Sin\u00fa",
+      "url": "https://open.spotify.com/track/3qtKG3CgbZrmMrmPjNk1N6"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1295,6 +1279,22 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
+        "name": "Good Places",
+        "url": "https://open.spotify.com/album/6HaJzUt3sFd53OmlzOT2P8"
+      },
+      "artists": [
+        {
+          "name": "RUMTUM",
+          "url": "https://open.spotify.com/artist/6RnzEFYNyKinHv6r86yeBI"
+        }
+      ],
+      "duration_ms": 266526,
+      "name": "Good Places",
+      "url": "https://open.spotify.com/track/1Apv5AFp7kIsRwKJYCCY2g"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
         "name": "Parallel",
         "url": "https://open.spotify.com/album/1xrXrgQDQzTlGrDYhX8ikT"
       },
@@ -1307,38 +1307,6 @@
       "duration_ms": 435070,
       "name": "Parallel 9",
       "url": "https://open.spotify.com/track/7v5OpWQsjk8EVecwnHpNIj"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
-        "name": "Legends",
-        "url": "https://open.spotify.com/album/0Hy3urqOl5IArDdoycKlJP"
-      },
-      "artists": [
-        {
-          "name": "Wilson Tanner",
-          "url": "https://open.spotify.com/artist/1SSQKcEQdGmpu9MQRXcJ9i"
-        }
-      ],
-      "duration_ms": 211320,
-      "name": "Cherry",
-      "url": "https://open.spotify.com/track/3WdPwK49grEfkW5cw9C3Lo"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
-        "name": "Ten Tales For The MTV Generation",
-        "url": "https://open.spotify.com/album/6Ro7MgoEuwxYLbafgwnGbU"
-      },
-      "artists": [
-        {
-          "name": "Colin McSloy",
-          "url": "https://open.spotify.com/artist/4l1job1otNmcXIkSN3oVNy"
-        }
-      ],
-      "duration_ms": 168210,
-      "name": "Instrumental",
-      "url": "https://open.spotify.com/track/3Hxes5uYUnKwT7CVAiL2Zm"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1359,6 +1327,38 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
+        "name": "Ten Tales For The MTV Generation",
+        "url": "https://open.spotify.com/album/6Ro7MgoEuwxYLbafgwnGbU"
+      },
+      "artists": [
+        {
+          "name": "Colin McSloy",
+          "url": "https://open.spotify.com/artist/4l1job1otNmcXIkSN3oVNy"
+        }
+      ],
+      "duration_ms": 168210,
+      "name": "Instrumental",
+      "url": "https://open.spotify.com/track/3Hxes5uYUnKwT7CVAiL2Zm"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
+        "name": "Legends",
+        "url": "https://open.spotify.com/album/0Hy3urqOl5IArDdoycKlJP"
+      },
+      "artists": [
+        {
+          "name": "Wilson Tanner",
+          "url": "https://open.spotify.com/artist/1SSQKcEQdGmpu9MQRXcJ9i"
+        }
+      ],
+      "duration_ms": 211320,
+      "name": "Cherry",
+      "url": "https://open.spotify.com/track/3WdPwK49grEfkW5cw9C3Lo"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
         "name": "Hoshi No Koe",
         "url": "https://open.spotify.com/album/6ZEv1wpEkZcjUO1UL9TLtb"
       },
@@ -1371,6 +1371,22 @@
       "duration_ms": 103360,
       "name": "One Day",
       "url": "https://open.spotify.com/track/4BER2aGl5Nta8DEs3CV35s"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
+        "name": "Yo Soy",
+        "url": "https://open.spotify.com/album/747s4RXgjofySu3dDtvfdn"
+      },
+      "artists": [
+        {
+          "name": "Carope",
+          "url": "https://open.spotify.com/artist/4TCGau2PjdwNpyEOPVtdPs"
+        }
+      ],
+      "duration_ms": 444800,
+      "name": "Yo Soy - (Versi\u00f3n Instrumental)",
+      "url": "https://open.spotify.com/track/6ysjsGCJYUsGSXN6F47jbV"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1395,22 +1411,6 @@
     {
       "added_at": "2026-11-19 08:37:53",
       "album": {
-        "name": "Yo Soy",
-        "url": "https://open.spotify.com/album/747s4RXgjofySu3dDtvfdn"
-      },
-      "artists": [
-        {
-          "name": "Carope",
-          "url": "https://open.spotify.com/artist/4TCGau2PjdwNpyEOPVtdPs"
-        }
-      ],
-      "duration_ms": 444800,
-      "name": "Yo Soy - (Versi\u00f3n Instrumental)",
-      "url": "https://open.spotify.com/track/6ysjsGCJYUsGSXN6F47jbV"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
         "name": "FOREVERANDEVERNOMORE",
         "url": "https://open.spotify.com/album/1fsGRseH9xCUSiO1MDSB7W"
       },
@@ -1423,22 +1423,6 @@
       "duration_ms": 501453,
       "name": "Making Gardens Out of Silence",
       "url": "https://open.spotify.com/track/1WqVCOMjOOWjamob3A2DsK"
-    },
-    {
-      "added_at": "2026-11-19 08:37:53",
-      "album": {
-        "name": "Wake Me Softly",
-        "url": "https://open.spotify.com/album/6ARc0MH301kItHchIEZJST"
-      },
-      "artists": [
-        {
-          "name": "Joseph Beg",
-          "url": "https://open.spotify.com/artist/2N40EmjIUVBHidajBVs3Px"
-        }
-      ],
-      "duration_ms": 270870,
-      "name": "Wake Me Softly",
-      "url": "https://open.spotify.com/track/7JPzLU6ako27gbSXZGjQ62"
     },
     {
       "added_at": "2026-11-19 08:37:53",
@@ -1475,6 +1459,22 @@
       "duration_ms": 123953,
       "name": "Yip, Yip, Yip",
       "url": "https://open.spotify.com/track/3VJmF2hR2VRA9EPEywJAoB"
+    },
+    {
+      "added_at": "2026-11-19 08:37:53",
+      "album": {
+        "name": "Wake Me Softly",
+        "url": "https://open.spotify.com/album/6ARc0MH301kItHchIEZJST"
+      },
+      "artists": [
+        {
+          "name": "Joseph Beg",
+          "url": "https://open.spotify.com/artist/2N40EmjIUVBHidajBVs3Px"
+        }
+      ],
+      "duration_ms": 270870,
+      "name": "Wake Me Softly",
+      "url": "https://open.spotify.com/track/7JPzLU6ako27gbSXZGjQ62"
     },
     {
       "added_at": "2026-11-19 08:37:53",

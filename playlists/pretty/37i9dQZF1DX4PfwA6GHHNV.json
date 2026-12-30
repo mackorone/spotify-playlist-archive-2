@@ -1,12 +1,12 @@
 {
   "description": "afrobeats daqui, de fora, de todos os cantos",
-  "num_followers": 23671,
+  "num_followers": 23674,
   "original_name": "pique afrobeats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALb3nttalpnIkaFky/qvb8DZZ39p",
+  "snapshot_id": "AAAAAPOATamq6HI60jEggM51jcy2OJP2",
   "tracks": [
     {
       "added_at": "2026-12-18 13:20:03",
@@ -863,6 +863,70 @@
     {
       "added_at": "2026-12-18 13:20:03",
       "album": {
+        "name": "BRINDE",
+        "url": "https://open.spotify.com/album/5fNVRErf70NzXrtjLiF5ac"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "Avicena",
+          "url": "https://open.spotify.com/artist/2JLBQFMznqSVWj9GSuXF1L"
+        }
+      ],
+      "duration_ms": 176400,
+      "name": "BRINDE",
+      "url": "https://open.spotify.com/track/7z9WyytxQY7nRLuQNeFeE8"
+    },
+    {
+      "added_at": "2026-12-18 13:20:03",
+      "album": {
+        "name": "Cartazes",
+        "url": "https://open.spotify.com/album/6UBWA5DU0w3HP08CGz5xVk"
+      },
+      "artists": [
+        {
+          "name": "6ta",
+          "url": "https://open.spotify.com/artist/1gUxxusVwo7SHvLBVytGWj"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        },
+        {
+          "name": "Mazili",
+          "url": "https://open.spotify.com/artist/44xLFZNn7TzOWooulLGAl4"
+        }
+      ],
+      "duration_ms": 129386,
+      "name": "Cartazes",
+      "url": "https://open.spotify.com/track/6RJ4ZnN8s5sdJU4sMw6omI"
+    },
+    {
+      "added_at": "2026-12-18 13:20:03",
+      "album": {
+        "name": "Halo",
+        "url": "https://open.spotify.com/album/6YcTAftsSUNPC0gJTMYvM4"
+      },
+      "artists": [
+        {
+          "name": "El Coffee",
+          "url": "https://open.spotify.com/artist/5gc7yJDG60eAdwcQtaIFg5"
+        },
+        {
+          "name": "Paiva Prod",
+          "url": "https://open.spotify.com/artist/1T0F05F7TEo6QYr4vtGJdb"
+        }
+      ],
+      "duration_ms": 191463,
+      "name": "Halo",
+      "url": "https://open.spotify.com/track/32VgModyfPye3imxW4Q7DC"
+    },
+    {
+      "added_at": "2026-12-18 13:20:03",
+      "album": {
         "name": "OUTRA VIBE",
         "url": "https://open.spotify.com/album/0xUiOrMowCKvztafjQSvqe"
       },
@@ -891,70 +955,6 @@
       "duration_ms": 200000,
       "name": "OUTRA VIBE",
       "url": "https://open.spotify.com/track/55lABBf5SmAsYupb0Lt5Ww"
-    },
-    {
-      "added_at": "2026-12-18 13:20:03",
-      "album": {
-        "name": "BRINDE",
-        "url": "https://open.spotify.com/album/5fNVRErf70NzXrtjLiF5ac"
-      },
-      "artists": [
-        {
-          "name": "Yan Cloud",
-          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
-        },
-        {
-          "name": "Avicena",
-          "url": "https://open.spotify.com/artist/2JLBQFMznqSVWj9GSuXF1L"
-        }
-      ],
-      "duration_ms": 176400,
-      "name": "BRINDE",
-      "url": "https://open.spotify.com/track/7z9WyytxQY7nRLuQNeFeE8"
-    },
-    {
-      "added_at": "2026-12-18 13:20:03",
-      "album": {
-        "name": "Halo",
-        "url": "https://open.spotify.com/album/6YcTAftsSUNPC0gJTMYvM4"
-      },
-      "artists": [
-        {
-          "name": "El Coffee",
-          "url": "https://open.spotify.com/artist/5gc7yJDG60eAdwcQtaIFg5"
-        },
-        {
-          "name": "Paiva Prod",
-          "url": "https://open.spotify.com/artist/1T0F05F7TEo6QYr4vtGJdb"
-        }
-      ],
-      "duration_ms": 191463,
-      "name": "Halo",
-      "url": "https://open.spotify.com/track/32VgModyfPye3imxW4Q7DC"
-    },
-    {
-      "added_at": "2026-12-18 13:20:03",
-      "album": {
-        "name": "Cartazes",
-        "url": "https://open.spotify.com/album/6UBWA5DU0w3HP08CGz5xVk"
-      },
-      "artists": [
-        {
-          "name": "6ta",
-          "url": "https://open.spotify.com/artist/1gUxxusVwo7SHvLBVytGWj"
-        },
-        {
-          "name": "JnrBeats",
-          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
-        },
-        {
-          "name": "Mazili",
-          "url": "https://open.spotify.com/artist/44xLFZNn7TzOWooulLGAl4"
-        }
-      ],
-      "duration_ms": 129386,
-      "name": "Cartazes",
-      "url": "https://open.spotify.com/track/6RJ4ZnN8s5sdJU4sMw6omI"
     },
     {
       "added_at": "2026-12-18 13:20:03",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: Ty Dolla $ign, Joyce Wrice and Keith Turner
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,764 likes - 250 songs - 13 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,715 likes - 250 songs - 13 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -259,4 +259,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 249 | [Lately](https://open.spotify.com/track/6e08Yav3ncOR1K15J2vh6y) | [Full Crate](https://open.spotify.com/artist/0JeTRYMH7FoBiMcLXg1n8g), [Samoht](https://open.spotify.com/artist/25uXu4OnYB9IH9GI6OgxsK) | [Lately](https://open.spotify.com/album/52ZWpYHV5E01jofVuxyRs0) | 3:12 |
 | 250 | [Star \- Remix](https://open.spotify.com/track/0HNzOFkUksahKE5MBQplDG) | [Children of Zeus](https://open.spotify.com/artist/2UZjIISzcezFJLo0ngik2Z) | [Star \(Remix\)](https://open.spotify.com/album/2QTxYcicU7Sk3QOC2jZSAk) | 3:23 |
 
-Snapshot ID: `AAAAAIr0gSqvuo8x0fwbpJ1zUHwmEez6`
+Snapshot ID: `AAAAAPDt+zr2r/1h4wcsKz7zww4KFzO5`

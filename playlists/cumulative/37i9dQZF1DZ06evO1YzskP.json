@@ -1918,7 +1918,7 @@
       ],
       "date_added": "2025-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 172760,
       "name": "Me Dejaron Como 100pre",
       "url": "https://open.spotify.com/track/2qWuXhI0PW4QuVmyXqqyRp"
@@ -1966,6 +1966,24 @@
       "duration_ms": 158026,
       "name": "Me Ven X LA",
       "url": "https://open.spotify.com/track/3VVk8rPvZ7xdKzYugKNO42"
+    },
+    {
+      "album": {
+        "name": "MI ETERNO AMOR SECRETO",
+        "url": "https://open.spotify.com/album/3eTjKmyUHhShS13HFFBN9z"
+      },
+      "artists": [
+        {
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210026,
+      "name": "MI ETERNO AMOR SECRETO",
+      "url": "https://open.spotify.com/track/5xd7SOmXRweAmXAPW6EdTG"
     },
     {
       "album": {

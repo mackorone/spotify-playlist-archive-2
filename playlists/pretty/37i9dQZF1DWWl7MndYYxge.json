@@ -1,12 +1,12 @@
 {
   "description": "Le meilleur des ann\u00e9es 80 en 80 titres.",
-  "num_followers": 1175826,
+  "num_followers": 1175816,
   "original_name": "Ann\u00e9es 80",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKqOurcfhg0ZM9db3yvT8+6NnZpP",
+  "snapshot_id": "AAAAAJh91Bu5LEl4QIL0tEjjU8prb1BV",
   "tracks": [
     {
       "added_at": "2026-11-16 23:00:02",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Le train de mes souvenirs",
-        "url": "https://open.spotify.com/album/6oub6ygmprxb8y1QG8pDc9"
-      },
-      "artists": [
-        {
-          "name": "Gold",
-          "url": "https://open.spotify.com/artist/0jByDd0pRNXrov9xxc5Hb5"
-        }
-      ],
-      "duration_ms": 237826,
-      "name": "Plus pr\u00e8s des \u00e9toiles",
-      "url": "https://open.spotify.com/track/05OmZz1tixVBtXMx3cb4oc"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Abracadabra",
         "url": "https://open.spotify.com/album/6E16zlklECgO6wpYT9mkzD"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 286533,
       "name": "Confidence pour confidence - Version originale 1981",
       "url": "https://open.spotify.com/track/6qfjUmIxPluNISxBgJfvM3"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Le train de mes souvenirs",
+        "url": "https://open.spotify.com/album/6oub6ygmprxb8y1QG8pDc9"
+      },
+      "artists": [
+        {
+          "name": "Gold",
+          "url": "https://open.spotify.com/artist/0jByDd0pRNXrov9xxc5Hb5"
+        }
+      ],
+      "duration_ms": 237826,
+      "name": "Plus pr\u00e8s des \u00e9toiles",
+      "url": "https://open.spotify.com/track/05OmZz1tixVBtXMx3cb4oc"
     },
     {
       "added_at": "2026-11-16 23:00:02",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-11-16 23:00:02",
       "album": {
-        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
-        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
-      },
-      "artists": [
-        {
-          "name": "Bibi Flash",
-          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
-        }
-      ],
-      "duration_ms": 276642,
-      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
-      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
-    },
-    {
-      "added_at": "2026-11-16 23:00:02",
-      "album": {
         "name": "Boule de flipper",
         "url": "https://open.spotify.com/album/7BbpQZ2U11hHECUP0nkD6p"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 231874,
       "name": "Boule de flipper",
       "url": "https://open.spotify.com/track/6shGOXYAONStOPgpZI1i3E"
+    },
+    {
+      "added_at": "2026-11-16 23:00:02",
+      "album": {
+        "name": "Best of Bibi Flash Collector (Le meilleur des ann\u00e9es 80)",
+        "url": "https://open.spotify.com/album/5sGSZA5uBz4a8JZy5fhfJg"
+      },
+      "artists": [
+        {
+          "name": "Bibi Flash",
+          "url": "https://open.spotify.com/artist/3ey9lZapAq5kQ9A5d65LBO"
+        }
+      ],
+      "duration_ms": 276642,
+      "name": "Histoire d'1 soir (Bye bye les gal\u00e8res) - Version originale 1983",
+      "url": "https://open.spotify.com/track/5JAGMln9Bd4xrHkjS4jMf2"
     },
     {
       "added_at": "2026-11-16 23:00:02",

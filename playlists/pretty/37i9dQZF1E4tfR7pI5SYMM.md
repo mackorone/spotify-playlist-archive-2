@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4tfR7pI5SYMM.md) - [plain]
 | 49 | [She's Outside](https://open.spotify.com/track/5h0OQLMrwlAHKC1xlO5DG3) | [Gene Dante](https://open.spotify.com/artist/551kbR5wR5mAsJNDeB1Jzz) | [D L / U X](https://open.spotify.com/album/6f6t8TopgYSaBjhiJgpXIN) | 2:57 |
 | 50 | [Dragonfighter](https://open.spotify.com/track/71KjAeng0I37N9wvdvbkbp) | [Juice](https://open.spotify.com/artist/6PhdOFr1xqdZFmnxi1iLr7) | [Dragonfighter](https://open.spotify.com/album/5nQ28nyWMnjg8Px2MIjaAl) | 4:51 |
 
-Snapshot ID: `AAAAAO/EemO+EoSwv3v0YNCdX+HBETCT`
+Snapshot ID: `AAAAABtqRKAKBFYGZdWRyGzlHA3CVqlO`

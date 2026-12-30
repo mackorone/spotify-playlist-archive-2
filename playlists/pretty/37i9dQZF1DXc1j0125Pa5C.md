@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc1j0125Pa5C.md) - [plain]
 
 > Sucessos do pagode pra cantar junto, sem descanso e sem freio! Foto: Gabby Moura, Imaginasamba
 
-[Spotify](https://open.spotify.com/user/spotify) - 392,532 likes - 75 songs - 6 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 392,562 likes - 75 songs - 6 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc1j0125Pa5C.md) - [plain]
 | 74 | [Apaguei pra todos / Eternamente / Fica com Deus](https://open.spotify.com/track/5yroBcpuiinjymPTNVS5r5) | [Deu Samba](https://open.spotify.com/artist/3jksDgFvZoEBZkH1LsSBzX), [BG](https://open.spotify.com/artist/1z87T3GgfHTjKxQ6QYAtU9) | [Apaguei pra todos / Eternamente / Fica com Deus](https://open.spotify.com/album/7ncptgbj8ahhVRWPVvmIBi) | 3:13 |
 | 75 | [Expectativa X Realidade / Sabe Aquelas Horas / Incomoda \- Ao Vivo](https://open.spotify.com/track/0xGYrKYartGpg3RkNp9DPR) | [Maguzinho](https://open.spotify.com/artist/5vTInqPT32rNVz8KW6Qp6v), [Suel](https://open.spotify.com/artist/4hpKB93agzoncsTXEstSpK), [Rony Lucio](https://open.spotify.com/artist/1vTOFf3Fkf6ElO9P1oBuCm) | [Nova Trajetória \(Ao Vivo na Batuq\), Vol\. 2](https://open.spotify.com/album/4eFgClFRbA1pOvcOPlU8wn) | 5:02 |
 
-Snapshot ID: `AAAAAFDs4NuST16+k6Uq5EzAmaoxamSy`
+Snapshot ID: `AAAAAEj10JkyQS7D9FsipFJxkI1NVbec`

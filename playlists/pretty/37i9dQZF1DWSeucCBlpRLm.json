@@ -1,12 +1,12 @@
 {
   "description": "Kickstart your Diwali party with these bangers.",
-  "num_followers": 105441,
+  "num_followers": 105481,
   "original_name": "Diwali Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGfs2nmBpIhh/u+RiKakGKMtslq8",
+  "snapshot_id": "AAAAADuchgqZDRZbouvQXTdy1bbu0dkl",
   "tracks": [
     {
       "added_at": "2026-10-23 09:38:03",
@@ -667,26 +667,6 @@
     {
       "added_at": "2026-10-23 09:38:03",
       "album": {
-        "name": "Veere Di Wedding (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4B5LDuvrmHDJbPmNYzHZMB"
-      },
-      "artists": [
-        {
-          "name": "QARAN",
-          "url": "https://open.spotify.com/artist/0KDEADL3DeTLtENG3DliCd"
-        },
-        {
-          "name": "Badshah",
-          "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
-        }
-      ],
-      "duration_ms": 186122,
-      "name": "Tareefan",
-      "url": "https://open.spotify.com/track/2SN54RFfaafTk7TE1n1Na4"
-    },
-    {
-      "added_at": "2026-10-23 09:38:03",
-      "album": {
         "name": "Besharam Rang (From \"Pathaan\")",
         "url": "https://open.spotify.com/album/5CvI5ppsG522pV554VLezD"
       },
@@ -719,6 +699,26 @@
       "duration_ms": 258472,
       "name": "Besharam Rang (From \"Pathaan\")",
       "url": "https://open.spotify.com/track/0CtZpaOhtzvLV3FfcsVpQo"
+    },
+    {
+      "added_at": "2026-10-23 09:38:03",
+      "album": {
+        "name": "Veere Di Wedding (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4B5LDuvrmHDJbPmNYzHZMB"
+      },
+      "artists": [
+        {
+          "name": "QARAN",
+          "url": "https://open.spotify.com/artist/0KDEADL3DeTLtENG3DliCd"
+        },
+        {
+          "name": "Badshah",
+          "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
+        }
+      ],
+      "duration_ms": 186122,
+      "name": "Tareefan",
+      "url": "https://open.spotify.com/track/2SN54RFfaafTk7TE1n1Na4"
     },
     {
       "added_at": "2026-10-23 09:38:03",
@@ -771,6 +771,26 @@
     {
       "added_at": "2026-10-23 09:38:03",
       "album": {
+        "name": "Lagdi Lahore Di (From \"Street Dancer 3D\")",
+        "url": "https://open.spotify.com/album/1PQ8K9syD1KiKORuiRWF1w"
+      },
+      "artists": [
+        {
+          "name": "Guru Randhawa",
+          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
+        },
+        {
+          "name": "Tulsi Kumar",
+          "url": "https://open.spotify.com/artist/0T1CMVkqffHlqEk4BcAph1"
+        }
+      ],
+      "duration_ms": 215368,
+      "name": "Lagdi Lahore Di (From \"Street Dancer 3D\")",
+      "url": "https://open.spotify.com/track/5I2wbDvSI98HLVB42YO9sU"
+    },
+    {
+      "added_at": "2026-10-23 09:38:03",
+      "album": {
         "name": "Race 2 (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1Q5RHgCR1iKzaZzJurDKEK"
       },
@@ -799,26 +819,6 @@
       "duration_ms": 222133,
       "name": "Party On My Mind",
       "url": "https://open.spotify.com/track/5Rn1DPzSzUktbhuNDDJocS"
-    },
-    {
-      "added_at": "2026-10-23 09:38:03",
-      "album": {
-        "name": "Lagdi Lahore Di (From \"Street Dancer 3D\")",
-        "url": "https://open.spotify.com/album/1PQ8K9syD1KiKORuiRWF1w"
-      },
-      "artists": [
-        {
-          "name": "Guru Randhawa",
-          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
-        },
-        {
-          "name": "Tulsi Kumar",
-          "url": "https://open.spotify.com/artist/0T1CMVkqffHlqEk4BcAph1"
-        }
-      ],
-      "duration_ms": 215368,
-      "name": "Lagdi Lahore Di (From \"Street Dancer 3D\")",
-      "url": "https://open.spotify.com/track/5I2wbDvSI98HLVB42YO9sU"
     },
     {
       "added_at": "2026-10-23 09:38:03",
@@ -1499,6 +1499,34 @@
     {
       "added_at": "2026-10-23 09:38:03",
       "album": {
+        "name": "Khiladi 786",
+        "url": "https://open.spotify.com/album/5BoZm7cUUN5BpcXrNk1Z0v"
+      },
+      "artists": [
+        {
+          "name": "Sreerama Chandra",
+          "url": "https://open.spotify.com/artist/2bfyLSCw72lQ5qoD8cdVBB"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        },
+        {
+          "name": "Himesh Reshammiya",
+          "url": "https://open.spotify.com/artist/0sSxphmGskGCKlwB9xa6WU"
+        },
+        {
+          "name": "Sameer Anjaan",
+          "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
+        }
+      ],
+      "duration_ms": 227578,
+      "name": "Balma",
+      "url": "https://open.spotify.com/track/2AAYoDgYtx5WCAg7Axeg70"
+    },
+    {
+      "added_at": "2026-10-23 09:38:03",
+      "album": {
         "name": "Badrinath Ki Dulhania",
         "url": "https://open.spotify.com/album/26ska1StQhwbWADLTg2hky"
       },
@@ -1527,34 +1555,6 @@
       "duration_ms": 199264,
       "name": "Tamma Tamma Again",
       "url": "https://open.spotify.com/track/5sqPE9h98DkO5ms20NUiUg"
-    },
-    {
-      "added_at": "2026-10-23 09:38:03",
-      "album": {
-        "name": "Khiladi 786",
-        "url": "https://open.spotify.com/album/5BoZm7cUUN5BpcXrNk1Z0v"
-      },
-      "artists": [
-        {
-          "name": "Sreerama Chandra",
-          "url": "https://open.spotify.com/artist/2bfyLSCw72lQ5qoD8cdVBB"
-        },
-        {
-          "name": "Shreya Ghoshal",
-          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
-        },
-        {
-          "name": "Himesh Reshammiya",
-          "url": "https://open.spotify.com/artist/0sSxphmGskGCKlwB9xa6WU"
-        },
-        {
-          "name": "Sameer Anjaan",
-          "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
-        }
-      ],
-      "duration_ms": 227578,
-      "name": "Balma",
-      "url": "https://open.spotify.com/track/2AAYoDgYtx5WCAg7Axeg70"
     },
     {
       "added_at": "2026-10-23 09:38:03",
@@ -1767,26 +1767,6 @@
     {
       "added_at": "2026-10-23 09:38:03",
       "album": {
-        "name": "Ready",
-        "url": "https://open.spotify.com/album/3fRvoWSlsK90ii0PVRvw4P"
-      },
-      "artists": [
-        {
-          "name": "Amrita Kak",
-          "url": "https://open.spotify.com/artist/4BTpn8TkJe0FnqlpTY1ZJ2"
-        },
-        {
-          "name": "Mika Singh",
-          "url": "https://open.spotify.com/artist/5T2I75UlGBcWd5nVyfmL13"
-        }
-      ],
-      "duration_ms": 271900,
-      "name": "Dhinka Chika",
-      "url": "https://open.spotify.com/track/2Ggpu9s4UP2fO7bjgBMiss"
-    },
-    {
-      "added_at": "2026-10-23 09:38:03",
-      "album": {
         "name": "Gunday",
         "url": "https://open.spotify.com/album/77c6Pbrq6UtHXY2aroX2S1"
       },
@@ -1819,6 +1799,26 @@
       "duration_ms": 313364,
       "name": "Tune Maari Entriyaan",
       "url": "https://open.spotify.com/track/5kg1GacbhgQfLcbgOBRO9c"
+    },
+    {
+      "added_at": "2026-10-23 09:38:03",
+      "album": {
+        "name": "Ready",
+        "url": "https://open.spotify.com/album/3fRvoWSlsK90ii0PVRvw4P"
+      },
+      "artists": [
+        {
+          "name": "Amrita Kak",
+          "url": "https://open.spotify.com/artist/4BTpn8TkJe0FnqlpTY1ZJ2"
+        },
+        {
+          "name": "Mika Singh",
+          "url": "https://open.spotify.com/artist/5T2I75UlGBcWd5nVyfmL13"
+        }
+      ],
+      "duration_ms": 271900,
+      "name": "Dhinka Chika",
+      "url": "https://open.spotify.com/track/2Ggpu9s4UP2fO7bjgBMiss"
     },
     {
       "added_at": "2026-10-23 09:38:03",

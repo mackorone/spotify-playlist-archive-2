@@ -20,7 +20,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 304953,
       "name": "Accidental Rebel",
       "url": "https://open.spotify.com/track/17xUsvKYlYc2GuO8bvOqUZ"
@@ -42,7 +42,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 304953,
       "name": "Accidental Rebel",
       "url": "https://open.spotify.com/track/2uUtFt3OGP22KHLhNqemvv"
@@ -370,6 +370,28 @@
     {
       "album": {
         "name": "Dirty Keys",
+        "url": "https://open.spotify.com/album/66rSZSU8c1UAfZginyJWwK"
+      },
+      "artists": [
+        {
+          "name": "Page McConnell",
+          "url": "https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE"
+        },
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301682,
+      "name": "Dirty Keys (The Sea Cures Everything)",
+      "url": "https://open.spotify.com/track/3gNJIPuF8eqEqiLVTHndAy"
+    },
+    {
+      "album": {
+        "name": "Dirty Keys",
         "url": "https://open.spotify.com/album/2XqkjDXlVCk2VnZHBHiQ6f"
       },
       "artists": [
@@ -384,7 +406,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 301682,
       "name": "Dirty Keys (The Sea Cures Everything)",
       "url": "https://open.spotify.com/track/4t2K4CVbMbnMfl5VHNlwaP"
@@ -612,6 +634,24 @@
     {
       "album": {
         "name": "Post Pop Depression",
+        "url": "https://open.spotify.com/album/1pyIYnwE5fvCUOofffwZm0"
+      },
+      "artists": [
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254120,
+      "name": "Gardenia",
+      "url": "https://open.spotify.com/track/1p0P2eieaxzqeBov2oP1VQ"
+    },
+    {
+      "album": {
+        "name": "Post Pop Depression",
         "url": "https://open.spotify.com/album/5jRBK15ic9i5C8ucN5LTx1"
       },
       "artists": [
@@ -622,7 +662,7 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 254120,
       "name": "Gardenia",
       "url": "https://open.spotify.com/track/72t2ISFNIeG6oy3SE49u2N"
@@ -900,10 +940,28 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 314186,
       "name": "In The Deathcar - \"Arizona Dream\" Original Motion Picture Soundtrack",
       "url": "https://open.spotify.com/track/1Tqz4XfxXPeZ2lbk8MBlzY"
+    },
+    {
+      "album": {
+        "name": "30 ans d\u00e9j\u00e0 : 1993",
+        "url": "https://open.spotify.com/album/294IjjnQiJFJeMQsSxxRzN"
+      },
+      "artists": [
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314186,
+      "name": "In The Deathcar - \"Arizona Dream\" Original Motion Picture Soundtrack",
+      "url": "https://open.spotify.com/track/5ZOkjjskGZAeGSTcpHD3wZ"
     },
     {
       "album": {
@@ -958,10 +1016,28 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 271171,
       "name": "James Bond",
       "url": "https://open.spotify.com/track/4MtGjAHHh3pSvJPaDltuhm"
+    },
+    {
+      "album": {
+        "name": "Free",
+        "url": "https://open.spotify.com/album/2aRxolqVA2v2TFeuWPIuEI"
+      },
+      "artists": [
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271173,
+      "name": "James Bond",
+      "url": "https://open.spotify.com/track/63GZiY0HbOL3f18dyeMOZe"
     },
     {
       "album": {
@@ -1154,6 +1230,24 @@
     {
       "album": {
         "name": "Free",
+        "url": "https://open.spotify.com/album/2aRxolqVA2v2TFeuWPIuEI"
+      },
+      "artists": [
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259106,
+      "name": "Loves Missing",
+      "url": "https://open.spotify.com/track/78W2JgujSHp98M87UJkcjM"
+    },
+    {
+      "album": {
+        "name": "Free",
         "url": "https://open.spotify.com/album/7BLKzTgaj5fHkNpSPGwjwh"
       },
       "artists": [
@@ -1164,7 +1258,7 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 259113,
       "name": "Loves Missing",
       "url": "https://open.spotify.com/track/4ZxEF6c6dHYiRkGQjsZEY5"
@@ -1638,7 +1732,7 @@
       ],
       "date_added": "2025-07-14",
       "date_added_asterisk": false,
-      "date_removed": "2025-07-27",
+      "date_removed": null,
       "duration_ms": 246786,
       "name": "Punkrocker (feat. Iggy Pop)",
       "url": "https://open.spotify.com/track/5JqMWnxVKjJZ2NNOEux46S"
@@ -1660,7 +1754,7 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 246786,
       "name": "Punkrocker (feat. Iggy Pop) - As featured in Superman",
       "url": "https://open.spotify.com/track/7yHRmaBkHKXKJmS1xMzicZ"
@@ -2002,6 +2096,24 @@
     {
       "album": {
         "name": "Post Pop Depression",
+        "url": "https://open.spotify.com/album/1pyIYnwE5fvCUOofffwZm0"
+      },
+      "artists": [
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 366893,
+      "name": "Sunday",
+      "url": "https://open.spotify.com/track/54rL22ium6VKqXYYmiqGcw"
+    },
+    {
+      "album": {
+        "name": "Post Pop Depression",
         "url": "https://open.spotify.com/album/5jRBK15ic9i5C8ucN5LTx1"
       },
       "artists": [
@@ -2012,7 +2124,7 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 366896,
       "name": "Sunday",
       "url": "https://open.spotify.com/track/2jRQcQFH7XLPsIFZsSuHkB"
@@ -2416,6 +2528,28 @@
     {
       "album": {
         "name": "Underground",
+        "url": "https://open.spotify.com/album/4fp5uQ5E7JEPhO8ubpqC5Z"
+      },
+      "artists": [
+        {
+          "name": "Mogwai",
+          "url": "https://open.spotify.com/artist/34UhPkLbtFKRq3nmfFgejG"
+        },
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305552,
+      "name": "Underground",
+      "url": "https://open.spotify.com/track/6i7m8p2550hGgtRtsZAhGf"
+    },
+    {
+      "album": {
+        "name": "Underground",
         "url": "https://open.spotify.com/album/3LiArYJoDOq9fiiVIBc893"
       },
       "artists": [
@@ -2430,7 +2564,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 305552,
       "name": "Underground",
       "url": "https://open.spotify.com/track/7FlFVxnKwJl6E5B49Jn9S7"

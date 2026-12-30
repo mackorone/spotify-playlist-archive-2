@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-57 songs - 5 hr 15 min
+58 songs - 5 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,13 +30,14 @@
 | [Maple](https://open.spotify.com/track/4cHHDA6aHtM2WRxwKq7pdS) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB) | 5:42 | 2026-12-26 | 2026-12-27 |
 | [Matsumoto](https://open.spotify.com/track/59WgFlWjl0Wgt2D6BPY893) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cloud Time](https://open.spotify.com/album/5iy3l3dbcmJUDgwLcb1I9D) | 10:10 | 2026-03-27 | 2026-10-10 |
 | [Mesa](https://open.spotify.com/track/5DKCnRq996KYGkzOwSWcGV) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Mesa](https://open.spotify.com/album/1bZmrAVkNM71HIrVHSDP30) | 4:48 | 2026-03-27 |  |
+| [Migration](https://open.spotify.com/track/5WyXkQm30niIhLhR6dY3fE) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv) | 4:57 | 2026-12-30 |  |
 | [Mirror](https://open.spotify.com/track/2S4TjDCuFEqewoBxzW2VYd) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Hill, Flower, Fog](https://open.spotify.com/album/4kUoHjxVlyhhTnmSwM47ol) | 9:35 | 2026-03-27 |  |
 | [Mist](https://open.spotify.com/track/6nOWu2Yxnf4S8UWZ3iDIbn) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv) | 5:43 | 2026-12-27 |  |
 | [Moon View](https://open.spotify.com/track/2SmHi3TIZKxgeadZBR47S8) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Hill, Flower, Fog](https://open.spotify.com/album/4kUoHjxVlyhhTnmSwM47ol) | 5:47 | 2026-03-27 |  |
 | [Nagoya](https://open.spotify.com/track/5VfCcjwti5OSQrq37CE9xT) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cloud Time](https://open.spotify.com/album/5iy3l3dbcmJUDgwLcb1I9D) | 7:26 | 2026-03-27 |  |
 | [New \(Part 1\)](https://open.spotify.com/track/4xPbiTndGD1qA52NsXSova) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [full/new](https://open.spotify.com/album/2QjD5gBRPzvQDtASXMaitU) | 15:40 | 2026-04-24 |  |
 | [New Air](https://open.spotify.com/track/3UdkAQ6fgHy58qQM0WKJPU) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/5Fg3QPeuEskIVb8DHuxqqB) | 4:24 | 2026-12-26 | 2026-12-27 |
-| [New Air](https://open.spotify.com/track/7E0TonlAvzxXT20c0zqD5W) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv) | 4:24 | 2026-12-27 |  |
+| [New Air](https://open.spotify.com/track/7E0TonlAvzxXT20c0zqD5W) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [The Trees Are Thinking About Sleep](https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv) | 4:24 | 2026-12-27 | 2026-12-30 |
 | [Night Woven](https://open.spotify.com/track/7m694l1Cr9s6RkMYTvhtHB) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cyano](https://open.spotify.com/album/3Pj62N3JtqsSgYs6ejCHYu) | 5:54 | 2026-10-04 | 2026-10-19 |
 | [Noon Liquid Ore](https://open.spotify.com/track/2sK1sarOc5DVoVL5k9eXpi) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cyano](https://open.spotify.com/album/3Pj62N3JtqsSgYs6ejCHYu) | 4:25 | 2026-10-18 |  |
 | [Noon Liquid Ore](https://open.spotify.com/track/6q7FZB4GmywHFMPI33MDhw) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Noon Liquid Ore](https://open.spotify.com/album/7siXfrYv4oeYcqQFtlNjn8) | 4:25 | 2026-08-28 | 2026-10-18 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,185,383 likes - 160 songs - 9 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,185,428 likes - 160 songs - 9 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -169,4 +169,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 | 159 | [Eternal Summer](https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [The New Abnormal](https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN) | 6:15 |
 | 160 | [closing day](https://open.spotify.com/track/1KLeZg9uoUd0PxCeJUOm6Q) | [lustr](https://open.spotify.com/artist/58hki6fDZRnymwgCSwmwNY), [Babe Dylan](https://open.spotify.com/artist/0xd16ai4mtpBCnoaAHCw1a) | [closing day](https://open.spotify.com/album/6A5HhjrEuaDOBVzQu7ZwD6) | 2:10 |
 
-Snapshot ID: `AAAAAJPON93RRLawHP1oEnCSQZ7SZ/Vc`
+Snapshot ID: `AAAAAFxJeFcmDuPJccMAMV2PF0WsLF7L`

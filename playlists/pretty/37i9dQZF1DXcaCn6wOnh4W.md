@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,734 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,934 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 22 | [Tempted](https://open.spotify.com/track/5r2z0FHOoFI06GZEVGDjzM) | [Squeeze](https://open.spotify.com/artist/6Jrj26oAY96EEC2lqC6fua) | [East Side Story](https://open.spotify.com/album/4178w40uOpDld2RnR1ifCy) | 4:00 |
 | 23 | [Cum on Feel the Noize](https://open.spotify.com/track/6FBmHx1FuaSnTnnnaThgbF) | [Quiet Riot](https://open.spotify.com/artist/1dLWg6m8RRhizsdqJbhyj3) | [Quiet Riot \- Greatest Hits](https://open.spotify.com/album/1JSjQhsnC2xElFjTVG3Qhy) | 4:47 |
 | 24 | [Pale Shelter](https://open.spotify.com/track/3bq6GVy7ol5FdMU0OtKVkz) | [Tears For Fears](https://open.spotify.com/artist/4bthk9UfsYUYdcFyqxmSUU) | [The Hurting \(Deluxe Edition\)](https://open.spotify.com/album/6Sv5PjYWap5poTCrJJYjwk) | 4:03 |
-| 25 | [I'll Be Good](https://open.spotify.com/track/2SPNs07BKygbkbf48KNFEQ) | [Rene & Angela](https://open.spotify.com/artist/01Wck2m10xhdxUrLaMq60y) | [Street Called Desire \(Expanded Edition\)](https://open.spotify.com/album/3pUaS5txjbE7K6LwdTTay5) | 5:21 |
-| 26 | [Obsession](https://open.spotify.com/track/3N7GqZMpZJW69Te1bfUTc3) | [Animotion](https://open.spotify.com/artist/6eQHjJJa52LUGjBKP5UPos) | [Obsession: The Best Of Animotion](https://open.spotify.com/album/5BG5Z2wbth8YRlOtlrlAFC) | 5:37 |
+| 25 | [Obsession](https://open.spotify.com/track/3N7GqZMpZJW69Te1bfUTc3) | [Animotion](https://open.spotify.com/artist/6eQHjJJa52LUGjBKP5UPos) | [Obsession: The Best Of Animotion](https://open.spotify.com/album/5BG5Z2wbth8YRlOtlrlAFC) | 5:37 |
+| 26 | [I'll Be Good](https://open.spotify.com/track/2SPNs07BKygbkbf48KNFEQ) | [Rene & Angela](https://open.spotify.com/artist/01Wck2m10xhdxUrLaMq60y) | [Street Called Desire \(Expanded Edition\)](https://open.spotify.com/album/3pUaS5txjbE7K6LwdTTay5) | 5:21 |
 | 27 | [Japanese Boy](https://open.spotify.com/track/4VmmNHz5nigftA0B3GR0M5) | [Aneka](https://open.spotify.com/artist/2IGQyVitQXADoOSROGLNJy) | [Aneka](https://open.spotify.com/album/6lEiLRQ83Fqmk9QstZIOW0) | 3:57 |
 | 28 | [Turn up the Radio](https://open.spotify.com/track/7u0b4DthVvd2F2EzCiOx0Z) | [Autograph](https://open.spotify.com/artist/2koMWjvRRF0cOpJnjhdKx0) | [Sign In Please](https://open.spotify.com/album/4yfmDEn3qrOTcHAAfXGzdo) | 4:38 |
 | 29 | [Rockit](https://open.spotify.com/track/2nWHzbBWBOePUvAImQv2So) | [Herbie Hancock](https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW) | [Future Shock](https://open.spotify.com/album/108uNBYGawRo3aQiaA7lQY) | 5:28 |
@@ -51,8 +51,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 41 | [Wow \- 2018 Remaster](https://open.spotify.com/track/4XkeyeYnDu2ouLF4DjtCxI) | [Kate Bush](https://open.spotify.com/artist/1aSxMhuvixZ8h9dK9jIDwL) | [Lionheart \(2018 Remaster\)](https://open.spotify.com/album/2CRirDu87zmvr01X8MkcQ8) | 4:01 |
 | 42 | [Life's What You Make It](https://open.spotify.com/track/4TdVAFwHmNmpkTo7VVzBfG) | [Talk Talk](https://open.spotify.com/artist/7Fo8TAyGJr4VmhE68QamMf) | [The Very Best Of](https://open.spotify.com/album/2sVePugUVnYAPEyIlGP6Hx) | 4:29 |
 | 43 | [God Blessed Video](https://open.spotify.com/track/2nsrALjWaiP5WqyzIkJlHe) | [Alcatrazz](https://open.spotify.com/artist/1LLiPRA3oThhxVf7W7gXQZ) | [Disturbing The Peace](https://open.spotify.com/album/2Pp2OcSsTyvX7rupBovZap) | 3:30 |
-| 44 | [Fist Fury](https://open.spotify.com/track/6YgMie4ICcxCOjpcJE9xiM) | [Love Fist](https://open.spotify.com/artist/749kiwEvfncbSQ5Gy93vTK) | [Love Fist](https://open.spotify.com/album/1CSO0koBbvSs2zUGdBbM51) | 3:12 |
-| 45 | [\(Keep Feeling\) Fascination \- Remastered](https://open.spotify.com/track/5gHZapv1Sb4AV3JHYyM3a0) | [The Human League](https://open.spotify.com/artist/1aX2dmV8XoHYCOQRxjPESG) | [Countdown To The New Year](https://open.spotify.com/album/5FXKTAsu4P2YjPKyuHr9Sl) | 3:42 |
+| 44 | [\(Keep Feeling\) Fascination \- Remastered](https://open.spotify.com/track/5gHZapv1Sb4AV3JHYyM3a0) | [The Human League](https://open.spotify.com/artist/1aX2dmV8XoHYCOQRxjPESG) | [Countdown To The New Year](https://open.spotify.com/album/5FXKTAsu4P2YjPKyuHr9Sl) | 3:42 |
+| 45 | [Fist Fury](https://open.spotify.com/track/6YgMie4ICcxCOjpcJE9xiM) | [Love Fist](https://open.spotify.com/artist/749kiwEvfncbSQ5Gy93vTK) | [Love Fist](https://open.spotify.com/album/1CSO0koBbvSs2zUGdBbM51) | 3:12 |
 | 46 | [La Vida Es Una Lenteja](https://open.spotify.com/track/0tHEB2Z31WtsSBSCxIUD5g) | [Unaesta](https://open.spotify.com/artist/6rgaSnuCwsp9sIAnmb6JMH) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 4:25 |
 | 47 | [Hip Hop Be Bop \(Original Version\)](https://open.spotify.com/track/21NALHsloDI31T781jDMFw) | [Man Parrish](https://open.spotify.com/artist/2HKVO06HXqGmQxZJ8xIqgr) | [Hip Hop Be Bop](https://open.spotify.com/album/0A9mRheQlMXT1A125XYgpg) | 5:36 |
 | 48 | [You've Got Another Thing Comin'](https://open.spotify.com/track/0L4PWQKE9KpcHpe85OpQOr) | [Judas Priest](https://open.spotify.com/artist/2tRsMl4eGxwoNabM08Dm4I) | [Living After Midnight](https://open.spotify.com/album/4eoB0NlHD1fentI8ZbXBv5) | 5:06 |
@@ -84,8 +84,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 74 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
 | 75 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
 | 76 | [Call Me](https://open.spotify.com/track/6BFGGMB7hkqCtFBLIYjEHJ) | [Go West](https://open.spotify.com/artist/7bKupnlF7XOfR1En3K8oAL) | [Go West](https://open.spotify.com/album/6IPJyrp8KxuuhMNCynoE1y) | 4:12 |
-| 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
-| 78 | [Summer Madness](https://open.spotify.com/track/1GC4g9vf7i4H7qPn8vvD5f) | [Kool & The Gang](https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI) | [Gold](https://open.spotify.com/album/37OP8TgouMr9ejpZgHuKeQ) | 4:19 |
+| 77 | [Summer Madness](https://open.spotify.com/track/1GC4g9vf7i4H7qPn8vvD5f) | [Kool & The Gang](https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI) | [Gold](https://open.spotify.com/album/37OP8TgouMr9ejpZgHuKeQ) | 4:19 |
+| 78 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
 | 79 | [Yankee Rose](https://open.spotify.com/track/1whhjVuf71BeMzVuWeJkGZ) | [David Lee Roth](https://open.spotify.com/artist/0KyCXNSa7ZMb5LydfKbLG3) | [Rhino Hi\-Five: David Lee Roth](https://open.spotify.com/album/5AlzNFQSRMs3iAnjfSQvi0) | 3:54 |
 | 80 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
 | 81 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 101 | [Act Like You Know](https://open.spotify.com/track/057OXepOd9iu0BcPsA3ufX) | [Fat Larry's Band](https://open.spotify.com/artist/0DapOnrmvQGwToOmgk6Fz8) | [Breakin Out](https://open.spotify.com/album/6hqL5anxKEoaXiPSZkezut) | 0:48 |
 | 102 | [A Gozar Con Mi Combo](https://open.spotify.com/track/1Jrz51wVnENgdwmJw9qWv2) | [Cachao](https://open.spotify.com/artist/1Qa5p9ajnRIvq7bfsdtzqQ) | [Master Sessions Volume I](https://open.spotify.com/album/0YOruYXLt4ZpouDf9aOFHf) | 6:18 |
 
-Snapshot ID: `AAAAAC21kubMv7zZitW4T8H9gkBY75Ks`
+Snapshot ID: `AAAAAF9f71Pnb+q2VvmHnvVmVdelzjTL`

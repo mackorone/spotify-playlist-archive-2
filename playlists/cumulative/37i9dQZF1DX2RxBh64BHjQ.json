@@ -492,7 +492,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 186106,
       "name": "1v1",
       "url": "https://open.spotify.com/track/0FVfZ5OSoHjqYC2II0YdGb"
@@ -2226,7 +2226,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 136130,
       "name": "A.M.",
       "url": "https://open.spotify.com/track/0iFv4nje4GcbY4arr1AO7X"
@@ -8309,6 +8309,24 @@
     },
     {
       "album": {
+        "name": "Bop Like This",
+        "url": "https://open.spotify.com/album/6iAz1pOglWzU65rcGrY8oi"
+      },
+      "artists": [
+        {
+          "name": "Ohthatsmizz",
+          "url": "https://open.spotify.com/artist/77zq5iaCosWolNf1IRdTjJ"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101075,
+      "name": "Bop Like This",
+      "url": "https://open.spotify.com/track/5ozCsFgNVrWDgL2ZKo2OiX"
+    },
+    {
+      "album": {
         "name": "Bop Slide (feat. Blueface, OHGEESY & Maxo Kream)",
         "url": "https://open.spotify.com/album/64OP2SCE7jhZP9h8T4GYgW"
       },
@@ -11646,7 +11664,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 146415,
       "name": "Cloud 9",
       "url": "https://open.spotify.com/track/0HBAoNVwaVp7C3DhNurk8z"
@@ -16578,7 +16596,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 183037,
       "name": "Earn Ya Rank - Remix",
       "url": "https://open.spotify.com/track/4zTnfYNLBdrazWNiPNzaLH"
@@ -24916,7 +24934,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 140799,
       "name": "Highway Love",
       "url": "https://open.spotify.com/track/49RIIpC9NPe0BGazNLtU6L"
@@ -29368,7 +29386,7 @@
       ],
       "date_added": "2026-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-22",
+      "date_removed": null,
       "duration_ms": 129750,
       "name": "keep me going (BIRDBRAIN)",
       "url": "https://open.spotify.com/track/2julCvWIxzXfX757t5Bnsn"
@@ -31098,7 +31116,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 153666,
       "name": "LET ME KNOW",
       "url": "https://open.spotify.com/track/25tCvyZeXdhYlgRb0d1YBU"
@@ -31392,7 +31410,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 115273,
       "name": "Life After 18",
       "url": "https://open.spotify.com/track/75XNROWG3kU4bWVaqcVN5B"
@@ -34388,7 +34406,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 165711,
       "name": "MICHELIN",
       "url": "https://open.spotify.com/track/71F2hpX1B69RcRsvox6gox"
@@ -39509,7 +39527,7 @@
       "artists": [
         {
           "name": "Ahmya",
-          "url": "https://open.spotify.com/artist/5W3BgWdl8Glvaf5xmVLtyh"
+          "url": "https://open.spotify.com/artist/7uhhz6hbxdJlbHIbmqvAAT"
         }
       ],
       "date_added": "2026-06-26",
@@ -44838,7 +44856,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 166278,
       "name": "Proud of You",
       "url": "https://open.spotify.com/track/4iqo8Brrv2eg8gs2d8l5qN"
@@ -48762,7 +48780,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 111960,
       "name": "Seals Dekline",
       "url": "https://open.spotify.com/track/14yrYGuktJmH9llt2uyQhH"
@@ -52048,7 +52066,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 152571,
       "name": "Spoil Myself",
       "url": "https://open.spotify.com/track/1Xrt390iOwVF78hcAKo8ix"
@@ -55332,7 +55350,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 110780,
       "name": "The Reason",
       "url": "https://open.spotify.com/track/516uidCNlk9W6eVpYnyohj"
@@ -59750,7 +59768,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 104941,
       "name": "WAV",
       "url": "https://open.spotify.com/track/2Z83GteTaxI68BJQuhMide"
@@ -61810,7 +61828,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 233749,
       "name": "WINDO",
       "url": "https://open.spotify.com/track/47lKpL2WW9yzvssgPGIrlY"

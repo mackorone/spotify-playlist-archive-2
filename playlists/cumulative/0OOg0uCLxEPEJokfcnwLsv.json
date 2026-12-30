@@ -9331,6 +9331,24 @@
     },
     {
       "album": {
+        "name": "Rest In Fight",
+        "url": "https://open.spotify.com/album/3kcYI5qf2k0m5ablgKrFo9"
+      },
+      "artists": [
+        {
+          "name": "23 And Beyond The Infinite",
+          "url": "https://open.spotify.com/artist/2nFL6h2Km7gLJumEEOaDLW"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146436,
+      "name": "Rest In Fight",
+      "url": "https://open.spotify.com/track/1Ibpqkq11iSRPdOP132Sju"
+    },
+    {
+      "album": {
         "name": "Revelations",
         "url": "https://open.spotify.com/album/5SNwTLCdaUFwnRVHESMfQj"
       },

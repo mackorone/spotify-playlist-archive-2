@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,614 likes - 81 songs - 5 hr 11 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,624 likes - 82 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,5 +89,6 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 79 | [Open The Door](https://open.spotify.com/track/5qr22MeX8dHZ32E96Smt3E) | [Silverbird](https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW) | [Open The Door](https://open.spotify.com/album/5UNLAuQ47JNZZkuA6DRNYS) | 5:23 |
 | 80 | [No Lessons Learnt](https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9) | [Ashstone](https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG) | [Where There's Smoke](https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0) | 2:41 |
 | 81 | [A Perfect Stranger](https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [All Over You](https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe) | 4:08 |
+| 82 | [Rest In Fight](https://open.spotify.com/track/1Ibpqkq11iSRPdOP132Sju) | [23 And Beyond The Infinite](https://open.spotify.com/artist/2nFL6h2Km7gLJumEEOaDLW) | [Rest In Fight](https://open.spotify.com/album/3kcYI5qf2k0m5ablgKrFo9) | 2:26 |
 
-Snapshot ID: `AAAHqoKc8911hGF2j2iS31YmYdWr6xOM`
+Snapshot ID: `AAAHq7y7QIW4RMxI6ZNZto278lstwRot`

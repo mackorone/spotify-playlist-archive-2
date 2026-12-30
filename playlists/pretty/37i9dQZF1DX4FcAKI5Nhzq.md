@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 
 > Future K\-Pop hits! \(Cover: WAYF BOYS\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 880,886 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 880,830 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 | 49 | [세상에 뿌려진 사랑만큼](https://open.spotify.com/track/7E6tf3BZ4WlooNJDkuwr8L) | [KWON EUNBI](https://open.spotify.com/artist/0qr7Rhj0yU7BPySYecNUlm) | [사랑이 온다 \(Original Television Soundtrack\) Pt.1](https://open.spotify.com/album/0FbqeBZdnrQGdxbAkfmN5A) | 4:08 |
 | 50 | [Born Stunner](https://open.spotify.com/track/3IUPnZ0yUaIxkTFgQlcBBf) | [ARTMS](https://open.spotify.com/artist/213zHiFZwtDVEqyxeCbk07) | [<Born Stunner>](https://open.spotify.com/album/2h9PWGI1WAf7B1GkUL8wdh) | 2:30 |
 
-Snapshot ID: `AAAAABPhSt2qsPV39mqIM3vHhHquKjNP`
+Snapshot ID: `AAAAANLWMSvhitwZ5gOGDT6Npnajuxrt`

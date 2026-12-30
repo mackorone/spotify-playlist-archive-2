@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Neon Adejo
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,855 likes - 100 songs - 8 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,873 likes - 100 songs - 8 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 99 | [Niwe](https://open.spotify.com/track/6nDaMbeanrAJHZyjUy1TGZ) | [Thomas Deril](https://open.spotify.com/artist/6h3IDfwIKBMPyEcRYL2aOm), [Min Favour](https://open.spotify.com/artist/6pVEZiEgSDOjJv8WKaSRUl) | [Hello Tomorrow](https://open.spotify.com/album/64evbAiFpQwYeodpvIiZp3) | 4:32 |
 | 100 | [My December Blessing](https://open.spotify.com/track/1deSnVHRea29KlCF0JfT4f) | [Jessy karson](https://open.spotify.com/artist/5VCnHviToDLretvOgZ7PIO) | [My December Blessing](https://open.spotify.com/album/1gJNaCo5sLBYT7Swfl1REj) | 2:29 |
 
-Snapshot ID: `AAAAAP3BrcDDY9iQLewIlJKmvWqYs4A9`
+Snapshot ID: `AAAAABh1BxXcEKYo3l6AP3ulyaHh82FF`

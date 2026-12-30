@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAALfI+Cv2jYoT/WYsKoPXWqQS3IG22B",
+  "snapshot_id": "AAALfyU4XffSb5/sNMyIMudoNIAFYcgj",
   "tracks": [
     {
       "added_at": "2026-10-18 07:35:50",
@@ -92171,6 +92171,54 @@
       "duration_ms": 264679,
       "name": "Sconosciuto",
       "url": "https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9"
+    },
+    {
+      "added_at": "2026-12-29 10:53:29",
+      "album": {
+        "name": "31 October",
+        "url": "https://open.spotify.com/album/7xRGSoJFiqLhrILVcLjovk"
+      },
+      "artists": [
+        {
+          "name": "youthlane",
+          "url": "https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R"
+        }
+      ],
+      "duration_ms": 158833,
+      "name": "31 October",
+      "url": "https://open.spotify.com/track/4J49tVLVSaNtYcYgG004GD"
+    },
+    {
+      "added_at": "2026-12-29 10:56:52",
+      "album": {
+        "name": "Have Yourself a Youthlane Christmas",
+        "url": "https://open.spotify.com/album/0tTxAEjj5dGN1T34ueJ07x"
+      },
+      "artists": [
+        {
+          "name": "youthlane",
+          "url": "https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R"
+        }
+      ],
+      "duration_ms": 203624,
+      "name": "Christmas Cheer",
+      "url": "https://open.spotify.com/track/7ui8Cy78WklFW6eXep9o0X"
+    },
+    {
+      "added_at": "2026-12-29 13:23:13",
+      "album": {
+        "name": "Dentro un Sogno",
+        "url": "https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 168759,
+      "name": "Dentro un Sogno",
+      "url": "https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS"
     }
   ],
   "unique_name": "playlist spotify free",

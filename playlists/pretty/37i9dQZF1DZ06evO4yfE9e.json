@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAAf5aAbbGvIwjZQNLTiqlMX",
+  "snapshot_id": "azGmgAAAAAAeyvLbC2GdgwE/H2oureZ9",
   "tracks": [
     {
       "added_at": null,
@@ -272,9 +272,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 154225,
-      "name": "nice guys finish last",
-      "url": "https://open.spotify.com/track/4jqhPQqqU83aEKj4WEYwo6"
+      "duration_ms": 156578,
+      "name": "would you ever?",
+      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
     },
     {
       "added_at": null,
@@ -336,9 +336,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 156578,
-      "name": "would you ever?",
-      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
+      "duration_ms": 154225,
+      "name": "nice guys finish last",
+      "url": "https://open.spotify.com/track/4jqhPQqqU83aEKj4WEYwo6"
     },
     {
       "added_at": null,
@@ -591,26 +591,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wishin",
-        "url": "https://open.spotify.com/album/4MuJLxFax2HZAMwl8xdhzv"
-      },
-      "artists": [
-        {
-          "name": "bludnymph",
-          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
-        },
-        {
-          "name": "Indigowavv",
-          "url": "https://open.spotify.com/artist/2yzeix2G6wK5nEJAudnC4Z"
-        }
-      ],
-      "duration_ms": 173760,
-      "name": "Wishin",
-      "url": "https://open.spotify.com/track/0jXAVglTzvblAEV8ctD5ou"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Steve Aoki (feat. bludnymph)",
         "url": "https://open.spotify.com/album/3KHtnDwODoQvyY7mB2FtC6"
       },
@@ -627,6 +607,26 @@
       "duration_ms": 150857,
       "name": "Steve Aoki (feat. bludnymph)",
       "url": "https://open.spotify.com/track/5Vf85Sp6tL4z87tAL5thDx"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Wishin",
+        "url": "https://open.spotify.com/album/4MuJLxFax2HZAMwl8xdhzv"
+      },
+      "artists": [
+        {
+          "name": "bludnymph",
+          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
+        },
+        {
+          "name": "Indigowavv",
+          "url": "https://open.spotify.com/artist/2yzeix2G6wK5nEJAudnC4Z"
+        }
+      ],
+      "duration_ms": 173760,
+      "name": "Wishin",
+      "url": "https://open.spotify.com/track/0jXAVglTzvblAEV8ctD5ou"
     }
   ],
   "unique_name": "This Is bludnymph",

@@ -1,12 +1,12 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242837,
+  "num_followers": 242871,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ7aKfaGhu6J0TXZ0elSto6WZ5qZ",
+  "snapshot_id": "AAAAAEqyR7gvhriboTc88tPAXk4wNfiR",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:31",
@@ -343,6 +343,26 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "SUCH A BLESSING",
+        "url": "https://open.spotify.com/album/0MJZEOl92wS6cQj1RjD3vq"
+      },
+      "artists": [
+        {
+          "name": "Sydni Alexander",
+          "url": "https://open.spotify.com/artist/44iyQx0SU5V8iA0myHrJAq"
+        },
+        {
+          "name": "HAGEN",
+          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
+        }
+      ],
+      "duration_ms": 182459,
+      "name": "SUCH A BLESSING",
+      "url": "https://open.spotify.com/track/2Yiw3f6eckXcZUzbwo2Wks"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "You Say",
         "url": "https://open.spotify.com/album/5VIlrqMHyurkTbLFzSWRlz"
       },
@@ -371,22 +391,26 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "SUCH A BLESSING",
-        "url": "https://open.spotify.com/album/0MJZEOl92wS6cQj1RjD3vq"
+        "name": "Like Water",
+        "url": "https://open.spotify.com/album/1DMZYsA8AHrJuBJRIQF4ih"
       },
       "artists": [
         {
-          "name": "Sydni Alexander",
-          "url": "https://open.spotify.com/artist/44iyQx0SU5V8iA0myHrJAq"
+          "name": "GV3",
+          "url": "https://open.spotify.com/artist/3Cfqd7Hjh2Ctl6OlKT1zBr"
         },
         {
-          "name": "HAGEN",
-          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
+          "name": "Duo Franco",
+          "url": "https://open.spotify.com/artist/0rnMMhoMmFkyFZe4dNY29b"
+        },
+        {
+          "name": "JoyFull",
+          "url": "https://open.spotify.com/artist/3fsEN3GFq4UYojJ9YKWAZ5"
         }
       ],
-      "duration_ms": 182459,
-      "name": "SUCH A BLESSING",
-      "url": "https://open.spotify.com/track/2Yiw3f6eckXcZUzbwo2Wks"
+      "duration_ms": 161219,
+      "name": "Like Water",
+      "url": "https://open.spotify.com/track/6LUfGFrjUQSu0hrEKZvQRf"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -415,26 +439,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Like Water",
-        "url": "https://open.spotify.com/album/1DMZYsA8AHrJuBJRIQF4ih"
+        "name": "What Are We Waiting For? (Gregatron Remix)",
+        "url": "https://open.spotify.com/album/4uH31kFJI6iLJogC6gQHJ4"
       },
       "artists": [
         {
-          "name": "GV3",
-          "url": "https://open.spotify.com/artist/3Cfqd7Hjh2Ctl6OlKT1zBr"
+          "name": "for KING & COUNTRY",
+          "url": "https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC"
         },
         {
-          "name": "Duo Franco",
-          "url": "https://open.spotify.com/artist/0rnMMhoMmFkyFZe4dNY29b"
-        },
-        {
-          "name": "JoyFull",
-          "url": "https://open.spotify.com/artist/3fsEN3GFq4UYojJ9YKWAZ5"
+          "name": "Gregatron",
+          "url": "https://open.spotify.com/artist/4UAW2WE55RisozVgdh7rQX"
         }
       ],
-      "duration_ms": 161219,
-      "name": "Like Water",
-      "url": "https://open.spotify.com/track/6LUfGFrjUQSu0hrEKZvQRf"
+      "duration_ms": 189728,
+      "name": "What Are We Waiting For? (Gregatron Remix)",
+      "url": "https://open.spotify.com/track/7cppJoWsVXvMZDbv8bHQNA"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -455,26 +475,6 @@
       "duration_ms": 162500,
       "name": "Covenant",
       "url": "https://open.spotify.com/track/1ygx5QNNXt5IYhnwy7xuH0"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "What Are We Waiting For? (Gregatron Remix)",
-        "url": "https://open.spotify.com/album/4uH31kFJI6iLJogC6gQHJ4"
-      },
-      "artists": [
-        {
-          "name": "for KING & COUNTRY",
-          "url": "https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC"
-        },
-        {
-          "name": "Gregatron",
-          "url": "https://open.spotify.com/artist/4UAW2WE55RisozVgdh7rQX"
-        }
-      ],
-      "duration_ms": 189728,
-      "name": "What Are We Waiting For? (Gregatron Remix)",
-      "url": "https://open.spotify.com/track/7cppJoWsVXvMZDbv8bHQNA"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -715,26 +715,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Peace",
-        "url": "https://open.spotify.com/album/7w38vAO2LbUzzp7wIxNTIY"
-      },
-      "artists": [
-        {
-          "name": "Awinnah",
-          "url": "https://open.spotify.com/artist/3VYRqGXzaXMKRSCpx5FIWX"
-        },
-        {
-          "name": "Bumerey",
-          "url": "https://open.spotify.com/artist/4ApBtcqa0zwteyosj177zu"
-        }
-      ],
-      "duration_ms": 203135,
-      "name": "Peace",
-      "url": "https://open.spotify.com/track/35T2hC2SKsxXfuh4Nz9U4G"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "ANOTHER WAY (26th Junction Remix)",
         "url": "https://open.spotify.com/album/3YN1YjzsFHqSHaaNnCy9rz"
       },
@@ -755,6 +735,26 @@
       "duration_ms": 157888,
       "name": "ANOTHER WAY - 26th Junction Remix",
       "url": "https://open.spotify.com/track/02viqOQ3MaOKTyaHRcjHBA"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Peace",
+        "url": "https://open.spotify.com/album/7w38vAO2LbUzzp7wIxNTIY"
+      },
+      "artists": [
+        {
+          "name": "Awinnah",
+          "url": "https://open.spotify.com/artist/3VYRqGXzaXMKRSCpx5FIWX"
+        },
+        {
+          "name": "Bumerey",
+          "url": "https://open.spotify.com/artist/4ApBtcqa0zwteyosj177zu"
+        }
+      ],
+      "duration_ms": 203135,
+      "name": "Peace",
+      "url": "https://open.spotify.com/track/35T2hC2SKsxXfuh4Nz9U4G"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -919,34 +919,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Carro Roto",
-        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
-      },
-      "artists": [
-        {
-          "name": "David Muguercia",
-          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
-        },
-        {
-          "name": "Frank Miami",
-          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
-        },
-        {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
-        },
-        {
-          "name": "Jay Kalyl",
-          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
-        }
-      ],
-      "duration_ms": 204261,
-      "name": "Mi Fe",
-      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "everywhere",
         "url": "https://open.spotify.com/album/7195r5c0jwNNsbvEDuTXbn"
       },
@@ -1003,6 +975,34 @@
       "duration_ms": 161360,
       "name": "Jumping Fences - GREGATRON Remix",
       "url": "https://open.spotify.com/track/7F3OGOKsNgjfy6Oa7YSLol"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Carro Roto",
+        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
+      },
+      "artists": [
+        {
+          "name": "David Muguercia",
+          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
+        },
+        {
+          "name": "Frank Miami",
+          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Jay Kalyl",
+          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
+        }
+      ],
+      "duration_ms": 204261,
+      "name": "Mi Fe",
+      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1071,26 +1071,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Perfect Duet",
-        "url": "https://open.spotify.com/album/64AXj367n2UZH9EnM6UrFZ"
-      },
-      "artists": [
-        {
-          "name": "LZ7",
-          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
-        },
-        {
-          "name": "Gracie",
-          "url": "https://open.spotify.com/artist/0YZgJBUlSIb92q7X1APktN"
-        }
-      ],
-      "duration_ms": 219418,
-      "name": "Perfect Duet",
-      "url": "https://open.spotify.com/track/48nX2Gq9giUd0yVZZZSsga"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Clap Your Hands",
         "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
       },
@@ -1111,22 +1091,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "go back",
-        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 126780,
-      "name": "go back",
-      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Panorama",
         "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
       },
@@ -1143,6 +1107,42 @@
       "duration_ms": 188793,
       "name": "Panorama",
       "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "CARES",
+        "url": "https://open.spotify.com/album/1gvWAoSiQa3fOq4QVyNTL9"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 144134,
+      "name": "CARES",
+      "url": "https://open.spotify.com/track/5SNBEdLNDwDEBO2hnDJj3Y"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Perfect Duet",
+        "url": "https://open.spotify.com/album/64AXj367n2UZH9EnM6UrFZ"
+      },
+      "artists": [
+        {
+          "name": "LZ7",
+          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
+        },
+        {
+          "name": "Gracie",
+          "url": "https://open.spotify.com/artist/0YZgJBUlSIb92q7X1APktN"
+        }
+      ],
+      "duration_ms": 219418,
+      "name": "Perfect Duet",
+      "url": "https://open.spotify.com/track/48nX2Gq9giUd0yVZZZSsga"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1211,8 +1211,8 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "CARES",
-        "url": "https://open.spotify.com/album/1gvWAoSiQa3fOq4QVyNTL9"
+        "name": "go back",
+        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
       },
       "artists": [
         {
@@ -1220,9 +1220,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 144134,
-      "name": "CARES",
-      "url": "https://open.spotify.com/track/5SNBEdLNDwDEBO2hnDJj3Y"
+      "duration_ms": 126780,
+      "name": "go back",
+      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1475,6 +1475,26 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Save Me (Illingworth Remix)",
+        "url": "https://open.spotify.com/album/2sQfKLbAINkecLodd0ixrY"
+      },
+      "artists": [
+        {
+          "name": "Liz Vice",
+          "url": "https://open.spotify.com/artist/5KYcfVCcUgV4d1KP3Wozyx"
+        },
+        {
+          "name": "Illingworth",
+          "url": "https://open.spotify.com/artist/4xXLZBKSGXTCOuQGEzGPRQ"
+        }
+      ],
+      "duration_ms": 220952,
+      "name": "Save Me (Illingworth Remix)",
+      "url": "https://open.spotify.com/track/2Z30tqgcOPEw4aDQ5tGGjt"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Lifting Me Up",
         "url": "https://open.spotify.com/album/2nCMXBMDLq2fnfU023ebxM"
       },
@@ -1495,26 +1515,6 @@
       "duration_ms": 174193,
       "name": "Lifting Me Up",
       "url": "https://open.spotify.com/track/2fMmN8oXhD0IVRXPhOdId2"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Save Me (Illingworth Remix)",
-        "url": "https://open.spotify.com/album/2sQfKLbAINkecLodd0ixrY"
-      },
-      "artists": [
-        {
-          "name": "Liz Vice",
-          "url": "https://open.spotify.com/artist/5KYcfVCcUgV4d1KP3Wozyx"
-        },
-        {
-          "name": "Illingworth",
-          "url": "https://open.spotify.com/artist/4xXLZBKSGXTCOuQGEzGPRQ"
-        }
-      ],
-      "duration_ms": 220952,
-      "name": "Save Me (Illingworth Remix)",
-      "url": "https://open.spotify.com/track/2Z30tqgcOPEw4aDQ5tGGjt"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1575,26 +1575,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Fall on Me (House Remix)",
-        "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
-      },
-      "artists": [
-        {
-          "name": "Terry Hunter",
-          "url": "https://open.spotify.com/artist/7BFWNTcqqibf1TP0hAHSdu"
-        },
-        {
-          "name": "Shekinah Glory Ministry",
-          "url": "https://open.spotify.com/artist/50DI0MpQBOtBO0PFtKVQRx"
-        }
-      ],
-      "duration_ms": 394371,
-      "name": "Fall on Me - House Remix",
-      "url": "https://open.spotify.com/track/1YIqGBIku5uVh8SsnpuaAW"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Church Doors",
         "url": "https://open.spotify.com/album/6F8YVUwY5RASpzkAryBVns"
       },
@@ -1619,6 +1599,26 @@
       "duration_ms": 416093,
       "name": "Church Doors (feat. J. Ivy, Sir The Baptist & Donald Lawrence) - Terry Hunter Extended Remix",
       "url": "https://open.spotify.com/track/0XsjihhJ7aVZ2QUF6srogi"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Fall on Me (House Remix)",
+        "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
+      },
+      "artists": [
+        {
+          "name": "Terry Hunter",
+          "url": "https://open.spotify.com/artist/7BFWNTcqqibf1TP0hAHSdu"
+        },
+        {
+          "name": "Shekinah Glory Ministry",
+          "url": "https://open.spotify.com/artist/50DI0MpQBOtBO0PFtKVQRx"
+        }
+      ],
+      "duration_ms": 394371,
+      "name": "Fall on Me - House Remix",
+      "url": "https://open.spotify.com/track/1YIqGBIku5uVh8SsnpuaAW"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1819,22 +1819,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "You Ain't",
-        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
-      },
-      "artists": [
-        {
-          "name": "Adia",
-          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
-        }
-      ],
-      "duration_ms": 201680,
-      "name": "You Ain't",
-      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Floating (okay.benny Remix)",
         "url": "https://open.spotify.com/album/2QZFMjox9FivLNCWd2UNPU"
       },
@@ -1851,6 +1835,38 @@
       "duration_ms": 155520,
       "name": "Floating - okay.benny Remix",
       "url": "https://open.spotify.com/track/42PHDdVG0qVnps1nORAEYq"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "You Ain't",
+        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
+      },
+      "artists": [
+        {
+          "name": "Adia",
+          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
+        }
+      ],
+      "duration_ms": 201680,
+      "name": "You Ain't",
+      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Miracles (Church Mix)",
+        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
+      },
+      "artists": [
+        {
+          "name": "CeCe Rogers",
+          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
+        }
+      ],
+      "duration_ms": 334439,
+      "name": "Miracles - Church Mix",
+      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1875,22 +1891,6 @@
       "duration_ms": 171467,
       "name": "Praise",
       "url": "https://open.spotify.com/track/6RUgbYZv69Kd28d5UO76pK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Miracles (Church Mix)",
-        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
-      },
-      "artists": [
-        {
-          "name": "CeCe Rogers",
-          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
-        }
-      ],
-      "duration_ms": 334439,
-      "name": "Miracles - Church Mix",
-      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1931,6 +1931,26 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Praise Him",
+        "url": "https://open.spotify.com/album/5AttTOJ5D1b5BvqOYwoL4R"
+      },
+      "artists": [
+        {
+          "name": "Megamind Nova",
+          "url": "https://open.spotify.com/artist/1zVnf3ZQeEYaicFVZfNTzC"
+        },
+        {
+          "name": "MacD",
+          "url": "https://open.spotify.com/artist/4Ssv2d04jzGpEhOoqE1prh"
+        }
+      ],
+      "duration_ms": 434086,
+      "name": "Praise Him",
+      "url": "https://open.spotify.com/track/3WA5oS4gru99UDZbYcMJI4"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Fire Fall (Paris Jones Remix)",
         "url": "https://open.spotify.com/album/71Leq69TgDsIy5mlGlbBrh"
       },
@@ -1963,26 +1983,6 @@
       "duration_ms": 120700,
       "name": "SO GOOD !!!",
       "url": "https://open.spotify.com/track/0RXUiNQgDTs6KnXCxb7H27"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Praise Him",
-        "url": "https://open.spotify.com/album/5AttTOJ5D1b5BvqOYwoL4R"
-      },
-      "artists": [
-        {
-          "name": "Megamind Nova",
-          "url": "https://open.spotify.com/artist/1zVnf3ZQeEYaicFVZfNTzC"
-        },
-        {
-          "name": "MacD",
-          "url": "https://open.spotify.com/artist/4Ssv2d04jzGpEhOoqE1prh"
-        }
-      ],
-      "duration_ms": 434086,
-      "name": "Praise Him",
-      "url": "https://open.spotify.com/track/3WA5oS4gru99UDZbYcMJI4"
     }
   ],
   "unique_name": "Christian Dance",

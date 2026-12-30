@@ -1,12 +1,12 @@
 {
   "description": "La playlist qui sent le sapin pis la joie!",
-  "num_followers": 65176,
+  "num_followers": 65161,
   "original_name": "No\u00ebl, No\u00ebl, No\u00ebl",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEagpxnZXbpcWRBOPzuScHBeRL3L",
+  "snapshot_id": "AAAAAE8t5+ZnoOs+J1O5A0T0RIw+Mj5U",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1567,22 +1567,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "No\u00ebl revient",
-        "url": "https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi"
-      },
-      "artists": [
-        {
-          "name": "Lalancette",
-          "url": "https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q"
-        }
-      ],
-      "duration_ms": 171044,
-      "name": "No\u00ebl revient",
-      "url": "https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Cantil\u00e8ne (Notre-Dame est assise)",
         "url": "https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5"
       },
@@ -1599,6 +1583,22 @@
       "duration_ms": 191571,
       "name": "Cantil\u00e8ne (Notre-Dame est assise)",
       "url": "https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "No\u00ebl revient",
+        "url": "https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi"
+      },
+      "artists": [
+        {
+          "name": "Lalancette",
+          "url": "https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q"
+        }
+      ],
+      "duration_ms": 171044,
+      "name": "No\u00ebl revient",
+      "url": "https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS"
     },
     {
       "added_at": "2026-12-11 05:02:25",

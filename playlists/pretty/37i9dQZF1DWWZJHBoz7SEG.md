@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Ya saben que van a cenar esta navidad? Wicked Outside, Victor Mendivil en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,273,124 likes - 60 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,273,243 likes - 60 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 59 | [Mi Amigo El Prisionero](https://open.spotify.com/track/2ccjOIDhskknqAmM6MYhRH) | [Novillos de la Sierra](https://open.spotify.com/artist/0y9rTsbpRAIIkDMP3DsNro) | [Mi Amigo El Prisionero](https://open.spotify.com/album/6zZlJlW8Nb6nwCtR2M3xVu) | 4:16 |
 | 60 | [Ronaldo](https://open.spotify.com/track/7zgW5r00xaZwgXDnKX3SVP) | [miguel cornejo](https://open.spotify.com/artist/67s0oOKE73W45e5UawllhS), [Alfonso Muñoz](https://open.spotify.com/artist/0PQgqflwYTFSjgRG9hBxUT) | [Ronaldo](https://open.spotify.com/album/2gPTazwkEnxBgQ8En1bOJq) | 3:06 |
 
-Snapshot ID: `AAAAAECyMdmsGHkk9eJg3EykSMmHOwKZ`
+Snapshot ID: `AAAAAMJPzzSmqi69lCHL2hd8Af9wd1WH`

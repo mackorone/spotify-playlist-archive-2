@@ -359,6 +359,24 @@
     },
     {
       "album": {
+        "name": "Amber Rising",
+        "url": "https://open.spotify.com/album/7nOmhFOhDfeSsVnyZeFu2O"
+      },
+      "artists": [
+        {
+          "name": "Warmth of Muba",
+          "url": "https://open.spotify.com/artist/6o0O9OTZ1InAj3eLSchXwf"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "Amber Rising",
+      "url": "https://open.spotify.com/track/3Co8ec4bekzcs4V8UKb0kz"
+    },
+    {
+      "album": {
         "name": "Ambling Night",
         "url": "https://open.spotify.com/album/3jdnxIjrATNHZOSPcifugM"
       },
@@ -788,6 +806,24 @@
       "duration_ms": 141000,
       "name": "Ataraxy",
       "url": "https://open.spotify.com/track/01uVyiQj6jPeEPJUE2A68C"
+    },
+    {
+      "album": {
+        "name": "Atmosphere",
+        "url": "https://open.spotify.com/album/5MgYaKftkOB5mc00xuSyVv"
+      },
+      "artists": [
+        {
+          "name": "Kalmera",
+          "url": "https://open.spotify.com/artist/2dCsd1ZnWMiFipiSVqKCUl"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163000,
+      "name": "Atmosphere",
+      "url": "https://open.spotify.com/track/6H82DfhxKBjlIxWAsqkAhj"
     },
     {
       "album": {
@@ -1570,6 +1606,24 @@
       "duration_ms": 238000,
       "name": "Care",
       "url": "https://open.spotify.com/track/2mLJi7nqulOehCFnEYc96W"
+    },
+    {
+      "album": {
+        "name": "celestial mist",
+        "url": "https://open.spotify.com/album/2cVILFUIS4sEKFTcp1KFGn"
+      },
+      "artists": [
+        {
+          "name": "nowhere yet here",
+          "url": "https://open.spotify.com/artist/0z9kGis5txsODLQAYwALEV"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159923,
+      "name": "Celestial Mist",
+      "url": "https://open.spotify.com/track/4x3j8Tjfoh442F4JwbVEJN"
     },
     {
       "album": {
@@ -4773,6 +4827,24 @@
     },
     {
       "album": {
+        "name": "Into Silence",
+        "url": "https://open.spotify.com/album/5QrWmgFKqn237FnshsA5cV"
+      },
+      "artists": [
+        {
+          "name": "Fumana",
+          "url": "https://open.spotify.com/artist/4wvxL1B3Tf1wOm5yrrZj9B"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171375,
+      "name": "Into Silence",
+      "url": "https://open.spotify.com/track/294C5bDMZvGUzyxYUFx4AF"
+    },
+    {
+      "album": {
         "name": "Minus Time",
         "url": "https://open.spotify.com/album/770ePZN0ps20Gj7IJObZZv"
       },
@@ -5097,6 +5169,24 @@
     },
     {
       "album": {
+        "name": "Light in Quiet Motion",
+        "url": "https://open.spotify.com/album/36e8dCpRkLMhM6PHP7SRHC"
+      },
+      "artists": [
+        {
+          "name": "Cosma Shinoda",
+          "url": "https://open.spotify.com/artist/04suZb5am7m0X4bydjEYok"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163200,
+      "name": "Light in Quiet Motion",
+      "url": "https://open.spotify.com/track/0BYCd7Xkin2eyYxHJiQxwN"
+    },
+    {
+      "album": {
         "name": "Life is Strange",
         "url": "https://open.spotify.com/album/3SEp40y0FVzvId4kbX6E8f"
       },
@@ -5408,6 +5498,24 @@
       "duration_ms": 138000,
       "name": "L\u00e9thargie",
       "url": "https://open.spotify.com/track/7BMTdqTc7vW0Kvo2h9Yhzq"
+    },
+    {
+      "album": {
+        "name": "Maiko",
+        "url": "https://open.spotify.com/album/3J11u8X3wA0QNe6id9xRKU"
+      },
+      "artists": [
+        {
+          "name": "Hirotaka Shirotsubaki",
+          "url": "https://open.spotify.com/artist/5ujHOCDCgJcR25vPFKlQ9N"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206255,
+      "name": "Maiko",
+      "url": "https://open.spotify.com/track/2PVI1c3YnlKOeL1xlAlcVl"
     },
     {
       "album": {
@@ -7002,7 +7110,7 @@
       ],
       "date_added": "2025-09-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 165083,
       "name": "Remergence",
       "url": "https://open.spotify.com/track/53wRThLNjWK2PVxvBQ9wO3"
@@ -7280,6 +7388,24 @@
       "duration_ms": 192000,
       "name": "Sand Drawing",
       "url": "https://open.spotify.com/track/2Jg1bZvz699n1EHCQ9Aid0"
+    },
+    {
+      "album": {
+        "name": "Sands of Time",
+        "url": "https://open.spotify.com/album/1bbdaPRiiVZaUPvjgnoOlA"
+      },
+      "artists": [
+        {
+          "name": "la chambre",
+          "url": "https://open.spotify.com/artist/6YNip2D8AQ4WjxwieATQq8"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189326,
+      "name": "Sands of Time",
+      "url": "https://open.spotify.com/track/1uiyqcPOWSLy64JApTBrn9"
     },
     {
       "album": {
@@ -8429,6 +8555,24 @@
     },
     {
       "album": {
+        "name": "The Shape of a Moment",
+        "url": "https://open.spotify.com/album/1cMAzq65Vu4E2pXwXKWnKq"
+      },
+      "artists": [
+        {
+          "name": "Cosma Shinoda",
+          "url": "https://open.spotify.com/artist/04suZb5am7m0X4bydjEYok"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167538,
+      "name": "The Shape of a Moment",
+      "url": "https://open.spotify.com/track/1PPm5GQtzuWoxrXh5jQzCd"
+    },
+    {
+      "album": {
         "name": "The Unknown Calm",
         "url": "https://open.spotify.com/album/2U7c2uu3QMwDTYs44I2mLt"
       },
@@ -8602,7 +8746,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 1365957,
       "name": "Tide Requiem for the Low Sea",
       "url": "https://open.spotify.com/track/7ikMnGJOItrMB5gOcnFjTj"
@@ -8938,6 +9082,24 @@
       "duration_ms": 151395,
       "name": "Unfolding",
       "url": "https://open.spotify.com/track/1zMxkWTNbVCEmNa3OaZ3F4"
+    },
+    {
+      "album": {
+        "name": "Unknown 80-82Hz",
+        "url": "https://open.spotify.com/album/7dPFwbJeF4WJXYp7IKXICg"
+      },
+      "artists": [
+        {
+          "name": "Slowshore",
+          "url": "https://open.spotify.com/artist/3uK8f61m1YNoaT6Qk7F88K"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175826,
+      "name": "Unknown 80-82Hz",
+      "url": "https://open.spotify.com/track/5w27BeXqh61wjkDhrWxvlh"
     },
     {
       "album": {
@@ -9409,6 +9571,24 @@
     },
     {
       "album": {
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/4Go9oVGPsQ6iwe86Dyuc9b"
+      },
+      "artists": [
+        {
+          "name": "nightfall",
+          "url": "https://open.spotify.com/artist/2bxsey6NsNogSPVrrlFZGx"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149624,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/0xl3djkgHtT2SnDlbfreNk"
+    },
+    {
+      "album": {
         "name": "Weightless (Ambient Transmission Vol. 2)",
         "url": "https://open.spotify.com/album/3d8apQ32ZVRDPFtllVTKGR"
       },
@@ -9481,6 +9661,24 @@
     },
     {
       "album": {
+        "name": "Whisper of a Calm",
+        "url": "https://open.spotify.com/album/5HCdtuykDGG1KshXGmZ3iQ"
+      },
+      "artists": [
+        {
+          "name": "Oaktale",
+          "url": "https://open.spotify.com/artist/4IuzTmSlbUNhhIcAK5fBiQ"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192510,
+      "name": "Whisper of a Calm",
+      "url": "https://open.spotify.com/track/3etNCgOIa1S9FYA8Gy3LRv"
+    },
+    {
+      "album": {
         "name": "Whispering Winds",
         "url": "https://open.spotify.com/album/4PsYDh0naaW122lBSOJ2d7"
       },
@@ -9532,6 +9730,24 @@
       "duration_ms": 192374,
       "name": "White Lily",
       "url": "https://open.spotify.com/track/7diQRe818PPbq5oeYvvIgd"
+    },
+    {
+      "album": {
+        "name": "White Meadow",
+        "url": "https://open.spotify.com/album/7Dij1bwp8yLLEidP6X9czN"
+      },
+      "artists": [
+        {
+          "name": "Plainrest",
+          "url": "https://open.spotify.com/artist/5MRgNYWF4bZ0bV8kEI9QNf"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167547,
+      "name": "White Meadow",
+      "url": "https://open.spotify.com/track/3FDa6WFhyYJySGrqSKwdIQ"
     },
     {
       "album": {

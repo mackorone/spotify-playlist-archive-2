@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 
 > The hottest songs you need to listen to right now\. Cover: JYT
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,155,359 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,154,874 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 | 49 | [Angel Bite](https://open.spotify.com/track/62pmQMfcm1leFyeKRfSaDq) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [PERFECT STORM](https://open.spotify.com/album/0GiFQ9l5vsV257q8URl6XJ) | 2:33 |
 | 50 | [ICONIC](https://open.spotify.com/track/1eP2AytiZlppmvR0VVdylu) | [CL](https://open.spotify.com/artist/0tzSBCPJZmHTdOA3ZV2mN3) | [ICONIC](https://open.spotify.com/album/25h8LIMoPhLF8f5kT2BuIk) | 2:22 |
 
-Snapshot ID: `AAAAAOjLiSxa+6OerbiTV7UacjdAYyrA`
+Snapshot ID: `AAAAALR5s+IG23IRghEL1yPNTnpFrXB6`

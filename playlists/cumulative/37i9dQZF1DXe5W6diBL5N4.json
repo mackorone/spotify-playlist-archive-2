@@ -1629,6 +1629,32 @@
     },
     {
       "album": {
+        "name": "Dear",
+        "url": "https://open.spotify.com/album/0cEmII0No1Zg5jU3YFWddp"
+      },
+      "artists": [
+        {
+          "name": "PATEKO",
+          "url": "https://open.spotify.com/artist/0J372uvAXbRjLFSoAVE2lp"
+        },
+        {
+          "name": "SEUNGHOO",
+          "url": "https://open.spotify.com/artist/1bf9ZQrjTNV4yITb8KK9aB"
+        },
+        {
+          "name": "ELO",
+          "url": "https://open.spotify.com/artist/15KDb2KpZRvX1updtyinK1"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203274,
+      "name": "11:59 (feat. ELO)",
+      "url": "https://open.spotify.com/track/3X7vFLCnHykKgDV1KyAFEX"
+    },
+    {
+      "album": {
         "name": "11:59 (feat. Goopy)",
         "url": "https://open.spotify.com/album/4t9L0wjwVTWEakrmJ2YZvk"
       },
@@ -3706,6 +3732,24 @@
       "duration_ms": 141366,
       "name": "25\u2103",
       "url": "https://open.spotify.com/track/4Og493HzOFBP1vGCDXIWqJ"
+    },
+    {
+      "album": {
+        "name": "26",
+        "url": "https://open.spotify.com/album/76XK1ixATPEhLov8pzxPnp"
+      },
+      "artists": [
+        {
+          "name": "Bae Jin Young",
+          "url": "https://open.spotify.com/artist/1ZIK7MnPM18iscik1FZ6Zc"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153000,
+      "name": "26",
+      "url": "https://open.spotify.com/track/1A04rB633yck8yIxgLftUB"
     },
     {
       "album": {
@@ -22821,6 +22865,28 @@
     },
     {
       "album": {
+        "name": "Backpack (Let it go)",
+        "url": "https://open.spotify.com/album/70xxLcPV5JAZECoWnBJe20"
+      },
+      "artists": [
+        {
+          "name": "KittiB",
+          "url": "https://open.spotify.com/artist/3inqDrxKHZeWUvf8RHbJ6t"
+        },
+        {
+          "name": "Anandelight",
+          "url": "https://open.spotify.com/artist/6C90qwntmfkpNXoEj7qMJp"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182680,
+      "name": "Backpack (Let it go)",
+      "url": "https://open.spotify.com/track/3Vzq2hzUe9Eh8SOGsvojtK"
+    },
+    {
+      "album": {
         "name": "SOMIN 1st EP 'UNVEIL'",
         "url": "https://open.spotify.com/album/7kzDwWj4jOfCl2IYepW4z1"
       },
@@ -23970,6 +24036,24 @@
       "duration_ms": 189283,
       "name": "BADVILLAIN",
       "url": "https://open.spotify.com/track/3BBBK2wYC1TLOyBLnSfWTI"
+    },
+    {
+      "album": {
+        "name": "Guitar and I",
+        "url": "https://open.spotify.com/album/7gbJMwrG7PhHuVEhC91Gfk"
+      },
+      "artists": [
+        {
+          "name": "Omega Sapien",
+          "url": "https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203304,
+      "name": "Baejjangee",
+      "url": "https://open.spotify.com/track/4n1U0pv0GcSv5dgumBrzQ8"
     },
     {
       "album": {
@@ -78518,7 +78602,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 251812,
       "name": "Eve eve",
       "url": "https://open.spotify.com/track/49F86fQpXojKgB2TPJx5mh"
@@ -98858,7 +98942,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 220220,
       "name": "gives you hell",
       "url": "https://open.spotify.com/track/5oz4jQQEGGhHhJCja0NS63"
@@ -102294,7 +102378,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 160000,
       "name": "GOOD MOURNING (Feat. BE'O)",
       "url": "https://open.spotify.com/track/4RqY82QomGazMGN0Cyk5UF"
@@ -104534,6 +104618,24 @@
       "duration_ms": 222426,
       "name": "GRAVITY",
       "url": "https://open.spotify.com/track/1idY5rVWAM5JTTOfNP7Ipm"
+    },
+    {
+      "album": {
+        "name": "THE BOYZ Special Single [Gravity]",
+        "url": "https://open.spotify.com/album/2PwCVQYwh0pnghJulwfOD4"
+      },
+      "artists": [
+        {
+          "name": "THE BOYZ",
+          "url": "https://open.spotify.com/artist/0CmvFWTX9zmMNCUi6fHtAx"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220000,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/2XjJsNOxo6PK0brj4olT8E"
     },
     {
       "album": {
@@ -114956,7 +115058,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 195215,
       "name": "home alone",
       "url": "https://open.spotify.com/track/2ueiDu0EF8qfuYzkolqZ5l"
@@ -156819,6 +156921,24 @@
     },
     {
       "album": {
+        "name": "<Lit Pop>",
+        "url": "https://open.spotify.com/album/2n5kHnfoPkzAhW2Br8Hf79"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Lit Pop",
+      "url": "https://open.spotify.com/track/0ZQwQjmbOxlBxSOi747nTt"
+    },
+    {
+      "album": {
         "name": "[Things We Dream : Vol.2]",
         "url": "https://open.spotify.com/album/390I24KGUAc9Fvzzw4Mlul"
       },
@@ -168779,6 +168899,24 @@
     },
     {
       "album": {
+        "name": "Luv Melody (Narr.Kian84)",
+        "url": "https://open.spotify.com/album/6iADHBCTwBS0Za486RFOtk"
+      },
+      "artists": [
+        {
+          "name": "USPEER",
+          "url": "https://open.spotify.com/artist/1p7Fm42iZrBEvG2wIaRCoL"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197000,
+      "name": "Luv Melody (Narr.Kian84)",
+      "url": "https://open.spotify.com/track/28csSdW4MtxGIlSPvnyGeX"
+    },
+    {
+      "album": {
         "name": "Our Universe (Original Television Soundtrack), Pt. 4",
         "url": "https://open.spotify.com/album/0mSvhciNZZou7S0a1xkWd5"
       },
@@ -174770,7 +174908,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 234421,
       "name": "Merry Messy Christmas (with SUNMI)",
       "url": "https://open.spotify.com/track/7jylDQsPVI9ZrTausfLkeu"
@@ -184862,7 +185000,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 168000,
       "name": "My Only One",
       "url": "https://open.spotify.com/track/1wZ8ngPGCqy6MpNWQYkZFw"
@@ -185190,7 +185328,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 133894,
       "name": "My Santa",
       "url": "https://open.spotify.com/track/2CNMr4IGoVGysKBw0b7DoT"
@@ -204848,7 +204986,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 167600,
       "name": "Over The New World",
       "url": "https://open.spotify.com/track/42fgMKagEXKDlAoYx9A0de"
@@ -216336,7 +216474,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 243000,
       "name": "Pygmalion & Galatea",
       "url": "https://open.spotify.com/track/3m0K4hSVvkVp8VS0XrloYt"
@@ -222598,7 +222736,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 189281,
       "name": "Rewind",
       "url": "https://open.spotify.com/track/2tuRbkpusn1yQTKGEY2riB"
@@ -260970,7 +261108,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 185313,
       "name": "Sweet Dreams",
       "url": "https://open.spotify.com/track/70iaxGLJhXPLzV8U8Vpqt7"
@@ -272016,6 +272154,24 @@
       "duration_ms": 197733,
       "name": "The Starry Night",
       "url": "https://open.spotify.com/track/0daiNZK6DTgP65O4mM3Iv1"
+    },
+    {
+      "album": {
+        "name": "Tantara (Soundtrack from Netflix Series)",
+        "url": "https://open.spotify.com/album/6gRxCx8C9OT2tnS3iIUcaP"
+      },
+      "artists": [
+        {
+          "name": "MINHUI",
+          "url": "https://open.spotify.com/artist/5EM095P1iiamURyxOVh64u"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "The Stars Are Falling",
+      "url": "https://open.spotify.com/track/4h1F0EB4FX9e1mBCBMSfeD"
     },
     {
       "album": {
@@ -283599,6 +283755,24 @@
     },
     {
       "album": {
+        "name": "TTEOKBOKKI",
+        "url": "https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf"
+      },
+      "artists": [
+        {
+          "name": "HOSHI",
+          "url": "https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "TTEOKBOKKI",
+      "url": "https://open.spotify.com/track/7I7ZGh5ZyOxqLOYjE6rwIO"
+    },
+    {
+      "album": {
         "name": "TTFU",
         "url": "https://open.spotify.com/album/5K6d8lB7dP9CNXv9LPR1nN"
       },
@@ -294282,7 +294456,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 189000,
       "name": "WBYL",
       "url": "https://open.spotify.com/track/6SSqgpyR6EJfECH82U6amW"
@@ -296494,7 +296668,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 278800,
       "name": "Weight of Denial",
       "url": "https://open.spotify.com/track/3Od5yTdwQiQQMTbMVBd9nG"
@@ -297640,7 +297814,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 205000,
       "name": "What I Want To Hear From You",
       "url": "https://open.spotify.com/track/7h9YMnRR1EZqYkOowQ7UCo"
@@ -298142,7 +298316,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 165000,
       "name": "What Planet Are You From?",
       "url": "https://open.spotify.com/track/3wQQsxEdekKanGFQXkmfiA"

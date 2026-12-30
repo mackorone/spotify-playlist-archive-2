@@ -1,12 +1,12 @@
 {
   "description": "Pagode e Sertanejo pura sofr\u00eancia para te acompanhar na faxina!",
-  "num_followers": 749842,
+  "num_followers": 749853,
   "original_name": "Faxina com Sofr\u00eancia",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFrlse08bh4NsrOX59Q3dLbfRmEU",
+  "snapshot_id": "AAAAAJujUB5bvbqPsVYJ/UzlbUHG/d8S",
   "tracks": [
     {
       "added_at": "2025-11-07 18:47:10",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2025-11-07 18:47:10",
       "album": {
-        "name": "Saudade N\u00edvel Hard",
-        "url": "https://open.spotify.com/album/3IcSLQztms4Fu55HXI7Tye"
-      },
-      "artists": [
-        {
-          "name": "Yasmin Santos",
-          "url": "https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz"
-        }
-      ],
-      "duration_ms": 181846,
-      "name": "Saudade N\u00edvel Hard",
-      "url": "https://open.spotify.com/track/2dmGj5Nf01FcR6N4HPzAbL"
-    },
-    {
-      "added_at": "2025-11-07 18:47:10",
-      "album": {
         "name": "Reflexo (Ao Vivo | Deluxe)",
         "url": "https://open.spotify.com/album/12l3RVZkb3tZVCAdwF2yl7"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 202474,
       "name": "Nem Tchum - Ao Vivo",
       "url": "https://open.spotify.com/track/4oRI9c4EmcKo9kbgVM8zWP"
+    },
+    {
+      "added_at": "2025-11-07 18:47:10",
+      "album": {
+        "name": "Saudade N\u00edvel Hard",
+        "url": "https://open.spotify.com/album/3IcSLQztms4Fu55HXI7Tye"
+      },
+      "artists": [
+        {
+          "name": "Yasmin Santos",
+          "url": "https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz"
+        }
+      ],
+      "duration_ms": 181846,
+      "name": "Saudade N\u00edvel Hard",
+      "url": "https://open.spotify.com/track/2dmGj5Nf01FcR6N4HPzAbL"
     },
     {
       "added_at": "2025-11-07 18:47:10",
@@ -1175,22 +1175,18 @@
     {
       "added_at": "2025-11-07 18:47:10",
       "album": {
-        "name": "Cl\u00e1ssico (Ao Vivo / Edi\u00e7\u00e3o Especial)",
-        "url": "https://open.spotify.com/album/7lHfl8zlZjgdy1aR4Ra66A"
+        "name": "Juras de Amor",
+        "url": "https://open.spotify.com/album/5B1HU5inSYxdZiYr8ow3kI"
       },
       "artists": [
         {
           "name": "Bruno & Marrone",
           "url": "https://open.spotify.com/artist/5JXhkyafynxCvxtov7C1PV"
-        },
-        {
-          "name": "Chit\u00e3ozinho & Xoror\u00f3",
-          "url": "https://open.spotify.com/artist/7gfkYbxpguEc9bm6m8TpAr"
         }
       ],
-      "duration_ms": 193632,
-      "name": "Voc\u00ea Me Trocou - Ao Vivo",
-      "url": "https://open.spotify.com/track/3RYV8juwSUclgwNiwmESlb"
+      "duration_ms": 189266,
+      "name": "Juras de Amor",
+      "url": "https://open.spotify.com/track/3WTWx7yJAqohrSs7PLHGhq"
     },
     {
       "added_at": "2025-11-07 18:47:10",
@@ -1259,18 +1255,22 @@
     {
       "added_at": "2025-11-07 18:47:10",
       "album": {
-        "name": "Juras de Amor",
-        "url": "https://open.spotify.com/album/5B1HU5inSYxdZiYr8ow3kI"
+        "name": "Cl\u00e1ssico (Ao Vivo / Edi\u00e7\u00e3o Especial)",
+        "url": "https://open.spotify.com/album/7lHfl8zlZjgdy1aR4Ra66A"
       },
       "artists": [
         {
           "name": "Bruno & Marrone",
           "url": "https://open.spotify.com/artist/5JXhkyafynxCvxtov7C1PV"
+        },
+        {
+          "name": "Chit\u00e3ozinho & Xoror\u00f3",
+          "url": "https://open.spotify.com/artist/7gfkYbxpguEc9bm6m8TpAr"
         }
       ],
-      "duration_ms": 189266,
-      "name": "Juras de Amor",
-      "url": "https://open.spotify.com/track/3WTWx7yJAqohrSs7PLHGhq"
+      "duration_ms": 193632,
+      "name": "Voc\u00ea Me Trocou - Ao Vivo",
+      "url": "https://open.spotify.com/track/3RYV8juwSUclgwNiwmESlb"
     }
   ],
   "unique_name": "Faxina com Sofr\u00eancia",

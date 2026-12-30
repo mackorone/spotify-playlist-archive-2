@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAASymfNkPeyi5izJkZ1Gsle",
+  "snapshot_id": "azGmgAAAAAC3HZxkgTFuucnyVn6RatiN",
   "tracks": [
     {
       "added_at": null,
@@ -427,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
-        "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 245426,
-      "name": "Way of the Warrior Kid",
-      "url": "https://open.spotify.com/track/7gIQ5E57FipA4nN1SEtLtf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Aeronauts (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/56C4vWYQdngTpCxTEdRcFE"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 289320,
       "name": "We Took To The Skies",
       "url": "https://open.spotify.com/track/5oasJluWbEOguKKAQPzLLb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
+        "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 245426,
+      "name": "Way of the Warrior Kid",
+      "url": "https://open.spotify.com/track/7gIQ5E57FipA4nN1SEtLtf"
     },
     {
       "added_at": null,
@@ -491,22 +491,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
-        "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 194906,
-      "name": "What If You Don't Come Back",
-      "url": "https://open.spotify.com/track/7G14qBvlAW5k0v6NYNMXix"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Coyote vs. Acme (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1ODrkAE2RXDtAAfvOqkXz7"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 57640,
       "name": "1812 Overture",
       "url": "https://open.spotify.com/track/5sIKllNm51dkJf2Grl17D1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
+        "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 286440,
+      "name": "Suffering",
+      "url": "https://open.spotify.com/track/6wZfT9b0U8CWurDENxPJLi"
     },
     {
       "added_at": null,
@@ -555,6 +555,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Coastal Seas (Episode 4 / Soundtrack From The Netflix Original Series \"Our Planet\")",
+        "url": "https://open.spotify.com/album/4pYjqXbSvwfKQ8l04afE5h"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 55920,
+      "name": "The Seasonal Seas",
+      "url": "https://open.spotify.com/track/2unzEGoGb2MvAwm3CMP2hD"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
         "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
       },
@@ -564,9 +580,9 @@
           "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
         }
       ],
-      "duration_ms": 286440,
-      "name": "Suffering",
-      "url": "https://open.spotify.com/track/6wZfT9b0U8CWurDENxPJLi"
+      "duration_ms": 194906,
+      "name": "What If You Don't Come Back",
+      "url": "https://open.spotify.com/track/7G14qBvlAW5k0v6NYNMXix"
     },
     {
       "added_at": null,
@@ -587,8 +603,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Coastal Seas (Episode 4 / Soundtrack From The Netflix Original Series \"Our Planet\")",
-        "url": "https://open.spotify.com/album/4pYjqXbSvwfKQ8l04afE5h"
+        "name": "Joy (Soundtrack from the Netflix Film)",
+        "url": "https://open.spotify.com/album/69VfPJGBQzBbwE53Fov1dW"
       },
       "artists": [
         {
@@ -596,9 +612,9 @@
           "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
         }
       ],
-      "duration_ms": 55920,
-      "name": "The Seasonal Seas",
-      "url": "https://open.spotify.com/track/2unzEGoGb2MvAwm3CMP2hD"
+      "duration_ms": 206120,
+      "name": "Baby Girl Brown",
+      "url": "https://open.spotify.com/track/0CDImTcLCRycAwl6Iu2K4G"
     },
     {
       "added_at": null,
@@ -628,25 +644,9 @@
           "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
         }
       ],
-      "duration_ms": 250066,
-      "name": "You Will Never Be Him",
-      "url": "https://open.spotify.com/track/2kwdbJ3pXIvFgvpadRNeRS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Joy (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/69VfPJGBQzBbwE53Fov1dW"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 206120,
-      "name": "Baby Girl Brown",
-      "url": "https://open.spotify.com/track/0CDImTcLCRycAwl6Iu2K4G"
+      "duration_ms": 175626,
+      "name": "Like All These Heroes",
+      "url": "https://open.spotify.com/track/5FtqUJ3L2wxmEEAltydVNj"
     },
     {
       "added_at": null,
@@ -683,6 +683,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Dolphin Reef (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/15xV7Ooj6ZlS9j50gxp4QN"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 170253,
+      "name": "Echo Fires Up Another",
+      "url": "https://open.spotify.com/track/3HEWJvTzezpFpIAzqOqmuE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Way of the Warrior Kid (Soundtrack from the Apple Original Film)",
         "url": "https://open.spotify.com/album/0zYF1wP5ntVpWzNnNmoDbf"
       },
@@ -692,9 +708,9 @@
           "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
         }
       ],
-      "duration_ms": 175626,
-      "name": "Like All These Heroes",
-      "url": "https://open.spotify.com/track/5FtqUJ3L2wxmEEAltydVNj"
+      "duration_ms": 250066,
+      "name": "You Will Never Be Him",
+      "url": "https://open.spotify.com/track/2kwdbJ3pXIvFgvpadRNeRS"
     },
     {
       "added_at": null,
@@ -711,38 +727,6 @@
       "duration_ms": 141386,
       "name": "Dear Mr. Killian",
       "url": "https://open.spotify.com/track/6ErrkNnKxvfvsBwfJxoTkV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Ocean with David Attenborough (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/6r5k4eaS3nnzASBRwMYp3l"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 231440,
-      "name": "Everything is Bathed in Sunlight",
-      "url": "https://open.spotify.com/track/4akPA45cxrfqKBIn7yJIrM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dolphin Reef (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/15xV7Ooj6ZlS9j50gxp4QN"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 170253,
-      "name": "Echo Fires Up Another",
-      "url": "https://open.spotify.com/track/3HEWJvTzezpFpIAzqOqmuE"
     },
     {
       "added_at": null,
@@ -771,22 +755,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "David Attenborough: A Life On Our Planet (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5IbnuKQzkuw6sxS8CeMzl8"
-      },
-      "artists": [
-        {
-          "name": "Steven Price",
-          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
-        }
-      ],
-      "duration_ms": 274280,
-      "name": "Saving Ourselves",
-      "url": "https://open.spotify.com/track/5fkg035stnA53fO6UP4TX7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ocean with David Attenborough (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6r5k4eaS3nnzASBRwMYp3l"
       },
@@ -803,6 +771,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Hunt",
+        "url": "https://open.spotify.com/album/1A2QmGHAIYZZhnjyIBHUTk"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 191480,
+      "name": "Fueled Up and Headed South",
+      "url": "https://open.spotify.com/track/1oBK5XvntJSWaz4jHYDPXB"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Dolphin Reef (Original Soundtrack)",
         "url": "https://open.spotify.com/album/15xV7Ooj6ZlS9j50gxp4QN"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 212453,
       "name": "Flook",
       "url": "https://open.spotify.com/track/71I9kSO11dSWteAgNKuqTB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ophelia (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3GaSOBK5YSTetHhRUkKuZS"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 164053,
+      "name": "I Should Tell You My Story Myself",
+      "url": "https://open.spotify.com/track/5ei9JGRHRb4Yu9WNUnWslc"
     }
   ],
   "unique_name": "This Is Steven Price",

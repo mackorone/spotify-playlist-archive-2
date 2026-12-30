@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,650 songs - 13 day 4 hr 4 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,653 songs - 13 day 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5658,5 +5658,8 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5648 | [Splash\-And\-Go](https://open.spotify.com/track/71nNzoqyPKuyrICMTbaXnH) | [George Bacan](https://open.spotify.com/artist/1hsiZ1ezoIGPu8BdXX0MX0) | [Splash\-And\-Go](https://open.spotify.com/album/5qAN1MuaNNNGz7xJO6Cj65) | 3:31 |
 | 5649 | [Don\`t Leave](https://open.spotify.com/track/27tjYtnlcNJx1mEUBNIW89) | [Frode Møller](https://open.spotify.com/artist/5r3LiRT8ytsGdckgx8hJwo) | [Don\`t Leave](https://open.spotify.com/album/5gOMmKWx1ximfBeKyr6Q9j) | 3:43 |
 | 5650 | [Sconosciuto](https://open.spotify.com/track/1I3qV4k5cSGiRGTrR3O4t9) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sconosciuto](https://open.spotify.com/album/6EDEJE0Eu5VKG71RI14REb) | 4:24 |
+| 5651 | [31 October](https://open.spotify.com/track/4J49tVLVSaNtYcYgG004GD) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [31 October](https://open.spotify.com/album/7xRGSoJFiqLhrILVcLjovk) | 2:38 |
+| 5652 | [Christmas Cheer](https://open.spotify.com/track/7ui8Cy78WklFW6eXep9o0X) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [Have Yourself a Youthlane Christmas](https://open.spotify.com/album/0tTxAEjj5dGN1T34ueJ07x) | 3:23 |
+| 5653 | [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 |
 
-Snapshot ID: `AAALfI+Cv2jYoT/WYsKoPXWqQS3IG22B`
+Snapshot ID: `AAALfyU4XffSb5/sNMyIMudoNIAFYcgj`

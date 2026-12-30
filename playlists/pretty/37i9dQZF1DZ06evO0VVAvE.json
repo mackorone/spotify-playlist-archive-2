@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 14117,
+  "num_followers": 14134,
   "original_name": "This Is T.I BLAZE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azBVAAAAAAAvlZxHelTVLueIpRQJYxmM",
+  "snapshot_id": "azGmgAAAAABzMkdeGx50FMwSVQx3yIJm",
   "tracks": [
     {
       "added_at": null,
@@ -63,6 +63,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Try",
+        "url": "https://open.spotify.com/album/6CPueje2KqooPG806INnOW"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 133773,
+      "name": "Try",
+      "url": "https://open.spotify.com/track/2P8GdpevIzNxDQWRtGgmYq"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Chokehold",
         "url": "https://open.spotify.com/album/6FkqVMy5DhIhsgE3z7Kz76"
       },
@@ -79,22 +95,6 @@
       "duration_ms": 154800,
       "name": "Chokehold",
       "url": "https://open.spotify.com/track/1TjEMCS5Swwh5uPBsLszKh"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Try",
-        "url": "https://open.spotify.com/album/6CPueje2KqooPG806INnOW"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 133773,
-      "name": "Try",
-      "url": "https://open.spotify.com/track/2P8GdpevIzNxDQWRtGgmYq"
     },
     {
       "added_at": null,

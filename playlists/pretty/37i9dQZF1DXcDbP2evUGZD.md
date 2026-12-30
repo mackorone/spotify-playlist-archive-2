@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcDbP2evUGZD.md) - [plain]
 
 > The K\-artists that you need to pay attention to right now will all be at <a href="http://mucon.kr/index.html">MU:CON 2026</a>! Meet them first at the MU:CON 2026 official playlist\. \(뮤콘 2026 쇼케이스에 선정된 아티스트들을 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,921 likes - 122 songs - 7 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,924 likes - 122 songs - 7 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcDbP2evUGZD.md) - [plain]
 | 22 | [RESCUE!](https://open.spotify.com/track/0sCYq6lnrxC5YctbJNzdIc) | [KACHISAN](https://open.spotify.com/artist/20pVcZq4VeWqe3CxlWx2nH) | [RESCUE!](https://open.spotify.com/album/6bKiwcDvt1pONLVs01S3tB) | 3:17 |
 | 23 | [Incomplete & Repetition](https://open.spotify.com/track/5YWwQVqWHo7ZoWNIJxnAcp) | [KACHISAN](https://open.spotify.com/artist/20pVcZq4VeWqe3CxlWx2nH) | [Incomplete & Repetition](https://open.spotify.com/album/2rVhcgcZ7FNvISlFJIBAhY) | 3:26 |
 | 24 | [Theme of Love](https://open.spotify.com/track/3h7NtCvvQxGLCryyb9OKac) | [KACHISAN](https://open.spotify.com/artist/20pVcZq4VeWqe3CxlWx2nH) | [Hello, We Are Kachisan.](https://open.spotify.com/album/0uE4IPi2kq2rV73ycT1w6j) | 3:04 |
-| 25 | [Baby, Why Do You Leave Me](https://open.spotify.com/track/0WHqFGmmjbjbsw3t9GqgbE) | [Catch The Young](https://open.spotify.com/artist/422jw2by1jl14vn1FP9EGA) | [Baby, Why Do You Leave Me 〈Sanullim's 50th Anniversary Collaboration Album〉](https://open.spotify.com/album/7mjMnHNk5lygcPb66LISKx) | 3:30 |
+| 25 | [Baby, Why Do You Leave Me](https://open.spotify.com/track/0WHqFGmmjbjbsw3t9GqgbE) | [Catch The Young](https://open.spotify.com/artist/422jw2by1jl14vn1FP9EGA) | [Baby, Why Do You Leave Me <Sanullim's 50th Anniversary Collaboration Album>](https://open.spotify.com/album/7mjMnHNk5lygcPb66LISKx) | 3:30 |
 | 26 | [Amplify](https://open.spotify.com/track/7MP2dTht5uOH7dI5i6sGD1) | [Catch The Young](https://open.spotify.com/artist/422jw2by1jl14vn1FP9EGA) | [EVOLVE](https://open.spotify.com/album/4ZjodfH6eg58ffS0qC5hPW) | 3:28 |
 | 27 | [The Young Wave \(2026 Remix\)](https://open.spotify.com/track/64PTM0ngAVNZEelEpuWmKD) | [Catch The Young](https://open.spotify.com/artist/422jw2by1jl14vn1FP9EGA) | [EVOLVE](https://open.spotify.com/album/4ZjodfH6eg58ffS0qC5hPW) | 6:17 |
 | 28 | [Airplane](https://open.spotify.com/track/4jwZ0KnytfIldoCexE9JJw) | [Yebit](https://open.spotify.com/artist/7zdCvtTQdMCj37CuQxkyQf) | [Airplane](https://open.spotify.com/album/45i033P8LhThMXEstT81On) | 2:29 |
@@ -131,4 +131,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcDbP2evUGZD.md) - [plain]
 | 121 | [YOUR SCENT](https://open.spotify.com/track/4SXl8SyaRL9n5TwRCw4lBs) | [SAY MY NAME](https://open.spotify.com/artist/1YPfjEiECyLURKu09GfilS) | [YOUR SCENT \(20th Anniversary of the Korean Wave Pt.8\)](https://open.spotify.com/album/5Bsu9N0gTqI9YrtH1NXwaI) | 3:16 |
 | 122 | [UFO \(ATTENT!ON\)](https://open.spotify.com/track/0u5b93C2mDGVfCsMGCdH6T) | [SAY MY NAME](https://open.spotify.com/artist/1YPfjEiECyLURKu09GfilS) | [&Our Vibe](https://open.spotify.com/album/52f4wYBg1SDSaMMwZ5u3OF) | 2:39 |
 
-Snapshot ID: `AAAAAIoPmUcsvBxrrT/IXla12lxln0Nq`
+Snapshot ID: `AAAAACDxDqiNmVxUpDtzFh6nXclccFus`

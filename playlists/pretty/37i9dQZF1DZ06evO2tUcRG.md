@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,010 likes - 50 songs - 5 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,008 likes - 50 songs - 5 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,11 +28,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 18 | [Vida Aos Sepulcros \- Ao Vivo](https://open.spotify.com/track/0eRAbS3Nq0WaAgCmosfZbX) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Deluxe\) \[Ao Vivo\]](https://open.spotify.com/album/73iHnZY4sO09O4hbQ3F1DY) | 5:51 |
 | 19 | [Poderoso Deus \(Medley\) \- Ao Vivo](https://open.spotify.com/track/58tAn6p0ZOURDiovazkObc) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Igreja \(Ao Vivo\)](https://open.spotify.com/album/3LCZFpQBcwQcfPkfU6Zhv6) | 7:35 |
 | 20 | [Tu és Poderoso \- Ao vivo](https://open.spotify.com/track/6SNxSVENSEkLHTDcKJ2Jpk) | [Lukas Agustinho](https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [YAHWEH](https://open.spotify.com/album/3PkDUefjL36K6qtlMvtm0h) | 10:29 |
-| 21 | [Não Vou Calar Meus Lábios](https://open.spotify.com/track/1Oh8XhAKOoqdJRdac0oSVE) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 3:15 |
+| 21 | [A Bênção](https://open.spotify.com/track/3PoGIF3VwQKqyPOINuOjWR) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:15 |
 | 22 | [Ele Vem \- Ao Vivo](https://open.spotify.com/track/5nfi54wlLTj2ZtiKV3VOSk) | [Gabriel Guedes de Almeida](https://open.spotify.com/artist/5ETTRSAa5g5uIMNOgqnJPB), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Eterno Presente \(Ao Vivo\)](https://open.spotify.com/album/5lkd5cPsavejvHS1MsvMxK) | 8:38 |
 | 23 | [Espírito, Enche A Minha Vida / Ao Único](https://open.spotify.com/track/5ZELuITp1M38IIrpeRUTR7) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Ecoar](https://open.spotify.com/album/3mayY7D6HRvqNEQr7YQHeK) | 4:36 |
 | 24 | [Tua Glória Me Abraça \- Ao Vivo](https://open.spotify.com/track/3GisPyEirIgTI6mEeJ7SHL) | [Bruna Karla](https://open.spotify.com/artist/0YdeGzSneJdP1NEKY3EFlR), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Tua Glória Me Abraça \(Ao Vivo\)](https://open.spotify.com/album/1GXc9lZVWfB4msh6AnaRSa) | 5:27 |
-| 25 | [A Bênção](https://open.spotify.com/track/3PoGIF3VwQKqyPOINuOjWR) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:15 |
+| 25 | [Não Vou Calar Meus Lábios](https://open.spotify.com/track/1Oh8XhAKOoqdJRdac0oSVE) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 3:15 |
 | 26 | [Palavras](https://open.spotify.com/track/79go0SZiPfEcMUIx1qJDK7) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Ecoar 3](https://open.spotify.com/album/4qINaNhLhhkXFrMrk0qFDH) | 5:17 |
 | 27 | [Sião / Derrama \- Ao Vivo](https://open.spotify.com/track/2dWV0f7708Jy9f61VxjH6j) | [Lukas Agustinho](https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [YAHWEH](https://open.spotify.com/album/3PkDUefjL36K6qtlMvtm0h) | 8:28 |
 | 28 | [Me Leva \- Ao Vivo](https://open.spotify.com/track/5A3YNSpdZdPjPjVYFZjOyl) | [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Fernandinho Em Casa \(ao Vivo\)](https://open.spotify.com/album/06UxOw6wy2Mq3EgdpZZ6r8) | 6:07 |
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 37 | [Vim Para Adorar\-Te](https://open.spotify.com/track/1EvX9oPraWjSgEKyvRc6G3) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 5:02 |
 | 38 | [O Mover do Espírito \(Quero Que Valorize\)](https://open.spotify.com/track/5A4UCKQyAVpf2GwvntqV7d) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Ecoar](https://open.spotify.com/album/3mayY7D6HRvqNEQr7YQHeK) | 3:50 |
 | 39 | [Meu Jesus \- Ao Vivo](https://open.spotify.com/track/2yD7EU4QTTEoRHnwvqu1vV) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Ao Vivo\)](https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh) | 8:40 |
-| 40 | [Abraça\-me \- Live 2020](https://open.spotify.com/track/6G1M98XM2ZSmgz9xqMfYTC) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Juntos Em Adoração \(Live 2020\)](https://open.spotify.com/album/6vYQjK501SKN1eBix64ZmR) | 3:42 |
-| 41 | [Tuas Águas](https://open.spotify.com/track/4viVbBp6H0iP8VeCp3EQge) | [Julia Vitória](https://open.spotify.com/artist/6tLHGlt7L7raSf6vr96hWi), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Tuas Águas](https://open.spotify.com/album/0Zbya7Y1hAjWuvkIe7Id8M) | 5:10 |
+| 40 | [Tuas Águas](https://open.spotify.com/track/4viVbBp6H0iP8VeCp3EQge) | [Julia Vitória](https://open.spotify.com/artist/6tLHGlt7L7raSf6vr96hWi), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Tuas Águas](https://open.spotify.com/album/0Zbya7Y1hAjWuvkIe7Id8M) | 5:10 |
+| 41 | [Abraça\-me \- Live 2020](https://open.spotify.com/track/6G1M98XM2ZSmgz9xqMfYTC) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Juntos Em Adoração \(Live 2020\)](https://open.spotify.com/album/6vYQjK501SKN1eBix64ZmR) | 3:42 |
 | 42 | [Águas Purificadoras](https://open.spotify.com/track/0Hbnt7UblfgFld6mBVjJaQ) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Águas Purificadoras](https://open.spotify.com/album/3EhzBCJlf11KRBzf8e3Epb) | 5:42 |
 | 43 | [Pra Onde Iremos? \(feat\. Felippe Valadão\) \- Ao Vivo](https://open.spotify.com/track/3eL1SOAEopSLzdzzlHaJ18) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto), [Felippe Valadão](https://open.spotify.com/artist/0KegzT9izcAVRGF2k3mJ05) | [Até Transbordar \(Ao Vivo\)](https://open.spotify.com/album/3HjpM1erx8nlbEgmNKpIj0) | 4:31 |
 | 44 | [Essência da Adoração](https://open.spotify.com/track/4KoQN1sEF0q7AyomRFVjLP) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto), [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73) | [Essência da Adoração](https://open.spotify.com/album/1xI0My3Cq8ZQOjHY3YXwmD) | 7:53 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 49 | [Teu Santo Nome](https://open.spotify.com/track/3d4fqNr8Skfs5PmxAZSeP0) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pra Onde Iremos?](https://open.spotify.com/album/1ifW4VsChr6AgOvpmd8ZFo) | 3:42 |
 | 50 | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/track/6PGTtlFYNqK8nyYpuMj4wi) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/album/17bkTKEjHWr60N9bMUrGo6) | 5:09 |
 
-Snapshot ID: `azBVAAAAAADdoMMWcXhA2QjEoVwC9zqu`
+Snapshot ID: `azGmgAAAAADfguWEdk1kOWWDEPiaPmaQ`

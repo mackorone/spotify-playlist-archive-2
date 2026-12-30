@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Daymian van Os
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,544 likes - 100 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,518 likes - 100 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 99 | [In Het Zicht Van De Haven](https://open.spotify.com/track/6b8pxVFeLkZZ6O5NWyBxg8) | [Tim Schot](https://open.spotify.com/artist/06Beoc0cG7nQ4w6qhh8tAd) | [In Het Zicht Van De Haven](https://open.spotify.com/album/686o9t6DBcbx2UeNMT7qfX) | 2:57 |
 | 100 | [Doe Niet Zo Stom 2.0](https://open.spotify.com/track/0sgAW7do5nbPmssmIkxhPi) | [Robert Leroy](https://open.spotify.com/artist/0WZ8giQmGRC1E1qFVz4c2a) | [Doe Niet Zo Stom 2.0](https://open.spotify.com/album/49qzrjQBnMnzoX1BJi4RJo) | 2:52 |
 
-Snapshot ID: `AAAAAC3nl0NfVb761qy48Qw0Eq/NJW8f`
+Snapshot ID: `AAAAANy+lSI3jiupGIHbYDjC8J0to7eW`

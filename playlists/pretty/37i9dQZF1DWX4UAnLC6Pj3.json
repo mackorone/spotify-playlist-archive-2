@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Luis Alfonso Partida El Yaki \ud83d\udcf8",
-  "num_followers": 1296937,
+  "num_followers": 1296960,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACPeZThMXbi4rRllw11E9399il4n",
+  "snapshot_id": "AAAAAFUCOLyUnGUg8oR0AOj4xnVUFf8U",
   "tracks": [
     {
       "added_at": "2026-12-12 00:09:08",
@@ -439,6 +439,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "El Terco",
+        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
+      },
+      "artists": [
+        {
+          "name": "Pancho Barraza",
+          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+        }
+      ],
+      "duration_ms": 222000,
+      "name": "El Terco",
+      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Correteando El Sue\u00f1o",
         "url": "https://open.spotify.com/album/5GxNxe1N2Adw3t40WKb9sv"
       },
@@ -455,22 +471,6 @@
       "duration_ms": 170856,
       "name": "Correteando El Sue\u00f1o",
       "url": "https://open.spotify.com/track/3p35HhV0nqCaIsZKRC7uqB"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "El Terco",
-        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
-      },
-      "artists": [
-        {
-          "name": "Pancho Barraza",
-          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
-        }
-      ],
-      "duration_ms": 222000,
-      "name": "El Terco",
-      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -551,18 +551,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Las Cosas No Salieron",
-        "url": "https://open.spotify.com/album/6pW0b08BP8SbQZ3tHfFsxe"
+        "name": "Si Las Miradas Mataran (Deluxe)",
+        "url": "https://open.spotify.com/album/3KlMY32mPgUm0kIysPVjML"
       },
       "artists": [
         {
-          "name": "Joss Favela",
-          "url": "https://open.spotify.com/artist/0EocQPg9ycs21gcvaVm9hh"
+          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
+          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
         }
       ],
-      "duration_ms": 203000,
-      "name": "Las Cosas No Salieron",
-      "url": "https://open.spotify.com/track/3WJoTPJX40PbYefLaPNUeJ"
+      "duration_ms": 171692,
+      "name": "Fracaso Seguro",
+      "url": "https://open.spotify.com/track/5lGnwOdbX3OSJTcy2Fw7DA"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -583,18 +583,34 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Si Las Miradas Mataran (Deluxe)",
-        "url": "https://open.spotify.com/album/3KlMY32mPgUm0kIysPVjML"
+        "name": "Las Cosas No Salieron",
+        "url": "https://open.spotify.com/album/6pW0b08BP8SbQZ3tHfFsxe"
       },
       "artists": [
         {
-          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
-          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
+          "name": "Joss Favela",
+          "url": "https://open.spotify.com/artist/0EocQPg9ycs21gcvaVm9hh"
         }
       ],
-      "duration_ms": 171692,
-      "name": "Fracaso Seguro",
-      "url": "https://open.spotify.com/track/5lGnwOdbX3OSJTcy2Fw7DA"
+      "duration_ms": 203000,
+      "name": "Las Cosas No Salieron",
+      "url": "https://open.spotify.com/track/3WJoTPJX40PbYefLaPNUeJ"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "TODO EL A\u00d1O",
+        "url": "https://open.spotify.com/album/5x8dVcbbLS13wPODZph64e"
+      },
+      "artists": [
+        {
+          "name": "Marca MP",
+          "url": "https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa"
+        }
+      ],
+      "duration_ms": 172166,
+      "name": "TODO EL A\u00d1O",
+      "url": "https://open.spotify.com/track/1GytzpMnPGFXdZgUL1XAEq"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -615,18 +631,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "TODO EL A\u00d1O",
-        "url": "https://open.spotify.com/album/5x8dVcbbLS13wPODZph64e"
+        "name": "Si Las Miradas Mataran",
+        "url": "https://open.spotify.com/album/2YSx52WRNoGQRyfbdG69IQ"
       },
       "artists": [
         {
-          "name": "Marca MP",
-          "url": "https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa"
+          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
+          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
         }
       ],
-      "duration_ms": 172166,
-      "name": "TODO EL A\u00d1O",
-      "url": "https://open.spotify.com/track/1GytzpMnPGFXdZgUL1XAEq"
+      "duration_ms": 169500,
+      "name": "Si Las Miradas Mataran",
+      "url": "https://open.spotify.com/track/45VBtZ50ERPzMohDRPjoDm"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -671,22 +687,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Cara Conocida",
-        "url": "https://open.spotify.com/album/3RqDNtTd6JvgB0YUMBJdch"
-      },
-      "artists": [
-        {
-          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
-          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
-        }
-      ],
-      "duration_ms": 211750,
-      "name": "Cara Conocida",
-      "url": "https://open.spotify.com/track/7Dce0wpEyKhdCoyRs1tcTp"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "El Gavil\u00e1n",
         "url": "https://open.spotify.com/album/3hcLWdaBXLjWKxxbljoQ8N"
       },
@@ -699,22 +699,6 @@
       "duration_ms": 244366,
       "name": "El Gavil\u00e1n",
       "url": "https://open.spotify.com/track/6xNHgNeQR0N3nGsIBGW94z"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Lo De Andar Dolido",
-        "url": "https://open.spotify.com/album/7BYECJUDt6V3NR2iGcR4K0"
-      },
-      "artists": [
-        {
-          "name": "Los 2 de la S",
-          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
-        }
-      ],
-      "duration_ms": 147469,
-      "name": "Lo De Andar Dolido",
-      "url": "https://open.spotify.com/track/2KBWqOZ6J5tzvCgmhRcuxB"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -739,6 +723,38 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Cara Conocida",
+        "url": "https://open.spotify.com/album/3RqDNtTd6JvgB0YUMBJdch"
+      },
+      "artists": [
+        {
+          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
+          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
+        }
+      ],
+      "duration_ms": 211750,
+      "name": "Cara Conocida",
+      "url": "https://open.spotify.com/track/7Dce0wpEyKhdCoyRs1tcTp"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Lo De Andar Dolido",
+        "url": "https://open.spotify.com/album/7BYECJUDt6V3NR2iGcR4K0"
+      },
+      "artists": [
+        {
+          "name": "Los 2 de la S",
+          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
+        }
+      ],
+      "duration_ms": 147469,
+      "name": "Lo De Andar Dolido",
+      "url": "https://open.spotify.com/track/2KBWqOZ6J5tzvCgmhRcuxB"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "D\u00e9jese Querer",
         "url": "https://open.spotify.com/album/1LBfSR6f9VY1Q6pPaALXW3"
       },
@@ -755,22 +771,6 @@
       "duration_ms": 132722,
       "name": "D\u00e9jese Querer",
       "url": "https://open.spotify.com/track/21MStpNy1zVsIhpizMuoPW"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Si Las Miradas Mataran",
-        "url": "https://open.spotify.com/album/2YSx52WRNoGQRyfbdG69IQ"
-      },
-      "artists": [
-        {
-          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
-          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
-        }
-      ],
-      "duration_ms": 169500,
-      "name": "Si Las Miradas Mataran",
-      "url": "https://open.spotify.com/track/45VBtZ50ERPzMohDRPjoDm"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -795,6 +795,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Por Salud Mental (Deluxe)",
+        "url": "https://open.spotify.com/album/2fwxl4SdfkEKQ2vqog4CLM"
+      },
+      "artists": [
+        {
+          "name": "Banda Los Sebastianes De Sa\u00fal Plata",
+          "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
+        }
+      ],
+      "duration_ms": 156973,
+      "name": "Por Qu\u00e9 Me Cre\u00edste",
+      "url": "https://open.spotify.com/track/0NDGniyOhZzTzGTvLFf6WU"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Galer\u00eda",
         "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
       },
@@ -811,18 +827,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Por Salud Mental (Deluxe)",
-        "url": "https://open.spotify.com/album/2fwxl4SdfkEKQ2vqog4CLM"
+        "name": "Ella Jura",
+        "url": "https://open.spotify.com/album/655gOHBv3Ublhcrw6WS9gd"
       },
       "artists": [
         {
-          "name": "Banda Los Sebastianes De Sa\u00fal Plata",
-          "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
+          "name": "Los 2 de la S",
+          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
         }
       ],
-      "duration_ms": 156973,
-      "name": "Por Qu\u00e9 Me Cre\u00edste",
-      "url": "https://open.spotify.com/track/0NDGniyOhZzTzGTvLFf6WU"
+      "duration_ms": 177062,
+      "name": "Ella Jura",
+      "url": "https://open.spotify.com/track/0upr9VmKhkxzdKZhYzQBzS"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -843,22 +859,6 @@
       "duration_ms": 206458,
       "name": "Mi Problema",
       "url": "https://open.spotify.com/track/3DUuIRuOMKV4nbPMqQhcvq"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Ella Jura",
-        "url": "https://open.spotify.com/album/655gOHBv3Ublhcrw6WS9gd"
-      },
-      "artists": [
-        {
-          "name": "Los 2 de la S",
-          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
-        }
-      ],
-      "duration_ms": 177062,
-      "name": "Ella Jura",
-      "url": "https://open.spotify.com/track/0upr9VmKhkxzdKZhYzQBzS"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Homenaje Con Los Que Siempre Quise",
-        "url": "https://open.spotify.com/album/53MSzsOd4gMw9VEeLiejOs"
-      },
-      "artists": [
-        {
-          "name": "La Adictiva",
-          "url": "https://open.spotify.com/artist/49EE6lVLgU8sp7dFgPshgM"
-        }
-      ],
-      "duration_ms": 189866,
-      "name": "Te Metiste",
-      "url": "https://open.spotify.com/track/4bL1VTULBkhfYNjHWYEdM2"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "La Calabaza (En Vivo)",
         "url": "https://open.spotify.com/album/0Ud5RnzqNno2zOiPzGDnDy"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 198773,
       "name": "La Calabaza - En Vivo",
       "url": "https://open.spotify.com/track/2awTRSkyXczxpvXLHCIh4Y"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Homenaje Con Los Que Siempre Quise",
+        "url": "https://open.spotify.com/album/53MSzsOd4gMw9VEeLiejOs"
+      },
+      "artists": [
+        {
+          "name": "La Adictiva",
+          "url": "https://open.spotify.com/artist/49EE6lVLgU8sp7dFgPshgM"
+        }
+      ],
+      "duration_ms": 189866,
+      "name": "Te Metiste",
+      "url": "https://open.spotify.com/track/4bL1VTULBkhfYNjHWYEdM2"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -999,6 +999,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Legado Coleccion 1 Regrabado",
+        "url": "https://open.spotify.com/album/5ZWNnTDOu8trRdfKYvEy4O"
+      },
+      "artists": [
+        {
+          "name": "Cuisillos De Arturo Macias",
+          "url": "https://open.spotify.com/artist/32lXHXuhXtdA2j3IDXNND4"
+        }
+      ],
+      "duration_ms": 230965,
+      "name": "Mil Heridas",
+      "url": "https://open.spotify.com/track/50e5wLsBnFoeBNUMbM03FW"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Mi Amor Y Mi Agon\u00eda",
         "url": "https://open.spotify.com/album/2JHN0HfZIzbrJfIWqp4TqJ"
       },
@@ -1015,22 +1031,6 @@
       "duration_ms": 173928,
       "name": "Mi Amor Y Mi Agon\u00eda",
       "url": "https://open.spotify.com/track/4cCHoIZovhZO9u6kzTPrE1"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Legado Coleccion 1 Regrabado",
-        "url": "https://open.spotify.com/album/5ZWNnTDOu8trRdfKYvEy4O"
-      },
-      "artists": [
-        {
-          "name": "Cuisillos De Arturo Macias",
-          "url": "https://open.spotify.com/artist/32lXHXuhXtdA2j3IDXNND4"
-        }
-      ],
-      "duration_ms": 230965,
-      "name": "Mil Heridas",
-      "url": "https://open.spotify.com/track/50e5wLsBnFoeBNUMbM03FW"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Puras Pa Pistear Con La Clave De Oro",
-        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
-      },
-      "artists": [
-        {
-          "name": "Banda Clave de Oro de Christian Rojas",
-          "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
-        }
-      ],
-      "duration_ms": 202666,
-      "name": "El Cholo",
-      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "M\u00e1s Perris",
         "url": "https://open.spotify.com/album/4Dxoh1BqN03wVod0jum9l9"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 185169,
       "name": "M\u00e1s Perris",
       "url": "https://open.spotify.com/track/5lqSgMAQiwK54xtinq7KaP"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Puras Pa Pistear Con La Clave De Oro",
+        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
+      },
+      "artists": [
+        {
+          "name": "Banda Clave de Oro de Christian Rojas",
+          "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
+        }
+      ],
+      "duration_ms": 202666,
+      "name": "El Cholo",
+      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1155,6 +1155,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Me Voy",
+        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
+      },
+      "artists": [
+        {
+          "name": "Max Peraza",
+          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
+        }
+      ],
+      "duration_ms": 215714,
+      "name": "Me Voy",
+      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "El Regreso",
         "url": "https://open.spotify.com/album/5qXGEEfjISmUrpo8LQu1Z1"
       },
@@ -1183,22 +1199,6 @@
       "duration_ms": 175925,
       "name": "Ahorita No",
       "url": "https://open.spotify.com/track/290x0tNmVqBlnlfrlky8fz"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Me Voy",
-        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
-      },
-      "artists": [
-        {
-          "name": "Max Peraza",
-          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
-        }
-      ],
-      "duration_ms": 215714,
-      "name": "Me Voy",
-      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1335,22 +1335,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Coraz\u00f3n De Piedra",
-        "url": "https://open.spotify.com/album/5ZjZuZ3vysQ0Poax9NZzeC"
-      },
-      "artists": [
-        {
-          "name": "Banda Tierra Sagrada",
-          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
-        }
-      ],
-      "duration_ms": 222910,
-      "name": "Coraz\u00f3n De Piedra",
-      "url": "https://open.spotify.com/track/1LQvFiQcst4HSUeeaqgVxW"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Solo Yo y Mi Almohada",
         "url": "https://open.spotify.com/album/3Ns9jk8os0Sf4XrwECQ42W"
       },
@@ -1363,6 +1347,22 @@
       "duration_ms": 215609,
       "name": "Solo Yo y Mi Almohada",
       "url": "https://open.spotify.com/track/5UZlsZOIJdYUOqP45hl36V"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Coraz\u00f3n De Piedra",
+        "url": "https://open.spotify.com/album/5ZjZuZ3vysQ0Poax9NZzeC"
+      },
+      "artists": [
+        {
+          "name": "Banda Tierra Sagrada",
+          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
+        }
+      ],
+      "duration_ms": 222910,
+      "name": "Coraz\u00f3n De Piedra",
+      "url": "https://open.spotify.com/track/1LQvFiQcst4HSUeeaqgVxW"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1587,18 +1587,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
+        "name": "No Me Vuelvo Enamorar",
+        "url": "https://open.spotify.com/album/7wv0ffO2H9J6ojJqmqOrhu"
       },
       "artists": [
         {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
+          "name": "Julio Chaidez",
+          "url": "https://open.spotify.com/artist/0iMKZWAsycF13Uu67duuj7"
         }
       ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
+      "duration_ms": 156590,
+      "name": "No Me Vuelvo Enamorar",
+      "url": "https://open.spotify.com/track/6j2II0KPzTzM9IRxMfb9e0"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1635,50 +1635,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "No Me Vuelvo Enamorar",
-        "url": "https://open.spotify.com/album/7wv0ffO2H9J6ojJqmqOrhu"
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
       },
       "artists": [
         {
-          "name": "Julio Chaidez",
-          "url": "https://open.spotify.com/artist/0iMKZWAsycF13Uu67duuj7"
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
         }
       ],
-      "duration_ms": 156590,
-      "name": "No Me Vuelvo Enamorar",
-      "url": "https://open.spotify.com/track/6j2II0KPzTzM9IRxMfb9e0"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Lo Que Merec\u00eda",
-        "url": "https://open.spotify.com/album/3JMxz2yev3pm2Sc1dCu5Ur"
-      },
-      "artists": [
-        {
-          "name": "Irene del Rosario",
-          "url": "https://open.spotify.com/artist/280pdvUx6toxxX9M8z2ZFN"
-        }
-      ],
-      "duration_ms": 155905,
-      "name": "Lo Que Merec\u00eda",
-      "url": "https://open.spotify.com/track/6XBxLzlqudsPmmeasqi8EM"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Tu Ex Amigo",
-        "url": "https://open.spotify.com/album/6wy7F4fRExObQQC3W26jEd"
-      },
-      "artists": [
-        {
-          "name": "Banda Clave Nueva",
-          "url": "https://open.spotify.com/artist/7DxmRNDWbpskTfkfmiRd7R"
-        }
-      ],
-      "duration_ms": 202416,
-      "name": "Amor (Bonus Track)",
-      "url": "https://open.spotify.com/track/3dJSJnZaznkOwQhyx9RSwZ"
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1703,18 +1671,34 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Lo Pasado Pisado",
-        "url": "https://open.spotify.com/album/2bWKVxM0V9o4XvTKCfK9ei"
+        "name": "Tu Ex Amigo",
+        "url": "https://open.spotify.com/album/6wy7F4fRExObQQC3W26jEd"
       },
       "artists": [
         {
-          "name": "To\u00f1o Lizarraga",
-          "url": "https://open.spotify.com/artist/58kEJAbZ1Knbo4UI2phUQv"
+          "name": "Banda Clave Nueva",
+          "url": "https://open.spotify.com/artist/7DxmRNDWbpskTfkfmiRd7R"
         }
       ],
-      "duration_ms": 185250,
-      "name": "Lo Pasado Pisado",
-      "url": "https://open.spotify.com/track/1AAVFhZxgvJBZVLCMntz77"
+      "duration_ms": 202416,
+      "name": "Amor (Bonus Track)",
+      "url": "https://open.spotify.com/track/3dJSJnZaznkOwQhyx9RSwZ"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Lo Que Merec\u00eda",
+        "url": "https://open.spotify.com/album/3JMxz2yev3pm2Sc1dCu5Ur"
+      },
+      "artists": [
+        {
+          "name": "Irene del Rosario",
+          "url": "https://open.spotify.com/artist/280pdvUx6toxxX9M8z2ZFN"
+        }
+      ],
+      "duration_ms": 155905,
+      "name": "Lo Que Merec\u00eda",
+      "url": "https://open.spotify.com/track/6XBxLzlqudsPmmeasqi8EM"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1731,6 +1715,22 @@
       "duration_ms": 188971,
       "name": "Finales Tristes",
       "url": "https://open.spotify.com/track/7M0lqNg2xxcq1FWCWwRqJQ"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Lo Pasado Pisado",
+        "url": "https://open.spotify.com/album/2bWKVxM0V9o4XvTKCfK9ei"
+      },
+      "artists": [
+        {
+          "name": "To\u00f1o Lizarraga",
+          "url": "https://open.spotify.com/artist/58kEJAbZ1Knbo4UI2phUQv"
+        }
+      ],
+      "duration_ms": 185250,
+      "name": "Lo Pasado Pisado",
+      "url": "https://open.spotify.com/track/1AAVFhZxgvJBZVLCMntz77"
     },
     {
       "added_at": "2026-12-12 00:09:08",

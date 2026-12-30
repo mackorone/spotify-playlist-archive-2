@@ -8,8 +8,8 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [Adrenaline](https://open.spotify.com/track/0noC0CcaavmjmrXRmcTtBD) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Adrenaline](https://open.spotify.com/album/5NBWiLXxF5XcBtg5js3yXI) | 2:45 | 2022-10-26 | 2026-12-29 |
-| [Adrenaline](https://open.spotify.com/track/46ADKOpQWRhoWc05ztHGl1) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [The Beautiful Liar](https://open.spotify.com/album/7mU1N3h6ZVyxpRMTJc7Lg8) | 2:45 | 2026-12-29 |  |
+| [Adrenaline](https://open.spotify.com/track/0noC0CcaavmjmrXRmcTtBD) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Adrenaline](https://open.spotify.com/album/5NBWiLXxF5XcBtg5js3yXI) | 2:45 | 2022-10-26 |  |
+| [Adrenaline](https://open.spotify.com/track/46ADKOpQWRhoWc05ztHGl1) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [The Beautiful Liar](https://open.spotify.com/album/7mU1N3h6ZVyxpRMTJc7Lg8) | 2:45 | 2026-12-29 | 2026-12-30 |
 | [Ahead Of Myself](https://open.spotify.com/track/5KrEN8aGZnvS2UU6molPFs) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Ahead Of Myself](https://open.spotify.com/album/2fegGpMdK0zuaBEHGFdYdf) | 3:43 | 2022-10-26 |  |
 | [Alcohol \(with BRELAND\)](https://open.spotify.com/track/1dAxKchdnh9UVPjzEew9ls) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB), [BRELAND](https://open.spotify.com/artist/0C86lmpnwiyLDUiyo4d0P1) | [Alcohol \(with BRELAND\)](https://open.spotify.com/album/4Bo2zeCdvF962Zm2PGm4ch) | 3:38 | 2023-11-10 |  |
 | [American Oxygen](https://open.spotify.com/track/6r64PMqq9VxnT0Xr3439uH) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [American Oxygen](https://open.spotify.com/album/0OGWPqm097un4kgcpM3fh0) | 5:05 | 2022-10-26 |  |

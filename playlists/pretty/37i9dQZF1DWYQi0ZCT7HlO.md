@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQi0ZCT7HlO.md) - [plain]
 
 > Cozy Christmas piano and a crackling log fire.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,194 likes - 69 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,182 likes - 69 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,4 +78,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQi0ZCT7HlO.md) - [plain]
 | 68 | [White Christmas](https://open.spotify.com/track/3pgyIgscqoLhhv2jCZQqUE) | [Tony Delvin](https://open.spotify.com/artist/2PeMIKslHDxZGDTOlOoCIh) | [A Cozy Christmas Evening](https://open.spotify.com/album/38mNvJT8lj4ay5g7moUgHW) | 2:20 |
 | 69 | [Go Tell It on the Mountain](https://open.spotify.com/track/01XBz40kq9A8lOT9IQtPsg) | [Emil Weber](https://open.spotify.com/artist/0rdRMUSbxULvNOcWG7UJhi) | [Go Tell It on the Mountain](https://open.spotify.com/album/2rHwXkXBo8QiffS6A0yLAr) | 2:24 |
 
-Snapshot ID: `AAAAABsxR1m62V+ZlqHx13X8nVkQFoI8`
+Snapshot ID: `AAAAAJeWRIngzRN16RUfLbnhKc2ZbVjr`

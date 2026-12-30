@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 
 > 全台最紅西洋歌單！熱門盡在此！Cover:  F3miii
 
-[Spotify](https://open.spotify.com/user/spotify) - 80,041 likes - 50 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 80,050 likes - 50 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 | 49 | [WHEREVER YOU ARE](https://open.spotify.com/track/2iOKMCvIUuekNonIJHDDKi) | [Chase Atlantic](https://open.spotify.com/artist/7cYEt1pqMgXJdq00hAwVpT) | [WHEREVER YOU ARE](https://open.spotify.com/album/7glG41WAWuzc6kdm8uBrDt) | 3:26 |
 | 50 | [Favor](https://open.spotify.com/track/0aPzjD5yzdjz1simTm9mdL) | [Gigi Perez](https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L) | 5:35 |
 
-Snapshot ID: `AAAAAIC2OgEBZ1Qs1fPsEu0MJ09e1m4S`
+Snapshot ID: `AAAAAGt3j94a7XJln5ujbu6m5Dn4zAqt`

@@ -1,12 +1,12 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1419986,
+  "num_followers": 1419853,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEkd77nZr3+bqXCyAQPJNTOGNWd8",
+  "snapshot_id": "AAAAAIgRisB0GWi6VhGn/sVFbw6xLThC",
   "tracks": [
     {
       "added_at": "2026-12-11 03:01:49",
@@ -643,6 +643,22 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Bad Lion",
+        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
+      },
+      "artists": [
+        {
+          "name": "Red Lion",
+          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
+        }
+      ],
+      "duration_ms": 177931,
+      "name": "Rihanna Rio",
+      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "ALIBABA",
         "url": "https://open.spotify.com/album/5ywMgbQT80KisuEC6zJ9GS"
       },
@@ -667,22 +683,6 @@
       "duration_ms": 160203,
       "name": "ALIBABA",
       "url": "https://open.spotify.com/track/2y2X7bFfybOrYCODFX6Ub6"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Bad Lion",
-        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
-      },
-      "artists": [
-        {
-          "name": "Red Lion",
-          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
-        }
-      ],
-      "duration_ms": 177931,
-      "name": "Rihanna Rio",
-      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -795,26 +795,26 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "S\u00cdNCOPE",
-        "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
+        "name": "Depois Desse Show",
+        "url": "https://open.spotify.com/album/0TUgdpPbD2eWUpzM5MHUQ5"
       },
       "artists": [
         {
-          "name": "Jean Tassy",
-          "url": "https://open.spotify.com/artist/6XQrv3AiNUS61JFK1VITTU"
+          "name": "Boaventura",
+          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
         },
         {
-          "name": "Riff",
-          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
+          "name": "G.A",
+          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
         },
         {
-          "name": "Teo Guedx",
-          "url": "https://open.spotify.com/artist/5kKjWmIo4xMLjoMUcogE7M"
+          "name": "Stick",
+          "url": "https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt"
         }
       ],
-      "duration_ms": 162113,
-      "name": "FLOW",
-      "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
+      "duration_ms": 133000,
+      "name": "Depois Desse Show",
+      "url": "https://open.spotify.com/track/0H1CU3L4ATZ5yfQOdwVPw0"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -843,26 +843,26 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Depois Desse Show",
-        "url": "https://open.spotify.com/album/0TUgdpPbD2eWUpzM5MHUQ5"
+        "name": "S\u00cdNCOPE",
+        "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
       },
       "artists": [
         {
-          "name": "Boaventura",
-          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
+          "name": "Jean Tassy",
+          "url": "https://open.spotify.com/artist/6XQrv3AiNUS61JFK1VITTU"
         },
         {
-          "name": "G.A",
-          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+          "name": "Riff",
+          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
         },
         {
-          "name": "Stick",
-          "url": "https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt"
+          "name": "Teo Guedx",
+          "url": "https://open.spotify.com/artist/5kKjWmIo4xMLjoMUcogE7M"
         }
       ],
-      "duration_ms": 133000,
-      "name": "Depois Desse Show",
-      "url": "https://open.spotify.com/track/0H1CU3L4ATZ5yfQOdwVPw0"
+      "duration_ms": 162113,
+      "name": "FLOW",
+      "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -975,6 +975,22 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "EU TE BUSCO \u00c0S 6",
+        "url": "https://open.spotify.com/album/5fnWHCNRiUMvTEIx8ByJYC"
+      },
+      "artists": [
+        {
+          "name": "tarisiix",
+          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
+        }
+      ],
+      "duration_ms": 162461,
+      "name": "EU TE BUSCO \u00c0S 6",
+      "url": "https://open.spotify.com/track/0I9gm7sCtIJYdYBTY6e9ps"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Cicatrizes, Vol. 1",
         "url": "https://open.spotify.com/album/45zIzL6soJ5yT8jv3CIXpl"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 142677,
       "name": "VAI TOMANDO",
       "url": "https://open.spotify.com/track/6Cissij4MMX6vApChJEZgp"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "EU TE BUSCO \u00c0S 6",
-        "url": "https://open.spotify.com/album/5fnWHCNRiUMvTEIx8ByJYC"
-      },
-      "artists": [
-        {
-          "name": "tarisiix",
-          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
-        }
-      ],
-      "duration_ms": 162461,
-      "name": "EU TE BUSCO \u00c0S 6",
-      "url": "https://open.spotify.com/track/0I9gm7sCtIJYdYBTY6e9ps"
     },
     {
       "added_at": "2026-12-11 03:01:49",

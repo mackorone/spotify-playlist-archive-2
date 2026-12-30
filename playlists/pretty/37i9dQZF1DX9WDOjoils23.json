@@ -1,12 +1,12 @@
 {
   "description": "Your favorite Punjabi Ghazals and Qawwalis. Cover: Satinder Sartaaj",
-  "num_followers": 49150,
+  "num_followers": 49182,
   "original_name": "Punjabi Ghazals & Qawwalis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPTdKM58CRuebqGvgzOMFxmvcAC6",
+  "snapshot_id": "AAAAAPfVhwB5LBDq2T8cEOaRbj0aLTAs",
   "tracks": [
     {
       "added_at": "2026-10-01 13:03:08",
@@ -719,6 +719,22 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
+        "name": "Bemisaal Jagjit Singh",
+        "url": "https://open.spotify.com/album/2YkxjiHsBzCPoRgFwsdXCs"
+      },
+      "artists": [
+        {
+          "name": "Chitra Singh",
+          "url": "https://open.spotify.com/artist/6pDga1iElP4dCa4S5bYvoo"
+        }
+      ],
+      "duration_ms": 320306,
+      "name": "Bawa",
+      "url": "https://open.spotify.com/track/4NrOwtaDJniWjjlmifEyX1"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
         "name": "Bismillah",
         "url": "https://open.spotify.com/album/7q7dXFQ8ygLIUC0yOdfy3F"
       },
@@ -739,22 +755,6 @@
       "duration_ms": 358536,
       "name": "Bismillah",
       "url": "https://open.spotify.com/track/2MzQaBSb9oj8q3AytmAkjE"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
-        "name": "Bemisaal Jagjit Singh",
-        "url": "https://open.spotify.com/album/2YkxjiHsBzCPoRgFwsdXCs"
-      },
-      "artists": [
-        {
-          "name": "Chitra Singh",
-          "url": "https://open.spotify.com/artist/6pDga1iElP4dCa4S5bYvoo"
-        }
-      ],
-      "duration_ms": 320306,
-      "name": "Bawa",
-      "url": "https://open.spotify.com/track/4NrOwtaDJniWjjlmifEyX1"
     },
     {
       "added_at": "2026-10-01 13:03:08",

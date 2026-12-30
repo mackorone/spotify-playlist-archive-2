@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 
 > The newest in Ambient music and the sounds it explores beyond\. <br/>On the cover: Christopher Willits
 
-[Spotify](https://open.spotify.com/user/spotify) - 289,136 likes - 100 songs - 7 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 289,147 likes - 100 songs - 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 | 99 | [Time to Go](https://open.spotify.com/track/49kR6LNiUjpHLJBhAZbS2D) | [Masayoshi Fujita](https://open.spotify.com/artist/6rp6bzwzVN7UtQVO6ld2vT) | [Forest of Tranquility](https://open.spotify.com/album/70TI4vmpTkFnXhhww9EGY8) | 6:44 |
 | 100 | [Moss & Green](https://open.spotify.com/track/5g8pfpOdnPOVbNA456Fc1G) | [maharishi yogo](https://open.spotify.com/artist/6PUmcQDCFA2Hhl1EgFW6ja), [Doc No](https://open.spotify.com/artist/0RTNTHxxhRz2BQbPYHY7SC) | [Worlds Collide](https://open.spotify.com/album/4EaXruoSMQ9F0rbERIbJh8) | 7:19 |
 
-Snapshot ID: `AAAAAEUg+vRK3IKKdm05LcsDQgANsC2r`
+Snapshot ID: `AAAAAB3bW/nshc7drHf/gP97roy0iBCn`

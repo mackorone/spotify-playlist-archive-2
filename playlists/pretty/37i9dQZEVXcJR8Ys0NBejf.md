@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXcJR8Ys0NBejf.md) - [plain]
 | 29 | [Like It or Leave It](https://open.spotify.com/track/3XHIF61VnQiLTAGAfId6L9) | [Aly & AJ](https://open.spotify.com/artist/5wugb0kaq0J6nyQ5Xgd17i) | [Insomniatic](https://open.spotify.com/album/4TOOGDpJ9KQ8EM84TC4qj6) | 3:17 |
 | 30 | [PRETTY4U](https://open.spotify.com/track/3vt2JsfvpAvlxfIcFO7lZe) | [Tiffany Day](https://open.spotify.com/artist/5D5Qbe1lf3aMnLsPSzXItu) | [HALO](https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO) | 2:25 |
 
-Snapshot ID: `ayiyUAAAAABJqzf0MVArZR6RoKtvxfDo`
+Snapshot ID: `azHs0AAAAADmFgmTab5+ID8p1flU0q1r`

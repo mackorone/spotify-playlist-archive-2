@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sIqqvKsjG8.md) - [plain]
 
 > Soft and contemplative piano music to help you focus and chill.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,811,511 likes - 98 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,811,401 likes - 98 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -107,4 +107,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sIqqvKsjG8.md) - [plain]
 | 97 | [Norma](https://open.spotify.com/track/0haQKlwgcSVo1tVJR6TX90) | [Eric Ville de Soins](https://open.spotify.com/artist/2KBG6OYKx3h3gyGCXNkVFj) | [Norma](https://open.spotify.com/album/4DTOQtOqK3fHZqspFvhSFC) | 3:17 |
 | 98 | [Garden Of Dreams](https://open.spotify.com/track/7ywZFL0EYH5UFjDbmIGYUp) | [Flóki](https://open.spotify.com/artist/6IEWnUlDDKygVlZVX8iLHT) | [Garden Of Dreams](https://open.spotify.com/album/30qBdTgHf1pJI54TyiLv7B) | 2:49 |
 
-Snapshot ID: `AAAAAOGX15AdZWwPOwBQN2JfWf/KjL63`
+Snapshot ID: `AAAAAGpcIl7zuXyXq81/dCjS5Ow7sAre`

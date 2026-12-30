@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 1033,
+  "num_followers": 1041,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAEUC0PUhVVm7r8znT4BBWXuVMFIgmZ",
+  "snapshot_id": "AAAEU8EdmszV7COFuIJs103ccvUu5qB3",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1239,6 +1239,58 @@
       "duration_ms": 200000,
       "name": "Circles",
       "url": "https://open.spotify.com/track/1Vh1EqodtaXy2NEzfKXMVO"
+    },
+    {
+      "added_at": "2026-12-29 23:37:35",
+      "album": {
+        "name": "BUCKLEY",
+        "url": "https://open.spotify.com/album/5TnCZSX2ZRaaJhoW2UedDQ"
+      },
+      "artists": [
+        {
+          "name": "Dead Empire",
+          "url": "https://open.spotify.com/artist/6dF3dMn5pkOmbhEV1d2B74"
+        }
+      ],
+      "duration_ms": 211551,
+      "name": "Buckley",
+      "url": "https://open.spotify.com/track/1SbmoYmNzZgRNDus2AnYm5"
+    },
+    {
+      "added_at": "2026-12-30 01:13:37",
+      "album": {
+        "name": "Expectations",
+        "url": "https://open.spotify.com/album/033LD9aposOxTkMpv8eU9h"
+      },
+      "artists": [
+        {
+          "name": "Drawing on Scars",
+          "url": "https://open.spotify.com/artist/6cQZAXvhiIhuzJlN7XmeKu"
+        },
+        {
+          "name": "Jodie Reid",
+          "url": "https://open.spotify.com/artist/08oMRYJ7LRlDPN7QXE5l9u"
+        }
+      ],
+      "duration_ms": 229678,
+      "name": "Bruised",
+      "url": "https://open.spotify.com/track/6UuPO0N88i85SYd7EMObNz"
+    },
+    {
+      "added_at": "2026-12-30 01:15:27",
+      "album": {
+        "name": "In A Heartbeat",
+        "url": "https://open.spotify.com/album/6jxK7RLoeIIim6PU2CgMFt"
+      },
+      "artists": [
+        {
+          "name": "Mike Power",
+          "url": "https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b"
+        }
+      ],
+      "duration_ms": 180041,
+      "name": "In A Heartbeat",
+      "url": "https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

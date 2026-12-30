@@ -1,12 +1,12 @@
 {
   "description": "Editor's picks of freshest Pakistani discoveries you need to listen to. Cover: Honey King",
-  "num_followers": 13850,
+  "num_followers": 13858,
   "original_name": "Fresh Finds Pakistan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALrO9skh54tQ4sVzwJBy4W5kKGVV",
+  "snapshot_id": "AAAAACJcxhBSlZGTqrhNaYvr7xhOm7tA",
   "tracks": [
     {
       "added_at": "2026-12-19 06:22:55",
@@ -403,6 +403,22 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
+        "name": "Akhiyan",
+        "url": "https://open.spotify.com/album/4g3Wem3mAETeYlLSPX2PYp"
+      },
+      "artists": [
+        {
+          "name": "Khwaab",
+          "url": "https://open.spotify.com/artist/2mnKZOV5u0fIV4UoRQfQrR"
+        }
+      ],
+      "duration_ms": 191127,
+      "name": "Akhiyan",
+      "url": "https://open.spotify.com/track/0ao1tCvAsTnqriqA2So9Xd"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
         "name": "Akhaan",
         "url": "https://open.spotify.com/album/3H5J4I2im1qaMM4DTvoGZa"
       },
@@ -419,22 +435,6 @@
       "duration_ms": 172750,
       "name": "Akhaan",
       "url": "https://open.spotify.com/track/2rIhjWw6OfsjXYHenWTTGb"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
-        "name": "Akhiyan",
-        "url": "https://open.spotify.com/album/4g3Wem3mAETeYlLSPX2PYp"
-      },
-      "artists": [
-        {
-          "name": "Khwaab",
-          "url": "https://open.spotify.com/artist/2mnKZOV5u0fIV4UoRQfQrR"
-        }
-      ],
-      "duration_ms": 191127,
-      "name": "Akhiyan",
-      "url": "https://open.spotify.com/track/0ao1tCvAsTnqriqA2So9Xd"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -619,26 +619,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Dil Mere",
-        "url": "https://open.spotify.com/album/1Xg1NKQeFQwyCWAqqycWI8"
-      },
-      "artists": [
-        {
-          "name": "Sharmeen Javed",
-          "url": "https://open.spotify.com/artist/58BZTZbr9WYBP7EqIm5BaA"
-        },
-        {
-          "name": "Ali Mustafa",
-          "url": "https://open.spotify.com/artist/7m3Ku1spjnnSy81lVQM0oN"
-        }
-      ],
-      "duration_ms": 127294,
-      "name": "Dil Mere",
-      "url": "https://open.spotify.com/track/3Q9WAZLUYaQiL0UCRbCM5n"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Pyaar Di Gal",
         "url": "https://open.spotify.com/album/72krKMt8bXGZzUVkwyPuf0"
       },
@@ -659,6 +639,26 @@
       "duration_ms": 196062,
       "name": "Pyaar DI Gal",
       "url": "https://open.spotify.com/track/2E9kl1vHjHrKWxl5l4LSoK"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Dil Mere",
+        "url": "https://open.spotify.com/album/1Xg1NKQeFQwyCWAqqycWI8"
+      },
+      "artists": [
+        {
+          "name": "Sharmeen Javed",
+          "url": "https://open.spotify.com/artist/58BZTZbr9WYBP7EqIm5BaA"
+        },
+        {
+          "name": "Ali Mustafa",
+          "url": "https://open.spotify.com/artist/7m3Ku1spjnnSy81lVQM0oN"
+        }
+      ],
+      "duration_ms": 127294,
+      "name": "Dil Mere",
+      "url": "https://open.spotify.com/track/3Q9WAZLUYaQiL0UCRbCM5n"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -755,26 +755,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Tu Yaad Aayega",
-        "url": "https://open.spotify.com/album/7jEirgEFnSByCz7k8NBlwS"
-      },
-      "artists": [
-        {
-          "name": "Aizaz Ahmad",
-          "url": "https://open.spotify.com/artist/3xkvwr9tqSLpMjvQ9TCKmm"
-        },
-        {
-          "name": "Rachel",
-          "url": "https://open.spotify.com/artist/4mogZsrI9MKrJ64jZ4Yyvp"
-        }
-      ],
-      "duration_ms": 208031,
-      "name": "Tu Yaad Aayega",
-      "url": "https://open.spotify.com/track/0EmArfkuPuasJvCmODDrwA"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Gal Hor Si",
         "url": "https://open.spotify.com/album/5lwzHxJdRN01Ma8x9UIm3z"
       },
@@ -791,6 +771,26 @@
       "duration_ms": 177837,
       "name": "Gal Hor Si",
       "url": "https://open.spotify.com/track/3XCnEDh31itzoijygsfaN4"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Tu Yaad Aayega",
+        "url": "https://open.spotify.com/album/7jEirgEFnSByCz7k8NBlwS"
+      },
+      "artists": [
+        {
+          "name": "Aizaz Ahmad",
+          "url": "https://open.spotify.com/artist/3xkvwr9tqSLpMjvQ9TCKmm"
+        },
+        {
+          "name": "Rachel",
+          "url": "https://open.spotify.com/artist/4mogZsrI9MKrJ64jZ4Yyvp"
+        }
+      ],
+      "duration_ms": 208031,
+      "name": "Tu Yaad Aayega",
+      "url": "https://open.spotify.com/track/0EmArfkuPuasJvCmODDrwA"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -843,26 +843,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Eye Contact",
-        "url": "https://open.spotify.com/album/3Fz4l0bsIjDoakIRoC3omQ"
-      },
-      "artists": [
-        {
-          "name": "Ali Sheikh",
-          "url": "https://open.spotify.com/artist/0bqSsjDw6CNJDpERpp9vIU"
-        },
-        {
-          "name": "ms Jaani",
-          "url": "https://open.spotify.com/artist/1qbyOLDZuPCn8wzgg3NdZy"
-        }
-      ],
-      "duration_ms": 145000,
-      "name": "Eye Contact",
-      "url": "https://open.spotify.com/track/7rcHITRqcj8qjDtYy5uQ3b"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Pari",
         "url": "https://open.spotify.com/album/5RaGG20u39czg8V3KKRlSe"
       },
@@ -879,6 +859,26 @@
       "duration_ms": 295735,
       "name": "Pari",
       "url": "https://open.spotify.com/track/28zb0yAeZOBQsD6P73aXGF"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Eye Contact",
+        "url": "https://open.spotify.com/album/3Fz4l0bsIjDoakIRoC3omQ"
+      },
+      "artists": [
+        {
+          "name": "Ali Sheikh",
+          "url": "https://open.spotify.com/artist/0bqSsjDw6CNJDpERpp9vIU"
+        },
+        {
+          "name": "ms Jaani",
+          "url": "https://open.spotify.com/artist/1qbyOLDZuPCn8wzgg3NdZy"
+        }
+      ],
+      "duration_ms": 145000,
+      "name": "Eye Contact",
+      "url": "https://open.spotify.com/track/7rcHITRqcj8qjDtYy5uQ3b"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -991,22 +991,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "KHOJ",
-        "url": "https://open.spotify.com/album/2eWiXbxMnXMBIReJNFmbx8"
-      },
-      "artists": [
-        {
-          "name": "Ahsan Naseem",
-          "url": "https://open.spotify.com/artist/1feaMTBMVOuvDJPoJnyy0H"
-        }
-      ],
-      "duration_ms": 227076,
-      "name": "KHOJ",
-      "url": "https://open.spotify.com/track/6pbykTXdtHPoibzJJ8d4FE"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Din Tera",
         "url": "https://open.spotify.com/album/6mlEr22kro7UTTdxqLgoXk"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 164000,
       "name": "Din Tera",
       "url": "https://open.spotify.com/track/23T5l0aEDU8aQgqEalGVpX"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "KHOJ",
+        "url": "https://open.spotify.com/album/2eWiXbxMnXMBIReJNFmbx8"
+      },
+      "artists": [
+        {
+          "name": "Ahsan Naseem",
+          "url": "https://open.spotify.com/artist/1feaMTBMVOuvDJPoJnyy0H"
+        }
+      ],
+      "duration_ms": 227076,
+      "name": "KHOJ",
+      "url": "https://open.spotify.com/track/6pbykTXdtHPoibzJJ8d4FE"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1067,22 +1067,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "stay away (unplugged)",
-        "url": "https://open.spotify.com/album/5XnBHoMhwlY4UYbTgsX6tG"
-      },
-      "artists": [
-        {
-          "name": "Arshman Khan",
-          "url": "https://open.spotify.com/artist/7Gg4O0kIXEu2DYgycQrz8x"
-        }
-      ],
-      "duration_ms": 190857,
-      "name": "stay away (unplugged)",
-      "url": "https://open.spotify.com/track/2ADrYZFAeTYxqqI0sYzKhB"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "ranj",
         "url": "https://open.spotify.com/album/3cnEjmmBL2C0MsLa5hjFOf"
       },
@@ -1123,6 +1107,22 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
+        "name": "stay away (unplugged)",
+        "url": "https://open.spotify.com/album/5XnBHoMhwlY4UYbTgsX6tG"
+      },
+      "artists": [
+        {
+          "name": "Arshman Khan",
+          "url": "https://open.spotify.com/artist/7Gg4O0kIXEu2DYgycQrz8x"
+        }
+      ],
+      "duration_ms": 190857,
+      "name": "stay away (unplugged)",
+      "url": "https://open.spotify.com/track/2ADrYZFAeTYxqqI0sYzKhB"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
         "name": "Yaar",
         "url": "https://open.spotify.com/album/6fqOiLdeVeCVrqx9x4SbfZ"
       },
@@ -1147,26 +1147,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Phir Se Dobara",
-        "url": "https://open.spotify.com/album/4Wc1sTtjdxWVvzJZjGc1Uw"
-      },
-      "artists": [
-        {
-          "name": "SAADUL",
-          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
-        },
-        {
-          "name": "Zyad",
-          "url": "https://open.spotify.com/artist/3nYVFAVxMirsiWAdJ0RExI"
-        }
-      ],
-      "duration_ms": 157946,
-      "name": "Phir Se Dobara",
-      "url": "https://open.spotify.com/track/2RPAeFX0C7c0UdYi4vUzLJ"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Story",
         "url": "https://open.spotify.com/album/1zXfuT6NEyVHqmNfv46PO8"
       },
@@ -1183,6 +1163,26 @@
       "duration_ms": 188571,
       "name": "Story",
       "url": "https://open.spotify.com/track/3mhMhrQtnyouR4o6NN4Q3q"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Phir Se Dobara",
+        "url": "https://open.spotify.com/album/4Wc1sTtjdxWVvzJZjGc1Uw"
+      },
+      "artists": [
+        {
+          "name": "SAADUL",
+          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
+        },
+        {
+          "name": "Zyad",
+          "url": "https://open.spotify.com/artist/3nYVFAVxMirsiWAdJ0RExI"
+        }
+      ],
+      "duration_ms": 157946,
+      "name": "Phir Se Dobara",
+      "url": "https://open.spotify.com/track/2RPAeFX0C7c0UdYi4vUzLJ"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1239,22 +1239,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Pagal Toh Hona Tha",
-        "url": "https://open.spotify.com/album/2tRQ6BPJJptb0fTyAlcBJg"
-      },
-      "artists": [
-        {
-          "name": "SAADUL",
-          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
-        }
-      ],
-      "duration_ms": 126458,
-      "name": "Pagal Toh Hona Tha",
-      "url": "https://open.spotify.com/track/3s5UDYTEHLxb44WQuhmDDF"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "LUKA KE",
         "url": "https://open.spotify.com/album/1DuqxcsWZ49LcWCMS4p4mB"
       },
@@ -1267,6 +1251,22 @@
       "duration_ms": 186666,
       "name": "LUKA KE",
       "url": "https://open.spotify.com/track/2zMh77EuvUfJldVfT2pPWr"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Pagal Toh Hona Tha",
+        "url": "https://open.spotify.com/album/2tRQ6BPJJptb0fTyAlcBJg"
+      },
+      "artists": [
+        {
+          "name": "SAADUL",
+          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
+        }
+      ],
+      "duration_ms": 126458,
+      "name": "Pagal Toh Hona Tha",
+      "url": "https://open.spotify.com/track/3s5UDYTEHLxb44WQuhmDDF"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1359,26 +1359,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Mahiya (Reimagined)",
-        "url": "https://open.spotify.com/album/3JocS7CpkDLqGWDMzo7zX4"
-      },
-      "artists": [
-        {
-          "name": "Qasim Arshad",
-          "url": "https://open.spotify.com/artist/0ATJy9LyDPTaizmUkOYOB7"
-        },
-        {
-          "name": "Farzeen Noor",
-          "url": "https://open.spotify.com/artist/3ME6cXCSuWXACcL3q0qH6j"
-        }
-      ],
-      "duration_ms": 236470,
-      "name": "Mahiya - Reimagined",
-      "url": "https://open.spotify.com/track/6H9wzw1X4Ojd9TvFtMs4B5"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Khayaal",
         "url": "https://open.spotify.com/album/0VXSJsAas10oeP2HUNefXT"
       },
@@ -1399,6 +1379,26 @@
       "duration_ms": 155333,
       "name": "Khayaal",
       "url": "https://open.spotify.com/track/772wevNT7Kft3Bn7iBEuOK"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Mahiya (Reimagined)",
+        "url": "https://open.spotify.com/album/3JocS7CpkDLqGWDMzo7zX4"
+      },
+      "artists": [
+        {
+          "name": "Qasim Arshad",
+          "url": "https://open.spotify.com/artist/0ATJy9LyDPTaizmUkOYOB7"
+        },
+        {
+          "name": "Farzeen Noor",
+          "url": "https://open.spotify.com/artist/3ME6cXCSuWXACcL3q0qH6j"
+        }
+      ],
+      "duration_ms": 236470,
+      "name": "Mahiya - Reimagined",
+      "url": "https://open.spotify.com/track/6H9wzw1X4Ojd9TvFtMs4B5"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Tootay Sitaray",
-        "url": "https://open.spotify.com/album/77ct0pLVr6FfxB11b6dcHP"
-      },
-      "artists": [
-        {
-          "name": "J. Mehdi",
-          "url": "https://open.spotify.com/artist/3pGwqDu7TlnMvwDo58qpnZ"
-        }
-      ],
-      "duration_ms": 195728,
-      "name": "Tootay Sitaray",
-      "url": "https://open.spotify.com/track/34ltg89G3JUaTOtzkQIpAm"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Dil Haara",
         "url": "https://open.spotify.com/album/08OwZm4svpaPJtbmxfgxtd"
       },
@@ -1655,6 +1639,22 @@
       "duration_ms": 144489,
       "name": "Dil Haara",
       "url": "https://open.spotify.com/track/7JWU7LpyhNGJxwAGumxqDl"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Tootay Sitaray",
+        "url": "https://open.spotify.com/album/77ct0pLVr6FfxB11b6dcHP"
+      },
+      "artists": [
+        {
+          "name": "J. Mehdi",
+          "url": "https://open.spotify.com/artist/3pGwqDu7TlnMvwDo58qpnZ"
+        }
+      ],
+      "duration_ms": 195728,
+      "name": "Tootay Sitaray",
+      "url": "https://open.spotify.com/track/34ltg89G3JUaTOtzkQIpAm"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1679,22 +1679,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Dheemi Aanch",
-        "url": "https://open.spotify.com/album/4KXIyZgF8bEERcOhNgwqQA"
-      },
-      "artists": [
-        {
-          "name": "Saad Mazher",
-          "url": "https://open.spotify.com/artist/090ZjnRapPoPKa9gA2etv3"
-        }
-      ],
-      "duration_ms": 207446,
-      "name": "Dheemi Aanch",
-      "url": "https://open.spotify.com/track/5Ql35zf8NjYMwsrGWVAjfj"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Hawayien",
         "url": "https://open.spotify.com/album/3yAkZ1ePPa0asfHZHzPk7o"
       },
@@ -1707,6 +1691,22 @@
       "duration_ms": 126750,
       "name": "Hawayien",
       "url": "https://open.spotify.com/track/6WaAN57RhalalulMYzC0QA"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Dheemi Aanch",
+        "url": "https://open.spotify.com/album/4KXIyZgF8bEERcOhNgwqQA"
+      },
+      "artists": [
+        {
+          "name": "Saad Mazher",
+          "url": "https://open.spotify.com/artist/090ZjnRapPoPKa9gA2etv3"
+        }
+      ],
+      "duration_ms": 207446,
+      "name": "Dheemi Aanch",
+      "url": "https://open.spotify.com/track/5Ql35zf8NjYMwsrGWVAjfj"
     },
     {
       "added_at": "2026-12-19 06:22:55",
@@ -1731,22 +1731,6 @@
     {
       "added_at": "2026-12-19 06:22:55",
       "album": {
-        "name": "Ankhon Wala Gaana",
-        "url": "https://open.spotify.com/album/7miGxmNGkqmgjH6yFSg9RE"
-      },
-      "artists": [
-        {
-          "name": "malick",
-          "url": "https://open.spotify.com/artist/7hzVFWeRNmBU02uD1oTJZU"
-        }
-      ],
-      "duration_ms": 193124,
-      "name": "Ankhon Wala Gaana",
-      "url": "https://open.spotify.com/track/2Gu8QrwF3NJjYdxYNCZgaF"
-    },
-    {
-      "added_at": "2026-12-19 06:22:55",
-      "album": {
         "name": "Birds & Stars",
         "url": "https://open.spotify.com/album/6FhZ4UWFAnGwM0tbHFDGtW"
       },
@@ -1759,6 +1743,22 @@
       "duration_ms": 188968,
       "name": "Birds & Stars",
       "url": "https://open.spotify.com/track/5komOMUM5WgNK5ZrWyxZZQ"
+    },
+    {
+      "added_at": "2026-12-19 06:22:55",
+      "album": {
+        "name": "Ankhon Wala Gaana",
+        "url": "https://open.spotify.com/album/7miGxmNGkqmgjH6yFSg9RE"
+      },
+      "artists": [
+        {
+          "name": "malick",
+          "url": "https://open.spotify.com/artist/7hzVFWeRNmBU02uD1oTJZU"
+        }
+      ],
+      "duration_ms": 193124,
+      "name": "Ankhon Wala Gaana",
+      "url": "https://open.spotify.com/track/2Gu8QrwF3NJjYdxYNCZgaF"
     },
     {
       "added_at": "2026-12-19 06:22:55",

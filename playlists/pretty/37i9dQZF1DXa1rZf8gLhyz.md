@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa1rZf8gLhyz.md) - [plain]
 
 > Let these calm Jazz tracks lull you to sleep.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,684,015 likes - 170 songs - 7 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,684,036 likes - 170 songs - 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -179,4 +179,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa1rZf8gLhyz.md) - [plain]
 | 169 | [Emily](https://open.spotify.com/track/3pKm80Q4BorCdIkUoGjn1q) | [Joshua Garland](https://open.spotify.com/artist/4uDakG3Fmg1CdRB1xvby7X) | [Emily](https://open.spotify.com/album/4OkJ59xSO4YCiQKkJuw53O) | 2:51 |
 | 170 | [We Didn’t Ask For More](https://open.spotify.com/track/5yFbUIOsimH15bhqwA0kKq) | [Maurillo](https://open.spotify.com/artist/6J2n4xru5kiYED8XltYDUg) | [We Didn’t Ask for More](https://open.spotify.com/album/4XdBCEzRM2kHjoolUOZaB4) | 2:56 |
 
-Snapshot ID: `AAAAAM4BPqh2YMqaqpMhgi/c+0bu9cbt`
+Snapshot ID: `AAAAALSc800tbjGJgYoV/cVdSxLWdYOL`

@@ -1,12 +1,12 @@
 {
   "description": "Grandes hinos da m\u00fasica brasileira para animar sua pista de dan\u00e7a! ",
-  "num_followers": 486795,
+  "num_followers": 486833,
   "original_name": "Festa Brasileira",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJoYt0JNFP1vJExHznQoxZh3EB28",
+  "snapshot_id": "AAAAAK5xIU47NPGjceDeO1bHSjLVWsK3",
   "tracks": [
     {
       "added_at": "2021-11-26 03:18:52",
@@ -279,22 +279,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "2 Em 1",
-        "url": "https://open.spotify.com/album/63D15Du0fgLFQzDUKVKq2J"
-      },
-      "artists": [
-        {
-          "name": "Alceu Valen\u00e7a",
-          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
-        }
-      ],
-      "duration_ms": 269426,
-      "name": "La Belle De Jour",
-      "url": "https://open.spotify.com/track/0c8aqUb7e0K9uNhxejfV23"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "Sou Teu F\u00e3",
         "url": "https://open.spotify.com/album/1ac0zGT6bhX0IQeQpyOyKd"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 170956,
       "name": "Sou Teu F\u00e3",
       "url": "https://open.spotify.com/track/5sjvZiR2SjOGJimYmHXfzd"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "2 Em 1",
+        "url": "https://open.spotify.com/album/63D15Du0fgLFQzDUKVKq2J"
+      },
+      "artists": [
+        {
+          "name": "Alceu Valen\u00e7a",
+          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
+        }
+      ],
+      "duration_ms": 269426,
+      "name": "La Belle De Jour",
+      "url": "https://open.spotify.com/track/0c8aqUb7e0K9uNhxejfV23"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -951,18 +951,18 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "S\u00e9rie Documento - Nelson Cavaquinho",
-        "url": "https://open.spotify.com/album/59dgRspqKxqsTOGveMpY7k"
+        "name": "Minha Historia",
+        "url": "https://open.spotify.com/album/0wNCVCDvgvbf8O5oFe1GtR"
       },
       "artists": [
         {
-          "name": "Nelson Cavaquinho",
-          "url": "https://open.spotify.com/artist/5VfKi2uYyP2DCi1JXQ2fX5"
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
         }
       ],
-      "duration_ms": 207786,
-      "name": "Quando Eu Me Chamar Saudade",
-      "url": "https://open.spotify.com/track/5rcwVk85FLHsELX96A1AJF"
+      "duration_ms": 222693,
+      "name": "Meia Lua Inteira",
+      "url": "https://open.spotify.com/track/3uHnCqpyvmVuEG6XgTdCeP"
     }
   ],
   "unique_name": "Festa Brasileira",

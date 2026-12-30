@@ -2,7 +2,7 @@
 
 ### [DePitcha Radio](https://open.spotify.com/playlist/37i9dQZF1E4vUDR7p3pzuy)
 
-> With Vampire Moon, Whispergun, Visonia and more
+> With Vampire Moon, Visonia, Whispergun and more
 
 1,689 songs - 4 day 13 hr 6 min
 

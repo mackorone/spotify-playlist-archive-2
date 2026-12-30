@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 139,841 likes - 100 songs - 15 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 139,964 likes - 100 songs - 15 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 | 99 | [Empty](https://open.spotify.com/track/6pxVg4hiauSl9KgLmEZ4qw) | [David Dam](https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc) | [SEASONS](https://open.spotify.com/album/1BmP4YuPhP9LlLywQBVHLy) | 5:06 |
 | 100 | [Adah](https://open.spotify.com/track/5HEz6909gQO6WONCfWaeXt) | [Chris Morgan](https://open.spotify.com/artist/40n0HESbOmwGQh401vtbWM) | [Adah](https://open.spotify.com/album/7IZgWpu6IZZk94HrOSAQ1F) | 2:30 |
 
-Snapshot ID: `AAAAACeWwIRI3/R/ZyvN0OxZ+oIdDVnG`
+Snapshot ID: `AAAAAJu3D2VCsDNnsCtjntnC/3lg9jFI`

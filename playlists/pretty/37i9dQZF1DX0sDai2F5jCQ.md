@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 
 > Your shortcut to the best new Hip Hop\. Cover: BexBlu, Paul Stephan
 
-[Spotify](https://open.spotify.com/user/spotify) - 497,250 likes - 80 songs - 3 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 497,214 likes - 80 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 | 79 | [GO DUMB](https://open.spotify.com/track/43vAoVmQxWX1u5X7kYBzmy) | [Chandler Jewels](https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv) | [A NEW LIFE](https://open.spotify.com/album/3ZBJVg5erq1SdZMQreHqPr) | 2:13 |
 | 80 | [Flip The Switch x 4orttune](https://open.spotify.com/track/46fZ0dLw6zsMi7UCtk9YTC) | [Take Flight](https://open.spotify.com/artist/6qBVj3gXPWbEl45U8wyliG), [4orttune](https://open.spotify.com/artist/3YLy0CeBiLqr1PWAk6pnMp), [DON!](https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5) | [Flip The Switch x 4orttune](https://open.spotify.com/album/67cAgd7kbOkG4v6rWxrKOF) | 1:15 |
 
-Snapshot ID: `AAAAACDIdA19NtQKstYJpOMZVhs0Zony`
+Snapshot ID: `AAAAAKwNVD2iG0osO2tI4xnbDgjL6zuU`

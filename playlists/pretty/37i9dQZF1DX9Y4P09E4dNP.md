@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 
 > The big Hip\-Life hits rn\. Cover: Sarkodie
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,284 likes - 70 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,296 likes - 70 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 | 69 | [Your Body \(Crazy\)](https://open.spotify.com/track/6z8o5ymNwSGbY2rWLTCagT) | [Gyakie](https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ) | [Your Body \(Crazy\)](https://open.spotify.com/album/2xxi5WOjd5ZAL1wy4gHKWz) | 2:39 |
 | 70 | [Boot 4 Boot](https://open.spotify.com/track/5Hn5BKyP15kzHWOthsslQ0) | [Kofi Kinaata](https://open.spotify.com/artist/6TQW172m1l4Tf4Hp55ZdDm) | [Boot 4 Boot](https://open.spotify.com/album/3eRIE1TP4jTWhGdymPgn3t) | 4:01 |
 
-Snapshot ID: `AAAAABAImChJNktvmPZin8vaj2srdDtm`
+Snapshot ID: `AAAAAGYJQ/3kXiovjaTkG1dpE7J86S7J`

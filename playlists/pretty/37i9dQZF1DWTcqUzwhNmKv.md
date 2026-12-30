@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 
 > Power Trip are on top of today's best Metal playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,659,878 likes - 100 songs - 6 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,659,831 likes - 100 songs - 6 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 | 99 | [Shrine](https://open.spotify.com/track/663lLE4Rhv6P8WRu0DZgyJ) | [Chat Pile](https://open.spotify.com/artist/4yRSUmhuSJ3KcIMljdh4fH) | [Who Loves The Sun](https://open.spotify.com/album/2ITnf8HOokOJxjv483Dszk) | 4:37 |
 | 100 | [Absolute Onslaught](https://open.spotify.com/track/7JVhRqijN2r77tsNaHDMhL) | [Employed To Serve](https://open.spotify.com/artist/58d50jBQXhOetEGuSBgu64), [CABAL](https://open.spotify.com/artist/2bfK6ltXa60B2egnErJvlO) | [Absolute Onslaught](https://open.spotify.com/album/0K76v6EHAyK1fGjCIgQ7ld) | 4:18 |
 
-Snapshot ID: `AAAAAHHve3AYGtD7Ra3e1c+Lav6RWxKu`
+Snapshot ID: `AAAAAOYLHHZIxomVIrot56DIa73Lfkyf`

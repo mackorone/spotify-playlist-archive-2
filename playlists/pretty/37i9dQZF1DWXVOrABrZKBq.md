@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 
 > Les nouveautés rap franco sans frontières\. Photo: White\-B
 
-[Spotify](https://open.spotify.com/user/spotify) - 25,842 likes - 100 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 25,849 likes - 100 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,9 +42,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 32 | [Poupette](https://open.spotify.com/track/3eWusNcbxRcHPCSJlFjB2O) | [Vacra](https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu) | [Poupette](https://open.spotify.com/album/01ueFOS0oqSbQmjtMUnyL8) | 3:02 |
 | 33 | [BREAK\. TON\. BACK](https://open.spotify.com/track/47AXfahx6maiaepoxBct47) | [T.H.A Lord](https://open.spotify.com/artist/6JC9bFmYuIoxLRwzRPGThM) | [BREAK\. TON\. BACK](https://open.spotify.com/album/6xluCe2dJNTkic2dI3wUMo) | 2:28 |
 | 34 | [Billets](https://open.spotify.com/track/1qU308QRfBdcsnE2YL57Kz) | [Drippy14](https://open.spotify.com/artist/4zraSx4BemM0PKO5tQQUDE) | [Billets](https://open.spotify.com/album/1o09JinG9gz1tJ4HIqu6dw) | 3:02 |
-| 35 | [Pineapple](https://open.spotify.com/track/1jSRu1IRoB6DPKsWTVGzTB) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Pineapple](https://open.spotify.com/album/7f3hFVJ3QKtimUriucF5Sx) | 2:40 |
+| 35 | [Cœur De Pirate](https://open.spotify.com/track/3KfdpLKJxBGrUnCw8KBOCR) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [WpointM](https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8) | 3:00 |
 | 36 | [Détails](https://open.spotify.com/track/2kCHldEmEgVJZKDvnmAKxO) | [Hamza](https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh) | [Zombie Life \(10 Years Anniversary\)](https://open.spotify.com/album/1jQReSMHlQuoQLKRKVE8i3) | 3:21 |
-| 37 | [Cœur De Pirate](https://open.spotify.com/track/3KfdpLKJxBGrUnCw8KBOCR) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [WpointM](https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8) | 3:00 |
+| 37 | [Pineapple](https://open.spotify.com/track/1jSRu1IRoB6DPKsWTVGzTB) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Pineapple](https://open.spotify.com/album/7f3hFVJ3QKtimUriucF5Sx) | 2:40 |
 | 38 | [AMA](https://open.spotify.com/track/1CoxL7VHuwSOK9zLDWX04n) | [Ultra Stellaire](https://open.spotify.com/artist/4424fsO0szH3eRd2CYcDiI), [10.10](https://open.spotify.com/artist/2ENHtWWAdo7yayG5MOCxKX) | [AMA](https://open.spotify.com/album/4n4V2UU2hQf2ObphZsHdX0) | 1:45 |
 | 39 | [RENÉ CAOVILLA](https://open.spotify.com/track/4oJxjHkaEq07v25iTcDIxT) | [Gambi](https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ) | [RENÉ CAOVILLA](https://open.spotify.com/album/0329NcB6dZrKNnkFIo4HpR) | 2:17 |
 | 40 | [Fucked Up](https://open.spotify.com/track/5PHT9yR5JvCH7mEAzCuIBx) | [Roni0block](https://open.spotify.com/artist/6JZrCsUM6Ap5jKgQ7rRVsV), [Enima](https://open.spotify.com/artist/47cHAE0NFwzGOlc3L4oszT) | [Fucked Up](https://open.spotify.com/album/0qHBfamaVrh3u691g7FVgW) | 3:01 |
@@ -80,12 +80,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 70 | [Original](https://open.spotify.com/track/109zXHAHalUdn5mNwVQEWR) | [Yuzmv](https://open.spotify.com/artist/1cYA2rnKwpVYe9iVH3Djjm) | [Original](https://open.spotify.com/album/48Hg4ayoKyRWVgjhc3yhE1) | 2:24 |
 | 71 | [À tes côtés](https://open.spotify.com/track/27MfyUGrOwMG6BIofE63N3) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [À tes côtés](https://open.spotify.com/album/1TnTcUJwKAquK4VFysI4YA) | 2:27 |
 | 72 | [AVEC MOI](https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc), [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [AVEC MOI](https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA) | 3:02 |
-| 73 | [Nowhere 2](https://open.spotify.com/track/2zpcE21SuB8FsuwcYZMArD) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [Nowhere 2](https://open.spotify.com/album/3i136AqIrEBCxxlmNletJB) | 2:59 |
-| 74 | [Ballon D'or](https://open.spotify.com/track/3ygslH1eoPaSrhW8ewR4Og) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Casus Belli](https://open.spotify.com/album/14hA41kJGeJi4MfY3EcMqk) | 3:26 |
+| 73 | [Ballon D'or](https://open.spotify.com/track/3ygslH1eoPaSrhW8ewR4Og) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Casus Belli](https://open.spotify.com/album/14hA41kJGeJi4MfY3EcMqk) | 3:26 |
+| 74 | [Nowhere 2](https://open.spotify.com/track/2zpcE21SuB8FsuwcYZMArD) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [Nowhere 2](https://open.spotify.com/album/3i136AqIrEBCxxlmNletJB) | 2:59 |
 | 75 | [On s'en remettra](https://open.spotify.com/track/7JvzRToaM519jq828PQtX2) | [Bigflo & Oli](https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs) | [On s'en remettra](https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx) | 3:04 |
 | 76 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
-| 77 | [Lululemon](https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Lululemon](https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P) | 2:51 |
-| 78 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
+| 77 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
+| 78 | [Lululemon](https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Lululemon](https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P) | 2:51 |
 | 79 | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 |
 | 80 | [ATL](https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [ATL](https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2) | 2:43 |
 | 81 | [PILIER](https://open.spotify.com/track/14Gt0PQM7nxO5Etc2wwcpU) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [M.I.L.S 4](https://open.spotify.com/album/11XkHp613L7iXDGbQV9lAJ) | 3:10 |
@@ -105,8 +105,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 95 | [Pas Comme Eux](https://open.spotify.com/track/7MKKSAsgDDRRscuy5XLbnZ) | [SDM](https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB) | [Pas Comme Eux](https://open.spotify.com/album/7xiXKWEcTSh5AI6d4C3raw) | 2:32 |
 | 96 | [Chérie coco](https://open.spotify.com/track/0xQsGakPk9wUzWNQEmut53) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Chérie coco](https://open.spotify.com/album/2BrEGJdhqggfkJeFe8OMnU) | 2:24 |
 | 97 | [Chanel](https://open.spotify.com/track/3TKi9R2cUg56cLTym2SmjS) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi) | [Chanel](https://open.spotify.com/album/5STY0vbcKegoAdYnOMuBZe) | 2:28 |
-| 98 | [PEACE & LOVE](https://open.spotify.com/track/4WSjxXJNib6j3DJt8NWcD6) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [PEACE & LOVE](https://open.spotify.com/album/6worZ4R26M8bcFOM1shkx8) | 6:11 |
-| 99 | [INCOGNITO](https://open.spotify.com/track/2uoKEakNdnvTGA5YOgQKZx) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD) | [INCOGNITO](https://open.spotify.com/album/5vxY4g17h34gpaeuiMfSo5) | 2:38 |
-| 100 | [XXX](https://open.spotify.com/track/5mtzwk6cwqNgxCS6TCtOrv) | [Orelsan](https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN) | [XXX](https://open.spotify.com/album/4u1g17fxbFOwgKPtFkIKrx) | 2:10 |
+| 98 | [INCOGNITO](https://open.spotify.com/track/2uoKEakNdnvTGA5YOgQKZx) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD) | [INCOGNITO](https://open.spotify.com/album/5vxY4g17h34gpaeuiMfSo5) | 2:38 |
+| 99 | [PEACE & LOVE](https://open.spotify.com/track/4WSjxXJNib6j3DJt8NWcD6) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [PEACE & LOVE](https://open.spotify.com/album/6worZ4R26M8bcFOM1shkx8) | 6:11 |
+| 100 | [Devin Booker](https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT) | [JRK 19](https://open.spotify.com/artist/081t7kkrq7re69pk4vTurz), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Devin Booker](https://open.spotify.com/album/5G8XQqyBmncdzpdTqhG1bt) | 2:53 |
 
-Snapshot ID: `AAAAACx5HMUm6/FhiiFVdDegsZZTPF+O`
+Snapshot ID: `AAAAAL+kI8fxWe5zKNgqN8/iuQR5PDFX`

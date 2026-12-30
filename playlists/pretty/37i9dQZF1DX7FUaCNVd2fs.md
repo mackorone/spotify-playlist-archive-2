@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7FUaCNVd2fs.md) - [plain]
 
 > Sleepy, cosy piano music for snoozing, power naps and relaxation.
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,514 likes - 128 songs - 5 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,524 likes - 128 songs - 5 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -137,4 +137,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7FUaCNVd2fs.md) - [plain]
 | 127 | [Moonlight](https://open.spotify.com/track/5kxplUhUr8OpwOpJ2Ururp) | [Regnør](https://open.spotify.com/artist/2bmadkijrsqPPsROnqeXIq) | [Moonlight](https://open.spotify.com/album/1JCaugOpvQEqJxoKFxBkqd) | 3:18 |
 | 128 | [Cloudwalk](https://open.spotify.com/track/1rdpPUb0Ms5ukwNAT0HrYf) | [Adrian Solen](https://open.spotify.com/artist/0YXmGTBUBq6Pikq8MvNngn) | [Cloudwalk](https://open.spotify.com/album/4JYGFAl285EpGwhPe1YSjP) | 2:05 |
 
-Snapshot ID: `AAAAAAekqFMjHXf7NbnYidwVYwo5hbkY`
+Snapshot ID: `AAAAANQ195oeqXy4HQi5xsvOijq6nNKs`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 
 > The best Canadian songs of the year, handpicked by Spotify Canada editors\. Cover: Angine de Poitrine
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,963 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,981 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,8 +48,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 38 | [Mademoiselle](https://open.spotify.com/track/6l6bh1BetpFBtKZRhNIN2v) | [Fredz](https://open.spotify.com/artist/6vclJnUiJ9D7IW0OP54MFT) | [Mademoiselle](https://open.spotify.com/album/5OCHnxfcb5Rgi3SmDsZJEJ) | 3:17 |
 | 39 | [tonight](https://open.spotify.com/track/475GGAi2O9yqMvQ5VJwvDi) | [girlsweetvoiced](https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT) | [Lovesweet](https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa) | 2:25 |
 | 40 | ["forever"](https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW) | [Alicia Moffet](https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1) | ["forever"](https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK) | 3:30 |
-| 41 | [Fatal](https://open.spotify.com/track/7xVKofrlY2Z2zWqw5is1uZ) | [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN) | [JOY II](https://open.spotify.com/album/2AygyUWRx6cWaHN3sz2mI6) | 3:16 |
-| 42 | [Serial Kisser](https://open.spotify.com/track/0XSj08H0vgkV8MFZiaL2D5) | [Devon Cole](https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4) | [Serial Kisser](https://open.spotify.com/album/33QYD1uYMCpsPMKllkvGZ6) | 2:46 |
+| 41 | [Serial Kisser](https://open.spotify.com/track/0XSj08H0vgkV8MFZiaL2D5) | [Devon Cole](https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4) | [Serial Kisser](https://open.spotify.com/album/33QYD1uYMCpsPMKllkvGZ6) | 2:46 |
+| 42 | [Fatal](https://open.spotify.com/track/7xVKofrlY2Z2zWqw5is1uZ) | [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN) | [JOY II](https://open.spotify.com/album/2AygyUWRx6cWaHN3sz2mI6) | 3:16 |
 | 43 | [Le bon choix](https://open.spotify.com/track/0V2DYyeSvQeiMfq10ED6M6) | [Gabriel Fredette](https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4) | [Qui je suis](https://open.spotify.com/album/4GUr2nwOgVYxFAslKpFlw1) | 2:15 |
 | 44 | [Perfect 10](https://open.spotify.com/track/6yhUgDXbFmmzKyET26xsqE) | [The Beaches](https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy) | [No Hard Feelings \(Deluxe\)](https://open.spotify.com/album/0FMucdda0oSSMZndaJR8Uc) | 2:51 |
 | 45 | [Wouldn't Say](https://open.spotify.com/track/0z8Y7rDrEiDWS1KXras9em) | [Monsune](https://open.spotify.com/artist/6NgYKD0TKGjwtRFqTyyqKF) | [Sure](https://open.spotify.com/album/0SU94xgKeZccltp7hn3yWi) | 4:35 |
@@ -87,8 +87,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 77 | [aries baby](https://open.spotify.com/track/2nHotWvTAWEpSYzv7s0Bk9) | [Ami Cheon](https://open.spotify.com/artist/4fIRV4mZdzChf9duFt1KCb) | [aries baby](https://open.spotify.com/album/4vS61q0dNLJXi72MhlgU54) | 2:32 |
 | 78 | [Cimetière](https://open.spotify.com/track/4ATBchsxcAjYF9fd8cNfIr) | [Grand Eugène](https://open.spotify.com/artist/15HoDsauDCgOxvCFijHxdT) | [Deux places au cimetière](https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf) | 3:33 |
 | 79 | [The Call](https://open.spotify.com/track/4EBfTSY7UV4UAedsFXrRRc) | [Broken Social Scene](https://open.spotify.com/artist/7lOJ7WXyopaxri0dbOiZkd) | [Remember The Humans](https://open.spotify.com/album/6skQ2cM5dafp4UdvvN0Xf9) | 4:13 |
-| 80 | [over/over](https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq) | [Hockitay](https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI) | [redstar](https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf) | 3:40 |
-| 81 | [Here & Now](https://open.spotify.com/track/2wKWrbIoKxMIFiD4HOgfo9) | [Perfect Person](https://open.spotify.com/artist/2GObAMII1pHqdP7JmJ4uaZ), [Holostar](https://open.spotify.com/artist/5gWquiuT3fPa76GxQlDT0k) | [Some Kind Of Life](https://open.spotify.com/album/7tns2iVsn2p6SSp3M0Ecv3) | 3:16 |
+| 80 | [Here & Now](https://open.spotify.com/track/2wKWrbIoKxMIFiD4HOgfo9) | [Perfect Person](https://open.spotify.com/artist/2GObAMII1pHqdP7JmJ4uaZ), [Holostar](https://open.spotify.com/artist/5gWquiuT3fPa76GxQlDT0k) | [Some Kind Of Life](https://open.spotify.com/album/7tns2iVsn2p6SSp3M0Ecv3) | 3:16 |
+| 81 | [over/over](https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq) | [Hockitay](https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI) | [redstar](https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf) | 3:40 |
 | 82 | [Elktorn](https://open.spotify.com/track/3AUP3FpNi8ORH8HyPZsq6f) | [Loukeman](https://open.spotify.com/artist/10JL2s5aUztzFyURrFrxtL) | [Sd\-3](https://open.spotify.com/album/1zKvlBFE8d9zNjcBjzitcS) | 2:38 |
 | 83 | [Vending Machine](https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6) | [Valley](https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc) | [Always](https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So) | 3:31 |
 | 84 | [Otis](https://open.spotify.com/track/15UBUtrFnpS9fcPbil0xzv) | [Billianne](https://open.spotify.com/artist/0MID3D49WKmEGfBINN0VJC) | [Heart So Open](https://open.spotify.com/album/1r0AuBhbjA8ax7mKTIh1zu) | 2:47 |
@@ -97,8 +97,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 87 | [Le Roi de la montagne](https://open.spotify.com/track/3Tj4NZCOKQXzG8FgZJ81fQ) | [Klô Pelgag](https://open.spotify.com/artist/7vYe47XsRmlUuaA9ZSC9fi) | [Le Roi de la montagne](https://open.spotify.com/album/4NdkaHhwYRFsMrk4HYEngI) | 3:42 |
 | 88 | [The Smoke](https://open.spotify.com/track/5GuJ1ju9zTTH0IsKXK5eeZ) | [Ora Cogan](https://open.spotify.com/artist/0zZHy0tQvwi4L5HNvNq0QY) | [Hard Hearted Woman](https://open.spotify.com/album/1r3wE07afZnLGbikNXDt3X) | 3:38 |
 | 89 | [Musique québécoise](https://open.spotify.com/track/57HSX8JTmHR8NQXWJrnzkf) | [Divinely Guided](https://open.spotify.com/artist/510DfJ1niG4PgG0Vl2P2cO) | [Divinement Guidé](https://open.spotify.com/album/5t4ZZJHrHu80p9wGNiBZrM) | 2:20 |
-| 90 | [I Think I'm Gonna Love You Forever](https://open.spotify.com/track/2wa37x2GB65RpxpKV3ch67) | [Tallulah Argue](https://open.spotify.com/artist/34L2mrqYyWifYUwyPMhCUd) | [Deer in the Headlights](https://open.spotify.com/album/5qeZSe0axVQt0roM9PqMJL) | 3:55 |
-| 91 | [Pop Shit](https://open.spotify.com/track/7IPWiZzjmrOMGn1Z6D1ogQ) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [God Forbid I Have Fun.](https://open.spotify.com/album/1LIDJseieIyH7HkpuS4lsG) | 1:40 |
+| 90 | [Pop Shit](https://open.spotify.com/track/7IPWiZzjmrOMGn1Z6D1ogQ) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [God Forbid I Have Fun.](https://open.spotify.com/album/1LIDJseieIyH7HkpuS4lsG) | 1:40 |
+| 91 | [I Think I'm Gonna Love You Forever](https://open.spotify.com/track/2wa37x2GB65RpxpKV3ch67) | [Tallulah Argue](https://open.spotify.com/artist/34L2mrqYyWifYUwyPMhCUd) | [Deer in the Headlights](https://open.spotify.com/album/5qeZSe0axVQt0roM9PqMJL) | 3:55 |
 | 92 | [Lean](https://open.spotify.com/track/0zf5ioC2WZ5S8SU8T6MMYy) | [Charlotte Day Wilson](https://open.spotify.com/artist/3GQboECxDT1xqPPWC30p7v), [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [Patchwork](https://open.spotify.com/album/0rMSgeNBmQ7gvOf3ooebN0) | 3:53 |
 | 93 | [TELL ME](https://open.spotify.com/track/6FDO6kE0vgbcm4V5Fa1Ubw) | [OAKK](https://open.spotify.com/artist/5Fxhpw4yw2CH0k6q3b4q0y) | [DREAMS & DIVERSIONS](https://open.spotify.com/album/2hWCYFIEy8Dmdi2Fq87HwT) | 2:31 |
 | 94 | [Same Life](https://open.spotify.com/track/7v6vhBET8PwoFuvRBucGZz) | [GUS](https://open.spotify.com/artist/3SdiTECGpryAOC4TKsA2ij) | [Same Life](https://open.spotify.com/album/1bFUMVDgxLwdzeLanCtqcW) | 3:18 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 99 | [Past Life](https://open.spotify.com/track/4Ckl9wqbIhMIbQCw0nTNyX) | [Maddee Ritter](https://open.spotify.com/artist/7lRmMHNCYeMP14S7ArmF1A) | [Past Life](https://open.spotify.com/album/32vwxGRTcO4fo4dSzXsBsP) | 3:04 |
 | 100 | [4h30](https://open.spotify.com/track/1YjMNK1YUeZmhO4Mziy5So) | [bombe](https://open.spotify.com/artist/2nIB3sr0BUuzxwzT0mPzkJ) | [un](https://open.spotify.com/album/6SjdcfhxNxeeweKfbmLnWc) | 4:56 |
 
-Snapshot ID: `AAAAALq7QsWbCZvYZtP/cXX13asK4Zv7`
+Snapshot ID: `AAAAAF7wCag0jIj6OcJcnc/8uh4xNet2`

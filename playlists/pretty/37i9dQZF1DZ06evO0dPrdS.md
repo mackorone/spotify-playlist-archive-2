@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,596 likes - 44 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,588 likes - 44 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,11 +25,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 15 | [Spice Up Your Life \- Morales Radio Mix](https://open.spotify.com/track/4UHpvjEGU7ynl7cN4EhoZx) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [David Morales](https://open.spotify.com/artist/6CwQfN34JdGHfo0A752Lts) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 2:50 |
 | 16 | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/track/4ll3zqElfObKDVSIitAIga) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/57lvVchSIRneTpEjwdlKdi) | 3:29 |
 | 17 | [Mama](https://open.spotify.com/track/3dNv3OuX6ol9si6PZ9KSAh) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 5:04 |
-| 18 | [Never Give Up On The Good Times](https://open.spotify.com/track/6RQnRYot6B3TPZsMbbSJ20) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:30 |
+| 18 | [Saturday Night Divas](https://open.spotify.com/track/3M83cWfWcFXtkavdM8NuEZ) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:25 |
 | 19 | [Viva Forever \(Io ci saro\)](https://open.spotify.com/track/50Ss5LWYLbMl9kCFVschmh) | [Luciano Pavarotti](https://open.spotify.com/artist/0Y8KmFkKOgJybpVobn1onU), [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Pavarotti & Friends For The Children Of Liberia](https://open.spotify.com/album/4XnE9LHn91CESCT3kB5RGm) | 4:56 |
 | 20 | [If You Wanna Have Some Fun](https://open.spotify.com/track/1tMHxkwWMUfh0HyMiRAY4I) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 5:26 |
 | 21 | [Love Thing](https://open.spotify.com/track/61PwiYyJhF1HLi0OXomzQE) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 3:38 |
-| 22 | [Saturday Night Divas](https://open.spotify.com/track/3M83cWfWcFXtkavdM8NuEZ) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:25 |
+| 22 | [Never Give Up On The Good Times](https://open.spotify.com/track/6RQnRYot6B3TPZsMbbSJ20) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:30 |
 | 23 | [Spice Girls Club Megamix](https://open.spotify.com/track/7r0b11XqTdRaBebhfzHCod) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/2r1Nrcescxx8g29Zm4I6nQ) | 7:06 |
 | 24 | [Tell Me Why](https://open.spotify.com/track/0r5d5LmhLQwJVEw0kTEExp) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 4:14 |
 | 25 | [My Strongest Suit](https://open.spotify.com/track/5QnDgzbWfvm1TUaUshBewM) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Aida](https://open.spotify.com/album/0SzuhEBT55ECyG1Pur6xIp) | 4:10 |
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 43 | [Do You Think About Me \- Demo](https://open.spotify.com/track/0ULuRUYjZKYxnLpfjjrSKl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Do You Think About Me \(Demo\)](https://open.spotify.com/album/0jzWqrPXAWAfTwNvKyfsGm) | 4:06 |
 | 44 | [Spice Chat 2 “Shall We Say ‘Goodbye’ Then?’](https://open.spotify.com/track/3BDGPPDaW1dwVjOoLO5uPl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 0:48 |
 
-Snapshot ID: `azBVAAAAAAA6zsjQgu7l/cAZ1LEKl7Xl`
+Snapshot ID: `azGmgAAAAABTYh3LsoHtiZS8vSt+nGQa`

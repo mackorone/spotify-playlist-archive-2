@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: mercury
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,814 likes - 206 songs - 11 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,813 likes - 206 songs - 11 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -215,4 +215,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 205 | [Utopian Impulse](https://open.spotify.com/track/2a1Y2muT8OvS4xFxhDiS39) | [Hurray For The Riff Raff](https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt) | [Utopian Impulse](https://open.spotify.com/album/3GXR7iUdLOFsJWPT7ZQq1m) | 5:38 |
 | 206 | [Half Life](https://open.spotify.com/track/3hLqXovZIiSNQG03g9SuVv) | [Allison Lorenzen](https://open.spotify.com/artist/7dxUhk4hThNRAyXJXdGK9T) | [Half Life](https://open.spotify.com/album/2KB09NSeTKLOZSK8GKYTcT) | 4:36 |
 
-Snapshot ID: `AAAAAJvxXDHvdGW1ngDJpMz+uxfmawCZ`
+Snapshot ID: `AAAAAAYe9jTMAyR1Hocfl0m0KTn/EQIU`

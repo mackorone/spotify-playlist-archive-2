@@ -769,6 +769,24 @@
     },
     {
       "album": {
+        "name": "Bring Your Love",
+        "url": "https://open.spotify.com/album/7wHLdYV2rySnQ7FdhuUeGG"
+      },
+      "artists": [
+        {
+          "name": "Tin Zelkova",
+          "url": "https://open.spotify.com/artist/1uft4s6QGconk4zwMNBBhu"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144395,
+      "name": "Bring Your Love",
+      "url": "https://open.spotify.com/track/3oPuLZzvFvl5TF1YzA6RFy"
+    },
+    {
+      "album": {
         "name": "Broken Wings",
         "url": "https://open.spotify.com/album/2Mz0dXbN2s0tRdOTujMPCT"
       },

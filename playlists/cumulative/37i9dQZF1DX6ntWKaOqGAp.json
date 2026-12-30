@@ -585,6 +585,24 @@
     },
     {
       "album": {
+        "name": "4Eva song",
+        "url": "https://open.spotify.com/album/2FI7eEkZvfuKTDuzig6WPo"
+      },
+      "artists": [
+        {
+          "name": "RADWIMPS",
+          "url": "https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 334257,
+      "name": "4Eva song",
+      "url": "https://open.spotify.com/track/2wEyB4PW6wpZZqY66M0EgA"
+    },
+    {
+      "album": {
         "name": "50%",
         "url": "https://open.spotify.com/album/03VDTiSvAajPkP9NuMg2Nx"
       },
@@ -57182,7 +57200,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 277045,
       "name": "\u5915\u661f-\u3086\u3046\u3065\u3064-",
       "url": "https://open.spotify.com/track/4zFFLQwm2zzQg8bcg9dald"

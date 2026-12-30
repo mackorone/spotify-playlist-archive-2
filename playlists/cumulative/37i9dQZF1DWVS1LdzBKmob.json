@@ -203,6 +203,24 @@
     },
     {
       "album": {
+        "name": "After the Bell",
+        "url": "https://open.spotify.com/album/08EgiHhxQDxac0Y7gqAb1z"
+      },
+      "artists": [
+        {
+          "name": "Varnam",
+          "url": "https://open.spotify.com/artist/4T4ShmfdS2c2EofLhhQM5U"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155294,
+      "name": "After the Bell",
+      "url": "https://open.spotify.com/track/3VD3SEjd0toqdP1iPhpPuh"
+    },
+    {
+      "album": {
         "name": "Ahimsa",
         "url": "https://open.spotify.com/album/4ik1k0ZjV52DGDKqQXiZ4m"
       },
@@ -430,7 +448,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 117582,
       "name": "Be Love Now",
       "url": "https://open.spotify.com/track/2roRyBtlHkiCdrEksPTeGs"
@@ -466,7 +484,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 396125,
       "name": "Beauty Vortex",
       "url": "https://open.spotify.com/track/7Dzc4hvf0lrOH04YnoCUM1"
@@ -596,6 +614,24 @@
       "duration_ms": 197740,
       "name": "Borderline",
       "url": "https://open.spotify.com/track/74l3Ew59XFiajry9I8roNx"
+    },
+    {
+      "album": {
+        "name": "Bowl and Breath",
+        "url": "https://open.spotify.com/album/0rGVD09kI42W77Wfh2w7P3"
+      },
+      "artists": [
+        {
+          "name": "Milo Azure",
+          "url": "https://open.spotify.com/artist/68lXwTmONiqpMaZxKLaHrb"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157377,
+      "name": "Bowl and Breath",
+      "url": "https://open.spotify.com/track/6I8DsWatuEwZTukwgwCjrX"
     },
     {
       "album": {
@@ -1057,6 +1093,24 @@
     },
     {
       "album": {
+        "name": "Crystal Bowl Bloom",
+        "url": "https://open.spotify.com/album/0032c4n06rWroHuAtbFRIs"
+      },
+      "artists": [
+        {
+          "name": "Ephemeral Bliss",
+          "url": "https://open.spotify.com/artist/61LkWlXQplKqKkhGPW9c8Y"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152195,
+      "name": "Crystal Bowl Bloom",
+      "url": "https://open.spotify.com/track/0kceJgfhwjVgKUf53ZCM8g"
+    },
+    {
+      "album": {
         "name": "Crystal Clarity",
         "url": "https://open.spotify.com/album/1gIqDvKLH3e3Iw1SXBr4D1"
       },
@@ -1414,7 +1468,7 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 335701,
       "name": "Dream",
       "url": "https://open.spotify.com/track/4Z9Tbjzne1mxyG2dfEhqwV"
@@ -1432,7 +1486,7 @@
       ],
       "date_added": "2022-04-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 158086,
       "name": "Dream Fountain",
       "url": "https://open.spotify.com/track/3mJS7piKK2rjjJsodqDge2"
@@ -1648,7 +1702,7 @@
       ],
       "date_added": "2024-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 176725,
       "name": "Enlightenment",
       "url": "https://open.spotify.com/track/79OFwdUL8Lx097qQYbCjTu"
@@ -1720,7 +1774,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 668719,
       "name": "Ethereal Dance",
       "url": "https://open.spotify.com/track/7aE9yCROJqgD1JmyjiD1z1"
@@ -2357,6 +2411,42 @@
     },
     {
       "album": {
+        "name": "Inner Temple",
+        "url": "https://open.spotify.com/album/2OOCbQIRSbL3fXc4ChULIS"
+      },
+      "artists": [
+        {
+          "name": "Nehuayen",
+          "url": "https://open.spotify.com/artist/47Yy8XRoOWMjF7HBugoFrE"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182124,
+      "name": "Inner Temple",
+      "url": "https://open.spotify.com/track/2kbiPnMvjLkGUbyWUDAsDs"
+    },
+    {
+      "album": {
+        "name": "Inner Tide",
+        "url": "https://open.spotify.com/album/6FK3L03bHQCXyUH42BPTBX"
+      },
+      "artists": [
+        {
+          "name": "Flyndon",
+          "url": "https://open.spotify.com/artist/7E4blUHUdA8BXReNUeeIKl"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162246,
+      "name": "Inner Tide",
+      "url": "https://open.spotify.com/track/4xSy4bxQYoqaUGVfuX6LxE"
+    },
+    {
+      "album": {
         "name": "Ivory",
         "url": "https://open.spotify.com/album/6OqS7S1mzG29wtgNRAuHXd"
       },
@@ -2426,6 +2516,24 @@
       "duration_ms": 169836,
       "name": "Let Thoughts Wonder",
       "url": "https://open.spotify.com/track/4SDVXD7zlrVrToo4kQE0T5"
+    },
+    {
+      "album": {
+        "name": "Letting Up",
+        "url": "https://open.spotify.com/album/5oCDrDK9PHZdiw854yShvw"
+      },
+      "artists": [
+        {
+          "name": "Amadeen",
+          "url": "https://open.spotify.com/artist/4dSxhIbiVwIfb0sA1akRN4"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146397,
+      "name": "Letting Up",
+      "url": "https://open.spotify.com/track/3nl4zfULUMnuAz2ltW8Ttl"
     },
     {
       "album": {
@@ -2602,7 +2710,7 @@
       ],
       "date_added": "2022-04-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 204521,
       "name": "Meas",
       "url": "https://open.spotify.com/track/6KoQyTkDaxANLiB1K7a8Jw"
@@ -2624,6 +2732,24 @@
       "duration_ms": 197400,
       "name": "Meditative Woodlands - 432Hz (Nature)",
       "url": "https://open.spotify.com/track/0roqHu6SmhzRMK8XYZ4xEq"
+    },
+    {
+      "album": {
+        "name": "Mellan tallarna",
+        "url": "https://open.spotify.com/album/7Ju9lQyWK7s3yrtprPBMfS"
+      },
+      "artists": [
+        {
+          "name": "Norrklang",
+          "url": "https://open.spotify.com/artist/5ELiehOggZxbYqS2LFxutu"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172000,
+      "name": "Mellan tallarna",
+      "url": "https://open.spotify.com/track/7M2ROnkbQKVMhBHLgANK0p"
     },
     {
       "album": {
@@ -2674,7 +2800,7 @@
       ],
       "date_added": "2025-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 248091,
       "name": "Moon Goddess Tibetan Bowls",
       "url": "https://open.spotify.com/track/71eya2QCf6hGbjvD2xcluB"
@@ -2804,6 +2930,24 @@
       "duration_ms": 140833,
       "name": "Noctilucent",
       "url": "https://open.spotify.com/track/3m8aAgxiL7SMOTPym9s5Gx"
+    },
+    {
+      "album": {
+        "name": "Obsidian Glow",
+        "url": "https://open.spotify.com/album/7t8o8vBFGCAg6cuwRiInnn"
+      },
+      "artists": [
+        {
+          "name": "RegulaDeTri",
+          "url": "https://open.spotify.com/artist/1z0Pi3LaG0DDaeeUu9iQiH"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157159,
+      "name": "Obsidian Glow",
+      "url": "https://open.spotify.com/track/26verLFK5VNCOkJj3hZXN2"
     },
     {
       "album": {
@@ -3182,7 +3326,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 175469,
       "name": "Rebirth",
       "url": "https://open.spotify.com/track/7Jetmjod8PSoBClfiDFur8"
@@ -3315,6 +3459,24 @@
     },
     {
       "album": {
+        "name": "Reset & Rewind",
+        "url": "https://open.spotify.com/album/6IuKnvQOyKRPNXxqB6wEO1"
+      },
+      "artists": [
+        {
+          "name": "Munnafurl",
+          "url": "https://open.spotify.com/artist/0Sm6aVKkEf6RBbTJVnUc2M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138501,
+      "name": "Reset & Rewind",
+      "url": "https://open.spotify.com/track/2UlTmEOYZ9hremKvrBJsiY"
+    },
+    {
+      "album": {
         "name": "Resonant Ether",
         "url": "https://open.spotify.com/album/66su6X8NxmomYKv66RN8qA"
       },
@@ -3398,7 +3560,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 153187,
       "name": "Rongbuk Silence",
       "url": "https://open.spotify.com/track/6zPYeHtK395jMIHOBaZynQ"
@@ -3488,10 +3650,28 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 208000,
       "name": "Sacral Chakra (D)",
       "url": "https://open.spotify.com/track/1Xhzspd8R66sNCMsteCAlD"
+    },
+    {
+      "album": {
+        "name": "Sacred",
+        "url": "https://open.spotify.com/album/1oegiTMzvjuP2pJn1roF47"
+      },
+      "artists": [
+        {
+          "name": "Kaen Ohara",
+          "url": "https://open.spotify.com/artist/1wnbtnXXliceUfUjxFXsuU"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "Sacred",
+      "url": "https://open.spotify.com/track/0ua5xP4HmoyLVYBY3vXuB6"
     },
     {
       "album": {
@@ -3600,6 +3780,24 @@
       "duration_ms": 370000,
       "name": "Selva nocturna",
       "url": "https://open.spotify.com/track/5f1PPtMvE0uXPSOOgFwnzW"
+    },
+    {
+      "album": {
+        "name": "Silence of Peace",
+        "url": "https://open.spotify.com/album/113i3T2H1WDBnsU8KdgZwd"
+      },
+      "artists": [
+        {
+          "name": "Eldrelder",
+          "url": "https://open.spotify.com/artist/3TrVbyS2m9PyOxsjoPos7Z"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176917,
+      "name": "Silence of Peace",
+      "url": "https://open.spotify.com/track/0GoMi3qlgNC5inGsIw9LQ0"
     },
     {
       "album": {
@@ -3816,6 +4014,24 @@
       "duration_ms": 170215,
       "name": "Sonic Temple",
       "url": "https://open.spotify.com/track/6obnNiATBhc06b80WTLxfS"
+    },
+    {
+      "album": {
+        "name": "Soothing Ocean Bowls",
+        "url": "https://open.spotify.com/album/4hO8uAZTrcbD7rNaMjM1f0"
+      },
+      "artists": [
+        {
+          "name": "Munnafurl",
+          "url": "https://open.spotify.com/artist/0Sm6aVKkEf6RBbTJVnUc2M"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156963,
+      "name": "Soothing Ocean Bowls",
+      "url": "https://open.spotify.com/track/533ZcvIi6YdhF2Ljpz0geW"
     },
     {
       "album": {
@@ -4075,6 +4291,24 @@
     },
     {
       "album": {
+        "name": "Tending Bonzai",
+        "url": "https://open.spotify.com/album/7nrHyqNWkZtFBon1t7o2fp"
+      },
+      "artists": [
+        {
+          "name": "nvmora",
+          "url": "https://open.spotify.com/artist/2ug6KqPovRbMSupClEfXGo"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164618,
+      "name": "Tending Bonzai",
+      "url": "https://open.spotify.com/track/7nluIqUQyqEBMNt2Cwl8Zz"
+    },
+    {
+      "album": {
         "name": "Texture Bowl 2",
         "url": "https://open.spotify.com/album/18xPYoIjGjzQxmwGp0TzNt"
       },
@@ -4266,7 +4500,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 208000,
       "name": "Throat Chakra (G)",
       "url": "https://open.spotify.com/track/0CC7Q7yDT6Ku4wngrlfIJI"
@@ -4432,6 +4666,24 @@
       "duration_ms": 162815,
       "name": "Tonal Bath",
       "url": "https://open.spotify.com/track/4fRLYqdsI9Pws7T6dTThSj"
+    },
+    {
+      "album": {
+        "name": "towards healing",
+        "url": "https://open.spotify.com/album/03lvztC95cHJvuuAZQl5p3"
+      },
+      "artists": [
+        {
+          "name": "Gramercy",
+          "url": "https://open.spotify.com/artist/7tazsVXyiv13qgBbmDRtHI"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130000,
+      "name": "towards healing",
+      "url": "https://open.spotify.com/track/2ACK6jBdrvQvkh4ZcZWsH8"
     },
     {
       "album": {
@@ -4626,7 +4878,7 @@
       ],
       "date_added": "2025-04-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 216000,
       "name": "Unseen Energy - Sleep",
       "url": "https://open.spotify.com/track/56ma9Wg9eG7KSt34oIoktT"
@@ -4698,7 +4950,7 @@
       ],
       "date_added": "2022-04-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 165690,
       "name": "Verdure",
       "url": "https://open.spotify.com/track/7iEfhRXZpaI1w7zkj9Np5U"

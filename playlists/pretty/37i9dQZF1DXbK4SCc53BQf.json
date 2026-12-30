@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI4d8d01p+xTsgS5h4d71LGAgYix",
+  "snapshot_id": "AAAAAP38HnN6i5DNcOBIEi9VAd+XeThZ",
   "tracks": [
     {
       "added_at": "2026-11-27 05:01:52",
@@ -375,6 +375,22 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
+        "name": "Juguetes Rotos",
+        "url": "https://open.spotify.com/album/5NXn53sMqSoRJ7WL2gaSQX"
+      },
+      "artists": [
+        {
+          "name": "Evan Craft",
+          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
+        }
+      ],
+      "duration_ms": 219306,
+      "name": "Juguetes Rotos",
+      "url": "https://open.spotify.com/track/3Fw29wUOpvAtwBsdVVEm9X"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
         "name": "La Locura",
         "url": "https://open.spotify.com/album/1AguLemBSNC0YQzR2tTAHK"
       },
@@ -391,22 +407,6 @@
       "duration_ms": 190153,
       "name": "Plan Plan",
       "url": "https://open.spotify.com/track/4oGqUN7kHte9mUzkGDdeOL"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
-        "name": "Juguetes Rotos",
-        "url": "https://open.spotify.com/album/5NXn53sMqSoRJ7WL2gaSQX"
-      },
-      "artists": [
-        {
-          "name": "Evan Craft",
-          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
-        }
-      ],
-      "duration_ms": 219306,
-      "name": "Juguetes Rotos",
-      "url": "https://open.spotify.com/track/3Fw29wUOpvAtwBsdVVEm9X"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -487,8 +487,8 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "T\u00fa y Yo",
-        "url": "https://open.spotify.com/album/07t3hsY7JknUkSNE0fBA8c"
+        "name": "Otra Vez",
+        "url": "https://open.spotify.com/album/4jTwmNKRgjnTIrm8nyKA9C"
       },
       "artists": [
         {
@@ -496,13 +496,17 @@
           "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
         },
         {
-          "name": "Andrez Babii",
-          "url": "https://open.spotify.com/artist/4DROs1Ye9DiLY3X8L7xvl8"
+          "name": "Obyone",
+          "url": "https://open.spotify.com/artist/1kjzrYEdRok24Tpamprfpa"
+        },
+        {
+          "name": "Emanuel Lara",
+          "url": "https://open.spotify.com/artist/4h8AlGulCUpliPcRlj40Ap"
         }
       ],
-      "duration_ms": 170281,
-      "name": "T\u00fa y Yo",
-      "url": "https://open.spotify.com/track/63hnT3AMJltR6TLHP8eBa8"
+      "duration_ms": 188586,
+      "name": "Otra Vez",
+      "url": "https://open.spotify.com/track/14t6bEV9Efq9yor2RuJoli"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -571,8 +575,8 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "Otra Vez",
-        "url": "https://open.spotify.com/album/4jTwmNKRgjnTIrm8nyKA9C"
+        "name": "T\u00fa y Yo",
+        "url": "https://open.spotify.com/album/07t3hsY7JknUkSNE0fBA8c"
       },
       "artists": [
         {
@@ -580,17 +584,29 @@
           "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
         },
         {
-          "name": "Obyone",
-          "url": "https://open.spotify.com/artist/1kjzrYEdRok24Tpamprfpa"
-        },
-        {
-          "name": "Emanuel Lara",
-          "url": "https://open.spotify.com/artist/4h8AlGulCUpliPcRlj40Ap"
+          "name": "Andrez Babii",
+          "url": "https://open.spotify.com/artist/4DROs1Ye9DiLY3X8L7xvl8"
         }
       ],
-      "duration_ms": 188586,
-      "name": "Otra Vez",
-      "url": "https://open.spotify.com/track/14t6bEV9Efq9yor2RuJoli"
+      "duration_ms": 170281,
+      "name": "T\u00fa y Yo",
+      "url": "https://open.spotify.com/track/63hnT3AMJltR6TLHP8eBa8"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
+        "name": "Waymaker (Espa\u00f1ol)",
+        "url": "https://open.spotify.com/album/1oTCGEEJlZXPaSQFoO45c1"
+      },
+      "artists": [
+        {
+          "name": "Puchi Colon",
+          "url": "https://open.spotify.com/artist/2SuLNlSmriMddkk59UkOdi"
+        }
+      ],
+      "duration_ms": 393750,
+      "name": "Waymaker (Espa\u00f1ol)",
+      "url": "https://open.spotify.com/track/3zuzfS5hHgSTzTUW6bw6Z8"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -611,22 +627,6 @@
       "duration_ms": 291000,
       "name": "Quien Vive",
       "url": "https://open.spotify.com/track/1yAvWGZuqaK6nbbfLi38cn"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
-        "name": "Waymaker (Espa\u00f1ol)",
-        "url": "https://open.spotify.com/album/1oTCGEEJlZXPaSQFoO45c1"
-      },
-      "artists": [
-        {
-          "name": "Puchi Colon",
-          "url": "https://open.spotify.com/artist/2SuLNlSmriMddkk59UkOdi"
-        }
-      ],
-      "duration_ms": 393750,
-      "name": "Waymaker (Espa\u00f1ol)",
-      "url": "https://open.spotify.com/track/3zuzfS5hHgSTzTUW6bw6Z8"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -1023,6 +1023,22 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
+        "name": "Tranquilo",
+        "url": "https://open.spotify.com/album/6ceNphEmhj7Imdm8hZegQl"
+      },
+      "artists": [
+        {
+          "name": "Pedro Morales",
+          "url": "https://open.spotify.com/artist/1w8DsbCxxVTd2ostVSHtIR"
+        }
+      ],
+      "duration_ms": 186250,
+      "name": "Tranquilo",
+      "url": "https://open.spotify.com/track/2w1i9baYFSvziTzKAEkTfZ"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
         "name": "Abr\u00e1zame M\u00e1s",
         "url": "https://open.spotify.com/album/1M7xzoxBQ7HvS9UyRO045M"
       },
@@ -1039,18 +1055,18 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "Tranquilo",
-        "url": "https://open.spotify.com/album/6ceNphEmhj7Imdm8hZegQl"
+        "name": "M\u00e1s de Una Vez",
+        "url": "https://open.spotify.com/album/5BZAv2tmF7d1m6iRx31OBG"
       },
       "artists": [
         {
-          "name": "Pedro Morales",
-          "url": "https://open.spotify.com/artist/1w8DsbCxxVTd2ostVSHtIR"
+          "name": "Soly",
+          "url": "https://open.spotify.com/artist/2HfhjHrQurBYcK7EEXH3kQ"
         }
       ],
-      "duration_ms": 186250,
-      "name": "Tranquilo",
-      "url": "https://open.spotify.com/track/2w1i9baYFSvziTzKAEkTfZ"
+      "duration_ms": 173332,
+      "name": "M\u00e1s de Una Vez",
+      "url": "https://open.spotify.com/track/67mNCKyJeruy19jjXzmdVm"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -1071,22 +1087,6 @@
       "duration_ms": 219955,
       "name": "Subiendo",
       "url": "https://open.spotify.com/track/3RrOsiqtBqZkA23q1rkroe"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
-        "name": "M\u00e1s de Una Vez",
-        "url": "https://open.spotify.com/album/5BZAv2tmF7d1m6iRx31OBG"
-      },
-      "artists": [
-        {
-          "name": "Soly",
-          "url": "https://open.spotify.com/artist/2HfhjHrQurBYcK7EEXH3kQ"
-        }
-      ],
-      "duration_ms": 173332,
-      "name": "M\u00e1s de Una Vez",
-      "url": "https://open.spotify.com/track/67mNCKyJeruy19jjXzmdVm"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "Exaltado",
-        "url": "https://open.spotify.com/album/0PghaXjAKeqtdldeXhx7jL"
-      },
-      "artists": [
-        {
-          "name": "David Ordo\u00f1ez",
-          "url": "https://open.spotify.com/artist/2ObAn94Bm0Q9cSyryDKVI0"
-        }
-      ],
-      "duration_ms": 177049,
-      "name": "Gracias",
-      "url": "https://open.spotify.com/track/75c5TPdMHuGYw9FXH0TLMs"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
         "name": "CARTAGENA",
         "url": "https://open.spotify.com/album/1LKiiYDppMPV3xQCn9W65N"
       },
@@ -1195,6 +1179,22 @@
       "duration_ms": 164877,
       "name": "CARTAGENA",
       "url": "https://open.spotify.com/track/5PfhsUM1oFLszzFO449aC7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
+        "name": "Exaltado",
+        "url": "https://open.spotify.com/album/0PghaXjAKeqtdldeXhx7jL"
+      },
+      "artists": [
+        {
+          "name": "David Ordo\u00f1ez",
+          "url": "https://open.spotify.com/artist/2ObAn94Bm0Q9cSyryDKVI0"
+        }
+      ],
+      "duration_ms": 177049,
+      "name": "Gracias",
+      "url": "https://open.spotify.com/track/75c5TPdMHuGYw9FXH0TLMs"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "Ense\u00f1ame Tu Senda",
-        "url": "https://open.spotify.com/album/7o3IfyLaeiEQUxUddEyAFk"
-      },
-      "artists": [
-        {
-          "name": "Los Voceros de Cristo",
-          "url": "https://open.spotify.com/artist/4yUNbtVl2PW9dARZdWuDXu"
-        }
-      ],
-      "duration_ms": 211666,
-      "name": "Ense\u00f1ame Tu Senda",
-      "url": "https://open.spotify.com/track/25gYlarfjMUKuPgHChDnK9"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
         "name": "CONMIGO VA",
         "url": "https://open.spotify.com/album/3pjDokX4LvRA9kZwTKYJdn"
       },
@@ -1535,6 +1519,22 @@
       "duration_ms": 211891,
       "name": "CONMIGO VA",
       "url": "https://open.spotify.com/track/71bIRq6Bpt1CT6Luo6u12Z"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
+        "name": "Ense\u00f1ame Tu Senda",
+        "url": "https://open.spotify.com/album/7o3IfyLaeiEQUxUddEyAFk"
+      },
+      "artists": [
+        {
+          "name": "Los Voceros de Cristo",
+          "url": "https://open.spotify.com/artist/4yUNbtVl2PW9dARZdWuDXu"
+        }
+      ],
+      "duration_ms": 211666,
+      "name": "Ense\u00f1ame Tu Senda",
+      "url": "https://open.spotify.com/track/25gYlarfjMUKuPgHChDnK9"
     },
     {
       "added_at": "2026-11-27 05:01:52",
@@ -1571,26 +1571,6 @@
     {
       "added_at": "2026-11-27 05:01:52",
       "album": {
-        "name": "Hombre Nuevo",
-        "url": "https://open.spotify.com/album/3viv1vGNFkD2Sro7UtDqFe"
-      },
-      "artists": [
-        {
-          "name": "HeartBeat Music",
-          "url": "https://open.spotify.com/artist/1r9xLwoX9cNdZQL1Weekrd"
-        },
-        {
-          "name": "Travy Joe",
-          "url": "https://open.spotify.com/artist/0K2Feyu8wJj25eXYZr3rT5"
-        }
-      ],
-      "duration_ms": 202659,
-      "name": "Hombre Nuevo",
-      "url": "https://open.spotify.com/track/71YS4ykCSdZgBfXRLOd2Vk"
-    },
-    {
-      "added_at": "2026-11-27 05:01:52",
-      "album": {
         "name": "Confiado / Olas del Mar (Live)",
         "url": "https://open.spotify.com/album/0PQwhpCjiaEJog03u89Ro3"
       },
@@ -1607,6 +1587,26 @@
       "duration_ms": 242000,
       "name": "Confiado",
       "url": "https://open.spotify.com/track/4SeWG3G40AxVSSuuDzqokl"
+    },
+    {
+      "added_at": "2026-11-27 05:01:52",
+      "album": {
+        "name": "Hombre Nuevo",
+        "url": "https://open.spotify.com/album/3viv1vGNFkD2Sro7UtDqFe"
+      },
+      "artists": [
+        {
+          "name": "HeartBeat Music",
+          "url": "https://open.spotify.com/artist/1r9xLwoX9cNdZQL1Weekrd"
+        },
+        {
+          "name": "Travy Joe",
+          "url": "https://open.spotify.com/artist/0K2Feyu8wJj25eXYZr3rT5"
+        }
+      ],
+      "duration_ms": 202659,
+      "name": "Hombre Nuevo",
+      "url": "https://open.spotify.com/track/71YS4ykCSdZgBfXRLOd2Vk"
     },
     {
       "added_at": "2026-11-27 05:01:52",

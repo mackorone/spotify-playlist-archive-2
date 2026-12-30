@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 
 > Songs representing Alternative music's ever\-evolving sound paired with these artists' everlasting faith\.  Cover: Isla Vista Worship
 
-[Spotify](https://open.spotify.com/user/spotify) - 259,434 likes - 80 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 259,418 likes - 80 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 | 50 | [Oceans \(house partiii\)](https://open.spotify.com/track/26FAm0JGHPC70q1M7DQ8Zm) | [Matt Crocker](https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec) | [MATT CROCKER \- house partiii \(Vol\. 1\) \- EP](https://open.spotify.com/album/7ojAogNQ3CqOP7xJjnwVCp) | 6:14 |
 | 51 | [open handed](https://open.spotify.com/track/2IXbgOj8rHiisb2msOzNVx) | [Grace Runkle](https://open.spotify.com/artist/3sB1uuUqvXkvicjALA4CwM) | [open handed](https://open.spotify.com/album/7KYDaBirndbDqQPTzfxYVF) | 3:28 |
 | 52 | [BE LIKE YOU](https://open.spotify.com/track/5yBd7UAaQXHyDjfrPcjHoq) | [aftrthght](https://open.spotify.com/artist/0m4Lfr9tvsHyYOUWhsbSKY) | [BE LIKE YOU](https://open.spotify.com/album/3GSoVFUdlFJhCSwtRCili8) | 2:35 |
-| 53 | [Coming Back \(Recorded Live at Susan Street\)](https://open.spotify.com/track/3sdTfggDMAuIDhsvLg7EzA) | [John Jin Han](https://open.spotify.com/artist/5bUZA6A9fh1mx9APanxlbl) | [Coming Back \(Recorded Live at Susan Street\)](https://open.spotify.com/album/0BPunEmWEfVXmDlFmrHwY4) | 4:11 |
+| 53 | [Coming Back \(Recorded at Susan Street\)](https://open.spotify.com/track/3sdTfggDMAuIDhsvLg7EzA) | [John Jin Han](https://open.spotify.com/artist/5bUZA6A9fh1mx9APanxlbl) | [Coming Back \(Recorded at Susan Street\)](https://open.spotify.com/album/0BPunEmWEfVXmDlFmrHwY4) | 4:11 |
 | 54 | [Bones](https://open.spotify.com/track/73QszGGT4LFAs13Meka1TK) | [Dan Stirling](https://open.spotify.com/artist/3OPPmZllbexjdjxy5WqXCp) | [Bones](https://open.spotify.com/album/21XaFlDNEWcXZA4fSZ2L3Q) | 2:07 |
 | 55 | [Thorns](https://open.spotify.com/track/51ntQprVv963OPeFxdLCJt) | [Katy Nichole](https://open.spotify.com/artist/4sdhhi6q1Ez9l5PagQsykC) | [Thorns](https://open.spotify.com/album/5alop0gQAbADANQLRa90uP) | 3:02 |
 | 56 | [Where You Wanna Go?](https://open.spotify.com/track/4EXVUpX1nrqNfPFIcoZNel) | [ISLY](https://open.spotify.com/artist/6vcdxuQqc3jvWqznVDPEAW) | [Where You Wanna Go?](https://open.spotify.com/album/4Kp83V6fPZsRCTIhEQrYvY) | 4:13 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 | 79 | [Saviour](https://open.spotify.com/track/71uSTMTvKJyXPH4bEuUlxo) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Saviour](https://open.spotify.com/album/0ypejZnUC1REB7wE1PLaba) | 4:07 |
 | 80 | [Didn't Make It Easy](https://open.spotify.com/track/7dvewBjpeleXmtJMfaYzt7) | [Tobi Adey](https://open.spotify.com/artist/6gSsCWWxWpW2zy7wXswdPE), [KamiKwazi](https://open.spotify.com/artist/3zMmT9071elwPpL9obVnZw) | [Didn't Make It Easy](https://open.spotify.com/album/3D49jvNFzL3wmxrVkIV4Jm) | 3:35 |
 
-Snapshot ID: `AAAAAE8fZG5orhpr7QN2G3IP+kGENaqI`
+Snapshot ID: `AAAAAMO/L3Y8lq4wBfcMRNZ3xh+TXBGi`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 
 > Rock never dies\. It's alive with South Arcade.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,114,989 likes - 85 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,114,504 likes - 85 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 | 84 | [Be Happy](https://open.spotify.com/track/2vQ2jaoKYz6651c4qwjy69) | [Keo](https://open.spotify.com/artist/30FAFv3oKzNR9amC0XfmUA) | [Put A Smile On For Me](https://open.spotify.com/album/3lNBELeJGdsWUJYYtv6aLB) | 3:12 |
 | 85 | [Play Dumb](https://open.spotify.com/track/71IY4yKmzZtsaKQAEnwoFe) | [Awning](https://open.spotify.com/artist/0ySs34NhoHIwOa0LZymJDK) | [Play Dumb](https://open.spotify.com/album/2ADXq5lIT6oNgdAnlGPptX) | 4:40 |
 
-Snapshot ID: `AAAAAM4Us3EsZWn8LX9Dyr8jGxXJ1i78`
+Snapshot ID: `AAAAAJFdy5p7fK0tc8k1AjuPBqOGwgbP`

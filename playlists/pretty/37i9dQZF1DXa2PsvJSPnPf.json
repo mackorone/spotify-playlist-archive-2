@@ -1,12 +1,12 @@
 {
   "description": "Sweet sounds and welcoming vibes",
-  "num_followers": 240205,
+  "num_followers": 240206,
   "original_name": "Front Porch",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADwjfsP8EgDQAb8PE3HzAQPdQY0H",
+  "snapshot_id": "AAAAANZT4O6Gy4SPaFNKYGOwL0eeNZw5",
   "tracks": [
     {
       "added_at": "2026-10-23 19:17:17",
@@ -535,22 +535,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "War With My Mind",
-        "url": "https://open.spotify.com/album/3Gf11NuU7KYiVZJ2Cn7UcQ"
-      },
-      "artists": [
-        {
-          "name": "Flatland Cavalry",
-          "url": "https://open.spotify.com/artist/4SfGzWmeoNPKIOmiyc7Pav"
-        }
-      ],
-      "duration_ms": 244052,
-      "name": "War With My Mind",
-      "url": "https://open.spotify.com/track/6dV5ohVw7jYD7ZeMsSz15j"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "In His Arms",
         "url": "https://open.spotify.com/album/6scCDinSi95lzxNqEW6kpV"
       },
@@ -575,18 +559,18 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Expectations",
-        "url": "https://open.spotify.com/album/1v30ZLtb2nYIWqDto4GuIP"
+        "name": "War With My Mind",
+        "url": "https://open.spotify.com/album/3Gf11NuU7KYiVZJ2Cn7UcQ"
       },
       "artists": [
         {
-          "name": "Katie Pruitt",
-          "url": "https://open.spotify.com/artist/1c5w8KrxGwq44fxM5lGB4s"
+          "name": "Flatland Cavalry",
+          "url": "https://open.spotify.com/artist/4SfGzWmeoNPKIOmiyc7Pav"
         }
       ],
-      "duration_ms": 235226,
-      "name": "Expectations",
-      "url": "https://open.spotify.com/track/5j5bXVwxBapNPj0MbYBa6f"
+      "duration_ms": 244052,
+      "name": "War With My Mind",
+      "url": "https://open.spotify.com/track/6dV5ohVw7jYD7ZeMsSz15j"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -603,6 +587,22 @@
       "duration_ms": 188988,
       "name": "Best of Our Possible Lives",
       "url": "https://open.spotify.com/track/1KVdGIfXjx0AfFqyVIMXAX"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Expectations",
+        "url": "https://open.spotify.com/album/1v30ZLtb2nYIWqDto4GuIP"
+      },
+      "artists": [
+        {
+          "name": "Katie Pruitt",
+          "url": "https://open.spotify.com/artist/1c5w8KrxGwq44fxM5lGB4s"
+        }
+      ],
+      "duration_ms": 235226,
+      "name": "Expectations",
+      "url": "https://open.spotify.com/track/5j5bXVwxBapNPj0MbYBa6f"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -687,22 +687,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Little Birds",
-        "url": "https://open.spotify.com/album/3eBCf9wkFfycV9am64MYVa"
-      },
-      "artists": [
-        {
-          "name": "The Wildwoods",
-          "url": "https://open.spotify.com/artist/2wPWBhOid8BNr5lgEf8GKe"
-        }
-      ],
-      "duration_ms": 263669,
-      "name": "Little Birds",
-      "url": "https://open.spotify.com/track/68QocdDNclivXB1TmfkTLY"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Postcard",
         "url": "https://open.spotify.com/album/2sd2am38eV9C5aKSnmZpAg"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 186468,
       "name": "Postcard",
       "url": "https://open.spotify.com/track/4WQ8w6jr2ZPZ021iUm2J1D"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Little Birds",
+        "url": "https://open.spotify.com/album/3eBCf9wkFfycV9am64MYVa"
+      },
+      "artists": [
+        {
+          "name": "The Wildwoods",
+          "url": "https://open.spotify.com/artist/2wPWBhOid8BNr5lgEf8GKe"
+        }
+      ],
+      "duration_ms": 263669,
+      "name": "Little Birds",
+      "url": "https://open.spotify.com/track/68QocdDNclivXB1TmfkTLY"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -767,22 +767,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Rhododendron (Alt Version)",
-        "url": "https://open.spotify.com/album/59EGA2TGxXHE6lVXFnybKp"
-      },
-      "artists": [
-        {
-          "name": "Bella White",
-          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
-        }
-      ],
-      "duration_ms": 322754,
-      "name": "Rhododendron - Alt Version",
-      "url": "https://open.spotify.com/track/3BztjA6CxeX7vAAzQ92uLL"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Victory",
         "url": "https://open.spotify.com/album/6DUTXtgL3YKOf2wX8RCKe4"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 233333,
       "name": "Victory",
       "url": "https://open.spotify.com/track/2f6pqUyFcs3NUSoz49H9nw"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Rhododendron (Alt Version)",
+        "url": "https://open.spotify.com/album/59EGA2TGxXHE6lVXFnybKp"
+      },
+      "artists": [
+        {
+          "name": "Bella White",
+          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
+        }
+      ],
+      "duration_ms": 322754,
+      "name": "Rhododendron - Alt Version",
+      "url": "https://open.spotify.com/track/3BztjA6CxeX7vAAzQ92uLL"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -903,22 +903,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Better Way",
-        "url": "https://open.spotify.com/album/3wodOxvLjVE7JmMPqOtS1M"
-      },
-      "artists": [
-        {
-          "name": "Watchhouse",
-          "url": "https://open.spotify.com/artist/675tsBPpaZtqyiBwEf3ZEP"
-        }
-      ],
-      "duration_ms": 356522,
-      "name": "Better Way",
-      "url": "https://open.spotify.com/track/74XfNFAVAxZrTUupTlQ5SB"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Where is the Heart of My Country",
         "url": "https://open.spotify.com/album/2PIfdfMglh7KRBIzseJpd5"
       },
@@ -931,6 +915,22 @@
       "duration_ms": 313615,
       "name": "Where is the Heart of My Country",
       "url": "https://open.spotify.com/track/4VnrZj5hxHkKvY60VbpDLS"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Better Way",
+        "url": "https://open.spotify.com/album/3wodOxvLjVE7JmMPqOtS1M"
+      },
+      "artists": [
+        {
+          "name": "Watchhouse",
+          "url": "https://open.spotify.com/artist/675tsBPpaZtqyiBwEf3ZEP"
+        }
+      ],
+      "duration_ms": 356522,
+      "name": "Better Way",
+      "url": "https://open.spotify.com/track/74XfNFAVAxZrTUupTlQ5SB"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -999,6 +999,22 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
+        "name": "This Bed Was Made For Me",
+        "url": "https://open.spotify.com/album/5blAJE7TEMhswVeF5dYohp"
+      },
+      "artists": [
+        {
+          "name": "Biita Houdei",
+          "url": "https://open.spotify.com/artist/2oUHYLsX20aJwPuwVAguC3"
+        }
+      ],
+      "duration_ms": 200730,
+      "name": "The Ground Here",
+      "url": "https://open.spotify.com/track/2iRWb1FGxVTWxl92JpaLdy"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
         "name": "Lean On Me EP",
         "url": "https://open.spotify.com/album/6NIVIrZyIiaZiC8zkZ4tDe"
       },
@@ -1063,18 +1079,18 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "This Bed Was Made For Me",
-        "url": "https://open.spotify.com/album/5blAJE7TEMhswVeF5dYohp"
+        "name": "...but i'd rather be with you",
+        "url": "https://open.spotify.com/album/1Misn812Z5W216eNI7NuIy"
       },
       "artists": [
         {
-          "name": "Biita Houdei",
-          "url": "https://open.spotify.com/artist/2oUHYLsX20aJwPuwVAguC3"
+          "name": "Molly Tuttle",
+          "url": "https://open.spotify.com/artist/4LX0KCPnH7gvxEbVXqXmAE"
         }
       ],
-      "duration_ms": 200730,
-      "name": "The Ground Here",
-      "url": "https://open.spotify.com/track/2iRWb1FGxVTWxl92JpaLdy"
+      "duration_ms": 235418,
+      "name": "Sunflower, Vol. 6",
+      "url": "https://open.spotify.com/track/535qfjYWFpQBjvIpWNG1ZG"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1091,22 +1107,6 @@
       "duration_ms": 209426,
       "name": "When Creation Was Young",
       "url": "https://open.spotify.com/track/4ZkZeQaJjmKuUPr7SOIjhU"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
-        "name": "...but i'd rather be with you",
-        "url": "https://open.spotify.com/album/1Misn812Z5W216eNI7NuIy"
-      },
-      "artists": [
-        {
-          "name": "Molly Tuttle",
-          "url": "https://open.spotify.com/artist/4LX0KCPnH7gvxEbVXqXmAE"
-        }
-      ],
-      "duration_ms": 235418,
-      "name": "Sunflower, Vol. 6",
-      "url": "https://open.spotify.com/track/535qfjYWFpQBjvIpWNG1ZG"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Better Man",
-        "url": "https://open.spotify.com/album/558wd4W4cpsbgcRmpmRYEh"
-      },
-      "artists": [
-        {
-          "name": "Rayland Baxter",
-          "url": "https://open.spotify.com/artist/251UrhgNbMr15NLzQ2KyKq"
-        }
-      ],
-      "duration_ms": 251066,
-      "name": "Better Man",
-      "url": "https://open.spotify.com/track/5W0PNMx7FmjiyAUaoOBVSm"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Thomas Csorba",
         "url": "https://open.spotify.com/album/4YDSW8TCkvKByl7sOKtyH4"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 255467,
       "name": "Heartache After Heartache",
       "url": "https://open.spotify.com/track/29iUxBEvjcdwDW8xxH0qB3"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Better Man",
+        "url": "https://open.spotify.com/album/558wd4W4cpsbgcRmpmRYEh"
+      },
+      "artists": [
+        {
+          "name": "Rayland Baxter",
+          "url": "https://open.spotify.com/artist/251UrhgNbMr15NLzQ2KyKq"
+        }
+      ],
+      "duration_ms": 251066,
+      "name": "Better Man",
+      "url": "https://open.spotify.com/track/5W0PNMx7FmjiyAUaoOBVSm"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1351,6 +1351,22 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
+        "name": "Dandelion",
+        "url": "https://open.spotify.com/album/7zLMzrLuI1KeIRBaEFxD46"
+      },
+      "artists": [
+        {
+          "name": "Carolina Story",
+          "url": "https://open.spotify.com/artist/6as0zYiCUTtYdMI3rxg5Vn"
+        }
+      ],
+      "duration_ms": 229480,
+      "name": "Lay Me Down Easy",
+      "url": "https://open.spotify.com/track/0vmHBdEpNKwVZAkhOPt3bw"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
         "name": "Windless Day",
         "url": "https://open.spotify.com/album/4Kkm5j6DR6Im99ZVslqzyx"
       },
@@ -1367,22 +1383,6 @@
       "duration_ms": 294974,
       "name": "Dreamer",
       "url": "https://open.spotify.com/track/6eeQ56AjYWngwQD3hp2liE"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
-        "name": "Dandelion",
-        "url": "https://open.spotify.com/album/7zLMzrLuI1KeIRBaEFxD46"
-      },
-      "artists": [
-        {
-          "name": "Carolina Story",
-          "url": "https://open.spotify.com/artist/6as0zYiCUTtYdMI3rxg5Vn"
-        }
-      ],
-      "duration_ms": 229480,
-      "name": "Lay Me Down Easy",
-      "url": "https://open.spotify.com/track/0vmHBdEpNKwVZAkhOPt3bw"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1531,22 +1531,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Meet You There",
-        "url": "https://open.spotify.com/album/5RfbwEqP1Y1hQVdX04fzwR"
-      },
-      "artists": [
-        {
-          "name": "Katie Lynne Sharbaugh",
-          "url": "https://open.spotify.com/artist/7ufoDy3DR2gEi68WTyUGcu"
-        }
-      ],
-      "duration_ms": 220072,
-      "name": "Meet You There",
-      "url": "https://open.spotify.com/track/6x12TkPefYSVSJ1mw9sv3o"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "One Of Those Things",
         "url": "https://open.spotify.com/album/7x2sZhzIZG1TiXpD5iqzm3"
       },
@@ -1559,6 +1543,22 @@
       "duration_ms": 207957,
       "name": "One Of Those Things",
       "url": "https://open.spotify.com/track/6wXr3n9kKYDXkj14qJzttN"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Meet You There",
+        "url": "https://open.spotify.com/album/5RfbwEqP1Y1hQVdX04fzwR"
+      },
+      "artists": [
+        {
+          "name": "Katie Lynne Sharbaugh",
+          "url": "https://open.spotify.com/artist/7ufoDy3DR2gEi68WTyUGcu"
+        }
+      ],
+      "duration_ms": 220072,
+      "name": "Meet You There",
+      "url": "https://open.spotify.com/track/6x12TkPefYSVSJ1mw9sv3o"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1611,22 +1611,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Heart Swell",
-        "url": "https://open.spotify.com/album/1MxHShulhqcUsMq6Iddlk7"
-      },
-      "artists": [
-        {
-          "name": "S.G. Goodman",
-          "url": "https://open.spotify.com/artist/7hzn6FoCsEaUNPnPn7TJWd"
-        }
-      ],
-      "duration_ms": 249548,
-      "name": "Heart Swell",
-      "url": "https://open.spotify.com/track/2mML5QnqL781rheJbrmJuW"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Olive",
         "url": "https://open.spotify.com/album/4ymDc9SrTnwkegqrJgx4U9"
       },
@@ -1639,6 +1623,22 @@
       "duration_ms": 210133,
       "name": "Olive",
       "url": "https://open.spotify.com/track/3DolcY2auWoB9cWQFt5L7L"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Heart Swell",
+        "url": "https://open.spotify.com/album/1MxHShulhqcUsMq6Iddlk7"
+      },
+      "artists": [
+        {
+          "name": "S.G. Goodman",
+          "url": "https://open.spotify.com/artist/7hzn6FoCsEaUNPnPn7TJWd"
+        }
+      ],
+      "duration_ms": 249548,
+      "name": "Heart Swell",
+      "url": "https://open.spotify.com/track/2mML5QnqL781rheJbrmJuW"
     },
     {
       "added_at": "2026-10-23 19:17:17",

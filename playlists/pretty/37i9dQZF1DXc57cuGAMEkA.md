@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Frost Children, ちゃんみな, SAULT, indigo la End and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,449 likes - 47 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,446 likes - 47 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,4 +56,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 46 | [SHIRUMONO](https://open.spotify.com/track/6e89xVPvpQWQyTcL72duxE) | [NipponBoyz](https://open.spotify.com/artist/71s9PGMePIGlFzPkR5DcCs), [YELLOWSKRT](https://open.spotify.com/artist/7oT2RbAN0PLOf9GqIAYnmj) | [SHIRUMONO](https://open.spotify.com/album/2qlcRL5JGDr38vBeRvY4QZ) | 2:07 |
 | 47 | [ZendaiMimon](https://open.spotify.com/track/45lwKRlFsG2tAqBzBuRNNx) | [Girls Archives.](https://open.spotify.com/artist/4iAzYOFlBDA9cIJtwWF97h) | [ZendaiMimon](https://open.spotify.com/album/3cRB4eLABZtbAqFOZTzusl) | 3:17 |
 
-Snapshot ID: `AAAAAMLGBS0uslpQF1w8sZ8bAfGaYxrV`
+Snapshot ID: `AAAAAMIfGLwgH4zH9Y6xtqa3DqsKcgT1`

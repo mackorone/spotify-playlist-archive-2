@@ -1,12 +1,12 @@
 {
   "description": "Jazz soundtracks and Jazz songs from the movies.",
-  "num_followers": 198247,
+  "num_followers": 198284,
   "original_name": "Jazz Soundtracks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALPZ9YQMZAQQws66oncifJZUJvsB",
+  "snapshot_id": "AAAAAPs5RsqnRvc3fnz8I3RN0esGpWx6",
   "tracks": [
     {
       "added_at": "2025-12-11 09:06:36",
@@ -999,22 +999,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Knives Out (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
-      },
-      "artists": [
-        {
-          "name": "Nathan Johnson",
-          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
-        }
-      ],
-      "duration_ms": 107034,
-      "name": "The Thrombey Family Theme",
-      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Emily In Paris Season 3 (Soundtrack from the Netflix Series)",
         "url": "https://open.spotify.com/album/2MxZ2f68wKQKL7RNlKB2s0"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 181504,
       "name": "J'ai Deux Amours - from \"Emily in Paris Season 3\" Soundtrack",
       "url": "https://open.spotify.com/track/1cCLS8B6Lq3AaCMQ9nDepD"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Knives Out (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
+      },
+      "artists": [
+        {
+          "name": "Nathan Johnson",
+          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
+        }
+      ],
+      "duration_ms": 107034,
+      "name": "The Thrombey Family Theme",
+      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1579,22 +1579,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Like Wild",
-        "url": "https://open.spotify.com/album/1C7wyM8L7dul0oSq3SDTZt"
-      },
-      "artists": [
-        {
-          "name": "Ray Anthony & His Orchestra",
-          "url": "https://open.spotify.com/artist/5QW6Fuf8rC85McLea15MaK"
-        }
-      ],
-      "duration_ms": 196026,
-      "name": "The Hokey Pokey - Bonus Tracks",
-      "url": "https://open.spotify.com/track/1d3cIZJD7JJKBgXn7fuUH6"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Sweet Smell Of Success (Original Motion Picture Soundtrack / Deluxe Edition)",
         "url": "https://open.spotify.com/album/7vdGhIdDZsLHmJfdxnZL8X"
       },
@@ -1607,6 +1591,22 @@
       "duration_ms": 299720,
       "name": "Goodbye Baby - From The Motion Picture \"Sweet Smell Of Success\"",
       "url": "https://open.spotify.com/track/2ZPz9ZUr4U8ReQG5vRzuIH"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Like Wild",
+        "url": "https://open.spotify.com/album/1C7wyM8L7dul0oSq3SDTZt"
+      },
+      "artists": [
+        {
+          "name": "Ray Anthony & His Orchestra",
+          "url": "https://open.spotify.com/artist/5QW6Fuf8rC85McLea15MaK"
+        }
+      ],
+      "duration_ms": 196026,
+      "name": "The Hokey Pokey - Bonus Tracks",
+      "url": "https://open.spotify.com/track/1d3cIZJD7JJKBgXn7fuUH6"
     },
     {
       "added_at": "2025-12-11 09:06:36",

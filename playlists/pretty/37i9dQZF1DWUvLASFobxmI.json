@@ -1,12 +1,12 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533349,
+  "num_followers": 533368,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMXNrd/0M/tiEDLy29ZDhv7LkhVW",
+  "snapshot_id": "AAAAAF6/dm4qUONL0aD8WYAPmk2VmvIt",
   "tracks": [
     {
       "added_at": "2026-12-18 06:00:21",
@@ -455,22 +455,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Wall Street",
-        "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
-      },
-      "artists": [
-        {
-          "name": "C\u00f3digo FN",
-          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
-        }
-      ],
-      "duration_ms": 155629,
-      "name": "Wall Street",
-      "url": "https://open.spotify.com/track/0jcMfmjkoFqxWAB4Xx8mr0"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "En La Sand\u00eda",
         "url": "https://open.spotify.com/album/6GYiYhHSE15ELc2lumPjJd"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 181014,
       "name": "Gallo Jugado",
       "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Wall Street",
+        "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
+      },
+      "artists": [
+        {
+          "name": "C\u00f3digo FN",
+          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
+        }
+      ],
+      "duration_ms": 155629,
+      "name": "Wall Street",
+      "url": "https://open.spotify.com/track/0jcMfmjkoFqxWAB4Xx8mr0"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -591,6 +591,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Disco Duro",
+        "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
+      },
+      "artists": [
+        {
+          "name": "Grupo Marca Registrada",
+          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
+        }
+      ],
+      "duration_ms": 234026,
+      "name": "El Noble",
+      "url": "https://open.spotify.com/track/74xJZcGkLDPSXcX9KHlWsv"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Bien Positivo",
         "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 153586,
       "name": "Bien Positivo",
       "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Disco Duro",
-        "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
-      },
-      "artists": [
-        {
-          "name": "Grupo Marca Registrada",
-          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
-        }
-      ],
-      "duration_ms": 234026,
-      "name": "El Noble",
-      "url": "https://open.spotify.com/track/74xJZcGkLDPSXcX9KHlWsv"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "El error de mi vida",
-        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
-      },
-      "artists": [
-        {
-          "name": "Abraham Vazquez",
-          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
-        }
-      ],
-      "duration_ms": 190714,
-      "name": "El error de mi vida",
-      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Como Te Extra\u00f1o Mi Amor",
         "url": "https://open.spotify.com/album/4UIkqjWTrgOx2XMupXypX3"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 186333,
       "name": "Como Te Extra\u00f1o Mi Amor",
       "url": "https://open.spotify.com/track/7Kd9k8nYPq0RXT5rHu1JpY"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "El error de mi vida",
+        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
+      },
+      "artists": [
+        {
+          "name": "Abraham Vazquez",
+          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
+        }
+      ],
+      "duration_ms": 190714,
+      "name": "El error de mi vida",
+      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Me Consulto El Padrino",
-        "url": "https://open.spotify.com/album/2osy2NXRGldVelrNmv0GcH"
-      },
-      "artists": [
-        {
-          "name": "Grupo Primer Grado",
-          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
-        }
-      ],
-      "duration_ms": 175034,
-      "name": "Me Consulto El Padrino",
-      "url": "https://open.spotify.com/track/0iKoe405X8gV7p2dht5s9D"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Corridos En Vivo Fiesta Privada Vol 2",
         "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 212618,
       "name": "El Sapo",
       "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Me Consulto El Padrino",
+        "url": "https://open.spotify.com/album/2osy2NXRGldVelrNmv0GcH"
+      },
+      "artists": [
+        {
+          "name": "Grupo Primer Grado",
+          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+        }
+      ],
+      "duration_ms": 175034,
+      "name": "Me Consulto El Padrino",
+      "url": "https://open.spotify.com/track/0iKoe405X8gV7p2dht5s9D"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1235,6 +1235,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Gustos Caros",
+        "url": "https://open.spotify.com/album/7xtw1gFmRtuZV1uh3H5Z8z"
+      },
+      "artists": [
+        {
+          "name": "Hector Vargas",
+          "url": "https://open.spotify.com/artist/6kV4bBUVqjAQkAPoAu7oeq"
+        }
+      ],
+      "duration_ms": 143617,
+      "name": "Gustos Caros",
+      "url": "https://open.spotify.com/track/6LZgfIg7ucOswOVwpmqpW8"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Huapangos Time",
         "url": "https://open.spotify.com/album/6XN4KDwGF2I3HNPllptNSZ"
       },
@@ -1263,22 +1279,6 @@
       "duration_ms": 136915,
       "name": "Vida de Rockstar",
       "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Gustos Caros",
-        "url": "https://open.spotify.com/album/7xtw1gFmRtuZV1uh3H5Z8z"
-      },
-      "artists": [
-        {
-          "name": "Hector Vargas",
-          "url": "https://open.spotify.com/artist/6kV4bBUVqjAQkAPoAu7oeq"
-        }
-      ],
-      "duration_ms": 143617,
-      "name": "Gustos Caros",
-      "url": "https://open.spotify.com/track/6LZgfIg7ucOswOVwpmqpW8"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1483,6 +1483,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
+        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
+      },
+      "artists": [
+        {
+          "name": "Roberto Luna",
+          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "Arrullo De Estrellas",
+      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "FLOW ROCKSTAR",
         "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
       },
@@ -1511,22 +1527,6 @@
       "duration_ms": 225233,
       "name": "Volver\u00e9 a Amar",
       "url": "https://open.spotify.com/track/3pUP1Vst9HLBfHLYRuSJGF"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
-        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
-      },
-      "artists": [
-        {
-          "name": "Roberto Luna",
-          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "Arrullo De Estrellas",
-      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
     },
     {
       "added_at": "2026-12-18 06:00:21",

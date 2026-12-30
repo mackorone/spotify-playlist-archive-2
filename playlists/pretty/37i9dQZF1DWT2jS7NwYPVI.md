@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Awning
 
-[Spotify](https://open.spotify.com/user/spotify) - 476,139 likes - 202 songs - 11 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 476,134 likes - 202 songs - 11 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -211,4 +211,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 | 201 | [I Don’t Need Anything from You](https://open.spotify.com/track/3Oozyv8HzJDXkM7wsF1SXl) | [Slow Joy](https://open.spotify.com/artist/5p119sPXEyp2exxbpInGqL) | [Esteban Flores](https://open.spotify.com/album/2FXxV895d9eOptfxtZsidl) | 2:13 |
 | 202 | [Natural Disasters](https://open.spotify.com/track/0w2oeFlzYXNDlcHwxGT8iH) | [Palehound](https://open.spotify.com/artist/4AgusFXPk24LCGMMplX34M) | [Natural Disasters](https://open.spotify.com/album/3YFGx66CV14wmi6ZmVqo4y) | 3:32 |
 
-Snapshot ID: `AAAAAHpAHHRqq6+5ND3RH9wwpAg34pZ/`
+Snapshot ID: `AAAAAJnKSeA2w8iiRbpoBwGPDQeEdndR`

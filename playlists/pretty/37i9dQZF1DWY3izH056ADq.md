@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 
 > Enjoy music From "Paradox Live"! ©Paradox Live2023
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,756 likes - 50 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,752 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,14 +40,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 30 | [Make it](https://open.spotify.com/track/4QWiPz32r5aabLegsZxPxD) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:30 |
 | 31 | [Back In The Day](https://open.spotify.com/track/7oYDm9ZIqVBVeWUYP7xeGu) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live \-Battle of Unity\- 武雷管 "ZERO"](https://open.spotify.com/album/7cGu9zlFI8dQ3fx9x6LvRv) | 3:39 |
 | 32 | [琥珀色の街、上海蟹の朝](https://open.spotify.com/track/7xpR0jW3oBCi3sqvFc36DJ) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:29 |
-| 33 | [ROWDIEZ \- 悪漢奴等 Wanted Vibes\-](https://open.spotify.com/track/1zpEnLXTatOpkqPZOmaWqJ) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live Stage Battle “VIBES"](https://open.spotify.com/album/5zwNzFPeOEHHAbl4fguBIa) | 4:19 |
+| 33 | [BAD BOYZ \-悪漢奴等 Underground\-](https://open.spotify.com/track/4mo7Icur4vDvZrDmEHwfss) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live Opening Show](https://open.spotify.com/album/6fKbSZBTnEwPvnCrqOcwLs) | 3:13 |
 | 34 | [Why do you like me??](https://open.spotify.com/track/4bACB0QtfXGVoezkhd8IwI) | [アン・フォークナー](https://open.spotify.com/artist/69FKx8Ee2gvs68j2bqh0QM), [伊藤紗月](https://open.spotify.com/artist/4bdhyD5JaQnFzsYay9XKnV) | [Paradox Live Shuffle Team Show \(Vol.2\)](https://open.spotify.com/album/0Rnc7ihMXSzdvQ02iVvfu3) | 3:47 |
 | 35 | [ビーチサイドZOO](https://open.spotify.com/track/19qYkTWLZEV8VCZEL5EVGK) | [team Summer](https://open.spotify.com/artist/0n0NYX7hN26kMCBFjaqI7l) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 4:10 |
 | 36 | [Every Day Every Night](https://open.spotify.com/track/11uZKZOVRvptbrOY62zIVr) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live THE ANIMATION Ending Track「Every Day Every Night」](https://open.spotify.com/album/1DsTcWJf1mpTVtzUjMgYEE) | 3:16 |
 | 37 | [Endless Dream](https://open.spotify.com/track/0nd2vulAlXnULt6RLfpImm) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \- Road to Legend \- Consolation Match"SHOWDOWN"](https://open.spotify.com/album/3h3UOObSClYPHL4vVkuLPx) | 3:48 |
 | 38 | [Nobody But Me](https://open.spotify.com/track/1z66lEenIxfivIqx3jwVXP) | [AMPRULE](https://open.spotify.com/artist/1cO53m1IwwUVEJu68wlPj0) | [Paradox Live \- Road to Legend \- Consolation Match"SHOWDOWN"](https://open.spotify.com/album/3h3UOObSClYPHL4vVkuLPx) | 3:45 |
-| 39 | [Halloween](https://open.spotify.com/track/4xoOTv2ksKmwWh7TttWtQy) | [team Autumn](https://open.spotify.com/artist/1qZuBsvj2WNcQOWEgwQFVL) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 3:34 |
-| 40 | [The Sound Of Voltage](https://open.spotify.com/track/3kOkZp9RyrsqHyHZ593tTS) | [朱雀野アレン](https://open.spotify.com/artist/3L2R5NrRednQ8aK3fCrsqn), [矢戸乃上可波汰](https://open.spotify.com/artist/2V7qMRMjNcuZmu3JQyFkqa) | [Paradox Live Shuffle Team Show \(Vol.2\)](https://open.spotify.com/album/0Rnc7ihMXSzdvQ02iVvfu3) | 3:25 |
+| 39 | [The Sound Of Voltage](https://open.spotify.com/track/3kOkZp9RyrsqHyHZ593tTS) | [朱雀野アレン](https://open.spotify.com/artist/3L2R5NrRednQ8aK3fCrsqn), [矢戸乃上可波汰](https://open.spotify.com/artist/2V7qMRMjNcuZmu3JQyFkqa) | [Paradox Live Shuffle Team Show \(Vol.2\)](https://open.spotify.com/album/0Rnc7ihMXSzdvQ02iVvfu3) | 3:25 |
+| 40 | [Halloween](https://open.spotify.com/track/4xoOTv2ksKmwWh7TttWtQy) | [team Autumn](https://open.spotify.com/artist/1qZuBsvj2WNcQOWEgwQFVL) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 3:34 |
 | 41 | [The REVENGERS](https://open.spotify.com/track/1mbRFaWiDEOCnYjLYbOAac) | [REVENGERS](https://open.spotify.com/artist/3S6PUnGb5f70u0ow7j6PAV) | [Paradox Live \-Battle of Unity\-](https://open.spotify.com/album/6bITKXIZeYm6C9UKgd7giw) | 3:42 |
 | 42 | [MAGIC CARPET](https://open.spotify.com/track/7kznGbmLRWbEjPmNdUxpcO) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live Opening Show \-Battle of Unity\- Unit R](https://open.spotify.com/album/2w7gbywyv7lFjvmwp6onBb) | 3:40 |
 | 43 | [True Pride](https://open.spotify.com/track/4In63Qb9rOWsjrxJsaAYii) | [AMPRULE](https://open.spotify.com/artist/1cO53m1IwwUVEJu68wlPj0) | [Paradox Live \-Road to Legend\- Round1 “FATE"](https://open.spotify.com/album/3InCCQOBaZ2Xe70LeaLyOf) | 2:56 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 49 | [Let It Heat](https://open.spotify.com/track/2k3XaA6PJVxI4dPUa4GVbJ) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:16 |
 | 50 | [Frozen Ice](https://open.spotify.com/track/1VtkV6XZDHEqjeNIGl8eJC) | [team Winter](https://open.spotify.com/artist/5dVxkYHbEkFwB5jzsZPd5K) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 3:35 |
 
-Snapshot ID: `AAAAABeenZdefF6rqQoIuxdUE+a7sJu0`
+Snapshot ID: `AAAAAPQ04cu4yZPWqQxO9BzHqdBnjFpU`

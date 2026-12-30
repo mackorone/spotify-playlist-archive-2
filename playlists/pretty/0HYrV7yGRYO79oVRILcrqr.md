@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 260 songs - 16 hr 35 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,097 likes - 277 songs - 17 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -267,6 +267,23 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 257 | [Wicked Man](https://open.spotify.com/track/0Xe1itjkpsgs2yOXEydpKG) | [MVNCH](https://open.spotify.com/artist/5UdO5rtdCxkfoLywiwlP5c) | [Wicked Man](https://open.spotify.com/album/2M4aKpPCejebH3d3eBrHfE) | 3:13 |
 | 258 | [Sword Out of Sight](https://open.spotify.com/track/2qy1n1N25PrphptyTeCq8q) | [Elliot Ford](https://open.spotify.com/artist/0APDuRfZrZ7lbKsF0BKU1b) | [Sword Out of Sight](https://open.spotify.com/album/0OsVOESgkWgaFt6PgwiWnn) | 5:08 |
 | 259 | [Solang mein Herz noch schlägt](https://open.spotify.com/track/7Gfbyu63rxHBlkWLF3lvzp) | [Christian White](https://open.spotify.com/artist/6ZMB1u2JiGufgwjzbLqvPN) | [Solang mein Herz noch schlägt](https://open.spotify.com/album/0B35wALmgQsgEM2F26qJ2r) | 3:47 |
-| 260 | [Bus](https://open.spotify.com/track/0Ax6XQssVurvOi67mqW8db) | [Ricky Maddocks](https://open.spotify.com/artist/4m2aXkdPBsDw6J3R53BEQd) | [Bus](https://open.spotify.com/album/7I4Hs31e4qPVIIUwNOsVBZ) | 3:00 |
+| 260 | [Fade Away](https://open.spotify.com/track/3JBGCbPBHf7cqQQCGLgFEN) | [Goyell Saab](https://open.spotify.com/artist/2CN4nSMtSdnMyn6IGAttPF) | [Fade Away](https://open.spotify.com/album/5T5ICVWiYt4D61ZHaXhBak) | 5:53 |
+| 261 | [Bus](https://open.spotify.com/track/0Ax6XQssVurvOi67mqW8db) | [Ricky Maddocks](https://open.spotify.com/artist/4m2aXkdPBsDw6J3R53BEQd) | [Bus](https://open.spotify.com/album/7I4Hs31e4qPVIIUwNOsVBZ) | 3:00 |
+| 262 | [Rain on me](https://open.spotify.com/track/6f2P4ggyweZ9fOBMZyFps1) | [Chantal](https://open.spotify.com/artist/3baC7RGEAxnpZUcSEZ85B4) | [Mosaic's](https://open.spotify.com/album/4Gj2sTb3HomlOfCUCAWrm4) | 3:14 |
+| 263 | [Snap Back \(Hit the Mark\)](https://open.spotify.com/track/0ohwtXqCa8VTixLLvqOyCu) | [Into the Afterimage](https://open.spotify.com/artist/3MCkfIi9E8VyavEgbHXfIF), [Lily Maelstrom](https://open.spotify.com/artist/6vI7rYmdDIOXnmO4QXHF9p) | [There's Madness in This Heart's Pulse](https://open.spotify.com/album/4ooMRuWubpdR11OAnZkKbZ) | 2:56 |
+| 264 | [Dirt Road Church](https://open.spotify.com/track/1Retoy9tCTsHpHmGJ5U4kp) | [Quentin Wallace](https://open.spotify.com/artist/4ZsvhCZ5uKfGDtbq0a4SGh) | [Can't Touch the Ground](https://open.spotify.com/album/4V794UIh2kDa6zswsOQeEs) | 3:41 |
+| 265 | [Diamonds in My Tone](https://open.spotify.com/track/1cFnQRVEmu8hLsG50ScDLf) | [Into the Afterimage](https://open.spotify.com/artist/3MCkfIi9E8VyavEgbHXfIF) | [There's Madness in This Heart's Pulse](https://open.spotify.com/album/4ooMRuWubpdR11OAnZkKbZ) | 2:27 |
+| 266 | [Before Ivy Grows \(Live\)](https://open.spotify.com/track/70rMoQS7HgHYjoNwvwUUPW) | [Eolith](https://open.spotify.com/artist/4LxvZqMQYPPbGZWcmZbrlp) | [Before Ivy Grows \(Live\)](https://open.spotify.com/album/2Ril2sJmnzC8v83DHUsk1J) | 4:58 |
+| 267 | [The Man](https://open.spotify.com/track/5QmoWbACsQdNzCAqgKGnfr) | [Kris](https://open.spotify.com/artist/717BJ9wIg6naU9IRupkafS) | [The Way of the World](https://open.spotify.com/album/1nSCuUljr9I8iRD7kNP0SK) | 3:38 |
+| 268 | [Scars](https://open.spotify.com/track/6Y593laIPH7qd4Lwz3n7ct) | [Nat Longordo](https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg), [Nick Barone](https://open.spotify.com/artist/1jDa5eIwAZAqVMjV23pLrA) | [Scars](https://open.spotify.com/album/1qsee7DPTIy5vWAL9e5MZi) | 3:50 |
+| 269 | [Flirt Loudly](https://open.spotify.com/track/7FkIfq7UEjrXnZ9wBPdwYp) | [Northern Starlight](https://open.spotify.com/artist/6tYVTJ6JMz4DUy61O675Pz) | [Flirt Loudly](https://open.spotify.com/album/4XQdAlRBe03o6YUqSdxo5j) | 4:06 |
+| 270 | [Violet Eyes](https://open.spotify.com/track/5QhRAm8iknlokWAQqDXWRv) | [Ashes In The Delta](https://open.spotify.com/artist/79gq8aluXdTuYOh6GsajG6) | [Violet Eyes](https://open.spotify.com/album/03mXaYuagsec4tBG5ZlJuh) | 3:50 |
+| 271 | [O Amor Vencerá](https://open.spotify.com/track/00icO2X0QnO7hCN14V3avT) | [Journey to Equilibrium](https://open.spotify.com/artist/7EFpZ2zSH7KTR1PtOIgpjT) | [O Amor Vencerá](https://open.spotify.com/album/2rlMIZmG07A3KeAgMp4FAW) | 4:42 |
+| 272 | [Even Louder](https://open.spotify.com/track/2lUjj5qfdPg2U90RuxWxvL) | [Starikova](https://open.spotify.com/artist/7lVjvuDLeUaqOqsTAiw2oA) | [More Power Rabbit / Even Louder](https://open.spotify.com/album/7q7TMjhI1AewPGDXzHU16L) | 4:02 |
+| 273 | [Emily](https://open.spotify.com/track/5Sh7OVUvWcCDEQBkvEXtI8) | [Prismatics](https://open.spotify.com/artist/09PlGGbRTBYVRCFXm9IJKd) | [Remember What I Told You Before](https://open.spotify.com/album/01IszX8ZJY3livT0bfIPtc) | 4:01 |
+| 274 | [The Show Was Better than Your Video](https://open.spotify.com/track/4RFPefzOSmSp4YUJeZ9QNV) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Don't Trust Anyone Over 21](https://open.spotify.com/album/74PRBXaiDGBBz3mf3kZVDE) | 1:46 |
+| 275 | [Scratches, Scars & Dents](https://open.spotify.com/track/0Yv1TYQKLTIvpZQgXBPkbq) | [Sunken Hook](https://open.spotify.com/artist/36NFsxdj1A4p8Xi8kaWNB3) | [Scratches, Scars & Dents](https://open.spotify.com/album/52GjTAriFm5QGhKFzdJwwQ) | 4:33 |
+| 276 | [Reveal Your Fears](https://open.spotify.com/track/54bb9BrvcIInQqqcNr37Gu) | [Peace After Pain](https://open.spotify.com/artist/3QqmHJ9pTpYSPLzJ4aJgT7) | [The Essence of Insanity](https://open.spotify.com/album/2lbWSUJCyleWmavZj6wIet) | 3:02 |
+| 277 | [The Mirror](https://open.spotify.com/track/6pUnpsCM1fvQrQsNxboHfZ) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [The Mirror](https://open.spotify.com/album/4ptWnwJL8v7UJLAcAgr9Bl) | 3:43 |
 
-Snapshot ID: `AAAOJR/Aoubx9Gxiw30fGCFqTdQW1//R`
+Snapshot ID: `AAAONu+DNScjO4LkGO5svNJcEF2s9/E5`

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-155 songs - 9 hr 0 min
+156 songs - 9 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -96,7 +96,8 @@
 | [Melanin \(feat\. Patoranking\)](https://open.spotify.com/track/3JkNYiDKTtwfmhJgolVcdg) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo), [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq) | [Afrikan Sauce](https://open.spotify.com/album/5XF4bvaQTx8VMACNbwWmt1) | 4:27 | 2023-11-10 | 2023-12-23 |
 | [Miracle Baby](https://open.spotify.com/track/4SiIa6dMiUzC9X1gz0OSYq) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Ludacris](https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi) | [WORLD BEST](https://open.spotify.com/album/6xKgLtmivZXc4TMDLK5trY) | 3:23 | 2023-09-09 | 2024-04-01 |
 | [Mon Bébé \(feat\. Flavour\)](https://open.spotify.com/track/5z68NJKC2MnCydcfIjAqCY) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Flavour](https://open.spotify.com/artist/0oKNR4ahj1CPnK2kQmbOfo) | [Three](https://open.spotify.com/album/3OGisD8sBPdvPm7lhN5u2K) | 3:25 | 2021-12-28 |  |
-| [Money](https://open.spotify.com/track/08ukHlIbOzAthGktxveTSi) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl) | [God Over Everything](https://open.spotify.com/album/3QD26z4Ces1OCiVqPhn87R) | 3:44 | 2022-02-01 |  |
+| [Money](https://open.spotify.com/track/08ukHlIbOzAthGktxveTSi) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl) | [God Over Everything](https://open.spotify.com/album/3QD26z4Ces1OCiVqPhn87R) | 3:44 | 2022-02-01 | 2026-12-30 |
+| [Money](https://open.spotify.com/track/45r2uBFRPn2hj2cmZ76365) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl) | [God over Everything](https://open.spotify.com/album/2QjkqxcuMfmYNpSHtdVNQK) | 3:44 | 2026-12-30 |  |
 | [Money](https://open.spotify.com/track/0snuocO9hiu2v4Vxzty6Q3) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl) | [Afro Killers](https://open.spotify.com/album/578Mg0DXXNzt3UskNXOYU2) | 3:44 | 2021-12-28 | 2022-02-02 |
 | [Murda](https://open.spotify.com/track/28jhrL786YXY5tImmnrTLb) | [Seyi Shay](https://open.spotify.com/artist/0WgwOS7j1CB5tIRa4QM50K), [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Shadrach Adeboye](https://open.spotify.com/artist/1xCR4iDc0Ix7Y0qcLzbtLM) | [Summer Rap](https://open.spotify.com/album/0kUBQPxKYmThRtsTHgaHzK) | 3:30 | 2022-04-10 | 2022-08-06 |
 | [Murda](https://open.spotify.com/track/3z2SygkbAZOTrj5FK1MdbP) | [Seyi Shay](https://open.spotify.com/artist/0WgwOS7j1CB5tIRa4QM50K), [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq), [Shaydee](https://open.spotify.com/artist/3fgi4lDoL6eyhj2sKsKKpa) | [Seyi or Shay](https://open.spotify.com/album/0TRPmOkkAXYNxfIsvBLkIm) | 3:48 | 2025-08-11 | 2026-11-02 |

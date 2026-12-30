@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 
 > The official soundtrack for EA SPORTS FC 27.
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,323 likes - 107 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,315 likes - 107 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,8 +61,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 51 | [See Out Loud](https://open.spotify.com/track/0xPCZvjwl2myKKPhw4Rqhj) | [Interpol](https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B) | [This Mirror Weighs a Ton/See Out Loud](https://open.spotify.com/album/53ZH0bU5CZ1QVfz92eImpl) | 4:56 |
 | 52 | [Sign \(Revision\)](https://open.spotify.com/track/5O8T8WO7p1Fx6CM1lT1s7J) | [TWO LANES](https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k), [Nohr](https://open.spotify.com/artist/5ksOqe4QEaUjadayPHNX82) | [Sign \(Revision\)](https://open.spotify.com/album/2TkQVRexDHiRU7YPCHqKt1) | 3:06 |
 | 53 | [23](https://open.spotify.com/track/7yBH2DRYZ5zsklX5nseXzK) | [Lime Garden](https://open.spotify.com/artist/5GA6j57yIPCBrWk1lTvF9o) | [Maybe Not Tonight](https://open.spotify.com/album/7EO4tVModdOi5Xh3m7uEzC) | 2:48 |
-| 54 | [Run](https://open.spotify.com/track/34vKizew7gm9p1W4lBH8kc) | [Cypress Hill](https://open.spotify.com/artist/4P0dddbxPil35MNN9G2MEX), [Poe Leos](https://open.spotify.com/artist/6E4v4lnsSuO5SaQ4FNOWSA) | [Dios Bendiga](https://open.spotify.com/album/4NiQalkIqQLwIvu7WtwIlH) | 2:44 |
-| 55 | [Ready To Go](https://open.spotify.com/track/6KEIaqDtnIXKcDILpNbo9K) | [Bradley Simpson](https://open.spotify.com/artist/3zvWY9gE8cITnJz7vJeDDE) | [Ready To Go](https://open.spotify.com/album/5Nu0zhhhjLqMV9roSP6uhj) | 3:18 |
+| 54 | [Ready To Go](https://open.spotify.com/track/6KEIaqDtnIXKcDILpNbo9K) | [Bradley Simpson](https://open.spotify.com/artist/3zvWY9gE8cITnJz7vJeDDE) | [Ready To Go](https://open.spotify.com/album/5Nu0zhhhjLqMV9roSP6uhj) | 3:18 |
+| 55 | [Run](https://open.spotify.com/track/34vKizew7gm9p1W4lBH8kc) | [Cypress Hill](https://open.spotify.com/artist/4P0dddbxPil35MNN9G2MEX), [Poe Leos](https://open.spotify.com/artist/6E4v4lnsSuO5SaQ4FNOWSA) | [Dios Bendiga](https://open.spotify.com/album/4NiQalkIqQLwIvu7WtwIlH) | 2:44 |
 | 56 | [Can't Feel It](https://open.spotify.com/track/4moWJefMHCuUPCpwKAqI7A) | [Chalk](https://open.spotify.com/artist/3qa9pv6B0dmiBVETLQOCpi) | [Crystalpunk](https://open.spotify.com/album/7r3eIQLhtzJmQObC4GuUac) | 3:37 |
 | 57 | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/track/4d58HIXc7hNxYOCZrqsLpK) | [Amigo de Artistas](https://open.spotify.com/artist/7j6lJVKmCFlcXtfMDf57gP), [godie.](https://open.spotify.com/artist/5VWqDJQziNeUjSkOCzweGH), [V.I.C](https://open.spotify.com/artist/74CA7WjisOioFzIoREi20s) | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/album/7jY6TxiqsreKO8znOxzHAR) | 2:28 |
 | 58 | [Vertical](https://open.spotify.com/track/0ecQazzKkndVD8Ry9Orp9Q) | [Nia Archives](https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ) | [Vertical](https://open.spotify.com/album/5yE2axVMkK3AwGrAT7W1L3) | 2:36 |
@@ -89,11 +89,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 79 | [Aguaráchate](https://open.spotify.com/track/5zxQOlEtF759QnUzq43f7v) | [Monsieur Periné](https://open.spotify.com/artist/36KsCCwgI0Dep97yVJWmkK) | [Aguaráchate](https://open.spotify.com/album/4VZJ6snqnaC0Z2eNrcbeSv) | 2:36 |
 | 80 | [Calla \- Montoya Remix](https://open.spotify.com/track/1juH9h43VicSB5pDv6NNMV) | [Rubio](https://open.spotify.com/artist/79YjWaAoD88XGLETIsnnQV), [Montoya](https://open.spotify.com/artist/52pEvBJxxzBacaaxVOSyxa) | [Venus & Blue \- RMX](https://open.spotify.com/album/12C8BSEBff8Ksh0GNlyrL6) | 3:53 |
 | 81 | [Le Summerlove](https://open.spotify.com/track/5XwFXBpMTtxzAy9KniGwm6) | [Miel De Montagne](https://open.spotify.com/artist/2iGwIqfIXRskkGakunO9sf) | [Le Summerlove](https://open.spotify.com/album/42J5qshFUBSi2mXh1fzEjY) | 3:38 |
-| 82 | [Lemon Squeeze](https://open.spotify.com/track/1bXf8lGXz9mkTOcELttDoH) | [Lolo Zouaï](https://open.spotify.com/artist/2qDIR2WlcW3llkGqJWg9VJ), [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Reverie](https://open.spotify.com/album/5newvs2aGEj6sYvNIECgiZ) | 2:35 |
-| 83 | [Do As I Please](https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif) | [Adult DVD](https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG) | [Adult DVD](https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7) | 3:25 |
-| 84 | [Eyesore](https://open.spotify.com/track/4U34LgBduKiubvUIbqaLmc) | [Kumo 99](https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5) | [PULL!](https://open.spotify.com/album/648lpKLEqArep6MeMl90ae) | 2:25 |
-| 85 | [Look Into My Eyes](https://open.spotify.com/track/5ecgJKrVy6Kl7tcjo6QJg2) | [Of The Trees](https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c), [EARTHGANG](https://open.spotify.com/artist/5MbNzCW3qokGyoo9giHA3V) | [Look Into My Eyes](https://open.spotify.com/album/4JoCQNTEXBtF9FdARsICHp) | 3:03 |
-| 86 | [Arrow](https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy) | [Lala Lala](https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE) | [Heaven 2](https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e) | 3:29 |
+| 82 | [Eyesore](https://open.spotify.com/track/4U34LgBduKiubvUIbqaLmc) | [Kumo 99](https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5) | [PULL!](https://open.spotify.com/album/648lpKLEqArep6MeMl90ae) | 2:25 |
+| 83 | [Lemon Squeeze](https://open.spotify.com/track/1bXf8lGXz9mkTOcELttDoH) | [Lolo Zouaï](https://open.spotify.com/artist/2qDIR2WlcW3llkGqJWg9VJ), [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Reverie](https://open.spotify.com/album/5newvs2aGEj6sYvNIECgiZ) | 2:35 |
+| 84 | [Arrow](https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy) | [Lala Lala](https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE) | [Heaven 2](https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e) | 3:29 |
+| 85 | [Do As I Please](https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif) | [Adult DVD](https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG) | [Adult DVD](https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7) | 3:25 |
+| 86 | [Look Into My Eyes](https://open.spotify.com/track/5ecgJKrVy6Kl7tcjo6QJg2) | [Of The Trees](https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c), [EARTHGANG](https://open.spotify.com/artist/5MbNzCW3qokGyoo9giHA3V) | [Look Into My Eyes](https://open.spotify.com/album/4JoCQNTEXBtF9FdARsICHp) | 3:03 |
 | 87 | [Diabla](https://open.spotify.com/track/3VjmE2R9lWcmj8UCmknuhS) | [Feli Colina](https://open.spotify.com/artist/4EmjPNMuvvKSEAyx7ibGrs) | [El Valle Encantado](https://open.spotify.com/album/7zpoL3fDPFbGYB7XdbSl1S) | 2:51 |
 | 88 | [Assis](https://open.spotify.com/track/0ZrZloX6BuXSIfEDM5r23R) | [spill tab](https://open.spotify.com/artist/3qqkHeEhezlIaNj1vFYH2r) | [ANGIE](https://open.spotify.com/album/5Ilxlp4HEx8G4T1enJ2iSr) | 2:41 |
 | 89 | [Hardcore](https://open.spotify.com/track/5oTBD08V9CpqXK1e1T7WRd) | [Max Baby](https://open.spotify.com/artist/0ofOICmdTikzuZtaYALygA) | [Hardcore](https://open.spotify.com/album/4p1MdMsRrpIh7AgYiSIPpV) | 3:55 |
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 106 | [The Runner](https://open.spotify.com/track/2Bn55HuKt3EhQ4AdBGKNAn) | [Carli](https://open.spotify.com/artist/4TK1fbkiTG0inzHy7DlMgT), [Seinabo Sey](https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i) | [The Runner](https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh) | 3:42 |
 | 107 | [More Love](https://open.spotify.com/track/2u61bnDMLxqboFAZLin2XL) | [Adé](https://open.spotify.com/artist/3NIFl4tsySuu3eu8Yt8c0s) | [More Love](https://open.spotify.com/album/20hbGMg4Xyaa9sJ0HC3lSH) | 2:40 |
 
-Snapshot ID: `AAAAAJmgigWDg75m0xm+vDTpqyQ57XaN`
+Snapshot ID: `AAAAADaCBv9Gi36JDWJZBoRUEzr9Av/p`

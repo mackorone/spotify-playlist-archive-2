@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di G\. Mineiro, Salmo, VillaBanks e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,496 likes - 76 songs - 3 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,486 likes - 76 songs - 3 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 75 | [ARMI IN MONTAGNA](https://open.spotify.com/track/0HSbPB7lPymXRxP9D7GkBK) | [AJ AJ](https://open.spotify.com/artist/6Nk7pVYQU3SKDYQAKZwUSo) | [ARMI IN MONTAGNA](https://open.spotify.com/album/2RpEf7s1SubF45CwBPguVL) | 1:29 |
 | 76 | [Rain Check](https://open.spotify.com/track/35UA2L6zQZvpYUZZdJnfpe) | [Neyman](https://open.spotify.com/artist/6YsSngR29UxtNlCDwqbx24), [ProdSB](https://open.spotify.com/artist/6dxHpjf621VAXx8FqBuIZS) | [Rain Check](https://open.spotify.com/album/2Xx09apf4At9AXAZLWlS7B) | 2:50 |
 
-Snapshot ID: `AAAAAGv3Z+xz137W6BAkJWXdvLKB3qf5`
+Snapshot ID: `AAAAANWF1jdJ5RZwLznsfX7zEAdAsSRt`

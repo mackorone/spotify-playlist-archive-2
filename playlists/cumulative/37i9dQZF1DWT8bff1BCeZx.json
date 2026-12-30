@@ -10117,6 +10117,32 @@
     },
     {
       "album": {
+        "name": "I Will Bless Your Name (Special Version)",
+        "url": "https://open.spotify.com/album/6LdvN5KFYx9aFmp1xd4q3D"
+      },
+      "artists": [
+        {
+          "name": "Daniel Ojo",
+          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
+        },
+        {
+          "name": "Love Abolade",
+          "url": "https://open.spotify.com/artist/0LPngDGKomXg8RWKIKumpO"
+        },
+        {
+          "name": "Steph Ade",
+          "url": "https://open.spotify.com/artist/3HqZE7YMwvtMRBUw3GvoGU"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273962,
+      "name": "I Will Bless Your Name (Special Version)",
+      "url": "https://open.spotify.com/track/3Pk03ujUGp0rdIyib5WtYB"
+    },
+    {
+      "album": {
         "name": "I Will Not Keep Silent (My Matter)",
         "url": "https://open.spotify.com/album/3AY3OLlw3DuQxV8msbm5XL"
       },
@@ -15414,7 +15440,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 549000,
       "name": "No Weapon",
       "url": "https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2"

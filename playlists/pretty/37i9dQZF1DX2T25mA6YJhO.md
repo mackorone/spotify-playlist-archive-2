@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Arde Bogotá.
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,283 likes - 100 songs - 5 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,302 likes - 100 songs - 5 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 99 | [Tarde](https://open.spotify.com/track/1ZJtlgN7IrSzLSWO9OLJMd) | [Belice](https://open.spotify.com/artist/6unATkWwRup0ljm6DXIx9g) | [Tarde](https://open.spotify.com/album/0aTWfu015zbvY4CRw8FtvP) | 4:30 |
 | 100 | [Caer](https://open.spotify.com/track/4I9Pa6Xfwhvrp6SLb4QX8P) | [La URSS](https://open.spotify.com/artist/4f1NlX1QVwBVB8O70kdxYE) | [Caer](https://open.spotify.com/album/7dVqUYVxPmAhjqPy9iHKdv) | 4:45 |
 
-Snapshot ID: `AAAAAGs+6qgR5LLYTcs+wTaCCvCWomWc`
+Snapshot ID: `AAAAAItNBiZ2r3brSLvHLTNz1ZKI4FpE`

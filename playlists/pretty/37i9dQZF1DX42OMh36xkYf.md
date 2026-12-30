@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 
 > Resonancias extraordinarias de luminiscencia inclasificable\. Con Irepelusa en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,126 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,111 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 | 49 | [tripiKo](https://open.spotify.com/track/1WXHOxhg5HDWOD0oRevFIX) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [tripiKo](https://open.spotify.com/album/5xXLTgk6rH9gP6Z5lR7rv4) | 2:50 |
 | 50 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
 
-Snapshot ID: `AAAAAKv8uKN1xhsJ9Cv15AfF4ot5l/vg`
+Snapshot ID: `AAAAALT5w8jUsQlJE5jdFM2y9TLl7CI3`

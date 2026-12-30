@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 
 > Deutschpop, der jetzt passiert\. Cover: badchieff
 
-[Spotify](https://open.spotify.com/user/spotify) - 638,536 likes - 90 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 638,466 likes - 90 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 | 89 | [Angst Angst Angst](https://open.spotify.com/track/1hQvD1rZlzBba4nh92ilFE) | [Leslie Clio](https://open.spotify.com/artist/2Z8ZYYqedbWaOlSsBRVlmQ) | [Angst Angst Angst](https://open.spotify.com/album/6jfbubQl4gZ8wwRnlheOLI) | 2:12 |
 | 90 | [mauerblümchen/rampensau](https://open.spotify.com/track/5uplPVp0jUJhOBA6zR83Ti) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC) | [mauerblümchen/rampensau](https://open.spotify.com/album/5aj4oL2tAiqPetbKmGyNUY) | 2:03 |
 
-Snapshot ID: `AAAAAEts6UzDwQZhpkAZLpOcb1Wi4161`
+Snapshot ID: `AAAAAH0EeIBeSShz/D5RdvnS12x1FA3r`

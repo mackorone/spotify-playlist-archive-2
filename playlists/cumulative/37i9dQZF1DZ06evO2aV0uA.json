@@ -917,6 +917,24 @@
     },
     {
       "album": {
+        "name": "VII: Sturm und Drang",
+        "url": "https://open.spotify.com/album/4JvuAxQRUNbVcw66kFlXH9"
+      },
+      "artists": [
+        {
+          "name": "Lamb of God",
+          "url": "https://open.spotify.com/artist/3JFsVIxOn7STeilPICkkB2"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 296455,
+      "name": "Embers",
+      "url": "https://open.spotify.com/track/2qL8CHolfoF1SMIExIEE8U"
+    },
+    {
+      "album": {
         "name": "VII: Sturm Und Drang (Deluxe Edition)",
         "url": "https://open.spotify.com/album/01Lg3FKNxZ0We36Exz8Q9V"
       },

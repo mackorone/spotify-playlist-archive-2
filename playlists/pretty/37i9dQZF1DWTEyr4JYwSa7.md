@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEyr4JYwSa7.md) - [plain]
 
 > La playlist qui sent le sapin pis la joie!
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,176 likes - 100 songs - 5 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,161 likes - 100 songs - 5 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -100,8 +100,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEyr4JYwSa7.md) - [plain]
 | 90 | [Mam pis Pap](https://open.spotify.com/track/40PopCi4jnQmuTWpDPKyyw) | [Les Hay Babies](https://open.spotify.com/artist/19MYB7a3GOTcbnZrl7juwx) | [Mam pis Pap](https://open.spotify.com/album/0pEfXJfb8TlMbGTaW12le9) | 3:17 |
 | 91 | [C'est l'hiver](https://open.spotify.com/track/3qYBK9Xs5EId22LsobGeNX) | [Marc Hervieux](https://open.spotify.com/artist/574kdGr9fdC7k7ZUOpbNb5) | [Nostalgia Noël](https://open.spotify.com/album/1H654Ne8tMzOKOAmNPUxLn) | 2:32 |
 | 92 | [Toi pour Noël](https://open.spotify.com/track/358of8Qu6dOkzJbyjcmOlp) | [Frédérick De Grandpré](https://open.spotify.com/artist/0MxJegOHKWGMmIrWjjAp4J) | [Un martini pour Noël](https://open.spotify.com/album/5MvSAY3oVRuSmaqRuc92VX) | 2:56 |
-| 93 | [Noël revient](https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS) | [Lalancette](https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q) | [Noël revient](https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi) | 2:51 |
-| 94 | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V) | [Belle Grand Fille](https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2), [Sainte Béatrix](https://open.spotify.com/artist/4CJqT5BGCRncYghaL7sDlO) | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5) | 3:11 |
+| 93 | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V) | [Belle Grand Fille](https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2), [Sainte Béatrix](https://open.spotify.com/artist/4CJqT5BGCRncYghaL7sDlO) | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5) | 3:11 |
+| 94 | [Noël revient](https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS) | [Lalancette](https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q) | [Noël revient](https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi) | 2:51 |
 | 95 | [C'est Noël quand tu es là](https://open.spotify.com/track/55xkpoU7IkZRXTQPyKZtui) | [Maude Audet](https://open.spotify.com/artist/4cevhLjv2nMVIOpUnS23n5) | [C'est Noël quand tu es là](https://open.spotify.com/album/1UIBYSZ3j5LpPmrrE8BVOJ) | 2:43 |
 | 96 | [Vive le vent \- Vivre](https://open.spotify.com/track/3WddYIgeql0JJEAjH32QXE) | [Tocadéo](https://open.spotify.com/artist/6Eobl6c1IhZ8TAmobjE5OJ) | [Meilleurs Vœux \(Vivre\)](https://open.spotify.com/album/5eLOr5aTRuerpn2sCX7UsI) | 3:29 |
 | 97 | [À soir c'est Noël](https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J) | [Marc Picard](https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou) | [À soir c'est Noël](https://open.spotify.com/album/14PccyfM5layefTF0yAB1z) | 2:23 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEyr4JYwSa7.md) - [plain]
 | 99 | [À la fin décembre](https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV) | [Lydia&Sebastien](https://open.spotify.com/artist/1saGaP0yZcG7aKOJVdJCse) | [À la fin décembre](https://open.spotify.com/album/1IGsxh3BHMUVT3MkJPKbK3) | 3:09 |
 | 100 | [Lettre à Papa Noël](https://open.spotify.com/track/1uireIIloJlNEjY9YqMWf6) | [Damoizeaux](https://open.spotify.com/artist/06XE6owWsrgqBiLd9nGej9), [VoxA4](https://open.spotify.com/artist/4t3amHinUf5SzX1XfPuLIs) | [La liste de Noël](https://open.spotify.com/album/2ASFaE4IJyBMyXxd0BQ2By) | 3:59 |
 
-Snapshot ID: `AAAAAEagpxnZXbpcWRBOPzuScHBeRL3L`
+Snapshot ID: `AAAAAE8t5+ZnoOs+J1O5A0T0RIw+Mj5U`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX14EWeH2Pwf3.md) - [plain]
 
 > Shiva nelle 🎧 di tutti, e in cover della playlist urban più 🔥
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,109,966 likes - 60 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,109,888 likes - 60 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX14EWeH2Pwf3.md) - [plain]
 | 59 | [Mayday](https://open.spotify.com/track/1i41RQ2km1sO8JD6fFVCxX) | [Shiva](https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS), [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM), [Sfera Ebbasta](https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz) | [Vangelo](https://open.spotify.com/album/2gqFeF2xx9zMEwUWRc5UK4) | 3:38 |
 | 60 | [O CON ME O CONTRO DI ME](https://open.spotify.com/track/6VGnNBplnp7GthYJOEKKQ1) | [LILCR](https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S), [Babyciaga](https://open.spotify.com/artist/1ddxMgwdifNNAtJRgxjcV5) | [O CON ME O CONTRO DI ME](https://open.spotify.com/album/07W6BBWmwnDj96wRKX3sFv) | 2:41 |
 
-Snapshot ID: `AAAAAJ6chAsROXC/8D1xxAEg76XOhkCs`
+Snapshot ID: `AAAAAJX94v/jQ1kA+g1gGo8GZVRW81T5`

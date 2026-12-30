@@ -1,12 +1,12 @@
 {
   "description": "La playlist con los m\u00e1s grandes \u00e9xitos de nuestrxs artistas mexicanxs. Omar Camacho en portada",
-  "num_followers": 887419,
+  "num_followers": 887529,
   "original_name": "Top M\u00e9xico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKvwRU09yDKeTOYcrw2QMgeYx7pa",
+  "snapshot_id": "AAAAAI9KP2dWJI2dhEvRA5w3KcVPEF2+",
   "tracks": [
     {
       "added_at": "2026-12-18 06:00:14",
@@ -331,6 +331,22 @@
     {
       "added_at": "2026-12-18 06:00:14",
       "album": {
+        "name": "La Magia de Conectar",
+        "url": "https://open.spotify.com/album/2Vqcd4I66u5K5w9lvHp3yl"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "duration_ms": 160979,
+      "name": "La Magia de Conectar",
+      "url": "https://open.spotify.com/track/4YR75fZeEXYgmWj7bjX4wM"
+    },
+    {
+      "added_at": "2026-12-18 06:00:14",
+      "album": {
         "name": "Ay Weyy",
         "url": "https://open.spotify.com/album/7CCnBjQRcWctQWGcyfxWlY"
       },
@@ -351,22 +367,6 @@
       "duration_ms": 158669,
       "name": "Taco El Flaco",
       "url": "https://open.spotify.com/track/1TKtOAr9HUZyF3dCdwwcJE"
-    },
-    {
-      "added_at": "2026-12-18 06:00:14",
-      "album": {
-        "name": "La Magia de Conectar",
-        "url": "https://open.spotify.com/album/2Vqcd4I66u5K5w9lvHp3yl"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 160979,
-      "name": "La Magia de Conectar",
-      "url": "https://open.spotify.com/track/4YR75fZeEXYgmWj7bjX4wM"
     },
     {
       "added_at": "2026-12-18 06:00:14",
@@ -895,6 +895,22 @@
     {
       "added_at": "2026-12-18 06:00:14",
       "album": {
+        "name": "Nadie Te Extra\u00f1a",
+        "url": "https://open.spotify.com/album/1cyosajQlz2hBQv3hFajV8"
+      },
+      "artists": [
+        {
+          "name": "Xavi",
+          "url": "https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1"
+        }
+      ],
+      "duration_ms": 151607,
+      "name": "Nadie Te Extra\u00f1a",
+      "url": "https://open.spotify.com/track/1hoJ9H798o6HaJ9pDTov5r"
+    },
+    {
+      "added_at": "2026-12-18 06:00:14",
+      "album": {
         "name": "Afr1n",
         "url": "https://open.spotify.com/album/2xQgu93rXVVOH83sHcAc2E"
       },
@@ -915,22 +931,6 @@
       "duration_ms": 186501,
       "name": "Afr1n",
       "url": "https://open.spotify.com/track/1dBEe0uyZ2Bszwc49xaIlg"
-    },
-    {
-      "added_at": "2026-12-18 06:00:14",
-      "album": {
-        "name": "Nadie Te Extra\u00f1a",
-        "url": "https://open.spotify.com/album/1cyosajQlz2hBQv3hFajV8"
-      },
-      "artists": [
-        {
-          "name": "Xavi",
-          "url": "https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1"
-        }
-      ],
-      "duration_ms": 151607,
-      "name": "Nadie Te Extra\u00f1a",
-      "url": "https://open.spotify.com/track/1hoJ9H798o6HaJ9pDTov5r"
     },
     {
       "added_at": "2026-12-18 06:00:14",
@@ -971,26 +971,6 @@
     {
       "added_at": "2026-12-18 06:00:14",
       "album": {
-        "name": "Melancol\u00eda",
-        "url": "https://open.spotify.com/album/7xjbCvnNkn3rojsgoKl02j"
-      },
-      "artists": [
-        {
-          "name": "Gabito Ballesteros",
-          "url": "https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf"
-        },
-        {
-          "name": "Tombochio",
-          "url": "https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r"
-        }
-      ],
-      "duration_ms": 194180,
-      "name": "Melancol\u00eda",
-      "url": "https://open.spotify.com/track/49CcSnr5vJ74hohdCzJaHk"
-    },
-    {
-      "added_at": "2026-12-18 06:00:14",
-      "album": {
         "name": "Las Bandas Rom\u00e1nticas",
         "url": "https://open.spotify.com/album/0msllXlEH4Ndpv2NFcSCBd"
       },
@@ -1027,6 +1007,26 @@
       "duration_ms": 210525,
       "name": "Beso Coraz\u00f3n",
       "url": "https://open.spotify.com/track/05ygkkbs7UwmBRcMjGoLh2"
+    },
+    {
+      "added_at": "2026-12-18 06:00:14",
+      "album": {
+        "name": "Melancol\u00eda",
+        "url": "https://open.spotify.com/album/7xjbCvnNkn3rojsgoKl02j"
+      },
+      "artists": [
+        {
+          "name": "Gabito Ballesteros",
+          "url": "https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf"
+        },
+        {
+          "name": "Tombochio",
+          "url": "https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r"
+        }
+      ],
+      "duration_ms": 194180,
+      "name": "Melancol\u00eda",
+      "url": "https://open.spotify.com/track/49CcSnr5vJ74hohdCzJaHk"
     },
     {
       "added_at": "2026-12-18 06:00:14",

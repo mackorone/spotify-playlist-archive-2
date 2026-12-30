@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: JYT
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,408 likes - 60 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,392 likes - 60 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 59 | [すてきなホリデイ \- 2026 Remaster](https://open.spotify.com/track/0my49TRSPCya66jsYUGAc1) | [Mariya Takeuchi](https://open.spotify.com/artist/3WwGRA2o4Ux1RRMYaYDh7N) | [Bon Appétit! \(2026 Edition; 2026 Remaster\)](https://open.spotify.com/album/1FFMi0OqHdWqne6JgWpjqV) | 4:37 |
 | 60 | [楓](https://open.spotify.com/track/0b7IBgZjedM53ufZV4f4CL) | [SPITZ](https://open.spotify.com/artist/5kjGRHClVacSyllOUqU1S0) | [フェイクファー](https://open.spotify.com/album/5ZBM9scaALwFaVODbGmPMc) | 5:25 |
 
-Snapshot ID: `AAAAAOdWhglTy9kVk0uzb2OyzL85fAac`
+Snapshot ID: `AAAAAEru7fo1vaGOOKflMNh44JPWSWE4`

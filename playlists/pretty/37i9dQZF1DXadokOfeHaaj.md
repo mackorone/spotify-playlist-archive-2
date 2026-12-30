@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 
 > The best new electronic indie music\. Cover: FKJ
 
-[Spotify](https://open.spotify.com/user/spotify) - 44,717 likes - 70 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,722 likes - 70 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,21 +53,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 | 43 | [Forever Now](https://open.spotify.com/track/09OPfu1Xy5fD0a9L93hhIh) | [Jayda G](https://open.spotify.com/artist/3NKVm2Jedcf6ibJr6pMUVx) | [Forever Now](https://open.spotify.com/album/2yP3uKb0hJmDd3YuloPgYQ) | 2:56 |
 | 44 | [Talk to Me](https://open.spotify.com/track/1AS9YdkPrxVhSYd0RpommY) | [Bonobo](https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb), [Nicole Miglis](https://open.spotify.com/artist/1mmKns9q559kAZeHbKeAu2) | [Talk to Me](https://open.spotify.com/album/3BgijQ4jQnoz6GR8gbxlNg) | 3:42 |
 | 45 | [Woman](https://open.spotify.com/track/0nVA2gw5AKuuJjiVKwJvhB) | [SHEE](https://open.spotify.com/artist/1jrRLqDsOOKIagQXYPq2Iv), [deadream](https://open.spotify.com/artist/17TL40UHDx9A5qfF3tskms) | [Woman](https://open.spotify.com/album/0VJhL9eUwtKSAiqVOYKsFV) | 3:45 |
-| 46 | [Lose All Your Friends](https://open.spotify.com/track/0kvAaEfGZnzBQaUmqUJ2ct) | [Friendly Fires](https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p) | [Lose All Your Friends](https://open.spotify.com/album/6CNGYWi0QtwDh80KcIvnWS) | 5:01 |
-| 47 | [PROJECT X](https://open.spotify.com/track/6bUDwiziH8FPZWse4qsZbM) | [Krystal Klear](https://open.spotify.com/artist/0jqr8aeeHSn5pMEVD4aTrI) | [PROJECT X](https://open.spotify.com/album/6NoHuyyFKP4bN80iQJ8s9E) | 3:48 |
+| 46 | [PROJECT X](https://open.spotify.com/track/6bUDwiziH8FPZWse4qsZbM) | [Krystal Klear](https://open.spotify.com/artist/0jqr8aeeHSn5pMEVD4aTrI) | [PROJECT X](https://open.spotify.com/album/6NoHuyyFKP4bN80iQJ8s9E) | 3:48 |
+| 47 | [Lose All Your Friends](https://open.spotify.com/track/0kvAaEfGZnzBQaUmqUJ2ct) | [Friendly Fires](https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p) | [Lose All Your Friends](https://open.spotify.com/album/6CNGYWi0QtwDh80KcIvnWS) | 5:01 |
 | 48 | [Elation](https://open.spotify.com/track/5moqdrtdKL64nHKhYZ7IKD) | [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [Elation](https://open.spotify.com/album/4QRm9lRAF72XSD7TyDKye3) | 3:32 |
 | 49 | [One More Dance](https://open.spotify.com/track/1yR4AWFlwkHzL9EkXu2SO9) | [Carlita](https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8), [Stevie Appleton](https://open.spotify.com/artist/5qMHOzLlXeOEjOncWYtRfZ) | [One More Dance](https://open.spotify.com/album/2SSda3QuEvaDIjaMhFEUoz) | 3:50 |
-| 50 | [JOY \(Light In The Dark\)](https://open.spotify.com/track/6rZfjIl7gepUSwkmi22luo) | [Joy Anonymous](https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R) | [JOY \(Light In The Dark\)](https://open.spotify.com/album/4O6IC1c67UMYoDaZp0FMWS) | 4:56 |
-| 51 | [Reckoning](https://open.spotify.com/track/0rpc7hLrZi8n1aLVwavwrp) | [Jon Hopkins](https://open.spotify.com/artist/7yxi31szvlbwvKq9dYOmFI), [Imogen Heap](https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz) | [Reckoning](https://open.spotify.com/album/1JQ8cmqQi2Z8Fzuri3Hnlq) | 5:49 |
+| 50 | [Reckoning](https://open.spotify.com/track/0rpc7hLrZi8n1aLVwavwrp) | [Jon Hopkins](https://open.spotify.com/artist/7yxi31szvlbwvKq9dYOmFI), [Imogen Heap](https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz) | [Reckoning](https://open.spotify.com/album/1JQ8cmqQi2Z8Fzuri3Hnlq) | 5:49 |
+| 51 | [JOY \(Light In The Dark\)](https://open.spotify.com/track/6rZfjIl7gepUSwkmi22luo) | [Joy Anonymous](https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R) | [JOY \(Light In The Dark\)](https://open.spotify.com/album/4O6IC1c67UMYoDaZp0FMWS) | 4:56 |
 | 52 | [1+1+1](https://open.spotify.com/track/5HH66Sx5PCkl4xw8TwZq3g) | [Boys Noize](https://open.spotify.com/artist/62k5LKMhymqlDNo2DWOvvv), [ZEP](https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV) | [1+1+1](https://open.spotify.com/album/1TNi8B4kLbNAwnXmjK8NDM) | 2:56 |
 | 53 | [All Your Love](https://open.spotify.com/track/0EUvplf7cvLd1ZLumMmY3T) | [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [All Your Love](https://open.spotify.com/album/4E0C00NAz73LhNUxB9pquv) | 2:31 |
 | 54 | [Tiger J](https://open.spotify.com/track/6flDEslugdakU3TXKKFfaP) | [Frameworks](https://open.spotify.com/artist/2N5BJEXSPup1i4j2xiGZFP) | [Tiger J](https://open.spotify.com/album/75kClBh4BxMYW2vDLRQZPv) | 2:22 |
 | 55 | [Satisfied](https://open.spotify.com/track/4J40gFNhRlukzy1MgLjeNt) | [Honey Dijon](https://open.spotify.com/artist/0XfQBWgzisaS9ltDV9bXAS), [Jacob Lusk](https://open.spotify.com/artist/6dm2qCTCfqv1fqrow7UOcj) | [The Nightlife](https://open.spotify.com/album/4wTgu0ne0ihggsMbAOGX8x) | 4:04 |
 | 56 | [Put It On](https://open.spotify.com/track/0m8snJeote0c7mfV150PK2) | [Just For Fun](https://open.spotify.com/artist/5jCHlaCfuvJlyn5a4yap3t), [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p) | [Put It On](https://open.spotify.com/album/6GqrnbNzMfdC1xptE8Fm0F) | 3:52 |
 | 57 | [Lockup](https://open.spotify.com/track/0iONV7wVA3odk4r4MuQO7w) | [Overmono](https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3) | [Lockup](https://open.spotify.com/album/1wZBrUG91Caq1CFVP2fqb7) | 4:31 |
-| 58 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
+| 58 | [People 2 Dance](https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [People 2 Dance](https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw) | 3:39 |
 | 59 | [Bond Girl](https://open.spotify.com/track/0t4r8UtTpyhTHflgKoyRsZ) | [John Glacier](https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d) | [Bond Girl](https://open.spotify.com/album/1gVfQOK0JCDALKvueOfMBn) | 2:31 |
-| 60 | [People 2 Dance](https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [People 2 Dance](https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw) | 3:39 |
+| 60 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
 | 61 | [Good Girl](https://open.spotify.com/track/3CWjCDuORRYDKZjdQRra4f) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s), [Beaux Neptune](https://open.spotify.com/artist/78yjqwSo3AshRgJwAfeFZj) | [Good Girl](https://open.spotify.com/album/1OJ2oUJcjDuiIEPrU5trpp) | 3:14 |
 | 62 | [All Night](https://open.spotify.com/track/6JvDU5tu5vl2aWReFKjQsL) | [Tokyo Tea Room](https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD) | [All Night](https://open.spotify.com/album/1im0h8ZGiQppPqeXDLS2td) | 3:16 |
 | 63 | [The First Five Minutes of Magnolia](https://open.spotify.com/track/50ndAJovuhYFpkAcktjXoU) | [Antony Szmierek](https://open.spotify.com/artist/1odn2oz1bEsGWugQ8W3zhn), [Pretty Girl](https://open.spotify.com/artist/6KkltYAOOGsCaW7dO9jF98) | [Decoding Birdsong](https://open.spotify.com/album/74ZHcpT543dq0nG2rupyw6) | 3:25 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 | 69 | [TripoWah](https://open.spotify.com/track/7BzWIpEbBKKMBPez33o3jU) | [Franky Wah](https://open.spotify.com/artist/3IG3Ub4ra8AuSxCFDVkVco), [Tripolism](https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp) | [TripoWah](https://open.spotify.com/album/6o53JY5OuDMriGixegSSTZ) | 3:38 |
 | 70 | [Rise & Shine](https://open.spotify.com/track/5dB8Rp9VIXzYD8t5dsYzwW) | [Moods](https://open.spotify.com/artist/14uVJsPC4DByeuD0cq36ez), [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [Rise & Shine](https://open.spotify.com/album/7DwqmyRo2dJeIpoQxE5cjo) | 2:30 |
 
-Snapshot ID: `AAAAADfgluguLkojYEQbW50IBk/icMLs`
+Snapshot ID: `AAAAAOS1KX0z486n1rVOpUglGp4FBWyN`

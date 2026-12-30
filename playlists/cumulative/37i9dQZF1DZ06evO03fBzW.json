@@ -925,6 +925,36 @@
     },
     {
       "album": {
+        "name": "Till The Sun Goes Down",
+        "url": "https://open.spotify.com/album/46GA5Eg7oAUfT5Fu02xAVV"
+      },
+      "artists": [
+        {
+          "name": "T.I.M.",
+          "url": "https://open.spotify.com/artist/7wfonq285Ez77TiowGAAAC"
+        },
+        {
+          "name": "John Hayes",
+          "url": "https://open.spotify.com/artist/0pBj903ovIkiNZpaWuW6QY"
+        },
+        {
+          "name": "No Doubt",
+          "url": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+        },
+        {
+          "name": "Mother's Finest",
+          "url": "https://open.spotify.com/artist/3csSQdDVhJlP3BUOoZ2N2H"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178000,
+      "name": "Till The Sun Goes Down",
+      "url": "https://open.spotify.com/track/1E4GI4LOIp93V14I5J1WSa"
+    },
+    {
+      "album": {
         "name": "The Beacon Street Collection",
         "url": "https://open.spotify.com/album/05bHPJh4ONOeKzIGxqsEUw"
       },

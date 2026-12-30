@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17wFoY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 30,514 likes - 50 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 30,515 likes - 50 songs - 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,8 +49,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17wFoY.md) - [plain]
 | 39 | [Nocturne No\. 2 in E\-Flat Major, Op\. 9 No\. 2](https://open.spotify.com/track/0o4ncaKuydE83K2atMlYzn) | [Frédéric Chopin](https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Le plus grand calme](https://open.spotify.com/album/0Wyjs6AG9HB8tZkWMd2xyZ) | 4:42 |
 | 40 | [To Zanarkand \(From "Final Fantasy X"\)](https://open.spotify.com/track/1k1zai8aT3y6BSlxAxQMTF) | [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book 2](https://open.spotify.com/album/0FOJ6DuCnJJFrchU8xT8Vx) | 2:50 |
 | 41 | [The Maiden's Prayer, Op\. 4](https://open.spotify.com/track/2UcElfPTg3OhgksZILHrfT) | [Tekla Bądarzewska\-Baranowska](https://open.spotify.com/artist/6k5QMNAiFtCQHbLJrgivjG), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Deluxe Edition\)](https://open.spotify.com/album/1XORY4rQNhqkZxTze6Px90) | 4:26 |
-| 42 | [Romance "O pourquoi donc" in E Minor, S\. 169](https://open.spotify.com/track/4wKGetA5crT9tZhjqTLTka) | [Franz Liszt](https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Liszt \- My Piano Hero](https://open.spotify.com/album/39Hh5k01di42nUCLn8Wxqu) | 3:05 |
-| 43 | [We Don’t Talk About Bruno \- From "Encanto"](https://open.spotify.com/track/5F264i1Fu4MWmrPmcZJHFy) | [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [We Don’t Talk About Bruno \(From "Encanto"\)](https://open.spotify.com/album/03ZQmULANLj7M3HitSmKlB) | 4:04 |
+| 42 | [We Don’t Talk About Bruno \- From "Encanto"](https://open.spotify.com/track/5F264i1Fu4MWmrPmcZJHFy) | [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [We Don’t Talk About Bruno \(From "Encanto"\)](https://open.spotify.com/album/03ZQmULANLj7M3HitSmKlB) | 4:04 |
+| 43 | [Romance "O pourquoi donc" in E Minor, S\. 169](https://open.spotify.com/track/4wKGetA5crT9tZhjqTLTka) | [Franz Liszt](https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Liszt \- My Piano Hero](https://open.spotify.com/album/39Hh5k01di42nUCLn8Wxqu) | 3:05 |
 | 44 | [Jasmine Flower \(Arr\. Schindler for Piano\)](https://open.spotify.com/track/5e1AEXbrepdeMVB8YuRtNQ) | [Traditional](https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Encore Edition\)](https://open.spotify.com/album/2lAoaPfFfBkOQPTcLBZ6pI) | 6:44 |
 | 45 | [The Merry Shepherd Boy](https://open.spotify.com/track/04WtM8HBVMGUY3r5LEX4Dr) | [Hu\-Wei Huang](https://open.spotify.com/artist/61g9t43Yf5am1yo8MioU3p), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Deluxe Edition\)](https://open.spotify.com/album/1XORY4rQNhqkZxTze6Px90) | 1:33 |
 | 46 | [Herz und Mund und Tat und Leben, BWV 147: Chorale\. Jesus bleibet meine Freude \(Arr\. for Piano\)](https://open.spotify.com/track/2R0vxgZ5SJUD6dLjkgOx5C) | [Johann Sebastian Bach](https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Gran Turismo 5 \(Original Game Soundtrack\)](https://open.spotify.com/album/2fopqZRJz4oYR3ftxBAUWy) | 4:28 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17wFoY.md) - [plain]
 | 49 | [The School of Velocity, Op\. 299: No\. 1 in C Major\. Presto](https://open.spotify.com/track/4Fq2TXNaPkxnFnvLpl6zXk) | [Carl Czerny](https://open.spotify.com/artist/3gOIm6ckbGpE2x2Cl0XnsW), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Deluxe Edition\)](https://open.spotify.com/album/1XORY4rQNhqkZxTze6Px90) | 0:34 |
 | 50 | [Piano Concerto No\. 24 in C Minor, K\. 491: III\. Allegretto](https://open.spotify.com/track/7ymm83FDIZE8zVXffT9qa2) | [Wolfgang Amadeus Mozart](https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4), [Wiener Philharmoniker](https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ), [Nikolaus Harnoncourt](https://open.spotify.com/artist/0AeOzXbHJu8q2xqILEOLEO) | [The Mozart Album](https://open.spotify.com/album/0frnbBKctMDOscUIz5dAt4) | 9:52 |
 
-Snapshot ID: `azBVAAAAAABYW3PIetwoLJGIsEHlIEUo`
+Snapshot ID: `azGmgAAAAAA2n79JlI1081M4uYgOsdiO`

@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWzMtuZH5xJY.md) - [plain]
 
 > Low\-stakes vibes, high\-stakes crimes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 98 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 97 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAEWZ2hjTy78GkDkk86vjCu5ReOyC`
+Snapshot ID: `AAAAAK4hfStosJkGOUU5j42lULHJ2ykn`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 
 > All the new music you need to hear right now\. Cover: F3miii
 
-[Spotify](https://open.spotify.com/user/spotify) - 614,056 likes - 79 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 614,031 likes - 79 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 | 78 | [Playtime](https://open.spotify.com/track/2roMAjSYH4LosdF1VtvCjy) | [Shenseea](https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [CATALYST](https://open.spotify.com/album/4PKeqaq4gG30Q4I2Rd9B8m) | 3:06 |
 | 79 | [Only Want You](https://open.spotify.com/track/4ICTiNMlVnqu60ZqZZcLio) | [Nectar Woode](https://open.spotify.com/artist/6XwbawUNwNcZ7OXtvMVyKK) | [Only Want You](https://open.spotify.com/album/7jbRB0YJd5U2U03l86Wr6A) | 2:53 |
 
-Snapshot ID: `AAAAAGavSZLHy2OniWChIlnZhXWXDJfS`
+Snapshot ID: `AAAAAPF5AicYofIqi5I+VIOWSsqW39Nr`

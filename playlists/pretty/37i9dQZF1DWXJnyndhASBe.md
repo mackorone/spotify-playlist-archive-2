@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: Sobel
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,124 likes - 50 songs - 2 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,100 likes - 50 songs - 2 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 | 49 | [Sopot](https://open.spotify.com/track/7oz7dVuCTxppywszxv9gol) | [Żabson](https://open.spotify.com/artist/0QR764k0D36npmTMWx5bft), [Hellfield](https://open.spotify.com/artist/0PN0H94fqF9G9FiJrw1R3Q), [Sentino](https://open.spotify.com/artist/6DAQjwwMGZ9QgqHhIkU7H0) | [Sopot](https://open.spotify.com/album/7Fbz7ophVJlDqzORlzwCYo) | 3:34 |
 | 50 | [Dom](https://open.spotify.com/track/3Lxr86TMVB6os3baoF8cmL) | [wane](https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh) | [BLUEPRINT](https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG) | 2:26 |
 
-Snapshot ID: `AAAAADjcjxUMusAMfn3AnD1RS1+tW+0G`
+Snapshot ID: `AAAAAFPQe9Cx9bN+pz6Mkg8Htt5DJW9H`

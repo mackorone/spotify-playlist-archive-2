@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8xCZc4W98Tb.md) - [plain]
 
 > Witches, spells, and plenty of trouble.
 
-[Spotify](https://open.spotify.com/user/spotify) - 298 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 299 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAABd0osAQDqbtF0hnwvGcy94JHzpc`
+Snapshot ID: `AAAAAFckzS0vU74p5Yx6taI3KRXDSX9Q`

@@ -1,12 +1,12 @@
 {
   "description": "High energy Techno to boost your workout.",
-  "num_followers": 526240,
+  "num_followers": 526410,
   "original_name": "Techno Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALTf4DYGJSG0ulF+xFCR8giQZayJ",
+  "snapshot_id": "AAAAACLkFKO/E3Hh/fk2duoBnugApM99",
   "tracks": [
     {
       "added_at": "2026-12-04 05:00:39",
@@ -803,6 +803,22 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
+        "name": "Ce Soir",
+        "url": "https://open.spotify.com/album/1CQjnCZAiekD3CIFjrPra7"
+      },
+      "artists": [
+        {
+          "name": "Karla Blum",
+          "url": "https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Ce Soir",
+      "url": "https://open.spotify.com/track/7LQGrmsb9GV0yAcfMbajY5"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
         "name": "Mercury",
         "url": "https://open.spotify.com/album/5q2bsjSrluBoWf3F61Fofp"
       },
@@ -823,22 +839,6 @@
       "duration_ms": 225346,
       "name": "Mercury",
       "url": "https://open.spotify.com/track/25dFcH5EsCJLMSmFDDJLT3"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
-        "name": "Ce Soir",
-        "url": "https://open.spotify.com/album/1CQjnCZAiekD3CIFjrPra7"
-      },
-      "artists": [
-        {
-          "name": "Karla Blum",
-          "url": "https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Ce Soir",
-      "url": "https://open.spotify.com/track/7LQGrmsb9GV0yAcfMbajY5"
     },
     {
       "added_at": "2026-12-04 05:00:39",

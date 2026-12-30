@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 
 > Music for when you've got your Jesus on and your swag up \. Cover: yoyo michael
 
-[Spotify](https://open.spotify.com/user/spotify) - 91,752 likes - 99 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 91,760 likes - 99 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 | 98 | [GAZE](https://open.spotify.com/track/0QgqVa3pOh6HGKHHUXK0Xk) | [TheTEMI](https://open.spotify.com/artist/2gSMFJJk80K1AXJJup6Ace), [Lois Onyamedea](https://open.spotify.com/artist/6ynxkvN4t3or4RtcuQRnsY) | [GAZE](https://open.spotify.com/album/33JN4Luwa29wqD4OFWXtzf) | 2:53 |
 | 99 | [IF NO BE GOD](https://open.spotify.com/track/5I4atOdDnOm2dQoueDLo2N) | [Tobi Walker](https://open.spotify.com/artist/5lWnHXLsUJDZ9gfcvovpxW) | [IF NO BE GOD](https://open.spotify.com/album/02xaTZA7yp2jgahtkbIvuE) | 3:46 |
 
-Snapshot ID: `AAAAAKEMg9iQFnxy35sEYR662F3d2pwk`
+Snapshot ID: `AAAAACpsdYmEw/5yWu7/+k1dtirqCZ+2`

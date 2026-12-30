@@ -7752,7 +7752,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 215946,
       "name": "Dooron Dooron",
       "url": "https://open.spotify.com/track/0q5e5KtUOhYQujmhLP0pKd"
@@ -8824,7 +8824,7 @@
       ],
       "date_added": "2025-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 180000,
       "name": "For A Reason",
       "url": "https://open.spotify.com/track/0cYohCh24y1aMjJmcS9RBl"
@@ -14840,6 +14840,24 @@
       "duration_ms": 257683,
       "name": "Kanaa",
       "url": "https://open.spotify.com/track/6J2pC3j9WF4tVJo4mEHZdn"
+    },
+    {
+      "album": {
+        "name": "Kangana Tera Ni",
+        "url": "https://open.spotify.com/album/6GsQhKHhdxxkXp0WXebqw1"
+      },
+      "artists": [
+        {
+          "name": "Abeer Arora",
+          "url": "https://open.spotify.com/artist/03OyUdw7Xh6XC249YPXWUR"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215172,
+      "name": "Kangana Tera Ni",
+      "url": "https://open.spotify.com/track/2I1PH3gryNuaFkrGV4orCZ"
     },
     {
       "album": {
@@ -28786,7 +28804,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 331443,
       "name": "Teri Meri Kahaani",
       "url": "https://open.spotify.com/track/0zQfcBB4obvYUrUNITmyyf"

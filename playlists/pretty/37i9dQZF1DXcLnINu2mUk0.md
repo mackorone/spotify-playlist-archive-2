@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcLnINu2mUk0.md) - [plain]
 
 > Chill rap e R&B: É um mood suave e envolvente\. Foto: Plutonio.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,780 likes - 75 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,795 likes - 75 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcLnINu2mUk0.md) - [plain]
 | 74 | [Fica Pra Depois](https://open.spotify.com/track/3W8iBFxQEgAnWYXjx8hrzI) | [Yang](https://open.spotify.com/artist/1v0CIz79JpKd2QJgQ3Gxci) | [Fica Pra Depois](https://open.spotify.com/album/67vj2sSj58MBegTAI4DZog) | 3:33 |
 | 75 | [34 BALAS](https://open.spotify.com/track/76nWOtZShZZLY82hmyStk1) | [Monsta](https://open.spotify.com/artist/1UYLvmudFl1ERXDnAPj5WS) | [34 BALAS](https://open.spotify.com/album/0StZd79DCE7heGvtk3I0O0) | 3:26 |
 
-Snapshot ID: `AAAAANbPZeQHZKWhPAuVn3MR99K04klS`
+Snapshot ID: `AAAAAImqE5nlQ1GoASATngOD9piqTkyE`

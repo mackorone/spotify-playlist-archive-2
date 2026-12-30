@@ -1,12 +1,12 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1775448,
+  "num_followers": 1775144,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANRUxZ+1fnGW83VM2ZB/3PeN5Wqw",
+  "snapshot_id": "AAAAADmeaM7rlRGiGRnlxdoHNVsqf97j",
   "tracks": [
     {
       "added_at": "2026-11-20 05:01:19",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "La Zaza",
-        "url": "https://open.spotify.com/album/7KJIMjx3aIZuHrOWDZi1K1"
-      },
-      "artists": [
-        {
-          "name": "Los Sufridos",
-          "url": "https://open.spotify.com/artist/2tmrdVbpFzIVIOcqxvErj2"
-        }
-      ],
-      "duration_ms": 204324,
-      "name": "La Zaza",
-      "url": "https://open.spotify.com/track/7wbca2nUc5H5uXNpyyFBUo"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
         "name": "1ra. Cita",
         "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
       },
@@ -903,6 +887,22 @@
       "duration_ms": 199247,
       "name": "Mismo Error",
       "url": "https://open.spotify.com/track/0R2wIS2XiKpiSz9RubneBP"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "La Zaza",
+        "url": "https://open.spotify.com/album/7KJIMjx3aIZuHrOWDZi1K1"
+      },
+      "artists": [
+        {
+          "name": "Los Sufridos",
+          "url": "https://open.spotify.com/artist/2tmrdVbpFzIVIOcqxvErj2"
+        }
+      ],
+      "duration_ms": 204324,
+      "name": "La Zaza",
+      "url": "https://open.spotify.com/track/7wbca2nUc5H5uXNpyyFBUo"
     }
   ],
   "unique_name": "Bachata Lovers",

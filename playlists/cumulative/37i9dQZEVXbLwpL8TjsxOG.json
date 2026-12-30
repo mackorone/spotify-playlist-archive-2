@@ -840,7 +840,7 @@
       ],
       "date_added": "2021-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -7300,7 +7300,7 @@
       ],
       "date_added": "2025-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 231535,
       "name": "Gimme Gimme",
       "url": "https://open.spotify.com/track/39ExV9Bb9I07obU2GEvebh"
@@ -11210,7 +11210,7 @@
       ],
       "date_added": "2024-07-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 230581,
       "name": "Let go",
       "url": "https://open.spotify.com/track/0VKdwugDTY088b1J84QH3e"
@@ -11658,7 +11658,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 280211,
       "name": "Lonely Christmas",
       "url": "https://open.spotify.com/track/4LVIq1GKh7ZgJjX9gY1Wj6"
@@ -16264,7 +16264,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 204093,
       "name": "Santa Tell Me",
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
@@ -22070,7 +22070,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 181911,
       "name": "You're Under Arrest",
       "url": "https://open.spotify.com/track/7IY0j2xsQqaWtVqb17xpJG"
@@ -26120,7 +26120,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 246933,
       "name": "\u5fc3\u4e82\u5982\u9ebb",
       "url": "https://open.spotify.com/track/6Ntvb49Mctg777yOvGwsNc"
@@ -26228,7 +26228,7 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 205933,
       "name": "\u601d\u89ba\u5931\u8abf",
       "url": "https://open.spotify.com/track/3H9gYJcdtqeUiM8WX8YrZz"
@@ -29252,6 +29252,24 @@
       "duration_ms": 247384,
       "name": "\u7121\u4eba\u4e0d\u77e5\u7684\u6230\u679c (ViuTV\u5287\u96c6: \u5b63\u524d\u8cfd\u4e3b\u984c\u66f2)",
       "url": "https://open.spotify.com/track/6rLZknU66zYG9Q2NI4fCYl"
+    },
+    {
+      "album": {
+        "name": "\u8981\u591a\u7f8e\u9e97\u6709\u591a\u7f8e\u9e97",
+        "url": "https://open.spotify.com/album/2gxtbsrQTpsJghyfRXzzGB"
+      },
+      "artists": [
+        {
+          "name": "Cass Phang",
+          "url": "https://open.spotify.com/artist/0RkQt8LMVrxCjQb9BxpBfF"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251640,
+      "name": "\u7121\u4eba\u99d5\u99db",
+      "url": "https://open.spotify.com/track/0ZqMKuijHpWBKcBIQSdAX0"
     },
     {
       "album": {
@@ -33362,7 +33380,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 181911,
       "name": "\uccb4\ud3ec\ud558\uaca0\uc5b4",
       "url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdAUiJNK59G0.md) - [plain]
 
 > <a href="spotify:artist:1p8OhmCL3zTXnRRG9z97Fp">Soul Wun</a>'s favorite tracks\. Updated regularly\. Curated by Soul Wun\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 187 likes - 43 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 283 likes - 43 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,4 +52,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdAUiJNK59G0.md) - [plain]
 | 42 | [Xpander](https://open.spotify.com/track/76mh0rcSJpNhoCCqazptWm) | [Sasha](https://open.spotify.com/artist/6u4jLGLPuarS3i2XWHVxoS) | [The Xpander E.P.](https://open.spotify.com/album/2xnwMwLUMQOquTnjLOuh6Q) | 11:30 |
 | 43 | [Streetbeat](https://open.spotify.com/track/6l7KMz6RdVXiGjQZDPtrvF) | [Paradox](https://open.spotify.com/artist/0mgNs8G47LhbfqgsQhueOv) | [Streetbeat / Drum Throne](https://open.spotify.com/album/4W11GHC2OCjUJDjXux88kg) | 6:38 |
 
-Snapshot ID: `AAAAAPTd0mWkZwrD8S8Gh1gD8AW1WwUy`
+Snapshot ID: `AAAAAMLZ8HNLG02MnnmcPE+AIB1MkzKn`

@@ -1,12 +1,12 @@
 {
   "description": "Le meilleur des ann\u00e9es 70 en 70 titres.",
-  "num_followers": 208232,
+  "num_followers": 208242,
   "original_name": "Ann\u00e9es 70",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAArMUVHuqm4PBuZLD8ICz90dOcYT",
+  "snapshot_id": "AAAAAP2FzQGvw0pWHp297CMUprZ0rlq8",
   "tracks": [
     {
       "added_at": "2026-11-16 23:00:05",
@@ -579,22 +579,6 @@
     {
       "added_at": "2026-11-16 23:00:05",
       "album": {
-        "name": "Le chanteur (Remastered)",
-        "url": "https://open.spotify.com/album/6iD2al84zRCSAx7RhShrDI"
-      },
-      "artists": [
-        {
-          "name": "Daniel Balavoine",
-          "url": "https://open.spotify.com/artist/28IqYhzq3UU46bbY0mRgn7"
-        }
-      ],
-      "duration_ms": 234112,
-      "name": "Le chanteur",
-      "url": "https://open.spotify.com/track/0VKxd6VnCZMv5uQCdC7qXf"
-    },
-    {
-      "added_at": "2026-11-16 23:00:05",
-      "album": {
         "name": "Parallel Lines (Remastered)",
         "url": "https://open.spotify.com/album/5wc12ZsmXNIlppTmNFZFLU"
       },
@@ -607,6 +591,22 @@
       "duration_ms": 350240,
       "name": "Heart Of Glass [24-Bit Digitally Remastered 01] - Remastered 2001",
       "url": "https://open.spotify.com/track/5XJ1J9QPxaOzdpkGxKU4lA"
+    },
+    {
+      "added_at": "2026-11-16 23:00:05",
+      "album": {
+        "name": "Le chanteur (Remastered)",
+        "url": "https://open.spotify.com/album/6iD2al84zRCSAx7RhShrDI"
+      },
+      "artists": [
+        {
+          "name": "Daniel Balavoine",
+          "url": "https://open.spotify.com/artist/28IqYhzq3UU46bbY0mRgn7"
+        }
+      ],
+      "duration_ms": 234112,
+      "name": "Le chanteur",
+      "url": "https://open.spotify.com/track/0VKxd6VnCZMv5uQCdC7qXf"
     },
     {
       "added_at": "2026-11-16 23:00:05",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-16 23:00:05",
       "album": {
-        "name": "7\u00e8me (Edition Deluxe)",
-        "url": "https://open.spotify.com/album/1Zxnr8ifUhr3or7JiSvvB9"
-      },
-      "artists": [
-        {
-          "name": "V\u00e9ronique Sanson",
-          "url": "https://open.spotify.com/artist/4zxH2Yu5AvPNRdEDBz120D"
-        }
-      ],
-      "duration_ms": 194826,
-      "name": "Ma r\u00e9v\u00e9rence - Remasteris\u00e9 en 2008",
-      "url": "https://open.spotify.com/track/6dANcqE3caWkNHWQDaq7Ga"
-    },
-    {
-      "added_at": "2026-11-16 23:00:05",
-      "album": {
         "name": "Approved By The Motors",
         "url": "https://open.spotify.com/album/6i97ms05bUtfv2sWTsvzYg"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 278933,
       "name": "Airport",
       "url": "https://open.spotify.com/track/6F0CQMioZrqgkp3oHx4hpY"
+    },
+    {
+      "added_at": "2026-11-16 23:00:05",
+      "album": {
+        "name": "7\u00e8me (Edition Deluxe)",
+        "url": "https://open.spotify.com/album/1Zxnr8ifUhr3or7JiSvvB9"
+      },
+      "artists": [
+        {
+          "name": "V\u00e9ronique Sanson",
+          "url": "https://open.spotify.com/artist/4zxH2Yu5AvPNRdEDBz120D"
+        }
+      ],
+      "duration_ms": 194826,
+      "name": "Ma r\u00e9v\u00e9rence - Remasteris\u00e9 en 2008",
+      "url": "https://open.spotify.com/track/6dANcqE3caWkNHWQDaq7Ga"
     },
     {
       "added_at": "2026-11-16 23:00:05",

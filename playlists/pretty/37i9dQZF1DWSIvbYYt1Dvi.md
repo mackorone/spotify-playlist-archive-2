@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIvbYYt1Dvi.md) - [plain]
 
 > silêncio, estou tendo AULAS com o novo do racionais
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,105,321 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,105,144 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIvbYYt1Dvi.md) - [plain]
 | 49 | [Selva Russa](https://open.spotify.com/track/21309SlGrywf6x8sy7lwRe) | [SonoTWS](https://open.spotify.com/artist/4V6S8Exb51yXRs6oiJYIgE), [Caio Ocean](https://open.spotify.com/artist/4vSK6DNj480ABpDaCwrn4Q) | [Se Não Sabe Agora Sabe, Vol\. 1](https://open.spotify.com/album/0AmHaCOUrjzxA79wlb3Zao) | 2:39 |
 | 50 | [Nem tudo é sobre Mim](https://open.spotify.com/track/266IekD3RXBT28GyfDLFPT) | [Derxan](https://open.spotify.com/artist/6AVuBAosGPLRJYwoJ88wtt), [Pedro Apoema](https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0), [Manel Beats](https://open.spotify.com/artist/3EEfGYBytM1QLAuP7z2Z4c) | [Caindo em si](https://open.spotify.com/album/53aVwrlLS7ThtUZiNQQVea) | 1:39 |
 
-Snapshot ID: `AAAAACNllbKiwaULFRrV1aCaKpaAR4rj`
+Snapshot ID: `AAAAABt3fQfkNF4HRxfBT2+9O2ceTBUF`

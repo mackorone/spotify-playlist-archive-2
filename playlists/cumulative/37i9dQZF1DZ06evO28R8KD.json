@@ -405,6 +405,24 @@
     },
     {
       "album": {
+        "name": "The Trees Are Thinking About Sleep",
+        "url": "https://open.spotify.com/album/7tlnjEPvDlScW7R25YKmVv"
+      },
+      "artists": [
+        {
+          "name": "Emily A. Sprague",
+          "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 297100,
+      "name": "Migration",
+      "url": "https://open.spotify.com/track/5WyXkQm30niIhLhR6dY3fE"
+    },
+    {
+      "album": {
         "name": "Hill, Flower, Fog",
         "url": "https://open.spotify.com/album/4kUoHjxVlyhhTnmSwM47ol"
       },
@@ -524,7 +542,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-30",
       "duration_ms": 264182,
       "name": "New Air",
       "url": "https://open.spotify.com/track/7E0TonlAvzxXT20c0zqD5W"

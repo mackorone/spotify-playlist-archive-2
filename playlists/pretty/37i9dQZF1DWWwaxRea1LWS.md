@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 
 > \#SpotifyTBT is celebrates Holidays with these 90s and 00s seasonal favorites\. Cover: NSYNC
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,250,008 likes - 50 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,249,855 likes - 50 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 | 49 | [Santa Claus Goes Straight To The Ghetto](https://open.spotify.com/track/0BMahkKHK3G7DKFrCNwIxo) | [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG) | [Christmas on Death Row](https://open.spotify.com/album/6kauYJJizplpyseeuR5HhP) | 5:52 |
 | 50 | [Angels We Have Heard On High](https://open.spotify.com/track/7iHIzfIp63jLzWlzS3PlpA) | [Sixpence None The Richer](https://open.spotify.com/artist/0lJlKQvuM2Sd9DPPyUXcHg) | [The Dawn Of Grace](https://open.spotify.com/album/6voMEQY1GauUODPi8xA9yT) | 4:15 |
 
-Snapshot ID: `AAAAAMOT2gP+KFZ90S70HSPspPjJx5Hm`
+Snapshot ID: `AAAAAKvjCEn+CiDj3QIJZN4wqvI1So9m`

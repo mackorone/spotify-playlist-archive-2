@@ -4,7 +4,7 @@
 
 > 
 
-9,075 songs - 23 day 1 hr 47 min
+9,080 songs - 23 day 2 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1102,7 +1102,7 @@
 | [Buttons](https://open.spotify.com/track/4CzLJ2wsrk1QdhXXuT16gx) | [Steve Lacy](https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp) | [Gemini Rights](https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD) | 3:04 | 2025-01-15 |  |
 | [Buy U A Drank \(Shawty Snappin'\) \(feat\. Kanye West\) \- Remix](https://open.spotify.com/track/6xtl2LJgxi25EqLf3l3zLz) | [T\-Pain](https://open.spotify.com/artist/3aQeKQSyrW4qWr35idm0cy), [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x) | [Epiphany \(Expanded Edition\)](https://open.spotify.com/album/6CrSEKCF4TYrbSIitegb3h) | 4:15 | 2025-01-15 |  |
 | [buzzerbeater / black christmas](https://open.spotify.com/track/5XO2VBOwEdrQja4fEx4rlp) | [redveil](https://open.spotify.com/artist/5BwsX8bXOFC1YnqSlyfOKM) | [sankofa](https://open.spotify.com/album/2jDIRykwSLgdYETP0IQES3) | 5:46 | 2026-02-01 |  |
-| [By Design](https://open.spotify.com/track/5FxVTEpoBress37MmlMhbZ) | [Kid Cudi](https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu), [André Benjamin](https://open.spotify.com/artist/5lTANVMk0mGnsErXBAutfM) | [Passion, Pain & Demon Slayin'](https://open.spotify.com/album/5bCk3kWAy2JbbTfHqzZCII) | 4:17 | 2025-01-03 |  |
+| [By Design](https://open.spotify.com/track/5FxVTEpoBress37MmlMhbZ) | [Kid Cudi](https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu), [André Benjamin](https://open.spotify.com/artist/5lTANVMk0mGnsErXBAutfM) | [Passion, Pain & Demon Slayin'](https://open.spotify.com/album/5bCk3kWAy2JbbTfHqzZCII) | 4:17 | 2025-01-03 | 2026-12-30 |
 | [By Your Side](https://open.spotify.com/track/2AaJeBEq3WLcfFW1y8svDf) | [Rod Wave](https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z) | [By Your Side](https://open.spotify.com/album/2RrZgDND03MLu6pRJdTkz5) | 3:14 | 2025-01-15 |  |
 | [Bye Bye Bye](https://open.spotify.com/track/62bOmKYxYg7dhrC6gH9vFn) | [\*NSYNC](https://open.spotify.com/artist/6Ff53KvcvAj5U7Z1vojB5o) | [No Strings Attached](https://open.spotify.com/album/20RMokVwJ2wjQ0s8FOdOFC) | 3:20 | 2025-01-04 |  |
 | [Bye Bye My Blue](https://open.spotify.com/track/4GUqcCrsISpXTbiAFz6FcO) | [Yerin Baek](https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK) | [Bye Bye My Blue](https://open.spotify.com/album/7a9EHrlQGVQsJe590lX4LU) | 3:23 | 2025-01-15 |  |
@@ -3110,6 +3110,7 @@
 | [Hustlin'](https://open.spotify.com/track/3hQCHzkE5oSA3F1xM8bpcM) | [Rick Ross](https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a) | [Port Of Miami](https://open.spotify.com/album/42T8qfRs7jdpInsSk6nDJk) | 4:14 | 2025-01-15 |  |
 | [HVN ON EARTH \(with Kodak Black\)](https://open.spotify.com/track/774Gi3cbpf7QlSsOszsjJu) | [Lil Tecca](https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo), [Kodak Black](https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7) | [TEC \(Bonus\)](https://open.spotify.com/album/0pVQ3KO4jjqdeWJUrrkkWp) | 3:08 | 2025-01-03 |  |
 | [HYAENA](https://open.spotify.com/track/0hL9gOw6XBWsygEUcVjxEc) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [UTOPIA](https://open.spotify.com/album/18NOKLkZETa4sWwLMIm0UZ) | 3:42 | 2025-01-15 |  |
+| [HYDRA](https://open.spotify.com/track/7fkt7VMk5B3O0iY5yp4ZeX) | [MYTH & ROID](https://open.spotify.com/artist/1NRrtMvT3o1TI6I8XCuweq) | [TVアニメ「オーバーロードⅡ」エンディングテーマ「HYDRA」](https://open.spotify.com/album/0yWsFyAFx6jkG9slCqQr26) | 4:54 | 2026-12-30 |  |
 | [HYFR \(Hell Ya Fucking Right\)](https://open.spotify.com/track/0m1KYWlT6LhFRBDVq9UNx4) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4), [Lil Wayne](https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865) | [Take Care \(Deluxe\)](https://open.spotify.com/album/6X1x82kppWZmDzlXXK3y3q) | 3:26 | 2025-01-03 |  |
 | [Hymn for the Weekend](https://open.spotify.com/track/3RiPr603aXAoi4GHyXx0uy) | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | [A Head Full of Dreams](https://open.spotify.com/album/3cfAM8b8KqJRoIzt3zLKqw) | 4:18 | 2024-12-14 |  |
 | [hyogo](https://open.spotify.com/track/1X6xLtOzeuQz4bbBGEcXR4) | [Blvck Svm](https://open.spotify.com/artist/7gwpZPmZHIx4B2uLl6uimj) | [mangalica mink](https://open.spotify.com/album/6Ij5Kt1Volt9pQRvRYU8Cm) | 2:33 | 2024-12-10 |  |
@@ -7964,6 +7965,7 @@
 | [ふらふら](https://open.spotify.com/track/2ni9SdP7HN6AFDaoJBMO4o) | [Tomoki Kikuya](https://open.spotify.com/artist/7uvQhdA2z9b5Azlk46U4I0) | [TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック](https://open.spotify.com/album/3XzMj3LL4B9JdA55IqjSab) | 1:37 | 2026-11-05 |  |
 | [ほうき星](https://open.spotify.com/track/3nfZrNSXZfonDEA9RuzTOq) | [Younha](https://open.spotify.com/artist/6GwM5CHqhWXzG3l5kzRSAS) | [ほうき星 / タッチ BESTタッグ](https://open.spotify.com/album/5lBe0TGgWsuJlM9eOYNOcD) | 3:17 | 2025-01-15 | 2025-09-28 |
 | [ほうき星](https://open.spotify.com/track/5nDurRPt24Rtl2sMnhMoyD) | [Younha](https://open.spotify.com/artist/6GwM5CHqhWXzG3l5kzRSAS) | [ほうき星](https://open.spotify.com/album/3F00qiSI5y2JiM39TCdoQG) | 3:17 | 2025-01-15 |  |
+| [ほろよい](https://open.spotify.com/track/6vMQPwSKJWc4q272mUPqeJ) | [Sanghee](https://open.spotify.com/artist/4idudB1HgSIESccE67FbNf) | [ほろよい](https://open.spotify.com/album/2DsVuF5n03nZIlB5TH3x8Q) | 3:23 | 2026-12-30 |  |
 | [ぼなぺてぃーと▽S](https://open.spotify.com/track/2C7DrdqoU4U7Wc0vZRVi21) | [ブレンド・A](https://open.spotify.com/artist/1djn2nFD39MVfBAYV3S7M2) | [ぼなぺてぃーと▽S／デタラメなマイナスとプラスにおけるブレンド考](https://open.spotify.com/album/4K3CsZTPVv5qnYu73aXeZ8) | 4:15 | 2026-03-13 |  |
 | [また明日\(Alternate Version\)](https://open.spotify.com/track/5GQWKr06DK6EP2ckpXMS4C) | [OGRE YOU ASSHOLE](https://open.spotify.com/artist/0X9vdekJ6sIKcUvwIgVsjW) | [Confidential](https://open.spotify.com/album/7APNVXBJuVVqeqkJG1CMMT) | 4:24 | 2025-01-04 |  |
 | [また逢う日まで](https://open.spotify.com/track/3awymLmIrvn9lkJeFpmRSf) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [Slow & Easy](https://open.spotify.com/album/0LLMweYMQL9FSdHortnpx8) | 4:15 | 2025-01-03 |  |
@@ -8010,6 +8012,7 @@
 | [インフェルノ](https://open.spotify.com/track/3pQ0zUFOi4e1KZ8yQkeD42) | [9mm Parabellum Bullet](https://open.spotify.com/artist/3v0nHmnUcf9GAhjQOTctQu) | [インフェルノ](https://open.spotify.com/album/1thARtVFQruymTEXJBOVcP) | 1:34 | 2025-05-11 |  |
 | [インフェルノ](https://open.spotify.com/track/2vOAHp8PBBFYqvQUWSoITY) | [Mrs\. GREEN APPLE](https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9) | [Attitude](https://open.spotify.com/album/3bRSI9DOQA2KdJ7t6zdW0V) | 3:31 | 2025-01-04 |  |
 | [ウィーゴー！](https://open.spotify.com/track/2PXf1Elmg9M3yzymZschoR) | [Hiroshi Kitadani](https://open.spotify.com/artist/4AJU1RjcIcPXJ29eoV5Jop) | [ウィーゴー！](https://open.spotify.com/album/3EJNxm64X3fPDaBX4U4ui4) | 4:08 | 2025-01-03 |  |
+| [ウミユリ海底譚 \(feat\. 星乃一歌&望月穂波&初音ミク\)](https://open.spotify.com/track/6hVeDmk4slrvoyolSVdzXp) | [Leo/need](https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1) | [Leo/need SEKAI ALBUM vol.1](https://open.spotify.com/album/3WsKMKwulspjsv4IGMehaK) | 3:56 | 2026-12-30 |  |
 | [ウラオモテフォーチュン](https://open.spotify.com/track/3CnkJahmiC2Wls7XeKULXi) | [佐倉千代\(CV:小澤亜李\)](https://open.spotify.com/artist/1zrrmL9Vgr8qGq9Ciink0R) | [ひげこれ! HIGEDRIVER BEST in KADOKAWA ANISON](https://open.spotify.com/album/7f6XRbYMJSYFDEuyGZdXl2) | 3:42 | 2026-02-20 |  |
 | [エアーマンが倒せない 天乙准花 ver.](https://open.spotify.com/track/0EU7NZUHDg6j59pb7IRpfQ) | [Team.ねこかん\[猫\]](https://open.spotify.com/artist/2Dazqy7aMc11WKtD0o0yub), [天乙准花](https://open.spotify.com/artist/57sEu2msGFMEuxwpn36zS0) | [ツナグキズナ](https://open.spotify.com/album/3jjMRirBABPBYqxVHUDrgo) | 3:44 | 2026-12-16 |  |
 | [エクストラ・マジック・アワー](https://open.spotify.com/track/1ZmPGCrEgqC0L7n7iccY0y) | [AKINO with bless4](https://open.spotify.com/artist/4jUxrlyv1d5I4Zw4gN72P8) | [Decennia](https://open.spotify.com/album/4tcSHnPdNwYkjLJJnESgD5) | 4:14 | 2026-02-20 |  |
@@ -8535,6 +8538,7 @@
 | [気まぐれロマンティック](https://open.spotify.com/track/46jFfrQdRnKSb4uuPDQSne) | [Ikimonogakari](https://open.spotify.com/artist/5YneEA2nLtAhkD5t2769lZ) | [Chou Ikimonobakari Tennen Kinen Members Best Selection](https://open.spotify.com/album/6CM8A3Uhws8mAcNOxpBRNq) | 4:02 | 2025-03-31 |  |
 | [水平線](https://open.spotify.com/track/5m1i6hq7dmRlp3c1utE48L) | [back number](https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g) | [水平線](https://open.spotify.com/album/4Z7pjeWlxxT8EXXlxW5i4y) | 4:45 | 2024-12-10 |  |
 | [水平線](https://open.spotify.com/track/3RvdkNMcSy71m0aT6UF9Uf) | [back number](https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g) | [ユーモア](https://open.spotify.com/album/4Owee1i5rIFJvQczZXSdiQ) | 4:48 | 2024-12-10 |  |
+| [決戦スピリット](https://open.spotify.com/track/1HHOkD7fuNCBnImFrlDRVi) | [CHiCO with HoneyWorks](https://open.spotify.com/artist/7qpGWSiolU9E5WbkvTaMDd) | [瞬く世界にｉを揺らせ](https://open.spotify.com/album/2GBDADasYHm9Rho9U0fET9) | 4:30 | 2026-12-30 |  |
 | [泣き出しそうだよ](https://open.spotify.com/track/4pbmXIJ0PBkmy8j9KxbrI0) | [RADWIMPS](https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7), [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [ANTI ANTI GENERATION](https://open.spotify.com/album/0a69ul4zJx8c6ZBy2carWF) | 4:40 | 2025-01-15 |  |
 | [泪のムコウ](https://open.spotify.com/track/4I663Yw4XM2eqFmc1ipws0) | [Stereopony](https://open.spotify.com/artist/35VNJ4BFDvs9XkLf6ghUi6) | [ハイド．ランジアが咲いている](https://open.spotify.com/album/3Ry7whbErdLdXUivzpV6oY) | 3:30 | 2025-01-15 |  |
 | [洗濯機と君とラヂオ](https://open.spotify.com/track/24WOKllIT2yySSqtcTFmMf) | [Macaroni Empitsu](https://open.spotify.com/artist/1t17z3vfuc82cxSDMrvryJ) | [CHOSYOKU](https://open.spotify.com/album/4oal4axj41REAu9bIHvsXF) | 3:51 | 2025-01-04 |  |
@@ -8628,6 +8632,7 @@
 | [花束](https://open.spotify.com/track/3QIAwtEEDOrv0g5NKCGrXZ) | [back number](https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g) | [スーパースター](https://open.spotify.com/album/4x70QIHYGdMgV9rRgByZbI) | 4:46 | 2024-12-10 |  |
 | [花火](https://open.spotify.com/track/25XqyPPpj3bxBHeIVdgQuo) | [the peggies](https://open.spotify.com/artist/3imCOAQnI4fF5dsncQqLBW) | [センチメートル](https://open.spotify.com/album/6wHQWAf5j4nE5t6Woc2KDA) | 4:53 | 2025-05-17 |  |
 | [花痕 \-shirushi\-](https://open.spotify.com/track/0nqUJCetfzmwCHoZrkhL67) | [河野 マリナ](https://open.spotify.com/artist/6TjVG6wqWm9knFPmZcUwBS) | [Utamonogatari Special Edition \(Original Soundtrack\)](https://open.spotify.com/album/0Wibr4Xn7la0V69fnnujJw) | 4:32 | 2025-12-29 |  |
+| [芽ぐみの雨](https://open.spotify.com/track/1n1tNm3himGE7KvS5KV7fQ) | [yanaginagi](https://open.spotify.com/artist/15MlyDyZofFYpLb5MrLKVo) | [エメラロタイプ](https://open.spotify.com/album/2C551SFRY4vBOOaQgrzqY5) | 4:37 | 2026-12-30 |  |
 | [芽ぐみの雨](https://open.spotify.com/track/4HA1sEBxctHZ2POsElevf4) | [yanaginagi](https://open.spotify.com/artist/15MlyDyZofFYpLb5MrLKVo) | [芽ぐみの雨](https://open.spotify.com/album/2JeSedA7zFRa1e6IABKIHk) | 4:41 | 2025-01-15 |  |
 | [若者のすべて](https://open.spotify.com/track/5dH4asCl80Mvbsoz6zJVyZ) | [Fujifabric](https://open.spotify.com/artist/2QgdUzpKFNxey5IuwvsGBL) | [TEENAGER](https://open.spotify.com/album/1m6tvZ9MycDDVxyGyZwb2d) | 4:56 | 2025-01-03 |  |
 | [茜色の街\(2012 Version\)](https://open.spotify.com/track/5C8qnIU1tX70NvF2Y7Qufu) | [KATE](https://open.spotify.com/artist/1kHLKBFBmwip3x5aAiKBeq) | [Fate/stay night \[Realta Nua\] Soundtrack Reproduction](https://open.spotify.com/album/5EfoCdBxPfGkXwmnMiZ3Xf) | 2:02 | 2025-08-10 |  |
