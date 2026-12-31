@@ -2,9 +2,9 @@
 
 ### [T\-Pop Now](https://open.spotify.com/playlist/37i9dQZF1DX8peoGqrSg0H)
 
-> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: DEXX
+> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: PiXXiE
 
-1,045 songs - 2 day 13 hr 3 min
+1,047 songs - 2 day 13 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -136,7 +136,7 @@
 | [HEY BRO!](https://open.spotify.com/track/15pRer5ef8psMILmBARiUT) | [SLAMDUCK](https://open.spotify.com/artist/5brMuTgdmkWru70vFnAKq0) | [HEY BRO!](https://open.spotify.com/album/7H9w97QyjrekCfL4FkwmvX) | 2:26 | 2026-11-19 | 2026-11-27 |
 | [HI YA YA \(แค่มีเธอ\)](https://open.spotify.com/track/45Byir0bemNjJFxHLx8Lir) | [4MIX](https://open.spotify.com/artist/7KLf6fRWodKmnPducVKvbX) | [HI YA YA \(แค่มีเธอ\)](https://open.spotify.com/album/5839gv3g8G9jrqgtG6E3hE) | 3:09 | 2023-04-27 | 2023-05-12 |
 | [Hip Chain](https://open.spotify.com/track/4vwJnfsN2mwrdGyqefuYbK) | [SYR3N](https://open.spotify.com/artist/0he3XooTiXbx2EkVCbLZ6V), [BNK48](https://open.spotify.com/artist/0A7q0U0IEdNOHWnQpMRQdD) | [Hip Chain](https://open.spotify.com/album/0joHpveH6ZB71XZeRBHrm6) | 3:38 | 2025-10-09 | 2025-10-17 |
-| [Homesick](https://open.spotify.com/track/1HWtvBRL5bJj1HETqfAbwZ) | [BILLKIN](https://open.spotify.com/artist/2a727ekkPaUHk0bMifk7fj) | [Homesick](https://open.spotify.com/album/4RdDYZOwtEwPj2CaCaA4Nw) | 4:02 | 2026-12-10 |  |
+| [Homesick](https://open.spotify.com/track/1HWtvBRL5bJj1HETqfAbwZ) | [BILLKIN](https://open.spotify.com/artist/2a727ekkPaUHk0bMifk7fj) | [Homesick](https://open.spotify.com/album/4RdDYZOwtEwPj2CaCaA4Nw) | 4:02 | 2026-12-10 | 2026-12-31 |
 | [HOT & COLD \(ร้อนๆ หนาวๆ\)](https://open.spotify.com/track/32VqVoLwv5FASA9Ih00IY9) | [4MIX](https://open.spotify.com/artist/7KLf6fRWodKmnPducVKvbX) | [HOT & COLD \(ร้อนๆ หนาวๆ\)](https://open.spotify.com/album/5w0HUap5EkEsRvE00XwUvB) | 3:31 | 2022-11-11 | 2022-11-18 |
 | [hot2hot](https://open.spotify.com/track/3eUgJRHtoCxg9T0wV49gKo) | [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [hot2hot](https://open.spotify.com/album/6qjuFWN9s0z4gho6PWQXQH) | 4:13 | 2024-02-22 | 2025-04-01 |
 | [HPNY](https://open.spotify.com/track/4lLjvJe6oxDIL2VJjWWwf7) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [HPNY](https://open.spotify.com/album/7BgmebGsX4EtbM0rsEnZn3) | 3:20 | 2026-11-26 |  |
@@ -262,6 +262,7 @@
 | [Sheป้ะ](https://open.spotify.com/track/2BWDtrQ3RwiNDc1tsxkv3r) | [JustmineNika](https://open.spotify.com/artist/3qsG1NIop7eqpcnbYdZpL0) | [Sheป้ะ](https://open.spotify.com/album/2NdahWtun1Oj0wTAWrdYIX) | 3:53 | 2025-11-06 | 2025-11-14 |
 | [Shoot \(Choose\) เลย](https://open.spotify.com/track/6tFi6XNeINiaexPT6UEsr7) | [BOSS.CKM](https://open.spotify.com/artist/2ydSOTHypXPznsmVExy296) | [Shoot \(Choose\) เลย](https://open.spotify.com/album/6x16iACbWCOQ6f5NmMO1Is) | 3:30 | 2024-04-11 | 2024-04-19 |
 | [SHOOT YOUR SHOT](https://open.spotify.com/track/1jbQrJTtUnnSsswWiKDUsm) | [MINDY](https://open.spotify.com/artist/2a7WiIiQJcunh4cSWmp0Gi) | [SHOOT YOUR SHOT](https://open.spotify.com/album/6ifUkymuk125zwBek2UJWE) | 3:36 | 2026-10-02 | 2026-10-09 |
+| [SHUT UP!](https://open.spotify.com/track/6IdkESjdSG3p5gT5Re2Sf8) | [PiXXiE](https://open.spotify.com/artist/6HlUN1Md7UT62mNJHOYRsK), [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [DUST](https://open.spotify.com/album/2y7x9mZ9M0hWIQL7JhAOGV) | 3:23 | 2026-12-30 |  |
 | [SIDE TO SIDE \(feat\. MABELZ PiXXiE\)](https://open.spotify.com/track/1epohrYWjuGpmhEt64eaPB) | [FOURTH](https://open.spotify.com/artist/4PtJISxBNvXOwLxuQgUiyQ), [MABELZ PiXXiE](https://open.spotify.com/artist/3gMPZzKt31MexVHDc5SuU5) | [SIDE TO SIDE \(feat\. MABELZ PiXXiE\)](https://open.spotify.com/album/4YK7VA6Lbq6WSuokSxKNWc) | 3:01 | 2025-09-25 | 2026-08-28 |
 | [sit down \(please\)](https://open.spotify.com/track/6rdvnD6z1xJbTidt3Q9FJP) | [minekuk](https://open.spotify.com/artist/7g2BV00EBpwqYizj9gXbYK) | [sit down \(please\)](https://open.spotify.com/album/5At3PVA5w5fTxoyd4USrkP) | 3:45 | 2022-05-26 | 2022-06-01 |
 | [Situationship](https://open.spotify.com/track/7veRW1AYR9d5AWM7mN4h0M) | [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [Situationship](https://open.spotify.com/album/4K2bmXaiYJESGL3hiIAEnd) | 3:10 | 2024-06-02 | 2025-04-10 |
@@ -345,7 +346,7 @@
 | [WORKING U](https://open.spotify.com/track/3dptvNUnmOKJfg4wbnSV08) | [MicMac](https://open.spotify.com/artist/5piMoefWkj2eUzSf8YZ1li) | [WORKING U](https://open.spotify.com/album/3X9cUM6acTLCEmSzPkgcU4) | 3:15 | 2026-05-29 | 2026-06-12 |
 | [Yellow Leaf](https://open.spotify.com/track/2umfwjHoIPrth4vs1fEQv4) | [Jeff Satur](https://open.spotify.com/artist/5xq3BK55BJmutN0X7eTyQB) | [Space Shuttle No.8](https://open.spotify.com/album/7hnvRVtat4FvqC8HjHI14Y) | 3:34 | 2024-02-09 | 2024-03-02 |
 | [YES MAN](https://open.spotify.com/track/5imQCK9oeRB665CGgar7f8) | [DICE](https://open.spotify.com/artist/4TowSWXul9J5jxTyntRJEv) | [YES MAN](https://open.spotify.com/album/4EHQhdZSqQEY6eZ3uUZdlK) | 3:24 | 2024-10-17 | 2024-11-08 |
-| [Yes Sir](https://open.spotify.com/track/0tAKNZXRgveQe647KEiBpP) | [JASP.ER](https://open.spotify.com/artist/1wBe2nbEVc01LGBk4YCxER) | [Yes Sir](https://open.spotify.com/album/1TaXESxkcJJLn75F7G95S4) | 3:15 | 2026-12-17 |  |
+| [Yes Sir](https://open.spotify.com/track/0tAKNZXRgveQe647KEiBpP) | [JASP.ER](https://open.spotify.com/artist/1wBe2nbEVc01LGBk4YCxER) | [Yes Sir](https://open.spotify.com/album/1TaXESxkcJJLn75F7G95S4) | 3:15 | 2026-12-17 | 2026-12-31 |
 | [YOBO](https://open.spotify.com/track/7KdROwz8Wl1zzoFIhDNdvu) | [TYTAN](https://open.spotify.com/artist/5fTJwRSBleAeLkLivVLDZ4) | [YOBO](https://open.spotify.com/album/3Za23TsoTrgMIdgiRBQjwf) | 3:22 | 2024-06-27 | 2024-07-12 |
 | [YOOM](https://open.spotify.com/track/6OrckhDU7Q8ZMDdRAKNCY7) | [QVINT](https://open.spotify.com/artist/1Tjk3sUtF6JhurRrOqasJL) | [YOOM](https://open.spotify.com/album/0lIKjnWiH2Y7Emsoymuix3) | 3:06 | 2026-03-06 | 2026-03-13 |
 | [You Give Me Butterflies](https://open.spotify.com/track/4VjdrMPJtXDEAzbaiNmh7O) | [BLUE PONGTIWAT](https://open.spotify.com/artist/2qOLzlqMqg4sUAcwdO4tYJ), [TEN](https://open.spotify.com/artist/3Q5Qep7ytrjVleNnMnntgQ) | [You Give Me Butterflies](https://open.spotify.com/album/1zaRbxugwNRnSY0HeJDx4b) | 3:30 | 2026-02-12 | 2026-04-17 |
@@ -372,6 +373,7 @@
 | [การเดินทางที่สวยงาม](https://open.spotify.com/track/5NUcn9d8kMrcoMQyE2CctY) | [Billkin](https://open.spotify.com/artist/2a727ekkPaUHk0bMifk7fj) | [การเดินทางที่สวยงาม \(A Beautiful Ride\)](https://open.spotify.com/album/1ydHr5YNHNe5zpI3Az62Os) | 3:33 | 2023-05-25 | 2024-06-28 |
 | [กี่หมื่นครั้งที่ตกหลุมรักคนเดิม \(Fall And Fall In Love\) \- From กี่หมื่นฟ้า Your Sky Series](https://open.spotify.com/track/1HFeLuglS3JcHREWnEoqzj) | [MARCKRIS OF BUS](https://open.spotify.com/artist/26fU8Bg2Yq7XwvZiuzIwnM) | [กี่หมื่นครั้งที่ตกหลุมรักคนเดิม \(Fall And Fall In Love\) \[From กี่หมื่นฟ้า Your Sky Series\]](https://open.spotify.com/album/1InOIV7WBx7JZM4kc97iXI) | 3:23 | 2024-12-12 | 2026-03-28 |
 | [กุญแจพระจันทร์ \(Moonkey\)](https://open.spotify.com/track/2oGqFbBPEhmIBsdfi3KOwl) | [Emi Thasorn](https://open.spotify.com/artist/3L0pX41yQ7PT7yB3ZfWfgk), [Bonnie Pattraphus](https://open.spotify.com/artist/0coSKlgl5qpnMwtLajRHO1) | [กุญแจพระจันทร์ \(Moonkey\)](https://open.spotify.com/album/5r233KoYTvzsA85uTJKXaR) | 3:23 | 2026-10-02 | 2026-10-10 |
+| [กุหลาบไฟ \(Twin Flame\) \- เพลงประกอบซีรีส์ "หงเสนคลุกฝุ่น Lovers & Gangsters"](https://open.spotify.com/track/684xv648tpswdOv4ghQR8b) | [Force Jiratchapong](https://open.spotify.com/artist/6MjP3v80lnyrlSaiIDplDA), [Book Kasidet](https://open.spotify.com/artist/4RwRmpshcrNGIdzKbNIRmd) | [กุหลาบไฟ \(Twin Flame\) \[เพลงประกอบซีรีส์ "หงเสนคลุกฝุ่น Lovers & Gangsters"\]](https://open.spotify.com/album/7C7GEU15LRBtfsOldCenp4) | 4:01 | 2026-12-30 |  |
 | [ก็ฉันน่ะแอบชอบ \(For a while\)](https://open.spotify.com/track/4LJlTY8XrrrcNpfdExSF5C) | [MINDCLAZZ](https://open.spotify.com/artist/03QoOnekzBDpx7QbLatRwz) | [ก็ฉันน่ะแอบชอบ \(For a while\)](https://open.spotify.com/album/0qCrf2o0g0OMdYRC2fmexj) | 4:14 | 2022-06-02 | 2022-06-10 |
 | [ก็ดีอยู่แล้ว](https://open.spotify.com/track/1Zi6GCB54TY6ZZnmpnVzte) | [BELL WARISARA](https://open.spotify.com/artist/6rkiZwshBMorgls8PbDzSY) | [ก็ดีอยู่แล้ว](https://open.spotify.com/album/0goxQZJSyQWmsD46XCX2sy) | 4:11 | 2023-06-30 | 2023-07-17 |
 | [ก่อนจบเพลงนี้ \(get to know me\)](https://open.spotify.com/track/32mVnNcR1wfjYRK7wJIN5w) | [MXFRUIT](https://open.spotify.com/artist/556NsleNBrQWCLjVHoPQ6G) | [ก่อนจบเพลงนี้ \(get to know me\)](https://open.spotify.com/album/4OuPswIcm3xRnQlB06J7mN) | 3:52 | 2023-10-19 | 2024-02-16 |

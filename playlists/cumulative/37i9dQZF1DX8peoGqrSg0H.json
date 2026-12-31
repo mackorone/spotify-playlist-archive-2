@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: DEXX",
+  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: PiXXiE",
   "name": "T-Pop Now",
   "tracks": [
     {
@@ -2396,7 +2396,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 242253,
       "name": "Homesick",
       "url": "https://open.spotify.com/track/1HWtvBRL5bJj1HETqfAbwZ"
@@ -4769,6 +4769,28 @@
     },
     {
       "album": {
+        "name": "DUST",
+        "url": "https://open.spotify.com/album/2y7x9mZ9M0hWIQL7JhAOGV"
+      },
+      "artists": [
+        {
+          "name": "PiXXiE",
+          "url": "https://open.spotify.com/artist/6HlUN1Md7UT62mNJHOYRsK"
+        },
+        {
+          "name": "4EVE",
+          "url": "https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203167,
+      "name": "SHUT UP!",
+      "url": "https://open.spotify.com/track/6IdkESjdSG3p5gT5Re2Sf8"
+    },
+    {
+      "album": {
         "name": "SIDE TO SIDE (feat. MABELZ PiXXiE)",
         "url": "https://open.spotify.com/album/4YK7VA6Lbq6WSuokSxKNWc"
       },
@@ -6330,7 +6352,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195196,
       "name": "Yes Sir",
       "url": "https://open.spotify.com/track/0tAKNZXRgveQe647KEiBpP"
@@ -6826,6 +6848,28 @@
       "duration_ms": 203825,
       "name": "\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e1e\u0e23\u0e30\u0e08\u0e31\u0e19\u0e17\u0e23\u0e4c (Moonkey)",
       "url": "https://open.spotify.com/track/2oGqFbBPEhmIBsdfi3KOwl"
+    },
+    {
+      "album": {
+        "name": "\u0e01\u0e38\u0e2b\u0e25\u0e32\u0e1a\u0e44\u0e1f (Twin Flame) [\u0e40\u0e1e\u0e25\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e0b\u0e35\u0e23\u0e35\u0e2a\u0e4c \"\u0e2b\u0e07\u0e40\u0e2a\u0e19\u0e04\u0e25\u0e38\u0e01\u0e1d\u0e38\u0e48\u0e19 Lovers & Gangsters\"]",
+        "url": "https://open.spotify.com/album/7C7GEU15LRBtfsOldCenp4"
+      },
+      "artists": [
+        {
+          "name": "Force Jiratchapong",
+          "url": "https://open.spotify.com/artist/6MjP3v80lnyrlSaiIDplDA"
+        },
+        {
+          "name": "Book Kasidet",
+          "url": "https://open.spotify.com/artist/4RwRmpshcrNGIdzKbNIRmd"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241000,
+      "name": "\u0e01\u0e38\u0e2b\u0e25\u0e32\u0e1a\u0e44\u0e1f (Twin Flame) - \u0e40\u0e1e\u0e25\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e0b\u0e35\u0e23\u0e35\u0e2a\u0e4c \"\u0e2b\u0e07\u0e40\u0e2a\u0e19\u0e04\u0e25\u0e38\u0e01\u0e1d\u0e38\u0e48\u0e19 Lovers & Gangsters\"",
+      "url": "https://open.spotify.com/track/684xv648tpswdOv4ghQR8b"
     },
     {
       "album": {

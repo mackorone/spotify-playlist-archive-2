@@ -1,6 +1,6 @@
 {
   "description": "<a href=\"spotify:genre:edm_dance\">Dance music</a> for the heart <3",
-  "num_followers": 1248513,
+  "num_followers": 1248467,
   "original_name": "Heart Beats",
   "owner": {
     "name": "Spotify",
@@ -479,6 +479,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "Love Is The Only Thing",
+        "url": "https://open.spotify.com/album/15jDxA16MFYS22jkKrzT59"
+      },
+      "artists": [
+        {
+          "name": "Lost Frequencies",
+          "url": "https://open.spotify.com/artist/7f5Zgnp2spUuuzKplmRkt7"
+        }
+      ],
+      "duration_ms": 171093,
+      "name": "Love Is The Only Thing",
+      "url": "https://open.spotify.com/track/4r6c2ClnuYLwNv4lEM7XlW"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "CTRL ESCAPE",
         "url": "https://open.spotify.com/album/3M5cmrMP6IkqcrpHKOwO6e"
       },
@@ -499,22 +515,6 @@
       "duration_ms": 203076,
       "name": "SHADES OF BLUE",
       "url": "https://open.spotify.com/track/6Pr51Pbeeu9PXskLUBfaBf"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Love Is The Only Thing",
-        "url": "https://open.spotify.com/album/15jDxA16MFYS22jkKrzT59"
-      },
-      "artists": [
-        {
-          "name": "Lost Frequencies",
-          "url": "https://open.spotify.com/artist/7f5Zgnp2spUuuzKplmRkt7"
-        }
-      ],
-      "duration_ms": 171093,
-      "name": "Love Is The Only Thing",
-      "url": "https://open.spotify.com/track/4r6c2ClnuYLwNv4lEM7XlW"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -751,6 +751,26 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "Let Me Back (feat. Kaleena Zanders)",
+        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
+      },
+      "artists": [
+        {
+          "name": "Collect 200",
+          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "duration_ms": 200313,
+      "name": "Let Me Back (feat. Kaleena Zanders)",
+      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "White Wine & Adderall",
         "url": "https://open.spotify.com/album/4vTJsW6CuwXP0Rs3SCaSSK"
       },
@@ -787,26 +807,6 @@
       "duration_ms": 274090,
       "name": "Stay For Love",
       "url": "https://open.spotify.com/track/4jVuZjOuBL2yj4R3fgeBAf"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Let Me Back (feat. Kaleena Zanders)",
-        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
-      },
-      "artists": [
-        {
-          "name": "Collect 200",
-          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
-        },
-        {
-          "name": "Kaleena Zanders",
-          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
-        }
-      ],
-      "duration_ms": 200313,
-      "name": "Let Me Back (feat. Kaleena Zanders)",
-      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1303,6 +1303,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "More Of Us",
+        "url": "https://open.spotify.com/album/4j2Z2VZ7vubJTsxirxWO7M"
+      },
+      "artists": [
+        {
+          "name": "TELYKAST",
+          "url": "https://open.spotify.com/artist/7vWC03wqXwUqjPON8hc1tz"
+        }
+      ],
+      "duration_ms": 200224,
+      "name": "More Of Us",
+      "url": "https://open.spotify.com/track/5FTmPlk6P63PXuRRROcfAL"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "Hold On",
         "url": "https://open.spotify.com/album/1MBwQPzP8W7DsZC8YRenYL"
       },
@@ -1343,18 +1359,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
-        "name": "More Of Us",
-        "url": "https://open.spotify.com/album/4j2Z2VZ7vubJTsxirxWO7M"
+        "name": "Moonshine",
+        "url": "https://open.spotify.com/album/55Fa0cZIY6FI7TQYyQE4TN"
       },
       "artists": [
         {
-          "name": "TELYKAST",
-          "url": "https://open.spotify.com/artist/7vWC03wqXwUqjPON8hc1tz"
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Elley Duh\u00e9",
+          "url": "https://open.spotify.com/artist/67MNhiAICFY6Pwc2YxCO0K"
         }
       ],
-      "duration_ms": 200224,
-      "name": "More Of Us",
-      "url": "https://open.spotify.com/track/5FTmPlk6P63PXuRRROcfAL"
+      "duration_ms": 160344,
+      "name": "Moonshine",
+      "url": "https://open.spotify.com/track/5MhdIizFfxEAwBczKWBzbQ"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1399,22 +1419,26 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
-        "name": "Moonshine",
-        "url": "https://open.spotify.com/album/55Fa0cZIY6FI7TQYyQE4TN"
+        "name": "Feelin You (Remixes)",
+        "url": "https://open.spotify.com/album/0fK1Fz1BATi4rpxF5oUMP8"
       },
       "artists": [
         {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+          "name": "Cosmo's Midnight",
+          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
         },
         {
-          "name": "Elley Duh\u00e9",
-          "url": "https://open.spotify.com/artist/67MNhiAICFY6Pwc2YxCO0K"
+          "name": "Sofia D'Angelo",
+          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
+        },
+        {
+          "name": "Soul Wun",
+          "url": "https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp"
         }
       ],
-      "duration_ms": 160344,
-      "name": "Moonshine",
-      "url": "https://open.spotify.com/track/5MhdIizFfxEAwBczKWBzbQ"
+      "duration_ms": 204546,
+      "name": "Feelin You - Soul Wun Remix",
+      "url": "https://open.spotify.com/track/0XGVvjxgWQqB8fIR7Dopfr"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1455,26 +1479,18 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
-        "name": "Feelin You (Remixes)",
-        "url": "https://open.spotify.com/album/0fK1Fz1BATi4rpxF5oUMP8"
+        "name": "nowuknow",
+        "url": "https://open.spotify.com/album/64bx0wcoGFBzK5MbmLnVpF"
       },
       "artists": [
         {
-          "name": "Cosmo's Midnight",
-          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
-        },
-        {
-          "name": "Sofia D'Angelo",
-          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
-        },
-        {
-          "name": "Soul Wun",
-          "url": "https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp"
+          "name": "Dj Cin\u00e9ma Quartier Latin",
+          "url": "https://open.spotify.com/artist/3nI698C0lc7EpVCIDShUgD"
         }
       ],
-      "duration_ms": 204546,
-      "name": "Feelin You - Soul Wun Remix",
-      "url": "https://open.spotify.com/track/0XGVvjxgWQqB8fIR7Dopfr"
+      "duration_ms": 229877,
+      "name": "nowuknow",
+      "url": "https://open.spotify.com/track/1AXGN9u8GOLRKH70ssaoka"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1495,38 +1511,6 @@
       "duration_ms": 233794,
       "name": "Dreams",
       "url": "https://open.spotify.com/track/2OthEiwV03Y4uMCEix6oZ5"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "nowuknow",
-        "url": "https://open.spotify.com/album/64bx0wcoGFBzK5MbmLnVpF"
-      },
-      "artists": [
-        {
-          "name": "Dj Cin\u00e9ma Quartier Latin",
-          "url": "https://open.spotify.com/artist/3nI698C0lc7EpVCIDShUgD"
-        }
-      ],
-      "duration_ms": 229877,
-      "name": "nowuknow",
-      "url": "https://open.spotify.com/track/1AXGN9u8GOLRKH70ssaoka"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "What I Came For",
-        "url": "https://open.spotify.com/album/7GAWqY9vCQ37OCDo2TFzS7"
-      },
-      "artists": [
-        {
-          "name": "Devault",
-          "url": "https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL"
-        }
-      ],
-      "duration_ms": 183636,
-      "name": "What I Came For",
-      "url": "https://open.spotify.com/track/4KUvFYXZftOZQaVa3Hxato"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1571,6 +1555,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "What I Came For",
+        "url": "https://open.spotify.com/album/7GAWqY9vCQ37OCDo2TFzS7"
+      },
+      "artists": [
+        {
+          "name": "Devault",
+          "url": "https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL"
+        }
+      ],
+      "duration_ms": 183636,
+      "name": "What I Came For",
+      "url": "https://open.spotify.com/track/4KUvFYXZftOZQaVa3Hxato"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "Return to Ojai",
         "url": "https://open.spotify.com/album/5HiSFg20JTQ5KTcD5Xsini"
       },
@@ -1607,26 +1607,6 @@
       "duration_ms": 230487,
       "name": "Somebody To Love",
       "url": "https://open.spotify.com/track/6SPWJ9hUFMA69MaGwUsRJi"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Euphoria",
-        "url": "https://open.spotify.com/album/0a8aICi3QOfsOBqx7wNBaj"
-      },
-      "artists": [
-        {
-          "name": "Dillon Francis",
-          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
-        },
-        {
-          "name": "Bipolar Sunshine",
-          "url": "https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H"
-        }
-      ],
-      "duration_ms": 171923,
-      "name": "Euphoria",
-      "url": "https://open.spotify.com/track/2zP5hJzCCtzK7ebOdn8UyD"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -1683,6 +1663,26 @@
       "duration_ms": 309101,
       "name": "Last Forever",
       "url": "https://open.spotify.com/track/17DObRgarppeleRuJJOV8q"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/0a8aICi3QOfsOBqx7wNBaj"
+      },
+      "artists": [
+        {
+          "name": "Dillon Francis",
+          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
+        },
+        {
+          "name": "Bipolar Sunshine",
+          "url": "https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H"
+        }
+      ],
+      "duration_ms": 171923,
+      "name": "Euphoria",
+      "url": "https://open.spotify.com/track/2zP5hJzCCtzK7ebOdn8UyD"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -2067,6 +2067,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "Fall Into Your Arms EP",
+        "url": "https://open.spotify.com/album/1D2RfwS8VhsVjIozef3Seb"
+      },
+      "artists": [
+        {
+          "name": "Faster Horses",
+          "url": "https://open.spotify.com/artist/3LpHT7su9Y4DLfV6NCfZKZ"
+        }
+      ],
+      "duration_ms": 361798,
+      "name": "Fall Into Your Arms",
+      "url": "https://open.spotify.com/track/6Sv4BzjxzuuV8q0uW2ezRT"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "You & Me (Always Forever)",
         "url": "https://open.spotify.com/album/4C1eeJfuCEclF1gqK0jdij"
       },
@@ -2083,22 +2099,6 @@
       "duration_ms": 172981,
       "name": "You & Me (Always Forever)",
       "url": "https://open.spotify.com/track/448c5dsSpQjL7bkRLNjocK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Fall Into Your Arms EP",
-        "url": "https://open.spotify.com/album/1D2RfwS8VhsVjIozef3Seb"
-      },
-      "artists": [
-        {
-          "name": "Faster Horses",
-          "url": "https://open.spotify.com/artist/3LpHT7su9Y4DLfV6NCfZKZ"
-        }
-      ],
-      "duration_ms": 361798,
-      "name": "Fall Into Your Arms",
-      "url": "https://open.spotify.com/track/6Sv4BzjxzuuV8q0uW2ezRT"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -2179,22 +2179,6 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
-        "name": "Everything U",
-        "url": "https://open.spotify.com/album/6u6pP0iEfqlP1fJPTyrkWi"
-      },
-      "artists": [
-        {
-          "name": "DJ Seinfeld",
-          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
-        }
-      ],
-      "duration_ms": 210294,
-      "name": "Everything U",
-      "url": "https://open.spotify.com/track/6i2H5Guogjwx2ALTACHmTY"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
         "name": "Need Your Loving",
         "url": "https://open.spotify.com/album/6VRaVOd43KVXTHFK7MjBvX"
       },
@@ -2207,6 +2191,22 @@
       "duration_ms": 265029,
       "name": "Need Your Loving",
       "url": "https://open.spotify.com/track/6Z9KUjMaDWnOSNhke0thx1"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
+        "name": "Everything U",
+        "url": "https://open.spotify.com/album/6u6pP0iEfqlP1fJPTyrkWi"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "duration_ms": 210294,
+      "name": "Everything U",
+      "url": "https://open.spotify.com/track/6i2H5Guogjwx2ALTACHmTY"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -2315,6 +2315,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "Embrace",
+        "url": "https://open.spotify.com/album/45qnEf54HGMZxJKpS3slZQ"
+      },
+      "artists": [
+        {
+          "name": "Tourist",
+          "url": "https://open.spotify.com/artist/2ABBMkcUeM9hdpimo86mo6"
+        }
+      ],
+      "duration_ms": 260353,
+      "name": "Embrace",
+      "url": "https://open.spotify.com/track/2rioycV7h8P0ujiMy59bkP"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "Right here...",
         "url": "https://open.spotify.com/album/4uDfZXoeYCAvVQJRPlrf21"
       },
@@ -2335,22 +2351,6 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
-        "name": "Embrace",
-        "url": "https://open.spotify.com/album/45qnEf54HGMZxJKpS3slZQ"
-      },
-      "artists": [
-        {
-          "name": "Tourist",
-          "url": "https://open.spotify.com/artist/2ABBMkcUeM9hdpimo86mo6"
-        }
-      ],
-      "duration_ms": 260353,
-      "name": "Embrace",
-      "url": "https://open.spotify.com/track/2rioycV7h8P0ujiMy59bkP"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
         "name": "Forever",
         "url": "https://open.spotify.com/album/2evfxJ4FdqTp65s05zfVFQ"
       },
@@ -2367,26 +2367,6 @@
       "duration_ms": 180793,
       "name": "Forever",
       "url": "https://open.spotify.com/track/5pNs6lPWpytU3rp7k5m9YN"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Sentimental Ultra",
-        "url": "https://open.spotify.com/album/3mwrUezSGWpXz75S49oIqT"
-      },
-      "artists": [
-        {
-          "name": "DJ HEARTSTRING",
-          "url": "https://open.spotify.com/artist/5tcwaJBUyEdxQxvieuQxU7"
-        },
-        {
-          "name": "Spriitzz",
-          "url": "https://open.spotify.com/artist/3miuS25cOBju4yfVUmOj6D"
-        }
-      ],
-      "duration_ms": 192500,
-      "name": "Sentimental Ultra",
-      "url": "https://open.spotify.com/track/0wYPKYQolCnObH3WJ3Pzmk"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -2427,6 +2407,26 @@
       "duration_ms": 206129,
       "name": "What A Feeling",
       "url": "https://open.spotify.com/track/0JKliACP4ejGtyxduESutD"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
+        "name": "Sentimental Ultra",
+        "url": "https://open.spotify.com/album/3mwrUezSGWpXz75S49oIqT"
+      },
+      "artists": [
+        {
+          "name": "DJ HEARTSTRING",
+          "url": "https://open.spotify.com/artist/5tcwaJBUyEdxQxvieuQxU7"
+        },
+        {
+          "name": "Spriitzz",
+          "url": "https://open.spotify.com/artist/3miuS25cOBju4yfVUmOj6D"
+        }
+      ],
+      "duration_ms": 192500,
+      "name": "Sentimental Ultra",
+      "url": "https://open.spotify.com/track/0wYPKYQolCnObH3WJ3Pzmk"
     },
     {
       "added_at": "2026-12-18 05:00:35",
@@ -2539,6 +2539,22 @@
     {
       "added_at": "2026-12-18 05:00:35",
       "album": {
+        "name": "Treat You Better",
+        "url": "https://open.spotify.com/album/0uI0yrlIC9fYJvaY14ZGaZ"
+      },
+      "artists": [
+        {
+          "name": "WILL K",
+          "url": "https://open.spotify.com/artist/7m3cYjDlffT2RvkaRrJksn"
+        }
+      ],
+      "duration_ms": 157611,
+      "name": "Treat You Better",
+      "url": "https://open.spotify.com/track/5chZVGGP9F9ad1FI3u3wZW"
+    },
+    {
+      "added_at": "2026-12-18 05:00:35",
+      "album": {
         "name": "Repeat It",
         "url": "https://open.spotify.com/album/01deBuS0GqIpL6avvXaE11"
       },
@@ -2555,22 +2571,6 @@
       "duration_ms": 191716,
       "name": "Repeat It",
       "url": "https://open.spotify.com/track/5mX5bEYxObqukGlynRIVCj"
-    },
-    {
-      "added_at": "2026-12-18 05:00:35",
-      "album": {
-        "name": "Treat You Better",
-        "url": "https://open.spotify.com/album/0uI0yrlIC9fYJvaY14ZGaZ"
-      },
-      "artists": [
-        {
-          "name": "WILL K",
-          "url": "https://open.spotify.com/artist/7m3cYjDlffT2RvkaRrJksn"
-        }
-      ],
-      "duration_ms": 157611,
-      "name": "Treat You Better",
-      "url": "https://open.spotify.com/track/5chZVGGP9F9ad1FI3u3wZW"
     },
     {
       "added_at": "2026-12-18 05:00:35",

@@ -7489,6 +7489,24 @@
     },
     {
       "album": {
+        "name": "Part One: Where Pain Will Lead",
+        "url": "https://open.spotify.com/album/01kCBc5P6Wbu2Wa94Qmx2q"
+      },
+      "artists": [
+        {
+          "name": "The American Hotel System",
+          "url": "https://open.spotify.com/artist/6brMI3t9gWQkmJVGhxCQnJ"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275433,
+      "name": "The Cycle",
+      "url": "https://open.spotify.com/track/56dwgm0B7tZkcgqVPmlElP"
+    },
+    {
+      "album": {
         "name": "The Day That I Died",
         "url": "https://open.spotify.com/album/7lKY321tiEEMu7otlhNqeo"
       },
@@ -7724,6 +7742,24 @@
       "duration_ms": 237146,
       "name": "The Ride Down",
       "url": "https://open.spotify.com/track/6AMWZ9fWpN2U28a3H5a7SS"
+    },
+    {
+      "album": {
+        "name": "The Scarlet Queen",
+        "url": "https://open.spotify.com/album/2G4vbzsMD9f0p8jcTyHAwq"
+      },
+      "artists": [
+        {
+          "name": "Small Town Poets",
+          "url": "https://open.spotify.com/artist/55n7BdcBuuIZiVNS4O4MX2"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202429,
+      "name": "The Scarlet Queen",
+      "url": "https://open.spotify.com/track/380Jui4B9cVhQZx72jENrQ"
     },
     {
       "album": {

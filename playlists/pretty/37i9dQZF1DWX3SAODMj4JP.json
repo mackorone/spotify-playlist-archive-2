@@ -1,6 +1,6 @@
 {
   "description": "Uma pausa no dia para tomar um chocolate quente e aproveitar seu momento com Deus. ",
-  "num_followers": 168142,
+  "num_followers": 168154,
   "original_name": "Chocolate Crente",
   "owner": {
     "name": "Spotify",
@@ -519,6 +519,22 @@
     {
       "added_at": "2025-03-07 03:01:18",
       "album": {
+        "name": "Qual \u00c9 O Pensamento",
+        "url": "https://open.spotify.com/album/48SFRBOf9TKjeNy8Penrj2"
+      },
+      "artists": [
+        {
+          "name": "Trilo",
+          "url": "https://open.spotify.com/artist/76bLMQAatDGLJ8yyuyVPjD"
+        }
+      ],
+      "duration_ms": 141537,
+      "name": "Qual \u00c9 O Pensamento",
+      "url": "https://open.spotify.com/track/4wh1XOO2e38YuTxex4NOGi"
+    },
+    {
+      "added_at": "2025-03-07 03:01:18",
+      "album": {
         "name": "Louvor IV",
         "url": "https://open.spotify.com/album/4B961hpeGLK1YHTqP0PJp9"
       },
@@ -535,22 +551,6 @@
       "duration_ms": 292788,
       "name": "Louvor IV",
       "url": "https://open.spotify.com/track/6MMr4Yqk7Oa8NsoksmxACf"
-    },
-    {
-      "added_at": "2025-03-07 03:01:18",
-      "album": {
-        "name": "Qual \u00c9 O Pensamento",
-        "url": "https://open.spotify.com/album/48SFRBOf9TKjeNy8Penrj2"
-      },
-      "artists": [
-        {
-          "name": "Trilo",
-          "url": "https://open.spotify.com/artist/76bLMQAatDGLJ8yyuyVPjD"
-        }
-      ],
-      "duration_ms": 141537,
-      "name": "Qual \u00c9 O Pensamento",
-      "url": "https://open.spotify.com/track/4wh1XOO2e38YuTxex4NOGi"
     },
     {
       "added_at": "2025-03-07 03:01:18",

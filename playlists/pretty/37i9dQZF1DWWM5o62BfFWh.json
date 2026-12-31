@@ -1,6 +1,6 @@
 {
   "description": "De Cuba pa'l mundo \ud83c\udde8\ud83c\uddfa Reparto, cubat\u00f3n y m\u00e1s. Cover: Dany Ome & Kevincito El 13",
-  "num_followers": 169752,
+  "num_followers": 169778,
   "original_name": "Hecho en Cuba",
   "owner": {
     "name": "Spotify",
@@ -643,6 +643,22 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
+        "name": "Yo Dar\u00eda",
+        "url": "https://open.spotify.com/album/3OGhgkFFPgCgr9wRgn3AES"
+      },
+      "artists": [
+        {
+          "name": "Jacob Forever",
+          "url": "https://open.spotify.com/artist/4fCRFHEQgjqakvFgQCliMp"
+        }
+      ],
+      "duration_ms": 222239,
+      "name": "Yo Dar\u00eda",
+      "url": "https://open.spotify.com/track/5o9fGDN9WzY6cL3d4EwhiQ"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
         "name": "EL PROBLEMA SOY YO",
         "url": "https://open.spotify.com/album/41QxG4croIE1tKMHx58bfW"
       },
@@ -667,22 +683,6 @@
       "duration_ms": 211490,
       "name": "EL PROBLEMA SOY YO",
       "url": "https://open.spotify.com/track/4sQTbV2DblGqo0vKuiaUZz"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
-        "name": "Yo Dar\u00eda",
-        "url": "https://open.spotify.com/album/3OGhgkFFPgCgr9wRgn3AES"
-      },
-      "artists": [
-        {
-          "name": "Jacob Forever",
-          "url": "https://open.spotify.com/artist/4fCRFHEQgjqakvFgQCliMp"
-        }
-      ],
-      "duration_ms": 222239,
-      "name": "Yo Dar\u00eda",
-      "url": "https://open.spotify.com/track/5o9fGDN9WzY6cL3d4EwhiQ"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -771,26 +771,6 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "LA LA LA",
-        "url": "https://open.spotify.com/album/0Ebtd1t4tY0CdyMbM4STzP"
-      },
-      "artists": [
-        {
-          "name": "Anyelazo",
-          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
-        },
-        {
-          "name": "Gallery Music",
-          "url": "https://open.spotify.com/artist/1qzFvKHuaRKKDUPrHlSGgV"
-        }
-      ],
-      "duration_ms": 132927,
-      "name": "LA LA LA",
-      "url": "https://open.spotify.com/track/3yu9nhgkR87xcxoSbI2c3I"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
         "name": "Tamoarriba",
         "url": "https://open.spotify.com/album/5VBE3hC5gZeDzlsf1r3I9V"
       },
@@ -807,6 +787,26 @@
       "duration_ms": 210228,
       "name": "Otro Trago",
       "url": "https://open.spotify.com/track/3LxJkenFqGh29Jvg1MIAAV"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
+        "name": "LA LA LA",
+        "url": "https://open.spotify.com/album/0Ebtd1t4tY0CdyMbM4STzP"
+      },
+      "artists": [
+        {
+          "name": "Anyelazo",
+          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
+        },
+        {
+          "name": "Gallery Music",
+          "url": "https://open.spotify.com/artist/1qzFvKHuaRKKDUPrHlSGgV"
+        }
+      ],
+      "duration_ms": 132927,
+      "name": "LA LA LA",
+      "url": "https://open.spotify.com/track/3yu9nhgkR87xcxoSbI2c3I"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -843,6 +843,46 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
+        "name": "TODO SE SUPERA",
+        "url": "https://open.spotify.com/album/1dwGmtihvoExwvQ29jP3tw"
+      },
+      "artists": [
+        {
+          "name": "Melanie Santiler",
+          "url": "https://open.spotify.com/artist/1ZN9ReUi4VKQjhzQDVV3Zk"
+        },
+        {
+          "name": "Velito el Buf\u00f3n",
+          "url": "https://open.spotify.com/artist/6cGZCBTS162TDm8xUImWfB"
+        }
+      ],
+      "duration_ms": 165312,
+      "name": "TODO SE SUPERA",
+      "url": "https://open.spotify.com/track/7yclBy0HutOePT34WzbAxi"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
+        "name": "Todos Los D\u00edas Son Iguales",
+        "url": "https://open.spotify.com/album/1pcciV0T9o0fxVGXiD8Wo9"
+      },
+      "artists": [
+        {
+          "name": "Charly & Johayron",
+          "url": "https://open.spotify.com/artist/2QFzaQjpqjQBtvwZLVMdMG"
+        },
+        {
+          "name": "El Bandolero",
+          "url": "https://open.spotify.com/artist/5bSI7DmMQFvDRkV8RMe2wB"
+        }
+      ],
+      "duration_ms": 151086,
+      "name": "Sellito y Foto - Prod. by El Bandolero",
+      "url": "https://open.spotify.com/track/2rUc0kMhOMWxCdH1PaTVVr"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
         "name": "E-Charla",
         "url": "https://open.spotify.com/album/2mDJ4ckYrPXq8leJmFqDHp"
       },
@@ -871,26 +911,6 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "Todos Los D\u00edas Son Iguales",
-        "url": "https://open.spotify.com/album/1pcciV0T9o0fxVGXiD8Wo9"
-      },
-      "artists": [
-        {
-          "name": "Charly & Johayron",
-          "url": "https://open.spotify.com/artist/2QFzaQjpqjQBtvwZLVMdMG"
-        },
-        {
-          "name": "El Bandolero",
-          "url": "https://open.spotify.com/artist/5bSI7DmMQFvDRkV8RMe2wB"
-        }
-      ],
-      "duration_ms": 151086,
-      "name": "Sellito y Foto - Prod. by El Bandolero",
-      "url": "https://open.spotify.com/track/2rUc0kMhOMWxCdH1PaTVVr"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
         "name": "Demasiado",
         "url": "https://open.spotify.com/album/6uoYiEZJ2OfFan01ypD4Mj"
       },
@@ -903,26 +923,6 @@
       "duration_ms": 157974,
       "name": "After Party",
       "url": "https://open.spotify.com/track/1SUN7eeCyhKY08FxWBde8U"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
-        "name": "TODO SE SUPERA",
-        "url": "https://open.spotify.com/album/1dwGmtihvoExwvQ29jP3tw"
-      },
-      "artists": [
-        {
-          "name": "Melanie Santiler",
-          "url": "https://open.spotify.com/artist/1ZN9ReUi4VKQjhzQDVV3Zk"
-        },
-        {
-          "name": "Velito el Buf\u00f3n",
-          "url": "https://open.spotify.com/artist/6cGZCBTS162TDm8xUImWfB"
-        }
-      ],
-      "duration_ms": 165312,
-      "name": "TODO SE SUPERA",
-      "url": "https://open.spotify.com/track/7yclBy0HutOePT34WzbAxi"
     },
     {
       "added_at": "2026-12-16 23:58:15",

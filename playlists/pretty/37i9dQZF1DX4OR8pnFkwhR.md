@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4OR8pnFkwhR.md) - [plain]
 
 > Spotifyが注目するニューカマー・プレイリスト。 Cover: Litty
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,366 likes - 60 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,367 likes - 60 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4OR8pnFkwhR.md) - [plain]
 | 59 | [着こなせ！](https://open.spotify.com/track/2SPQcJqNcMDhLL2Igkt7Vf) | [おとなりにぎんが計画](https://open.spotify.com/artist/2Rr3uZOnxVH4KoAOeu6MWg) | [着こなせ！](https://open.spotify.com/album/310nzZspQsAESlyLtRln1h) | 3:00 |
 | 60 | [Semishigure](https://open.spotify.com/track/6r1byZ4FjUUO0WXFn54JzQ) | [Maverick Mom](https://open.spotify.com/artist/6NNwLjvIy9AnM3EJ9w0Pbb) | [Semishigure](https://open.spotify.com/album/4XSX01sFZZ5MhNeuSayivT) | 4:07 |
 
-Snapshot ID: `AAAAAJ/SvYvnZ0hDwKMKVNSrV9znCXMz`
+Snapshot ID: `AAAAAEMIRCOx3V98ZPVee9DtlKh4rTub`

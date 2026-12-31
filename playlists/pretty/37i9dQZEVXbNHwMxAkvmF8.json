@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Hungary.",
-  "num_followers": 79076,
+  "num_followers": 79081,
   "original_name": "Top 50 - Hungary",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsdFSAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsiZIAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Celica",
         "url": "https://open.spotify.com/album/5hypQFrTvhfRH7kJRwsj0R"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/41QGkp0Rk4OcAC7TMkCc2d"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Hot TopiCC",
         "url": "https://open.spotify.com/album/4VNEn3gZzMabqeO4ka4PiV"
@@ -45,27 +45,7 @@
       "url": "https://open.spotify.com/track/2LA1yTfQ7uINr0H6NlLj21"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "SUV 2",
-        "url": "https://open.spotify.com/album/019iGK5CLJmrwQ5rDND2Th"
-      },
-      "artists": [
-        {
-          "name": "DESH",
-          "url": "https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw"
-        },
-        {
-          "name": "Young Fly",
-          "url": "https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N"
-        }
-      ],
-      "duration_ms": 139239,
-      "name": "SUV 2",
-      "url": "https://open.spotify.com/track/7aucJQT8Lnx7WvSMyP0N75"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "CIA",
         "url": "https://open.spotify.com/album/4MSxbOxc7OZl8ncDjwQ4ao"
@@ -89,7 +69,27 @@
       "url": "https://open.spotify.com/track/070lQRJdLH8E8pamx2Xisa"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "SUV 2",
+        "url": "https://open.spotify.com/album/019iGK5CLJmrwQ5rDND2Th"
+      },
+      "artists": [
+        {
+          "name": "DESH",
+          "url": "https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw"
+        },
+        {
+          "name": "Young Fly",
+          "url": "https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N"
+        }
+      ],
+      "duration_ms": 139239,
+      "name": "SUV 2",
+      "url": "https://open.spotify.com/track/7aucJQT8Lnx7WvSMyP0N75"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "PRNSTR",
         "url": "https://open.spotify.com/album/6mVHjJjZzgeoU738rjGayb"
@@ -113,7 +113,7 @@
       "url": "https://open.spotify.com/track/2W4kPpKMD433pAW7rs4Bwu"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Kiskece",
         "url": "https://open.spotify.com/album/6VioEsOGLZlfveutyY89Yc"
@@ -133,7 +133,23 @@
       "url": "https://open.spotify.com/track/0nbfu1zUY9CrSOIA5UNjOe"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "SZABADS\u00c1G, SZERELEM",
+        "url": "https://open.spotify.com/album/38npepjPH9n2tLg3pJrjhq"
+      },
+      "artists": [
+        {
+          "name": "Mehringer",
+          "url": "https://open.spotify.com/artist/2onsfuh37zW0OHB3lFa3t1"
+        }
+      ],
+      "duration_ms": 183000,
+      "name": "F\u00c9LT\u00c9GL\u00c1K",
+      "url": "https://open.spotify.com/track/70VRbSPeELXFYOO1rk2IJm"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "HELLO HELLO",
         "url": "https://open.spotify.com/album/1ilIuSiYwecV5UArPziG1z"
@@ -153,39 +169,7 @@
       "url": "https://open.spotify.com/track/6CRJvqQ7iItbT7911f1x0H"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "SZABADS\u00c1G, SZERELEM",
-        "url": "https://open.spotify.com/album/38npepjPH9n2tLg3pJrjhq"
-      },
-      "artists": [
-        {
-          "name": "Mehringer",
-          "url": "https://open.spotify.com/artist/2onsfuh37zW0OHB3lFa3t1"
-        }
-      ],
-      "duration_ms": 183000,
-      "name": "F\u00c9LT\u00c9GL\u00c1K",
-      "url": "https://open.spotify.com/track/70VRbSPeELXFYOO1rk2IJm"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "SOHA NE F\u00c9LJ",
-        "url": "https://open.spotify.com/album/0mJmJObPfIwLFII0ufOtHu"
-      },
-      "artists": [
-        {
-          "name": "Moriones",
-          "url": "https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ"
-        }
-      ],
-      "duration_ms": 212093,
-      "name": "SOHA NE F\u00c9LJ",
-      "url": "https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "NEXT N GO",
         "url": "https://open.spotify.com/album/1sIWuAvNIdFeKQjrK4GryP"
@@ -205,27 +189,23 @@
       "url": "https://open.spotify.com/track/7tMZJxocJKGse3klJpJXvD"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "KABAR\u00c9",
-        "url": "https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6"
+        "name": "SOHA NE F\u00c9LJ",
+        "url": "https://open.spotify.com/album/0mJmJObPfIwLFII0ufOtHu"
       },
       "artists": [
         {
-          "name": "Szilver",
-          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
-        },
-        {
-          "name": "Bruno X Spacc",
-          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+          "name": "Moriones",
+          "url": "https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ"
         }
       ],
-      "duration_ms": 127191,
-      "name": "KABAR\u00c9",
-      "url": "https://open.spotify.com/track/6bPbceAs749ikEF9MmtRdu"
+      "duration_ms": 212093,
+      "name": "SOHA NE F\u00c9LJ",
+      "url": "https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "SZALAD EL",
         "url": "https://open.spotify.com/album/6F9SPJeViUnEicebxhbK2G"
@@ -249,7 +229,27 @@
       "url": "https://open.spotify.com/track/59h5Gdsenx9M4VQEHc43xs"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "KABAR\u00c9",
+        "url": "https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6"
+      },
+      "artists": [
+        {
+          "name": "Szilver",
+          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
+        },
+        {
+          "name": "Bruno X Spacc",
+          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+        }
+      ],
+      "duration_ms": 127191,
+      "name": "KABAR\u00c9",
+      "url": "https://open.spotify.com/track/6bPbceAs749ikEF9MmtRdu"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "TYSON",
         "url": "https://open.spotify.com/album/5aVE4z29PFlclnF9qwMGYt"
@@ -269,7 +269,7 @@
       "url": "https://open.spotify.com/track/3uZ8LYeEsYkxldgV9aFzl7"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Shotta's.",
         "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
@@ -285,7 +285,23 @@
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "BOMBA",
+        "url": "https://open.spotify.com/album/0SwkvjoLJtTofh2kCo2L1V"
+      },
+      "artists": [
+        {
+          "name": "Szilver",
+          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
+        }
+      ],
+      "duration_ms": 157680,
+      "name": "BOMBA",
+      "url": "https://open.spotify.com/track/56fLrrqiXHH8ygYCrrb9AT"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "TIP TIP",
         "url": "https://open.spotify.com/album/35FPaskal0aoiu8iVfXgFD"
@@ -309,23 +325,7 @@
       "url": "https://open.spotify.com/track/3CHx5MlbwfflmgrUoHSZw5"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "BOMBA",
-        "url": "https://open.spotify.com/album/0SwkvjoLJtTofh2kCo2L1V"
-      },
-      "artists": [
-        {
-          "name": "Szilver",
-          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
-        }
-      ],
-      "duration_ms": 157680,
-      "name": "BOMBA",
-      "url": "https://open.spotify.com/track/56fLrrqiXHH8ygYCrrb9AT"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "SKINNY JEANS (Spaccone)",
         "url": "https://open.spotify.com/album/7xQ2IpLWDWKzrwDgwN492q"
@@ -341,7 +341,7 @@
       "url": "https://open.spotify.com/track/1m0MkEE7N6RrL8bDpC9T9k"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Rasta G | Froppi",
         "url": "https://open.spotify.com/album/6KmokbMuq9K3DWotNKN6ko"
@@ -357,7 +357,27 @@
       "url": "https://open.spotify.com/track/6JpvtvcPddlXSJLrt4UJOH"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "T\u00edz L\u00e1ny (feat. Bruno)",
+        "url": "https://open.spotify.com/album/7ETJSl2Q16tNLVZazBBSun"
+      },
+      "artists": [
+        {
+          "name": "T. Danny",
+          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+        },
+        {
+          "name": "Bruno X Spacc",
+          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+        }
+      ],
+      "duration_ms": 165217,
+      "name": "T\u00edz L\u00e1ny (feat. Bruno)",
+      "url": "https://open.spotify.com/track/07id7m2uwVlemW0Q231uFw"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "SZABADS\u00c1G, SZERELEM",
         "url": "https://open.spotify.com/album/38npepjPH9n2tLg3pJrjhq"
@@ -381,59 +401,23 @@
       "url": "https://open.spotify.com/track/3nsf11JN914zRRLuC8ZH6p"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "T\u00edz L\u00e1ny (feat. Bruno)",
-        "url": "https://open.spotify.com/album/7ETJSl2Q16tNLVZazBBSun"
+        "name": "Egyke",
+        "url": "https://open.spotify.com/album/7yVCizrBOloG0ujAYusBlI"
       },
       "artists": [
         {
-          "name": "T. Danny",
-          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
-        },
-        {
-          "name": "Bruno X Spacc",
-          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+          "name": "Pog\u00e1ny Indul\u00f3",
+          "url": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju"
         }
       ],
-      "duration_ms": 165217,
-      "name": "T\u00edz L\u00e1ny (feat. Bruno)",
-      "url": "https://open.spotify.com/track/07id7m2uwVlemW0Q231uFw"
+      "duration_ms": 119248,
+      "name": "Egyke",
+      "url": "https://open.spotify.com/track/6Wjbbm9sjaDig6QBctafZC"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "INTERREGNUM",
-        "url": "https://open.spotify.com/album/2RN4jUusVHvFiiEg4EBHGD"
-      },
-      "artists": [
-        {
-          "name": "Beton.Hofi",
-          "url": "https://open.spotify.com/artist/5x9gQC3VztdH5mQO5EEi9y"
-        }
-      ],
-      "duration_ms": 131779,
-      "name": "BE VAGYOK Z\u00c1RVA",
-      "url": "https://open.spotify.com/track/5vLT8l8KAGe8rOGnyKkVNt"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "Csak T\u00e9ged",
-        "url": "https://open.spotify.com/album/4kKqNxypz7tCmwphg6r5Zx"
-      },
-      "artists": [
-        {
-          "name": "Marics Peti",
-          "url": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp"
-        }
-      ],
-      "duration_ms": 179586,
-      "name": "Csak T\u00e9ged",
-      "url": "https://open.spotify.com/track/2owMudxraHATG6Ahrm4JFy"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Grand Theft Auto VI: Original Score",
         "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
@@ -465,27 +449,59 @@
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "El\u00e9g j\u00f3",
-        "url": "https://open.spotify.com/album/2l9CqjYzrlYRcUCmK7qNFI"
+        "name": "INTERREGNUM",
+        "url": "https://open.spotify.com/album/2RN4jUusVHvFiiEg4EBHGD"
       },
       "artists": [
         {
-          "name": "KKevin",
-          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
-        },
-        {
-          "name": "L.L. Junior",
-          "url": "https://open.spotify.com/artist/3cG03cMdrtBCrmM0843f9O"
+          "name": "Beton.Hofi",
+          "url": "https://open.spotify.com/artist/5x9gQC3VztdH5mQO5EEi9y"
         }
       ],
-      "duration_ms": 176340,
-      "name": "El\u00e9g j\u00f3",
-      "url": "https://open.spotify.com/track/4lI5FE946a7ZHyqajjksjm"
+      "duration_ms": 131779,
+      "name": "BE VAGYOK Z\u00c1RVA",
+      "url": "https://open.spotify.com/track/5vLT8l8KAGe8rOGnyKkVNt"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "OHMAMMA",
+        "url": "https://open.spotify.com/album/0FI47MJzrv0dDT38VZaJEu"
+      },
+      "artists": [
+        {
+          "name": "DESH",
+          "url": "https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw"
+        },
+        {
+          "name": "Young Fly",
+          "url": "https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N"
+        }
+      ],
+      "duration_ms": 168813,
+      "name": "OHMAMMA",
+      "url": "https://open.spotify.com/track/2oKmNG8j56GqcX4XxyYcax"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "Csak T\u00e9ged",
+        "url": "https://open.spotify.com/album/4kKqNxypz7tCmwphg6r5Zx"
+      },
+      "artists": [
+        {
+          "name": "Marics Peti",
+          "url": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp"
+        }
+      ],
+      "duration_ms": 179586,
+      "name": "Csak T\u00e9ged",
+      "url": "https://open.spotify.com/track/2owMudxraHATG6Ahrm4JFy"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "rosalinda",
         "url": "https://open.spotify.com/album/0flv4t88dzWunJLTHkYVze"
@@ -505,7 +521,27 @@
       "url": "https://open.spotify.com/track/6ekULaCgefmHPYd5CMV3BX"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "El\u00e9g j\u00f3",
+        "url": "https://open.spotify.com/album/2l9CqjYzrlYRcUCmK7qNFI"
+      },
+      "artists": [
+        {
+          "name": "KKevin",
+          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
+        },
+        {
+          "name": "L.L. Junior",
+          "url": "https://open.spotify.com/artist/3cG03cMdrtBCrmM0843f9O"
+        }
+      ],
+      "duration_ms": 176340,
+      "name": "El\u00e9g j\u00f3",
+      "url": "https://open.spotify.com/track/4lI5FE946a7ZHyqajjksjm"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "INTERREGNUM",
         "url": "https://open.spotify.com/album/2RN4jUusVHvFiiEg4EBHGD"
@@ -525,7 +561,7 @@
       "url": "https://open.spotify.com/track/6MQD8BarH6kkEAuSzFeXnm"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "BAKPAKK",
         "url": "https://open.spotify.com/album/0rxSEyr7JxVRxuUMtZ5eRT"
@@ -549,7 +585,7 @@
       "url": "https://open.spotify.com/track/5v1qS9RS2g42zeXHevEdYn"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "KIK EZEK (Bruno)",
         "url": "https://open.spotify.com/album/0QYLwzHmEQbT5DRJRZuBIU"
@@ -573,63 +609,7 @@
       "url": "https://open.spotify.com/track/6bm5nVasvTr8WfnixC1Ecw"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "FASTLIFE",
-        "url": "https://open.spotify.com/album/4YJ4h5yTSw8igrBGbkLrX1"
-      },
-      "artists": [
-        {
-          "name": "BELANO",
-          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
-        },
-        {
-          "name": "VINI",
-          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
-        }
-      ],
-      "duration_ms": 154736,
-      "name": "TR\u00c9FA",
-      "url": "https://open.spotify.com/track/29Ukh0Jgkn1RDBHkRPDa6V"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "Padka",
-        "url": "https://open.spotify.com/album/7o0mFLb3L30GmkByJzIcNc"
-      },
-      "artists": [
-        {
-          "name": "T. Danny",
-          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
-        }
-      ],
-      "duration_ms": 262941,
-      "name": "Padka",
-      "url": "https://open.spotify.com/track/1Rz9TZqm5nPfSNDvjGKzhi"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "SZEXI BB (Bruno)",
-        "url": "https://open.spotify.com/album/4ABZ9P0EXLCPmW8xnBf3Ij"
-      },
-      "artists": [
-        {
-          "name": "Bruno X Spacc",
-          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
-        },
-        {
-          "name": "Bereczki Zolt\u00e1n",
-          "url": "https://open.spotify.com/artist/2KjgTkzmS3SEzxiMsNpZiU"
-        }
-      ],
-      "duration_ms": 163905,
-      "name": "SZEXI BB - Bruno",
-      "url": "https://open.spotify.com/track/5LFEksBRiR2Nyyr7NSteyl"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "PLAYB\u00c1NIA",
         "url": "https://open.spotify.com/album/5xMzTHcRiGKdBhGj8PjV4h"
@@ -649,127 +629,7 @@
       "url": "https://open.spotify.com/track/18DVypBkvcJtVFzQr5Ly7J"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "OHMAMMA",
-        "url": "https://open.spotify.com/album/0FI47MJzrv0dDT38VZaJEu"
-      },
-      "artists": [
-        {
-          "name": "DESH",
-          "url": "https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw"
-        },
-        {
-          "name": "Young Fly",
-          "url": "https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N"
-        }
-      ],
-      "duration_ms": 168813,
-      "name": "OHMAMMA",
-      "url": "https://open.spotify.com/track/2oKmNG8j56GqcX4XxyYcax"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "H\u0171tlen D\u00e9lib\u00e1b",
-        "url": "https://open.spotify.com/album/0nUnpyXWyuKOzAVz7vxKe0"
-      },
-      "artists": [
-        {
-          "name": "Nagy Bogi",
-          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
-        }
-      ],
-      "duration_ms": 169851,
-      "name": "Gyorsvonat",
-      "url": "https://open.spotify.com/track/3jMkvjlvSQFRdFBX3xLYxC"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
-        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
-      },
-      "artists": [
-        {
-          "name": "gyuris",
-          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
-        }
-      ],
-      "duration_ms": 188571,
-      "name": "cyan",
-      "url": "https://open.spotify.com/track/1vnEkClq7tcVcihxpbDLCe"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "MENT\u0150",
-        "url": "https://open.spotify.com/album/09M7D1nq0YGa1BmY1D7f3d"
-      },
-      "artists": [
-        {
-          "name": "Szilver",
-          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
-        }
-      ],
-      "duration_ms": 147073,
-      "name": "MENT\u0150",
-      "url": "https://open.spotify.com/track/6fLDTiIXXLdJvxKIdVE3hb"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "Orgonabokor",
-        "url": "https://open.spotify.com/album/1WNazH6XAncw7qxBR60nHV"
-      },
-      "artists": [
-        {
-          "name": "Manuel",
-          "url": "https://open.spotify.com/artist/1O4dvMoyQSIClCii6DSai8"
-        }
-      ],
-      "duration_ms": 189320,
-      "name": "Nosztalgia",
-      "url": "https://open.spotify.com/track/40CivnFDKYVbvhIpcXAcNB"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
-        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
-      },
-      "artists": [
-        {
-          "name": "gyuris",
-          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
-        }
-      ],
-      "duration_ms": 167244,
-      "name": "ponyvareg\u00e9ny",
-      "url": "https://open.spotify.com/track/6DrfQHh6q7ugiGeE6DSN5E"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "AFTERPARTY (Bruno)",
-        "url": "https://open.spotify.com/album/3KeX6WBU1frIGsFPfZCJmd"
-      },
-      "artists": [
-        {
-          "name": "Bruno X Spacc",
-          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
-        },
-        {
-          "name": "mollywood",
-          "url": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP"
-        }
-      ],
-      "duration_ms": 144069,
-      "name": "AFTERPARTY - Bruno",
-      "url": "https://open.spotify.com/track/1nu8OLdO1U77pxAmyZLdjv"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "Anal\u00f3g fot\u00f3",
         "url": "https://open.spotify.com/album/71rjrzkVKmGw4ddwGJNafM"
@@ -789,111 +649,115 @@
       "url": "https://open.spotify.com/track/4Bfzn5tzXjgZbkk1Tsm4EA"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "Van Valami (feat. RZMVS)",
-        "url": "https://open.spotify.com/album/3dBG6jdLkAFFLPd7KqVezj"
+        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
+        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
+      },
+      "artists": [
+        {
+          "name": "gyuris",
+          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "cyan",
+      "url": "https://open.spotify.com/track/1vnEkClq7tcVcihxpbDLCe"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "Padka",
+        "url": "https://open.spotify.com/album/7o0mFLb3L30GmkByJzIcNc"
       },
       "artists": [
         {
           "name": "T. Danny",
           "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+        }
+      ],
+      "duration_ms": 262941,
+      "name": "Padka",
+      "url": "https://open.spotify.com/track/1Rz9TZqm5nPfSNDvjGKzhi"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "SZEXI BB (Bruno)",
+        "url": "https://open.spotify.com/album/4ABZ9P0EXLCPmW8xnBf3Ij"
+      },
+      "artists": [
+        {
+          "name": "Bruno X Spacc",
+          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
         },
         {
-          "name": "RZMVS",
-          "url": "https://open.spotify.com/artist/2OFqNrzP6JRCfsX9xglMH4"
+          "name": "Bereczki Zolt\u00e1n",
+          "url": "https://open.spotify.com/artist/2KjgTkzmS3SEzxiMsNpZiU"
         }
       ],
-      "duration_ms": 202919,
-      "name": "Van Valami (feat. RZMVS)",
-      "url": "https://open.spotify.com/track/0IM555Y5XQsro0o7vZa4y6"
+      "duration_ms": 163905,
+      "name": "SZEXI BB - Bruno",
+      "url": "https://open.spotify.com/track/5LFEksBRiR2Nyyr7NSteyl"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "businessman",
-        "url": "https://open.spotify.com/album/4ormZlOj0ttALx6rnB7Pzu"
+        "name": "FASTLIFE",
+        "url": "https://open.spotify.com/album/4YJ4h5yTSw8igrBGbkLrX1"
       },
       "artists": [
         {
-          "name": "szvory",
-          "url": "https://open.spotify.com/artist/16dJ6E9brgXIBbi4cBFaTX"
+          "name": "BELANO",
+          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
         },
-        {
-          "name": "brendy",
-          "url": "https://open.spotify.com/artist/6ofIpCNtWgB6xFNV84CM1Q"
-        }
-      ],
-      "duration_ms": 141562,
-      "name": "businessman",
-      "url": "https://open.spotify.com/track/5yOsWdGuLzogeI78Dx2k4O"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "Valamit Majd Kital\u00e1lok",
-        "url": "https://open.spotify.com/album/3ZyqM2dihxZ91iNz02PrT1"
-      },
-      "artists": [
-        {
-          "name": "Pog\u00e1ny Indul\u00f3",
-          "url": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju"
-        }
-      ],
-      "duration_ms": 197025,
-      "name": "Kell egy p\u00e1r nap",
-      "url": "https://open.spotify.com/track/3mt6G4z1RwWMIbmzWi7gPC"
-    },
-    {
-      "added_at": "2026-12-29 16:35:19",
-      "album": {
-        "name": "VINNER",
-        "url": "https://open.spotify.com/album/44ZyazKbcQOMu0awUPOBPc"
-      },
-      "artists": [
         {
           "name": "VINI",
           "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
         }
       ],
-      "duration_ms": 146666,
-      "name": "BOTR\u00c1NY",
-      "url": "https://open.spotify.com/track/1Y4yr3lzCoV0I4m21W5LWB"
+      "duration_ms": 154736,
+      "name": "TR\u00c9FA",
+      "url": "https://open.spotify.com/track/29Ukh0Jgkn1RDBHkRPDa6V"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "SZABADS\u00c1G, SZERELEM",
-        "url": "https://open.spotify.com/album/38npepjPH9n2tLg3pJrjhq"
+        "name": "AFTERPARTY (Bruno)",
+        "url": "https://open.spotify.com/album/3KeX6WBU1frIGsFPfZCJmd"
       },
       "artists": [
         {
-          "name": "Mehringer",
-          "url": "https://open.spotify.com/artist/2onsfuh37zW0OHB3lFa3t1"
+          "name": "Bruno X Spacc",
+          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+        },
+        {
+          "name": "mollywood",
+          "url": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP"
         }
       ],
-      "duration_ms": 180000,
-      "name": "EGYED\u00dcL",
-      "url": "https://open.spotify.com/track/0MshmUV7K4soF2IIfVegqn"
+      "duration_ms": 144069,
+      "name": "AFTERPARTY - Bruno",
+      "url": "https://open.spotify.com/track/1nu8OLdO1U77pxAmyZLdjv"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "Housewife",
-        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
+        "name": "MENT\u0150",
+        "url": "https://open.spotify.com/album/09M7D1nq0YGa1BmY1D7f3d"
       },
       "artists": [
         {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+          "name": "Szilver",
+          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
         }
       ],
-      "duration_ms": 208810,
-      "name": "Housewife",
-      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+      "duration_ms": 147073,
+      "name": "MENT\u0150",
+      "url": "https://open.spotify.com/track/6fLDTiIXXLdJvxKIdVE3hb"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "212223_Minden_ami_\u00e9n",
         "url": "https://open.spotify.com/album/5XSEdasJQaF9rJbBNDKnZg"
@@ -913,7 +777,127 @@
       "url": "https://open.spotify.com/track/12Pa9ujpXDXa0rJGElUsV4"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "businessman",
+        "url": "https://open.spotify.com/album/4ormZlOj0ttALx6rnB7Pzu"
+      },
+      "artists": [
+        {
+          "name": "szvory",
+          "url": "https://open.spotify.com/artist/16dJ6E9brgXIBbi4cBFaTX"
+        },
+        {
+          "name": "brendy",
+          "url": "https://open.spotify.com/artist/6ofIpCNtWgB6xFNV84CM1Q"
+        }
+      ],
+      "duration_ms": 141562,
+      "name": "businessman",
+      "url": "https://open.spotify.com/track/5yOsWdGuLzogeI78Dx2k4O"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "Van Valami (feat. RZMVS)",
+        "url": "https://open.spotify.com/album/3dBG6jdLkAFFLPd7KqVezj"
+      },
+      "artists": [
+        {
+          "name": "T. Danny",
+          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+        },
+        {
+          "name": "RZMVS",
+          "url": "https://open.spotify.com/artist/2OFqNrzP6JRCfsX9xglMH4"
+        }
+      ],
+      "duration_ms": 202919,
+      "name": "Van Valami (feat. RZMVS)",
+      "url": "https://open.spotify.com/track/0IM555Y5XQsro0o7vZa4y6"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
+        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
+      },
+      "artists": [
+        {
+          "name": "gyuris",
+          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
+        }
+      ],
+      "duration_ms": 167244,
+      "name": "ponyvareg\u00e9ny",
+      "url": "https://open.spotify.com/track/6DrfQHh6q7ugiGeE6DSN5E"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "H\u0171tlen D\u00e9lib\u00e1b",
+        "url": "https://open.spotify.com/album/0nUnpyXWyuKOzAVz7vxKe0"
+      },
+      "artists": [
+        {
+          "name": "Nagy Bogi",
+          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
+        }
+      ],
+      "duration_ms": 169851,
+      "name": "Gyorsvonat",
+      "url": "https://open.spotify.com/track/3jMkvjlvSQFRdFBX3xLYxC"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "Housewife",
+        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
+      },
+      "artists": [
+        {
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "duration_ms": 208810,
+      "name": "Housewife",
+      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "SZABADS\u00c1G, SZERELEM",
+        "url": "https://open.spotify.com/album/38npepjPH9n2tLg3pJrjhq"
+      },
+      "artists": [
+        {
+          "name": "Mehringer",
+          "url": "https://open.spotify.com/artist/2onsfuh37zW0OHB3lFa3t1"
+        }
+      ],
+      "duration_ms": 171692,
+      "name": "BOSZORK\u00c1NY",
+      "url": "https://open.spotify.com/track/6QDyDA2a5ZhjTEZ61XQics"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "De\u00e1k Ferenc",
+        "url": "https://open.spotify.com/album/0Iz9AykGeXueVYNburpmYz"
+      },
+      "artists": [
+        {
+          "name": "mollywood",
+          "url": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP"
+        }
+      ],
+      "duration_ms": 154176,
+      "name": "De\u00e1k Ferenc",
+      "url": "https://open.spotify.com/track/3g74RtlTrykdLNebTNmChG"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
       "album": {
         "name": "INTERREGNUM",
         "url": "https://open.spotify.com/album/2RN4jUusVHvFiiEg4EBHGD"
@@ -929,40 +913,52 @@
       "url": "https://open.spotify.com/track/24EifBPkwBMG3ohCeA7AUh"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "FUEGO",
-        "url": "https://open.spotify.com/album/7eW86IEHYqxTc00Mwm8tuJ"
+        "name": "Valamit Majd Kital\u00e1lok",
+        "url": "https://open.spotify.com/album/3ZyqM2dihxZ91iNz02PrT1"
       },
       "artists": [
         {
-          "name": "Marics Peti",
-          "url": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp"
-        },
-        {
-          "name": "T. Danny",
-          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+          "name": "Pog\u00e1ny Indul\u00f3",
+          "url": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju"
         }
       ],
-      "duration_ms": 168932,
-      "name": "FUEGO",
-      "url": "https://open.spotify.com/track/04JBLnGi7AQ3vEayf6wuk0"
+      "duration_ms": 197025,
+      "name": "Kell egy p\u00e1r nap",
+      "url": "https://open.spotify.com/track/3mt6G4z1RwWMIbmzWi7gPC"
     },
     {
-      "added_at": "2026-12-29 16:35:19",
+      "added_at": "2026-12-30 16:21:10",
       "album": {
-        "name": "FELN\u0150TTEM",
-        "url": "https://open.spotify.com/album/0yX82fTZOmbMRPCDrDOLPh"
+        "name": "VINNER",
+        "url": "https://open.spotify.com/album/44ZyazKbcQOMu0awUPOBPc"
       },
       "artists": [
         {
-          "name": "Szilver",
-          "url": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
+          "name": "VINI",
+          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
         }
       ],
-      "duration_ms": 131208,
-      "name": "FELN\u0150TTEM",
-      "url": "https://open.spotify.com/track/6Syb1rzFIzp1jHleveTxNn"
+      "duration_ms": 146666,
+      "name": "BOTR\u00c1NY",
+      "url": "https://open.spotify.com/track/1Y4yr3lzCoV0I4m21W5LWB"
+    },
+    {
+      "added_at": "2026-12-30 16:21:10",
+      "album": {
+        "name": "SZ\u00c9THULLIKAVIL\u00c1G",
+        "url": "https://open.spotify.com/album/61j7GEdlMGrqUluP2G6oi8"
+      },
+      "artists": [
+        {
+          "name": "imago mundi",
+          "url": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
+        }
+      ],
+      "duration_ms": 197538,
+      "name": "Estelente",
+      "url": "https://open.spotify.com/track/3vATKG0ju6znf3IchoY3aQ"
     }
   ],
   "unique_name": "Top 50 - Hungary",

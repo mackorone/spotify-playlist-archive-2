@@ -23540,7 +23540,7 @@
       ],
       "date_added": "2024-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 126857,
       "name": "Kylan\u010di\u0173 Rank\u0173",
       "url": "https://open.spotify.com/track/1diFo0lFWFR8EWrc6ZIVpu"
@@ -23840,7 +23840,7 @@
       ],
       "date_added": "2025-04-16",
       "date_added_asterisk": false,
-      "date_removed": "2025-06-21",
+      "date_removed": null,
       "duration_ms": 212000,
       "name": "Labai",
       "url": "https://open.spotify.com/track/09GV8OORmzwmnZPTRn8VzT"
@@ -31340,7 +31340,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 181270,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"
@@ -37302,7 +37302,7 @@
       ],
       "date_added": "2025-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 219743,
       "name": "Raindance (feat. Tems)",
       "url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz"
@@ -41662,7 +41662,7 @@
       ],
       "date_added": "2021-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
@@ -43778,7 +43778,7 @@
       ],
       "date_added": "2024-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 240426,
       "name": "Sweater Weather",
       "url": "https://open.spotify.com/track/0cQVqPuHQP4KEwc7ZUQmj6"
@@ -53377,6 +53377,28 @@
     },
     {
       "album": {
+        "name": "I AM 2",
+        "url": "https://open.spotify.com/album/3qlvAeKLG1MTdXSrHF2ktU"
+      },
+      "artists": [
+        {
+          "name": "MACAN",
+          "url": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+        },
+        {
+          "name": "Kiliana",
+          "url": "https://open.spotify.com/artist/1EDrjPOlEjmbzjbet1DxTN"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168750,
+      "name": "\u041d\u0430\u0441 \u0443\u043a\u0440\u043e\u0435\u0442 \u043d\u043e\u0447\u044c",
+      "url": "https://open.spotify.com/track/5TEH5CbkyeHzPYrtsKIS04"
+    },
+    {
+      "album": {
         "name": "AMEN",
         "url": "https://open.spotify.com/album/5EHYgkvWi5bg8X78YMKtZj"
       },
@@ -53396,6 +53418,28 @@
       "duration_ms": 164571,
       "name": "\u041d\u0435 \u0432\u0438\u043d\u043e\u0432\u0435\u043d",
       "url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG"
+    },
+    {
+      "album": {
+        "name": "AMEN",
+        "url": "https://open.spotify.com/album/4FO1wlATNxJNEIs27Us3IQ"
+      },
+      "artists": [
+        {
+          "name": "Icegergert",
+          "url": "https://open.spotify.com/artist/4z3TiM4dsnvWDRcnqf3l0r"
+        },
+        {
+          "name": "A-THIS 52",
+          "url": "https://open.spotify.com/artist/0UHqSfz7HUzhSAi1aq1euQ"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164606,
+      "name": "\u041d\u0435 \u0432\u0438\u043d\u043e\u0432\u0435\u043d",
+      "url": "https://open.spotify.com/track/1Rxw1WEBCgpQU58ppdvwfT"
     },
     {
       "album": {

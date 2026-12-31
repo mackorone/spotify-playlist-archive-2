@@ -1,6 +1,6 @@
 {
   "description": "Enjoy music from \"Nijigasaki High School Idol Club\". \u00a92022 \u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30e9\u30d6\u30e9\u30a4\u30d6\uff01\u8679\u30f6\u54b2\u5b66\u5712\u30b9\u30af\u30fc\u30eb\u30a2\u30a4\u30c9\u30eb\u540c\u597d\u4f1a\n",
-  "num_followers": 19252,
+  "num_followers": 19249,
   "original_name": "Love Live! Nijigasaki High School Idol Club",
   "owner": {
     "name": "Spotify",
@@ -363,8 +363,24 @@
     {
       "added_at": "2026-11-10 10:54:12",
       "album": {
-        "name": "TOKIMEKI Runners",
-        "url": "https://open.spotify.com/album/5LUYddVFCB1iKO3c6qEnEQ"
+        "name": "Dream with You / Poppin' Up! / DIVE!\u3010\u512a\u6728\u305b\u3064\u83dc\u76e4\u3011",
+        "url": "https://open.spotify.com/album/2B6zWwAKJXh0RMSne3pQvZ"
+      },
+      "artists": [
+        {
+          "name": "\u512a\u6728\u305b\u3064\u83dc (CV.\u6960\u6728\u3068\u3082\u308a)",
+          "url": "https://open.spotify.com/artist/4CS5ASqHbFf9YKjlkkd2cN"
+        }
+      ],
+      "duration_ms": 243480,
+      "name": "DIVE!",
+      "url": "https://open.spotify.com/track/1U1MCOvXcpTguCzyXyBE90"
+    },
+    {
+      "added_at": "2026-11-10 10:54:12",
+      "album": {
+        "name": "\u30b5\u30a4\u30b3\u30fc\u30cf\u30fc\u30c8 / La Bella Patria / \u30c4\u30ca\u30ac\u30eb\u30b3\u30cd\u30af\u30c8\u3010\u5929\u738b\u5bfa\u7483\u5948\u76e4\u3011",
+        "url": "https://open.spotify.com/album/7KjQ0RvxpgVELdpiIOkCSv"
       },
       "artists": [
         {
@@ -372,9 +388,25 @@
           "url": "https://open.spotify.com/artist/1bNt2NaGReLx58RaBpKuk3"
         }
       ],
-      "duration_ms": 270040,
-      "name": "\u30c9\u30ad\u30d4\u30dd\u2606\u30a8\u30e2\u30fc\u30b7\u30e7\u30f3",
-      "url": "https://open.spotify.com/track/2ZJEnx3d1exXxVpxbD0DaJ"
+      "duration_ms": 237640,
+      "name": "\u30c4\u30ca\u30ac\u30eb\u30b3\u30cd\u30af\u30c8",
+      "url": "https://open.spotify.com/track/5STRLlJ8d8O8cImBgyxvNv"
+    },
+    {
+      "added_at": "2026-11-10 10:54:12",
+      "album": {
+        "name": "Fly with You!!",
+        "url": "https://open.spotify.com/album/2cXKyTqIVyCOCtbEFNU0OA"
+      },
+      "artists": [
+        {
+          "name": "\u4e09\u8239\u681e\u5b50 (CV.\u5c0f\u6cc9\u840c\u9999)",
+          "url": "https://open.spotify.com/artist/2wFPTxM1Xl1f5vUk1jPY3d"
+        }
+      ],
+      "duration_ms": 260252,
+      "name": "\u54ac\u798f\u8ad6",
+      "url": "https://open.spotify.com/track/4Bixs92CbPwoLKFhL8nYcs"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -411,18 +443,34 @@
     {
       "added_at": "2026-11-10 10:54:12",
       "album": {
-        "name": "Fly with You!!",
-        "url": "https://open.spotify.com/album/2cXKyTqIVyCOCtbEFNU0OA"
+        "name": "PASTEL",
+        "url": "https://open.spotify.com/album/5VNJPg765C7xruuoJX92Xd"
       },
       "artists": [
         {
-          "name": "\u4e09\u8239\u681e\u5b50 (CV.\u5c0f\u6cc9\u840c\u9999)",
-          "url": "https://open.spotify.com/artist/2wFPTxM1Xl1f5vUk1jPY3d"
+          "name": "QU4RTZ",
+          "url": "https://open.spotify.com/artist/2glYsWdZ2iBS2IhjopVcBK"
         }
       ],
-      "duration_ms": 260252,
-      "name": "\u54ac\u798f\u8ad6",
-      "url": "https://open.spotify.com/track/4Bixs92CbPwoLKFhL8nYcs"
+      "duration_ms": 231440,
+      "name": "PASTEL",
+      "url": "https://open.spotify.com/track/5Ua417wd0zaOjIcC0bDe7Q"
+    },
+    {
+      "added_at": "2026-11-10 10:54:12",
+      "album": {
+        "name": "TOKIMEKI Runners",
+        "url": "https://open.spotify.com/album/5LUYddVFCB1iKO3c6qEnEQ"
+      },
+      "artists": [
+        {
+          "name": "\u5929\u738b\u5bfa\u7483\u5948 (CV.\u7530\u4e2d\u3061\u3048\u7f8e)",
+          "url": "https://open.spotify.com/artist/1bNt2NaGReLx58RaBpKuk3"
+        }
+      ],
+      "duration_ms": 270040,
+      "name": "\u30c9\u30ad\u30d4\u30dd\u2606\u30a8\u30e2\u30fc\u30b7\u30e7\u30f3",
+      "url": "https://open.spotify.com/track/2ZJEnx3d1exXxVpxbD0DaJ"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -439,22 +487,6 @@
       "duration_ms": 258493,
       "name": "CHASE!",
       "url": "https://open.spotify.com/track/0pxXNuhsLLq6lfj1ZegUCK"
-    },
-    {
-      "added_at": "2026-11-10 10:54:12",
-      "album": {
-        "name": "\u30b5\u30a4\u30b3\u30fc\u30cf\u30fc\u30c8 / La Bella Patria / \u30c4\u30ca\u30ac\u30eb\u30b3\u30cd\u30af\u30c8\u3010\u5929\u738b\u5bfa\u7483\u5948\u76e4\u3011",
-        "url": "https://open.spotify.com/album/7KjQ0RvxpgVELdpiIOkCSv"
-      },
-      "artists": [
-        {
-          "name": "\u5929\u738b\u5bfa\u7483\u5948 (CV.\u7530\u4e2d\u3061\u3048\u7f8e)",
-          "url": "https://open.spotify.com/artist/1bNt2NaGReLx58RaBpKuk3"
-        }
-      ],
-      "duration_ms": 237640,
-      "name": "\u30c4\u30ca\u30ac\u30eb\u30b3\u30cd\u30af\u30c8",
-      "url": "https://open.spotify.com/track/5STRLlJ8d8O8cImBgyxvNv"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -491,8 +523,8 @@
     {
       "added_at": "2026-11-10 10:54:12",
       "album": {
-        "name": "PASTEL",
-        "url": "https://open.spotify.com/album/5VNJPg765C7xruuoJX92Xd"
+        "name": "Sing & Smile!!",
+        "url": "https://open.spotify.com/album/21Q8yMfBtYhvX4bve6h8AW"
       },
       "artists": [
         {
@@ -500,41 +532,9 @@
           "url": "https://open.spotify.com/artist/2glYsWdZ2iBS2IhjopVcBK"
         }
       ],
-      "duration_ms": 231440,
-      "name": "PASTEL",
-      "url": "https://open.spotify.com/track/5Ua417wd0zaOjIcC0bDe7Q"
-    },
-    {
-      "added_at": "2026-11-10 10:54:12",
-      "album": {
-        "name": "Fly with You!!",
-        "url": "https://open.spotify.com/album/2cXKyTqIVyCOCtbEFNU0OA"
-      },
-      "artists": [
-        {
-          "name": "\u512a\u6728\u305b\u3064\u83dc (CV.\u6797 \u9f13\u5b50)",
-          "url": "https://open.spotify.com/artist/5BkAdBE9lBB9aFtcx9ToA1"
-        }
-      ],
-      "duration_ms": 219840,
-      "name": "\u30c1\u30a7\u30ea\u30fc\u30dc\u30e0",
-      "url": "https://open.spotify.com/track/6DbO0dZhUdgeSjr4q79T6d"
-    },
-    {
-      "added_at": "2026-11-10 10:54:12",
-      "album": {
-        "name": "Dream with You / Poppin' Up! / DIVE!\u3010\u512a\u6728\u305b\u3064\u83dc\u76e4\u3011",
-        "url": "https://open.spotify.com/album/2B6zWwAKJXh0RMSne3pQvZ"
-      },
-      "artists": [
-        {
-          "name": "\u512a\u6728\u305b\u3064\u83dc (CV.\u6960\u6728\u3068\u3082\u308a)",
-          "url": "https://open.spotify.com/artist/4CS5ASqHbFf9YKjlkkd2cN"
-        }
-      ],
-      "duration_ms": 243480,
-      "name": "DIVE!",
-      "url": "https://open.spotify.com/track/1U1MCOvXcpTguCzyXyBE90"
+      "duration_ms": 238560,
+      "name": "Beautiful Moonlight",
+      "url": "https://open.spotify.com/track/7Ld5pHKOgTWFAwmAx525Lv"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -555,6 +555,22 @@
     {
       "added_at": "2026-11-10 10:54:12",
       "album": {
+        "name": "Fly with You!!",
+        "url": "https://open.spotify.com/album/2cXKyTqIVyCOCtbEFNU0OA"
+      },
+      "artists": [
+        {
+          "name": "\u512a\u6728\u305b\u3064\u83dc (CV.\u6797 \u9f13\u5b50)",
+          "url": "https://open.spotify.com/artist/5BkAdBE9lBB9aFtcx9ToA1"
+        }
+      ],
+      "duration_ms": 219840,
+      "name": "\u30c1\u30a7\u30ea\u30fc\u30dc\u30e0",
+      "url": "https://open.spotify.com/track/6DbO0dZhUdgeSjr4q79T6d"
+    },
+    {
+      "added_at": "2026-11-10 10:54:12",
+      "album": {
         "name": "Eutopia / EMOTION / stars we chase (\u9418 \u5d50\u73e0\u76e4)",
         "url": "https://open.spotify.com/album/1tsmsUTGcov0XtiNksxxIi"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 249720,
       "name": "Eutopia",
       "url": "https://open.spotify.com/track/2Y7ojSbAWEH1mls9OBP8RQ"
-    },
-    {
-      "added_at": "2026-11-10 10:54:12",
-      "album": {
-        "name": "Sing & Smile!!",
-        "url": "https://open.spotify.com/album/21Q8yMfBtYhvX4bve6h8AW"
-      },
-      "artists": [
-        {
-          "name": "QU4RTZ",
-          "url": "https://open.spotify.com/artist/2glYsWdZ2iBS2IhjopVcBK"
-        }
-      ],
-      "duration_ms": 238560,
-      "name": "Beautiful Moonlight",
-      "url": "https://open.spotify.com/track/7Ld5pHKOgTWFAwmAx525Lv"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -615,6 +615,22 @@
       "duration_ms": 234880,
       "name": "\u30aa\u30fc\u30c9\u30ea\u30fc",
       "url": "https://open.spotify.com/track/68yOpLc4Y0FxzZoxkTqioh"
+    },
+    {
+      "added_at": "2026-11-10 10:54:12",
+      "album": {
+        "name": "\u30b5\u30a4\u30b3\u30fc\u30cf\u30fc\u30c8 / La Bella Patria / \u30c4\u30ca\u30ac\u30eb\u30b3\u30cd\u30af\u30c8\u3010\u5bae\u4e0b \u611b\u76e4\u3011",
+        "url": "https://open.spotify.com/album/1qvo8Ajhwj2DRa3slc7rkn"
+      },
+      "artists": [
+        {
+          "name": "\u5bae\u4e0b \u611b (CV.\u6751\u4e0a\u5948\u6d25\u5b9f)",
+          "url": "https://open.spotify.com/artist/19W707ZUq5jEr0NBWCaS01"
+        }
+      ],
+      "duration_ms": 252280,
+      "name": "\u30b5\u30a4\u30b3\u30fc\u30cf\u30fc\u30c8",
+      "url": "https://open.spotify.com/track/7fR786eNI8rp2sKxQM5jK0"
     },
     {
       "added_at": "2026-11-10 10:54:12",
@@ -807,22 +823,6 @@
       "duration_ms": 254013,
       "name": "SUPER NOVA",
       "url": "https://open.spotify.com/track/4AN5xcopsmXq2JSF1SNHEz"
-    },
-    {
-      "added_at": "2026-11-10 10:54:12",
-      "album": {
-        "name": "Dream with You / Poppin' Up! / DIVE!\u3010\u4e2d\u9808\u304b\u3059\u307f\u76e4\u3011",
-        "url": "https://open.spotify.com/album/3lChyBrPhbKYt1uEL0o0ar"
-      },
-      "artists": [
-        {
-          "name": "\u4e2d\u9808\u304b\u3059\u307f (CV.\u76f8\u826f\u8309\u512a)",
-          "url": "https://open.spotify.com/artist/690QfHJEGFsAryHLPVvzqA"
-        }
-      ],
-      "duration_ms": 258146,
-      "name": "Poppin' Up!",
-      "url": "https://open.spotify.com/track/0paCkEf09T6bhSrr5ZkIEe"
     }
   ],
   "unique_name": "Love Live! Nijigasaki High School Idol Club",

@@ -1,29 +1,13 @@
 {
   "description": "Your weekly dose of new dance. Cover: Swimming Paul",
-  "num_followers": 148842,
+  "num_followers": 148839,
   "original_name": "New Dance Beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIHjWFY4HQjN1s/5iI7B26URX9p8",
+  "snapshot_id": "AAAAAM1l1BBp0dyqxI9p5kRCv2blS67q",
   "tracks": [
-    {
-      "added_at": "2026-12-17 13:00:39",
-      "album": {
-        "name": "Sunrise",
-        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
-      },
-      "artists": [
-        {
-          "name": "Swimming Paul",
-          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
-        }
-      ],
-      "duration_ms": 215086,
-      "name": "Sunrise",
-      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
-    },
     {
       "added_at": "2026-12-17 13:00:39",
       "album": {
@@ -43,6 +27,26 @@
       "duration_ms": 221262,
       "name": "Somebody Told Me - Solomun Remix",
       "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
+    },
+    {
+      "added_at": "2026-11-26 13:00:35",
+      "album": {
+        "name": "Go",
+        "url": "https://open.spotify.com/album/5aHq9ndiCPUNb0CVdI33xt"
+      },
+      "artists": [
+        {
+          "name": "CYRIL",
+          "url": "https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom"
+        },
+        {
+          "name": "Baker Boy",
+          "url": "https://open.spotify.com/artist/6Qpa8xhGsGitz4WBf4BkpK"
+        }
+      ],
+      "duration_ms": 128571,
+      "name": "Go",
+      "url": "https://open.spotify.com/track/0RvQI7WdtCqacWSm5nKWhr"
     },
     {
       "added_at": "2026-12-10 13:00:34",
@@ -95,6 +99,22 @@
       "duration_ms": 172153,
       "name": "Conscience (feat. Tekitha) - MEDUZA & Ale De Tuglie Remix",
       "url": "https://open.spotify.com/track/213rPXI1X0csUnas9Oo70x"
+    },
+    {
+      "added_at": "2026-12-17 13:00:39",
+      "album": {
+        "name": "Sunrise",
+        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
+      },
+      "artists": [
+        {
+          "name": "Swimming Paul",
+          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
+        }
+      ],
+      "duration_ms": 215086,
+      "name": "Sunrise",
+      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
     },
     {
       "added_at": "2026-12-17 13:00:39",
@@ -163,22 +183,18 @@
     {
       "added_at": "2026-12-17 13:00:39",
       "album": {
-        "name": "Test Us",
-        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
       },
       "artists": [
         {
-          "name": "Silva Bumpa",
-          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
-        },
-        {
-          "name": "Kepler.",
-          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
         }
       ],
-      "duration_ms": 177500,
-      "name": "Test Us",
-      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
     },
     {
       "added_at": "2026-12-17 13:00:39",
@@ -219,38 +235,22 @@
     {
       "added_at": "2026-11-26 13:00:35",
       "album": {
-        "name": "Go",
-        "url": "https://open.spotify.com/album/5aHq9ndiCPUNb0CVdI33xt"
+        "name": "Air",
+        "url": "https://open.spotify.com/album/4AdVyv3ZW0hVJU6G7MYJCT"
       },
       "artists": [
         {
-          "name": "CYRIL",
-          "url": "https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom"
+          "name": "Surf Mesa",
+          "url": "https://open.spotify.com/artist/1lmU3giNF3CSbkVSQmLpHQ"
         },
         {
-          "name": "Baker Boy",
-          "url": "https://open.spotify.com/artist/6Qpa8xhGsGitz4WBf4BkpK"
+          "name": "The Temper Trap",
+          "url": "https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq"
         }
       ],
-      "duration_ms": 128571,
-      "name": "Go",
-      "url": "https://open.spotify.com/track/0RvQI7WdtCqacWSm5nKWhr"
-    },
-    {
-      "added_at": "2026-12-17 13:00:39",
-      "album": {
-        "name": "U & I",
-        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
-      },
-      "artists": [
-        {
-          "name": "DJ Seinfeld",
-          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
-        }
-      ],
-      "duration_ms": 237969,
-      "name": "U & I",
-      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
+      "duration_ms": 244687,
+      "name": "Air",
+      "url": "https://open.spotify.com/track/45wRYyShG89pkPJVZHIIfH"
     },
     {
       "added_at": "2026-12-10 13:00:34",
@@ -267,6 +267,26 @@
       "duration_ms": 172025,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/0a48542wdfBi2aiI4RuEQh"
+    },
+    {
+      "added_at": "2026-12-17 13:00:39",
+      "album": {
+        "name": "Test Us",
+        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+      },
+      "artists": [
+        {
+          "name": "Silva Bumpa",
+          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
+        },
+        {
+          "name": "Kepler.",
+          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "Test Us",
+      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
     },
     {
       "added_at": "2026-12-17 13:00:39",
@@ -365,30 +385,6 @@
       "url": "https://open.spotify.com/track/7wcpHpNG2hs0CHNigp1xUE"
     },
     {
-      "added_at": "2026-12-18 04:03:06",
-      "album": {
-        "name": "Lights Burn (Sidhu tour version)",
-        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va"
-      },
-      "artists": [
-        {
-          "name": "Fred again..",
-          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-        },
-        {
-          "name": "Sidhu Moose Wala",
-          "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ"
-        },
-        {
-          "name": "Steel Banglez",
-          "url": "https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI"
-        }
-      ],
-      "duration_ms": 181132,
-      "name": "Lights Burn (Sidhu tour version)",
-      "url": "https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu"
-    },
-    {
       "added_at": "2026-12-10 13:00:34",
       "album": {
         "name": "Love on Me",
@@ -407,26 +403,6 @@
       "duration_ms": 150000,
       "name": "Love on Me",
       "url": "https://open.spotify.com/track/5J73nBgcs4pqnz6b7RxBWM"
-    },
-    {
-      "added_at": "2026-11-26 13:00:35",
-      "album": {
-        "name": "Air",
-        "url": "https://open.spotify.com/album/4AdVyv3ZW0hVJU6G7MYJCT"
-      },
-      "artists": [
-        {
-          "name": "Surf Mesa",
-          "url": "https://open.spotify.com/artist/1lmU3giNF3CSbkVSQmLpHQ"
-        },
-        {
-          "name": "The Temper Trap",
-          "url": "https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq"
-        }
-      ],
-      "duration_ms": 244687,
-      "name": "Air",
-      "url": "https://open.spotify.com/track/45wRYyShG89pkPJVZHIIfH"
     },
     {
       "added_at": "2026-12-03 13:00:38",
@@ -523,6 +499,30 @@
       "duration_ms": 114857,
       "name": "All The Girls",
       "url": "https://open.spotify.com/track/6lF65eqeTvf4cXSznjCl1w"
+    },
+    {
+      "added_at": "2026-12-18 04:03:06",
+      "album": {
+        "name": "Lights Burn (Sidhu tour version)",
+        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va"
+      },
+      "artists": [
+        {
+          "name": "Fred again..",
+          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+        },
+        {
+          "name": "Sidhu Moose Wala",
+          "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ"
+        },
+        {
+          "name": "Steel Banglez",
+          "url": "https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI"
+        }
+      ],
+      "duration_ms": 181132,
+      "name": "Lights Burn (Sidhu tour version)",
+      "url": "https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu"
     },
     {
       "added_at": "2026-12-10 13:00:34",
@@ -709,6 +709,26 @@
       "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
+      "added_at": "2026-11-26 13:00:35",
+      "album": {
+        "name": "Feelin You",
+        "url": "https://open.spotify.com/album/053kWUeZvDQmjchOddr1bm"
+      },
+      "artists": [
+        {
+          "name": "Cosmo's Midnight",
+          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
+        },
+        {
+          "name": "Sofia D'Angelo",
+          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
+        }
+      ],
+      "duration_ms": 218144,
+      "name": "Feelin You",
+      "url": "https://open.spotify.com/track/7Il3gxs20qvkdZRRB9emdN"
+    },
+    {
       "added_at": "2026-12-17 13:00:39",
       "album": {
         "name": "Work",
@@ -859,26 +879,6 @@
       "duration_ms": 145816,
       "name": "Overdrive",
       "url": "https://open.spotify.com/track/1fF4qK0B45aRjeXOXZZ3ok"
-    },
-    {
-      "added_at": "2026-11-26 13:00:35",
-      "album": {
-        "name": "Feelin You",
-        "url": "https://open.spotify.com/album/053kWUeZvDQmjchOddr1bm"
-      },
-      "artists": [
-        {
-          "name": "Cosmo's Midnight",
-          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
-        },
-        {
-          "name": "Sofia D'Angelo",
-          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
-        }
-      ],
-      "duration_ms": 218144,
-      "name": "Feelin You",
-      "url": "https://open.spotify.com/track/7Il3gxs20qvkdZRRB9emdN"
     },
     {
       "added_at": "2026-12-03 13:00:38",
@@ -1079,6 +1079,22 @@
     {
       "added_at": "2026-11-26 13:00:35",
       "album": {
+        "name": "IN YOUR EYES",
+        "url": "https://open.spotify.com/album/4JEdnMaUVnE74bPNdZ3Vdj"
+      },
+      "artists": [
+        {
+          "name": "Hushh",
+          "url": "https://open.spotify.com/artist/4ZiLBQGJytpY0ro3FuxnU7"
+        }
+      ],
+      "duration_ms": 134058,
+      "name": "IN YOUR EYES",
+      "url": "https://open.spotify.com/track/5iEK2aFNhHrcyO3Dgu4A2y"
+    },
+    {
+      "added_at": "2026-11-26 13:00:35",
+      "album": {
         "name": "Pathfinder",
         "url": "https://open.spotify.com/album/5YiRPJrkrHK0qtr1z1XxPG"
       },
@@ -1135,6 +1151,26 @@
       "duration_ms": 197956,
       "name": "Fuck My Computer - Frost Children Remix",
       "url": "https://open.spotify.com/track/02Z1gFFXkh7Uj9bjCcXdGw"
+    },
+    {
+      "added_at": "2026-11-12 13:00:16",
+      "album": {
+        "name": "Shine",
+        "url": "https://open.spotify.com/album/6KQQcnlkw5iTwUdaupt3zD"
+      },
+      "artists": [
+        {
+          "name": "Joel Corry",
+          "url": "https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp"
+        },
+        {
+          "name": "ESSE",
+          "url": "https://open.spotify.com/artist/4PFWrk1gURzx5KuGSSLO19"
+        }
+      ],
+      "duration_ms": 164885,
+      "name": "Shine",
+      "url": "https://open.spotify.com/track/5XjlelkkyKiuBMX0m8SzK5"
     },
     {
       "added_at": "2026-11-26 13:00:35",
@@ -1233,22 +1269,6 @@
       "url": "https://open.spotify.com/track/67lGsWruXPB5INuvSaM5gV"
     },
     {
-      "added_at": "2026-11-26 13:00:35",
-      "album": {
-        "name": "IN YOUR EYES",
-        "url": "https://open.spotify.com/album/4JEdnMaUVnE74bPNdZ3Vdj"
-      },
-      "artists": [
-        {
-          "name": "Hushh",
-          "url": "https://open.spotify.com/artist/4ZiLBQGJytpY0ro3FuxnU7"
-        }
-      ],
-      "duration_ms": 134058,
-      "name": "IN YOUR EYES",
-      "url": "https://open.spotify.com/track/5iEK2aFNhHrcyO3Dgu4A2y"
-    },
-    {
       "added_at": "2026-12-03 13:00:38",
       "album": {
         "name": "left/right",
@@ -1299,26 +1319,6 @@
       "duration_ms": 183333,
       "name": "Your Love",
       "url": "https://open.spotify.com/track/6UGkUZ38Hr48i9N4V6XmtL"
-    },
-    {
-      "added_at": "2026-11-12 13:00:16",
-      "album": {
-        "name": "Shine",
-        "url": "https://open.spotify.com/album/6KQQcnlkw5iTwUdaupt3zD"
-      },
-      "artists": [
-        {
-          "name": "Joel Corry",
-          "url": "https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp"
-        },
-        {
-          "name": "ESSE",
-          "url": "https://open.spotify.com/artist/4PFWrk1gURzx5KuGSSLO19"
-        }
-      ],
-      "duration_ms": 164885,
-      "name": "Shine",
-      "url": "https://open.spotify.com/track/5XjlelkkyKiuBMX0m8SzK5"
     },
     {
       "added_at": "2026-11-26 13:00:35",
@@ -1601,6 +1601,22 @@
       "url": "https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u"
     },
     {
+      "added_at": "2026-10-09 03:01:11",
+      "album": {
+        "name": "Got To Do",
+        "url": "https://open.spotify.com/album/20TS1WaOBsMkzH0zdOeevB"
+      },
+      "artists": [
+        {
+          "name": "Disco Lines",
+          "url": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
+        }
+      ],
+      "duration_ms": 169323,
+      "name": "Got To Do",
+      "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
+    },
+    {
       "added_at": "2026-11-19 13:00:37",
       "album": {
         "name": "Go Get",
@@ -1709,6 +1725,30 @@
       "url": "https://open.spotify.com/track/1E88rOrQ0vWFqitNzdEGjj"
     },
     {
+      "added_at": "2026-10-15 16:00:38",
+      "album": {
+        "name": "Odd Boys",
+        "url": "https://open.spotify.com/album/47ZpXLo0p0STns7KYExPeJ"
+      },
+      "artists": [
+        {
+          "name": "Odd Mob",
+          "url": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9"
+        },
+        {
+          "name": "SCRIPT",
+          "url": "https://open.spotify.com/artist/4CvDmoy5yE6L4hdBOHg1sz"
+        },
+        {
+          "name": "Goodboys",
+          "url": "https://open.spotify.com/artist/2nm38smINjms1LtczR0Cei"
+        }
+      ],
+      "duration_ms": 183529,
+      "name": "Out of Sight, Out of Mind",
+      "url": "https://open.spotify.com/track/2Ox1sFQQbiMwKsBpJ1mD3q"
+    },
+    {
       "added_at": "2026-11-26 13:00:35",
       "album": {
         "name": "It's Party Time",
@@ -1739,22 +1779,6 @@
       "duration_ms": 192704,
       "name": "Back To The Start",
       "url": "https://open.spotify.com/track/6O1Amd1GbUPMg2ugA4OIqh"
-    },
-    {
-      "added_at": "2026-10-09 03:01:11",
-      "album": {
-        "name": "Got To Do",
-        "url": "https://open.spotify.com/album/20TS1WaOBsMkzH0zdOeevB"
-      },
-      "artists": [
-        {
-          "name": "Disco Lines",
-          "url": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
-        }
-      ],
-      "duration_ms": 169323,
-      "name": "Got To Do",
-      "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
     },
     {
       "added_at": "2026-11-19 13:00:37",
@@ -1863,30 +1887,6 @@
       "duration_ms": 184076,
       "name": "Work My Body",
       "url": "https://open.spotify.com/track/58vZL2JcSpwtRsRlVJsOTj"
-    },
-    {
-      "added_at": "2026-10-15 16:00:38",
-      "album": {
-        "name": "Odd Boys",
-        "url": "https://open.spotify.com/album/47ZpXLo0p0STns7KYExPeJ"
-      },
-      "artists": [
-        {
-          "name": "Odd Mob",
-          "url": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9"
-        },
-        {
-          "name": "SCRIPT",
-          "url": "https://open.spotify.com/artist/4CvDmoy5yE6L4hdBOHg1sz"
-        },
-        {
-          "name": "Goodboys",
-          "url": "https://open.spotify.com/artist/2nm38smINjms1LtczR0Cei"
-        }
-      ],
-      "duration_ms": 183529,
-      "name": "Out of Sight, Out of Mind",
-      "url": "https://open.spotify.com/track/2Ox1sFQQbiMwKsBpJ1mD3q"
     },
     {
       "added_at": "2026-10-09 03:01:11",

@@ -243,22 +243,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "\uc544\ud649 \uc774\uc57c\uae30",
-        "url": "https://open.spotify.com/album/3cbESEgKDuZ1JYO1yDTvB2"
-      },
-      "artists": [
-        {
-          "name": "Na Hoon-A",
-          "url": "https://open.spotify.com/artist/6w4Xk1ziLyfweN6w3KdhxG"
-        }
-      ],
-      "duration_ms": 278413,
-      "name": "\ud14c\uc2a4\ud615!",
-      "url": "https://open.spotify.com/track/57oDPVvNldgc6setk832Ev"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "\u5973\u5b50",
         "url": "https://open.spotify.com/album/6COkrhmouIRszPygTwhpGa"
       },
@@ -271,22 +255,6 @@
       "duration_ms": 227683,
       "name": "\ucd08\ud63c (2015 Ver.)",
       "url": "https://open.spotify.com/track/6eJBDAZcQDVvxkxqulNY4V"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "My Starry Love",
-        "url": "https://open.spotify.com/album/66WeYtXB47dducuj4UJ6YQ"
-      },
-      "artists": [
-        {
-          "name": "Lim Young Woong",
-          "url": "https://open.spotify.com/artist/75MOYjGEyyH5U4ZFHOPvxR"
-        }
-      ],
-      "duration_ms": 230813,
-      "name": "My Starry Love",
-      "url": "https://open.spotify.com/track/0NPR33dSDeDdlWS4aaN3dc"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -307,6 +275,38 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "My Starry Love",
+        "url": "https://open.spotify.com/album/66WeYtXB47dducuj4UJ6YQ"
+      },
+      "artists": [
+        {
+          "name": "Lim Young Woong",
+          "url": "https://open.spotify.com/artist/75MOYjGEyyH5U4ZFHOPvxR"
+        }
+      ],
+      "duration_ms": 230813,
+      "name": "My Starry Love",
+      "url": "https://open.spotify.com/track/0NPR33dSDeDdlWS4aaN3dc"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "\uc544\ud649 \uc774\uc57c\uae30",
+        "url": "https://open.spotify.com/album/3cbESEgKDuZ1JYO1yDTvB2"
+      },
+      "artists": [
+        {
+          "name": "Na Hoon-A",
+          "url": "https://open.spotify.com/artist/6w4Xk1ziLyfweN6w3KdhxG"
+        }
+      ],
+      "duration_ms": 278413,
+      "name": "\ud14c\uc2a4\ud615!",
+      "url": "https://open.spotify.com/track/57oDPVvNldgc6setk832Ev"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "\ud55c\uc794\ud574",
         "url": "https://open.spotify.com/album/0tYyIhabxVv2VMT5H3dP4q"
       },
@@ -323,22 +323,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Queen of Diva Final 1 Round",
-        "url": "https://open.spotify.com/album/3Er2afCA1SMJY7pJEgUlzW"
-      },
-      "artists": [
-        {
-          "name": "Jeon Yu Jin",
-          "url": "https://open.spotify.com/artist/6UqjKTF3fJf29KitLjzQ4G"
-        }
-      ],
-      "duration_ms": 279486,
-      "name": "The Sound of the Hidden Wind",
-      "url": "https://open.spotify.com/track/59oLwdB70Dl1fzqhk7Ilkg"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Cho young soo All star - Jang yoon joeng",
         "url": "https://open.spotify.com/album/18KzXcZdFUA6NjfFLp38Bt"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 173189,
       "name": "Girl next door",
       "url": "https://open.spotify.com/track/3HdLXpJla7NJE6mPATwjdu"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Queen of Diva Final 1 Round",
+        "url": "https://open.spotify.com/album/3Er2afCA1SMJY7pJEgUlzW"
+      },
+      "artists": [
+        {
+          "name": "Jeon Yu Jin",
+          "url": "https://open.spotify.com/artist/6UqjKTF3fJf29KitLjzQ4G"
+        }
+      ],
+      "duration_ms": 279486,
+      "name": "The Sound of the Hidden Wind",
+      "url": "https://open.spotify.com/track/59oLwdB70Dl1fzqhk7Ilkg"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -419,22 +419,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "\uc624\uc2b9\uadfc Special `\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c`",
-        "url": "https://open.spotify.com/album/2n8pyK5h9IB3lmg5W6r6Be"
-      },
-      "artists": [
-        {
-          "name": "\uc624\uc2b9\uadfc",
-          "url": "https://open.spotify.com/artist/1AklxrEk7i9wiWijLX9pjg"
-        }
-      ],
-      "duration_ms": 199171,
-      "name": "\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c",
-      "url": "https://open.spotify.com/track/7ESq2ZGhHOdvtuA96W2e6E"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Sad Rain [\ubb34\uba85\uc804\uc124 \uc6b0\uc2b9 \ud2b9\uc804\uace1]",
         "url": "https://open.spotify.com/album/7aTf6v7C3FEnrxcQP9ylyi"
       },
@@ -447,6 +431,22 @@
       "duration_ms": 223349,
       "name": "Sad Rain",
       "url": "https://open.spotify.com/track/4PDMBw90Y9U1pfWJMJZJ0D"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "\uc624\uc2b9\uadfc Special `\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c`",
+        "url": "https://open.spotify.com/album/2n8pyK5h9IB3lmg5W6r6Be"
+      },
+      "artists": [
+        {
+          "name": "\uc624\uc2b9\uadfc",
+          "url": "https://open.spotify.com/artist/1AklxrEk7i9wiWijLX9pjg"
+        }
+      ],
+      "duration_ms": 199171,
+      "name": "\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c",
+      "url": "https://open.spotify.com/track/7ESq2ZGhHOdvtuA96W2e6E"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -467,22 +467,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "GOGO",
-        "url": "https://open.spotify.com/album/3qfAHtZCxR0cdelIWF0omH"
-      },
-      "artists": [
-        {
-          "name": "YOUNGTAK",
-          "url": "https://open.spotify.com/artist/0qDHjPB7TJPxYaQ0CWMEU4"
-        }
-      ],
-      "duration_ms": 157000,
-      "name": "GOGO",
-      "url": "https://open.spotify.com/track/7ohN5ImOsaOF7OO3lNCEIm"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "\ud558\ub298\uc5d0",
         "url": "https://open.spotify.com/album/46Ozazg9ohTPU5oWXGJKia"
       },
@@ -495,6 +479,22 @@
       "duration_ms": 203785,
       "name": "\ud558\ub298\uc5d0",
       "url": "https://open.spotify.com/track/5reLgdj0mgGO00y3WntVpM"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "GOGO",
+        "url": "https://open.spotify.com/album/3qfAHtZCxR0cdelIWF0omH"
+      },
+      "artists": [
+        {
+          "name": "YOUNGTAK",
+          "url": "https://open.spotify.com/artist/0qDHjPB7TJPxYaQ0CWMEU4"
+        }
+      ],
+      "duration_ms": 157000,
+      "name": "GOGO",
+      "url": "https://open.spotify.com/track/7ohN5ImOsaOF7OO3lNCEIm"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "To Life, My Friend",
-        "url": "https://open.spotify.com/album/44luTQDbWNIlXv0UkdWMqo"
-      },
-      "artists": [
-        {
-          "name": "Jang Minho",
-          "url": "https://open.spotify.com/artist/2SeVOe0CXUEKtCq3BR5A0v"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "To Life, My Friend",
-      "url": "https://open.spotify.com/track/72KKL4C4GsyMdmYQMqqiJc"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "\ub2f9\uc2e0\uc774 \uc88b\uc544",
         "url": "https://open.spotify.com/album/09b7s2lilqVaExzzpQK2DK"
       },
@@ -675,6 +659,22 @@
       "duration_ms": 192293,
       "name": "\ub2f9\uc2e0\uc774 \uc88b\uc544",
       "url": "https://open.spotify.com/track/2QgR7TCIRFXFfqOCwGOg0Q"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "To Life, My Friend",
+        "url": "https://open.spotify.com/album/44luTQDbWNIlXv0UkdWMqo"
+      },
+      "artists": [
+        {
+          "name": "Jang Minho",
+          "url": "https://open.spotify.com/artist/2SeVOe0CXUEKtCq3BR5A0v"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "To Life, My Friend",
+      "url": "https://open.spotify.com/track/72KKL4C4GsyMdmYQMqqiJc"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Essay ep.4",
-        "url": "https://open.spotify.com/album/4vyJAxY5yOAqmMjedguEVY"
-      },
-      "artists": [
-        {
-          "name": "Jang Minho",
-          "url": "https://open.spotify.com/artist/2SeVOe0CXUEKtCq3BR5A0v"
-        }
-      ],
-      "duration_ms": 231000,
-      "name": "Mountain, Life",
-      "url": "https://open.spotify.com/track/2T3dihXcl6YkNqmdH5QU6f"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "\uccab\ubc88\uc9f8 \uc774\uc57c\uae30",
         "url": "https://open.spotify.com/album/0e0mopDBIDzNOBPJDEwmXo"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 218688,
       "name": "\uc774 \uc624\ube60 \ubb50\uc57c",
       "url": "https://open.spotify.com/track/2trWoBXnXzsovpZiemRdwD"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Essay ep.4",
+        "url": "https://open.spotify.com/album/4vyJAxY5yOAqmMjedguEVY"
+      },
+      "artists": [
+        {
+          "name": "Jang Minho",
+          "url": "https://open.spotify.com/artist/2SeVOe0CXUEKtCq3BR5A0v"
+        }
+      ],
+      "duration_ms": 231000,
+      "name": "Mountain, Life",
+      "url": "https://open.spotify.com/track/2T3dihXcl6YkNqmdH5QU6f"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Where you go",
-        "url": "https://open.spotify.com/album/3oOT55nlVKNzaqwDd1CkrY"
-      },
-      "artists": [
-        {
-          "name": "Changmin Lee",
-          "url": "https://open.spotify.com/artist/4nccw03u1XLPVaMMAysdv9"
-        }
-      ],
-      "duration_ms": 235000,
-      "name": "Where you go",
-      "url": "https://open.spotify.com/track/56RMlp7jjq3wRTJI5V2r2O"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "'It Turned out to be a Coma' Music Festival Winner's Benefit Song",
         "url": "https://open.spotify.com/album/44I1HV1oISN0sgjWy6Fol7"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 216453,
       "name": "Star Star",
       "url": "https://open.spotify.com/track/1VsJ7Bc2Q83Mhz4LyYMmbK"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Where you go",
+        "url": "https://open.spotify.com/album/3oOT55nlVKNzaqwDd1CkrY"
+      },
+      "artists": [
+        {
+          "name": "Changmin Lee",
+          "url": "https://open.spotify.com/artist/4nccw03u1XLPVaMMAysdv9"
+        }
+      ],
+      "duration_ms": 235000,
+      "name": "Where you go",
+      "url": "https://open.spotify.com/track/56RMlp7jjq3wRTJI5V2r2O"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "DAWN (SIX STORIES)",
-        "url": "https://open.spotify.com/album/4HQZTDsgy6CoNdyUGOJeWE"
-      },
-      "artists": [
-        {
-          "name": "Na Hoon-A",
-          "url": "https://open.spotify.com/artist/6w4Xk1ziLyfweN6w3KdhxG"
-        }
-      ],
-      "duration_ms": 200053,
-      "name": "Gijang`s Seagull",
-      "url": "https://open.spotify.com/track/6ZQa2BoO4nbOpgBSUdzrAF"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "\ub098 \uc544\uc9c1\ub3c4 / \uc0ac\ub791\uc740 \uc5b4\ub5bb\uac8c \uc0dd\uacbc\uc744\uae4c",
         "url": "https://open.spotify.com/album/3yOUdYvwbmf9PpFoqn0G3I"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 211520,
       "name": "Spring Dreams",
       "url": "https://open.spotify.com/track/6aY35KW5lZ5VDGUuubS3iH"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "DAWN (SIX STORIES)",
+        "url": "https://open.spotify.com/album/4HQZTDsgy6CoNdyUGOJeWE"
+      },
+      "artists": [
+        {
+          "name": "Na Hoon-A",
+          "url": "https://open.spotify.com/artist/6w4Xk1ziLyfweN6w3KdhxG"
+        }
+      ],
+      "duration_ms": 200053,
+      "name": "Gijang`s Seagull",
+      "url": "https://open.spotify.com/track/6ZQa2BoO4nbOpgBSUdzrAF"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Amor Fati",
-        "url": "https://open.spotify.com/album/3tyYlTW18GJNyLTsx2hU1Q"
-      },
-      "artists": [
-        {
-          "name": "Lee Hong Ki (FTISLAND)",
-          "url": "https://open.spotify.com/artist/2uhdqkoAiPkJq5vkEQSlyE"
-        }
-      ],
-      "duration_ms": 209946,
-      "name": "Amor Fati",
-      "url": "https://open.spotify.com/track/0MtgCf4oUuUwGOczJGvdT1"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Your story",
         "url": "https://open.spotify.com/album/1Ai17WIkKSsZnWDDB15lQ7"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 240000,
       "name": "Your story",
       "url": "https://open.spotify.com/track/6fb24geIXvIDqgjDtMU4J8"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Amor Fati",
+        "url": "https://open.spotify.com/album/3tyYlTW18GJNyLTsx2hU1Q"
+      },
+      "artists": [
+        {
+          "name": "Lee Hong Ki (FTISLAND)",
+          "url": "https://open.spotify.com/artist/2uhdqkoAiPkJq5vkEQSlyE"
+        }
+      ],
+      "duration_ms": 209946,
+      "name": "Amor Fati",
+      "url": "https://open.spotify.com/track/0MtgCf4oUuUwGOczJGvdT1"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1235,6 +1235,22 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "\uc624\uc2b9\uadfc Special `\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c`",
+        "url": "https://open.spotify.com/album/2n8pyK5h9IB3lmg5W6r6Be"
+      },
+      "artists": [
+        {
+          "name": "\uc624\uc2b9\uadfc",
+          "url": "https://open.spotify.com/artist/1AklxrEk7i9wiWijLX9pjg"
+        }
+      ],
+      "duration_ms": 157323,
+      "name": "\ucc98\ub140 \ubc43\uc0ac\uacf5",
+      "url": "https://open.spotify.com/track/0w6llwKhP9t8brMqqOlQBw"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "Love call center PART20",
         "url": "https://open.spotify.com/album/1fMNZMCXM4NAQEZaaVWQNa"
       },
@@ -1271,22 +1287,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "\uc624\uc2b9\uadfc Special `\ub0b4 \ub098\uc774\uac00 \uc5b4\ub54c\uc11c`",
-        "url": "https://open.spotify.com/album/2n8pyK5h9IB3lmg5W6r6Be"
-      },
-      "artists": [
-        {
-          "name": "\uc624\uc2b9\uadfc",
-          "url": "https://open.spotify.com/artist/1AklxrEk7i9wiWijLX9pjg"
-        }
-      ],
-      "duration_ms": 157323,
-      "name": "\ucc98\ub140 \ubc43\uc0ac\uacf5",
-      "url": "https://open.spotify.com/track/0w6llwKhP9t8brMqqOlQBw"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "13579 (Composer Version)",
         "url": "https://open.spotify.com/album/28LZyKNiXI5ZIvzfGapw3I"
       },
@@ -1319,22 +1319,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Love call center PART12",
-        "url": "https://open.spotify.com/album/7vdNO3BqQGSSFXkA9ryB9H"
-      },
-      "artists": [
-        {
-          "name": "Kim Heejae",
-          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
-        }
-      ],
-      "duration_ms": 188693,
-      "name": "Maria",
-      "url": "https://open.spotify.com/track/3zC2aZKFM0syGLz92BMaeL"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Fire Trot Semi-Finals, Three Legends Round PART 2",
         "url": "https://open.spotify.com/album/4fYhKUpf4TanrKk3XAQIIj"
       },
@@ -1347,6 +1331,22 @@
       "duration_ms": 288841,
       "name": "A Million Roses",
       "url": "https://open.spotify.com/track/4Hyzm7qybnozxFXiiHCgyi"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Love call center PART12",
+        "url": "https://open.spotify.com/album/7vdNO3BqQGSSFXkA9ryB9H"
+      },
+      "artists": [
+        {
+          "name": "Kim Heejae",
+          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
+        }
+      ],
+      "duration_ms": 188693,
+      "name": "Maria",
+      "url": "https://open.spotify.com/track/3zC2aZKFM0syGLz92BMaeL"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1399,22 +1399,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Hold Me",
-        "url": "https://open.spotify.com/album/5aSYkXAAtMbKMt6yGl2nPF"
-      },
-      "artists": [
-        {
-          "name": "KIM SAN HA",
-          "url": "https://open.spotify.com/artist/3n6xdzQihzOjsSgxM40de6"
-        }
-      ],
-      "duration_ms": 189273,
-      "name": "Hold Me",
-      "url": "https://open.spotify.com/track/0i6M6YNf9CxnC4QiSpepmr"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Summer Nostalgia",
         "url": "https://open.spotify.com/album/4eMk4d7TOYZo69TaCqjbJG"
       },
@@ -1427,6 +1411,22 @@
       "duration_ms": 217000,
       "name": "I Believe in Music",
       "url": "https://open.spotify.com/track/3upRses06rg98T445QDmTh"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Hold Me",
+        "url": "https://open.spotify.com/album/5aSYkXAAtMbKMt6yGl2nPF"
+      },
+      "artists": [
+        {
+          "name": "KIM SAN HA",
+          "url": "https://open.spotify.com/artist/3n6xdzQihzOjsSgxM40de6"
+        }
+      ],
+      "duration_ms": 189273,
+      "name": "Hold Me",
+      "url": "https://open.spotify.com/track/0i6M6YNf9CxnC4QiSpepmr"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Music Source of Mr. Trot3 TOP7 New song",
-        "url": "https://open.spotify.com/album/2AmJJUywYpDsV7Sgn5Z9Mx"
-      },
-      "artists": [
-        {
-          "name": "Cheon Lok Dam",
-          "url": "https://open.spotify.com/artist/2X2SBgXswqzHoKFRpROiKi"
-        }
-      ],
-      "duration_ms": 207586,
-      "name": "The East sea and Mt. Baekdu",
-      "url": "https://open.spotify.com/track/4CnHFiXsytwfsjcCPwMnst"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Music Source of Mr.Lotto Best PART56",
         "url": "https://open.spotify.com/album/4ibn4xGTsBKV6MGy0gJqMW"
       },
@@ -1531,18 +1515,18 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Music Source of Mr. Trot3 1:1 Death Match Best PART1",
-        "url": "https://open.spotify.com/album/4GvjlvojwEYSC6njbEdJo3"
+        "name": "Music Source of Mr. Trot3 TOP7 New song",
+        "url": "https://open.spotify.com/album/2AmJJUywYpDsV7Sgn5Z9Mx"
       },
       "artists": [
         {
-          "name": "Ryu Ji Woo",
-          "url": "https://open.spotify.com/artist/3taXPZBLxY9Mwj4HEy9StU"
+          "name": "Cheon Lok Dam",
+          "url": "https://open.spotify.com/artist/2X2SBgXswqzHoKFRpROiKi"
         }
       ],
-      "duration_ms": 237386,
-      "name": "A Psalm of Life",
-      "url": "https://open.spotify.com/track/3zeEmXqzhp6T8CyCgHpBVW"
+      "duration_ms": 207586,
+      "name": "The East sea and Mt. Baekdu",
+      "url": "https://open.spotify.com/track/4CnHFiXsytwfsjcCPwMnst"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1559,6 +1543,22 @@
       "duration_ms": 148506,
       "name": "Turning Samgakji",
       "url": "https://open.spotify.com/track/6eUtpuI1u77VQxvzILHZyE"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Music Source of Mr. Trot3 1:1 Death Match Best PART1",
+        "url": "https://open.spotify.com/album/4GvjlvojwEYSC6njbEdJo3"
+      },
+      "artists": [
+        {
+          "name": "Ryu Ji Woo",
+          "url": "https://open.spotify.com/artist/3taXPZBLxY9Mwj4HEy9StU"
+        }
+      ],
+      "duration_ms": 237386,
+      "name": "A Psalm of Life",
+      "url": "https://open.spotify.com/track/3zeEmXqzhp6T8CyCgHpBVW"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1767,18 +1767,18 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "\uc774\ub7f0 \ub0a0 \uae30\ub2e4\ub838\ub098\uc694",
-        "url": "https://open.spotify.com/album/26YXRotIt5FQVQfFvcOKKW"
+        "name": "Blossom",
+        "url": "https://open.spotify.com/album/0pK0fUjs6LFuCPBY3TIgGv"
       },
       "artists": [
         {
-          "name": "Kim Heejae",
-          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
+          "name": "Maijin",
+          "url": "https://open.spotify.com/artist/480TEjRCNTQTciI4zwu2Ov"
         }
       ],
-      "duration_ms": 171304,
-      "name": "\uc774\ub7f0 \ub0a0 \uae30\ub2e4\ub838\ub098\uc694",
-      "url": "https://open.spotify.com/track/487wNOBS9NKPdppvXw9A3g"
+      "duration_ms": 225842,
+      "name": "My Life Has Blossomed",
+      "url": "https://open.spotify.com/track/59MCfVO2u0hffwvO7cz2GB"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1803,18 +1803,18 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Blossom",
-        "url": "https://open.spotify.com/album/0pK0fUjs6LFuCPBY3TIgGv"
+        "name": "\uc774\ub7f0 \ub0a0 \uae30\ub2e4\ub838\ub098\uc694",
+        "url": "https://open.spotify.com/album/26YXRotIt5FQVQfFvcOKKW"
       },
       "artists": [
         {
-          "name": "Maijin",
-          "url": "https://open.spotify.com/artist/480TEjRCNTQTciI4zwu2Ov"
+          "name": "Kim Heejae",
+          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
         }
       ],
-      "duration_ms": 225842,
-      "name": "My Life Has Blossomed",
-      "url": "https://open.spotify.com/track/59MCfVO2u0hffwvO7cz2GB"
+      "duration_ms": 171304,
+      "name": "\uc774\ub7f0 \ub0a0 \uae30\ub2e4\ub838\ub098\uc694",
+      "url": "https://open.spotify.com/track/487wNOBS9NKPdppvXw9A3g"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1879,6 +1879,22 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "Recall of love Remix",
+        "url": "https://open.spotify.com/album/3Wp1cs1oVChBYkV1MvwHjc"
+      },
+      "artists": [
+        {
+          "name": "Maijin",
+          "url": "https://open.spotify.com/artist/480TEjRCNTQTciI4zwu2Ov"
+        }
+      ],
+      "duration_ms": 239213,
+      "name": "Recall of love Remix",
+      "url": "https://open.spotify.com/track/1JaX50vWyeo9wpXPctlNic"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "Love call center PART8",
         "url": "https://open.spotify.com/album/5foFjCTKaWf5je3HLOvx8C"
       },
@@ -1907,22 +1923,6 @@
       "duration_ms": 164261,
       "name": "\uc138\uc6d4 \uc774\uae38 \uc7a5\uc0ac \uc788\ub098",
       "url": "https://open.spotify.com/track/7aEVZPcOuZRMRCcHon7LPj"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "Recall of love Remix",
-        "url": "https://open.spotify.com/album/3Wp1cs1oVChBYkV1MvwHjc"
-      },
-      "artists": [
-        {
-          "name": "Maijin",
-          "url": "https://open.spotify.com/artist/480TEjRCNTQTciI4zwu2Ov"
-        }
-      ],
-      "duration_ms": 239213,
-      "name": "Recall of love Remix",
-      "url": "https://open.spotify.com/track/1JaX50vWyeo9wpXPctlNic"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1967,18 +1967,18 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Fire Trot Semi-Finals, Three Legends Round PART 2",
-        "url": "https://open.spotify.com/album/4fYhKUpf4TanrKk3XAQIIj"
+        "name": "Music Source of Mr. Trot3 1:1 Death Match Best PART2",
+        "url": "https://open.spotify.com/album/3AX4e6raYqfhN2ITaNbuH2"
       },
       "artists": [
         {
-          "name": "Gong Hoon",
-          "url": "https://open.spotify.com/artist/0Oas17eeJX1LEvwC6B2kGm"
+          "name": "Shim Su Ho",
+          "url": "https://open.spotify.com/artist/32rwOf5UcF8jhIgBNyTF7J"
         }
       ],
-      "duration_ms": 179818,
-      "name": "Blues of Tears",
-      "url": "https://open.spotify.com/track/3YjGnJNqIvlr59rVJDKKPG"
+      "duration_ms": 215973,
+      "name": "Like Adam and Eve",
+      "url": "https://open.spotify.com/track/2J4O4qJqDwpRSrKTWyP4PD"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -1999,22 +1999,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "Music Source of Mr. Trot3 1:1 Death Match Best PART2",
-        "url": "https://open.spotify.com/album/3AX4e6raYqfhN2ITaNbuH2"
-      },
-      "artists": [
-        {
-          "name": "Shim Su Ho",
-          "url": "https://open.spotify.com/artist/32rwOf5UcF8jhIgBNyTF7J"
-        }
-      ],
-      "duration_ms": 215973,
-      "name": "Like Adam and Eve",
-      "url": "https://open.spotify.com/track/2J4O4qJqDwpRSrKTWyP4PD"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Love call center PART21",
         "url": "https://open.spotify.com/album/5KVlaX4w5qg5rRa9zrsWxZ"
       },
@@ -2027,6 +2011,38 @@
       "duration_ms": 242546,
       "name": "Even filling my life with tears",
       "url": "https://open.spotify.com/track/24eWA28Uh5wHDrBdQFxEWP"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Fire Trot Semi-Finals, Three Legends Round PART 2",
+        "url": "https://open.spotify.com/album/4fYhKUpf4TanrKk3XAQIIj"
+      },
+      "artists": [
+        {
+          "name": "Gong Hoon",
+          "url": "https://open.spotify.com/artist/0Oas17eeJX1LEvwC6B2kGm"
+        }
+      ],
+      "duration_ms": 179818,
+      "name": "Blues of Tears",
+      "url": "https://open.spotify.com/track/3YjGnJNqIvlr59rVJDKKPG"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "Promise of Spring",
+        "url": "https://open.spotify.com/album/02ldtAhCEs4YAJ6sdX4t7o"
+      },
+      "artists": [
+        {
+          "name": "SON TAEJIN",
+          "url": "https://open.spotify.com/artist/3KPav3N3KMQD2ZUE8byUWS"
+        }
+      ],
+      "duration_ms": 203000,
+      "name": "A Boarder",
+      "url": "https://open.spotify.com/track/1m3rnxKsDU1QdMfwEKgxab"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -2047,22 +2063,6 @@
       "duration_ms": 314493,
       "name": "Talks of Dream",
       "url": "https://open.spotify.com/track/6K8ur6OKReOlZtx4lUaQMi"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "Promise of Spring",
-        "url": "https://open.spotify.com/album/02ldtAhCEs4YAJ6sdX4t7o"
-      },
-      "artists": [
-        {
-          "name": "SON TAEJIN",
-          "url": "https://open.spotify.com/artist/3KPav3N3KMQD2ZUE8byUWS"
-        }
-      ],
-      "duration_ms": 203000,
-      "name": "A Boarder",
-      "url": "https://open.spotify.com/track/1m3rnxKsDU1QdMfwEKgxab"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -2111,6 +2111,26 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "Spend all the money in my wallet (Feat. JEON WON JU)",
+        "url": "https://open.spotify.com/album/3QN9VjN4Nhk70uagoBB09X"
+      },
+      "artists": [
+        {
+          "name": "Copychu",
+          "url": "https://open.spotify.com/artist/6Z1gtF3YEE2XvqMcS3aBBH"
+        },
+        {
+          "name": "JEON WON JU",
+          "url": "https://open.spotify.com/artist/20iLEsY2WrXS3aWHZkZsxK"
+        }
+      ],
+      "duration_ms": 226373,
+      "name": "Spend all the money in my wallet (Feat. JEON WON JU)",
+      "url": "https://open.spotify.com/track/2XmCbrwNoZQFwbnElr4Ero"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "Tree ring love",
         "url": "https://open.spotify.com/album/31SKQ85jRGYIorOFsG0k4w"
       },
@@ -2143,6 +2163,22 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "I'm coming to meet my love",
+        "url": "https://open.spotify.com/album/1C1GGKEV6jAwVJkMrKA5dF"
+      },
+      "artists": [
+        {
+          "name": "Jung Dakyung",
+          "url": "https://open.spotify.com/artist/2Ux1SnimCF3FN1Nh6biVvD"
+        }
+      ],
+      "duration_ms": 183173,
+      "name": "I\u2032m coming to meet my love",
+      "url": "https://open.spotify.com/track/0BtLojrw2PKirr3ViXmZ0j"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "\uae30\ub9c9\ud78c \uc720\uc0b0 (Original Television Soundtrack) Pt.17",
         "url": "https://open.spotify.com/album/7it71jDEWeK6bWYMc4jmAT"
       },
@@ -2171,42 +2207,6 @@
       "duration_ms": 85653,
       "name": "Unchained Melody",
       "url": "https://open.spotify.com/track/0bIIg7G4hGK6cuOnsO5DHN"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "I'm coming to meet my love",
-        "url": "https://open.spotify.com/album/1C1GGKEV6jAwVJkMrKA5dF"
-      },
-      "artists": [
-        {
-          "name": "Jung Dakyung",
-          "url": "https://open.spotify.com/artist/2Ux1SnimCF3FN1Nh6biVvD"
-        }
-      ],
-      "duration_ms": 183173,
-      "name": "I\u2032m coming to meet my love",
-      "url": "https://open.spotify.com/track/0BtLojrw2PKirr3ViXmZ0j"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "Spend all the money in my wallet (Feat. JEON WON JU)",
-        "url": "https://open.spotify.com/album/3QN9VjN4Nhk70uagoBB09X"
-      },
-      "artists": [
-        {
-          "name": "Copychu",
-          "url": "https://open.spotify.com/artist/6Z1gtF3YEE2XvqMcS3aBBH"
-        },
-        {
-          "name": "JEON WON JU",
-          "url": "https://open.spotify.com/artist/20iLEsY2WrXS3aWHZkZsxK"
-        }
-      ],
-      "duration_ms": 226373,
-      "name": "Spend all the money in my wallet (Feat. JEON WON JU)",
-      "url": "https://open.spotify.com/track/2XmCbrwNoZQFwbnElr4Ero"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -2351,6 +2351,22 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
+        "name": "\uace0\ub9d9\uc18c",
+        "url": "https://open.spotify.com/album/3GoCYwDQKN1SqquapsYvCY"
+      },
+      "artists": [
+        {
+          "name": "Jo Hang Jo",
+          "url": "https://open.spotify.com/artist/291iCcDBlt31CB0rY9sQZq"
+        }
+      ],
+      "duration_ms": 233933,
+      "name": "\uace0\ub9d9\uc18c",
+      "url": "https://open.spotify.com/track/6Vjozytj5lTLVoi56ig4u2"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
         "name": "\uc804\uc6d0\uc77c\uae30",
         "url": "https://open.spotify.com/album/6LNLjkVq2Ko7FRWne1uaEu"
       },
@@ -2371,22 +2387,6 @@
       "duration_ms": 231506,
       "name": "\uc804\uc6d0\uc77c\uae30 (feat. \uc774\ub2e8\uc606\ucc28\uae30 & \ud0dc\uc6b4)",
       "url": "https://open.spotify.com/track/6blMVHtZizzhxrlJlNAJGZ"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
-        "name": "\uace0\ub9d9\uc18c",
-        "url": "https://open.spotify.com/album/3GoCYwDQKN1SqquapsYvCY"
-      },
-      "artists": [
-        {
-          "name": "Jo Hang Jo",
-          "url": "https://open.spotify.com/artist/291iCcDBlt31CB0rY9sQZq"
-        }
-      ],
-      "duration_ms": 233933,
-      "name": "\uace0\ub9d9\uc18c",
-      "url": "https://open.spotify.com/track/6Vjozytj5lTLVoi56ig4u2"
     },
     {
       "added_at": "2026-12-15 07:50:59",
@@ -2451,22 +2451,6 @@
     {
       "added_at": "2026-12-15 07:50:59",
       "album": {
-        "name": "In The Mood For Love",
-        "url": "https://open.spotify.com/album/4izC7n0xPVs7Jnd1TOTZS5"
-      },
-      "artists": [
-        {
-          "name": "HONGJA",
-          "url": "https://open.spotify.com/artist/49wMsDuLZqbAAthrdX9cLL"
-        }
-      ],
-      "duration_ms": 272906,
-      "name": "In The Mood For Love",
-      "url": "https://open.spotify.com/track/3bLwQdjPVHuzuIVUQ8unBL"
-    },
-    {
-      "added_at": "2026-12-15 07:50:59",
-      "album": {
         "name": "Royal Family (Original Television Soundtrack) Pt. 1",
         "url": "https://open.spotify.com/album/0XVSWJIqkOq6KK5nfhuWQb"
       },
@@ -2479,6 +2463,22 @@
       "duration_ms": 179226,
       "name": "\uc0ac\ub791\ucc3e\uc544 \uc778\uc0dd\ucc3e\uc544",
       "url": "https://open.spotify.com/track/3aWpy89W2QleKOomI7plHl"
+    },
+    {
+      "added_at": "2026-12-15 07:50:59",
+      "album": {
+        "name": "In The Mood For Love",
+        "url": "https://open.spotify.com/album/4izC7n0xPVs7Jnd1TOTZS5"
+      },
+      "artists": [
+        {
+          "name": "HONGJA",
+          "url": "https://open.spotify.com/artist/49wMsDuLZqbAAthrdX9cLL"
+        }
+      ],
+      "duration_ms": 272906,
+      "name": "In The Mood For Love",
+      "url": "https://open.spotify.com/track/3bLwQdjPVHuzuIVUQ8unBL"
     },
     {
       "added_at": "2026-12-15 07:50:59",

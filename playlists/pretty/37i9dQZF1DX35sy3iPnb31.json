@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3981,
+  "num_followers": 4012,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Qui je suis",
-        "url": "https://open.spotify.com/album/4GUr2nwOgVYxFAslKpFlw1"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Fredette",
-          "url": "https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4"
-        }
-      ],
-      "duration_ms": 135275,
-      "name": "Le bon choix",
-      "url": "https://open.spotify.com/track/0V2DYyeSvQeiMfq10ED6M6"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "No Hard Feelings (Deluxe)",
         "url": "https://open.spotify.com/album/0FMucdda0oSSMZndaJR8Uc"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 171067,
       "name": "Perfect 10",
       "url": "https://open.spotify.com/track/6yhUgDXbFmmzKyET26xsqE"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Qui je suis",
+        "url": "https://open.spotify.com/album/4GUr2nwOgVYxFAslKpFlw1"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Fredette",
+          "url": "https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4"
+        }
+      ],
+      "duration_ms": 135275,
+      "name": "Le bon choix",
+      "url": "https://open.spotify.com/track/0V2DYyeSvQeiMfq10ED6M6"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "QWERTY III",
-        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
-      },
-      "artists": [
-        {
-          "name": "Saya Gray",
-          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
-        }
-      ],
-      "duration_ms": 159618,
-      "name": "FERAL CHILD ;-0",
-      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Heated Rivalry (Original Series Soundtrack)",
         "url": "https://open.spotify.com/album/1nINHwH5P6718MK0unzYcN"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 240256,
       "name": "It's You - from \"Heated Rivalry\"",
       "url": "https://open.spotify.com/track/43901JjFLX7O6rCgh1eAnU"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "QWERTY III",
+        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
+      },
+      "artists": [
+        {
+          "name": "Saya Gray",
+          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
+        }
+      ],
+      "duration_ms": 159618,
+      "name": "FERAL CHILD ;-0",
+      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "you made me / skin on linen",
-        "url": "https://open.spotify.com/album/6PYUJiPj48Mgg9IWKk84pK"
-      },
-      "artists": [
-        {
-          "name": "PISS",
-          "url": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf"
-        }
-      ],
-      "duration_ms": 116783,
-      "name": "time loop at hot slit",
-      "url": "https://open.spotify.com/track/6yjpSlde3xhOKY7HantvGG"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Unstoppable",
         "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 235088,
       "name": "Not So Sweet",
       "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "you made me / skin on linen",
+        "url": "https://open.spotify.com/album/6PYUJiPj48Mgg9IWKk84pK"
+      },
+      "artists": [
+        {
+          "name": "PISS",
+          "url": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf"
+        }
+      ],
+      "duration_ms": 116783,
+      "name": "time loop at hot slit",
+      "url": "https://open.spotify.com/track/6yjpSlde3xhOKY7HantvGG"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "A Sign In The Weather",
-        "url": "https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz"
-      },
-      "artists": [
-        {
-          "name": "Bella White",
-          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
-        }
-      ],
-      "duration_ms": 236739,
-      "name": "Pink Living Room",
-      "url": "https://open.spotify.com/track/7yukQFalWNEmAKe8X8Rkwo"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "aries baby",
         "url": "https://open.spotify.com/album/4vS61q0dNLJXi72MhlgU54"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 152014,
       "name": "aries baby",
       "url": "https://open.spotify.com/track/2nHotWvTAWEpSYzv7s0Bk9"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "A Sign In The Weather",
+        "url": "https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz"
+      },
+      "artists": [
+        {
+          "name": "Bella White",
+          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
+        }
+      ],
+      "duration_ms": 236739,
+      "name": "Pink Living Room",
+      "url": "https://open.spotify.com/track/7yukQFalWNEmAKe8X8Rkwo"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "redstar",
-        "url": "https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf"
-      },
-      "artists": [
-        {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
-        }
-      ],
-      "duration_ms": 220893,
-      "name": "over/over",
-      "url": "https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Sd-3",
         "url": "https://open.spotify.com/album/1zKvlBFE8d9zNjcBjzitcS"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 158709,
       "name": "Elktorn",
       "url": "https://open.spotify.com/track/3AUP3FpNi8ORH8HyPZsq6f"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "redstar",
+        "url": "https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf"
+      },
+      "artists": [
+        {
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+        }
+      ],
+      "duration_ms": 220893,
+      "name": "over/over",
+      "url": "https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq"
     },
     {
       "added_at": "2026-12-02 12:18:43",

@@ -1,6 +1,6 @@
 {
   "description": "Enjoy music from \"\nUmamusume: Pretty Derby! \u00a9 Cygames, Inc.",
-  "num_followers": 66608,
+  "num_followers": 66617,
   "original_name": "Umamusume: Pretty Derby",
   "owner": {
     "name": "Spotify",
@@ -1011,6 +1011,66 @@
     {
       "added_at": "2026-09-08 16:35:28",
       "album": {
+        "name": "\u30ed\u30b9\u30c8\u30b7\u30e3\u30a4\u30f3",
+        "url": "https://open.spotify.com/album/4ESPE45QbsFjvYmTWGcUvY"
+      },
+      "artists": [
+        {
+          "name": "\u30ad\u30bf\u30b5\u30f3\u30d6\u30e9\u30c3\u30af (CV. \u77e2\u91ce\u5983\u83dc\u559c)",
+          "url": "https://open.spotify.com/artist/7e2p9zUCmJM0LAbWMawUhS"
+        }
+      ],
+      "duration_ms": 258519,
+      "name": "\u30ed\u30b9\u30c8\u30b7\u30e3\u30a4\u30f3",
+      "url": "https://open.spotify.com/track/6CLBJQ2UcOg0GlR1Wi0ycJ"
+    },
+    {
+      "added_at": "2026-09-08 16:35:28",
+      "album": {
+        "name": "\u300e\u30a6\u30de\u5a18 \u30d7\u30ea\u30c6\u30a3\u30fc\u30c0\u30fc\u30d3\u30fc\u300fWINNING LIVE 02",
+        "url": "https://open.spotify.com/album/7vuyl4G8HAAul1jzeKfUNs"
+      },
+      "artists": [
+        {
+          "name": "\u30c0\u30a4\u30ef\u30b9\u30ab\u30fc\u30ec\u30c3\u30c8 (CV. \u6728\u6751\u5343\u54b2)",
+          "url": "https://open.spotify.com/artist/0yaxRS7sYtdmwpNIyA1UuR"
+        },
+        {
+          "name": "\u30b0\u30e9\u30b9\u30ef\u30f3\u30c0\u30fc (CV. \u524d\u7530\u73b2\u5948)",
+          "url": "https://open.spotify.com/artist/613a940AwltjxfJv9vqBgG"
+        },
+        {
+          "name": "\u30c6\u30a4\u30a8\u30e0\u30aa\u30da\u30e9\u30aa\u30fc (CV. \u5fb3\u4e95\u9752\u7a7a)",
+          "url": "https://open.spotify.com/artist/0HmlG1tmStQxv3UhMNUpXP"
+        },
+        {
+          "name": "\u30ca\u30ea\u30bf\u30d6\u30e9\u30a4\u30a2\u30f3 (CV. \u8863\u5ddd\u91cc\u4f73)",
+          "url": "https://open.spotify.com/artist/68SOpX4lz1qAQoQsyvKvXO"
+        },
+        {
+          "name": "\u30b7\u30f3\u30dc\u30ea\u30eb\u30c9\u30eb\u30d5 (CV. \u7530\u6240\u3042\u305a\u3055)",
+          "url": "https://open.spotify.com/artist/2ElPdL2qFLO3Apwz0deRWO"
+        },
+        {
+          "name": "\u30a8\u30a2\u30b0\u30eb\u30fc\u30f4 (CV. \u9752\u6728\u7460\u7483\u5b50)",
+          "url": "https://open.spotify.com/artist/5nKLtpb9d7l5i097fKZYnO"
+        },
+        {
+          "name": "\u30de\u30e4\u30ce\u30c8\u30c3\u30d7\u30ac\u30f3 (CV. \u661f\u8c37\u7f8e\u7dd2)",
+          "url": "https://open.spotify.com/artist/6Qi7KuRGCkHX22OAEFq3vn"
+        },
+        {
+          "name": "\u30df\u30db\u30ce\u30d6\u30eb\u30dc\u30f3 (CV. \u9577\u8c37\u5ddd\u80b2\u7f8e)",
+          "url": "https://open.spotify.com/artist/4640XyVEeNXwxenpk8Ilmt"
+        }
+      ],
+      "duration_ms": 256840,
+      "name": "Never Looking Back",
+      "url": "https://open.spotify.com/track/55SrcD8ihPqf5Ml6QdpczU"
+    },
+    {
+      "added_at": "2026-09-08 16:35:28",
+      "album": {
         "name": "\u300e\u30a6\u30de\u5a18 \u30d7\u30ea\u30c6\u30a3\u30fc\u30c0\u30fc\u30d3\u30fc\u300fWINNING LIVE 01",
         "url": "https://open.spotify.com/album/4JMtKXFI7ExDM6gzYxdwxH"
       },
@@ -1875,50 +1935,6 @@
     {
       "added_at": "2026-09-08 16:35:28",
       "album": {
-        "name": "\u300e\u30a6\u30de\u5a18 \u30d7\u30ea\u30c6\u30a3\u30fc\u30c0\u30fc\u30d3\u30fc\u300fWINNING LIVE 02",
-        "url": "https://open.spotify.com/album/7vuyl4G8HAAul1jzeKfUNs"
-      },
-      "artists": [
-        {
-          "name": "\u30c0\u30a4\u30ef\u30b9\u30ab\u30fc\u30ec\u30c3\u30c8 (CV. \u6728\u6751\u5343\u54b2)",
-          "url": "https://open.spotify.com/artist/0yaxRS7sYtdmwpNIyA1UuR"
-        },
-        {
-          "name": "\u30b0\u30e9\u30b9\u30ef\u30f3\u30c0\u30fc (CV. \u524d\u7530\u73b2\u5948)",
-          "url": "https://open.spotify.com/artist/613a940AwltjxfJv9vqBgG"
-        },
-        {
-          "name": "\u30c6\u30a4\u30a8\u30e0\u30aa\u30da\u30e9\u30aa\u30fc (CV. \u5fb3\u4e95\u9752\u7a7a)",
-          "url": "https://open.spotify.com/artist/0HmlG1tmStQxv3UhMNUpXP"
-        },
-        {
-          "name": "\u30ca\u30ea\u30bf\u30d6\u30e9\u30a4\u30a2\u30f3 (CV. \u8863\u5ddd\u91cc\u4f73)",
-          "url": "https://open.spotify.com/artist/68SOpX4lz1qAQoQsyvKvXO"
-        },
-        {
-          "name": "\u30b7\u30f3\u30dc\u30ea\u30eb\u30c9\u30eb\u30d5 (CV. \u7530\u6240\u3042\u305a\u3055)",
-          "url": "https://open.spotify.com/artist/2ElPdL2qFLO3Apwz0deRWO"
-        },
-        {
-          "name": "\u30a8\u30a2\u30b0\u30eb\u30fc\u30f4 (CV. \u9752\u6728\u7460\u7483\u5b50)",
-          "url": "https://open.spotify.com/artist/5nKLtpb9d7l5i097fKZYnO"
-        },
-        {
-          "name": "\u30de\u30e4\u30ce\u30c8\u30c3\u30d7\u30ac\u30f3 (CV. \u661f\u8c37\u7f8e\u7dd2)",
-          "url": "https://open.spotify.com/artist/6Qi7KuRGCkHX22OAEFq3vn"
-        },
-        {
-          "name": "\u30df\u30db\u30ce\u30d6\u30eb\u30dc\u30f3 (CV. \u9577\u8c37\u5ddd\u80b2\u7f8e)",
-          "url": "https://open.spotify.com/artist/4640XyVEeNXwxenpk8Ilmt"
-        }
-      ],
-      "duration_ms": 256840,
-      "name": "Never Looking Back",
-      "url": "https://open.spotify.com/track/55SrcD8ihPqf5Ml6QdpczU"
-    },
-    {
-      "added_at": "2026-09-08 16:35:28",
-      "album": {
         "name": "\u300e\u30a6\u30de\u5a18 \u30d7\u30ea\u30c6\u30a3\u30fc\u30c0\u30fc\u30d3\u30fc\u300fWINNING LIVE 18",
         "url": "https://open.spotify.com/album/6TMSJI8m4ywrvBtLSrCTO2"
       },
@@ -2059,22 +2075,6 @@
       "duration_ms": 285866,
       "name": "UNLIMITED IMPACT",
       "url": "https://open.spotify.com/track/4zKPFPZDB22i0mY2Em4zWg"
-    },
-    {
-      "added_at": "2026-09-08 16:35:28",
-      "album": {
-        "name": "\u30ed\u30b9\u30c8\u30b7\u30e3\u30a4\u30f3",
-        "url": "https://open.spotify.com/album/4ESPE45QbsFjvYmTWGcUvY"
-      },
-      "artists": [
-        {
-          "name": "\u30ad\u30bf\u30b5\u30f3\u30d6\u30e9\u30c3\u30af (CV. \u77e2\u91ce\u5983\u83dc\u559c)",
-          "url": "https://open.spotify.com/artist/7e2p9zUCmJM0LAbWMawUhS"
-        }
-      ],
-      "duration_ms": 258519,
-      "name": "\u30ed\u30b9\u30c8\u30b7\u30e3\u30a4\u30f3",
-      "url": "https://open.spotify.com/track/6CLBJQ2UcOg0GlR1Wi0ycJ"
     },
     {
       "added_at": "2026-09-08 16:35:28",

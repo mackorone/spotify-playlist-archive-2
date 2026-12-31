@@ -26,6 +26,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EOuj09hd5qKTb.md) - [plain]
 | 16 | [Sitting, Waiting, Wishing](https://open.spotify.com/track/5eWOsyHHic4vJP3LjTVhqv) | [Jack Johnson](https://open.spotify.com/artist/3GBPw9NK25X1Wt2OUvOwY3) | [In Between Dreams](https://open.spotify.com/album/7tTc46dNdE6GGuiQsssWxo) | 3:03 |
 | 17 | [Jack Johnson \- You Can't Control It](https://open.spotify.com/episode/1axKZ2xY2Ab7rSuAK9o3zm) | [Song Exploder](https://open.spotify.com/show/10lMwCjvzLCLwth2AW6cLG) | [Song Exploder](https://open.spotify.com/album/10lMwCjvzLCLwth2AW6cLG) | 15:49 |
 | 18 | [Wild World](https://open.spotify.com/track/6Xz7FeyE8HTP90HecgHV57) | [Yusuf / Cat Stevens](https://open.spotify.com/artist/08F3Y3SctIlsOEmKd6dnH8) | [Tea For The Tillerman \(Remastered\)](https://open.spotify.com/album/25Vt8FvZBx4BsSJWEsF7sJ) | 3:20 |
-| 19 | [Episode 106 \- Yusuf / Cat Stevens](https://open.spotify.com/episode/13yvZVSo8a8MjJLioee9Rq) | [Sodajerker On Songwriting](https://open.spotify.com/show/4oTBzqC3DHbaKNFq2YXpQw) | [Sodajerker On Songwriting](https://open.spotify.com/album/4oTBzqC3DHbaKNFq2YXpQw) | 41:03 |
+| 19 | [Episode 106 \- Yusuf \(Cat Stevens\)](https://open.spotify.com/episode/13yvZVSo8a8MjJLioee9Rq) | [Sodajerker On Songwriting](https://open.spotify.com/show/4oTBzqC3DHbaKNFq2YXpQw) | [Sodajerker On Songwriting](https://open.spotify.com/album/4oTBzqC3DHbaKNFq2YXpQw) | 41:03 |
 
 Snapshot ID: `AZiNkAAAAAAZTrLfHbWkHAmA1JwrVo5k`

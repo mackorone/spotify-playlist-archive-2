@@ -4,7 +4,7 @@
 
 > The Best Background Winter Chill House Chillout Music to listen to while Work, Chilling, Sleeping, Sleep, Work Focus, Relax, Relaxing Music, Lounge, Home, Bed, Calm Chillout Music, Bedroom 🌃
 
-2,112 songs - 4 day 2 hr 13 min
+2,113 songs - 4 day 2 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -987,6 +987,7 @@
 | [Just For You](https://open.spotify.com/track/6jppdRVKa6ID93iEB6zjQ2) | [Bjarne Hendrik](https://open.spotify.com/artist/5FIR37Eznpe8S0fondwPd2) | [Just For You](https://open.spotify.com/album/6OlAYOUjii7ydoEV2BYhla) | 2:14 | 2026-09-07 | 2026-10-04 |
 | [Just Let Go](https://open.spotify.com/track/7EO8mdj2Sj0JJhvYRrGazM) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [Just Let Go](https://open.spotify.com/album/3DGGbGH26AkyKBJS6ZTIrK) | 2:08 | 2026-12-04 |  |
 | [Just Let Go](https://open.spotify.com/track/1KBsbmPy8GLz90TTvTaoSU) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [Just Let Go](https://open.spotify.com/album/4bchuimjnR9IeoeNZMAQoq) | 2:17 | 2022-08-11 | 2024-05-03 |
+| [Just Like That](https://open.spotify.com/track/07Ci1UeuFSoTg5JfWtbSx5) | [G A L A X Y](https://open.spotify.com/artist/7D9SgbOJ0ntpmpHrExmddc) | [Just Like That](https://open.spotify.com/album/1imTRBY89mGkmQVWXMWNVP) | 3:14 | 2026-12-30 |  |
 | [Just Like the Movies](https://open.spotify.com/track/53yTbJOoTBvdc389lhiFuu) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [Just Like the Movies](https://open.spotify.com/album/4CmtPfxKTyNJiZAqfAFkfh) | 2:18 | 2026-07-10 | 2026-09-08 |
 | [Just Like You](https://open.spotify.com/track/0ZXAg3ZxNQ4znFNmXuONuZ) | [Tom Kha](https://open.spotify.com/artist/7Jx4jOIIdp8GeoR2sA32fY) | [Just Like You](https://open.spotify.com/album/1mPBT4z5lcSItavoJAyz7d) | 2:31 | 2024-08-16 | 2024-09-15 |
 | [Just to Get Away](https://open.spotify.com/track/4tDhULLtn3JPaMduOV0pQF) | [Midnight Run](https://open.spotify.com/artist/5mITWbhWk5w7FPzymBNQsF) | [Just to Get Away](https://open.spotify.com/album/0xGcQnsvU8Gli6MZMazxOs) | 2:26 | 2024-08-02 | 2024-08-31 |

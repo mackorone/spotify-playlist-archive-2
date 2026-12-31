@@ -264,7 +264,7 @@
       ],
       "date_added": "2025-06-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 186813,
       "name": "Blood On The Page",
       "url": "https://open.spotify.com/track/1s7fzrM3FdNDcNYc5i85ZJ"
@@ -286,7 +286,7 @@
       ],
       "date_added": "2025-03-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 186813,
       "name": "Blood On The Page",
       "url": "https://open.spotify.com/track/6ceBMpWX4Xd3qAgJjPSImg"
@@ -796,6 +796,28 @@
     {
       "album": {
         "name": "A Bridge To Far",
+        "url": "https://open.spotify.com/album/0blLatUyegYuxjxxzvik4Q"
+      },
+      "artists": [
+        {
+          "name": "Midlake",
+          "url": "https://open.spotify.com/artist/4YsP5zmteLQ7etNjHAOu30"
+        },
+        {
+          "name": "Madison Cunningham",
+          "url": "https://open.spotify.com/artist/3h9TfIgwhovQELlP2jj4xL"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221181,
+      "name": "Guardians",
+      "url": "https://open.spotify.com/track/0qCq9RrSWFj3KWpIwVMf23"
+    },
+    {
+      "album": {
+        "name": "A Bridge To Far",
         "url": "https://open.spotify.com/album/0TwNjrKsiZXodWQvcRSxpU"
       },
       "artists": [
@@ -810,7 +832,7 @@
       ],
       "date_added": "2025-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 221181,
       "name": "Guardians",
       "url": "https://open.spotify.com/track/2KX0OVjpyfXO8vRwxVTj2F"

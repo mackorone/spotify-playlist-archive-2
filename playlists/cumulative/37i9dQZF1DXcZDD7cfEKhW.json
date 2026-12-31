@@ -1346,7 +1346,7 @@
       ],
       "date_added": "2026-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 169383,
       "name": "Blow My Mind - CA7RIEL & Paco Amoroso Version",
       "url": "https://open.spotify.com/track/2Fn0xjZZa6ma1WgwyHM69k"
@@ -6806,7 +6806,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 221959,
       "name": "Knife In The Heart - The Magician Remix",
       "url": "https://open.spotify.com/track/0THhIWX6hGcftgzP5mYTji"
@@ -9274,7 +9274,7 @@
       ],
       "date_added": "2024-02-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 287179,
       "name": "Peru - Peace Control Remix",
       "url": "https://open.spotify.com/track/4ae7kOsYM7CQqljNqMQ4lN"
@@ -9728,7 +9728,7 @@
       ],
       "date_added": "2025-04-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 171304,
       "name": "Revolving door - Lavern remix",
       "url": "https://open.spotify.com/track/6AiZxO930ZHxwyYjigyCgc"
@@ -12574,6 +12574,28 @@
       "duration_ms": 352698,
       "name": "Underneath the Stars - Eric Kupper Klassic Club Mix",
       "url": "https://open.spotify.com/track/3wbiLTriuvUIEtyD0rL1Rp"
+    },
+    {
+      "album": {
+        "name": "UNETHICAL (Anyma Remix)",
+        "url": "https://open.spotify.com/album/5nnqj7NjW9pW5PGe0uGY5J"
+      },
+      "artists": [
+        {
+          "name": "Faouzia",
+          "url": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
+        },
+        {
+          "name": "Anyma",
+          "url": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208615,
+      "name": "UNETHICAL - Anyma Remix",
+      "url": "https://open.spotify.com/track/7ApaN6zx2NHYWE6eTwgjS1"
     },
     {
       "album": {

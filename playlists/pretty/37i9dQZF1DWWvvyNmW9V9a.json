@@ -1,12 +1,12 @@
 {
   "description": "2027 is for Say Now",
-  "num_followers": 2075202,
+  "num_followers": 2075025,
   "original_name": "teen beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALzr5ddrvPq2L4xJjVImIdTswBxi",
+  "snapshot_id": "AAAAANnb851TQOFQvtFq5Jkp4AehKjz3",
   "tracks": [
     {
       "added_at": "2026-12-29 00:25:29",
@@ -111,6 +111,22 @@
       "duration_ms": 241036,
       "name": "Half Alive - From The Hunger Games: Sunrise on the Reaping - The Album",
       "url": "https://open.spotify.com/track/1kz9S3PUFmvuApkUlbFV3e"
+    },
+    {
+      "added_at": "2026-12-30 22:47:26",
+      "album": {
+        "name": "if it's the last time we kiss",
+        "url": "https://open.spotify.com/album/1kpOENaFRmYylmdkasYYVG"
+      },
+      "artists": [
+        {
+          "name": "Orlando",
+          "url": "https://open.spotify.com/artist/2YpPBfgJthYvaI0zwIkLFy"
+        }
+      ],
+      "duration_ms": 195500,
+      "name": "if it's the last time we kiss",
+      "url": "https://open.spotify.com/track/46WGMcorXE8Y5XMGiSu0Rk"
     },
     {
       "added_at": "2026-12-18 07:43:29",
@@ -239,6 +255,22 @@
       "duration_ms": 183511,
       "name": "world apart",
       "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
+    },
+    {
+      "added_at": "2026-12-30 22:47:26",
+      "album": {
+        "name": "I Love You (Extended Version)",
+        "url": "https://open.spotify.com/album/6uYnx4pJ0gGfYQyCo3fGNi"
+      },
+      "artists": [
+        {
+          "name": "Ari Rose",
+          "url": "https://open.spotify.com/artist/5whltkcM2ZHlleldWpTKbe"
+        }
+      ],
+      "duration_ms": 129778,
+      "name": "I Love You - Extended Version",
+      "url": "https://open.spotify.com/track/5ntXLmIu8XlBD8Dt6b8kJv"
     },
     {
       "added_at": "2026-10-09 04:00:48",
@@ -549,26 +581,6 @@
       "url": "https://open.spotify.com/track/05eDNzVwTqvy9sj0XqQvTb"
     },
     {
-      "added_at": "2026-12-04 05:01:42",
-      "album": {
-        "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
-        "url": "https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG"
-      },
-      "artists": [
-        {
-          "name": "Laufey",
-          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
-        },
-        {
-          "name": "Peanuts",
-          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
-        }
-      ],
-      "duration_ms": 194733,
-      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
-      "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
-    },
-    {
       "added_at": "2026-11-20 05:10:00",
       "album": {
         "name": "Daughter from Hell (Deluxe)",
@@ -615,6 +627,22 @@
       "duration_ms": 187883,
       "name": "What Happened to Love",
       "url": "https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX"
+    },
+    {
+      "added_at": "2026-12-30 22:47:26",
+      "album": {
+        "name": "If Love Finds Me",
+        "url": "https://open.spotify.com/album/0bpj4UnIMUemFNhXTahwWU"
+      },
+      "artists": [
+        {
+          "name": "Shiloh Nelson",
+          "url": "https://open.spotify.com/artist/5186DuORupdJFnxiYYLmYQ"
+        }
+      ],
+      "duration_ms": 163124,
+      "name": "If Love Finds Me",
+      "url": "https://open.spotify.com/track/0k93GoSZePOeg9N2w15TvE"
     },
     {
       "added_at": "2026-11-06 05:01:54",

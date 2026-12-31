@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4NtIOfns5I.md) - [plain]
 
 > meet ruby plume 🦋
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,764 likes - 135 songs - 8 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,747 likes - 135 songs - 8 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -144,4 +144,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4NtIOfns5I.md) - [plain]
 | 134 | [Georgia the Ceremonialist](https://open.spotify.com/track/5gfHOVYnO8aJ6RLSFIfxvW) | [Maya Donovan](https://open.spotify.com/artist/1KduWbg9UCZKnRNfYNG9IX) | [Georgia the Ceremonialist](https://open.spotify.com/album/6Yu79pXvnZMBTyKoanjVVu) | 4:36 |
 | 135 | [Write You Wrong](https://open.spotify.com/track/2Ruh0fa2YupvKDIVoSagLh) | [Any Young Mechanic](https://open.spotify.com/artist/49uksCFEefMvzh3YRMnZmf) | [The Modern Shoe Is Ruining The Foot](https://open.spotify.com/album/5xDsLg99JHxPwsGzVpGG21) | 4:18 |
 
-Snapshot ID: `AAAAAOoOS+WGwO0iVU9runlAtN36M/i4`
+Snapshot ID: `AAAAAKFaFzXJX1mjuDiwWZCSoVq/Rc18`

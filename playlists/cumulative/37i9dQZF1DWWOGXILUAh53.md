@@ -4,7 +4,7 @@
 
 > The hottest new pop with all the drops\. Cover: Bebe Rexha
 
-2,341 songs - 4 day 18 hr 55 min
+2,342 songs - 4 day 18 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2304,6 +2304,7 @@
 | [Wrong Way](https://open.spotify.com/track/0FXcLWA1NO6MxAe9yiK3oo) | [Two Friends](https://open.spotify.com/artist/44Ewva5aHOX00EwaX2D2mh), [Alexander Stewart](https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT) | [Wrong Way](https://open.spotify.com/album/7ezbuwRqByOoFxJbs9G7dm) | 2:57 | 2024-06-28 | 2024-10-05 |
 | [WYD After](https://open.spotify.com/track/4p2nWFLNboE0yV5neQSV1E) | [DJ Pauly D](https://open.spotify.com/artist/4kGCUSJJlEKTuol4jSYGPb) | [WYD After](https://open.spotify.com/album/7ANaQ0oGvgoFx84wUFDtiE) | 2:29 | 2025-06-27 | 2025-08-10 |
 | [WYWD](https://open.spotify.com/track/7zZWMR7611shuYcV6W96ou) | [Carlita](https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8), [Justine Skye](https://open.spotify.com/artist/0jUQSUOcM7lxVn5eVGTkzQ) | [WYWD](https://open.spotify.com/album/5aV211595GuQbpbEAkhWIM) | 2:51 | 2026-10-16 |  |
+| [XTC](https://open.spotify.com/track/2dO4TpAwbXCxHaIEZdNpBB) | [Rebecca & Fiona](https://open.spotify.com/artist/6rgEPiKjowlMKZC1DF6W75) | [XTC](https://open.spotify.com/album/7CQrnHtKFr5mrPpebfvx1K) | 3:40 | 2026-12-30 |  |
 | [YA BABA](https://open.spotify.com/track/48l6xps5kWSsxtYdXHgz0Y) | [DYSTINCT](https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG), [French Montana](https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv) | [YA BABA](https://open.spotify.com/album/1HGvr8M7zmT4qZlKf1lKZK) | 2:48 | 2025-05-09 | 2025-06-28 |
 | [YAYO](https://open.spotify.com/track/3sKBph3ElueH1dVLmkHWZZ) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [HEIS](https://open.spotify.com/album/2DDaN7Pgx9uDPd8IbWWW9H) | 2:30 | 2024-07-12 | 2024-09-07 |
 | [Yellow Top](https://open.spotify.com/track/57MNWjHcvTGTliv298LfS5) | [Icona Pop](https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw) | [Yellow Top](https://open.spotify.com/album/6bni6exoOWeXnaytmn8z9S) | 2:41 | 2026-06-26 | 2026-08-22 |

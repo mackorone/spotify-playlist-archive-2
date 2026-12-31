@@ -1,6 +1,6 @@
 {
   "description": "Sign up for False Idols at Drumsheds <a href=\"https://register.broadwicklive.com/false-idols-london?ref=dsweb\">here</a>",
-  "num_followers": 1913,
+  "num_followers": 1914,
   "original_name": "False Idols",
   "owner": {
     "name": "Spotify",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-08-13 11:11:48",
       "album": {
-        "name": "f0rbiidden l0ve$tory",
-        "url": "https://open.spotify.com/album/0Ef1aaC3SD8EPr72sOYceZ"
-      },
-      "artists": [
-        {
-          "name": "horsegiirL",
-          "url": "https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2"
-        }
-      ],
-      "duration_ms": 126000,
-      "name": "f0rbiidden l0ve$tory",
-      "url": "https://open.spotify.com/track/6krQyQ8XW0ZiNB9fjui2ur"
-    },
-    {
-      "added_at": "2026-08-13 11:11:48",
-      "album": {
         "name": "Perfect Picture",
         "url": "https://open.spotify.com/album/1ChwZuPoRvA8Z5uprRsO2P"
       },
@@ -627,6 +611,22 @@
       "duration_ms": 214493,
       "name": "Affirmations",
       "url": "https://open.spotify.com/track/6kTxmVtwFSqOLatUYH57FH"
+    },
+    {
+      "added_at": "2026-08-13 11:11:48",
+      "album": {
+        "name": "f0rbiidden l0ve$tory",
+        "url": "https://open.spotify.com/album/0Ef1aaC3SD8EPr72sOYceZ"
+      },
+      "artists": [
+        {
+          "name": "horsegiirL",
+          "url": "https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2"
+        }
+      ],
+      "duration_ms": 126000,
+      "name": "f0rbiidden l0ve$tory",
+      "url": "https://open.spotify.com/track/6krQyQ8XW0ZiNB9fjui2ur"
     },
     {
       "added_at": "2026-08-13 11:11:48",
@@ -791,26 +791,6 @@
     {
       "added_at": "2026-08-13 11:11:48",
       "album": {
-        "name": "Forever 2 (Crush Mix)",
-        "url": "https://open.spotify.com/album/2TbQ4UscdZOQCTNas8MAhR"
-      },
-      "artists": [
-        {
-          "name": "Confidence Man",
-          "url": "https://open.spotify.com/artist/0RwXnFrEoI8tltFvYpJgP6"
-        },
-        {
-          "name": "DJ BORING",
-          "url": "https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p"
-        }
-      ],
-      "duration_ms": 175546,
-      "name": "Forever 2 (Crush Mix) - Edit",
-      "url": "https://open.spotify.com/track/3sS48tE1iA7CLb8iAhNHOv"
-    },
-    {
-      "added_at": "2026-08-13 11:11:48",
-      "album": {
         "name": "Slut Slide",
         "url": "https://open.spotify.com/album/67AndfOhU9MmUs6TQhqoC2"
       },
@@ -827,6 +807,26 @@
       "duration_ms": 223724,
       "name": "Slut Slide",
       "url": "https://open.spotify.com/track/6TVq1Rj8nPRD8vPfEIJWz2"
+    },
+    {
+      "added_at": "2026-08-13 11:11:48",
+      "album": {
+        "name": "Forever 2 (Crush Mix)",
+        "url": "https://open.spotify.com/album/2TbQ4UscdZOQCTNas8MAhR"
+      },
+      "artists": [
+        {
+          "name": "Confidence Man",
+          "url": "https://open.spotify.com/artist/0RwXnFrEoI8tltFvYpJgP6"
+        },
+        {
+          "name": "DJ BORING",
+          "url": "https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p"
+        }
+      ],
+      "duration_ms": 175546,
+      "name": "Forever 2 (Crush Mix) - Edit",
+      "url": "https://open.spotify.com/track/3sS48tE1iA7CLb8iAhNHOv"
     },
     {
       "added_at": "2026-08-13 11:11:48",

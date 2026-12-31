@@ -1,6 +1,6 @@
 {
   "description": "Music paying tribute to the Heartland of America. Cover: Drew Baldridge",
-  "num_followers": 308216,
+  "num_followers": 308208,
   "original_name": "Heartland Country",
   "owner": {
     "name": "Spotify",
@@ -1611,6 +1611,22 @@
     {
       "added_at": "2026-09-18 04:02:42",
       "album": {
+        "name": "American Saturday Night",
+        "url": "https://open.spotify.com/album/0GCQzPEkcFv8bR90sJf41x"
+      },
+      "artists": [
+        {
+          "name": "Brad Paisley",
+          "url": "https://open.spotify.com/artist/13YmWQJFwgZrd4bf5IjMY4"
+        }
+      ],
+      "duration_ms": 274194,
+      "name": "American Saturday Night",
+      "url": "https://open.spotify.com/track/7xJqaCgeteqWPogqjjxkBl"
+    },
+    {
+      "added_at": "2026-09-18 04:02:42",
+      "album": {
         "name": "Greatest Hits II",
         "url": "https://open.spotify.com/album/2d4eS9a7DRTlfeTKVJQ0kr"
       },
@@ -1643,22 +1659,6 @@
       "duration_ms": 166300,
       "name": "Out In The Middle",
       "url": "https://open.spotify.com/track/1pbUfl4W9KtQ5hNkT6RiXp"
-    },
-    {
-      "added_at": "2026-09-18 04:02:42",
-      "album": {
-        "name": "American Saturday Night",
-        "url": "https://open.spotify.com/album/0GCQzPEkcFv8bR90sJf41x"
-      },
-      "artists": [
-        {
-          "name": "Brad Paisley",
-          "url": "https://open.spotify.com/artist/13YmWQJFwgZrd4bf5IjMY4"
-        }
-      ],
-      "duration_ms": 274194,
-      "name": "American Saturday Night",
-      "url": "https://open.spotify.com/track/7xJqaCgeteqWPogqjjxkBl"
     },
     {
       "added_at": "2026-09-18 04:02:42",

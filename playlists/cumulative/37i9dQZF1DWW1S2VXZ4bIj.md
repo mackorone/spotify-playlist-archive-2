@@ -2,9 +2,9 @@
 
 ### [ฮิตติดกระแส](https://open.spotify.com/playlist/37i9dQZF1DWW1S2VXZ4bIj)
 
-> เพลงใหม่มาแรง เพลงฮิตล่าสุด ที่นี่เลย\. ศิลปิน: Maiyarap
+> เพลงใหม่มาแรง เพลงฮิตล่าสุด ที่นี่เลย\. ศิลปิน: ZENTYARB
 
-898 songs - 2 day 6 hr 44 min
+900 songs - 2 day 6 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@
 | [chemical](https://open.spotify.com/track/4gZYmq12u1dxD8USgIqbT6) | [URBOYTJ](https://open.spotify.com/artist/1WLKjYJX9YHSlwufclauhg) | [chemical](https://open.spotify.com/album/68y6P2CuJMBjYhaVx8yPo6) | 3:23 | 2024-08-30 | 2024-10-12 |
 | [Chill](https://open.spotify.com/track/0jLunknItK9AujRCUYkVhn) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Alter Ego](https://open.spotify.com/album/7bRumRaEIgUBnHiwiORk6J) | 2:39 | 2025-04-24 | 2025-05-09 |
 | [CHOOM](https://open.spotify.com/track/4cox7ONwuCwUvfZ9fsGDVu) | [BABYMONSTER](https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS) | [춤 \(CHOOM\)](https://open.spotify.com/album/1VmMG3mtIWHWm618Cwiku7) | 2:58 | 2026-05-07 | 2026-05-23 |
-| [Christmas Came Early](https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Christmas Came Early](https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ) | 2:55 | 2026-12-10 |  |
+| [Christmas Came Early](https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Christmas Came Early](https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ) | 2:55 | 2026-12-10 | 2026-12-31 |
 | [CLICK](https://open.spotify.com/track/1zyNO73bPNPC6KBi3raNmZ) | [JISOO](https://open.spotify.com/artist/6UZ0ba50XreR4TM8u322gs) | [CLICK](https://open.spotify.com/album/6wj16ihEX2pPqKzbtCZ0N3) | 2:39 | 2026-09-04 | 2026-09-26 |
 | [close friend.](https://open.spotify.com/track/1W0xjCaXLC64wjIJS71Y7a) | [Maiyarap](https://open.spotify.com/artist/4QLlbZcntdcWpm40NooC2M) | [close friend.](https://open.spotify.com/album/0QmisbXVHwEDZ5th0WeoIY) | 3:37 | 2026-12-24 |  |
 | [Come Over](https://open.spotify.com/track/6uvw8GFIqdqaJ4Nr3kN8Rs) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Come Over](https://open.spotify.com/album/2xXG0abKT34biU7L9siPde) | 2:58 | 2026-06-12 | 2026-06-27 |
@@ -163,6 +163,7 @@
 | [Just For You](https://open.spotify.com/track/1rHCpL5fzMrHwhFA5rk6wO) | [BADMIXY](https://open.spotify.com/artist/1TNuSqU0unzV0VcUxoQBZ1), [JEEP](https://open.spotify.com/artist/3SHZIwDKgpVv86LfYJNGy2) | [Just For You](https://open.spotify.com/album/0lrjJZPK1RTqGVMNyz3rhB) | 4:18 | 2025-04-18 | 2025-11-15 |
 | [KARMA](https://open.spotify.com/track/6L23msZhO3PhVhnzImb0M1) | [DREAMGALS](https://open.spotify.com/artist/7ofbBBTVmWRRkg9T9sUB0L), [MILLI](https://open.spotify.com/artist/1eVPKI2R4NlX6P5FIuMXis), [Flower.far](https://open.spotify.com/artist/4aMPZAY3aJQokQfO5ZEryr), [GALCHANIE](https://open.spotify.com/artist/3ymVAMnF6CJaSM8IwAcfoa) | [KARMA](https://open.spotify.com/album/0n05dFgYuxRUVyT5pjgF1s) | 3:10 | 2026-04-10 | 2026-04-25 |
 | [Keep a Secret](https://open.spotify.com/track/1ipDqVFgmVOAcboxe9Yiei) | [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [GLOW](https://open.spotify.com/album/5bN1rEaxjAkoIRRVk6R2iz) | 2:10 | 2025-06-13 | 2025-06-21 |
+| [Kryptonite](https://open.spotify.com/track/5Sjh897ZdtbjuCdPWirjI9) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [Kryptonite](https://open.spotify.com/album/0T5efuqRjy0wuUeuxYj4Ru) | 5:10 | 2026-12-30 |  |
 | [La La La](https://open.spotify.com/track/52gvlDnre9craz9dKGObp8) | [Naughty Boy](https://open.spotify.com/artist/1bT7m67vi78r2oqvxrP3X5), [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI) | [La La La](https://open.spotify.com/album/7L2vCH0rBeI5pKefCgWcV9) | 3:40 | 2025-01-16 | 2025-02-14 |
 | [Leave With Me](https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Leave With Me \(Featured in Always Lalisa\)](https://open.spotify.com/album/4HlM53Ct0IOnrRdWLAGmAn) | 3:04 | 2026-11-20 | 2026-12-11 |
 | [LEMONADE](https://open.spotify.com/track/2oR7jPvWPC08Su4KYmKR3O) | [aespa](https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE) | [LEMONADE \- The 2nd Album](https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm) | 3:07 | 2026-06-11 | 2026-06-27 |
@@ -327,6 +328,7 @@
 | [UP \- KARINA Solo](https://open.spotify.com/track/5sjnkOfTLCLNfkkchI2re2) | [aespa](https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE) | [SYNK : PARALLEL LINE \- Special Digital Single](https://open.spotify.com/album/4vLGHlTnlIIxMSfefCY0cU) | 2:46 | 2024-10-18 | 2024-11-02 |
 | [Vanish Into You](https://open.spotify.com/track/5IoPnNiYAOvHHJpz13wzRL) | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | [MAYHEM](https://open.spotify.com/album/2MHUaRi9OCyTN02SoyRRBJ) | 4:04 | 2025-03-06 | 2025-03-08 |
 | [Viva \(วิวาห์\)](https://open.spotify.com/track/0TiRqRymaTwwqfvZPlL9TS) | [VVV](https://open.spotify.com/artist/3U4M9eUmInXbVk74Z8ddkF) | [Viva \(วิวาห์\)](https://open.spotify.com/album/2FCxb9Ibmejtk2HapqugCw) | 3:05 | 2026-10-09 | 2026-11-21 |
+| [Waiting for](https://open.spotify.com/track/3TM979aUXpb8ARaXe1NiIW) | [BADMIXY](https://open.spotify.com/artist/1TNuSqU0unzV0VcUxoQBZ1) | [I AM BAD](https://open.spotify.com/album/0TlFrblUU1n3ExOmiSmVGO) | 4:40 | 2026-12-30 |  |
 | [Walk The Earth](https://open.spotify.com/track/4f6n6t8uG1YnVEITfUyLx8) | [Slot Machine](https://open.spotify.com/artist/6TNTFjkJA8PhP16Ds7CZnz) | [Walk The Earth](https://open.spotify.com/album/2X3PG4xcJtioHpkG7EnHyC) | 3:07 | 2024-11-15 | 2024-11-30 |
 | [wanna be yours \(อยากให้เธอรัก\)](https://open.spotify.com/track/2PP99Q3WvAlEongTB8PlLS) | [Violette Wautier](https://open.spotify.com/artist/0XkEUMM4lJHAzfTK9vR0cu) | [wanna be yours \(อยากให้เธอรัก\)](https://open.spotify.com/album/6OmpOdG7zGiZPv1KF9n7WU) | 3:34 | 2025-08-21 |  |
 | [WDA \(Whole Different Animal\) \(feat\. G\-DRAGON\)](https://open.spotify.com/track/59QIYdXAL9XeNtM0j8vN0k) | [aespa](https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE), [G\-DRAGON](https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c) | [WDA \(Whole Different Animal\) \(feat\. G\-DRAGON\)](https://open.spotify.com/album/4AbQDUPzGwI0QKqdZsLdNL) | 2:54 | 2026-05-15 | 2026-05-23 |
@@ -604,7 +606,7 @@
 | [ยังมีหน้ากลับมา? \(How Dare You?\)](https://open.spotify.com/track/5GFhuaQZgF240TDr6VMfKZ) | [Dept](https://open.spotify.com/artist/1zVBNAJivxfj3HygJZOSw3) | [ยังมีหน้ากลับมา? \(How Dare You?\)](https://open.spotify.com/album/5V9mD5CxFt0eWroOlYdWjM) | 4:17 | 2025-10-24 | 2025-11-13 |
 | [ยังรักอยู่ไหม \(Stars.\)](https://open.spotify.com/track/19yPX0xMXRbRVgtGc2MO1l) | [BUS](https://open.spotify.com/artist/5kU6FKYW7YBB2ikPQnk8cS) | [ยังรักอยู่ไหม \(Stars.\)](https://open.spotify.com/album/02xnOJjfn4ElEWuC5wmuNr) | 4:25 | 2025-11-06 | 2025-11-22 |
 | [ยังไงก็เธอ](https://open.spotify.com/track/1zP5IYbYe1Gi1BaiGJEK64) | [JayQ](https://open.spotify.com/artist/5SLXYrzObBv7IrLzo4I4S6), [Z9](https://open.spotify.com/artist/4CuVt3p02OaWu4klQuJoDP) | [ยังไงก็เธอ](https://open.spotify.com/album/4ZYuMJMeN6sUZX5pEGfoWl) | 3:35 | 2026-08-14 | 2026-09-05 |
-| [ยังไงก็ไม่เลิกกัน](https://open.spotify.com/track/264RwFChAutlQ0b944WzG5) | [Three Man Down](https://open.spotify.com/artist/1qAOsY7jv9GFTv4HoVof5P) | [ยังไงก็ไม่เลิกกัน](https://open.spotify.com/album/0xoE54XebuDEMmOjp4wKKv) | 3:40 | 2026-12-18 |  |
+| [ยังไงก็ไม่เลิกกัน](https://open.spotify.com/track/264RwFChAutlQ0b944WzG5) | [Three Man Down](https://open.spotify.com/artist/1qAOsY7jv9GFTv4HoVof5P) | [ยังไงก็ไม่เลิกกัน](https://open.spotify.com/album/0xoE54XebuDEMmOjp4wKKv) | 3:40 | 2026-12-18 | 2026-12-31 |
 | [ยินดี \- เพลงประกอบละครมาตาลดา ช่อง 3](https://open.spotify.com/track/5DMALWZOGyyc7noptzvF2j) | [sarah salola](https://open.spotify.com/artist/70ircOPIxsddNpd8Vgq23E) | [ยินดี \(เพลงประกอบละครมาตาลดา ช่อง 3\)](https://open.spotify.com/album/5skwuuqk7j41mujAtTiJYK) | 3:17 | 2024-06-27 | 2024-08-31 |
 | [ยิ่งคบยิ่งไม่รัก \(Why?\)](https://open.spotify.com/track/22R3FVEbVtgv9CY4NHlBJ8) | [DICE](https://open.spotify.com/artist/4TowSWXul9J5jxTyntRJEv) | [ยิ่งคบยิ่งไม่รัก \(Why?\)](https://open.spotify.com/album/1N9UUSSVk5rc4qFOGO1Oye) | 3:25 | 2025-05-01 | 2025-05-23 |
 | [ยิ่งดุยิ่งชอบ](https://open.spotify.com/track/2EKBiUviGslPW2qgesNsQX) | [Billkin](https://open.spotify.com/artist/2a727ekkPaUHk0bMifk7fj) | [ยิ่งดุยิ่งชอบ](https://open.spotify.com/album/08sdynQ4AiGm449pYAU3fH) | 3:04 | 2024-12-12 | 2025-01-17 |

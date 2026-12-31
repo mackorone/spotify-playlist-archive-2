@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 
 > Enjoy music From "Paradox Live"! ©Paradox Live2023
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,752 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,748 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,13 +34,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 24 | [S.W.A.G.](https://open.spotify.com/track/1zXouHes5cmxiDoJfhuGrJ) | [獄Luck](https://open.spotify.com/artist/4R8xW1XYMELnIUPXjKsJwA) | [Paradox Live \-Road to Legend\- FINAL"REVOLUTION"](https://open.spotify.com/album/28kU1S60PMk2PTrbWyR7gA) | 3:24 |
 | 25 | [Good Time \- feat\. SKY\-HI](https://open.spotify.com/track/6M116cTbFxwbv7tJcMiv5G) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn), [SKY\-HI](https://open.spotify.com/artist/4Kbxm7oCQujaslLxf9q7k2) | [Paradox Live Exhibition Show \-cozmez\-](https://open.spotify.com/album/6JQzd5Ef2iKrF1KC758s30) | 2:48 |
 | 26 | [BE A STAR](https://open.spotify.com/track/1Wp8xRAX9eE9k2j2OuG2px) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 3:12 |
-| 27 | [EGOlution](https://open.spotify.com/track/4sCjnIyFZ9EOSnRUlzmrE2) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:22 |
-| 28 | [ココロオドル](https://open.spotify.com/track/1qN2eSYDLVbxAHkRedxi3Z) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 4:15 |
+| 27 | [ココロオドル](https://open.spotify.com/track/1qN2eSYDLVbxAHkRedxi3Z) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 4:15 |
+| 28 | [EGOlution](https://open.spotify.com/track/4sCjnIyFZ9EOSnRUlzmrE2) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:22 |
 | 29 | [ギラギラCANDY NIGHT](https://open.spotify.com/track/3ARfJSBeTcwEe3vDwxy1CH) | [アン・フォークナー](https://open.spotify.com/artist/69FKx8Ee2gvs68j2bqh0QM), [翠石依織](https://open.spotify.com/artist/4QehghJ7APvk7yrN0YQo5Z), [雅邦善](https://open.spotify.com/artist/5VBOz8EhAcIpiw1Eyw4B78), [伊藤紗月](https://open.spotify.com/artist/4bdhyD5JaQnFzsYay9XKnV) | [Paradox Live Shuffle Team Show \(Vol.1\)](https://open.spotify.com/album/1j9xsbEpvMvcYEBOsDB9Bm) | 3:51 |
 | 30 | [Make it](https://open.spotify.com/track/4QWiPz32r5aabLegsZxPxD) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:30 |
 | 31 | [Back In The Day](https://open.spotify.com/track/7oYDm9ZIqVBVeWUYP7xeGu) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live \-Battle of Unity\- 武雷管 "ZERO"](https://open.spotify.com/album/7cGu9zlFI8dQ3fx9x6LvRv) | 3:39 |
-| 32 | [琥珀色の街、上海蟹の朝](https://open.spotify.com/track/7xpR0jW3oBCi3sqvFc36DJ) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:29 |
-| 33 | [BAD BOYZ \-悪漢奴等 Underground\-](https://open.spotify.com/track/4mo7Icur4vDvZrDmEHwfss) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live Opening Show](https://open.spotify.com/album/6fKbSZBTnEwPvnCrqOcwLs) | 3:13 |
+| 32 | [悪漢太鼓 \-This Is How We Roll\-](https://open.spotify.com/track/4EoVgchmHkKQ6lYOdQ6KO8) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:55 |
+| 33 | [琥珀色の街、上海蟹の朝](https://open.spotify.com/track/7xpR0jW3oBCi3sqvFc36DJ) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:29 |
 | 34 | [Why do you like me??](https://open.spotify.com/track/4bACB0QtfXGVoezkhd8IwI) | [アン・フォークナー](https://open.spotify.com/artist/69FKx8Ee2gvs68j2bqh0QM), [伊藤紗月](https://open.spotify.com/artist/4bdhyD5JaQnFzsYay9XKnV) | [Paradox Live Shuffle Team Show \(Vol.2\)](https://open.spotify.com/album/0Rnc7ihMXSzdvQ02iVvfu3) | 3:47 |
 | 35 | [ビーチサイドZOO](https://open.spotify.com/track/19qYkTWLZEV8VCZEL5EVGK) | [team Summer](https://open.spotify.com/artist/0n0NYX7hN26kMCBFjaqI7l) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 4:10 |
 | 36 | [Every Day Every Night](https://open.spotify.com/track/11uZKZOVRvptbrOY62zIVr) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live THE ANIMATION Ending Track「Every Day Every Night」](https://open.spotify.com/album/1DsTcWJf1mpTVtzUjMgYEE) | 3:16 |

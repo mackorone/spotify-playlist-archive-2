@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 
 > Snowy days, cozy nights.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,614,617 likes - 75 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,614,464 likes - 75 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,10 +47,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 | 37 | [Bushel Hyde](https://open.spotify.com/track/5JlTE3LEsYAXzEIwShI7CI) | [Jessica Pratt](https://open.spotify.com/artist/5KTykbPcDB4GYS49jcHbWh) | [Jessica Pratt](https://open.spotify.com/album/0iO91QmtRa5h2wRZ0CNAzS) | 4:10 |
 | 38 | [Not Looking Back Anymore](https://open.spotify.com/track/1chcjN7TF0uuF3FOnBIGtl) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:58 |
 | 39 | [I Wish](https://open.spotify.com/track/0La342lZJ1Rl7IYac4yW6e) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g), [The Maes](https://open.spotify.com/artist/6zdezqzQF6UyMqd7c9aYJa) | [The Gem](https://open.spotify.com/album/1nkNzpjmKmAOypmfp7a8Ic) | 3:00 |
-| 40 | [Little Green Apples](https://open.spotify.com/track/4AGapwTVJn5t8PEMJsWMRu) | [Cleveland Francis](https://open.spotify.com/artist/4OuTq9Su53T9NB8dhkyFGb) | [Beyond the Willow Tree](https://open.spotify.com/album/7ct8EaU4ZsJEYYoZRouzFM) | 3:16 |
-| 41 | [Shrike](https://open.spotify.com/track/5uIYONgpUQ7t0v7D6CTMBt) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Nina Cried Power \- EP](https://open.spotify.com/album/78o6vcPIRwoph8a3StqaTU) | 5:00 |
-| 42 | [Je Ne Blâme Personne](https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK) | [Ben Kweller](https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn) | [Je Ne Blâme Personne](https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH) | 3:16 |
-| 43 | [Officially](https://open.spotify.com/track/5zEGUX84ukOQBT1BjSydoe) | [Way Dynamic](https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk) | [Massive Shoe](https://open.spotify.com/album/28zRKn5vdicCOTvW8ZMlta) | 3:25 |
+| 40 | [Shrike](https://open.spotify.com/track/5uIYONgpUQ7t0v7D6CTMBt) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Nina Cried Power \- EP](https://open.spotify.com/album/78o6vcPIRwoph8a3StqaTU) | 5:00 |
+| 41 | [Officially](https://open.spotify.com/track/5zEGUX84ukOQBT1BjSydoe) | [Way Dynamic](https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk) | [Massive Shoe](https://open.spotify.com/album/28zRKn5vdicCOTvW8ZMlta) | 3:25 |
+| 42 | [Little Green Apples](https://open.spotify.com/track/4AGapwTVJn5t8PEMJsWMRu) | [Cleveland Francis](https://open.spotify.com/artist/4OuTq9Su53T9NB8dhkyFGb) | [Beyond the Willow Tree](https://open.spotify.com/album/7ct8EaU4ZsJEYYoZRouzFM) | 3:16 |
+| 43 | [Je Ne Blâme Personne](https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK) | [Ben Kweller](https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn) | [Je Ne Blâme Personne](https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH) | 3:16 |
 | 44 | [Human Angel](https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO) | [June McDoom](https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV) | [Follow The Light](https://open.spotify.com/album/5VHfVW8PISNYyVG9Hb4G2Y) | 2:59 |
 | 45 | [Caroline](https://open.spotify.com/track/1klizELqhJ2Fvq2uTwJfi0) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [Caroline](https://open.spotify.com/album/6TyfpQX6WOsP57uztuZwnI) | 2:49 |
 | 46 | [Traveling Alone](https://open.spotify.com/track/65oAtBPpdlrKtVCIioBsiT) | [Jason Isbell](https://open.spotify.com/artist/3Q8wgwyVVv0z4UEh1HB0KY) | [Southeastern](https://open.spotify.com/album/1bg476ZQn7hmcXaU05SHV4) | 4:29 |
@@ -77,8 +77,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 | 67 | [My Life in Art](https://open.spotify.com/track/3x122zrezspip9MUfAz2se) | [Squirrel Flower](https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni), [Babehoven](https://open.spotify.com/artist/3Yjr5lVbAr2Fe7Lmpwja70) | [My Life in Art](https://open.spotify.com/album/3v68k1YXxKESVaoeymU8AR) | 5:08 |
 | 68 | [One Stop](https://open.spotify.com/track/5SJamLAuBI7n4xaOQV75xB) | [Aldous Harding](https://open.spotify.com/artist/3lmR0qMiGuoIF9UC54egcG) | [Venus in the Zinnia](https://open.spotify.com/album/1g8xMfOWEPfIuxHory8Pg9) | 3:30 |
 | 69 | [wishing for you](https://open.spotify.com/track/3e6RLfnS10fMdG0SW2fEaB) | [deeper sleeper](https://open.spotify.com/artist/641zDmmghbd2tTMqrj3HBZ) | [deeper sleeper](https://open.spotify.com/album/4JH3jfuhTmXCqNCCrwSODW) | 4:07 |
-| 70 | [Please Don’t Be So Kind](https://open.spotify.com/track/449H5vs37E1XeIOBnPohcS) | [Marika Hackman](https://open.spotify.com/artist/5DGJC3n9DS0Y9eY5ul9y0O) | [Big Sigh](https://open.spotify.com/album/4avbkkvHGFFLBfcuyipQFw) | 4:29 |
-| 71 | [Colors](https://open.spotify.com/track/4oKETAVxHNsloyQw57pe7P) | [Natalie Jane Hill](https://open.spotify.com/artist/4fuJe6HS0wXyzuNeffCoSu) | [Hopeful Woman](https://open.spotify.com/album/7CzWRTEkDT86573k129prU) | 3:30 |
+| 70 | [Colors](https://open.spotify.com/track/4oKETAVxHNsloyQw57pe7P) | [Natalie Jane Hill](https://open.spotify.com/artist/4fuJe6HS0wXyzuNeffCoSu) | [Hopeful Woman](https://open.spotify.com/album/7CzWRTEkDT86573k129prU) | 3:30 |
+| 71 | [Please Don’t Be So Kind](https://open.spotify.com/track/449H5vs37E1XeIOBnPohcS) | [Marika Hackman](https://open.spotify.com/artist/5DGJC3n9DS0Y9eY5ul9y0O) | [Big Sigh](https://open.spotify.com/album/4avbkkvHGFFLBfcuyipQFw) | 4:29 |
 | 72 | [Big Solo](https://open.spotify.com/track/6hXZ1dD9oNhJ0ircyjsrjR) | [Alba Akvama](https://open.spotify.com/artist/0aOHcQWEx7wsZg277ZOcGe) | [Minute Nothing](https://open.spotify.com/album/6vSqgWESqtKe3zTatouCUz) | 3:38 |
 | 73 | [The Trial](https://open.spotify.com/track/5C1uMRZw2WCgbM02E2IcGq) | [True Mountain Laurel](https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU) | [Angel So Bad](https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u) | 3:33 |
 | 74 | [angie's orchard](https://open.spotify.com/track/7x9AWCBBSwo0bv5531RQ34) | [deeper sleeper](https://open.spotify.com/artist/641zDmmghbd2tTMqrj3HBZ) | [deeper sleeper](https://open.spotify.com/album/4JH3jfuhTmXCqNCCrwSODW) | 3:01 |

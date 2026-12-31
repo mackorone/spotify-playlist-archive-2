@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Svigermors Dr\u00f8m, Juice, Pablo Mercedes and more",
+  "description": "With Pappasaft, Autoimmune, Skambankt and more",
   "name": "Bipolar Superstar Radio",
   "tracks": [
     {
@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 0,
       "name": "",
       "url": "https://open.spotify.com/track/2Ka5ivvoPaZ3aGh1bWcJZw"
@@ -878,7 +878,7 @@
       ],
       "date_added": "2026-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 224147,
       "name": "Alle Du Kjenner",
       "url": "https://open.spotify.com/track/6kp2TUIj4XKvC5MWfTGm39"
@@ -1156,7 +1156,7 @@
       ],
       "date_added": "2026-09-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 246425,
       "name": "Another Child of the Cross",
       "url": "https://open.spotify.com/track/1j2STlOO3gHxnroYPNqhXW"
@@ -1312,7 +1312,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 228150,
       "name": "Arvidsjaur",
       "url": "https://open.spotify.com/track/0Bziz2o8iBriC8mTfloP2C"
@@ -1720,7 +1720,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 191515,
       "name": "Bare Kom",
       "url": "https://open.spotify.com/track/0dUJ1rLlBobauCNgJJ8cp1"
@@ -2368,7 +2368,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 242796,
       "name": "Borte nu",
       "url": "https://open.spotify.com/track/7qJHIWro691ebJIws46iiC"
@@ -3236,7 +3236,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 209142,
       "name": "Chili",
       "url": "https://open.spotify.com/track/7sSKJNXkU4Km8q3vp2wJJJ"
@@ -3614,7 +3614,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 201996,
       "name": "Complaining",
       "url": "https://open.spotify.com/track/3GHf6JZCs41fBZXTrbWQzO"
@@ -4108,7 +4108,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 175169,
       "name": "Danish Rush",
       "url": "https://open.spotify.com/track/53xrVLMMQzs3aJUJK6QSQ5"
@@ -4126,7 +4126,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 212487,
       "name": "Danse p\u00e5 bordet",
       "url": "https://open.spotify.com/track/29GTV7qlqfoRK3EDc7h4df"
@@ -4216,7 +4216,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 190520,
       "name": "Dead and Reborn",
       "url": "https://open.spotify.com/track/4tu69AK3TMZ3v8Lz67qoeo"
@@ -4912,7 +4912,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198765,
       "name": "Do As I Do",
       "url": "https://open.spotify.com/track/2ZQKK2ivat6J4nK0xe6aMI"
@@ -5276,7 +5276,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 291969,
       "name": "Dragonfighter",
       "url": "https://open.spotify.com/track/71KjAeng0I37N9wvdvbkbp"
@@ -6097,6 +6097,24 @@
     },
     {
       "album": {
+        "name": "R\u00f8d\u00f8ye (Live at Rockefeller)",
+        "url": "https://open.spotify.com/album/3ZzGCKA53Vbxkm7s3rfwK1"
+      },
+      "artists": [
+        {
+          "name": "Dumdum Boys",
+          "url": "https://open.spotify.com/artist/4Eqk6wvSaia7pwOzPaqEQv"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256459,
+      "name": "Enhj\u00f8rning - Unreleased Live Track",
+      "url": "https://open.spotify.com/track/3rvnypOEazSoZZJ5TgEYsC"
+    },
+    {
+      "album": {
         "name": "Enough",
         "url": "https://open.spotify.com/album/1jZTGrDf8z80eqzkIjWgOz"
       },
@@ -6202,6 +6220,24 @@
       "duration_ms": 299888,
       "name": "Estamos Firmes",
       "url": "https://open.spotify.com/track/50ZMgt81G5mMOAOBQzeSZI"
+    },
+    {
+      "album": {
+        "name": "Anomaly Woman and the Alpha Tangent Man: An Intergalactic Rock & Roll Love Story",
+        "url": "https://open.spotify.com/album/7lvgh5B6OHbigO2Uc9E6dx"
+      },
+      "artists": [
+        {
+          "name": "The Deadly Skulls",
+          "url": "https://open.spotify.com/artist/1rp7OUm6kYDnBQ5j7fBgOd"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 535982,
+      "name": "Eternal Intergalactic Funeral Procession",
+      "url": "https://open.spotify.com/track/58GXSmOTFRLZDzZjGuWWYG"
     },
     {
       "album": {
@@ -7604,7 +7640,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 292259,
       "name": "Gamlevegen Heim",
       "url": "https://open.spotify.com/track/6xaQI74vWbzZHnmSZzRCQM"
@@ -7835,6 +7871,24 @@
     },
     {
       "album": {
+        "name": "Endelig Elendig",
+        "url": "https://open.spotify.com/album/29Gh3XOdsLbPt9sV65kMQF"
+      },
+      "artists": [
+        {
+          "name": "Pappasaft",
+          "url": "https://open.spotify.com/artist/1ojWhIWsOzCEp8tzLUfhQp"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143333,
+      "name": "Glassmanet",
+      "url": "https://open.spotify.com/track/5zzfv66HIooeolT7rOHQ1s"
+    },
+    {
+      "album": {
         "name": "Goddess",
         "url": "https://open.spotify.com/album/7jHTbHGrkCzWOSgNlUa9MH"
       },
@@ -7846,7 +7900,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 248451,
       "name": "Goddess",
       "url": "https://open.spotify.com/track/7unT6Ykkw38roexHf453ur"
@@ -8698,7 +8752,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 224609,
       "name": "Himlen \u00e4r bl\u00e5",
       "url": "https://open.spotify.com/track/4dPDfwmChAkQ5d50EJWmf1"
@@ -9646,7 +9700,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 252128,
       "name": "Idiot",
       "url": "https://open.spotify.com/track/0l5KxjsbRHfV0YweyeZf9T"
@@ -10136,7 +10190,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 167285,
       "name": "Iron Line",
       "url": "https://open.spotify.com/track/4NVfZCQJskqECiopkrCFws"
@@ -10584,7 +10638,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 203936,
       "name": "Kanskje Litt Dumt at Det Kom Menneska",
       "url": "https://open.spotify.com/track/1okpt9RGM0DAizBMBCJzXZ"
@@ -10678,7 +10732,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 155846,
       "name": "Kick the Shit",
       "url": "https://open.spotify.com/track/3kvludAdfWJNKxacq95b5u"
@@ -10844,7 +10898,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 214001,
       "name": "Klokkene ringer for kvelden",
       "url": "https://open.spotify.com/track/3nO9J7Dfm4GTQkcQtYRVO0"
@@ -11086,7 +11140,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 125003,
       "name": "Last Dime",
       "url": "https://open.spotify.com/track/1ghYDxefJLxxTNndA7RM2b"
@@ -11678,7 +11732,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 238500,
       "name": "Lisa",
       "url": "https://open.spotify.com/track/6sshZNrIatwYG79atH8YRE"
@@ -12266,7 +12320,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 199578,
       "name": "Mamma Africa",
       "url": "https://open.spotify.com/track/6Xk6wl1An7cH9RRpKIBdr9"
@@ -12374,7 +12428,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -12742,7 +12796,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 136717,
       "name": "Men Kj\u00e6re Deg Du Brenner Jo",
       "url": "https://open.spotify.com/track/0ZGOOtve8s6Vlr7aXlsjjX"
@@ -14524,7 +14578,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 273066,
       "name": "N\u00e6turs\u00f3l",
       "url": "https://open.spotify.com/track/1VcUv115fw1EekXOsdSEF8"
@@ -16038,7 +16092,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 223051,
       "name": "Progress",
       "url": "https://open.spotify.com/track/6UaMb5HuoDC9Kf5N6d72jK"
@@ -16504,7 +16558,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209400,
       "name": "Revolusjonens Aggregat!",
       "url": "https://open.spotify.com/track/5PB5mVGzO5eflBPZ5R1mFa"
@@ -17546,7 +17600,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 177562,
       "name": "She's Outside",
       "url": "https://open.spotify.com/track/5h0OQLMrwlAHKC1xlO5DG3"
@@ -17978,7 +18032,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 265546,
       "name": "Sneppen",
       "url": "https://open.spotify.com/track/4y2s0ZNA8FgLOr6NiXCNdh"
@@ -18194,7 +18248,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 193304,
       "name": "Som en egen man",
       "url": "https://open.spotify.com/track/7xyQqrndudqpdan5PYfMgI"
@@ -18662,7 +18716,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 192466,
       "name": "Stein For Stein",
       "url": "https://open.spotify.com/track/0avfaNSgSb1gAn07JgQ6P7"
@@ -23000,7 +23054,7 @@
       ],
       "date_added": "2026-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 305750,
       "name": "We Are Not Ready",
       "url": "https://open.spotify.com/track/0Fg3ajUH4skAnw32zRnbwK"
@@ -24374,6 +24428,24 @@
       "duration_ms": 217667,
       "name": "Zwischen Dreck Und Licht",
       "url": "https://open.spotify.com/track/4B55PaipFFMirV00ewuTmE"
+    },
+    {
+      "album": {
+        "name": "Soloalbum",
+        "url": "https://open.spotify.com/album/3FUhG7xKJ45z8Q2IdToNc5"
+      },
+      "artists": [
+        {
+          "name": "Anti-Lam Front",
+          "url": "https://open.spotify.com/artist/7AksgU8oCaoWfDqTV6v9SA"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191279,
+      "name": "\u00c5 slutt mens leiken e god",
+      "url": "https://open.spotify.com/track/1DYy0EQZTXz1TFxsVgyVHe"
     },
     {
       "album": {

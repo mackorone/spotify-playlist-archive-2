@@ -4,7 +4,7 @@
 
 > Adicta a mi novia
 
-584 songs - 1 day 10 hr 18 min
+585 songs - 1 day 10 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -77,6 +77,7 @@
 | [completion](https://open.spotify.com/track/4cMiyKkRtjzglIfBQtWEzH) | [Megurimeguru](https://open.spotify.com/artist/5z8DugoSIrKIjVw0i8DTFk) | [completion](https://open.spotify.com/album/6el6qm4djpKHsw5hoAwDZo) | 2:09 | 2025-02-18 |  |
 | [Confusion](https://open.spotify.com/track/4DsphrptpZrdBEbDV8Zrqb) | [Maretu](https://open.spotify.com/artist/7p1fL0cAuCPDMG6oBswFhM) | [Coin locker Baby](https://open.spotify.com/album/5oPvIsJd6pzjmpvmiSVbjg) | 4:21 | 2026-01-17 |  |
 | [Coppelia](https://open.spotify.com/track/70SMFYMWEIEUXa7mP3EDAD) | [Kaya](https://open.spotify.com/artist/2QIdg099yylM16gsKCTrsg) | [Nocturne](https://open.spotify.com/album/3qnEQEn785VdJmtJcWA1Iw) | 4:18 | 2026-04-26 |  |
+| [Cory In The House Boss Fight](https://open.spotify.com/track/6Mzk03WVTnhLkvYT796A87) | [yora](https://open.spotify.com/artist/2tkvZnO96WkNwfLEQ61yko) | [Cory In The House Boss Fight](https://open.spotify.com/album/5GGeAw8cMtiHDZuLmRWw23) | 2:52 | 2026-12-30 |  |
 | [Creator](https://open.spotify.com/track/1mbLvyFNIifliPtmMmRQN9) | [Lena Raine](https://open.spotify.com/artist/3Ww8GMbCDMAGwJJ2hd7z7z), [Minecraft](https://open.spotify.com/artist/7i68fmsIERvgavI8Q1H09h) | [Minecraft: Tricky Trials \(Original Game Soundtrack\)](https://open.spotify.com/album/3ug2vtKk0URmKrt7ppYQst) | 2:57 | 2024-05-02 |  |
 | [Cubibibibism](https://open.spotify.com/track/7sh0ZVMLYh44tuFWHxLIA9) | [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K) | [Cubibibibism](https://open.spotify.com/album/2dWB8ZDmHav9YpD0snjXDW) | 3:23 | 2026-05-09 | 2026-06-04 |
 | [Cubism](https://open.spotify.com/track/6W3beEMj18hHp1wDlqGcbt) | [OMGkawaiiAngel](https://open.spotify.com/artist/5VVyj1Rj1VhcoBUrGC3SjG), [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K), [Haraguchi Sasuke](https://open.spotify.com/artist/290RfJGAmzANeDRd0ArLOj) | [Cubism](https://open.spotify.com/album/7hzpkAjq18QBwntRZ1m3O1) | 2:27 | 2025-09-11 |  |

@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 1041,
+  "num_followers": 1046,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAEU8EdmszV7COFuIJs103ccvUu5qB3",
+  "snapshot_id": "AAAEVkXQe6XAtvcrNhBLgcSBt19eZchg",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1291,6 +1291,38 @@
       "duration_ms": 180041,
       "name": "In A Heartbeat",
       "url": "https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky"
+    },
+    {
+      "added_at": "2026-12-30 16:07:09",
+      "album": {
+        "name": "The Scarlet Queen",
+        "url": "https://open.spotify.com/album/2G4vbzsMD9f0p8jcTyHAwq"
+      },
+      "artists": [
+        {
+          "name": "Small Town Poets",
+          "url": "https://open.spotify.com/artist/55n7BdcBuuIZiVNS4O4MX2"
+        }
+      ],
+      "duration_ms": 202429,
+      "name": "The Scarlet Queen",
+      "url": "https://open.spotify.com/track/380Jui4B9cVhQZx72jENrQ"
+    },
+    {
+      "added_at": "2026-12-30 16:35:48",
+      "album": {
+        "name": "Part One: Where Pain Will Lead",
+        "url": "https://open.spotify.com/album/01kCBc5P6Wbu2Wa94Qmx2q"
+      },
+      "artists": [
+        {
+          "name": "The American Hotel System",
+          "url": "https://open.spotify.com/artist/6brMI3t9gWQkmJVGhxCQnJ"
+        }
+      ],
+      "duration_ms": 275433,
+      "name": "The Cycle",
+      "url": "https://open.spotify.com/track/56dwgm0B7tZkcgqVPmlElP"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

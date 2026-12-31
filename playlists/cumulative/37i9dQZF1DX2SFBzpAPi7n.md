@@ -2,9 +2,9 @@
 
 ### [Cool K'IDs Rock](https://open.spotify.com/playlist/37i9dQZF1DX2SFBzpAPi7n)
 
-> K'ID = Korean ID\. Welcome to the K\-Rock anthem! \(Cover: Band Nah \(나상현씨밴드\)\) \(핫한 국내 록 음악을 만나보세요!\)
+> K'ID = Korean ID\. Welcome to the K\-Rock anthem! \(Cover: DASUTT\) \(핫한 국내 록 음악을 만나보세요!\)
 
-1,245 songs - 3 day 3 hr 49 min
+1,246 songs - 3 day 3 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -743,6 +743,7 @@
 | [Odyssey](https://open.spotify.com/track/43IC6Wrjbq84VWE0pHjmu9) | [Ha Hyun Sang](https://open.spotify.com/artist/1jK4qH2wAXqF8v64zvaGRb) | [New Boat](https://open.spotify.com/album/6CMmaYAGGTQDGWojsSmC1c) | 2:44 | 2026-04-06 | 2026-05-27 |
 | [OffCourse](https://open.spotify.com/track/3gwtdR9M1DpKn6Ejsfax5L) | [RecordTheVoiceMessage](https://open.spotify.com/artist/6ZEZZTSdUA8x7CrFEdWKkS) | [OffCourse](https://open.spotify.com/album/10oASQp25ZGiM1Ad1V1oxU) | 3:45 | 2025-03-06 | 2025-03-18 |
 | [Oh Perfect!](https://open.spotify.com/track/3LKZCLEnspadu6UQIOTPVD) | [Dragon Pony](https://open.spotify.com/artist/2aRhzujDfJ1mVe2XdddXYL) | [RUN RUN RUN](https://open.spotify.com/album/6Vt0Kc0kEMII0c0nHBZrjN) | 3:11 | 2026-03-11 | 2026-04-01 |
+| [Oh, Hi](https://open.spotify.com/track/6AdsFBnZIVhbgj4dLiNE0M) | [DASUTT](https://open.spotify.com/artist/3txAiGYUmI4p84stqOoi1s) | [THEWAY](https://open.spotify.com/album/6dT7RAmkoGF3CFucrtir0Z) | 4:28 | 2026-12-30 |  |
 | [Ohio](https://open.spotify.com/track/4m1yAglyrf4tCJqFrIkRMA) | [Lee Mujin](https://open.spotify.com/artist/4Xj0peBt3EZHbdF20JmdWC) | [Ohio](https://open.spotify.com/album/2ZJ2iiGnv7d8J4IOO0YmKx) | 2:46 | 2022-04-22 | 2022-06-26 |
 | [ON MY OWN](https://open.spotify.com/track/1mnw7B1EQPalqnY3u4QqUy) | [THE MIDNIGHT ROMANCE](https://open.spotify.com/artist/0oD9KiqTgoOgEYyL5kIC6v) | [ON MY OWN](https://open.spotify.com/album/7Iiyw5TWZCZxfuAWEKyDIr) | 3:56 | 2022-04-12 | 2022-07-29 |
 | [ON\(百\)](https://open.spotify.com/track/0dkXKwpxb35tkPfN7oZUH7) | [Dabda](https://open.spotify.com/artist/0ndvlJnYkMJZhet7fVhk9C) | [ON\(百\)](https://open.spotify.com/album/6ivPxyvAS74hBHROw2omw3) | 7:18 | 2026-09-17 | 2026-09-23 |
@@ -1053,7 +1054,7 @@
 | [There Was No One Left](https://open.spotify.com/track/0qzDOoGh8TywjSv88jUDrI) | [roku](https://open.spotify.com/artist/5cx5VCArG91qvnydhP3Zfl) | [Good News](https://open.spotify.com/album/587W3JingOxqIqGI0FAQvZ) | 4:10 | 2026-02-12 | 2026-02-27 |
 | [Thirty Winds](https://open.spotify.com/track/4cLzacU5UURBgc3VfTm9Us) | [YB](https://open.spotify.com/artist/1rpgxJZxZMLnFNc1Jmyov5) | [YB Mastered 3.1 LIVE](https://open.spotify.com/album/0lxbJh4Nd4AQyvB2zz3DTb) | 5:12 | 2026-04-17 | 2026-04-28 |
 | [This is Beta Testing](https://open.spotify.com/track/5QeEwW9YF2VMaWJ5hjkKOo) | [Crystal Tea](https://open.spotify.com/artist/3tLTzUmenYSz1FS9ijEUuX) | [This is Beta Testing](https://open.spotify.com/album/4bf0FX0qrw3lYJETWgIdi5) | 4:39 | 2024-04-30 | 2024-05-10 |
-| [Through the Night](https://open.spotify.com/track/2NwWLtUYVoBMpC91ItDbiN) | [Band Nah](https://open.spotify.com/artist/5td0g0Owd8ZYu7SVb6f9xh) | [Through the Night](https://open.spotify.com/album/237ebmhhhMIRJiJut4dsT7) | 3:14 | 2026-12-22 |  |
+| [Through the Night](https://open.spotify.com/track/2NwWLtUYVoBMpC91ItDbiN) | [Band Nah](https://open.spotify.com/artist/5td0g0Owd8ZYu7SVb6f9xh) | [Through the Night](https://open.spotify.com/album/237ebmhhhMIRJiJut4dsT7) | 3:14 | 2026-12-22 | 2026-12-31 |
 | [Through the Tunnel](https://open.spotify.com/track/0yuCGyf9UYFjoxQuJqJTm3) | [The Yangbans](https://open.spotify.com/artist/2YnwThp48Nrhtf7JIBCpbu) | [Through the Tunnel](https://open.spotify.com/album/1AGVQTchxNPR1BCLzK83CI) | 4:48 | 2022-04-22 | 2022-07-29 |
 | [THUNDERSTORM](https://open.spotify.com/track/0O0NPdO8h33Ozg0Nek9qCx) | [FTISLAND](https://open.spotify.com/artist/6KhH771vq2X2Aom91nNzpZ) | [THUNDERSTORM](https://open.spotify.com/album/2f4hAw0CgoiPWhlSd26dZF) | 3:06 | 2025-07-23 | 2025-08-01 |
 | [Thursday Taco Man](https://open.spotify.com/track/4VZioVdtvf3NTW9YDZKJMw) | [DORI](https://open.spotify.com/artist/5n32uEk7HdSYRqZbiSyj13) | [Thursday Taco Man](https://open.spotify.com/album/5jMXKuGYikxGM8wpFARRL2) | 3:02 | 2024-09-26 | 2024-12-14 |

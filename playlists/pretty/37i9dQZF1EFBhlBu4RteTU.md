@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2TvuFmg5Ep8sodlGHVo1DI">Daniel Nigro</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,805 likes - 201 songs - 11 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,807 likes - 201 songs - 11 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,8 +111,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 101 | [When I Needed You](https://open.spotify.com/track/1aW4S0yFnXgSna5yBbweOw) | [Carly Rae Jepsen](https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju) | [Emotion](https://open.spotify.com/album/6Zpf7RlSRIavYGwvsuj94C) | 3:41 |
 | 102 | [What This Could Be](https://open.spotify.com/track/2GtmIAkwYNaIvJHYjUHRMM) | [Joe Jonas](https://open.spotify.com/artist/7gbmX8SsfjEjxDMzBi1ZOL) | [Music For People Who Believe In Love](https://open.spotify.com/album/3ZuXKlQ48SrFaJU9KDrIkE) | 3:18 |
 | 103 | [So I Don't Let Me Down](https://open.spotify.com/track/7sp9F1hH7TlRN8bY9ejueK) | [Clinton Kane](https://open.spotify.com/artist/7okSU80WTrn4LXlyXYbX3P) | [So I Don't Let Me Down](https://open.spotify.com/album/2o6495fM5LfhrFfSfREdVw) | 3:36 |
-| 104 | [Cameo Lover](https://open.spotify.com/track/6mEDMe0zG5pYrsRxizjauk) | [Kimbra](https://open.spotify.com/artist/6hk7Yq1DU9QcCCrz9uc0Ti) | [Vows \(Deluxe Version\)](https://open.spotify.com/album/6V9rvW05Um5bIHePPfeI8p) | 4:02 |
-| 105 | [Bed Rest](https://open.spotify.com/track/7fnrjy0Sd6Lj1IBalr424v) | [Conan Gray](https://open.spotify.com/artist/4Uc8Dsxct0oMqx0P6i60ea) | [Kid Krow, Decomposed \(5 Year Anniversary\)](https://open.spotify.com/album/0NIuyJBQRvPaIjnyvTMBIe) | 4:08 |
+| 104 | [Bed Rest](https://open.spotify.com/track/7fnrjy0Sd6Lj1IBalr424v) | [Conan Gray](https://open.spotify.com/artist/4Uc8Dsxct0oMqx0P6i60ea) | [Kid Krow, Decomposed \(5 Year Anniversary\)](https://open.spotify.com/album/0NIuyJBQRvPaIjnyvTMBIe) | 4:08 |
+| 105 | [Cameo Lover](https://open.spotify.com/track/6mEDMe0zG5pYrsRxizjauk) | [Kimbra](https://open.spotify.com/artist/6hk7Yq1DU9QcCCrz9uc0Ti) | [Vows \(Deluxe Version\)](https://open.spotify.com/album/6V9rvW05Um5bIHePPfeI8p) | 4:02 |
 | 106 | [Habitual Love](https://open.spotify.com/track/5JOnQCQ9OGn7hY23aCkdlL) | [Okay Kaya](https://open.spotify.com/artist/7d64ZVOXg02y73HB5UMqkb) | [Both](https://open.spotify.com/album/0hox2EUyClXESGW5BupW8F) | 3:18 |
 | 107 | [That’s So Funny](https://open.spotify.com/track/58GzB1Ag0nyo2kjuGgmLax) | [Reneé Rapp](https://open.spotify.com/artist/2hUYKu1x0UZQXvzCmggvSn) | [BITE ME](https://open.spotify.com/album/6ULnaZahd0zTGVUBVQO6mN) | 2:49 |
 | 108 | [Roots](https://open.spotify.com/track/6OGA6Cq649xxKxP3c4F7xi) | [Cautious Clay](https://open.spotify.com/artist/6iWuBN32BqCJAeXW6o3nil) | [Deadpan Love](https://open.spotify.com/album/4UEIfM6VbbjiSVUwPFXWxO) | 2:50 |
@@ -210,4 +210,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 200 | [Room Full of Mirrors](https://open.spotify.com/track/575owOjbSHWq3uMcDNGGWa) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Room Full of Mirrors](https://open.spotify.com/album/0glMPgDt0hUuMU3pE042BN) | 2:59 |
 | 201 | [True Colors](https://open.spotify.com/track/2gCCBKCqTMaWjt367MDSJR) | [Emi Secrest](https://open.spotify.com/artist/1bDakkWepyTf2HyB4ePueW) | [Blue](https://open.spotify.com/album/0BsInjENVZOfJq7DLdJBrn) | 2:38 |
 
-Snapshot ID: `Aclo6gAAAABbWy1/6qu3M4x7Edc96KZS`
+Snapshot ID: `AcluigAAAAB4VMNJfogPVRIg5yoodrhT`

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The best new music from independent artists and labels.  Featuring Lucy Blue. Curated with love by human Spotify editors.",
+  "description": "The best new music from independent artists and labels.  Featuring yuni. Curated with love by human Spotify editors.",
   "name": "Fresh Finds",
   "tracks": [
     {
@@ -19478,7 +19478,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 186500,
       "name": "bitter",
       "url": "https://open.spotify.com/track/2pMVvDSV8awJvWDyvikDzP"
@@ -29466,6 +29466,24 @@
       "duration_ms": 157000,
       "name": "Catch Me If You Can",
       "url": "https://open.spotify.com/track/3avxoezewxXsotmpqVbDtV"
+    },
+    {
+      "album": {
+        "name": "Catch Me If You Can",
+        "url": "https://open.spotify.com/album/3XBvW5HZ2Oo3mhqO93mTnx"
+      },
+      "artists": [
+        {
+          "name": "Ma\u00efcee",
+          "url": "https://open.spotify.com/artist/7pyfZGDbwdsRidi4yjomoA"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186591,
+      "name": "Catch Me If You Can",
+      "url": "https://open.spotify.com/track/14vodShPNmqfbp0xadRrLU"
     },
     {
       "album": {
@@ -41483,6 +41501,24 @@
     },
     {
       "album": {
+        "name": "dec29",
+        "url": "https://open.spotify.com/album/3SQC1BlUZmleRXLiBeP7sZ"
+      },
+      "artists": [
+        {
+          "name": "Juliet Daniel",
+          "url": "https://open.spotify.com/artist/4zdPlubDFPnv9nUjXWK6au"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128942,
+      "name": "dec29",
+      "url": "https://open.spotify.com/track/023q5YHZTpj1cnDpBWC0yD"
+    },
+    {
+      "album": {
         "name": "Decades & Dreams",
         "url": "https://open.spotify.com/album/3zpxgBF3kZrl6z1BON34qB"
       },
@@ -44434,7 +44470,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213793,
       "name": "Do I",
       "url": "https://open.spotify.com/track/3hry6sQTONBeRFnc6dPjYp"
@@ -57470,7 +57506,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 138225,
       "name": "Field",
       "url": "https://open.spotify.com/track/36rg3upLwFHm5O1HXjUkft"
@@ -60148,7 +60184,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 232403,
       "name": "Fool",
       "url": "https://open.spotify.com/track/43QcY6QM8NxPERJA1uzaKk"
@@ -67737,6 +67773,24 @@
     },
     {
       "album": {
+        "name": "good grief",
+        "url": "https://open.spotify.com/album/5Jya73wylcApobjnXnZY1O"
+      },
+      "artists": [
+        {
+          "name": "Lasair Rua",
+          "url": "https://open.spotify.com/artist/6tPm4ZYiK9tykBYByhoLuQ"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264888,
+      "name": "good grief",
+      "url": "https://open.spotify.com/track/0KIN6NANUp3vU6CIKpHPwy"
+    },
+    {
+      "album": {
         "name": "GOOD GUY HARD LIFE",
         "url": "https://open.spotify.com/album/39anETh8o03y2x2sfB7iBX"
       },
@@ -69956,7 +70010,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 140369,
       "name": "H2CO3",
       "url": "https://open.spotify.com/track/0ZgqnGjDq6x0YTA4mBAxbE"
@@ -87802,6 +87856,24 @@
       "duration_ms": 159091,
       "name": "is there something for me?",
       "url": "https://open.spotify.com/track/3Jlh73nzDpIXkSnvZyOU1J"
+    },
+    {
+      "album": {
+        "name": "is this a place worth bleeding for",
+        "url": "https://open.spotify.com/album/59HEUKFrp4MPWM2CmylgwI"
+      },
+      "artists": [
+        {
+          "name": "svn4vr",
+          "url": "https://open.spotify.com/artist/44Y2zfqpUrMwFWSnP37a4B"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139486,
+      "name": "is this a place worth bleeding for",
+      "url": "https://open.spotify.com/track/4HXdCjewLSTNP8rTfwl2eK"
     },
     {
       "album": {
@@ -128760,7 +128832,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 182222,
       "name": "Pendulum Swings",
       "url": "https://open.spotify.com/track/1N1xXWEnSnfAJffmFcR4g4"
@@ -137188,7 +137260,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 206666,
       "name": "REALITY",
       "url": "https://open.spotify.com/track/4VJ6UuQ0IvSbUCjh3JPt79"
@@ -139514,6 +139586,24 @@
       "duration_ms": 184514,
       "name": "Ring The Alarm",
       "url": "https://open.spotify.com/track/6EACtpp2xlqbs2rViFRXDO"
+    },
+    {
+      "album": {
+        "name": "Ringing",
+        "url": "https://open.spotify.com/album/1y5VSWw0k7orttGeBd2eXr"
+      },
+      "artists": [
+        {
+          "name": "Minjeong",
+          "url": "https://open.spotify.com/artist/0WAJv6luRzoOrN9DUEL8Ru"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235714,
+      "name": "Ringing",
+      "url": "https://open.spotify.com/track/68HpV46JV8eYUR5qOBKFHt"
     },
     {
       "album": {
@@ -146323,6 +146413,24 @@
     },
     {
       "album": {
+        "name": "Just Another Brick in the Wall (music for growth)",
+        "url": "https://open.spotify.com/album/7r4LZX5ObQdIyHOdZcwTR3"
+      },
+      "artists": [
+        {
+          "name": "Cooking",
+          "url": "https://open.spotify.com/artist/3gWXhfn00q4wlVzYAoJXxi"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264968,
+      "name": "settled for the night",
+      "url": "https://open.spotify.com/track/0afzEaOIK9rqV89rqw0mtp"
+    },
+    {
+      "album": {
         "name": "Little Dove",
         "url": "https://open.spotify.com/album/5CmMs2C14WCSoulj9xwflu"
       },
@@ -149936,6 +150044,24 @@
       "duration_ms": 230769,
       "name": "Skip Scarlet",
       "url": "https://open.spotify.com/track/3I20V9ZtM6dKyR64hVOWIR"
+    },
+    {
+      "album": {
+        "name": "HABITS",
+        "url": "https://open.spotify.com/album/4EGyUL6zkL9wSsmEsMIrdp"
+      },
+      "artists": [
+        {
+          "name": "justinforthis",
+          "url": "https://open.spotify.com/artist/1MZvn2OoRX4PO4KA85NwdD"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201904,
+      "name": "skipping chores",
+      "url": "https://open.spotify.com/track/3pNrmNHnLwMh1stgYZVNQz"
     },
     {
       "album": {
@@ -161895,6 +162021,24 @@
     },
     {
       "album": {
+        "name": "Swailing",
+        "url": "https://open.spotify.com/album/4jwhubqJn6KKO5msziI3fM"
+      },
+      "artists": [
+        {
+          "name": "Jake Fine",
+          "url": "https://open.spotify.com/artist/43Bw9eMbgU3flCZxlk238n"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193421,
+      "name": "Swailing",
+      "url": "https://open.spotify.com/track/5EXtalC4vGMQZUdxgrmEMc"
+    },
+    {
+      "album": {
         "name": "Swallows",
         "url": "https://open.spotify.com/album/0JJrTTuyQ5dGLQscRXq4ZO"
       },
@@ -165286,7 +165430,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 248666,
       "name": "Ten-Point Star",
       "url": "https://open.spotify.com/track/3TQPwidObrBOQm5KIZFWkL"
@@ -176130,7 +176274,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 141000,
       "name": "u+me",
       "url": "https://open.spotify.com/track/56Q8ZGzpFWjoO0XMSPxfe9"

@@ -94329,6 +94329,24 @@
     },
     {
       "album": {
+        "name": "Sa Majest\u00e9 Moi",
+        "url": "https://open.spotify.com/album/5DbdhSEY7ZdEqelbOrpvwb"
+      },
+      "artists": [
+        {
+          "name": "Dominique Daumann",
+          "url": "https://open.spotify.com/artist/1Nm0cvOQp7njIOVzZ3Wqe6"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238218,
+      "name": "Sa Majest\u00e9 Moi",
+      "url": "https://open.spotify.com/track/2EoeD8rrdHEnA4piNSMyu6"
+    },
+    {
+      "album": {
         "name": "Sability",
         "url": "https://open.spotify.com/album/3ACRYhith1SxOT6teukBvy"
       },

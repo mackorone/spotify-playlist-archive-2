@@ -4,12 +4,12 @@
 
 > Frequências calmantes para relaxamento
 
-127 songs - 6 hr 14 min
+128 songs - 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [A Dampened Rumble](https://open.spotify.com/track/3LTXCe2HwYDRCE1D96KlMO) | [Inside Rest](https://open.spotify.com/artist/63hZGAk9B5wnxqgrAxQX1m) | [A Dampened Rumble](https://open.spotify.com/album/3lxXN8Kx8rz6fPd9PGmZzT) | 3:28 | 2026-03-31 |  |
-| [Afterglow Brown Noise](https://open.spotify.com/track/77wcO3KloI9napz6magYSz) | [Spacetiming](https://open.spotify.com/artist/5eFO9GqXr6CFXygAtUlxGa) | [Afterglow Brown Noise](https://open.spotify.com/album/2FAv8SqVtUsZfdTLCrQoid) | 2:52 | 2026-03-31 |  |
+| [Afterglow Brown Noise](https://open.spotify.com/track/77wcO3KloI9napz6magYSz) | [Spacetiming](https://open.spotify.com/artist/5eFO9GqXr6CFXygAtUlxGa) | [Afterglow Brown Noise](https://open.spotify.com/album/2FAv8SqVtUsZfdTLCrQoid) | 2:52 | 2026-03-31 | 2026-12-31 |
 | [Amber Dusk](https://open.spotify.com/track/4oOMOC0aKnS1KdyljjwjQk) | [Caelestis Nati](https://open.spotify.com/artist/5FYjMehrDmyDkbZqpYP1j8) | [Amber Dusk](https://open.spotify.com/album/3VYJLM1oXQV0o9RTlVSrfA) | 3:06 | 2026-03-31 |  |
 | [Atmosphere Brown Noise](https://open.spotify.com/track/4Bq6IdY33YoyM2OWogdywx) | [Noise Gravity](https://open.spotify.com/artist/5Qd5aYgxNuzurvHmSbHRa5) | [Nighttime Brown Noise](https://open.spotify.com/album/7bOwzgHmf9neP2ApwS6xEO) | 2:40 | 2026-03-31 |  |
 | [Baby Sleep Brown Noise 1](https://open.spotify.com/track/1mqr6bjL9YvaGTsqTzOKlT) | [Exodar](https://open.spotify.com/artist/2UcCR6cHxb3YL473Q7KKZJ) | [Baby Sleep Brown Noise](https://open.spotify.com/album/1T3WPPZ67s9fVzdfpjruR9) | 2:28 | 2026-03-31 |  |
@@ -56,6 +56,7 @@
 | [Brown Noise Soothing Sounds](https://open.spotify.com/track/395nn3mYgKDdImyOp2KNer) | [Audioable Noise](https://open.spotify.com/artist/6GSMXtegoAGXg4CvixzInT) | [Brown Noise Soothing Sounds](https://open.spotify.com/album/4FbZ6PYbI7veGhoxglIjIc) | 2:58 | 2026-03-31 |  |
 | [Brown Noise Soul](https://open.spotify.com/track/201gFTxfxTvqBoXFuwd3x2) | [R\. Guru](https://open.spotify.com/artist/1J6XFH9yaFImOmbaAWAx48) | [Brown Noise Soul](https://open.spotify.com/album/4gNvQL0uJYMKruoX8Bwed3) | 2:24 | 2026-03-31 |  |
 | [Brown Noise Still Mode](https://open.spotify.com/track/7j9hnCRs6KaOgBJ2Uk1o88) | [Emberwaves](https://open.spotify.com/artist/56QSJQc6Jik15NGJDHk4UH) | [Brown Noise Still Mode](https://open.spotify.com/album/6Wxn13iRCSPkZxWRtx0GDp) | 2:56 | 2026-03-31 |  |
+| [Brown Noise Tunnel](https://open.spotify.com/track/3xJdA7Nq7J6VvPtdxyjBot) | [Vizzionz](https://open.spotify.com/artist/3VU6EADz81WPaKVs9mP30w) | [Brown Noise Tunnel](https://open.spotify.com/album/3Ncdjt0dxhi49771DRE8c1) | 2:26 | 2026-03-31 |  |
 | [Brown Noise Waterfall](https://open.spotify.com/track/5xjfZvufuWt14hkGBvzarn) | [Feedback Loops 1994](https://open.spotify.com/artist/7l00V143Y1CgzTtVOnKcbt) | [Brown Noise Waterfall](https://open.spotify.com/album/3dd0GDXK94WENdrFv5J9rO) | 3:14 | 2026-03-31 |  |
 | [Brown Sleep Noise](https://open.spotify.com/track/5UBonaClAZVfzxJNn8nnhh) | [Sleep Miracle](https://open.spotify.com/artist/146XkoyeqRg7s8jbFzsXsU) | [Brown Sleep Noise](https://open.spotify.com/album/2NEpp4wrvFoeL3isMKpyXr) | 4:08 | 2026-03-31 |  |
 | [Brown Static](https://open.spotify.com/track/5ZexqaW3wJIDyl4gQDXRLQ) | [Worry Less](https://open.spotify.com/artist/49CQw3DOUXwNq8mV3EaFux) | [Brown Static](https://open.spotify.com/album/4tAIai7czgoClWb51SIcaw) | 2:46 | 2026-03-31 |  |

@@ -1,6 +1,6 @@
 {
   "description": "\u00c9chate un zapateo al ritmo del tribal.",
-  "num_followers": 106918,
+  "num_followers": 106944,
   "original_name": "Fiesta Tribal",
   "owner": {
     "name": "Spotify",
@@ -879,26 +879,6 @@
     {
       "added_at": "2024-07-05 22:41:57",
       "album": {
-        "name": "Ecos del Pasado",
-        "url": "https://open.spotify.com/album/2KEWgKCGUVMA4YHXLTnVdG"
-      },
-      "artists": [
-        {
-          "name": "DJ Sadyer",
-          "url": "https://open.spotify.com/artist/4bx9K7JUhIZAmkZ08qK5Hs"
-        },
-        {
-          "name": "DjGiovanni R\u00edos",
-          "url": "https://open.spotify.com/artist/0Q0jSvqwRo0YKjUaTadFTo"
-        }
-      ],
-      "duration_ms": 229149,
-      "name": "Hybrid",
-      "url": "https://open.spotify.com/track/4HTMzoGjUmu05fQv0EaEZE"
-    },
-    {
-      "added_at": "2024-07-05 22:41:57",
-      "album": {
         "name": "El \u00daltimo",
         "url": "https://open.spotify.com/album/4m9Jf47ukqLNRzP637iD7p"
       },
@@ -919,18 +899,38 @@
     {
       "added_at": "2024-07-05 22:41:57",
       "album": {
-        "name": "El Tabano",
-        "url": "https://open.spotify.com/album/4lNbOrWYsNOmReEYUSSwnf"
+        "name": "Ecos del Pasado",
+        "url": "https://open.spotify.com/album/2KEWgKCGUVMA4YHXLTnVdG"
       },
       "artists": [
         {
-          "name": "Mickey Vivas",
-          "url": "https://open.spotify.com/artist/3oZeAYYFdBFuY5b1RfOFua"
+          "name": "DJ Sadyer",
+          "url": "https://open.spotify.com/artist/4bx9K7JUhIZAmkZ08qK5Hs"
+        },
+        {
+          "name": "DjGiovanni R\u00edos",
+          "url": "https://open.spotify.com/artist/0Q0jSvqwRo0YKjUaTadFTo"
         }
       ],
-      "duration_ms": 142514,
-      "name": "El Tabano",
-      "url": "https://open.spotify.com/track/0juafdkGgYibG1jyCU5ADb"
+      "duration_ms": 229149,
+      "name": "Hybrid",
+      "url": "https://open.spotify.com/track/4HTMzoGjUmu05fQv0EaEZE"
+    },
+    {
+      "added_at": "2024-07-05 22:41:57",
+      "album": {
+        "name": "BATEA",
+        "url": "https://open.spotify.com/album/3NTBnvRtqF6FAJrOUaDpUp"
+      },
+      "artists": [
+        {
+          "name": "XAVO",
+          "url": "https://open.spotify.com/artist/54gLTe1T8autK5kYcHbepM"
+        }
+      ],
+      "duration_ms": 143024,
+      "name": "BATEA",
+      "url": "https://open.spotify.com/track/61NpEwPUbobMiJ9cWgsDDb"
     },
     {
       "added_at": "2024-07-05 22:41:57",

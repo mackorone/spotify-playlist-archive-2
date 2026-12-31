@@ -1,6 +1,6 @@
 {
   "description": "Deutschrap f\u00fcr die emotions. Cover: Mucco",
-  "num_followers": 567486,
+  "num_followers": 567440,
   "original_name": "Rap in deep",
   "owner": {
     "name": "Spotify",
@@ -367,6 +367,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Porzellan - THE CLASSIC",
+        "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN"
+      },
+      "artists": [
+        {
+          "name": "Kontra K",
+          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+        }
+      ],
+      "duration_ms": 185734,
+      "name": "Leerer Stuhl",
+      "url": "https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "LOV",
         "url": "https://open.spotify.com/album/3aOZ4sGXZapx6QYXauLOAr"
       },
@@ -403,22 +419,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Porzellan - THE CLASSIC",
-        "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN"
-      },
-      "artists": [
-        {
-          "name": "Kontra K",
-          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
-        }
-      ],
-      "duration_ms": 185734,
-      "name": "Leerer Stuhl",
-      "url": "https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "sterne z\u00e4hlen",
         "url": "https://open.spotify.com/album/4u2ydW2JE57ZfqL65ry4Vj"
       },
@@ -431,22 +431,6 @@
       "duration_ms": 154782,
       "name": "sterne z\u00e4hlen",
       "url": "https://open.spotify.com/track/63Yiw4d40cEyNqsPVm0IPh"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "MELODIE",
-        "url": "https://open.spotify.com/album/7CC5pOmSKon1CiVqhrvpLQ"
-      },
-      "artists": [
-        {
-          "name": "Symba",
-          "url": "https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY"
-        }
-      ],
-      "duration_ms": 122903,
-      "name": "MELODIE",
-      "url": "https://open.spotify.com/track/7LK1wbwrB1nMR4BavYrBGQ"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -471,22 +455,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "kein schlaf",
-        "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
+        "name": "MELODIE",
+        "url": "https://open.spotify.com/album/7CC5pOmSKon1CiVqhrvpLQ"
       },
       "artists": [
         {
-          "name": "BOJAN",
-          "url": "https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U"
-        },
-        {
-          "name": "Jamule",
-          "url": "https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN"
+          "name": "Symba",
+          "url": "https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY"
         }
       ],
-      "duration_ms": 153962,
-      "name": "kein schlaf",
-      "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
+      "duration_ms": 122903,
+      "name": "MELODIE",
+      "url": "https://open.spotify.com/track/7LK1wbwrB1nMR4BavYrBGQ"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -507,6 +487,26 @@
       "duration_ms": 176492,
       "name": "Wunder",
       "url": "https://open.spotify.com/track/16f4ZN6XOfrIO8fJkm28HM"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "kein schlaf",
+        "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
+      },
+      "artists": [
+        {
+          "name": "BOJAN",
+          "url": "https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U"
+        },
+        {
+          "name": "Jamule",
+          "url": "https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN"
+        }
+      ],
+      "duration_ms": 153962,
+      "name": "kein schlaf",
+      "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "weil ich anders bin.",
+        "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr"
+      },
+      "artists": [
+        {
+          "name": "IBRA",
+          "url": "https://open.spotify.com/artist/7cuo0m2sTg2Pc65nc6vZTb"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "weil ich anders bin.",
+      "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "tempo",
         "url": "https://open.spotify.com/album/3T77zsspapRdhGH9FXf4A7"
       },
@@ -767,22 +783,6 @@
       "duration_ms": 156143,
       "name": "mit dir ist es anders",
       "url": "https://open.spotify.com/track/5pYwlWa3wwKlTEyt4jvWvS"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "weil ich anders bin.",
-        "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr"
-      },
-      "artists": [
-        {
-          "name": "IBRA",
-          "url": "https://open.spotify.com/artist/7cuo0m2sTg2Pc65nc6vZTb"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "weil ich anders bin.",
-      "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Immer wenn du sagst",
-        "url": "https://open.spotify.com/album/3wjP4Ng7JbwWL9XrN3VYUp"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        }
-      ],
-      "duration_ms": 202000,
-      "name": "Immer wenn du sagst",
-      "url": "https://open.spotify.com/track/48iEVD2EAGLetCTdOpu4OE"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "L\u00e4cheln (Wenn ich wein)",
         "url": "https://open.spotify.com/album/6hCpPMG7xE161VOeyWTC1r"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 129705,
       "name": "L\u00e4cheln (Wenn ich wein)",
       "url": "https://open.spotify.com/track/6og1RW6aAL3yvikwDZry2s"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Immer wenn du sagst",
+        "url": "https://open.spotify.com/album/3wjP4Ng7JbwWL9XrN3VYUp"
+      },
+      "artists": [
+        {
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
+        }
+      ],
+      "duration_ms": 202000,
+      "name": "Immer wenn du sagst",
+      "url": "https://open.spotify.com/track/48iEVD2EAGLetCTdOpu4OE"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Morgen",
-        "url": "https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY"
-      },
-      "artists": [
-        {
-          "name": "KC Rebell",
-          "url": "https://open.spotify.com/artist/5p7mWeX4RlvqBCxylfiXdE"
-        }
-      ],
-      "duration_ms": 126315,
-      "name": "Morgen",
-      "url": "https://open.spotify.com/track/5AWpJyzbmfpMzJKIdTqiyk"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Die Hoffnung klaut mir Niemand",
         "url": "https://open.spotify.com/album/1VLKFGaQoKLvxzIWQxLKZI"
       },
@@ -1003,22 +987,6 @@
       "duration_ms": 174026,
       "name": "Die Sonne",
       "url": "https://open.spotify.com/track/1TqC60H8LMZc4Gi4M56t6m"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Ruf mich an",
-        "url": "https://open.spotify.com/album/6TM3R2oTalQXhQ4PovMvhK"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Ruf mich an",
-      "url": "https://open.spotify.com/track/2irNEyuG8VTKYnPkWcGgzi"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1055,6 +1023,38 @@
       "duration_ms": 166942,
       "name": "3 Sekunden (feat. Paula Hartmann)",
       "url": "https://open.spotify.com/track/7fTJOA7DSGp5LNua6OdMIF"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Ruf mich an",
+        "url": "https://open.spotify.com/album/6TM3R2oTalQXhQ4PovMvhK"
+      },
+      "artists": [
+        {
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Ruf mich an",
+      "url": "https://open.spotify.com/track/2irNEyuG8VTKYnPkWcGgzi"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Morgen",
+        "url": "https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY"
+      },
+      "artists": [
+        {
+          "name": "KC Rebell",
+          "url": "https://open.spotify.com/artist/5p7mWeX4RlvqBCxylfiXdE"
+        }
+      ],
+      "duration_ms": 126315,
+      "name": "Morgen",
+      "url": "https://open.spotify.com/track/5AWpJyzbmfpMzJKIdTqiyk"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1143,26 +1143,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Schatten",
-        "url": "https://open.spotify.com/album/66ynoXazPbss2y4481rMZa"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        },
-        {
-          "name": "Monet192",
-          "url": "https://open.spotify.com/artist/60uPSVM3svOL8kZ3Wkb3Zw"
-        }
-      ],
-      "duration_ms": 182000,
-      "name": "Schatten",
-      "url": "https://open.spotify.com/track/4rBBKTHIGcjKhukjOno0t1"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Fr\u00fchling im Viertel 2.0 (feat. Kane)",
         "url": "https://open.spotify.com/album/0rZurbCu8FvjKe1tZRMlnx"
       },
@@ -1179,6 +1159,26 @@
       "duration_ms": 160653,
       "name": "Fr\u00fchling im Viertel 2.0 (feat. Kane)",
       "url": "https://open.spotify.com/track/5jtca751346RjMOjNh4M0P"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Schatten",
+        "url": "https://open.spotify.com/album/66ynoXazPbss2y4481rMZa"
+      },
+      "artists": [
+        {
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
+        },
+        {
+          "name": "Monet192",
+          "url": "https://open.spotify.com/artist/60uPSVM3svOL8kZ3Wkb3Zw"
+        }
+      ],
+      "duration_ms": 182000,
+      "name": "Schatten",
+      "url": "https://open.spotify.com/track/4rBBKTHIGcjKhukjOno0t1"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1287,18 +1287,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Kinder mit Kippen",
-        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
+        "name": "MOST VALUABLE PLAYA",
+        "url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v"
       },
       "artists": [
         {
-          "name": "Paula Hartmann",
-          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
+          "name": "Jazeek",
+          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
         }
       ],
-      "duration_ms": 213649,
-      "name": "Kinder mit Kippen",
-      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
+      "duration_ms": 140235,
+      "name": "Rollercoaster",
+      "url": "https://open.spotify.com/track/3RQcXNKroMZRYfePxAKGkz"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1323,18 +1323,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "MOST VALUABLE PLAYA",
-        "url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v"
+        "name": "Kinder mit Kippen",
+        "url": "https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ"
       },
       "artists": [
         {
-          "name": "Jazeek",
-          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+          "name": "Paula Hartmann",
+          "url": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
         }
       ],
-      "duration_ms": 140235,
-      "name": "Rollercoaster",
-      "url": "https://open.spotify.com/track/3RQcXNKroMZRYfePxAKGkz"
+      "duration_ms": 213649,
+      "name": "Kinder mit Kippen",
+      "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Brauch nur dich",
+        "url": "https://open.spotify.com/album/72BKfRKueMPQ4QBYLNhtiq"
+      },
+      "artists": [
+        {
+          "name": "LoSin",
+          "url": "https://open.spotify.com/artist/2V2TjlO4cIpjrPqCHoKurj"
+        }
+      ],
+      "duration_ms": 144926,
+      "name": "Brauch nur dich",
+      "url": "https://open.spotify.com/track/5LNWlJBv0K98uz22LwkHY5"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "Meilen",
         "url": "https://open.spotify.com/album/04I4jarsRUw4i2yM1dFIR0"
       },
@@ -1387,18 +1403,18 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Brauch nur dich",
-        "url": "https://open.spotify.com/album/72BKfRKueMPQ4QBYLNhtiq"
+        "name": "Universum regelt",
+        "url": "https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh"
       },
       "artists": [
         {
-          "name": "LoSin",
-          "url": "https://open.spotify.com/artist/2V2TjlO4cIpjrPqCHoKurj"
+          "name": "Schmyt",
+          "url": "https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb"
         }
       ],
-      "duration_ms": 144926,
-      "name": "Brauch nur dich",
-      "url": "https://open.spotify.com/track/5LNWlJBv0K98uz22LwkHY5"
+      "duration_ms": 147852,
+      "name": "H\u00f6henangst",
+      "url": "https://open.spotify.com/track/1esUHh1CO18DH1gZlrr4BO"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1423,22 +1439,6 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Universum regelt",
-        "url": "https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh"
-      },
-      "artists": [
-        {
-          "name": "Schmyt",
-          "url": "https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb"
-        }
-      ],
-      "duration_ms": 147852,
-      "name": "H\u00f6henangst",
-      "url": "https://open.spotify.com/track/1esUHh1CO18DH1gZlrr4BO"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
         "name": "Mein Type",
         "url": "https://open.spotify.com/album/7gOI3Tzkyi6cytldUFot2J"
       },
@@ -1451,6 +1451,22 @@
       "duration_ms": 154601,
       "name": "Mein Type",
       "url": "https://open.spotify.com/track/6SOxRyOgCHD8K0tskkrs9M"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
+        "name": "Checkout",
+        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
+      },
+      "artists": [
+        {
+          "name": "Eddin",
+          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
+        }
+      ],
+      "duration_ms": 135957,
+      "name": "Checkout",
+      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1483,22 +1499,6 @@
       "duration_ms": 160448,
       "name": "Was war das",
       "url": "https://open.spotify.com/track/0j9stlpfmon31bZfoD5PpF"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "Checkout",
-        "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7"
-      },
-      "artists": [
-        {
-          "name": "Eddin",
-          "url": "https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq"
-        }
-      ],
-      "duration_ms": 135957,
-      "name": "Checkout",
-      "url": "https://open.spotify.com/track/7zJl1hegYziAnAuXEefxrA"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1727,6 +1727,26 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
+        "name": "Regentage",
+        "url": "https://open.spotify.com/album/0PFt6WX6A7W0MIJsBtK0b0"
+      },
+      "artists": [
+        {
+          "name": "Souly",
+          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
+        },
+        {
+          "name": "Lucio101",
+          "url": "https://open.spotify.com/artist/4LwRgSkj7AJJTKLnEaHjMv"
+        }
+      ],
+      "duration_ms": 178217,
+      "name": "Regentage",
+      "url": "https://open.spotify.com/track/2wsshURx5YlfXcUpJETi5T"
+    },
+    {
+      "added_at": "2026-12-21 15:50:44",
+      "album": {
         "name": "King",
         "url": "https://open.spotify.com/album/6DTa2fvtiupcS2fBzPfpo1"
       },
@@ -1747,22 +1767,30 @@
     {
       "added_at": "2026-12-21 15:50:44",
       "album": {
-        "name": "Regentage",
-        "url": "https://open.spotify.com/album/0PFt6WX6A7W0MIJsBtK0b0"
+        "name": "NICHT PERFEKT",
+        "url": "https://open.spotify.com/album/2iSwZs9gVVvnEo9ms2EqH8"
       },
       "artists": [
         {
-          "name": "Souly",
-          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
+          "name": "vic",
+          "url": "https://open.spotify.com/artist/7xW9cSIhYijWTuF24sEEpY"
         },
         {
-          "name": "Lucio101",
-          "url": "https://open.spotify.com/artist/4LwRgSkj7AJJTKLnEaHjMv"
+          "name": "Matterz",
+          "url": "https://open.spotify.com/artist/1y4sg1ayAaE5pCGeOvqhLP"
+        },
+        {
+          "name": "ducato",
+          "url": "https://open.spotify.com/artist/0PY9cP8eveg8ZVb0swkdDK"
+        },
+        {
+          "name": "enna",
+          "url": "https://open.spotify.com/artist/4R48ihvFPxEHrlox6sxtvC"
         }
       ],
-      "duration_ms": 178217,
-      "name": "Regentage",
-      "url": "https://open.spotify.com/track/2wsshURx5YlfXcUpJETi5T"
+      "duration_ms": 147895,
+      "name": "NICHT PERFEKT",
+      "url": "https://open.spotify.com/track/6vDOXReG8oIfhsrdKT6eQN"
     },
     {
       "added_at": "2026-12-21 15:50:44",
@@ -1811,34 +1839,6 @@
       "duration_ms": 288510,
       "name": "UPPER CLASS",
       "url": "https://open.spotify.com/track/37e3QAVb4r9m77tehiRfuu"
-    },
-    {
-      "added_at": "2026-12-21 15:50:44",
-      "album": {
-        "name": "NICHT PERFEKT",
-        "url": "https://open.spotify.com/album/2iSwZs9gVVvnEo9ms2EqH8"
-      },
-      "artists": [
-        {
-          "name": "vic",
-          "url": "https://open.spotify.com/artist/7xW9cSIhYijWTuF24sEEpY"
-        },
-        {
-          "name": "Matterz",
-          "url": "https://open.spotify.com/artist/1y4sg1ayAaE5pCGeOvqhLP"
-        },
-        {
-          "name": "ducato",
-          "url": "https://open.spotify.com/artist/0PY9cP8eveg8ZVb0swkdDK"
-        },
-        {
-          "name": "enna",
-          "url": "https://open.spotify.com/artist/4R48ihvFPxEHrlox6sxtvC"
-        }
-      ],
-      "duration_ms": 147895,
-      "name": "NICHT PERFEKT",
-      "url": "https://open.spotify.com/track/6vDOXReG8oIfhsrdKT6eQN"
     },
     {
       "added_at": "2026-12-21 15:50:44",

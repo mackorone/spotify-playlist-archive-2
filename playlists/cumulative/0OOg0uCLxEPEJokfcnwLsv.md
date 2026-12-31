@@ -4,7 +4,7 @@
 
 > These are some independent rock bands you need to hear.
 
-772 songs - 1 day 23 hr 40 min
+774 songs - 1 day 23 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [Almas Crueles](https://open.spotify.com/track/18w7lvGQeQErLHd6DhIpOo) | [MARSEYA](https://open.spotify.com/artist/6LysldjbzfwmtMTCzFF2Rg) | [Almas Crueles](https://open.spotify.com/album/0AmyYFl8hQOrlxGUbr4dxE) | 5:24 | 2026-03-20 | 2026-04-20 |
 | [Alone In LA](https://open.spotify.com/track/6hezehHsgXu0FvNzOMOLWK) | [Andrew Cärter](https://open.spotify.com/artist/5hng4ZEPzBFLEY0jfmFCdt) | [Alone In LA](https://open.spotify.com/album/1j8p383R5oRrfA6l48XZxH) | 3:05 | 2025-10-30 | 2025-11-22 |
 | [Alright](https://open.spotify.com/track/206t9kiN5fvPUOCzIayQuV) | [Hat Pin Panic](https://open.spotify.com/artist/77f1HkjJ9kj51sNjprGklj) | [Turn Past Tomorrow](https://open.spotify.com/album/3jWcJlU5XrV1b381It9xUw) | 3:24 | 2025-12-29 | 2026-01-21 |
+| [Always In My Head](https://open.spotify.com/track/0hZT6zXHYNFSQCldG2vZX3) | [Weather's Changing](https://open.spotify.com/artist/3CmzjBtrHYMsoNzU08HOOn) | [Always In My Head](https://open.spotify.com/album/3vwLGUdX8Q9R9UPT23WHRD) | 5:01 | 2026-12-30 |  |
 | [America](https://open.spotify.com/track/1lF0cXPNLyNUmvcgS7kUwp) | [Skags](https://open.spotify.com/artist/3C0AhBs8F5zmWqpbSgi8ux) | [America](https://open.spotify.com/album/5EIxl0YXV9E9OOJxMGeP7j) | 4:05 | 2026-05-04 | 2026-05-26 |
 | [American Viking](https://open.spotify.com/track/5F779kjudzpaiweg4vyW24) | [Mikey Mills](https://open.spotify.com/artist/3Zpw9cotE2q7uM8Lswsb3U) | [Three Cuts](https://open.spotify.com/album/1uXNnjRTMXmv2KoCGK49HU) | 5:14 | 2026-07-20 | 2026-08-25 |
 | [Analog Soul](https://open.spotify.com/track/4tP8QH7QwmLBZkez2niHVd) | [David Barker](https://open.spotify.com/artist/4UDSkUqrACHzelxN3VbQDM) | [Analog Soul](https://open.spotify.com/album/6JiEvXmwnDAO0zIzo5pyNK) | 3:13 | 2026-09-08 | 2026-10-11 |
@@ -758,6 +759,7 @@
 | [With The Radio On](https://open.spotify.com/track/2D8Pe8G3mrE7sftHvvmQx9) | [Northfield](https://open.spotify.com/artist/51rLG6ENMAwu7WMcNHffyl) | [Lost and Found](https://open.spotify.com/album/1eBsLVrjcZHPSPMukzJkXV) | 3:39 | 2025-10-31 | 2025-11-22 |
 | [With You](https://open.spotify.com/track/7LLHGsm4xICcdq84TIYvF4) | [TS Chris](https://open.spotify.com/artist/57Ui8J7CkhuIdZELypG3Vv) | [With You](https://open.spotify.com/album/0PKRfRbbVawBDRcjGKtJeH) | 3:35 | 2026-05-05 | 2026-05-26 |
 | [Without You](https://open.spotify.com/track/1TwapdaPvDJ1ABCDDMMQ1f) | [Dead Horse Riding](https://open.spotify.com/artist/7wqNTaQeGwXNjejl4XLokL) | [Without You](https://open.spotify.com/album/2XnDsmaRabXtnnGFOs6JW8) | 3:49 | 2026-03-20 | 2026-04-20 |
+| [Without You](https://open.spotify.com/track/36iLKezR01E1ulEzG0a7tX) | [Weather's Changing](https://open.spotify.com/artist/3CmzjBtrHYMsoNzU08HOOn) | [Without You](https://open.spotify.com/album/7m8ebHtJ5QLbRp9FmEIf3e) | 5:29 | 2026-12-30 |  |
 | [Woe Is Me](https://open.spotify.com/track/7qqceY3SeIYNMujzaXziOa) | [Airi's](https://open.spotify.com/artist/5QJZKOS0azSGPJXoqPcm12) | [Woe Is Me](https://open.spotify.com/album/4dcAXykHMtw0y8pjsgqnq1) | 4:45 | 2026-12-28 |  |
 | [Wolfman](https://open.spotify.com/track/335KIfI6iRzLsdHTi1PSMc) | [Matt Malone & The Holy Spirits](https://open.spotify.com/artist/24uJIeIX3E40nyx51WZO9M) | [Wolfman](https://open.spotify.com/album/1CpD6xutceVgnNhxK2aW5E) | 3:20 | 2025-11-02 | 2025-11-22 |
 | [Wolves \(Instrumental Version\)](https://open.spotify.com/track/3fPmoZmxjh4b8oJpi7NCeK) | [Open Strum](https://open.spotify.com/artist/1Xh9igcpw9BvisCWyVQ932), [Danny Bourgeois](https://open.spotify.com/artist/0j2o3txfia5ATDt4sPqAnr) | [Open Strum 2](https://open.spotify.com/album/1jIdsJW3n2lfxaP7IQnwko) | 2:07 | 2025-11-17 | 2025-12-12 |

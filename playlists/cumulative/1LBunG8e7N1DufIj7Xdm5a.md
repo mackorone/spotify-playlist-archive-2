@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,610 songs - 13 day 2 hr 1 min
+5,612 songs - 13 day 2 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2840,6 +2840,7 @@
 | [Lonely Streets](https://open.spotify.com/track/0FMInxSMPhiQxeX3un9lYK) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Alternative Pop Music](https://open.spotify.com/album/0qsHZKvd2mXyGOCa4lmzXj) | 3:03 | 2025-09-18 |  |
 | [Lonely Streets \(another\)](https://open.spotify.com/track/1ziRelYdSJDOIb6K63otGw) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Alternative Pop Music](https://open.spotify.com/album/0qsHZKvd2mXyGOCa4lmzXj) | 3:24 | 2025-05-27 |  |
 | [Long Nights](https://open.spotify.com/track/4lxGVzcUaSF5HW5jtWnShV) | [Eddie Vedder](https://open.spotify.com/artist/0mXTJETA4XUa12MmmXxZJh) | [Into The Wild \(Music For The Motion Picture\)](https://open.spotify.com/album/13xlpKbai3GGoMSr75lOeX) | 2:31 | 2026-11-03 |  |
+| [Long Road](https://open.spotify.com/track/4guP79rLChyFhEpBSHafL6) | [Tilt 360](https://open.spotify.com/artist/32oplagvPK0sLgWgOm5u2x) | [Imperfect](https://open.spotify.com/album/6I6vd4Tz556IHhpAmrfWSZ) | 4:30 | 2026-12-30 |  |
 | [Long Time Coming](https://open.spotify.com/track/1cuQQseVSOd8zS5YJAdyEK) | [Evil Creek](https://open.spotify.com/artist/2I4085hTPFNAyGRFvgo1LM) | [Devils Country](https://open.spotify.com/album/6KxoCWxf4oqtuWpKF5RycW) | 3:03 | 2026-09-27 |  |
 | [Long Time Dead](https://open.spotify.com/track/0vWzjxded9A9cL1yuocuyR) | [Digsby](https://open.spotify.com/artist/2svG4IsrYb68sAGhIQ9UXA) | [Death of the Party](https://open.spotify.com/album/5dBxgjLQ6wWiqyhSgChjDy) | 3:30 | 2026-04-01 |  |
 | [Looking Beyond the Surface](https://open.spotify.com/track/5LROmnDhneSItYePVZgSJG) | [Glasess](https://open.spotify.com/artist/04jFeoskw4vFWX6asrVMn4) | [Looking Beyond the Surface](https://open.spotify.com/album/4ZpWvOWEbE24mLc3nTrE4C) | 3:06 | 2025-06-04 |  |
@@ -3824,6 +3825,7 @@
 | [Quarz](https://open.spotify.com/track/5pgRxx6vP81lugd4WhQUG7) | [The Foxholes](https://open.spotify.com/artist/24IuJuUEzisrkHQSvpzlE2) | [Hex](https://open.spotify.com/album/1pi1sqdxt3KndTYmJJ7Pye) | 4:21 | 2025-11-24 |  |
 | [Que Diera Yo](https://open.spotify.com/track/58AnFojEozCK0Za162nlPU) | [RELUCIENTE](https://open.spotify.com/artist/6CHwkn2hl7YJibB5B52P99) | [Que Diera Yo](https://open.spotify.com/album/2YPZ32vSnAfOnuHP3e8qKV) | 4:07 | 2026-08-04 |  |
 | [Queen Of The Stage](https://open.spotify.com/track/7111rn6Fj97LddnOoYJa7j) | [Cobra queen](https://open.spotify.com/artist/12Tv2ExqmgbVkXDhV8Hwlc) | [Queen Of The Stage](https://open.spotify.com/album/3XNxb0y3ZvSNx4NgVjMPqn) | 4:08 | 2026-11-10 |  |
+| [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 | 2026-12-30 |  |
 | [QUELLO SBAGLIATO \(feat\. Nina Zilli\)](https://open.spotify.com/track/1Epvn9ddRoVGvTWrcWLwXR) | [Finley](https://open.spotify.com/artist/7JOervne0BnU0raxSI5Ooc), [Nina Zilli](https://open.spotify.com/artist/5zRmtoBOCk7JaYHI78Y5b5) | [QUELLO SBAGLIATO \(feat\. Nina Zilli\)](https://open.spotify.com/album/48kOjh22Rad3pBtkO4fcGk) | 2:40 | 2025-06-01 |  |
 | [Quererte a Ti](https://open.spotify.com/track/4dRr0TfZQmZF2waLzRzoQo) | [Angela Carrasco](https://open.spotify.com/artist/1MtgoOhWrRaiNm4d3y3W3W) | [Sus Mas Grandes Exit](https://open.spotify.com/album/4rfDjjDvuUriv6MxLbSQX8) | 4:35 | 2026-11-03 |  |
 | [Querida](https://open.spotify.com/track/3UHfhZ4MZfwfSJDw9DhspX) | [Juan Gabriel](https://open.spotify.com/artist/2MRBDr0crHWE5JwPceFncq) | [Juan Gabriel \- 40 Aniversario](https://open.spotify.com/album/1Iofb00kc6shksa6a7wSah) | 5:23 | 2026-11-03 |  |

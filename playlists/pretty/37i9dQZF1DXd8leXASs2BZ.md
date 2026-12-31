@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Esosa Vee
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,154 likes - 120 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,156 likes - 120 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 | 119 | [UNSEEN \-RAPSTAR 2026\-](https://open.spotify.com/track/4p5HXsiL5vZj8HjLL3wC1s) | [BabyNyca](https://open.spotify.com/artist/5W803C69kmkFBpVLXkWRap) | [RAPSTAR 2026 ROOTS STAGE](https://open.spotify.com/album/1JOLcQO0V5ivgSTMCbtAp1) | 1:54 |
 | 120 | [Reason to Live \-RAPSTAR 2026\-](https://open.spotify.com/track/3uW6FPOcKm3nsaLeKdkq6B) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [RAPSTAR 2026 ROOTS STAGE](https://open.spotify.com/album/1JOLcQO0V5ivgSTMCbtAp1) | 1:51 |
 
-Snapshot ID: `AAAAAJrZP9qKBB6/iZUoabzyMR3wX15M`
+Snapshot ID: `AAAAAF29y/3aH7XW0c5TptkuS1wQEDMt`

@@ -1,6 +1,6 @@
 {
   "description": "Let Japanese beats guide you into a calm and blissful evening. / \u5fc3\u5730\u3088\u3044\u591c\u3092\u904e\u3054\u3059\u305f\u3081\u306e\u65e5\u672c\u88fd\u30d3\u30fc\u30c8\u30b5\u30a6\u30f3\u30c9",
-  "num_followers": 36452,
+  "num_followers": 36484,
   "original_name": "Fujiyama Beats",
   "owner": {
     "name": "Spotify",
@@ -307,6 +307,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "tender (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4ciRzg4BTydpzSGuOruXCx"
+      },
+      "artists": [
+        {
+          "name": "Shingo Sekiguchi",
+          "url": "https://open.spotify.com/artist/1ZU8a8LHba4g0YFAL1PbO9"
+        }
+      ],
+      "duration_ms": 158840,
+      "name": "Elevator Lover",
+      "url": "https://open.spotify.com/track/2ChdsbxUUFspNnBKL7Lzr5"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Charkha",
         "url": "https://open.spotify.com/album/31ouM4szIlnqPacpyqLpmM"
       },
@@ -323,22 +339,6 @@
       "duration_ms": 179318,
       "name": "Charkha",
       "url": "https://open.spotify.com/track/3liZ06vph05WBRvfHOBbeL"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "tender (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4ciRzg4BTydpzSGuOruXCx"
-      },
-      "artists": [
-        {
-          "name": "Shingo Sekiguchi",
-          "url": "https://open.spotify.com/artist/1ZU8a8LHba4g0YFAL1PbO9"
-        }
-      ],
-      "duration_ms": 158840,
-      "name": "Elevator Lover",
-      "url": "https://open.spotify.com/track/2ChdsbxUUFspNnBKL7Lzr5"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -399,26 +399,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Smrti",
-        "url": "https://open.spotify.com/album/2caE10cf8sk85D86ROCnwZ"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Kazuhiko Maeda",
-          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
-        }
-      ],
-      "duration_ms": 200109,
-      "name": "Smrti",
-      "url": "https://open.spotify.com/track/3sKJPbWulZzffOZXyfbPxd"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Stack Wave (feat. STUTS)",
         "url": "https://open.spotify.com/album/00n7OlFDIC3zpWOXmV2bAV"
       },
@@ -435,6 +415,26 @@
       "duration_ms": 271162,
       "name": "Stack Wave (feat. STUTS)",
       "url": "https://open.spotify.com/track/0U3IxVP9vj56VAuVGHrSuo"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Smrti",
+        "url": "https://open.spotify.com/album/2caE10cf8sk85D86ROCnwZ"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Kazuhiko Maeda",
+          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
+        }
+      ],
+      "duration_ms": 200109,
+      "name": "Smrti",
+      "url": "https://open.spotify.com/track/3sKJPbWulZzffOZXyfbPxd"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -503,26 +503,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Syn Fonia I",
-        "url": "https://open.spotify.com/album/0LprKxhCl7cBBkQHzBbWRU"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Kazuhiko Maeda",
-          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
-        }
-      ],
-      "duration_ms": 228750,
-      "name": "Space Orgazm",
-      "url": "https://open.spotify.com/track/5BxPmRFKVf9bMGr2q9ZmEA"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Resonance",
         "url": "https://open.spotify.com/album/247WIvYS7i53FjiPEdCw6H"
       },
@@ -543,6 +523,26 @@
       "duration_ms": 208000,
       "name": "Resonance",
       "url": "https://open.spotify.com/track/2LxGGThhhbFhyHkaZySaty"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Syn Fonia I",
+        "url": "https://open.spotify.com/album/0LprKxhCl7cBBkQHzBbWRU"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Kazuhiko Maeda",
+          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
+        }
+      ],
+      "duration_ms": 228750,
+      "name": "Space Orgazm",
+      "url": "https://open.spotify.com/track/5BxPmRFKVf9bMGr2q9ZmEA"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -579,6 +579,26 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "A Journey Beyond Time",
+        "url": "https://open.spotify.com/album/0lH8ty5RoGVQtWiXQAKgyq"
+      },
+      "artists": [
+        {
+          "name": "CO-MA",
+          "url": "https://open.spotify.com/artist/32JeU19j6OcAwsPpI1dYSt"
+        },
+        {
+          "name": "Melanie Faye",
+          "url": "https://open.spotify.com/artist/4pcfFC9isxezJyTwbV1nIp"
+        }
+      ],
+      "duration_ms": 135000,
+      "name": "Clutch",
+      "url": "https://open.spotify.com/track/7M2YumoAHuH684xZICZlCC"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Stem.\u200bt\u03b4pe",
         "url": "https://open.spotify.com/album/66hQk83LlSVTXX19sJw49S"
       },
@@ -611,26 +631,6 @@
       "duration_ms": 155471,
       "name": "Kurokami",
       "url": "https://open.spotify.com/track/1sQP8aR3mzSVOhVdIQEhaB"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "A Journey Beyond Time",
-        "url": "https://open.spotify.com/album/0lH8ty5RoGVQtWiXQAKgyq"
-      },
-      "artists": [
-        {
-          "name": "CO-MA",
-          "url": "https://open.spotify.com/artist/32JeU19j6OcAwsPpI1dYSt"
-        },
-        {
-          "name": "Melanie Faye",
-          "url": "https://open.spotify.com/artist/4pcfFC9isxezJyTwbV1nIp"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "Clutch",
-      "url": "https://open.spotify.com/track/7M2YumoAHuH684xZICZlCC"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -687,26 +687,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "\u30a2\u30eb\u30b4\u30ea\u30ba\u30e0 (Algorithm)",
-        "url": "https://open.spotify.com/album/3KaAWv5vYooRAcYWwLc5UY"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Nagipan",
-          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
-        }
-      ],
-      "duration_ms": 207882,
-      "name": "\u30a2\u30eb\u30b4\u30ea\u30ba\u30e0 (Algorithm)",
-      "url": "https://open.spotify.com/track/5EO2F73atj1IigcN6nPGMv"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Sunrise at Mount Fuji",
         "url": "https://open.spotify.com/album/1fyTJhCf41lyaM3lva5rTd"
       },
@@ -731,6 +711,26 @@
       "duration_ms": 139506,
       "name": "Sunrise at Mount Fuji",
       "url": "https://open.spotify.com/track/3wtEF6gOrkS1DTT3BPMWdA"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "\u30a2\u30eb\u30b4\u30ea\u30ba\u30e0 (Algorithm)",
+        "url": "https://open.spotify.com/album/3KaAWv5vYooRAcYWwLc5UY"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Nagipan",
+          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
+        }
+      ],
+      "duration_ms": 207882,
+      "name": "\u30a2\u30eb\u30b4\u30ea\u30ba\u30e0 (Algorithm)",
+      "url": "https://open.spotify.com/track/5EO2F73atj1IigcN6nPGMv"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -783,26 +783,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Eyes Closed",
-        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
-      },
-      "artists": [
-        {
-          "name": "Leo Motta",
-          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
-        },
-        {
-          "name": "Toti Cisneros",
-          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
-        }
-      ],
-      "duration_ms": 130533,
-      "name": "Eyes Closed",
-      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Flow Motion",
         "url": "https://open.spotify.com/album/4cJ8GhgQkfaoQLpHcESCJB"
       },
@@ -823,6 +803,26 @@
       "duration_ms": 132152,
       "name": "Flow Motion",
       "url": "https://open.spotify.com/track/6letr2UF42D0KowDsi8IRN"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Eyes Closed",
+        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
+      },
+      "artists": [
+        {
+          "name": "Leo Motta",
+          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
+        },
+        {
+          "name": "Toti Cisneros",
+          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
+        }
+      ],
+      "duration_ms": 130533,
+      "name": "Eyes Closed",
+      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
     },
     {
       "added_at": "2026-11-15 14:02:32",

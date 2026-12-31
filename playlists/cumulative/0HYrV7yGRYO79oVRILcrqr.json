@@ -1119,6 +1119,42 @@
     },
     {
       "album": {
+        "name": "Asabi",
+        "url": "https://open.spotify.com/album/0ILw00BXd9mDEL2EOcw2G8"
+      },
+      "artists": [
+        {
+          "name": "Carbit",
+          "url": "https://open.spotify.com/artist/0o4E00ASJ7LXtnAFHO8HUX"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220689,
+      "name": "Asabi",
+      "url": "https://open.spotify.com/track/0676qNwWqrcuqv3fMoFH5G"
+    },
+    {
+      "album": {
+        "name": "Hist\u00f3rias Incr\u00edveis",
+        "url": "https://open.spotify.com/album/7fzse1NBB8liNwK5JN9Rn2"
+      },
+      "artists": [
+        {
+          "name": "DuLeite",
+          "url": "https://open.spotify.com/artist/5IZeqMLijBXZDPO7dbFgmV"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282760,
+      "name": "Asas de Madeira",
+      "url": "https://open.spotify.com/track/1NRDO1RE5MefOWs8tpyrAm"
+    },
+    {
+      "album": {
         "name": "You Can Do The Impossible",
         "url": "https://open.spotify.com/album/6zuAnc1h4qrD6OCoosnKfh"
       },
@@ -1958,6 +1994,24 @@
       "duration_ms": 218327,
       "name": "Bluebird",
       "url": "https://open.spotify.com/track/7eqBDJSwQgck2gvHTsPcnl"
+    },
+    {
+      "album": {
+        "name": "Bones",
+        "url": "https://open.spotify.com/album/4yTkVPPrWMvVyexd5ScA2G"
+      },
+      "artists": [
+        {
+          "name": "EMERG",
+          "url": "https://open.spotify.com/artist/1sKiYZmddXlyLF6LdW8GMJ"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211236,
+      "name": "Bones",
+      "url": "https://open.spotify.com/track/1nzMajnVQZbvcj4KVx9Clp"
     },
     {
       "album": {
@@ -6405,6 +6459,24 @@
     },
     {
       "album": {
+        "name": "Garage Rock",
+        "url": "https://open.spotify.com/album/6rHPWwPhbhqDJELGJLChbU"
+      },
+      "artists": [
+        {
+          "name": "Akayama Jo\u00e3o",
+          "url": "https://open.spotify.com/artist/3ElN1hJYpFJ3hPwu5tVLDZ"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193027,
+      "name": "Garage Rock",
+      "url": "https://open.spotify.com/track/60XWSyawC2jS9eY2AU06XQ"
+    },
+    {
+      "album": {
         "name": "Gedankengewitter",
         "url": "https://open.spotify.com/album/0rKxIPQemkSVpupIUZfqjI"
       },
@@ -8479,6 +8551,28 @@
     },
     {
       "album": {
+        "name": "Ich bleib bei Dir",
+        "url": "https://open.spotify.com/album/7kCK2HOZBH7e66YBLwaTP0"
+      },
+      "artists": [
+        {
+          "name": "SinCrawler",
+          "url": "https://open.spotify.com/artist/2aGUDAsWVwhbc8bnqNx5Ho"
+        },
+        {
+          "name": "Elizabeth",
+          "url": "https://open.spotify.com/artist/0tgidGFMzSBoxZI87spcTW"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270637,
+      "name": "Ich bleib bei Dir",
+      "url": "https://open.spotify.com/track/1MCxjia7sKPLICbuwkLocP"
+    },
+    {
+      "album": {
         "name": "If I Can't Have You",
         "url": "https://open.spotify.com/album/1UGBW7p7M46l2LRoYu2ifg"
       },
@@ -8530,6 +8624,24 @@
       "duration_ms": 196680,
       "name": "If OnlyYesterday",
       "url": "https://open.spotify.com/track/5k5Y3JQ5JJnOcD7lKCKUvN"
+    },
+    {
+      "album": {
+        "name": "Blame It on My Heart",
+        "url": "https://open.spotify.com/album/22aqJF0XAD2yS3dKfrO4mc"
+      },
+      "artists": [
+        {
+          "name": "Sofia Hauser",
+          "url": "https://open.spotify.com/artist/5Gp9EXOSESfBxx563tZRy2"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206906,
+      "name": "If Prayer Had Prime",
+      "url": "https://open.spotify.com/track/4Eicz2NnoGODp1LMbA5al7"
     },
     {
       "album": {
@@ -18822,6 +18934,24 @@
       "duration_ms": 198754,
       "name": "Undignified",
       "url": "https://open.spotify.com/track/0ctBeZaxiKB4wLAhSRDtj6"
+    },
+    {
+      "album": {
+        "name": "Unf*ck Yourself",
+        "url": "https://open.spotify.com/album/0wR1bTBnXfJedPELeE6hBx"
+      },
+      "artists": [
+        {
+          "name": "Crashamps",
+          "url": "https://open.spotify.com/artist/1xFedSCf0GIYJFJRs8P5dh"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174500,
+      "name": "Unf*ck Yourself",
+      "url": "https://open.spotify.com/track/3OeyI1sibwc4dnP8ui7rQ0"
     },
     {
       "album": {

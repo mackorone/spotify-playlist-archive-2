@@ -16,10 +16,28 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197480,
       "name": "#LoveSTAY",
       "url": "https://open.spotify.com/track/44dZ49nRlFPSmX6A80rKB1"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197480,
+      "name": "#LoveSTAY",
+      "url": "https://open.spotify.com/track/7cSJR8DDbMXY4PjoYWqIF5"
     },
     {
       "album": {
@@ -42,6 +60,24 @@
     {
       "album": {
         "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218442,
+      "name": "0325",
+      "url": "https://open.spotify.com/track/1mNHPrfVqiEOB8CiaWW6CC"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3fFV6XeOkB9gGgMmZUij5e"
       },
       "artists": [
@@ -52,7 +88,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 218442,
       "name": "0325",
       "url": "https://open.spotify.com/track/6VlDJlR0xvCjEJwkoO6agZ"
@@ -70,10 +106,28 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 204026,
       "name": "0801",
       "url": "https://open.spotify.com/track/1IyV9GwfMVEVMymw8N4nsI"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204026,
+      "name": "0801",
+      "url": "https://open.spotify.com/track/6sjVOUWMqORFL1mDRQnurv"
     },
     {
       "album": {
@@ -88,7 +142,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 206440,
       "name": "19",
       "url": "https://open.spotify.com/track/2226EvPWOQRalBjwGv9zgh"
@@ -110,6 +164,42 @@
       "duration_ms": 206440,
       "name": "19",
       "url": "https://open.spotify.com/track/4FIEtn5MqtRyAHpPJDsDkj"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206440,
+      "name": "19",
+      "url": "https://open.spotify.com/track/6tFclqP4Uoxb3j0TEjrD2H"
+    },
+    {
+      "album": {
+        "name": "Christmas EveL",
+        "url": "https://open.spotify.com/album/001ubkA87gGMeExZnzfcPL"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216773,
+      "name": "24 to 25",
+      "url": "https://open.spotify.com/track/0bCT2J3Cyg7DfN0b9uu39p"
     },
     {
       "album": {
@@ -142,7 +232,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216773,
       "name": "24 to 25",
       "url": "https://open.spotify.com/track/7cRYXWQjXyLg6C1Hu9uc1S"
@@ -160,7 +250,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208573,
       "name": "3RACHA (Bang Chan, Changbin, HAN)",
       "url": "https://open.spotify.com/track/1PPxqlqzSl9af2NEQsZZzt"
@@ -185,6 +275,24 @@
     },
     {
       "album": {
+        "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208573,
+      "name": "3RACHA (\ubc29\ucc2c, \ucc3d\ube48, \ud55c) 3RACHA (Bang Chan, Changbin, HAN)",
+      "url": "https://open.spotify.com/track/10eYiW2rgZ6ReagKQMWLOp"
+    },
+    {
+      "album": {
         "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3sMj0uu8dKNRnyqQozC1Xv"
       },
@@ -204,6 +312,24 @@
     {
       "album": {
         "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243960,
+      "name": "3rd Eye",
+      "url": "https://open.spotify.com/track/2WMzdf9FlktXSqutT042av"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3fFV6XeOkB9gGgMmZUij5e"
       },
       "artists": [
@@ -214,7 +340,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 243960,
       "name": "3rd Eye",
       "url": "https://open.spotify.com/track/5KjcsZHtCTxrrbr2bZluHZ"
@@ -268,7 +394,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 214726,
       "name": "Airplane",
       "url": "https://open.spotify.com/track/45GRs2YmGzTKp2MmafqCjG"
@@ -308,7 +434,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 199853,
       "name": "Alien (HAN)",
       "url": "https://open.spotify.com/track/3czfvJgfEDfBT5OKA5qAU5"
@@ -362,10 +488,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 184597,
       "name": "ALL IN (Korean Ver.)",
       "url": "https://open.spotify.com/track/6MNO35c8EUdXs1Zs4gD974"
+    },
+    {
+      "album": {
+        "name": "ALL IN (Korean Ver.)",
+        "url": "https://open.spotify.com/album/4owGXaUh5DPZeqBKOGJYxU"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184597,
+      "name": "ALL IN (Korean Ver.)",
+      "url": "https://open.spotify.com/track/74hJANebw6NXXiD8xjE1u0"
     },
     {
       "album": {
@@ -442,7 +586,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 166968,
       "name": "Another Day",
       "url": "https://open.spotify.com/track/01UPzueYKNIRn4R9l5neB5"
@@ -486,6 +630,24 @@
     {
       "album": {
         "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169140,
+      "name": "Any",
+      "url": "https://open.spotify.com/track/4Yw4pzdlkoVqu18yyaykhY"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
         "url": "https://open.spotify.com/album/1fOJ6SHLXOLnsuuwiLyzft"
       },
       "artists": [
@@ -496,7 +658,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 169140,
       "name": "Any",
       "url": "https://open.spotify.com/track/5NbmRFtL4YLYv045u4bSNS"
@@ -550,7 +712,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213573,
       "name": "As we are (Seungmin)",
       "url": "https://open.spotify.com/track/7qBtrHeh3R41pfe9t0j5ZP"
@@ -568,7 +730,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 180053,
       "name": "Astronaut",
       "url": "https://open.spotify.com/track/1zeAd1eaHdNU2RxvRmv4xW"
@@ -593,6 +755,24 @@
     },
     {
       "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180053,
+      "name": "Astronaut",
+      "url": "https://open.spotify.com/track/7hAemITYBGjlY6FNpNtBDK"
+    },
+    {
+      "album": {
         "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3sMj0uu8dKNRnyqQozC1Xv"
       },
@@ -612,6 +792,24 @@
     {
       "album": {
         "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193975,
+      "name": "Awaken",
+      "url": "https://open.spotify.com/track/5VmpIGQ8fxyCxI7X07fYjY"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3fFV6XeOkB9gGgMmZUij5e"
       },
       "artists": [
@@ -622,7 +820,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 193975,
       "name": "Awaken",
       "url": "https://open.spotify.com/track/6JcOCiL2Qlfv4aKYyg2ihk"
@@ -640,7 +838,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195320,
       "name": "Awkward Silence",
       "url": "https://open.spotify.com/track/0DKnykHG3eGnUM6YQe7Z5a"
@@ -666,6 +864,24 @@
     {
       "album": {
         "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205102,
+      "name": "B Me",
+      "url": "https://open.spotify.com/track/3xNWw9vQ3xQA3v4RPkjmMg"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
         "url": "https://open.spotify.com/album/1fOJ6SHLXOLnsuuwiLyzft"
       },
       "artists": [
@@ -676,7 +892,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 205102,
       "name": "B Me",
       "url": "https://open.spotify.com/track/4TT3Ri8Idncs23UDGMC6Hy"
@@ -730,10 +946,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189286,
       "name": "Back Door",
       "url": "https://open.spotify.com/track/7I0vl97TYZW86qYdgcD1qu"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189286,
+      "name": "Back Door",
+      "url": "https://open.spotify.com/track/7yTNf2pwFeJll3EO5vBxG7"
     },
     {
       "album": {
@@ -792,7 +1026,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198520,
       "name": "Because (Changbin, Felix)",
       "url": "https://open.spotify.com/track/1Iu7bqGwYVB6OGq4uLt2ak"
@@ -810,7 +1044,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 270003,
       "name": "Behind The Light",
       "url": "https://open.spotify.com/track/3bYw4SExNTSeFIpRVYrNDe"
@@ -846,7 +1080,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190653,
       "name": "BEWARE",
       "url": "https://open.spotify.com/track/4pbn3QsIKWv6BawpO14Kzq"
@@ -882,7 +1116,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 167026,
       "name": "BLEEP",
       "url": "https://open.spotify.com/track/4UP9Dn3u8O4p8oH41EXOai"
@@ -900,7 +1134,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 200813,
       "name": "BLIND SPOT",
       "url": "https://open.spotify.com/track/4PV7XCf0Kts7mWu4KPbi56"
@@ -972,7 +1206,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 251300,
       "name": "Blueprint",
       "url": "https://open.spotify.com/track/560TR1d15nGMXufjbt5tys"
@@ -990,10 +1224,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 220648,
       "name": "Booster",
       "url": "https://open.spotify.com/track/0d0dnERp81YYz95fuakZb5"
+    },
+    {
+      "album": {
+        "name": "Cl\u00e9 : LEVANTER",
+        "url": "https://open.spotify.com/album/6ICQUa7HEdwGi5c2Bhrech"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220648,
+      "name": "Booster",
+      "url": "https://open.spotify.com/track/3qsim9RoOJdyTQRp335btl"
     },
     {
       "album": {
@@ -1026,7 +1278,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 183706,
       "name": "Bounce Back",
       "url": "https://open.spotify.com/track/18sepgfG5z7htRLPeFk6RA"
@@ -1048,6 +1300,24 @@
       "duration_ms": 183706,
       "name": "Bounce Back",
       "url": "https://open.spotify.com/track/4IjDmInimVIKoStoedFO1J"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183706,
+      "name": "Bounce Back",
+      "url": "https://open.spotify.com/track/6fbgt6nQWgts38yTrRTdwu"
     },
     {
       "album": {
@@ -1080,10 +1350,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 202293,
       "name": "Boxer",
       "url": "https://open.spotify.com/track/1MYmqPMb3nYRtqo5l3mosX"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202293,
+      "name": "Boxer",
+      "url": "https://open.spotify.com/track/4JOFbNoWyMcog0jM44tbe7"
     },
     {
       "album": {
@@ -1098,7 +1386,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 221453,
       "name": "Broken Compass",
       "url": "https://open.spotify.com/track/1HIak6kcz3MRcMuMjKEMiY"
@@ -1134,10 +1422,28 @@
       ],
       "date_added": "2025-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 173413,
       "name": "Burnin\u2019 Tires (Changbin & I.N)",
       "url": "https://open.spotify.com/track/4Sz5KwMxHQnJPf64wJW5aq"
+    },
+    {
+      "album": {
+        "name": "Mixtape : dominATE",
+        "url": "https://open.spotify.com/album/3S87gv7fnMs4ttVymhtLpk"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173413,
+      "name": "Burnin\u2019 Tires (\ucc3d\ube48 & \uc544\uc774\uc5d4) Burnin\u2019 Tires (Changbin & I.N)",
+      "url": "https://open.spotify.com/track/3s0SxFHYOG00Wao4fQbgRv"
     },
     {
       "album": {
@@ -1188,7 +1494,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209666,
       "name": "Can't Stop (Seungmin, I.N)",
       "url": "https://open.spotify.com/track/2kJBakUhqFBNT2wNZQQaZY"
@@ -1224,7 +1530,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191964,
       "name": "CASE 143",
       "url": "https://open.spotify.com/track/1klq7dgG1Pz0ijci5Pmae1"
@@ -1267,8 +1573,8 @@
     },
     {
       "album": {
-        "name": "KARMA",
-        "url": "https://open.spotify.com/album/3wqskwruUGJHC4yHbo7nxc"
+        "name": "THE SOUND",
+        "url": "https://open.spotify.com/album/1IFIUuiqSbwgTsIkbgDB4i"
       },
       "artists": [
         {
@@ -1276,12 +1582,12 @@
           "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
         }
       ],
-      "date_added": "2025-08-22",
+      "date_added": "2026-11-20",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 164026,
-      "name": "CEREMONY",
-      "url": "https://open.spotify.com/track/62xU1NllqWBCbkZFTXEqzF"
+      "duration_ms": 191964,
+      "name": "CASE 143 -Japanese ver.-",
+      "url": "https://open.spotify.com/track/7mo3wDTw2PWXRKWcQS7w66"
     },
     {
       "album": {
@@ -1296,7 +1602,61 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
+      "date_removed": "2026-12-31",
+      "duration_ms": 164026,
+      "name": "CEREMONY",
+      "url": "https://open.spotify.com/track/62xU1NllqWBCbkZFTXEqzF"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 164026,
+      "name": "CEREMONY",
+      "url": "https://open.spotify.com/track/7EdgizR99xZh1EpngDaSBi"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164026,
+      "name": "CEREMONY (English Version)",
+      "url": "https://open.spotify.com/track/078LoRvxKV0ZSFxea7u4Oj"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/3wqskwruUGJHC4yHbo7nxc"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2025-08-22",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-31",
       "duration_ms": 164026,
       "name": "CEREMONY (English Version)",
       "url": "https://open.spotify.com/track/4E0Qaiv0Fqm2DnIdigQTod"
@@ -1322,6 +1682,24 @@
     {
       "album": {
         "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172013,
+      "name": "CEREMONY (Festival Version)",
+      "url": "https://open.spotify.com/track/2EjpIDNU3KoRMVe3j4NsqP"
+    },
+    {
+      "album": {
+        "name": "KARMA",
         "url": "https://open.spotify.com/album/3wqskwruUGJHC4yHbo7nxc"
       },
       "artists": [
@@ -1332,7 +1710,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 172013,
       "name": "CEREMONY (Festival Version)",
       "url": "https://open.spotify.com/track/7M5Hi8WuBSsCP5ioxG0pUf"
@@ -1446,6 +1824,24 @@
     {
       "album": {
         "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188573,
+      "name": "Charmer",
+      "url": "https://open.spotify.com/track/3Js3bOSyxBK3kf0VOs0E0i"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
         "url": "https://open.spotify.com/album/0Gmf4pfe0POEQq2FgGAj2q"
       },
       "artists": [
@@ -1474,10 +1870,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 188573,
       "name": "Charmer",
       "url": "https://open.spotify.com/track/5PyqnR2KX6a6qwf6l9rgpj"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182080,
+      "name": "CHEESE",
+      "url": "https://open.spotify.com/track/0AXWGih0Dc20UdnHkQAq1m"
     },
     {
       "album": {
@@ -1492,7 +1906,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 182080,
       "name": "CHEESE",
       "url": "https://open.spotify.com/track/5Kllw7Fco57MHtMEGgRdoc"
@@ -1546,10 +1960,28 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195146,
       "name": "CHILL",
       "url": "https://open.spotify.com/track/4ie6svg1VgsNI8g1Uo8PLO"
+    },
+    {
+      "album": {
+        "name": "THE SOUND",
+        "url": "https://open.spotify.com/album/1IFIUuiqSbwgTsIkbgDB4i"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195173,
+      "name": "CHILL -Japanese ver.-",
+      "url": "https://open.spotify.com/track/7iBWuUY7fhxozsSSBjUcVR"
     },
     {
       "album": {
@@ -1564,7 +1996,7 @@
       ],
       "date_added": "2023-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198240,
       "name": "CHILL -Japanese ver.-",
       "url": "https://open.spotify.com/track/77hrd0E1jOlJ4Gw5Dqzyoz"
@@ -1600,10 +2032,46 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 148051,
       "name": "Chk Chk Boom",
       "url": "https://open.spotify.com/track/0GqAWZe1A5ecKadZrHk6XH"
+    },
+    {
+      "album": {
+        "name": "Chk Chk Boom (Remixes)",
+        "url": "https://open.spotify.com/album/4pcqcZxwZFg6ZvqplbctI3"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148051,
+      "name": "Chk Chk Boom",
+      "url": "https://open.spotify.com/track/4Y2SbIvpaBfL2844r8EGgT"
+    },
+    {
+      "album": {
+        "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153347,
+      "name": "Chk Chk Boom (Festival Ver.)",
+      "url": "https://open.spotify.com/track/4d28DHHr8p1xbpEHaxdLfV"
     },
     {
       "album": {
@@ -1618,7 +2086,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 153347,
       "name": "Chk Chk Boom (Festival Version)",
       "url": "https://open.spotify.com/track/0pvWPyB7T0auonNDeNmyVa"
@@ -1644,6 +2112,24 @@
     {
       "album": {
         "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148051,
+      "name": "Chk Chk Boom -Japanese ver.-",
+      "url": "https://open.spotify.com/track/1QqAqY194Hazc2HY93FfEh"
+    },
+    {
+      "album": {
+        "name": "GIANT",
         "url": "https://open.spotify.com/album/2vVMz605sZeoefSLbbBNeb"
       },
       "artists": [
@@ -1654,7 +2140,7 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 149546,
       "name": "Chk Chk Boom -Japanese ver.-",
       "url": "https://open.spotify.com/track/43RLe6WDgwld9uEAXSvVUW"
@@ -1672,7 +2158,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 178529,
       "name": "Christmas EveL",
       "url": "https://open.spotify.com/track/0hnsWcb5a4H3IpAbSXeLPg"
@@ -1697,6 +2183,24 @@
     },
     {
       "album": {
+        "name": "Christmas EveL",
+        "url": "https://open.spotify.com/album/001ubkA87gGMeExZnzfcPL"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178529,
+      "name": "Christmas EveL",
+      "url": "https://open.spotify.com/track/6YpYewAdXBFLezK0sGsxfC"
+    },
+    {
+      "album": {
         "name": "GIANT",
         "url": "https://open.spotify.com/album/2vVMz605sZeoefSLbbBNeb"
       },
@@ -1716,6 +2220,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200440,
+      "name": "Chronosaurus",
+      "url": "https://open.spotify.com/track/3bkkULb6fIg4s1GTZttUbt"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -1726,7 +2248,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 200440,
       "name": "Chronosaurus",
       "url": "https://open.spotify.com/track/4ugyIuBiZNcbaWQFnpVHqb"
@@ -1762,10 +2284,46 @@
       ],
       "date_added": "2025-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 221346,
       "name": "CINEMA (Lee Know & Seungmin)",
       "url": "https://open.spotify.com/track/2StQuhn6KdemQlwsvLgwBy"
+    },
+    {
+      "album": {
+        "name": "Mixtape : dominATE",
+        "url": "https://open.spotify.com/album/3S87gv7fnMs4ttVymhtLpk"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221346,
+      "name": "CINEMA (\ub9ac\ub178 & \uc2b9\ubbfc) CINEMA (Lee Know & Seungmin)",
+      "url": "https://open.spotify.com/track/4wxtIkdEZKcl4v0jR1ck2d"
+    },
+    {
+      "album": {
+        "name": "CIRCUS",
+        "url": "https://open.spotify.com/album/48Ed4diQs6n6P1H4JS5GHD"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194400,
+      "name": "CIRCUS",
+      "url": "https://open.spotify.com/track/5fZ1t1F2JDMdNTQLoed1eO"
     },
     {
       "album": {
@@ -1780,7 +2338,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 194440,
       "name": "CIRCUS",
       "url": "https://open.spotify.com/track/2uw2ftfyS4yJLWiTtbxasE"
@@ -1806,6 +2364,24 @@
     {
       "album": {
         "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194400,
+      "name": "CIRCUS (Korean Ver.)",
+      "url": "https://open.spotify.com/track/7fa6BrWnSHEghS6YPMfcAK"
+    },
+    {
+      "album": {
+        "name": "MAXIDENT",
         "url": "https://open.spotify.com/album/4KcYaqE7hjQ1g9ES0QV3bB"
       },
       "artists": [
@@ -1816,7 +2392,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 194400,
       "name": "CIRCUS (Korean version)",
       "url": "https://open.spotify.com/track/6MqXGSU0kh2auxtZivJ9kT"
@@ -1838,10 +2414,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 226106,
       "name": "Close (HAN)",
       "url": "https://open.spotify.com/track/7jcpg7osgYWffx9LmLEoZ4"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226106,
+      "name": "Close (\ud55c) Close (HAN)",
+      "url": "https://open.spotify.com/track/0aI9aAem9eUgRcRCf050gI"
     },
     {
       "album": {
@@ -1892,7 +2490,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 157626,
       "name": "Collision",
       "url": "https://open.spotify.com/track/7FDsNFY6Pp0VKPsshxEonw"
@@ -1934,6 +2532,24 @@
     {
       "album": {
         "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172320,
+      "name": "COMFLEX",
+      "url": "https://open.spotify.com/track/0LvRFRWcVUwaFAJQnTf3bn"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
         "url": "https://open.spotify.com/album/0aJnGEZWIc1VCYlZOXv05a"
       },
       "artists": [
@@ -1962,7 +2578,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 172320,
       "name": "COMFLEX",
       "url": "https://open.spotify.com/track/7289Xa5folExThdAnsfZsI"
@@ -1984,10 +2600,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 171973,
       "name": "Connected (Bang Chan)",
       "url": "https://open.spotify.com/track/3vGSv4l4czTve9jZoYeIWk"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171973,
+      "name": "Connected (\ubc29\ucc2c) Connected (Bang Chan)",
+      "url": "https://open.spotify.com/track/0hzXERTgSQYk8xGHMmPcPU"
     },
     {
       "album": {
@@ -2002,7 +2640,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191013,
       "name": "Cover Me",
       "url": "https://open.spotify.com/track/3JANGirqYxKdxjh55Lj1a9"
@@ -2028,6 +2666,24 @@
     {
       "album": {
         "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161026,
+      "name": "CREED",
+      "url": "https://open.spotify.com/track/1HYSWg4i6HEWVxJBobmAdQ"
+    },
+    {
+      "album": {
+        "name": "KARMA",
         "url": "https://open.spotify.com/album/3wqskwruUGJHC4yHbo7nxc"
       },
       "artists": [
@@ -2038,7 +2694,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 161026,
       "name": "CREED",
       "url": "https://open.spotify.com/track/2vhT1g99dOFuh1EFv1fiGE"
@@ -2060,10 +2716,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208373,
       "name": "Deep end (Felix)",
       "url": "https://open.spotify.com/track/3VMeAc0SlgLaS9RzA8TSxH"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Felix",
+          "url": "https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208373,
+      "name": "Deep end (\ud544\ub9ad\uc2a4) Deep end (Felix)",
+      "url": "https://open.spotify.com/track/2fM01duGnCJKu1zZBlABB5"
     },
     {
       "album": {
@@ -2082,6 +2760,24 @@
       "duration_ms": 252040,
       "name": "Destiny",
       "url": "https://open.spotify.com/track/0eIk5JEHEkVcVrIObqd63v"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213586,
+      "name": "District 9",
+      "url": "https://open.spotify.com/track/3ASc7KHLopbShkz4qRDJPc"
     },
     {
       "album": {
@@ -2114,7 +2810,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213586,
       "name": "District 9",
       "url": "https://open.spotify.com/track/58XXaW1pFAiXZRouc7ulaJ"
@@ -2132,10 +2828,28 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 187000,
       "name": "DIVINE",
       "url": "https://open.spotify.com/track/15nElWknZsgnSIfVihVCQf"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "DLC",
+      "url": "https://open.spotify.com/track/1X7yhJO6gDRfW8ElESMbXv"
     },
     {
       "album": {
@@ -2150,7 +2864,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 186000,
       "name": "DLC",
       "url": "https://open.spotify.com/track/4C2jrNeDjZj1XLSct7dqXO"
@@ -2204,10 +2918,50 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 159000,
       "name": "Do It",
       "url": "https://open.spotify.com/track/1KuNhOubescxn3xD6WNI7Q"
+    },
+    {
+      "album": {
+        "name": "DO IT",
+        "url": "https://open.spotify.com/album/2BZzqDmniyOHoHvRlaUbKb"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Do It",
+      "url": "https://open.spotify.com/track/1uAwfkhhuiAH0pBAWjBlx7"
+    },
+    {
+      "album": {
+        "name": "DO IT",
+        "url": "https://open.spotify.com/album/2BZzqDmniyOHoHvRlaUbKb"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "2Spade",
+          "url": "https://open.spotify.com/artist/4pgbuGIiSAJXvW5TeXPkfn"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147000,
+      "name": "Do It (Festival Version)",
+      "url": "https://open.spotify.com/track/1c3clQpHPzhL2FQlO0OSYj"
     },
     {
       "album": {
@@ -2226,10 +2980,28 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 147000,
       "name": "Do It (Festival Version)",
       "url": "https://open.spotify.com/track/7vwFOQvRCg2bTwE7eO9e7l"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198720,
+      "name": "DOMINO",
+      "url": "https://open.spotify.com/track/5Q3D5lFFa1KM7Zjv3b4Ktj"
     },
     {
       "album": {
@@ -2262,7 +3034,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198720,
       "name": "DOMINO",
       "url": "https://open.spotify.com/track/6h9xMouzZfgzhfAJJnVoZz"
@@ -2298,10 +3070,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198733,
       "name": "DOMINO - English",
       "url": "https://open.spotify.com/track/5p56pVLbYafZMT9rcuymY2"
+    },
+    {
+      "album": {
+        "name": "Christmas EveL",
+        "url": "https://open.spotify.com/album/001ubkA87gGMeExZnzfcPL"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198733,
+      "name": "DOMINO - English",
+      "url": "https://open.spotify.com/track/7kioiMd2Ho7Lv9KIb4lOAc"
     },
     {
       "album": {
@@ -2320,10 +3110,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 184813,
       "name": "DOODLE (Changbin)",
       "url": "https://open.spotify.com/track/786A4mxiKmPGHA7z7dPA9K"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184813,
+      "name": "DOODLE (\ucc3d\ube48) DOODLE (Changbin)",
+      "url": "https://open.spotify.com/track/3WED787CTVKRrDXYBrds14"
     },
     {
       "album": {
@@ -2346,6 +3158,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191546,
+      "name": "Double Knot",
+      "url": "https://open.spotify.com/track/4loUiyxg2JM95dC0ZGKojf"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -2356,7 +3186,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191546,
       "name": "Double Knot",
       "url": "https://open.spotify.com/track/6VEwhm9m2rMnDKhc1WSLIA"
@@ -2382,10 +3212,36 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 164106,
       "name": "Drive (Bang Chan, Lee Know)",
       "url": "https://open.spotify.com/track/0hLvtmoexLKl14LrzxOYRt"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        },
+        {
+          "name": "Lee Know",
+          "url": "https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164106,
+      "name": "Drive (\ubc29\ucc2c, \ub9ac\ub178) Drive (Bang Chan, Lee Know)",
+      "url": "https://open.spotify.com/track/5DPtCwZQlu0GxVvrlzqlr0"
     },
     {
       "album": {
@@ -2400,10 +3256,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 183134,
       "name": "Easy",
       "url": "https://open.spotify.com/track/2AeLlfB0vLKz7nukzQ97ri"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183134,
+      "name": "Easy",
+      "url": "https://open.spotify.com/track/4JpbRSfEfjagptf10su5Eo"
     },
     {
       "album": {
@@ -2472,10 +3346,28 @@
       ],
       "date_added": "2025-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191093,
       "name": "ESCAPE (Bang Chan & Hyunjin)",
       "url": "https://open.spotify.com/track/5v6c5XtD3zKPvgUknF7h9K"
+    },
+    {
+      "album": {
+        "name": "Mixtape : dominATE",
+        "url": "https://open.spotify.com/album/3S87gv7fnMs4ttVymhtLpk"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191093,
+      "name": "ESCAPE (\ubc29\ucc2c & \ud604\uc9c4) ESCAPE (Bang Chan & Hyunjin)",
+      "url": "https://open.spotify.com/track/5F3iFu4OulgE2I66QOTaLe"
     },
     {
       "album": {
@@ -2490,10 +3382,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 217225,
       "name": "Ex",
       "url": "https://open.spotify.com/track/1mZttLRYMGTq4m88qbgCE7"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217225,
+      "name": "Ex",
+      "url": "https://open.spotify.com/track/4JU3Lu7Xtx2dVIbXre5GJA"
     },
     {
       "album": {
@@ -2516,6 +3426,24 @@
     {
       "album": {
         "name": "CIRCUS",
+        "url": "https://open.spotify.com/album/48Ed4diQs6n6P1H4JS5GHD"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172133,
+      "name": "Fairytale",
+      "url": "https://open.spotify.com/track/3Znz46GJwkEWkEUxtAnquY"
+    },
+    {
+      "album": {
+        "name": "CIRCUS",
         "url": "https://open.spotify.com/album/5lBLKPJtpcRwd0tJFIMw8A"
       },
       "artists": [
@@ -2526,10 +3454,28 @@
       ],
       "date_added": "2022-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 172360,
       "name": "Fairytale",
       "url": "https://open.spotify.com/track/0XZL9R2exRu1Rpw6KSAeS4"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190093,
+      "name": "Falling Up",
+      "url": "https://open.spotify.com/track/0uBWw6I27YnHxpQ38CnGLh"
     },
     {
       "album": {
@@ -2544,7 +3490,7 @@
       ],
       "date_added": "2024-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190093,
       "name": "Falling Up",
       "url": "https://open.spotify.com/track/5KoNzEJTd9TwVNKW67eWPJ"
@@ -2562,10 +3508,28 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190080,
       "name": "Falling Up -English ver.-",
       "url": "https://open.spotify.com/track/1YvGqbthhtnrTHCasoPD7b"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190080,
+      "name": "Falling Up -English ver.-",
+      "url": "https://open.spotify.com/track/2MZC0il1dOTIE3Vc6R9Fw9"
     },
     {
       "album": {
@@ -2580,10 +3544,28 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213071,
       "name": "FAM (Korean Ver.)",
       "url": "https://open.spotify.com/track/11BLMmPoTgKEi4XBDxdpYN"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213071,
+      "name": "FAM (Korean Ver.)",
+      "url": "https://open.spotify.com/track/5dmR7gGNWq80ggCtRnY48H"
     },
     {
       "album": {
@@ -2652,7 +3634,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 171680,
       "name": "FNF",
       "url": "https://open.spotify.com/track/24oLpnz97P67nPQ10zf69H"
@@ -2674,6 +3656,42 @@
       "duration_ms": 171680,
       "name": "FNF",
       "url": "https://open.spotify.com/track/7LQvpgaadSh74HzYAjOisA"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171680,
+      "name": "FNF",
+      "url": "https://open.spotify.com/track/7tc81blCMY7wNn44zmk1u7"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249432,
+      "name": "For You",
+      "url": "https://open.spotify.com/track/2FPFyGNn7AA00ebK795iJa"
     },
     {
       "album": {
@@ -2706,7 +3724,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 249432,
       "name": "For You",
       "url": "https://open.spotify.com/track/3qBlU2fEz1JD098Z5nHvIo"
@@ -2742,7 +3760,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 178386,
       "name": "FREEZE",
       "url": "https://open.spotify.com/track/2plJdCLTDrATAlL7pU8SeA"
@@ -2794,6 +3812,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196440,
+      "name": "Get Cool",
+      "url": "https://open.spotify.com/track/5GovfK45JkKDd3ENzfEbnY"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -2804,7 +3840,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 196440,
       "name": "Get Cool",
       "url": "https://open.spotify.com/track/6TCQ5kYMTXFrrCobvXqUxY"
@@ -2822,7 +3858,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 171000,
       "name": "GET LIT",
       "url": "https://open.spotify.com/track/2Gq5ruFhVSunkos4YpWwsH"
@@ -2858,10 +3894,46 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 153000,
       "name": "Ghost",
       "url": "https://open.spotify.com/track/2UoZmL5FPxGh9PIOukJwnG"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153000,
+      "name": "Ghost",
+      "url": "https://open.spotify.com/track/7JVbN2jVBg5RnWrSMid6Av"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173306,
+      "name": "GIANT",
+      "url": "https://open.spotify.com/track/5YhAQSzFq3Uw3ffLzOOjeS"
     },
     {
       "album": {
@@ -2876,7 +3948,7 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 174800,
       "name": "GIANT",
       "url": "https://open.spotify.com/track/5cZUp0PoAYzsXefD0pdALc"
@@ -2912,10 +3984,28 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198173,
       "name": "Give Me Your TMI",
       "url": "https://open.spotify.com/track/3dqyF94Z2VfLUCwnwipYFS"
+    },
+    {
+      "album": {
+        "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198173,
+      "name": "Give Me Your TMI",
+      "url": "https://open.spotify.com/track/40jwTveFaXQehTATM6jY2j"
     },
     {
       "album": {
@@ -2948,7 +4038,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 110621,
       "name": "GO LIVE",
       "url": "https://open.spotify.com/track/1M9qmt6EFa0RJJV8C7Y3HO"
@@ -2984,7 +4074,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 167922,
       "name": "God\u2019s Menu",
       "url": "https://open.spotify.com/track/0RzT9tBLcQhofW2TNiHP9B"
@@ -3046,7 +4136,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 241280,
       "name": "Gone Away (HAN, Seungmin, I.N)",
       "url": "https://open.spotify.com/track/3YcqGVg8Fu5ASIF1iQu2MS"
@@ -3068,6 +4158,60 @@
       "duration_ms": 241280,
       "name": "Gone Away (HAN, Seungmin, I.N)",
       "url": "https://open.spotify.com/track/6l8YJbgWzvh05e3Bnfw9lw"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241280,
+      "name": "Gone Away (\ud55c, \uc2b9\ubbfc, \uc544\uc774\uc5d4) Gone Away (HAN, Seungmin, I.N)",
+      "url": "https://open.spotify.com/track/6fObnP6erVIl8BK6o3yLRu"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194885,
+      "name": "Gone Days Mixtape : Gone Days",
+      "url": "https://open.spotify.com/track/01E5wJO1NK02thVA24beox"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110621,
+      "name": "GO\u751f GO LIVE",
+      "url": "https://open.spotify.com/track/4FWXd5n1mMFH2SMYLBOqVL"
     },
     {
       "album": {
@@ -3100,10 +4244,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213040,
       "name": "Grow Up",
       "url": "https://open.spotify.com/track/5m34huZyl058eNO7F4hIG9"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190653,
+      "name": "Grrr \ucd1d\ub7c9\uc758 \ubc95\uce59 BEWARE",
+      "url": "https://open.spotify.com/track/6WtzQKBriQkrD0gAEv1POO"
     },
     {
       "album": {
@@ -3118,7 +4280,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 170013,
       "name": "Half Time",
       "url": "https://open.spotify.com/track/0UQFOgOBiLzd7icv7pk0dm"
@@ -3136,7 +4298,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 171026,
       "name": "Hall of Fame",
       "url": "https://open.spotify.com/track/5iyF0nXqJbcnnVtwCGxgiG"
@@ -3172,7 +4334,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 163093,
       "name": "HALLUCINATION (I.N)",
       "url": "https://open.spotify.com/track/5AEOme330tTZEJlFoMFdRM"
@@ -3197,6 +4359,24 @@
     },
     {
       "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163093,
+      "name": "HALLUCINATION (\uc544\uc774\uc5d4) HALLUCINATION (I.N)",
+      "url": "https://open.spotify.com/track/6Hgpa0NHXxV9Y5ZOcgXZJo"
+    },
+    {
+      "album": {
         "name": "SKZ-REPLAY",
         "url": "https://open.spotify.com/album/3UXrliH0JUQvcaLnBD8Txz"
       },
@@ -3212,10 +4392,50 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209573,
       "name": "HaPpY (HAN)",
       "url": "https://open.spotify.com/track/2KHgPAJycXwbZ2S1xuUT9T"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209573,
+      "name": "HaPpY (\ud55c) HaPpY (HAN)",
+      "url": "https://open.spotify.com/track/3D0g5hvluP90OmkoSS4pQ8"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199671,
+      "name": "Haven",
+      "url": "https://open.spotify.com/track/0mP6jD9oDitwzpAS8cOzNG"
     },
     {
       "album": {
@@ -3248,7 +4468,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 199671,
       "name": "Haven",
       "url": "https://open.spotify.com/track/6RjcdArzX2hixSXkGVLt1o"
@@ -3274,6 +4494,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239133,
+      "name": "Hellevator",
+      "url": "https://open.spotify.com/track/5fkYLlis18OSgl1hXTgvGk"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -3284,7 +4522,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 239133,
       "name": "Hellevator",
       "url": "https://open.spotify.com/track/6UDtY4939Z6p8gwuHhXb3g"
@@ -3338,7 +4576,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 179400,
       "name": "Hold my hand (HAN)",
       "url": "https://open.spotify.com/track/0Ohk9Dc52UeGMoX67Mzj1T"
@@ -3363,6 +4601,42 @@
     },
     {
       "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179400,
+      "name": "Hold my hand (\ud55c) Hold my hand (HAN)",
+      "url": "https://open.spotify.com/track/69HSIZQSARIxzJPdj7L2Uz"
+    },
+    {
+      "album": {
+        "name": "DO IT",
+        "url": "https://open.spotify.com/album/2BZzqDmniyOHoHvRlaUbKb"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "Holiday",
+      "url": "https://open.spotify.com/track/2W1SfA4ldim87ev5QhVhI5"
+    },
+    {
+      "album": {
         "name": "DO IT",
         "url": "https://open.spotify.com/album/4lkJ6i3LDK8HvcU2tPWX9k"
       },
@@ -3374,7 +4648,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 187000,
       "name": "Holiday",
       "url": "https://open.spotify.com/track/7FXKNJyVAbN3l72GHePFqu"
@@ -3446,10 +4720,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 234177,
       "name": "Hoodie Season",
       "url": "https://open.spotify.com/track/2A9f341bPHEwb4Cw7WNlMJ"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234177,
+      "name": "Hoodie Season",
+      "url": "https://open.spotify.com/track/5dzpWtaIgRno3RD0d8ha2i"
     },
     {
       "album": {
@@ -3468,7 +4760,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 180426,
       "name": "Hug Me (I.N)",
       "url": "https://open.spotify.com/track/5gXUFmE5AKFiInKyHVVEnL"
@@ -3486,10 +4778,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 206840,
       "name": "I am YOU",
       "url": "https://open.spotify.com/track/1feJB1Z00FJZgieyfiVSeI"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206840,
+      "name": "I am YOU",
+      "url": "https://open.spotify.com/track/3lQqpxl7DEXQ6mwOFOGYRG"
     },
     {
       "album": {
@@ -3562,10 +4872,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 170693,
       "name": "I GOT IT (HAN)",
       "url": "https://open.spotify.com/track/4atsZkGtoHHPugKK5wzAE1"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170693,
+      "name": "I GOT IT (\ud55c) I GOT IT (HAN)",
+      "url": "https://open.spotify.com/track/3naQ3Wi4SyIEpCM1ooHxqJ"
     },
     {
       "album": {
@@ -3584,7 +4916,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 170080,
       "name": "i hate to admit (Bang Chan)",
       "url": "https://open.spotify.com/track/0XABJLloqjHsF4mY4tGIOH"
@@ -3610,6 +4942,24 @@
     {
       "album": {
         "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148632,
+      "name": "I Like It",
+      "url": "https://open.spotify.com/track/1IVxqINx2784rSCdaNqYwZ"
+    },
+    {
+      "album": {
+        "name": "ATE",
         "url": "https://open.spotify.com/album/1uLAcaywb5673rQ2lJ1UG7"
       },
       "artists": [
@@ -3620,7 +4970,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 148632,
       "name": "I Like It",
       "url": "https://open.spotify.com/track/3YBjR4X2CXbUcbpFTPSfSk"
@@ -3642,10 +4992,50 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 170733,
       "name": "ice.cream (Hyunjin)",
       "url": "https://open.spotify.com/track/07x9Jr01lqjlFycZsfKBae"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Hyunjin",
+          "url": "https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170733,
+      "name": "ice.cream (\ud604\uc9c4) ice.cream (Hyunjin)",
+      "url": "https://open.spotify.com/track/4LxjOQyCWRk7jf3fhWF5UC"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176013,
+      "name": "In My Head",
+      "url": "https://open.spotify.com/track/0n2xEsGXqFNXhb3fJbjkvA"
     },
     {
       "album": {
@@ -3660,7 +5050,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 176013,
       "name": "In My Head",
       "url": "https://open.spotify.com/track/2ZiMlGDHNEIuK0M0DL4Xel"
@@ -3700,7 +5090,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 206430,
       "name": "Insomnia",
       "url": "https://open.spotify.com/track/0HfcWa99R1HmLAbqWGpDRF"
@@ -3744,6 +5134,24 @@
     {
       "album": {
         "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191533,
+      "name": "ITEM",
+      "url": "https://open.spotify.com/track/1aZvUzTHj86ny58iyNzQXF"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
         "url": "https://open.spotify.com/album/6kI8Ji0ivWkfRBOHBV7agS"
       },
       "artists": [
@@ -3754,7 +5162,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191533,
       "name": "ITEM",
       "url": "https://open.spotify.com/track/61leYl0z8jpaj8t9X7IkWG"
@@ -3772,10 +5180,28 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 185527,
       "name": "JJAM",
       "url": "https://open.spotify.com/track/4KRgLn8XQmriYbqY0PX9eC"
+    },
+    {
+      "album": {
+        "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185527,
+      "name": "JJAM",
+      "url": "https://open.spotify.com/track/6eFvgzfw33acaeikKa3H1M"
     },
     {
       "album": {
@@ -3884,7 +5310,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 182224,
       "name": "LALALALA",
       "url": "https://open.spotify.com/track/79f5CcWzdkkDVD4XAIQgKr"
@@ -3920,7 +5346,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 187586,
       "name": "LALALALA (Rock Version)",
       "url": "https://open.spotify.com/track/12xk4SqP3omYgUZbPWF3nF"
@@ -3946,6 +5372,24 @@
     {
       "album": {
         "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219093,
+      "name": "Leave",
+      "url": "https://open.spotify.com/track/4XmcOACCcGkK0WKGLJv59G"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
         "url": "https://open.spotify.com/album/5Gpx9ZnR6gLRb9qDmaj3mg"
       },
       "artists": [
@@ -3956,7 +5400,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 219093,
       "name": "Leave",
       "url": "https://open.spotify.com/track/6fZLf0RxpJ9TS3xk7U7woI"
@@ -3992,7 +5436,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197706,
       "name": "Levanter",
       "url": "https://open.spotify.com/track/0o0Cw5YbhMhADD0BlxSGhN"
@@ -4018,6 +5462,24 @@
     {
       "album": {
         "name": "Step Out of Cl\u00e9",
+        "url": "https://open.spotify.com/album/71lsuwvgPzI24F50VrjVqa"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195671,
+      "name": "Levanter (English Ver.)",
+      "url": "https://open.spotify.com/track/1lP0kwA1qBuCxV2EdxAi9D"
+    },
+    {
+      "album": {
+        "name": "Step Out of Cl\u00e9",
         "url": "https://open.spotify.com/album/2dL2D1L2u3kyoOhfOurwgW"
       },
       "artists": [
@@ -4028,7 +5490,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195671,
       "name": "Levanter - English",
       "url": "https://open.spotify.com/track/55qqNyvwWUn1A3ItPVUOoo"
@@ -4050,6 +5512,36 @@
       "duration_ms": 195671,
       "name": "Levanter - English Ver.",
       "url": "https://open.spotify.com/track/5sPdWGv1MlA0qHzjN9hPPv"
+    },
+    {
+      "album": {
+        "name": "Like Magic",
+        "url": "https://open.spotify.com/album/0CYZzTggBObmmQQvl2XqU8"
+      },
+      "artists": [
+        {
+          "name": "J.Y. Park",
+          "url": "https://open.spotify.com/artist/1TTx0YcbKUtJIZY1HEnh9B"
+        },
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "ITZY",
+          "url": "https://open.spotify.com/artist/2KC9Qb60EaY0kW4eH68vr3"
+        },
+        {
+          "name": "NMIXX",
+          "url": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164266,
+      "name": "Like Magic",
+      "url": "https://open.spotify.com/track/1IIW2rIolLy3kJpx4QOJRN"
     },
     {
       "album": {
@@ -4076,7 +5568,7 @@
       ],
       "date_added": "2024-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 164266,
       "name": "Like Magic",
       "url": "https://open.spotify.com/track/1bN4ejW5IMmL4CRVG6Fxfk"
@@ -4098,10 +5590,28 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197146,
       "name": "Limbo (Lee Know)",
       "url": "https://open.spotify.com/track/0nuXhivBOFDiriWCpdyU93"
+    },
+    {
+      "album": {
+        "name": "SUIATSU",
+        "url": "https://open.spotify.com/album/4ZWzB0hxcyqRyAtg2Szu5a"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190000,
+      "name": "Lonely Night",
+      "url": "https://open.spotify.com/track/2za3EIE1mthlAj1bWblTHw"
     },
     {
       "album": {
@@ -4116,7 +5626,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 192000,
       "name": "Lonely Night",
       "url": "https://open.spotify.com/track/5IaDSdgvQp003f4RAzr6Da"
@@ -4134,7 +5644,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 164853,
       "name": "Lonely St.",
       "url": "https://open.spotify.com/track/0KtKaZ0jNXOrHb3OxeXz9A"
@@ -4159,6 +5669,24 @@
     },
     {
       "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164853,
+      "name": "Lonely St.",
+      "url": "https://open.spotify.com/track/4qy9XYL1vC2zbnumvk2Qbk"
+    },
+    {
+      "album": {
         "name": "Lose My Breath (Feat. Charlie Puth)",
         "url": "https://open.spotify.com/album/1HSW0KtusVmitWsZGhjaJB"
       },
@@ -4174,10 +5702,32 @@
       ],
       "date_added": "2024-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 166913,
       "name": "Lose My Breath (Feat. Charlie Puth)",
       "url": "https://open.spotify.com/track/2DXavoWAmIHlrECHPM1Vca"
+    },
+    {
+      "album": {
+        "name": "Lose My Breath (Feat. Charlie Puth)",
+        "url": "https://open.spotify.com/album/3FED3LVovU1GYWHIK2ZOcW"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Charlie Puth",
+          "url": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166913,
+      "name": "Lose My Breath (Feat. Charlie Puth)",
+      "url": "https://open.spotify.com/track/2p4YaJMwtRjX2Ue15jNnLb"
     },
     {
       "album": {
@@ -4214,10 +5764,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 210920,
       "name": "Love Untold (Hyunjin)",
       "url": "https://open.spotify.com/track/1SrsEuRiRoopW2pZDaHgVA"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Hyunjin",
+          "url": "https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210920,
+      "name": "Love Untold (\ud604\uc9c4) Love Untold (Hyunjin)",
+      "url": "https://open.spotify.com/track/1QvbSRg9mDA3vij2wIFcNm"
     },
     {
       "album": {
@@ -4232,7 +5804,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 211626,
       "name": "M.I.A.",
       "url": "https://open.spotify.com/track/0okF4ps9VeRQbEUYnImA1x"
@@ -4254,6 +5826,24 @@
       "duration_ms": 211626,
       "name": "M.I.A.",
       "url": "https://open.spotify.com/track/4qB1r2kVuMjWhnHLk6N9m7"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211626,
+      "name": "M.I.A.",
+      "url": "https://open.spotify.com/track/4r43BY35BYCo6pvvcHM2UG"
     },
     {
       "album": {
@@ -4280,10 +5870,28 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 153453,
       "name": "Maknae On Top (I.N)",
       "url": "https://open.spotify.com/track/1J0qupz0gVGSB5jcRY35tL"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182757,
+      "name": "MANIAC",
+      "url": "https://open.spotify.com/track/0ObcVIFoDdBBClvABfJvdz"
     },
     {
       "album": {
@@ -4316,7 +5924,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 182757,
       "name": "MANIAC",
       "url": "https://open.spotify.com/track/7BDHDiidJ8WV349p3HTxTV"
@@ -4352,7 +5960,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 175186,
       "name": "Maze of Memories",
       "url": "https://open.spotify.com/track/2DQ3ccmetoe0RzBnuoHVZJ"
@@ -4388,7 +5996,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 185520,
       "name": "MEGAVERSE",
       "url": "https://open.spotify.com/track/3USu1p2lKTzoKFIRDeeJf8"
@@ -4413,6 +6021,24 @@
     },
     {
       "album": {
+        "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185520,
+      "name": "MEGAVERSE",
+      "url": "https://open.spotify.com/track/6gtrQukJ9EzpnpMYhdw4UB"
+    },
+    {
+      "album": {
         "name": "KARMA",
         "url": "https://open.spotify.com/album/3wqskwruUGJHC4yHbo7nxc"
       },
@@ -4424,7 +6050,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209013,
       "name": "MESS",
       "url": "https://open.spotify.com/track/2nPfKVwhD3ndWpLk7grx0Q"
@@ -4472,6 +6098,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208666,
+      "name": "MIROH",
+      "url": "https://open.spotify.com/track/2YqEJzDR8qI8qwaoi9khbB"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/6QIWJVJPPgAA5c4aIb1zCA"
       },
       "artists": [
@@ -4500,7 +6144,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208666,
       "name": "MIROH",
       "url": "https://open.spotify.com/track/6gisOiWATiawP3eFUAGtJe"
@@ -4526,6 +6170,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222440,
+      "name": "Mirror",
+      "url": "https://open.spotify.com/track/6cywcikteesS6Z3f6T81PU"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -4536,7 +6198,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 222440,
       "name": "Mirror",
       "url": "https://open.spotify.com/track/6wFFqR7yjw21vqFvA08PWu"
@@ -4584,7 +6246,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 188973,
       "name": "miss you (Hyunjin)",
       "url": "https://open.spotify.com/track/1BwFLLe233S6HR1ravS3yi"
@@ -4602,7 +6264,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 194885,
       "name": "Mixtape : Gone Days",
       "url": "https://open.spotify.com/track/41qqDAW8PnUMNFdqqrvMEz"
@@ -4656,7 +6318,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 212479,
       "name": "Mixtape : OH",
       "url": "https://open.spotify.com/track/4SG1tUCousFCmPeayNNelN"
@@ -4692,7 +6354,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208143,
       "name": "Mixtape : On Track",
       "url": "https://open.spotify.com/track/0exBaw5BGLf2MP4MIO0yOh"
@@ -4746,7 +6408,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 175293,
       "name": "Mixtape : Time Out",
       "url": "https://open.spotify.com/track/2vbruB59QlmmZlIIuOAsH0"
@@ -4790,6 +6452,24 @@
     {
       "album": {
         "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187545,
+      "name": "MOUNTAINS",
+      "url": "https://open.spotify.com/track/4BISunCzBxxOX7nwmJkQoC"
+    },
+    {
+      "album": {
+        "name": "ATE",
         "url": "https://open.spotify.com/album/1uLAcaywb5673rQ2lJ1UG7"
       },
       "artists": [
@@ -4800,7 +6480,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 187545,
       "name": "MOUNTAINS",
       "url": "https://open.spotify.com/track/6jTOFMDc15rrTj9ZN0b7eN"
@@ -4836,10 +6516,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197360,
       "name": "Muddy Water (Changbin, Hyunjin, HAN, Felix)",
       "url": "https://open.spotify.com/track/64naasHUvHELX6sIP4Ckme"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197360,
+      "name": "Muddy Water (\ucc3d\ube48, \ud604\uc9c4, \ud55c, \ud544\ub9ad\uc2a4) Muddy Water (Changbin, Hyunjin, HAN, Felix)",
+      "url": "https://open.spotify.com/track/0zhOaBi6G5q9QWD5YKnroV"
     },
     {
       "album": {
@@ -4880,6 +6578,24 @@
     {
       "album": {
         "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190306,
+      "name": "My Pace",
+      "url": "https://open.spotify.com/track/6yJO7I58UbjeuVvEmopZQy"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
         "url": "https://open.spotify.com/album/4hk05fFLNquJc8w5htXZDi"
       },
       "artists": [
@@ -4890,7 +6606,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190306,
       "name": "My Pace",
       "url": "https://open.spotify.com/track/77S3DRpDbkxHW1ZVTVyF9w"
@@ -4908,7 +6624,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216788,
       "name": "My Side",
       "url": "https://open.spotify.com/track/0H4OkBB1np7bWkCP4EnkiB"
@@ -4934,6 +6650,24 @@
     {
       "album": {
         "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203424,
+      "name": "My Universe (Seungmin, I.N Feat. Changbin)",
+      "url": "https://open.spotify.com/track/3QIblKjGxrgcGIDA6l6pK8"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
         "url": "https://open.spotify.com/album/1fOJ6SHLXOLnsuuwiLyzft"
       },
       "artists": [
@@ -4944,7 +6678,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 203424,
       "name": "My Universe (Seungmin, I.N Feat. Changbin)",
       "url": "https://open.spotify.com/track/4wMKQGoS7TwkGMvPk9lcHG"
@@ -4984,7 +6718,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 224042,
       "name": "N/S",
       "url": "https://open.spotify.com/track/1YXrdkQxSzDI3eh08Fmp9j"
@@ -5045,6 +6779,24 @@
     },
     {
       "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174893,
+      "name": "NIGHT",
+      "url": "https://open.spotify.com/track/0C8PAE4xZHy8FZBnvfQFjz"
+    },
+    {
+      "album": {
         "name": "NIGHT",
         "url": "https://open.spotify.com/album/0Wrd4UJLcfFemsSz4PVOaP"
       },
@@ -5056,10 +6808,28 @@
       ],
       "date_added": "2024-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 174893,
       "name": "NIGHT",
       "url": "https://open.spotify.com/track/4TjypNhCmZhTTBBkD39RiZ"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174880,
+      "name": "NIGHT -English ver.-",
+      "url": "https://open.spotify.com/track/6Qd2aXZJ7vdX132OTowjF1"
     },
     {
       "album": {
@@ -5074,7 +6844,7 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 175880,
       "name": "NIGHT -English ver.-",
       "url": "https://open.spotify.com/track/6xITCUnfaUXYnv7ZJjxg44"
@@ -5096,10 +6866,32 @@
       ],
       "date_added": "2022-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 196160,
       "name": "NO PROBLEM (Feat. Felix of Stray Kids)",
       "url": "https://open.spotify.com/track/4zHvWi4iFAG45lgiN7smLC"
+    },
+    {
+      "album": {
+        "name": "IM NAYEON",
+        "url": "https://open.spotify.com/album/5th2kwmiAqoTLqeqz9UZ9F"
+      },
+      "artists": [
+        {
+          "name": "NAYEON",
+          "url": "https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A"
+        },
+        {
+          "name": "Felix",
+          "url": "https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196160,
+      "name": "NO PROBLEM (feat. Felix)",
+      "url": "https://open.spotify.com/track/7rcPPakdEffBYSsB2DmCIf"
     },
     {
       "album": {
@@ -5168,10 +6960,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190602,
       "name": "Pacemaker",
       "url": "https://open.spotify.com/track/53StevmjK3N3aYHwoxRsBQ"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190602,
+      "name": "Pacemaker",
+      "url": "https://open.spotify.com/track/7aOm7krEFeLSksFlrpDpvc"
     },
     {
       "album": {
@@ -5230,6 +7040,24 @@
     {
       "album": {
         "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212618,
+      "name": "Phobia",
+      "url": "https://open.spotify.com/track/0MweTG0mlHzIhWTFQJ8B9e"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
         "url": "https://open.spotify.com/album/6DWLIzvmiLPAuDWYZqrLQo"
       },
       "artists": [
@@ -5258,10 +7086,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 212618,
       "name": "Phobia",
       "url": "https://open.spotify.com/track/6m8vPz16wTojmAnVgdWtls"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182013,
+      "name": "Phoenix",
+      "url": "https://open.spotify.com/track/2Bt0SFqkQiH1eE1SIwgwEl"
     },
     {
       "album": {
@@ -5276,7 +7122,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 182013,
       "name": "Phoenix",
       "url": "https://open.spotify.com/track/3yLOy7bjC1dDeOh4MArkq8"
@@ -5294,10 +7140,28 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 173000,
       "name": "Photobook",
       "url": "https://open.spotify.com/track/0iCvvemieCyzNOD2xNzjil"
+    },
+    {
+      "album": {
+        "name": "DO IT",
+        "url": "https://open.spotify.com/album/2BZzqDmniyOHoHvRlaUbKb"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173000,
+      "name": "Photobook",
+      "url": "https://open.spotify.com/track/67sQLX59AdpxJDMatNcbIx"
     },
     {
       "album": {
@@ -5320,7 +7184,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 173853,
       "name": "Piece of a Puzzle (Changbin, Seungmin)",
       "url": "https://open.spotify.com/track/56uBQujWiOiFMFg1R3TZUJ"
@@ -5338,10 +7202,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 234660,
       "name": "Placebo",
       "url": "https://open.spotify.com/track/0I7YEuT1gfVfNmUEDqoRs0"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234660,
+      "name": "Placebo",
+      "url": "https://open.spotify.com/track/1rnuZ9N4aX5ebIFtl2H72H"
     },
     {
       "album": {
@@ -5392,10 +7274,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 184360,
       "name": "Question",
       "url": "https://open.spotify.com/track/4uvAnZY8axmju0aJrulJna"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184360,
+      "name": "Question",
+      "url": "https://open.spotify.com/track/7mFEUTlK9vwEiEMgSQdukz"
     },
     {
       "album": {
@@ -5454,7 +7354,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 173640,
       "name": "Railway (Bang Chan)",
       "url": "https://open.spotify.com/track/3sN9AWbeDXQ0AeRlfyriX2"
@@ -5476,6 +7376,24 @@
       "duration_ms": 173640,
       "name": "Railway (Bang Chan)",
       "url": "https://open.spotify.com/track/4vNhzQfgfWIzOxbB8HfIHa"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173640,
+      "name": "Railway (\ubc29\ucc2c) Railway (Bang Chan)",
+      "url": "https://open.spotify.com/track/7qoOy4b2tJ35dh7y8RTpz4"
     },
     {
       "album": {
@@ -5530,7 +7448,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189906,
       "name": "Red Lights (Bang Chan, Hyunjin)",
       "url": "https://open.spotify.com/track/0oPxoF9HNMC2cWbCZ9SxPs"
@@ -5566,10 +7484,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 193469,
       "name": "ROCK",
       "url": "https://open.spotify.com/track/6w7dwWYHdrWEDmT3lBwVQB"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193469,
+      "name": "ROCK (\ub3cc) ROCK",
+      "url": "https://open.spotify.com/track/3lT64qJ7gqccbj10mUOKGX"
     },
     {
       "album": {
@@ -5588,10 +7524,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 178720,
       "name": "RUN (HAN)",
       "url": "https://open.spotify.com/track/4jjaOnFqtAyiYmP7PdTJbO"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178720,
+      "name": "RUN (\ud55c) RUN (HAN)",
+      "url": "https://open.spotify.com/track/1KwA61R3vrEWqUiFgcDl62"
     },
     {
       "album": {
@@ -5642,10 +7600,28 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 196684,
       "name": "Runners",
       "url": "https://open.spotify.com/track/40VWaGf5DSolRkmHaLuB7x"
+    },
+    {
+      "album": {
+        "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196684,
+      "name": "Runners",
+      "url": "https://open.spotify.com/track/46js3BKf8nHczQjelbxjuH"
     },
     {
       "album": {
@@ -5722,10 +7698,28 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195688,
       "name": "S-Class",
       "url": "https://open.spotify.com/track/4Y82MlgKEeIpFnnUTsnchn"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218546,
+      "name": "Saiyan",
+      "url": "https://open.spotify.com/track/6p0knKd02bzUy0wAylEPXg"
     },
     {
       "album": {
@@ -5740,7 +7734,7 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 219546,
       "name": "Saiyan",
       "url": "https://open.spotify.com/track/2o0mDDzvlsvpMTXb0b8MHQ"
@@ -5784,6 +7778,24 @@
     {
       "album": {
         "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199373,
+      "name": "Scars - Korean",
+      "url": "https://open.spotify.com/track/2C0WXh85UWk8uQI2CclvH0"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
         "url": "https://open.spotify.com/album/3fFV6XeOkB9gGgMmZUij5e"
       },
       "artists": [
@@ -5794,7 +7806,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 199373,
       "name": "Scars - Korean",
       "url": "https://open.spotify.com/track/3gwPPXwBaGHdbEShxfQfC6"
@@ -5830,7 +7842,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209986,
       "name": "Secret Secret",
       "url": "https://open.spotify.com/track/6by3m4NmNQEkbHqVRotCnj"
@@ -5848,7 +7860,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195253,
       "name": "Side Effects",
       "url": "https://open.spotify.com/track/1n0deeH4R7k0A5zENssBYc"
@@ -5884,7 +7896,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209506,
       "name": "Silent Cry",
       "url": "https://open.spotify.com/track/48oWkLbv2p63rgmSfckHQL"
@@ -5909,6 +7921,42 @@
     },
     {
       "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209506,
+      "name": "Silent Cry",
+      "url": "https://open.spotify.com/track/7nEgGNEjpZG5xdoN5RiCO2"
+    },
+    {
+      "album": {
+        "name": "CIRCUS",
+        "url": "https://open.spotify.com/album/48Ed4diQs6n6P1H4JS5GHD"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209506,
+      "name": "Silent Cry -Japanese ver.-",
+      "url": "https://open.spotify.com/track/6SePyvLo0v2GJiEuvd73Zg"
+    },
+    {
+      "album": {
         "name": "CIRCUS",
         "url": "https://open.spotify.com/album/5lBLKPJtpcRwd0tJFIMw8A"
       },
@@ -5920,10 +7968,28 @@
       ],
       "date_added": "2022-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 211226,
       "name": "Silent Cry -Japanese ver.-",
       "url": "https://open.spotify.com/track/6QmZI52HcGpe1rwPVom7DX"
+    },
+    {
+      "album": {
+        "name": "SLASH (From \u201cDeadpool & Wolverine\u201d)",
+        "url": "https://open.spotify.com/album/4ssouQQIe2SlXInSAXSlEA"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191626,
+      "name": "SLASH (From \u201cDeadpool & Wolverine\u201d)",
+      "url": "https://open.spotify.com/track/4841Y8Xg5bz4K4WUVGsdtg"
     },
     {
       "album": {
@@ -5938,7 +8004,7 @@
       ],
       "date_added": "2024-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191626,
       "name": "SLASH - From \u201cDeadpool & Wolverine\u201d",
       "url": "https://open.spotify.com/track/2MKGrYH1PyPAUKu2Sl8IaT"
@@ -5956,7 +8022,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 134792,
       "name": "SLUMP (\"Tower of God\" ED)",
       "url": "https://open.spotify.com/track/2GpRNFluKholHzpWM7t0t8"
@@ -5978,6 +8044,24 @@
       "duration_ms": 134792,
       "name": "SLUMP (\"Tower of God\" ED)",
       "url": "https://open.spotify.com/track/7clTWebfXxZG2lQYe24luY"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134792,
+      "name": "SLUMP (\u201c\uc2e0\uc758 \ud0d1\u201d OST) SLUMP (\"Tower of God\" ED)",
+      "url": "https://open.spotify.com/track/3Y0BdJq0e3DKATLHoBrM7F"
     },
     {
       "album": {
@@ -6010,7 +8094,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 168640,
       "name": "So Good (Hyunjin)",
       "url": "https://open.spotify.com/track/0scsr1m6HYRSDHz0hxapg9"
@@ -6035,6 +8119,46 @@
     },
     {
       "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168640,
+      "name": "So Good (\ud604\uc9c4) So Good (Hyunjin)",
+      "url": "https://open.spotify.com/track/2C1UyBBHHRYm9Cw02Yn4EO"
+    },
+    {
+      "album": {
+        "name": "Social Path (feat. LiSA) / Super Bowl -Japanese ver.-",
+        "url": "https://open.spotify.com/album/0uCp53eB0bK1UQIuShy87V"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "LiSA",
+          "url": "https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197267,
+      "name": "Social Path",
+      "url": "https://open.spotify.com/track/2vWQm517Hrx2bH9OkN0LQB"
+    },
+    {
+      "album": {
         "name": "Social Path",
         "url": "https://open.spotify.com/album/69mwX2uyO8FKCc8KkRMHw7"
       },
@@ -6050,7 +8174,7 @@
       ],
       "date_added": "2023-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198786,
       "name": "Social Path",
       "url": "https://open.spotify.com/track/0fkL0fOhEzRK8WFe2ixt2d"
@@ -6080,6 +8204,28 @@
     {
       "album": {
         "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "LiSA",
+          "url": "https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197267,
+      "name": "Social Path (Feat. LiSA) - Korean",
+      "url": "https://open.spotify.com/track/26pDHJAw6HV8Eo9OeUy7mx"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
         "url": "https://open.spotify.com/album/5Gpx9ZnR6gLRb9qDmaj3mg"
       },
       "artists": [
@@ -6094,7 +8240,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197267,
       "name": "Social Path (Korean Version)",
       "url": "https://open.spotify.com/track/3W96Ba34ka0uGYTlPU3JvM"
@@ -6130,7 +8276,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 177613,
       "name": "Sorry, I Love You",
       "url": "https://open.spotify.com/track/7FV6MOPNv5m1zUpWhN6oTJ"
@@ -6166,7 +8312,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 202120,
       "name": "Spread My Wings",
       "url": "https://open.spotify.com/track/3aYsXEPnbdHwIByyJIF4b8"
@@ -6184,7 +8330,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190146,
       "name": "SSICK",
       "url": "https://open.spotify.com/track/0CIJjPU8FDKijaWmTjU6iG"
@@ -6238,10 +8384,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 215240,
       "name": "Star Lost",
       "url": "https://open.spotify.com/track/2tfxfQC5uWAAVTwWCggr3U"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215240,
+      "name": "Star Lost",
+      "url": "https://open.spotify.com/track/6eIi6Dfri9NLiSBUyrPG3B"
     },
     {
       "album": {
@@ -6260,7 +8424,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 229120,
       "name": "Stars and Raindrops (Seungmin)",
       "url": "https://open.spotify.com/track/5kFGqKqHzVVMMI7V7uoID1"
@@ -6312,6 +8476,24 @@
     {
       "album": {
         "name": "Cl\u00e9 : LEVANTER",
+        "url": "https://open.spotify.com/album/6ICQUa7HEdwGi5c2Bhrech"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189513,
+      "name": "STOP",
+      "url": "https://open.spotify.com/track/3gUhGNYnDCIGmFPJ3dzgw0"
+    },
+    {
+      "album": {
+        "name": "Cl\u00e9 : LEVANTER",
         "url": "https://open.spotify.com/album/0st9OqpsKmmtwUz6cS14Fj"
       },
       "artists": [
@@ -6340,7 +8522,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189513,
       "name": "STOP",
       "url": "https://open.spotify.com/track/5rqvgt4X1q8M6PYDQm7PCg"
@@ -6366,6 +8548,24 @@
     {
       "album": {
         "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189050,
+      "name": "Stray Kids",
+      "url": "https://open.spotify.com/track/4evFmmW2b8rDxXDEDZcb9x"
+    },
+    {
+      "album": {
+        "name": "ATE",
         "url": "https://open.spotify.com/album/1uLAcaywb5673rQ2lJ1UG7"
       },
       "artists": [
@@ -6376,7 +8576,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189050,
       "name": "Stray Kids",
       "url": "https://open.spotify.com/track/5XugsQp25XnhxN9v5QUS5s"
@@ -6402,10 +8602,36 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189920,
       "name": "Streetlight (Changbin)",
       "url": "https://open.spotify.com/track/1Z6NmeYIfN4e8TuEYLFTKL"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189920,
+      "name": "Streetlight (\ucc3d\ube48) Streetlight (Changbin) (feat. Bang Chan)",
+      "url": "https://open.spotify.com/track/3TwhUuPymUmYH5aiUjeXDP"
     },
     {
       "album": {
@@ -6456,7 +8682,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 222284,
       "name": "Sunshine",
       "url": "https://open.spotify.com/track/2wpiWR4tTz4ewnYV1v4KQC"
@@ -6481,6 +8707,24 @@
     },
     {
       "album": {
+        "name": "Cl\u00e9 : LEVANTER",
+        "url": "https://open.spotify.com/album/6ICQUa7HEdwGi5c2Bhrech"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222284,
+      "name": "Sunshine",
+      "url": "https://open.spotify.com/track/3qdWj3gwyVUQ4xapKjkcth"
+    },
+    {
+      "album": {
         "name": "MAXIDENT",
         "url": "https://open.spotify.com/album/0T6hYH0UyDjNraWZk2mZWi"
       },
@@ -6500,6 +8744,24 @@
     {
       "album": {
         "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185960,
+      "name": "SUPER BOARD",
+      "url": "https://open.spotify.com/track/4U3Les8usubuyDzMroXIeW"
+    },
+    {
+      "album": {
+        "name": "MAXIDENT",
         "url": "https://open.spotify.com/album/4KcYaqE7hjQ1g9ES0QV3bB"
       },
       "artists": [
@@ -6510,7 +8772,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 185960,
       "name": "SUPER BOARD",
       "url": "https://open.spotify.com/track/4lcJyn1TIlgyx9pdq78Gfg"
@@ -6528,7 +8790,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 183160,
       "name": "Super Bowl",
       "url": "https://open.spotify.com/track/1OPl5AzCJ9RcNuaRgMVLdP"
@@ -6553,6 +8815,42 @@
     },
     {
       "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183160,
+      "name": "Super Bowl",
+      "url": "https://open.spotify.com/track/3cItmeLsnYlzz2AiXLTxS5"
+    },
+    {
+      "album": {
+        "name": "Social Path (feat. LiSA) / Super Bowl -Japanese ver.-",
+        "url": "https://open.spotify.com/album/0uCp53eB0bK1UQIuShy87V"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183160,
+      "name": "Super Bowl -Japanese ver.-",
+      "url": "https://open.spotify.com/track/2WG3xz6ZZVmX3JYjQ17f9T"
+    },
+    {
+      "album": {
         "name": "Super Bowl -Japanese ver.-",
         "url": "https://open.spotify.com/album/2jUvXg4evkoQmyM9GU3CN3"
       },
@@ -6564,7 +8862,7 @@
       ],
       "date_added": "2023-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 185013,
       "name": "Super Bowl -Japanese ver.-",
       "url": "https://open.spotify.com/track/74zvsuvIImK08x0SyRdw78"
@@ -6582,7 +8880,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191333,
       "name": "Surfin' (Lee Know, Changbin, Felix)",
       "url": "https://open.spotify.com/track/27DbIP4CqfrHgZqSybcmyr"
@@ -6607,6 +8905,24 @@
     },
     {
       "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191333,
+      "name": "Surfin\u2019 (\ub9ac\ub178, \ucc3d\ube48, \ud544\ub9ad\uc2a4) Surfin\u2019 (Lee Know, Changbin, Felix)",
+      "url": "https://open.spotify.com/track/5oWkFy2XbAXOQg4wpBk6L4"
+    },
+    {
+      "album": {
         "name": "GO LIVE",
         "url": "https://open.spotify.com/album/7B3Rmyws1KcAxQfYPoInEZ"
       },
@@ -6618,7 +8934,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208657,
       "name": "TA",
       "url": "https://open.spotify.com/track/0I952Ff5CiRpdtfpSGUuA9"
@@ -6690,10 +9006,28 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216120,
       "name": "TASTE (Lee Know, Hyunjin, Felix)",
       "url": "https://open.spotify.com/track/2pH3EXnScj9T0Q2ZPpidNt"
+    },
+    {
+      "album": {
+        "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216120,
+      "name": "TASTE (\ub9ac\ub178, \ud604\uc9c4, \ud544\ub9ad\uc2a4) TASTE (Lee Know, Hyunjin, Felix)",
+      "url": "https://open.spotify.com/track/4iT1SIiPgQyyhissptrRG3"
     },
     {
       "album": {
@@ -6744,10 +9078,28 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 178338,
       "name": "THE SOUND (Korean Ver.)",
       "url": "https://open.spotify.com/track/7xfE0xPiTHDJJZbkTyrwR2"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178338,
+      "name": "THE SOUND - Korean",
+      "url": "https://open.spotify.com/track/3eVx7699JJni9EmvwZmilJ"
     },
     {
       "album": {
@@ -6770,6 +9122,24 @@
     {
       "album": {
         "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224365,
+      "name": "The Tortoise and the Hare",
+      "url": "https://open.spotify.com/track/3M4B7tG3l5brYksXarYB93"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
         "url": "https://open.spotify.com/album/1fOJ6SHLXOLnsuuwiLyzft"
       },
       "artists": [
@@ -6780,10 +9150,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 224365,
       "name": "The Tortoise and the Hare",
       "url": "https://open.spotify.com/track/68nztiBbdiddgbCUgXlCs5"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201746,
+      "name": "The View",
+      "url": "https://open.spotify.com/track/4uTuDphqDb8yQFAaQwZlRj"
     },
     {
       "album": {
@@ -6816,7 +9204,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 201746,
       "name": "The View",
       "url": "https://open.spotify.com/track/78k3g85Ud3Xo5NeX6VimHD"
@@ -6950,10 +9338,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 183266,
       "name": "Thunderous",
       "url": "https://open.spotify.com/track/3XHJUG5I2zYqOEmEZUX68n"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175293,
+      "name": "Time Out Mixtape : Time Out",
+      "url": "https://open.spotify.com/track/10DCPBmCQZuXlCels01Sfb"
     },
     {
       "album": {
@@ -6986,7 +9392,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209026,
       "name": "TMT",
       "url": "https://open.spotify.com/track/7tjAwgoK0afrLa8tsv2tKX"
@@ -7004,7 +9410,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 185552,
       "name": "TOP (\"Tower of God\" OP)",
       "url": "https://open.spotify.com/track/05E7iRWsq1MYAlJElzCKCv"
@@ -7029,6 +9435,24 @@
     },
     {
       "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185552,
+      "name": "TOP (\u201c\uc2e0\uc758 \ud0d1\u201d OST) TOP (\"Tower of God\" OP)",
+      "url": "https://open.spotify.com/track/2000uU48oyUN40OIdMF7eN"
+    },
+    {
+      "album": {
         "name": "5-STAR",
         "url": "https://open.spotify.com/album/6kI8Ji0ivWkfRBOHBV7agS"
       },
@@ -7044,10 +9468,32 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 203546,
       "name": "TOPLINE",
       "url": "https://open.spotify.com/track/60ji0V9GfeOSsxavGuFxxG"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Tiger JK",
+          "url": "https://open.spotify.com/artist/11S00dFcvNvJahis8MTGMD"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203546,
+      "name": "TOPLINE",
+      "url": "https://open.spotify.com/track/7dw0ETyfHrGXdHRHZCBvDc"
     },
     {
       "album": {
@@ -7084,10 +9530,28 @@
       ],
       "date_added": "2025-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195333,
       "name": "Truman (HAN & Felix)",
       "url": "https://open.spotify.com/track/4DEbsCe0w8CrwdMm8WpdzO"
+    },
+    {
+      "album": {
+        "name": "Mixtape : dominATE",
+        "url": "https://open.spotify.com/album/3S87gv7fnMs4ttVymhtLpk"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195333,
+      "name": "Truman (\ud55c & \ud544\ub9ad\uc2a4) Truman (HAN & Felix)",
+      "url": "https://open.spotify.com/track/1lc7mPISrUUvQrujPdRa6w"
     },
     {
       "album": {
@@ -7120,7 +9584,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 192777,
       "name": "twilight",
       "url": "https://open.spotify.com/track/45X5lVLg9ki8b1KcR7CWRA"
@@ -7142,10 +9606,32 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 163520,
       "name": "U",
       "url": "https://open.spotify.com/track/2i8ccVGWNGHuJ13Yh997ni"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "TABLO",
+          "url": "https://open.spotify.com/artist/3NdOtTPPaXrCyC7Lpmzyhv"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163520,
+      "name": "U (Feat. TABLO)",
+      "url": "https://open.spotify.com/track/65i0NByrlc6QlMSCEHymEX"
     },
     {
       "album": {
@@ -7182,7 +9668,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 147400,
       "name": "ULTRA (Changbin)",
       "url": "https://open.spotify.com/track/5LiRLjFqwPNR8WBmlsbQW6"
@@ -7208,6 +9694,24 @@
     {
       "album": {
         "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147400,
+      "name": "ULTRA (\ucc3d\ube48) ULTRA (Changbin)",
+      "url": "https://open.spotify.com/track/053DNUHD5utjfWxy2Hu5E8"
+    },
+    {
+      "album": {
+        "name": "HOP",
         "url": "https://open.spotify.com/album/7dqL6gtJSFwzRG4M361mTH"
       },
       "artists": [
@@ -7218,7 +9722,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 168146,
       "name": "Unfair (Felix)",
       "url": "https://open.spotify.com/track/04vneFKe8iMdaA4d2zxgjb"
@@ -7240,6 +9744,24 @@
       "duration_ms": 168146,
       "name": "Unfair (Felix)",
       "url": "https://open.spotify.com/track/15fpZUMOQD9ONTjxITFXFT"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168146,
+      "name": "Unfair (\ud544\ub9ad\uc2a4) Unfair (Felix)",
+      "url": "https://open.spotify.com/track/5dXLCxbCsVKDB7qk6RzRgn"
     },
     {
       "album": {
@@ -7270,7 +9792,7 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 201720,
       "name": "Up All Night (Bang Chan, Changbin, Felix, Seungmin)",
       "url": "https://open.spotify.com/track/0bxB5Jie9fGKTIibfYVfei"
@@ -7364,7 +9886,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 194840,
       "name": "VENOM",
       "url": "https://open.spotify.com/track/5VwOAFFqlLikti3l1RJnPz"
@@ -7400,7 +9922,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198053,
       "name": "Victory Song",
       "url": "https://open.spotify.com/track/6r3aSLQGUwMaKtcrZgYESL"
@@ -7418,10 +9940,28 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 202120,
       "name": "Voices",
       "url": "https://open.spotify.com/track/2IiTy93oA78tCTMnwCldgS"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202120,
+      "name": "Voices",
+      "url": "https://open.spotify.com/track/3FKqBjbUB5ghfb5N0tmcPc"
     },
     {
       "album": {
@@ -7472,7 +10012,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 219506,
       "name": "Waiting For Us (Bang Chan, Lee Know, Seungmin, I.N)",
       "url": "https://open.spotify.com/track/4zrj0FVWhDKNGTw818O026"
@@ -7490,7 +10030,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 148810,
       "name": "Walkin On Water",
       "url": "https://open.spotify.com/track/4YPF8kjq2Q9hVzOwBjM2vg"
@@ -7516,6 +10056,24 @@
     {
       "album": {
         "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148810,
+      "name": "Walkin On Water",
+      "url": "https://open.spotify.com/track/5uNeoAlqCKWSrHwDcCLr4y"
+    },
+    {
+      "album": {
+        "name": "HOP",
         "url": "https://open.spotify.com/album/3IGZmUJql41Q2FSIBweSsz"
       },
       "artists": [
@@ -7534,6 +10092,24 @@
     {
       "album": {
         "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175882,
+      "name": "Walkin On Water (HIP Ver.)",
+      "url": "https://open.spotify.com/track/6zQMtBULCAGsqPRv1jHemo"
+    },
+    {
+      "album": {
+        "name": "HOP",
         "url": "https://open.spotify.com/album/7dqL6gtJSFwzRG4M361mTH"
       },
       "artists": [
@@ -7544,7 +10120,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 175882,
       "name": "Walkin On Water (HIP Version)",
       "url": "https://open.spotify.com/track/3ZZ6o9wK1Rzz521MJfI5ul"
@@ -7706,7 +10282,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 157483,
       "name": "We Go (Bang Chan, Changbin, HAN)",
       "url": "https://open.spotify.com/track/4wbY22D0I6GL49RltKwdB5"
@@ -7728,6 +10304,24 @@
       "duration_ms": 157483,
       "name": "We Go (Bang Chan, Changbin, HAN)",
       "url": "https://open.spotify.com/track/5GhuFbB6NjKzehvws0GGUP"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157483,
+      "name": "We Go (Bang Chan, Changbin, HAN)",
+      "url": "https://open.spotify.com/track/7ei9jtDK6nfDviQwyv7MxD"
     },
     {
       "album": {
@@ -7768,6 +10362,24 @@
     {
       "album": {
         "name": "Christmas EveL",
+        "url": "https://open.spotify.com/album/001ubkA87gGMeExZnzfcPL"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235386,
+      "name": "Winter Falls",
+      "url": "https://open.spotify.com/track/32jD4o8dspdalxrcht4iRL"
+    },
+    {
+      "album": {
+        "name": "Christmas EveL",
         "url": "https://open.spotify.com/album/6bW2FgR93NYexY1fuHtUyi"
       },
       "artists": [
@@ -7778,7 +10390,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 235386,
       "name": "Winter Falls",
       "url": "https://open.spotify.com/track/68JybsZc5XKAWxmHBL8z0U"
@@ -7800,10 +10412,32 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 198186,
       "name": "Wish You Back (HAN)",
       "url": "https://open.spotify.com/track/1ifB8sqR8gd09DSEloo4Du"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198186,
+      "name": "Wish You Back (\ud55c) Wish You Back (HAN)",
+      "url": "https://open.spotify.com/track/6QU2A9xSdIxNqIeX1XALrE"
     },
     {
       "album": {
@@ -7836,7 +10470,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 193811,
       "name": "Wow (Lee Know, Hyunjin, Felix)",
       "url": "https://open.spotify.com/track/2OU8SjA9462FhrfqssKJJn"
@@ -7858,6 +10492,24 @@
       "duration_ms": 193811,
       "name": "Wow (Lee Know, Hyunjin, Felix)",
       "url": "https://open.spotify.com/track/2i15lsdOIZb9PpuAFKO58Y"
+    },
+    {
+      "album": {
+        "name": "IN LIFE",
+        "url": "https://open.spotify.com/album/5wGCTYMfO3yDyHhDOYx7bV"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193811,
+      "name": "Wow (Lee Know, Hyunjin, Felix)",
+      "url": "https://open.spotify.com/track/5PDvyOlNWK2t452rhtdR0v"
     },
     {
       "album": {
@@ -7890,10 +10542,46 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 202666,
       "name": "YAYAYA",
       "url": "https://open.spotify.com/track/3TdDuTNDALwxyPSy8mqVWY"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202666,
+      "name": "YAYAYA",
+      "url": "https://open.spotify.com/track/6hMivEqcSdRtVTbxNd6H41"
+    },
+    {
+      "album": {
+        "name": "Cl\u00e9 : LEVANTER",
+        "url": "https://open.spotify.com/album/6ICQUa7HEdwGi5c2Bhrech"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208443,
+      "name": "You Can STAY",
+      "url": "https://open.spotify.com/track/2kAYQnqkMckhZ8T7LMB6vj"
     },
     {
       "album": {
@@ -7926,7 +10614,7 @@
       ],
       "date_added": "2022-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 208443,
       "name": "You Can STAY",
       "url": "https://open.spotify.com/track/5VoUJEP8CmWmHrsmcAaNSh"
@@ -7962,7 +10650,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 160173,
       "name": "Youth (Lee Know)",
       "url": "https://open.spotify.com/track/5SIpAgIb0L1Yc89KH2EhsT"
@@ -7984,6 +10672,42 @@
       "duration_ms": 160173,
       "name": "Youth (Lee Know)",
       "url": "https://open.spotify.com/track/6fOLPHRGb6putSY6xFk45t"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160173,
+      "name": "Youth (\ub9ac\ub178) Youth (Lee Know)",
+      "url": "https://open.spotify.com/track/1t6tYsrfeIEkMGjNfAJF64"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209280,
+      "name": "Youtiful",
+      "url": "https://open.spotify.com/track/4DOBAJNMBjl169R0wflfix"
     },
     {
       "album": {
@@ -8016,7 +10740,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209280,
       "name": "Youtiful",
       "url": "https://open.spotify.com/track/7LxAgqV8gb3F0sMpMn8TGn"
@@ -8068,10 +10792,40 @@
       ],
       "date_added": "2022-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 212680,
       "name": "ZONE (Bang Chan, Changbin, HAN)",
       "url": "https://open.spotify.com/track/56ZpFy1kLsXwtbHWX1CgJ4"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212680,
+      "name": "ZONE (\ubc29\ucc2c, \ucc3d\ube48, \ud55c) ZONE (Bang Chan, Changbin, HAN)",
+      "url": "https://open.spotify.com/track/6ocw2TShXHZgnbvHOJSLxx"
     },
     {
       "album": {
@@ -8140,10 +10894,46 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 195240,
       "name": "\u611b\u3092\u304f\u308c\u305f\u306e\u306b\u3001\u306a\u305c",
       "url": "https://open.spotify.com/track/0nCviJkLm2XImxFyFHXgzt"
+    },
+    {
+      "album": {
+        "name": "GIANT",
+        "url": "https://open.spotify.com/album/71OoXcg3ynTRb3LaXHh8QF"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193746,
+      "name": "\u611b\u3092\u304f\u308c\u305f\u306e\u306b\u3001\u306a\u305c (love is painful)",
+      "url": "https://open.spotify.com/track/2yER1j1SyzErUc9FMUsNLO"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167922,
+      "name": "\u795e\uba54\ub274 God\u2019s Menu",
+      "url": "https://open.spotify.com/track/6YzryBp8wThePL10D953hg"
     },
     {
       "album": {
@@ -8165,6 +10955,96 @@
     },
     {
       "album": {
+        "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191013,
+      "name": "\uac00\ub824\uc918 Cover Me",
+      "url": "https://open.spotify.com/track/1dL1vz6QwM23kEoCs8WXdV"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195320,
+      "name": "\uac11\uc790\uae30 \ubd84\uc704\uae30 \uc2f8\ud574\uc9c8 \ud544\uc694 \uc5c6\uc796\uc544\uc694 Awkward Silence",
+      "url": "https://open.spotify.com/track/3QNek1mdiRn6qBwewco7c9"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189906,
+      "name": "\uac15\ubc15 (\ubc29\ucc2c, \ud604\uc9c4) Red Lights (Bang Chan, Hyunjin)",
+      "url": "https://open.spotify.com/track/7oidfF7ZJxrwKYDOHp5Ulr"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194840,
+      "name": "\uac70\ubbf8\uc904 VENOM",
+      "url": "https://open.spotify.com/track/4gfu9XTUSgwoTHpNwOLfVt"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221453,
+      "name": "\uace0\uc7a5\ub09c \ub098\uce68\ubc18 Broken Compass",
+      "url": "https://open.spotify.com/track/2bmIWBpoJe9sFwMPqy2BMm"
+    },
+    {
+      "album": {
         "name": "THIS & THAT",
         "url": "https://open.spotify.com/album/1iiy1LLzQC0HPFmhWyWyhl"
       },
@@ -8180,6 +11060,82 @@
       "duration_ms": 225000,
       "name": "\uadf8\ub0a0 Back Then",
       "url": "https://open.spotify.com/track/1fHl2Ev6SALhzgv1NAJH4v"
+    },
+    {
+      "album": {
+        "name": "HOP",
+        "url": "https://open.spotify.com/album/5Xbf2qpOjnQmRkDyVGq4O8"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213573,
+      "name": "\uadf8\ub807\uac8c, \ucc9c\ucc9c\ud788, \uc6b0\ub9ac (\uc2b9\ubbfc) As we are (Seungmin)",
+      "url": "https://open.spotify.com/track/4Ja0nWeefkF81GwOYlR5uv"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270003,
+      "name": "\uadf8\ub9bc\uc790\ub3c4 \ube5b\uc774 \uc788\uc5b4\uc57c \uc874\uc7ac Behind The Light",
+      "url": "https://open.spotify.com/track/2tHLAQUcahmsP9N9JkvSen"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224042,
+      "name": "\uadf9\uacfc \uadf9 N/S",
+      "url": "https://open.spotify.com/track/5IBhA79aD192amcCIDCHK6"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Hyunjin",
+          "url": "https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188973,
+      "name": "\uaf2c\ub9c8\ubcc4 (\ud604\uc9c4) miss you (Hyunjin)",
+      "url": "https://open.spotify.com/track/0SPDBtShf1DjIEhcachzER"
     },
     {
       "album": {
@@ -8219,6 +11175,242 @@
     },
     {
       "album": {
+        "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209666,
+      "name": "\ub098 \ub108 \uc88b\uc544\ud558\ub098\ubd10 (\uc2b9\ubbfc, \uc544\uc774\uc5d4) Can't Stop (Seungmin, I.N)",
+      "url": "https://open.spotify.com/track/6v2QQlu5QOHxHfGdce7f6O"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Lee Know",
+          "url": "https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197146,
+      "name": "\ub098\uc9c0\ub9c9\uc774 (\ub9ac\ub178) Limbo (Lee Know)",
+      "url": "https://open.spotify.com/track/2lrUES0bseK5gR0Hl6JOKG"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Seungmin",
+          "url": "https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229120,
+      "name": "\ub0b4\ub824\uc694 (\uc2b9\ubbfc) Stars and Raindrops (Seungmin)",
+      "url": "https://open.spotify.com/track/41lnN7nvAPzPPnbJMhktSr"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178386,
+      "name": "\ub561 FREEZE",
+      "url": "https://open.spotify.com/track/3TjBK9JJU0ii74mHPQy1gV"
+    },
+    {
+      "album": {
+        "name": "ATE",
+        "url": "https://open.spotify.com/album/0eQiSiMwLWDd1gxkMqkvuS"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192777,
+      "name": "\ub610 \ub2e4\uc2dc \ubc24 twilight",
+      "url": "https://open.spotify.com/track/7dEjiIdT7dT7IyLszPZOzM"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187586,
+      "name": "\ub77d (\u6a02) (Rock Ver.) LALALALA (Rock Ver.)",
+      "url": "https://open.spotify.com/track/3YRjpnfrAwX9WnS1C4oE0J"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182224,
+      "name": "\ub77d (\u6a02) LALALALA",
+      "url": "https://open.spotify.com/track/26yvgQHa2ozFcwpwHDyUUp"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "I.N",
+          "url": "https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153453,
+      "name": "\ub9c9\ub0b4\uc628\ud0d1 (\uc544\uc774\uc5d4) Maknae On Top (I.N) (feat. Bang Chan & Changbin)",
+      "url": "https://open.spotify.com/track/0c2y2NDcH7BWE6W5w4lAMX"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209986,
+      "name": "\ub9d0\ud560 \uc218 \uc5c6\ub294 \ube44\ubc00 Secret Secret",
+      "url": "https://open.spotify.com/track/41fuRUknLOz4W9OqyEZPL1"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197706,
+      "name": "\ubc14\ub78c (Levanter) Levanter",
+      "url": "https://open.spotify.com/track/5M3QhuWehpUpLrQYyHjUVf"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208143,
+      "name": "\ubc14\ubcf4\ub77c\ub3c4 \uc54c\uc544 Mixtape : On Track",
+      "url": "https://open.spotify.com/track/3H0bxO0ycuMCgYFjflzjBr"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170013,
+      "name": "\ubc18\uc804 (Half Time)",
+      "url": "https://open.spotify.com/track/4nIfehcUZ40s14WqyDC8wz"
+    },
+    {
+      "album": {
         "name": "\ubcc4, \ube5b (STAY)",
         "url": "https://open.spotify.com/album/3ChdptcphAZ5VJHQG0DO7S"
       },
@@ -8234,6 +11426,626 @@
       "duration_ms": 186000,
       "name": "\ubcc4, \ube5b (STAY)",
       "url": "https://open.spotify.com/track/1Z1NJ4Z1tl4xAaQ8FRGO0M"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209026,
+      "name": "\ubcc4\uc0dd\uac01 TMT",
+      "url": "https://open.spotify.com/track/6qrBo6v7SMSnZxhW7sGVsw"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195253,
+      "name": "\ubd80\uc791\uc6a9 Side Effects",
+      "url": "https://open.spotify.com/track/7HWMfSSA1t7UYHNjvNh4aY"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206430,
+      "name": "\ubd88\uba74\uc99d Insomnia",
+      "url": "https://open.spotify.com/track/6Mb370dBjFHvY26UJ9GLGU"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214726,
+      "name": "\ube44\ud589\uae30 Airplane",
+      "url": "https://open.spotify.com/track/31BWiAywTCSyhTj9dAXkfd"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167026,
+      "name": "\uc090\ucc98\ub9ac BLEEP",
+      "url": "https://open.spotify.com/track/0z6k6Izqq09rCan1UQ1ax8"
+    },
+    {
+      "album": {
+        "name": "ROCK-STAR",
+        "url": "https://open.spotify.com/album/4oM4SqWZutOJTC288qzKjr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200813,
+      "name": "\uc0ac\uac01\uc9c0\ub300 BLIND SPOT",
+      "url": "https://open.spotify.com/track/7r9exBnAa0DYc0YQlKCMsH"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183266,
+      "name": "\uc18c\ub9ac\uafbc Thunderous",
+      "url": "https://open.spotify.com/track/0qoUPCxFcpjgm8caUaj6fN"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198053,
+      "name": "\uc2b9\uc804\uac00 Victory Song",
+      "url": "https://open.spotify.com/track/3M2O6ZJs5K0R7acUuHU7dP"
+    },
+    {
+      "album": {
+        "name": "MAXIDENT",
+        "url": "https://open.spotify.com/album/6eopBT5mGEZVNC7jIgm0lp"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195146,
+      "name": "\uc2dd\ud600 CHILL",
+      "url": "https://open.spotify.com/track/6ODrzRLB9qgIPu7U75FlIK"
+    },
+    {
+      "album": {
+        "name": "DO IT",
+        "url": "https://open.spotify.com/album/2BZzqDmniyOHoHvRlaUbKb"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "\uc2e0\uc120\ub180\uc74c DIVINE",
+      "url": "https://open.spotify.com/track/0x90VmJtwI0ZK79pp94GpU"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190146,
+      "name": "\uc529 (SSICK) SSICK",
+      "url": "https://open.spotify.com/track/0Z5RSVm0Vhk8nvFnJExTeA"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "I.N",
+          "url": "https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180426,
+      "name": "\uc548\uc544\uc904\uac8c\uc694 (\uc544\uc774\uc5d4) Hug Me (I.N)",
+      "url": "https://open.spotify.com/track/4Dd7VzMTHrJpUE29TKflh6"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212480,
+      "name": "\uc560 Mixtape : OH",
+      "url": "https://open.spotify.com/track/4LxeOK7nbNSavueNXPshLs"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202120,
+      "name": "\uc5b4\ub9b0 \ub0a0\uac1c Spread My Wings",
+      "url": "https://open.spotify.com/track/0ZnOhB763DepxqMi23IsHv"
+    },
+    {
+      "album": {
+        "name": "KARMA",
+        "url": "https://open.spotify.com/album/4v9IBMLeDDviC5A4UGA4p6"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209013,
+      "name": "\uc5c9\ub9dd (MESS)",
+      "url": "https://open.spotify.com/track/7mI8MXqmu8HS4RN3mleYyS"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        },
+        {
+          "name": "Felix",
+          "url": "https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W"
+        },
+        {
+          "name": "Seungmin",
+          "url": "https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201720,
+      "name": "\uc624\ub298 \ubc24 \ub098\ub294 \ubd88\uc744 \ucf1c (\ubc29\ucc2c, \ucc3d\ube48, \ud544\ub9ad\uc2a4, \uc2b9\ubbfc) Up All Night (Bang Chan, Changbin, Felix, Seungmin)",
+      "url": "https://open.spotify.com/track/7fyCqFev4p0mWJCveBI6LG"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "HAN",
+          "url": "https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199853,
+      "name": "\uc678\uacc4\uc778 (Alien) Alien (HAN)",
+      "url": "https://open.spotify.com/track/2Bk3wDem7hCaKgX0cs1kBX"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171026,
+      "name": "\uc704\uc778\uc804 Hall of Fame",
+      "url": "https://open.spotify.com/track/2s0vIhRLvWANuSfNXxtBa1"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Bang Chan",
+          "url": "https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170080,
+      "name": "\uc778\uc815\ud558\uae30 \uc2eb\uc5b4 (\ubc29\ucc2c) i hate to admit (Bang Chan)",
+      "url": "https://open.spotify.com/track/5ZS2JEMVW7vkbgYG4YiSWc"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166968,
+      "name": "\uc77c\uc0c1 Another Day",
+      "url": "https://open.spotify.com/track/0PYfJh6OxZaIXnoTGHk92K"
+    },
+    {
+      "album": {
+        "name": "SKZ2020",
+        "url": "https://open.spotify.com/album/2mwbaIiCV1lfqiaX0y2Tjg"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213040,
+      "name": "\uc798 \ud558\uace0 \uc788\uc5b4 Grow Up",
+      "url": "https://open.spotify.com/track/13mEQ5oNbycLEg3F9wHlJh"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175186,
+      "name": "\uc7a0\uae50\uc758 \uace0\uc694 Maze of Memories",
+      "url": "https://open.spotify.com/track/2XpBCEEkIzdAHWbdjFoV6u"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        },
+        {
+          "name": "Seungmin",
+          "url": "https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173853,
+      "name": "\uc870\uac01 (\ucc3d\ube48, \uc2b9\ubbfc) Piece of a Puzzle (Changbin, Seungmin)",
+      "url": "https://open.spotify.com/track/44o2wFHe0ocoeh47I3TOQF"
+    },
+    {
+      "album": {
+        "name": "NOEASY",
+        "url": "https://open.spotify.com/album/4IH3Ksk8kAgKAugLx2liam"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177613,
+      "name": "\uc88b\uc544\ud574\uc11c \ubbf8\uc548 Sorry, I Love You",
+      "url": "https://open.spotify.com/track/5F3uZc5KFliVOaGxlDWv2H"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY",
+        "url": "https://open.spotify.com/album/5GLQiYX1WkKwkQzL5kazI9"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        },
+        {
+          "name": "Changbin",
+          "url": "https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw"
+        },
+        {
+          "name": "Felix",
+          "url": "https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198520,
+      "name": "\uc88b\uc73c\ub2c8\uae4c (\ucc3d\ube48, \ud544\ub9ad\uc2a4) Because (Changbin, Felix)",
+      "url": "https://open.spotify.com/track/2y6svGQO7HdgKgkG4HJ1gq"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171000,
+      "name": "\uc8fd\uc5b4\ubcf4\uc790 GET LIT",
+      "url": "https://open.spotify.com/track/3DVk7Ak9utE3UqdBKZZIpS"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251300,
+      "name": "\uccad\uc0ac\uc9c4 Blueprint",
+      "url": "https://open.spotify.com/track/25oPJug4K8XBLGf79GlPfE"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157626,
+      "name": "\ucda9\ub3cc Collision",
+      "url": "https://open.spotify.com/track/62EKIIMxHWGA2UhJd8udSC"
+    },
+    {
+      "album": {
+        "name": "GO LIVE",
+        "url": "https://open.spotify.com/album/2pt57C4aafguEkAKrVwupf"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208657,
+      "name": "\ud0c0 TA",
+      "url": "https://open.spotify.com/track/3nUnP1RmGDDQSFF4ajbPqS"
+    },
+    {
+      "album": {
+        "name": "5-STAR",
+        "url": "https://open.spotify.com/album/4lbEN1l4OJOm7iWlqevb67"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195688,
+      "name": "\ud2b9 S-Class",
+      "url": "https://open.spotify.com/track/54zRGA28tVRKRmFCpywWko"
+    },
+    {
+      "album": {
+        "name": "SKZ2021",
+        "url": "https://open.spotify.com/album/3edlAjsXEWZ3J0gwPqNdZ4"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216788,
+      "name": "\ud3b8 My Side",
+      "url": "https://open.spotify.com/track/3esC0TLE7hkY5SBJxXqT4t"
+    },
+    {
+      "album": {
+        "name": "ODDINARY",
+        "url": "https://open.spotify.com/album/3BOUxuluuDA8jMP8PmHlYo"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219506,
+      "name": "\ud53c\uc5b4\ub09c\ub2e4 (\ubc29\ucc2c, \ub9ac\ub178, \uc2b9\ubbfc, \uc544\uc774\uc5d4) Waiting For Us (Bang Chan, Lee Know, Seungmin, I.N)",
+      "url": "https://open.spotify.com/track/5IZUETbIrB4lkSG3Ym8UDJ"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWWqjEVD8TBr9"

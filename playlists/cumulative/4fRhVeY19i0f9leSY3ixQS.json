@@ -3345,6 +3345,24 @@
     },
     {
       "album": {
+        "name": "Back In The Jungle",
+        "url": "https://open.spotify.com/album/0PYVgADNLJXogFC5qKojeQ"
+      },
+      "artists": [
+        {
+          "name": "Deer Twins",
+          "url": "https://open.spotify.com/artist/6j3PZetiQch31f8Ki5ULii"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241998,
+      "name": "Back In The Jungle",
+      "url": "https://open.spotify.com/track/5pszTnw8M9tteraoc1PPkU"
+    },
+    {
+      "album": {
         "name": "Back Into My Arms",
         "url": "https://open.spotify.com/album/7i4CIpNEr3A978Bni6r8I5"
       },
@@ -16372,7 +16390,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189841,
       "name": "Famous in Anonymity",
       "url": "https://open.spotify.com/track/26YLj3Nc21sTtsuaudOZtv"
@@ -40288,7 +40306,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 244760,
       "name": "Romeo & Juliet Wasn\u2019t Romance. It Was a Three-Day Teenage Crisis with a Body Count.",
       "url": "https://open.spotify.com/track/3foFiDQKK9LzbBNpWrIfDW"
@@ -45094,6 +45112,24 @@
       "duration_ms": 154243,
       "name": "Stay",
       "url": "https://open.spotify.com/track/0fzbHf7QOo3cmvt1aUsGAJ"
+    },
+    {
+      "album": {
+        "name": "Stay",
+        "url": "https://open.spotify.com/album/56LAz2WfxHum7bj8K2EA5s"
+      },
+      "artists": [
+        {
+          "name": "NEXT!",
+          "url": "https://open.spotify.com/artist/5XCsTMueTnybNIneLFukI1"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148906,
+      "name": "Stay",
+      "url": "https://open.spotify.com/track/6piYMeI24SSntKloKXfVYX"
     },
     {
       "album": {

@@ -219,6 +219,22 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
+        "name": "Resist\u00eancia",
+        "url": "https://open.spotify.com/album/57xWhkSgOYO2BKU3KAVlZJ"
+      },
+      "artists": [
+        {
+          "name": "Judas O Outro",
+          "url": "https://open.spotify.com/artist/0nxZKBNhQHUCsMFNoTZPpT"
+        }
+      ],
+      "duration_ms": 261500,
+      "name": "Resist\u00eancia",
+      "url": "https://open.spotify.com/track/1xgOmlVKi42RFa0diXjjZM"
+    },
+    {
+      "added_at": "2026-12-18 03:00:22",
+      "album": {
         "name": "Onde Tem Lenha",
         "url": "https://open.spotify.com/album/47FqGv4uJ97rwJ6L894DJI"
       },
@@ -239,22 +255,6 @@
       "duration_ms": 594705,
       "name": "Onde Tem Lenha",
       "url": "https://open.spotify.com/track/4C8R3nxWiBNaDqEMixBRKz"
-    },
-    {
-      "added_at": "2026-12-18 03:00:22",
-      "album": {
-        "name": "Resist\u00eancia",
-        "url": "https://open.spotify.com/album/57xWhkSgOYO2BKU3KAVlZJ"
-      },
-      "artists": [
-        {
-          "name": "Judas O Outro",
-          "url": "https://open.spotify.com/artist/0nxZKBNhQHUCsMFNoTZPpT"
-        }
-      ],
-      "duration_ms": 261500,
-      "name": "Resist\u00eancia",
-      "url": "https://open.spotify.com/track/1xgOmlVKi42RFa0diXjjZM"
     },
     {
       "added_at": "2026-12-18 03:00:22",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
-        "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6J8jJp18ZBI5nZ1m5FpDH8"
-      },
-      "artists": [
-        {
-          "name": "Jonata Cabral",
-          "url": "https://open.spotify.com/artist/0RwWKoLV3ZRPZP5ZuDV1Rp"
-        }
-      ],
-      "duration_ms": 268733,
-      "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
-      "url": "https://open.spotify.com/track/0T12EfYLJ9jeJz0wsnipUu"
-    },
-    {
-      "added_at": "2026-12-18 03:00:22",
-      "album": {
         "name": "Acalma Minha Tempestade (Ao Vivo no Hopi Hari)",
         "url": "https://open.spotify.com/album/4KwN3i68S1leYaMz96oXTD"
       },
@@ -339,6 +323,22 @@
       "duration_ms": 329258,
       "name": "Acalma Minha Tempestade (Ao Vivo no Hopi Hari)",
       "url": "https://open.spotify.com/track/7ecqcznNojGqvYN08opRgp"
+    },
+    {
+      "added_at": "2026-12-18 03:00:22",
+      "album": {
+        "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6J8jJp18ZBI5nZ1m5FpDH8"
+      },
+      "artists": [
+        {
+          "name": "Jonata Cabral",
+          "url": "https://open.spotify.com/artist/0RwWKoLV3ZRPZP5ZuDV1Rp"
+        }
+      ],
+      "duration_ms": 268733,
+      "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
+      "url": "https://open.spotify.com/track/0T12EfYLJ9jeJz0wsnipUu"
     },
     {
       "added_at": "2026-12-18 03:00:22",
@@ -763,18 +763,18 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
-        "name": "O Come\u00e7o, o Fim e o Meio",
-        "url": "https://open.spotify.com/album/7CBNZhDZkOBsdqF2O3ptQZ"
+        "name": "Quebre as Correntes",
+        "url": "https://open.spotify.com/album/1fto84wZULJvDxB44FccKm"
       },
       "artists": [
         {
-          "name": "Resgate",
-          "url": "https://open.spotify.com/artist/1Kaf4B6XHMA4agtMO1wzrf"
+          "name": "Banda LIV",
+          "url": "https://open.spotify.com/artist/5UNECAhZ0Ih1H6INDhwK9k"
         }
       ],
-      "duration_ms": 247459,
-      "name": "O Come\u00e7o, o Fim e o Meio",
-      "url": "https://open.spotify.com/track/1Gr6dxItPYXuz6DFF8Yfag"
+      "duration_ms": 248348,
+      "name": "Quebre as Correntes",
+      "url": "https://open.spotify.com/track/4eKjz73xp1IMpdM7JXs8QA"
     },
     {
       "added_at": "2026-12-18 03:00:22",
@@ -803,18 +803,18 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
-        "name": "Quebre as Correntes",
-        "url": "https://open.spotify.com/album/1fto84wZULJvDxB44FccKm"
+        "name": "O Come\u00e7o, o Fim e o Meio",
+        "url": "https://open.spotify.com/album/7CBNZhDZkOBsdqF2O3ptQZ"
       },
       "artists": [
         {
-          "name": "Banda LIV",
-          "url": "https://open.spotify.com/artist/5UNECAhZ0Ih1H6INDhwK9k"
+          "name": "Resgate",
+          "url": "https://open.spotify.com/artist/1Kaf4B6XHMA4agtMO1wzrf"
         }
       ],
-      "duration_ms": 248348,
-      "name": "Quebre as Correntes",
-      "url": "https://open.spotify.com/track/4eKjz73xp1IMpdM7JXs8QA"
+      "duration_ms": 247459,
+      "name": "O Come\u00e7o, o Fim e o Meio",
+      "url": "https://open.spotify.com/track/1Gr6dxItPYXuz6DFF8Yfag"
     },
     {
       "added_at": "2026-12-18 03:00:22",
@@ -867,6 +867,22 @@
     {
       "added_at": "2026-12-18 03:00:22",
       "album": {
+        "name": "At\u00e9 o Fim",
+        "url": "https://open.spotify.com/album/4u5AzbPL3LzLNcDFhcPf72"
+      },
+      "artists": [
+        {
+          "name": "Ana Diniz",
+          "url": "https://open.spotify.com/artist/4L8rEhWyGVcPhp4CZJNDqm"
+        }
+      ],
+      "duration_ms": 240805,
+      "name": "At\u00e9 o Fim",
+      "url": "https://open.spotify.com/track/2bGj7BEZEXSGpNh174GEow"
+    },
+    {
+      "added_at": "2026-12-18 03:00:22",
+      "album": {
         "name": "Imerecido Amor",
         "url": "https://open.spotify.com/album/38qJ3aPWI0uvOL3XNOEk9E"
       },
@@ -887,22 +903,6 @@
       "duration_ms": 190967,
       "name": "Imerecido Amor",
       "url": "https://open.spotify.com/track/05CPcYZ1VPoKuXUVuL8TNZ"
-    },
-    {
-      "added_at": "2026-12-18 03:00:22",
-      "album": {
-        "name": "At\u00e9 o Fim",
-        "url": "https://open.spotify.com/album/4u5AzbPL3LzLNcDFhcPf72"
-      },
-      "artists": [
-        {
-          "name": "Ana Diniz",
-          "url": "https://open.spotify.com/artist/4L8rEhWyGVcPhp4CZJNDqm"
-        }
-      ],
-      "duration_ms": 240805,
-      "name": "At\u00e9 o Fim",
-      "url": "https://open.spotify.com/track/2bGj7BEZEXSGpNh174GEow"
     },
     {
       "added_at": "2026-12-18 03:00:22",

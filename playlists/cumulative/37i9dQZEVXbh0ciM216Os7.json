@@ -11354,7 +11354,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 128000,
       "name": "But I Do",
       "url": "https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq"
@@ -13049,6 +13049,28 @@
     },
     {
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Roy Blair",
+          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135384,
+      "name": "CENTERSTAGE (feat. Roy Blair)",
+      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
+    },
+    {
+      "album": {
         "name": "Sneaks (Original Score Soundtrack)",
         "url": "https://open.spotify.com/album/1nd8tSWKYXiMxZJDK1L5Em"
       },
@@ -14636,6 +14658,24 @@
       "duration_ms": 154474,
       "name": "CLUB BEAT",
       "url": "https://open.spotify.com/track/6FGf8Emd0WKAPMCMinm1mF"
+    },
+    {
+      "album": {
+        "name": "POTTY MOUTH",
+        "url": "https://open.spotify.com/album/1elCWrt6ENxZXDKbr42H1o"
+      },
+      "artists": [
+        {
+          "name": "BubaJuice",
+          "url": "https://open.spotify.com/artist/7hkjadPY45HDzhze1OmIn7"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151304,
+      "name": "CLUB LIKE THIS",
+      "url": "https://open.spotify.com/track/5yMXJ7LRSQZF2TZwLEBk8D"
     },
     {
       "album": {
@@ -40027,6 +40067,44 @@
     },
     {
       "album": {
+        "name": "Whatchu Bringing? - A COLORS JAM",
+        "url": "https://open.spotify.com/album/5DJC65T3GhXWrTvgSnSj1p"
+      },
+      "artists": [
+        {
+          "name": "Dinner Party",
+          "url": "https://open.spotify.com/artist/6p70iKebfMSl8zbkiEwOtS"
+        },
+        {
+          "name": "Terrace Martin",
+          "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Pheolix",
+          "url": "https://open.spotify.com/artist/3Wr18VmfpcHZIUWWczFVxP"
+        },
+        {
+          "name": "9thWonder",
+          "url": "https://open.spotify.com/artist/7qpn7YQymNwFUF7c2DSurH"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123409,
+      "name": "Just My Type - A COLORS JAM",
+      "url": "https://open.spotify.com/track/3FJWZemVD4ehqmMEilPkRm"
+    },
+    {
+      "album": {
         "name": "Just The Way You Are (David Guetta Remix)",
         "url": "https://open.spotify.com/album/1ds3s1EQxP4MPLvX5CxXSw"
       },
@@ -49354,7 +49432,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 256293,
       "name": "Money, Cash, Hoes - Radio Edit",
       "url": "https://open.spotify.com/track/4KKZ3YkbHKqmpleYaZkPE7"
@@ -49738,7 +49816,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 124574,
       "name": "Motion (with Jack Harlow)",
       "url": "https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6"
@@ -55937,6 +56015,24 @@
     },
     {
       "album": {
+        "name": "Sagas",
+        "url": "https://open.spotify.com/album/6U8JQ3mHpHp3MTp91jjTUX"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 310188,
+      "name": "Opnun",
+      "url": "https://open.spotify.com/track/5O6MxMPrHdNMdKEJdYQB1O"
+    },
+    {
+      "album": {
         "name": "3D",
         "url": "https://open.spotify.com/album/1zw6KYJJzPeahLOLzRIshK"
       },
@@ -60464,7 +60560,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 228888,
       "name": "PROTOTYPE",
       "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
@@ -68620,7 +68716,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 237241,
       "name": "Someday at Christmas (feat. Alex Isley)",
       "url": "https://open.spotify.com/track/4yG4LdEEJI5aGGW0AixvYR"
@@ -72420,7 +72516,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 249950,
       "name": "Sverdhas\u00f8ngurin",
       "url": "https://open.spotify.com/track/1lzugYnbce8Ji4GEZhw114"

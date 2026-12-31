@@ -1,6 +1,6 @@
 {
   "description": "Daj si\u0119 otuli\u0107 ciep\u0142ym brzmieniom \u2744\ufe0f\u2615",
-  "num_followers": 347378,
+  "num_followers": 347376,
   "original_name": "Zimowy chill",
   "owner": {
     "name": "Spotify",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-12-22 14:31:25",
       "album": {
-        "name": "SMITHEREENS",
-        "url": "https://open.spotify.com/album/39VuC5rYQHAnR6xQwm1WDk"
-      },
-      "artists": [
-        {
-          "name": "Joji",
-          "url": "https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"
-        }
-      ],
-      "duration_ms": 233453,
-      "name": "Glimpse of Us",
-      "url": "https://open.spotify.com/track/2mlNgAeIBnL78ZriXgrRHz"
-    },
-    {
-      "added_at": "2026-12-22 14:31:25",
-      "album": {
         "name": "crushed",
         "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
       },
@@ -403,6 +387,22 @@
       "duration_ms": 187834,
       "name": "crushed",
       "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
+    },
+    {
+      "added_at": "2026-12-22 14:31:25",
+      "album": {
+        "name": "SMITHEREENS",
+        "url": "https://open.spotify.com/album/39VuC5rYQHAnR6xQwm1WDk"
+      },
+      "artists": [
+        {
+          "name": "Joji",
+          "url": "https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"
+        }
+      ],
+      "duration_ms": 233453,
+      "name": "Glimpse of Us",
+      "url": "https://open.spotify.com/track/2mlNgAeIBnL78ZriXgrRHz"
     },
     {
       "added_at": "2026-12-22 14:31:25",
@@ -991,22 +991,6 @@
     {
       "added_at": "2026-12-22 14:31:25",
       "album": {
-        "name": "daj mi znak",
-        "url": "https://open.spotify.com/album/5crKBVQ9Tp0yMZJrgDCNG7"
-      },
-      "artists": [
-        {
-          "name": "Zalia",
-          "url": "https://open.spotify.com/artist/3VKQYnCpM6ofG8QUmlnW6d"
-        }
-      ],
-      "duration_ms": 164822,
-      "name": "daj mi znak",
-      "url": "https://open.spotify.com/track/7qOAHK3XcMHz9YlSopJ107"
-    },
-    {
-      "added_at": "2026-12-22 14:31:25",
-      "album": {
         "name": "B\u0119d\u0119 tu na Ciebie czeka\u0107",
         "url": "https://open.spotify.com/album/3Twb5QcefK7YWoFbUtVSZl"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 184581,
       "name": "B\u0119d\u0119 tu na Ciebie czeka\u0107",
       "url": "https://open.spotify.com/track/7CKApXE4IObF2h8TyQ6Ibr"
+    },
+    {
+      "added_at": "2026-12-22 14:31:25",
+      "album": {
+        "name": "daj mi znak",
+        "url": "https://open.spotify.com/album/5crKBVQ9Tp0yMZJrgDCNG7"
+      },
+      "artists": [
+        {
+          "name": "Zalia",
+          "url": "https://open.spotify.com/artist/3VKQYnCpM6ofG8QUmlnW6d"
+        }
+      ],
+      "duration_ms": 164822,
+      "name": "daj mi znak",
+      "url": "https://open.spotify.com/track/7qOAHK3XcMHz9YlSopJ107"
     }
   ],
   "unique_name": "Zimowy chill",

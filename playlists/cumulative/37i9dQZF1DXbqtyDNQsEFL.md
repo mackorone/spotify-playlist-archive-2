@@ -4,7 +4,7 @@
 
 > Gospel songs to get you in the spirit\. Whether you are happy or need company to feel better, this is the right one! Cover:  Pastor Courage
 
-858 songs - 3 day 1 hr 4 min
+859 songs - 3 day 1 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -573,6 +573,7 @@
 | [On My Way](https://open.spotify.com/track/6YeB6UNPIiNS0ohQ21tT8y) | [Susu](https://open.spotify.com/artist/0jJj2J4mhDh5mH0bWRa82t), [Banky W.](https://open.spotify.com/artist/1c61yiH4iYE7cHtjAYSUu3) | [On My Way](https://open.spotify.com/album/1cAFsNjV7hi3fm3slBgIy3) | 2:53 | 2026-11-27 | 2026-12-29 |
 | [On You](https://open.spotify.com/track/1jV0B37I8bb6vKsF3Uxqbf) | [Kole Light](https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui), [Paul\-Emmanuel](https://open.spotify.com/artist/4VLYFcmEJqb17kzkQ64wE3), [Athan](https://open.spotify.com/artist/6k0q0KYWH1PjvimZUer0WE) | [On You](https://open.spotify.com/album/1UEzPMel1Xxx1OCQpA5F37) | 2:40 | 2025-04-11 | 2025-05-02 |
 | [One Day](https://open.spotify.com/track/0w39hcmQv902JMN5ZL862C) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [KB](https://open.spotify.com/artist/77IKXFvO7SpWrq8hflrUXc) | [One Day](https://open.spotify.com/album/7GH4rWGig9L57E7PIM2wR3) | 2:50 | 2024-04-26 | 2024-07-27 |
+| [One Day At A Time](https://open.spotify.com/track/0V2RSKHfFZn0BDjewQdYQP) | [Chris Else](https://open.spotify.com/artist/0RfGDCR6iUaAP2h3BxNHjP), [Cordelia](https://open.spotify.com/artist/2iYdMAkvSwwuG9uHbSnPyN) | [One Day At A Time](https://open.spotify.com/album/138RILb6I8ogX8RcOMDyXP) | 3:59 | 2026-12-11 |  |
 | [Only God Can Save Me](https://open.spotify.com/track/3QnQAJkb10GQWnmUtJLBoq) | [Joeboy](https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF) | [Only God Can Save Me](https://open.spotify.com/album/46BxNQYEL1ez8HQ8w6Fpql) | 2:58 | 2023-11-03 | 2024-10-03 |
 | [ONLY JESUS CAN SAVE](https://open.spotify.com/track/3A36Oa4VIZMyoQhRl4hG9F) | [Henrisoul](https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL), [Dolapo Lawal](https://open.spotify.com/artist/3q4KhtQjtB8DQg0n2eGUMC) | [ONLY JESUS CAN SAVE](https://open.spotify.com/album/30Q2T9OJqsHQDV7naanEPJ) | 4:06 | 2025-12-05 | 2026-02-27 |
 | [Only You](https://open.spotify.com/track/7aV505QqvikC9q8oFEihV0) | [Ajay Asika](https://open.spotify.com/artist/6JTtYSXFQweCccnZnRkVs1) | [Only You](https://open.spotify.com/album/1asaOf1MnDnA1m8yqo2Tsu) | 2:41 | 2024-12-31 | 2025-01-07 |
@@ -773,7 +774,7 @@
 | [Walk On Water \- Live](https://open.spotify.com/track/7fZfxFBVBko3TfSSQvgFTX) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC) | [Walk On Water \(Live\)](https://open.spotify.com/album/1G24vc9iGCGr77IELGJnGW) | 8:58 | 2026-01-30 |  |
 | [Walk With God](https://open.spotify.com/track/6BTaPFXJ1lhHsuj9mZ0WOX) | [Vic Lucas](https://open.spotify.com/artist/5XJm3bzY74v1IEmIc6S5jG) | [Walk With God](https://open.spotify.com/album/5AHCUzq7E6QfhuKsezRC51) | 3:22 | 2026-06-26 | 2026-08-28 |
 | [Walking In The Light](https://open.spotify.com/track/4QtjlWmeSApfxBStLpbE4J) | [yoyo michael](https://open.spotify.com/artist/2UJIApZoVW4enFYjW39Tfv), [Soltune](https://open.spotify.com/artist/1PFwvjnnz3gPAAJvmhY9fq) | [Sound From The South](https://open.spotify.com/album/3qhYnMrI5u6t7eZcL6eGQJ) | 2:48 | 2026-04-10 | 2026-05-22 |
-| [Want to Grow](https://open.spotify.com/track/53y4ULVul9iY3XnUx5720J) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [Want to Grow](https://open.spotify.com/album/7znFZ68eRO9ACn3uxkUQEo) | 3:09 | 2026-05-22 |  |
+| [Want to Grow](https://open.spotify.com/track/53y4ULVul9iY3XnUx5720J) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [Want to Grow](https://open.spotify.com/album/7znFZ68eRO9ACn3uxkUQEo) | 3:09 | 2026-05-22 | 2026-12-31 |
 | [Wassup With You](https://open.spotify.com/track/1cXeYd3QiBm9vyUYnB36ph) | [Cee Sharp](https://open.spotify.com/artist/7tMTp2fNbzt8HANDTADOiM), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Wassup With You](https://open.spotify.com/album/3tdu6XYFfP2B3CBMlkqr2w) | 2:32 | 2025-08-01 | 2025-08-22 |
 | [Watching All over Me](https://open.spotify.com/track/6TMZINReRMSLQUP9iWi1HQ) | [Chike](https://open.spotify.com/artist/6zK1M4TcabpLQMNmmG2P0Q), [Ada Ehi](https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt) | [Watching All over Me](https://open.spotify.com/album/3Ggx3rwJl4LK0T8UmhCBnL) | 3:10 | 2022-06-09 | 2025-06-18 |
 | [Water](https://open.spotify.com/track/5Jm5QshUTNdD2CdLmiIp4X) | [Churemi](https://open.spotify.com/artist/70HahwExpgNFLm3YKUkiiO) | [Water](https://open.spotify.com/album/4ZtOVtiMJdFYtVguJqG6xk) | 3:03 | 2025-05-09 | 2025-05-30 |

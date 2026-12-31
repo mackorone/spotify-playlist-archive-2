@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,041 likes - 79 songs - 4 hr 32 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,046 likes - 81 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,5 +87,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 77 | [Buckley](https://open.spotify.com/track/1SbmoYmNzZgRNDus2AnYm5) | [Dead Empire](https://open.spotify.com/artist/6dF3dMn5pkOmbhEV1d2B74) | [BUCKLEY](https://open.spotify.com/album/5TnCZSX2ZRaaJhoW2UedDQ) | 3:31 |
 | 78 | [Bruised](https://open.spotify.com/track/6UuPO0N88i85SYd7EMObNz) | [Drawing on Scars](https://open.spotify.com/artist/6cQZAXvhiIhuzJlN7XmeKu), [Jodie Reid](https://open.spotify.com/artist/08oMRYJ7LRlDPN7QXE5l9u) | [Expectations](https://open.spotify.com/album/033LD9aposOxTkMpv8eU9h) | 3:49 |
 | 79 | [In A Heartbeat](https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [In A Heartbeat](https://open.spotify.com/album/6jxK7RLoeIIim6PU2CgMFt) | 3:00 |
+| 80 | [The Scarlet Queen](https://open.spotify.com/track/380Jui4B9cVhQZx72jENrQ) | [Small Town Poets](https://open.spotify.com/artist/55n7BdcBuuIZiVNS4O4MX2) | [The Scarlet Queen](https://open.spotify.com/album/2G4vbzsMD9f0p8jcTyHAwq) | 3:22 |
+| 81 | [The Cycle](https://open.spotify.com/track/56dwgm0B7tZkcgqVPmlElP) | [The American Hotel System](https://open.spotify.com/artist/6brMI3t9gWQkmJVGhxCQnJ) | [Part One: Where Pain Will Lead](https://open.spotify.com/album/01kCBc5P6Wbu2Wa94Qmx2q) | 4:35 |
 
-Snapshot ID: `AAAEU8EdmszV7COFuIJs103ccvUu5qB3`
+Snapshot ID: `AAAEVkXQe6XAtvcrNhBLgcSBt19eZchg`

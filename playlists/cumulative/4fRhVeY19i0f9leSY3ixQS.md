@@ -4,7 +4,7 @@
 
 > The NEW radio! Huge playlist to brighten long days, from all genres\. Shuffle it! New music added daily :\) www.aradio.stream
 
-3,125 songs - 7 day 5 hr 33 min
+3,127 songs - 7 day 5 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -192,6 +192,7 @@
 | [BABY](https://open.spotify.com/track/0FXolQSTuBnZI98CC1N01P) | [Arranque 22](https://open.spotify.com/artist/2dqWiumN7x0FmbWDTzGpiZ) | [BABY](https://open.spotify.com/album/65KCy7vFtkLH38PuhPBwiV) | 1:36 | 2026-03-12 | 2026-03-31 |
 | [Back For You](https://open.spotify.com/track/24vB9KU0Js72mkIUehOLLy) | [Finding Aurora](https://open.spotify.com/artist/5cg6ycryqQJewFOqeffsC0) | [Back For You](https://open.spotify.com/album/6BegE1id4r7qCygofzNGTb) | 4:06 | 2026-03-10 | 2026-03-31 |
 | [Back In Early 00's](https://open.spotify.com/track/7E999lKzlhXOxmXnzI3ZgG) | [RESENTLESS.](https://open.spotify.com/artist/55vgJME2WgJi6eq7bMsi6J) | [Back In Early 00's](https://open.spotify.com/album/205K7PtnliKtZ57qtHHRiU) | 3:13 | 2025-12-08 | 2026-01-06 |
+| [Back In The Jungle](https://open.spotify.com/track/5pszTnw8M9tteraoc1PPkU) | [Deer Twins](https://open.spotify.com/artist/6j3PZetiQch31f8Ki5ULii) | [Back In The Jungle](https://open.spotify.com/album/0PYVgADNLJXogFC5qKojeQ) | 4:01 | 2026-12-30 |  |
 | [Back Into My Arms](https://open.spotify.com/track/4pHo57BvIRjmhpbs4TSEIs) | [Xeno Primates](https://open.spotify.com/artist/0mJelbA3iWrJJi49LoM2YZ) | [Back Into My Arms](https://open.spotify.com/album/7i4CIpNEr3A978Bni6r8I5) | 3:22 | 2026-10-01 | 2026-11-01 |
 | [Back of the Line](https://open.spotify.com/track/6iTrnxS0o7RP65gbu7xzil) | [Cennedy Craven](https://open.spotify.com/artist/67BsRiAfA7OlgG5FuJrzk7) | [Back of the Line](https://open.spotify.com/album/3lrXPAA6ssASXpdZQTXapY) | 4:04 | 2026-12-29 |  |
 | [Back On Your Feet](https://open.spotify.com/track/3gPAdQvu9PExAWr5hbXPxK) | [mirabelle.](https://open.spotify.com/artist/5TMUjYIR8pxt2p1JIJeEl0) | [Losers](https://open.spotify.com/album/60YzuZSiP70vLK5O88RNkZ) | 3:03 | 2026-09-16 | 2026-10-17 |
@@ -902,7 +903,7 @@
 | [Fallen Trees](https://open.spotify.com/track/14elTY731JJfDBCV20CJKX) | [Cut To Fit Mouth](https://open.spotify.com/artist/7uu6DL2BUQ9HNwQj4qkn92) | [Fallen Trees](https://open.spotify.com/album/7MXpPKKSJYZaeLT5850dFp) | 2:47 | 2026-10-21 | 2026-11-21 |
 | [Falling Down](https://open.spotify.com/track/0EuyJyhhqqUBVVN3QUCt0p) | [Breaches](https://open.spotify.com/artist/45nCl4FXVmv4HjwLXVy2Ze) | [Falling Down](https://open.spotify.com/album/5rydNFhgtyNFdgSWOPmZuD) | 3:37 | 2026-11-15 | 2026-12-15 |
 | [Falling Standards](https://open.spotify.com/track/4OyewJNyf69I44f3W5iDCJ) | [Astro\-Lloyd](https://open.spotify.com/artist/2M7i48NN8KNVkNAku4Roj2) | [Astro Life](https://open.spotify.com/album/3n8oFyAMOOqIxsneTKj89I) | 4:29 | 2025-08-03 | 2026-05-30 |
-| [Famous in Anonymity](https://open.spotify.com/track/26YLj3Nc21sTtsuaudOZtv) | [Vincent Moss](https://open.spotify.com/artist/5tBVhmSvHVarDhBe56Fkd2) | [Later than Never](https://open.spotify.com/album/2e2mB2YETXMC013xraWeM2) | 3:09 | 2026-11-30 |  |
+| [Famous in Anonymity](https://open.spotify.com/track/26YLj3Nc21sTtsuaudOZtv) | [Vincent Moss](https://open.spotify.com/artist/5tBVhmSvHVarDhBe56Fkd2) | [Later than Never](https://open.spotify.com/album/2e2mB2YETXMC013xraWeM2) | 3:09 | 2026-11-30 | 2026-12-31 |
 | [Fashionable](https://open.spotify.com/track/2kofSZ0vbj7CWpb2NhUksk) | [Sweaty Wednesday](https://open.spotify.com/artist/7D1Gua3TFHXDIHvyXP5Uzx) | [Fashionable](https://open.spotify.com/album/2k84pJuo94jIwyF0Z7K95u) | 2:23 | 2026-11-03 | 2026-12-04 |
 | [Fast Cars, Slow Sundays](https://open.spotify.com/track/6QyfVoio2Z9jCJ6pMSCq1l) | [FairPlay](https://open.spotify.com/artist/4aFVqjsRwNkKdE4MJt3MwD) | [Fast Cars, Slow Sundays](https://open.spotify.com/album/02zs50q2oHG5KjMhbGR7fl) | 3:07 | 2026-02-02 | 2026-02-27 |
 | [Fast Cars, Slow Sundays \(Unplugged\)](https://open.spotify.com/track/2R7pyVONsPog9fM8FlSaME) | [FairPlay](https://open.spotify.com/artist/4aFVqjsRwNkKdE4MJt3MwD) | [Fast Cars, Slow Sundays \(Unplugged\)](https://open.spotify.com/album/5zygnpwPrK5QOMgvsJwLMS) | 3:02 | 2026-02-13 | 2026-03-06 |
@@ -2212,7 +2213,7 @@
 | [ROLLERCOASTER](https://open.spotify.com/track/2QX9tZksfS9SZHSTPKWz6r) | [Layth](https://open.spotify.com/artist/5q3nzH71lFnidI5GWiMzEL) | [I AM WHAT I AM AND NOTHING MORE](https://open.spotify.com/album/3KJIS9RXhILWed8L6GR2Ey) | 1:37 | 2026-02-05 | 2026-02-27 |
 | [Rolling With The Punches](https://open.spotify.com/track/2uBdx0mSrBFpKfpMI3UIze) | [The Rats](https://open.spotify.com/artist/2SZ1PymZMuJeLAgFhUWlCE) | [Boxing Days](https://open.spotify.com/album/1QQdlOZmkfwtABM10UNk5G) | 3:03 | 2026-04-15 | 2026-05-15 |
 | [Romeo](https://open.spotify.com/track/5Lc4r8UtlzUiea8Fk2b2ta) | [Lady Susan](https://open.spotify.com/artist/1qVE3zUkmGywRry4fi0eLZ) | [Teenage Revenge](https://open.spotify.com/album/1CbStlxpjEVULpwRfblCRn) | 2:37 | 2026-09-28 | 2026-10-30 |
-| [Romeo & Juliet Wasn’t Romance\. It Was a Three\-Day Teenage Crisis with a Body Count.](https://open.spotify.com/track/3foFiDQKK9LzbBNpWrIfDW) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Uncontainment](https://open.spotify.com/album/5lDIpWHOwELlj3dpZjwWc9) | 4:04 | 2026-11-30 |  |
+| [Romeo & Juliet Wasn’t Romance\. It Was a Three\-Day Teenage Crisis with a Body Count.](https://open.spotify.com/track/3foFiDQKK9LzbBNpWrIfDW) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Uncontainment](https://open.spotify.com/album/5lDIpWHOwELlj3dpZjwWc9) | 4:04 | 2026-11-30 | 2026-12-31 |
 | [Romper El Plan](https://open.spotify.com/track/5NLkOwbYEtEImzmKoZXtJ7) | [Abismo](https://open.spotify.com/artist/4BHfQZgTgag2M8R8vRHBDN), [Dikers](https://open.spotify.com/artist/2BKzoHM3OPLcwwMS7GKyg3), [Iker Piedrafita](https://open.spotify.com/artist/5rEj8lImgvqATqAtJVJbMH) | [Romper El Plan](https://open.spotify.com/album/4JZK2qlbgeUJ0UiCPORIqK) | 3:05 | 2026-02-10 | 2026-03-03 |
 | [Ronnie Pickering](https://open.spotify.com/track/5WK28dUiE4hVWONb3YZLjh) | [CAN'T STOP TALKING](https://open.spotify.com/artist/3rotuHQvOx7kpA7arxEPTe) | [Ronnie Pickering](https://open.spotify.com/album/0EpO1TMt41BWDG7f4kvSh4) | 3:00 | 2025-08-03 | 2026-01-15 |
 | [Rosa di Lego](https://open.spotify.com/track/0UBL4jMIekFAu96jPbB5zA) | [Asso di cuore](https://open.spotify.com/artist/0QIq1REkX6J78UA2yhhkqc) | [Rosa di Lego](https://open.spotify.com/album/7mpv2FZL0CAiSg4cBstYtj) | 3:12 | 2026-11-06 | 2026-12-07 |
@@ -2476,6 +2477,7 @@
 | [Static](https://open.spotify.com/track/4rcJTwQgT22ZGRnIRjv2PM) | [New Disorder](https://open.spotify.com/artist/2P2kXMQwUdHW8EB9wYSwi0) | [Static](https://open.spotify.com/album/6LICMJer2wAChegAf9MWnA) | 3:43 | 2026-05-12 | 2026-06-06 |
 | [Static](https://open.spotify.com/track/5pSR8SSwrjmBiLUj3QNMow) | [The Winter Sloths](https://open.spotify.com/artist/3MVGy2ZeJzUFYpP1RdNAGD) | [The Winter Sloths](https://open.spotify.com/album/3wjHKUaiAB5FmDqvM7s3Rr) | 3:52 | 2025-12-16 | 2026-01-06 |
 | [Stay](https://open.spotify.com/track/0fzbHf7QOo3cmvt1aUsGAJ) | [Go For Gold](https://open.spotify.com/artist/0uTm0qJYe4kohhpRAFbILZ) | [Stay](https://open.spotify.com/album/18ViTgJWl8jGpoSHFXslaB) | 2:34 | 2026-07-09 | 2026-08-10 |
+| [Stay](https://open.spotify.com/track/6piYMeI24SSntKloKXfVYX) | [NEXT!](https://open.spotify.com/artist/5XCsTMueTnybNIneLFukI1) | [Stay](https://open.spotify.com/album/56LAz2WfxHum7bj8K2EA5s) | 2:28 | 2026-12-30 |  |
 | [Stay Rad!](https://open.spotify.com/track/1CPv7ca5AD9YkGabM8cGJR) | [Brözerker](https://open.spotify.com/artist/6Jpy2gP5kmLeNn7OEorGWK) | [Stay Rad!](https://open.spotify.com/album/0iJADRJMfYUsfYVpVaOvwY) | 2:07 | 2026-12-10 |  |
 | [Stay Strong](https://open.spotify.com/track/786r3M66JjV31as4xj2UJT) | [Linear Television](https://open.spotify.com/artist/7qUePVdi85X7qkMtXPEXO2) | [Sandy Beach](https://open.spotify.com/album/0oYFz1J8RXu7xJQqDSIbJk) | 2:11 | 2026-01-06 | 2026-08-01 |
 | [Stay The Same](https://open.spotify.com/track/408XVjIZEtribPnO8aHiyq) | [Blatant Saint](https://open.spotify.com/artist/5IqqxltO5WV8MeZ6BbRrEA) | [Stay The Same](https://open.spotify.com/album/1w2PcsFPjwW6PeDa51e2GZ) | 3:38 | 2026-10-09 | 2026-11-09 |

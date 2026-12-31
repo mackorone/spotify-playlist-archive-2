@@ -2,9 +2,9 @@
 
 ### [TrenChill K\-R&B](https://open.spotify.com/playlist/37i9dQZF1DXbirtHQBuwCo)
 
-> Trendy & Chill Korean R&B music\. \(Cover: DEAN, Tabber, Rad Museum\)
+> Trendy & Chill Korean R&B music\. \(Cover: justinforthis\)
 
-959 songs - 2 day 2 hr 29 min
+960 songs - 2 day 2 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -263,7 +263,7 @@
 | [ECHO](https://open.spotify.com/track/6OSFO9R4wCNxksLMSzNEQx) | [KATIE](https://open.spotify.com/artist/2nDC4PH8XE1gHeeAxVLXRO) | [ECHO](https://open.spotify.com/album/5KAcFgmvcwii4tQM0RxDfo) | 3:18 | 2022-05-31 | 2022-06-01 |
 | [Ejeh](https://open.spotify.com/track/0SfFCjldRnnbsIL65yqaEd) | [WOOJIN of LNGSHOT](https://open.spotify.com/artist/03EbJpxyuSdoxVkaOr7gKY) | [4SHOBOIZ MIXTAPE](https://open.spotify.com/album/3XzKcbKfLPWSOG7BJbC98O) | 2:15 | 2026-01-21 | 2026-03-14 |
 | [Elena Coda](https://open.spotify.com/track/2f7C47RCGc10UHfK1dsgun) | [015B](https://open.spotify.com/artist/4uU7KfTjcjyKUGWSaTzLu7), [Elaine](https://open.spotify.com/artist/7o30ZHbzQe9mDG8LbmmSel) | [New Edition 34](https://open.spotify.com/album/6V3qsD3AcGwyXtDxcG9fAj) | 4:23 | 2022-04-19 | 2022-04-21 |
-| [Elevator](https://open.spotify.com/track/0mFkmiC5u1V4JBP6PsoVP0) | [BAEKHYUN](https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl) | [Essence of Reverie](https://open.spotify.com/album/5m3xaHvFvODdctmtdQ9qzB) | 3:06 | 2025-05-20 |  |
+| [Elevator](https://open.spotify.com/track/0mFkmiC5u1V4JBP6PsoVP0) | [BAEKHYUN](https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl) | [Essence of Reverie](https://open.spotify.com/album/5m3xaHvFvODdctmtdQ9qzB) | 3:06 | 2025-05-20 | 2026-12-31 |
 | [Empty cup \(feat\. OLNL\)](https://open.spotify.com/track/0aFtrI1ULAEx7F5Xw1WhoL) | [Baneul 바늘](https://open.spotify.com/artist/5xIzk6DGZeavSBU8iI9vrW), [OLNL](https://open.spotify.com/artist/4ls4GQkl0kkBlAWq2DgS0z) | [Empty cup \(feat\. OLNL\)](https://open.spotify.com/album/143JvNY8kNbp0NPfpLlpL6) | 4:20 | 2022-04-19 | 2022-04-21 |
 | [Encourage](https://open.spotify.com/track/4yitm2JyWU6MvIXkVeAzej) | [sogumm](https://open.spotify.com/artist/50x9jHrP6wy9fo3jK5pNqS), [10cm](https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp) | [Encourage](https://open.spotify.com/album/5krAfT1ml81CaLIPDZVwZ9) | 3:31 | 2022-04-22 | 2022-06-27 |
 | [Endless story \(feat\. TRADE L\)](https://open.spotify.com/track/2XAYYibwjdqJMmDe3FM4wa) | [YOUNGJOO](https://open.spotify.com/artist/1nLn5ZeWUlNQuxva3WZGfp), [TRADE L](https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr) | [Endless story](https://open.spotify.com/album/0RQ4fZ4xFEcMUi3s04NkKu) | 3:19 | 2026-01-20 | 2026-02-01 |
@@ -756,6 +756,7 @@
 | [Simple Joys](https://open.spotify.com/track/5PE5szcHT0tkEROctJKnmu) | [D.O.](https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC) | [BLOSSOM \- THE 3RD MINI ALBUM](https://open.spotify.com/album/6ZlXpA35FslDym9FIKaygk) | 2:55 | 2024-05-09 | 2025-02-06 |
 | [Sinking Islands](https://open.spotify.com/track/57tIf5v4224Kdzw913Hbk2) | [Sinso](https://open.spotify.com/artist/5LZPAkFkQB6zDRUlngWDNr) | [Sinking Islands](https://open.spotify.com/album/27GBa1Y2Q2KjhBp6CGmQED) | 3:20 | 2022-12-08 | 2022-12-20 |
 | [Sip Ona Lil Sum' \(Feat\. NINGNING of aespa\)](https://open.spotify.com/track/1H5rqmKEhkc0ICxvRlSBhn) | [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI), [NINGNING](https://open.spotify.com/artist/5t1uryofgueHrjrryqX8vM) | [THE ONE YOU WANTED](https://open.spotify.com/album/0hwGsLDlg8Y2Xx9gxRAukv) | 3:34 | 2024-10-09 | 2024-11-07 |
+| [skipping chores](https://open.spotify.com/track/3pNrmNHnLwMh1stgYZVNQz) | [justinforthis](https://open.spotify.com/artist/1MZvn2OoRX4PO4KA85NwdD) | [HABITS](https://open.spotify.com/album/4EGyUL6zkL9wSsmEsMIrdp) | 3:21 | 2026-12-30 |  |
 | [SKIT \(feat\. LeeHi & Loco\)](https://open.spotify.com/track/5u12zwirDCObrXmyqLWKV0) | [Slom](https://open.spotify.com/artist/0UswO8FFKS2tv6dzyNyJLD), [LeeHi](https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu), [Loco](https://open.spotify.com/artist/2e4G04F77jxVuDYo44TCSm) | [WEATHER REPORT](https://open.spotify.com/album/7fovUQYXBmAfq8FGN8eEzm) | 2:31 | 2022-10-28 | 2022-11-10 |
 | [Sleep](https://open.spotify.com/track/45vAXcFwBye4C8ct9vwWqJ) | [LEEBADA](https://open.spotify.com/artist/17vCFclNbTzsDfPgsaWaQO) | [Heaven](https://open.spotify.com/album/5w0J14k4fylvuAW93zv31W) | 2:58 | 2023-02-10 | 2023-02-22 |
 | [SLIDIN’](https://open.spotify.com/track/0k9YOhsIcZGaXzwEVAL0EM) | [YUNGIN](https://open.spotify.com/artist/6mhw1MMBwP4wlOmYM3x9bp), [DeVita](https://open.spotify.com/artist/5PS3ZZE5bBiZ3Ct9HiRG2B), [GRAY](https://open.spotify.com/artist/3kPEBSt7qgVoRZSbIXMr7W) | [SLIDIN’](https://open.spotify.com/album/1M9noTaRDmFsm9juq86FDA) | 3:51 | 2025-09-15 | 2025-11-21 |

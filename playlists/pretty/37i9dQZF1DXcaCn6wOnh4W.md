@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,934 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,128 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 4 | [Self Control](https://open.spotify.com/track/6JNJERZGJwDVgkmbohBw7u) | [Laura Branigan](https://open.spotify.com/artist/4463nfFMmK1cwAWBQDwT5e) | [Self Control](https://open.spotify.com/album/5cwUCXPFFfNsnk4qipc40D) | 4:06 |
 | 5 | [Your Love](https://open.spotify.com/track/5dRQUolXAVX3BbCiIxmSsf) | [The Outfield](https://open.spotify.com/artist/1zxDewzd2j1ZdSBGaYcr0y) | [Super Hits](https://open.spotify.com/album/5FfkiNcXAvagExRCLd8nn4) | 3:41 |
 | 6 | [Wanna Be Startin' Somethin'](https://open.spotify.com/track/1hu2s7qkm5bo03eODpRQO3) | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | [Thriller](https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ) | 6:03 |
-| 7 | [I Ran \(So Far Away\)](https://open.spotify.com/track/6vKVuBeExHlEh9cZ8Ppk8t) | [A Flock Of Seagulls](https://open.spotify.com/artist/0uAjBatvB4ubpd4kCfjmNt) | [A Flock of Seagulls](https://open.spotify.com/album/2k90goIwuujO5w5vcc2Y47) | 5:04 |
-| 8 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 7 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 8 | [I Ran \(So Far Away\)](https://open.spotify.com/track/6vKVuBeExHlEh9cZ8Ppk8t) | [A Flock Of Seagulls](https://open.spotify.com/artist/0uAjBatvB4ubpd4kCfjmNt) | [A Flock of Seagulls](https://open.spotify.com/album/2k90goIwuujO5w5vcc2Y47) | 5:04 |
 | 9 | [Never Too Much](https://open.spotify.com/track/3nFJbZCHP4d9vduKjJLdBL) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP) | [Never Too Much](https://open.spotify.com/album/1B4oPgG5ljWTRxsKcTHAYn) | 3:50 |
 | 10 | [Waiting for a Girl like You](https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU) | [Foreigner](https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN) | [4 \(Expanded\)](https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu) | 4:52 |
 | 11 | [Missing You](https://open.spotify.com/track/1Qrdlkgg9I4J7r3P4kZNwr) | [John Waite](https://open.spotify.com/artist/2TPyCsRoh2tjeZLTQ2ojlj) | [No Brakes](https://open.spotify.com/album/65Uo74eW8L3zXUxSOlSm6H) | 4:29 |
@@ -55,8 +55,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 45 | [Fist Fury](https://open.spotify.com/track/6YgMie4ICcxCOjpcJE9xiM) | [Love Fist](https://open.spotify.com/artist/749kiwEvfncbSQ5Gy93vTK) | [Love Fist](https://open.spotify.com/album/1CSO0koBbvSs2zUGdBbM51) | 3:12 |
 | 46 | [La Vida Es Una Lenteja](https://open.spotify.com/track/0tHEB2Z31WtsSBSCxIUD5g) | [Unaesta](https://open.spotify.com/artist/6rgaSnuCwsp9sIAnmb6JMH) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 4:25 |
 | 47 | [Hip Hop Be Bop \(Original Version\)](https://open.spotify.com/track/21NALHsloDI31T781jDMFw) | [Man Parrish](https://open.spotify.com/artist/2HKVO06HXqGmQxZJ8xIqgr) | [Hip Hop Be Bop](https://open.spotify.com/album/0A9mRheQlMXT1A125XYgpg) | 5:36 |
-| 48 | [You've Got Another Thing Comin'](https://open.spotify.com/track/0L4PWQKE9KpcHpe85OpQOr) | [Judas Priest](https://open.spotify.com/artist/2tRsMl4eGxwoNabM08Dm4I) | [Living After Midnight](https://open.spotify.com/album/4eoB0NlHD1fentI8ZbXBv5) | 5:06 |
-| 49 | [Automatic](https://open.spotify.com/track/1o4SkqxnOzeihvt6Brxyuz) | [The Pointer Sisters](https://open.spotify.com/artist/2kreKea2n96dXjcyAU9j5N) | [Fire! The Very Best of The Pointer Sisters](https://open.spotify.com/album/091NaILFpszQchbFnIFiIX) | 4:47 |
+| 48 | [Automatic](https://open.spotify.com/track/1o4SkqxnOzeihvt6Brxyuz) | [The Pointer Sisters](https://open.spotify.com/artist/2kreKea2n96dXjcyAU9j5N) | [Fire! The Very Best of The Pointer Sisters](https://open.spotify.com/album/091NaILFpszQchbFnIFiIX) | 4:47 |
+| 49 | [You've Got Another Thing Comin'](https://open.spotify.com/track/0L4PWQKE9KpcHpe85OpQOr) | [Judas Priest](https://open.spotify.com/artist/2tRsMl4eGxwoNabM08Dm4I) | [Living After Midnight](https://open.spotify.com/album/4eoB0NlHD1fentI8ZbXBv5) | 5:06 |
 | 50 | [Super Strut](https://open.spotify.com/track/5PaQnSxeAFh5Jc9cRaigwm) | [Deodato](https://open.spotify.com/artist/0hE3uA2w3guHeKvuc7BpRr) | [Deodato 2](https://open.spotify.com/album/1bPnmiDMO0NwZIEZ7zwptC) | 8:56 |
 | 51 | [Mama Papa Tu](https://open.spotify.com/track/7aVMZsBS8DYOo1qPrGOn1c) | [Mongo Santamaria](https://open.spotify.com/artist/2oVwztjpHpJlAvlVVuqVa0) | [Santa Maria](https://open.spotify.com/album/56NcwwYbbySvrAC1f2IOQk) | 3:37 |
 | 52 | [The Message \(Re\-Recorded\)](https://open.spotify.com/track/2kAm4eFWdFzzNnEDqJWvhs) | [Grandmaster Flash & The Furious Five](https://open.spotify.com/artist/5hQCwevTf03u1rECrRMeop) | [101 '80s Hits \- New Wave, Old School Hip Hop, Hair Metal, Pop & Rock](https://open.spotify.com/album/3GEXZ6g3tSqMRxzcSwKrU5) | 4:24 |

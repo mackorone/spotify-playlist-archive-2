@@ -1,6 +1,6 @@
 {
   "description": "Colourful songs to kickstart your Holi party! Cover - Yeh Jawaani Hai Deewani",
-  "num_followers": 186895,
+  "num_followers": 186942,
   "original_name": "Holi Party",
   "owner": {
     "name": "Spotify",
@@ -315,38 +315,6 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Dil Dhadakne Do",
-        "url": "https://open.spotify.com/album/0ZRVDoVuEiOxJLVTSpNFk6"
-      },
-      "artists": [
-        {
-          "name": "Yashita Sharma",
-          "url": "https://open.spotify.com/artist/6pgJBbF3h8R4XlwetvZ9J3"
-        },
-        {
-          "name": "Manish Kumar Tipu",
-          "url": "https://open.spotify.com/artist/2LtSNhjLF0YPtPeC66Bd0f"
-        },
-        {
-          "name": "Farhan Akhtar",
-          "url": "https://open.spotify.com/artist/0XL6ie7a0NY5FM05b9Rn5L"
-        },
-        {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
-        },
-        {
-          "name": "Sukhwinder Singh",
-          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
-        }
-      ],
-      "duration_ms": 296500,
-      "name": "Gallan Goodiyaan",
-      "url": "https://open.spotify.com/track/7hNYvX0qAKrxtVr1jGDmvR"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
         "name": "Besharam Rang (From \"Pathaan\")",
         "url": "https://open.spotify.com/album/5CvI5ppsG522pV554VLezD"
       },
@@ -379,6 +347,38 @@
       "duration_ms": 258472,
       "name": "Besharam Rang (From \"Pathaan\")",
       "url": "https://open.spotify.com/track/0CtZpaOhtzvLV3FfcsVpQo"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
+        "name": "Dil Dhadakne Do",
+        "url": "https://open.spotify.com/album/0ZRVDoVuEiOxJLVTSpNFk6"
+      },
+      "artists": [
+        {
+          "name": "Yashita Sharma",
+          "url": "https://open.spotify.com/artist/6pgJBbF3h8R4XlwetvZ9J3"
+        },
+        {
+          "name": "Manish Kumar Tipu",
+          "url": "https://open.spotify.com/artist/2LtSNhjLF0YPtPeC66Bd0f"
+        },
+        {
+          "name": "Farhan Akhtar",
+          "url": "https://open.spotify.com/artist/0XL6ie7a0NY5FM05b9Rn5L"
+        },
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        },
+        {
+          "name": "Sukhwinder Singh",
+          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
+        }
+      ],
+      "duration_ms": 296500,
+      "name": "Gallan Goodiyaan",
+      "url": "https://open.spotify.com/track/7hNYvX0qAKrxtVr1jGDmvR"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -459,6 +459,22 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
+        "name": "Raees (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5htEa8wThL3TBnRLmsuxzD"
+      },
+      "artists": [
+        {
+          "name": "Pawni Pandey",
+          "url": "https://open.spotify.com/artist/3hmboaiYDw7hqBWQZ5TJQX"
+        }
+      ],
+      "duration_ms": 306582,
+      "name": "Laila Main Laila",
+      "url": "https://open.spotify.com/track/0eNiqkazTEYJJ8fMRPyJx8"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
         "name": "Makhna (From \"Drive\")",
         "url": "https://open.spotify.com/album/6pY4tNppoP8sV77Dc4ecVj"
       },
@@ -479,22 +495,6 @@
       "duration_ms": 183000,
       "name": "Makhna - From \"Drive\"",
       "url": "https://open.spotify.com/track/7BjQqiOJio4RdPL33yALKE"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
-        "name": "Raees (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5htEa8wThL3TBnRLmsuxzD"
-      },
-      "artists": [
-        {
-          "name": "Pawni Pandey",
-          "url": "https://open.spotify.com/artist/3hmboaiYDw7hqBWQZ5TJQX"
-        }
-      ],
-      "duration_ms": 306582,
-      "name": "Laila Main Laila",
-      "url": "https://open.spotify.com/track/0eNiqkazTEYJJ8fMRPyJx8"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1099,6 +1099,50 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
+        "name": "Dhadak (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5ft8PMmwkMtZon38iyN8bA"
+      },
+      "artists": [
+        {
+          "name": "Ajay-Atul",
+          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
+        }
+      ],
+      "duration_ms": 226501,
+      "name": "Zingaat",
+      "url": "https://open.spotify.com/track/6rDCSTANJ05fi9nDoEYRFu"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
+        "name": "Student of the Year (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1Q9pYTcpVfz0eJTZZczELy"
+      },
+      "artists": [
+        {
+          "name": "Vishal-Shekhar",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        },
+        {
+          "name": "Benny Dayal",
+          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
+        },
+        {
+          "name": "Sunidhi Chauhan",
+          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+        },
+        {
+          "name": "Nazia Hassan",
+          "url": "https://open.spotify.com/artist/5hW7KULTxMzCDnqaV7LASR"
+        }
+      ],
+      "duration_ms": 342093,
+      "name": "The Disco Song",
+      "url": "https://open.spotify.com/track/3UaP2PQwhA31keZXt7oPLA"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
         "name": "Badrinath Ki Dulhania",
         "url": "https://open.spotify.com/album/26ska1StQhwbWADLTg2hky"
       },
@@ -1135,34 +1179,6 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Student of the Year (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/1Q9pYTcpVfz0eJTZZczELy"
-      },
-      "artists": [
-        {
-          "name": "Vishal-Shekhar",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        },
-        {
-          "name": "Benny Dayal",
-          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
-        },
-        {
-          "name": "Sunidhi Chauhan",
-          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
-        },
-        {
-          "name": "Nazia Hassan",
-          "url": "https://open.spotify.com/artist/5hW7KULTxMzCDnqaV7LASR"
-        }
-      ],
-      "duration_ms": 342093,
-      "name": "The Disco Song",
-      "url": "https://open.spotify.com/track/3UaP2PQwhA31keZXt7oPLA"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
         "name": "Aankh Marey (From \"Simmba\")",
         "url": "https://open.spotify.com/album/4Tm5PfvhoU8ZAkmHYvEzIN"
       },
@@ -1187,22 +1203,6 @@
       "duration_ms": 212741,
       "name": "Aankh Marey (From \"Simmba\")",
       "url": "https://open.spotify.com/track/63MvWd6T6yoS7h4AJ4Hjrm"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
-        "name": "Dhadak (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5ft8PMmwkMtZon38iyN8bA"
-      },
-      "artists": [
-        {
-          "name": "Ajay-Atul",
-          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
-        }
-      ],
-      "duration_ms": 226501,
-      "name": "Zingaat",
-      "url": "https://open.spotify.com/track/6rDCSTANJ05fi9nDoEYRFu"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1327,30 +1327,26 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Husn Hai Suhana (from \"Coolie No. 1\")",
-        "url": "https://open.spotify.com/album/3FkE669VDUI9nh7g86QyAs"
+        "name": "Naach Meri Rani (Feat. Nora Fatehi)",
+        "url": "https://open.spotify.com/album/5bimKHx8YBRQBsoph5sODo"
       },
       "artists": [
         {
-          "name": "Chandana Dixit",
-          "url": "https://open.spotify.com/artist/49ZlTVpGT3NxLkTRpPcYO2"
-        },
-        {
-          "name": "Abhijeet",
-          "url": "https://open.spotify.com/artist/2ZRrPOjBIWoKK5rHedLijj"
+          "name": "Guru Randhawa",
+          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
         },
         {
           "name": "Tanishk Bagchi",
           "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
         },
         {
-          "name": "Anand-Milind",
-          "url": "https://open.spotify.com/artist/2owjgBZQ70LoCNHIgW3gSk"
+          "name": "Nikhita Gandhi",
+          "url": "https://open.spotify.com/artist/3tPQOjkxO3mrYrrgkTeXgH"
         }
       ],
-      "duration_ms": 267416,
-      "name": "Husnn Hai Suhaana New (from \"Coolie No. 1\")",
-      "url": "https://open.spotify.com/track/6XvQPMLZdPPV22rY7FEBpI"
+      "duration_ms": 212692,
+      "name": "Naach Meri Rani (Feat. Nora Fatehi)",
+      "url": "https://open.spotify.com/track/1orM67pmkNc4alrZkWjYkV"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1395,6 +1391,34 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
+        "name": "Husn Hai Suhana (from \"Coolie No. 1\")",
+        "url": "https://open.spotify.com/album/3FkE669VDUI9nh7g86QyAs"
+      },
+      "artists": [
+        {
+          "name": "Chandana Dixit",
+          "url": "https://open.spotify.com/artist/49ZlTVpGT3NxLkTRpPcYO2"
+        },
+        {
+          "name": "Abhijeet",
+          "url": "https://open.spotify.com/artist/2ZRrPOjBIWoKK5rHedLijj"
+        },
+        {
+          "name": "Tanishk Bagchi",
+          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+        },
+        {
+          "name": "Anand-Milind",
+          "url": "https://open.spotify.com/artist/2owjgBZQ70LoCNHIgW3gSk"
+        }
+      ],
+      "duration_ms": 267416,
+      "name": "Husnn Hai Suhaana New (from \"Coolie No. 1\")",
+      "url": "https://open.spotify.com/track/6XvQPMLZdPPV22rY7FEBpI"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
         "name": "Judwaa 2",
         "url": "https://open.spotify.com/album/5s5nSyhQFpoXZeqqTXQ16J"
       },
@@ -1411,30 +1435,6 @@
       "duration_ms": 261004,
       "name": "Chalti Hai Kya 9 Se 12",
       "url": "https://open.spotify.com/track/06wmFmUzR15wlWpjTYwVTr"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
-        "name": "Naach Meri Rani (Feat. Nora Fatehi)",
-        "url": "https://open.spotify.com/album/5bimKHx8YBRQBsoph5sODo"
-      },
-      "artists": [
-        {
-          "name": "Guru Randhawa",
-          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
-        },
-        {
-          "name": "Tanishk Bagchi",
-          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
-        },
-        {
-          "name": "Nikhita Gandhi",
-          "url": "https://open.spotify.com/artist/3tPQOjkxO3mrYrrgkTeXgH"
-        }
-      ],
-      "duration_ms": 212692,
-      "name": "Naach Meri Rani (Feat. Nora Fatehi)",
-      "url": "https://open.spotify.com/track/1orM67pmkNc4alrZkWjYkV"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1507,6 +1507,22 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
+        "name": "Nawabzaade",
+        "url": "https://open.spotify.com/album/5cExHIssPauI1CN9fwxkOk"
+      },
+      "artists": [
+        {
+          "name": "Guru Randhawa",
+          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
+        }
+      ],
+      "duration_ms": 179099,
+      "name": "High Rated Gabru",
+      "url": "https://open.spotify.com/track/4dJWik0ax9bRFXl0HqbFjT"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
         "name": "Naagin",
         "url": "https://open.spotify.com/album/1qvwPj7hWoVYJ0S5z5mbag"
       },
@@ -1531,22 +1547,6 @@
       "duration_ms": 157000,
       "name": "Naagin",
       "url": "https://open.spotify.com/track/7gAyu0od48mkaCw1laPKVC"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
-        "name": "Nawabzaade",
-        "url": "https://open.spotify.com/album/5cExHIssPauI1CN9fwxkOk"
-      },
-      "artists": [
-        {
-          "name": "Guru Randhawa",
-          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
-        }
-      ],
-      "duration_ms": 179099,
-      "name": "High Rated Gabru",
-      "url": "https://open.spotify.com/track/4dJWik0ax9bRFXl0HqbFjT"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1683,34 +1683,6 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Teri Baaton Mein Aisa Uljha Jiya",
-        "url": "https://open.spotify.com/album/0KvWbswDD0ksvFayBl6gUz"
-      },
-      "artists": [
-        {
-          "name": "Raghav",
-          "url": "https://open.spotify.com/artist/2KDLKIm6xSSu0nMkgJF1rx"
-        },
-        {
-          "name": "Tanishk Bagchi",
-          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
-        },
-        {
-          "name": "Asees Kaur",
-          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
-        },
-        {
-          "name": "Nina Mathur",
-          "url": "https://open.spotify.com/artist/3tGyiAF7Oo7m9G8sdJZ2XI"
-        }
-      ],
-      "duration_ms": 153083,
-      "name": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
-      "url": "https://open.spotify.com/track/2qBBAuIg8FUBYiJ3QRrVsP"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
         "name": "Sauda Khara Khara (From \"Good Newwz\")",
         "url": "https://open.spotify.com/album/4s111tHGrcnzOoZpIxijX5"
       },
@@ -1743,6 +1715,34 @@
       "duration_ms": 211034,
       "name": "Sauda Khara Khara - From \"Good Newwz\"",
       "url": "https://open.spotify.com/track/7Fq769JN9wwaVHUgVdkxNg"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
+        "name": "Teri Baaton Mein Aisa Uljha Jiya",
+        "url": "https://open.spotify.com/album/0KvWbswDD0ksvFayBl6gUz"
+      },
+      "artists": [
+        {
+          "name": "Raghav",
+          "url": "https://open.spotify.com/artist/2KDLKIm6xSSu0nMkgJF1rx"
+        },
+        {
+          "name": "Tanishk Bagchi",
+          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+        },
+        {
+          "name": "Asees Kaur",
+          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
+        },
+        {
+          "name": "Nina Mathur",
+          "url": "https://open.spotify.com/artist/3tGyiAF7Oo7m9G8sdJZ2XI"
+        }
+      ],
+      "duration_ms": 153083,
+      "name": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
+      "url": "https://open.spotify.com/track/2qBBAuIg8FUBYiJ3QRrVsP"
     },
     {
       "added_at": "2026-03-19 09:40:44",

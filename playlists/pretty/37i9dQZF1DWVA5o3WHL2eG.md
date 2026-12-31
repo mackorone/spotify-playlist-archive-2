@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: badmómzjay
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,850 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,845 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 14 | [Queen Of Pop](https://open.spotify.com/track/3Sz7D5Sarl2rU4aMDVELq3) | [ZAH1DE](https://open.spotify.com/artist/3efIR8hdrilpdBfWxVrxRd) | [Queen Of Pop](https://open.spotify.com/album/3jvbpYSaMWZHtWw0JcqOm6) | 2:16 |
 | 15 | [heulsusenfreestyle \(mit cousine engels\)](https://open.spotify.com/track/1MJIYNoTqw51UpQmIBczuq) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC), [yola](https://open.spotify.com/artist/6rLUiFCfqWOUPgrfHccwkF), [Paula Engels](https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b) | [harte mackerinnen ep](https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC) | 2:32 |
 | 16 | [jAGUAR](https://open.spotify.com/track/7r1xF1bYg6BMs8u5V4sAeT) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [jAGUAR](https://open.spotify.com/album/0l9CUduPknG2IUpQuSozq7) | 3:43 |
-| 17 | [Wieso](https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Wieso](https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei) | 3:45 |
-| 18 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
+| 17 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
+| 18 | [Wieso](https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Wieso](https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei) | 3:45 |
 | 19 | [Fous!](https://open.spotify.com/track/7B6lytF5O7vCURyfczbAfo) | [SOFFIE](https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj) | [Kein Streit den man nicht lösen kann](https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8) | 2:06 |
 | 20 | [Dis\-moi Pierre](https://open.spotify.com/track/6OiCrvN2wIH3DROwj3JPrr) | [Zoë Më](https://open.spotify.com/artist/1ceXjlrYcTS2i4ShwhjjcN) | [Dis\-moi Pierre](https://open.spotify.com/album/4eEEPfr41WyheW6BEE4o8f) | 2:59 |
 | 21 | [Liar Liar](https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI) | [LIA LIA](https://open.spotify.com/artist/2ZrAyY9nzikL0YAMgN4OUR), [BENEE](https://open.spotify.com/artist/0Cp8WN4V8Tu4QJQwCN5Md4) | [Armor](https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX) | 2:45 |
@@ -34,8 +34,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 24 | [Tiptoes](https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [Tiptoes](https://open.spotify.com/album/2ODOdUYUH0eIXmW1mdzYf3) | 3:28 |
 | 25 | [Returning Home](https://open.spotify.com/track/2J1RmBn30CRojpdfLpxnkF) | [Karla Blum](https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO) | [Returning Home](https://open.spotify.com/album/2M1pgphGdOG3Mu39g5nxZI) | 3:34 |
 | 26 | [HMDL](https://open.spotify.com/track/4xVR7iSp5Mdl6FGCbzz9AM) | [bangerfabrique](https://open.spotify.com/artist/5fM7Hc1hTUtQbbeT5VgRHn), [melle](https://open.spotify.com/artist/2IZgsJlw6u4ZnZlbGqlBHw), [Cato](https://open.spotify.com/artist/5Qa6L42X3G6sXrWvYvxGOc) | [HMDL](https://open.spotify.com/album/3VRpUAmX0GSRjvMOwX1H4K) | 1:58 |
-| 27 | [Für immer](https://open.spotify.com/track/5lfrv9rNFHIfdF0IWNWg5U) | [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw) | [Für immer](https://open.spotify.com/album/1gRjCkne7aC5q2GQ7UE5qN) | 2:12 |
-| 28 | [hello hello](https://open.spotify.com/track/4c2MaGBBak0qBuYjE4EKxS) | [UCHE YARA](https://open.spotify.com/artist/2yOJnAGg41NV4aech301xj) | [BODYSCANNER](https://open.spotify.com/album/60qluYjAHDpgyFzVV0gXdG) | 3:32 |
+| 27 | [hello hello](https://open.spotify.com/track/4c2MaGBBak0qBuYjE4EKxS) | [UCHE YARA](https://open.spotify.com/artist/2yOJnAGg41NV4aech301xj) | [BODYSCANNER](https://open.spotify.com/album/60qluYjAHDpgyFzVV0gXdG) | 3:32 |
+| 28 | [Für immer](https://open.spotify.com/track/5lfrv9rNFHIfdF0IWNWg5U) | [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw) | [Für immer](https://open.spotify.com/album/1gRjCkne7aC5q2GQ7UE5qN) | 2:12 |
 | 29 | [CHAYAS LIEBEN TRAP](https://open.spotify.com/track/0LLZdch6mlUtsaqnoVsQvn) | [Wa22ermann](https://open.spotify.com/artist/6WJVluElmUFNEsOl7TPX8X), [OG LU](https://open.spotify.com/artist/6PHq9kP7J6k8Ot7MuKVx0W) | [KNAX](https://open.spotify.com/album/3fx16dx4IntDng5YnDZKfI) | 2:25 |
 | 30 | [Victoria](https://open.spotify.com/track/3aDrC0uyqKWOXc9bclRdQc) | [Suena](https://open.spotify.com/artist/3ZCy1ehzbzEAcpcHnHJYXd), [Esther Abrami](https://open.spotify.com/artist/5zCkKfOMcIx8ISU53JBPng) | [INSTINCTA](https://open.spotify.com/album/3PLxcpG6HX1bPdqrJTUNfT) | 2:23 |
 | 31 | [Goodwife](https://open.spotify.com/track/7eWj1RD9as5EZjjevoxSXg) | [Friedberg](https://open.spotify.com/artist/0lqPfG8vAR30UX3cWDbCEn) | [Goodwife](https://open.spotify.com/album/35e4s1PKAh8iwiRWmqg978) | 4:10 |
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 37 | [blair waldorf \#mag mich](https://open.spotify.com/track/1Iur8hhyjfTsvE5qwizxXS) | [Charlize](https://open.spotify.com/artist/5RKUXG6hD3vVpakjwcK5IW) | [blair waldorf \#mag mich](https://open.spotify.com/album/6rt4SZ50hHpYMeNBXkW6GM) | 2:22 |
 | 38 | [The Pretender](https://open.spotify.com/track/2oGgKnec1RtBsC2N1izzAY) | [My Ugly Clementine](https://open.spotify.com/artist/5PLynKfQumQiB3ihXcG28Y) | [Apply Autonomy](https://open.spotify.com/album/1NsZcfFWbnBl1Na5dFY2bh) | 3:32 |
 | 39 | [20 & Irgendwas](https://open.spotify.com/track/4XGTVDCdhr59bBX8CGtlTG) | [Eli Preiss](https://open.spotify.com/artist/7JmNUb5QPlIV4psjRqNsID) | [20 & Irgendwas](https://open.spotify.com/album/6GML2MUWcdaHIXtJXzO66D) | 2:46 |
-| 40 | [Save You](https://open.spotify.com/track/0yRy7vY6LV9071w4kS0MCO) | [Anna Ullrich](https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN) | [Save You](https://open.spotify.com/album/6F5GN6Jhh60wjYQ28IIrR9) | 4:09 |
-| 41 | [Front Row](https://open.spotify.com/track/3WjtW5sWM9kuGbehvrJlbW) | [BROCKHOFF](https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ) | [Easy Peeler](https://open.spotify.com/album/1I6NzZT45mQt6LSfNjavwR) | 2:58 |
+| 40 | [Front Row](https://open.spotify.com/track/3WjtW5sWM9kuGbehvrJlbW) | [BROCKHOFF](https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ) | [Easy Peeler](https://open.spotify.com/album/1I6NzZT45mQt6LSfNjavwR) | 2:58 |
+| 41 | [Save You](https://open.spotify.com/track/0yRy7vY6LV9071w4kS0MCO) | [Anna Ullrich](https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN) | [Save You](https://open.spotify.com/album/6F5GN6Jhh60wjYQ28IIrR9) | 4:09 |
 | 42 | [24/7](https://open.spotify.com/track/1WL00S2ZMYdvQ7wCNDnlze) | [Luna Simao](https://open.spotify.com/artist/7zXcUC3oYfken45edomJZC) | [24/7](https://open.spotify.com/album/0fLRAkFO7IYlpn4ukQaDi1) | 2:23 |
 | 43 | [Whatever](https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR) | [Lina\-Mariah](https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav) | [I Feel Like Shit And It's All Your Fault](https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn) | 2:48 |
 | 44 | [Little Me](https://open.spotify.com/track/4vfL9fmMHR3KI9TsMfN4MB) | [Mira Taylor](https://open.spotify.com/artist/4gjxiBSKlUuAJwltoX1v2r) | [Girl Land](https://open.spotify.com/album/0mc3Z3NKHNdbEKrO6sePLp) | 3:12 |

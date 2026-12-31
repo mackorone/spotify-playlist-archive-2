@@ -2,7 +2,7 @@
 
 ### [Latest Love Tamil](https://open.spotify.com/playlist/37i9dQZF1DWWWpLwNv0bd2)
 
-> Check out the Latest Romance Tracks.<br/>Cover : Meesaya Murukku 2
+> Check out the Latest Romance Tracks.<br/>Cover : Irandu Vaanam
 
 456 songs - 1 day 5 hr 19 min
 

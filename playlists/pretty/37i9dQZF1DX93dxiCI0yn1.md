@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 
 > ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を特集。J\-Hip Hopの最新トレンドは<a href="https://open.spotify.com/playlist/37i9dQZF1DX0Eftsfm2dbT">+81 Connect</a>プレイリストでチェックしよう。
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,230 likes - 137 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,439 likes - 137 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

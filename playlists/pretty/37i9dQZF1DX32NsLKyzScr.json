@@ -1,6 +1,6 @@
 {
   "description": "Tap it back or go for a spin with these uptempo tracks!",
-  "num_followers": 2577236,
+  "num_followers": 2577231,
   "original_name": "Power Hour",
   "owner": {
     "name": "Spotify",
@@ -83,6 +83,26 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Say My Name (Remix)",
+        "url": "https://open.spotify.com/album/5zs9KJ2YsEjRzafvTdYTsk"
+      },
+      "artists": [
+        {
+          "name": "Morgan Seatree",
+          "url": "https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh"
+        },
+        {
+          "name": "Florence + The Machine",
+          "url": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Say My Name - Remix",
+      "url": "https://open.spotify.com/track/6GOOcBV0wLoHrH5D9AWA32"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "Free Your Mind",
         "url": "https://open.spotify.com/album/0uo2O3BcYrZJzCnHk0I0BU"
       },
@@ -103,26 +123,6 @@
       "duration_ms": 201700,
       "name": "Free Your Mind",
       "url": "https://open.spotify.com/track/6TWbY1dq8eYtFiMiGdBlOa"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Say My Name (Remix)",
-        "url": "https://open.spotify.com/album/5zs9KJ2YsEjRzafvTdYTsk"
-      },
-      "artists": [
-        {
-          "name": "Morgan Seatree",
-          "url": "https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh"
-        },
-        {
-          "name": "Florence + The Machine",
-          "url": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Say My Name - Remix",
-      "url": "https://open.spotify.com/track/6GOOcBV0wLoHrH5D9AWA32"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -307,22 +307,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Just A Little Bit More",
-        "url": "https://open.spotify.com/album/1tahMnSGCdaf45wlxB3szC"
-      },
-      "artists": [
-        {
-          "name": "Mau P",
-          "url": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv"
-        }
-      ],
-      "duration_ms": 214038,
-      "name": "Just A Little Bit More",
-      "url": "https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Comes and Goes",
         "url": "https://open.spotify.com/album/4hKZm0EEZeOi7tbUhXTeCs"
       },
@@ -339,22 +323,18 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "In This Bih'",
-        "url": "https://open.spotify.com/album/2lV1sjDJzsDktstoTBUCrK"
+        "name": "Just A Little Bit More",
+        "url": "https://open.spotify.com/album/1tahMnSGCdaf45wlxB3szC"
       },
       "artists": [
         {
-          "name": "Chris Lorenzo",
-          "url": "https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj"
-        },
-        {
-          "name": "Kah-Lo",
-          "url": "https://open.spotify.com/artist/59iOp415oyqGlBHyAhu4z3"
+          "name": "Mau P",
+          "url": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv"
         }
       ],
-      "duration_ms": 210923,
-      "name": "In This Bih'",
-      "url": "https://open.spotify.com/track/4QUxlbwlSBYiaTT27A5MEj"
+      "duration_ms": 214038,
+      "name": "Just A Little Bit More",
+      "url": "https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -375,6 +355,26 @@
       "duration_ms": 173202,
       "name": "Before You Know It",
       "url": "https://open.spotify.com/track/0IEKKqwiTDVh6I3M9XlrAQ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "In This Bih'",
+        "url": "https://open.spotify.com/album/2lV1sjDJzsDktstoTBUCrK"
+      },
+      "artists": [
+        {
+          "name": "Chris Lorenzo",
+          "url": "https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj"
+        },
+        {
+          "name": "Kah-Lo",
+          "url": "https://open.spotify.com/artist/59iOp415oyqGlBHyAhu4z3"
+        }
+      ],
+      "duration_ms": 210923,
+      "name": "In This Bih'",
+      "url": "https://open.spotify.com/track/4QUxlbwlSBYiaTT27A5MEj"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -743,26 +743,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "CONFESSIONS II",
-        "url": "https://open.spotify.com/album/1CWY6mfnuLlF4BKRLFcUDQ"
-      },
-      "artists": [
-        {
-          "name": "Madonna",
-          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
-        },
-        {
-          "name": "Martin Garrix",
-          "url": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ"
-        }
-      ],
-      "duration_ms": 245264,
-      "name": "Bizarre",
-      "url": "https://open.spotify.com/track/15RhivSFgiIWYugV2FqV5I"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Somebody Told Me (Solomun Remix)",
         "url": "https://open.spotify.com/album/6rjpmpU3SWEp4zSn17JWcv"
       },
@@ -779,6 +759,26 @@
       "duration_ms": 221262,
       "name": "Somebody Told Me - Solomun Remix",
       "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "CONFESSIONS II",
+        "url": "https://open.spotify.com/album/1CWY6mfnuLlF4BKRLFcUDQ"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "Martin Garrix",
+          "url": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ"
+        }
+      ],
+      "duration_ms": 245264,
+      "name": "Bizarre",
+      "url": "https://open.spotify.com/track/15RhivSFgiIWYugV2FqV5I"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1027,26 +1027,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Caught Up",
-        "url": "https://open.spotify.com/album/4h8MJzl1FvwqLizmx8OuCA"
-      },
-      "artists": [
-        {
-          "name": "Marlon Hoffstadt",
-          "url": "https://open.spotify.com/artist/0HHa7ZJZxUQlg5l2mB0N0f"
-        },
-        {
-          "name": "David Guetta",
-          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
-        }
-      ],
-      "duration_ms": 163373,
-      "name": "Caught Up",
-      "url": "https://open.spotify.com/track/1GwI8ik0vvF625erRXLYY8"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Notorious Thugs (Solomun Remix)",
         "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
       },
@@ -1067,6 +1047,26 @@
       "duration_ms": 236271,
       "name": "Notorious Thugs (Solomun Remix)",
       "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "Caught Up",
+        "url": "https://open.spotify.com/album/4h8MJzl1FvwqLizmx8OuCA"
+      },
+      "artists": [
+        {
+          "name": "Marlon Hoffstadt",
+          "url": "https://open.spotify.com/artist/0HHa7ZJZxUQlg5l2mB0N0f"
+        },
+        {
+          "name": "David Guetta",
+          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+        }
+      ],
+      "duration_ms": 163373,
+      "name": "Caught Up",
+      "url": "https://open.spotify.com/track/1GwI8ik0vvF625erRXLYY8"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1291,26 +1291,6 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
-        "name": "Time",
-        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
-      },
-      "artists": [
-        {
-          "name": "Alok",
-          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
-        },
-        {
-          "name": "Massano",
-          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
-        }
-      ],
-      "duration_ms": 172615,
-      "name": "Time",
-      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
         "name": "Going Existential In The Rave",
         "url": "https://open.spotify.com/album/4fN5W1gXamaYZADNgEdw5v"
       },
@@ -1351,6 +1331,26 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Time",
+        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Massano",
+          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
+        }
+      ],
+      "duration_ms": 172615,
+      "name": "Time",
+      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "Don't Lose Your Head",
         "url": "https://open.spotify.com/album/0JlIAgb2Wef3CMsq3Jf7JS"
       },
@@ -1367,6 +1367,22 @@
       "duration_ms": 163320,
       "name": "Don't Lose Your Head",
       "url": "https://open.spotify.com/track/6btPEp3yW4iSMB5ykuYJny"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
+        "name": "The Unknown",
+        "url": "https://open.spotify.com/album/4RD2yEu3rj3Ypc7u3xgW8n"
+      },
+      "artists": [
+        {
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+        }
+      ],
+      "duration_ms": 183515,
+      "name": "The Unknown",
+      "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1391,22 +1407,6 @@
       "duration_ms": 183181,
       "name": "Like A Child",
       "url": "https://open.spotify.com/track/0wGlXAZU2OQlOiCghAOCqm"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "The Unknown",
-        "url": "https://open.spotify.com/album/4RD2yEu3rj3Ypc7u3xgW8n"
-      },
-      "artists": [
-        {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
-        }
-      ],
-      "duration_ms": 183515,
-      "name": "The Unknown",
-      "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -1995,6 +1995,22 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Pump Up The Jam",
+        "url": "https://open.spotify.com/album/18KZc0cUxOnJnUdWnczZNO"
+      },
+      "artists": [
+        {
+          "name": "Laherte",
+          "url": "https://open.spotify.com/artist/1iHLjX5K4nfcDZGj0Z2lkP"
+        }
+      ],
+      "duration_ms": 207619,
+      "name": "Pump Up The Jam",
+      "url": "https://open.spotify.com/track/4ksPwUFgqXopEItcz0sqEQ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "Overclock",
         "url": "https://open.spotify.com/album/6PbmwxTqYLLw8MSWfrXPJR"
       },
@@ -2011,22 +2027,6 @@
       "duration_ms": 187998,
       "name": "Overclock",
       "url": "https://open.spotify.com/track/7eMOYbZwgUK9c2hL54PMjj"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Pump Up The Jam",
-        "url": "https://open.spotify.com/album/18KZc0cUxOnJnUdWnczZNO"
-      },
-      "artists": [
-        {
-          "name": "Laherte",
-          "url": "https://open.spotify.com/artist/1iHLjX5K4nfcDZGj0Z2lkP"
-        }
-      ],
-      "duration_ms": 207619,
-      "name": "Pump Up The Jam",
-      "url": "https://open.spotify.com/track/4ksPwUFgqXopEItcz0sqEQ"
     },
     {
       "added_at": "2026-12-18 05:00:52",
@@ -2303,6 +2303,22 @@
     {
       "added_at": "2026-12-18 05:00:52",
       "album": {
+        "name": "Eivissa",
+        "url": "https://open.spotify.com/album/2a5Z4hCQQuABXGcJb6Oyou"
+      },
+      "artists": [
+        {
+          "name": "Kryder",
+          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
+        }
+      ],
+      "duration_ms": 178150,
+      "name": "Eivissa",
+      "url": "https://open.spotify.com/track/78aSXq1cACveTur0cN10og"
+    },
+    {
+      "added_at": "2026-12-18 05:00:52",
+      "album": {
         "name": "On My Own (Feat. Darla Jade)",
         "url": "https://open.spotify.com/album/5H8LVL9u4hjO3pm9QzJB9m"
       },
@@ -2323,22 +2339,6 @@
       "duration_ms": 220439,
       "name": "On My Own (Feat. Darla Jade)",
       "url": "https://open.spotify.com/track/6hIrJ88yxwqnvdvnnXHVkC"
-    },
-    {
-      "added_at": "2026-12-18 05:00:52",
-      "album": {
-        "name": "Eivissa",
-        "url": "https://open.spotify.com/album/2a5Z4hCQQuABXGcJb6Oyou"
-      },
-      "artists": [
-        {
-          "name": "Kryder",
-          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
-        }
-      ],
-      "duration_ms": 178150,
-      "name": "Eivissa",
-      "url": "https://open.spotify.com/track/78aSXq1cACveTur0cN10og"
     },
     {
       "added_at": "2026-12-18 05:00:52",

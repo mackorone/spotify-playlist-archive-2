@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0qg6KzBLO7rL48c0QfNpLZ.md) - [plain]
 
 > The Best Background Winter Chill House Chillout Music to listen to while Work, Chilling, Sleeping, Sleep, Work Focus, Relax, Relaxing Music, Lounge, Home, Bed, Calm Chillout Music, Bedroom 🌃
 
-[Intact Records](https://open.spotify.com/user/31lz25atk5q6vg7birxgadlagw7q) - 106,031 likes - 142 songs - 6 hr 38 min
+[Intact Records](https://open.spotify.com/user/31lz25atk5q6vg7birxgadlagw7q) - 106,022 likes - 143 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,12 +48,12 @@ pretty - [cumulative](/playlists/cumulative/0qg6KzBLO7rL48c0QfNpLZ.md) - [plain]
 | 38 | [Running](https://open.spotify.com/track/0dwIAxnF1Sr7AlzM0GKobR) | [Atlas of the Dogs](https://open.spotify.com/artist/6Stubdxie7y5EjNjXoHDoY), [Jax Fleming](https://open.spotify.com/artist/0EF4YG0DfM6HNVbfsmg9RE) | [Running](https://open.spotify.com/album/5HgBNgLvHMDzCmGYxY3iWu) | 2:48 |
 | 39 | [Narcissist](https://open.spotify.com/track/0llPlFNmz6wP3PtA9UG2OM) | [Sophia Stephens](https://open.spotify.com/artist/0u3rpTUnVkv6hnfzVTWIne) | [West Coast](https://open.spotify.com/album/7pPomZt3Tp1N2TOwm6n2f7) | 4:28 |
 | 40 | [Ride On](https://open.spotify.com/track/19xySyaKQ11h74xU3snGfW) | [Al Orbit](https://open.spotify.com/artist/6hWIlKAkJIPu7YM5LtzG8F) | [Ride On / Ambulance](https://open.spotify.com/album/36lRpu7hu0HG7kItNyTRlX) | 3:47 |
-| 41 | [Happened On Happenstance](https://open.spotify.com/track/3JH79HJCq3CKIOEOTd8O8J) | [Heather Smith](https://open.spotify.com/artist/3rxviWZeCSYBFZiHeoTJN9) | [Happened On Happenstance](https://open.spotify.com/album/0u2pujZDL5RGhE4PRkK9A2) | 3:16 |
-| 42 | [Hopes Up](https://open.spotify.com/track/04X5sHZzvFu452uh8v1Hjf) | [AŸA](https://open.spotify.com/artist/2AIA3IcIw6yGUoXd6cuaAr), [Ria Boss](https://open.spotify.com/artist/4RVL6ckos0QWCCz9dTFb5q) | [Hopes Up](https://open.spotify.com/album/27fMNdEqlWE9i0drfWq3rz) | 3:21 |
-| 43 | [I Used to Hate Christmas \- Acoustic](https://open.spotify.com/track/49xS9As8JFZjMDlyiXG4r3) | [AŸA](https://open.spotify.com/artist/2AIA3IcIw6yGUoXd6cuaAr), [SCOTT & LILA](https://open.spotify.com/artist/34GRbkjfZKh7NZJpF50oCH) | [I Used to Hate Christmas \(Acoustic\)](https://open.spotify.com/album/2rlBgKmp6v9QoXmXvPZhE3) | 2:57 |
-| 44 | [Ambulance](https://open.spotify.com/track/49D8SRaBwC3AbhGI7OuXnO) | [Al Orbit](https://open.spotify.com/artist/6hWIlKAkJIPu7YM5LtzG8F) | [Ride On / Ambulance](https://open.spotify.com/album/36lRpu7hu0HG7kItNyTRlX) | 3:43 |
-| 45 | [Younger Self](https://open.spotify.com/track/2JKB9ckrLOV6XapG1hymrD) | [Pien](https://open.spotify.com/artist/0M3W0VPiLEjryaAfMEoP8z) | [Younger Self](https://open.spotify.com/album/6C40UuGzUHTV6aTgDEPjcB) | 4:10 |
-| 46 | [Complications and Consequences](https://open.spotify.com/track/7CSyLn4gBAsfzLsywblDE9) | [Kesselhaut](https://open.spotify.com/artist/2JYOPCZLFK91vZpJGWrFkC) | [Bernd Bridges Season 1 Soundtrack](https://open.spotify.com/album/7oI54LH2q3B2reJG7w7NtX) | 3:04 |
+| 41 | [Complications and Consequences](https://open.spotify.com/track/7CSyLn4gBAsfzLsywblDE9) | [Kesselhaut](https://open.spotify.com/artist/2JYOPCZLFK91vZpJGWrFkC) | [Bernd Bridges Season 1 Soundtrack](https://open.spotify.com/album/7oI54LH2q3B2reJG7w7NtX) | 3:04 |
+| 42 | [Happened On Happenstance](https://open.spotify.com/track/3JH79HJCq3CKIOEOTd8O8J) | [Heather Smith](https://open.spotify.com/artist/3rxviWZeCSYBFZiHeoTJN9) | [Happened On Happenstance](https://open.spotify.com/album/0u2pujZDL5RGhE4PRkK9A2) | 3:16 |
+| 43 | [Hopes Up](https://open.spotify.com/track/04X5sHZzvFu452uh8v1Hjf) | [AŸA](https://open.spotify.com/artist/2AIA3IcIw6yGUoXd6cuaAr), [Ria Boss](https://open.spotify.com/artist/4RVL6ckos0QWCCz9dTFb5q) | [Hopes Up](https://open.spotify.com/album/27fMNdEqlWE9i0drfWq3rz) | 3:21 |
+| 44 | [I Used to Hate Christmas \- Acoustic](https://open.spotify.com/track/49xS9As8JFZjMDlyiXG4r3) | [AŸA](https://open.spotify.com/artist/2AIA3IcIw6yGUoXd6cuaAr), [SCOTT & LILA](https://open.spotify.com/artist/34GRbkjfZKh7NZJpF50oCH) | [I Used to Hate Christmas \(Acoustic\)](https://open.spotify.com/album/2rlBgKmp6v9QoXmXvPZhE3) | 2:57 |
+| 45 | [Ambulance](https://open.spotify.com/track/49D8SRaBwC3AbhGI7OuXnO) | [Al Orbit](https://open.spotify.com/artist/6hWIlKAkJIPu7YM5LtzG8F) | [Ride On / Ambulance](https://open.spotify.com/album/36lRpu7hu0HG7kItNyTRlX) | 3:43 |
+| 46 | [Younger Self](https://open.spotify.com/track/2JKB9ckrLOV6XapG1hymrD) | [Pien](https://open.spotify.com/artist/0M3W0VPiLEjryaAfMEoP8z) | [Younger Self](https://open.spotify.com/album/6C40UuGzUHTV6aTgDEPjcB) | 4:10 |
 | 47 | [Pull Me In](https://open.spotify.com/track/72P6PizLtaiDrdgAj86AxC) | [Sevenkey](https://open.spotify.com/artist/7qsMABBiWRUKCVR1NihLoT), [Anne Mulcahy](https://open.spotify.com/artist/3ZmNqwXA90ryISotgQ6UhX) | [Pull Me In](https://open.spotify.com/album/0JoRgtfCDdHs6W0Vwe9EVv) | 3:16 |
 | 48 | [Things Will Never Be The Same](https://open.spotify.com/track/3HsRYL3YObrkgo5zqAE8bV) | [Sophia Stephens](https://open.spotify.com/artist/0u3rpTUnVkv6hnfzVTWIne) | [Love & Grief](https://open.spotify.com/album/0oy2GP7TFPjnWCRMSwGEVS) | 2:35 |
 | 49 | [8 Ball](https://open.spotify.com/track/5e9LLoqmmQgZVEtiorYeyI) | [Zander Rodriguez](https://open.spotify.com/artist/4P1RIFPsoe7xxpc84PZFXC) | [Two Hearts](https://open.spotify.com/album/2yW9R8thCGggFCES6YVfRq) | 3:49 |
@@ -150,5 +150,6 @@ pretty - [cumulative](/playlists/cumulative/0qg6KzBLO7rL48c0QfNpLZ.md) - [plain]
 | 140 | [Think of You](https://open.spotify.com/track/6UUbfzpuE9q8Xuk1V9TyZC) | [Cozy Sky](https://open.spotify.com/artist/7ATXYbIzRyHBKJeAUGnO8u) | [Think of You](https://open.spotify.com/album/2LRWca05vDwwyVolMP6Zmi) | 2:15 |
 | 141 | [So Sweet](https://open.spotify.com/track/2duLKx56gSewFFXW5oZwh9) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [So Sweet](https://open.spotify.com/album/5Qj5qj6JcK6bXmSzM7fM2p) | 2:00 |
 | 142 | [Only You](https://open.spotify.com/track/5MoKp25oWwRc5MOebMlABv) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [Only You](https://open.spotify.com/album/4jnJlXi2RHbEoBfz3SH5bY) | 2:00 |
+| 143 | [Just Like That](https://open.spotify.com/track/07Ci1UeuFSoTg5JfWtbSx5) | [G A L A X Y](https://open.spotify.com/artist/7D9SgbOJ0ntpmpHrExmddc) | [Just Like That](https://open.spotify.com/album/1imTRBY89mGkmQVWXMWNVP) | 3:14 |
 
-Snapshot ID: `AAAtA+WrVRRgP9onRXDhiHebQ3vHtQrr`
+Snapshot ID: `AAAtB4JYDcIgsmCC8YaTT77ADqBz9IIO`

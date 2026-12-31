@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNNEvaozpW5.md) - [plain]
 
 > Lo mejor del rock de aquí, como Estopa.
 
-[Spotify](https://open.spotify.com/user/spotify) - 621,754 likes - 120 songs - 8 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 621,792 likes - 120 songs - 8 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -115,8 +115,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNNEvaozpW5.md) - [plain]
 | 105 | [Ay Que Gustito Pa' Mis Orejas](https://open.spotify.com/track/6olopCEGYHL8U7jMRWBnJJ) | [Raimundo Amador](https://open.spotify.com/artist/3skUHmTNpFUxTZaVxgvhF7) | [Mundo Amador](https://open.spotify.com/album/3datOykBe0V1Yaqk3hnhPy) | 3:31 |
 | 106 | [Aviones Plateados \- En Directo](https://open.spotify.com/track/2fqKBa80qJ7yhucBwLXZF5) | [El Último De La Fila](https://open.spotify.com/artist/2jMYTBTCSNYaCYy54mLc6I) | [Historia de una Banda \(En Directo\)](https://open.spotify.com/album/5yxWQnpSWZdXeiZ6YPOOlu) | 3:50 |
 | 107 | [Mala gente](https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h) | [Landa](https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2) | [Perfecto Desastre](https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf) | 3:50 |
-| 108 | [Rey del Glam](https://open.spotify.com/track/7tWHQ6cmZ1Li3g1OdlHWz1) | [Loquillo](https://open.spotify.com/artist/5Fv0DQ1ZBuc2DlidtOUCZr) | [Rock and Roll Actitud \(1978\-2018\)](https://open.spotify.com/album/5UWflqGh9hNMGZQV3Jmn92) | 4:59 |
-| 109 | [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/track/5Ei2bBuvqWVS4F3HyXct5C) | [Ariel Rot](https://open.spotify.com/artist/5kXK8waG1JeBQ8b5leWNSu), [Travis Birds](https://open.spotify.com/artist/7fYRHchdv1p5hyJaeoKWlB) | [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/album/6YsoUB3rxLFFB8fhnG7pT5) | 4:28 |
+| 108 | [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/track/5Ei2bBuvqWVS4F3HyXct5C) | [Ariel Rot](https://open.spotify.com/artist/5kXK8waG1JeBQ8b5leWNSu), [Travis Birds](https://open.spotify.com/artist/7fYRHchdv1p5hyJaeoKWlB) | [Me estás atrapando otra vez \(feat\. Travis Birds\)](https://open.spotify.com/album/6YsoUB3rxLFFB8fhnG7pT5) | 4:28 |
+| 109 | [Rey del Glam](https://open.spotify.com/track/7tWHQ6cmZ1Li3g1OdlHWz1) | [Loquillo](https://open.spotify.com/artist/5Fv0DQ1ZBuc2DlidtOUCZr) | [Rock and Roll Actitud \(1978\-2018\)](https://open.spotify.com/album/5UWflqGh9hNMGZQV3Jmn92) | 4:59 |
 | 110 | [Yo y mi manager](https://open.spotify.com/track/2n4iCJiPQTlUtPZL9s7T72) | [Kiko Veneno](https://open.spotify.com/artist/5TDssiSO1YPd3BINGZx3XP), [Estopa](https://open.spotify.com/artist/5ZqnEfVdEGmoPxtELhN7ai) | [Yo y mi manager](https://open.spotify.com/album/51kXqNYofVJOAddDYiQKVb) | 3:41 |
 | 111 | [SOY VIEJO PERO PUNKY](https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE) | [Celtas Cortos](https://open.spotify.com/artist/3hIPQBm8PBt8B5aahP6cVP) | [SOY VIEJO PERO PUNKY](https://open.spotify.com/album/0KCgDxIIkoAXOffX6D4A2Q) | 4:01 |
 | 112 | [Pongamos Que Hablo de Madrid](https://open.spotify.com/track/6RVCZgNqZQQSRDFtE7zFwt) | [Porretas](https://open.spotify.com/artist/728RoHc1KnzggoepsGWPdk) | [12 Botellines y 5 Tercios](https://open.spotify.com/album/06giFWDWB3yEX9eDtciSyd) | 2:53 |

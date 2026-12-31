@@ -275,6 +275,24 @@
     },
     {
       "album": {
+        "name": "Always In My Head",
+        "url": "https://open.spotify.com/album/3vwLGUdX8Q9R9UPT23WHRD"
+      },
+      "artists": [
+        {
+          "name": "Weather's Changing",
+          "url": "https://open.spotify.com/artist/3CmzjBtrHYMsoNzU08HOOn"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301570,
+      "name": "Always In My Head",
+      "url": "https://open.spotify.com/track/0hZT6zXHYNFSQCldG2vZX3"
+    },
+    {
+      "album": {
         "name": "Always On",
         "url": "https://open.spotify.com/album/3RnUYqUywR0C0wgTo4Nt6T"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 
 > chill beats, lofi vibes, new tracks every week...
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,523,045 likes - 232 songs - 8 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,522,959 likes - 232 songs - 8 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -241,4 +241,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 | 231 | [Sidewalk in Soft Light](https://open.spotify.com/track/5YT9tzcMhioAwNoZjmYiDZ) | [Dry Season](https://open.spotify.com/artist/2RpCGiBorQiczooQVuu2zo) | [Sidewalk in Soft Light](https://open.spotify.com/album/5cHrFAYoyoXwkR5AD2gcBc) | 2:15 |
 | 232 | [slow river](https://open.spotify.com/track/4LQ0TjIFk38xXNJVNoonSW) | [ourchase](https://open.spotify.com/artist/1zvfbLdrzYE5C41tjeLwkW) | [slow river](https://open.spotify.com/album/2gYHxVHpe9qcjLKFSxwkpe) | 1:43 |
 
-Snapshot ID: `AAAAAGSLKmkj93TrA3gQHUAk982VRb7E`
+Snapshot ID: `AAAAAKmfBwH0oFTg8bgb7YpY5QsUTG+n`

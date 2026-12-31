@@ -1,13 +1,109 @@
 {
-  "description": "The best new music from independent artists and labels.  Featuring Lucy Blue. Curated with love by human Spotify editors.",
-  "num_followers": 1232878,
+  "description": "The best new music from independent artists and labels.  Featuring yuni. Curated with love by human Spotify editors.",
+  "num_followers": 1233167,
   "original_name": "Fresh Finds",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKmXv9RXOUZ2gHQWfR9INLIM8hUp",
+  "snapshot_id": "AAAAAO+WLoLabEdrZuqODktt7obXQtbs",
   "tracks": [
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "Ringing",
+        "url": "https://open.spotify.com/album/1y5VSWw0k7orttGeBd2eXr"
+      },
+      "artists": [
+        {
+          "name": "Minjeong",
+          "url": "https://open.spotify.com/artist/0WAJv6luRzoOrN9DUEL8Ru"
+        }
+      ],
+      "duration_ms": 235714,
+      "name": "Ringing",
+      "url": "https://open.spotify.com/track/68HpV46JV8eYUR5qOBKFHt"
+    },
+    {
+      "added_at": "2026-12-16 17:00:14",
+      "album": {
+        "name": "cityofthedamned",
+        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
+      },
+      "artists": [
+        {
+          "name": "yuni",
+          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
+        }
+      ],
+      "duration_ms": 188583,
+      "name": "prison",
+      "url": "https://open.spotify.com/track/30VjnwEG3h8e503PULifeq"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "is this a place worth bleeding for",
+        "url": "https://open.spotify.com/album/59HEUKFrp4MPWM2CmylgwI"
+      },
+      "artists": [
+        {
+          "name": "svn4vr",
+          "url": "https://open.spotify.com/artist/44Y2zfqpUrMwFWSnP37a4B"
+        }
+      ],
+      "duration_ms": 139486,
+      "name": "is this a place worth bleeding for",
+      "url": "https://open.spotify.com/track/4HXdCjewLSTNP8rTfwl2eK"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "Catch Me If You Can",
+        "url": "https://open.spotify.com/album/3XBvW5HZ2Oo3mhqO93mTnx"
+      },
+      "artists": [
+        {
+          "name": "Ma\u00efcee",
+          "url": "https://open.spotify.com/artist/7pyfZGDbwdsRidi4yjomoA"
+        }
+      ],
+      "duration_ms": 186591,
+      "name": "Catch Me If You Can",
+      "url": "https://open.spotify.com/track/14vodShPNmqfbp0xadRrLU"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "Just Another Brick in the Wall (music for growth)",
+        "url": "https://open.spotify.com/album/7r4LZX5ObQdIyHOdZcwTR3"
+      },
+      "artists": [
+        {
+          "name": "Cooking",
+          "url": "https://open.spotify.com/artist/3gWXhfn00q4wlVzYAoJXxi"
+        }
+      ],
+      "duration_ms": 264968,
+      "name": "settled for the night",
+      "url": "https://open.spotify.com/track/0afzEaOIK9rqV89rqw0mtp"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "dec29",
+        "url": "https://open.spotify.com/album/3SQC1BlUZmleRXLiBeP7sZ"
+      },
+      "artists": [
+        {
+          "name": "Juliet Daniel",
+          "url": "https://open.spotify.com/artist/4zdPlubDFPnv9nUjXWK6au"
+        }
+      ],
+      "duration_ms": 128942,
+      "name": "dec29",
+      "url": "https://open.spotify.com/track/023q5YHZTpj1cnDpBWC0yD"
+    },
     {
       "added_at": "2026-12-24 01:41:49",
       "album": {
@@ -41,6 +137,22 @@
       "url": "https://open.spotify.com/track/4N4lNnZJR9jrvx7bMBWLaJ"
     },
     {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "good grief",
+        "url": "https://open.spotify.com/album/5Jya73wylcApobjnXnZY1O"
+      },
+      "artists": [
+        {
+          "name": "Lasair Rua",
+          "url": "https://open.spotify.com/artist/6tPm4ZYiK9tykBYByhoLuQ"
+        }
+      ],
+      "duration_ms": 264888,
+      "name": "good grief",
+      "url": "https://open.spotify.com/track/0KIN6NANUp3vU6CIKpHPwy"
+    },
+    {
       "added_at": "2026-12-24 01:41:49",
       "album": {
         "name": "My mess",
@@ -55,6 +167,22 @@
       "duration_ms": 176217,
       "name": "My mess",
       "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "Swailing",
+        "url": "https://open.spotify.com/album/4jwhubqJn6KKO5msziI3fM"
+      },
+      "artists": [
+        {
+          "name": "Jake Fine",
+          "url": "https://open.spotify.com/artist/43Bw9eMbgU3flCZxlk238n"
+        }
+      ],
+      "duration_ms": 193421,
+      "name": "Swailing",
+      "url": "https://open.spotify.com/track/5EXtalC4vGMQZUdxgrmEMc"
     },
     {
       "added_at": "2026-12-24 01:41:49",
@@ -103,6 +231,22 @@
       "duration_ms": 352253,
       "name": "God Is A Feeling",
       "url": "https://open.spotify.com/track/3EhnmSRZEcKHxRpKBNkzAj"
+    },
+    {
+      "added_at": "2026-12-31 02:31:33",
+      "album": {
+        "name": "HABITS",
+        "url": "https://open.spotify.com/album/4EGyUL6zkL9wSsmEsMIrdp"
+      },
+      "artists": [
+        {
+          "name": "justinforthis",
+          "url": "https://open.spotify.com/artist/1MZvn2OoRX4PO4KA85NwdD"
+        }
+      ],
+      "duration_ms": 201904,
+      "name": "skipping chores",
+      "url": "https://open.spotify.com/track/3pNrmNHnLwMh1stgYZVNQz"
     },
     {
       "added_at": "2026-12-24 01:41:49",
@@ -307,22 +451,6 @@
       "duration_ms": 171200,
       "name": "Valley Skyline",
       "url": "https://open.spotify.com/track/0eX52HxQDi91mDpDWhTY4b"
-    },
-    {
-      "added_at": "2026-12-16 17:00:14",
-      "album": {
-        "name": "cityofthedamned",
-        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
-      },
-      "artists": [
-        {
-          "name": "yuni",
-          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
-        }
-      ],
-      "duration_ms": 188583,
-      "name": "prison",
-      "url": "https://open.spotify.com/track/30VjnwEG3h8e503PULifeq"
     },
     {
       "added_at": "2026-12-16 17:00:14",
@@ -1519,150 +1647,6 @@
       "duration_ms": 180752,
       "name": "grace",
       "url": "https://open.spotify.com/track/2QHRLBV4pSoaCNeZrUxpi3"
-    },
-    {
-      "added_at": "2026-11-25 18:53:26",
-      "album": {
-        "name": "bitter",
-        "url": "https://open.spotify.com/album/1lCOpKtP8HWhlFwtkIdVzn"
-      },
-      "artists": [
-        {
-          "name": "Anya Gupta",
-          "url": "https://open.spotify.com/artist/6SHpQ6QnVZdoPVhQa3A2sL"
-        }
-      ],
-      "duration_ms": 186500,
-      "name": "bitter",
-      "url": "https://open.spotify.com/track/2pMVvDSV8awJvWDyvikDzP"
-    },
-    {
-      "added_at": "2026-11-25 18:53:26",
-      "album": {
-        "name": "Pendulum Swings",
-        "url": "https://open.spotify.com/album/1UfXpSix4eyVAK4TJFPe9d"
-      },
-      "artists": [
-        {
-          "name": "Sam Irving",
-          "url": "https://open.spotify.com/artist/6QSMjy75UOAyprRPpHfgpi"
-        }
-      ],
-      "duration_ms": 182222,
-      "name": "Pendulum Swings",
-      "url": "https://open.spotify.com/track/1N1xXWEnSnfAJffmFcR4g4"
-    },
-    {
-      "added_at": "2026-11-18 22:31:34",
-      "album": {
-        "name": "Preternatural",
-        "url": "https://open.spotify.com/album/6EOoF1UopaOG0fNO2ti85i"
-      },
-      "artists": [
-        {
-          "name": "Declan Sheehy-Moss",
-          "url": "https://open.spotify.com/artist/04QfqofCW6wHLlZpSFweCg"
-        }
-      ],
-      "duration_ms": 138225,
-      "name": "Field",
-      "url": "https://open.spotify.com/track/36rg3upLwFHm5O1HXjUkft"
-    },
-    {
-      "added_at": "2026-11-18 22:31:34",
-      "album": {
-        "name": "Bloodwork",
-        "url": "https://open.spotify.com/album/50BtVbFwkKxLgQ8ilvcPwn"
-      },
-      "artists": [
-        {
-          "name": "Rubber Band Gun",
-          "url": "https://open.spotify.com/artist/1yvjbHthWLNII5rwQ7HGef"
-        }
-      ],
-      "duration_ms": 248666,
-      "name": "Ten-Point Star",
-      "url": "https://open.spotify.com/track/3TQPwidObrBOQm5KIZFWkL"
-    },
-    {
-      "added_at": "2026-11-25 18:53:26",
-      "album": {
-        "name": "Jetzt oder Nicht",
-        "url": "https://open.spotify.com/album/6zsMWGSHwYMIvqQst7Nssn"
-      },
-      "artists": [
-        {
-          "name": "AG Plaste",
-          "url": "https://open.spotify.com/artist/0NpKQR3nGEdCHzot5ITReH"
-        }
-      ],
-      "duration_ms": 140369,
-      "name": "H2CO3",
-      "url": "https://open.spotify.com/track/0ZgqnGjDq6x0YTA4mBAxbE"
-    },
-    {
-      "added_at": "2026-11-25 18:53:26",
-      "album": {
-        "name": "Do I",
-        "url": "https://open.spotify.com/album/4c1GDzi618lgDswJB2rtFJ"
-      },
-      "artists": [
-        {
-          "name": "Reece Bibby",
-          "url": "https://open.spotify.com/artist/5LdxRTzovijIc5SgH50JvG"
-        }
-      ],
-      "duration_ms": 213793,
-      "name": "Do I",
-      "url": "https://open.spotify.com/track/3hry6sQTONBeRFnc6dPjYp"
-    },
-    {
-      "added_at": "2026-11-18 22:31:34",
-      "album": {
-        "name": "Fool",
-        "url": "https://open.spotify.com/album/23CtkCYNEeDhqvp1XFLQlu"
-      },
-      "artists": [
-        {
-          "name": "Mouth Culture",
-          "url": "https://open.spotify.com/artist/4Fc4GqcYwYnTePiW3nggrd"
-        }
-      ],
-      "duration_ms": 232403,
-      "name": "Fool",
-      "url": "https://open.spotify.com/track/43QcY6QM8NxPERJA1uzaKk"
-    },
-    {
-      "added_at": "2026-11-18 22:31:34",
-      "album": {
-        "name": "B0YG1RL",
-        "url": "https://open.spotify.com/album/2lPdkaDRDeLDpzTEXi7iuj"
-      },
-      "artists": [
-        {
-          "name": "B0YG1RL",
-          "url": "https://open.spotify.com/artist/0qhwdD2NFfJ8eCK1hKlAiq"
-        }
-      ],
-      "duration_ms": 206666,
-      "name": "REALITY",
-      "url": "https://open.spotify.com/track/4VJ6UuQ0IvSbUCjh3JPt79"
-    },
-    {
-      "added_at": "2026-11-25 18:53:26",
-      "album": {
-        "name": "u+me",
-        "url": "https://open.spotify.com/album/6QuAbzGiRSChjfCQ8X2xHv"
-      },
-      "artists": [
-        {
-          "name": "monica.com",
-          "url": "https://open.spotify.com/artist/091RYc5KZSMbiaQ2JsfgRe"
-        }
-      ],
-      "duration_ms": 141000,
-      "name": "u+me",
-      "url": "https://open.spotify.com/track/56Q8ZGzpFWjoO0XMSPxfe9"
     }
   ],
   "unique_name": "Fresh Finds",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,653 songs - 13 day 4 hr 13 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,655 songs - 13 day 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5661,5 +5661,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5651 | [31 October](https://open.spotify.com/track/4J49tVLVSaNtYcYgG004GD) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [31 October](https://open.spotify.com/album/7xRGSoJFiqLhrILVcLjovk) | 2:38 |
 | 5652 | [Christmas Cheer](https://open.spotify.com/track/7ui8Cy78WklFW6eXep9o0X) | [youthlane](https://open.spotify.com/artist/6g4f9bhU7b2pq2o5Ecvi5R) | [Have Yourself a Youthlane Christmas](https://open.spotify.com/album/0tTxAEjj5dGN1T34ueJ07x) | 3:23 |
 | 5653 | [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 |
+| 5654 | [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 |
+| 5655 | [Long Road](https://open.spotify.com/track/4guP79rLChyFhEpBSHafL6) | [Tilt 360](https://open.spotify.com/artist/32oplagvPK0sLgWgOm5u2x) | [Imperfect](https://open.spotify.com/album/6I6vd4Tz556IHhpAmrfWSZ) | 4:30 |
 
-Snapshot ID: `AAALfyU4XffSb5/sNMyIMudoNIAFYcgj`
+Snapshot ID: `AAALgSpMIgJmShPncSnmvd/YG1yCvfWL`

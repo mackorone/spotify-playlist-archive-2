@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY4xHQp97fN6.md) - [plain]
 
 > Mood: Turnt Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,421,074 likes - 102 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,420,285 likes - 102 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

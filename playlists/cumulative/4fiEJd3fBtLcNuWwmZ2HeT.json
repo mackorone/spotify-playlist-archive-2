@@ -1343,6 +1343,24 @@
     },
     {
       "album": {
+        "name": "Cory In The House Boss Fight",
+        "url": "https://open.spotify.com/album/5GGeAw8cMtiHDZuLmRWw23"
+      },
+      "artists": [
+        {
+          "name": "yora",
+          "url": "https://open.spotify.com/artist/2tkvZnO96WkNwfLEQ61yko"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172036,
+      "name": "Cory In The House Boss Fight",
+      "url": "https://open.spotify.com/track/6Mzk03WVTnhLkvYT796A87"
+    },
+    {
+      "album": {
         "name": "Minecraft: Tricky Trials (Original Game Soundtrack)",
         "url": "https://open.spotify.com/album/3ug2vtKk0URmKrt7ppYQst"
       },

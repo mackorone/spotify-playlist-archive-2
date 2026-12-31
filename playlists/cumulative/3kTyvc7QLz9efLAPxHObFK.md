@@ -4,7 +4,7 @@
 
 > 
 
-3,341 songs - 7 day 3 hr 28 min
+3,343 songs - 7 day 3 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1433,6 +1433,7 @@
 | [I Don't Wanna Wait \- Radio Edit](https://open.spotify.com/track/7lVDnz9vfj9XVJUiBKpGHv) | [Riko](https://open.spotify.com/artist/6VZ658qB3goLJXy084ROQs), [Genic](https://open.spotify.com/artist/19hi1VUuOhlY2to7l1r9yc) | [I Don't Wanna Wait](https://open.spotify.com/album/6SxhnxTdgkK56WjplocHdx) | 3:46 | 2026-03-26 |  |
 | [I DRINK YOUR BLOOD](https://open.spotify.com/track/1kvcYKCe038kO81iQ49Vom) | [Fraw](https://open.spotify.com/artist/4AGDRCSqrobTOwmsvPuSrC) | [I DRINK YOUR BLOOD](https://open.spotify.com/album/6UmiHrnuglBaPhWjNGz251) | 2:28 | 2025-08-02 |  |
 | [I Feel Alive](https://open.spotify.com/track/4NsHzdH6cv804yQpphQ1KD) | [S3RL](https://open.spotify.com/artist/11aa081aKYUzmeFm0yHdT2), [IgikoPop](https://open.spotify.com/artist/1dhrJCLL3RRASgYE4LzopP) | [I Feel Alive](https://open.spotify.com/album/7GtNjxyhKKIJDum2pmJa8Z) | 3:36 | 2022-07-25 |  |
+| [I Follow Rivers](https://open.spotify.com/track/72UmR2Nlg6FvGq1FyWiJ6R) | [Mairytale](https://open.spotify.com/artist/55wQrwyf78RcdEvzCIQgRz), [Tegula](https://open.spotify.com/artist/7erXXZUcSqdSacH5QkMuwf) | [I Follow Rivers](https://open.spotify.com/album/5NnZnRHIapblRlsA7E5Vkg) | 2:24 | 2026-12-30 |  |
 | [I Get Down](https://open.spotify.com/track/0PYOiCr4jElMhz03fANW8H) | [Toneshifterz](https://open.spotify.com/artist/4LBa6kTLaQHiONCfTfTaXV) | [I Get Down](https://open.spotify.com/album/4h44X7X2E0Q6TnEfO6gOOz) | 3:52 | 2025-12-01 |  |
 | [I GO HARD](https://open.spotify.com/track/5dx4TDF8TH1NEv4AWLUINy) | [Mish](https://open.spotify.com/artist/65kwwmTEJIlKRldGhmUM0b) | [I GO HARD](https://open.spotify.com/album/29IdFsm5nNr4Wqh1qUm14v) | 3:30 | 2023-02-11 |  |
 | [I GOT](https://open.spotify.com/track/147sllGUHN7xco4J1mRXaL) | [Andy the Core](https://open.spotify.com/artist/3GEDzLFDpKR3tsq72ZRTP7), [Purple Mash](https://open.spotify.com/artist/2Po6TKX26z4qPxiXEBCl88), [Dirty Workz](https://open.spotify.com/artist/02oW60rlHXuLMBiODd6nob) | [I GOT](https://open.spotify.com/album/7e2pSFxsy72QsxidCUV3Gw) | 3:55 | 2026-10-02 |  |
@@ -2787,6 +2788,7 @@
 | [Take My Hand](https://open.spotify.com/track/2ruOSMOTahkJJ9ZtM96PvE) | [Jiyagi](https://open.spotify.com/artist/1W62M2K9f0mwHdXhtywK4l) | [Take My Hand](https://open.spotify.com/album/3tmzTLk4JcbPO8ydUYeQc5) | 2:23 | 2023-02-25 |  |
 | [Take My Hand](https://open.spotify.com/track/1ZSmPAAiT8UEsLSNGegGog) | [Namara](https://open.spotify.com/artist/50PTSnRJgyVGs9O6Kj9Jd1), [Dr.Z](https://open.spotify.com/artist/5kcfpIWkJYRZYW0cvgyl2N) | [Take My Hand](https://open.spotify.com/album/5nPLHx1Hvj99PYZt7z7uB6) | 2:23 | 2026-05-11 |  |
 | [Take My Hand](https://open.spotify.com/track/0FooK8IekPUHolWkFKQwen) | [Sparkz](https://open.spotify.com/artist/0kXJAI2hR2vdzVHsu9OLka), [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [Take My Hand](https://open.spotify.com/album/0PDCw7Nyg0DlsDF2YJYT28) | 2:48 | 2025-05-18 |  |
+| [TAKE MY HAND](https://open.spotify.com/track/7us5KRG5yjDn8L3AG7l0AD) | [The Straikerz](https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l), [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 1:22 | 2026-12-30 |  |
 | [Take My Hand](https://open.spotify.com/track/2SIWFQ4WmUt23LaliYrMWs) | [Water Spirit](https://open.spotify.com/artist/6kDrYhgzsmoiuwHbzWgA41) | [Take My Hand](https://open.spotify.com/album/4hhmYoYq9gD9RtnuhZ5jlm) | 2:36 | 2022-08-01 |  |
 | [Take My Soul](https://open.spotify.com/track/7qpkp59oUf271oij7FYSGL) | [F\. Noize](https://open.spotify.com/artist/0mdmNdny2m37Hb1DIdQkG7), [Bulletproof](https://open.spotify.com/artist/3Eby2L5JXvh1LLZhjOdea6) | [Take My Soul](https://open.spotify.com/album/6DS7x43MwECiCBhvVYBm1v) | 2:53 | 2025-06-15 |  |
 | [Take Off](https://open.spotify.com/track/3iZqzWXy4dQ55lhdJdB9ve) | [Weekend Offender](https://open.spotify.com/artist/2j8p5TGdqqPZkTJ5YZP35F) | [Take Off](https://open.spotify.com/album/5doJP0bkxhxjWuKLn2gW1h) | 3:19 | 2025-01-23 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 硬地主流都在開花！Cover: 竇靖童 Leah Dou
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,755 likes - 65 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,770 likes - 65 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 39 | [猜拳 \(R.P.S\)](https://open.spotify.com/track/5Knhgn2VEphczoDTzpU7WD) | [我是機車少女](https://open.spotify.com/artist/00RNgtcAow7k32rk5KiUcl) | [猜拳 \(R.P.S\)](https://open.spotify.com/album/4b8VNrTSjvGdkDqJTdFUbb) | 3:48 |
 | 40 | [漩渦](https://open.spotify.com/track/42x7QSjQf3dXKvSjcM3CaL) | [SONG NING](https://open.spotify.com/artist/0HSetAKLsr5qfFODMMZUvo) | [Hello Stranger, Drink More Water.](https://open.spotify.com/album/2py2HRQuyxZ59jT0j6cwcm) | 3:40 |
 | 41 | [Somewhere In Winter \(失重\)](https://open.spotify.com/track/16OLHUQis8RFjWqlsImDOZ) | [火星電臺](https://open.spotify.com/artist/7zfFkHBs5y9m83dIoptl7g), [Leah Dou](https://open.spotify.com/artist/7mShFo2eYgVBQFZBCilhtl) | [失重三部曲](https://open.spotify.com/album/2WKWm6tImPH04gtm0HVeSa) | 4:08 |
-| 42 | [過敏（The Last Meeting Theory , Biopic Pt\. 7）](https://open.spotify.com/track/3K05aFf7XzdIwuXKdi51Ra) | [Theseus 忒修斯](https://open.spotify.com/artist/2hLBiCegl2nNMVyDBDjxO9) | [過敏（The Last Meeting Theory , Biopic Pt\. 7）](https://open.spotify.com/album/0DrTo1qVnTjkqgzuYGKiF4) | 3:24 |
+| 42 | [過敏（The Last Meeting Theory , Biopic Pt\. 7）](https://open.spotify.com/track/3K05aFf7XzdIwuXKdi51Ra) | [Theseus 忒修斯](https://open.spotify.com/artist/2hLBiCegl2nNMVyDBDjxO9) | [過敏（The Last Meeting Theory , Biopic Pt\. 7）](https://open.spotify.com/album/0DrTo1qVnTjkqgzuYGKiF4) | 3:23 |
 | 43 | [100隻甲蟲的家（100 beetles’ home）](https://open.spotify.com/track/2Qim0AFr24NpjjTQt6vCXS) | [表情銀行MimikBanka](https://open.spotify.com/artist/2TqocAj3N6CNz3hRlCP6uq) | [100隻甲蟲的家（100 beetles’ home）](https://open.spotify.com/album/5l86aqsuZgzAwdzakpXPFi) | 4:52 |
 | 44 | [肉麻說明書](https://open.spotify.com/track/1jXIKYDU0h8kLNaMVQ06Lm) | [Di Ma](https://open.spotify.com/artist/6INLZbPHXGj6ERrjFGPYD6) | [肉麻說明書](https://open.spotify.com/album/1G7f2yOQ2BCdGQeicaQJvx) | 4:51 |
 | 45 | [Pablo](https://open.spotify.com/track/1SsbvPqV4hF7E32m9wX4CW) | [sykii](https://open.spotify.com/artist/0n23BSMh5pgR3rp6SNd2zY) | [Pablo](https://open.spotify.com/album/60GXPyzFOj2KKkf2ZlL9uf) | 2:55 |

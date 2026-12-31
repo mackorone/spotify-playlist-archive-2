@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0cNYCfLOrsu.md) - [plain]
 
 > The best in Dancehall for the gyaldem\. Cover: Jada Kingdom
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,199 likes - 75 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,261 likes - 75 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,8 +77,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0cNYCfLOrsu.md) - [plain]
 | 67 | [Execution](https://open.spotify.com/track/4MhSHzlW1y0Q6e60lwwZS5) | [Jada Kingdom](https://open.spotify.com/artist/2FgooFaZzZy6PUyJImk0kG) | [Execution](https://open.spotify.com/album/5KiowkyG0rLXDJgoR9ZEDD) | 2:55 |
 | 68 | [Walk Out](https://open.spotify.com/track/5oQ90gRbe4rqJDkeqhPHIQ) | [Cadenza](https://open.spotify.com/artist/2pSxft78wxISNLTbjFThTk), [Ms Banks](https://open.spotify.com/artist/4imxqng3RrOBmykL2DhIJC), [Spice](https://open.spotify.com/artist/0wEvWMQRqaXcgnrZv6KtyL) | [Walk Out](https://open.spotify.com/album/4n6NxquEZC0FMt1zH12iOS) | 3:10 |
 | 69 | [Dumpling \- Toddla T Remix](https://open.spotify.com/track/0YLdHkSOh05jocGjQ8mpfc) | [Stylo G](https://open.spotify.com/artist/7qPISKHhhKDLZTmYcX7bWd), [JAY1](https://open.spotify.com/artist/0BKx4UjPvXVGY15u0xFbbi), [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9), [Toddla T](https://open.spotify.com/artist/3l1C23aRp4lfkBK3lLAp2m) | [Dumpling \(Toddla T Remix\)](https://open.spotify.com/album/4FxgvtP89Ep5lFOPSNB6pw) | 2:39 |
-| 70 | [A Nuh My Style](https://open.spotify.com/track/2zbPQ4eWQEvywNRTDWUAAk) | [Moyann](https://open.spotify.com/artist/5XV9d7Ee7IuJrday4LIpKc) | [A Nuh My Style](https://open.spotify.com/album/1tAlghBkDlKo1iJwKZ55Lo) | 2:44 |
-| 71 | [Face & Figga](https://open.spotify.com/track/2bWnWaD1QC8hC26IdWmxdl) | [Gabriellah](https://open.spotify.com/artist/4Drs7mnIEcJxU6MRFM6MxA) | [Face & Figga](https://open.spotify.com/album/7cLgws7KtyALMHXf6DP0GJ) | 2:37 |
+| 70 | [Face & Figga](https://open.spotify.com/track/2bWnWaD1QC8hC26IdWmxdl) | [Gabriellah](https://open.spotify.com/artist/4Drs7mnIEcJxU6MRFM6MxA) | [Face & Figga](https://open.spotify.com/album/7cLgws7KtyALMHXf6DP0GJ) | 2:37 |
+| 71 | [A Nuh My Style](https://open.spotify.com/track/2zbPQ4eWQEvywNRTDWUAAk) | [Moyann](https://open.spotify.com/artist/5XV9d7Ee7IuJrday4LIpKc) | [A Nuh My Style](https://open.spotify.com/album/1tAlghBkDlKo1iJwKZ55Lo) | 2:44 |
 | 72 | [Ntn but Pumpum](https://open.spotify.com/track/3vNsa92LjHqbLWVJtneuKm) | [Jada Kingdom](https://open.spotify.com/artist/2FgooFaZzZy6PUyJImk0kG) | [Just a Girl in a Money Man's World](https://open.spotify.com/album/2aV7R5ObcMh2s8xHtofqUE) | 2:34 |
 | 73 | [Belong with Me](https://open.spotify.com/track/3RvWNXxM9TCffELMiAtV19) | [Gold Up](https://open.spotify.com/artist/5ht4EDZMGo7d1K4czZTUYa), [Shenseea](https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB) | [Belong with Me](https://open.spotify.com/album/2tkbDJZRQbYmAyyQAxTeD4) | 2:56 |
 | 74 | [Be So Bad](https://open.spotify.com/track/6BRBW3sMYOHoyfUNXhyQ5d) | [Jane Macgizmo](https://open.spotify.com/artist/4plzsAuxRehTrEn92axavn) | [Be So Bad](https://open.spotify.com/album/6Hi4bhaRpO4EVb6y1zd6ZD) | 1:55 |

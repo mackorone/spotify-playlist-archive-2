@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Carrie Okay
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,244,925 likes - 176 songs - 10 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,244,957 likes - 176 songs - 10 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

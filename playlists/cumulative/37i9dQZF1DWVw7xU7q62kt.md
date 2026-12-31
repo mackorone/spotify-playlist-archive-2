@@ -4,7 +4,7 @@
 
 > Beats with a flavour of Jazz.
 
-926 songs - 1 day 14 hr 16 min
+927 songs - 1 day 14 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -336,7 +336,7 @@
 | [Hotel Clara](https://open.spotify.com/track/2iOLyeDMmAX790wKqdl9om) | [Mauricesax](https://open.spotify.com/artist/4YvnZ5cfeBuJeIHB0U3hJf), [Ted Taforo](https://open.spotify.com/artist/7tbxW8j3pe34xRrPtS5igX), [Efajemue](https://open.spotify.com/artist/1VAkDShUPeSm9IMrDHsxP1), [Lytmus](https://open.spotify.com/artist/3elSNWFEqrOArFscSKfQn9), [Oliver Crosby](https://open.spotify.com/artist/3JlivF1eIeK1qIg6BdFdNO) | [Hotel Clara](https://open.spotify.com/album/0royvZusJQXJnXqHJGKQyW) | 3:23 | 2025-01-24 | 2025-04-05 |
 | [Household](https://open.spotify.com/track/5dRj6Gevj4UKpWkIu0INIe) | [Zmeyev](https://open.spotify.com/artist/3VXe7BcibISROhxRdPuRNL), [Screen Jazzmaster](https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt) | [Household](https://open.spotify.com/album/7qFXrncXQT6MWKtF7sSRNw) | 2:09 | 2024-10-18 | 2026-02-07 |
 | [how we feel](https://open.spotify.com/track/3qt1oqvYx1RRUBWmNAjjnv) | [igory](https://open.spotify.com/artist/1TPZvujEmCbb9Yw7QwoTH9), [howupheelin'](https://open.spotify.com/artist/23RWeaDeSVPWEOGogfsQ0i) | [how we feel](https://open.spotify.com/album/6XzG4kURxYNTdiGynbDRBJ) | 1:52 | 2025-03-22 | 2025-04-19 |
-| [hummingbird](https://open.spotify.com/track/7cRHttCOKV8JZPnA0PE2kd) | [skrn](https://open.spotify.com/artist/1k29Ytv2zKdGrYGadr9etJ) | [hummingbird](https://open.spotify.com/album/5qCFUlftlTBolI68wUjkgT) | 1:54 | 2026-06-26 |  |
+| [hummingbird](https://open.spotify.com/track/7cRHttCOKV8JZPnA0PE2kd) | [skrn](https://open.spotify.com/artist/1k29Ytv2zKdGrYGadr9etJ) | [hummingbird](https://open.spotify.com/album/5qCFUlftlTBolI68wUjkgT) | 1:54 | 2026-06-26 | 2026-12-31 |
 | [hush](https://open.spotify.com/track/6Rrb41SWFY6zfmyviZ5mSJ) | [cløse2u](https://open.spotify.com/artist/4SAUbKw5T4xORiIq16XKUE), [think less.](https://open.spotify.com/artist/5ptLWFs1O1R1QDZSjwtU0c), [Myríad](https://open.spotify.com/artist/5TGFw78FIV0hLV90O8A7an) | [Hush](https://open.spotify.com/album/4ibmuGQ6uUCLVCIcuy8nke) | 1:48 | 2026-02-27 | 2026-06-27 |
 | [Hypnagogia Wakefull Dreams](https://open.spotify.com/track/2VvDKx7lzdarObpQFn1iAh) | [HawkOne](https://open.spotify.com/artist/7Dlqz8agsXxLV5fwDPT65Y), [Raz\-One](https://open.spotify.com/artist/6wDQgJE1sKWmrZL2N0vYyP) | [Hypnagogia Wakefull Dreams](https://open.spotify.com/album/1rOHNSH1iKXfUrDlzqvwdv) | 2:18 | 2023-08-22 | 2025-02-16 |
 | [Hypnagogic](https://open.spotify.com/track/5663WXCTJjpMB7SKXX6gaQ) | [Intermood](https://open.spotify.com/artist/3fVymmv8Ji98xsEJlBZxNG) | [Hypnagogic](https://open.spotify.com/album/56AM3RlIdxQSsLmDOFuz9u) | 8:40 | 2025-02-21 | 2025-04-05 |
@@ -633,6 +633,7 @@
 | [Quiet Growth](https://open.spotify.com/track/7rRZuZcvk2pPX0tcJWUoHb) | [Cvsket Pretty](https://open.spotify.com/artist/1B83te5eJCjyjR5b9s7h3I), [Gabb.](https://open.spotify.com/artist/5CaP1iRqgYmjt1t9WSFHYG) | [Quiet Growth](https://open.spotify.com/album/5pu1KvaanqxCqXHihcXhv2) | 2:11 | 2026-06-12 | 2026-09-19 |
 | [Radiant](https://open.spotify.com/track/5IFbLsAWhTGTvcxbDmBc3x) | [Oh, My.](https://open.spotify.com/artist/1f5I28sZb2efjRLXO1jX0h) | [Radiant](https://open.spotify.com/album/5u67NxPdoFshAfqbqApE3h) | 2:00 | 2025-05-09 | 2025-05-17 |
 | [Raindrops \(Keep Falling\)](https://open.spotify.com/track/1alxM3iJBdPqLdrYI2K4Qi) | [Two Scents](https://open.spotify.com/artist/7sRau6OFIdLc2jMdzZRt81) | [Raindrops \(Keep Falling\)](https://open.spotify.com/album/0lz3hiloBN4Iws4YivBxHT) | 2:13 | 2025-06-13 | 2025-07-05 |
+| [rainy jazz](https://open.spotify.com/track/4J2rKEQ0m8CeRCk5b2lPyu) | [skrn](https://open.spotify.com/artist/1k29Ytv2zKdGrYGadr9etJ), [igory](https://open.spotify.com/artist/1TPZvujEmCbb9Yw7QwoTH9) | [jazztice](https://open.spotify.com/album/6qWxDD1LbP5UAh8wQjw59b) | 1:45 | 2026-12-18 |  |
 | [Real Time](https://open.spotify.com/track/4gThNpAAjtg0ZAS7QM172H) | [Blue Wednesday](https://open.spotify.com/artist/7185Q95lPFld0aoPqO6e0U) | [Real Time](https://open.spotify.com/album/7Hc6aC2dJBrfPUwXyvKZnt) | 2:13 | 2025-06-06 | 2025-07-05 |
 | [Reality](https://open.spotify.com/track/4b9EngfGZovzQ8cSkOzrqp) | [Devaloop](https://open.spotify.com/artist/0eEQAbC1TFqlGdqIa5YjKY), [Hans Hu$tle](https://open.spotify.com/artist/1PwlJoSttX1ML8TPVnRpra) | [Reality](https://open.spotify.com/album/5i3VAJjQaAjPoK9HyH0Erp) | 2:38 | 2024-11-15 | 2025-09-06 |
 | [Rearview Horizon](https://open.spotify.com/track/1c2Gj4x2pWadlgKAnZoUH6) | [Bogomolove](https://open.spotify.com/artist/4atX5b3bmdb2p6S4uoN7kM) | [Rearview Horizon](https://open.spotify.com/album/4xPacv3NR81QRyIjrb2gDk) | 2:18 | 2026-09-11 | 2026-11-06 |

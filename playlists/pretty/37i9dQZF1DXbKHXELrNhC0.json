@@ -1,6 +1,6 @@
 {
   "description": "This is C\u00e9line Dion. The essential tracks, all in one playlist.",
-  "num_followers": 713301,
+  "num_followers": 713321,
   "original_name": "This Is C\u00e9line Dion",
   "owner": {
     "name": "Spotify",
@@ -323,22 +323,22 @@
     {
       "added_at": "2026-09-15 18:16:17",
       "album": {
-        "name": "These are Special Times",
-        "url": "https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN"
+        "name": "Sogno (Remastered)",
+        "url": "https://open.spotify.com/album/3xhRgHkv00ZZMKjUghMUjz"
       },
       "artists": [
         {
-          "name": "C\u00e9line Dion",
-          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
-        },
-        {
           "name": "Andrea Bocelli",
           "url": "https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo"
+        },
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
         }
       ],
-      "duration_ms": 268933,
-      "name": "The Prayer",
-      "url": "https://open.spotify.com/track/6zlY4xmlgqvn4LxjzoS2mz"
+      "duration_ms": 266927,
+      "name": "The Prayer - With Celine Dion",
+      "url": "https://open.spotify.com/track/3KKVu1TlUgYtM7zlIm9uhz"
     },
     {
       "added_at": "2026-09-15 18:16:17",
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-09-15 18:16:17",
       "album": {
-        "name": "Let's Talk About Love",
-        "url": "https://open.spotify.com/album/1tfS7Fo1UtAxQSf256fnYs"
-      },
-      "artists": [
-        {
-          "name": "C\u00e9line Dion",
-          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
-        }
-      ],
-      "duration_ms": 251266,
-      "name": "When I Need You",
-      "url": "https://open.spotify.com/track/3UechF8u88C4qkP6jkctNS"
-    },
-    {
-      "added_at": "2026-09-15 18:16:17",
-      "album": {
         "name": "Falling into You",
         "url": "https://open.spotify.com/album/2vk0n8aeQSO74VtQBbNDPR"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 258239,
       "name": "Falling Into You",
       "url": "https://open.spotify.com/track/7KWMxUH7lORLTob6aMpXBU"
+    },
+    {
+      "added_at": "2026-09-15 18:16:17",
+      "album": {
+        "name": "Let's Talk About Love",
+        "url": "https://open.spotify.com/album/1tfS7Fo1UtAxQSf256fnYs"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "duration_ms": 251266,
+      "name": "When I Need You",
+      "url": "https://open.spotify.com/track/3UechF8u88C4qkP6jkctNS"
     },
     {
       "added_at": "2026-09-15 18:16:17",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-09-15 18:16:17",
       "album": {
-        "name": "Taking Chances (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/72NDXSgBvjja4NQSpxONAh"
-      },
-      "artists": [
-        {
-          "name": "C\u00e9line Dion",
-          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
-        }
-      ],
-      "duration_ms": 203000,
-      "name": "Alone",
-      "url": "https://open.spotify.com/track/7fqgrmaaSmFPZdi1Yh1UKx"
-    },
-    {
-      "added_at": "2026-09-15 18:16:17",
-      "album": {
         "name": "D'eux",
         "url": "https://open.spotify.com/album/4BBhjKBUJZxBGsmTCH4BHM"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 273706,
       "name": "Je sais pas",
       "url": "https://open.spotify.com/track/1NwJn3oKyyaEITEEfDek0N"
+    },
+    {
+      "added_at": "2026-09-15 18:16:17",
+      "album": {
+        "name": "Taking Chances (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/72NDXSgBvjja4NQSpxONAh"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "duration_ms": 203000,
+      "name": "Alone",
+      "url": "https://open.spotify.com/track/7fqgrmaaSmFPZdi1Yh1UKx"
     },
     {
       "added_at": "2026-09-15 18:16:17",

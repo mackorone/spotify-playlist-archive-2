@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,624 likes - 82 songs - 5 hr 13 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,632 likes - 84 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,5 +90,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 80 | [No Lessons Learnt](https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9) | [Ashstone](https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG) | [Where There's Smoke](https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0) | 2:41 |
 | 81 | [A Perfect Stranger](https://open.spotify.com/track/0O68wVFuM89fQRVRbfKsis) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [All Over You](https://open.spotify.com/album/4d5J42I7R3mNLxTiZrxRbe) | 4:08 |
 | 82 | [Rest In Fight](https://open.spotify.com/track/1Ibpqkq11iSRPdOP132Sju) | [23 And Beyond The Infinite](https://open.spotify.com/artist/2nFL6h2Km7gLJumEEOaDLW) | [Rest In Fight](https://open.spotify.com/album/3kcYI5qf2k0m5ablgKrFo9) | 2:26 |
+| 83 | [Always In My Head](https://open.spotify.com/track/0hZT6zXHYNFSQCldG2vZX3) | [Weather's Changing](https://open.spotify.com/artist/3CmzjBtrHYMsoNzU08HOOn) | [Always In My Head](https://open.spotify.com/album/3vwLGUdX8Q9R9UPT23WHRD) | 5:01 |
+| 84 | [Without You](https://open.spotify.com/track/36iLKezR01E1ulEzG0a7tX) | [Weather's Changing](https://open.spotify.com/artist/3CmzjBtrHYMsoNzU08HOOn) | [Without You](https://open.spotify.com/album/7m8ebHtJ5QLbRp9FmEIf3e) | 5:29 |
 
-Snapshot ID: `AAAHq7y7QIW4RMxI6ZNZto278lstwRot`
+Snapshot ID: `AAAHrSzQiyOSoCS9YRmmcsn6sU42sUZ9`

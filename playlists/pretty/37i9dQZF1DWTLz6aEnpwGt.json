@@ -1,6 +1,6 @@
 {
   "description": "Bach's most popular piano pieces, performed by the greatest pianists of the last century.",
-  "num_followers": 76227,
+  "num_followers": 76252,
   "original_name": "Bach Piano",
   "owner": {
     "name": "Spotify",
@@ -115,26 +115,6 @@
       "duration_ms": 122386,
       "name": "Goldberg Variations, BWV 988: Var. 3. Canone all'Unisono a 1 Clav. - Live at Carnegie Hall, New York, 2025",
       "url": "https://open.spotify.com/track/70zKq7pbp9teMVVkzwXUfW"
-    },
-    {
-      "added_at": "2026-12-25 04:00:49",
-      "album": {
-        "name": "Bach, J.S.: Das Wohltemperierte Klavier I (2 CDs)",
-        "url": "https://open.spotify.com/album/66Y5acsaLYywTR6i9CirnT"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Andr\u00e1s Schiff",
-          "url": "https://open.spotify.com/artist/24K6LTZFqBAvKsorwK0iXd"
-        }
-      ],
-      "duration_ms": 240400,
-      "name": "Prelude and Fugue in C sharp (WTK, Book, No.3), BWV 848",
-      "url": "https://open.spotify.com/track/4elEMt96zxJre462tcnep2"
     },
     {
       "added_at": "2026-12-25 04:00:49",
@@ -355,6 +335,26 @@
     {
       "added_at": "2026-12-25 04:00:49",
       "album": {
+        "name": "Bach: Choral \"Herr unser Herrscher\" from Johannes-Passion",
+        "url": "https://open.spotify.com/album/0EsxGEFgKrnsvHwbzJWJ3G"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Alexandre Tharaud",
+          "url": "https://open.spotify.com/artist/5HG9Eg7Ik8ZuNtMyGYTxLG"
+        }
+      ],
+      "duration_ms": 337666,
+      "name": "Bach, JS: Johannes-Passion, BWV 245, Pt. 1: No. 1, Chor. \"Herr unser Herrscher\" (Transcr. Tharaud for Piano)",
+      "url": "https://open.spotify.com/track/5ZVL5r6EqwWay1Rc2GlWOX"
+    },
+    {
+      "added_at": "2026-12-25 04:00:49",
+      "album": {
         "name": "Bach: Keyboard Concertos & Italian Concerto",
         "url": "https://open.spotify.com/album/3hBLPwnpfzfkNmXvVTknmy"
       },
@@ -375,26 +375,6 @@
       "duration_ms": 410160,
       "name": "Concerto No. 3 in D Major, BWV 1054: I. (Allegro)",
       "url": "https://open.spotify.com/track/3auoBtSEoUz3Y0WS2K8vaf"
-    },
-    {
-      "added_at": "2026-12-25 04:00:49",
-      "album": {
-        "name": "Bach: Choral \"Herr unser Herrscher\" from Johannes-Passion",
-        "url": "https://open.spotify.com/album/0EsxGEFgKrnsvHwbzJWJ3G"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Alexandre Tharaud",
-          "url": "https://open.spotify.com/artist/5HG9Eg7Ik8ZuNtMyGYTxLG"
-        }
-      ],
-      "duration_ms": 337666,
-      "name": "Bach, JS: Johannes-Passion, BWV 245, Pt. 1: No. 1, Chor. \"Herr unser Herrscher\" (Transcr. Tharaud for Piano)",
-      "url": "https://open.spotify.com/track/5ZVL5r6EqwWay1Rc2GlWOX"
     },
     {
       "added_at": "2026-12-25 04:00:49",
@@ -700,9 +680,9 @@
           "url": "https://open.spotify.com/artist/0z1Xm1EDwfBTBpsMQlBFOD"
         }
       ],
-      "duration_ms": 184653,
-      "name": "Bach, JS: Piano Concerto No. 5 in F Minor, BWV 1056: I. \u2014",
-      "url": "https://open.spotify.com/track/4AFBKPO6wT9zLHnSAQo4gf"
+      "duration_ms": 187800,
+      "name": "Bach, JS: Piano Concerto No. 5 in F Minor, BWV 1056: II. Largo",
+      "url": "https://open.spotify.com/track/04jRwe67y8gkExGnRV1Zck"
     },
     {
       "added_at": "2026-12-25 04:00:49",
@@ -728,9 +708,9 @@
           "url": "https://open.spotify.com/artist/0z1Xm1EDwfBTBpsMQlBFOD"
         }
       ],
-      "duration_ms": 187800,
-      "name": "Bach, JS: Piano Concerto No. 5 in F Minor, BWV 1056: II. Largo",
-      "url": "https://open.spotify.com/track/04jRwe67y8gkExGnRV1Zck"
+      "duration_ms": 184653,
+      "name": "Bach, JS: Piano Concerto No. 5 in F Minor, BWV 1056: I. \u2014",
+      "url": "https://open.spotify.com/track/4AFBKPO6wT9zLHnSAQo4gf"
     },
     {
       "added_at": "2026-12-25 04:00:49",
@@ -975,6 +955,26 @@
       "duration_ms": 84453,
       "name": "Prelude & Fugue in C Minor (Well-Tempered Clavier, Book I, No. 2), BWV 847: I. Prelude",
       "url": "https://open.spotify.com/track/3tRT6unYEvgBTbAdAWPSVp"
+    },
+    {
+      "added_at": "2026-12-25 04:00:49",
+      "album": {
+        "name": "Johann Sebastian Bach",
+        "url": "https://open.spotify.com/album/55XdhiY6nd3iij8msqiagR"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "V\u00edkingur \u00d3lafsson",
+          "url": "https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD"
+        }
+      ],
+      "duration_ms": 326520,
+      "name": "Organ Sonata No. 4, BWV 528: II. Andante [Adagio] (Transcr. by August Stradal)",
+      "url": "https://open.spotify.com/track/5Pl2CXDkaP6WEnJ0bpKGOm"
     }
   ],
   "unique_name": "Bach Piano",

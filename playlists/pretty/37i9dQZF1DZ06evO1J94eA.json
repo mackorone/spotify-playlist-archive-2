@@ -1,6 +1,6 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 44054,
+  "num_followers": 44056,
   "original_name": "This Is Herbie Hancock",
   "owner": {
     "name": "Spotify",
@@ -400,7 +400,7 @@
       "added_at": null,
       "album": {
         "name": "The Imagine Project",
-        "url": "https://open.spotify.com/album/2wKt2UHdXXCUH1tiBIhGTn"
+        "url": "https://open.spotify.com/album/418IYElTJziJTcSaxJy2PA"
       },
       "artists": [
         {
@@ -416,9 +416,9 @@
           "url": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
         }
       ],
-      "duration_ms": 446853,
-      "name": "Don't Give Up (feat. P!Nk & John Legend)",
-      "url": "https://open.spotify.com/track/58jLc837rkuMLgnQoofjxY"
+      "duration_ms": 448866,
+      "name": "Don't give up",
+      "url": "https://open.spotify.com/track/6tNodrmrsA206cZ0MTJNFN"
     },
     {
       "added_at": null,
@@ -588,21 +588,17 @@
       "added_at": null,
       "album": {
         "name": "The Imagine Project",
-        "url": "https://open.spotify.com/album/2wKt2UHdXXCUH1tiBIhGTn"
+        "url": "https://open.spotify.com/album/418IYElTJziJTcSaxJy2PA"
       },
       "artists": [
         {
           "name": "Herbie Hancock",
           "url": "https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW"
-        },
-        {
-          "name": "C\u00e9u",
-          "url": "https://open.spotify.com/artist/2eFVsaX3yHLPeWpiqvmeFn"
         }
       ],
-      "duration_ms": 281680,
-      "name": "Tempo De Amor (feat. C\u00e8u)",
-      "url": "https://open.spotify.com/track/4GylzIpt5vI6lOPJ1aRVVX"
+      "duration_ms": 283706,
+      "name": "Tempo de Amor",
+      "url": "https://open.spotify.com/track/2sas1gLt9n02iHVKKlXj2s"
     },
     {
       "added_at": null,

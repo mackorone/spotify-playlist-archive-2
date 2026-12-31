@@ -1,6 +1,6 @@
 {
   "description": "\u0639\u064a\u0634 \u0623\u062c\u0645\u0644 \u062d\u0627\u0644\u0629 \u062d\u0628 \ud83e\udef6\u2764\ufe0f\n ",
-  "num_followers": 207772,
+  "num_followers": 207790,
   "original_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",
   "owner": {
     "name": "Spotify",
@@ -315,6 +315,22 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
+        "name": "\u0645\u0627\u0644\u0646\u0627\u0634 \u0627\u0644\u0627 \u0628\u0639\u0636",
+        "url": "https://open.spotify.com/album/33pX4SvxjRcSSaR1hQCLVL"
+      },
+      "artists": [
+        {
+          "name": "Ramy Gamal",
+          "url": "https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID"
+        }
+      ],
+      "duration_ms": 343376,
+      "name": "\u0625\u0648\u0639\u062f\u064a\u0646\u064a",
+      "url": "https://open.spotify.com/track/0IVKMWovu9jtiHDRKn4HvE"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
         "name": "Kan 3ala 3eny (Red Bull Mazzika Salonat)",
         "url": "https://open.spotify.com/album/7HLh6PGIFjgHlLxNCKEK6l"
       },
@@ -339,22 +355,6 @@
       "duration_ms": 127329,
       "name": "Kan 3ala 3eny - Red Bull Mazzika Salonat",
       "url": "https://open.spotify.com/track/48tGSTYyKXZiHgwPDObPe1"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "\u0645\u0627\u0644\u0646\u0627\u0634 \u0627\u0644\u0627 \u0628\u0639\u0636",
-        "url": "https://open.spotify.com/album/33pX4SvxjRcSSaR1hQCLVL"
-      },
-      "artists": [
-        {
-          "name": "Ramy Gamal",
-          "url": "https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID"
-        }
-      ],
-      "duration_ms": 343376,
-      "name": "\u0625\u0648\u0639\u062f\u064a\u0646\u064a",
-      "url": "https://open.spotify.com/track/0IVKMWovu9jtiHDRKn4HvE"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -643,18 +643,18 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Hob Emtelak",
-        "url": "https://open.spotify.com/album/6sjEZxXzUccxxRukfuTVRk"
+        "name": "Bi Saraha",
+        "url": "https://open.spotify.com/album/3q4jN4ZH36O9VdVD1iwZ3E"
       },
       "artists": [
         {
-          "name": "Jannat",
-          "url": "https://open.spotify.com/artist/3MpEY93FasSif1w2qbutch"
+          "name": "Abeer Nehme",
+          "url": "https://open.spotify.com/artist/22VZmipYTMSoNzvBaWkVwF"
         }
       ],
-      "duration_ms": 244321,
-      "name": "Esmaa Kalamy",
-      "url": "https://open.spotify.com/track/4WI8gWUhvwXSN9sBSUDF87"
+      "duration_ms": 205333,
+      "name": "Aamel Nasini",
+      "url": "https://open.spotify.com/track/7qBENtVsjHWpkCNKTTGyJN"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -675,18 +675,18 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Bi Saraha",
-        "url": "https://open.spotify.com/album/3q4jN4ZH36O9VdVD1iwZ3E"
+        "name": "Hob Emtelak",
+        "url": "https://open.spotify.com/album/6sjEZxXzUccxxRukfuTVRk"
       },
       "artists": [
         {
-          "name": "Abeer Nehme",
-          "url": "https://open.spotify.com/artist/22VZmipYTMSoNzvBaWkVwF"
+          "name": "Jannat",
+          "url": "https://open.spotify.com/artist/3MpEY93FasSif1w2qbutch"
         }
       ],
-      "duration_ms": 205333,
-      "name": "Aamel Nasini",
-      "url": "https://open.spotify.com/track/7qBENtVsjHWpkCNKTTGyJN"
+      "duration_ms": 244321,
+      "name": "Esmaa Kalamy",
+      "url": "https://open.spotify.com/track/4WI8gWUhvwXSN9sBSUDF87"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1499,6 +1499,22 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
+        "name": "\u0643\u0644 \u0648\u0639\u062f",
+        "url": "https://open.spotify.com/album/6UAXKC0N1xKuEh7otKcz3H"
+      },
+      "artists": [
+        {
+          "name": "Wael Jassar",
+          "url": "https://open.spotify.com/artist/5HczG7gdd89oDKY0CUyPof"
+        }
+      ],
+      "duration_ms": 208846,
+      "name": "\u0643\u0644 \u0648\u0639\u062f",
+      "url": "https://open.spotify.com/track/53A95mGzwiRKw61TOI7VEW"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
         "name": "Oyouno Lama Ablony",
         "url": "https://open.spotify.com/album/4b1AMevNzVNAyTMzO8mbPu"
       },
@@ -1515,18 +1531,18 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "\u0643\u0644 \u0648\u0639\u062f",
-        "url": "https://open.spotify.com/album/6UAXKC0N1xKuEh7otKcz3H"
+        "name": "Ana Kteer",
+        "url": "https://open.spotify.com/album/6Qbm7jzEzGqfZJqLaAUAdT"
       },
       "artists": [
         {
-          "name": "Wael Jassar",
-          "url": "https://open.spotify.com/artist/5HczG7gdd89oDKY0CUyPof"
+          "name": "Sherine",
+          "url": "https://open.spotify.com/artist/2Wk167T0fY1fABsHM5qFcI"
         }
       ],
-      "duration_ms": 208846,
-      "name": "\u0643\u0644 \u0648\u0639\u062f",
-      "url": "https://open.spotify.com/track/53A95mGzwiRKw61TOI7VEW"
+      "duration_ms": 289123,
+      "name": "Kolly Melkak",
+      "url": "https://open.spotify.com/track/4hu2slKFhep9tzQTTfIXrK"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1563,18 +1579,18 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Ana Kteer",
-        "url": "https://open.spotify.com/album/6Qbm7jzEzGqfZJqLaAUAdT"
+        "name": "\u062e\u0644\u064a\u0646\u064a \u0623\u0634\u0648\u0641\u0643",
+        "url": "https://open.spotify.com/album/5JwGbgFci3q0pLCKHzGZPc"
       },
       "artists": [
         {
-          "name": "Sherine",
-          "url": "https://open.spotify.com/artist/2Wk167T0fY1fABsHM5qFcI"
+          "name": "Ramy Gamal",
+          "url": "https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID"
         }
       ],
-      "duration_ms": 289123,
-      "name": "Kolly Melkak",
-      "url": "https://open.spotify.com/track/4hu2slKFhep9tzQTTfIXrK"
+      "duration_ms": 316250,
+      "name": "\u0628\u064a\u0643\u0644\u0645\u0648\u0646\u064a",
+      "url": "https://open.spotify.com/track/4CJIs5dygfQCbByVKAnK2T"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1611,22 +1627,6 @@
       "duration_ms": 218827,
       "name": "Awel Mara Etabelna",
       "url": "https://open.spotify.com/track/1ifVT3ZS6GZEmOhJI050Sq"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "Moshtaah",
-        "url": "https://open.spotify.com/album/7MsqjuGelR9G1RQCjgdWyT"
-      },
-      "artists": [
-        {
-          "name": "Assala",
-          "url": "https://open.spotify.com/artist/6MQnUjIjnIOfHDFzqBJOAl"
-        }
-      ],
-      "duration_ms": 387613,
-      "name": "Mab2ash Ana",
-      "url": "https://open.spotify.com/track/38oyOe0443F7pVeIo5N1tQ"
     }
   ],
   "unique_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",

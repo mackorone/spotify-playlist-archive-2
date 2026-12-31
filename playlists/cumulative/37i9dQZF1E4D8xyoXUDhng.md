@@ -2,7 +2,7 @@
 
 ### [Callie Day Radio](https://open.spotify.com/playlist/37i9dQZF1E4D8xyoXUDhng)
 
-> With Marvin Winans, Isaac Cates, Mikael Karlsson and more
+> With LaShun Pace, Marvin Winans, Vickie Winans and more
 
 2,052 songs - 6 day 15 hr 6 min
 

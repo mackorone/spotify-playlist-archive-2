@@ -1407,6 +1407,24 @@
     },
     {
       "album": {
+        "name": "Sleepy Stream VIII",
+        "url": "https://open.spotify.com/album/2JUsN4Ob7vu96Do5IzzhXs"
+      },
+      "artists": [
+        {
+          "name": "Mill Pond",
+          "url": "https://open.spotify.com/artist/1mCcjn2RW5BVsvDc8th5K7"
+        }
+      ],
+      "date_added": "2025-11-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "Sleepy Stream VIII",
+      "url": "https://open.spotify.com/track/0jzGw59gw9xKghxvnK80Sw"
+    },
+    {
+      "album": {
         "name": "Sleepy Stream X",
         "url": "https://open.spotify.com/album/4VPl0XymWQTSwTYzJzfmOk"
       },
@@ -1656,7 +1674,7 @@
       ],
       "date_added": "2022-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 189600,
       "name": "Stream Three",
       "url": "https://open.spotify.com/track/48qRXWcmClJrIyaQ0TSXNU"

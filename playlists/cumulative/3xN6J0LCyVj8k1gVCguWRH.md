@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,837 songs - 15 day 22 hr 44 min
+6,838 songs - 15 day 22 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -4976,6 +4976,7 @@
 | [s a v e m e](https://open.spotify.com/track/3mWaJ3URNubHFVonVTr2Bo) | [AMiRR](https://open.spotify.com/artist/6GsFuSbJKPIte3XK0DkLjb) | [s a v e m e](https://open.spotify.com/album/1hbiEHUoEMcTT44bV1VMnO) | 3:37 | 2025-04-14 | 2025-04-25 |
 | [S&S \(feat\. Kitty Gata\)](https://open.spotify.com/track/0ynb6eGoj2yZ2CArB4L1rA) | [Kevin K\-Rob Robertson](https://open.spotify.com/artist/5mWd0wdfJKXAsRDJDRH8Fk), [Kitty Gata](https://open.spotify.com/artist/33hflp6cIJjL6w46NwsJ1x) | [S&S \(feat\. Kitty Gata\)](https://open.spotify.com/album/3cxkeqjEmCVgMWiSStzj37) | 2:56 | 2024-07-30 | 2024-08-11 |
 | [S.O.](https://open.spotify.com/track/1FDAipNETNaFCEmUGGW4ud) | [Hazl](https://open.spotify.com/artist/6NJxhwXV9GRupOe6kupjoO) | [S.O.](https://open.spotify.com/album/3S4WOTXPGGjUCJvl2x8oO6) | 3:44 | 2026-04-09 | 2026-04-23 |
+| [Sa Majesté Moi](https://open.spotify.com/track/2EoeD8rrdHEnA4piNSMyu6) | [Dominique Daumann](https://open.spotify.com/artist/1Nm0cvOQp7njIOVzZ3Wqe6) | [Sa Majesté Moi](https://open.spotify.com/album/5DbdhSEY7ZdEqelbOrpvwb) | 3:58 | 2026-12-31 |  |
 | [Sability](https://open.spotify.com/track/5V9XFfvCG4WP5ZdISOLvaF) | [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Sability](https://open.spotify.com/album/3ACRYhith1SxOT6teukBvy) | 2:46 | 2023-07-20 |  |
 | [Sabíamos](https://open.spotify.com/track/5gNsOzW4mTcJ6nDMP8GXLg) | [Rodrigo Serrano](https://open.spotify.com/artist/3nnplxUSbHoPG3V9xIJh9t) | [Sabíamos](https://open.spotify.com/album/6joFeqh18U9Ud6ATygcQiA) | 3:45 | 2026-02-16 | 2026-02-28 |
 | [Sacred Regard](https://open.spotify.com/track/3MyHoGJTvAircDrgQIRByo) | [Rachel Fannan](https://open.spotify.com/artist/45NEcLQE6r8oramtHa7tAe), [Jacob Miller](https://open.spotify.com/artist/5ETV1D5HBcoygYbYGEAln6) | [Sacred Regard](https://open.spotify.com/album/7sw7BoLzX5aEHvU3wxgzHX) | 3:34 | 2021-09-18 | 2021-10-03 |

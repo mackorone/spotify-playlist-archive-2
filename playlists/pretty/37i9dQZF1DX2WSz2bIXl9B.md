@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2WSz2bIXl9B.md) - [plain]
 
 > Pódcasts que necesitas mantener en tu RADAR: Terapia de Parejas, Ahora me entero, Querido Pícaro, Chronically Online y Pareja in Crime.<br/><br/>En portada, Pareja in Crime
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,449 likes - 30 songs - 1 day 8 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,450 likes - 30 songs - 1 day 8 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2WSz2bIXl9B.md) - [plain]
 | 29 | [Ser más moderno que tu abuela, pez\*nes de guerra y poner el cuerpo con Mariang Maturana \| QP 2X01](https://open.spotify.com/episode/6h4U4JhW5G9YxCKcXjDlxp) | [Querido Pìcaro](https://open.spotify.com/show/6ARmhjqBizRxdXqVWgVgQZ) | [Querido Pìcaro](https://open.spotify.com/album/6ARmhjqBizRxdXqVWgVgQZ) | 30:04 |
 | 30 | [La Vida Extraterrestre TIENE que existir: experto explica por qué NO la encontramos](https://open.spotify.com/episode/7E3Sm9uBrqyEbyNFr4iEdj) | [Ahora me entero](https://open.spotify.com/show/1KOIc2AOrYJMsYn56kWiZg) | [Ahora me entero](https://open.spotify.com/album/1KOIc2AOrYJMsYn56kWiZg) | 1:31:02 |
 
-Snapshot ID: `AAAAAOH3vc6q3KZvxxQGfofScv/wfK+W`
+Snapshot ID: `AAAAAHaPeIc/e6X4mRNMlAEoFR6D4Nwq`

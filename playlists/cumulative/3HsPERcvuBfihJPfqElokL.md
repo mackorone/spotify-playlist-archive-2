@@ -4,7 +4,7 @@
 
 > New Synthwave, Retrowave &amp; Chillwave releases selected by Synthbuster\. Fresh discoveries, independent artists and new music added regularly\. Submit your track → https:&\#x2F;&\#x2F;sbmt.to&\#x2F;synthbuster
 
-119 songs - 7 hr 13 min
+120 songs - 7 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@
 | [Memory Trace](https://open.spotify.com/track/6DU6fBYCGL7Nj8VhCBaqgU) | [Francois Smith](https://open.spotify.com/artist/4AOXd36Sp0jRG6obhrHxE6) | [Memory Trace](https://open.spotify.com/album/3X2YTtLzUpYJN2ANSrl4As) | 3:28 | 2026-11-04 |  |
 | [mentalPicture](https://open.spotify.com/track/1NPTafHfyNwCNAQpEW66by) | [Pablo Arty](https://open.spotify.com/artist/5wHTNcTwbB69kX3OtUg1o0) | [Synthwave Comp, Vol\. 1](https://open.spotify.com/album/7D7x0UCr1yLi10dXsY253C) | 2:37 | 2026-11-26 |  |
 | [Miami Drive](https://open.spotify.com/track/6Q4RDwputTNNmeH24EegrY) | [Synthbuster](https://open.spotify.com/artist/7LMD5usbr7L9Gla1lthUSl) | [Miami Drive](https://open.spotify.com/album/32RNYPAua3VZd6A7VezQCZ) | 3:19 | 2026-10-16 |  |
-| [Miss You, Bro](https://open.spotify.com/track/2a24zCeEuTCY09GLOxyqsY) | [Lost Tapes of 88](https://open.spotify.com/artist/2Q4yKJAz8IXUzHNsiL02tW) | [NANDO](https://open.spotify.com/album/4KBhgfkATGrs6iESWRAz5y) | 4:04 | 2026-10-30 |  |
+| [Miss You, Bro](https://open.spotify.com/track/2a24zCeEuTCY09GLOxyqsY) | [Lost Tapes of 88](https://open.spotify.com/artist/2Q4yKJAz8IXUzHNsiL02tW) | [NANDO](https://open.spotify.com/album/4KBhgfkATGrs6iESWRAz5y) | 4:04 | 2026-10-30 | 2026-12-31 |
 | [Monsoon Coast](https://open.spotify.com/track/6V1miRJp6epBWv79pMA2yA) | [Innervisions](https://open.spotify.com/artist/1RukLZLE3Kh0aMz2bmE9LI) | [Monsoon Coast](https://open.spotify.com/album/3PNR8b4o6EF6iOE1Pok286) | 2:53 | 2026-12-17 |  |
 | [Mukashi Mukashi](https://open.spotify.com/track/3HNjb1JVEmwahgPK35RCux) | [Pratev](https://open.spotify.com/artist/2XDxA6p9DyHCq2mwJGCG8g) | [Mukashi Mukashi](https://open.spotify.com/album/6qEl2Yc3tTAuPX4eBf2B1T) | 3:39 | 2026-10-30 |  |
 | [Nasdaq](https://open.spotify.com/track/38qTyZ6sbjLb8axAQ31shC) | [The Last Concorde](https://open.spotify.com/artist/2KUatsujkauMbv3nhBQzbY) | [Nasdaq](https://open.spotify.com/album/338rhcyYN7GPBIEfRghdJ7) | 4:25 | 2026-10-18 |  |
@@ -99,7 +99,7 @@
 | [Serenade](https://open.spotify.com/track/17s6yxaK9twx0PbDBTGgTV) | [VXLLAIN](https://open.spotify.com/artist/3nmIhdaIgxDQCaUiw6k3PP), [iGRES](https://open.spotify.com/artist/3wT3SbXXtM07UH850EV4aO), [EDMUNDS](https://open.spotify.com/artist/2awHHqDqJwrcY9nFpKfH9l) | [Serenade](https://open.spotify.com/album/1IyAIlyM5QPJbkOD50Y0d6) | 2:48 | 2026-10-14 |  |
 | [Shane](https://open.spotify.com/track/0fzHQAj0y8VOyNF6PMz8Lw) | [Synthbuster](https://open.spotify.com/artist/7LMD5usbr7L9Gla1lthUSl) | [Open Fields](https://open.spotify.com/album/3rMvpOXePvoahYjrJLYlHx) | 5:01 | 2026-12-18 |  |
 | [Shattered Heart](https://open.spotify.com/track/6MWdJAYDCzW6qJ0z7iMHUn) | [Mission 87](https://open.spotify.com/artist/722kuNJQVNxt7N8N27FgMW), [Retro\~Genesis](https://open.spotify.com/artist/0spJVl6JjiIh484jjlScHL) | [Shattered Heart](https://open.spotify.com/album/4OBtnWzkD8LGLlV9K84qgV) | 3:49 | 2026-11-02 |  |
-| [Spirit Dance](https://open.spotify.com/track/76CAs0MBL5LshrDzmUXNNo) | [BDSmith](https://open.spotify.com/artist/34PeKpJmyvzOuWngjLO5ki) | [Spirit Dance](https://open.spotify.com/album/4EaVsYKECiv4aDKhxMfPLU) | 3:58 | 2026-10-31 |  |
+| [Spirit Dance](https://open.spotify.com/track/76CAs0MBL5LshrDzmUXNNo) | [BDSmith](https://open.spotify.com/artist/34PeKpJmyvzOuWngjLO5ki) | [Spirit Dance](https://open.spotify.com/album/4EaVsYKECiv4aDKhxMfPLU) | 3:58 | 2026-10-31 | 2026-12-31 |
 | [Spring of 86](https://open.spotify.com/track/51GCRvDO1jxGL409AaDMuq) | [Robert Corbett](https://open.spotify.com/artist/0TyZNLO2IHvMidOLmlO1lf) | [Spring of 86](https://open.spotify.com/album/6CsEOycHvd2RdW5BViNpe5) | 2:39 | 2026-10-31 |  |
 | [Stardust](https://open.spotify.com/track/0sclrQHxrzliCM13RPt385) | [Trackstorm](https://open.spotify.com/artist/29L3W44q7pd0UOtfgAmCtd) | [Stardust](https://open.spotify.com/album/174IxnXCRRdBTkgM5tjxDC) | 2:15 | 2026-12-06 |  |
 | [Stay](https://open.spotify.com/track/5EXjrZdqHNpqhisfODnSap) | [AHLEX](https://open.spotify.com/artist/5x3BPeHvweqv8HHwKw4oIK) | [Stay](https://open.spotify.com/album/2tnYz1KK2qjkThfS6OLmzd) | 4:14 | 2026-11-07 |  |
@@ -112,10 +112,11 @@
 | [The Passenger](https://open.spotify.com/track/23Is24joS2wzaKJ38A7yi4) | [Trackstorm](https://open.spotify.com/artist/29L3W44q7pd0UOtfgAmCtd) | [The Passenger](https://open.spotify.com/album/2HqHMNIMD7KWzlbGnIFCnC) | 2:50 | 2026-11-22 |  |
 | [THE WEIGHT](https://open.spotify.com/track/4eK0GMCPsrsRGUL6frAUkU) | [A Midnight Drive](https://open.spotify.com/artist/6W6OZCGjVwz2ZFgH3VnnYQ), [Clintone](https://open.spotify.com/artist/2rPVT3u0A43qs4utOFoFU5), [Broken Sunn](https://open.spotify.com/artist/2Y0N2P0IghsmxOzwZd3wtR) | [THE WEIGHT](https://open.spotify.com/album/1rto6sU9aYhgqvi4Msq1aC) | 3:57 | 2026-11-14 |  |
 | [Three Jewels \- Amethyst Mix](https://open.spotify.com/track/6zUZDINIXWB6TmmDF7j6Ys) | [Unwed Sailor](https://open.spotify.com/artist/7kkPAVpkDYfXCSDzaRk6IU) | [High Remembrance: Reimagined](https://open.spotify.com/album/0aZK3TsrhAFRwSqgT4YWQ3) | 5:51 | 2026-11-13 |  |
-| [Tick Tock](https://open.spotify.com/track/62lPyeOijMCOdG4z3a8NXx) | [Jane Young](https://open.spotify.com/artist/0IWhv8lLQOD8S00CNdVcqC) | [Tick Tock](https://open.spotify.com/album/6eChJHgy4eOiWyNtLdVbSN) | 3:53 | 2026-10-30 |  |
+| [Tick Tock](https://open.spotify.com/track/62lPyeOijMCOdG4z3a8NXx) | [Jane Young](https://open.spotify.com/artist/0IWhv8lLQOD8S00CNdVcqC) | [Tick Tock](https://open.spotify.com/album/6eChJHgy4eOiWyNtLdVbSN) | 3:53 | 2026-10-30 | 2026-12-31 |
 | [To the Future](https://open.spotify.com/track/3xVA1CLV4BET8Dj1aJx0ge) | [Anechoid](https://open.spotify.com/artist/49SdAoq5cZ1DNdBmbSsoKj) | [To the Future](https://open.spotify.com/album/5imd9LjKpvQ0MjdzT9Xcm0) | 5:14 | 2026-11-07 |  |
 | [Traces Left Behind](https://open.spotify.com/track/5tgPOfMS5Ujj9XkcmQQhII) | [Phantom Voyager](https://open.spotify.com/artist/6uXbf0rO0rPigAJJOIXmDN) | [Traces Left Behind](https://open.spotify.com/album/7wf7LnfVIsjzr6nbedvmns) | 4:02 | 2026-12-11 |  |
 | [Try Again](https://open.spotify.com/track/0lnCnzce8UatVqSDmy7NI3) | [Ambient Psyche](https://open.spotify.com/artist/3qaL3Db0t9kEaG0jF64KYw) | [Try Again](https://open.spotify.com/album/0DerHKpCLTXY4MyE19xbFz) | 1:49 | 2026-10-18 | 2026-12-22 |
+| [Unsaid](https://open.spotify.com/track/3BC9Sl5XAGYo0ZwUZpzj96) | [Narvent](https://open.spotify.com/artist/3QZtwiUoyaXbl1JssMPIQ7), [ksmfx](https://open.spotify.com/artist/35OHz9MA91NSAtG55q3VKq) | [Unsaid](https://open.spotify.com/album/5z3O3SBCKAElHnL6vbMjxW) | 3:33 | 2026-12-30 |  |
 | [Utopia](https://open.spotify.com/track/3L5xXiy1FQXPvbtKKkBpVX) | [Tiki Taka](https://open.spotify.com/artist/3luhzXDfGBkK1Ocg0WaNuC), [Nhyx](https://open.spotify.com/artist/15hYbx7vg01TZFFgipPAHm), [Pavillonn Sides](https://open.spotify.com/artist/4qDtAbMyAzXfWpdjPH2g31) | [Diskoteka](https://open.spotify.com/album/18KPDTMQQK0erU6xkhJOKP) | 1:55 | 2026-11-22 |  |
 | [Vermilion Skies Act 3](https://open.spotify.com/track/1nArx098UypkAnHsBWiZKT) | [Suspicious Droids](https://open.spotify.com/artist/3Q87Pd9j5BWB1TOOee8AYG) | [Vermilion Skies Act 3](https://open.spotify.com/album/7D9thORLDEYY1cOAVteepU) | 4:12 | 2026-10-18 |  |
 | [vice city \- sped up](https://open.spotify.com/track/6Ve54fvFA97kH7wmTSMoX3) | [VXLLAIN](https://open.spotify.com/artist/3nmIhdaIgxDQCaUiw6k3PP), [iGRES](https://open.spotify.com/artist/3wT3SbXXtM07UH850EV4aO), [ENXK](https://open.spotify.com/artist/0Iio0ktGrreO3fIaD9K8tL) | [vice city](https://open.spotify.com/album/3hf8VBhCAhbwvAOy4sLBW4) | 2:25 | 2026-11-20 |  |

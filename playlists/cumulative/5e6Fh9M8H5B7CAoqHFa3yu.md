@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-3,009 songs - 7 day 7 hr 10 min
+3,012 songs - 7 day 7 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2053,6 +2053,7 @@
 | [Queen of Abilene](https://open.spotify.com/track/4XO5yxH5KOYQGoJ5EqIacJ) | [Strawberry Nixon](https://open.spotify.com/artist/4Y4LMJUmLARW4fZyAgdEar) | [Queen of Abilene](https://open.spotify.com/album/0hPsdkC6WO5pzRjWQUgX5Q) | 4:39 | 2026-10-28 |  |
 | [Quel Furbetto del Pinguino](https://open.spotify.com/track/1nGexWbDTdVKngMvDTTTOI) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Quel Furbetto del Pinguino](https://open.spotify.com/album/4sKlAgmw2wnntzz2W02vDd) | 2:39 | 2026-01-13 |  |
 | [Quello che non c'è](https://open.spotify.com/track/06ikhxsccrddecIkAT8ftE) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Quello che non c'è](https://open.spotify.com/album/2QbqSdZdLhaUEqm6jdGprn) | 3:34 | 2026-12-28 |  |
+| [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 | 2026-12-30 |  |
 | [Quererte Otra Vez](https://open.spotify.com/track/6FRPEn9ZiXuVezqboW7gbd) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quererte Otra Vez](https://open.spotify.com/album/0FIdoRt5PwohczVWy3r5YF) | 2:47 | 2026-08-14 |  |
 | [Questo film non sarà un sequel](https://open.spotify.com/track/5JhuwyPOKmvdga9dPxoQFP) | [DreamerWild](https://open.spotify.com/artist/31lDG1hUYSmIw5jYclernj) | [Questo film non sarà un sequel](https://open.spotify.com/album/38xZjbzv1qkKDI7546Janb) | 2:30 | 2025-01-20 |  |
 | [quick fade](https://open.spotify.com/track/1QJ3ZjdC6aSJKwl5EWzFs9) | [Peachy65](https://open.spotify.com/artist/7usiADm7h9rX81pHDm23mv) | [Chromedome](https://open.spotify.com/album/6ZopW805yBL4gJDsl6w7ZX) | 2:13 | 2026-09-06 |  |
@@ -2213,6 +2214,7 @@
 | [Santorini at Night](https://open.spotify.com/track/1bafg2GBWeQ0ygCxgC4SlH) | [Valenti & Blanda](https://open.spotify.com/artist/6GuZuT7ZlXzoVKypl18jmW) | [Santorini at Night](https://open.spotify.com/album/6w9P7SnVwGaul47z3kJsGK) | 3:19 | 2026-08-30 |  |
 | [Sapno Ko Pakad](https://open.spotify.com/track/1vr20gV2waOP1OZMJqWvTi) | [Kanika Shrivastava](https://open.spotify.com/artist/2fkwx7KK5ZhTGEykGSHjyA) | [Sapno Ko Pakad](https://open.spotify.com/album/7uTqt9ip5ddKGJw8CARyvb) | 1:27 | 2026-09-27 |  |
 | [Sardinia](https://open.spotify.com/track/5cLDgmrRqxhW27wKEf30G9) | [Meditherranea](https://open.spotify.com/artist/6ILfkoygH2iQwWrR0H0gHe), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn), [José Sechi](https://open.spotify.com/artist/39DFyqpdOgrYNQbTBCK3hi) | [Sardinia](https://open.spotify.com/album/6kNKTlgBDM7FWeTUtDnNM9) | 2:47 | 2026-07-09 |  |
+| [Sardinia](https://open.spotify.com/track/3lkp3sSCmdcanN3mrMpoUv) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [Meditherranea](https://open.spotify.com/artist/6ILfkoygH2iQwWrR0H0gHe), [José Sechi](https://open.spotify.com/artist/39DFyqpdOgrYNQbTBCK3hi) | [BALLOS SARDOS](https://open.spotify.com/album/0XgcACPHAfBFdbzGR5h9WJ) | 3:32 | 2026-12-30 |  |
 | [Satta Dub](https://open.spotify.com/track/0VUmktag6J6iZ5edAoM44D) | [The Manor](https://open.spotify.com/artist/6gdW8jo9cNfl6up39hTKOp), [Madi Simmons](https://open.spotify.com/artist/3SQE1dVGhld5RE9qJHaFD1) | [Feel The Vibration](https://open.spotify.com/album/4dBIS62UE1vl1CqDmqGtzD) | 4:12 | 2024-06-30 |  |
 | [Saturday \(HIIT 30\-10\)](https://open.spotify.com/track/4pBJxEFPlwEOvjvwjcyQPy) | [THE TRAINER](https://open.spotify.com/artist/4B1n4QNr8vjhUnTgERok66) | [80s DISCO HIIT DANCE WORKOUT](https://open.spotify.com/album/6opKcFjmEz92mrvuMdD1c8) | 1:20 | 2024-03-08 |  |
 | [Save me from this dimension](https://open.spotify.com/track/3tUFw2DOlINiAqwon49BiX) | [ROD](https://open.spotify.com/artist/1wIBNTCu23Gplflrlv2Cqt) | [Save me from this dimension](https://open.spotify.com/album/0t7vaJnDeApfYgktBtWuyf) | 4:26 | 2025-01-22 |  |
@@ -2364,6 +2366,7 @@
 | [Sorry You're Not a Winner](https://open.spotify.com/track/6PwxotrB99xgatKVzibmkz) | [Enter Shikari](https://open.spotify.com/artist/31jvzuB4ikftPQZJwrYfCF) | [Take to the Skies](https://open.spotify.com/album/5cO7wtkaJCY3SiV6g0MKHE) | 4:14 | 2024-03-04 |  |
 | [Sothu](https://open.spotify.com/track/0NJ2LQIXckdyBXQo1OIDvm) | [TED](https://open.spotify.com/artist/3vYuRADChTXexcQyHbIS0T), [Yohanan](https://open.spotify.com/artist/1qPbBhNU3F8FyL9iV7Zd3A), [A Shreyas](https://open.spotify.com/artist/0r7iBMzsdaH9KpxOj4bWhG) | [Sothu](https://open.spotify.com/album/3wrt0lv7o44oqYfjp4rKv3) | 6:52 | 2025-11-10 |  |
 | [Soto](https://open.spotify.com/track/6cJ9jyVsN3KIzFyTF1KqIi) | [Pancha](https://open.spotify.com/artist/1NCyHLIUPd2MDVtExBx1Xw) | [Soto](https://open.spotify.com/album/5C4UmxLwOyWqePyM7sA1To) | 2:33 | 2026-06-19 |  |
+| [Sotto la Pioggia](https://open.spotify.com/track/4glX2WqzHoTeVykfDZSmLt) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sotto la Pioggia](https://open.spotify.com/album/7hdxREsR2h2LGv5PyqzU9X) | 2:46 | 2026-12-30 |  |
 | [SOUL \- Radio Edit](https://open.spotify.com/track/5K4L257IWooKgXyRgMy4R9) | [Andrea Belli](https://open.spotify.com/artist/65buRrCpNVkMbkKspjt5iR), [Dave Roy Bland](https://open.spotify.com/artist/1X3vecxOTZqDpEVb4Y4nVd), [Gas Di Fede](https://open.spotify.com/artist/4EUypOt280PxTdB9HCzSGv) | [SOUL](https://open.spotify.com/album/3jtUGDmHwS6bk9h1kdgPOw) | 2:49 | 2026-06-19 |  |
 | [Soul Fighter](https://open.spotify.com/track/5DmA7MPehWILI7l0oAuBtb) | [Creation Rockers](https://open.spotify.com/artist/16KpRRvWm3CeTm5myGSQbw) | [Let's Make Waves](https://open.spotify.com/album/78qlBiCnNPt9mZrvNTtJBT) | 3:40 | 2024-05-01 |  |
 | [Soul Food](https://open.spotify.com/track/2y8bikMgRZpL9twRfjWGlE) | [Tuff Crew](https://open.spotify.com/artist/7voU3OBl973giCAvy3AT5D) | [Back to Wreck Shop](https://open.spotify.com/album/6WWBFDtZ1QW7T5lbGko36j) | 2:46 | 2026-02-07 |  |

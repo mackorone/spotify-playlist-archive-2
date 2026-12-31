@@ -1,6 +1,6 @@
 {
   "description": "groovy.",
-  "num_followers": 198187,
+  "num_followers": 198193,
   "original_name": "Psych & Groove",
   "owner": {
     "name": "Spotify",
@@ -739,6 +739,22 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
+        "name": "Just Like Me",
+        "url": "https://open.spotify.com/album/4bDZQ6ol7onKLvAhMEv4Ui"
+      },
+      "artists": [
+        {
+          "name": "Duff Thompson",
+          "url": "https://open.spotify.com/artist/7plKpA9qc63luCHs3aEjfQ"
+        }
+      ],
+      "duration_ms": 184270,
+      "name": "Just Like Me",
+      "url": "https://open.spotify.com/track/0amncKBwEYANfX3OyDTFXk"
+    },
+    {
+      "added_at": "2026-09-18 04:00:59",
+      "album": {
         "name": "Officially",
         "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
       },
@@ -767,22 +783,6 @@
       "duration_ms": 307573,
       "name": "About a Stranger",
       "url": "https://open.spotify.com/track/1Y6jgCIu6QVk2ZlvsunRI1"
-    },
-    {
-      "added_at": "2026-09-18 04:00:59",
-      "album": {
-        "name": "Just Like Me",
-        "url": "https://open.spotify.com/album/4bDZQ6ol7onKLvAhMEv4Ui"
-      },
-      "artists": [
-        {
-          "name": "Duff Thompson",
-          "url": "https://open.spotify.com/artist/7plKpA9qc63luCHs3aEjfQ"
-        }
-      ],
-      "duration_ms": 184270,
-      "name": "Just Like Me",
-      "url": "https://open.spotify.com/track/0amncKBwEYANfX3OyDTFXk"
     },
     {
       "added_at": "2026-09-18 04:00:59",

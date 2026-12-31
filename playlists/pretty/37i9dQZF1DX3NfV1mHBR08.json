@@ -1,6 +1,6 @@
 {
   "description": "\ub2f9\uc2e0\uc758 \ud558\ub8e8. \uc624\ub298\ub3c4 \uc798\ud558\uace0 \uc788\uc5b4\uc694. (Listen to K-Pop comforting songs)",
-  "num_followers": 50437,
+  "num_followers": 50430,
   "original_name": "\uc798\ud588\uc5b4 \uc624\ub298\ub3c4 (You Did Well.)",
   "owner": {
     "name": "Spotify",
@@ -239,22 +239,6 @@
     {
       "added_at": "2026-08-18 06:15:23",
       "album": {
-        "name": "Bird On The Edge",
-        "url": "https://open.spotify.com/album/2pFz5fjBwZwKcK86LAOoVm"
-      },
-      "artists": [
-        {
-          "name": "LEE MU JIN",
-          "url": "https://open.spotify.com/artist/4Xj0peBt3EZHbdF20JmdWC"
-        }
-      ],
-      "duration_ms": 256226,
-      "name": "Bird On The Edge",
-      "url": "https://open.spotify.com/track/53T5mZuqAjvm0pinUfwIXr"
-    },
-    {
-      "added_at": "2026-08-18 06:15:23",
-      "album": {
         "name": "HOSPITAL PLAYLIST Season2, Pt. 6 (Original Television Soundtrack)",
         "url": "https://open.spotify.com/album/1cpmFMRuxjqfwNqzsG7UTi"
       },
@@ -267,6 +251,22 @@
       "duration_ms": 216000,
       "name": "Superstar",
       "url": "https://open.spotify.com/track/20BE9EAAuma1el03cT4bH6"
+    },
+    {
+      "added_at": "2026-08-18 06:15:23",
+      "album": {
+        "name": "Bird On The Edge",
+        "url": "https://open.spotify.com/album/2pFz5fjBwZwKcK86LAOoVm"
+      },
+      "artists": [
+        {
+          "name": "LEE MU JIN",
+          "url": "https://open.spotify.com/artist/4Xj0peBt3EZHbdF20JmdWC"
+        }
+      ],
+      "duration_ms": 256226,
+      "name": "Bird On The Edge",
+      "url": "https://open.spotify.com/track/53T5mZuqAjvm0pinUfwIXr"
     },
     {
       "added_at": "2026-08-18 06:15:23",
@@ -423,22 +423,6 @@
     {
       "added_at": "2026-08-18 06:15:23",
       "album": {
-        "name": "Album 0",
-        "url": "https://open.spotify.com/album/6ymFQZHF3BsLeIdddZP9bW"
-      },
-      "artists": [
-        {
-          "name": "LEE SEUNG YOON",
-          "url": "https://open.spotify.com/artist/6z4R3mCiiIiLgpicseyNkV"
-        }
-      ],
-      "duration_ms": 275000,
-      "name": "What Do I Steal?",
-      "url": "https://open.spotify.com/track/3U0MrGAY4tmj0Q3etTrwhU"
-    },
-    {
-      "added_at": "2026-08-18 06:15:23",
-      "album": {
         "name": "Slow",
         "url": "https://open.spotify.com/album/2RhEisiqycAq2YrXJcUL4r"
       },
@@ -455,6 +439,22 @@
     {
       "added_at": "2026-08-18 06:15:23",
       "album": {
+        "name": "Album 0",
+        "url": "https://open.spotify.com/album/6ymFQZHF3BsLeIdddZP9bW"
+      },
+      "artists": [
+        {
+          "name": "LEE SEUNG YOON",
+          "url": "https://open.spotify.com/artist/6z4R3mCiiIiLgpicseyNkV"
+        }
+      ],
+      "duration_ms": 275000,
+      "name": "What Do I Steal?",
+      "url": "https://open.spotify.com/track/3U0MrGAY4tmj0Q3etTrwhU"
+    },
+    {
+      "added_at": "2026-08-18 06:15:23",
+      "album": {
         "name": "Journey",
         "url": "https://open.spotify.com/album/2ZiNV3uCWEno9JIDtCaSaP"
       },
@@ -467,22 +467,6 @@
       "duration_ms": 223933,
       "name": "Life goes on",
       "url": "https://open.spotify.com/track/2svtm7O8mhNGflEdsxsZtt"
-    },
-    {
-      "added_at": "2026-08-18 06:15:23",
-      "album": {
-        "name": "WHO WE ARE",
-        "url": "https://open.spotify.com/album/0RBuVlwwEKFRj4wTiDayRz"
-      },
-      "artists": [
-        {
-          "name": "AHOF",
-          "url": "https://open.spotify.com/artist/4qfEQKZj3GXPjLBEppvHTH"
-        }
-      ],
-      "duration_ms": 193013,
-      "name": "Cosmic Underdog",
-      "url": "https://open.spotify.com/track/5SQFdiZM3xEwPjRVrZqXpm"
     },
     {
       "added_at": "2026-08-18 06:15:23",
@@ -515,6 +499,22 @@
     {
       "added_at": "2026-08-18 06:15:23",
       "album": {
+        "name": "WHO WE ARE",
+        "url": "https://open.spotify.com/album/0RBuVlwwEKFRj4wTiDayRz"
+      },
+      "artists": [
+        {
+          "name": "AHOF",
+          "url": "https://open.spotify.com/artist/4qfEQKZj3GXPjLBEppvHTH"
+        }
+      ],
+      "duration_ms": 193013,
+      "name": "Cosmic Underdog",
+      "url": "https://open.spotify.com/track/5SQFdiZM3xEwPjRVrZqXpm"
+    },
+    {
+      "added_at": "2026-08-18 06:15:23",
+      "album": {
         "name": "Crushed",
         "url": "https://open.spotify.com/album/0sXjgH2vb0I2ifgstdSztt"
       },
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-08-18 06:15:23",
       "album": {
-        "name": "Resident Playbook, Pt. 3 (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/0wJhsu9q7b7hot5Zlu2mU6"
-      },
-      "artists": [
-        {
-          "name": "WINTER",
-          "url": "https://open.spotify.com/artist/3mPquBmMu97Iq9TpzQ6ayI"
-        }
-      ],
-      "duration_ms": 219991,
-      "name": "On Such a Day",
-      "url": "https://open.spotify.com/track/59RLYQQ8v9PItVwFf1qNhx"
-    },
-    {
-      "added_at": "2026-08-18 06:15:23",
-      "album": {
         "name": "2nd Mini Album 'Algorithm's Blossom'",
         "url": "https://open.spotify.com/album/4i0rZXe1lgKDzJ8LkueifT"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 271293,
       "name": "Goodbye My Sadness",
       "url": "https://open.spotify.com/track/7BoC7eEStVxZSBeLtLSoHv"
+    },
+    {
+      "added_at": "2026-08-18 06:15:23",
+      "album": {
+        "name": "Resident Playbook, Pt. 3 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/0wJhsu9q7b7hot5Zlu2mU6"
+      },
+      "artists": [
+        {
+          "name": "WINTER",
+          "url": "https://open.spotify.com/artist/3mPquBmMu97Iq9TpzQ6ayI"
+        }
+      ],
+      "duration_ms": 219991,
+      "name": "On Such a Day",
+      "url": "https://open.spotify.com/track/59RLYQQ8v9PItVwFf1qNhx"
     },
     {
       "added_at": "2026-08-18 06:15:23",

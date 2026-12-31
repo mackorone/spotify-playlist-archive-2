@@ -21,8 +21,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 11 | [Let Me Know](https://open.spotify.com/track/29310yrKMYwmCw9yJwZJXV) | [Terace](https://open.spotify.com/artist/0OV8LLvJaGRRsSlBsBKdUl) | [Let Me Know](https://open.spotify.com/album/5WOyodAauh50nUftaZ355E) | 4:35 |
 | 12 | [The Others \- Radio Edit](https://open.spotify.com/track/4SYXfwXuraxDHIuN8qyMZ9) | [SLUMBERJACK](https://open.spotify.com/artist/55BFQS36sJYz2B0ClypIvS), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [The Others](https://open.spotify.com/album/4A9galjMULr2D1AsocWjrh) | 3:36 |
 | 13 | [Cleopatra](https://open.spotify.com/track/1USrzze2kdc2ES3lybfy6Y) | [Thandi Phoenix](https://open.spotify.com/artist/3PAjYEQ8KpL6u0fNDR0p1v) | [Cleopatra](https://open.spotify.com/album/5My6UodXlnLhQNl66eTxDL) | 3:20 |
-| 14 | [Dance Silly](https://open.spotify.com/track/2Cg4El69vtJaIEZyc9ARMl) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 3:04 |
-| 15 | [What's a Gremlin?](https://open.spotify.com/track/3wWdJGv0iqFJRQ82Uixaiu) | [SIPPY](https://open.spotify.com/artist/4LLYqe8ogaK9wC1xHlvR5S) | [What's a Gremlin?](https://open.spotify.com/album/3HTO3cw9wh1ia9n9aryWhm) | 2:20 |
+| 14 | [What's a Gremlin?](https://open.spotify.com/track/3wWdJGv0iqFJRQ82Uixaiu) | [SIPPY](https://open.spotify.com/artist/4LLYqe8ogaK9wC1xHlvR5S) | [What's a Gremlin?](https://open.spotify.com/album/3HTO3cw9wh1ia9n9aryWhm) | 2:20 |
+| 15 | [Dance Silly](https://open.spotify.com/track/2Cg4El69vtJaIEZyc9ARMl) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 3:04 |
 | 16 | [Afterglow](https://open.spotify.com/track/2xyc11JZQOHTFfTulPiCSb) | [Set Mo](https://open.spotify.com/artist/2rv8IrcIQiFKkdvQAgUTZj), [Thandi Phoenix](https://open.spotify.com/artist/3PAjYEQ8KpL6u0fNDR0p1v) | [Surrender](https://open.spotify.com/album/5pBRlr1Ev4zQv2WxjuSMib) | 3:37 |
 | 17 | [Ride Tonight \(feat\. KLP\)](https://open.spotify.com/track/6FKP7jqm9NPCflDjvGECDi) | [Benson](https://open.spotify.com/artist/1b4hTx0gHm3uA0AkZ3GdtY), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Ride Tonight \(feat\. KLP\)](https://open.spotify.com/album/3Pv9SwCrvmN49a0p0LGvML) | 2:57 |
 | 18 | [Heater](https://open.spotify.com/track/7953uVZSJG2MJGYOrilJDr) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:53 |
@@ -124,4 +124,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 114 | [For Myself](https://open.spotify.com/track/7pZVOPDehm7pTj9LFsOH9s) | [Jjoska](https://open.spotify.com/artist/30jtQ4tZS8uBg285avUmBb) | [For Myself](https://open.spotify.com/album/1UA45mIsnhI4y021tUbhnw) | 4:50 |
 | 115 | [Bye from Diver City](https://open.spotify.com/track/6Xcqc0mPY3hTysRngiyMd1) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 0:13 |
 
-Snapshot ID: `Aclo6gAAAADXifDtE31PbcT4iXxvjOgv`
+Snapshot ID: `AclugAAAAABAsaY7SSwj7rz7b4LaMERh`

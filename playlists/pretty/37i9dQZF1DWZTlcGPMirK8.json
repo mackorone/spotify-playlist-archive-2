@@ -1,6 +1,6 @@
 {
   "description": "The biggest pop hits to come from the land down under.",
-  "num_followers": 74047,
+  "num_followers": 74048,
   "original_name": "Aussie Pop Classics",
   "owner": {
     "name": "Spotify",
@@ -635,22 +635,6 @@
     {
       "added_at": "2026-12-10 23:20:43",
       "album": {
-        "name": "Age Of Reason",
-        "url": "https://open.spotify.com/album/4JHZh7UHLQxcdH0qQB757v"
-      },
-      "artists": [
-        {
-          "name": "John Farnham",
-          "url": "https://open.spotify.com/artist/1QxaPWG1POM8Ul6WwsHq4y"
-        }
-      ],
-      "duration_ms": 213333,
-      "name": "Two Strong Hearts",
-      "url": "https://open.spotify.com/track/3LQde40NABYOH14hWse0Yi"
-    },
-    {
-      "added_at": "2026-12-10 23:20:43",
-      "album": {
         "name": "Edge",
         "url": "https://open.spotify.com/album/1hXqV3bALCBE9pJMkGgpEF"
       },
@@ -663,6 +647,22 @@
       "duration_ms": 222866,
       "name": "One Summer",
       "url": "https://open.spotify.com/track/3cU8I44fRvC1b2MD8pClL9"
+    },
+    {
+      "added_at": "2026-12-10 23:20:43",
+      "album": {
+        "name": "Age Of Reason",
+        "url": "https://open.spotify.com/album/4JHZh7UHLQxcdH0qQB757v"
+      },
+      "artists": [
+        {
+          "name": "John Farnham",
+          "url": "https://open.spotify.com/artist/1QxaPWG1POM8Ul6WwsHq4y"
+        }
+      ],
+      "duration_ms": 213333,
+      "name": "Two Strong Hearts",
+      "url": "https://open.spotify.com/track/3LQde40NABYOH14hWse0Yi"
     },
     {
       "added_at": "2026-12-10 23:20:43",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2026-12-10 23:20:43",
       "album": {
-        "name": "Thirty One",
-        "url": "https://open.spotify.com/album/4kZKz4ZQCnuKWV6MqOR2H2"
-      },
-      "artists": [
-        {
-          "name": "Jarryd James",
-          "url": "https://open.spotify.com/artist/23IZADrJHPStZ6aMxJVq3s"
-        }
-      ],
-      "duration_ms": 234866,
-      "name": "Do You Remember",
-      "url": "https://open.spotify.com/track/5V53dAjgNInfXNlz2cryvd"
-    },
-    {
-      "added_at": "2026-12-10 23:20:43",
-      "album": {
         "name": "Mousetrap Heart",
         "url": "https://open.spotify.com/album/0QvmRTObBV5FfYFTnO8qP7"
       },
@@ -1075,6 +1059,22 @@
       "duration_ms": 232840,
       "name": "Tommy and Krista",
       "url": "https://open.spotify.com/track/4h64azBMSFV2yRFpavLtqY"
+    },
+    {
+      "added_at": "2026-12-10 23:20:43",
+      "album": {
+        "name": "Thirty One",
+        "url": "https://open.spotify.com/album/4kZKz4ZQCnuKWV6MqOR2H2"
+      },
+      "artists": [
+        {
+          "name": "Jarryd James",
+          "url": "https://open.spotify.com/artist/23IZADrJHPStZ6aMxJVq3s"
+        }
+      ],
+      "duration_ms": 234866,
+      "name": "Do You Remember",
+      "url": "https://open.spotify.com/track/5V53dAjgNInfXNlz2cryvd"
     },
     {
       "added_at": "2026-12-10 23:20:43",
@@ -1095,22 +1095,6 @@
     {
       "added_at": "2026-12-10 23:20:43",
       "album": {
-        "name": "Somewhere Over The Radio",
-        "url": "https://open.spotify.com/album/4hXYUtljaHhnvkzUIkDDq6"
-      },
-      "artists": [
-        {
-          "name": "Deadstar",
-          "url": "https://open.spotify.com/artist/1SyEBlvc4XJL7C41bDlt3R"
-        }
-      ],
-      "duration_ms": 264866,
-      "name": "Deeper Water",
-      "url": "https://open.spotify.com/track/2nIVheVpEYNABxmWsltzX1"
-    },
-    {
-      "added_at": "2026-12-10 23:20:43",
-      "album": {
         "name": "Imaginate",
         "url": "https://open.spotify.com/album/6FLX6wPZ49m4mLfX9sYRse"
       },
@@ -1123,6 +1107,22 @@
       "duration_ms": 193893,
       "name": "Get Set",
       "url": "https://open.spotify.com/track/4n6qCrHzgjw0qcjg02AWi0"
+    },
+    {
+      "added_at": "2026-12-10 23:20:43",
+      "album": {
+        "name": "Somewhere Over The Radio",
+        "url": "https://open.spotify.com/album/4hXYUtljaHhnvkzUIkDDq6"
+      },
+      "artists": [
+        {
+          "name": "Deadstar",
+          "url": "https://open.spotify.com/artist/1SyEBlvc4XJL7C41bDlt3R"
+        }
+      ],
+      "duration_ms": 264866,
+      "name": "Deeper Water",
+      "url": "https://open.spotify.com/track/2nIVheVpEYNABxmWsltzX1"
     },
     {
       "added_at": "2026-12-10 23:20:43",
@@ -1143,18 +1143,18 @@
     {
       "added_at": "2026-12-10 23:20:43",
       "album": {
-        "name": "Unit",
-        "url": "https://open.spotify.com/album/1M9n4vCmOH4lbcHrpt21Qy"
+        "name": "The Secret Life Of...",
+        "url": "https://open.spotify.com/album/0iFKQKmkSxKjoKvI6j45to"
       },
       "artists": [
         {
-          "name": "Regurgitator",
-          "url": "https://open.spotify.com/artist/6n3YUZcayLRuAunJUUelvz"
+          "name": "The Veronicas",
+          "url": "https://open.spotify.com/artist/1dIdBZaaHRW2bDTkHNfWln"
         }
       ],
-      "duration_ms": 206666,
-      "name": "! (The Song Formerly Known As)",
-      "url": "https://open.spotify.com/track/4AFCrbzvR3vLfekhABLjDU"
+      "duration_ms": 201973,
+      "name": "Everything I'm Not",
+      "url": "https://open.spotify.com/track/1Ofm6uBEI1kBfztltCyQpd"
     }
   ],
   "unique_name": "Aussie Pop Classics",

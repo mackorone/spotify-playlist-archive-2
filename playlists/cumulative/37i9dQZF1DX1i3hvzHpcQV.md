@@ -4,7 +4,7 @@
 
 > Tune into the Hottest tracks of Kollywood!<br/>Cover : OM
 
-228 songs - 13 hr 44 min
+229 songs - 13 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -205,6 +205,7 @@
 | [Thala Kodhum](https://open.spotify.com/track/4QMBSOZ0PQWZGK70tNGOYh) | [Sean Roldan](https://open.spotify.com/artist/3TUNkjIHkcvEy9oeK2D4hU), [Pradeep Kumar](https://open.spotify.com/artist/15ClyGUe5g2vllncIC4tp6), [Raju Murugan](https://open.spotify.com/artist/1RpDCI39xgaAHBoOruVgP3) | [Jai Bhim \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6lnhwWrPtqaHso8PvPxhNR) | 3:49 | 2021-11-23 | 2022-07-22 |
 | [Thalapathy Kacheri \(From "Jana Nayagan"\)](https://open.spotify.com/track/28keFvZn4UVRi4I8Rj4GjY) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Thalapathy Vijay](https://open.spotify.com/artist/0fhunuOz2OuOEr3YK5ctSm), [Arivu](https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71) | [Thalapathy Kacheri \(From "Jana Nayagan"\)](https://open.spotify.com/album/0TthxobhZuRUVweIhTUwuc) | 3:17 | 2025-11-17 |  |
 | [Thangapoovey](https://open.spotify.com/track/4YuK8in0FTkqZCDPCOjVa5) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Ravi G](https://open.spotify.com/artist/7F0SYkO9wyNY0aJFD2C1bD), [Vivek](https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx) | [Madharaasi \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4ocPQjlkediTs77EdoS46P) | 3:55 | 2025-10-24 | 2026-12-29 |
+| [Thaniyana Neram \(Thangamey\)](https://open.spotify.com/track/7jg4T9KTadraqxtj9G3m5m) | [Dhibu Ninan Thomas](https://open.spotify.com/artist/1QHr8p3h0ayWLaaYK0X6bi), [Srilakshmi Belmannu](https://open.spotify.com/artist/0N0WEDkRmqtpjlRYtBLoya), [Karthik Netha](https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55) | [Irandu Vaanam](https://open.spotify.com/album/6GTjJwTHEIodAQ5mHyfT1v) | 4:19 | 2026-12-30 |  |
 | [The One](https://open.spotify.com/track/12zT7djETGfDeL6JIVjM2b) | [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN), [Santhosh Narayanan](https://open.spotify.com/artist/5FVBduYaeVBb6JIghza7v6), [SVDP](https://open.spotify.com/artist/3P8KLEIz09I7tN6YUqPhAb), [Vivek](https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx) | [Retro \[TAMIL\]](https://open.spotify.com/album/5G6wOndtXdAygfFXSy1f7q) | 3:59 | 2026-02-05 |  |
 | [Thee Thalapathy \(From "Varisu"\)](https://open.spotify.com/track/6TK7jseRCrogw9IzQYkw2h) | [Silambarasan TR](https://open.spotify.com/artist/5Hn84AFwiTEi8eMoI5B9AS), [Thaman S](https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN) | [Thee Thalapathy \(From "Varisu"\)](https://open.spotify.com/album/3ZcY45jXNx9jTGjpNv3GbL) | 4:18 | 2022-12-07 | 2025-06-22 |
 | [Theekkoluthi](https://open.spotify.com/track/4HAJQk7bvl5wuKnUI9QXXg) | [Nivas K Prasanna](https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp), [Mari Selvaraj](https://open.spotify.com/artist/38Zkf8fQfCpFzXsHfGVRdF) | [Bison Kaalamaadan \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0BLoEiZ4pH0zsYr4stkMD9) | 6:04 | 2026-02-05 |  |

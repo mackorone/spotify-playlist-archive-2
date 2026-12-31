@@ -1,6 +1,6 @@
 {
   "description": "Cuando el jangueo est\u00e1 mejor que la fiesta. Hanging out jams.",
-  "num_followers": 1237694,
+  "num_followers": 1237525,
   "original_name": "Jangueo",
   "owner": {
     "name": "Spotify",
@@ -999,26 +999,22 @@
     {
       "added_at": "2026-11-06 15:07:44",
       "album": {
-        "name": "GANAS",
-        "url": "https://open.spotify.com/album/5kvrX3U5XjJVzCbtr71K7T"
+        "name": "LAS FILTRADAS",
+        "url": "https://open.spotify.com/album/4AL3l5qn3kF1FMBUoW5AKq"
       },
       "artists": [
         {
-          "name": "Kris R.",
-          "url": "https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK"
+          "name": "Cris MJ",
+          "url": "https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE"
         },
         {
-          "name": "Dimelo Magic",
-          "url": "https://open.spotify.com/artist/1s09WzlGc9wC1ChjTOiMtg"
-        },
-        {
-          "name": "OGBOOY",
-          "url": "https://open.spotify.com/artist/0FHcoqof3mhgLgcPGW8EAF"
+          "name": "Panda Black",
+          "url": "https://open.spotify.com/artist/1QcutbFtA6u8A2ZFTZuLSL"
         }
       ],
-      "duration_ms": 190843,
-      "name": "GANAS",
-      "url": "https://open.spotify.com/track/4KE9Ne3hgh18B3Th4xcylg"
+      "duration_ms": 157571,
+      "name": "Botellita De Champagne",
+      "url": "https://open.spotify.com/track/1qUwfQjdSq3Jta580WvsI3"
     },
     {
       "added_at": "2026-11-06 15:07:44",
@@ -1043,22 +1039,26 @@
     {
       "added_at": "2026-11-06 15:07:44",
       "album": {
-        "name": "LAS FILTRADAS",
-        "url": "https://open.spotify.com/album/4AL3l5qn3kF1FMBUoW5AKq"
+        "name": "GANAS",
+        "url": "https://open.spotify.com/album/5kvrX3U5XjJVzCbtr71K7T"
       },
       "artists": [
         {
-          "name": "Cris MJ",
-          "url": "https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE"
+          "name": "Kris R.",
+          "url": "https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK"
         },
         {
-          "name": "Panda Black",
-          "url": "https://open.spotify.com/artist/1QcutbFtA6u8A2ZFTZuLSL"
+          "name": "Dimelo Magic",
+          "url": "https://open.spotify.com/artist/1s09WzlGc9wC1ChjTOiMtg"
+        },
+        {
+          "name": "OGBOOY",
+          "url": "https://open.spotify.com/artist/0FHcoqof3mhgLgcPGW8EAF"
         }
       ],
-      "duration_ms": 157571,
-      "name": "Botellita De Champagne",
-      "url": "https://open.spotify.com/track/1qUwfQjdSq3Jta580WvsI3"
+      "duration_ms": 190843,
+      "name": "GANAS",
+      "url": "https://open.spotify.com/track/4KE9Ne3hgh18B3Th4xcylg"
     },
     {
       "added_at": "2026-11-06 15:07:44",
@@ -1343,6 +1343,30 @@
     {
       "added_at": "2026-11-06 15:07:44",
       "album": {
+        "name": "Mi Carpe Diem",
+        "url": "https://open.spotify.com/album/5xNpY6LGUqNbluWuLJRNSl"
+      },
+      "artists": [
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        },
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        },
+        {
+          "name": "Dei V",
+          "url": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+        }
+      ],
+      "duration_ms": 219641,
+      "name": "Gati",
+      "url": "https://open.spotify.com/track/7nQzmlFBLW64QVoH2QhVs8"
+    },
+    {
+      "added_at": "2026-11-06 15:07:44",
+      "album": {
         "name": "Cuando No Era Cantante (Remix)",
         "url": "https://open.spotify.com/album/544ufGb3kucRiYrB93cteJ"
       },
@@ -1367,30 +1391,6 @@
       "duration_ms": 327488,
       "name": "Cuando No Era Cantante - Remix",
       "url": "https://open.spotify.com/track/2pbSCYzxrG0wa6qcj8IyiE"
-    },
-    {
-      "added_at": "2026-11-06 15:07:44",
-      "album": {
-        "name": "Mi Carpe Diem",
-        "url": "https://open.spotify.com/album/5xNpY6LGUqNbluWuLJRNSl"
-      },
-      "artists": [
-        {
-          "name": "De La Rose",
-          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
-        },
-        {
-          "name": "Hades66",
-          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
-        },
-        {
-          "name": "Dei V",
-          "url": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
-        }
-      ],
-      "duration_ms": 219641,
-      "name": "Gati",
-      "url": "https://open.spotify.com/track/7nQzmlFBLW64QVoH2QhVs8"
     },
     {
       "added_at": "2026-11-06 15:07:44",
@@ -1443,26 +1443,6 @@
     {
       "added_at": "2026-11-06 15:07:44",
       "album": {
-        "name": "CALLATE Y BESAME (Remix)",
-        "url": "https://open.spotify.com/album/49ERZPyLhSiglGCl6QRXAO"
-      },
-      "artists": [
-        {
-          "name": "El Bogueto",
-          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
-        },
-        {
-          "name": "Manuel Turizo",
-          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
-        }
-      ],
-      "duration_ms": 206060,
-      "name": "CALLATE Y BESAME - Remix",
-      "url": "https://open.spotify.com/track/2qHxoRWVaOHTDlyHf3cjQn"
-    },
-    {
-      "added_at": "2026-11-06 15:07:44",
-      "album": {
         "name": "Joven y Salvaje (with Bb trickz)",
         "url": "https://open.spotify.com/album/7FfZfslQwa0TUrQkRFqeKk"
       },
@@ -1479,6 +1459,26 @@
       "duration_ms": 122703,
       "name": "Joven y Salvaje (with Bb trickz)",
       "url": "https://open.spotify.com/track/2NyVUkfya4KZDw5qd4qWeZ"
+    },
+    {
+      "added_at": "2026-11-06 15:07:44",
+      "album": {
+        "name": "CALLATE Y BESAME (Remix)",
+        "url": "https://open.spotify.com/album/49ERZPyLhSiglGCl6QRXAO"
+      },
+      "artists": [
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        },
+        {
+          "name": "Manuel Turizo",
+          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
+        }
+      ],
+      "duration_ms": 206060,
+      "name": "CALLATE Y BESAME - Remix",
+      "url": "https://open.spotify.com/track/2qHxoRWVaOHTDlyHf3cjQn"
     },
     {
       "added_at": "2026-11-06 15:07:44",

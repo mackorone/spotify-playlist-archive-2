@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,332 songs - 7 day 2 hr 56 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,334 songs - 7 day 3 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3340,5 +3340,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3330 | [BLACKOUT](https://open.spotify.com/track/7A43cv71Lt64Uc3FTJminD) | [Redhot](https://open.spotify.com/artist/3YnnRFY9QQ9F91WEnvTILG), [XVI](https://open.spotify.com/artist/44jGsWlVqvuo7rn9muh2Th) | [BLACKOUT](https://open.spotify.com/album/5etmprp3grNrLn5UMulPgc) | 3:15 |
 | 3331 | [KONNICHIWA!](https://open.spotify.com/track/6FdiSRPavuSbeASTNTGkNo) | [Lupage](https://open.spotify.com/artist/5MazkeVWAqayflCjldHhs3), [Purple Mash](https://open.spotify.com/artist/2Po6TKX26z4qPxiXEBCl88) | [KONNICHIWA!](https://open.spotify.com/album/1vvRdmjYJ0qsttduZTDM6r) | 2:21 |
 | 3332 | [Rauch](https://open.spotify.com/track/5Eqq5cZHkHQN8vcDJ83oRa) | [POLTERGST](https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM) | [Nacht EP](https://open.spotify.com/album/4hqhoyVgFmxiG6mkm9o0LJ) | 4:06 |
+| 3333 | [TAKE MY HAND](https://open.spotify.com/track/7us5KRG5yjDn8L3AG7l0AD) | [The Straikerz](https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l), [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 1:22 |
+| 3334 | [I Follow Rivers](https://open.spotify.com/track/72UmR2Nlg6FvGq1FyWiJ6R) | [Mairytale](https://open.spotify.com/artist/55wQrwyf78RcdEvzCIQgRz), [Tegula](https://open.spotify.com/artist/7erXXZUcSqdSacH5QkMuwf) | [I Follow Rivers](https://open.spotify.com/album/5NnZnRHIapblRlsA7E5Vkg) | 2:24 |
 
-Snapshot ID: `AAANgYKdSJefrCqTGTqfut3al87GjnKT`
+Snapshot ID: `AAANg00Vf6rM30hoxMP5jnALosN/var2`

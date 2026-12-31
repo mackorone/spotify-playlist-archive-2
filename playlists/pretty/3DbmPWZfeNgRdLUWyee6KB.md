@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,350 likes - 185 songs - 11 hr 8 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,351 likes - 195 songs - 11 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -193,5 +193,15 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 183 | [I think I Like You](https://open.spotify.com/track/41UuAHFRC4c9mzOzWAgmTs) | [MIGYO](https://open.spotify.com/artist/6MMlmK7TkMzkyMfWXoIkFS) | [NONOL VOL 86\. MIGYO ‘ I think I Like You ’](https://open.spotify.com/album/5WBzUMqfeOX9q4VfMXR2n6) | 3:52 |
 | 184 | [빈칸](https://open.spotify.com/track/0BeTCe6eHEKjHTRjdI0naS) | [조군](https://open.spotify.com/artist/6psqRa2muDUV0lOpvpFXXl) | [빈칸](https://open.spotify.com/album/50vJ8d2vSJB1xUV015gGHW) | 3:17 |
 | 185 | [Jab Tootta Hai Dil](https://open.spotify.com/track/6AjDXhmX3jtMysqO8l13RG) | [Shoonya Vibes](https://open.spotify.com/artist/0zmYJou0egLKPqoMrJHgBJ) | [Jab Tootta Hai Dil](https://open.spotify.com/album/7jj11Bf1nHOPfO2uP7Kf5d) | 1:56 |
+| 186 | [Let Go](https://open.spotify.com/track/62tHrnLmgKAfoMj0C83ioU) | [Jason Justly](https://open.spotify.com/artist/7F3owyjCMiVQG5xZEwWhx1) | [Bloom Again](https://open.spotify.com/album/7Hs87K1yBkG8ZH3NLS2xoM) | 3:56 |
+| 187 | [You & Me](https://open.spotify.com/track/06oeAAmAAQaO4vCrsDwOv4) | [GIUCA](https://open.spotify.com/artist/2b96cZLLX1g9UKa9ivOUOh), [Annalena](https://open.spotify.com/artist/1fDbDvS7xBPktEEt078Oww) | [Fragments Of A Broken Wing](https://open.spotify.com/album/1vsRiM9vIaylQNtgKurzLP) | 4:25 |
+| 188 | [Absorb It All](https://open.spotify.com/track/3UUK1GnAAnjVCs3AdlKDyj) | [Benny Bianco](https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna) | [Absorb It All](https://open.spotify.com/album/7coyE7tIm1CMntZH978qhL) | 3:35 |
+| 189 | [Because of you](https://open.spotify.com/track/7diiLTU0OkKQA0tOxLASpl) | [jesus medina](https://open.spotify.com/artist/5wQHl7W73UsKfgTz03JllQ) | [Because of you](https://open.spotify.com/album/3ci6RtmrwZ5IxzsFppUr5U) | 4:18 |
+| 190 | [the same way](https://open.spotify.com/track/7thm1L1DKDPvF1g88FPJco) | [iana](https://open.spotify.com/artist/36VWISHlLm5LVhaVeYdvcT) | [the same way](https://open.spotify.com/album/1Ebxv1J3ViE4xGYr7Xqj40) | 4:22 |
+| 191 | [Les absences front du bruit](https://open.spotify.com/track/6hWYGSneoDTebuzJg51Gyd) | [LONES](https://open.spotify.com/artist/4yh7vFViUknQaxgIe23tw0), [Pierre Malo](https://open.spotify.com/artist/3DfRgOfquEePnX7oKIP9Uj) | [Les absences front du bruit](https://open.spotify.com/album/2xQEJJWZgSEZ6KiYBJLB69) | 2:57 |
+| 192 | [Kleines Licht](https://open.spotify.com/track/74qQT29FUfRiIQ41Q3LNfN) | [MeRiSo](https://open.spotify.com/artist/2DEEwYamokuFlb3Kc8yRO9) | [Kleines Licht](https://open.spotify.com/album/6GFYiJL4XXZBFcH2xt3wVx) | 2:42 |
+| 193 | [Plan B](https://open.spotify.com/track/6PKCdXGqatRFpxjw6TEk9x) | [ELEKTROWAN](https://open.spotify.com/artist/6PAHshSRQPQLC0UWb9v43v) | [Plan B](https://open.spotify.com/album/3Uhp9S24c8Pgps7XA4INUL) | 3:34 |
+| 194 | [Rombient](https://open.spotify.com/track/3BcstrX3F8tyMAQ8yveg0z) | [DJ Okay](https://open.spotify.com/artist/3pmFBfQSNpyyWrNLI0907a), [DJ Speedy Macchiato](https://open.spotify.com/artist/0DSdGntAi53SBkmEx9AT9z) | [Rombient](https://open.spotify.com/album/6LaNfoe3LwtbEl4zDFR6J0) | 4:16 |
+| 195 | [Sei tu](https://open.spotify.com/track/5GjRtSAqytZa40Aahycaf6) | [Ethan Guerrero](https://open.spotify.com/artist/1SegVhDBAYI2Ek5HgMownJ) | [Sei tu](https://open.spotify.com/album/6AVgDJZNSL4aSvmjNKpcmm) | 3:07 |
 
-Snapshot ID: `AAAaqf8riK1TsVK8THBjGMz2C0N7Z13Y`
+Snapshot ID: `AAAas127ZsCBffefSFXjWHoTBcW9CilQ`

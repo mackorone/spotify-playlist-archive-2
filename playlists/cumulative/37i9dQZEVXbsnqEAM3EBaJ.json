@@ -1098,7 +1098,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 378213,
       "name": "24 Preludes, Op. 28: No. 15 in D-Flat Major \"Raindrop Prelude\"",
       "url": "https://open.spotify.com/track/6ccunazEckI7vQv2tmGLED"
@@ -8536,7 +8536,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 647877,
       "name": "Ballade No. 4, Op. 52 in F Minor - Duo-Art 6556",
       "url": "https://open.spotify.com/track/2u2XIiiGJfxYCg4lReeJIq"
@@ -19428,7 +19428,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 171493,
       "name": "Dimples",
       "url": "https://open.spotify.com/track/3McLaUzQM3Y87GQuHQfUuD"
@@ -29576,7 +29576,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 536693,
       "name": "Gimme Danger - Victory Burlesque, Toronto, 25th Jan 1974",
       "url": "https://open.spotify.com/track/6MYuLTUypJCADYlflpXpgS"
@@ -56021,6 +56021,24 @@
     },
     {
       "album": {
+        "name": "Sagas",
+        "url": "https://open.spotify.com/album/6U8JQ3mHpHp3MTp91jjTUX"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "date_added": "2026-12-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153767,
+      "name": "Orrustumaul",
+      "url": "https://open.spotify.com/track/43My1jKLlqLYJebedq6Hjs"
+    },
+    {
+      "album": {
         "name": "Seven Deadly (Deluxe edition)",
         "url": "https://open.spotify.com/album/2WLc0MRCukxdziKfL702tU"
       },
@@ -56258,7 +56276,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 191826,
       "name": "Outcast",
       "url": "https://open.spotify.com/track/0RqCT3YySimpPMX2u6fqTE"
@@ -65546,7 +65564,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 229745,
       "name": "Saved from the Light",
       "url": "https://open.spotify.com/track/5hNpIgSHm5qRDhYUHooWOL"
@@ -66034,7 +66052,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 52666,
       "name": "Search & Destroy - Excerpt, Victory Burlesque, Toronto, 25th Jan 1974",
       "url": "https://open.spotify.com/track/51XkYibW2LCtLj7to5WPDQ"
@@ -73130,7 +73148,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 249950,
       "name": "Sverdhas\u00f8ngurin",
       "url": "https://open.spotify.com/track/1lzugYnbce8Ji4GEZhw114"
@@ -73148,7 +73166,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 121411,
       "name": "Swallowed by Darkness",
       "url": "https://open.spotify.com/track/5FnsmybFwm9BF23bUkr4PY"

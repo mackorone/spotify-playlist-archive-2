@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533368,
+  "num_followers": 533393,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -435,6 +435,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Gallo Jugado",
+        "url": "https://open.spotify.com/album/0b7jKVSXwY4gE2k4q5qixG"
+      },
+      "artists": [
+        {
+          "name": "Alemi Bustos",
+          "url": "https://open.spotify.com/artist/0llOGBcrHCKcZrw8mmdDkF"
+        }
+      ],
+      "duration_ms": 181014,
+      "name": "Gallo Jugado",
+      "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "No Hay Loco Que No Corone",
         "url": "https://open.spotify.com/album/1lxDv9gggKtrkwDeLn9ut5"
       },
@@ -475,22 +491,6 @@
       "duration_ms": 149162,
       "name": "En La Sand\u00eda",
       "url": "https://open.spotify.com/track/6Q84T0vLrUdYtkaDwwTwA6"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Gallo Jugado",
-        "url": "https://open.spotify.com/album/0b7jKVSXwY4gE2k4q5qixG"
-      },
-      "artists": [
-        {
-          "name": "Alemi Bustos",
-          "url": "https://open.spotify.com/artist/0llOGBcrHCKcZrw8mmdDkF"
-        }
-      ],
-      "duration_ms": 181014,
-      "name": "Gallo Jugado",
-      "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -695,22 +695,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Me Dicen El Doble R",
-        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
-      },
-      "artists": [
-        {
-          "name": "Los Alegres Del Barranco",
-          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
-        }
-      ],
-      "duration_ms": 215350,
-      "name": "Me Dicen El Doble R",
-      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Que Te Vas (En Vivo)",
         "url": "https://open.spotify.com/album/6N8asR6tJrNnLcQhcrO3J6"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 216812,
       "name": "Que Te Vas - En Vivo",
       "url": "https://open.spotify.com/track/65BDsvfQ4rthtxlO07sm47"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Me Dicen El Doble R",
+        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
+      },
+      "artists": [
+        {
+          "name": "Los Alegres Del Barranco",
+          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
+        }
+      ],
+      "duration_ms": 215350,
+      "name": "Me Dicen El Doble R",
+      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1007,6 +1007,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Winnona (En Vivo)",
+        "url": "https://open.spotify.com/album/0XM0BJd8VumwB5PqK9q9nb"
+      },
+      "artists": [
+        {
+          "name": "De Parranda",
+          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
+        }
+      ],
+      "duration_ms": 178131,
+      "name": "Winnona - En Vivo",
+      "url": "https://open.spotify.com/track/3ueVAvDGVTXD3AVoFa0cKM"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "DR. STRANGE",
         "url": "https://open.spotify.com/album/67WRjyo3MxIFQ1iAd2tPrz"
       },
@@ -1023,22 +1039,6 @@
       "duration_ms": 163909,
       "name": "DR. STRANGE",
       "url": "https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Winnona (En Vivo)",
-        "url": "https://open.spotify.com/album/0XM0BJd8VumwB5PqK9q9nb"
-      },
-      "artists": [
-        {
-          "name": "De Parranda",
-          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
-        }
-      ],
-      "duration_ms": 178131,
-      "name": "Winnona - En Vivo",
-      "url": "https://open.spotify.com/track/3ueVAvDGVTXD3AVoFa0cKM"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1075,6 +1075,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "PELIBLACK",
+        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
+      },
+      "artists": [
+        {
+          "name": "Los Juniors de La Monta\u00f1a",
+          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+        }
+      ],
+      "duration_ms": 113824,
+      "name": "PELIBLACK",
+      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Loco",
         "url": "https://open.spotify.com/album/7cZl0ieENO2dn1Bquq0Lej"
       },
@@ -1095,18 +1111,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "PELIBLACK",
-        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
+        "name": "Rosa",
+        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
       },
       "artists": [
         {
-          "name": "Los Juniors de La Monta\u00f1a",
-          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+          "name": "Conjunto Rienda Real",
+          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
         }
       ],
-      "duration_ms": 113824,
-      "name": "PELIBLACK",
-      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+      "duration_ms": 178176,
+      "name": "Rosa",
+      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1123,22 +1139,6 @@
       "duration_ms": 169666,
       "name": "Lo Que Tu No Me Das",
       "url": "https://open.spotify.com/track/5zluN3LDZhKSac5sR5TWYn"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Rosa",
-        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
-      },
-      "artists": [
-        {
-          "name": "Conjunto Rienda Real",
-          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
-        }
-      ],
-      "duration_ms": 178176,
-      "name": "Rosa",
-      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1203,22 +1203,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "FAMA",
-        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 166230,
-      "name": "FAMA",
-      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Todo Que Ver",
         "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 174753,
       "name": "Todo Que Ver",
       "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "FAMA",
+        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
+      },
+      "artists": [
+        {
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
+        }
+      ],
+      "duration_ms": 166230,
+      "name": "FAMA",
+      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "FLOW ROCKSTAR",
-        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 176610,
-      "name": "FLOW ROCKSTAR",
-      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Volver\u00e9 a Amar",
         "url": "https://open.spotify.com/album/5OEgiBDwIKVyg79cYoNyEE"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 225233,
       "name": "Volver\u00e9 a Amar",
       "url": "https://open.spotify.com/track/3pUP1Vst9HLBfHLYRuSJGF"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "FLOW ROCKSTAR",
+        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
+      },
+      "artists": [
+        {
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
+        }
+      ],
+      "duration_ms": 176610,
+      "name": "FLOW ROCKSTAR",
+      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1671,22 +1671,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Mi Versi\u00f3n",
-        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
-      },
-      "artists": [
-        {
-          "name": "Grupo otro estilo",
-          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
-        }
-      ],
-      "duration_ms": 207750,
-      "name": "Mi Versi\u00f3n",
-      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Romanticos",
         "url": "https://open.spotify.com/album/5To49olSMfnzhSAdxXYPi6"
       },
@@ -1699,6 +1683,22 @@
       "duration_ms": 198225,
       "name": "Entre Golpes Y Besos",
       "url": "https://open.spotify.com/track/4XkWzUXLNSrJ6O9o7ogVOD"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Mi Versi\u00f3n",
+        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
+      },
+      "artists": [
+        {
+          "name": "Grupo otro estilo",
+          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
+        }
+      ],
+      "duration_ms": 207750,
+      "name": "Mi Versi\u00f3n",
+      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
     },
     {
       "added_at": "2026-12-18 06:00:21",

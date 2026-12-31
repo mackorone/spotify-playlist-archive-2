@@ -1,33 +1,13 @@
 {
   "description": "Your shortcut to the best new Hip Hop. Cover: BexBlu, Paul Stephan",
-  "num_followers": 497214,
+  "num_followers": 497197,
   "original_name": "A1",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKwNVD2iG0osO2tI4xnbDgjL6zuU",
+  "snapshot_id": "AAAAAHwEySukaRDExKgbRvXI9iK8hSZH",
   "tracks": [
-    {
-      "added_at": "2026-12-04 05:02:51",
-      "album": {
-        "name": "NITROUS",
-        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Ye",
-          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
-        }
-      ],
-      "duration_ms": 231940,
-      "name": "NEW LIFE (feat. Ye)",
-      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
-    },
     {
       "added_at": "2026-11-26 13:00:19",
       "album": {
@@ -51,6 +31,26 @@
       "duration_ms": 260134,
       "name": "Broken Hearts (feat. Central Cee & Jorja Smith)",
       "url": "https://open.spotify.com/track/0VXl4cbYCgvIZh4Bque6w3"
+    },
+    {
+      "added_at": "2026-12-04 05:02:51",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
+        }
+      ],
+      "duration_ms": 231940,
+      "name": "NEW LIFE (feat. Ye)",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
     },
     {
       "added_at": "2026-09-04 00:00:23",
@@ -213,22 +213,6 @@
       "url": "https://open.spotify.com/track/1sXTN7bM5vhe4u0noDS0ib"
     },
     {
-      "added_at": "2026-12-11 05:21:28",
-      "album": {
-        "name": "K Like A Russian",
-        "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR"
-      },
-      "artists": [
-        {
-          "name": "Juice WRLD",
-          "url": "https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz"
-        }
-      ],
-      "duration_ms": 253376,
-      "name": "K Like A Russian",
-      "url": "https://open.spotify.com/track/2FeFbzOyLl8SBwcIsLAiHG"
-    },
-    {
       "added_at": "2026-11-05 17:00:04",
       "album": {
         "name": "LOCKED IN (EUROLUXE)",
@@ -285,22 +269,6 @@
       "url": "https://open.spotify.com/track/1FcuNoGjKXQ7XvwuV0B9ke"
     },
     {
-      "added_at": "2026-12-03 13:00:41",
-      "album": {
-        "name": "I.S.P.",
-        "url": "https://open.spotify.com/album/1lJEb5S1u6vNJRb6Y9BeBI"
-      },
-      "artists": [
-        {
-          "name": "The 046",
-          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
-        }
-      ],
-      "duration_ms": 166170,
-      "name": "I.S.P.",
-      "url": "https://open.spotify.com/track/2hLuFYtWoZXP266YPb0wqu"
-    },
-    {
       "added_at": "2026-11-19 13:00:35",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
@@ -333,20 +301,20 @@
       "url": "https://open.spotify.com/track/5O3wwWyc6xJKJpCdyOge1R"
     },
     {
-      "added_at": "2026-11-26 13:00:19",
+      "added_at": "2026-12-11 05:21:28",
       "album": {
-        "name": "Balcony",
-        "url": "https://open.spotify.com/album/7um76kaVTA4001Soogzgyv"
+        "name": "K Like A Russian",
+        "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR"
       },
       "artists": [
         {
-          "name": "Tyga",
-          "url": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp"
+          "name": "Juice WRLD",
+          "url": "https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz"
         }
       ],
-      "duration_ms": 116910,
-      "name": "Balcony",
-      "url": "https://open.spotify.com/track/1JA0rEw4t0xKotSVJPTpBe"
+      "duration_ms": 253376,
+      "name": "K Like A Russian",
+      "url": "https://open.spotify.com/track/2FeFbzOyLl8SBwcIsLAiHG"
     },
     {
       "added_at": "2026-11-26 13:00:19",
@@ -367,22 +335,6 @@
       "duration_ms": 162894,
       "name": "Cookin (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/1tKZXXx3Fs2kcadD5JXJDT"
-    },
-    {
-      "added_at": "2026-12-17 13:00:41",
-      "album": {
-        "name": "ROTY",
-        "url": "https://open.spotify.com/album/3CJmnZPuR9y0cCf0aWd3lb"
-      },
-      "artists": [
-        {
-          "name": "Boohavinn",
-          "url": "https://open.spotify.com/artist/4jBs7FxsV98Kz0Qgk1H6Au"
-        }
-      ],
-      "duration_ms": 88095,
-      "name": "NORTH POLE",
-      "url": "https://open.spotify.com/track/68AjTiqnRPRADwvXAwzDpp"
     },
     {
       "added_at": "2026-10-09 04:01:10",
@@ -481,6 +433,22 @@
       "url": "https://open.spotify.com/track/4iUjotWvNyG99ldTZTRysc"
     },
     {
+      "added_at": "2026-12-03 13:00:41",
+      "album": {
+        "name": "I.S.P.",
+        "url": "https://open.spotify.com/album/1lJEb5S1u6vNJRb6Y9BeBI"
+      },
+      "artists": [
+        {
+          "name": "The 046",
+          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
+        }
+      ],
+      "duration_ms": 166170,
+      "name": "I.S.P.",
+      "url": "https://open.spotify.com/track/2hLuFYtWoZXP266YPb0wqu"
+    },
+    {
       "added_at": "2026-11-26 13:00:19",
       "album": {
         "name": "OUT OF MY MIND",
@@ -537,20 +505,52 @@
       "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
     },
     {
-      "added_at": "2026-12-03 13:00:41",
+      "added_at": "2026-09-04 00:00:23",
       "album": {
-        "name": "one hit wonder",
-        "url": "https://open.spotify.com/album/1sjWfNOxq3MtTPDIlUC6UA"
+        "name": "Yiccen",
+        "url": "https://open.spotify.com/album/5hHk1Fnk1AldOTXpcvw7Kh"
       },
       "artists": [
         {
-          "name": "That Kid Kearve",
-          "url": "https://open.spotify.com/artist/6XBbh6vh6VvVIPlebmPPLR"
+          "name": "Wiz Khalifa",
+          "url": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
         }
       ],
-      "duration_ms": 139160,
-      "name": "one hit wonder",
-      "url": "https://open.spotify.com/track/4wNtAAHmQBwXyaigkEzYv8"
+      "duration_ms": 138773,
+      "name": "Yiccen",
+      "url": "https://open.spotify.com/track/3xSR1SmielI1yzhYh841wt"
+    },
+    {
+      "added_at": "2026-12-17 13:00:41",
+      "album": {
+        "name": "ROTY",
+        "url": "https://open.spotify.com/album/3CJmnZPuR9y0cCf0aWd3lb"
+      },
+      "artists": [
+        {
+          "name": "Boohavinn",
+          "url": "https://open.spotify.com/artist/4jBs7FxsV98Kz0Qgk1H6Au"
+        }
+      ],
+      "duration_ms": 88095,
+      "name": "NORTH POLE",
+      "url": "https://open.spotify.com/track/68AjTiqnRPRADwvXAwzDpp"
+    },
+    {
+      "added_at": "2026-11-26 13:00:19",
+      "album": {
+        "name": "Balcony",
+        "url": "https://open.spotify.com/album/7um76kaVTA4001Soogzgyv"
+      },
+      "artists": [
+        {
+          "name": "Tyga",
+          "url": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp"
+        }
+      ],
+      "duration_ms": 116910,
+      "name": "Balcony",
+      "url": "https://open.spotify.com/track/1JA0rEw4t0xKotSVJPTpBe"
     },
     {
       "added_at": "2026-12-03 13:00:41",
@@ -657,20 +657,20 @@
       "url": "https://open.spotify.com/track/0j7vGHIKjtQmHBeDFCepPS"
     },
     {
-      "added_at": "2026-09-04 00:00:23",
+      "added_at": "2026-05-29 04:00:39",
       "album": {
-        "name": "Yiccen",
-        "url": "https://open.spotify.com/album/5hHk1Fnk1AldOTXpcvw7Kh"
+        "name": "The Ville",
+        "url": "https://open.spotify.com/album/4h19noQJ2iWAoyNW4zHYGQ"
       },
       "artists": [
         {
-          "name": "Wiz Khalifa",
-          "url": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
+          "name": "Trap Dickey",
+          "url": "https://open.spotify.com/artist/20B8Ga2HfEUNJBAbZsJU2c"
         }
       ],
-      "duration_ms": 138773,
-      "name": "Yiccen",
-      "url": "https://open.spotify.com/track/3xSR1SmielI1yzhYh841wt"
+      "duration_ms": 138208,
+      "name": "LA Nights",
+      "url": "https://open.spotify.com/track/62uzemerm9B0BFS9R0jApf"
     },
     {
       "added_at": "2026-11-12 13:00:18",
@@ -691,6 +691,22 @@
       "duration_ms": 176234,
       "name": "Hating On Me (feat. Larissa Lambert)",
       "url": "https://open.spotify.com/track/4UhYKGn8H0QIDD15uSmWRf"
+    },
+    {
+      "added_at": "2026-12-03 13:00:41",
+      "album": {
+        "name": "one hit wonder",
+        "url": "https://open.spotify.com/album/1sjWfNOxq3MtTPDIlUC6UA"
+      },
+      "artists": [
+        {
+          "name": "That Kid Kearve",
+          "url": "https://open.spotify.com/artist/6XBbh6vh6VvVIPlebmPPLR"
+        }
+      ],
+      "duration_ms": 139160,
+      "name": "one hit wonder",
+      "url": "https://open.spotify.com/track/4wNtAAHmQBwXyaigkEzYv8"
     },
     {
       "added_at": "2026-12-17 13:00:41",
@@ -795,22 +811,6 @@
       "duration_ms": 249090,
       "name": "Goat",
       "url": "https://open.spotify.com/track/2jOqLrfpMZBOHMsdFQ39rm"
-    },
-    {
-      "added_at": "2026-05-29 04:00:39",
-      "album": {
-        "name": "The Ville",
-        "url": "https://open.spotify.com/album/4h19noQJ2iWAoyNW4zHYGQ"
-      },
-      "artists": [
-        {
-          "name": "Trap Dickey",
-          "url": "https://open.spotify.com/artist/20B8Ga2HfEUNJBAbZsJU2c"
-        }
-      ],
-      "duration_ms": 138208,
-      "name": "LA Nights",
-      "url": "https://open.spotify.com/track/62uzemerm9B0BFS9R0jApf"
     },
     {
       "added_at": "2026-10-01 14:00:06",
@@ -945,6 +945,26 @@
       "url": "https://open.spotify.com/track/2xU4WLz2vh4nLUznAf7Hk5"
     },
     {
+      "added_at": "2026-10-30 04:02:56",
+      "album": {
+        "name": "BETTER OVER TIME",
+        "url": "https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA"
+      },
+      "artists": [
+        {
+          "name": "BigXthaPlug",
+          "url": "https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I"
+        },
+        {
+          "name": "Loe Shimmy",
+          "url": "https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax"
+        }
+      ],
+      "duration_ms": 123466,
+      "name": "I LIKE IT (feat. Loe Shimmy)",
+      "url": "https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T"
+    },
+    {
       "added_at": "2026-08-20 14:00:38",
       "album": {
         "name": "ONE OF A KIND",
@@ -959,6 +979,22 @@
       "duration_ms": 180895,
       "name": "ONE OF A KIND",
       "url": "https://open.spotify.com/track/3wUQIkYcuNKtK8WYUdBqLt"
+    },
+    {
+      "added_at": "2026-08-20 14:00:38",
+      "album": {
+        "name": "HIM",
+        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
+      },
+      "artists": [
+        {
+          "name": "ONEFOUR",
+          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
+        }
+      ],
+      "duration_ms": 172444,
+      "name": "HIM",
+      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
     },
     {
       "added_at": "2026-11-12 13:00:18",
@@ -1073,26 +1109,6 @@
       "url": "https://open.spotify.com/track/2SRayuy1osHQ4kgidjDRuJ"
     },
     {
-      "added_at": "2026-10-30 04:02:56",
-      "album": {
-        "name": "BETTER OVER TIME",
-        "url": "https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA"
-      },
-      "artists": [
-        {
-          "name": "BigXthaPlug",
-          "url": "https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I"
-        },
-        {
-          "name": "Loe Shimmy",
-          "url": "https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax"
-        }
-      ],
-      "duration_ms": 123466,
-      "name": "I LIKE IT (feat. Loe Shimmy)",
-      "url": "https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T"
-    },
-    {
       "added_at": "2026-10-23 04:00:46",
       "album": {
         "name": "Pandora's Box",
@@ -1107,22 +1123,6 @@
       "duration_ms": 171940,
       "name": "Pandora's Box",
       "url": "https://open.spotify.com/track/6zpeQpV1meY5BVLKYlmgwX"
-    },
-    {
-      "added_at": "2026-08-20 14:00:38",
-      "album": {
-        "name": "HIM",
-        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
-      },
-      "artists": [
-        {
-          "name": "ONEFOUR",
-          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
-        }
-      ],
-      "duration_ms": 172444,
-      "name": "HIM",
-      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
     },
     {
       "added_at": "2026-07-23 14:00:27",
@@ -1309,6 +1309,30 @@
       "url": "https://open.spotify.com/track/3zOsjeYUu2MFa0qRP8PcLO"
     },
     {
+      "added_at": "2026-07-02 14:00:28",
+      "album": {
+        "name": "Flip The Switch x 4orttune",
+        "url": "https://open.spotify.com/album/67cAgd7kbOkG4v6rWxrKOF"
+      },
+      "artists": [
+        {
+          "name": "Take Flight",
+          "url": "https://open.spotify.com/artist/6qBVj3gXPWbEl45U8wyliG"
+        },
+        {
+          "name": "4orttune",
+          "url": "https://open.spotify.com/artist/3YLy0CeBiLqr1PWAk6pnMp"
+        },
+        {
+          "name": "DON!",
+          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
+        }
+      ],
+      "duration_ms": 75428,
+      "name": "Flip The Switch x 4orttune",
+      "url": "https://open.spotify.com/track/46fZ0dLw6zsMi7UCtk9YTC"
+    },
+    {
       "added_at": "2026-08-28 04:01:12",
       "album": {
         "name": "St. Tropez (feat. Loe Shimmy)",
@@ -1463,30 +1487,6 @@
       "duration_ms": 133714,
       "name": "GO DUMB",
       "url": "https://open.spotify.com/track/43vAoVmQxWX1u5X7kYBzmy"
-    },
-    {
-      "added_at": "2026-07-02 14:00:28",
-      "album": {
-        "name": "Flip The Switch x 4orttune",
-        "url": "https://open.spotify.com/album/67cAgd7kbOkG4v6rWxrKOF"
-      },
-      "artists": [
-        {
-          "name": "Take Flight",
-          "url": "https://open.spotify.com/artist/6qBVj3gXPWbEl45U8wyliG"
-        },
-        {
-          "name": "4orttune",
-          "url": "https://open.spotify.com/artist/3YLy0CeBiLqr1PWAk6pnMp"
-        },
-        {
-          "name": "DON!",
-          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
-        }
-      ],
-      "duration_ms": 75428,
-      "name": "Flip The Switch x 4orttune",
-      "url": "https://open.spotify.com/track/46fZ0dLw6zsMi7UCtk9YTC"
     }
   ],
   "unique_name": "A1",

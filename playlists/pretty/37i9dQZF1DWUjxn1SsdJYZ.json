@@ -1,13 +1,45 @@
 {
   "description": "The best new AUS & NZ Rap. Cover: Youngn Lipz",
-  "num_followers": 142646,
+  "num_followers": 142637,
   "original_name": "Local Hype",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKa/NALJWVCKJtJAO9BXe8RdMn9U",
+  "snapshot_id": "AAAAAAJuKkO9NKzbqwSSoagZkXKBnGVK",
   "tracks": [
+    {
+      "added_at": "2026-10-15 13:00:38",
+      "album": {
+        "name": "Effortless",
+        "url": "https://open.spotify.com/album/5aetSrrhTetpi8jXtxpcaW"
+      },
+      "artists": [
+        {
+          "name": "Kerser",
+          "url": "https://open.spotify.com/artist/6aZHwfhoXFdJJvZdijsmy7"
+        }
+      ],
+      "duration_ms": 245142,
+      "name": "Effortless",
+      "url": "https://open.spotify.com/track/5O3wwWyc6xJKJpCdyOge1R"
+    },
+    {
+      "added_at": "2026-11-19 13:00:36",
+      "album": {
+        "name": "My Dawg",
+        "url": "https://open.spotify.com/album/12KGaM77gQZMhL4EELdHfW"
+      },
+      "artists": [
+        {
+          "name": "Youngn Lipz",
+          "url": "https://open.spotify.com/artist/36PxHmbx5QrRTpuCaw4FuV"
+        }
+      ],
+      "duration_ms": 117333,
+      "name": "My Dawg",
+      "url": "https://open.spotify.com/track/500g5HAVcbzzB8VUo4yX21"
+    },
     {
       "added_at": "2026-10-08 13:01:08",
       "album": {
@@ -57,22 +89,6 @@
       "url": "https://open.spotify.com/track/0ePDhKFen59WuvDXOD6mVf"
     },
     {
-      "added_at": "2026-10-15 13:00:38",
-      "album": {
-        "name": "Effortless",
-        "url": "https://open.spotify.com/album/5aetSrrhTetpi8jXtxpcaW"
-      },
-      "artists": [
-        {
-          "name": "Kerser",
-          "url": "https://open.spotify.com/artist/6aZHwfhoXFdJJvZdijsmy7"
-        }
-      ],
-      "duration_ms": 245142,
-      "name": "Effortless",
-      "url": "https://open.spotify.com/track/5O3wwWyc6xJKJpCdyOge1R"
-    },
-    {
       "added_at": "2026-10-08 13:01:08",
       "album": {
         "name": "Lethal",
@@ -87,22 +103,6 @@
       "duration_ms": 148453,
       "name": "Lethal",
       "url": "https://open.spotify.com/track/58rslsk1TrHpA7RnxDy9tf"
-    },
-    {
-      "added_at": "2026-11-19 13:00:36",
-      "album": {
-        "name": "My Dawg",
-        "url": "https://open.spotify.com/album/12KGaM77gQZMhL4EELdHfW"
-      },
-      "artists": [
-        {
-          "name": "Youngn Lipz",
-          "url": "https://open.spotify.com/artist/36PxHmbx5QrRTpuCaw4FuV"
-        }
-      ],
-      "duration_ms": 117333,
-      "name": "My Dawg",
-      "url": "https://open.spotify.com/track/500g5HAVcbzzB8VUo4yX21"
     },
     {
       "added_at": "2026-12-10 13:00:27",
@@ -231,22 +231,6 @@
       "duration_ms": 185200,
       "name": "Lil Bro",
       "url": "https://open.spotify.com/track/0Ae38dlxqlEfxsb3RmT0lu"
-    },
-    {
-      "added_at": "2026-12-10 13:00:27",
-      "album": {
-        "name": "Winning",
-        "url": "https://open.spotify.com/album/3rRksGQsOMYqQUUOiT349s"
-      },
-      "artists": [
-        {
-          "name": "DKAY",
-          "url": "https://open.spotify.com/artist/7l4RtJuUSSZfj3ktAa5yG5"
-        }
-      ],
-      "duration_ms": 97714,
-      "name": "Winning",
-      "url": "https://open.spotify.com/track/0zbUBBlvfuuNGI1BfxK2Ok"
     },
     {
       "added_at": "2026-12-03 13:00:39",
@@ -403,6 +387,22 @@
     {
       "added_at": "2026-12-10 13:00:27",
       "album": {
+        "name": "Winning",
+        "url": "https://open.spotify.com/album/3rRksGQsOMYqQUUOiT349s"
+      },
+      "artists": [
+        {
+          "name": "DKAY",
+          "url": "https://open.spotify.com/artist/7l4RtJuUSSZfj3ktAa5yG5"
+        }
+      ],
+      "duration_ms": 97714,
+      "name": "Winning",
+      "url": "https://open.spotify.com/track/0zbUBBlvfuuNGI1BfxK2Ok"
+    },
+    {
+      "added_at": "2026-12-10 13:00:27",
+      "album": {
         "name": "Nation",
         "url": "https://open.spotify.com/album/3xQrZHRnFkbD4mA7ZLBnql"
       },
@@ -417,36 +417,24 @@
       "url": "https://open.spotify.com/track/0c6sm0yjHlvJ9Q9r3ThwmQ"
     },
     {
-      "added_at": "2026-12-10 22:28:28",
+      "added_at": "2026-12-17 13:00:41",
       "album": {
-        "name": "Yeah, and then you wake up:",
-        "url": "https://open.spotify.com/album/2bLdoFbbjwQ22ZWV7Wk3oe"
+        "name": "GOBSMACKED",
+        "url": "https://open.spotify.com/album/6HWKUiSTnPBLP6dwdXEmCr"
       },
       "artists": [
         {
-          "name": "Isaac Puerile",
-          "url": "https://open.spotify.com/artist/0aH9E0OKr6OeB4x4azs6X4"
-        }
-      ],
-      "duration_ms": 162181,
-      "name": "elephant",
-      "url": "https://open.spotify.com/track/0L0J3QYWVoplmJPwVhocIW"
-    },
-    {
-      "added_at": "2026-12-10 13:00:27",
-      "album": {
-        "name": "SO COOL!",
-        "url": "https://open.spotify.com/album/2i9eDudEOXKJpHEHDIbzw5"
-      },
-      "artists": [
+          "name": "Horrorshow",
+          "url": "https://open.spotify.com/artist/4sL6dLwItg7ppqj4NwEQr6"
+        },
         {
-          "name": "thatboykwame",
-          "url": "https://open.spotify.com/artist/5ywIxMaX80lDjSzzj7wqto"
+          "name": "Grieves",
+          "url": "https://open.spotify.com/artist/2ActkR0xU2ZiDhWYhijydE"
         }
       ],
-      "duration_ms": 86245,
-      "name": "SO COOL!",
-      "url": "https://open.spotify.com/track/2qciO5cfMVv47n2s8ydIaN"
+      "duration_ms": 196098,
+      "name": "GOBSMACKED",
+      "url": "https://open.spotify.com/track/6RMjFU9FW5rlIwERCcxSsh"
     },
     {
       "added_at": "2026-11-26 13:00:21",
@@ -485,6 +473,22 @@
       "url": "https://open.spotify.com/track/5DGcF98AHDb2NkaIkdj1y9"
     },
     {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "HIM",
+        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
+      },
+      "artists": [
+        {
+          "name": "ONEFOUR",
+          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
+        }
+      ],
+      "duration_ms": 172444,
+      "name": "HIM",
+      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
+    },
+    {
       "added_at": "2026-11-19 13:00:36",
       "album": {
         "name": "C\u00c9LINE DION (BACK TO SENDER)",
@@ -503,6 +507,22 @@
       "duration_ms": 207368,
       "name": "C\u00c9LINE DION (BACK TO SENDER)",
       "url": "https://open.spotify.com/track/2zrn5j6m5RyCI8P5aCWZdh"
+    },
+    {
+      "added_at": "2026-12-10 22:28:28",
+      "album": {
+        "name": "Yeah, and then you wake up:",
+        "url": "https://open.spotify.com/album/2bLdoFbbjwQ22ZWV7Wk3oe"
+      },
+      "artists": [
+        {
+          "name": "Isaac Puerile",
+          "url": "https://open.spotify.com/artist/0aH9E0OKr6OeB4x4azs6X4"
+        }
+      ],
+      "duration_ms": 162181,
+      "name": "elephant",
+      "url": "https://open.spotify.com/track/0L0J3QYWVoplmJPwVhocIW"
     },
     {
       "added_at": "2026-12-03 13:00:39",
@@ -547,6 +567,22 @@
       "duration_ms": 110250,
       "name": "SILLY (feat. Sez on the beat)",
       "url": "https://open.spotify.com/track/2jurDNhsWlRY5zUZiuq3cZ"
+    },
+    {
+      "added_at": "2026-12-10 13:00:27",
+      "album": {
+        "name": "SO COOL!",
+        "url": "https://open.spotify.com/album/2i9eDudEOXKJpHEHDIbzw5"
+      },
+      "artists": [
+        {
+          "name": "thatboykwame",
+          "url": "https://open.spotify.com/artist/5ywIxMaX80lDjSzzj7wqto"
+        }
+      ],
+      "duration_ms": 86245,
+      "name": "SO COOL!",
+      "url": "https://open.spotify.com/track/2qciO5cfMVv47n2s8ydIaN"
     },
     {
       "added_at": "2026-11-26 13:00:21",
@@ -639,42 +675,6 @@
       "duration_ms": 195178,
       "name": "Back To Work",
       "url": "https://open.spotify.com/track/2zQTvNTfYYKNaeoYqxIZQU"
-    },
-    {
-      "added_at": "2026-12-17 13:00:41",
-      "album": {
-        "name": "GOBSMACKED",
-        "url": "https://open.spotify.com/album/6HWKUiSTnPBLP6dwdXEmCr"
-      },
-      "artists": [
-        {
-          "name": "Horrorshow",
-          "url": "https://open.spotify.com/artist/4sL6dLwItg7ppqj4NwEQr6"
-        },
-        {
-          "name": "Grieves",
-          "url": "https://open.spotify.com/artist/2ActkR0xU2ZiDhWYhijydE"
-        }
-      ],
-      "duration_ms": 196098,
-      "name": "GOBSMACKED",
-      "url": "https://open.spotify.com/track/6RMjFU9FW5rlIwERCcxSsh"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "HIM",
-        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
-      },
-      "artists": [
-        {
-          "name": "ONEFOUR",
-          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
-        }
-      ],
-      "duration_ms": 172444,
-      "name": "HIM",
-      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
     },
     {
       "added_at": "2026-12-03 13:00:39",
@@ -1081,6 +1081,26 @@
       "url": "https://open.spotify.com/track/6buqZJiwqSq8YoppDnIlfA"
     },
     {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "devil instead (feat. ChillinIt)",
+        "url": "https://open.spotify.com/album/6qIpBkPE2MCxy8PhfPwv3X"
+      },
+      "artists": [
+        {
+          "name": "Jet Walker",
+          "url": "https://open.spotify.com/artist/4warK7747ZZIvygZIzEVN7"
+        },
+        {
+          "name": "Chillinit",
+          "url": "https://open.spotify.com/artist/5TUXXyB6ZKCdd0vQx6yR2J"
+        }
+      ],
+      "duration_ms": 162880,
+      "name": "devil instead (feat. ChillinIt)",
+      "url": "https://open.spotify.com/track/3SYFfi3z24JxNdrPd84i7u"
+    },
+    {
       "added_at": "2026-11-05 13:00:16",
       "album": {
         "name": "REMARKABLE",
@@ -1151,6 +1171,22 @@
       "duration_ms": 153684,
       "name": "P.F.S.",
       "url": "https://open.spotify.com/track/2mJo3MePpbyTMyjKVdF72Z"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "NO GOING BACK",
+        "url": "https://open.spotify.com/album/0d0tRN84RoZkQewMccBxZJ"
+      },
+      "artists": [
+        {
+          "name": "DAY1",
+          "url": "https://open.spotify.com/artist/0iFJbJ7jMv5QAmA6hWm6Ic"
+        }
+      ],
+      "duration_ms": 135099,
+      "name": "NO GOING BACK",
+      "url": "https://open.spotify.com/track/6Offg4cMS5FnsXkZxW9xj8"
     },
     {
       "added_at": "2026-11-12 13:00:20",
@@ -1227,22 +1263,38 @@
     {
       "added_at": "2026-10-08 13:01:08",
       "album": {
-        "name": "devil instead (feat. ChillinIt)",
-        "url": "https://open.spotify.com/album/6qIpBkPE2MCxy8PhfPwv3X"
+        "name": "F*CK YOURSELF FREESTYLE",
+        "url": "https://open.spotify.com/album/3S2Estfuhrn3wOiX5MOaN3"
       },
       "artists": [
         {
-          "name": "Jet Walker",
-          "url": "https://open.spotify.com/artist/4warK7747ZZIvygZIzEVN7"
-        },
-        {
-          "name": "Chillinit",
-          "url": "https://open.spotify.com/artist/5TUXXyB6ZKCdd0vQx6yR2J"
+          "name": "YNG Martyr",
+          "url": "https://open.spotify.com/artist/357dDcxIE2hkKGn03PClIF"
         }
       ],
-      "duration_ms": 162880,
-      "name": "devil instead (feat. ChillinIt)",
-      "url": "https://open.spotify.com/track/3SYFfi3z24JxNdrPd84i7u"
+      "duration_ms": 232087,
+      "name": "F*CK YOURSELF FREESTYLE",
+      "url": "https://open.spotify.com/track/7qn8jPsr9LLXEdZjSZPKDP"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "ON MY MIND",
+        "url": "https://open.spotify.com/album/6iemH4ryFgQWRaSEVN3zKV"
+      },
+      "artists": [
+        {
+          "name": "Fat Papi",
+          "url": "https://open.spotify.com/artist/6bemHySK6oqDAPZZzt61ov"
+        },
+        {
+          "name": "prodshushy",
+          "url": "https://open.spotify.com/artist/6aQnbm7k0VsmUqfU9cfwoA"
+        }
+      ],
+      "duration_ms": 139354,
+      "name": "ON MY MIND",
+      "url": "https://open.spotify.com/track/49En5kPk69YS7lSK1he7D8"
     },
     {
       "added_at": "2026-11-05 13:00:16",
@@ -1315,22 +1367,6 @@
       "duration_ms": 151741,
       "name": "CUT SICK",
       "url": "https://open.spotify.com/track/5CBpIDp8lhCPlvs7rvxpEH"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "NO GOING BACK",
-        "url": "https://open.spotify.com/album/0d0tRN84RoZkQewMccBxZJ"
-      },
-      "artists": [
-        {
-          "name": "DAY1",
-          "url": "https://open.spotify.com/artist/0iFJbJ7jMv5QAmA6hWm6Ic"
-        }
-      ],
-      "duration_ms": 135099,
-      "name": "NO GOING BACK",
-      "url": "https://open.spotify.com/track/6Offg4cMS5FnsXkZxW9xj8"
     },
     {
       "added_at": "2026-11-05 13:00:16",
@@ -1407,42 +1443,6 @@
     {
       "added_at": "2026-10-08 13:01:08",
       "album": {
-        "name": "F*CK YOURSELF FREESTYLE",
-        "url": "https://open.spotify.com/album/3S2Estfuhrn3wOiX5MOaN3"
-      },
-      "artists": [
-        {
-          "name": "YNG Martyr",
-          "url": "https://open.spotify.com/artist/357dDcxIE2hkKGn03PClIF"
-        }
-      ],
-      "duration_ms": 232087,
-      "name": "F*CK YOURSELF FREESTYLE",
-      "url": "https://open.spotify.com/track/7qn8jPsr9LLXEdZjSZPKDP"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "ON MY MIND",
-        "url": "https://open.spotify.com/album/6iemH4ryFgQWRaSEVN3zKV"
-      },
-      "artists": [
-        {
-          "name": "Fat Papi",
-          "url": "https://open.spotify.com/artist/6bemHySK6oqDAPZZzt61ov"
-        },
-        {
-          "name": "prodshushy",
-          "url": "https://open.spotify.com/artist/6aQnbm7k0VsmUqfU9cfwoA"
-        }
-      ],
-      "duration_ms": 139354,
-      "name": "ON MY MIND",
-      "url": "https://open.spotify.com/track/49En5kPk69YS7lSK1he7D8"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
         "name": "St. Tropez (feat. Loe Shimmy)",
         "url": "https://open.spotify.com/album/0zeb1GdT5RE0fj6cqjPXKP"
       },
@@ -1475,6 +1475,50 @@
       "duration_ms": 197189,
       "name": "wrath of cain",
       "url": "https://open.spotify.com/track/2F6ewqNZ69Q1aTSzhOlcrZ"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "Growing Pains",
+        "url": "https://open.spotify.com/album/4gQearyI8H7spBM12bR7oj"
+      },
+      "artists": [
+        {
+          "name": "Kali",
+          "url": "https://open.spotify.com/artist/4dLhDtbyNrigOxqmxATjas"
+        },
+        {
+          "name": "Staffy",
+          "url": "https://open.spotify.com/artist/1HZnxKE9pD2iehC97EuihC"
+        },
+        {
+          "name": "Nerve",
+          "url": "https://open.spotify.com/artist/7BJleNy6CWKzS3nKtrsNuN"
+        }
+      ],
+      "duration_ms": 218566,
+      "name": "Opium",
+      "url": "https://open.spotify.com/track/1AIZv9HePSbfAwLhECMz5Q"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "HANDOUT",
+        "url": "https://open.spotify.com/album/2TBTrjzQYJGtFCH12Gc6Pe"
+      },
+      "artists": [
+        {
+          "name": "Miss Kaninna",
+          "url": "https://open.spotify.com/artist/1ODboExevbfXfgKz7NPKxz"
+        },
+        {
+          "name": "Jamahl Yami",
+          "url": "https://open.spotify.com/artist/3Itv2bIVJFOjkW4UtMfclN"
+        }
+      ],
+      "duration_ms": 256444,
+      "name": "HANDOUT",
+      "url": "https://open.spotify.com/track/3v4GDXibV0EcyViPek8I1d"
     },
     {
       "added_at": "2026-10-08 13:01:08",
@@ -1627,50 +1671,6 @@
     {
       "added_at": "2026-10-08 13:01:08",
       "album": {
-        "name": "Growing Pains",
-        "url": "https://open.spotify.com/album/4gQearyI8H7spBM12bR7oj"
-      },
-      "artists": [
-        {
-          "name": "Kali",
-          "url": "https://open.spotify.com/artist/4dLhDtbyNrigOxqmxATjas"
-        },
-        {
-          "name": "Staffy",
-          "url": "https://open.spotify.com/artist/1HZnxKE9pD2iehC97EuihC"
-        },
-        {
-          "name": "Nerve",
-          "url": "https://open.spotify.com/artist/7BJleNy6CWKzS3nKtrsNuN"
-        }
-      ],
-      "duration_ms": 218566,
-      "name": "Opium",
-      "url": "https://open.spotify.com/track/1AIZv9HePSbfAwLhECMz5Q"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "HANDOUT",
-        "url": "https://open.spotify.com/album/2TBTrjzQYJGtFCH12Gc6Pe"
-      },
-      "artists": [
-        {
-          "name": "Miss Kaninna",
-          "url": "https://open.spotify.com/artist/1ODboExevbfXfgKz7NPKxz"
-        },
-        {
-          "name": "Jamahl Yami",
-          "url": "https://open.spotify.com/artist/3Itv2bIVJFOjkW4UtMfclN"
-        }
-      ],
-      "duration_ms": 256444,
-      "name": "HANDOUT",
-      "url": "https://open.spotify.com/track/3v4GDXibV0EcyViPek8I1d"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
         "name": "Cons1stent",
         "url": "https://open.spotify.com/album/04OWJnrecbPAbBHpvAoEb2"
       },
@@ -1691,6 +1691,26 @@
       "duration_ms": 170714,
       "name": "Cons1stent",
       "url": "https://open.spotify.com/track/5rcexuvr4qKtlJ5Q48upni"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "MOLOTOV (feat. Terror Reid)",
+        "url": "https://open.spotify.com/album/5QewxUTw1iZOqUjA8TVTvL"
+      },
+      "artists": [
+        {
+          "name": "SXMPRA",
+          "url": "https://open.spotify.com/artist/14uo609t1MvRGZcskySt9R"
+        },
+        {
+          "name": "Terror Reid",
+          "url": "https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA"
+        }
+      ],
+      "duration_ms": 127200,
+      "name": "MOLOTOV (feat. Terror Reid)",
+      "url": "https://open.spotify.com/track/0xvhfqxN1vTzgvHkVk8O23"
     },
     {
       "added_at": "2026-10-08 13:01:08",
@@ -1831,26 +1851,6 @@
       "duration_ms": 202398,
       "name": "Resilient Ones",
       "url": "https://open.spotify.com/track/5H99tFNCPVIZ6lEdUz9ch4"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "MOLOTOV (feat. Terror Reid)",
-        "url": "https://open.spotify.com/album/5QewxUTw1iZOqUjA8TVTvL"
-      },
-      "artists": [
-        {
-          "name": "SXMPRA",
-          "url": "https://open.spotify.com/artist/14uo609t1MvRGZcskySt9R"
-        },
-        {
-          "name": "Terror Reid",
-          "url": "https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA"
-        }
-      ],
-      "duration_ms": 127200,
-      "name": "MOLOTOV (feat. Terror Reid)",
-      "url": "https://open.spotify.com/track/0xvhfqxN1vTzgvHkVk8O23"
     }
   ],
   "unique_name": "Local Hype",

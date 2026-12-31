@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 
 > Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-[j\-dosch](https://open.spotify.com/user/j-dosch) - 140,005 likes - 243 songs - 10 hr 26 min
+[j\-dosch](https://open.spotify.com/user/j-dosch) - 140,030 likes - 243 songs - 10 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 162 | [My Angel](https://open.spotify.com/track/1UzFmiV9omPegIQnAdSXJK) | [The kid in blue](https://open.spotify.com/artist/0RMiVWe4b7wnzAFwgFBUfD), [Alberto Ciccarini](https://open.spotify.com/artist/3zw2PGpf4w7YefHvDAdcyS) | [My Angel](https://open.spotify.com/album/41W8EpWb4oGP91jIHL6jOe) | 2:13 |
 | 163 | [Love You](https://open.spotify.com/track/5PylwDHdI58Onq9jMsGRwI) | [Vanilla Sky](https://open.spotify.com/artist/7mtBagxlj27ioxPZIWu8Bx) | [Love You](https://open.spotify.com/album/4GbGyj6l0kFOdtQ1ZiQxFF) | 2:12 |
 | 164 | [Sawa Le](https://open.spotify.com/track/7qmlTNZAt0lhuZl5Oc7Sh8) | [Rolipso](https://open.spotify.com/artist/1EtBmvqGOtWnjDgCUFQRqI), [Velvety](https://open.spotify.com/artist/5vj8jozcvNuHvgw68Lwvyh), [Luna Serenade](https://open.spotify.com/artist/1GmIz6AGIA1KTzqltGRkJJ) | [Sawa Le](https://open.spotify.com/album/6MdRKeNUlAyj4idNRUdd0m) | 2:34 |
-| 165 | [La Isla Bonita](https://open.spotify.com/track/1oDaecZJpZnRPMWLPxR5B5) | [Madom](https://open.spotify.com/artist/0IenaxU3u6R2sQPWHStOrM), [uasté](https://open.spotify.com/artist/0OweHeYvHClQA06RdwNLUu) | [La Isla Bonita](https://open.spotify.com/album/1X64eB8NHjNVuZgPxD51y1) | 2:38 |
+| 165 | [Closer To The Edge](https://open.spotify.com/track/4cGBp7UGQx5crJXAzAm5fC) | [Daniel Santoro](https://open.spotify.com/artist/2LwSighkNo49filvTvJmBz) | [Closer To The Edge](https://open.spotify.com/album/2suYq4aoAuMHslqe8NwZYH) | 2:34 |
 | 166 | [Dancing on Our Own](https://open.spotify.com/track/1MLrKjNt1DslV5pEzcA358) | [Nate VanDeusen](https://open.spotify.com/artist/125PCXGTE6sFhvG8w0EnvU), [MCN2](https://open.spotify.com/artist/343xgiGnBTnEyNmf0N6aeh) | [Dancing on Our Own](https://open.spotify.com/album/493zZYkdO3UpqbmNQQA6PC) | 2:46 |
 | 167 | [I Got You](https://open.spotify.com/track/44GFMkIUTqtb1iDeWCLzBW) | [ENVOL](https://open.spotify.com/artist/5h8U1AIYA23J6XR0mgNOD4) | [I Got You](https://open.spotify.com/album/5nLbpZ31RDCQedTBdPZxZa) | 2:29 |
 | 168 | [Summer Now](https://open.spotify.com/track/12YJgdmf3xcF0vZpkZjK7p) | [VLX](https://open.spotify.com/artist/5oBC97ajnMULQn5N81Y0kA) | [Summer Now](https://open.spotify.com/album/6tIOriDXOQerUn6sc154Hv) | 2:26 |
@@ -183,13 +183,13 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 173 | [Black Or White](https://open.spotify.com/track/1QHJxrnpJntjqNCa6S4tT7) | [DIMEO](https://open.spotify.com/artist/5OBm2KxB9JIw4o9msXkeNQ), [simplesun](https://open.spotify.com/artist/1WxW90xSu4iYzfw9fg5fb3) | [Black Or White](https://open.spotify.com/album/0yZzeWRVLOz6ADn51M4vmv) | 2:31 |
 | 174 | [The One](https://open.spotify.com/track/2hT9vWmKp6uduKzmalqeMA) | [Jane Good](https://open.spotify.com/artist/1rFqZWRuRsmDNAuSMRGwSE), [Samuel Miller](https://open.spotify.com/artist/4S1EXenN3a8icOr9keFIG8) | [The One](https://open.spotify.com/album/5Jop0OBRotixCpYtx5VUsH) | 2:05 |
 | 175 | [Night Away](https://open.spotify.com/track/12InLruJ4HLZOO3qWPytLF) | [Sönnefelt](https://open.spotify.com/artist/38FDUny44xLWCsKHGWI9bo) | [Night Away](https://open.spotify.com/album/24cfKqOTIdU5zfx8nQf0Lk) | 2:21 |
-| 176 | [Body Like A Back Road](https://open.spotify.com/track/2C2nTkFc4WNi1rIsWX4pTW) | [uasté](https://open.spotify.com/artist/0OweHeYvHClQA06RdwNLUu) | [Body Like A Back Road](https://open.spotify.com/album/7BrYtUyB81rT2SdaDvVngf) | 2:14 |
+| 176 | [UUU!](https://open.spotify.com/track/4FFHSDdD6Vt9kYYHZhRCWD) | [AALLAR](https://open.spotify.com/artist/0Zo4tbJKj4xYiidcaYRtz1), [The Mister Corey](https://open.spotify.com/artist/12pRjHpuGPgVW5IozFHwOq) | [UUU!](https://open.spotify.com/album/4axDKZx3yk6kgHqW1XHwMY) | 2:59 |
 | 177 | [Forever](https://open.spotify.com/track/4PKZ5w8rZun8gTkZcjbJfj) | [lone tide](https://open.spotify.com/artist/5pGUPcY0TlZkIySLIbsgWQ) | [Forever](https://open.spotify.com/album/7DirpFpQodbIJ7NgZBpfoD) | 2:11 |
 | 178 | [Video Killed The Radio Star](https://open.spotify.com/track/0UKdjE4LVYgWZYw4XjpUim) | [Maria Fernanda](https://open.spotify.com/artist/6TnEfcqZWrMXizX8bism42) | [Video Killed The Radio Star](https://open.spotify.com/album/2FciirdeiKkvkQc0z1rgUe) | 2:29 |
 | 179 | [Linger](https://open.spotify.com/track/7dff6d3A0de6Bpwx0osENC) | [Braaten](https://open.spotify.com/artist/0odPXKGYqtTpiWJFBhqyVB), [Tom Bailey](https://open.spotify.com/artist/6nUOrgkHVLMY7Zoe3IXQhJ) | [Linger](https://open.spotify.com/album/3BO6PYI9SNYDq91Ws15y7K) | 2:44 |
 | 180 | [American Girls](https://open.spotify.com/track/4y1qev4GVoplYv7ArLPJVc) | [Léne](https://open.spotify.com/artist/5DNOrvevLUcm1S9hIS4L6h), [Robbie Hutton](https://open.spotify.com/artist/05qvZreQgj82j4gXKT6K0T) | [American Girls](https://open.spotify.com/album/1YhtXfILnx5ctbtA9xoWIH) | 2:31 |
 | 181 | [Lost in You](https://open.spotify.com/track/4CPy28pUyD5MW3EKMDRUGB) | [Henry Gao](https://open.spotify.com/artist/5dmbOQDM9l6DBtjbgwf85k), [Joel Winterflood](https://open.spotify.com/artist/6SW28suhyCreYrl00Amk36) | [Lost in You](https://open.spotify.com/album/5bgtCDmfea8XEIW3dWAMdU) | 2:36 |
-| 182 | [Everybody Wants To Rule The World](https://open.spotify.com/track/131dlRDrIESXtbqj44YeRV) | [Edwardo Atlas](https://open.spotify.com/artist/7fafcnfLroOhtWlp6Xh7j7), [Youngmin](https://open.spotify.com/artist/2w271WbWiCuYjWGz92Dzwb) | [Everybody Wants To Rule The World](https://open.spotify.com/album/2OzWAjIV7lT0WluL5NaF6z) | 2:45 |
+| 182 | [Parachute](https://open.spotify.com/track/7ASwLTrRR5dPgh0CCIi3ub) | [Madom](https://open.spotify.com/artist/0IenaxU3u6R2sQPWHStOrM) | [Parachute](https://open.spotify.com/album/4IMk00evPHBaZkdjpZHLkt) | 2:20 |
 | 183 | [Kiss you One More Time](https://open.spotify.com/track/2AMBoNWy4PM1fxVclroe8I) | [The kid in blue](https://open.spotify.com/artist/0RMiVWe4b7wnzAFwgFBUfD), [Alberto Ciccarini](https://open.spotify.com/artist/3zw2PGpf4w7YefHvDAdcyS) | [Kiss you One More Time](https://open.spotify.com/album/6YKc1RZSnQJDrs0OCAEEUW) | 1:59 |
 | 184 | [Tell Me](https://open.spotify.com/track/5UlCJFwQQCC0ikDkIme0KG) | [Calm Springs](https://open.spotify.com/artist/1pd4wbq23IikAfw2CYSRTb), [Léa Vlaeminck](https://open.spotify.com/artist/7hdmJosOpKCCtrXdfeZerx), [blue my mind](https://open.spotify.com/artist/6D1wjtA3nKandBjo3erjkJ) | [Tell Me](https://open.spotify.com/album/5UwHxr71b6bVaJuQa86dwI) | 2:43 |
 | 185 | [Call It Moving On](https://open.spotify.com/track/2nGotDsAqe2KZdHPZ9KR12) | [Solayne](https://open.spotify.com/artist/1OSYviDPXQTukysazHRPdh), [CPSHW](https://open.spotify.com/artist/2aTEbchjoUFrlErJ9t09mP) | [Call It Moving On](https://open.spotify.com/album/35EhO7I1Bdyfx0V4OIVqLh) | 3:27 |
@@ -252,4 +252,4 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 242 | [Home](https://open.spotify.com/track/5HWCxkwA5qLLrBscW5HhFD) | [Le Jardin Secret](https://open.spotify.com/artist/0Hzo0ny2O7V0MK5HbttDi5) | [Home](https://open.spotify.com/album/76mbt0RzaX7fKqXIBP0KvW) | 3:01 |
 | 243 | [Vertigo](https://open.spotify.com/track/7Beh2TUnja03EuKnHatkJ8) | [Nova Sol](https://open.spotify.com/artist/7BJp4lQ3gUtMLkUFgcmLLs) | [Vertigo](https://open.spotify.com/album/2bFQ86DKDZk7Qvp3w4v32P) | 2:07 |
 
-Snapshot ID: `AABX38/Y6Tt0C3oFFOHpU2QRO+DuHuZp`
+Snapshot ID: `AABX6e5jlNqt/gPchl5iiA6aTzRZD2E0`

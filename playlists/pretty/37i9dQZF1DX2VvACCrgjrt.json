@@ -1,6 +1,6 @@
 {
   "description": "Real nasty house \ud83d\udd25\ud83d\udd25 featuring VENGA",
-  "num_followers": 1309174,
+  "num_followers": 1309163,
   "original_name": "Nasty Bits",
   "owner": {
     "name": "Spotify",
@@ -1633,30 +1633,6 @@
       "url": "https://open.spotify.com/track/4dmHmgq6pzTrJ3DiVCkX8S"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Fashion From France",
-        "url": "https://open.spotify.com/album/4XgWx25OZd07OphjZQxsvz"
-      },
-      "artists": [
-        {
-          "name": "Sevek",
-          "url": "https://open.spotify.com/artist/0aOIluXr131XqrXFwFCFGT"
-        },
-        {
-          "name": "BAN DELLO",
-          "url": "https://open.spotify.com/artist/4BrGkYYLoyb06i8FeuXV8v"
-        },
-        {
-          "name": "TOOMANYLEFTHANDS",
-          "url": "https://open.spotify.com/artist/5tCPpDoXfTKy5yTongtDAT"
-        }
-      ],
-      "duration_ms": 132760,
-      "name": "Fashion From France",
-      "url": "https://open.spotify.com/track/3CapV3APaBIJKtg65nbefT"
-    },
-    {
       "added_at": "2026-03-06 05:00:10",
       "album": {
         "name": "Rich & Handsome",
@@ -1683,6 +1659,30 @@
       "duration_ms": 147692,
       "name": "Rich & Handsome",
       "url": "https://open.spotify.com/track/1oeljccOyFQGPOY8gaVnnH"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Fashion From France",
+        "url": "https://open.spotify.com/album/4XgWx25OZd07OphjZQxsvz"
+      },
+      "artists": [
+        {
+          "name": "Sevek",
+          "url": "https://open.spotify.com/artist/0aOIluXr131XqrXFwFCFGT"
+        },
+        {
+          "name": "BAN DELLO",
+          "url": "https://open.spotify.com/artist/4BrGkYYLoyb06i8FeuXV8v"
+        },
+        {
+          "name": "TOOMANYLEFTHANDS",
+          "url": "https://open.spotify.com/artist/5tCPpDoXfTKy5yTongtDAT"
+        }
+      ],
+      "duration_ms": 132760,
+      "name": "Fashion From France",
+      "url": "https://open.spotify.com/track/3CapV3APaBIJKtg65nbefT"
     },
     {
       "added_at": "2026-01-23 05:00:24",
@@ -1721,26 +1721,6 @@
       "url": "https://open.spotify.com/track/2DqGfTYbejCSIe0DGsqClz"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Grove St. Party",
-        "url": "https://open.spotify.com/album/37qXMuCvfDm1ZwFMV9dMIg"
-      },
-      "artists": [
-        {
-          "name": "Proppa",
-          "url": "https://open.spotify.com/artist/6h9guyYUhKLeDhyUVoOE68"
-        },
-        {
-          "name": "Waka Flocka Flame",
-          "url": "https://open.spotify.com/artist/6f4XkbvYlXMH0QgVRzW0sM"
-        }
-      ],
-      "duration_ms": 170307,
-      "name": "Grove St. Party",
-      "url": "https://open.spotify.com/track/6w8CTLwDoG60RZwUs1oDXd"
-    },
-    {
       "added_at": "2026-08-21 04:01:29",
       "album": {
         "name": "Paradise",
@@ -1763,6 +1743,26 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
+        "name": "Grove St. Party",
+        "url": "https://open.spotify.com/album/37qXMuCvfDm1ZwFMV9dMIg"
+      },
+      "artists": [
+        {
+          "name": "Proppa",
+          "url": "https://open.spotify.com/artist/6h9guyYUhKLeDhyUVoOE68"
+        },
+        {
+          "name": "Waka Flocka Flame",
+          "url": "https://open.spotify.com/artist/6f4XkbvYlXMH0QgVRzW0sM"
+        }
+      ],
+      "duration_ms": 170307,
+      "name": "Grove St. Party",
+      "url": "https://open.spotify.com/track/6w8CTLwDoG60RZwUs1oDXd"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
         "name": "CODEINE",
         "url": "https://open.spotify.com/album/2uZwbhNezNHN6gQUzzFSok"
       },
@@ -1779,6 +1779,46 @@
       "duration_ms": 195000,
       "name": "CODEINE",
       "url": "https://open.spotify.com/track/2G0g0aPbH53A0FNvmaNUEN"
+    },
+    {
+      "added_at": "2026-12-04 05:01:01",
+      "album": {
+        "name": "F#ck it",
+        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        },
+        {
+          "name": "Illegal Music",
+          "url": "https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u"
+        }
+      ],
+      "duration_ms": 179527,
+      "name": "F#ck it",
+      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Bass Face",
+        "url": "https://open.spotify.com/album/1XlhAL5qwEwLWYmgzbY2Hw"
+      },
+      "artists": [
+        {
+          "name": "AC Slater",
+          "url": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
+        },
+        {
+          "name": "Young Lyxx",
+          "url": "https://open.spotify.com/artist/1KaPSJ1xlpywMSGiK1Qftk"
+        }
+      ],
+      "duration_ms": 183014,
+      "name": "Bass Face",
+      "url": "https://open.spotify.com/track/4ati0obORrjjYFtYWqKTQY"
     },
     {
       "added_at": "2026-08-14 04:01:19",
@@ -1821,26 +1861,6 @@
       "url": "https://open.spotify.com/track/4Wxi3LCqhnGeyJfNq3Kk2f"
     },
     {
-      "added_at": "2026-12-04 05:01:01",
-      "album": {
-        "name": "F#ck it",
-        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
-      },
-      "artists": [
-        {
-          "name": "Malaa",
-          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
-        },
-        {
-          "name": "Illegal Music",
-          "url": "https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u"
-        }
-      ],
-      "duration_ms": 179527,
-      "name": "F#ck it",
-      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
-    },
-    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "B2U EP",
@@ -1859,26 +1879,6 @@
       "duration_ms": 168029,
       "name": "B2U",
       "url": "https://open.spotify.com/track/67CkO6Qva8D78RISimeX1n"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Bass Face",
-        "url": "https://open.spotify.com/album/1XlhAL5qwEwLWYmgzbY2Hw"
-      },
-      "artists": [
-        {
-          "name": "AC Slater",
-          "url": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
-        },
-        {
-          "name": "Young Lyxx",
-          "url": "https://open.spotify.com/artist/1KaPSJ1xlpywMSGiK1Qftk"
-        }
-      ],
-      "duration_ms": 183014,
-      "name": "Bass Face",
-      "url": "https://open.spotify.com/track/4ati0obORrjjYFtYWqKTQY"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2021,6 +2021,26 @@
       "url": "https://open.spotify.com/track/59oNw10kWdQbWaYl2mYUVM"
     },
     {
+      "added_at": "2026-01-30 05:00:51",
+      "album": {
+        "name": "Get Wild",
+        "url": "https://open.spotify.com/album/2iFF3fDcodBi8SW2GkK4ad"
+      },
+      "artists": [
+        {
+          "name": "AC Slater",
+          "url": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
+        },
+        {
+          "name": "Bessey",
+          "url": "https://open.spotify.com/artist/2Y8520emzk5wmRe9zFSVzA"
+        }
+      ],
+      "duration_ms": 164538,
+      "name": "Get Wild",
+      "url": "https://open.spotify.com/track/3F1VvVCelweDci1v0aJ6bV"
+    },
+    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "No Enemies (feat. Namasenda)",
@@ -2061,6 +2081,22 @@
       "url": "https://open.spotify.com/track/62yNypLpqka98xwxh0zZ3J"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Ice Cold",
+        "url": "https://open.spotify.com/album/31TlX2Ge3rHi1fDpC87REU"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 194076,
+      "name": "Ice Cold",
+      "url": "https://open.spotify.com/track/17WGZkgxe1U2qYpT7wjUQV"
+    },
+    {
       "added_at": "2026-07-17 04:01:08",
       "album": {
         "name": "No Bite",
@@ -2077,22 +2113,6 @@
       "url": "https://open.spotify.com/track/7EJHzVwc2j2wr7vD8QOHAx"
     },
     {
-      "added_at": "2026-11-06 21:33:56",
-      "album": {
-        "name": "TOXIC",
-        "url": "https://open.spotify.com/album/6GVrOMqcslwCa368K3b17V"
-      },
-      "artists": [
-        {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 220615,
-      "name": "TOXIC",
-      "url": "https://open.spotify.com/track/1JRTgiMw0aZzHcd9eIWNYi"
-    },
-    {
       "added_at": "2026-07-10 04:01:45",
       "album": {
         "name": "Bangarang",
@@ -2107,26 +2127,6 @@
       "duration_ms": 135836,
       "name": "Bangarang",
       "url": "https://open.spotify.com/track/6CiFAikDkRPxUfDX8BtpSu"
-    },
-    {
-      "added_at": "2026-01-30 05:00:51",
-      "album": {
-        "name": "Get Wild",
-        "url": "https://open.spotify.com/album/2iFF3fDcodBi8SW2GkK4ad"
-      },
-      "artists": [
-        {
-          "name": "AC Slater",
-          "url": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
-        },
-        {
-          "name": "Bessey",
-          "url": "https://open.spotify.com/artist/2Y8520emzk5wmRe9zFSVzA"
-        }
-      ],
-      "duration_ms": 164538,
-      "name": "Get Wild",
-      "url": "https://open.spotify.com/track/3F1VvVCelweDci1v0aJ6bV"
     },
     {
       "added_at": "2026-06-15 17:48:38",
@@ -2165,10 +2165,10 @@
       "url": "https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-11-06 21:33:56",
       "album": {
-        "name": "Ice Cold",
-        "url": "https://open.spotify.com/album/31TlX2Ge3rHi1fDpC87REU"
+        "name": "TOXIC",
+        "url": "https://open.spotify.com/album/6GVrOMqcslwCa368K3b17V"
       },
       "artists": [
         {
@@ -2176,25 +2176,25 @@
           "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
         }
       ],
-      "duration_ms": 194076,
-      "name": "Ice Cold",
-      "url": "https://open.spotify.com/track/17WGZkgxe1U2qYpT7wjUQV"
+      "duration_ms": 220615,
+      "name": "TOXIC",
+      "url": "https://open.spotify.com/track/1JRTgiMw0aZzHcd9eIWNYi"
     },
     {
-      "added_at": "2026-07-17 04:01:08",
+      "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Salt on my lips",
-        "url": "https://open.spotify.com/album/0FasIYtmgj7NY5QqScruCH"
+        "name": "Circus",
+        "url": "https://open.spotify.com/album/4Ig0xFqy8hAXWE9nRMBr8H"
       },
       "artists": [
         {
-          "name": "Chapter & Verse",
-          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
+          "name": "LUKE ALEXANDER",
+          "url": "https://open.spotify.com/artist/7x19vko80gBo5wK1kwn542"
         }
       ],
-      "duration_ms": 219534,
-      "name": "Salt on my lips",
-      "url": "https://open.spotify.com/track/29qf4tjIsZbpjXCfLa6UWf"
+      "duration_ms": 129461,
+      "name": "Circus",
+      "url": "https://open.spotify.com/track/0vswyChRwvb8oSsevapdZd"
     },
     {
       "added_at": "2026-08-28 04:01:56",
@@ -2217,20 +2217,20 @@
       "url": "https://open.spotify.com/track/5DEvDR22e6iJuKWhNSxTRP"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-07-17 04:01:08",
       "album": {
-        "name": "Circus",
-        "url": "https://open.spotify.com/album/4Ig0xFqy8hAXWE9nRMBr8H"
+        "name": "Salt on my lips",
+        "url": "https://open.spotify.com/album/0FasIYtmgj7NY5QqScruCH"
       },
       "artists": [
         {
-          "name": "LUKE ALEXANDER",
-          "url": "https://open.spotify.com/artist/7x19vko80gBo5wK1kwn542"
+          "name": "Chapter & Verse",
+          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
         }
       ],
-      "duration_ms": 129461,
-      "name": "Circus",
-      "url": "https://open.spotify.com/track/0vswyChRwvb8oSsevapdZd"
+      "duration_ms": 219534,
+      "name": "Salt on my lips",
+      "url": "https://open.spotify.com/track/29qf4tjIsZbpjXCfLa6UWf"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2325,40 +2325,20 @@
       "url": "https://open.spotify.com/track/1fq81fwfle9L3Z0dRERDvP"
     },
     {
-      "added_at": "2026-01-23 05:00:24",
-      "album": {
-        "name": "All Night Long",
-        "url": "https://open.spotify.com/album/1aBJSTjI0YP88ZUZRabB6X"
-      },
-      "artists": [
-        {
-          "name": "DJ Susan",
-          "url": "https://open.spotify.com/artist/1E3qGlNjHcdqAYMT4Wi6cm"
-        }
-      ],
-      "duration_ms": 204000,
-      "name": "All Night Long",
-      "url": "https://open.spotify.com/track/3z6iNWPSuT1YeytMUNlqkP"
-    },
-    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Renegade Master (Don Diablo Edit)",
-        "url": "https://open.spotify.com/album/0NRlW0uReoU6nZN5Rc3xlj"
+        "name": "Wrong Feels Right",
+        "url": "https://open.spotify.com/album/4JStjZisUl2g35HszGXxt5"
       },
       "artists": [
         {
-          "name": "G-POL",
-          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
-        },
-        {
-          "name": "Don Diablo",
-          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+          "name": "Format:B",
+          "url": "https://open.spotify.com/artist/5Am25tT39BPzreHngMkuux"
         }
       ],
-      "duration_ms": 217846,
-      "name": "Renegade Master - Don Diablo Edit",
-      "url": "https://open.spotify.com/track/4lNAIalHgxfJGztrrxVFom"
+      "duration_ms": 155000,
+      "name": "Wrong Feels Right",
+      "url": "https://open.spotify.com/track/6CVr6Fv98XSdryPTRNxvDy"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2381,6 +2361,26 @@
       "url": "https://open.spotify.com/track/7v9mYX2KjcQQtunwVbaKx4"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Renegade Master (Don Diablo Edit)",
+        "url": "https://open.spotify.com/album/0NRlW0uReoU6nZN5Rc3xlj"
+      },
+      "artists": [
+        {
+          "name": "G-POL",
+          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
+        },
+        {
+          "name": "Don Diablo",
+          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+        }
+      ],
+      "duration_ms": 217846,
+      "name": "Renegade Master - Don Diablo Edit",
+      "url": "https://open.spotify.com/track/4lNAIalHgxfJGztrrxVFom"
+    },
+    {
       "added_at": "2026-08-21 04:01:29",
       "album": {
         "name": "Baddies Going Out",
@@ -2397,20 +2397,20 @@
       "url": "https://open.spotify.com/track/22rOiUEbwIIWM4KCAodbZD"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-01-23 05:00:24",
       "album": {
-        "name": "Wrong Feels Right",
-        "url": "https://open.spotify.com/album/4JStjZisUl2g35HszGXxt5"
+        "name": "All Night Long",
+        "url": "https://open.spotify.com/album/1aBJSTjI0YP88ZUZRabB6X"
       },
       "artists": [
         {
-          "name": "Format:B",
-          "url": "https://open.spotify.com/artist/5Am25tT39BPzreHngMkuux"
+          "name": "DJ Susan",
+          "url": "https://open.spotify.com/artist/1E3qGlNjHcdqAYMT4Wi6cm"
         }
       ],
-      "duration_ms": 155000,
-      "name": "Wrong Feels Right",
-      "url": "https://open.spotify.com/track/6CVr6Fv98XSdryPTRNxvDy"
+      "duration_ms": 204000,
+      "name": "All Night Long",
+      "url": "https://open.spotify.com/track/3z6iNWPSuT1YeytMUNlqkP"
     },
     {
       "added_at": "2026-01-09 16:39:37",

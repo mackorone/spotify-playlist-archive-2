@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6RZkiFMODT1nUffw6ABTvz">Dolly Parton</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-532 songs - 1 day 3 hr 27 min
+533 songs - 1 day 3 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -501,6 +501,7 @@
 | [When I'm Gone](https://open.spotify.com/track/2Sg4XtHwJ2wtCxpcovZed1) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [The Bargain Store](https://open.spotify.com/album/1QODRNFrssyoPjn1hQKVX3) | 2:16 | 2026-09-08 |  |
 | [When Jesus Comes Calling For Me](https://open.spotify.com/track/7aQL0jFQuvyuNQK3fK10zu) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Hungry Again](https://open.spotify.com/album/5G8Qf6CgCuGyOGh7i97wkH) | 2:45 | 2026-09-08 |  |
 | [When Johnny Comes Marching Home](https://open.spotify.com/track/2StVYD0IGtEVX41BttRGdJ) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [For God and Country](https://open.spotify.com/album/6dEsLfS7vQJEOkfpAq8VwF) | 4:20 | 2026-09-08 |  |
+| [When Love Is New](https://open.spotify.com/track/7kM6VBzas8M3G2L9Zsx1Vn) | [John Abbott and the Posse](https://open.spotify.com/artist/145ZoRePoPGVTga46jZfk2) | [The Posse Rides Again](https://open.spotify.com/album/7AZkZI6aLD6geywxVxBVGf) | 3:26 | 2026-12-30 |  |
 | [When Possession Gets Too Strong](https://open.spotify.com/track/0VHuSTiDVIsKgPFcs6QboQ) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU), [Dolly Parton & Family](https://open.spotify.com/artist/3hNlAaxTCaOlBJshaY7VIR), [Louis Owens](https://open.spotify.com/artist/3uL5ZUq6xGHcsDzA6nz9ns) | [When Possession Gets Too Strong](https://open.spotify.com/album/2Cu26dGBxXFu0W1zVStVNG) | 2:09 | 2026-09-08 |  |
 | [When Someone Wants to Leave](https://open.spotify.com/track/48FoX5yyWA9SU1bZAWEtcm) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Jolene \(Expanded Edition\)](https://open.spotify.com/album/2v2iR6vtrLVTyiNIEsv5Sg) | 2:05 | 2026-09-08 | 2026-11-12 |
 | [When Someone Wants to Leave](https://open.spotify.com/track/6BFxfy7nDu9jzLq5qJKT0j) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Jolene](https://open.spotify.com/album/5DyOxuvdSmTSNAmkfcsBsj) | 2:07 | 2026-11-11 |  |

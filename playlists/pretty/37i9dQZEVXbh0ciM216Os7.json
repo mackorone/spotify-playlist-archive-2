@@ -11,22 +11,6 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "Go Your Own Way / Silver Springs",
-        "url": "https://open.spotify.com/album/3xZq0sG5X4qQqokVw7xeVT"
-      },
-      "artists": [
-        {
-          "name": "Fleetwood Mac",
-          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
-        }
-      ],
-      "duration_ms": 269016,
-      "name": "Silver Springs - 7\" Mix",
-      "url": "https://open.spotify.com/track/4TIz6Ts9XHwP8PLhaYVjix"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
         "name": "Kingpins Theory",
         "url": "https://open.spotify.com/album/41bM8nTtg2yLT3j8uMup4k"
       },
@@ -51,6 +35,22 @@
       "duration_ms": 249600,
       "name": "Equinox Kings",
       "url": "https://open.spotify.com/track/6VJ6BDkvFHQPFQqQnjFovB"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "Go Your Own Way / Silver Springs",
+        "url": "https://open.spotify.com/album/3xZq0sG5X4qQqokVw7xeVT"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "duration_ms": 269016,
+      "name": "Silver Springs - 7\" Mix",
+      "url": "https://open.spotify.com/track/4TIz6Ts9XHwP8PLhaYVjix"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -108,9 +108,9 @@
           "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
         }
       ],
-      "duration_ms": 249950,
-      "name": "Sverdhas\u00f8ngurin",
-      "url": "https://open.spotify.com/track/1lzugYnbce8Ji4GEZhw114"
+      "duration_ms": 310188,
+      "name": "Opnun",
+      "url": "https://open.spotify.com/track/5O6MxMPrHdNMdKEJdYQB1O"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -183,6 +183,90 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
+        "name": "Sign of the Times",
+        "url": "https://open.spotify.com/album/1GgaakW3knuXgt76SDQuR7"
+      },
+      "artists": [
+        {
+          "name": "AMH",
+          "url": "https://open.spotify.com/artist/2TSwn8irgXwsoPyWVjPmnl"
+        }
+      ],
+      "duration_ms": 215036,
+      "name": "Sign of the Times",
+      "url": "https://open.spotify.com/track/5BUu8nbOXsZaFn5S3ioVUn"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "Gimme That Shit Hard",
+        "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql"
+      },
+      "artists": [
+        {
+          "name": "David Guetta",
+          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+        },
+        {
+          "name": "Seth Hills",
+          "url": "https://open.spotify.com/artist/5nFt7a5Du2MkdAr1KniXh7"
+        }
+      ],
+      "duration_ms": 159692,
+      "name": "Gimme That Shit Hard",
+      "url": "https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "POTTY MOUTH",
+        "url": "https://open.spotify.com/album/1elCWrt6ENxZXDKbr42H1o"
+      },
+      "artists": [
+        {
+          "name": "BubaJuice",
+          "url": "https://open.spotify.com/artist/7hkjadPY45HDzhze1OmIn7"
+        }
+      ],
+      "duration_ms": 151304,
+      "name": "CLUB LIKE THIS",
+      "url": "https://open.spotify.com/track/5yMXJ7LRSQZF2TZwLEBk8D"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "4 Your Eyez Only (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy"
+      },
+      "artists": [
+        {
+          "name": "J. Cole",
+          "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+        }
+      ],
+      "duration_ms": 358800,
+      "name": "Javari",
+      "url": "https://open.spotify.com/track/3k9JIYED1f0N2VqLsfsume"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "Up To No Good",
+        "url": "https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP"
+      },
+      "artists": [
+        {
+          "name": "Restricted",
+          "url": "https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3"
+        }
+      ],
+      "duration_ms": 246000,
+      "name": "Up To No Good",
+      "url": "https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
         "name": "Don't Forget Where You Came From (feat. Lil Baby)",
         "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx"
       },
@@ -203,18 +287,22 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "4 Your Eyez Only (10th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy"
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
       },
       "artists": [
         {
-          "name": "J. Cole",
-          "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Roy Blair",
+          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
         }
       ],
-      "duration_ms": 358800,
-      "name": "Javari",
-      "url": "https://open.spotify.com/track/3k9JIYED1f0N2VqLsfsume"
+      "duration_ms": 135384,
+      "name": "CENTERSTAGE (feat. Roy Blair)",
+      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -243,42 +331,6 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "Gimme That Shit Hard",
-        "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql"
-      },
-      "artists": [
-        {
-          "name": "David Guetta",
-          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
-        },
-        {
-          "name": "Seth Hills",
-          "url": "https://open.spotify.com/artist/5nFt7a5Du2MkdAr1KniXh7"
-        }
-      ],
-      "duration_ms": 159692,
-      "name": "Gimme That Shit Hard",
-      "url": "https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "Up To No Good",
-        "url": "https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP"
-      },
-      "artists": [
-        {
-          "name": "Restricted",
-          "url": "https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3"
-        }
-      ],
-      "duration_ms": 246000,
-      "name": "Up To No Good",
-      "url": "https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
         "name": "5432! (feat. Erick the Architect)",
         "url": "https://open.spotify.com/album/2kAo2wQPd2ACQiOf9XSQts"
       },
@@ -295,98 +347,6 @@
       "duration_ms": 203693,
       "name": "5432! (feat. Erick the Architect)",
       "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "Motion (with Jack Harlow)",
-        "url": "https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj"
-      },
-      "artists": [
-        {
-          "name": "BNYX\u00ae",
-          "url": "https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG"
-        },
-        {
-          "name": "Jack Harlow",
-          "url": "https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ"
-        }
-      ],
-      "duration_ms": 124574,
-      "name": "Motion (with Jack Harlow)",
-      "url": "https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "Just Another Face (Demo) / Stanger Rises",
-        "url": "https://open.spotify.com/album/5YbasjaRbrldqGpJXi886m"
-      },
-      "artists": [
-        {
-          "name": "Modern Baseball",
-          "url": "https://open.spotify.com/artist/1HxXNvsraqrsgfmju1yKk8"
-        }
-      ],
-      "duration_ms": 94978,
-      "name": "Stanger Rises",
-      "url": "https://open.spotify.com/track/11D1zwHvlyWyjwnnPCfnGB"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "road rage",
-        "url": "https://open.spotify.com/album/2OAy66sEdO2o56ke2wdurL"
-      },
-      "artists": [
-        {
-          "name": "samoss",
-          "url": "https://open.spotify.com/artist/5SfLwjU4IcMlYtG2zaSGPA"
-        }
-      ],
-      "duration_ms": 123387,
-      "name": "road rage",
-      "url": "https://open.spotify.com/track/0QNgHjEQcU6HIjgyPkDYxw"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "Portal (The Otherside)",
-        "url": "https://open.spotify.com/album/4rUA8j4GmV9VfAmKsMOmHy"
-      },
-      "artists": [
-        {
-          "name": "Balu Brigada",
-          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
-        }
-      ],
-      "duration_ms": 128000,
-      "name": "But I Do",
-      "url": "https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "PROTOTYPE",
-        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
-      },
-      "artists": [
-        {
-          "name": "Bring Me The Horizon",
-          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
-        },
-        {
-          "name": "Sega Bodega",
-          "url": "https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077"
-        },
-        {
-          "name": "Sonic 4 Soundtrack",
-          "url": "https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3"
-        }
-      ],
-      "duration_ms": 228888,
-      "name": "PROTOTYPE",
-      "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -411,86 +371,54 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "Sign of the Times",
-        "url": "https://open.spotify.com/album/1GgaakW3knuXgt76SDQuR7"
+        "name": "road rage",
+        "url": "https://open.spotify.com/album/2OAy66sEdO2o56ke2wdurL"
       },
       "artists": [
         {
-          "name": "AMH",
-          "url": "https://open.spotify.com/artist/2TSwn8irgXwsoPyWVjPmnl"
+          "name": "samoss",
+          "url": "https://open.spotify.com/artist/5SfLwjU4IcMlYtG2zaSGPA"
         }
       ],
-      "duration_ms": 215036,
-      "name": "Sign of the Times",
-      "url": "https://open.spotify.com/track/5BUu8nbOXsZaFn5S3ioVUn"
+      "duration_ms": 123387,
+      "name": "road rage",
+      "url": "https://open.spotify.com/track/0QNgHjEQcU6HIjgyPkDYxw"
     },
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "'99 Gemini",
-        "url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO"
+        "name": "Money, Cash, Hoes",
+        "url": "https://open.spotify.com/album/4KreWlitnJr9cINWjXoUhF"
       },
       "artists": [
         {
-          "name": "GoldLink",
-          "url": "https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ"
-        }
-      ],
-      "duration_ms": 130639,
-      "name": "'99 Gemini",
-      "url": "https://open.spotify.com/track/1qxMnSXoxfF4leLoXKqdVe"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "School (KAYTRANADA Remix)",
-        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
-      },
-      "artists": [
-        {
-          "name": "Madonna",
-          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+          "name": "JA\u0178-Z",
+          "url": "https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB"
         },
         {
-          "name": "KAYTRANADA",
-          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+          "name": "DMX",
+          "url": "https://open.spotify.com/artist/1HwM5zlC5qNWhJtM00yXzG"
         }
       ],
-      "duration_ms": 288736,
-      "name": "School - KAYTRANADA Remix",
-      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
+      "duration_ms": 256293,
+      "name": "Money, Cash, Hoes - Radio Edit",
+      "url": "https://open.spotify.com/track/4KKZ3YkbHKqmpleYaZkPE7"
     },
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "On Me",
-        "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM"
+        "name": "Just Another Face (Demo) / Stanger Rises",
+        "url": "https://open.spotify.com/album/5YbasjaRbrldqGpJXi886m"
       },
       "artists": [
         {
-          "name": "USHER",
-          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+          "name": "Modern Baseball",
+          "url": "https://open.spotify.com/artist/1HxXNvsraqrsgfmju1yKk8"
         }
       ],
-      "duration_ms": 236548,
-      "name": "On Me",
-      "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
-    },
-    {
-      "added_at": "2026-12-25 05:00:00",
-      "album": {
-        "name": "Diamonds",
-        "url": "https://open.spotify.com/album/3IYGAq81Wzxj1PLW6PBKDc"
-      },
-      "artists": [
-        {
-          "name": "Waylon Jennings",
-          "url": "https://open.spotify.com/artist/7wCjDgV6nqBsHguQXPAaIM"
-        }
-      ],
-      "duration_ms": 176926,
-      "name": "Wild & Blue",
-      "url": "https://open.spotify.com/track/4eT5jTrWgiKMDT8MC3rgF3"
+      "duration_ms": 94978,
+      "name": "Stanger Rises",
+      "url": "https://open.spotify.com/track/11D1zwHvlyWyjwnnPCfnGB"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -519,6 +447,22 @@
       "duration_ms": 260177,
       "name": "40 Days & 40 Nights (feat. Mea Wilkerson)",
       "url": "https://open.spotify.com/track/3aRPX41TI0SqpHfuRq5lTU"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "'99 Gemini",
+        "url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO"
+      },
+      "artists": [
+        {
+          "name": "GoldLink",
+          "url": "https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ"
+        }
+      ],
+      "duration_ms": 130639,
+      "name": "'99 Gemini",
+      "url": "https://open.spotify.com/track/1qxMnSXoxfF4leLoXKqdVe"
     },
     {
       "added_at": "2026-12-25 05:00:00",
@@ -559,30 +503,90 @@
     {
       "added_at": "2026-12-25 05:00:00",
       "album": {
-        "name": "Someday at Christmas (feat. Alex Isley)",
-        "url": "https://open.spotify.com/album/0Gi0TH6to9TZShPCNduDrM"
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
       },
       "artists": [
         {
-          "name": "Adam Blackstone",
-          "url": "https://open.spotify.com/artist/01qe6O86TULkQwNofn1zgs"
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
         },
         {
-          "name": "Tarriona 'Tank' Ball",
-          "url": "https://open.spotify.com/artist/5XcCraRoLy8cGR4zLJ2JGN"
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "Diamonds",
+        "url": "https://open.spotify.com/album/3IYGAq81Wzxj1PLW6PBKDc"
+      },
+      "artists": [
+        {
+          "name": "Waylon Jennings",
+          "url": "https://open.spotify.com/artist/7wCjDgV6nqBsHguQXPAaIM"
+        }
+      ],
+      "duration_ms": 176926,
+      "name": "Wild & Blue",
+      "url": "https://open.spotify.com/track/4eT5jTrWgiKMDT8MC3rgF3"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "On Me",
+        "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM"
+      },
+      "artists": [
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "duration_ms": 236548,
+      "name": "On Me",
+      "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
+    },
+    {
+      "added_at": "2026-12-25 05:00:00",
+      "album": {
+        "name": "Whatchu Bringing? - A COLORS JAM",
+        "url": "https://open.spotify.com/album/5DJC65T3GhXWrTvgSnSj1p"
+      },
+      "artists": [
+        {
+          "name": "Dinner Party",
+          "url": "https://open.spotify.com/artist/6p70iKebfMSl8zbkiEwOtS"
         },
         {
           "name": "Terrace Martin",
           "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
         },
         {
-          "name": "Alex Isley",
-          "url": "https://open.spotify.com/artist/7E2ioKxoxI2J94tUkIx6As"
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Pheolix",
+          "url": "https://open.spotify.com/artist/3Wr18VmfpcHZIUWWczFVxP"
+        },
+        {
+          "name": "9thWonder",
+          "url": "https://open.spotify.com/artist/7qpn7YQymNwFUF7c2DSurH"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
         }
       ],
-      "duration_ms": 237241,
-      "name": "Someday at Christmas (feat. Alex Isley)",
-      "url": "https://open.spotify.com/track/4yG4LdEEJI5aGGW0AixvYR"
+      "duration_ms": 123409,
+      "name": "Just My Type - A COLORS JAM",
+      "url": "https://open.spotify.com/track/3FJWZemVD4ehqmMEilPkRm"
     },
     {
       "added_at": "2026-12-25 05:00:00",

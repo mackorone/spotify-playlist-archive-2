@@ -1,6 +1,6 @@
 {
   "description": "The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!",
-  "num_followers": 34717,
+  "num_followers": 34724,
   "original_name": "Winter Spirit",
   "owner": {
     "name": "Spotify",
@@ -687,22 +687,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "Resonance",
-        "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
-      },
-      "artists": [
-        {
-          "name": "Emilie Weiss",
-          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
-        }
-      ],
-      "duration_ms": 356541,
-      "name": "Take Care",
-      "url": "https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "All The Time (He's There)",
         "url": "https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 96006,
       "name": "All The Time (He's There)",
       "url": "https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "Resonance",
+        "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
+      },
+      "artists": [
+        {
+          "name": "Emilie Weiss",
+          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
+        }
+      ],
+      "duration_ms": 356541,
+      "name": "Take Care",
+      "url": "https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc"
     },
     {
       "added_at": "2026-12-07 12:00:22",

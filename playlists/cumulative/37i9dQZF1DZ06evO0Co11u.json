@@ -1123,6 +1123,28 @@
     },
     {
       "album": {
+        "name": "The Five Pennies (Original Motion Picture Soundtrack / Remastered 2004)",
+        "url": "https://open.spotify.com/album/2gJsk4Wci5no1VZBhgWyOW"
+      },
+      "artists": [
+        {
+          "name": "Danny Kaye",
+          "url": "https://open.spotify.com/artist/4r6DXcqtllstKwEx3ndKMj"
+        },
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155320,
+      "name": "Lullaby In Ragtime - Remastered 2004",
+      "url": "https://open.spotify.com/track/2qWd3A2fbTe7EteVS2bpnH"
+    },
+    {
+      "album": {
         "name": "The Great American Songbook",
         "url": "https://open.spotify.com/album/3AiEMTv9oFDRaDjqv93mOU"
       },
@@ -1402,7 +1424,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 159642,
       "name": "Santa Claus Blues - Remastered 2026 in Super Stereo",
       "url": "https://open.spotify.com/track/1q7veug2FhikqGiXLoQEIS"

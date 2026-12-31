@@ -1,6 +1,6 @@
 {
   "description": "Live fast, die awesome! A great mix of the best rockabilly tracks.",
-  "num_followers": 546574,
+  "num_followers": 546577,
   "original_name": "Rockabilly Mania",
   "owner": {
     "name": "Spotify",
@@ -59,22 +59,6 @@
     {
       "added_at": "2025-10-24 14:43:53",
       "album": {
-        "name": "Strike!",
-        "url": "https://open.spotify.com/album/78rZdymvhwKEaFdavjUnca"
-      },
-      "artists": [
-        {
-          "name": "The Baseballs",
-          "url": "https://open.spotify.com/artist/3Ek1EdkcbRFvSDJj9j5JXQ"
-        }
-      ],
-      "duration_ms": 187533,
-      "name": "Umbrella",
-      "url": "https://open.spotify.com/track/7jitSubqkCwYHDlKX5xHn0"
-    },
-    {
-      "added_at": "2025-10-24 14:43:53",
-      "album": {
         "name": "Midnight Dynamos",
         "url": "https://open.spotify.com/album/31dfhTOccGyCwz2oRTSMfy"
       },
@@ -87,6 +71,22 @@
       "duration_ms": 186413,
       "name": "Midnight Dynamos",
       "url": "https://open.spotify.com/track/0AX3dBr7hRTDjy1O2s4N6u"
+    },
+    {
+      "added_at": "2025-10-24 14:43:53",
+      "album": {
+        "name": "Strike!",
+        "url": "https://open.spotify.com/album/78rZdymvhwKEaFdavjUnca"
+      },
+      "artists": [
+        {
+          "name": "The Baseballs",
+          "url": "https://open.spotify.com/artist/3Ek1EdkcbRFvSDJj9j5JXQ"
+        }
+      ],
+      "duration_ms": 187533,
+      "name": "Umbrella",
+      "url": "https://open.spotify.com/track/7jitSubqkCwYHDlKX5xHn0"
     },
     {
       "added_at": "2025-10-24 14:43:53",
@@ -235,22 +235,6 @@
     {
       "added_at": "2025-10-24 14:43:53",
       "album": {
-        "name": "Stray Cats",
-        "url": "https://open.spotify.com/album/1EKPvDwIw66YEBF2TjOQn8"
-      },
-      "artists": [
-        {
-          "name": "Stray Cats",
-          "url": "https://open.spotify.com/artist/2ibPkysx2PXqWLmxFD7jSg"
-        }
-      ],
-      "duration_ms": 195066,
-      "name": "Stray Cat Strut",
-      "url": "https://open.spotify.com/track/6prmiVokCCQB1VAYhq5TGJ"
-    },
-    {
-      "added_at": "2025-10-24 14:43:53",
-      "album": {
         "name": "Best Of Chris Isaak",
         "url": "https://open.spotify.com/album/4aS233D1sBxySxC1dKVtup"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 176000,
       "name": "Baby Did A Bad Bad Thing - Remastered",
       "url": "https://open.spotify.com/track/7ohJuvtlKjKKaimEcvWfh1"
+    },
+    {
+      "added_at": "2025-10-24 14:43:53",
+      "album": {
+        "name": "Stray Cats",
+        "url": "https://open.spotify.com/album/1EKPvDwIw66YEBF2TjOQn8"
+      },
+      "artists": [
+        {
+          "name": "Stray Cats",
+          "url": "https://open.spotify.com/artist/2ibPkysx2PXqWLmxFD7jSg"
+        }
+      ],
+      "duration_ms": 195066,
+      "name": "Stray Cat Strut",
+      "url": "https://open.spotify.com/track/6prmiVokCCQB1VAYhq5TGJ"
     },
     {
       "added_at": "2025-10-24 14:43:53",

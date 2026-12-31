@@ -1,12 +1,12 @@
 {
   "description": "New Synthwave, Retrowave &amp; Chillwave releases selected by Synthbuster. Fresh discoveries, independent artists and new music added regularly. Submit your track \u2192 https:&#x2F;&#x2F;sbmt.to&#x2F;synthbuster",
-  "num_followers": 4281,
+  "num_followers": 4286,
   "original_name": "Synthwave New Releases",
   "owner": {
     "name": "Synthbuster",
     "url": "https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i"
   },
-  "snapshot_id": "AAAW+mNsnGJ43nca+3EFVldz9m5az9oV",
+  "snapshot_id": "AAAXA/niuKi/EcFyyePVeCLFGXIio9ut",
   "tracks": [
     {
       "added_at": "2026-10-14 09:41:51",
@@ -327,6 +327,26 @@
       "duration_ms": 232613,
       "name": "Only Hope",
       "url": "https://open.spotify.com/track/3UP6i1rvLzXc39TbGPJWNp"
+    },
+    {
+      "added_at": "2026-12-30 12:54:46",
+      "album": {
+        "name": "Unsaid",
+        "url": "https://open.spotify.com/album/5z3O3SBCKAElHnL6vbMjxW"
+      },
+      "artists": [
+        {
+          "name": "Narvent",
+          "url": "https://open.spotify.com/artist/3QZtwiUoyaXbl1JssMPIQ7"
+        },
+        {
+          "name": "ksmfx",
+          "url": "https://open.spotify.com/artist/35OHz9MA91NSAtG55q3VKq"
+        }
+      ],
+      "duration_ms": 213522,
+      "name": "Unsaid",
+      "url": "https://open.spotify.com/track/3BC9Sl5XAGYo0ZwUZpzj96"
     },
     {
       "added_at": "2026-12-04 06:18:17",
@@ -1891,54 +1911,6 @@
       "duration_ms": 207818,
       "name": "Night Dreams",
       "url": "https://open.spotify.com/track/5Sl9kd327bKRm22rDWA6sp"
-    },
-    {
-      "added_at": "2026-10-30 04:43:04",
-      "album": {
-        "name": "NANDO",
-        "url": "https://open.spotify.com/album/4KBhgfkATGrs6iESWRAz5y"
-      },
-      "artists": [
-        {
-          "name": "Lost Tapes of 88",
-          "url": "https://open.spotify.com/artist/2Q4yKJAz8IXUzHNsiL02tW"
-        }
-      ],
-      "duration_ms": 244946,
-      "name": "Miss You, Bro",
-      "url": "https://open.spotify.com/track/2a24zCeEuTCY09GLOxyqsY"
-    },
-    {
-      "added_at": "2026-10-31 00:33:15",
-      "album": {
-        "name": "Spirit Dance",
-        "url": "https://open.spotify.com/album/4EaVsYKECiv4aDKhxMfPLU"
-      },
-      "artists": [
-        {
-          "name": "BDSmith",
-          "url": "https://open.spotify.com/artist/34PeKpJmyvzOuWngjLO5ki"
-        }
-      ],
-      "duration_ms": 238762,
-      "name": "Spirit Dance",
-      "url": "https://open.spotify.com/track/76CAs0MBL5LshrDzmUXNNo"
-    },
-    {
-      "added_at": "2026-10-30 07:18:14",
-      "album": {
-        "name": "Tick Tock",
-        "url": "https://open.spotify.com/album/6eChJHgy4eOiWyNtLdVbSN"
-      },
-      "artists": [
-        {
-          "name": "Jane Young",
-          "url": "https://open.spotify.com/artist/0IWhv8lLQOD8S00CNdVcqC"
-        }
-      ],
-      "duration_ms": 233002,
-      "name": "Tick Tock",
-      "url": "https://open.spotify.com/track/62lPyeOijMCOdG4z3a8NXx"
     }
   ],
   "unique_name": "Synthwave New Releases",

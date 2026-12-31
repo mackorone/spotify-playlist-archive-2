@@ -1,6 +1,6 @@
 {
   "description": "Aggressive trap and bass for the <a href=\"spotify:genre:edm_dance\">gym</a> ",
-  "num_followers": 2557330,
+  "num_followers": 2557227,
   "original_name": "Hype",
   "owner": {
     "name": "Spotify",
@@ -883,6 +883,26 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "Lock In",
+        "url": "https://open.spotify.com/album/3n1XJnPD5bMzskwPLtgAoY"
+      },
+      "artists": [
+        {
+          "name": "Subtronics",
+          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
+        },
+        {
+          "name": "Wooli",
+          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
+        }
+      ],
+      "duration_ms": 215172,
+      "name": "Lock In",
+      "url": "https://open.spotify.com/track/0A6IKTxklEXg3GhSZrudG7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "Bass Down Low (feat. DEV) [Trap Version]",
         "url": "https://open.spotify.com/album/3bi9DlUjl64Rcd6gMddtek"
       },
@@ -903,26 +923,6 @@
       "duration_ms": 166400,
       "name": "Bass Down Low (feat. DEV) [Trap Version]",
       "url": "https://open.spotify.com/track/6ww3QtV3wV0qBfgYCfFu3C"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "Lock In",
-        "url": "https://open.spotify.com/album/3n1XJnPD5bMzskwPLtgAoY"
-      },
-      "artists": [
-        {
-          "name": "Subtronics",
-          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
-        },
-        {
-          "name": "Wooli",
-          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
-        }
-      ],
-      "duration_ms": 215172,
-      "name": "Lock In",
-      "url": "https://open.spotify.com/track/0A6IKTxklEXg3GhSZrudG7"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1151,6 +1151,22 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "Take Control",
+        "url": "https://open.spotify.com/album/5I1gdDu7X5YjeAEBEZ5NQW"
+      },
+      "artists": [
+        {
+          "name": "Ray Volpe",
+          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
+        }
+      ],
+      "duration_ms": 164800,
+      "name": "Take Control",
+      "url": "https://open.spotify.com/track/4CRKkzqCFATooA37D0koid"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "DO NOT TOUCH",
         "url": "https://open.spotify.com/album/4EXphG82x55XoJf36KJSpW"
       },
@@ -1167,22 +1183,6 @@
       "duration_ms": 206222,
       "name": "DO NOT TOUCH",
       "url": "https://open.spotify.com/track/0fj7LbbOaTu22hoemvDFSc"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "Take Control",
-        "url": "https://open.spotify.com/album/5I1gdDu7X5YjeAEBEZ5NQW"
-      },
-      "artists": [
-        {
-          "name": "Ray Volpe",
-          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
-        }
-      ],
-      "duration_ms": 164800,
-      "name": "Take Control",
-      "url": "https://open.spotify.com/track/4CRKkzqCFATooA37D0koid"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1311,6 +1311,30 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "MINDFULL",
+        "url": "https://open.spotify.com/album/7sS3QPN6balmYBP3JPvjMb"
+      },
+      "artists": [
+        {
+          "name": "NGHTMRE",
+          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
+        },
+        {
+          "name": "Viperactive",
+          "url": "https://open.spotify.com/artist/7HeSEuZA4D7EtdygBjCbi9"
+        },
+        {
+          "name": "JT Roach",
+          "url": "https://open.spotify.com/artist/5CtI0OHj5x6rHQDqpM4JPy"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Cyanide",
+      "url": "https://open.spotify.com/track/37iVjhBGNBnxVSuF67TX0H"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "Gyrate (ft. Wreckno)",
         "url": "https://open.spotify.com/album/2QYJoHbkmHuWUiRxxcOeEd"
       },
@@ -1351,26 +1375,18 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "MINDFULL",
-        "url": "https://open.spotify.com/album/7sS3QPN6balmYBP3JPvjMb"
+        "name": "Toxic",
+        "url": "https://open.spotify.com/album/6QqqFdBO5ZRdf4xkTF8NTY"
       },
       "artists": [
         {
-          "name": "NGHTMRE",
-          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
-        },
-        {
-          "name": "Viperactive",
-          "url": "https://open.spotify.com/artist/7HeSEuZA4D7EtdygBjCbi9"
-        },
-        {
-          "name": "JT Roach",
-          "url": "https://open.spotify.com/artist/5CtI0OHj5x6rHQDqpM4JPy"
+          "name": "Samplifire",
+          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
         }
       ],
-      "duration_ms": 186000,
-      "name": "Cyanide",
-      "url": "https://open.spotify.com/track/37iVjhBGNBnxVSuF67TX0H"
+      "duration_ms": 144335,
+      "name": "Toxic",
+      "url": "https://open.spotify.com/track/7AHzzHjC26x5PL3NJU6UlU"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1391,22 +1407,6 @@
       "duration_ms": 233600,
       "name": "Angels Landing",
       "url": "https://open.spotify.com/track/7z8zdcW66DyZ931P6BjnX7"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "Toxic",
-        "url": "https://open.spotify.com/album/6QqqFdBO5ZRdf4xkTF8NTY"
-      },
-      "artists": [
-        {
-          "name": "Samplifire",
-          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
-        }
-      ],
-      "duration_ms": 144335,
-      "name": "Toxic",
-      "url": "https://open.spotify.com/track/7AHzzHjC26x5PL3NJU6UlU"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1455,6 +1455,22 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "Make You Move",
+        "url": "https://open.spotify.com/album/6Ivi4D1oC0lM7gDgyvq7gr"
+      },
+      "artists": [
+        {
+          "name": "Dillon Francis",
+          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Make You Move",
+      "url": "https://open.spotify.com/track/5FwShfnXbAeoEVtS3d37cQ"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "Keep Pushin' (Beast)",
         "url": "https://open.spotify.com/album/7GwtKkbaNMeE415jVriCcC"
       },
@@ -1475,22 +1491,6 @@
       "duration_ms": 185581,
       "name": "Keep Pushin' (Beast)",
       "url": "https://open.spotify.com/track/7l4Lpgq0nY0WlekYbnYM38"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "Make You Move",
-        "url": "https://open.spotify.com/album/6Ivi4D1oC0lM7gDgyvq7gr"
-      },
-      "artists": [
-        {
-          "name": "Dillon Francis",
-          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "Make You Move",
-      "url": "https://open.spotify.com/track/5FwShfnXbAeoEVtS3d37cQ"
     },
     {
       "added_at": "2026-11-27 05:01:44",

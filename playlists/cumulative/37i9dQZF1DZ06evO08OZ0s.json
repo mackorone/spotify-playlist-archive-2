@@ -950,10 +950,32 @@
       ],
       "date_added": "2024-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209142,
       "name": "Just to Be with You",
       "url": "https://open.spotify.com/track/25AmXRjwGEHAXvETQhCIbu"
+    },
+    {
+      "album": {
+        "name": "Just to Be with You",
+        "url": "https://open.spotify.com/album/3jAafVOTKYMDhYA6lU4fX7"
+      },
+      "artists": [
+        {
+          "name": "Manuel Riva",
+          "url": "https://open.spotify.com/artist/2hkGkEnyudpE42IU4DBt99"
+        },
+        {
+          "name": "Kelli-Leigh",
+          "url": "https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209142,
+      "name": "Just to Be with You",
+      "url": "https://open.spotify.com/track/5542qRc2mSqJpjYEkYCMv8"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,063 songs - 7 day 10 hr 19 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,066 songs - 7 day 10 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3071,5 +3071,8 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3061 | [After the Heavy Rain](https://open.spotify.com/track/6rvYdvdEwzqnDBcYBHhmic) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [RAIN SERIES, Vol\. 1](https://open.spotify.com/album/2ZZKPJ3tBCBZ0FeNhQChSn) | 2:37 |
 | 3062 | [Dentro un Sogno](https://open.spotify.com/track/0qBICcsN9eg03fpfdhS9KS) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Dentro un Sogno](https://open.spotify.com/album/6KFpcprttfI7sQsCHTIpA3) | 2:48 |
 | 3063 | [Famine](https://open.spotify.com/track/1PzyiYgHMlj2Esq1WGhlM2) | [Angeliferous](https://open.spotify.com/artist/0q79XPF0tihxxHMKKRr6qg) | [Rotation](https://open.spotify.com/album/28RHd7GLjkq20xYnll14Sf) | 2:43 |
+| 3064 | [Sardinia](https://open.spotify.com/track/3lkp3sSCmdcanN3mrMpoUv) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [Meditherranea](https://open.spotify.com/artist/6ILfkoygH2iQwWrR0H0gHe), [José Sechi](https://open.spotify.com/artist/39DFyqpdOgrYNQbTBCK3hi) | [BALLOS SARDOS](https://open.spotify.com/album/0XgcACPHAfBFdbzGR5h9WJ) | 3:32 |
+| 3065 | [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 |
+| 3066 | [Sotto la Pioggia](https://open.spotify.com/track/4glX2WqzHoTeVykfDZSmLt) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sotto la Pioggia](https://open.spotify.com/album/7hdxREsR2h2LGv5PyqzU9X) | 2:46 |
 
-Snapshot ID: `AAAM18Uwl6FwW92SlkVbpAxRY5WtKqVP`
+Snapshot ID: `AAAM2r/EFVQNveqkCvJbGHl+27mDk+CL`

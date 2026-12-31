@@ -38971,6 +38971,24 @@
     },
     {
       "album": {
+        "name": "Sa'Remo Noi",
+        "url": "https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214839,
+      "name": "Quello che non c'\u00e8",
+      "url": "https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO"
+    },
+    {
+      "album": {
         "name": "Quererte Otra Vez",
         "url": "https://open.spotify.com/album/0FIdoRt5PwohczVWy3r5YF"
       },
@@ -42015,6 +42033,36 @@
     },
     {
       "album": {
+        "name": "BALLOS SARDOS",
+        "url": "https://open.spotify.com/album/0XgcACPHAfBFdbzGR5h9WJ"
+      },
+      "artists": [
+        {
+          "name": "Sassari Orchestra",
+          "url": "https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra"
+        },
+        {
+          "name": "Prova MI",
+          "url": "https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb"
+        },
+        {
+          "name": "Meditherranea",
+          "url": "https://open.spotify.com/artist/6ILfkoygH2iQwWrR0H0gHe"
+        },
+        {
+          "name": "Jos\u00e9 Sechi",
+          "url": "https://open.spotify.com/artist/39DFyqpdOgrYNQbTBCK3hi"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212787,
+      "name": "Sardinia",
+      "url": "https://open.spotify.com/track/3lkp3sSCmdcanN3mrMpoUv"
+    },
+    {
+      "album": {
         "name": "Feel The Vibration",
         "url": "https://open.spotify.com/album/4dBIS62UE1vl1CqDmqGtzD"
       },
@@ -44874,6 +44922,24 @@
       "duration_ms": 153043,
       "name": "Soto",
       "url": "https://open.spotify.com/track/6cJ9jyVsN3KIzFyTF1KqIi"
+    },
+    {
+      "album": {
+        "name": "Sotto la Pioggia",
+        "url": "https://open.spotify.com/album/7hdxREsR2h2LGv5PyqzU9X"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166999,
+      "name": "Sotto la Pioggia",
+      "url": "https://open.spotify.com/track/4glX2WqzHoTeVykfDZSmLt"
     },
     {
       "album": {

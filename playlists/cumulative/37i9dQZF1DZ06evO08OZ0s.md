@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-113 songs - 5 hr 54 min
+114 songs - 5 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -51,7 +51,8 @@
 | [Hold On Tonight](https://open.spotify.com/track/5xGwrKhMIxUlHRu2lk0kTE) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Hold On Tonight](https://open.spotify.com/album/3f8SHI9BUPT0xuBZxSeu59) | 2:43 | 2024-05-14 | 2025-07-06 |
 | [Home](https://open.spotify.com/track/3Tj1nJmTllSxnuA47ojYXz) | [Tom Ferry](https://open.spotify.com/artist/7nLgDxwtRUTbagZKa9aaVA), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Home](https://open.spotify.com/album/05Gj0OMhmz81M2XmpTwRQa) | 2:49 | 2024-05-14 | 2025-08-24 |
 | [Ignite](https://open.spotify.com/track/6SWySDYfFk2EffrhyQQpok) | [Freaks & Geeks](https://open.spotify.com/artist/6Qcn4TflUyLRoA6w44IQSU), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Ignite](https://open.spotify.com/album/5KFgcfGE71ch85B5EZn94K) | 2:56 | 2025-03-30 |  |
-| [Just to Be with You](https://open.spotify.com/track/25AmXRjwGEHAXvETQhCIbu) | [Manuel Riva](https://open.spotify.com/artist/2hkGkEnyudpE42IU4DBt99), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Just to Be with You](https://open.spotify.com/album/5QBaffo1Nvstta0AxgFVWz) | 3:29 | 2024-05-14 |  |
+| [Just to Be with You](https://open.spotify.com/track/25AmXRjwGEHAXvETQhCIbu) | [Manuel Riva](https://open.spotify.com/artist/2hkGkEnyudpE42IU4DBt99), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Just to Be with You](https://open.spotify.com/album/5QBaffo1Nvstta0AxgFVWz) | 3:29 | 2024-05-14 | 2026-12-31 |
+| [Just to Be with You](https://open.spotify.com/track/5542qRc2mSqJpjYEkYCMv8) | [Manuel Riva](https://open.spotify.com/artist/2hkGkEnyudpE42IU4DBt99), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Just to Be with You](https://open.spotify.com/album/3jAafVOTKYMDhYA6lU4fX7) | 3:29 | 2026-12-31 |  |
 | [Kill The Lights](https://open.spotify.com/track/5B8d6CO6dbfxPOTf7f1XiL) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Kill The Lights](https://open.spotify.com/album/1iK3k25i2YYQZ5zCxpZx3x) | 2:58 | 2024-05-14 | 2024-06-06 |
 | [Legacy](https://open.spotify.com/track/0udQn3SIcXZYGwFyOO4jgi) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [LEGACY](https://open.spotify.com/album/1qG5yVar9ZAHFuFqvtJ6QP) | 2:54 | 2025-09-21 | 2026-12-04 |
 | [Let's Get Out \(feat\. Kelli\-Leigh\)](https://open.spotify.com/track/5Pdx1LMniboZdeF62JkPHW) | [Kokiri](https://open.spotify.com/artist/1owCC0eLSdPUND3qAAFEmv), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Let's Get Out \(feat\. Kelli\-Leigh\)](https://open.spotify.com/album/1yUloZsZ8CrVgs7blLi6gX) | 2:40 | 2025-10-12 |  |

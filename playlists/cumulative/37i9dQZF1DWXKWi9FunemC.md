@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-642 songs - 1 day 15 hr 41 min
+643 songs - 1 day 15 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Amazing Grace](https://open.spotify.com/track/64MrCcCsHkXim9Fdi7P6CY) | [CeCe Winans](https://open.spotify.com/artist/3qfrrrSO7utFdJkM2tvMRb) | [The Hymns \(Spotify Version\)](https://open.spotify.com/album/3hsmfn4WeVjTgH7A6xx3Lp) | 4:13 | 2026-07-29 | 2026-12-08 |
 | [Amazing Grace](https://open.spotify.com/track/6XlUFokQc6VZMjdVyS2nv6) | [CeCe Winans](https://open.spotify.com/artist/3qfrrrSO7utFdJkM2tvMRb) | [The Hymns](https://open.spotify.com/album/7puuDi8qVM3WqVW2gj1aC9) | 4:13 | 2026-07-29 | 2026-11-04 |
 | [Amazing Grace](https://open.spotify.com/track/76LGi5nwlRwu6ixb1VxtJr) | [Kings Kaleidoscope](https://open.spotify.com/artist/6P9fFbQ875B2bnmdiYwN9A), [Kings Kaleidoscope Hymns](https://open.spotify.com/artist/0phpMB8IBPaSPxDtz95eG7) | [Amazing Grace](https://open.spotify.com/album/4k07IjVvBgN8RUdTKZlKkY) | 2:56 | 2025-08-06 | 2026-03-24 |
+| [And The Next Day](https://open.spotify.com/track/4KHf4XGHNYjQq1MsTdejJC) | [MUCH MORE](https://open.spotify.com/artist/0B1cF1eekag30vXyt0YWMs) | [When Did I Move The Goalposts?](https://open.spotify.com/album/6Extj31OeHopAmUEcUVFw6) | 3:37 | 2026-12-07 |  |
 | [Another In The Fire \- Acoustic](https://open.spotify.com/track/77yuZSTyvX71hl5ip4SRfd) | [Hillsong UNITED](https://open.spotify.com/artist/74cb3MG0x0BOnYNW1uXYnM), [Joel Houston](https://open.spotify.com/artist/4VJSN1kOmlYi5A6FEmGu64) | [People \(Live\)](https://open.spotify.com/album/5tLfBSUv5KGNNOqbyKo1rD) | 5:37 | 2020-08-31 | 2024-06-24 |
 | [Anywhere](https://open.spotify.com/track/3ttUhmMipgjIBjfp0TatCm) | [The Gray Havens](https://open.spotify.com/artist/4gzyIFii6fWdCiLsP0bocC) | [Anywhere](https://open.spotify.com/album/2nj79DhXjioJcFbp6L93WD) | 4:57 | 2024-06-23 | 2025-10-11 |
 | [Arizona](https://open.spotify.com/track/6O6s8Ozp1qHdbAJvlEirMN) | [IMRSQD](https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc) | [Arizona](https://open.spotify.com/album/5oYnJgSK8BTQR1AwUzgF6z) | 2:22 | 2026-12-07 | 2026-12-29 |
@@ -372,7 +373,7 @@
 | [More Than Anything](https://open.spotify.com/track/6EDa0a42UOJHgcy4WIqwMY) | [Vineyard Worship](https://open.spotify.com/artist/7cvnCTBvMm6OvTutfCpxjL), [Samuel Lane](https://open.spotify.com/artist/7gjXbYoKHoNcdxVCBWpEKo) | [More Than Anything](https://open.spotify.com/album/0XZ65qQkiiz1TMDkZAsm92) | 7:17 | 2020-08-31 | 2025-10-11 |
 | [More Than Anything](https://open.spotify.com/track/7i0MfRdyGrNddq0H1dqSHR) | [Vineyard Worship](https://open.spotify.com/artist/7cvnCTBvMm6OvTutfCpxjL), [Samuel Lane](https://open.spotify.com/artist/7gjXbYoKHoNcdxVCBWpEKo) | [Here](https://open.spotify.com/album/2KA8x4fFCG9HGhmFszrorh) | 7:17 | 2020-08-31 | 2024-04-19 |
 | [More Than Enough \- Stripped Down](https://open.spotify.com/track/72eWVAzxNLrduXEThcHS9r) | [CèJae](https://open.spotify.com/artist/15AlBadiR2gLPibtqELUH3) | [More Than Enough \(Stripped Down\)](https://open.spotify.com/album/7wPGyBG4GKS2YfRZd6yMsT) | 2:52 | 2025-10-10 | 2026-07-13 |
-| [Mothers Womb](https://open.spotify.com/track/0v7tqM086OM3qguLPv79Zl) | [ALTAR POETRY](https://open.spotify.com/artist/3c1TfhJzB4ZYEiaWQPRNdv), [Cory Simon](https://open.spotify.com/artist/3cotWBCaWoM2BIG24Dy1f6), [Kelly B.](https://open.spotify.com/artist/2NoppAhDqgz87PiUyV3tte) | [Mothers Womb](https://open.spotify.com/album/6IWdFdH83oYb9L2sSMLvvb) | 4:36 | 2026-12-07 |  |
+| [Mothers Womb](https://open.spotify.com/track/0v7tqM086OM3qguLPv79Zl) | [ALTAR POETRY](https://open.spotify.com/artist/3c1TfhJzB4ZYEiaWQPRNdv), [Cory Simon](https://open.spotify.com/artist/3cotWBCaWoM2BIG24Dy1f6), [Kelly B.](https://open.spotify.com/artist/2NoppAhDqgz87PiUyV3tte) | [Mothers Womb](https://open.spotify.com/album/6IWdFdH83oYb9L2sSMLvvb) | 4:36 | 2026-12-07 | 2026-12-31 |
 | [MR\. JESUS](https://open.spotify.com/track/5JHNROLLIK63ftUgp24Nwh) | [Bridge Music](https://open.spotify.com/artist/2dlCuzBPpSIeyY4ZCJBKGS), [Reggie Dartey](https://open.spotify.com/artist/2hDO9Hvuh8vrSCYm3yRBui), [Eben](https://open.spotify.com/artist/0RiFbgEIISn8DwOutzHis1) | [MR\. JESUS](https://open.spotify.com/album/0fK4QeHvamWjrI766mfg4Z) | 2:23 | 2026-04-17 | 2026-07-30 |
 | [My Forever](https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO) | [Sal Ly](https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ) | [My Forever](https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6) | 4:09 | 2026-12-07 |  |
 | [my love](https://open.spotify.com/track/19aX2kum5XVr26sv4lGrPm) | [Cade Biers](https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj) | [my love](https://open.spotify.com/album/2ZMgGsefNIyIktAkNDCzZS) | 3:16 | 2026-07-29 |  |

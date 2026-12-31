@@ -20459,6 +20459,24 @@
     },
     {
       "album": {
+        "name": "Just Like That",
+        "url": "https://open.spotify.com/album/1imTRBY89mGkmQVWXMWNVP"
+      },
+      "artists": [
+        {
+          "name": "G A L A X Y",
+          "url": "https://open.spotify.com/artist/7D9SgbOJ0ntpmpHrExmddc"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194711,
+      "name": "Just Like That",
+      "url": "https://open.spotify.com/track/07Ci1UeuFSoTg5JfWtbSx5"
+    },
+    {
+      "album": {
         "name": "Just Like the Movies",
         "url": "https://open.spotify.com/album/4CmtPfxKTyNJiZAqfAFkfh"
       },

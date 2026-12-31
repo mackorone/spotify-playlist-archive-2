@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8cOUiye1o2.md) - [plain]
 
 > Fresh from the recording to your ears\. Latest Hindi music, right here\. Cover \- King
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,025,437 likes - 75 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,025,471 likes - 75 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8cOUiye1o2.md) - [plain]
 | 74 | [Silsila](https://open.spotify.com/track/1aW5duMQwwvck2WJe2CdPk) | [Arushi Bhargava](https://open.spotify.com/artist/1ZLEyi8wBNl5rRMjGzvhbu) | [Silsila](https://open.spotify.com/album/4WEjzWypOSVS8t0aDXqTrb) | 3:56 |
 | 75 | [Zara Poocho](https://open.spotify.com/track/3lGuHxZ7G5z6UMpUuLp1Ar) | [Abhijeet Srivastava](https://open.spotify.com/artist/4FJhE5ToBQGzOGf0D5Xd1C), [Aanchal Tyagi](https://open.spotify.com/artist/2Zk1S1jMx7YNHnGQi07off), [Shayra Apoorva](https://open.spotify.com/artist/2l6dWCvNtJVgvF2oR7kUg8) | [Zara Poocho](https://open.spotify.com/album/1OM46FgD1Z9nIV3LJUjtZA) | 2:46 |
 
-Snapshot ID: `AAAAACaup3xbNwH+LsNPq9e0UNT1rcxE`
+Snapshot ID: `AAAAAHjSxqIyzJUhafjLN+4mxjuwpIlE`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 
 > Cozy Christmas jazz tunes for your shopping, wrapping, cooking, studying or relaxing.
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,113 likes - 80 songs - 3 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,078 likes - 80 songs - 3 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,8 +25,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 | 15 | [The Swinging Sleigh](https://open.spotify.com/track/69fwlPlRRQYAra2hAzv2Ri) | [Karl\-Erik Trio](https://open.spotify.com/artist/6Q43Skxi3s0lux1BZuTZnv) | [The Swinging Sleigh](https://open.spotify.com/album/3biwoQ1Dbv3TAP2RqOwIeW) | 2:58 |
 | 16 | [The Christmas I Fell For You](https://open.spotify.com/track/5lYCdABg8ji35l57OWyTej) | [Gail Cameron](https://open.spotify.com/artist/3xmDjA6LY5tG4L7AmNPTXg) | [The Christmas I Fell For You](https://open.spotify.com/album/6sgyWLAhf8JAUT7nC7KquK) | 3:04 |
 | 17 | [The First Noel](https://open.spotify.com/track/2yvU9bLNb4Tv7PMEnKzMYn) | [Plethora Trio](https://open.spotify.com/artist/2H3fT1t2R1w5U2wjfUIFh2) | [The First Noel](https://open.spotify.com/album/6niAhccZNGPJoi3vkQwqQ2) | 1:57 |
-| 18 | [Christ Was Born On Christmas Day](https://open.spotify.com/track/5ePMtovej1qh349kh4mSuT) | [High North Trio](https://open.spotify.com/artist/4ecpTLtCqe62hwHasUcfUY) | [Christ Was Born On Christmas Day](https://open.spotify.com/album/4GcVNB4C7IHyxLO577RYdT) | 2:29 |
-| 19 | [Our Warm December](https://open.spotify.com/track/1U39k07lfZQ0QZGZ2klJWw) | [LaSalle Street Trio](https://open.spotify.com/artist/0lEDIqg3LH3JQ9YoFMJAIn) | [Our Warm December](https://open.spotify.com/album/6ifWd9n7nODOMiGQ1hWanF) | 3:08 |
+| 18 | [Our Warm December](https://open.spotify.com/track/1U39k07lfZQ0QZGZ2klJWw) | [LaSalle Street Trio](https://open.spotify.com/artist/0lEDIqg3LH3JQ9YoFMJAIn) | [Our Warm December](https://open.spotify.com/album/6ifWd9n7nODOMiGQ1hWanF) | 3:08 |
+| 19 | [Christ Was Born On Christmas Day](https://open.spotify.com/track/5ePMtovej1qh349kh4mSuT) | [High North Trio](https://open.spotify.com/artist/4ecpTLtCqe62hwHasUcfUY) | [Christ Was Born On Christmas Day](https://open.spotify.com/album/4GcVNB4C7IHyxLO577RYdT) | 2:29 |
 | 20 | [In the Bleak Midwinter](https://open.spotify.com/track/5QCub19WJvIa3TDtJaHl8I) | [Charlie James\-Walker](https://open.spotify.com/artist/7apm9TJQ66v5ykLahf9B3U) | [I Saw Three Ships](https://open.spotify.com/album/72Eg5ywjro4gFFqgG8ewqS) | 2:27 |
 | 21 | [Dancing into Christmas](https://open.spotify.com/track/2HRk2NalXh1j4AaNPFsKRo) | [Goblin Quartet](https://open.spotify.com/artist/0ceEvbf4gmN9my4kriQVfm) | [Dancing into Christmas](https://open.spotify.com/album/5FQc1bCxPuxsRMVu9UiflB) | 2:04 |
 | 22 | [When Bells Go Quiet](https://open.spotify.com/track/73WJID0iO4cQfmt1GG1vfk) | [Willowdale](https://open.spotify.com/artist/57UeAcyqrdUXJlNLqXFtIF) | [When Bells Go Quiet](https://open.spotify.com/album/5JmVlutZebvFOFtZDKPX7p) | 2:34 |
@@ -87,6 +87,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 | 77 | [Winter Serenade](https://open.spotify.com/track/0RjianjAK0XaKKeKzFKDIJ) | [Andy Goodman](https://open.spotify.com/artist/2zsZdG7rQdh5YDhxCSeVJi) | [Winter Serenade](https://open.spotify.com/album/6xvffKzCHUeklqySxTdK7V) | 3:07 |
 | 78 | [Little Drummer Boy](https://open.spotify.com/track/4YKOgDDwKW2lrbwrvqFcVI) | [Bill Parker](https://open.spotify.com/artist/58mMPpww20oJW8J0UZ3frj) | [Little Drummer Boy](https://open.spotify.com/album/2LheEqGdlCtcbCTvPZOQtG) | 3:00 |
 | 79 | [Blue Christmas](https://open.spotify.com/track/5Xsw49uHfrolDpzV1S0R3n) | [Hudson Harris & Haim](https://open.spotify.com/artist/29EE6iBb3i7sWjsz410xbV) | [A Child Is Born](https://open.spotify.com/album/5i3P1z4tgoe8qMFnsFG9Bb) | 2:20 |
-| 80 | [The Winter Song](https://open.spotify.com/track/0uo9UAJQ9o4O1U8wxR7Ipj) | [Vendla](https://open.spotify.com/artist/4uWu7kqFidRgiqrLM5x1Vu) | [Christmas Kiss](https://open.spotify.com/album/1ZGCxC05Xyfe9PW1ZQkEPc) | 2:31 |
+| 80 | [Give love on christmas day](https://open.spotify.com/track/0dSzcKjA1PWamU3iokaKBc) | [Holborns](https://open.spotify.com/artist/2gC8FqAcOqWElBDNVIHbRm) | [Give love on christmas day](https://open.spotify.com/album/5JcVL1T06yF9q8CoEsGBM4) | 3:21 |
 
-Snapshot ID: `AAAAAGAl4xUc0Vrq+ENny/p7DHYjtwN9`
+Snapshot ID: `AAAAAEAuFVn3LEz5mfqdNVjXLL+pyxaL`

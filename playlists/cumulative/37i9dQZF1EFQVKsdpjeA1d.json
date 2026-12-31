@@ -9395,6 +9395,24 @@
     },
     {
       "album": {
+        "name": "The Posse Rides Again",
+        "url": "https://open.spotify.com/album/7AZkZI6aLD6geywxVxBVGf"
+      },
+      "artists": [
+        {
+          "name": "John Abbott and the Posse",
+          "url": "https://open.spotify.com/artist/145ZoRePoPGVTga46jZfk2"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206826,
+      "name": "When Love Is New",
+      "url": "https://open.spotify.com/track/7kM6VBzas8M3G2L9Zsx1Vn"
+    },
+    {
+      "album": {
         "name": "When Possession Gets Too Strong",
         "url": "https://open.spotify.com/album/2Cu26dGBxXFu0W1zVStVNG"
       },

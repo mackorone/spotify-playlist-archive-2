@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1350,
+  "num_followers": 1351,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaqf8riK1TsVK8THBjGMz2C0N7Z13Y",
+  "snapshot_id": "AAAas127ZsCBffefSFXjWHoTBcW9CilQ",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -3043,6 +3043,178 @@
       "duration_ms": 116119,
       "name": "Jab Tootta Hai Dil",
       "url": "https://open.spotify.com/track/6AjDXhmX3jtMysqO8l13RG"
+    },
+    {
+      "added_at": "2026-12-30 09:22:19",
+      "album": {
+        "name": "Bloom Again",
+        "url": "https://open.spotify.com/album/7Hs87K1yBkG8ZH3NLS2xoM"
+      },
+      "artists": [
+        {
+          "name": "Jason Justly",
+          "url": "https://open.spotify.com/artist/7F3owyjCMiVQG5xZEwWhx1"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "Let Go",
+      "url": "https://open.spotify.com/track/62tHrnLmgKAfoMj0C83ioU"
+    },
+    {
+      "added_at": "2026-12-30 09:22:20",
+      "album": {
+        "name": "Fragments Of A Broken Wing",
+        "url": "https://open.spotify.com/album/1vsRiM9vIaylQNtgKurzLP"
+      },
+      "artists": [
+        {
+          "name": "GIUCA",
+          "url": "https://open.spotify.com/artist/2b96cZLLX1g9UKa9ivOUOh"
+        },
+        {
+          "name": "Annalena",
+          "url": "https://open.spotify.com/artist/1fDbDvS7xBPktEEt078Oww"
+        }
+      ],
+      "duration_ms": 265915,
+      "name": "You & Me",
+      "url": "https://open.spotify.com/track/06oeAAmAAQaO4vCrsDwOv4"
+    },
+    {
+      "added_at": "2026-12-30 09:22:21",
+      "album": {
+        "name": "Absorb It All",
+        "url": "https://open.spotify.com/album/7coyE7tIm1CMntZH978qhL"
+      },
+      "artists": [
+        {
+          "name": "Benny Bianco",
+          "url": "https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna"
+        }
+      ],
+      "duration_ms": 215502,
+      "name": "Absorb It All",
+      "url": "https://open.spotify.com/track/3UUK1GnAAnjVCs3AdlKDyj"
+    },
+    {
+      "added_at": "2026-12-30 09:22:22",
+      "album": {
+        "name": "Because of you",
+        "url": "https://open.spotify.com/album/3ci6RtmrwZ5IxzsFppUr5U"
+      },
+      "artists": [
+        {
+          "name": "jesus medina",
+          "url": "https://open.spotify.com/artist/5wQHl7W73UsKfgTz03JllQ"
+        }
+      ],
+      "duration_ms": 258576,
+      "name": "Because of you",
+      "url": "https://open.spotify.com/track/7diiLTU0OkKQA0tOxLASpl"
+    },
+    {
+      "added_at": "2026-12-30 09:22:30",
+      "album": {
+        "name": "the same way",
+        "url": "https://open.spotify.com/album/1Ebxv1J3ViE4xGYr7Xqj40"
+      },
+      "artists": [
+        {
+          "name": "iana",
+          "url": "https://open.spotify.com/artist/36VWISHlLm5LVhaVeYdvcT"
+        }
+      ],
+      "duration_ms": 262718,
+      "name": "the same way",
+      "url": "https://open.spotify.com/track/7thm1L1DKDPvF1g88FPJco"
+    },
+    {
+      "added_at": "2026-12-30 09:22:31",
+      "album": {
+        "name": "Les absences front du bruit",
+        "url": "https://open.spotify.com/album/2xQEJJWZgSEZ6KiYBJLB69"
+      },
+      "artists": [
+        {
+          "name": "LONES",
+          "url": "https://open.spotify.com/artist/4yh7vFViUknQaxgIe23tw0"
+        },
+        {
+          "name": "Pierre Malo",
+          "url": "https://open.spotify.com/artist/3DfRgOfquEePnX7oKIP9Uj"
+        }
+      ],
+      "duration_ms": 177639,
+      "name": "Les absences front du bruit",
+      "url": "https://open.spotify.com/track/6hWYGSneoDTebuzJg51Gyd"
+    },
+    {
+      "added_at": "2026-12-30 09:22:33",
+      "album": {
+        "name": "Kleines Licht",
+        "url": "https://open.spotify.com/album/6GFYiJL4XXZBFcH2xt3wVx"
+      },
+      "artists": [
+        {
+          "name": "MeRiSo",
+          "url": "https://open.spotify.com/artist/2DEEwYamokuFlb3Kc8yRO9"
+        }
+      ],
+      "duration_ms": 162761,
+      "name": "Kleines Licht",
+      "url": "https://open.spotify.com/track/74qQT29FUfRiIQ41Q3LNfN"
+    },
+    {
+      "added_at": "2026-12-30 09:22:42",
+      "album": {
+        "name": "Plan B",
+        "url": "https://open.spotify.com/album/3Uhp9S24c8Pgps7XA4INUL"
+      },
+      "artists": [
+        {
+          "name": "ELEKTROWAN",
+          "url": "https://open.spotify.com/artist/6PAHshSRQPQLC0UWb9v43v"
+        }
+      ],
+      "duration_ms": 214595,
+      "name": "Plan B",
+      "url": "https://open.spotify.com/track/6PKCdXGqatRFpxjw6TEk9x"
+    },
+    {
+      "added_at": "2026-12-30 09:22:55",
+      "album": {
+        "name": "Rombient",
+        "url": "https://open.spotify.com/album/6LaNfoe3LwtbEl4zDFR6J0"
+      },
+      "artists": [
+        {
+          "name": "DJ Okay",
+          "url": "https://open.spotify.com/artist/3pmFBfQSNpyyWrNLI0907a"
+        },
+        {
+          "name": "DJ Speedy Macchiato",
+          "url": "https://open.spotify.com/artist/0DSdGntAi53SBkmEx9AT9z"
+        }
+      ],
+      "duration_ms": 256000,
+      "name": "Rombient",
+      "url": "https://open.spotify.com/track/3BcstrX3F8tyMAQ8yveg0z"
+    },
+    {
+      "added_at": "2026-12-30 09:22:57",
+      "album": {
+        "name": "Sei tu",
+        "url": "https://open.spotify.com/album/6AVgDJZNSL4aSvmjNKpcmm"
+      },
+      "artists": [
+        {
+          "name": "Ethan Guerrero",
+          "url": "https://open.spotify.com/artist/1SegVhDBAYI2Ek5HgMownJ"
+        }
+      ],
+      "duration_ms": 187346,
+      "name": "Sei tu",
+      "url": "https://open.spotify.com/track/5GjRtSAqytZa40Aahycaf6"
     }
   ],
   "unique_name": "New Indie Music",

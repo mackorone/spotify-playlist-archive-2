@@ -1,6 +1,6 @@
 {
   "description": "When my mouth has no words, let my spirit sing",
-  "num_followers": 90569,
+  "num_followers": 90642,
   "original_name": "Worship Chants",
   "owner": {
     "name": "Spotify",
@@ -563,6 +563,22 @@
     {
       "added_at": "2024-07-26 00:01:00",
       "album": {
+        "name": "Strings of Glory (Prayer Chant)",
+        "url": "https://open.spotify.com/album/1PkBEhb3H8N3P8a9WPrRWb"
+      },
+      "artists": [
+        {
+          "name": "Praiz Singz",
+          "url": "https://open.spotify.com/artist/7ECc1Emxj8iDTjoegcyt9h"
+        }
+      ],
+      "duration_ms": 225333,
+      "name": "Into the Deep (Prayer Chant)",
+      "url": "https://open.spotify.com/track/1Lz5z1VShC93fUV6GsB3DO"
+    },
+    {
+      "added_at": "2024-07-26 00:01:00",
+      "album": {
         "name": "We Raise A Sound",
         "url": "https://open.spotify.com/album/6IKqbpqiyP91QFtvKTKLEU"
       },
@@ -579,22 +595,6 @@
       "duration_ms": 432185,
       "name": "We Raise A Sound",
       "url": "https://open.spotify.com/track/7zwSMMJkrRJNvxFO9w42nA"
-    },
-    {
-      "added_at": "2024-07-26 00:01:00",
-      "album": {
-        "name": "Strings of Glory (Prayer Chant)",
-        "url": "https://open.spotify.com/album/1PkBEhb3H8N3P8a9WPrRWb"
-      },
-      "artists": [
-        {
-          "name": "Praiz Singz",
-          "url": "https://open.spotify.com/artist/7ECc1Emxj8iDTjoegcyt9h"
-        }
-      ],
-      "duration_ms": 225333,
-      "name": "Into the Deep (Prayer Chant)",
-      "url": "https://open.spotify.com/track/1Lz5z1VShC93fUV6GsB3DO"
     },
     {
       "added_at": "2024-07-26 00:01:00",
@@ -663,22 +663,6 @@
     {
       "added_at": "2024-07-26 00:01:00",
       "album": {
-        "name": "Jesus Christ is seen",
-        "url": "https://open.spotify.com/album/1qDNSYOrkkthADtJNHV5S3"
-      },
-      "artists": [
-        {
-          "name": "Ebuka Songs",
-          "url": "https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM"
-        }
-      ],
-      "duration_ms": 183275,
-      "name": "Jesus Christ is seen",
-      "url": "https://open.spotify.com/track/00gyuAURGNyLuXoIxQZemF"
-    },
-    {
-      "added_at": "2024-07-26 00:01:00",
-      "album": {
         "name": "The Zamar Experience",
         "url": "https://open.spotify.com/album/4leEZEGBNamPXVBRUqDUQa"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 428507,
       "name": "Holy Ghost (Live)",
       "url": "https://open.spotify.com/track/7jYjkK3fPO7j7GcX2v12bF"
+    },
+    {
+      "added_at": "2024-07-26 00:01:00",
+      "album": {
+        "name": "Jesus Christ is seen",
+        "url": "https://open.spotify.com/album/1qDNSYOrkkthADtJNHV5S3"
+      },
+      "artists": [
+        {
+          "name": "Ebuka Songs",
+          "url": "https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM"
+        }
+      ],
+      "duration_ms": 183275,
+      "name": "Jesus Christ is seen",
+      "url": "https://open.spotify.com/track/00gyuAURGNyLuXoIxQZemF"
     },
     {
       "added_at": "2024-07-26 00:01:00",
@@ -955,22 +955,6 @@
     {
       "added_at": "2024-07-26 00:01:00",
       "album": {
-        "name": "Ruach Hakodesh",
-        "url": "https://open.spotify.com/album/60kUZ9PqK6MlCKpN4tL44d"
-      },
-      "artists": [
-        {
-          "name": "Patience Adjei",
-          "url": "https://open.spotify.com/artist/6620mC2YUJtGYmx4rmk373"
-        }
-      ],
-      "duration_ms": 691314,
-      "name": "Ruach Hakodesh",
-      "url": "https://open.spotify.com/track/62QpDTmSK8QctvbxEdBPrG"
-    },
-    {
-      "added_at": "2024-07-26 00:01:00",
-      "album": {
         "name": "Strings of Glory (Prayer Chant)",
         "url": "https://open.spotify.com/album/1PkBEhb3H8N3P8a9WPrRWb"
       },
@@ -983,6 +967,22 @@
       "duration_ms": 2765543,
       "name": "Bowels of the Spirit (Prayer Chant)",
       "url": "https://open.spotify.com/track/09NtOUOldnVP8Me3DSaus5"
+    },
+    {
+      "added_at": "2024-07-26 00:01:00",
+      "album": {
+        "name": "Ruach Hakodesh",
+        "url": "https://open.spotify.com/album/60kUZ9PqK6MlCKpN4tL44d"
+      },
+      "artists": [
+        {
+          "name": "Patience Adjei",
+          "url": "https://open.spotify.com/artist/6620mC2YUJtGYmx4rmk373"
+        }
+      ],
+      "duration_ms": 691314,
+      "name": "Ruach Hakodesh",
+      "url": "https://open.spotify.com/track/62QpDTmSK8QctvbxEdBPrG"
     },
     {
       "added_at": "2024-07-26 00:01:00",
@@ -1157,6 +1157,22 @@
       "url": "https://open.spotify.com/track/70GaF6ifYZpt4i2IQNfw2y"
     },
     {
+      "added_at": "2026-09-18 00:01:33",
+      "album": {
+        "name": "Seek Him",
+        "url": "https://open.spotify.com/album/2jIscfhK2LVuzQA63TJJC6"
+      },
+      "artists": [
+        {
+          "name": "Oluwajenyo",
+          "url": "https://open.spotify.com/artist/5VMLcHJIvePoeIJlsCdPtC"
+        }
+      ],
+      "duration_ms": 279272,
+      "name": "Seek Him",
+      "url": "https://open.spotify.com/track/6L3m7ovo5F0KkOSqHEBAN0"
+    },
+    {
       "added_at": "2025-03-07 00:01:32",
       "album": {
         "name": "Hallelujah Chant",
@@ -1175,22 +1191,6 @@
       "duration_ms": 295477,
       "name": "Hallelujah Chant (Ruach Hakodesh)",
       "url": "https://open.spotify.com/track/39sTVazPHh5IB8SdWNgLha"
-    },
-    {
-      "added_at": "2026-09-18 00:01:33",
-      "album": {
-        "name": "Seek Him",
-        "url": "https://open.spotify.com/album/2jIscfhK2LVuzQA63TJJC6"
-      },
-      "artists": [
-        {
-          "name": "Oluwajenyo",
-          "url": "https://open.spotify.com/artist/5VMLcHJIvePoeIJlsCdPtC"
-        }
-      ],
-      "duration_ms": 279272,
-      "name": "Seek Him",
-      "url": "https://open.spotify.com/track/6L3m7ovo5F0KkOSqHEBAN0"
     },
     {
       "added_at": "2024-07-26 00:01:00",
@@ -1369,22 +1369,6 @@
       "url": "https://open.spotify.com/track/5RpLdELXXOHsXHAp4ayLQ9"
     },
     {
-      "added_at": "2025-03-07 00:01:32",
-      "album": {
-        "name": "In This Place/Liyabasebenzela (Live At Carnival City, 2024)",
-        "url": "https://open.spotify.com/album/7xA0yLisbbeUWFklpr0GmD"
-      },
-      "artists": [
-        {
-          "name": "Xolly Mncwango",
-          "url": "https://open.spotify.com/artist/3kSRqsGHRSxw2jBJ6DffE4"
-        }
-      ],
-      "duration_ms": 393053,
-      "name": "In This Place - Live At Carnival City, 2024",
-      "url": "https://open.spotify.com/track/7iADbXsEzDnryIZ4p6CtON"
-    },
-    {
       "added_at": "2024-07-26 00:01:00",
       "album": {
         "name": "Strings of Glory (Prayer Chant)",
@@ -1399,6 +1383,22 @@
       "duration_ms": 320000,
       "name": "I'm Available (Prayer Chant)",
       "url": "https://open.spotify.com/track/0ANipW0kAZ1RIocfpL1u4u"
+    },
+    {
+      "added_at": "2025-03-07 00:01:32",
+      "album": {
+        "name": "In This Place/Liyabasebenzela (Live At Carnival City, 2024)",
+        "url": "https://open.spotify.com/album/7xA0yLisbbeUWFklpr0GmD"
+      },
+      "artists": [
+        {
+          "name": "Xolly Mncwango",
+          "url": "https://open.spotify.com/artist/3kSRqsGHRSxw2jBJ6DffE4"
+        }
+      ],
+      "duration_ms": 393053,
+      "name": "In This Place - Live At Carnival City, 2024",
+      "url": "https://open.spotify.com/track/7iADbXsEzDnryIZ4p6CtON"
     },
     {
       "added_at": "2024-07-26 00:01:00",

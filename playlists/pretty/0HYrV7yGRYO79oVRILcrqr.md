@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,097 likes - 277 songs - 17 hr 40 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,099 likes - 284 songs - 18 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -285,5 +285,12 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 275 | [Scratches, Scars & Dents](https://open.spotify.com/track/0Yv1TYQKLTIvpZQgXBPkbq) | [Sunken Hook](https://open.spotify.com/artist/36NFsxdj1A4p8Xi8kaWNB3) | [Scratches, Scars & Dents](https://open.spotify.com/album/52GjTAriFm5QGhKFzdJwwQ) | 4:33 |
 | 276 | [Reveal Your Fears](https://open.spotify.com/track/54bb9BrvcIInQqqcNr37Gu) | [Peace After Pain](https://open.spotify.com/artist/3QqmHJ9pTpYSPLzJ4aJgT7) | [The Essence of Insanity](https://open.spotify.com/album/2lbWSUJCyleWmavZj6wIet) | 3:02 |
 | 277 | [The Mirror](https://open.spotify.com/track/6pUnpsCM1fvQrQsNxboHfZ) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [The Mirror](https://open.spotify.com/album/4ptWnwJL8v7UJLAcAgr9Bl) | 3:43 |
+| 278 | [Ich bleib bei Dir](https://open.spotify.com/track/1MCxjia7sKPLICbuwkLocP) | [SinCrawler](https://open.spotify.com/artist/2aGUDAsWVwhbc8bnqNx5Ho), [Elizabeth](https://open.spotify.com/artist/0tgidGFMzSBoxZI87spcTW) | [Ich bleib bei Dir](https://open.spotify.com/album/7kCK2HOZBH7e66YBLwaTP0) | 4:30 |
+| 279 | [If Prayer Had Prime](https://open.spotify.com/track/4Eicz2NnoGODp1LMbA5al7) | [Sofia Hauser](https://open.spotify.com/artist/5Gp9EXOSESfBxx563tZRy2) | [Blame It on My Heart](https://open.spotify.com/album/22aqJF0XAD2yS3dKfrO4mc) | 3:26 |
+| 280 | [Bones](https://open.spotify.com/track/1nzMajnVQZbvcj4KVx9Clp) | [EMERG](https://open.spotify.com/artist/1sKiYZmddXlyLF6LdW8GMJ) | [Bones](https://open.spotify.com/album/4yTkVPPrWMvVyexd5ScA2G) | 3:31 |
+| 281 | [Unf\*ck Yourself](https://open.spotify.com/track/3OeyI1sibwc4dnP8ui7rQ0) | [Crashamps](https://open.spotify.com/artist/1xFedSCf0GIYJFJRs8P5dh) | [Unf\*ck Yourself](https://open.spotify.com/album/0wR1bTBnXfJedPELeE6hBx) | 2:54 |
+| 282 | [Garage Rock](https://open.spotify.com/track/60XWSyawC2jS9eY2AU06XQ) | [Akayama João](https://open.spotify.com/artist/3ElN1hJYpFJ3hPwu5tVLDZ) | [Garage Rock](https://open.spotify.com/album/6rHPWwPhbhqDJELGJLChbU) | 3:13 |
+| 283 | [Asas de Madeira](https://open.spotify.com/track/1NRDO1RE5MefOWs8tpyrAm) | [DuLeite](https://open.spotify.com/artist/5IZeqMLijBXZDPO7dbFgmV) | [Histórias Incríveis](https://open.spotify.com/album/7fzse1NBB8liNwK5JN9Rn2) | 4:42 |
+| 284 | [Asabi](https://open.spotify.com/track/0676qNwWqrcuqv3fMoFH5G) | [Carbit](https://open.spotify.com/artist/0o4E00ASJ7LXtnAFHO8HUX) | [Asabi](https://open.spotify.com/album/0ILw00BXd9mDEL2EOcw2G8) | 3:40 |
 
-Snapshot ID: `AAAONu+DNScjO4LkGO5svNJcEF2s9/E5`
+Snapshot ID: `AAAOPfss/W1TwMOHVS7GuneL3TDI4CBV`

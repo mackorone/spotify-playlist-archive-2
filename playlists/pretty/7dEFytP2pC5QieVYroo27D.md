@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7dEFytP2pC5QieVYroo27D.md) - [plain]
 
 > Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
-[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,357 likes - 92 songs - 5 hr 25 min
+[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,359 likes - 90 songs - 5 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,7 +98,5 @@ pretty - [cumulative](/playlists/cumulative/7dEFytP2pC5QieVYroo27D.md) - [plain]
 | 88 | [Looking For A Light](https://open.spotify.com/track/4j96JDEOEdmO8Gd1CajmIq) | [Velar Prana](https://open.spotify.com/artist/2WFJLkIUFKNj7QLZFyPDHg) | [Looking For A Light](https://open.spotify.com/album/1dy8VwdTH6QgPf5GIrP4Cd) | 5:46 |
 | 89 | [Be Ok](https://open.spotify.com/track/6TrYjInv8tvMEBYr7p1dAo) | [Born Runner](https://open.spotify.com/artist/4H4DkVtD3nBKpJ1zmua5Uz) | [Be Ok](https://open.spotify.com/album/3xGJd9HV7Xv0gToF60NZ0T) | 3:22 |
 | 90 | [Pity Party](https://open.spotify.com/track/1It8A5nY868nZi5BvXtVjS) | [Natalie Gray](https://open.spotify.com/artist/047rvCsEJLIKpbhzi4nHi4) | [Pity Party](https://open.spotify.com/album/1tbYtpymGLGlViPQsgwRbt) | 4:24 |
-| 91 | [Retreat](https://open.spotify.com/track/7BYLHNsELZBRah2fdcsbh6) | [Opium](https://open.spotify.com/artist/1qM1zcpro734SqLRiv6i0O) | [Foolish Dreamer](https://open.spotify.com/album/2uor6KUp69HmmbUOPh50Im) | 3:52 |
-| 92 | [Second Breakfast](https://open.spotify.com/track/3tAXRuWDcFFdtKH2D6X5L8) | [Ethan Carlson](https://open.spotify.com/artist/6eYYOke02fek1iKsLdXpmN) | [Second Breakfast](https://open.spotify.com/album/3Oj1O5FcLw6ni3mkleCoYQ) | 3:21 |
 
-Snapshot ID: `AAAQW6T+ZN77Q2up/5yxxAggL/ztcRtk`
+Snapshot ID: `AAAQXWWAnx/Oat8RLaMxdJcMtrzUEc33`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,588 likes - 50 songs - 3 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,582 likes - 50 songs - 3 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 | 16 | [Vício](https://open.spotify.com/track/0ZajFsbQ6fZ4LMT2elOFuB) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Confundindo Sábios](https://open.spotify.com/album/73vP5dotg2gtDXVl1VoLYU) | 3:55 |
 | 17 | [NAS CORDAS](https://open.spotify.com/track/4LTqGLHR92blTlGWZNVWKq) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Jota Ghetto](https://open.spotify.com/artist/37HzB0soiShqHGooeDTEQ4) | [CUMULONIMBUS](https://open.spotify.com/album/2oM08HKSXGEuxgtlJ5HwNy) | 4:02 |
 | 18 | [E Se](https://open.spotify.com/track/3QTZCqej24Zyd5WGRXWJuJ) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH) | [Hora de Acordar](https://open.spotify.com/album/4RvBZPPj3WDzsqjgltbCqS) | 4:33 |
-| 19 | [Quem Tem Um Amigo \(Tem Tudo\)](https://open.spotify.com/track/4XvtWyMGmx4p0YvQHflHBd) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K), [Zeca Pagodinho](https://open.spotify.com/artist/4VEc2O5t46262dvVudaJpY), [Tokyo Ska Paradise Orchestra](https://open.spotify.com/artist/3rA2hrCS0wYnaP3CY7NYia) | [AmarElo](https://open.spotify.com/album/21OQoVIvS3M4GgQMLXnnpr) | 4:09 |
+| 19 | [Quem Tem Um Amigo \(Tem Tudo\) \(Remix\) \(feat\. Zeca Pagodinho, Tokyo Ska Paradise Orchestra & Rashid\)](https://open.spotify.com/track/08WrWXRoXim0i1RkSVlpJ3) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K), [Zeca Pagodinho](https://open.spotify.com/artist/3qZ2n5keOAat1SoF6bHwmb), [Tokyo Ska Paradise Orchestra](https://open.spotify.com/artist/0UZq6vAHrwGgctvxTzzxYm), [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH) | [Quem Tem Um Amigo \(Tem Tudo\)](https://open.spotify.com/album/3yCfk5tZsvi3cWfLPzsqf3) | 4:06 |
 | 20 | [Plantar o Bem](https://open.spotify.com/track/4n1fk1y5Jn0hL8EsrGyIbO) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Projota](https://open.spotify.com/artist/2zGf6lwQ9PxXdoeo5XXP2K) | [Dádiva & Dívida](https://open.spotify.com/album/69FEbB83gglKjWddcLHRs1) | 4:09 |
 | 21 | [AURORA](https://open.spotify.com/track/2iq5bIEWwj3lr7qLhixq8T) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Ajaxx](https://open.spotify.com/artist/0y7B2G0jNMGWyQJsOoRMUt) | [CUMULONIMBUS](https://open.spotify.com/album/2oM08HKSXGEuxgtlJ5HwNy) | 4:11 |
 | 22 | [Hora de Acordar](https://open.spotify.com/track/4RBXdmsItgDjYh2dHprfhI) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Luiz Guima](https://open.spotify.com/artist/6OR9Iir1y9MWuYpySEcqmS) | [Hora de Acordar](https://open.spotify.com/album/4RvBZPPj3WDzsqjgltbCqS) | 4:42 |

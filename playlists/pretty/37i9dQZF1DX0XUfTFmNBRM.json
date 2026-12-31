@@ -1,15 +1,15 @@
 {
   "description": "Hottest Hindi music that India is listening to. Cover - King",
-  "num_followers": 3293403,
+  "num_followers": 3293903,
   "original_name": "Hot Hits Hindi",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALwN3OZgfe1+fBpBD0lT3nG3H0B3",
+  "snapshot_id": "AAAAACXHhLqxLmhKmAl+m3kmNCfnzoFy",
   "tracks": [
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tu Mil Jaaye (From \"KING\")",
         "url": "https://open.spotify.com/album/2tZVL9wbyu3UXw9ctZ36X1"
@@ -41,7 +41,7 @@
       "url": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Dilfek",
         "url": "https://open.spotify.com/album/255lUMVCDU6Y9FtI7GmHMf"
@@ -61,7 +61,7 @@
       "url": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Khat",
         "url": "https://open.spotify.com/album/6BLTFvPRIlWqqhcQxuJjqd"
@@ -77,7 +77,55 @@
       "url": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "Gehra Hua (From \"Dhurandhar\")",
+        "url": "https://open.spotify.com/album/0np0jHF7hJJmvAwMF6YSIK"
+      },
+      "artists": [
+        {
+          "name": "Shashwat Sachdev",
+          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
+        },
+        {
+          "name": "Arijit Singh",
+          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+        },
+        {
+          "name": "Irshad Kamil",
+          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+        },
+        {
+          "name": "Armaan Khan",
+          "url": "https://open.spotify.com/artist/68CFADZWUwvJMqkCeqmxMJ"
+        }
+      ],
+      "duration_ms": 362400,
+      "name": "Gehra Hua (From \"Dhurandhar\")",
+      "url": "https://open.spotify.com/track/0Y6YW1552df031DjV8qBHv"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "I Met Her Again",
+        "url": "https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy"
+      },
+      "artists": [
+        {
+          "name": "Maan Panu",
+          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
+        },
+        {
+          "name": "tav",
+          "url": "https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy"
+        }
+      ],
+      "duration_ms": 216176,
+      "name": "I Met Her Again",
+      "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Daddy Cool - KING Version (From \"KING\")",
         "url": "https://open.spotify.com/album/1XokkwDBuyzSHwcKNqvAeX"
@@ -109,23 +157,7 @@
       "url": "https://open.spotify.com/track/5sKxTjr1XdLH3CoJHflVC5"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "You Are Now Heading: OutStation",
-        "url": "https://open.spotify.com/album/7GEzMksMWApVPsga6vSiU1"
-      },
-      "artists": [
-        {
-          "name": "OutStation",
-          "url": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
-        }
-      ],
-      "duration_ms": 149819,
-      "name": "Dilhaara",
-      "url": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tum Ho Toh (From \"Saiyaara\")",
         "url": "https://open.spotify.com/album/69oxllULO1PeIO1VHT97uk"
@@ -149,79 +181,7 @@
       "url": "https://open.spotify.com/track/6G8vN5EUtcDxOXOXadF6kp"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Guzarish",
-        "url": "https://open.spotify.com/album/2YeoLVaz3FRi1RvQmyVhMN"
-      },
-      "artists": [
-        {
-          "name": "Satinder Sartaaj",
-          "url": "https://open.spotify.com/artist/4rgw8A5vcYinpZLDKHrEdV"
-        }
-      ],
-      "duration_ms": 288030,
-      "name": "Guzarish",
-      "url": "https://open.spotify.com/track/45Gi7lLR8VI4hFyPeJpxH3"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Eetha (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0mFq5bLDSIIvAs7h5V7TPa"
-      },
-      "artists": [
-        {
-          "name": "Ajay-Atul",
-          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
-        },
-        {
-          "name": "Ajay Gogavale",
-          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
-        },
-        {
-          "name": "Sneha Shankar",
-          "url": "https://open.spotify.com/artist/2K89AHztkLmFRfoKC6ySoT"
-        },
-        {
-          "name": "Amitabh Bhattacharya",
-          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
-        }
-      ],
-      "duration_ms": 332430,
-      "name": "Sindoor Se - From \"Eetha\"",
-      "url": "https://open.spotify.com/track/58Oy6SYJm0CICv58P4rau6"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Gehra Hua (From \"Dhurandhar\")",
-        "url": "https://open.spotify.com/album/0np0jHF7hJJmvAwMF6YSIK"
-      },
-      "artists": [
-        {
-          "name": "Shashwat Sachdev",
-          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
-        },
-        {
-          "name": "Arijit Singh",
-          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
-        },
-        {
-          "name": "Irshad Kamil",
-          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
-        },
-        {
-          "name": "Armaan Khan",
-          "url": "https://open.spotify.com/artist/68CFADZWUwvJMqkCeqmxMJ"
-        }
-      ],
-      "duration_ms": 362400,
-      "name": "Gehra Hua (From \"Dhurandhar\")",
-      "url": "https://open.spotify.com/track/0Y6YW1552df031DjV8qBHv"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Dhurandhar The Revenge",
         "url": "https://open.spotify.com/album/4jlyYLklV3kTBA6trX3bpj"
@@ -245,7 +205,43 @@
       "url": "https://open.spotify.com/track/6xwKNAUHeo2DbWNAPi8aEy"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "Guzarish",
+        "url": "https://open.spotify.com/album/2YeoLVaz3FRi1RvQmyVhMN"
+      },
+      "artists": [
+        {
+          "name": "Satinder Sartaaj",
+          "url": "https://open.spotify.com/artist/4rgw8A5vcYinpZLDKHrEdV"
+        }
+      ],
+      "duration_ms": 288030,
+      "name": "Guzarish",
+      "url": "https://open.spotify.com/track/45Gi7lLR8VI4hFyPeJpxH3"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "Nazar Lagi",
+        "url": "https://open.spotify.com/album/2iWpte3fx59HAv0YqTNV4q"
+      },
+      "artists": [
+        {
+          "name": "Goldie Sohel",
+          "url": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv"
+        },
+        {
+          "name": "Asees Kaur",
+          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
+        }
+      ],
+      "duration_ms": 207428,
+      "name": "Nazar Lagi",
+      "url": "https://open.spotify.com/track/3MC7xAf4DcyWYnYfU933rj"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Mangal Rang (From \"Ramayana\")",
         "url": "https://open.spotify.com/album/6NCQ2MfAMMOk35hmJ2aSw5"
@@ -273,27 +269,59 @@
       "url": "https://open.spotify.com/track/3B8DYPlLYdqUMlmnFYWqSS"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
-        "name": "Nazar Lagi",
-        "url": "https://open.spotify.com/album/2iWpte3fx59HAv0YqTNV4q"
+        "name": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3Strc5WebWKsRXuN4bl6qH"
       },
       "artists": [
         {
-          "name": "Goldie Sohel",
-          "url": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv"
+          "name": "Madhur Sharma",
+          "url": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ"
         },
         {
-          "name": "Asees Kaur",
-          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
+          "name": "Vaibhav Pani",
+          "url": "https://open.spotify.com/artist/6FedIS4fevWR5JdQQvviFB"
+        },
+        {
+          "name": "Nusrat Fateh Ali Khan",
+          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
         }
       ],
-      "duration_ms": 207428,
-      "name": "Nazar Lagi",
-      "url": "https://open.spotify.com/track/3MC7xAf4DcyWYnYfU933rj"
+      "duration_ms": 188139,
+      "name": "Sanson Ki Mala - From \u201cMirzapur The Movie\u201d",
+      "url": "https://open.spotify.com/track/3en2lZzcpnsHSFFWDErrll"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "Eetha (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0mFq5bLDSIIvAs7h5V7TPa"
+      },
+      "artists": [
+        {
+          "name": "Ajay-Atul",
+          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
+        },
+        {
+          "name": "Ajay Gogavale",
+          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
+        },
+        {
+          "name": "Sneha Shankar",
+          "url": "https://open.spotify.com/artist/2K89AHztkLmFRfoKC6ySoT"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+        }
+      ],
+      "duration_ms": 332430,
+      "name": "Sindoor Se - From \"Eetha\"",
+      "url": "https://open.spotify.com/track/58Oy6SYJm0CICv58P4rau6"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tujhko (From \u201cCocktail 2\u201d)",
         "url": "https://open.spotify.com/album/5UDscrlkAJfJPEGiKUdt3u"
@@ -321,7 +349,23 @@
       "url": "https://open.spotify.com/track/34bZqssAITx04EAzcffySn"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "You Are Now Heading: OutStation",
+        "url": "https://open.spotify.com/album/7GEzMksMWApVPsga6vSiU1"
+      },
+      "artists": [
+        {
+          "name": "OutStation",
+          "url": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+        }
+      ],
+      "duration_ms": 149819,
+      "name": "Dilhaara",
+      "url": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Aarzu",
         "url": "https://open.spotify.com/album/0TU6nutUkqYYUqZHeB0JHs"
@@ -345,35 +389,7 @@
       "url": "https://open.spotify.com/track/0wHYuCTWPntEgWiUVED4wB"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Ji Ji Re Ji (From \"Eetha\")",
-        "url": "https://open.spotify.com/album/26K66KElhBh3YN3Sq5j0Bl"
-      },
-      "artists": [
-        {
-          "name": "Ajay-Atul",
-          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
-        },
-        {
-          "name": "Ajay Gogavale",
-          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
-        },
-        {
-          "name": "Shreya Ghoshal",
-          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
-        },
-        {
-          "name": "Amitabh Bhattacharya",
-          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
-        }
-      ],
-      "duration_ms": 345292,
-      "name": "Ji Ji Re Ji - From \"Eetha\"",
-      "url": "https://open.spotify.com/track/2P4hi7yx7y2UHB1WE7EebG"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3Strc5WebWKsRXuN4bl6qH"
@@ -401,43 +417,59 @@
       "url": "https://open.spotify.com/track/3dcSec3fFteTR6QlQ194aI"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
-        "name": "I Met Her Again",
-        "url": "https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy"
+        "name": "Andaaz e Karam",
+        "url": "https://open.spotify.com/album/1gff8T3LglEcMh0ow2VwdO"
       },
       "artists": [
         {
-          "name": "Maan Panu",
-          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
+          "name": "Madhur Sharma",
+          "url": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ"
         },
         {
-          "name": "tav",
-          "url": "https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy"
+          "name": "Moin",
+          "url": "https://open.spotify.com/artist/7xgtUknw8tyUhWkSnMjhti"
+        },
+        {
+          "name": "ER",
+          "url": "https://open.spotify.com/artist/7uhWXYh7CNH1M9Dwko8qll"
         }
       ],
-      "duration_ms": 216176,
-      "name": "I Met Her Again",
-      "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94"
+      "duration_ms": 437679,
+      "name": "Andaaz e Karam",
+      "url": "https://open.spotify.com/track/0qheD9ZwdmVKu5ktHXFbb0"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
-        "name": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
-        "url": "https://open.spotify.com/album/7krMvUJpKtMZqFBokwOqVs"
+        "name": "Ji Ji Re Ji (From \"Eetha\")",
+        "url": "https://open.spotify.com/album/26K66KElhBh3YN3Sq5j0Bl"
       },
       "artists": [
         {
-          "name": "Anuv Jain",
-          "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx"
+          "name": "Ajay-Atul",
+          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
+        },
+        {
+          "name": "Ajay Gogavale",
+          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
         }
       ],
-      "duration_ms": 192285,
-      "name": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
-      "url": "https://open.spotify.com/track/1cKijExn2LEjzsgVNnUlhE"
+      "duration_ms": 345292,
+      "name": "Ji Ji Re Ji - From \"Eetha\"",
+      "url": "https://open.spotify.com/track/2P4hi7yx7y2UHB1WE7EebG"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Pardesiya (From \"Param Sundari\")",
         "url": "https://open.spotify.com/album/4hHAxLq4VGuyb6HsyUIPGd"
@@ -465,7 +497,23 @@
       "url": "https://open.spotify.com/track/0q84FggW57NXGtLHoetS0Y"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
+      "album": {
+        "name": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
+        "url": "https://open.spotify.com/album/7krMvUJpKtMZqFBokwOqVs"
+      },
+      "artists": [
+        {
+          "name": "Anuv Jain",
+          "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx"
+        }
+      ],
+      "duration_ms": 192285,
+      "name": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
+      "url": "https://open.spotify.com/track/1cKijExn2LEjzsgVNnUlhE"
+    },
+    {
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Awarapan 2 (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/2NbND4ShruXX3xK7KOj7UL"
@@ -501,7 +549,7 @@
       "url": "https://open.spotify.com/track/5uvG5xETXhVkBSr09RBjyC"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Arz Kiya Hai | Coke Studio Bharat",
         "url": "https://open.spotify.com/album/5JnqJs94bARmhFoOSW3H5h"
@@ -517,7 +565,7 @@
       "url": "https://open.spotify.com/track/1bMkimTb47umgNP6xCi4A1"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Phir Se (From \"Dhurandhar The Revenge\")",
         "url": "https://open.spotify.com/album/29d9h0aVlxJus5RkvjQces"
@@ -541,31 +589,7 @@
       "url": "https://open.spotify.com/track/1i6Uk2tHzDbWgxhlEayzYb"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3Strc5WebWKsRXuN4bl6qH"
-      },
-      "artists": [
-        {
-          "name": "Madhur Sharma",
-          "url": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ"
-        },
-        {
-          "name": "Vaibhav Pani",
-          "url": "https://open.spotify.com/artist/6FedIS4fevWR5JdQQvviFB"
-        },
-        {
-          "name": "Nusrat Fateh Ali Khan",
-          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
-        }
-      ],
-      "duration_ms": 188139,
-      "name": "Sanson Ki Mala - From \u201cMirzapur The Movie\u201d",
-      "url": "https://open.spotify.com/track/3en2lZzcpnsHSFFWDErrll"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Shararat (From \"Dhurandhar\")",
         "url": "https://open.spotify.com/album/7gHXsjnyBPNEHG7ijxsU7j"
@@ -589,7 +613,7 @@
       "url": "https://open.spotify.com/track/0XGiT2TuYldtm59IweKDbg"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Mahiya",
         "url": "https://open.spotify.com/album/4VvgtNAafQWryMF9K6ZkWk"
@@ -613,7 +637,7 @@
       "url": "https://open.spotify.com/track/3RPCyZLAJXh14LThX16Zs5"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Deewaniyat (From \"Ek Deewane Ki Deewaniyat\") (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6oq1rHa949qiVoUZiTyWG7"
@@ -637,7 +661,7 @@
       "url": "https://open.spotify.com/track/3EKHZNd0qflQK8UImpUu3k"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Sitaare (From \"Ikkis\")",
         "url": "https://open.spotify.com/album/2tEc5YZxGIMLRamt8ZmRUL"
@@ -661,7 +685,7 @@
       "url": "https://open.spotify.com/track/6WlARP6h4CDVOcY386wW0W"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Ehsaas",
         "url": "https://open.spotify.com/album/12ShvJkszHFeRxDuZz2OYk"
@@ -689,7 +713,7 @@
       "url": "https://open.spotify.com/track/5PetOhEX9N0oyBB0Keqobv"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Inaam (Ft. Badshah)",
         "url": "https://open.spotify.com/album/5TMWAUvmDF6XPK2P0TH0tp"
@@ -713,7 +737,7 @@
       "url": "https://open.spotify.com/track/5haZbtveqI9v1svcc5IDx6"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tere Ishk Mein",
         "url": "https://open.spotify.com/album/3U6JvK5ij3bbhBmdotoNJ1"
@@ -733,31 +757,7 @@
       "url": "https://open.spotify.com/track/47RTQoh3pzjhWLUMllNRRJ"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
-      "album": {
-        "name": "Andaaz e Karam",
-        "url": "https://open.spotify.com/album/1gff8T3LglEcMh0ow2VwdO"
-      },
-      "artists": [
-        {
-          "name": "Madhur Sharma",
-          "url": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ"
-        },
-        {
-          "name": "Moin",
-          "url": "https://open.spotify.com/artist/7xgtUknw8tyUhWkSnMjhti"
-        },
-        {
-          "name": "ER",
-          "url": "https://open.spotify.com/artist/7uhWXYh7CNH1M9Dwko8qll"
-        }
-      ],
-      "duration_ms": 437679,
-      "name": "Andaaz e Karam",
-      "url": "https://open.spotify.com/track/0qheD9ZwdmVKu5ktHXFbb0"
-    },
-    {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tere Ishk Mein",
         "url": "https://open.spotify.com/album/3U6JvK5ij3bbhBmdotoNJ1"
@@ -781,7 +781,7 @@
       "url": "https://open.spotify.com/track/6flQ5XJKj5qIhpxSHOd3jC"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Humsafar (From \"Saiyaara\")",
         "url": "https://open.spotify.com/album/58Q1g74xDb9Lxv64Y68Z7S"
@@ -813,7 +813,7 @@
       "url": "https://open.spotify.com/track/0OLTYqD8FpjkLsxJmdWmgi"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "The Everafter",
         "url": "https://open.spotify.com/album/3G14lgCBWjmTEM4elQbXYr"
@@ -833,7 +833,7 @@
       "url": "https://open.spotify.com/track/002bbcLaFvPK9NatMZJzLI"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "I-Popstar: Vol. 1 | Episodes 1\u20133",
         "url": "https://open.spotify.com/album/3dlhatca0G1nYPziLwSl4b"
@@ -849,7 +849,7 @@
       "url": "https://open.spotify.com/track/0YRpv07J0y7J73X87efpia"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Mashooqa (From \u201cCocktail 2\u201d)",
         "url": "https://open.spotify.com/album/6HfFAzpYVSb6z0cWQDPwac"
@@ -881,7 +881,7 @@
       "url": "https://open.spotify.com/track/64KxZ9K8PYSQ9CVimLlqxK"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Banger",
         "url": "https://open.spotify.com/album/39vk2GxCiAHs7FJfvdXvSy"
@@ -905,7 +905,7 @@
       "url": "https://open.spotify.com/track/0Wm64vrNZTUxpo762vW1Ck"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Casa Tupka Anthemo",
         "url": "https://open.spotify.com/album/2in9Bgw7e4jKwH8aKZUkEH"
@@ -925,7 +925,7 @@
       "url": "https://open.spotify.com/track/0cbmbkbCIg97a0CTt2c0Y0"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Almost Loved (From \"UR Debut\")",
         "url": "https://open.spotify.com/album/0CQD8Onjot6D9Xw3zbVE96"
@@ -949,7 +949,7 @@
       "url": "https://open.spotify.com/track/2PNAKNrINLMHHrk5iMKNzA"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "I Loved You",
         "url": "https://open.spotify.com/album/6KcMl3ybHw5HdBTrS43zoq"
@@ -965,7 +965,7 @@
       "url": "https://open.spotify.com/track/0NLOLiHF6Ti0QtX5P7gziI"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Zulfein",
         "url": "https://open.spotify.com/album/2WHjGj5PkPBpuINBtPWQAU"
@@ -985,7 +985,7 @@
       "url": "https://open.spotify.com/track/6GK02ZOmn7hzEOWVc4YfwC"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Musafir Cafe (Songs from the Netflix Series)",
         "url": "https://open.spotify.com/album/0hSNAxV3h9LWcNvfX4Gjr2"
@@ -1017,7 +1017,7 @@
       "url": "https://open.spotify.com/track/19lBMxHb9qSOtFRYFsJhve"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Tum Se Tum Tak",
         "url": "https://open.spotify.com/album/32XyxmW8ngh6Dk4ce5FHQR"
@@ -1033,7 +1033,7 @@
       "url": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Dhurandhar The Revenge",
         "url": "https://open.spotify.com/album/7eMMfuSyi30y0vNn2Vd0H4"
@@ -1077,7 +1077,7 @@
       "url": "https://open.spotify.com/track/6YZxrJsE14C7bfyQGFJqqm"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Chunnari Chunnari - Let\u2019s Go! (From \"Hai Jawani Toh Ishq Hona Hai\")",
         "url": "https://open.spotify.com/album/5Au6PRa5kDCIqq3ug3VXlS"
@@ -1121,7 +1121,7 @@
       "url": "https://open.spotify.com/track/7d4TNquNa91thANgxrD8h2"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Main Vaapas Aaunga (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3JZBsPrhhT1qYdEzZfSsog"
@@ -1145,7 +1145,7 @@
       "url": "https://open.spotify.com/track/50EDY0zGZteoBy3hORXSba"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Samjho Na (From \"The Vvaan\")",
         "url": "https://open.spotify.com/album/4dDpesDlsId7FLZ9rQ17tp"
@@ -1173,7 +1173,7 @@
       "url": "https://open.spotify.com/track/1yQZfjUeKWs31AYV2IxN0V"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Udi Udi",
         "url": "https://open.spotify.com/album/6ZRXnfTz48dWXDlDrumiYE"
@@ -1197,7 +1197,7 @@
       "url": "https://open.spotify.com/track/4ROldgaRDDAI2VP8rWkjat"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Hanuman Ansh (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1DlVPtSdh0eXgXLZA4Newq"
@@ -1213,7 +1213,7 @@
       "url": "https://open.spotify.com/track/1Z3QzpDrOqINSkmJODoGnd"
     },
     {
-      "added_at": "2026-12-16 06:49:49",
+      "added_at": "2026-12-30 07:37:35",
       "album": {
         "name": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3Strc5WebWKsRXuN4bl6qH"

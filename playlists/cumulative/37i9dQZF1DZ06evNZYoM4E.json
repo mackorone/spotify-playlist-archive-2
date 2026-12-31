@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "Hazes Is De Basis 2",
+        "url": "https://open.spotify.com/album/4Jfy13znX5Yg1U3kOrMdSB"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292306,
+      "name": "'n Vriend",
+      "url": "https://open.spotify.com/track/5uFwOlciR0cbW1uTlRd1uC"
+    },
+    {
+      "album": {
         "name": "N Vriend",
         "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
@@ -16,7 +34,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 297333,
       "name": "'n Vriend",
       "url": "https://open.spotify.com/track/08uynYGHmW0iPtuiQkrQM5"
@@ -52,10 +70,46 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216866,
       "name": "'t Rode Licht",
       "url": "https://open.spotify.com/track/0VSTRdAYubh3VsMF3HS41i"
+    },
+    {
+      "album": {
+        "name": "Verborgen Parels: 1986-1995",
+        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216866,
+      "name": "'t Rode Licht",
+      "url": "https://open.spotify.com/track/6fknA3wpVnH6QDv5OTgrxV"
+    },
+    {
+      "album": {
+        "name": "Verborgen Parels 1977-1985",
+        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242586,
+      "name": "Al Jouw Woorden Zijn Teveel",
+      "url": "https://open.spotify.com/track/47bEd7IVOYtjjtMKabejKA"
     },
     {
       "album": {
@@ -70,7 +124,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 244106,
       "name": "Al Jouw Woorden Zijn Teveel",
       "url": "https://open.spotify.com/track/6AmRofHZG72v4ATIsD8Rj1"
@@ -95,6 +149,24 @@
     },
     {
       "album": {
+        "name": "Hazes Is De Basis 3",
+        "url": "https://open.spotify.com/album/4lzNIOt1NmOBN6aablUPOd"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248480,
+      "name": "Als Je Alles Weet",
+      "url": "https://open.spotify.com/track/7h0lbpy2m01Xe9Cy00lXzx"
+    },
+    {
+      "album": {
         "name": "Liefde, Leven, Geven",
         "url": "https://open.spotify.com/album/2qiU6dDOf76eL1Py7zfqvi"
       },
@@ -106,7 +178,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 251306,
       "name": "Als Je Alles Weet",
       "url": "https://open.spotify.com/track/5kp7N9D8kbw3ig9jvp5oe7"
@@ -124,10 +196,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 226333,
       "name": "Amor, Amor, Amor",
       "url": "https://open.spotify.com/track/4j8nikxlbjLnJPT7dvxTYs"
+    },
+    {
+      "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226333,
+      "name": "Amor, Amor, Amor",
+      "url": "https://open.spotify.com/track/58jEdm4JwlmaEs7sr5MaWg"
     },
     {
       "album": {
@@ -142,10 +232,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197866,
       "name": "Bedankt Mijn Vriend",
       "url": "https://open.spotify.com/track/2f8rXpUhlKYsK1zUnHeSJj"
+    },
+    {
+      "album": {
+        "name": "Verborgen Parels: 1986-1995",
+        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197866,
+      "name": "Bedankt Mijn Vriend",
+      "url": "https://open.spotify.com/track/6peOTg59QFz7XdA4VC35ci"
     },
     {
       "album": {
@@ -225,6 +333,24 @@
     },
     {
       "album": {
+        "name": "Meer Hazes",
+        "url": "https://open.spotify.com/album/4ZpP05j7WhkhQ2LKjetwGl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197773,
+      "name": "De Glimlach Van Een Kind",
+      "url": "https://open.spotify.com/track/2R1MvCUIipMeHzM0xyAFoC"
+    },
+    {
+      "album": {
         "name": "De Hazes 100",
         "url": "https://open.spotify.com/album/06eur57GeYWvei9L0hlduF"
       },
@@ -236,7 +362,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 197800,
       "name": "De Glimlach Van Een Kind",
       "url": "https://open.spotify.com/track/3rmeMUVPieGjJDFPZ2SurK"
@@ -261,6 +387,24 @@
     },
     {
       "album": {
+        "name": "Mama",
+        "url": "https://open.spotify.com/album/1KmfMEVjKEN6uYbvYWlHnP"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219573,
+      "name": "De Vlieger",
+      "url": "https://open.spotify.com/track/0Ggi3OHlk3VOcFzUPZjrL5"
+    },
+    {
+      "album": {
         "name": "Alle 40 Goed",
         "url": "https://open.spotify.com/album/176ACFYhpCwXy4vy6FS0yc"
       },
@@ -272,7 +416,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 219573,
       "name": "De Vlieger",
       "url": "https://open.spotify.com/track/6cMVopr4k5Fexl6zjB2EDr"
@@ -308,10 +452,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 227693,
       "name": "Diep In Mijn Hart",
       "url": "https://open.spotify.com/track/64Q455tYVAbZsRsPuqpW8s"
+    },
+    {
+      "album": {
+        "name": "In De Kroeg",
+        "url": "https://open.spotify.com/album/3AcA4z1ZihQA6OLsVeRWvT"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229266,
+      "name": "Diep In Mijn Hart",
+      "url": "https://open.spotify.com/track/18933EfNH1PahmFnH6HDEc"
     },
     {
       "album": {
@@ -402,10 +564,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 259026,
       "name": "Geef Mij Je Angst",
       "url": "https://open.spotify.com/track/0taBVXnPJpCucnlj8Xi9V6"
+    },
+    {
+      "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259026,
+      "name": "Geef Mij Je Angst",
+      "url": "https://open.spotify.com/track/3cPvxIHSPJWrqKoULI7bek"
     },
     {
       "album": {
@@ -427,6 +607,24 @@
     },
     {
       "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244840,
+      "name": "Het Is Koud Zonder Jou",
+      "url": "https://open.spotify.com/track/5lRbrSHskqkuPkwojm5132"
+    },
+    {
+      "album": {
         "name": "N Vriend",
         "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
@@ -438,7 +636,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 246706,
       "name": "Het Is Koud Zonder Jou",
       "url": "https://open.spotify.com/track/3K9DdzUlsLa1SynqM5XhLj"
@@ -514,10 +712,46 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 194025,
       "name": "Ik Heb 'T Altijd Al Geweten",
       "url": "https://open.spotify.com/track/2yxvyBcNRXbb7Y0AfBpdTF"
+    },
+    {
+      "album": {
+        "name": "Live - In Concertgebouw Amsterdam 1982",
+        "url": "https://open.spotify.com/album/2u4oe0NW3tztZYhf8n7fY9"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200013,
+      "name": "Ik Heb 'T Altijd Al Geweten - Live",
+      "url": "https://open.spotify.com/track/3o2hUWrraQEOcIT1mWe47z"
+    },
+    {
+      "album": {
+        "name": "Hazes Is De Basis 1",
+        "url": "https://open.spotify.com/album/7EadW6yWsZa8lB19OfbW5N"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288506,
+      "name": "Ik Leef M'n Eigen Leven",
+      "url": "https://open.spotify.com/track/4gvHibFC0sjTWrw9MswuFH"
     },
     {
       "album": {
@@ -532,7 +766,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 290666,
       "name": "Ik Leef M'n Eigen Leven",
       "url": "https://open.spotify.com/track/7qwNSHctECC8wPqFwUZsGo"
@@ -550,10 +784,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 213773,
       "name": "Ik Meen 't",
       "url": "https://open.spotify.com/track/3TCynxSXwASYJ8YSugdEek"
+    },
+    {
+      "album": {
+        "name": "Zomer",
+        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213773,
+      "name": "Ik Meen 't",
+      "url": "https://open.spotify.com/track/5ogJmBKDMq5ccvRKDDPm6o"
     },
     {
       "album": {
@@ -568,10 +820,28 @@
       ],
       "date_added": "2026-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 203933,
       "name": "Ik Weet 'T Zeker",
       "url": "https://open.spotify.com/track/3HMqLTb4D0l3D7vgMPofZX"
+    },
+    {
+      "album": {
+        "name": "Verborgen Parels 1977-1985",
+        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203933,
+      "name": "Ik Weet 'T Zeker",
+      "url": "https://open.spotify.com/track/6rNMMaXN4qWjFRBxMLhYp4"
     },
     {
       "album": {
@@ -593,6 +863,24 @@
     },
     {
       "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287066,
+      "name": "Jij Bent Alles",
+      "url": "https://open.spotify.com/track/5KiBE4nmMoqTpt01jUPRKf"
+    },
+    {
+      "album": {
         "name": "Jij Bent Alles",
         "url": "https://open.spotify.com/album/15mOfcMsTYi6chFIA0jyXH"
       },
@@ -604,7 +892,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 287066,
       "name": "Jij Bent Alles",
       "url": "https://open.spotify.com/track/6GbvTKd2CcWta7qezSzdOJ"
@@ -734,10 +1022,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 234533,
       "name": "Leef Nu Maar Je Eigen Leven",
       "url": "https://open.spotify.com/track/3ZAvKrfjxPKvzrxxgywVe8"
+    },
+    {
+      "album": {
+        "name": "Papa",
+        "url": "https://open.spotify.com/album/556yGjjNoctdrfpvvyngPI"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234533,
+      "name": "Leef Nu Maar Je Eigen Leven",
+      "url": "https://open.spotify.com/track/7cOnTYcSdKYzQkIKW4tNY0"
     },
     {
       "album": {
@@ -759,6 +1065,24 @@
     },
     {
       "album": {
+        "name": "Mama",
+        "url": "https://open.spotify.com/album/1KmfMEVjKEN6uYbvYWlHnP"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190853,
+      "name": "Op De Schoorsteen Staat Een Foto",
+      "url": "https://open.spotify.com/track/0pwabVyMkxDAshzSVhj5vy"
+    },
+    {
+      "album": {
         "name": "Op De Schoorsteen Staat Een Foto",
         "url": "https://open.spotify.com/album/0Nk4GNiqWreg8WsiAqO3xF"
       },
@@ -770,7 +1094,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190853,
       "name": "Op De Schoorsteen Staat Een Foto",
       "url": "https://open.spotify.com/track/5ewmVlEnJYVa0iNGQ522vn"
@@ -835,6 +1159,24 @@
     },
     {
       "album": {
+        "name": "Zomer",
+        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207040,
+      "name": "Uit M'n Bol",
+      "url": "https://open.spotify.com/track/4UA6ARhhBkKtNell6Ci5Ct"
+    },
+    {
+      "album": {
         "name": "Met Heel Mijn Hart",
         "url": "https://open.spotify.com/album/1O66zmJwQw98cKjVzdRAiD"
       },
@@ -846,7 +1188,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209600,
       "name": "Uit M'n Bol",
       "url": "https://open.spotify.com/track/0uCGho2Tyzcq3vTKerkWiQ"
@@ -864,10 +1206,46 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 211293,
       "name": "Vaag En Stil",
       "url": "https://open.spotify.com/track/0BVy4Py6rXaTjPagS1L7z3"
+    },
+    {
+      "album": {
+        "name": "Verborgen Parels: 1996-2005",
+        "url": "https://open.spotify.com/album/42kjEjGMe0vYK0o07WPCBo"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211293,
+      "name": "Vaag En Stil",
+      "url": "https://open.spotify.com/track/5DBeXyQidpl0lwZaQ9Z0wh"
+    },
+    {
+      "album": {
+        "name": "Zomer",
+        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220093,
+      "name": "Volare",
+      "url": "https://open.spotify.com/track/4Mmxigv2FP6xXqM9tdzhIi"
     },
     {
       "album": {
@@ -882,7 +1260,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 220093,
       "name": "Volare",
       "url": "https://open.spotify.com/track/4QEPyEkLKDiqlhiLaeCUFI"
@@ -907,6 +1285,24 @@
     },
     {
       "album": {
+        "name": "Verborgen Parels 1977-1985",
+        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240133,
+      "name": "Waarom",
+      "url": "https://open.spotify.com/track/21OqjAlPQMH4TY6yu80qp6"
+    },
+    {
+      "album": {
         "name": "N Vriend",
         "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
@@ -918,7 +1314,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 240133,
       "name": "Waarom",
       "url": "https://open.spotify.com/track/2uVNFzJr9uzO0Nsi6G6oa1"
@@ -943,6 +1339,24 @@
     },
     {
       "album": {
+        "name": "Verborgen Parels: 1986-1995",
+        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188706,
+      "name": "Wat 'N Ander Ook Zegt",
+      "url": "https://open.spotify.com/track/3DCBs32thz48GNfh8mYe6o"
+    },
+    {
+      "album": {
         "name": "Samen",
         "url": "https://open.spotify.com/album/2u9B11BYyxQGBvSzY3UPin"
       },
@@ -954,10 +1368,28 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 188706,
       "name": "Wat 'N Ander Ook Zegt",
       "url": "https://open.spotify.com/track/6fKTN4aND8vkJvYdFoVuyk"
+    },
+    {
+      "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212786,
+      "name": "Wat Is Dan Liefde",
+      "url": "https://open.spotify.com/track/0VfWllC0olWNzqazT2hUs3"
     },
     {
       "album": {
@@ -972,10 +1404,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216400,
       "name": "Wat Is Dan Liefde",
       "url": "https://open.spotify.com/track/7lzSUHVotlqj0JSWIe5Q6D"
+    },
+    {
+      "album": {
+        "name": "Zonder Zorgen",
+        "url": "https://open.spotify.com/album/3ybsR0gB9lBGKTXVBn0q1S"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208066,
+      "name": "Wees Zuinig Op M'n Meissie",
+      "url": "https://open.spotify.com/track/0lrcoahMImTcBIH79asfgd"
     },
     {
       "album": {
@@ -990,7 +1440,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 210400,
       "name": "Wees Zuinig Op M'n Meissie",
       "url": "https://open.spotify.com/track/1ZKArL3MUbctYbDA0aA70M"
@@ -1069,6 +1519,24 @@
     },
     {
       "album": {
+        "name": "Meer Hazes",
+        "url": "https://open.spotify.com/album/4ZpP05j7WhkhQ2LKjetwGl"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263520,
+      "name": "Zo Heb Ik Het Nooit Bedoeld",
+      "url": "https://open.spotify.com/track/0F45Ox3dOGJ78dTjucCtrw"
+    },
+    {
+      "album": {
         "name": "De Hazes 100",
         "url": "https://open.spotify.com/album/06eur57GeYWvei9L0hlduF"
       },
@@ -1080,7 +1548,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 264146,
       "name": "Zo Heb Ik Het Nooit Bedoeld",
       "url": "https://open.spotify.com/track/1xDJChqZ4KB7aWFBrOvfLT"
@@ -1098,10 +1566,28 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 218826,
       "name": "Zomer",
       "url": "https://open.spotify.com/track/1C9vjvS6R8Qj8coU2Ifz6m"
+    },
+    {
+      "album": {
+        "name": "Zomer",
+        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218826,
+      "name": "Zomer",
+      "url": "https://open.spotify.com/track/3EIlFFR0KXJVWqVaQtawnL"
     },
     {
       "album": {

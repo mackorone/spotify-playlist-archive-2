@@ -222,6 +222,24 @@
     {
       "album": {
         "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206800,
+      "name": "All Hands on Deck, Pt. 1: Raise the Sail",
+      "url": "https://open.spotify.com/track/5JXEwxJ74n3MpGgSPustMc"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
         "url": "https://open.spotify.com/album/4CF5iDzxarsfbhBqc8ZcdH"
       },
       "artists": [
@@ -232,7 +250,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 206800,
       "name": "All Hands on Deck, Pt. 1: Raise the Sail",
       "url": "https://open.spotify.com/track/69OUP9n8fk8Y6bmHeSGHQB"
@@ -250,10 +268,28 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 217720,
       "name": "All the Rage",
       "url": "https://open.spotify.com/track/0Al5GzxSOC4RoU3QhrSEFL"
+    },
+    {
+      "album": {
+        "name": "Rock Bangers",
+        "url": "https://open.spotify.com/album/6nev5BRFI1D7ftwQgHag8x"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217720,
+      "name": "All the Rage",
+      "url": "https://open.spotify.com/track/1ASKNKLFoRARH2SHNGPdKL"
     },
     {
       "album": {
@@ -286,10 +322,46 @@
       ],
       "date_added": "2022-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 260706,
       "name": "Bend Your Arms to Look Like Wings",
       "url": "https://open.spotify.com/track/3N9ZntO9poYoBRXWMSfpAr"
+    },
+    {
+      "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260706,
+      "name": "Bend Your Arms To Look Like Wings",
+      "url": "https://open.spotify.com/track/4w9SYQEmqQ4aLlvWuZZquJ"
+    },
+    {
+      "album": {
+        "name": "Memory And Humanity",
+        "url": "https://open.spotify.com/album/7dsZPecxfnWe2egIddQl34"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212240,
+      "name": "Beneath The Burning Tree",
+      "url": "https://open.spotify.com/track/5zQFYbbkUySQ99n2BAANQC"
     },
     {
       "album": {
@@ -304,7 +376,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 214240,
       "name": "Beneath the Burning Tree",
       "url": "https://open.spotify.com/track/5wsw7wzq89oQLc6nzSXbEJ"
@@ -772,7 +844,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 317746,
       "name": "Escape Artists Never Die",
       "url": "https://open.spotify.com/track/34RIandjffS6fEMitjZnvF"
@@ -794,6 +866,24 @@
       "duration_ms": 317746,
       "name": "Escape Artists Never Die",
       "url": "https://open.spotify.com/track/63piavgR25OkIFCfgs3rlp"
+    },
+    {
+      "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 318000,
+      "name": "Escape Artists Never Die",
+      "url": "https://open.spotify.com/track/0KYB3pkafQ4Fm9VtK8cIUH"
     },
     {
       "album": {
@@ -1140,6 +1230,24 @@
     {
       "album": {
         "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262920,
+      "name": "Into Oblivion (Reunion)",
+      "url": "https://open.spotify.com/track/20l332G1tYsTnRoENBVQn6"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
         "url": "https://open.spotify.com/album/4CF5iDzxarsfbhBqc8ZcdH"
       },
       "artists": [
@@ -1150,7 +1258,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 262920,
       "name": "Into Oblivion (Reunion)",
       "url": "https://open.spotify.com/track/58pj6Wv5OWBRBEWDOaY4EZ"
@@ -1168,10 +1276,28 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 216853,
       "name": "Juneau",
       "url": "https://open.spotify.com/track/1Ps1p8EztpQmxwRas27Il9"
+    },
+    {
+      "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217693,
+      "name": "Juneau",
+      "url": "https://open.spotify.com/track/6GZRgyUAO1QbqEmMxH1WsH"
     },
     {
       "album": {
@@ -1374,6 +1500,24 @@
     {
       "album": {
         "name": "Hours",
+        "url": "https://open.spotify.com/album/6ehpQ6J2cx9nlge4GlJcJ7"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209200,
+      "name": "Monsters",
+      "url": "https://open.spotify.com/track/0ehVlmYvrZxHPe29r5dKYt"
+    },
+    {
+      "album": {
+        "name": "Hours",
         "url": "https://open.spotify.com/album/3789JMOmSmuDeNlBQ5TSZK"
       },
       "artists": [
@@ -1384,7 +1528,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 209200,
       "name": "Monsters",
       "url": "https://open.spotify.com/track/3k0coNayddFcRWKYJujrx4"
@@ -1546,10 +1690,28 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 236800,
       "name": "On a Wire",
       "url": "https://open.spotify.com/track/1Uxv6XbbcfwxZwUGdxwtWd"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236800,
+      "name": "On a Wire",
+      "url": "https://open.spotify.com/track/1xNIzCKLl0L8EkxFWO70FO"
     },
     {
       "album": {
@@ -1626,6 +1788,24 @@
     {
       "album": {
         "name": "Hours",
+        "url": "https://open.spotify.com/album/6ehpQ6J2cx9nlge4GlJcJ7"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210613,
+      "name": "Recovery",
+      "url": "https://open.spotify.com/track/2lnzg6rMqfvPROcPNgpdTL"
+    },
+    {
+      "album": {
+        "name": "Hours",
         "url": "https://open.spotify.com/album/3789JMOmSmuDeNlBQ5TSZK"
       },
       "artists": [
@@ -1636,7 +1816,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 210613,
       "name": "Recovery",
       "url": "https://open.spotify.com/track/5Xf3jkF3S5IB2u29aSLKjf"
@@ -1654,10 +1834,28 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 313106,
       "name": "Red Is the New Black",
       "url": "https://open.spotify.com/track/00xrSZwKt8BZWF5Lv5gVuB"
+    },
+    {
+      "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314506,
+      "name": "Red Is The New Black",
+      "url": "https://open.spotify.com/track/6Egs7rFSdCDGsoSiVklqR1"
     },
     {
       "album": {
@@ -1697,6 +1895,24 @@
     },
     {
       "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180386,
+      "name": "Rookie Of The Year",
+      "url": "https://open.spotify.com/track/49W8opgkv41FNWmTYdgjCp"
+    },
+    {
+      "album": {
         "name": "Casually Dressed And Deep In Conversation",
         "url": "https://open.spotify.com/album/5RoKtuFghXVMHrtOf0CBKN"
       },
@@ -1708,7 +1924,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 180733,
       "name": "Rookie of the Year",
       "url": "https://open.spotify.com/track/05IWxcvFY5t7fUVJQdK9GA"
@@ -1780,10 +1996,28 @@
       ],
       "date_added": "2023-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 215266,
       "name": "She Drove Me to Daytime Television",
       "url": "https://open.spotify.com/track/6v1iCqLDznDBwjDkP2tCt8"
+    },
+    {
+      "album": {
+        "name": "Casually Dressed & Deep In Conversation",
+        "url": "https://open.spotify.com/album/3wt9zG5lJJsPIs64JOSrEA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215760,
+      "name": "She Drove Me To Daytime Television",
+      "url": "https://open.spotify.com/track/32xCIIWzLVh0zUx1DBsCW4"
     },
     {
       "album": {
@@ -2122,10 +2356,28 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 220573,
       "name": "The Diary",
       "url": "https://open.spotify.com/track/47KSg94NVnpiPBKHV5IiDO"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220573,
+      "name": "The Diary",
+      "url": "https://open.spotify.com/track/4DxipuJ79WcbM3K86A0BKT"
     },
     {
       "album": {
@@ -2202,6 +2454,24 @@
     {
       "album": {
         "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212360,
+      "name": "The Great Wide Open",
+      "url": "https://open.spotify.com/track/101rq81krtGqZQiFQ3bDDA"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
         "url": "https://open.spotify.com/album/4CF5iDzxarsfbhBqc8ZcdH"
       },
       "artists": [
@@ -2212,7 +2482,7 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 212360,
       "name": "The Great Wide Open",
       "url": "https://open.spotify.com/track/4Kw0rzSRMusVoIoyMuCeuM"
@@ -2374,10 +2644,46 @@
       ],
       "date_added": "2022-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 225293,
       "name": "Walk Away",
       "url": "https://open.spotify.com/track/2Lfr1sBeUbe5fxKPbpZ2P4"
+    },
+    {
+      "album": {
+        "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/1d9BnA7toeV6330HaIofVP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225293,
+      "name": "Walk Away",
+      "url": "https://open.spotify.com/track/58athQui9FOVpgVb2k7tAw"
+    },
+    {
+      "album": {
+        "name": "Memory And Humanity",
+        "url": "https://open.spotify.com/album/7dsZPecxfnWe2egIddQl34"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262493,
+      "name": "Waterfront Dance Club",
+      "url": "https://open.spotify.com/track/4KKSoersUBorIxdC6pDOD6"
     },
     {
       "album": {
@@ -2392,7 +2698,7 @@
       ],
       "date_added": "2022-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 264493,
       "name": "Waterfront Dance Club",
       "url": "https://open.spotify.com/track/4iWVLNcfik1T1OxfLG7KEx"

@@ -453,6 +453,24 @@
     },
     {
       "album": {
+        "name": "Beyond",
+        "url": "https://open.spotify.com/album/3KqQiXvqgBrB5Y9MiC1tck"
+      },
+      "artists": [
+        {
+          "name": "So Soo Bin",
+          "url": "https://open.spotify.com/artist/5ghNwcHNesKq0Q3zfK39ic"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271000,
+      "name": "Beyond",
+      "url": "https://open.spotify.com/track/2QRwSW1YjTjBVTSL2je4Q6"
+    },
+    {
+      "album": {
         "name": "Butter (Holiday Remix)",
         "url": "https://open.spotify.com/album/4cmHvSMDrSRe2sLodew8sV"
       },

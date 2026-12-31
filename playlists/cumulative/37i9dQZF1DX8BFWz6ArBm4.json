@@ -1742,7 +1742,7 @@
       ],
       "date_added": "2026-02-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 242000,
       "name": "Etsi Eimai",
       "url": "https://open.spotify.com/track/0Fc4uo72OdhOgIeoASzIT8"
@@ -4824,7 +4824,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 217153,
       "name": "Pino Monaxia",
       "url": "https://open.spotify.com/track/2hEQBkiEZ4XOZfaa23ec7W"

@@ -1,6 +1,6 @@
 {
   "description": "Progressive <a href=\"spotify:genre:edm_dance\">house</a> music for the late night highway.",
-  "num_followers": 1619479,
+  "num_followers": 1619470,
   "original_name": "Night Rider",
   "owner": {
     "name": "Spotify",
@@ -791,22 +791,18 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Keep Me Up",
-        "url": "https://open.spotify.com/album/7BFK1xjZqGecYVt7Cgu8xp"
+        "name": "Feel Feels",
+        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
       },
       "artists": [
         {
-          "name": "KREAM",
-          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
-        },
-        {
-          "name": "BJOERN",
-          "url": "https://open.spotify.com/artist/7fNc8ClzpuYFYVhBOmD6aN"
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
         }
       ],
-      "duration_ms": 231562,
-      "name": "Keep Me Up",
-      "url": "https://open.spotify.com/track/4U8HGyQPnClspBlkHBYQbv"
+      "duration_ms": 178181,
+      "name": "Feel Feels",
+      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -831,18 +827,22 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Feel Feels",
-        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
+        "name": "Keep Me Up",
+        "url": "https://open.spotify.com/album/7BFK1xjZqGecYVt7Cgu8xp"
       },
       "artists": [
         {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+          "name": "KREAM",
+          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
+        },
+        {
+          "name": "BJOERN",
+          "url": "https://open.spotify.com/artist/7fNc8ClzpuYFYVhBOmD6aN"
         }
       ],
-      "duration_ms": 178181,
-      "name": "Feel Feels",
-      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
+      "duration_ms": 231562,
+      "name": "Keep Me Up",
+      "url": "https://open.spotify.com/track/4U8HGyQPnClspBlkHBYQbv"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -891,22 +891,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Ameonna",
-        "url": "https://open.spotify.com/album/1u2rWWwmEjD7rjUxQ2oYqf"
-      },
-      "artists": [
-        {
-          "name": "deadmau5",
-          "url": "https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx"
-        }
-      ],
-      "duration_ms": 442500,
-      "name": "Ameonna",
-      "url": "https://open.spotify.com/track/2QWVzSa39qQ66oJdIXclo1"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "Rajada",
         "url": "https://open.spotify.com/album/6kYN2vsmpLd6fw6o3RwdbI"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 239999,
       "name": "Rajada",
       "url": "https://open.spotify.com/track/2TfQdeD0hXYLV6Nco71GJm"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Ameonna",
+        "url": "https://open.spotify.com/album/1u2rWWwmEjD7rjUxQ2oYqf"
+      },
+      "artists": [
+        {
+          "name": "deadmau5",
+          "url": "https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx"
+        }
+      ],
+      "duration_ms": 442500,
+      "name": "Ameonna",
+      "url": "https://open.spotify.com/track/2QWVzSa39qQ66oJdIXclo1"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1247,26 +1247,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Destiny",
-        "url": "https://open.spotify.com/album/0nU3kBbCtjjOXY4mQXK4Pc"
-      },
-      "artists": [
-        {
-          "name": "Layton Giordani",
-          "url": "https://open.spotify.com/artist/7mC3RkNNTV6p2j9w4F8Ip4"
-        },
-        {
-          "name": "Camden Cox",
-          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
-        }
-      ],
-      "duration_ms": 213965,
-      "name": "Destiny",
-      "url": "https://open.spotify.com/track/5OpaQpPSkkpiSXUSrZx7ob"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "High On A Feeling",
         "url": "https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR"
       },
@@ -1287,6 +1267,26 @@
       "duration_ms": 211535,
       "name": "High On A Feeling",
       "url": "https://open.spotify.com/track/2VatF2I9Ycq1m81JFzwPML"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Destiny",
+        "url": "https://open.spotify.com/album/0nU3kBbCtjjOXY4mQXK4Pc"
+      },
+      "artists": [
+        {
+          "name": "Layton Giordani",
+          "url": "https://open.spotify.com/artist/7mC3RkNNTV6p2j9w4F8Ip4"
+        },
+        {
+          "name": "Camden Cox",
+          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
+        }
+      ],
+      "duration_ms": 213965,
+      "name": "Destiny",
+      "url": "https://open.spotify.com/track/5OpaQpPSkkpiSXUSrZx7ob"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1531,26 +1531,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "I'm On My Way",
-        "url": "https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7"
-      },
-      "artists": [
-        {
-          "name": "anam\u0113",
-          "url": "https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi"
-        },
-        {
-          "name": "Elmar",
-          "url": "https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom"
-        }
-      ],
-      "duration_ms": 207619,
-      "name": "I'm On My Way",
-      "url": "https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "VISIONS",
         "url": "https://open.spotify.com/album/0yG0Z8DBUK71NVxtSIUI5e"
       },
@@ -1571,6 +1551,26 @@
       "duration_ms": 217619,
       "name": "VISIONS",
       "url": "https://open.spotify.com/track/2ynp3xX9DVxUpZEZIMvYiO"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "I'm On My Way",
+        "url": "https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7"
+      },
+      "artists": [
+        {
+          "name": "anam\u0113",
+          "url": "https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi"
+        },
+        {
+          "name": "Elmar",
+          "url": "https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom"
+        }
+      ],
+      "duration_ms": 207619,
+      "name": "I'm On My Way",
+      "url": "https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1855,18 +1855,18 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "More than enough...",
-        "url": "https://open.spotify.com/album/51K1isfES8v2BMcKI40kXP"
+        "name": "Do Not Disturb",
+        "url": "https://open.spotify.com/album/2LvV5NlwQJbg46aqp8jTuL"
       },
       "artists": [
         {
-          "name": "R3HAB",
-          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
+          "name": "Robby East",
+          "url": "https://open.spotify.com/artist/4PVHdWG0LtOCDDXo3Vh2yW"
         }
       ],
-      "duration_ms": 212307,
-      "name": "More than enough...",
-      "url": "https://open.spotify.com/track/3yKFnRfIRmSHMWMGvjannW"
+      "duration_ms": 284878,
+      "name": "Do Not Disturb",
+      "url": "https://open.spotify.com/track/5dAeH0aTauat7QCwxeyy9r"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1887,18 +1887,18 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Do Not Disturb",
-        "url": "https://open.spotify.com/album/2LvV5NlwQJbg46aqp8jTuL"
+        "name": "More than enough...",
+        "url": "https://open.spotify.com/album/51K1isfES8v2BMcKI40kXP"
       },
       "artists": [
         {
-          "name": "Robby East",
-          "url": "https://open.spotify.com/artist/4PVHdWG0LtOCDDXo3Vh2yW"
+          "name": "R3HAB",
+          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
         }
       ],
-      "duration_ms": 284878,
-      "name": "Do Not Disturb",
-      "url": "https://open.spotify.com/track/5dAeH0aTauat7QCwxeyy9r"
+      "duration_ms": 212307,
+      "name": "More than enough...",
+      "url": "https://open.spotify.com/track/3yKFnRfIRmSHMWMGvjannW"
     },
     {
       "added_at": "2026-12-18 04:00:11",

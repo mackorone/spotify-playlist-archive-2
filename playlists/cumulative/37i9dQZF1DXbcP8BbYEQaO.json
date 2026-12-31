@@ -2884,7 +2884,7 @@
       ],
       "date_added": "2024-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 190942,
       "name": "Cursed Romantics",
       "url": "https://open.spotify.com/track/5492WJL5APlDdZFOjn0PxK"
@@ -14894,6 +14894,28 @@
       "duration_ms": 175428,
       "name": "Tokyo Drifting",
       "url": "https://open.spotify.com/track/1cCwjMNOWE35IZdQ5C0HDt"
+    },
+    {
+      "album": {
+        "name": "Tom's Diner",
+        "url": "https://open.spotify.com/album/6BcQezDriDnm26nyfThdMI"
+      },
+      "artists": [
+        {
+          "name": "Chloe Saavedra",
+          "url": "https://open.spotify.com/artist/2xUdw3i7hhy8Twz2vDwV2Y"
+        },
+        {
+          "name": "After Louise",
+          "url": "https://open.spotify.com/artist/6tjPtIeNLFkHlDQG2mRy3W"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167294,
+      "name": "Tom's Diner",
+      "url": "https://open.spotify.com/track/6mGwtOA3PNetgGvBpa9F57"
     },
     {
       "album": {

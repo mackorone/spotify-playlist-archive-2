@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4D8xyoXUDhng.md) - [plain]
 
 ### [Callie Day Radio](https://open.spotify.com/playlist/37i9dQZF1E4D8xyoXUDhng)
 
-> With Marvin Winans, Isaac Cates, Mikael Karlsson and more
+> With LaShun Pace, Marvin Winans, Vickie Winans and more
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 5 hr 4 min
 

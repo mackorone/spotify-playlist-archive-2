@@ -1,6 +1,6 @@
 {
   "description": "Modern heavenly sounds. Cover: Grimes",
-  "num_followers": 1592307,
+  "num_followers": 1592276,
   "original_name": "Ethereal",
   "owner": {
     "name": "Spotify",
@@ -1235,6 +1235,22 @@
     {
       "added_at": "2026-09-17 20:11:13",
       "album": {
+        "name": "Natural Born Losers",
+        "url": "https://open.spotify.com/album/5Pmmw3iJPmS2uQ41g9kVzX"
+      },
+      "artists": [
+        {
+          "name": "Nicole Dollanganger",
+          "url": "https://open.spotify.com/artist/0MfC3pip8rY8OFLJVVNvBO"
+        }
+      ],
+      "duration_ms": 139439,
+      "name": "Poacher's Pride",
+      "url": "https://open.spotify.com/track/5InE7NRPIeNayZy5HhbUxD"
+    },
+    {
+      "added_at": "2026-09-17 20:11:13",
+      "album": {
         "name": "Calico",
         "url": "https://open.spotify.com/album/5OWpskyoZl9UMkHQwgA05O"
       },
@@ -1251,18 +1267,18 @@
     {
       "added_at": "2026-09-17 20:11:13",
       "album": {
-        "name": "Natural Born Losers",
-        "url": "https://open.spotify.com/album/5Pmmw3iJPmS2uQ41g9kVzX"
+        "name": "Blood",
+        "url": "https://open.spotify.com/album/6NLWgp3R9U9v8KMueE6i9C"
       },
       "artists": [
         {
-          "name": "Nicole Dollanganger",
-          "url": "https://open.spotify.com/artist/0MfC3pip8rY8OFLJVVNvBO"
+          "name": "Kelsey Lu",
+          "url": "https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5"
         }
       ],
-      "duration_ms": 139439,
-      "name": "Poacher's Pride",
-      "url": "https://open.spotify.com/track/5InE7NRPIeNayZy5HhbUxD"
+      "duration_ms": 414466,
+      "name": "I'm Not In Love",
+      "url": "https://open.spotify.com/track/7InHgiDyJ0GtvnIVslWNPK"
     },
     {
       "added_at": "2026-09-17 20:11:13",
@@ -1283,22 +1299,6 @@
       "duration_ms": 213026,
       "name": "NO SZNS",
       "url": "https://open.spotify.com/track/0dn6S6lJqAIQg90kMmWtVj"
-    },
-    {
-      "added_at": "2026-09-17 20:11:13",
-      "album": {
-        "name": "Blood",
-        "url": "https://open.spotify.com/album/6NLWgp3R9U9v8KMueE6i9C"
-      },
-      "artists": [
-        {
-          "name": "Kelsey Lu",
-          "url": "https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5"
-        }
-      ],
-      "duration_ms": 414466,
-      "name": "I'm Not In Love",
-      "url": "https://open.spotify.com/track/7InHgiDyJ0GtvnIVslWNPK"
     }
   ],
   "unique_name": "Ethereal",

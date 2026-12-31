@@ -34,7 +34,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-31",
       "duration_ms": 172861,
       "name": "Afterglow Brown Noise",
       "url": "https://open.spotify.com/track/77wcO3KloI9napz6magYSz"
@@ -866,6 +866,24 @@
       "duration_ms": 176220,
       "name": "Brown Noise Still Mode",
       "url": "https://open.spotify.com/track/7j9hnCRs6KaOgBJ2Uk1o88"
+    },
+    {
+      "album": {
+        "name": "Brown Noise Tunnel",
+        "url": "https://open.spotify.com/album/3Ncdjt0dxhi49771DRE8c1"
+      },
+      "artists": [
+        {
+          "name": "Vizzionz",
+          "url": "https://open.spotify.com/artist/3VU6EADz81WPaKVs9mP30w"
+        }
+      ],
+      "date_added": "2026-03-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146064,
+      "name": "Brown Noise Tunnel",
+      "url": "https://open.spotify.com/track/3xJdA7Nq7J6VvPtdxyjBot"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 195,965 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 195,967 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,8 +53,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 43 | [Me Devora](https://open.spotify.com/track/1JCG7ZiDvgpIYvXn0ciuQ5) | [Sofia Pitta](https://open.spotify.com/artist/37VgvjyVydckXZJUFOuNY0) | [Pureza Selvagem](https://open.spotify.com/album/7FJGC9D4fsCaJOCRTDc1Ww) | 3:08 |
 | 44 | [Melhor Amiga do Tempo \(com Maru2D\)](https://open.spotify.com/track/7KvSGi2vsTNM7O1dsrfTsK) | [Bela Maria](https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv), [Maru2D](https://open.spotify.com/artist/5tD6GvZxVpZxHRjSaQuj36) | [Melhor Amiga do Tempo \(com Maru2D\)](https://open.spotify.com/album/6UkRen2khd0V2T2d5iponC) | 2:30 |
 | 45 | [escapismo](https://open.spotify.com/track/5iT4Hmll1xk9eEiGg6zrTS) | [Gabi Melim](https://open.spotify.com/artist/4FrPUH8ZkNnw9DPpqts5OM), [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d) | [escapismo](https://open.spotify.com/album/4GeMvdIy9pvdgujgRmjavJ) | 3:00 |
-| 46 | [É Falta Sua \- Ao Vivo](https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc) | [Bruna Lipiani](https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK) | [É Falta Sua \(Ao Vivo\)](https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip) | 2:12 |
-| 47 | [Foca em mim \- Spotify Singles](https://open.spotify.com/track/3H6MZFtzwidLB7bKKaDZe7) | [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Bruce Slim Beats](https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD) | [Foca em mim \- Spotify Singles](https://open.spotify.com/album/4Use2gMU5KB1uVS2Ejl6XN) | 2:11 |
+| 46 | [Foca em mim \- Spotify Singles](https://open.spotify.com/track/3H6MZFtzwidLB7bKKaDZe7) | [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Bruce Slim Beats](https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD) | [Foca em mim \- Spotify Singles](https://open.spotify.com/album/4Use2gMU5KB1uVS2Ejl6XN) | 2:11 |
+| 47 | [É Falta Sua \- Ao Vivo](https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc) | [Bruna Lipiani](https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK) | [É Falta Sua \(Ao Vivo\)](https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip) | 2:12 |
 | 48 | [Tira Meu Nome da Boca](https://open.spotify.com/track/2qQ4MOfz8ncY43DdtNMOAj) | [Mc Luanna](https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6), [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB) | [IRREFREÁVEL \(EPÍLOGO\)](https://open.spotify.com/album/5n6TkcQDHprWUoPPiZE5Y0) | 2:08 |
 | 49 | [Copacabana](https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71) | [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh), [Luedji Luna](https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc), [Malibu](https://open.spotify.com/artist/0PMk31f9Log4ixwUUY40p6) | [Copacabana](https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic) | 3:22 |
 | 50 | [Coisa De Pele \- Ao Vivo](https://open.spotify.com/track/3jiiKkspnb3OVLKPxocjwE) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Fragmentos – A Experiência \(Ao Vivo\)](https://open.spotify.com/album/3vYeDMqdfmPRURnvr2dEM7) | 3:33 |

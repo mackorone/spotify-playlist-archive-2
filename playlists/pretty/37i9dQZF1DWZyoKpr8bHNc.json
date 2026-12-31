@@ -1,6 +1,6 @@
 {
   "description": "Timeless & classic Arabic songs. Cover: Warda",
-  "num_followers": 132662,
+  "num_followers": 132765,
   "original_name": "Arabic Classics",
   "owner": {
     "name": "Spotify",
@@ -563,22 +563,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Midri",
-        "url": "https://open.spotify.com/album/5dkJWG1lsaGl03VaivzqIs"
+        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
+        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
       },
       "artists": [
         {
-          "name": "Malek El Yaman",
-          "url": "https://open.spotify.com/artist/10bHG6pbiXXIT63inPNyCI"
-        },
-        {
-          "name": "Carole Aoun",
-          "url": "https://open.spotify.com/artist/5eo1Obe1OnCuklPbWBIMMM"
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
         }
       ],
-      "duration_ms": 275906,
-      "name": "Midri",
-      "url": "https://open.spotify.com/track/1yOlhO1ejjlNSyV83ImGLW"
+      "duration_ms": 666840,
+      "name": "Alloulou al-Mamdood / Loulou Bi Loulou",
+      "url": "https://open.spotify.com/track/5W9KJkUcyLchbT3fV0kX8l"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -615,18 +611,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
-        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
+        "name": "Midri",
+        "url": "https://open.spotify.com/album/5dkJWG1lsaGl03VaivzqIs"
       },
       "artists": [
         {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+          "name": "Malek El Yaman",
+          "url": "https://open.spotify.com/artist/10bHG6pbiXXIT63inPNyCI"
+        },
+        {
+          "name": "Carole Aoun",
+          "url": "https://open.spotify.com/artist/5eo1Obe1OnCuklPbWBIMMM"
         }
       ],
-      "duration_ms": 666840,
-      "name": "Alloulou al-Mamdood / Loulou Bi Loulou",
-      "url": "https://open.spotify.com/track/5W9KJkUcyLchbT3fV0kX8l"
+      "duration_ms": 275906,
+      "name": "Midri",
+      "url": "https://open.spotify.com/track/1yOlhO1ejjlNSyV83ImGLW"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -963,6 +963,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Rawae'a Sabah Fakhri",
+        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
+      },
+      "artists": [
+        {
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+        }
+      ],
+      "duration_ms": 374026,
+      "name": "Fouq annakhl",
+      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "Samir Hanna Sings Elias Rahbani, Vol. 1",
         "url": "https://open.spotify.com/album/5xpuYvYWnsl01vJic7hZaq"
       },
@@ -1007,22 +1023,6 @@
       "duration_ms": 163533,
       "name": "Dallouni Aleinein Elsoud",
       "url": "https://open.spotify.com/track/648tWeC59QuL1vwoWtTTGm"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Rawae'a Sabah Fakhri",
-        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
-      },
-      "artists": [
-        {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
-        }
-      ],
-      "duration_ms": 374026,
-      "name": "Fouq annakhl",
-      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Chante Philemon Wehbe Volume 1",
+        "url": "https://open.spotify.com/album/6D8vPAEk4mcLfCuc9P7v3m"
+      },
+      "artists": [
+        {
+          "name": "Fairuz",
+          "url": "https://open.spotify.com/artist/0dwFxqYkvZLSA6U6XfQcDV"
+        }
+      ],
+      "duration_ms": 226821,
+      "name": "Ya Mersal El Marasil",
+      "url": "https://open.spotify.com/track/6uWynf5XF8QU8e9Kt5GbWp"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "The Best of Azar Habib",
         "url": "https://open.spotify.com/album/75K9b6RIaQDITEOuVvZULV"
       },
@@ -1111,6 +1127,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Umm Kulthum 3",
+        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
+      },
+      "artists": [
+        {
+          "name": "Umm Kulthum",
+          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
+        }
+      ],
+      "duration_ms": 3577800,
+      "name": "Fakarouny",
+      "url": "https://open.spotify.com/track/4ejiWxKQCKiv184LTpA6ym"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "Best of Mohamed Jamal, Vol. 1",
         "url": "https://open.spotify.com/album/2lRFOdkICZbdSiFgMaGD6a"
       },
@@ -1127,22 +1159,6 @@
       "duration_ms": 265200,
       "name": "Yess'idli Sabahou",
       "url": "https://open.spotify.com/track/6RI8xt9epvjxKNYhi2G9wX"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Umm Kulthum 3",
-        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
-      },
-      "artists": [
-        {
-          "name": "Umm Kulthum",
-          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
-        }
-      ],
-      "duration_ms": 3577800,
-      "name": "Fakarouny",
-      "url": "https://open.spotify.com/track/4ejiWxKQCKiv184LTpA6ym"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1207,18 +1223,26 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Chante Philemon Wehbe Volume 1",
-        "url": "https://open.spotify.com/album/6D8vPAEk4mcLfCuc9P7v3m"
+        "name": "Oriental Evening",
+        "url": "https://open.spotify.com/album/1h4i7x3JQWdRcmAHrpZTyD"
       },
       "artists": [
         {
           "name": "Fairuz",
           "url": "https://open.spotify.com/artist/0dwFxqYkvZLSA6U6XfQcDV"
+        },
+        {
+          "name": "Nasri Shamseddine",
+          "url": "https://open.spotify.com/artist/1WST6nXZrdhBeSPO2yGYQT"
+        },
+        {
+          "name": "Wadih El Safi",
+          "url": "https://open.spotify.com/artist/3f4YDbTkTN4DzVFodIBS8Z"
         }
       ],
-      "duration_ms": 226821,
-      "name": "Ya Mersal El Marasil",
-      "url": "https://open.spotify.com/track/6uWynf5XF8QU8e9Kt5GbWp"
+      "duration_ms": 304626,
+      "name": "Yamme Ma Baaref",
+      "url": "https://open.spotify.com/track/1TwtEM3Pazor5Jp41MWLLM"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1283,30 +1307,6 @@
       "duration_ms": 467973,
       "name": "E\u2019tazalt El Gharam",
       "url": "https://open.spotify.com/track/0EHJC0aoO4nFAe3e78wmCR"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Oriental Evening",
-        "url": "https://open.spotify.com/album/1h4i7x3JQWdRcmAHrpZTyD"
-      },
-      "artists": [
-        {
-          "name": "Fairuz",
-          "url": "https://open.spotify.com/artist/0dwFxqYkvZLSA6U6XfQcDV"
-        },
-        {
-          "name": "Nasri Shamseddine",
-          "url": "https://open.spotify.com/artist/1WST6nXZrdhBeSPO2yGYQT"
-        },
-        {
-          "name": "Wadih El Safi",
-          "url": "https://open.spotify.com/artist/3f4YDbTkTN4DzVFodIBS8Z"
-        }
-      ],
-      "duration_ms": 304626,
-      "name": "Yamme Ma Baaref",
-      "url": "https://open.spotify.com/track/1TwtEM3Pazor5Jp41MWLLM"
     },
     {
       "added_at": "2025-09-15 06:53:21",
