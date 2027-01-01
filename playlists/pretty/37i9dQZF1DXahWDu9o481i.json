@@ -1,6 +1,6 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Julien Baker",
-  "num_followers": 126591,
+  "num_followers": 126605,
   "original_name": "Editors' Picks: Best Songs of November",
   "owner": {
     "name": "Spotify",
@@ -207,6 +207,22 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
+        "name": "The Vacation Song",
+        "url": "https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK"
+      },
+      "artists": [
+        {
+          "name": "Kacey Musgraves",
+          "url": "https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424"
+        }
+      ],
+      "duration_ms": 207442,
+      "name": "The Vacation Song",
+      "url": "https://open.spotify.com/track/65m7niEXFiqqUB7spmOPGX"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
         "name": "Electric Future Gangster",
         "url": "https://open.spotify.com/album/1TQAwsDbmpDimK8nMyxZU7"
       },
@@ -227,22 +243,6 @@
       "duration_ms": 272292,
       "name": "Hell Nah",
       "url": "https://open.spotify.com/track/4hqYSmz7ZNXPJwhiNDV3hb"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
-        "name": "The Vacation Song",
-        "url": "https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK"
-      },
-      "artists": [
-        {
-          "name": "Kacey Musgraves",
-          "url": "https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424"
-        }
-      ],
-      "duration_ms": 207442,
-      "name": "The Vacation Song",
-      "url": "https://open.spotify.com/track/65m7niEXFiqqUB7spmOPGX"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -575,6 +575,22 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
+        "name": "The Holy Cross Tigers",
+        "url": "https://open.spotify.com/album/34rN1EeWCYWzPCwIaUXqQr"
+      },
+      "artists": [
+        {
+          "name": "Twisted Teens",
+          "url": "https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv"
+        }
+      ],
+      "duration_ms": 177179,
+      "name": "I Spend My Time Crying",
+      "url": "https://open.spotify.com/track/6bvcSEgoD9I42gqqi0UjyM"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
         "name": "Vault 6",
         "url": "https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo"
       },
@@ -591,22 +607,6 @@
       "duration_ms": 167306,
       "name": "Do Right By Me (with Trouble)",
       "url": "https://open.spotify.com/track/1gkVuPJcxSix7YYc9JBnbr"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
-        "name": "The Holy Cross Tigers",
-        "url": "https://open.spotify.com/album/34rN1EeWCYWzPCwIaUXqQr"
-      },
-      "artists": [
-        {
-          "name": "Twisted Teens",
-          "url": "https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv"
-        }
-      ],
-      "duration_ms": 177179,
-      "name": "I Spend My Time Crying",
-      "url": "https://open.spotify.com/track/6bvcSEgoD9I42gqqi0UjyM"
     },
     {
       "added_at": "2026-12-03 21:21:09",

@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain](/playlists/plain/37i9dQZF1DX7NhGf24haor) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX7NhGf24haor)
 
-### [Hardstyle Adrenaline! 2026](https://open.spotify.com/playlist/37i9dQZF1DX7NhGf24haor)
+### [Hardstyle Adrenaline! 2027](https://open.spotify.com/playlist/37i9dQZF1DX7NhGf24haor)
 
 > Weekly new Hardstyle releases! Cover: Project One
 
-[Spotify](https://open.spotify.com/user/spotify) - 311,949 likes - 100 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 312,059 likes - 100 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 | 99 | [We Desire](https://open.spotify.com/track/2kjAzvjvcQPVXfKkxiOLmI) | [Devin Wild](https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21) | [We Desire](https://open.spotify.com/album/5uOTpsYOHFXpVWwb7wqK8y) | 4:04 |
 | 100 | [Felicità](https://open.spotify.com/track/1v0sZErZlrQmO8mMmzkwz0) | [Jordiz](https://open.spotify.com/artist/5xUW4ugFxRJtCe7RLIdKvV) | [Felicità](https://open.spotify.com/album/1dJumwZVSdx3Zd452S7IpQ) | 3:27 |
 
-Snapshot ID: `AAAAAHaMkP4hpABupnHphFuLHkhxzKQU`
+Snapshot ID: `AAAAAOOhLFkYcURSsKRAycjzFuwV7MYx`

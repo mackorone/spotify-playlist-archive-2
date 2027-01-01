@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3730,
+  "num_followers": 3729,
   "original_name": "This Is DESTIN CONRAD",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAACe0hCOiG4Kig/7MHqBSnAy",
+  "snapshot_id": "azRJgAAAAACSZGT893QoyWES9baNkeva",
   "tracks": [
     {
       "added_at": null,
@@ -87,6 +87,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "LOVE ON DIGITAL",
+        "url": "https://open.spotify.com/album/7ChitlgU5oFgKmjLtViJ8K"
+      },
+      "artists": [
+        {
+          "name": "DESTIN CONRAD",
+          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        }
+      ],
+      "duration_ms": 236635,
+      "name": "KISSING IN PUBLIC",
+      "url": "https://open.spotify.com/track/6sJR82bgpwFPjzB1DHzGw8"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Do Not Disturb: Late Checkout",
         "url": "https://open.spotify.com/album/2h5VwiZ1SsUrPd04Zfd1jO"
       },
@@ -103,22 +119,6 @@
       "duration_ms": 184773,
       "name": "\u2060\u2060no debo :(",
       "url": "https://open.spotify.com/track/5XycIQWzD3ofaE3BVklJh4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "LOVE ON DIGITAL",
-        "url": "https://open.spotify.com/album/7ChitlgU5oFgKmjLtViJ8K"
-      },
-      "artists": [
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        }
-      ],
-      "duration_ms": 236635,
-      "name": "KISSING IN PUBLIC",
-      "url": "https://open.spotify.com/track/6sJR82bgpwFPjzB1DHzGw8"
     },
     {
       "added_at": null,
@@ -428,9 +428,9 @@
           "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
         }
       ],
-      "duration_ms": 141473,
-      "name": "FMU!",
-      "url": "https://open.spotify.com/track/3Izei1L5dRVIS7tgpEMG7x"
+      "duration_ms": 146206,
+      "name": "PARTY WIT U",
+      "url": "https://open.spotify.com/track/0JuVJPstXUiXNFbBw7jwqq"
     },
     {
       "added_at": null,
@@ -467,18 +467,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "COLORWAY",
-        "url": "https://open.spotify.com/album/4cGY0jqWYTCIPwQRXHgKvy"
+        "name": "MAKE IT UP - A COLORS SHOW",
+        "url": "https://open.spotify.com/album/2UEQ0AO6afLtXm4URqzl1m"
       },
       "artists": [
         {
           "name": "DESTIN CONRAD",
           "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
         }
       ],
-      "duration_ms": 143092,
-      "name": "BILL$",
-      "url": "https://open.spotify.com/track/0H6CZCG2F1N3XZWNZAVqE7"
+      "duration_ms": 172931,
+      "name": "MAKE IT UP - A COLORS SHOW",
+      "url": "https://open.spotify.com/track/5w7epjCisok9TojZEtU4CG"
     },
     {
       "added_at": null,
@@ -492,9 +496,25 @@
           "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
         }
       ],
-      "duration_ms": 146206,
-      "name": "PARTY WIT U",
-      "url": "https://open.spotify.com/track/0JuVJPstXUiXNFbBw7jwqq"
+      "duration_ms": 141473,
+      "name": "FMU!",
+      "url": "https://open.spotify.com/track/3Izei1L5dRVIS7tgpEMG7x"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "COLORWAY",
+        "url": "https://open.spotify.com/album/4cGY0jqWYTCIPwQRXHgKvy"
+      },
+      "artists": [
+        {
+          "name": "DESTIN CONRAD",
+          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        }
+      ],
+      "duration_ms": 143092,
+      "name": "BILL$",
+      "url": "https://open.spotify.com/track/0H6CZCG2F1N3XZWNZAVqE7"
     },
     {
       "added_at": null,
@@ -519,26 +539,6 @@
       "duration_ms": 220084,
       "name": "The Closer I Get To You (with Destin Conrad, Moses Sumney)",
       "url": "https://open.spotify.com/track/5DU13OfCGd3jM4aTY6cONd"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "MAKE IT UP - A COLORS SHOW",
-        "url": "https://open.spotify.com/album/2UEQ0AO6afLtXm4URqzl1m"
-      },
-      "artists": [
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        },
-        {
-          "name": "COLORS",
-          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
-        }
-      ],
-      "duration_ms": 172931,
-      "name": "MAKE IT UP - A COLORS SHOW",
-      "url": "https://open.spotify.com/track/5w7epjCisok9TojZEtU4CG"
     },
     {
       "added_at": null,
@@ -695,8 +695,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "SUBMISSIVE",
-        "url": "https://open.spotify.com/album/6Hyn3j0o6KwT8fgcfBre5z"
+        "name": "SUBMISSIVE2",
+        "url": "https://open.spotify.com/album/0qxSlnuP5AvTEeQJwPWYlo"
       },
       "artists": [
         {
@@ -704,9 +704,9 @@
           "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
         }
       ],
-      "duration_ms": 205500,
-      "name": "OUTTA CONTROL",
-      "url": "https://open.spotify.com/track/6pZmOVPbimu4qiEXCnleAT"
+      "duration_ms": 118095,
+      "name": "LIFE BEEN LIFIN'",
+      "url": "https://open.spotify.com/track/1EYxckkllpkiJTDOLVR1FU"
     },
     {
       "added_at": null,
@@ -747,6 +747,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "SUBMISSIVE",
+        "url": "https://open.spotify.com/album/6Hyn3j0o6KwT8fgcfBre5z"
+      },
+      "artists": [
+        {
+          "name": "DESTIN CONRAD",
+          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        }
+      ],
+      "duration_ms": 205500,
+      "name": "OUTTA CONTROL",
+      "url": "https://open.spotify.com/track/6pZmOVPbimu4qiEXCnleAT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "SUBMISSIVE2",
         "url": "https://open.spotify.com/album/0qxSlnuP5AvTEeQJwPWYlo"
       },
@@ -779,22 +795,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "NOSEBLEED",
-        "url": "https://open.spotify.com/album/2q8tx7JjxwCuHklk2yVb5F"
-      },
-      "artists": [
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        }
-      ],
-      "duration_ms": 141415,
-      "name": "NOSEBLEED",
-      "url": "https://open.spotify.com/track/32BdPuMcOzowmFjRR8Rb84"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "SATIN",
         "url": "https://open.spotify.com/album/14DbuWegTlHKKUW1WfUdny"
       },
@@ -811,22 +811,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "SUBMISSIVE2",
-        "url": "https://open.spotify.com/album/0qxSlnuP5AvTEeQJwPWYlo"
-      },
-      "artists": [
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        }
-      ],
-      "duration_ms": 118095,
-      "name": "LIFE BEEN LIFIN'",
-      "url": "https://open.spotify.com/track/1EYxckkllpkiJTDOLVR1FU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "SUBMISSIVE",
         "url": "https://open.spotify.com/album/6Hyn3j0o6KwT8fgcfBre5z"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 132068,
       "name": "MARIPOSA",
       "url": "https://open.spotify.com/track/6mpANPTNlj2LpLIbTItVnQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NOSEBLEED",
+        "url": "https://open.spotify.com/album/2q8tx7JjxwCuHklk2yVb5F"
+      },
+      "artists": [
+        {
+          "name": "DESTIN CONRAD",
+          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        }
+      ],
+      "duration_ms": 141415,
+      "name": "NOSEBLEED",
+      "url": "https://open.spotify.com/track/32BdPuMcOzowmFjRR8Rb84"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07RJCJCOYpi.md) - [plain]
 
 > The wave of Latin Electronic music\. Cover: KAROL G, John Summit
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,701,530 likes - 101 songs - 5 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,701,149 likes - 101 songs - 5 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07RJCJCOYpi.md) - [plain]
 | 100 | [El Desmadre](https://open.spotify.com/track/1zwRQs7NKRvuIZ6f3VLXkE) | [Chan](https://open.spotify.com/artist/7eW92uO1go30tdK4XtqVPh), [Montez de Durango](https://open.spotify.com/artist/1i4xi4ramy5BPYr2Bhf6sc) | [El Desmadre](https://open.spotify.com/album/5EZmgBOjMVT7tkPtjk6cLW) | 3:03 |
 | 101 | [Triki Taka](https://open.spotify.com/track/0DLrV34kYAvm3S7w1Mko0i) | [BOLO THE DJ](https://open.spotify.com/artist/4qaAcBXIagTIWYkJRlxYZ7) | [Prendido](https://open.spotify.com/album/303SkBT6SDVxvQjOLntGz4) | 2:39 |
 
-Snapshot ID: `AAAAAIPHTXIxhRtosEX6PcWDaQ+VQzfq`
+Snapshot ID: `AAAAANRXWqcfCuJNCX+iV9NZTPAFd7Hq`

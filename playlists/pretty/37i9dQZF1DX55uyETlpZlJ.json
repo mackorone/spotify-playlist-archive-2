@@ -1,6 +1,6 @@
 {
   "description": "Catch up with the Indie Songs from 'namma ooru'\nCover : Vasuki Vaibhav",
-  "num_followers": 28483,
+  "num_followers": 28496,
   "original_name": "Kannada Indie",
   "owner": {
     "name": "Spotify",
@@ -277,22 +277,6 @@
       "url": "https://open.spotify.com/track/6L5O8chJfyrfCAdLgAB9Ux"
     },
     {
-      "added_at": "2026-07-17 05:47:14",
-      "album": {
-        "name": "YATHANE",
-        "url": "https://open.spotify.com/album/1mQLss8zM9BXKUzB0mnQqM"
-      },
-      "artists": [
-        {
-          "name": "Voice of Vishal",
-          "url": "https://open.spotify.com/artist/6J1CrXguBJIqDSiUPWC75B"
-        }
-      ],
-      "duration_ms": 264000,
-      "name": "YATHANE",
-      "url": "https://open.spotify.com/track/2d7rYQfwIigHAksNcMyAQI"
-    },
-    {
       "added_at": "2026-11-05 09:56:40",
       "album": {
         "name": "Mohini (Kannada)",
@@ -315,6 +299,22 @@
       "duration_ms": 156000,
       "name": "Mohini (Kannada)",
       "url": "https://open.spotify.com/track/76gKZn43mqIWY3rhqsevEN"
+    },
+    {
+      "added_at": "2026-07-17 05:47:14",
+      "album": {
+        "name": "YATHANE",
+        "url": "https://open.spotify.com/album/1mQLss8zM9BXKUzB0mnQqM"
+      },
+      "artists": [
+        {
+          "name": "Voice of Vishal",
+          "url": "https://open.spotify.com/artist/6J1CrXguBJIqDSiUPWC75B"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "YATHANE",
+      "url": "https://open.spotify.com/track/2d7rYQfwIigHAksNcMyAQI"
     },
     {
       "added_at": "2026-07-31 05:56:01",
@@ -505,22 +505,6 @@
       "url": "https://open.spotify.com/track/1rw2bE8Z1Cs8VWsyvzpuwS"
     },
     {
-      "added_at": "2026-09-10 09:02:56",
-      "album": {
-        "name": "NEE THANE",
-        "url": "https://open.spotify.com/album/6puWHbDIlfiLj0YmN7Hged"
-      },
-      "artists": [
-        {
-          "name": "Voice of Vishal",
-          "url": "https://open.spotify.com/artist/6J1CrXguBJIqDSiUPWC75B"
-        }
-      ],
-      "duration_ms": 201600,
-      "name": "NEE THANE",
-      "url": "https://open.spotify.com/track/2aEFuRN0TBbFFCkNcSE1XZ"
-    },
-    {
       "added_at": "2026-07-03 16:55:34",
       "album": {
         "name": "Preethi Kathe",
@@ -535,6 +519,22 @@
       "duration_ms": 180000,
       "name": "Preethi Kathe",
       "url": "https://open.spotify.com/track/1XQsVRqsqtmeh8YfmzaNpa"
+    },
+    {
+      "added_at": "2026-09-10 09:02:56",
+      "album": {
+        "name": "NEE THANE",
+        "url": "https://open.spotify.com/album/6puWHbDIlfiLj0YmN7Hged"
+      },
+      "artists": [
+        {
+          "name": "Voice of Vishal",
+          "url": "https://open.spotify.com/artist/6J1CrXguBJIqDSiUPWC75B"
+        }
+      ],
+      "duration_ms": 201600,
+      "name": "NEE THANE",
+      "url": "https://open.spotify.com/track/2aEFuRN0TBbFFCkNcSE1XZ"
     },
     {
       "added_at": "2026-08-13 09:04:39",
@@ -621,26 +621,6 @@
       "url": "https://open.spotify.com/track/4d0ohFLkGQiE9PYdc0LsM7"
     },
     {
-      "added_at": "2026-05-29 10:38:39",
-      "album": {
-        "name": "Yerd Plate Dose",
-        "url": "https://open.spotify.com/album/2Tn59hJSboIjFVi3fwYZLc"
-      },
-      "artists": [
-        {
-          "name": "Gubbi",
-          "url": "https://open.spotify.com/artist/3ZtRLTIQL8fGSq693vooH3"
-        },
-        {
-          "name": "John On The Beat",
-          "url": "https://open.spotify.com/artist/6LlGGD8vKtcraxhCCPkRaS"
-        }
-      ],
-      "duration_ms": 152347,
-      "name": "Yerd Plate Dose",
-      "url": "https://open.spotify.com/track/4PevvkDKE2ZibNCfj02p53"
-    },
-    {
       "added_at": "2026-09-16 08:32:48",
       "album": {
         "name": "Meravanige",
@@ -659,6 +639,26 @@
       "duration_ms": 181757,
       "name": "Meravanige",
       "url": "https://open.spotify.com/track/7m870UBsNZsAdfy72ACwK4"
+    },
+    {
+      "added_at": "2026-05-29 10:38:39",
+      "album": {
+        "name": "Yerd Plate Dose",
+        "url": "https://open.spotify.com/album/2Tn59hJSboIjFVi3fwYZLc"
+      },
+      "artists": [
+        {
+          "name": "Gubbi",
+          "url": "https://open.spotify.com/artist/3ZtRLTIQL8fGSq693vooH3"
+        },
+        {
+          "name": "John On The Beat",
+          "url": "https://open.spotify.com/artist/6LlGGD8vKtcraxhCCPkRaS"
+        }
+      ],
+      "duration_ms": 152347,
+      "name": "Yerd Plate Dose",
+      "url": "https://open.spotify.com/track/4PevvkDKE2ZibNCfj02p53"
     },
     {
       "added_at": "2026-05-29 10:38:39",
@@ -817,22 +817,6 @@
       "url": "https://open.spotify.com/track/5r3lk6V3vCmxQe1UQB4fgb"
     },
     {
-      "added_at": "2026-09-29 09:07:05",
-      "album": {
-        "name": "Aleyo Maleyo",
-        "url": "https://open.spotify.com/album/5ox1Kyz7LAicrG5Wjgknqa"
-      },
-      "artists": [
-        {
-          "name": "AKSH",
-          "url": "https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137"
-        }
-      ],
-      "duration_ms": 202500,
-      "name": "Aleyo Maleyo",
-      "url": "https://open.spotify.com/track/5TKZo62Sl4l0qycEDlVkX1"
-    },
-    {
       "added_at": "2026-10-22 06:11:42",
       "album": {
         "name": "Masanada Mantapa",
@@ -859,6 +843,22 @@
       "duration_ms": 162459,
       "name": "Masanada Mantapa",
       "url": "https://open.spotify.com/track/0eDYtNPLVhsOqYLiZNhNHd"
+    },
+    {
+      "added_at": "2026-09-29 09:07:05",
+      "album": {
+        "name": "Aleyo Maleyo",
+        "url": "https://open.spotify.com/album/5ox1Kyz7LAicrG5Wjgknqa"
+      },
+      "artists": [
+        {
+          "name": "AKSH",
+          "url": "https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137"
+        }
+      ],
+      "duration_ms": 202500,
+      "name": "Aleyo Maleyo",
+      "url": "https://open.spotify.com/track/5TKZo62Sl4l0qycEDlVkX1"
     },
     {
       "added_at": "2026-12-03 08:38:48",
@@ -933,22 +933,6 @@
       "url": "https://open.spotify.com/track/5XSqlZhV6HgdbffNSVDyBd"
     },
     {
-      "added_at": "2026-08-13 09:04:39",
-      "album": {
-        "name": "Maya",
-        "url": "https://open.spotify.com/album/5Jzwb949gMZcLHNPSgJI7V"
-      },
-      "artists": [
-        {
-          "name": "Agnata",
-          "url": "https://open.spotify.com/artist/14CiWY1teVPQ8Eja9O86P3"
-        }
-      ],
-      "duration_ms": 168041,
-      "name": "Maya",
-      "url": "https://open.spotify.com/track/3ZvG8O7BN0ONVw2aCpEgY2"
-    },
-    {
       "added_at": "2026-05-22 07:30:35",
       "album": {
         "name": "Maaye",
@@ -975,6 +959,30 @@
       "duration_ms": 205819,
       "name": "Maaye",
       "url": "https://open.spotify.com/track/35ZHQmmw1gdZZRebhOZoQV"
+    },
+    {
+      "added_at": "2026-09-25 05:56:45",
+      "album": {
+        "name": "GOLDEN",
+        "url": "https://open.spotify.com/album/6Dhu79IVReEOdJ8MLsJibT"
+      },
+      "artists": [
+        {
+          "name": "Arhan A Betur",
+          "url": "https://open.spotify.com/artist/737rFWCotTGOPjpllN6Kw4"
+        },
+        {
+          "name": "Hitesh High",
+          "url": "https://open.spotify.com/artist/3rSYZ6tJgkSf15X3Go4Dzb"
+        },
+        {
+          "name": "H18",
+          "url": "https://open.spotify.com/artist/1Eh2sOlDATyNUt19twP1x3"
+        }
+      ],
+      "duration_ms": 174064,
+      "name": "GOLDEN",
+      "url": "https://open.spotify.com/track/0LR0fbUDL6Av3WWCWEDyib"
     },
     {
       "added_at": "2026-12-03 08:46:28",
@@ -1015,30 +1023,6 @@
     {
       "added_at": "2026-09-25 05:56:45",
       "album": {
-        "name": "GOLDEN",
-        "url": "https://open.spotify.com/album/6Dhu79IVReEOdJ8MLsJibT"
-      },
-      "artists": [
-        {
-          "name": "Arhan A Betur",
-          "url": "https://open.spotify.com/artist/737rFWCotTGOPjpllN6Kw4"
-        },
-        {
-          "name": "Hitesh High",
-          "url": "https://open.spotify.com/artist/3rSYZ6tJgkSf15X3Go4Dzb"
-        },
-        {
-          "name": "H18",
-          "url": "https://open.spotify.com/artist/1Eh2sOlDATyNUt19twP1x3"
-        }
-      ],
-      "duration_ms": 174064,
-      "name": "GOLDEN",
-      "url": "https://open.spotify.com/track/0LR0fbUDL6Av3WWCWEDyib"
-    },
-    {
-      "added_at": "2026-09-25 05:56:45",
-      "album": {
         "name": "Nannee Preethiya",
         "url": "https://open.spotify.com/album/48DuHBIP1Lft47cNI1ACU6"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 271808,
       "name": "Nannee Preethiya",
       "url": "https://open.spotify.com/track/4q9gGRitAUpn6GLPwRvpJi"
+    },
+    {
+      "added_at": "2026-08-13 09:04:39",
+      "album": {
+        "name": "Maya",
+        "url": "https://open.spotify.com/album/5Jzwb949gMZcLHNPSgJI7V"
+      },
+      "artists": [
+        {
+          "name": "Agnata",
+          "url": "https://open.spotify.com/artist/14CiWY1teVPQ8Eja9O86P3"
+        }
+      ],
+      "duration_ms": 168041,
+      "name": "Maya",
+      "url": "https://open.spotify.com/track/3ZvG8O7BN0ONVw2aCpEgY2"
     },
     {
       "added_at": "2026-07-03 16:55:34",
@@ -1141,6 +1141,26 @@
       "url": "https://open.spotify.com/track/7EykJbMQZWlQgJQHEKhGj1"
     },
     {
+      "added_at": "2026-09-29 09:07:05",
+      "album": {
+        "name": "Ninade Ninade",
+        "url": "https://open.spotify.com/album/2N8K8Ns53BsMdPZOJbgBaI"
+      },
+      "artists": [
+        {
+          "name": "Lakshmi Shankarrao",
+          "url": "https://open.spotify.com/artist/5tx5Q0jhrCdH41bDBfSj7X"
+        },
+        {
+          "name": "Sahil Anwar",
+          "url": "https://open.spotify.com/artist/3hrWJo8nMIgMdKgy57HhOr"
+        }
+      ],
+      "duration_ms": 298000,
+      "name": "Ninade Ninade",
+      "url": "https://open.spotify.com/track/2kQqzC76HZMGZpYLjHrQol"
+    },
+    {
       "added_at": "2026-09-03 13:32:08",
       "album": {
         "name": "MONSOON RAAGA",
@@ -1173,26 +1193,6 @@
       "url": "https://open.spotify.com/track/2wF1JrSpACYWs1nGFBgD2h"
     },
     {
-      "added_at": "2026-09-29 09:07:05",
-      "album": {
-        "name": "Ninade Ninade",
-        "url": "https://open.spotify.com/album/2N8K8Ns53BsMdPZOJbgBaI"
-      },
-      "artists": [
-        {
-          "name": "Lakshmi Shankarrao",
-          "url": "https://open.spotify.com/artist/5tx5Q0jhrCdH41bDBfSj7X"
-        },
-        {
-          "name": "Sahil Anwar",
-          "url": "https://open.spotify.com/artist/3hrWJo8nMIgMdKgy57HhOr"
-        }
-      ],
-      "duration_ms": 298000,
-      "name": "Ninade Ninade",
-      "url": "https://open.spotify.com/track/2kQqzC76HZMGZpYLjHrQol"
-    },
-    {
       "added_at": "2026-09-25 05:56:45",
       "album": {
         "name": "Vyartha Prayathna",
@@ -1223,38 +1223,6 @@
       "duration_ms": 182777,
       "name": "Taare Neenu",
       "url": "https://open.spotify.com/track/6fwzw7TvfN2Ie65lLdOjl8"
-    },
-    {
-      "added_at": "2026-05-22 07:31:22",
-      "album": {
-        "name": "RODHNE",
-        "url": "https://open.spotify.com/album/5JSoTwbYB3usoGJbHtXsPU"
-      },
-      "artists": [
-        {
-          "name": "H18",
-          "url": "https://open.spotify.com/artist/1Eh2sOlDATyNUt19twP1x3"
-        }
-      ],
-      "duration_ms": 196600,
-      "name": "RODHNE",
-      "url": "https://open.spotify.com/track/4D2Kf5W2cXbH5QYGfwhYYU"
-    },
-    {
-      "added_at": "2026-09-03 13:32:08",
-      "album": {
-        "name": "GELATHI",
-        "url": "https://open.spotify.com/album/2ZokOyZxlMKlCf3z97pf15"
-      },
-      "artists": [
-        {
-          "name": "Vyshak Varma",
-          "url": "https://open.spotify.com/artist/0r6XEeZYrgAXODHwyn1Cz4"
-        }
-      ],
-      "duration_ms": 215142,
-      "name": "Preetiye",
-      "url": "https://open.spotify.com/track/6KVBpkTDfcsW4SVP4NQbUW"
     },
     {
       "added_at": "2026-05-29 10:38:39",
@@ -1291,6 +1259,38 @@
       "duration_ms": 141999,
       "name": "Layla",
       "url": "https://open.spotify.com/track/1N7dpeEYjjMsvWg6tmoGYS"
+    },
+    {
+      "added_at": "2026-09-03 13:32:08",
+      "album": {
+        "name": "GELATHI",
+        "url": "https://open.spotify.com/album/2ZokOyZxlMKlCf3z97pf15"
+      },
+      "artists": [
+        {
+          "name": "Vyshak Varma",
+          "url": "https://open.spotify.com/artist/0r6XEeZYrgAXODHwyn1Cz4"
+        }
+      ],
+      "duration_ms": 215142,
+      "name": "Preetiye",
+      "url": "https://open.spotify.com/track/6KVBpkTDfcsW4SVP4NQbUW"
+    },
+    {
+      "added_at": "2026-05-22 07:31:22",
+      "album": {
+        "name": "RODHNE",
+        "url": "https://open.spotify.com/album/5JSoTwbYB3usoGJbHtXsPU"
+      },
+      "artists": [
+        {
+          "name": "H18",
+          "url": "https://open.spotify.com/artist/1Eh2sOlDATyNUt19twP1x3"
+        }
+      ],
+      "duration_ms": 196600,
+      "name": "RODHNE",
+      "url": "https://open.spotify.com/track/4D2Kf5W2cXbH5QYGfwhYYU"
     },
     {
       "added_at": "2026-05-29 10:38:39",
@@ -1413,42 +1413,6 @@
       "url": "https://open.spotify.com/track/03trmuYgFCABEbH59pyJ1M"
     },
     {
-      "added_at": "2026-06-19 13:11:16",
-      "album": {
-        "name": "En\u00e9no Aase (Dubstep Remix)",
-        "url": "https://open.spotify.com/album/6pqNjGsP8ooFCCz0FEtyEM"
-      },
-      "artists": [
-        {
-          "name": "Aryamanu Baloji",
-          "url": "https://open.spotify.com/artist/2Udj46YBjkjfds4hjRLMcp"
-        },
-        {
-          "name": "Anuradha Bhat",
-          "url": "https://open.spotify.com/artist/7sJSfUsXlD9HT8JxFGXGiY"
-        }
-      ],
-      "duration_ms": 231778,
-      "name": "En\u00e9no Aase - Dubstep Remix",
-      "url": "https://open.spotify.com/track/1dVIYUeBMRBkfiXFctcbMn"
-    },
-    {
-      "added_at": "2026-07-29 07:27:37",
-      "album": {
-        "name": "Ninna Kandaga",
-        "url": "https://open.spotify.com/album/55iZSyfPnWk0yMEiFN64uo"
-      },
-      "artists": [
-        {
-          "name": "Dheemusix",
-          "url": "https://open.spotify.com/artist/3vJ12GL0X2a48lbZYd3cjo"
-        }
-      ],
-      "duration_ms": 168437,
-      "name": "Ninna Kandaga",
-      "url": "https://open.spotify.com/track/1q9bn33EOuq7SREVbXP5jo"
-    },
-    {
       "added_at": "2026-12-18 07:30:12",
       "album": {
         "name": "MAAYA",
@@ -1469,6 +1433,42 @@
       "url": "https://open.spotify.com/track/40jKBRHNHlLdWfzYsgcQ3x"
     },
     {
+      "added_at": "2026-07-29 07:27:37",
+      "album": {
+        "name": "Ninna Kandaga",
+        "url": "https://open.spotify.com/album/55iZSyfPnWk0yMEiFN64uo"
+      },
+      "artists": [
+        {
+          "name": "Dheemusix",
+          "url": "https://open.spotify.com/artist/3vJ12GL0X2a48lbZYd3cjo"
+        }
+      ],
+      "duration_ms": 168437,
+      "name": "Ninna Kandaga",
+      "url": "https://open.spotify.com/track/1q9bn33EOuq7SREVbXP5jo"
+    },
+    {
+      "added_at": "2026-06-19 13:11:16",
+      "album": {
+        "name": "En\u00e9no Aase (Dubstep Remix)",
+        "url": "https://open.spotify.com/album/6pqNjGsP8ooFCCz0FEtyEM"
+      },
+      "artists": [
+        {
+          "name": "Aryamanu Baloji",
+          "url": "https://open.spotify.com/artist/2Udj46YBjkjfds4hjRLMcp"
+        },
+        {
+          "name": "Anuradha Bhat",
+          "url": "https://open.spotify.com/artist/7sJSfUsXlD9HT8JxFGXGiY"
+        }
+      ],
+      "duration_ms": 231778,
+      "name": "En\u00e9no Aase - Dubstep Remix",
+      "url": "https://open.spotify.com/track/1dVIYUeBMRBkfiXFctcbMn"
+    },
+    {
       "added_at": "2026-11-29 14:43:28",
       "album": {
         "name": "Midnight",
@@ -1483,38 +1483,6 @@
       "duration_ms": 150857,
       "name": "Midnight",
       "url": "https://open.spotify.com/track/4qnhal96NyuhF540nRoOhs"
-    },
-    {
-      "added_at": "2026-05-29 10:38:39",
-      "album": {
-        "name": "The Friend You Wanted",
-        "url": "https://open.spotify.com/album/5WobUP7l15oNWRGAP8gzw0"
-      },
-      "artists": [
-        {
-          "name": "Toysh",
-          "url": "https://open.spotify.com/artist/726TKrXj32mYNaqTXMvaGJ"
-        }
-      ],
-      "duration_ms": 210954,
-      "name": "The Friend You Wanted",
-      "url": "https://open.spotify.com/track/2H08v2SwElQHgMkzoHmaU1"
-    },
-    {
-      "added_at": "2026-09-25 05:56:45",
-      "album": {
-        "name": "75 SQFT",
-        "url": "https://open.spotify.com/album/4SF0DRdhbBEPWthD2lgZqW"
-      },
-      "artists": [
-        {
-          "name": "Rohit Kavishetti",
-          "url": "https://open.spotify.com/artist/3FnYliY1kgBHVbTrRir0YK"
-        }
-      ],
-      "duration_ms": 175771,
-      "name": "75 SQFT",
-      "url": "https://open.spotify.com/track/1SmgC5MhifuVUddVLGxx6J"
     },
     {
       "added_at": "2026-06-09 11:34:15",
@@ -1547,6 +1515,38 @@
       "duration_ms": 191711,
       "name": "Charged Up",
       "url": "https://open.spotify.com/track/5OBsXBUxcpLGUuBsDNLq6D"
+    },
+    {
+      "added_at": "2026-05-29 10:38:39",
+      "album": {
+        "name": "The Friend You Wanted",
+        "url": "https://open.spotify.com/album/5WobUP7l15oNWRGAP8gzw0"
+      },
+      "artists": [
+        {
+          "name": "Toysh",
+          "url": "https://open.spotify.com/artist/726TKrXj32mYNaqTXMvaGJ"
+        }
+      ],
+      "duration_ms": 210954,
+      "name": "The Friend You Wanted",
+      "url": "https://open.spotify.com/track/2H08v2SwElQHgMkzoHmaU1"
+    },
+    {
+      "added_at": "2026-09-25 05:56:45",
+      "album": {
+        "name": "75 SQFT",
+        "url": "https://open.spotify.com/album/4SF0DRdhbBEPWthD2lgZqW"
+      },
+      "artists": [
+        {
+          "name": "Rohit Kavishetti",
+          "url": "https://open.spotify.com/artist/3FnYliY1kgBHVbTrRir0YK"
+        }
+      ],
+      "duration_ms": 175771,
+      "name": "75 SQFT",
+      "url": "https://open.spotify.com/track/1SmgC5MhifuVUddVLGxx6J"
     },
     {
       "added_at": "2026-06-19 13:11:16",
@@ -1587,22 +1587,6 @@
     {
       "added_at": "2026-07-17 05:47:14",
       "album": {
-        "name": "Nanu Mukkesh",
-        "url": "https://open.spotify.com/album/71WyCVQ4r5C8FLx6Ulcgjx"
-      },
-      "artists": [
-        {
-          "name": "MC RUM",
-          "url": "https://open.spotify.com/artist/1VOhMkYaOcjMkDEN4hSSGy"
-        }
-      ],
-      "duration_ms": 197892,
-      "name": "Nanu Mukkesh",
-      "url": "https://open.spotify.com/track/3ulzOuzHA4B8570MGpUsjw"
-    },
-    {
-      "added_at": "2026-07-17 05:47:14",
-      "album": {
         "name": "Suchane",
         "url": "https://open.spotify.com/album/6nYHVt6xR9IRtUp2roMXma"
       },
@@ -1615,6 +1599,70 @@
       "duration_ms": 168386,
       "name": "Suchane",
       "url": "https://open.spotify.com/track/6nnjBps2lTL8D1wjvyGmXY"
+    },
+    {
+      "added_at": "2026-12-18 07:30:12",
+      "album": {
+        "name": "Dosti",
+        "url": "https://open.spotify.com/album/6e3tL8RN9RpjodnlR3m1xt"
+      },
+      "artists": [
+        {
+          "name": "Rasik Kavishetti",
+          "url": "https://open.spotify.com/artist/4yQugAnwTplsSBhBztmek4"
+        }
+      ],
+      "duration_ms": 229787,
+      "name": "Dosti",
+      "url": "https://open.spotify.com/track/7KtyZ9ig13dT2NxAb98ky8"
+    },
+    {
+      "added_at": "2026-11-27 10:57:57",
+      "album": {
+        "name": "Alelo",
+        "url": "https://open.spotify.com/album/5OQbSIr9OE2S9XD9c4dawa"
+      },
+      "artists": [
+        {
+          "name": "AKSH",
+          "url": "https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137"
+        }
+      ],
+      "duration_ms": 185893,
+      "name": "Alelo",
+      "url": "https://open.spotify.com/track/67UlQVj17yXfS922SfT1WL"
+    },
+    {
+      "added_at": "2026-08-31 12:41:48",
+      "album": {
+        "name": "GOD COMPLEX",
+        "url": "https://open.spotify.com/album/6lH51RbBq03YVA8kKsWKrh"
+      },
+      "artists": [
+        {
+          "name": "ANAMIKA",
+          "url": "https://open.spotify.com/artist/4sPJkVa68fMIryD4jjvugk"
+        }
+      ],
+      "duration_ms": 183450,
+      "name": "GOD COMPLEX",
+      "url": "https://open.spotify.com/track/42DWUXHGsMHxNZuVvhqagU"
+    },
+    {
+      "added_at": "2026-07-17 05:47:14",
+      "album": {
+        "name": "Nanu Mukkesh",
+        "url": "https://open.spotify.com/album/71WyCVQ4r5C8FLx6Ulcgjx"
+      },
+      "artists": [
+        {
+          "name": "MC RUM",
+          "url": "https://open.spotify.com/artist/1VOhMkYaOcjMkDEN4hSSGy"
+        }
+      ],
+      "duration_ms": 197892,
+      "name": "Nanu Mukkesh",
+      "url": "https://open.spotify.com/track/3ulzOuzHA4B8570MGpUsjw"
     },
     {
       "added_at": "2026-09-16 08:32:48",
@@ -1635,38 +1683,6 @@
       "duration_ms": 131105,
       "name": "Yellidde Hegidde",
       "url": "https://open.spotify.com/track/4V4ddC5ha6om3HuMXgcHxq"
-    },
-    {
-      "added_at": "2026-08-31 12:41:48",
-      "album": {
-        "name": "GOD COMPLEX",
-        "url": "https://open.spotify.com/album/6lH51RbBq03YVA8kKsWKrh"
-      },
-      "artists": [
-        {
-          "name": "ANAMIKA",
-          "url": "https://open.spotify.com/artist/4sPJkVa68fMIryD4jjvugk"
-        }
-      ],
-      "duration_ms": 183450,
-      "name": "GOD COMPLEX",
-      "url": "https://open.spotify.com/track/42DWUXHGsMHxNZuVvhqagU"
-    },
-    {
-      "added_at": "2026-11-27 10:57:57",
-      "album": {
-        "name": "Alelo",
-        "url": "https://open.spotify.com/album/5OQbSIr9OE2S9XD9c4dawa"
-      },
-      "artists": [
-        {
-          "name": "AKSH",
-          "url": "https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137"
-        }
-      ],
-      "duration_ms": 185893,
-      "name": "Alelo",
-      "url": "https://open.spotify.com/track/67UlQVj17yXfS922SfT1WL"
     },
     {
       "added_at": "2026-07-24 05:28:11",
@@ -1707,18 +1723,22 @@
     {
       "added_at": "2026-12-18 07:30:12",
       "album": {
-        "name": "Dosti",
-        "url": "https://open.spotify.com/album/6e3tL8RN9RpjodnlR3m1xt"
+        "name": "DHVAMSA",
+        "url": "https://open.spotify.com/album/5tDFpw0LXVFfqVqJMoSncb"
       },
       "artists": [
         {
-          "name": "Rasik Kavishetti",
-          "url": "https://open.spotify.com/artist/4yQugAnwTplsSBhBztmek4"
+          "name": "Modern Mahakavi Manja",
+          "url": "https://open.spotify.com/artist/61c0aI1cksu6GFKfvsZpaI"
+        },
+        {
+          "name": "SWITCH IN MUSIC",
+          "url": "https://open.spotify.com/artist/5ENcgHGZd0fUmXgSOR6vIC"
         }
       ],
-      "duration_ms": 229787,
-      "name": "Dosti",
-      "url": "https://open.spotify.com/track/7KtyZ9ig13dT2NxAb98ky8"
+      "duration_ms": 173647,
+      "name": "DHVAMSA",
+      "url": "https://open.spotify.com/track/1BO8EOIf62rOi5I0WNA1MU"
     },
     {
       "added_at": "2026-06-09 11:34:15",
@@ -1767,26 +1787,6 @@
       "duration_ms": 158134,
       "name": "Notorious",
       "url": "https://open.spotify.com/track/4IaqVO7NythBhpUWXr7LsM"
-    },
-    {
-      "added_at": "2026-12-18 07:30:12",
-      "album": {
-        "name": "DHVAMSA",
-        "url": "https://open.spotify.com/album/5tDFpw0LXVFfqVqJMoSncb"
-      },
-      "artists": [
-        {
-          "name": "Modern Mahakavi Manja",
-          "url": "https://open.spotify.com/artist/61c0aI1cksu6GFKfvsZpaI"
-        },
-        {
-          "name": "SWITCH IN MUSIC",
-          "url": "https://open.spotify.com/artist/5ENcgHGZd0fUmXgSOR6vIC"
-        }
-      ],
-      "duration_ms": 173647,
-      "name": "DHVAMSA",
-      "url": "https://open.spotify.com/track/1BO8EOIf62rOi5I0WNA1MU"
     },
     {
       "added_at": "2026-09-29 09:07:05",

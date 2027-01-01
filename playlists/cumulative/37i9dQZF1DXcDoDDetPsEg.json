@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-25",
-  "description": "The Biggest Hip Hop, UK Rap, R&B, Dancehall, Reggae, Soca & Afrobeats playlist. Cover: Headie One",
+  "description": "The Biggest Hip Hop, UK Rap, R&B, Dancehall, Reggae, Soca & Afrobeats playlist. Cover: Doja Cat",
   "name": "Who We Be",
   "tracks": [
     {
@@ -1382,7 +1382,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 207085,
       "name": "Alive (feat. Wizkid)",
       "url": "https://open.spotify.com/track/7KeboxD6ciOo8MHlkTgqMH"
@@ -5484,7 +5484,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 149600,
       "name": "California Girls",
       "url": "https://open.spotify.com/track/5Rv0O0Bv90IqC97T68zesG"
@@ -6098,6 +6098,24 @@
       "duration_ms": 158896,
       "name": "CDM",
       "url": "https://open.spotify.com/track/1X239ImiUJIzLXg3wrwL0t"
+    },
+    {
+      "album": {
+        "name": "Censored Greeze",
+        "url": "https://open.spotify.com/album/2ZtncUmx3cScK3ltTySGI8"
+      },
+      "artists": [
+        {
+          "name": "Digga",
+          "url": "https://open.spotify.com/artist/57n1OF36WvtOeATY6WQ6iw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141769,
+      "name": "Censored Greeze",
+      "url": "https://open.spotify.com/track/0nQSRASdKMh8I7GnNwGeUI"
     },
     {
       "album": {
@@ -8690,6 +8708,24 @@
       "duration_ms": 140336,
       "name": "Dickmatized",
       "url": "https://open.spotify.com/track/2dSbH1DD8CEqHqyS1Ey0bd"
+    },
+    {
+      "album": {
+        "name": "GIRLJUNK MIXTAPE",
+        "url": "https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd"
+      },
+      "artists": [
+        {
+          "name": "Doja Cat",
+          "url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171186,
+      "name": "did i lie",
+      "url": "https://open.spotify.com/track/6Dn1A7DTenieZOc5uNNxU9"
     },
     {
       "album": {
@@ -35602,7 +35638,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184109,
       "name": "Turnt To A Target",
       "url": "https://open.spotify.com/track/4hPfHFjl9GDxR3uvpZ7DMh"

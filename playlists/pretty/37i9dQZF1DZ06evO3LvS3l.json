@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 29443,
+  "num_followers": 29446,
   "original_name": "This Is David Allan Coe",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABcojRfnF7JLKHw27AcawP3",
+  "snapshot_id": "azRJgAAAAACvtUD4h2SJWJA7m8TXD5EW",
   "tracks": [
     {
       "added_at": null,
@@ -171,22 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/6UovhwsrRIA072Ywx6KgpV"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 158600,
-      "name": "Time Off For Bad Behavior",
-      "url": "https://open.spotify.com/track/6teK395xJoARA0vVYXEfH5"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Greatest Hits",
         "url": "https://open.spotify.com/album/0VYmJzCaXoph0JfVXGNNos"
       },
@@ -203,22 +187,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Just Divorced",
-        "url": "https://open.spotify.com/album/4RzPzFa3rXfDt3M0P5JAoQ"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 166960,
-      "name": "Cocaine Carolina",
-      "url": "https://open.spotify.com/track/35kvOewUqIxHMf8Djyk4IC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Biggest Hits",
         "url": "https://open.spotify.com/album/6URcNyTkcEsXNSVKCqNTl1"
       },
@@ -231,6 +199,22 @@
       "duration_ms": 178960,
       "name": "Tennessee Whiskey",
       "url": "https://open.spotify.com/track/6x6xWn1AQYWekIDREExqgN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Just Divorced",
+        "url": "https://open.spotify.com/album/4RzPzFa3rXfDt3M0P5JAoQ"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 166960,
+      "name": "Cocaine Carolina",
+      "url": "https://open.spotify.com/track/35kvOewUqIxHMf8Djyk4IC"
     },
     {
       "added_at": null,
@@ -283,6 +267,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Son of the South",
+        "url": "https://open.spotify.com/album/3PcXCSl8cdoDLspkdG0oKm"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 232493,
+      "name": "Son of the South",
+      "url": "https://open.spotify.com/track/3T1wesBkJDrO3atfJJg0gk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Darlin', Darlin'",
         "url": "https://open.spotify.com/album/0ttaFuz2MNLsozzwbTn07B"
       },
@@ -299,22 +299,6 @@
       "duration_ms": 168080,
       "name": "Don't Cry Darlin' (Recitation by George Jones)",
       "url": "https://open.spotify.com/track/5sTNElZHQWHWkz3WuIX3XA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Son of the South",
-        "url": "https://open.spotify.com/album/3PcXCSl8cdoDLspkdG0oKm"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 232493,
-      "name": "Son of the South",
-      "url": "https://open.spotify.com/track/3T1wesBkJDrO3atfJJg0gk"
     },
     {
       "added_at": null,
@@ -367,6 +351,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/3kKwII62A2totuynSTtmfK"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 158600,
+      "name": "Time Off For Bad Behavior",
+      "url": "https://open.spotify.com/track/6xuoEIxUhXGCZpT8AZiYJj"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Invictus (Means) Unconquered",
         "url": "https://open.spotify.com/album/7eR0fHwS4IHEBpos8ESiZb"
       },
@@ -379,22 +379,6 @@
       "duration_ms": 179440,
       "name": "London Homesick Blues",
       "url": "https://open.spotify.com/track/7DTNuvqJQPDNHKv9skEpIk"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/6UovhwsrRIA072Ywx6KgpV"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 197826,
-      "name": "Drank My Wife Away",
-      "url": "https://open.spotify.com/track/4y9t3AJ7Hj4ceYpxKBqESf"
     },
     {
       "added_at": null,
@@ -623,22 +607,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I've Got Something to Say",
-        "url": "https://open.spotify.com/album/0KjdMYe1vTK5Dz2jLfIrnN"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 162840,
-      "name": "Hank Williams Junior-Junior",
-      "url": "https://open.spotify.com/track/1fiPB8rWT31z8it5R8V6Hv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Million Reasons",
         "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
       },
@@ -651,6 +619,22 @@
       "duration_ms": 185287,
       "name": "Free My Mind",
       "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I've Got Something to Say",
+        "url": "https://open.spotify.com/album/0KjdMYe1vTK5Dz2jLfIrnN"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 162840,
+      "name": "Hank Williams Junior-Junior",
+      "url": "https://open.spotify.com/track/1fiPB8rWT31z8it5R8V6Hv"
     },
     {
       "added_at": null,
@@ -735,22 +719,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "David Allan Coe Sings Merle Haggard",
-        "url": "https://open.spotify.com/album/6vPAgi5fs170oyrkwHykD4"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 134400,
-      "name": "Mama Tried",
-      "url": "https://open.spotify.com/track/7opFp61IOAhDLbwXUAl3Jf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I've Got Something to Say",
         "url": "https://open.spotify.com/album/0KjdMYe1vTK5Dz2jLfIrnN"
       },
@@ -771,6 +739,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "David Allan Coe Sings Merle Haggard",
+        "url": "https://open.spotify.com/album/6vPAgi5fs170oyrkwHykD4"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 134400,
+      "name": "Mama Tried",
+      "url": "https://open.spotify.com/track/7opFp61IOAhDLbwXUAl3Jf"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Compass Point",
         "url": "https://open.spotify.com/album/1tEXpuNhfMIPwxOxPO59kr"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 188160,
       "name": "The Fish Aren't Bitin' Today",
       "url": "https://open.spotify.com/track/1bYzoLz1GonUYnrqjMppKc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Greatest Hits",
+        "url": "https://open.spotify.com/album/0VYmJzCaXoph0JfVXGNNos"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 200600,
+      "name": "Lately I've Been Thinking Too Much Lately",
+      "url": "https://open.spotify.com/track/6xk8FfROnnuvnLU9goi9Ir"
     },
     {
       "added_at": null,
@@ -803,8 +803,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Greatest Hits",
-        "url": "https://open.spotify.com/album/0VYmJzCaXoph0JfVXGNNos"
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/3kKwII62A2totuynSTtmfK"
       },
       "artists": [
         {
@@ -812,9 +812,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 200600,
-      "name": "Lately I've Been Thinking Too Much Lately",
-      "url": "https://open.spotify.com/track/6xk8FfROnnuvnLU9goi9Ir"
+      "duration_ms": 197826,
+      "name": "Drank My Wife Away",
+      "url": "https://open.spotify.com/track/3h9f9L9inERkHGf8mAs3mz"
     }
   ],
   "unique_name": "This Is David Allan Coe",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-30",
-  "description": "Deretan musik Indonesia terpopuler saat ini.  Cover: Warren Hue",
+  "description": "Deretan musik Indonesia terpopuler saat ini.  Cover: For Revenge",
   "name": "Puncak Klasemen",
   "tracks": [
     {
@@ -1858,7 +1858,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218384,
       "name": "Beranjak",
       "url": "https://open.spotify.com/track/3VDyZtx4ixbiM6UFsshwCb"
@@ -3249,6 +3249,36 @@
     },
     {
       "album": {
+        "name": "Cerita Dalam Buku",
+        "url": "https://open.spotify.com/album/7bticz9ZhBFbEDJE3Kxh5b"
+      },
+      "artists": [
+        {
+          "name": "Suisei",
+          "url": "https://open.spotify.com/artist/2Iw3yPRqjz5Xh4veKj7oqi"
+        },
+        {
+          "name": "Tenxi",
+          "url": "https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH"
+        },
+        {
+          "name": "kirohta",
+          "url": "https://open.spotify.com/artist/3PXrisFNv2LkiFF2wuVY21"
+        },
+        {
+          "name": "Mino",
+          "url": "https://open.spotify.com/artist/3gHZtBRyX286t9QtFp3UlB"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190909,
+      "name": "Cerita Dalam Buku",
+      "url": "https://open.spotify.com/track/7l4FL7iH0BRLO3p5wzOI0Z"
+    },
+    {
+      "album": {
         "name": "Ceritaku Ceritamu",
         "url": "https://open.spotify.com/album/0vVtkDFicJAy0owOfMpChO"
       },
@@ -3991,6 +4021,32 @@
     },
     {
       "album": {
+        "name": "Nusantara",
+        "url": "https://open.spotify.com/album/40wNCG2pU5qsFJkDn0INmr"
+      },
+      "artists": [
+        {
+          "name": "Stand Here Alone",
+          "url": "https://open.spotify.com/artist/3YwAgafEWJCd6Haotq7Qd2"
+        },
+        {
+          "name": "Dorman Manik",
+          "url": "https://open.spotify.com/artist/4GlkhuqLWNhlnx0DTNPLGq"
+        },
+        {
+          "name": "Rani Simbolon",
+          "url": "https://open.spotify.com/artist/7FYtakYyhm9jazwPNWGzIK"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Diam",
+      "url": "https://open.spotify.com/track/0WT2jQXhh86V9qkNon2WiX"
+    },
+    {
+      "album": {
         "name": "Diam - Diam",
         "url": "https://open.spotify.com/album/4KWJEKCbo8XxwEOwwRv8ho"
       },
@@ -4198,6 +4254,24 @@
       "duration_ms": 172815,
       "name": "Dunia Imajiner",
       "url": "https://open.spotify.com/track/3UV9yO6XiZTOvc7uie3iAv"
+    },
+    {
+      "album": {
+        "name": "iqro'",
+        "url": "https://open.spotify.com/album/4FiZgqcHTC0jmfnnG2pDp0"
+      },
+      "artists": [
+        {
+          "name": "Raim Laode",
+          "url": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202100,
+      "name": "Dunia Yang Nanti",
+      "url": "https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT"
     },
     {
       "album": {
@@ -6296,7 +6370,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 217310,
       "name": "Jatuh Di Nona",
       "url": "https://open.spotify.com/track/60oaWx7mNvJrZPdHBvlDjR"
@@ -7578,7 +7652,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 210768,
       "name": "KOPDES",
       "url": "https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U"
@@ -8484,7 +8558,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 244201,
       "name": "Love You All The Way",
       "url": "https://open.spotify.com/track/3Z8qCgVigXcdDkTv2GNytD"
@@ -11870,7 +11944,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 250500,
       "name": "Sah!",
       "url": "https://open.spotify.com/track/10GMqw6Ci41d0RpvGG3dQd"
@@ -12390,6 +12464,24 @@
       "duration_ms": 218240,
       "name": "Sebatas Mimpi",
       "url": "https://open.spotify.com/track/66bAuBggOmZ4YDgqlWk8Fo"
+    },
+    {
+      "album": {
+        "name": "Sebelum Selesai (From \"5 cm: Revolusi Hati\" Movie)",
+        "url": "https://open.spotify.com/album/3p57DGZOctrdI2xoDLNFD5"
+      },
+      "artists": [
+        {
+          "name": "For Revenge",
+          "url": "https://open.spotify.com/artist/0f6TyESD8E1mD2oLJ4TGv1"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Sebelum Selesai (From \"5 cm: Revolusi Hati\" Movie)",
+      "url": "https://open.spotify.com/track/4OSALJECTPx1zh9IjPbV5J"
     },
     {
       "album": {

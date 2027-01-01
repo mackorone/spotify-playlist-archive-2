@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/37i9dQZF1DWWA91mpJ5Ldc.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWWA91mpJ5Ldc) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWWA91mpJ5Ldc)
 
-### [Cozinhando a Ceia](https://open.spotify.com/playlist/37i9dQZF1DWWA91mpJ5Ldc)
+### [Cozinhando em Casa](https://open.spotify.com/playlist/37i9dQZF1DWWA91mpJ5Ldc)
 
-> 'tá na rua? traz salsinha?' \(eternamente\)
+> Música brasileira para temperar as receitas do dia\-a\-dia.
 
 274 songs - 16 hr 31 min
 

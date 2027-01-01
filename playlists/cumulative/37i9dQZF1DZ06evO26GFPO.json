@@ -1191,6 +1191,32 @@
     },
     {
       "album": {
+        "name": "Joga \u00c1gua",
+        "url": "https://open.spotify.com/album/2Gbs329jGAMEyEne31aUSt"
+      },
+      "artists": [
+        {
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        },
+        {
+          "name": "Psirico",
+          "url": "https://open.spotify.com/artist/20L3gYREq24KddkFreyiNv"
+        },
+        {
+          "name": "HITMAKER",
+          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116074,
+      "name": "Joga \u00c1gua",
+      "url": "https://open.spotify.com/track/4ucbeIoo7eEiWd0heym63w"
+    },
+    {
+      "album": {
         "name": "Jogando em Casa (Ao Vivo)",
         "url": "https://open.spotify.com/album/1ZsXRycbphQ4lVSDuUISuK"
       },
@@ -2848,7 +2874,7 @@
       ],
       "date_added": "2025-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 165249,
       "name": "Whiskey Com \u00c1gua de Choro",
       "url": "https://open.spotify.com/track/3EX5wGiv3N2iAwvpgk4d9E"

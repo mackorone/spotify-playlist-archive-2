@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Vampire Moon, Visonia, Whispergun and more",
+  "description": "With Vampire Moon, INLEGION, Thr33of4 and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -200,7 +200,7 @@
       ],
       "date_added": "2026-02-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-14",
+      "date_removed": null,
       "duration_ms": 220000,
       "name": "6 Foot Flea",
       "url": "https://open.spotify.com/track/0yP2Ek6XPKrMRLtCOguabq"
@@ -1020,7 +1020,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 206654,
       "name": "All Eternity - MaXi-P Remake",
       "url": "https://open.spotify.com/track/15JTmvNOgnKTydL3ewdDte"
@@ -2324,7 +2324,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 152842,
       "name": "Bar Fight with Buzz Aldrin (Robo Mix)",
       "url": "https://open.spotify.com/track/3cXuIy8Si8CHoGMlYpvfF7"
@@ -2682,7 +2682,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 192269,
       "name": "Better Days",
       "url": "https://open.spotify.com/track/5i8CS0PDiM4F1TLwvMA6Ki"
@@ -2740,6 +2740,28 @@
       "duration_ms": 311506,
       "name": "Between the Lines",
       "url": "https://open.spotify.com/track/4emDIS55gCBHepcTLkUKjt"
+    },
+    {
+      "album": {
+        "name": "Away From Here",
+        "url": "https://open.spotify.com/album/2R8X2AOV6FQ9z6ni7oJWwu"
+      },
+      "artists": [
+        {
+          "name": "LLUMEN",
+          "url": "https://open.spotify.com/artist/6qk1WeWMY81vXdysnNdPPV"
+        },
+        {
+          "name": "Neuroactive",
+          "url": "https://open.spotify.com/artist/0pJylJJxz3CAT37gBtFcjj"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300763,
+      "name": "Between The Words - Neuroactive remix",
+      "url": "https://open.spotify.com/track/4oPYXISGHfGhPfhmlgfFBq"
     },
     {
       "album": {
@@ -2956,7 +2978,7 @@
       ],
       "date_added": "2026-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 268000,
       "name": "black and blue",
       "url": "https://open.spotify.com/track/7Fu0dZvxIR1kfaJsvnfkmn"
@@ -4580,7 +4602,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 193358,
       "name": "Chemically Enslaved (sex cells) (Original Version)",
       "url": "https://open.spotify.com/track/6RqLV1mlzwZcDDWCNL1TDC"
@@ -4906,7 +4928,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 178287,
       "name": "Clara Anima Demo - Gordon Young Mix",
       "url": "https://open.spotify.com/track/1DFLZjr4CwJ77AiqS75wFI"
@@ -8892,7 +8914,7 @@
       ],
       "date_added": "2026-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-14",
+      "date_removed": null,
       "duration_ms": 264906,
       "name": "Exit Body - Exit Mind",
       "url": "https://open.spotify.com/track/2Y8DFWHWIrj8e2YBLRKutf"
@@ -10937,6 +10959,24 @@
     },
     {
       "album": {
+        "name": "Solo",
+        "url": "https://open.spotify.com/album/0MTbNvLatVIBJ2uXi1QJpz"
+      },
+      "artists": [
+        {
+          "name": "Sestrica",
+          "url": "https://open.spotify.com/artist/0OF83UQ7HNa3qvRLgkl4PV"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295680,
+      "name": "Goodbye forever",
+      "url": "https://open.spotify.com/track/4DIf6DEmn9aYN3NKJTppVI"
+    },
+    {
+      "album": {
         "name": "Goodbye Horses",
         "url": "https://open.spotify.com/album/7z5W6jl6zxbDNCrSzLlVig"
       },
@@ -12484,7 +12524,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 238222,
       "name": "I Have Lost Another Friend",
       "url": "https://open.spotify.com/track/4GmvwfAW9tmnZK8nTXbRlv"
@@ -12646,7 +12686,7 @@
       ],
       "date_added": "2025-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-26",
+      "date_removed": null,
       "duration_ms": 230297,
       "name": "I Need You",
       "url": "https://open.spotify.com/track/0FpG2f0j2cYue920zjFuwC"
@@ -13671,6 +13711,24 @@
     },
     {
       "album": {
+        "name": "No Music for the Masses",
+        "url": "https://open.spotify.com/album/4ZljwnnmEhokWroGBnBXMO"
+      },
+      "artists": [
+        {
+          "name": "photophor",
+          "url": "https://open.spotify.com/artist/5uVqMT31K9S7WpFLC5LZsh"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248165,
+      "name": "Intention",
+      "url": "https://open.spotify.com/track/3q1xGTBDoR35bV7kfHRi9e"
+    },
+    {
+      "album": {
         "name": "Interstellar",
         "url": "https://open.spotify.com/album/5zDf8o6bNyYKoq2I6Q4cUj"
       },
@@ -14104,7 +14162,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 248347,
       "name": "It's not to late",
       "url": "https://open.spotify.com/track/5B0KivxCCxUJwrH2USs8Pa"
@@ -14869,6 +14927,24 @@
     },
     {
       "album": {
+        "name": "Nowhere",
+        "url": "https://open.spotify.com/album/29nF4731oglRJhRoJZUPZw"
+      },
+      "artists": [
+        {
+          "name": "Elezoria",
+          "url": "https://open.spotify.com/artist/3wMhiQCoDb4IB6Hg0HIvi3"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205870,
+      "name": "Labyrinth",
+      "url": "https://open.spotify.com/track/1KGyFYku0wk7EV8sk69esH"
+    },
+    {
+      "album": {
         "name": "Laissez-faire",
         "url": "https://open.spotify.com/album/2olnauw3lG43i39KFrTFM7"
       },
@@ -15418,7 +15494,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 340000,
       "name": "Life Whisper & New Life - Reprise",
       "url": "https://open.spotify.com/track/6FhnVWokFfKBvsW33H5HCA"
@@ -15508,7 +15584,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 283784,
       "name": "Light the Match & Burn the World (And Burn It All Again)",
       "url": "https://open.spotify.com/track/5XoaADjwx8EBqQGRCPkcQh"
@@ -18134,7 +18210,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 185087,
       "name": "Night Blood - 2 Forks Remix",
       "url": "https://open.spotify.com/track/5SAiuogVE7XtVKTMmeiyWd"
@@ -18152,7 +18228,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 171500,
       "name": "Night/Day",
       "url": "https://open.spotify.com/track/0zLfDNmSw2hCe7V5nsiC7Z"
@@ -19238,7 +19314,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180525,
       "name": "Out",
       "url": "https://open.spotify.com/track/0t00e66ADl3w3W4EyCPE6M"
@@ -19509,6 +19585,24 @@
     },
     {
       "album": {
+        "name": "ABSOLUTE",
+        "url": "https://open.spotify.com/album/69sBCvMVz0GnAPFpbTbTYL"
+      },
+      "artists": [
+        {
+          "name": "Schonwald",
+          "url": "https://open.spotify.com/artist/7I5OdlxIi04kr13fxOZWIW"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275555,
+      "name": "Pain & Fear",
+      "url": "https://open.spotify.com/track/4d1SJC43bvtGEs5rPBCMTC"
+    },
+    {
+      "album": {
         "name": "Pain of Us",
         "url": "https://open.spotify.com/album/6LqIpDRV3T0gPofWUTqJff"
       },
@@ -19524,6 +19618,24 @@
       "duration_ms": 262423,
       "name": "Pain of Us",
       "url": "https://open.spotify.com/track/4AwKcI9Tfk4SgWnKBhG6so"
+    },
+    {
+      "album": {
+        "name": "Babylon Kids",
+        "url": "https://open.spotify.com/album/6h1vqwXkCl1igDEpkoZiYx"
+      },
+      "artists": [
+        {
+          "name": "Lakeside X",
+          "url": "https://open.spotify.com/artist/6Djl8XZQPIzkWdHyaJtvEg"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275454,
+      "name": "Pain/Lover",
+      "url": "https://open.spotify.com/track/5VTMC3XnL4QU77ypk3nKlv"
     },
     {
       "album": {
@@ -20630,7 +20742,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 317186,
       "name": "Rapture",
       "url": "https://open.spotify.com/track/2eXY6Q1iDJTpLyUBm0DQ6A"
@@ -21424,7 +21536,7 @@
       ],
       "date_added": "2026-12-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 201750,
       "name": "Ruins",
       "url": "https://open.spotify.com/track/4Levl5RRAir1gpAB32q0TC"
@@ -21806,7 +21918,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 248705,
       "name": "Sand and Line",
       "url": "https://open.spotify.com/track/0UjE5V24f782QtyM4vl2cK"
@@ -22206,7 +22318,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240000,
       "name": "Send Me An Angel",
       "url": "https://open.spotify.com/track/7dJl8k3L66ij7xnI5RQfS4"
@@ -23736,7 +23848,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214049,
       "name": "Somnium",
       "url": "https://open.spotify.com/track/0jlfsA2vKAcqUycFhsv6uF"
@@ -24444,7 +24556,7 @@
       ],
       "date_added": "2026-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 148000,
       "name": "stranger",
       "url": "https://open.spotify.com/track/5pklPtnGZTr8jHDykpV534"
@@ -24560,7 +24672,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 210500,
       "name": "Struggle",
       "url": "https://open.spotify.com/track/0LufHqU1K0M08WNNxc5XhG"
@@ -24896,7 +25008,7 @@
       ],
       "date_added": "2026-12-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 251881,
       "name": "Superstars",
       "url": "https://open.spotify.com/track/1N2p0DqwD6ucoYqFI2Mh96"
@@ -25620,7 +25732,7 @@
       ],
       "date_added": "2026-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 219450,
       "name": "That time of the year",
       "url": "https://open.spotify.com/track/41YaezQoC6GzGVrRhQ5hs6"
@@ -31114,7 +31226,7 @@
       ],
       "date_added": "2026-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 232000,
       "name": "You Should Have Been Nice To Me",
       "url": "https://open.spotify.com/track/07wiHt89c4GDhmkxXmQ8gp"

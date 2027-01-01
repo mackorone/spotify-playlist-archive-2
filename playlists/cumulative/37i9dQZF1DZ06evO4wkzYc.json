@@ -218,7 +218,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 278765,
       "name": "Corre Corazon",
       "url": "https://open.spotify.com/track/7KrmAnoOVfDJZgonCZS3Mz"
@@ -1152,6 +1152,24 @@
       "duration_ms": 185750,
       "name": "Joven Bragado",
       "url": "https://open.spotify.com/track/4jtAoSLMR47ETn572YVdVI"
+    },
+    {
+      "album": {
+        "name": "Suerte Para Todos",
+        "url": "https://open.spotify.com/album/6qLxXufouESKbBTRaeZ11Q"
+      },
+      "artists": [
+        {
+          "name": "Edicion Especial",
+          "url": "https://open.spotify.com/artist/7DkseLyOZrdRjCuoWFtqFi"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202202,
+      "name": "LA Dank",
+      "url": "https://open.spotify.com/track/6zo93Qc4WUPY8YIcZdqOIv"
     },
     {
       "album": {

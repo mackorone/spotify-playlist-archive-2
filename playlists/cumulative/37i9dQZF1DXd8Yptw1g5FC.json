@@ -179145,6 +179145,24 @@
     },
     {
       "album": {
+        "name": "Sor Sor",
+        "url": "https://open.spotify.com/album/6Tn5KpwYXtCHhYJD3myCE5"
+      },
+      "artists": [
+        {
+          "name": "G\u00fclden Esen",
+          "url": "https://open.spotify.com/artist/0oNxxM5U3ySoqWW1NUhyPC"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "Sor Sor",
+      "url": "https://open.spotify.com/track/1sjBuDdNUg1aOcAjkL9k1J"
+    },
+    {
+      "album": {
         "name": "Sor Sor Bizi Sor Bizi Sor",
         "url": "https://open.spotify.com/album/7sT80NZ3AwGaE940oxeHbO"
       },

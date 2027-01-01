@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcDbP2evUGZD.md) - [plain]
 
 > The K\-artists that you need to pay attention to right now will all be at <a href="http://mucon.kr/index.html">MU:CON 2026</a>! Meet them first at the MU:CON 2026 official playlist\. \(뮤콘 2026 쇼케이스에 선정된 아티스트들을 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,922 likes - 122 songs - 7 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,918 likes - 122 songs - 7 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcDbP2evUGZD.md) - [plain]
 | 43 | [Pay Day](https://open.spotify.com/track/22Pc6lESzsoOqKGIx8cWyr) | [yonglee & the DOLTANG](https://open.spotify.com/artist/66EF4Bgc3vFFieK9m7zsQv), [Yechan Jo](https://open.spotify.com/artist/7g4wO410au2JgFXymTjoxL), [Youngwoo Lee](https://open.spotify.com/artist/1Zsyp59mCMO1c0bXgFV5ag), [Hwansu Kang](https://open.spotify.com/artist/05nfu5cv2WYOPiXXVQH5tL), [Dayeon Seok](https://open.spotify.com/artist/3sSFJgITIGlrqANm3bSryF) | [Invisible Worker](https://open.spotify.com/album/4yvJUiG2XJ3ZfLWVBa1KQn) | 5:21 |
 | 44 | [Fluorescent Light](https://open.spotify.com/track/6OAk31I5oHpV4pIHN2TzqO) | [yonglee & the DOLTANG](https://open.spotify.com/artist/66EF4Bgc3vFFieK9m7zsQv), [Yechan Jo](https://open.spotify.com/artist/7g4wO410au2JgFXymTjoxL), [Youngwoo Lee](https://open.spotify.com/artist/1Zsyp59mCMO1c0bXgFV5ag), [Hwansu Kang](https://open.spotify.com/artist/05nfu5cv2WYOPiXXVQH5tL), [Dayeon Seok](https://open.spotify.com/artist/3sSFJgITIGlrqANm3bSryF), [Song Yi Jeon](https://open.spotify.com/artist/17v2MwiC7Seq23J5tByGoa) | [Invisible Worker](https://open.spotify.com/album/4yvJUiG2XJ3ZfLWVBa1KQn) | 4:32 |
 | 45 | [Can't Believe](https://open.spotify.com/track/1NURfrYNQzkBL4bScpOKGB) | [Hajin](https://open.spotify.com/artist/7KZnYmjUlqcJ8Hozbg64Lu) | [Can't Believe](https://open.spotify.com/album/1dqqebu3by3e3MXBbk0xQU) | 2:59 |
-| 46 | [Time’s Up](https://open.spotify.com/track/68OeJN8El9Yc5EOmVP9MFa) | [Hajin](https://open.spotify.com/artist/7KZnYmjUlqcJ8Hozbg64Lu) | [The Interest of Love \(Original Television Soundtrack, Pt\. 6\)](https://open.spotify.com/album/0mdnc4j51htd1nPCgJs2ao) | 3:46 |
+| 46 | [Time’s Up](https://open.spotify.com/track/68OeJN8El9Yc5EOmVP9MFa) | [Ha Jin](https://open.spotify.com/artist/0DX1FXoj3noJJHotYKzjzo) | [The Interest of Love \(Original Television Soundtrack, Pt\. 6\)](https://open.spotify.com/album/0mdnc4j51htd1nPCgJs2ao) | 3:46 |
 | 47 | [What about us](https://open.spotify.com/track/4vdqihfGQGFrlOZcAO5cJV) | [Hajin](https://open.spotify.com/artist/7KZnYmjUlqcJ8Hozbg64Lu) | [왜 오수재인가 \(Original Television Soundtrack\) Pt.3](https://open.spotify.com/album/1BUSoThz9gsnDhpO6MbAN5) | 3:34 |
 | 48 | [Doctor](https://open.spotify.com/track/68s66qT2CUTtpoKMbTqDfh) | [2Z](https://open.spotify.com/artist/2L2BHp61HkXYMV4SSSQWnQ) | [ACT1 \(제1막\)](https://open.spotify.com/album/68rkJdGZ6Fc48XA4qmsaMk) | 3:06 |
 | 49 | [1822](https://open.spotify.com/track/0JXptQid6p311RQK7QTFJC) | [2Z](https://open.spotify.com/artist/2L2BHp61HkXYMV4SSSQWnQ) | [ACT1 \(제1막\)](https://open.spotify.com/album/68rkJdGZ6Fc48XA4qmsaMk) | 3:22 |

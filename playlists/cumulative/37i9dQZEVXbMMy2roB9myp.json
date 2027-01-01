@@ -3780,7 +3780,7 @@
       ],
       "date_added": "2026-08-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 320760,
       "name": "Bicho de Ciudad",
       "url": "https://open.spotify.com/track/0pSDFUNlOZlkaQry1fFI5Q"
@@ -6310,7 +6310,7 @@
       ],
       "date_added": "2026-05-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 159146,
       "name": "Coraz\u00f3n Sin Cara - En Vivo",
       "url": "https://open.spotify.com/track/2f9AllMPPxD0aulDlYZ4M5"
@@ -6942,7 +6942,7 @@
       ],
       "date_added": "2024-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 168980,
       "name": "Cuidado Que Te Supero",
       "url": "https://open.spotify.com/track/2Xetks48zQL2K7xUbJBHRn"
@@ -8272,10 +8272,32 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 205017,
       "name": "Dime T\u00fa - En Vivo Movistar Arena",
       "url": "https://open.spotify.com/track/17mLGhXo1haXl1GRiCa7HL"
+    },
+    {
+      "album": {
+        "name": "Veinte Veintis\u00e9is",
+        "url": "https://open.spotify.com/album/0kvdKcmqZOzDO69XDLzsC4"
+      },
+      "artists": [
+        {
+          "name": "Q' Lokura",
+          "url": "https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y"
+        },
+        {
+          "name": "Nahuel Pennisi",
+          "url": "https://open.spotify.com/artist/4IjHltwoSKbUeZLPeULyDe"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205017,
+      "name": "Dime T\u00fa - En Vivo Movistar Arena",
+      "url": "https://open.spotify.com/track/4KbYwD90VNnLQxSmYcoabz"
     },
     {
       "album": {
@@ -11484,7 +11506,7 @@
       ],
       "date_added": "2026-02-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 226533,
       "name": "FOREVER TU GANTEL",
       "url": "https://open.spotify.com/track/1YAWMfsmduIrpqrjP45pFn"
@@ -24026,7 +24048,7 @@
       ],
       "date_added": "2024-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 283884,
       "name": "Por Mil Noches",
       "url": "https://open.spotify.com/track/5vHWh24GAsXJ7tnIu8v7UN"
@@ -26710,7 +26732,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 249030,
       "name": "Se Parece M\u00e1s A Ti",
       "url": "https://open.spotify.com/track/2EsuDnVRUz7LwJI2TrSv6L"
@@ -28070,7 +28092,7 @@
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-02",
+      "date_removed": null,
       "duration_ms": 166000,
       "name": "Soy Favela",
       "url": "https://open.spotify.com/track/3TfRpsYPQSXqqramSoWlNg"
@@ -28690,7 +28712,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 160620,
       "name": "TAPA LA CARA",
       "url": "https://open.spotify.com/track/5RFLmBGJbcD5nFHFYA3FXo"
@@ -29138,6 +29160,24 @@
       "duration_ms": 174893,
       "name": "Te Pido",
       "url": "https://open.spotify.com/track/0rnZOspoTCAXfvAudOdRng"
+    },
+    {
+      "album": {
+        "name": "Te pongo mi cubana",
+        "url": "https://open.spotify.com/album/6yDjsBTV85sEgCcmlumAeE"
+      },
+      "artists": [
+        {
+          "name": "undeniable",
+          "url": "https://open.spotify.com/artist/47OhC8ruSKLxnCHs3IqjX9"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182788,
+      "name": "Te pongo mi cubana",
+      "url": "https://open.spotify.com/track/1iPq1Xia372DkCXUTEVA7R"
     },
     {
       "album": {
@@ -34468,7 +34508,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 216506,
       "name": "\u2060LUCES DE COLORES",
       "url": "https://open.spotify.com/track/5dDlknAL9imbXXl7uG7oqe"

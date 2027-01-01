@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 73944,
+  "num_followers": 73953,
   "original_name": "This Is Neck Deep",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABeTwf+DcQIMuvVLfX/kW1+",
+  "snapshot_id": "azRJgAAAAAATOUGLVa04rTa8lyRpk34r",
   "tracks": [
     {
       "added_at": null,
@@ -315,8 +315,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Neck Deep",
-        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
+        "name": "All Distortions Are Intentional",
+        "url": "https://open.spotify.com/album/3fM2J0ilTBGwnzcN3SqUcG"
       },
       "artists": [
         {
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 207808,
-      "name": "It Won\u2019t Be Like This Forever",
-      "url": "https://open.spotify.com/track/5fikRibWQH0qvWMR0cC4pi"
+      "duration_ms": 214922,
+      "name": "Fall",
+      "url": "https://open.spotify.com/track/4SMRrkuRFwqociFBA2N122"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Distortions Are Intentional",
-        "url": "https://open.spotify.com/album/3fM2J0ilTBGwnzcN3SqUcG"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 214922,
-      "name": "Fall",
-      "url": "https://open.spotify.com/track/4SMRrkuRFwqociFBA2N122"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Wishful Thinking",
         "url": "https://open.spotify.com/album/7GZW60VRzrKiVNZDmzZiz1"
       },
@@ -395,6 +379,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Neck Deep",
+        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 207808,
+      "name": "It Won\u2019t Be Like This Forever",
+      "url": "https://open.spotify.com/track/5fikRibWQH0qvWMR0cC4pi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Neck Deep (Dumbfuck Edition)",
         "url": "https://open.spotify.com/album/3xBppdCksi42RQpNGaCnCa"
       },
@@ -407,22 +407,6 @@
       "duration_ms": 224004,
       "name": "You Should See Me Now",
       "url": "https://open.spotify.com/track/0s8BLMagjuEEqxqJj4HEHG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Neck Deep",
-        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 193933,
-      "name": "Sort Yourself Out",
-      "url": "https://open.spotify.com/track/60wZ1Xej8lpqK5t9LEH9Qp"
     },
     {
       "added_at": null,
@@ -459,6 +443,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Neck Deep",
+        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 193933,
+      "name": "Sort Yourself Out",
+      "url": "https://open.spotify.com/track/60wZ1Xej8lpqK5t9LEH9Qp"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Wishful Thinking",
         "url": "https://open.spotify.com/album/7GZW60VRzrKiVNZDmzZiz1"
       },
@@ -471,22 +471,6 @@
       "duration_ms": 176692,
       "name": "Growing Pains",
       "url": "https://open.spotify.com/track/4mBCXW0d8WJ5KOVjbdWVni"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Neck Deep",
-        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 228600,
-      "name": "We Need More Bricks",
-      "url": "https://open.spotify.com/track/3HT0SJA32BW7c83sxpq3SF"
     },
     {
       "added_at": null,
@@ -527,8 +511,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rain In July / A History Of Bad Decisions",
-        "url": "https://open.spotify.com/album/13xBAYqsGgjXnoawJEMkr8"
+        "name": "Neck Deep",
+        "url": "https://open.spotify.com/album/5dJ7QsXRqsX5oErJatoERd"
       },
       "artists": [
         {
@@ -536,9 +520,9 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 160335,
-      "name": "Head To The Ground",
-      "url": "https://open.spotify.com/track/6tbMy64dgE8zz6SAdXqhS6"
+      "duration_ms": 228600,
+      "name": "We Need More Bricks",
+      "url": "https://open.spotify.com/track/3HT0SJA32BW7c83sxpq3SF"
     },
     {
       "added_at": null,
@@ -575,6 +559,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Rain In July / A History Of Bad Decisions",
+        "url": "https://open.spotify.com/album/13xBAYqsGgjXnoawJEMkr8"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 160335,
+      "name": "Head To The Ground",
+      "url": "https://open.spotify.com/track/6tbMy64dgE8zz6SAdXqhS6"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Peace And The B Sides",
         "url": "https://open.spotify.com/album/1tzhqvKVJutPd4TkiUK7Br"
       },
@@ -587,22 +587,6 @@
       "duration_ms": 189243,
       "name": "Beautiful Madness",
       "url": "https://open.spotify.com/track/2lMAqXqsAgOp3oT47lnW2y"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Rain In July / A History Of Bad Decisions",
-        "url": "https://open.spotify.com/album/13xBAYqsGgjXnoawJEMkr8"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 203822,
-      "name": "Tables Turned",
-      "url": "https://open.spotify.com/track/0sZgeU7tMuB7QfQMVUKLbb"
     },
     {
       "added_at": null,
@@ -632,25 +616,9 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 175653,
-      "name": "Over and Over",
-      "url": "https://open.spotify.com/track/2dIqAytE9D0jL6VmlQHylS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Don\u2019t Tell Me It\u2019s Over",
-        "url": "https://open.spotify.com/album/1GNtqzWi7abSqeagV7eEDd"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 149250,
-      "name": "Don\u2019t Tell Me It\u2019s Over",
-      "url": "https://open.spotify.com/track/17px1Xc6wfPnhHWM84njQP"
+      "duration_ms": 163005,
+      "name": "Silver Lining",
+      "url": "https://open.spotify.com/track/5thqWp5JUnjDrxhZhKt3ns"
     },
     {
       "added_at": null,
@@ -664,9 +632,25 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 198579,
-      "name": "What Did You Expect?",
-      "url": "https://open.spotify.com/track/5v1NSDUgJ2NiNGKqu7LPxN"
+      "duration_ms": 203822,
+      "name": "Tables Turned",
+      "url": "https://open.spotify.com/track/0sZgeU7tMuB7QfQMVUKLbb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Boulevard of Broken Dreams",
+        "url": "https://open.spotify.com/album/0ED1EFdYpBU4qj4iWFW0sg"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 220000,
+      "name": "Boulevard of Broken Dreams",
+      "url": "https://open.spotify.com/track/5RbRkgIzbdWdrzodyOasIj"
     },
     {
       "added_at": null,
@@ -696,25 +680,9 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 163005,
-      "name": "Silver Lining",
-      "url": "https://open.spotify.com/track/5thqWp5JUnjDrxhZhKt3ns"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Boulevard of Broken Dreams",
-        "url": "https://open.spotify.com/album/0ED1EFdYpBU4qj4iWFW0sg"
-      },
-      "artists": [
-        {
-          "name": "Neck Deep",
-          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
-        }
-      ],
-      "duration_ms": 220000,
-      "name": "Boulevard of Broken Dreams",
-      "url": "https://open.spotify.com/track/5RbRkgIzbdWdrzodyOasIj"
+      "duration_ms": 175653,
+      "name": "Over and Over",
+      "url": "https://open.spotify.com/track/2dIqAytE9D0jL6VmlQHylS"
     },
     {
       "added_at": null,
@@ -728,9 +696,25 @@
           "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
         }
       ],
-      "duration_ms": 42047,
-      "name": "All Hype, No Heart",
-      "url": "https://open.spotify.com/track/2aMm7yVRfx4VdPr6dRnsp7"
+      "duration_ms": 198579,
+      "name": "What Did You Expect?",
+      "url": "https://open.spotify.com/track/5v1NSDUgJ2NiNGKqu7LPxN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Don\u2019t Tell Me It\u2019s Over",
+        "url": "https://open.spotify.com/album/1GNtqzWi7abSqeagV7eEDd"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 149250,
+      "name": "Don\u2019t Tell Me It\u2019s Over",
+      "url": "https://open.spotify.com/track/17px1Xc6wfPnhHWM84njQP"
     },
     {
       "added_at": null,
@@ -763,6 +747,22 @@
       "duration_ms": 94145,
       "name": "Kick It",
       "url": "https://open.spotify.com/track/54u8VbDveaKMQVTj0NDzrT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rain In July / A History Of Bad Decisions",
+        "url": "https://open.spotify.com/album/13xBAYqsGgjXnoawJEMkr8"
+      },
+      "artists": [
+        {
+          "name": "Neck Deep",
+          "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH"
+        }
+      ],
+      "duration_ms": 42047,
+      "name": "All Hype, No Heart",
+      "url": "https://open.spotify.com/track/2aMm7yVRfx4VdPr6dRnsp7"
     }
   ],
   "unique_name": "This Is Neck Deep",

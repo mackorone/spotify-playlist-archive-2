@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdVmhVVRZJ3I.md) - [plain]
 
 > Eletrônico energético para acompanhar a sua malhação diária.
 
-[Spotify](https://open.spotify.com/user/spotify) - 365,156 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 365,216 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,9 +51,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdVmhVVRZJ3I.md) - [plain]
 | 41 | [Dali](https://open.spotify.com/track/2aCHISDYlq4nbKyi195Tac) | [Liu](https://open.spotify.com/artist/3DnNQH13SfSOjZDsVEa0ht) | [Dali](https://open.spotify.com/album/6UDVIUlB7nvJ4KDNTymxxv) | 2:59 |
 | 42 | [No Roots \(Radio Mix\)](https://open.spotify.com/track/4Zk8WXgdRz6iYVkrYt77nX) | [RADIØMATIK](https://open.spotify.com/artist/0yTp5veHJAyKhfYdvmyh7B), [Wolsh](https://open.spotify.com/artist/0dBHeI1RuLCkzOkTcIXwPm), [y'all](https://open.spotify.com/artist/2OyqFs2P2MTcdExpmZKzub) | [No Roots \(Radio Mix\)](https://open.spotify.com/album/0hL1wrX9moH4mtTTpBcGso) | 2:53 |
 | 43 | [Terremoto](https://open.spotify.com/track/0sL7klqtKTaMVVC3CCXwRv) | [Chemical Surf](https://open.spotify.com/artist/7LgAW1ZiEd8f3HtCMGFaGx), [Ghabe](https://open.spotify.com/artist/6q8BNoSQYcHGzaF5Kkb2nA) | [Terremoto EP](https://open.spotify.com/album/0aJooEPl35trvbDJxdFEj4) | 2:45 |
-| 44 | [Goodbye](https://open.spotify.com/track/6hWvR03xLjfRxLI7KGqN1l) | [Vicentini](https://open.spotify.com/artist/6uWFAuJj9zE1sBash9M1Af), [Felterz](https://open.spotify.com/artist/7koJQ45fvaUVgY8sdtp9JR) | [Goodbye](https://open.spotify.com/album/1rTilVEz1s6HA8Ik40QHqp) | 3:10 |
+| 44 | [Malabaris](https://open.spotify.com/track/0hLNnH60GDK1TZxDNxhVfT) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Mila Journée](https://open.spotify.com/artist/3CnCN1QeftBXVbsXWmmNyB) | [Malabaris](https://open.spotify.com/album/6W2NbGfbvj5YlYqhaUWvAc) | 3:06 |
 | 45 | [My City \(feat\. Katy Tiz\)](https://open.spotify.com/track/5sjvmFMLPjBXDd2XDr9JIm) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Prophecy](https://open.spotify.com/artist/03O6WINYmDJRCE2EUFaykv), [Katy Tiz](https://open.spotify.com/artist/2E19mfEFhCr6UgZUYJGOEW) | [My City \(feat\. Katy Tiz\)](https://open.spotify.com/album/0qmEnrR9K8ho8OrxvS6rKe) | 2:31 |
-| 46 | [Malabaris](https://open.spotify.com/track/0hLNnH60GDK1TZxDNxhVfT) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Mila Journée](https://open.spotify.com/artist/3CnCN1QeftBXVbsXWmmNyB) | [Malabaris](https://open.spotify.com/album/6W2NbGfbvj5YlYqhaUWvAc) | 3:06 |
+| 46 | [Goodbye](https://open.spotify.com/track/6hWvR03xLjfRxLI7KGqN1l) | [Vicentini](https://open.spotify.com/artist/6uWFAuJj9zE1sBash9M1Af), [Felterz](https://open.spotify.com/artist/7koJQ45fvaUVgY8sdtp9JR) | [Goodbye](https://open.spotify.com/album/1rTilVEz1s6HA8Ik40QHqp) | 3:10 |
 | 47 | [Stay Mine](https://open.spotify.com/track/7IhWJM8cN04zRQ2PNM91xc) | [Timmy Trumpet](https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ), [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz) | [Stay Mine](https://open.spotify.com/album/15v2LmWavzASn38XSzS0dO) | 2:58 |
 | 48 | [The Age of Love 2022](https://open.spotify.com/track/6KvYwiJbPUzmBw7Wif2aMX) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [Age Of Love](https://open.spotify.com/artist/03tes5RhEvH2dX2eDeGnRn), [Vini Vici](https://open.spotify.com/artist/29zsVzEH33dD5QqxeL8dvy) | [The Age of Love 2022](https://open.spotify.com/album/2SFKqoZuBpOzhu4zcG9ATE) | 3:09 |
 | 49 | [Mr\. Navigator](https://open.spotify.com/track/6MUZSRiBO5mpq5qQkFgAgz) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Tempo Giusto](https://open.spotify.com/artist/0m0RB1rz2K4biPY7teHR6R) | [Mr\. Navigator](https://open.spotify.com/album/7j2CtumDjqj5nve12AmTjy) | 2:32 |

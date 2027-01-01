@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 566787,
+  "num_followers": 566767,
   "original_name": "This Is Racionais MC's",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAACEMVOXq21BtoUmRzSMsQzK",
+  "snapshot_id": "azRJgAAAAAAWnh7GdFeiBIPjAQh3pNpU",
   "tracks": [
     {
       "added_at": null,
@@ -200,21 +200,25 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         },
         {
-          "name": "Mano Brown",
-          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+          "name": "Edi Rock",
+          "url": "https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2"
         },
         {
-          "name": "DJ CIA",
-          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
         },
         {
-          "name": "Rafael Fish",
-          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
+          "name": "Rashid",
+          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
+        },
+        {
+          "name": "Paulo Niinja",
+          "url": "https://open.spotify.com/artist/4G77xn3tTzWCtPNavwCXJX"
         }
       ],
-      "duration_ms": 132413,
-      "name": "terradeninguem.com",
-      "url": "https://open.spotify.com/track/1zPYfo73gs8QPwG4HQ0U03"
+      "duration_ms": 272233,
+      "name": "Ilus\u00e3o",
+      "url": "https://open.spotify.com/track/78FEs4IAJB2Vlbiccn1SCB"
     },
     {
       "added_at": null,
@@ -280,25 +284,21 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         },
         {
-          "name": "Edi Rock",
-          "url": "https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2"
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
         },
         {
-          "name": "Luccas Carlos",
-          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         },
         {
-          "name": "Rashid",
-          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
-        },
-        {
-          "name": "Paulo Niinja",
-          "url": "https://open.spotify.com/artist/4G77xn3tTzWCtPNavwCXJX"
+          "name": "Rafael Fish",
+          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
         }
       ],
-      "duration_ms": 272233,
-      "name": "Ilus\u00e3o",
-      "url": "https://open.spotify.com/track/78FEs4IAJB2Vlbiccn1SCB"
+      "duration_ms": 132413,
+      "name": "terradeninguem.com",
+      "url": "https://open.spotify.com/track/1zPYfo73gs8QPwG4HQ0U03"
     },
     {
       "added_at": null,
@@ -626,11 +626,15 @@
         {
           "name": "Racionais MC's",
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 159902,
-      "name": "Voc\u00ea Me Deve",
-      "url": "https://open.spotify.com/track/5G4rIw7lHwmxQUADg2lnWo"
+      "duration_ms": 172605,
+      "name": "Quanto Vale o Show",
+      "url": "https://open.spotify.com/track/57DmIl4WnkUplQrUWZqonY"
     },
     {
       "added_at": null,
@@ -674,15 +678,11 @@
         {
           "name": "Racionais MC's",
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        },
-        {
-          "name": "DJ CIA",
-          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 172605,
-      "name": "Quanto Vale o Show",
-      "url": "https://open.spotify.com/track/57DmIl4WnkUplQrUWZqonY"
+      "duration_ms": 159902,
+      "name": "Voc\u00ea Me Deve",
+      "url": "https://open.spotify.com/track/5G4rIw7lHwmxQUADg2lnWo"
     },
     {
       "added_at": null,

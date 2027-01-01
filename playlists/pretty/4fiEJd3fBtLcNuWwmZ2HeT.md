@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4fiEJd3fBtLcNuWwmZ2HeT.md) - [plain]
 
 > Adicta a mi novia
 
-[bpdhoe](https://open.spotify.com/user/megaalexpro3000) - 2 likes - 542 songs - 1 day 7 hr 18 min
+[bpdhoe](https://open.spotify.com/user/megaalexpro3000) - 2 likes - 545 songs - 1 day 7 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -550,5 +550,8 @@ pretty - [cumulative](/playlists/cumulative/4fiEJd3fBtLcNuWwmZ2HeT.md) - [plain]
 | 540 | [bloom](https://open.spotify.com/track/5V3uqGnTUoMoeclTOJMKJP) | [三木谷奈々](https://open.spotify.com/artist/4zLojwG5eb36OjWvGZ8Th3) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 4:59 |
 | 541 | [Actress](https://open.spotify.com/track/5CAq4HWrtwvlQMZyIAPdnR) | [Iyowa](https://open.spotify.com/artist/0gox2jF74UUFl8bDQYyTFr) | [Films, Sunny Spots, Graduations](https://open.spotify.com/album/6p8MnsedzWHh3vwOsxfNJx) | 3:32 |
 | 542 | [Cory In The House Boss Fight](https://open.spotify.com/track/6Mzk03WVTnhLkvYT796A87) | [yora](https://open.spotify.com/artist/2tkvZnO96WkNwfLEQ61yko) | [Cory In The House Boss Fight](https://open.spotify.com/album/5GGeAw8cMtiHDZuLmRWw23) | 2:52 |
+| 543 | [INTERNET YAMERO](https://open.spotify.com/track/4F2NudCv50tC2Bqc3dgn9v) | [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K), [KOTOKO](https://open.spotify.com/artist/06F1MiFx0dHLHEPQBIrcr9), [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr) | [INTERNET YAMERO](https://open.spotify.com/album/5TYShHQcZ3IpmwFec9tFmr) | 4:01 |
+| 544 | [INTERNET OVERDOSE](https://open.spotify.com/track/5oEoZdIrz0izZwqFCy6gDa) | [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K), [KOTOKO](https://open.spotify.com/artist/06F1MiFx0dHLHEPQBIrcr9), [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr) | [INTERNET OVERDOSE](https://open.spotify.com/album/32ptrNs6rq8yRSYPBTLs2L) | 3:40 |
+| 545 | [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 |
 
-Snapshot ID: `AAAKoU/TQlatDlCp+dEys3ugQkm4M/Gq`
+Snapshot ID: `AAAKpOtY2JsteFn4k4dPlX981XHnf9pE`

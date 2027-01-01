@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABW2UrEdyvqsfgV4taUdoCM",
+  "snapshot_id": "azRJgAAAAACQY9IEwWzvYi7Ds4omBThW",
   "tracks": [
     {
       "added_at": null,
@@ -416,17 +416,13 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "Swae Lee",
-          "url": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
-        },
-        {
-          "name": "2 Chainz",
-          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
         }
       ],
-      "duration_ms": 192307,
-      "name": "Yacht Master (feat. 2 Chainz & Swae Lee)",
-      "url": "https://open.spotify.com/track/2UKUMOxiwFJp2BOgrNbgyz"
+      "duration_ms": 123689,
+      "name": "Pop Off (feat. Offset)",
+      "url": "https://open.spotify.com/track/5omj6Otu394SjlcWe8OZrU"
     },
     {
       "added_at": null,
@@ -508,13 +504,17 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "Offset",
-          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+          "name": "Swae Lee",
+          "url": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+        },
+        {
+          "name": "2 Chainz",
+          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
         }
       ],
-      "duration_ms": 123689,
-      "name": "Pop Off (feat. Offset)",
-      "url": "https://open.spotify.com/track/5omj6Otu394SjlcWe8OZrU"
+      "duration_ms": 192307,
+      "name": "Yacht Master (feat. 2 Chainz & Swae Lee)",
+      "url": "https://open.spotify.com/track/2UKUMOxiwFJp2BOgrNbgyz"
     },
     {
       "added_at": null,

@@ -5957,6 +5957,24 @@
     },
     {
       "album": {
+        "name": "Morning Light",
+        "url": "https://open.spotify.com/album/5L2UJgrZg1mkHu3kNc2az6"
+      },
+      "artists": [
+        {
+          "name": "Emile Valadon",
+          "url": "https://open.spotify.com/artist/3ZcrcpwVpdp0nHKwf2l8eS"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154272,
+      "name": "Morning Light",
+      "url": "https://open.spotify.com/track/5EAeG8kSsHSDQTIn3XRLB2"
+    },
+    {
+      "album": {
         "name": "Morning Sun",
         "url": "https://open.spotify.com/album/1xnzCbETLtHNY7GF5ldEtl"
       },

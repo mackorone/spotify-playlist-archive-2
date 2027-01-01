@@ -1,6 +1,6 @@
 {
   "description": "Listen the 00's best collection of K-Pop dance. (Cover: 2NE1) (2000\ub144\ub300\ub97c \uc218 \ub193\uc558\ub358 \ucf00\uc774\ud31d \ub304\uc2a4\uace1\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694!)",
-  "num_followers": 378015,
+  "num_followers": 378118,
   "original_name": "Millennium K-Pop",
   "owner": {
     "name": "Spotify",
@@ -527,22 +527,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Welcome to the BLOCK",
-        "url": "https://open.spotify.com/album/6keoJJWt7AOZ3jvznOc5om"
-      },
-      "artists": [
-        {
-          "name": "Block B",
-          "url": "https://open.spotify.com/artist/4RnezwRV7VBJUCI1S0AE5u"
-        }
-      ],
-      "duration_ms": 204546,
-      "name": "\ub09c\ub9ac\ub098",
-      "url": "https://open.spotify.com/track/7dgO6H1BxXeXfxDkiDN8E9"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Heart Attack",
         "url": "https://open.spotify.com/album/1VTC6SmzvyPnWsEuQ0clrb"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 196522,
       "name": "Heart Attack",
       "url": "https://open.spotify.com/track/7pm5uhK7xiEM9fQvuCE78l"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "Welcome to the BLOCK",
+        "url": "https://open.spotify.com/album/6keoJJWt7AOZ3jvznOc5om"
+      },
+      "artists": [
+        {
+          "name": "Block B",
+          "url": "https://open.spotify.com/artist/4RnezwRV7VBJUCI1S0AE5u"
+        }
+      ],
+      "duration_ms": 204546,
+      "name": "\ub09c\ub9ac\ub098",
+      "url": "https://open.spotify.com/track/7dgO6H1BxXeXfxDkiDN8E9"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -607,6 +607,22 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
+        "name": "Short Hair",
+        "url": "https://open.spotify.com/album/5JF8b6GKxOIve0KBuT7pzS"
+      },
+      "artists": [
+        {
+          "name": "AOA",
+          "url": "https://open.spotify.com/artist/54gWVQFHf8IIqbjxAoOarN"
+        }
+      ],
+      "duration_ms": 214588,
+      "name": "Short Hair",
+      "url": "https://open.spotify.com/track/05G51ez5Z73NRE0l2QtZfH"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
         "name": "TTL (Time To Love)",
         "url": "https://open.spotify.com/album/03vGxLZasfe2LdJFuB4fpq"
       },
@@ -623,22 +639,6 @@
       "duration_ms": 218347,
       "name": "TTL (Time To Love)",
       "url": "https://open.spotify.com/track/4Mpl9b4soNq6nILUkDTZZv"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
-        "name": "Short Hair",
-        "url": "https://open.spotify.com/album/5JF8b6GKxOIve0KBuT7pzS"
-      },
-      "artists": [
-        {
-          "name": "AOA",
-          "url": "https://open.spotify.com/artist/54gWVQFHf8IIqbjxAoOarN"
-        }
-      ],
-      "duration_ms": 214588,
-      "name": "Short Hair",
-      "url": "https://open.spotify.com/track/05G51ez5Z73NRE0l2QtZfH"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -691,22 +691,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Hoot - The 3rd Mini Album",
-        "url": "https://open.spotify.com/album/2qEugS42uGnquWJnufwjyg"
-      },
-      "artists": [
-        {
-          "name": "Girls' Generation",
-          "url": "https://open.spotify.com/artist/0Sadg1vgvaPqGTOjxu0N6c"
-        }
-      ],
-      "duration_ms": 199626,
-      "name": "Hoot",
-      "url": "https://open.spotify.com/track/1uLBl4JvBl7bwSRkxmggkS"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Chemistry",
         "url": "https://open.spotify.com/album/6pS98dlal9tYQYw5udDskl"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 233955,
       "name": "Baby, Don't Cry",
       "url": "https://open.spotify.com/track/7M4eO9xXwmAnO0hq6XDles"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "Hoot - The 3rd Mini Album",
+        "url": "https://open.spotify.com/album/2qEugS42uGnquWJnufwjyg"
+      },
+      "artists": [
+        {
+          "name": "Girls' Generation",
+          "url": "https://open.spotify.com/artist/0Sadg1vgvaPqGTOjxu0N6c"
+        }
+      ],
+      "duration_ms": 199626,
+      "name": "Hoot",
+      "url": "https://open.spotify.com/track/1uLBl4JvBl7bwSRkxmggkS"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -999,18 +999,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "\uce74\ub77c(KARA) 6th Mini Album [Day&Night]",
-        "url": "https://open.spotify.com/album/3emUMd2AU3S4jF5ryo3CKr"
+        "name": "The 1st Album 'XOXO' (Repackage)",
+        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
       },
       "artists": [
         {
-          "name": "KARA",
-          "url": "https://open.spotify.com/artist/7aZ221EQfonNG2lO9Hh192"
+          "name": "EXO",
+          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
         }
       ],
-      "duration_ms": 212950,
-      "name": "Mamma Mia",
-      "url": "https://open.spotify.com/track/1jbHCJ8EtvoKfMMYy3bAlN"
+      "duration_ms": 203711,
+      "name": "Lucky",
+      "url": "https://open.spotify.com/track/546Y4NAdcGBeOpMWOvuJdw"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1031,18 +1031,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Gone not around any longer",
-        "url": "https://open.spotify.com/album/7Jxv3EPhYBh6zevT4eUZQo"
+        "name": "\uce74\ub77c(KARA) 6th Mini Album [Day&Night]",
+        "url": "https://open.spotify.com/album/3emUMd2AU3S4jF5ryo3CKr"
       },
       "artists": [
         {
-          "name": "SISTAR19",
-          "url": "https://open.spotify.com/artist/5Q0U6ogBrMX2oxmxy5OTzU"
+          "name": "KARA",
+          "url": "https://open.spotify.com/artist/7aZ221EQfonNG2lO9Hh192"
         }
       ],
-      "duration_ms": 212466,
-      "name": "Gone not around any longer",
-      "url": "https://open.spotify.com/track/4TAENzBN2lYuXBF9ZNauwJ"
+      "duration_ms": 212950,
+      "name": "Mamma Mia",
+      "url": "https://open.spotify.com/track/1jbHCJ8EtvoKfMMYy3bAlN"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1079,18 +1079,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "The 1st Album 'XOXO' (Repackage)",
-        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
+        "name": "Gone not around any longer",
+        "url": "https://open.spotify.com/album/7Jxv3EPhYBh6zevT4eUZQo"
       },
       "artists": [
         {
-          "name": "EXO",
-          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
+          "name": "SISTAR19",
+          "url": "https://open.spotify.com/artist/5Q0U6ogBrMX2oxmxy5OTzU"
         }
       ],
-      "duration_ms": 203711,
-      "name": "Lucky",
-      "url": "https://open.spotify.com/track/546Y4NAdcGBeOpMWOvuJdw"
+      "duration_ms": 212466,
+      "name": "Gone not around any longer",
+      "url": "https://open.spotify.com/track/4TAENzBN2lYuXBF9ZNauwJ"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1143,6 +1143,22 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
+        "name": "The 1st Album 'XOXO' (Repackage)",
+        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
+      },
+      "artists": [
+        {
+          "name": "EXO",
+          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
+        }
+      ],
+      "duration_ms": 186017,
+      "name": "XOXO",
+      "url": "https://open.spotify.com/track/3Fm1KdUH8FmJOdtFi8MBvx"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
         "name": "NU ABO",
         "url": "https://open.spotify.com/album/2jwIyBUS9C4yGgr1Guq8YO"
       },
@@ -1171,22 +1187,6 @@
       "duration_ms": 282066,
       "name": "Rising Sun",
       "url": "https://open.spotify.com/track/4Ak5M4CD9XGkSUmW0loxAl"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
-        "name": "The 1st Album 'XOXO' (Repackage)",
-        "url": "https://open.spotify.com/album/4qduCvpyBL5hGYdBvCvcDA"
-      },
-      "artists": [
-        {
-          "name": "EXO",
-          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
-        }
-      ],
-      "duration_ms": 186017,
-      "name": "XOXO",
-      "url": "https://open.spotify.com/track/3Fm1KdUH8FmJOdtFi8MBvx"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1239,18 +1239,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "\uae30\ub300",
-        "url": "https://open.spotify.com/album/2YxJHDVzL2rWt5ZoXPv0FM"
+        "name": "Diva",
+        "url": "https://open.spotify.com/album/0ODnOMPVDNZki1DMnh6hwh"
       },
       "artists": [
         {
-          "name": "Girl's Day",
-          "url": "https://open.spotify.com/artist/13kJgvU22LHMsJtGWLmx7W"
+          "name": "After School",
+          "url": "https://open.spotify.com/artist/1loWI8jVk9btgJXHgqHXPD"
         }
       ],
-      "duration_ms": 186493,
-      "name": "\ubc18\uc9dd\ubc18\uc9dd",
-      "url": "https://open.spotify.com/track/3GYjMYmmvBIk0xwbQhAnQ8"
+      "duration_ms": 198243,
+      "name": "DIVA",
+      "url": "https://open.spotify.com/track/7AAyzxwoFaL55IJMJVn2Oh"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1271,34 +1271,18 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "Diva",
-        "url": "https://open.spotify.com/album/0ODnOMPVDNZki1DMnh6hwh"
+        "name": "\uae30\ub300",
+        "url": "https://open.spotify.com/album/2YxJHDVzL2rWt5ZoXPv0FM"
       },
       "artists": [
         {
-          "name": "After School",
-          "url": "https://open.spotify.com/artist/1loWI8jVk9btgJXHgqHXPD"
+          "name": "Girl's Day",
+          "url": "https://open.spotify.com/artist/13kJgvU22LHMsJtGWLmx7W"
         }
       ],
-      "duration_ms": 198243,
-      "name": "DIVA",
-      "url": "https://open.spotify.com/track/7AAyzxwoFaL55IJMJVn2Oh"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
-        "name": "No.1",
-        "url": "https://open.spotify.com/album/7ocKLfx1QN0EBj93uzLzOb"
-      },
-      "artists": [
-        {
-          "name": "TEEN TOP",
-          "url": "https://open.spotify.com/artist/3offPqpKAKmpQkIdWnjzkc"
-        }
-      ],
-      "duration_ms": 197825,
-      "name": "Miss Right",
-      "url": "https://open.spotify.com/track/5hwwVIhxzHvEdQOIvmrmau"
+      "duration_ms": 186493,
+      "name": "\ubc18\uc9dd\ubc18\uc9dd",
+      "url": "https://open.spotify.com/track/3GYjMYmmvBIk0xwbQhAnQ8"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1315,6 +1299,22 @@
       "duration_ms": 230008,
       "name": "Volume Up",
       "url": "https://open.spotify.com/track/2RKgRT8O8K3DXfsGfnbNWx"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "No.1",
+        "url": "https://open.spotify.com/album/7ocKLfx1QN0EBj93uzLzOb"
+      },
+      "artists": [
+        {
+          "name": "TEEN TOP",
+          "url": "https://open.spotify.com/artist/3offPqpKAKmpQkIdWnjzkc"
+        }
+      ],
+      "duration_ms": 197825,
+      "name": "Miss Right",
+      "url": "https://open.spotify.com/track/5hwwVIhxzHvEdQOIvmrmau"
     },
     {
       "added_at": "2024-03-27 14:24:46",
@@ -1367,22 +1367,6 @@
     {
       "added_at": "2024-03-27 14:24:46",
       "album": {
-        "name": "New Challenge",
-        "url": "https://open.spotify.com/album/7to9h7fVE0VSyks3yz8kUA"
-      },
-      "artists": [
-        {
-          "name": "INFINITE",
-          "url": "https://open.spotify.com/artist/1bkpTEmumLC3xc7HgMsttU"
-        }
-      ],
-      "duration_ms": 197213,
-      "name": "Man In Love",
-      "url": "https://open.spotify.com/track/4CLZtVqnJTaTMiPEiwpO0E"
-    },
-    {
-      "added_at": "2024-03-27 14:24:46",
-      "album": {
         "name": "Lupin",
         "url": "https://open.spotify.com/album/0z3NBMOUlrNI3gLdy1V28s"
       },
@@ -1395,6 +1379,22 @@
       "duration_ms": 192440,
       "name": "Lupin",
       "url": "https://open.spotify.com/track/3RmwOvD5VBSsqSES1GsFX6"
+    },
+    {
+      "added_at": "2024-03-27 14:24:46",
+      "album": {
+        "name": "New Challenge",
+        "url": "https://open.spotify.com/album/7to9h7fVE0VSyks3yz8kUA"
+      },
+      "artists": [
+        {
+          "name": "INFINITE",
+          "url": "https://open.spotify.com/artist/1bkpTEmumLC3xc7HgMsttU"
+        }
+      ],
+      "duration_ms": 197213,
+      "name": "Man In Love",
+      "url": "https://open.spotify.com/track/4CLZtVqnJTaTMiPEiwpO0E"
     },
     {
       "added_at": "2024-03-27 14:24:46",

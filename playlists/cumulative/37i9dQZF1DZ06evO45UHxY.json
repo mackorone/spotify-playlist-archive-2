@@ -956,7 +956,7 @@
       ],
       "date_added": "2026-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 145853,
       "name": "El esdr\u00fajulo",
       "url": "https://open.spotify.com/track/5zewHPsCfmFSNGjM1024pj"
@@ -1486,6 +1486,24 @@
       "duration_ms": 147600,
       "name": "Ju\u00e1rez",
       "url": "https://open.spotify.com/track/5HDq6sp36G5pMPtkCC5eJ3"
+    },
+    {
+      "album": {
+        "name": "Coraz\u00f3n de Banda",
+        "url": "https://open.spotify.com/album/1c2Bxi6U0H8F45pReUY2UW"
+      },
+      "artists": [
+        {
+          "name": "Banda Zeta",
+          "url": "https://open.spotify.com/artist/6Vqqu9f1Xjq8qmYUYZr4uL"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144040,
+      "name": "La boleada",
+      "url": "https://open.spotify.com/track/41kP9hYbPc4Psi656uTXpf"
     },
     {
       "album": {

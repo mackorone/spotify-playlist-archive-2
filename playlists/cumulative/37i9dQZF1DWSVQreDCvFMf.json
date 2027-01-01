@@ -862,7 +862,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 199028,
       "name": "Alice",
       "url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM"
@@ -1865,6 +1865,24 @@
     },
     {
       "album": {
+        "name": "brother",
+        "url": "https://open.spotify.com/album/63PZVVuSIJsr35VEEgOwv9"
+      },
+      "artists": [
+        {
+          "name": "ONE CLICK STRAIGHT",
+          "url": "https://open.spotify.com/artist/457BGAQIRpxlvY5gcbDjUQ"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193197,
+      "name": "B IN / B OUT",
+      "url": "https://open.spotify.com/track/3QZuMS4JUa0w2cMGXrpxR0"
+    },
+    {
+      "album": {
         "name": "Bababa",
         "url": "https://open.spotify.com/album/6Kf1U9GPu7ra3YcwrUbDyz"
       },
@@ -2068,6 +2086,28 @@
       "duration_ms": 196000,
       "name": "Baggages",
       "url": "https://open.spotify.com/track/5CdRKbPYKe0V2bgNrQfRcd"
+    },
+    {
+      "album": {
+        "name": "Bagong Simula",
+        "url": "https://open.spotify.com/album/1g7izz4JlHP0M1tqiK2YNB"
+      },
+      "artists": [
+        {
+          "name": "El Manu",
+          "url": "https://open.spotify.com/artist/1r2yCpK3TvWvkZQ2vFhDF0"
+        },
+        {
+          "name": "Jessy Kang",
+          "url": "https://open.spotify.com/artist/0gtKieDpkGRZPT6AdOBAQO"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225000,
+      "name": "Bagong Simula",
+      "url": "https://open.spotify.com/track/3L8qLlqvd72Pfn73kc05lZ"
     },
     {
       "album": {
@@ -3430,7 +3470,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 162244,
       "name": "Closer",
       "url": "https://open.spotify.com/track/7D2ZnXa4KgOg68ojItelCe"
@@ -7413,6 +7453,28 @@
     },
     {
       "album": {
+        "name": "I'd Rather Die (ft. Janine Berdin)",
+        "url": "https://open.spotify.com/album/7eCEROaTmt9g2AWXtWWNNQ"
+      },
+      "artists": [
+        {
+          "name": "Zack Tabudlo",
+          "url": "https://open.spotify.com/artist/67IN4cLJ7798gUapyZlmac"
+        },
+        {
+          "name": "Janine Berdin",
+          "url": "https://open.spotify.com/artist/4qPhnQfRgdgcZEdXgENOnr"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209703,
+      "name": "I'd Rather Die (ft. Janine Berdin)",
+      "url": "https://open.spotify.com/track/3PV6QgckKSK2nY6i7fAH6s"
+    },
+    {
+      "album": {
         "name": "I'll Be Somebody You Want",
         "url": "https://open.spotify.com/album/5J0PdxyEV1WClHdHpm2PEV"
       },
@@ -8612,7 +8674,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 209230,
       "name": "Kailangan Kita",
       "url": "https://open.spotify.com/track/7K01yccV4bjPHVBDLgb2vD"
@@ -10812,7 +10874,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 175333,
       "name": "Lubayan",
       "url": "https://open.spotify.com/track/3WVEy2IJKDvKVqZ604VwGE"
@@ -11756,6 +11818,24 @@
       "duration_ms": 207727,
       "name": "Masunog Man",
       "url": "https://open.spotify.com/track/1DlJsnh0xE51pkSAWXz4W3"
+    },
+    {
+      "album": {
+        "name": "matamo",
+        "url": "https://open.spotify.com/album/1bOcyttXCwqTQQcaLph1wp"
+      },
+      "artists": [
+        {
+          "name": "Arthur Nery",
+          "url": "https://open.spotify.com/artist/7uDdl5V5AETSFY7K3muu22"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235000,
+      "name": "matamo",
+      "url": "https://open.spotify.com/track/77Vm9wwWomWXuQyieSBfFm"
     },
     {
       "album": {
@@ -18674,7 +18754,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 273914,
       "name": "Sorry Na Please",
       "url": "https://open.spotify.com/track/7rZ0612cyDTtXVucIVzspF"
@@ -19452,7 +19532,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 209866,
       "name": "Sydney",
       "url": "https://open.spotify.com/track/6xDrrEfKthGyIKEjGELukD"

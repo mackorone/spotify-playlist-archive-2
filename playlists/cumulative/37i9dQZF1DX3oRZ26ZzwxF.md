@@ -2,9 +2,9 @@
 
 ### [Afro Rap](https://open.spotify.com/playlist/37i9dQZF1DX3oRZ26ZzwxF)
 
-> Le meilleur du rap africain francophone\. Photo : Ameka Zrai
+> Le meilleur du rap africain francophone\. Photo : Himra
 
-522 songs - 23 hr 59 min
+523 songs - 1 day 0 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,7 +61,7 @@
 | [BATON NON NON](https://open.spotify.com/track/2SdSUeEaMraip31hhJ0fY5) | [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS) | [BIG AKA 4 AKA KAI](https://open.spotify.com/album/2Sp3t61MrPQUPn71nv6QZm) | 3:23 | 2025-05-29 | 2025-09-26 |
 | [BELIEVE](https://open.spotify.com/track/5df2nzX7vVQckQIhiLjWTj) | [Paki Chenzu](https://open.spotify.com/artist/7CaZ0PyALKhFyvSLhnkpvB) | [BELIEVE](https://open.spotify.com/album/7pZGBsAiCLwFuWu2wyVhlA) | 2:57 | 2026-08-13 | 2026-12-18 |
 | [Big Star](https://open.spotify.com/track/0VlUoXTfLMHbVuJuDne2Q6) | [VVS CHATTA](https://open.spotify.com/artist/0dXyT32oh3Kq7FQ1GUYdMB) | [BIGSTAR](https://open.spotify.com/album/6o4ktLeFCMhl3RzR7X1Brn) | 1:45 | 2026-10-01 | 2026-10-16 |
-| [BIMISSA](https://open.spotify.com/track/2sEbdquVtU0zPxdOh9WAsq) | [Skizzo](https://open.spotify.com/artist/7LUDXjoc4vNLFzNSES0Kcm) | [BIMISSA](https://open.spotify.com/album/4aZNBm6PZMXqqWglqc8m1x) | 2:59 | 2026-11-26 |  |
+| [BIMISSA](https://open.spotify.com/track/2sEbdquVtU0zPxdOh9WAsq) | [Skizzo](https://open.spotify.com/artist/7LUDXjoc4vNLFzNSES0Kcm) | [BIMISSA](https://open.spotify.com/album/4aZNBm6PZMXqqWglqc8m1x) | 2:59 | 2026-11-26 | 2027-01-01 |
 | [Bina](https://open.spotify.com/track/645MT1vGCbzkqC4QJiAxlr) | [Zayi](https://open.spotify.com/artist/5lOHZ0aMfvWdJrFJNhgYzo), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4), [63OG](https://open.spotify.com/artist/1wRx48q25O8HPDTyNOUQ2k) | [KIN](https://open.spotify.com/album/2QR90IbHvWeON5AOdIG503) | 3:03 | 2026-06-18 | 2026-08-14 |
 | [BIRDMAN & WEEZY](https://open.spotify.com/track/5quU5eEvZCoIMe52Yg47ZA) | [AsapJo](https://open.spotify.com/artist/5cdZ7LRfcRPpHrz0DWXZgv), [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS) | [NOUCHI TRAP VOL 1](https://open.spotify.com/album/2P3c2J4NJzrksbKN2WIuRd) | 3:38 | 2026-11-12 |  |
 | [BLACK PANTHER](https://open.spotify.com/track/5aJbJK6NlZgUnVvCBbUWtc) | [Skulio](https://open.spotify.com/artist/1xEnKwxOz74T0uyDRReDJQ), [L'Oiseau Rare](https://open.spotify.com/artist/62R2WkObZkR0nM5e6yv43G) | [BLACK PANTHER](https://open.spotify.com/album/0dvEvZmse4kVLv7ajnjTpe) | 2:59 | 2025-05-29 | 2025-06-27 |
@@ -247,6 +247,7 @@
 | [Ines](https://open.spotify.com/track/5TzZbOyVxBli5WGXG6BIO7) | [STEPHEN IDOLO](https://open.spotify.com/artist/65wqX8sDV2IIPUxwLJXJ4i) | [Ines](https://open.spotify.com/album/7IifwbvEKfAy7IIROoPqPw) | 2:59 | 2026-10-15 | 2026-11-06 |
 | [INFINITY](https://open.spotify.com/track/74Ii9tHNc3wIOf8PoAIUYv) | [Agato](https://open.spotify.com/artist/7sDqcdPnwu8MAy5zulMiNz) | [Impoli 1](https://open.spotify.com/album/26ojSBbGaFxk79GrJmwJJM) | 2:20 | 2025-12-18 | 2026-01-23 |
 | [INGUÉRISSABLE](https://open.spotify.com/track/24m2Obg80M1GjazM572TU7) | [Le Petit Mandelha](https://open.spotify.com/artist/43pdc0kZ3PvkKhcA7CfDij), [L'Oiseau Rare](https://open.spotify.com/artist/4IAlTRWiKoAqAQLgyupL0U) | [INGUÉRISSABLE](https://open.spotify.com/album/57u2uKWSBm69T7hXwRdn5O) | 2:46 | 2026-11-05 | 2026-12-18 |
+| [INIESTA](https://open.spotify.com/track/5L0ea73wCjSsPk0QSlCB2g) | [EBOLOKO](https://open.spotify.com/artist/3nUEeV8UXAOUqpXm6WahYR), [Waza no limite](https://open.spotify.com/artist/0J285nKY53u8GAlvywTPQb) | [INIESTA](https://open.spotify.com/album/3ZxAW0wOpcR201hZL0R9aH) | 2:34 | 2026-12-31 |  |
 | [Inshallah \- II](https://open.spotify.com/track/2N9cBop08hp3wGXvidxThG) | [Boykito](https://open.spotify.com/artist/6UsBAhzHN7UEOEChp1L0mA), [D14](https://open.spotify.com/artist/3y3XReRDa8zAZop35uXw0h) | [Inshallah \(II\)](https://open.spotify.com/album/5VKSq51Hl84VLNODp1BxTt) | 3:21 | 2026-05-07 | 2026-06-19 |
 | [IPERKUT](https://open.spotify.com/track/4M6YCKNm2L8lmgy3onkNlS) | [Philipayne](https://open.spotify.com/artist/4yqT8sbLpKfUkQX64ujh8D) | [GHOST](https://open.spotify.com/album/2wmwaKvtYNcMDUUXAJLg3f) | 2:58 | 2025-09-04 | 2025-10-10 |
 | [IYAH / R.A.P \(Rêves à poursuivre\)](https://open.spotify.com/track/6yWrMLwLevxqm1k5h1v7D2) | [LASACEM](https://open.spotify.com/artist/5mrCvBzYUYXEevDkQ7WNm8) | [IYAH / R.A.P \(Rêves à poursuivre\)](https://open.spotify.com/album/5yHi5kNi7O7bc9dnrdsVL7) | 3:27 | 2026-03-26 | 2026-05-01 |

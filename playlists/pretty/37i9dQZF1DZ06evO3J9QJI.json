@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAAAIDYrLqt1OYS/kCEo16nEe",
+  "snapshot_id": "azRJgAAAAAAx2bXU/wqYOWbH80yaDJgY",
   "tracks": [
     {
       "added_at": null,
@@ -108,21 +108,21 @@
       },
       "artists": [
         {
+          "name": "Vita",
+          "url": "https://open.spotify.com/artist/3ot6fEzKvRrCnWy5BWlnxU"
+        },
+        {
           "name": "Irv Gotti",
           "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
         },
         {
-          "name": "Chink Santana",
-          "url": "https://open.spotify.com/artist/2bm08yVyWSeEOygeQw8USU"
-        },
-        {
-          "name": "Caddillac Tah",
-          "url": "https://open.spotify.com/artist/4a7eqaOZbZrEj2J37FzJvl"
+          "name": "Ronny Bumps",
+          "url": "https://open.spotify.com/artist/7ixk3IjGehM3J3LBrmtstu"
         }
       ],
-      "duration_ms": 278200,
-      "name": "Intro (Various Artists/Irv Gotti Presents... The Inc.)",
-      "url": "https://open.spotify.com/track/2nQvUJgNFgvdYGwGtLUUKh"
+      "duration_ms": 233773,
+      "name": "Here We Come",
+      "url": "https://open.spotify.com/track/0TeEO7pnnKr9OnHyfCE3Hg"
     },
     {
       "added_at": null,
@@ -174,19 +174,11 @@
         {
           "name": "Irv Gotti",
           "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
-        },
-        {
-          "name": "Caddillac Tah",
-          "url": "https://open.spotify.com/artist/4a7eqaOZbZrEj2J37FzJvl"
-        },
-        {
-          "name": "Black Child",
-          "url": "https://open.spotify.com/artist/6X2NavlZruxomYkfSaZiwN"
         }
       ],
-      "duration_ms": 169560,
-      "name": "O.G. - Remix",
-      "url": "https://open.spotify.com/track/6HWd3U8RC5hXcfj3c3Snfn"
+      "duration_ms": 42826,
+      "name": "Boss - Skit",
+      "url": "https://open.spotify.com/track/2x81bnQVQEqhV0IWIbsMQk"
     },
     {
       "added_at": null,
@@ -196,37 +188,41 @@
       },
       "artists": [
         {
-          "name": "Vita",
-          "url": "https://open.spotify.com/artist/3ot6fEzKvRrCnWy5BWlnxU"
-        },
-        {
           "name": "Irv Gotti",
           "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
         },
         {
-          "name": "Ronny Bumps",
-          "url": "https://open.spotify.com/artist/7ixk3IjGehM3J3LBrmtstu"
+          "name": "Chink Santana",
+          "url": "https://open.spotify.com/artist/2bm08yVyWSeEOygeQw8USU"
+        },
+        {
+          "name": "Caddillac Tah",
+          "url": "https://open.spotify.com/artist/4a7eqaOZbZrEj2J37FzJvl"
         }
       ],
-      "duration_ms": 233773,
-      "name": "Here We Come",
-      "url": "https://open.spotify.com/track/0TeEO7pnnKr9OnHyfCE3Hg"
+      "duration_ms": 278200,
+      "name": "Intro (Various Artists/Irv Gotti Presents... The Inc.)",
+      "url": "https://open.spotify.com/track/2nQvUJgNFgvdYGwGtLUUKh"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Irv Gotti Presents...The Remixes",
-        "url": "https://open.spotify.com/album/7nQXKEaWp5Mib2Ni6PJGhT"
+        "name": "Open Door (feat. Irv Gotti) - Single",
+        "url": "https://open.spotify.com/album/5PWH056YOtScBzErZitdHx"
       },
       "artists": [
+        {
+          "name": "Chunk",
+          "url": "https://open.spotify.com/artist/4BJ2npDKREG84GsC8mKGHN"
+        },
         {
           "name": "Irv Gotti",
           "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
         }
       ],
-      "duration_ms": 42826,
-      "name": "Boss - Skit",
-      "url": "https://open.spotify.com/track/2x81bnQVQEqhV0IWIbsMQk"
+      "duration_ms": 229643,
+      "name": "Open Door",
+      "url": "https://open.spotify.com/track/7lpLJAfs77KwlG0KJZuQAt"
     },
     {
       "added_at": null,
@@ -251,6 +247,30 @@
       "duration_ms": 236680,
       "name": "Hard Livin'",
       "url": "https://open.spotify.com/track/7Ekfi0norL9U3umpqrBmXo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Irv Gotti Presents...The Remixes",
+        "url": "https://open.spotify.com/album/7nQXKEaWp5Mib2Ni6PJGhT"
+      },
+      "artists": [
+        {
+          "name": "Irv Gotti",
+          "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
+        },
+        {
+          "name": "Caddillac Tah",
+          "url": "https://open.spotify.com/artist/4a7eqaOZbZrEj2J37FzJvl"
+        },
+        {
+          "name": "Black Child",
+          "url": "https://open.spotify.com/artist/6X2NavlZruxomYkfSaZiwN"
+        }
+      ],
+      "duration_ms": 169560,
+      "name": "O.G. - Remix",
+      "url": "https://open.spotify.com/track/6HWd3U8RC5hXcfj3c3Snfn"
     },
     {
       "added_at": null,
@@ -290,15 +310,11 @@
         {
           "name": "Irv Gotti",
           "url": "https://open.spotify.com/artist/6jBZBnyIYxyLIEFp6f2SbF"
-        },
-        {
-          "name": "Caddillac Tah",
-          "url": "https://open.spotify.com/artist/4a7eqaOZbZrEj2J37FzJvl"
         }
       ],
-      "duration_ms": 229333,
-      "name": "Poverlous",
-      "url": "https://open.spotify.com/track/71xeqdNfrcUdBMAOA2YdRX"
+      "duration_ms": 45266,
+      "name": "Moreno - Skit",
+      "url": "https://open.spotify.com/track/5qPqsM0fdhY3iEViEEZb33"
     }
   ],
   "unique_name": "This Is Irv Gotti",

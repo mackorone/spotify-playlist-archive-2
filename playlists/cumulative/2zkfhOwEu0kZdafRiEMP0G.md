@@ -4,7 +4,7 @@
 
 > 
 
-179 songs - 12 hr 33 min
+180 songs - 12 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Ascensionism](https://open.spotify.com/track/2Z1eWq9VOXkCzUmcU6uoNe) | [Sleep Token](https://open.spotify.com/artist/2n2RSaZqBuUUukhbLlpnE6) | [Take Me Back To Eden](https://open.spotify.com/album/1gjugH97doz3HktiEjx2vY) | 7:08 | 2025-07-13 |  |
 | [Babydoll](https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [Don't Forget About Me, Demos](https://open.spotify.com/album/05jbNkYoEQdjVDHEHtg1gY) | 1:37 | 2026-03-30 | 2026-09-11 |
 | [Ballad of a Badman](https://open.spotify.com/track/2PLOCIYlFr8XxNsz0Lgs4l) | [Tory Lanez](https://open.spotify.com/artist/2jku7tDXc6XoB6MO2hFuqg) | [Alone At Prom](https://open.spotify.com/album/5Gm2XKBgnlzd6qTi7LE1z2) | 4:14 | 2026-03-30 | 2026-05-03 |
+| [Bedless](https://open.spotify.com/track/3bkkbLyK4GIeg4wxIz4ajY) | [Pierce The Veil](https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv) | [Misadventures](https://open.spotify.com/album/4wIX07SiESzMbSLCK3qCWQ) | 4:44 | 2026-12-31 |  |
 | [bedrott](https://open.spotify.com/track/3rhZUqbKiA1ILhjc1LptC5) | [duskydemise](https://open.spotify.com/artist/5y9Swh1G1KLBrlyM3wlNst) | [bedrott](https://open.spotify.com/album/0a9A5YTj5U1wBb9PwxSkMU) | 1:53 | 2026-03-30 | 2026-06-01 |
 | [BET](https://open.spotify.com/track/6qegpCeeRLCguFH3mKE6u8) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [BET](https://open.spotify.com/album/4i2gcX6c2XXJ5zMYnPCHUJ) | 3:10 | 2026-12-13 |  |
 | [Billie Jean Freestyle](https://open.spotify.com/track/3lNVBDUD9ybAq4yK3VV4Ns) | [CamDaGuapo](https://open.spotify.com/artist/4iLPlIi4D6LlySN30w0NZa) | [Billie Jean Freestyle](https://open.spotify.com/album/4NYVqGf6Wcj6jnO20f2xHK) | 2:01 | 2026-03-30 | 2026-05-03 |

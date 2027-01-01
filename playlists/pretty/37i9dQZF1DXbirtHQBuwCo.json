@@ -1,6 +1,6 @@
 {
   "description": "\bTrendy & Chill Korean R&B music. (Cover: justinforthis)",
-  "num_followers": 1092213,
+  "num_followers": 1092162,
   "original_name": "TrenChill K-R&B",
   "owner": {
     "name": "Spotify",
@@ -1123,26 +1123,6 @@
     {
       "added_at": "2026-12-30 07:59:00",
       "album": {
-        "name": "PEOPLE",
-        "url": "https://open.spotify.com/album/2UF3SkoMBUZZf5n6sCBUft"
-      },
-      "artists": [
-        {
-          "name": "CODE KUNST",
-          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
-        },
-        {
-          "name": "LEEHI",
-          "url": "https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu"
-        }
-      ],
-      "duration_ms": 212800,
-      "name": "O (Feat. LEE HI)",
-      "url": "https://open.spotify.com/track/7iooxPmnLY6wZynSplHUah"
-    },
-    {
-      "added_at": "2026-12-30 07:59:00",
-      "album": {
         "name": "Chi-Ka",
         "url": "https://open.spotify.com/album/6r2U2zmsO98xn2s7MGt4Pb"
       },
@@ -1175,6 +1155,26 @@
       "duration_ms": 205293,
       "name": "Love Again",
       "url": "https://open.spotify.com/track/4dYODiAYvJHWQJtNganYCY"
+    },
+    {
+      "added_at": "2026-12-30 07:59:00",
+      "album": {
+        "name": "PEOPLE",
+        "url": "https://open.spotify.com/album/2UF3SkoMBUZZf5n6sCBUft"
+      },
+      "artists": [
+        {
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+        },
+        {
+          "name": "LEEHI",
+          "url": "https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu"
+        }
+      ],
+      "duration_ms": 212800,
+      "name": "O (Feat. LEE HI)",
+      "url": "https://open.spotify.com/track/7iooxPmnLY6wZynSplHUah"
     },
     {
       "added_at": "2026-12-30 07:59:00",

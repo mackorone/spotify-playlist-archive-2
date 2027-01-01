@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/71OJHVz8ygWcijadEcB3uD.md) - [plain]
 
 > Listen to the best Rock musics🔥.
 
-[BLX RECORDS](https://open.spotify.com/user/31kk7jt42cb2wl27pkokzrwdsl7q) - 821 likes - 42 songs - 2 hr 38 min
+[BLX RECORDS](https://open.spotify.com/user/31kk7jt42cb2wl27pkokzrwdsl7q) - 821 likes - 44 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,5 +50,7 @@ pretty - [cumulative](/playlists/cumulative/71OJHVz8ygWcijadEcB3uD.md) - [plain]
 | 40 | [Altercations](https://open.spotify.com/track/2aM4hkQFepJgw2ficSl0wR) | [Dead Gaze NL](https://open.spotify.com/artist/4kPDKixHbo3tXZXzQZhJ2A) | [Altercations](https://open.spotify.com/album/00Mly2yRdIZ40v7BTtrMiA) | 5:10 |
 | 41 | [ifItWasntForU](https://open.spotify.com/track/4SYmlvvOdvtCA9tWYQjyJ3) | [your dearest friends](https://open.spotify.com/artist/2v0LOhk4WWWKgx1MrADdOV) | [ifItWasntForU](https://open.spotify.com/album/1Co0S2SHWeNBsL54I4HIT8) | 3:28 |
 | 42 | [Stoneward Bound](https://open.spotify.com/track/0pqdMbZ1Mp1pcMeSLfq422) | [Dead Gaze NL](https://open.spotify.com/artist/4kPDKixHbo3tXZXzQZhJ2A) | [Stoneward Bound](https://open.spotify.com/album/0P78NFFiWeIKkKpAqVzEwl) | 3:04 |
+| 43 | [Hurricane](https://open.spotify.com/track/6VNJ3lVUQe1fxE0Xj0KHGq) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Hurricane](https://open.spotify.com/album/1PJK4bgT3KLWU3Knc1EiCz) | 5:13 |
+| 44 | [Eimaste Kati](https://open.spotify.com/track/7ptX88NyQcOBJ0vDW2Cb95) | [O KANENAS](https://open.spotify.com/artist/0gW8xjhBaC0eO8xyS5lZDa) | [Ikaros](https://open.spotify.com/album/6Qado2dLei7Ds5PNmstEc2) | 2:38 |
 
-Snapshot ID: `AAAHCWewfgpzuGpV/8Ul4tuouUwNMgnB`
+Snapshot ID: `AAAHCwXDza4Bj5PmaABty3c81F+GU2kT`

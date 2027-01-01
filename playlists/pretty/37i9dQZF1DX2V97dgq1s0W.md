@@ -4,19 +4,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2V97dgq1s0W.md) - [plain]
 
 > The voices shaping R&B\. Cover: Sinéad Harnett
 
-[Spotify](https://open.spotify.com/user/spotify) - 529,215 likes - 70 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 529,176 likes - 70 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Turning](https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov) | [Sinéad Harnett](https://open.spotify.com/artist/6tUJpYN2aYiXbzAcg0pIOo) | [Turning](https://open.spotify.com/album/2rAkTvYmJYZlIdZ93ZI3av) | 3:10 |
-| 2 | [Trophy](https://open.spotify.com/track/1I2QdqvSz7AeMPVZJheUcj) | [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Trophy](https://open.spotify.com/album/3GKB75ijlo1b33UVr809hQ) | 4:05 |
-| 3 | [options](https://open.spotify.com/track/7thqe7vYttYy5gY66AK1Ll) | [Sasha Keable](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf) | [options](https://open.spotify.com/album/3wOD00wiNi9ATlbCBR9Ugy) | 3:32 |
+| 1 | [options](https://open.spotify.com/track/7thqe7vYttYy5gY66AK1Ll) | [Sasha Keable](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf) | [options](https://open.spotify.com/album/3wOD00wiNi9ATlbCBR9Ugy) | 3:32 |
+| 2 | [Turning](https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov) | [Sinéad Harnett](https://open.spotify.com/artist/6tUJpYN2aYiXbzAcg0pIOo) | [Turning](https://open.spotify.com/album/2rAkTvYmJYZlIdZ93ZI3av) | 3:10 |
+| 3 | [Trophy](https://open.spotify.com/track/1I2QdqvSz7AeMPVZJheUcj) | [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Trophy](https://open.spotify.com/album/3GKB75ijlo1b33UVr809hQ) | 4:05 |
 | 4 | [Kamikazi](https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86) | [D'Angelo](https://open.spotify.com/artist/336vr2M3Va0FjyvB55lJEd), [Slingbaum](https://open.spotify.com/artist/1PWbIqVLjvg2W4dU0LdMA2) | [Kamikazi](https://open.spotify.com/album/04YHw3mpkB0q9BHYT60Vxu) | 4:22 |
-| 5 | [Halo](https://open.spotify.com/track/41LIcFcJedcRGnbVHNVKpB) | [zuriel.](https://open.spotify.com/artist/1j9rm7utmRfNP4LKDoCKtW) | [Halo](https://open.spotify.com/album/3TW46n71BCO2jQr55c4Cxk) | 2:54 |
+| 5 | [Wish I Knew \- feat\. Odeal](https://open.spotify.com/track/63CcTfHILsttIHnUjUUbv2) | [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [MACHIKO](https://open.spotify.com/album/4sbsIebNfM8SrLOnQNXOgc) | 3:47 |
 | 6 | [NOT YOUR MAN](https://open.spotify.com/track/2KBA6zqKnyaTDpke7KJ1h7) | [JEDSOUL](https://open.spotify.com/artist/1d31pvQ23phSKJISEqXQLO) | [NOT YOUR MAN](https://open.spotify.com/album/30hcmWeb1Y40hbN1A8YWN5) | 3:01 |
 | 7 | [Fast Asleep](https://open.spotify.com/track/4EMW9BdGJ8avDfuab1ostA) | [GIVĒON](https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP) | [Fast Asleep](https://open.spotify.com/album/3W4zbFnTRn0dUvkzm8HjLd) | 3:00 |
-| 8 | [like it was\. \[bonus track\]](https://open.spotify.com/track/2UgTHKJFCYqQ7CGmmslDeC) | [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG) | [Icon \(Director's Cut\)](https://open.spotify.com/album/6HDOmDgxzVWIhBAKDGI4tV) | 3:20 |
-| 9 | [Wish I Knew \- feat\. Odeal](https://open.spotify.com/track/63CcTfHILsttIHnUjUUbv2) | [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [MACHIKO](https://open.spotify.com/album/4sbsIebNfM8SrLOnQNXOgc) | 3:47 |
+| 8 | [Halo](https://open.spotify.com/track/41LIcFcJedcRGnbVHNVKpB) | [zuriel.](https://open.spotify.com/artist/1j9rm7utmRfNP4LKDoCKtW) | [Halo](https://open.spotify.com/album/3TW46n71BCO2jQr55c4Cxk) | 2:54 |
+| 9 | [like it was\. \[bonus track\]](https://open.spotify.com/track/2UgTHKJFCYqQ7CGmmslDeC) | [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG) | [Icon \(Director's Cut\)](https://open.spotify.com/album/6HDOmDgxzVWIhBAKDGI4tV) | 3:20 |
 | 10 | [Moves \(with Jhené Aiko\)](https://open.spotify.com/track/3pHqs2CmdJS74NgPM8nDel) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83), [Jhené Aiko](https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 3:12 |
 | 11 | [good girl](https://open.spotify.com/track/4dYhse0clrMQgMrCHyCnwR) | [kwn](https://open.spotify.com/artist/2KnhnL8zuqLhIhGk601fsb) | [and all pride aside](https://open.spotify.com/album/3WInudF8Setm33NN23BxYH) | 3:01 |
 | 12 | [Fly Away](https://open.spotify.com/track/4OyMFGeTq844ZBRtqc19V2) | [Nao](https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC) | [Autumn](https://open.spotify.com/album/7jY9Dj3XultdHEzjtNFvgW) | 3:12 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2V97dgq1s0W.md) - [plain]
 | 69 | [Therapy at the Club](https://open.spotify.com/track/0mAlyy4pl3pO9ht9qU1PBn) | [FLO](https://open.spotify.com/artist/0s4kXsjYeH0S1xRyVGN4NO) | [Therapy at the Club](https://open.spotify.com/album/66fZUvNGtHyCpxCq3Av8yP) | 2:47 |
 | 70 | [touch myself](https://open.spotify.com/track/3yftdtj8z7vS7M3EoPfVFK) | [kwn](https://open.spotify.com/artist/2KnhnL8zuqLhIhGk601fsb) | [touch myself/idea of love](https://open.spotify.com/album/76ZZEjABkKjynOcObQIQOZ) | 4:09 |
 
-Snapshot ID: `AAAAADIkXYuqXo1WrlveFdWUKgn1U2ZQ`
+Snapshot ID: `AAAAAEJL4WZGyQjEMKYhYgB97VhbSEPD`

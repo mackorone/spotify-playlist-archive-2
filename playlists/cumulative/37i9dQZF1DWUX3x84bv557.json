@@ -1051,6 +1051,24 @@
     },
     {
       "album": {
+        "name": "Live in de Ziggo Dome 2026",
+        "url": "https://open.spotify.com/album/4Wa2RMBr3l2DzMcH6fIxn8"
+      },
+      "artists": [
+        {
+          "name": "Yves Berendse",
+          "url": "https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232106,
+      "name": "Afscheid Nemen Bestaat Niet - Live in de Ziggo Dome 2026",
+      "url": "https://open.spotify.com/track/10NLZzHb1P7TLBpcX9ejXb"
+    },
+    {
+      "album": {
         "name": "Al Heb Ik Mijn Dag Niet",
         "url": "https://open.spotify.com/album/00tIhm0Jr6Yu7AweGL9Qet"
       },
@@ -5652,7 +5670,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 149134,
       "name": "Day Drunk",
       "url": "https://open.spotify.com/track/1zvKj6OvY8VUkp5LrMQJS8"
@@ -6672,6 +6690,24 @@
       "duration_ms": 177066,
       "name": "Dit Is Wat Mijn Mama Zei",
       "url": "https://open.spotify.com/track/5QJoojtfYodIvWSfpeCcHh"
+    },
+    {
+      "album": {
+        "name": "Dit jaar is van mij",
+        "url": "https://open.spotify.com/album/6GFT5dxcGnZe775RC9f2Fl"
+      },
+      "artists": [
+        {
+          "name": "Bente",
+          "url": "https://open.spotify.com/artist/4U9nsRTH2mr9L4UXEWqG5e"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 290710,
+      "name": "Dit jaar is van mij",
+      "url": "https://open.spotify.com/track/0UFzYInBLemMhAMzQZ07B6"
     },
     {
       "album": {
@@ -15477,6 +15513,28 @@
     },
     {
       "album": {
+        "name": "Lekker Gaan",
+        "url": "https://open.spotify.com/album/4Dq6u4xqcHR0vGrKFohx0D"
+      },
+      "artists": [
+        {
+          "name": "FLEMMING",
+          "url": "https://open.spotify.com/artist/0YLlTW9rW7ZCy2cA2u3RYk"
+        },
+        {
+          "name": "Mart Hoogkamer",
+          "url": "https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128854,
+      "name": "Lekker Gaan",
+      "url": "https://open.spotify.com/track/0XqAKp1MjRj4xKDRwLRFvK"
+    },
+    {
+      "album": {
         "name": "Lekker Liedje",
         "url": "https://open.spotify.com/album/3uEfJJvJfnwz5Oe3FOEAmU"
       },
@@ -17210,7 +17268,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 243880,
       "name": "Mijn Altijd",
       "url": "https://open.spotify.com/track/0TWNhgLQP4r62PWXUtKKvS"
@@ -21360,7 +21418,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 144000,
       "name": "Rijden Onder Invloed",
       "url": "https://open.spotify.com/track/4Ls8224Uo6Rd3npe9FRei2"
@@ -26207,6 +26265,24 @@
     },
     {
       "album": {
+        "name": "voor altijd in mij.",
+        "url": "https://open.spotify.com/album/5vU9BBzXWGVHOnLj8HvnOf"
+      },
+      "artists": [
+        {
+          "name": "Yuki Kempees",
+          "url": "https://open.spotify.com/artist/56Jq2BwfHlkLfRBadczzmr"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "voor altijd in mij.",
+      "url": "https://open.spotify.com/track/7vOAOlzAZ4FUDGANpK5sOh"
+    },
+    {
+      "album": {
         "name": "Voor De Gek",
         "url": "https://open.spotify.com/album/5GgAB0RzMQ8gtszcfpUO0a"
       },
@@ -28952,7 +29028,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 167337,
       "name": "Zo draaien we door",
       "url": "https://open.spotify.com/track/73dfC8tNQm0n9vZesabQmV"

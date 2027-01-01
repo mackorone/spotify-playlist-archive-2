@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-3,012 songs - 7 day 7 hr 20 min
+3,017 songs - 7 day 7 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -444,6 +444,7 @@
 | [Change \- Live](https://open.spotify.com/track/67fwh9pjo1EhZv6CRdGn0k) | [Ordinary Rebel](https://open.spotify.com/artist/2xda5wpmZV4e87JXCiqa1n) | [F\#ck your algorithm \(Live\)](https://open.spotify.com/album/1Owmdso3Q3KVgdCWKFhV9k) | 1:36 | 2026-08-26 |  |
 | [Changes](https://open.spotify.com/track/2iZuVrRR2YJ6USU2MSSOgH) | [Alex J'](https://open.spotify.com/artist/5y6K1qHfVQdu4oFMvLe1Wg) | [Changes](https://open.spotify.com/album/4pUcoGAfHuqBBy7FF7Z8Rh) | 4:22 | 2026-10-17 |  |
 | [Chaos In My Head](https://open.spotify.com/track/0zwUK4UeE2GqEuI3riJXYl) | [Bortitz](https://open.spotify.com/artist/0Ypm8wsqi6TW6beD1lO0rC), [Anna Indiana](https://open.spotify.com/artist/5F8GF9eKpRyhV6NQdJ0Bdp) | [Karma](https://open.spotify.com/album/10JyibAycZJEvMjMdHOpvE) | 2:41 | 2025-05-25 |  |
+| [Chase you](https://open.spotify.com/track/0fCVuDD9JTdfsG8k7oXZz0) | [artistname](https://open.spotify.com/artist/6lJuazd163oUL67IL0YKmR), [NotGmail](https://open.spotify.com/artist/6ABLpSFplLRK7c12ouoSuK), [k0nakys](https://open.spotify.com/artist/48rGZDLWqM6fb8RkJt0p8S) | [Chase you](https://open.spotify.com/album/0Xj6AUH0qKF4rS9e7FNFf9) | 2:12 | 2026-12-31 |  |
 | [Chasing Daylight](https://open.spotify.com/track/7CzvilbrwlLzVpQGVXPN6k) | [Summer Signals](https://open.spotify.com/artist/5X4r6sqrLaIk0T0mwnpXoq) | [Chasing Daylight](https://open.spotify.com/album/22BKT7lJr4ya7Fc4UmGgh8) | 3:12 | 2026-07-28 |  |
 | [Chau Dios](https://open.spotify.com/track/3oby8FKMeOdOrImV7ttBHb) | [Sebastián Emilio Alvarez Parafita](https://open.spotify.com/artist/2eNK11WGWZMF8rCVjxwh3j) | [Chau Dios](https://open.spotify.com/album/0pma5SzdpBk6r47NH1RFTl) | 3:48 | 2026-04-26 |  |
 | [Che cosa sei](https://open.spotify.com/track/3mmgHEuuhEdSPFpG30XgBy) | [Lucya](https://open.spotify.com/artist/0Xg8PoHJghxrn0g6coKbUy) | [Che cosa sei](https://open.spotify.com/album/5vdREj01XmHOMBqBzwkCxj) | 3:24 | 2024-06-20 |  |
@@ -873,6 +874,7 @@
 | [FIRST \- LIVE AT THE PUB](https://open.spotify.com/track/2Hbsuhl4xxHs6Nb4cARevw) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST \(LIVE AT THE PUB\)](https://open.spotify.com/album/7dSAOE0d05FwcUYrbFadqh) | 3:42 | 2026-02-01 |  |
 | [First day of the month](https://open.spotify.com/track/4jd1pxuPftkrDIPAxn1if5) | [Deadarchives](https://open.spotify.com/artist/74kszt2wmigyELkurcdEdi) | [Paranoia](https://open.spotify.com/album/4DvnfJcQj24VSJ2PCMsFHR) | 2:45 | 2025-10-21 |  |
 | [First Lights Of The Day](https://open.spotify.com/track/6KlUajigsUhm6Lqfy06HfD) | [Dub Idren](https://open.spotify.com/artist/2JK5x7zdkSrijrqj5mHWed), [Zoonra](https://open.spotify.com/artist/4QOkHLv4zUND1r3PC0TLVh) | [Colombian Landscapes](https://open.spotify.com/album/7I3zRLDboF5ZILrNA9rims) | 3:26 | 2026-10-09 |  |
+| [FIRST ONE YEAR](https://open.spotify.com/track/6vYPWUcqetMxIsVwki2pFe) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ONE YEAR](https://open.spotify.com/album/00ChBp1WfkR5FqEGsBykR1) | 3:12 | 2027-01-01 |  |
 | [Flashback](https://open.spotify.com/track/7zphXBpoS3Qo1ybHyksW2i) | [East Collectors](https://open.spotify.com/artist/2jwnJc5ibEXh10jmTPz3mh), [Guðrun Sólja](https://open.spotify.com/artist/7u04eBVbYkvMPkUPkLHFu6) | [Flashback](https://open.spotify.com/album/1VvkRHbKvajkyILV44y9gt) | 3:37 | 2026-05-10 |  |
 | [Fleeting Moments](https://open.spotify.com/track/054ywE1bujWhjkPfECvg6U) | [Javier](https://open.spotify.com/artist/3fEkFHLCGHSQ2YNM3dyz0P) | [Echoes of Tomorrow](https://open.spotify.com/album/00NEKdR6p91zs5Q5VHUTT9) | 4:14 | 2025-05-26 |  |
 | [Flexzolit](https://open.spotify.com/track/6XIAG7gM4CDFIP2fJywGwA) | [Gregory Shaggy](https://open.spotify.com/artist/4ln0VnkzzqUmTTwBK9Io1w), [Jojo Wavy](https://open.spotify.com/artist/4xq9B09qPeGipdrCRm7ZbQ) | [Flexzolit](https://open.spotify.com/album/2uwqZx5lkldkvzyIYGq6XC) | 2:25 | 2025-12-15 |  |
@@ -1128,6 +1130,7 @@
 | [hush little darling](https://open.spotify.com/track/3EX2sdcaVioVWLqKJkepRE) | [mytinyhuman](https://open.spotify.com/artist/5wfP5o9j86nnpWHHr73I0V) | [sweet dreams](https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y) | 3:26 | 2025-10-28 |  |
 | [hush little one](https://open.spotify.com/track/6jqaFmXEYC8cPKmWZNezGn) | [mytinyhuman](https://open.spotify.com/artist/5wfP5o9j86nnpWHHr73I0V) | [sweet dreams](https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y) | 1:54 | 2025-10-28 |  |
 | [hush now my darling](https://open.spotify.com/track/4yX8dDFy8RxNP2NbgrtE42) | [mytinyhuman](https://open.spotify.com/artist/5wfP5o9j86nnpWHHr73I0V) | [sweet dreams](https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y) | 3:46 | 2025-10-28 |  |
+| [Hustle](https://open.spotify.com/track/1cMWVLJ89ESAURkAEhAR4s) | [XGee](https://open.spotify.com/artist/3O63QS5bGscvAG6LMpmT7T) | [Hustle](https://open.spotify.com/album/4TfKKDtyHmO5PwieEK7zDW) | 2:25 | 2026-12-31 |  |
 | [Huutava Luuta](https://open.spotify.com/track/5D9I7s6qwjlhi5krXDVxhL) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Tuntosarvi](https://open.spotify.com/album/4WsdrEzof5vYTjPi6fXoQX) | 0:29 | 2026-11-13 |  |
 | [Hygge Time](https://open.spotify.com/track/6lkPc7WYtuXJeLgGEp39bc) | [Mello Marston](https://open.spotify.com/artist/55f0l7J5C0blvKjUW4m8pl) | [Hygge Time](https://open.spotify.com/album/16i1tKqqWE6Ce8q7yg4k7q) | 2:39 | 2025-11-07 |  |
 | [Hyper\-Focus Mode](https://open.spotify.com/track/3UaxkSuqkQaG1KnudJsIFZ) | [Odyra](https://open.spotify.com/artist/1sgLt5j4wGd1c8JCmmnGk4) | [MIDNIGHT TRENDS](https://open.spotify.com/album/0cOYQSynJChd7kPtF7JyI7) | 3:56 | 2026-07-21 |  |
@@ -1881,6 +1884,7 @@
 | [On my Mind](https://open.spotify.com/track/4qTbFvNuU8c2yhSnzq54Ge) | [ITZ](https://open.spotify.com/artist/4iiraoDwoUYNr0fSUPGobd) | [On my Mind](https://open.spotify.com/album/5dHtRr1MfexaUA0Ydtampx) | 3:12 | 2025-08-14 |  |
 | [On to Something](https://open.spotify.com/track/0jqDscVcmnwLDEcRyYbmeY) | [Twan Blow](https://open.spotify.com/artist/6QQiRwr2qoowyy0sbPv3yv) | [On to Something](https://open.spotify.com/album/5K678HY1Imwsd5L4cRA1w4) | 3:04 | 2025-10-07 |  |
 | [Once in Royal David’s City](https://open.spotify.com/track/6nzBkwV0ykb7ptwnSExKv6) | [Helkemar](https://open.spotify.com/artist/1a6v8eZD7UBHDpYjYd0eQl) | [Once in Royal David’s City](https://open.spotify.com/album/4i7dORCHIs43OCT56T9l22) | 2:18 | 2026-11-20 |  |
+| [One Beat, One Chance](https://open.spotify.com/track/2vnE0QdT6XUl6K8U1A06FT) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [DJ MIKY](https://open.spotify.com/artist/6PicgxyeAhjzXUeLiZ1mfb) | [One Beat, One Chance](https://open.spotify.com/album/1Q27eFirIp7nlfyNIqw6kC) | 2:46 | 2026-12-31 |  |
 | [One Better](https://open.spotify.com/track/45wViUjhlClQRK1cqM2ptP) | [Les Claypool](https://open.spotify.com/artist/1oM1vgebNTCZmVYwC3YYl8) | [Of Whales and Woe](https://open.spotify.com/album/1Ebb7SpWpE0Ioy8f9I9meX) | 5:59 | 2025-11-20 |  |
 | [one cigarette more](https://open.spotify.com/track/4JtBxIgorR07GHvsQa7CJn) | [camel tea](https://open.spotify.com/artist/5yf9YCtCeCNchkICE5KLRU) | [one cigarette more](https://open.spotify.com/album/5gyvJsBHCkSbRuCfby5HD6) | 1:09 | 2025-07-24 |  |
 | [One Drop Of Living Water](https://open.spotify.com/track/29PRPpkWjjlIo0OXnyhKPb) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1) | [Streams Of Living Water](https://open.spotify.com/album/4hkSPiVqKSZxxzXxpeNOdX) | 4:48 | 2024-03-22 |  |
@@ -2419,6 +2423,7 @@
 | [Sticker Happy](https://open.spotify.com/track/3qxB1Hc3Fv4pGB9E2IEsnY) | [Sunshine Riot Commune](https://open.spotify.com/artist/1sAEqe2vPCiXX10D3wI6HE) | [Sticker Happy](https://open.spotify.com/album/0BOyjQtnYiJKLEYokkLwxk) | 3:17 | 2026-01-14 |  |
 | [Still Feeling Me \- Radio Edit](https://open.spotify.com/track/0oaRlOgYRIiWNJEn4z4ddO) | [Joseph Gristina](https://open.spotify.com/artist/6HO7xBgx3kvUEAHFPZr77H) | [Still Feeling Me](https://open.spotify.com/album/0LrKoDmbgGGZLT90fjpbah) | 2:47 | 2025-05-01 |  |
 | [Storm Riders](https://open.spotify.com/track/0XS4HBLNXNNKaomvmfhBSb) | [DJ Qbert](https://open.spotify.com/artist/5MxgS8Fg1h5k4ccyioVcT0) | [Next Cosmos](https://open.spotify.com/album/4xujc3TQVLCm6hrR7DsPMs) | 2:37 | 2026-02-07 |  |
+| [Strange Pair of Dice](https://open.spotify.com/track/5w7eltKVmStoGzhDmbudin) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Strange Pair of Dice](https://open.spotify.com/album/2501GpckBSRZHhIA1cM7f6) | 2:22 | 2026-12-31 |  |
 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 | 2026-11-23 |  |
 | [Stranger](https://open.spotify.com/track/3RNtsRKaFQQLyvH6O9R7Vx) | [Arden Bird](https://open.spotify.com/artist/4l9k8pAHsXspm1CE2d30RT) | [Stranger](https://open.spotify.com/album/31UKGuwhErFbhQcPDBJde2) | 3:48 | 2026-01-10 |  |
 | [Streams Of Bubbling Dub](https://open.spotify.com/track/4GCD0uRESt7kIuSx0MEtyq) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1) | [Streams Of Living Water](https://open.spotify.com/album/4hkSPiVqKSZxxzXxpeNOdX) | 5:12 | 2024-03-22 |  |

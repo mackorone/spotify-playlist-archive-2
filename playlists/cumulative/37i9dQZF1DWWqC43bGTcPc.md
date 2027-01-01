@@ -2,9 +2,9 @@
 
 ### [最Hit華語榜](https://open.spotify.com/playlist/37i9dQZF1DWWqC43bGTcPc)
 
-> 最新最 HITO 的華語流行歌曲就在這！Cover: 王菲
+> 最新最 HITO 的華語流行歌曲就在這！Cover: A\-Lin
 
-1,318 songs - 3 day 10 hr 7 min
+1,323 songs - 3 day 10 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | [Abettor](https://open.spotify.com/track/7vPtWXSa2qyBNQ5a2p0FsG) | [LÜCY](https://open.spotify.com/artist/6opBMmpW2ODmI9iPF2btzD) | [Abettor](https://open.spotify.com/album/1blZ7rVZHKi6SW5n4U5vrv) | 3:57 | 2024-04-22 | 2024-04-30 |
 | [After Everything \- HBO原創影集《來！金來號！》插曲](https://open.spotify.com/track/3A0HzxcqgA37hiMo4qiVlS) | [Pets Tseng](https://open.spotify.com/artist/1he19XnDUahODrmRwKlC8w) | [After Everything \- HBO原創影集《來！金來號！》插曲](https://open.spotify.com/album/1AbpDQYgf3b9vCFKvOYZ2f) | 3:49 | 2026-09-24 | 2026-10-30 |
 | [ALL EYES ON ME](https://open.spotify.com/track/3dulYuKk06Hs5CG2f5tDJX) | [Show Luo](https://open.spotify.com/artist/33ApZ6LzfimooQNIKqf4jo) | [ALL EYES ON ME](https://open.spotify.com/album/2cBIEBbIlsxcwlMmPQJ1dd) | 2:58 | 2025-12-15 | 2025-12-23 |
-| [All For You \- 《蜘蛛人：重生日》電影片尾曲](https://open.spotify.com/track/7nDEuBtwQmqv2tQm7EREyb) | [Eric Chou](https://open.spotify.com/artist/5fEQLwq1BWWQNR8GzhOIvi) | [All For You \(《蜘蛛人：重生日》電影片尾曲\)](https://open.spotify.com/album/4oE0CORkFV1vvv3Ei8CUr9) | 3:37 | 2026-07-23 |  |
+| [All For You \- 《蜘蛛人：重生日》電影片尾曲](https://open.spotify.com/track/7nDEuBtwQmqv2tQm7EREyb) | [Eric Chou](https://open.spotify.com/artist/5fEQLwq1BWWQNR8GzhOIvi) | [All For You \(《蜘蛛人：重生日》電影片尾曲\)](https://open.spotify.com/album/4oE0CORkFV1vvv3Ei8CUr9) | 3:37 | 2026-07-23 | 2027-01-01 |
 | [ALL NIGHT \(feat\. Abeliano\)](https://open.spotify.com/track/2DjxWkGaYda6G3dhPK6qMe) | [Jocelyn 9.4.0](https://open.spotify.com/artist/4xu7XEr8It4loGPeZnJcqZ), [Abeliano](https://open.spotify.com/artist/5MVMpQxOa7Ax5ps1J6E2uE) | [所以共振之前](https://open.spotify.com/album/6I4D5j0mWRdyKL9uRpsJwZ) | 2:46 | 2026-05-28 | 2026-07-10 |
 | [ALL WELL](https://open.spotify.com/track/0dXicuSC98jmaMdr1ig29Q) | [Gummy B](https://open.spotify.com/artist/041GibkKYtPdNlIAqxs1gs) | [更好](https://open.spotify.com/album/0FKC566l6cp7gHF0QXe9G3) | 3:57 | 2025-10-13 | 2025-10-28 |
 | [Always U](https://open.spotify.com/track/4zU94woKSgQsYLFT2m5AsG) | [桃子A1J](https://open.spotify.com/artist/2imhfeJHce0YEYv9msgqMC), [Diiton](https://open.spotify.com/artist/4igBpYxC0VLHP0Cz2BH2dQ) | [SGN\-TPE](https://open.spotify.com/album/4ZiPBd4PpdNsjQdJrXf8Uz) | 2:55 | 2025-01-13 | 2025-01-21 |
@@ -633,7 +633,7 @@
 | [後來 \- 滾石撞樂隊2 \(原唱:劉若英\)](https://open.spotify.com/track/0SLXUjzRXSTZOwZcIRZuke) | [傻子與白痴 Fool And Idiot](https://open.spotify.com/artist/4rk0xYl7t3XftIQQedJjK4) | [滾石撞樂隊2 \- 後來](https://open.spotify.com/album/1ip8hbnlZWzZFYvvnOL3B3) | 4:19 | 2026-12-25 |  |
 | [後來的我們](https://open.spotify.com/track/7E2o0muEdsvp7araSwpTKj) | [A\-Lin](https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a) | [女也 2](https://open.spotify.com/album/6YmR6lDOn6VFGSBn9uu0dy) | 5:07 | 2026-12-18 |  |
 | [從未見過的海 \(Netflix 影集《影后》序曲\)](https://open.spotify.com/track/3agPPRZPNOhbCwm2026EN6) | [告五人](https://open.spotify.com/artist/6xErgeZYatiaQ36SB5bvi8) | [從未見過的海](https://open.spotify.com/album/5e28mgD5TjknzurCXeQU7X) | 5:01 | 2024-11-11 | 2025-05-13 |
-| [微醺的愛 \- 影集《微醺大飯店1980s》插曲](https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH) | [Joanna Wang](https://open.spotify.com/artist/1km0aro5NJuoX5dE0Mub5C) | [微醺的愛 \(影集《微醺大飯店1980s》插曲\)](https://open.spotify.com/album/56xhRnJNjl16fCxkCuSERi) | 3:04 | 2026-11-12 |  |
+| [微醺的愛 \- 影集《微醺大飯店1980s》插曲](https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH) | [Joanna Wang](https://open.spotify.com/artist/1km0aro5NJuoX5dE0Mub5C) | [微醺的愛 \(影集《微醺大飯店1980s》插曲\)](https://open.spotify.com/album/56xhRnJNjl16fCxkCuSERi) | 3:04 | 2026-11-12 | 2027-01-01 |
 | [心之火](https://open.spotify.com/track/5OlXT26Of0rXwllUT5hpgz) | [于冬然](https://open.spotify.com/artist/7mJv2vnmyEbD8eyI7tMLKs) | [心之火](https://open.spotify.com/album/0ZZRq24w4VfgayXg9L6IG9) | 3:30 | 2024-09-02 | 2024-09-10 |
 | [心動一半](https://open.spotify.com/track/0O2g661SL4DuEDz5IGhLXA) | [Gareth.T](https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx) | [心動一半](https://open.spotify.com/album/6iuVX5pEwXW1f1kTDsGfWi) | 3:53 | 2026-12-04 |  |
 | [心碎](https://open.spotify.com/track/2lwnkqkSBRM8hRIVfNYjyv) | [Chih Siou](https://open.spotify.com/artist/6cMRDBCHMYjyCH2D0s6uzr) | [心碎](https://open.spotify.com/album/0vXcOGYNj0kktWAdy2qUn2) | 3:59 | 2024-11-25 | 2024-12-03 |
@@ -751,6 +751,7 @@
 | [我對緣分小心翼翼 \(劇集《逐玉》主題曲\)](https://open.spotify.com/track/72yIlZtNNS4i2b4FfVm619) | [JJ Lin](https://open.spotify.com/artist/7Dx7RhX0mFuXhCOUgB01uM) | [我對緣分小心翼翼 \(劇集《逐玉》主題曲\)](https://open.spotify.com/album/77DbiSm5R4EduZCAk6ZH7x) | 4:42 | 2026-03-05 | 2026-06-19 |
 | [我就是無法失去你](https://open.spotify.com/track/4G1j9tbxeeJH4djGHU0Va3) | [FEniX](https://open.spotify.com/artist/1sPms9e6GbCtTddGRsT4Fz) | [我就是無法失去你](https://open.spotify.com/album/6r0wSsMk3h43GgbG6x8uvD) | 3:14 | 2025-12-01 | 2025-12-09 |
 | [我就要愛你 \(《TVBS 原創劇集 祕書俱樂部》插曲\)](https://open.spotify.com/track/0uHSRD9vEzymEaMcoJZedd) | [Bettii 杯緹](https://open.spotify.com/artist/6n49SRZkz3eaKBhEwiwCrb) | [祕書俱樂部 \(TVBS 原創劇集原聲帶\)](https://open.spotify.com/album/7JlP3qGzZbKidUrOs4T0Jl) | 3:13 | 2024-12-16 | 2024-12-24 |
+| [我很瘋也可以鬧](https://open.spotify.com/track/3wpd1qntNteEgWUpALOzre) | [A\-Lin](https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a) | [你](https://open.spotify.com/album/0kldKWBzvUT2ZTNO6Pv7Rb) | 3:34 | 2027-01-01 |  |
 | [我快樂嗎](https://open.spotify.com/track/2RsJqOLTyk2iGpchwb8xIQ) | [Vicky Chen](https://open.spotify.com/artist/01u3qI3xMGFvktXyRSMGRZ) | [我快樂嗎](https://open.spotify.com/album/4GCphKqkTtAiIl23y8zhZm) | 3:45 | 2024-08-05 | 2025-03-11 |
 | [我怕你把我忘了（我怕你和别人太好）](https://open.spotify.com/track/4VT98RB6toGQRj4XDUXebg) | [林妤](https://open.spotify.com/artist/1b9LOlIsQV9L3FhG4JHsgw) | [我怕你把我忘了（我怕你和别人太好）](https://open.spotify.com/album/7tDpYyz0fdScXE4KYmdOjL) | 3:37 | 2026-02-26 | 2026-05-29 |
 | [我想我又想你了](https://open.spotify.com/track/4hqx4ZG7ijyviwZcARlJfk) | [PPlin 林芃逸](https://open.spotify.com/artist/6w4UFdB9juoTUzWhBJeOlw) | [我想我又想你了](https://open.spotify.com/album/4oOF2IPjDH2PDQOftWC67J) | 3:10 | 2026-01-26 | 2026-03-27 |
@@ -911,7 +912,7 @@
 | [本能動作](https://open.spotify.com/track/3UJC9aiUg35mV3X08NlAic) | [晨悠 CHENYO](https://open.spotify.com/artist/69HAncV59CvB16M51q77AI) | [本能動作](https://open.spotify.com/album/3mHrVgSjAOT48lOxqhklqO) | 3:27 | 2026-01-26 | 2026-02-03 |
 | [東京巴黎](https://open.spotify.com/track/1n8C9qdwrWP3EthY4cNHsC) | [HowZ](https://open.spotify.com/artist/348ClvzEm6fr680BJOeYcE) | [東京巴黎](https://open.spotify.com/album/1cI1ZvOAWixA1wGtltyXL4) | 3:27 | 2026-02-09 | 2026-02-17 |
 | [東方美人](https://open.spotify.com/track/3zN37Sv2QnTEkIM9hve7u3) | [DJ Didilong](https://open.spotify.com/artist/4VP44ZwK51R0y7ZbjJLHJR) | [東方美人](https://open.spotify.com/album/12fFwyrgZZ3pHGoWHom95V) | 3:47 | 2025-02-17 | 2025-02-25 |
-| [某人](https://open.spotify.com/track/6SSO8Pc3rkJINjTS4wcsig) | [鄭馥儀](https://open.spotify.com/artist/0hV47C30VMq4Yi6zAQwPUB) | [某人](https://open.spotify.com/album/6LsSozu6dSs8vUngiyz7A3) | 3:41 | 2026-09-24 |  |
+| [某人](https://open.spotify.com/track/6SSO8Pc3rkJINjTS4wcsig) | [鄭馥儀](https://open.spotify.com/artist/0hV47C30VMq4Yi6zAQwPUB) | [某人](https://open.spotify.com/album/6LsSozu6dSs8vUngiyz7A3) | 3:41 | 2026-09-24 | 2027-01-01 |
 | [某某](https://open.spotify.com/track/33XIrUtplNa4YZCKJ7tq37) | [831](https://open.spotify.com/artist/3TtgOeQcNkf9WVDA4xPBJM) | [聆聽˙某某](https://open.spotify.com/album/7HoXsKHZgb7JO11swrWXOz) | 3:54 | 2024-08-26 | 2024-09-03 |
 | [样子 \- 电视剧《要久久爱》主题曲](https://open.spotify.com/track/4Xg2ixb9KEDKZioDOrpH4n) | [Stefanie Sun](https://open.spotify.com/artist/0SIXZXJCAhNU8sxK0qm7hn) | [样子 \(电视剧《要久久爱》主题曲\)](https://open.spotify.com/album/10f2wE7uWe8on1ujqTy4o9) | 4:06 | 2024-01-22 | 2024-03-05 |
 | [梅雨季](https://open.spotify.com/track/73MgEB0jHzTU0RE7wWcBf6) | [Zhang Zhen Yue](https://open.spotify.com/artist/6PNEi9i2MxUgRufqYr76Xt) | [跟著感覺走](https://open.spotify.com/album/2evA9z2timYQLrCtfmsTe1) | 4:11 | 2025-07-28 | 2025-08-12 |
@@ -1092,6 +1093,7 @@
 | [絕不絕](https://open.spotify.com/track/080IlSWjzRLzNfnXrREgGd) | [JJ Lin](https://open.spotify.com/artist/7Dx7RhX0mFuXhCOUgB01uM) | [絕不絕](https://open.spotify.com/album/53x4QgrGbXltqPtqU6h33a) | 3:46 | 2024-07-29 | 2024-08-06 |
 | [給我一支舞的時間](https://open.spotify.com/track/1gRipfNXBzH6NeAMvDCuUG) | [E1and](https://open.spotify.com/artist/2DV0CXWV5eMJlEmT1jYJwa) | [給我一支舞的時間](https://open.spotify.com/album/1yjQxzd6YjofGhkGWUIoi5) | 3:03 | 2025-12-22 | 2025-12-30 |
 | [給我一槍](https://open.spotify.com/track/7McuqcfvOL7i4BOBgMrEkq) | [Andrew Tan](https://open.spotify.com/artist/5AhK8gDgOZT7lE1UlbyF1c) | [我墜落你自由](https://open.spotify.com/album/4yLGdlO6LRpg2I55eSbZJR) | 3:18 | 2026-06-11 | 2026-10-02 |
+| [給我一點時間](https://open.spotify.com/track/5tUP67woyWpICvGT2RQswh) | [Soft Lipa](https://open.spotify.com/artist/3Xp3DA50zRP4TYOtNR7k1T) | [給我一點時間](https://open.spotify.com/album/3U4qky5Xm7vhgxulXRav59) | 4:30 | 2027-01-01 |  |
 | [網戀](https://open.spotify.com/track/53eIFveFcbM5eeR5f7MTKU) | [莫宰羊](https://open.spotify.com/artist/2yN7qnZbV8krGJEB16nUOe) | [網戀](https://open.spotify.com/album/7c5kSTJ06llP2THkB3CRmm) | 3:03 | 2025-12-15 | 2025-12-23 |
 | [綿綿無絕期](https://open.spotify.com/track/2s00UudzwUn1i16mO3zjVw) | [黃奇斌](https://open.spotify.com/artist/7td0pZH6CpEX2f36bU1H2D) | [虛華的夢想是一支刀](https://open.spotify.com/album/7MHsN476ET6hCo5gtdrZcT) | 4:12 | 2026-07-30 | 2026-12-19 |
 | [緩緩](https://open.spotify.com/track/4cTQuOWb4NB4GnYpFbJyga) | [thehopend](https://open.spotify.com/artist/32lrEgDlSQ0p6KLJckSvXd) | [STAY AWAKE](https://open.spotify.com/album/71wfu556X51IH5xOMVTIxr) | 3:26 | 2024-12-16 | 2024-12-24 |
@@ -1115,6 +1117,7 @@
 | [能不能](https://open.spotify.com/track/7I4pOB2FJQtwLTXmmuQrl4) | [1K](https://open.spotify.com/artist/3jA4yAKBVxi0j63Fglm1pU) | [能不能](https://open.spotify.com/album/5Jp73qPA6Tet1ep1bOyGQU) | 3:19 | 2024-11-18 | 2024-11-26 |
 | [能遇見，就很不錯了](https://open.spotify.com/track/2ASWo8MTESnHQhJhpMSPbF) | [Firdhaus](https://open.spotify.com/artist/6fOqdhRNsMQqtwRwgo3NUv) | [能遇見，就很不錯了](https://open.spotify.com/album/7gtCv2LMG9F41nwqXvVu2S) | 3:49 | 2024-07-08 | 2025-02-25 |
 | [腐朽的心還在凌晨四點](https://open.spotify.com/track/4BFBwkKwBRq9IGhdQnl2zJ) | [PIZZALI](https://open.spotify.com/artist/5AIqzRLM5XgtjdCjnbvJx7), [FUMON](https://open.spotify.com/artist/3zGGhKGLorCRgcXc22gYDX) | [腐朽的心還在凌晨四點](https://open.spotify.com/album/7CV8ZbIF2V2apQrebUTCoN) | 2:48 | 2025-11-03 | 2025-11-18 |
+| [腳印](https://open.spotify.com/track/2mVPzodooVaGVdz7tyeAS2) | [Gummy B](https://open.spotify.com/artist/041GibkKYtPdNlIAqxs1gs) | [《嘻哈糶手 STRAIGHT OUTTA FISHTOWN》電影原聲帶](https://open.spotify.com/album/5ygWQxGmsBRh3Az8Ldc9wU) | 2:57 | 2027-01-01 |  |
 | [腾空](https://open.spotify.com/track/4GOi39GXhP6uBdOtMflex8) | [Silence Wang](https://open.spotify.com/artist/0PdNEiQ3MsJGCEgE13Tz60) | [腾空](https://open.spotify.com/album/6xfOO4hl4t0Yx4UdUzrXJo) | 5:18 | 2024-08-26 | 2024-09-03 |
 | [自己一個人](https://open.spotify.com/track/7vRvzhbkXkviVczo1UNBKc) | [Sherman Zhuo](https://open.spotify.com/artist/6Ol8MzcK4ARqC8cTJbFxAw) | [自己一個人](https://open.spotify.com/album/4msKtvuvLM2xtpeGSfsLLc) | 4:06 | 2025-07-14 | 2025-07-29 |
 | [自己自己](https://open.spotify.com/track/52m8nAPJJlm3z43vSvqSxr) | [LINION](https://open.spotify.com/artist/26OkmynS2y6LiuUWz3yeqT) | [自己自己 mi casa su casa](https://open.spotify.com/album/6kj8Ji3HKnRsgyjfujSx6J) | 4:23 | 2025-10-13 | 2025-10-21 |
@@ -1176,9 +1179,9 @@
 | [記憶還給從前](https://open.spotify.com/track/6cn8bNIEIZn9KRakBcOeOK) | [Rose Liu](https://open.spotify.com/artist/1LGJHpsAhfP1QX26plFrFn) | [Rain](https://open.spotify.com/album/6IBMwAVKcMIgeMpbNVMldn) | 4:17 | 2025-01-13 | 2025-01-21 |
 | [誅仙 \- 電視劇插曲\(《青雲志》電視劇宣傳曲\)](https://open.spotify.com/track/0lCiVDzsnoKayy2Zw4Pgbn) | [Jam Hsiao](https://open.spotify.com/artist/4AJcTAMOLkRl3vf4syay8Q) | [電視劇《青云志》](https://open.spotify.com/album/3NgPz82JpvoeghMShGqtg6) | 4:31 | 2026-01-05 | 2026-01-15 |
 | [認愛](https://open.spotify.com/track/1FlxaEDo7hem6lCg7kmEIN) | [GX \(鼓鼓 呂思緯、蕭秉治\)](https://open.spotify.com/artist/288ePKcM3N0VLXFIGuv4LV) | [認愛](https://open.spotify.com/album/0fvwfM52fLbB0XLtXJT8Hf) | 3:48 | 2024-01-15 | 2024-02-13 |
-| [語音鈴聲](https://open.spotify.com/track/2lraKbtNwjVzT7Md0rHsGv) | [韋德WADE](https://open.spotify.com/artist/4XWexGlqZtr4NvxRx3dnfh), [齊翔 XIANG](https://open.spotify.com/artist/4Z5zA4xz2K3si2EzO2GbiS) | [語音鈴聲](https://open.spotify.com/album/4BhVclm08xUqpDx9YDKSYz) | 3:19 | 2026-08-27 |  |
+| [語音鈴聲](https://open.spotify.com/track/2lraKbtNwjVzT7Md0rHsGv) | [韋德WADE](https://open.spotify.com/artist/4XWexGlqZtr4NvxRx3dnfh), [齊翔 XIANG](https://open.spotify.com/artist/4Z5zA4xz2K3si2EzO2GbiS) | [語音鈴聲](https://open.spotify.com/album/4BhVclm08xUqpDx9YDKSYz) | 3:19 | 2026-08-27 | 2027-01-01 |
 | [誤入病區](https://open.spotify.com/track/7wFq3aHz2AP2vl7fAnnOjF) | [VH \(Vast & Hazy\)](https://open.spotify.com/artist/2O6Fn6smW8hJ5x9rOUDPJc) | [誤入病區](https://open.spotify.com/album/2Wpf708AhzErTgMfJqzCW5) | 3:28 | 2025-08-18 | 2025-08-26 |
-| [說分手的人也會難過 \- 影集《接招吧！製作人》單元曲](https://open.spotify.com/track/5DHfXnAmGzJAbZt6OHQvb4) | [Pets Tseng](https://open.spotify.com/artist/1he19XnDUahODrmRwKlC8w) | [說分手的人也會難過 \(影集《接招吧！製作人》單元曲\)](https://open.spotify.com/album/6lwM5XV9DH8LRxqODfi0Vv) | 4:00 | 2026-09-17 |  |
+| [說分手的人也會難過 \- 影集《接招吧！製作人》單元曲](https://open.spotify.com/track/5DHfXnAmGzJAbZt6OHQvb4) | [Pets Tseng](https://open.spotify.com/artist/1he19XnDUahODrmRwKlC8w) | [說分手的人也會難過 \(影集《接招吧！製作人》單元曲\)](https://open.spotify.com/album/6lwM5XV9DH8LRxqODfi0Vv) | 4:00 | 2026-09-17 | 2027-01-01 |
 | [誰不想](https://open.spotify.com/track/5z8xJ7R5dlO2r9X2ioBBE3) | [Yoga Lin](https://open.spotify.com/artist/1GPoTgvXd5OqZMF1akOsV2) | [王](https://open.spotify.com/album/6dQdCtYPXh5uUDXvL5YEZn) | 4:05 | 2024-04-15 | 2024-05-14 |
 | [誰之後沒走](https://open.spotify.com/track/5BAeRKsPunbCUNAxwTeIz8) | [徐暐翔](https://open.spotify.com/artist/2xZkWvVTxC65o3dqETdfPm) | [誰之後沒走](https://open.spotify.com/album/54pZC5Fg0MvpJ6XbLi41S0) | 4:07 | 2024-10-14 | 2024-11-19 |
 | [誰知愛是什麼](https://open.spotify.com/track/1hEF27Nixp4uv8K33e2Q7z) | [Khalil Fong](https://open.spotify.com/artist/1YrtUPrWcPfgdl9BaD9nhd) | [夢想家 The Dreamer](https://open.spotify.com/album/7lxl8IT9CF5fh7pTN1CHYD) | 3:02 | 2025-03-10 | 2025-04-01 |
@@ -1271,10 +1274,12 @@
 | [间距](https://open.spotify.com/track/3M2qCHNoAPgb1N2zhicpXk) | [于冬然](https://open.spotify.com/artist/7mJv2vnmyEbD8eyI7tMLKs) | [间距](https://open.spotify.com/album/0Nl3kLtg6NBb3BUVzHnrBR) | 3:28 | 2025-12-15 | 2025-12-23 |
 | [阿福羅火山](https://open.spotify.com/track/5aViecsXqCUW7zJwxDhiSy) | [比莉](https://open.spotify.com/artist/50PlAIy0jv3INiwksQtCeh) | [阿福羅火山](https://open.spotify.com/album/7LFfYKMc1UAPNmxjCzEB5G) | 2:23 | 2026-02-02 | 2026-02-10 |
 | [陪你到這](https://open.spotify.com/track/26zxMDfNVe4lAfx1VRmqSt) | [陳華](https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um) | [陪你到這](https://open.spotify.com/album/5k6Q1TKIjCaiXl6hd0jMhz) | 3:52 | 2026-04-30 | 2026-09-18 |
+| [陪你到這](https://open.spotify.com/track/4whZV38gICpaKnj4QMgBxt) | [陳華](https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um) | [Reborn](https://open.spotify.com/album/26OVUZNwcnGIudqCmkkS3c) | 3:52 | 2027-01-01 |  |
 | [隐形人（电视剧《难哄》等待曲）](https://open.spotify.com/track/11Vu9Zo7P4JXdrDRWVyrem) | [白敬亭](https://open.spotify.com/artist/7wAeyk4fSkYVf7BPiLPkda) | [电视剧《难哄》影视原声带·只喜欢你Love Moments](https://open.spotify.com/album/7hcotSWQZpoxnAmA04vCOr) | 4:45 | 2025-03-10 | 2025-08-19 |
 | [隔著螢幕想念你](https://open.spotify.com/track/2UG57mASKdND4iQaS8EH1y) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [隔著螢幕想念你](https://open.spotify.com/album/14X0jLPKuLpJUa3YH8wpeC) | 3:04 | 2025-05-12 | 2025-10-14 |
 | [隔著螢幕想念你](https://open.spotify.com/track/4DH5hwWBqaOHlNLJQ9muhg) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [隔著螢幕想念你](https://open.spotify.com/album/5wA2OjoG2jgoMrk4DcSi52) | 3:04 | 2025-10-13 | 2025-12-02 |
 | [隱形的翅膀](https://open.spotify.com/track/3M1kN6BQz4DUPGxir35oas) | [R\-chord](https://open.spotify.com/artist/5XkrVVn0lQIVPkH55nbTgZ) | [2203扣人心弦\(下\)](https://open.spotify.com/album/0a3UvMgFrfOvq3Tq2lOSwn) | 3:24 | 2024-10-28 | 2024-11-05 |
+| [雌雄同體](https://open.spotify.com/track/06G92vitQqLHJInvT7UO0w) | [Sandee Chan](https://open.spotify.com/artist/50DjkxUjr341CAWEf6mEXS) | [女也 2](https://open.spotify.com/album/28VsZ33DyIvq8JgpM11dpz) | 3:24 | 2027-01-01 |  |
 | [雙生火焰](https://open.spotify.com/track/7biw6GhyozDIshdvOrV819) | [Penny Tai](https://open.spotify.com/artist/0qmPs7q4bykvrS8NMZk7ud) | [雙生火焰](https://open.spotify.com/album/4OuMhx8IFWNtzcSBhlceQ3) | 3:54 | 2024-11-04 | 2024-12-10 |
 | [雙重人格](https://open.spotify.com/track/6bkxoNG2cg4hjtrniCGVwB) | [王ADEN](https://open.spotify.com/artist/4ecBfM4xa6ZLDr7P8lsyTV) | [雙重人格](https://open.spotify.com/album/3IwiGXP29ZHPHoP4v3ZE4E) | 3:32 | 2024-09-23 | 2025-03-18 |
 | [離開的一路上](https://open.spotify.com/track/1NoDTQhJsrd5rnpb6PQthK) | [理想混蛋](https://open.spotify.com/artist/0Awqm7GXGiBp8fJNGvywra) | [半熟理想](https://open.spotify.com/album/1qE3IWG3xPJZdLkAXB1rAs) | 4:14 | 2024-01-15 | 2024-10-01 |

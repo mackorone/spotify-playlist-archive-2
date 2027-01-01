@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 
 > The best new electronic indie music\. Cover: FKJ
 
-[Spotify](https://open.spotify.com/user/spotify) - 44,729 likes - 70 songs - 4 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,744 likes - 70 songs - 4 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,8 +45,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 | 35 | [Bad Bara](https://open.spotify.com/track/4NVV7bdI8LYB2PG2uqrxu6) | [Chloé Caillet](https://open.spotify.com/artist/68ywCN6ZpInbcilOfLBa3a) | [Bad Bara](https://open.spotify.com/album/1nkgMtnzvbBSt0BWxFYAlg) | 4:05 |
 | 36 | [Take My Space](https://open.spotify.com/track/3cIbR7s1wSEhesuYLRD9ij) | [nimino](https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV) | [Take My Space](https://open.spotify.com/album/62SfUalXptRGizTRybkeXH) | 2:23 |
 | 37 | [Me and You](https://open.spotify.com/track/3K3yAN6QVsLNM3tNkn8zuo) | [Bonobo](https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb) | [Me and You](https://open.spotify.com/album/0WzQlsyq2abojuavi9W9kD) | 3:49 |
-| 38 | [Lucky\[Hymn\]](https://open.spotify.com/track/0plo6dVRUzgOsVOV0OtjTw) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Lucky\[Hymn\]](https://open.spotify.com/album/6mgCA7TIo6aHcehFNVQMBz) | 3:48 |
-| 39 | [Till It's Over](https://open.spotify.com/track/6wsdPZf1ggsQufJjRuvQ8U) | [3DDY](https://open.spotify.com/artist/7D53TPVCnMEjMMKP9EKv8q) | [Till It's Over](https://open.spotify.com/album/1Mv3WX31GSgaYiZO1y5hps) | 3:33 |
+| 38 | [Till It's Over](https://open.spotify.com/track/6wsdPZf1ggsQufJjRuvQ8U) | [3DDY](https://open.spotify.com/artist/7D53TPVCnMEjMMKP9EKv8q) | [Till It's Over](https://open.spotify.com/album/1Mv3WX31GSgaYiZO1y5hps) | 3:33 |
+| 39 | [Lucky\[Hymn\]](https://open.spotify.com/track/0plo6dVRUzgOsVOV0OtjTw) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Lucky\[Hymn\]](https://open.spotify.com/album/6mgCA7TIo6aHcehFNVQMBz) | 3:48 |
 | 40 | [Lemme Dance](https://open.spotify.com/track/5mw7Yu0K0iCAI3pIKxnZ9B) | [Chloé Caillet](https://open.spotify.com/artist/68ywCN6ZpInbcilOfLBa3a), [Myd](https://open.spotify.com/artist/3QFiymmbJlVBPpnrOatEAk) | [Lemme Dance](https://open.spotify.com/album/2IvjKUmTfaFsM0RU1bCxPF) | 3:43 |
 | 41 | [Round The Block](https://open.spotify.com/track/5Bxxp1dWac7F4sOI3jK0OG) | [49th & Main](https://open.spotify.com/artist/0nnF48t4C8uqGS5HPnCN3F), [Jane](https://open.spotify.com/artist/14DueMqxGvc2A8DPSXMpTk) | [Round The Block](https://open.spotify.com/album/78DEb7OzxItyfsHEUpedmo) | 2:42 |
 | 42 | [Forever Now](https://open.spotify.com/track/09OPfu1Xy5fD0a9L93hhIh) | [Jayda G](https://open.spotify.com/artist/3NKVm2Jedcf6ibJr6pMUVx) | [Forever Now](https://open.spotify.com/album/2yP3uKb0hJmDd3YuloPgYQ) | 2:56 |
@@ -63,12 +63,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 | 53 | [All Your Love](https://open.spotify.com/track/0EUvplf7cvLd1ZLumMmY3T) | [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [All Your Love](https://open.spotify.com/album/4E0C00NAz73LhNUxB9pquv) | 2:31 |
 | 54 | [Tiger J](https://open.spotify.com/track/6flDEslugdakU3TXKKFfaP) | [Frameworks](https://open.spotify.com/artist/2N5BJEXSPup1i4j2xiGZFP) | [Tiger J](https://open.spotify.com/album/75kClBh4BxMYW2vDLRQZPv) | 2:22 |
 | 55 | [Put It On](https://open.spotify.com/track/0m8snJeote0c7mfV150PK2) | [Just For Fun](https://open.spotify.com/artist/5jCHlaCfuvJlyn5a4yap3t), [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p) | [Put It On](https://open.spotify.com/album/6GqrnbNzMfdC1xptE8Fm0F) | 3:52 |
-| 56 | [Satisfied](https://open.spotify.com/track/4J40gFNhRlukzy1MgLjeNt) | [Honey Dijon](https://open.spotify.com/artist/0XfQBWgzisaS9ltDV9bXAS), [Jacob Lusk](https://open.spotify.com/artist/6dm2qCTCfqv1fqrow7UOcj) | [The Nightlife](https://open.spotify.com/album/4wTgu0ne0ihggsMbAOGX8x) | 4:04 |
-| 57 | [Lockup](https://open.spotify.com/track/0iONV7wVA3odk4r4MuQO7w) | [Overmono](https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3) | [Lockup](https://open.spotify.com/album/1wZBrUG91Caq1CFVP2fqb7) | 4:31 |
+| 56 | [Lockup](https://open.spotify.com/track/0iONV7wVA3odk4r4MuQO7w) | [Overmono](https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3) | [Lockup](https://open.spotify.com/album/1wZBrUG91Caq1CFVP2fqb7) | 4:31 |
+| 57 | [Satisfied](https://open.spotify.com/track/4J40gFNhRlukzy1MgLjeNt) | [Honey Dijon](https://open.spotify.com/artist/0XfQBWgzisaS9ltDV9bXAS), [Jacob Lusk](https://open.spotify.com/artist/6dm2qCTCfqv1fqrow7UOcj) | [The Nightlife](https://open.spotify.com/album/4wTgu0ne0ihggsMbAOGX8x) | 4:04 |
 | 58 | [The First Five Minutes of Magnolia](https://open.spotify.com/track/50ndAJovuhYFpkAcktjXoU) | [Antony Szmierek](https://open.spotify.com/artist/1odn2oz1bEsGWugQ8W3zhn), [Pretty Girl](https://open.spotify.com/artist/6KkltYAOOGsCaW7dO9jF98) | [Decoding Birdsong](https://open.spotify.com/album/74ZHcpT543dq0nG2rupyw6) | 3:25 |
 | 59 | [People 2 Dance](https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [People 2 Dance](https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw) | 3:39 |
-| 60 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
-| 61 | [All Night](https://open.spotify.com/track/6JvDU5tu5vl2aWReFKjQsL) | [Tokyo Tea Room](https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD) | [All Night](https://open.spotify.com/album/1im0h8ZGiQppPqeXDLS2td) | 3:16 |
+| 60 | [All Night](https://open.spotify.com/track/6JvDU5tu5vl2aWReFKjQsL) | [Tokyo Tea Room](https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD) | [All Night](https://open.spotify.com/album/1im0h8ZGiQppPqeXDLS2td) | 3:16 |
+| 61 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
 | 62 | [Bond Girl](https://open.spotify.com/track/0t4r8UtTpyhTHflgKoyRsZ) | [John Glacier](https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d) | [Bond Girl](https://open.spotify.com/album/1gVfQOK0JCDALKvueOfMBn) | 2:31 |
 | 63 | [Good Girl](https://open.spotify.com/track/3CWjCDuORRYDKZjdQRra4f) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s), [Beaux Neptune](https://open.spotify.com/artist/78yjqwSo3AshRgJwAfeFZj) | [Good Girl](https://open.spotify.com/album/1OJ2oUJcjDuiIEPrU5trpp) | 3:14 |
 | 64 | [Pink Bape Lighter](https://open.spotify.com/track/4N9U71O0mWNEDRKVVrQwBi) | [Loukeman](https://open.spotify.com/artist/10JL2s5aUztzFyURrFrxtL) | [Sd\-3](https://open.spotify.com/album/1zKvlBFE8d9zNjcBjzitcS) | 2:40 |
@@ -76,7 +76,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXadokOfeHaaj.md) - [plain]
 | 66 | [Heaven](https://open.spotify.com/track/4zgFh0ZXkVcyXpJbteYviU) | [Arlo Parks](https://open.spotify.com/artist/4kIwETcbpuFgRukE8o7Opx) | [Heaven](https://open.spotify.com/album/3sfKUG1wBGK0SwFQKltZtr) | 4:26 |
 | 67 | [Madonna](https://open.spotify.com/track/1v3YvbPK8LG05o1V6EOrkI) | [Namasenda](https://open.spotify.com/artist/5T68nryXXOMNE2kVe61fKX) | [Limbo](https://open.spotify.com/album/48BdQtxbatDILuuDZTKDDd) | 2:17 |
 | 68 | [Last October](https://open.spotify.com/track/2mQI9h4mI5MlHJGnF2WJSU) | [Cosmo's Midnight](https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL) | [Last October](https://open.spotify.com/album/6EqGtuFdenyq037JmYDZF4) | 3:08 |
-| 69 | [Far Away \(feat\. John Glacier & Khadija Al Hanafi\)](https://open.spotify.com/track/1gOgRxo3J8iURwbGf5tfBg) | [The Avalanches](https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED), [John Glacier](https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d), [Khadija Al Hanafi](https://open.spotify.com/artist/1siDtHIKhnkrABgaicXLr5) | [Far Away \(feat\. John Glacier & Khadija Al Hanafi\)](https://open.spotify.com/album/2A54dXXDuhdZSXfQPQf3rH) | 2:40 |
+| 69 | [Everybody](https://open.spotify.com/track/39NtLFOy3CVoceN9DH8Znc) | [Tensnake](https://open.spotify.com/artist/75nC6MXUalYZSOd7OfNkwq) | [Free](https://open.spotify.com/album/2jjwe9UvqCRov75gWn7w5R) | 2:34 |
 | 70 | [Rise & Shine](https://open.spotify.com/track/5dB8Rp9VIXzYD8t5dsYzwW) | [Moods](https://open.spotify.com/artist/14uVJsPC4DByeuD0cq36ez), [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [Rise & Shine](https://open.spotify.com/album/7DwqmyRo2dJeIpoQxE5cjo) | 2:30 |
 
 Snapshot ID: `AAAAAOS1KX0z486n1rVOpUglGp4FBWyN`

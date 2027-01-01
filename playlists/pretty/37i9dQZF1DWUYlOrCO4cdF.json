@@ -1,6 +1,6 @@
 {
   "description": "Japan's greatest game music \u2014 timeless classics and the latest tracks, all in one playlist. A collaboration with PlayStation. cover: STRANGER THAN HEAVEN",
-  "num_followers": 56107,
+  "num_followers": 56157,
   "original_name": "Game Music Japan",
   "owner": {
     "name": "Spotify",
@@ -871,6 +871,22 @@
     {
       "added_at": "2026-12-24 09:30:24",
       "album": {
+        "name": "Death Stranding 2: On The Beach (Original Video Game Score)",
+        "url": "https://open.spotify.com/album/39MPSJCCB5njIfTEkm7W9Q"
+      },
+      "artists": [
+        {
+          "name": "Ludvig Forssell",
+          "url": "https://open.spotify.com/artist/2nrb04b45LG5tjuHHzK5lc"
+        }
+      ],
+      "duration_ms": 259069,
+      "name": "Over The Dunes",
+      "url": "https://open.spotify.com/track/3bfLOld18n7Sl64gEk8yvC"
+    },
+    {
+      "added_at": "2026-12-24 09:30:24",
+      "album": {
         "name": "\u30da\u30eb\u30bd\u30ca3 \u30ea\u30ed\u30fc\u30c9: Episode Aegis \u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
         "url": "https://open.spotify.com/album/49ZLTDwZdvLksqPVsMMPbv"
       },
@@ -895,22 +911,6 @@
       "duration_ms": 188866,
       "name": "Mass Destruction -P3fes Reload-",
       "url": "https://open.spotify.com/track/3EbrkqvHLFlXIFYhZTPASS"
-    },
-    {
-      "added_at": "2026-12-24 09:30:24",
-      "album": {
-        "name": "Death Stranding 2: On The Beach (Original Video Game Score)",
-        "url": "https://open.spotify.com/album/39MPSJCCB5njIfTEkm7W9Q"
-      },
-      "artists": [
-        {
-          "name": "Ludvig Forssell",
-          "url": "https://open.spotify.com/artist/2nrb04b45LG5tjuHHzK5lc"
-        }
-      ],
-      "duration_ms": 259069,
-      "name": "Over The Dunes",
-      "url": "https://open.spotify.com/track/3bfLOld18n7Sl64gEk8yvC"
     },
     {
       "added_at": "2026-12-24 09:30:24",
@@ -1175,6 +1175,26 @@
     {
       "added_at": "2026-12-24 09:30:24",
       "album": {
+        "name": "\u592a\u9f13\u306e\u9054\u4eba \u30ca\u30e0\u30b3\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af \u300c\u30aa\u30fc\u30eb\u30bf\u30a4\u30e0\u30d9\u30b9\u30c8\u30b3\u30ec\u30af\u30b7\u30e7\u30f3\u300d",
+        "url": "https://open.spotify.com/album/7l6CHFGZ201wmsuS8YGg9x"
+      },
+      "artists": [
+        {
+          "name": "\u592a\u9f13\u306e\u9054\u4eba",
+          "url": "https://open.spotify.com/artist/5TuifiMxdEVXdUXRI4UGwn"
+        },
+        {
+          "name": "Bandai Namco Game Music",
+          "url": "https://open.spotify.com/artist/79TdUM8JBfntiLVLJVTS98"
+        }
+      ],
+      "duration_ms": 140176,
+      "name": "\u9b51\u9b45\u9b4d\u9b4e",
+      "url": "https://open.spotify.com/track/4rzuGAfNGZuUtKIAeNPqaE"
+    },
+    {
+      "added_at": "2026-12-24 09:30:24",
+      "album": {
         "name": "\u30e1\u30bf\u30d5\u30a1\u30fc\uff1a\u30ea\u30d5\u30a1\u30f3\u30bf\u30b8\u30aa \u30b9\u30da\u30b7\u30e3\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
         "url": "https://open.spotify.com/album/4TlL0jmW95iZyKEaD6NxkQ"
       },
@@ -1199,26 +1219,6 @@
       "duration_ms": 146106,
       "name": "\u731b\u304d\u8005\u305f\u3061\u3088",
       "url": "https://open.spotify.com/track/2xc8uXomCCf8nuPv8efxcJ"
-    },
-    {
-      "added_at": "2026-12-24 09:30:24",
-      "album": {
-        "name": "\u592a\u9f13\u306e\u9054\u4eba \u30ca\u30e0\u30b3\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af \u300c\u30aa\u30fc\u30eb\u30bf\u30a4\u30e0\u30d9\u30b9\u30c8\u30b3\u30ec\u30af\u30b7\u30e7\u30f3\u300d",
-        "url": "https://open.spotify.com/album/7l6CHFGZ201wmsuS8YGg9x"
-      },
-      "artists": [
-        {
-          "name": "\u592a\u9f13\u306e\u9054\u4eba",
-          "url": "https://open.spotify.com/artist/5TuifiMxdEVXdUXRI4UGwn"
-        },
-        {
-          "name": "Bandai Namco Game Music",
-          "url": "https://open.spotify.com/artist/79TdUM8JBfntiLVLJVTS98"
-        }
-      ],
-      "duration_ms": 140176,
-      "name": "\u9b51\u9b45\u9b4d\u9b4e",
-      "url": "https://open.spotify.com/track/4rzuGAfNGZuUtKIAeNPqaE"
     },
     {
       "added_at": "2026-12-24 09:30:24",
@@ -1267,22 +1267,6 @@
     {
       "added_at": "2026-12-24 09:30:24",
       "album": {
-        "name": "DISSIDIA FINAL FANTASY Original Soundtrack",
-        "url": "https://open.spotify.com/album/7zsQOkroJrlHEsy5kRXY3Q"
-      },
-      "artists": [
-        {
-          "name": "SQUARE ENIX MUSIC",
-          "url": "https://open.spotify.com/artist/6NeoLSPGwJLfeisvM36SMi"
-        }
-      ],
-      "duration_ms": 149080,
-      "name": "\u300c\u30d3\u30c3\u30b0\u30d6\u30ea\u30c3\u30c2\u306e\u6b7b\u95d8 - arrange -\u300d from FINAL FANTASY V",
-      "url": "https://open.spotify.com/track/65SYk8d9f4iyvIx8mNxu84"
-    },
-    {
-      "added_at": "2026-12-24 09:30:24",
-      "album": {
         "name": "\u592a\u9f13\u306e\u9054\u4eba \u30ca\u30e0\u30b3\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af \u300c\u9ad8\u901f\u30b3\u30a2\u30b3\u30ec\u30af\u30b7\u30e7\u30f3\u300d",
         "url": "https://open.spotify.com/album/1K8fw6uGuNaGHudrydmAWG"
       },
@@ -1303,6 +1287,22 @@
       "duration_ms": 136328,
       "name": "Vixtory",
       "url": "https://open.spotify.com/track/6EFBqabhJkPRhP7EG1NkSk"
+    },
+    {
+      "added_at": "2026-12-24 09:30:24",
+      "album": {
+        "name": "DISSIDIA FINAL FANTASY Original Soundtrack",
+        "url": "https://open.spotify.com/album/7zsQOkroJrlHEsy5kRXY3Q"
+      },
+      "artists": [
+        {
+          "name": "SQUARE ENIX MUSIC",
+          "url": "https://open.spotify.com/artist/6NeoLSPGwJLfeisvM36SMi"
+        }
+      ],
+      "duration_ms": 149080,
+      "name": "\u300c\u30d3\u30c3\u30b0\u30d6\u30ea\u30c3\u30c2\u306e\u6b7b\u95d8 - arrange -\u300d from FINAL FANTASY V",
+      "url": "https://open.spotify.com/track/65SYk8d9f4iyvIx8mNxu84"
     },
     {
       "added_at": "2026-12-24 09:30:24",

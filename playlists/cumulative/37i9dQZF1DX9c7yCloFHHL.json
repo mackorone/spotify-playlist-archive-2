@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "The newest in Ambient music and the sounds it explores beyond. \nOn the cover: Christopher Willits",
+  "description": "The newest in Ambient music and the sounds it explores beyond. \nOn the cover: Passa Tempo",
   "name": "New Ambient",
   "tracks": [
     {
@@ -475,6 +475,24 @@
     },
     {
       "album": {
+        "name": "Pocket Loops",
+        "url": "https://open.spotify.com/album/1v1cLx3bWsXuxPUVNbjuuF"
+      },
+      "artists": [
+        {
+          "name": "Otto Benson",
+          "url": "https://open.spotify.com/artist/7idebBFVTiHclz7stsvsSw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238373,
+      "name": "20230423",
+      "url": "https://open.spotify.com/track/6SWV5P6gHvz5lzXe1M8qLa"
+    },
+    {
+      "album": {
         "name": "22:22",
         "url": "https://open.spotify.com/album/1GyvsF7Ovuxr96nIVk2k19"
       },
@@ -512,6 +530,28 @@
       "duration_ms": 447000,
       "name": "25\u00b0C",
       "url": "https://open.spotify.com/track/5GkwLJY8HC4L0lUUAXqaBS"
+    },
+    {
+      "album": {
+        "name": "2:57pm (ft. analog_mannequin)",
+        "url": "https://open.spotify.com/album/4zeHomnga8M7owmUGrqbFT"
+      },
+      "artists": [
+        {
+          "name": "picture frames",
+          "url": "https://open.spotify.com/artist/51WT46WehARoAplZeWn7gZ"
+        },
+        {
+          "name": "analog_mannequin",
+          "url": "https://open.spotify.com/artist/5BnokxEB4VXeS1359upGtH"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256720,
+      "name": "2:57pm (ft. analog_mannequin)",
+      "url": "https://open.spotify.com/track/0DPV6cM4350xgqxONL5NES"
     },
     {
       "album": {
@@ -934,6 +974,24 @@
       "duration_ms": 229466,
       "name": "A Dawn",
       "url": "https://open.spotify.com/track/1CrZhlPrO7HeNqYyWNC3LR"
+    },
+    {
+      "album": {
+        "name": "A Fading Ridge Line",
+        "url": "https://open.spotify.com/album/44G03QYPn5RRbpAwtWWRqr"
+      },
+      "artists": [
+        {
+          "name": "Shou Kousaka",
+          "url": "https://open.spotify.com/artist/4CAHvOMfFwSh4CdYk1NBFM"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "A Fading Ridge Line",
+      "url": "https://open.spotify.com/track/0ejTo5yqVH4s44nku0EJG9"
     },
     {
       "album": {
@@ -1925,6 +1983,24 @@
     },
     {
       "album": {
+        "name": "Aequinoctium III",
+        "url": "https://open.spotify.com/album/5yGFqFlLDHh3F369LI465L"
+      },
+      "artists": [
+        {
+          "name": "Marcela Le Gal",
+          "url": "https://open.spotify.com/artist/7tjzvt6MOgX1033xcYAPtV"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236000,
+      "name": "Aequinoctium III",
+      "url": "https://open.spotify.com/track/6mbbSuWI0H53c3y2ogyQfy"
+    },
+    {
+      "album": {
         "name": "Aesthetic Paradox",
         "url": "https://open.spotify.com/album/5Gfi2aAOpcfPq26IHfmsoA"
       },
@@ -2200,7 +2276,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198000,
       "name": "Ah\u00ed entend\u00ed que yo era el di\u00e1logo, y \u00e9l, quien estaba escribiendo...",
       "url": "https://open.spotify.com/track/5FdClYK2fEzJpfM739SJjh"
@@ -4386,7 +4462,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 132517,
       "name": "avril 14th reversed music not audio [re-recorded 2009 Nagra]",
       "url": "https://open.spotify.com/track/41QVIiLE27BSSSiE9ieKGT"
@@ -4906,6 +4982,24 @@
       "duration_ms": 227286,
       "name": "Been here 13 - Autumn voices at Ichikishima",
       "url": "https://open.spotify.com/track/5TCUBDO2GQ3W9hzDGaeRt4"
+    },
+    {
+      "album": {
+        "name": "Been here 18 - The wind of Kenjosan",
+        "url": "https://open.spotify.com/album/3sVXXK6MrlrUOopESfNbqG"
+      },
+      "artists": [
+        {
+          "name": "Yukihiko Yotsukura",
+          "url": "https://open.spotify.com/artist/6V5Bkn07G676EXpYMlohnT"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267308,
+      "name": "Been here 18 - The wind of Kenjosan",
+      "url": "https://open.spotify.com/track/0pvhiOokp4ga9dnyHhi4bF"
     },
     {
       "album": {
@@ -9252,7 +9346,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 435500,
       "name": "Coppermill Tower",
       "url": "https://open.spotify.com/track/7hV6oML9wDyHT27X6n9DWl"
@@ -9420,7 +9514,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 176557,
       "name": "crusher-X Dub",
       "url": "https://open.spotify.com/track/5R8aIfE7Tdbzk2s0SQXS0n"
@@ -10820,7 +10914,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 165134,
       "name": "Distant Biospheres",
       "url": "https://open.spotify.com/track/2MLxR2whhYrPjwqIFKywFT"
@@ -15304,7 +15398,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 234212,
       "name": "FRANK",
       "url": "https://open.spotify.com/track/3FtYYwiyBg0V6k0oLDDJZx"
@@ -17459,6 +17553,24 @@
     },
     {
       "album": {
+        "name": "ethereal archive (vol.3)",
+        "url": "https://open.spotify.com/album/0tvuZ3wRRKuHIE3fMTsxcY"
+      },
+      "artists": [
+        {
+          "name": "vertige.",
+          "url": "https://open.spotify.com/artist/6TQNhHIqE6WD7w6p9dceW1"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205714,
+      "name": "heat",
+      "url": "https://open.spotify.com/track/6GlhTBxHWUQEJ7ntZdh3Ln"
+    },
+    {
+      "album": {
         "name": "Heaven",
         "url": "https://open.spotify.com/album/1vYLQ1POoCJAj7TTivkMjN"
       },
@@ -18764,7 +18876,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 284835,
       "name": "I'm Writing a New Song Every Month from One Birthday til the Next: November",
       "url": "https://open.spotify.com/track/76LWSbcDyehkNy0HkT0xjt"
@@ -21686,7 +21798,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 249328,
       "name": "Lay Me Down",
       "url": "https://open.spotify.com/track/1isTbXAguYcUMHFAy02Hix"
@@ -22172,6 +22284,24 @@
       "duration_ms": 245706,
       "name": "Light Falls On Every Door",
       "url": "https://open.spotify.com/track/5666Oyj21K8PepKCy1a7l6"
+    },
+    {
+      "album": {
+        "name": "Light While There Is Light",
+        "url": "https://open.spotify.com/album/5CAvhVAPnu1nOIMbKY43Gn"
+      },
+      "artists": [
+        {
+          "name": "Seabuckthorn",
+          "url": "https://open.spotify.com/artist/3kxi0eeXMMYrh31qPk3JAz"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132786,
+      "name": "Light While There Is Light",
+      "url": "https://open.spotify.com/track/643ht37VII5lj3mrpZrfH8"
     },
     {
       "album": {
@@ -25238,7 +25368,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 439880,
       "name": "Moss & Green",
       "url": "https://open.spotify.com/track/5g8pfpOdnPOVbNA456Fc1G"
@@ -26672,7 +26802,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 277241,
       "name": "Nighthawks",
       "url": "https://open.spotify.com/track/0HsMZ0iCGid0Q1jWzfrA1K"
@@ -29883,6 +30013,28 @@
     },
     {
       "album": {
+        "name": "pensae",
+        "url": "https://open.spotify.com/album/3f9BBSYSmz7I8znD3bE1CP"
+      },
+      "artists": [
+        {
+          "name": "Passa Tempo",
+          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+        },
+        {
+          "name": "Wreath",
+          "url": "https://open.spotify.com/artist/3x9rlymTBij2DrVsEst9JX"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174750,
+      "name": "pensae",
+      "url": "https://open.spotify.com/track/4z8xjl73keHQ3NdKVCJ2R5"
+    },
+    {
+      "album": {
         "name": "Peradam (Brian Eno Remix)",
         "url": "https://open.spotify.com/album/6MrJD7P45yluGUuvecXw9O"
       },
@@ -30250,6 +30402,24 @@
       "duration_ms": 252211,
       "name": "PianissimoPage45",
       "url": "https://open.spotify.com/track/0YwrRDfHRpJOcmQeB7t0aj"
+    },
+    {
+      "album": {
+        "name": "PianissimoPage47",
+        "url": "https://open.spotify.com/album/2PceJ7NEB1mfUDIi1LpwTr"
+      },
+      "artists": [
+        {
+          "name": "Shingo Mimura",
+          "url": "https://open.spotify.com/artist/0CkbeuCIE8dfPc7csjP5wT"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243641,
+      "name": "PianissimoPage47",
+      "url": "https://open.spotify.com/track/3Y8qc8qJIKxW5a36FwQZCB"
     },
     {
       "album": {
@@ -40452,7 +40622,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 404839,
       "name": "Time to Go",
       "url": "https://open.spotify.com/track/49kR6LNiUjpHLJBhAZbS2D"
@@ -44445,6 +44615,24 @@
     },
     {
       "album": {
+        "name": "White Window",
+        "url": "https://open.spotify.com/album/7fN5q1sgZxkGPDJ8K5QPjM"
+      },
+      "artists": [
+        {
+          "name": "fortaliax",
+          "url": "https://open.spotify.com/artist/4kG4UmmOfM7uwKIwLs42XH"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139235,
+      "name": "White Window",
+      "url": "https://open.spotify.com/track/2qSRqTA8c6tigVspFF4Mw7"
+    },
+    {
+      "album": {
         "name": "Whiteout",
         "url": "https://open.spotify.com/album/45gmKc2JDqYgmFqvv7YP4a"
       },
@@ -45204,6 +45392,24 @@
       "duration_ms": 174707,
       "name": "Yakushima",
       "url": "https://open.spotify.com/track/2i8qPYZ3vRuLFEgkQB10SD"
+    },
+    {
+      "album": {
+        "name": "Year's End",
+        "url": "https://open.spotify.com/album/2ypjjDUrKerDadSFqSRoli"
+      },
+      "artists": [
+        {
+          "name": "yanaco",
+          "url": "https://open.spotify.com/artist/2uRX0L8p4Mdh293wJ7U8dq"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229000,
+      "name": "Year's End",
+      "url": "https://open.spotify.com/track/6iecmDl4IISeSlONMpllAp"
     },
     {
       "album": {

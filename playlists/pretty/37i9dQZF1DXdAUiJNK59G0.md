@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdAUiJNK59G0.md) - [plain]
 
 > <a href="spotify:artist:1p8OhmCL3zTXnRRG9z97Fp">Soul Wun</a>'s favorite tracks\. Updated regularly\. Curated by Soul Wun\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 373 likes - 43 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 528 likes - 43 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

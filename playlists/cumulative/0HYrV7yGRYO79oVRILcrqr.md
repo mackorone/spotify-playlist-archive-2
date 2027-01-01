@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,132 songs - 2 day 22 hr 40 min
+1,135 songs - 2 day 22 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -599,6 +599,7 @@
 | [Mercy's Song \(Psalm 6\)](https://open.spotify.com/track/580tHG3i04jZw2O1fwnJXy) | [RedemptionRising](https://open.spotify.com/artist/40yxohQeJ1MJhlJhzAj5Ty) | [Mercy's Song \(Psalm 6\)](https://open.spotify.com/album/5H78VfPQjOt1RG7EmiPo57) | 3:48 | 2025-09-07 |  |
 | [Mercy, Woman](https://open.spotify.com/track/4WnkaDtKl6NwtoXDgSEtFA) | [Neil Levin](https://open.spotify.com/artist/0eWaSqQSt5kMRaqNp7Joa1) | [Mercy, Woman](https://open.spotify.com/album/5s1UtGraFkJ3o0Y00UoLLt) | 3:20 | 2026-12-08 |  |
 | [Message Through Time](https://open.spotify.com/track/4BPrHDgqGxnWANdMphAbNQ) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Message Through Time](https://open.spotify.com/album/45LoKgIdcZiDUrx7V5HbuC) | 5:21 | 2025-11-02 | 2025-12-17 |
+| [Messages From Spirit \(When We Fall When They Weep\)](https://open.spotify.com/track/2IPyDWbk0Y10Pwu6l6zfQ8) | [GNFINITY ART](https://open.spotify.com/artist/02OizNqP8GUjrQpBqfuYcO) | [INDIE DREAMS](https://open.spotify.com/album/48vsMWD9CrpxCm7y9BlJ5z) | 4:18 | 2026-12-31 |  |
 | [Mi memoria](https://open.spotify.com/track/5Thy4BzMaNWgj0Z3RlGHfw) | [Gal Baliero](https://open.spotify.com/artist/3IuWLDPy58I11hj2tOsn7M), [Isaac Gomez](https://open.spotify.com/artist/6OP5rawJOEJ3SGN6up8zOW), [Jacksa Suazo](https://open.spotify.com/artist/7rwpfamWDwfJ6F26zue6LV), [Banda Pope Joan](https://open.spotify.com/artist/1xG6VbKG0O3HUAhbu6UbR5) | [Pope Joan Sinfónico](https://open.spotify.com/album/2TvI5ziSqPflqifuBbcQbf) | 3:55 | 2026-06-13 | 2026-06-25 |
 | [Mi Porción Del Cielo](https://open.spotify.com/track/0j2FJ9VZRxyveO8nm28o1p) | [Jimmy Molina](https://open.spotify.com/artist/3mVMWQayvasA1ugv6dy35e) | [Mi Porción Del Cielo](https://open.spotify.com/album/2IcSq6ZZPiJGoaIFBFuAl5) | 2:40 | 2025-12-24 | 2026-03-18 |
 | [Mia Meraviglia](https://open.spotify.com/track/1AYgYPD4Fcghqw6fKOhfqn) | [Soul Shadow](https://open.spotify.com/artist/2eFLOgdscHu39EZAqcCMmr) | [Frammenti Del Quadro Finale](https://open.spotify.com/album/08zIYXWvUba0NRCWMqEbPh) | 4:03 | 2026-12-21 |  |
@@ -650,6 +651,7 @@
 | [Nerves of Steel](https://open.spotify.com/track/21heBobd16ggH4cfDKll9A) | [StainTown](https://open.spotify.com/artist/3F32cBk6qpCF5882GQck5o) | [Nerves of Steel](https://open.spotify.com/album/7BoC4jIW6k1Dfjku8Lm17j) | 3:16 | 2026-02-24 | 2026-03-18 |
 | [Never Say Never](https://open.spotify.com/track/2G0JpQBO8HMDNpcICAaPg3) | [Karyttah](https://open.spotify.com/artist/17QfBgyjtw9q54wXpTkXKu) | [New Age: The Age of Karyttah](https://open.spotify.com/album/2vjajlHIgc0ihbc6RP3Ri8) | 3:37 | 2026-12-21 |  |
 | [Never Stop](https://open.spotify.com/track/2ya93c3UE2S0bkH5hHZGvG) | [Angga Waskita](https://open.spotify.com/artist/5oxjfK0gMogJFalhRyq3z3) | [Livin' On The Blues Way](https://open.spotify.com/album/3yi0j1CyLPJcmNHMIfdoAE) | 2:44 | 2026-08-02 | 2026-12-02 |
+| [Nevika](https://open.spotify.com/track/6jboGYcEUPAaGMFwxOnNFR) | [Edoardo Tincani](https://open.spotify.com/artist/76cMAkIwyKyBUx8GbW3qXF), [Lookin4](https://open.spotify.com/artist/7y3kmt9FzXFDBh8hfC0wOv) | [Nevika](https://open.spotify.com/album/4fc4OAgArphJ4G4mDP6M6V) | 2:57 | 2026-12-31 |  |
 | [Night is Young](https://open.spotify.com/track/71dtvsaPOTCi4RkQzmIKlE) | [Thomas Duxbury](https://open.spotify.com/artist/6ECILQNZ22Kc1VCNpX4Cct) | [Night is Young](https://open.spotify.com/album/4ejuRVnwvqW6bng1O811IL) | 2:52 | 2026-05-26 | 2026-06-18 |
 | [Night Owl](https://open.spotify.com/track/1UyY96jznnAnBBZsMCLe8W) | [Sons of Artemis](https://open.spotify.com/artist/3CJUgHDUYepXNXEqqXUGgh) | [Night Owl](https://open.spotify.com/album/0VoBuK1zHSGAfr49KBxddN) | 3:24 | 2026-12-09 |  |
 | [NIGHTMARE](https://open.spotify.com/track/3lU8vaVFRz6CjNy1CGzJXx) | [STONE FIRE](https://open.spotify.com/artist/7FRYaiZbZAYFB7Ean4iCMr) | [FEELING THE HEAT](https://open.spotify.com/album/10s5qfjDIh5fzX4figypiW) | 4:49 | 2026-11-09 |  |
@@ -701,6 +703,7 @@
 | [One Last Song](https://open.spotify.com/track/1DT7XGTsCepsPtNrDhouUL) | [Malabari](https://open.spotify.com/artist/4CnyEflqNfnU0nGAt0PQ77) | [...And Into The Abyss](https://open.spotify.com/album/3ZohHVNaWlwn0FZfqB7LfP) | 6:01 | 2026-07-07 | 2026-08-01 |
 | [One More Day](https://open.spotify.com/track/1XaTKUu0EH45mevZ4WKv29) | [SS.PERSIAN](https://open.spotify.com/artist/0OrIsLM9dCRG7SzGpzlhNJ) | [One More Day](https://open.spotify.com/album/36xvFfyP7EOBi9Deof9tSP) | 5:19 | 2026-12-03 |  |
 | [One of the Reasons](https://open.spotify.com/track/6AOxOJVRXpSS8fYjM9hR1Y) | [Dorian Whisper](https://open.spotify.com/artist/5RcwM81PTfdO1ZFHR1kiWD) | [One of the Reasons](https://open.spotify.com/album/1EtKddvaxCE0M86Izt4xjB) | 2:40 | 2026-02-25 | 2026-03-18 |
+| [One Of Those Days](https://open.spotify.com/track/6ZbLcxy486dQgu0jIm3nye) | [Mainstreet](https://open.spotify.com/artist/2ieJa56Y6rxabwudx9GqlJ) | [One Of Those Days](https://open.spotify.com/album/0UCiaP620oJhVvVzeikehi) | 4:15 | 2026-12-31 |  |
 | [One Way Out](https://open.spotify.com/track/1NRMj5AyU0Mxni02NSuv6S) | [Jonathan Turk](https://open.spotify.com/artist/3QgYeMYR3iXjFOLewqhpBo) | [Insomnia EP](https://open.spotify.com/album/4ljfufJ969vKljLvyifOh0) | 3:54 | 2025-10-22 | 2025-11-28 |
 | [One Way Ticket](https://open.spotify.com/track/4xSvbsAmTdRAybIlgSxmgm) | [ThorE.E.K](https://open.spotify.com/artist/3X9i2Xfpf4CQjCeV6QMEps) | [One Way Ticket](https://open.spotify.com/album/05AC5D5nHXEdMa2Sq0k2Hd) | 3:58 | 2026-06-29 | 2026-07-12 |
 | [Oneida](https://open.spotify.com/track/7qtMKgEM37EINe75ATzRgE) | [HELLIPSYS](https://open.spotify.com/artist/4BNGDq3fwPHY9QpGdqrAML) | [B.o.t.](https://open.spotify.com/album/3Sse1MujegzywJElFcX4x6) | 5:07 | 2025-09-21 | 2025-11-28 |

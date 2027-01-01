@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,902 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,895 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,9 +32,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 22 | [10!](https://open.spotify.com/track/5wGpuoijb2FQHzk4AQeBw0) | [keiju](https://open.spotify.com/artist/78Q5OnbgoyHMj5aHlGljK5), [MOMO](https://open.spotify.com/artist/5rTVXZeHuD0wYlEfNU53Qq) | [PIIKA](https://open.spotify.com/album/7uQXB9fAq0FLImsAIjjuKH) | 2:28 |
 | 23 | [Lohikäärmeit & legendoi](https://open.spotify.com/track/0mxyQrhwmeyKtaJ3t7tVBT) | [costee](https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji) | [Lohikäärmeit & legendoi](https://open.spotify.com/album/36QVsMHnpQWW6fF63ZYYOL) | 2:47 |
 | 24 | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E) | 2:44 |
-| 25 | [Helahoito](https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ) | [Benjamin](https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef) | [Helahoito](https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV) | 3:11 |
+| 25 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
 | 26 | [kevät tulee kun sä palaat](https://open.spotify.com/track/66TVSQDoXHHW1P68EwTWcn) | [louna0nline](https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy) | [kevät tulee kun sä palaat](https://open.spotify.com/album/248ZLnQmHtO0hIGS65UH5t) | 3:15 |
-| 27 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 27 | [Helahoito](https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ) | [Benjamin](https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef) | [Helahoito](https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV) | 3:11 |
 | 28 | [TOP TIER](https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ) | [OLGA](https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub) | [\#YOLO \(DELUXE\)](https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht) | 3:07 |
 | 29 | [Tähtisilmä](https://open.spotify.com/track/0MwgWoQUWx96OBvaS6LRKX) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [Aali](https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf) | [Tähtisilmä](https://open.spotify.com/album/58OzpAaGLpBGvyHNaZOogK) | 3:03 |
 | 30 | [Spotlight](https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu) | [Lage](https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c) | [Spotlight](https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq) | 2:38 |
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 37 | [Lapsuudensankari](https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY) | [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Lapsuudensankari](https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn) | 2:35 |
 | 38 | [Ei rakastuta ikinä](https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5), [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [Ei rakastuta ikinä](https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn) | 2:54 |
 | 39 | [DJ sai mut rakastumaan](https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83) | [AB](https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm), [Karri Koira](https://open.spotify.com/artist/1sQJfOZnTxWUPFb2wjgba5) | [DJ sai mut rakastumaan](https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL) | 2:54 |
-| 40 | [Gelateria](https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi) | [KAJ](https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t) | [Gelateria](https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq) | 3:08 |
-| 41 | [Dancing Alone](https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt) | [Kiara Nelson](https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa) | [Dancing Alone](https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI) | 2:16 |
+| 40 | [Dancing Alone](https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt) | [Kiara Nelson](https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa) | [Dancing Alone](https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI) | 2:16 |
+| 41 | [Gelateria](https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi) | [KAJ](https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t) | [Gelateria](https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq) | 3:08 |
 | 42 | [Titanic](https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp) | [Vilma Alina](https://open.spotify.com/artist/5zmBbgxO5dvb4sbsX6dL19) | [Titanic](https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW) | 3:09 |
 | 43 | [en tunne](https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt) | [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [en tunne](https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb) | 3:01 |
 | 44 | [Edestakaisin](https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5) | [Edestakaisin](https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK) | 2:33 |

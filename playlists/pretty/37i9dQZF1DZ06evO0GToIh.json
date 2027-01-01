@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 402986,
+  "num_followers": 403266,
   "original_name": "This Is Eden Mu\u00f1oz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAAAYXW5GX/d0Jpyr+odJdBf1",
+  "snapshot_id": "azRJgAAAAAA6CMOZAI/KNmzmmVFbT+R3",
   "tracks": [
     {
       "added_at": null,
@@ -347,22 +347,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mi Regreso",
-        "url": "https://open.spotify.com/album/4bq7eLWq5fazAwtsVnrQDM"
+        "name": "Ed\u00e9n Vol. III",
+        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
       },
       "artists": [
-        {
-          "name": "Victor Garcia",
-          "url": "https://open.spotify.com/artist/4GZOqR1Cx6YeBN2Lmv0B1e"
-        },
         {
           "name": "Eden Mu\u00f1oz",
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
         }
       ],
-      "duration_ms": 240561,
-      "name": "Otra Vez",
-      "url": "https://open.spotify.com/track/59GRTQJEI4zSyiCVmHRR6k"
+      "duration_ms": 214098,
+      "name": "Fuiste Mala",
+      "url": "https://open.spotify.com/track/7tLTolF26Enx6PVdhvnUZm"
     },
     {
       "added_at": null,
@@ -387,18 +383,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ed\u00e9n Vol. III",
-        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
+        "name": "Mi Regreso",
+        "url": "https://open.spotify.com/album/4bq7eLWq5fazAwtsVnrQDM"
       },
       "artists": [
+        {
+          "name": "Victor Garcia",
+          "url": "https://open.spotify.com/artist/4GZOqR1Cx6YeBN2Lmv0B1e"
+        },
         {
           "name": "Eden Mu\u00f1oz",
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
         }
       ],
-      "duration_ms": 214098,
-      "name": "Fuiste Mala",
-      "url": "https://open.spotify.com/track/7tLTolF26Enx6PVdhvnUZm"
+      "duration_ms": 240561,
+      "name": "Otra Vez",
+      "url": "https://open.spotify.com/track/59GRTQJEI4zSyiCVmHRR6k"
     },
     {
       "added_at": null,
@@ -427,8 +427,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Consejos Gratis",
-        "url": "https://open.spotify.com/album/10e10cYupx3U37Efv5691A"
+        "name": "La Historia Debe Continuar (TOUR EN VIVO) [En Vivo]",
+        "url": "https://open.spotify.com/album/7mZcXcmJJ2ZvuTu2bYTEek"
       },
       "artists": [
         {
@@ -436,9 +436,9 @@
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
         }
       ],
-      "duration_ms": 232178,
-      "name": "Mientes Tan Bien",
-      "url": "https://open.spotify.com/track/0Wnq2QHjYWkj70SC1B3cCJ"
+      "duration_ms": 189000,
+      "name": "Provocame - En Vivo",
+      "url": "https://open.spotify.com/track/6ORL6XCAtzCMBl9AFQGKe7"
     },
     {
       "added_at": null,
@@ -459,8 +459,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Historia Debe Continuar (TOUR EN VIVO) [En Vivo]",
-        "url": "https://open.spotify.com/album/7mZcXcmJJ2ZvuTu2bYTEek"
+        "name": "Consejos Gratis",
+        "url": "https://open.spotify.com/album/10e10cYupx3U37Efv5691A"
       },
       "artists": [
         {
@@ -468,9 +468,29 @@
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
         }
       ],
-      "duration_ms": 189000,
-      "name": "Provocame - En Vivo",
-      "url": "https://open.spotify.com/track/6ORL6XCAtzCMBl9AFQGKe7"
+      "duration_ms": 232178,
+      "name": "Mientes Tan Bien",
+      "url": "https://open.spotify.com/track/0Wnq2QHjYWkj70SC1B3cCJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ed\u00e9n Vol. III",
+        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        },
+        {
+          "name": "Tropical\u00edsimo Apache",
+          "url": "https://open.spotify.com/artist/1veLiIQBt4YcFO5Z36DwFO"
+        }
+      ],
+      "duration_ms": 165800,
+      "name": "Ojitos Mentirosos - con Tropical\u00edsimo Apache",
+      "url": "https://open.spotify.com/track/0IUkv8t1RjGoF92s1rWoFs"
     },
     {
       "added_at": null,
@@ -511,6 +531,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Los Prohibidos en Concierto (En Vivo)",
+        "url": "https://open.spotify.com/album/3gzdYEAAQztvZRwOHcWFR6"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "Eva Mar\u00eda - En Vivo",
+      "url": "https://open.spotify.com/track/1CozjSifqoiO7EQCxASENG"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ed\u00e9n Vol. III",
         "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
       },
@@ -518,15 +554,11 @@
         {
           "name": "Eden Mu\u00f1oz",
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        },
-        {
-          "name": "Tropical\u00edsimo Apache",
-          "url": "https://open.spotify.com/artist/1veLiIQBt4YcFO5Z36DwFO"
         }
       ],
-      "duration_ms": 165800,
-      "name": "Ojitos Mentirosos - con Tropical\u00edsimo Apache",
-      "url": "https://open.spotify.com/track/0IUkv8t1RjGoF92s1rWoFs"
+      "duration_ms": 160500,
+      "name": "La Noche Que Muri\u00f3 Chicago",
+      "url": "https://open.spotify.com/track/1OF3jNA82iHvjuZrJaXltK"
     },
     {
       "added_at": null,
@@ -543,22 +575,6 @@
       "duration_ms": 208298,
       "name": "Te Juro Que Te Amo",
       "url": "https://open.spotify.com/track/3qtGLAar7AhrbwLegrYOUE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Los Prohibidos en Concierto (En Vivo)",
-        "url": "https://open.spotify.com/album/3gzdYEAAQztvZRwOHcWFR6"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "Eva Mar\u00eda - En Vivo",
-      "url": "https://open.spotify.com/track/1CozjSifqoiO7EQCxASENG"
     },
     {
       "added_at": null,
@@ -583,22 +599,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ed\u00e9n Vol. III",
-        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 160500,
-      "name": "La Noche Que Muri\u00f3 Chicago",
-      "url": "https://open.spotify.com/track/1OF3jNA82iHvjuZrJaXltK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "\u00bfC\u00d3MO TE FUE SIN M\u00cd?",
         "url": "https://open.spotify.com/album/1sOJ96Wht6Sejoi0YgajvP"
       },
@@ -611,6 +611,22 @@
       "duration_ms": 216765,
       "name": "\u00bfC\u00d3MO TE FUE SIN M\u00cd?",
       "url": "https://open.spotify.com/track/6fTKsQnJ0pKjMzYt30KjRv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ed\u00e9n Vol. III",
+        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "duration_ms": 209800,
+      "name": "Ramito de Violetas",
+      "url": "https://open.spotify.com/track/7aDq169qWJW49f2hD1usnN"
     },
     {
       "added_at": null,
@@ -647,22 +663,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ed\u00e9n Vol. III",
-        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 209800,
-      "name": "Ramito de Violetas",
-      "url": "https://open.spotify.com/track/7aDq169qWJW49f2hD1usnN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Los Prohibidos en Concierto (En Vivo)",
         "url": "https://open.spotify.com/album/3gzdYEAAQztvZRwOHcWFR6"
       },
@@ -675,6 +675,22 @@
       "duration_ms": 154093,
       "name": "Cosas del Amor - En Vivo",
       "url": "https://open.spotify.com/track/6YzMEo6d3PbmtftbYwE9tj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ed\u00e9n Vol. III",
+        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "duration_ms": 193000,
+      "name": "Mira Oye",
+      "url": "https://open.spotify.com/track/4mZ6EvlG1A4QjgM0Jfepgc"
     },
     {
       "added_at": null,
@@ -711,22 +727,6 @@
       "duration_ms": 232692,
       "name": "Coleccionando Heridas",
       "url": "https://open.spotify.com/track/3A6JavykTX0AKvePIwxzaA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Ed\u00e9n Vol. III",
-        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 193000,
-      "name": "Mira Oye",
-      "url": "https://open.spotify.com/track/4mZ6EvlG1A4QjgM0Jfepgc"
     },
     {
       "added_at": null,
@@ -803,22 +803,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Louis",
-        "url": "https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k"
-      },
-      "artists": [
-        {
-          "name": "Eden Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
-        }
-      ],
-      "duration_ms": 215650,
-      "name": "Louis",
-      "url": "https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Creo en Ti",
         "url": "https://open.spotify.com/album/3spEvK7Mc5ITcn1SuuViNd"
       },
@@ -851,6 +835,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Louis",
+        "url": "https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "duration_ms": 215650,
+      "name": "Louis",
+      "url": "https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Eden Vol. II",
         "url": "https://open.spotify.com/album/1XA7mSFpMYANghXkxe9eml"
       },
@@ -867,8 +867,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Eden",
-        "url": "https://open.spotify.com/album/2Mhh5KI8hfKMkpHs7xkWBt"
+        "name": "Ed\u00e9n Vol. III",
+        "url": "https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x"
       },
       "artists": [
         {
@@ -876,9 +876,9 @@
           "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
         }
       ],
-      "duration_ms": 204246,
-      "name": "Traigo Saldo y Ganas de Rogar",
-      "url": "https://open.spotify.com/track/00j3Zw2inmVD3T0YJLNRvu"
+      "duration_ms": 184400,
+      "name": "La Ingenua",
+      "url": "https://open.spotify.com/track/5ZNfU0B1FbXHxNCC2X7b10"
     }
   ],
   "unique_name": "This Is Eden Mu\u00f1oz",

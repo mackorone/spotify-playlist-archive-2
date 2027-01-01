@@ -4,7 +4,7 @@
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-395 songs - 2 day 6 hr 16 min
+396 songs - 2 day 6 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [All The Earth](https://open.spotify.com/track/57h4CZ2g2FD0hMFMwMIeIY) | [Pelumi Deborah](https://open.spotify.com/artist/4UEAcfckZercWHlnw0jdOx), [Joe Mettle](https://open.spotify.com/artist/1An6gOOlZ9NITlQs2ZtBCb), [Judikay](https://open.spotify.com/artist/5Ja8vZu9RqunrDS0uIFL5x), [Thepeterjacobs](https://open.spotify.com/artist/30ikjsa4ad1hwe7NJsfh8Z) | [All The Earth](https://open.spotify.com/album/2a6QyOHyF3kFvr3GBqXBQ8) | 10:57 | 2026-07-24 | 2026-09-11 |
 | [All Things Are Possible \(Live\)](https://open.spotify.com/track/4mEl4NNDrzWLXC60nVlvnM) | [EJ Newton](https://open.spotify.com/artist/2y3CnYqAr0NYNrHD9ltAp4), [Great Grace Music](https://open.spotify.com/artist/22AZCb1o64DatHge9vhkTN) | [All Things Are Possible \(Live\)](https://open.spotify.com/album/5zAoHldAVbalTRk851wI1S) | 4:30 | 2024-04-12 |  |
 | [Amandla \- Live](https://open.spotify.com/track/1aouk0cuImwh43TboSr12l) | [Brilliant Baloyi](https://open.spotify.com/artist/4WrGUdLd8aQOczzzPZdnuA), [Sesi Rhoda](https://open.spotify.com/artist/5QGDLCb92eloRXUmd9UIGq) | [Amandla \(Live\)](https://open.spotify.com/album/3OoMombUZCPzfif0JtaRPD) | 8:54 | 2025-10-17 | 2025-11-14 |
-| [Amen \- Live](https://open.spotify.com/track/3gcQanI215bf0s6WSiGq3K) | [Apostle Joshua Selman Niemnak](https://open.spotify.com/artist/47g1paufbJM2YHBRd0gdo0) | [Amen \(Live\)](https://open.spotify.com/album/2TJ9siRItVDVBve6PpuxjE) | 22:05 | 2026-12-04 |  |
+| [Amen \- Live](https://open.spotify.com/track/3gcQanI215bf0s6WSiGq3K) | [Apostle Joshua Selman Niemnak](https://open.spotify.com/artist/47g1paufbJM2YHBRd0gdo0) | [Amen \(Live\)](https://open.spotify.com/album/2TJ9siRItVDVBve6PpuxjE) | 22:05 | 2026-12-04 | 2027-01-01 |
 | [Amen \- Live](https://open.spotify.com/track/0I4Mtcz94osb6CNmsTV58I) | [Dunsin Oyekan](https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM), [Pastor E.A Adeboye](https://open.spotify.com/artist/1o9Wsdmi8AIsqBsctcPeM8) | [Amen \(Live\)](https://open.spotify.com/album/543dGL7ntD305dtK6Jx8JB) | 9:07 | 2026-01-02 |  |
 | [Amen \- Live](https://open.spotify.com/track/5vVMTcdrdemhDKYsUeDq3m) | [FRA!](https://open.spotify.com/artist/07Bkdyq0lzTh2ayKwd40HN) | [Amen \(Live\)](https://open.spotify.com/album/5jfl39rUw28zJbmYNf3BjA) | 3:20 | 2024-05-10 | 2026-07-31 |
 | [Amen Hallelujah \- Live](https://open.spotify.com/track/1TyT7RZkxTcqktYqq8rioL) | [Favour Chetam](https://open.spotify.com/artist/7bLkYkzh7VPnaUcwWrUxh2), [Anthony Kani](https://open.spotify.com/artist/7q7gcqRoGAPXojRY9EFJAO) | [Amen Hallelujah \(Live\)](https://open.spotify.com/album/7jjEY3xjRQR01Gyarb2tX9) | 18:04 | 2026-10-16 |  |
@@ -131,6 +131,7 @@
 | [Haleluyah Mdumiseni \- Live](https://open.spotify.com/track/0cnL9GGXyZen3MtNb4pQCl) | [Lebo Sekgobela](https://open.spotify.com/artist/1s806zCT9QwrPEKEa0EEsx) | [Restored \(Live\)](https://open.spotify.com/album/4CVpV7NAYwOeWuZ9FSbFZ5) | 7:13 | 2024-02-23 |  |
 | [Hallelujah \- Live](https://open.spotify.com/track/53Vs8PsI3FEGr08i3f23mM) | [Nontokozo Mkhize](https://open.spotify.com/artist/2xYE0LYxFRGK9CQxLlkE7H) | [The Live Experience](https://open.spotify.com/album/62uXkHtrX8KDil8lEDSr7m) | 8:16 | 2026-01-30 | 2026-07-24 |
 | [Hallelujah Forever II](https://open.spotify.com/track/6EvVoIoVcau7a9XdcpBrA6) | [Olamiji Rasheed](https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX) | [Hallelujah Forever II](https://open.spotify.com/album/1w37tB4dsYznHEraavsM8T) | 6:34 | 2026-12-04 |  |
+| [Halleluyah \- Live](https://open.spotify.com/track/5D9etNiMl8CsAJebGwxwU2) | [Minister Prudence](https://open.spotify.com/artist/1nyFNgSDFMVOez6h1v8Ya5), [Rejoice Eweama](https://open.spotify.com/artist/7rosDzthN2cvfKH3O9Hokg) | [Halleluyah \(Live\)](https://open.spotify.com/album/0oHWRuOt3e2VqbiseN1tNx) | 8:58 | 2027-01-01 |  |
 | [Halleluyah \- Live](https://open.spotify.com/track/23tmE632HmYhBsJfWmT1kN) | [Promise Benson](https://open.spotify.com/artist/3Qq79ttYAI3U1Vhev6Og28) | [Halleluyah \(Live\)](https://open.spotify.com/album/793DO3iC0RYOzaXx2cgK6k) | 7:52 | 2025-01-10 | 2025-02-07 |
 | [He Reigns](https://open.spotify.com/track/0lCysHEilSagB1wvg2IW4S) | [Celestine Donkor](https://open.spotify.com/artist/7eEbZowRaxxKXr3aIA9YDc) | [He Reigns](https://open.spotify.com/album/5jhjBD8PUSfYOXnJVMVoMa) | 5:41 | 2024-10-04 | 2025-01-31 |
 | [Head In The Sky \- Live](https://open.spotify.com/track/02nPHOHMGfUKTmqjrILtHZ) | [BunjoVille Ug](https://open.spotify.com/artist/3f91pgWJ6c1s17VkGXEfeT) | [Rewind It \(Live\)](https://open.spotify.com/album/4tqreI2rZSuBxjOEBqEwT9) | 3:02 | 2025-04-25 | 2025-06-06 |

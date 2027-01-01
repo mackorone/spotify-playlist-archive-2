@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played music videos right now - Global.",
-  "num_followers": 13447,
+  "num_followers": 13493,
   "original_name": "Music Video Charts - Global",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsiZIAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsnvUAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
         "url": "https://open.spotify.com/album/0Ird3BTe1tW5ru9cMLhpwK"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Resenha 011",
         "url": "https://open.spotify.com/album/7krbQjp0pl7TyiAnVJ3HAD"
@@ -41,7 +41,23 @@
       "url": "https://open.spotify.com/track/3d6hgbSIWHQUQTAOgKNXd0"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/68V0UNmojiy3FdfX3MgshH"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "duration_ms": 170880,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/7cHl0IFDvszPoC7paK38eB"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Suzuki (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/2GqV0uoayjdzDgTvfLsSl0"
@@ -61,43 +77,7 @@
       "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "url": "https://open.spotify.com/album/68V0UNmojiy3FdfX3MgshH"
-      },
-      "artists": [
-        {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-        }
-      ],
-      "duration_ms": 170880,
-      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "url": "https://open.spotify.com/track/7cHl0IFDvszPoC7paK38eB"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "The Book of Love",
-        "url": "https://open.spotify.com/album/6VPjlmlZ7k4BgipBWkSaXz"
-      },
-      "artists": [
-        {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        },
-        {
-          "name": "War Child Records",
-          "url": "https://open.spotify.com/artist/6LUTQHiyRTjNLKtt9Ypstg"
-        }
-      ],
-      "duration_ms": 254880,
-      "name": "The Book of Love",
-      "url": "https://open.spotify.com/track/6jgvRSXg7L1Fp8nRawR1Hy"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Dai Dai",
         "url": "https://open.spotify.com/album/4VTgcjLUtqudJhB0X7irDx"
@@ -117,7 +97,23 @@
       "url": "https://open.spotify.com/track/59ulCNXlrxTeZ86ZshGkS8"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Babydoll",
+        "url": "https://open.spotify.com/album/1FELSuT6qsHJHTen2TRA4Z"
+      },
+      "artists": [
+        {
+          "name": "Jamie Miller",
+          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+        }
+      ],
+      "duration_ms": 189924,
+      "name": "Babydoll",
+      "url": "https://open.spotify.com/track/0Lsu4kjV6NSxOLaYh1nL97"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "BbY WOW",
         "url": "https://open.spotify.com/album/5nxte76LzyziSGXcU7qwq8"
@@ -141,59 +137,7 @@
       "url": "https://open.spotify.com/track/2d4FSdKcsMiKVFKBcZxs2f"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Babydoll",
-        "url": "https://open.spotify.com/album/1FELSuT6qsHJHTen2TRA4Z"
-      },
-      "artists": [
-        {
-          "name": "Jamie Miller",
-          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
-        }
-      ],
-      "duration_ms": 189924,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/0Lsu4kjV6NSxOLaYh1nL97"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Burn This Shit Down (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/2SFKuM7GFghMGa2VjkkKNi"
-      },
-      "artists": [
-        {
-          "name": "Travis Scott",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 322375,
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/0eECJZU7xI18CQqql6xUSb"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Stop The Wedding!",
-        "url": "https://open.spotify.com/album/6SoOItn8A9lwORTSuoVa1X"
-      },
-      "artists": [
-        {
-          "name": "Ashe",
-          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
-        }
-      ],
-      "duration_ms": 208298,
-      "name": "Stop The Wedding!",
-      "url": "https://open.spotify.com/track/4aMJ34GZtHbDu5rolkF0Hy"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
         "url": "https://open.spotify.com/album/72bmic4crQ82XTL3pixOQr"
@@ -217,7 +161,43 @@
       "url": "https://open.spotify.com/track/4bDuMySQigKCs7SdvqA0p6"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Stop The Wedding!",
+        "url": "https://open.spotify.com/album/6SoOItn8A9lwORTSuoVa1X"
+      },
+      "artists": [
+        {
+          "name": "Ashe",
+          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "duration_ms": 208298,
+      "name": "Stop The Wedding!",
+      "url": "https://open.spotify.com/track/4aMJ34GZtHbDu5rolkF0Hy"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "The Book of Love",
+        "url": "https://open.spotify.com/album/6VPjlmlZ7k4BgipBWkSaXz"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        },
+        {
+          "name": "War Child Records",
+          "url": "https://open.spotify.com/artist/6LUTQHiyRTjNLKtt9Ypstg"
+        }
+      ],
+      "duration_ms": 254880,
+      "name": "The Book of Love",
+      "url": "https://open.spotify.com/track/6jgvRSXg7L1Fp8nRawR1Hy"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Housewife",
         "url": "https://open.spotify.com/album/2ebbnxsdZE76RvNxL1Z74C"
@@ -233,55 +213,7 @@
       "url": "https://open.spotify.com/track/7C6i75mzAOyJz1K3nqgMAr"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Vuelve",
-        "url": "https://open.spotify.com/album/4WHQLXePiOEUb2oWwPrIQx"
-      },
-      "artists": [
-        {
-          "name": "Anuel AA",
-          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        }
-      ],
-      "duration_ms": 290718,
-      "name": "Vuelve",
-      "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "The Happy Song",
-        "url": "https://open.spotify.com/album/7yXL5f1zaLiL8DOiewjU5m"
-      },
-      "artists": [
-        {
-          "name": "Imogen Heap",
-          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
-        }
-      ],
-      "duration_ms": 157802,
-      "name": "The Happy Song",
-      "url": "https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
-        "url": "https://open.spotify.com/album/1FVI4nxZlKMv5zvU0KMQGp"
-      },
-      "artists": [
-        {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-        }
-      ],
-      "duration_ms": 219690,
-      "name": "Housewife - Live from The Victoria's Secret Fashion Show 2026",
-      "url": "https://open.spotify.com/track/61LsiYvjx6R4taEZUOyWQb"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "hate that i made you love me (live from the eternal sunshine tour)",
         "url": "https://open.spotify.com/album/2FrUhka1zk8e9GQxs5csGB"
@@ -297,23 +229,43 @@
       "url": "https://open.spotify.com/track/53JQykEeFgdGRnfhKr9chz"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "SWIM (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/31iTpQCIEaHrv3WxPfurxD"
+        "name": "Vuelve",
+        "url": "https://open.spotify.com/album/4WHQLXePiOEUb2oWwPrIQx"
       },
       "artists": [
         {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
         }
       ],
-      "duration_ms": 162163,
-      "name": "SWIM (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/0KWuWlRY6IRCWUS7IJ2ObH"
+      "duration_ms": 290718,
+      "name": "Vuelve",
+      "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2SFKuM7GFghMGa2VjkkKNi"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 322375,
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/0eECJZU7xI18CQqql6xUSb"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "P\u00f3s (Ao Vivo)",
         "url": "https://open.spotify.com/album/46ULCI22PFVSZqGWSZYKGI"
@@ -329,7 +281,23 @@
       "url": "https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "The Happy Song",
+        "url": "https://open.spotify.com/album/7yXL5f1zaLiL8DOiewjU5m"
+      },
+      "artists": [
+        {
+          "name": "Imogen Heap",
+          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
+        }
+      ],
+      "duration_ms": 157802,
+      "name": "The Happy Song",
+      "url": "https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Postinho de Gasolina",
         "url": "https://open.spotify.com/album/4KTmr1K2nYNZIl2LjibV3d"
@@ -345,7 +313,7 @@
       "url": "https://open.spotify.com/track/6UZq14fcGEzuMvnryb02He"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Nicole Kidman",
         "url": "https://open.spotify.com/album/0HCLdQDbY4uVGjb6p1j8oF"
@@ -361,119 +329,23 @@
       "url": "https://open.spotify.com/track/4fBnFBSVjHfDv8dqXxKw05"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "2.0 (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/1PtRZuSJNqM03FYgdbzWih"
+        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
+        "url": "https://open.spotify.com/album/1FVI4nxZlKMv5zvU0KMQGp"
       },
       "artists": [
         {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
         }
       ],
-      "duration_ms": 190281,
-      "name": "2.0 (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/44dQsteUZzZ5aN1uS8lhRj"
+      "duration_ms": 219690,
+      "name": "Housewife - Live from The Victoria's Secret Fashion Show 2026",
+      "url": "https://open.spotify.com/track/61LsiYvjx6R4taEZUOyWQb"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Ain't In LA",
-        "url": "https://open.spotify.com/album/79Y6nRU3x2vkaSjTfWIUzT"
-      },
-      "artists": [
-        {
-          "name": "AD\u00c9LA",
-          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
-        }
-      ],
-      "duration_ms": 184960,
-      "name": "Ain't In LA",
-      "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Last Christmas",
-        "url": "https://open.spotify.com/album/6KwQ61tsNF4ru0Di47b5Df"
-      },
-      "artists": [
-        {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 277781,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2sIvNRBvLNQX1rxVoPwJPE"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Resenha dos Amigos 4.0",
-        "url": "https://open.spotify.com/album/6AD3CVg0y8JHrct8RTfuSI"
-      },
-      "artists": [
-        {
-          "name": "DG e Batid\u00e3o Stronda",
-          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
-        }
-      ],
-      "duration_ms": 444992,
-      "name": "Resenha dos Amigos 4.0",
-      "url": "https://open.spotify.com/track/5YyNgNIPA4V1Zz4I2TfZ3T"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "You're Under Arrest",
-        "url": "https://open.spotify.com/album/0HnvQlUVgl8yD11bmohZI1"
-      },
-      "artists": [
-        {
-          "name": "ILLIT",
-          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-        }
-      ],
-      "duration_ms": 189043,
-      "name": "You're Under Arrest",
-      "url": "https://open.spotify.com/track/74NlZddGvBw0RfEXR0hDje"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Man I Need",
-        "url": "https://open.spotify.com/album/4oAhKpfMVpiMDKqnMHha7Q"
-      },
-      "artists": [
-        {
-          "name": "Olivia Dean",
-          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
-        }
-      ],
-      "duration_ms": 201850,
-      "name": "Man I Need",
-      "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "It's Me",
-        "url": "https://open.spotify.com/album/5RA8rcgYD1RCgdZgzgP8nE"
-      },
-      "artists": [
-        {
-          "name": "ILLIT",
-          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-        }
-      ],
-      "duration_ms": 146249,
-      "name": "It's Me",
-      "url": "https://open.spotify.com/track/3cD5mr6KeFMlmgzAWdVZR7"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "BATE COXA",
         "url": "https://open.spotify.com/album/6I4RYv1K4D9lgbVxHvhipa"
@@ -501,43 +373,103 @@
       "url": "https://open.spotify.com/track/6GhMk1USRZ7O6zBbNQRweX"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "Die With A Smile",
-        "url": "https://open.spotify.com/album/27THCDYBxFzA9R1Ku7TfIJ"
+        "name": "Ain't In LA",
+        "url": "https://open.spotify.com/album/79Y6nRU3x2vkaSjTfWIUzT"
       },
       "artists": [
         {
-          "name": "Lady Gaga",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-        },
-        {
-          "name": "Bruno Mars",
-          "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
         }
       ],
-      "duration_ms": 252302,
-      "name": "Die With A Smile",
-      "url": "https://open.spotify.com/track/1Ywk7HecwsfJWy2pxaaQZM"
+      "duration_ms": 184960,
+      "name": "Ain't In LA",
+      "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "All I Want For Christmas Is You",
-        "url": "https://open.spotify.com/album/3Y3HGHWLrtJEzdwuTWU6Tp"
+        "name": "SWIM (Live at Pier 17) | Presented by Spotify",
+        "url": "https://open.spotify.com/album/31iTpQCIEaHrv3WxPfurxD"
       },
       "artists": [
         {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+          "name": "BTS",
+          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
         }
       ],
-      "duration_ms": 236010,
-      "name": "All I Want For Christmas Is You",
-      "url": "https://open.spotify.com/track/0XSzsXxRtHARGF0wuULAUG"
+      "duration_ms": 162163,
+      "name": "SWIM (Live at Pier 17) | Presented by Spotify",
+      "url": "https://open.spotify.com/track/0KWuWlRY6IRCWUS7IJ2ObH"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "2.0 (Live at Pier 17) | Presented by Spotify",
+        "url": "https://open.spotify.com/album/1PtRZuSJNqM03FYgdbzWih"
+      },
+      "artists": [
+        {
+          "name": "BTS",
+          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+        }
+      ],
+      "duration_ms": 190281,
+      "name": "2.0 (Live at Pier 17) | Presented by Spotify",
+      "url": "https://open.spotify.com/track/44dQsteUZzZ5aN1uS8lhRj"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Man I Need",
+        "url": "https://open.spotify.com/album/4oAhKpfMVpiMDKqnMHha7Q"
+      },
+      "artists": [
+        {
+          "name": "Olivia Dean",
+          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "duration_ms": 201850,
+      "name": "Man I Need",
+      "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "You're Under Arrest",
+        "url": "https://open.spotify.com/album/0HnvQlUVgl8yD11bmohZI1"
+      },
+      "artists": [
+        {
+          "name": "ILLIT",
+          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+        }
+      ],
+      "duration_ms": 189043,
+      "name": "You're Under Arrest",
+      "url": "https://open.spotify.com/track/74NlZddGvBw0RfEXR0hDje"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Resenha dos Amigos 4.0",
+        "url": "https://open.spotify.com/album/6AD3CVg0y8JHrct8RTfuSI"
+      },
+      "artists": [
+        {
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        }
+      ],
+      "duration_ms": 444992,
+      "name": "Resenha dos Amigos 4.0",
+      "url": "https://open.spotify.com/track/5YyNgNIPA4V1Zz4I2TfZ3T"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Every Breath You Take",
         "url": "https://open.spotify.com/album/2KtejeEquzzMwIVfdSCVb2"
@@ -553,39 +485,7 @@
       "url": "https://open.spotify.com/track/5fTGZbWKEI0PHOpZVcyS68"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Hootie Frutti",
-        "url": "https://open.spotify.com/album/2rPaL00arekWCIcHG319Mo"
-      },
-      "artists": [
-        {
-          "name": "KATSEYE",
-          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
-        }
-      ],
-      "duration_ms": 153174,
-      "name": "Hootie Frutti",
-      "url": "https://open.spotify.com/track/7tN8t1hdcS2VF7aSakMfOT"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Olimpo",
-        "url": "https://open.spotify.com/album/7sjWvRS0ryfcK76KFJwHBA"
-      },
-      "artists": [
-        {
-          "name": "Neton Vega",
-          "url": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-        }
-      ],
-      "duration_ms": 152318,
-      "name": "Olimpo",
-      "url": "https://open.spotify.com/track/0CkdeezVG7sqiFlWDnIUhd"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Choosin' Texas",
         "url": "https://open.spotify.com/album/5ulLgaXSGELJRGFsO8p2pZ"
@@ -601,87 +501,7 @@
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "back to friends",
-        "url": "https://open.spotify.com/album/7yYMssiAqkt52ZuqSuxUS6"
-      },
-      "artists": [
-        {
-          "name": "sombr",
-          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-        }
-      ],
-      "duration_ms": 202346,
-      "name": "back to friends",
-      "url": "https://open.spotify.com/track/3gCEBalMhCFY4zWOLhzSWt"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "BIRDS OF A FEATHER",
-        "url": "https://open.spotify.com/album/4e2Mrqs5CgdDy4Dmx6ShiT"
-      },
-      "artists": [
-        {
-          "name": "Billie Eilish",
-          "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
-        }
-      ],
-      "duration_ms": 213258,
-      "name": "BIRDS OF A FEATHER",
-      "url": "https://open.spotify.com/track/6uMOteLgUpMjkDQcCsoyo5"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/1ZHVo1MDKy7BXmLASfqc2C"
-      },
-      "artists": [
-        {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "duration_ms": 191305,
-      "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/15rwL0jnoGk8n2kmYY8DP0"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Snowman",
-        "url": "https://open.spotify.com/album/40XYrlP145PTVWNZBQzJMM"
-      },
-      "artists": [
-        {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "duration_ms": 172266,
-      "name": "Snowman",
-      "url": "https://open.spotify.com/track/4478hK5vl9IVnYr2pxW7jP"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Me Reh\u00faso",
-        "url": "https://open.spotify.com/album/3v2H0Gu2KxusfMdGnhksRV"
-      },
-      "artists": [
-        {
-          "name": "Danny Ocean",
-          "url": "https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj"
-        }
-      ],
-      "duration_ms": 212309,
-      "name": "Me Reh\u00faso",
-      "url": "https://open.spotify.com/track/3ixd3roAc4Zlxejevskffz"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Beauty And A Beat",
         "url": "https://open.spotify.com/album/1X68xZ3V7TNgzApECVuFXJ"
@@ -701,7 +521,171 @@
       "url": "https://open.spotify.com/track/3UaxFZPbvtVPWt9HvVemtl"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "back to friends",
+        "url": "https://open.spotify.com/album/7yYMssiAqkt52ZuqSuxUS6"
+      },
+      "artists": [
+        {
+          "name": "sombr",
+          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "duration_ms": 202346,
+      "name": "back to friends",
+      "url": "https://open.spotify.com/track/3gCEBalMhCFY4zWOLhzSWt"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Die With A Smile",
+        "url": "https://open.spotify.com/album/27THCDYBxFzA9R1Ku7TfIJ"
+      },
+      "artists": [
+        {
+          "name": "Lady Gaga",
+          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "name": "Bruno Mars",
+          "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        }
+      ],
+      "duration_ms": 252302,
+      "name": "Die With A Smile",
+      "url": "https://open.spotify.com/track/1Ywk7HecwsfJWy2pxaaQZM"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Hootie Frutti",
+        "url": "https://open.spotify.com/album/2rPaL00arekWCIcHG319Mo"
+      },
+      "artists": [
+        {
+          "name": "KATSEYE",
+          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
+        }
+      ],
+      "duration_ms": 153174,
+      "name": "Hootie Frutti",
+      "url": "https://open.spotify.com/track/7tN8t1hdcS2VF7aSakMfOT"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "BIRDS OF A FEATHER",
+        "url": "https://open.spotify.com/album/4e2Mrqs5CgdDy4Dmx6ShiT"
+      },
+      "artists": [
+        {
+          "name": "Billie Eilish",
+          "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+        }
+      ],
+      "duration_ms": 213258,
+      "name": "BIRDS OF A FEATHER",
+      "url": "https://open.spotify.com/track/6uMOteLgUpMjkDQcCsoyo5"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "It's Me",
+        "url": "https://open.spotify.com/album/5RA8rcgYD1RCgdZgzgP8nE"
+      },
+      "artists": [
+        {
+          "name": "ILLIT",
+          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+        }
+      ],
+      "duration_ms": 146249,
+      "name": "It's Me",
+      "url": "https://open.spotify.com/track/3cD5mr6KeFMlmgzAWdVZR7"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Me Reh\u00faso",
+        "url": "https://open.spotify.com/album/3v2H0Gu2KxusfMdGnhksRV"
+      },
+      "artists": [
+        {
+          "name": "Danny Ocean",
+          "url": "https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj"
+        }
+      ],
+      "duration_ms": 212309,
+      "name": "Me Reh\u00faso",
+      "url": "https://open.spotify.com/track/3ixd3roAc4Zlxejevskffz"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "SIETE",
+        "url": "https://open.spotify.com/album/2FGrwdcJf7SLMNGKqxmGgL"
+      },
+      "artists": [
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+        }
+      ],
+      "duration_ms": 152414,
+      "name": "SIETE",
+      "url": "https://open.spotify.com/track/6KfC0ErxIamnZZTmFsF48x"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Let's Get Back",
+        "url": "https://open.spotify.com/album/5GOrRIKWwz3yzQzjoG5Q30"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 128298,
+      "name": "Let's Get Back",
+      "url": "https://open.spotify.com/track/4dytFhGu7hQNseLaQ5DDll"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Olimpo",
+        "url": "https://open.spotify.com/album/7sjWvRS0ryfcK76KFJwHBA"
+      },
+      "artists": [
+        {
+          "name": "Neton Vega",
+          "url": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+        }
+      ],
+      "duration_ms": 152318,
+      "name": "Olimpo",
+      "url": "https://open.spotify.com/track/0CkdeezVG7sqiFlWDnIUhd"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Billie Jean",
+        "url": "https://open.spotify.com/album/0mV7pWZ1l0UzouNhXs6mgw"
+      },
+      "artists": [
+        {
+          "name": "Michael Jackson",
+          "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        }
+      ],
+      "duration_ms": 295850,
+      "name": "Billie Jean",
+      "url": "https://open.spotify.com/track/6ubVGK4Dvg60vwuLsI2925"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "Las mas bonitas son p#tas",
         "url": "https://open.spotify.com/album/2cag3Hwu0GW3QiRFpT8deb"
@@ -717,7 +701,71 @@
       "url": "https://open.spotify.com/track/0cBpT2wN2wxjks14Ln1s1J"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/6KwQ61tsNF4ru0Di47b5Df"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 277781,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2sIvNRBvLNQX1rxVoPwJPE"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
+        "url": "https://open.spotify.com/album/1ZHVo1MDKy7BXmLASfqc2C"
+      },
+      "artists": [
+        {
+          "name": "BTS",
+          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+        }
+      ],
+      "duration_ms": 191305,
+      "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
+      "url": "https://open.spotify.com/track/15rwL0jnoGk8n2kmYY8DP0"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "Do I Wanna Know?",
+        "url": "https://open.spotify.com/album/4oO01aKtW6qNdFJcjE1TTt"
+      },
+      "artists": [
+        {
+          "name": "Arctic Monkeys",
+          "url": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+        }
+      ],
+      "duration_ms": 265685,
+      "name": "Do I Wanna Know?",
+      "url": "https://open.spotify.com/track/70WYrDuy8goeSLe3wNkQiy"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
+      "album": {
+        "name": "BAILE INoLVIDABLE",
+        "url": "https://open.spotify.com/album/4yooEeZDR0jWXyKymFwgDC"
+      },
+      "artists": [
+        {
+          "name": "Bad Bunny",
+          "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "duration_ms": 378846,
+      "name": "BAILE INoLVIDABLE",
+      "url": "https://open.spotify.com/track/4Ptv7RR39ziYEr2eesvPb9"
+    },
+    {
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "NEON",
         "url": "https://open.spotify.com/album/7xws1ukY6rom1XiNMkqymW"
@@ -737,39 +785,23 @@
       "url": "https://open.spotify.com/track/7jxvTuayRsXvlmh2U0L7yf"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "Do I Wanna Know?",
-        "url": "https://open.spotify.com/album/4oO01aKtW6qNdFJcjE1TTt"
+        "name": "Gabriela",
+        "url": "https://open.spotify.com/album/5F2B0mVrS5GdhKMc6GBhox"
       },
       "artists": [
         {
-          "name": "Arctic Monkeys",
-          "url": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+          "name": "KATSEYE",
+          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
         }
       ],
-      "duration_ms": 265685,
-      "name": "Do I Wanna Know?",
-      "url": "https://open.spotify.com/track/70WYrDuy8goeSLe3wNkQiy"
+      "duration_ms": 293376,
+      "name": "Gabriela",
+      "url": "https://open.spotify.com/track/5x2kR0EpPMXF2C8EnPR7kU"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "the cure",
-        "url": "https://open.spotify.com/album/2QKCMUiu4LeOVN7fVIa22y"
-      },
-      "artists": [
-        {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "duration_ms": 314238,
-      "name": "the cure",
-      "url": "https://open.spotify.com/track/6aedim7Xd6XWqFDfv6z1Vx"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
         "name": "ICONIC BY MISTAKE",
         "url": "https://open.spotify.com/album/0gjfMkpsH1y95M4wfe7WUJ"
@@ -793,88 +825,52 @@
       "url": "https://open.spotify.com/track/74N8QkVmJgLKXMqHS27I3T"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "Touch",
-        "url": "https://open.spotify.com/album/01ynN8qJ1KTcK71oIpocdJ"
+        "name": "Si Antes Te Hubiera Conocido",
+        "url": "https://open.spotify.com/album/6XCUEebM9ZmuFE6UaKgkSp"
       },
       "artists": [
         {
-          "name": "KATSEYE",
-          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         }
       ],
-      "duration_ms": 138521,
-      "name": "Touch",
-      "url": "https://open.spotify.com/track/15dlnZCOoJgNh6C2kIe3z4"
+      "duration_ms": 274800,
+      "name": "Si Antes Te Hubiera Conocido",
+      "url": "https://open.spotify.com/track/5geixbM9crd2eA3vU6Rsgl"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "So Easy (To Fall In Love)",
-        "url": "https://open.spotify.com/album/7lgnL2Z6WqvP4qDArZGnE5"
+        "name": "Ordinary",
+        "url": "https://open.spotify.com/album/4BfXBNMwUjRE82v8yy7Gre"
       },
       "artists": [
         {
-          "name": "Olivia Dean",
-          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+          "name": "Alex Warren",
+          "url": "https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB"
         }
       ],
-      "duration_ms": 196928,
-      "name": "So Easy (To Fall In Love)",
-      "url": "https://open.spotify.com/track/3YjIBOS1cdMpr5vyKMIxUJ"
+      "duration_ms": 185365,
+      "name": "Ordinary",
+      "url": "https://open.spotify.com/track/22CA8GnsXHYdTmuuF4ZGOb"
     },
     {
-      "added_at": "2026-12-30 16:10:37",
+      "added_at": "2026-12-31 15:45:47",
       "album": {
-        "name": "LNMLDM",
-        "url": "https://open.spotify.com/album/2XcxueCHWsbXjmN4jlIYR0"
+        "name": "the cure",
+        "url": "https://open.spotify.com/album/2QKCMUiu4LeOVN7fVIa22y"
       },
       "artists": [
         {
-          "name": "Hades66",
-          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
         }
       ],
-      "duration_ms": 164759,
-      "name": "LNMLDM",
-      "url": "https://open.spotify.com/track/358lNRd5ysplKPxkREtsn5"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Animal",
-        "url": "https://open.spotify.com/album/49aMeANi1xcwJ6NgcvoQ3E"
-      },
-      "artists": [
-        {
-          "name": "KATSEYE",
-          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
-        }
-      ],
-      "duration_ms": 191074,
-      "name": "Animal",
-      "url": "https://open.spotify.com/track/4j3YeF9Jll295K6dIvA7gR"
-    },
-    {
-      "added_at": "2026-12-30 16:10:37",
-      "album": {
-        "name": "Romansexx del Ruido",
-        "url": "https://open.spotify.com/album/4L3pelu3dH82WCwKWDzDhP"
-      },
-      "artists": [
-        {
-          "name": "Feid",
-          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-        },
-        {
-          "name": "Alvaro Diaz",
-          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
-        }
-      ],
-      "duration_ms": 166299,
-      "name": "Romansexx del Ruido",
-      "url": "https://open.spotify.com/track/5k7YbzaNBXaZykwdim92Jf"
+      "duration_ms": 314238,
+      "name": "the cure",
+      "url": "https://open.spotify.com/track/6aedim7Xd6XWqFDfv6z1Vx"
     }
   ],
   "unique_name": "Music Video Charts - Global",

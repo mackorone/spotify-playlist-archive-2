@@ -1,12 +1,12 @@
 {
   "description": "Check out the best new music videos from around the world. Music videos only available on Premium.",
-  "num_followers": 10800,
+  "num_followers": 10826,
   "original_name": "Best New Videos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADFEfflcZetc1YidVcOWNOtORXeS",
+  "snapshot_id": "AAAAAP7mOrJKlVTciABSsQCCZi5jSyXA",
   "tracks": [
     {
       "added_at": "2026-12-14 17:57:56",
@@ -23,6 +23,38 @@
       "duration_ms": 308933,
       "name": "Senro",
       "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
+    },
+    {
+      "added_at": "2026-12-31 23:07:00",
+      "album": {
+        "name": "Nasty Dirty Gross",
+        "url": "https://open.spotify.com/album/1QSz7FKDJyq8OCZSi5nmhT"
+      },
+      "artists": [
+        {
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "duration_ms": 138797,
+      "name": "Nasty Dirty Gross",
+      "url": "https://open.spotify.com/track/3y6bEMrr1mSIR10J8fiOVl"
+    },
+    {
+      "added_at": "2026-12-31 23:07:00",
+      "album": {
+        "name": "SIETE",
+        "url": "https://open.spotify.com/album/1cZZZULk54koNoeTDPpGNg"
+      },
+      "artists": [
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+        }
+      ],
+      "duration_ms": 136451,
+      "name": "SIETE",
+      "url": "https://open.spotify.com/track/0bo1esRcY72bU3d9QpEy5W"
     },
     {
       "added_at": "2026-12-14 17:57:56",

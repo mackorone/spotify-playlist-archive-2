@@ -22892,7 +22892,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 201926,
       "name": "Beso Eterno",
       "url": "https://open.spotify.com/track/7uEkXyAvQcGQmfE0D3a5Iy"
@@ -124484,7 +124484,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 143554,
       "name": "Latin Lover",
       "url": "https://open.spotify.com/track/3cQiGYbRrgcIOlvKWf1gDa"
@@ -137382,6 +137382,24 @@
       "duration_ms": 168288,
       "name": "Me Dicen Ivan",
       "url": "https://open.spotify.com/track/3tZxEBZxjC9Y6UN3LTTZpD"
+    },
+    {
+      "album": {
+        "name": "Me Dicen Kukis",
+        "url": "https://open.spotify.com/album/6ecjxTdwldmLVqYfqjubPR"
+      },
+      "artists": [
+        {
+          "name": "Victor Valverde",
+          "url": "https://open.spotify.com/artist/20nJFshDG1OYH7Qp9K0TXf"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190465,
+      "name": "Me Dicen Kukis",
+      "url": "https://open.spotify.com/track/3F2XjOBuecO6ZDUkHgo36R"
     },
     {
       "album": {
@@ -213650,6 +213668,24 @@
       "duration_ms": 185360,
       "name": "Te Me Sigues Antojando",
       "url": "https://open.spotify.com/track/1lmHmsQN66qHztoYgWrzZy"
+    },
+    {
+      "album": {
+        "name": "Te Me Vas",
+        "url": "https://open.spotify.com/album/68dPDUqTEeIjt2lKeEDMSR"
+      },
+      "artists": [
+        {
+          "name": "Los Farmerz",
+          "url": "https://open.spotify.com/artist/5aZppZ1lCv3Y09RuunlN1a"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167574,
+      "name": "Te Me Vas",
+      "url": "https://open.spotify.com/track/6ORSaJedShTmEzfsLrYhn3"
     },
     {
       "album": {

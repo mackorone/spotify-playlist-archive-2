@@ -1,6 +1,6 @@
 {
   "description": "Your personalized GTA San Andreas radio station",
-  "num_followers": 6947,
+  "num_followers": 6987,
   "original_name": "Grand Theft Auto San Andreas Radio",
   "owner": {
     "name": "Spotify",
@@ -1207,22 +1207,6 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "The Singles: Vol. 9 1973-1975",
-        "url": "https://open.spotify.com/album/0iQyfK5hgJyt9G9fsfr01X"
-      },
-      "artists": [
-        {
-          "name": "James Brown",
-          "url": "https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW"
-        }
-      ],
-      "duration_ms": 242893,
-      "name": "Funky President (People It's Bad)",
-      "url": "https://open.spotify.com/track/5NqTTlvWo6S9J1QW0rGLJI"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
         "name": "The 18th Letter / The Book Of Life",
         "url": "https://open.spotify.com/album/24ukVVKIZapjS6uDgF1qSn"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 283422,
       "name": "I Know You Got Soul",
       "url": "https://open.spotify.com/track/3Hkp1WixgTvAYcWs0DARcW"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
+        "name": "The Singles: Vol. 9 1973-1975",
+        "url": "https://open.spotify.com/album/0iQyfK5hgJyt9G9fsfr01X"
+      },
+      "artists": [
+        {
+          "name": "James Brown",
+          "url": "https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW"
+        }
+      ],
+      "duration_ms": 242893,
+      "name": "Funky President (People It's Bad)",
+      "url": "https://open.spotify.com/track/5NqTTlvWo6S9J1QW0rGLJI"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1387,18 +1387,18 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "N.W.A. And Their Family Reunion",
-        "url": "https://open.spotify.com/album/211cmD9AlnfpVTEjhrokzl"
+        "name": "Lean On Me (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5f4qQxCg1mLFz7qMkGH2tN"
       },
       "artists": [
         {
-          "name": "N.W.A.",
-          "url": "https://open.spotify.com/artist/4EnEZVjo3w1cwcQYePccay"
+          "name": "Guns N' Roses",
+          "url": "https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC"
         }
       ],
-      "duration_ms": 263093,
-      "name": "Express Yourself - Remastered 2000",
-      "url": "https://open.spotify.com/track/0Qp37xG9JmIpYURi8xJl3E"
+      "duration_ms": 273066,
+      "name": "Welcome To The Jungle",
+      "url": "https://open.spotify.com/track/4fnGw1e3iYLlRqzJjhXUQI"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1419,34 +1419,18 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "Lean On Me (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/5f4qQxCg1mLFz7qMkGH2tN"
+        "name": "N.W.A. And Their Family Reunion",
+        "url": "https://open.spotify.com/album/211cmD9AlnfpVTEjhrokzl"
       },
       "artists": [
         {
-          "name": "Guns N' Roses",
-          "url": "https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC"
+          "name": "N.W.A.",
+          "url": "https://open.spotify.com/artist/4EnEZVjo3w1cwcQYePccay"
         }
       ],
-      "duration_ms": 273066,
-      "name": "Welcome To The Jungle",
-      "url": "https://open.spotify.com/track/4fnGw1e3iYLlRqzJjhXUQI"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
-        "name": "Eazy-Duz- It/5150 Home 4 Tha Sick (World) [Explicit]",
-        "url": "https://open.spotify.com/album/0Onvyw9m5nY0TFnFM8dwYF"
-      },
-      "artists": [
-        {
-          "name": "Eazy-E",
-          "url": "https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX"
-        }
-      ],
-      "duration_ms": 221866,
-      "name": "Eazy-er Said Than Dunn",
-      "url": "https://open.spotify.com/track/0LuV6XKDFjd3fmfE8MVaM7"
+      "duration_ms": 263093,
+      "name": "Express Yourself - Remastered 2000",
+      "url": "https://open.spotify.com/track/0Qp37xG9JmIpYURi8xJl3E"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1463,6 +1447,22 @@
       "duration_ms": 225040,
       "name": "Personal Jesus - 2006 Remaster",
       "url": "https://open.spotify.com/track/3gv4AhWWneEu2oh1Egz652"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
+        "name": "Eazy-Duz- It/5150 Home 4 Tha Sick (World) [Explicit]",
+        "url": "https://open.spotify.com/album/0Onvyw9m5nY0TFnFM8dwYF"
+      },
+      "artists": [
+        {
+          "name": "Eazy-E",
+          "url": "https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX"
+        }
+      ],
+      "duration_ms": 221866,
+      "name": "Eazy-er Said Than Dunn",
+      "url": "https://open.spotify.com/track/0LuV6XKDFjd3fmfE8MVaM7"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "It Takes A Nation Of Millions To Hold Us Back",
-        "url": "https://open.spotify.com/album/03Mx6yaV7k4bsEmcTH8J49"
-      },
-      "artists": [
-        {
-          "name": "Public Enemy",
-          "url": "https://open.spotify.com/artist/6Mo9PoU6svvhgEum7wh2Nd"
-        }
-      ],
-      "duration_ms": 302800,
-      "name": "Rebel Without A Pause",
-      "url": "https://open.spotify.com/track/1zONdCQrEJ4t3mlzKQADEN"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
         "name": "Little Queen",
         "url": "https://open.spotify.com/album/2kQfdicVfZex5ngOOLiIDy"
       },
@@ -1527,6 +1511,38 @@
       "duration_ms": 262853,
       "name": "Barracuda",
       "url": "https://open.spotify.com/track/27BiHcQDEkxVn69zy1t3Es"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
+        "name": "Between The Sheets",
+        "url": "https://open.spotify.com/album/3c6YALUwfrJ1wIW5pWjpUc"
+      },
+      "artists": [
+        {
+          "name": "The Isley Brothers",
+          "url": "https://open.spotify.com/artist/53QzNeFpzAaXYnrDBbDrIp"
+        }
+      ],
+      "duration_ms": 338133,
+      "name": "Between the Sheets",
+      "url": "https://open.spotify.com/track/53HL9X1ZFXUvN8OS7HsHCX"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
+        "name": "It Takes A Nation Of Millions To Hold Us Back",
+        "url": "https://open.spotify.com/album/03Mx6yaV7k4bsEmcTH8J49"
+      },
+      "artists": [
+        {
+          "name": "Public Enemy",
+          "url": "https://open.spotify.com/artist/6Mo9PoU6svvhgEum7wh2Nd"
+        }
+      ],
+      "duration_ms": 302800,
+      "name": "Rebel Without A Pause",
+      "url": "https://open.spotify.com/track/1zONdCQrEJ4t3mlzKQADEN"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1631,22 +1647,6 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "Between The Sheets",
-        "url": "https://open.spotify.com/album/3c6YALUwfrJ1wIW5pWjpUc"
-      },
-      "artists": [
-        {
-          "name": "The Isley Brothers",
-          "url": "https://open.spotify.com/artist/53QzNeFpzAaXYnrDBbDrIp"
-        }
-      ],
-      "duration_ms": 338133,
-      "name": "Between the Sheets",
-      "url": "https://open.spotify.com/track/53HL9X1ZFXUvN8OS7HsHCX"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
         "name": "20th Century Masters: The Millennium Collection: Best Of Ohio Players",
         "url": "https://open.spotify.com/album/1GPhnfh0vVDy01kAJwvWro"
       },
@@ -1679,6 +1679,22 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
+        "name": "Joe Cocker's Greatest Hits",
+        "url": "https://open.spotify.com/album/3OJpucExFQPnOWhPt6Z5FE"
+      },
+      "artists": [
+        {
+          "name": "Joe Cocker",
+          "url": "https://open.spotify.com/artist/3pFCERyEiP5xeN2EsPXhjI"
+        }
+      ],
+      "duration_ms": 269240,
+      "name": "Woman To Woman",
+      "url": "https://open.spotify.com/track/1JWj01SYTqCHWuDHtKmVYN"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
         "name": "The Best Of The Statler Brothers",
         "url": "https://open.spotify.com/album/48s9VAq6PsLqTFC9gmX0ni"
       },
@@ -1695,18 +1711,34 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "Joe Cocker's Greatest Hits",
-        "url": "https://open.spotify.com/album/3OJpucExFQPnOWhPt6Z5FE"
+        "name": "Snoop Dogg Presents: The West Coast Blueprint",
+        "url": "https://open.spotify.com/album/61ZPe3vsBsjtOEluQZlpwD"
       },
       "artists": [
         {
-          "name": "Joe Cocker",
-          "url": "https://open.spotify.com/artist/3pFCERyEiP5xeN2EsPXhjI"
+          "name": "Kid Frost",
+          "url": "https://open.spotify.com/artist/6OxjXk1y4QXXRUJyldFIIG"
         }
       ],
-      "duration_ms": 269240,
-      "name": "Woman To Woman",
-      "url": "https://open.spotify.com/track/1JWj01SYTqCHWuDHtKmVYN"
+      "duration_ms": 207413,
+      "name": "La Raza",
+      "url": "https://open.spotify.com/track/2PaGleg2P2owsq5ktgSnlL"
+    },
+    {
+      "added_at": "2026-11-20 01:56:57",
+      "album": {
+        "name": "Snoop Dogg Presents: The West Coast Blueprint",
+        "url": "https://open.spotify.com/album/61ZPe3vsBsjtOEluQZlpwD"
+      },
+      "artists": [
+        {
+          "name": "N.W.A.",
+          "url": "https://open.spotify.com/artist/4EnEZVjo3w1cwcQYePccay"
+        }
+      ],
+      "duration_ms": 265000,
+      "name": "Alwayz Into Somethin'",
+      "url": "https://open.spotify.com/track/6QQOO5HlbCPXvZKqo8uX0Y"
     },
     {
       "added_at": "2026-11-20 01:56:57",
@@ -1923,22 +1955,6 @@
     {
       "added_at": "2026-11-20 01:56:57",
       "album": {
-        "name": "Snoop Dogg Presents: The West Coast Blueprint",
-        "url": "https://open.spotify.com/album/61ZPe3vsBsjtOEluQZlpwD"
-      },
-      "artists": [
-        {
-          "name": "Kid Frost",
-          "url": "https://open.spotify.com/artist/6OxjXk1y4QXXRUJyldFIIG"
-        }
-      ],
-      "duration_ms": 207413,
-      "name": "La Raza",
-      "url": "https://open.spotify.com/track/2PaGleg2P2owsq5ktgSnlL"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
         "name": "House You (Continuous DJ Mix By DJ CER)",
         "url": "https://open.spotify.com/album/7nHIktVHIUhMYUYlbcGKAH"
       },
@@ -1955,22 +1971,6 @@
       "duration_ms": 357400,
       "name": "Weekend",
       "url": "https://open.spotify.com/track/1FNHbjIYMr8aKnxrOxmU1U"
-    },
-    {
-      "added_at": "2026-11-20 01:56:57",
-      "album": {
-        "name": "Snoop Dogg Presents: The West Coast Blueprint",
-        "url": "https://open.spotify.com/album/61ZPe3vsBsjtOEluQZlpwD"
-      },
-      "artists": [
-        {
-          "name": "N.W.A.",
-          "url": "https://open.spotify.com/artist/4EnEZVjo3w1cwcQYePccay"
-        }
-      ],
-      "duration_ms": 265000,
-      "name": "Alwayz Into Somethin'",
-      "url": "https://open.spotify.com/track/6QQOO5HlbCPXvZKqo8uX0Y"
     },
     {
       "added_at": "2026-11-20 01:56:57",

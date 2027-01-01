@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 199573,
+  "num_followers": 199577,
   "original_name": "This Is Louis Armstrong",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAAC5oWQobuuIZkH8zhYL8fTo",
+  "snapshot_id": "azRJgAAAAAAOT9GY5sNYN0ZGvIxulmUq",
   "tracks": [
     {
       "added_at": null,
@@ -63,8 +63,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "BD Music Presents Louis Armstrong",
-        "url": "https://open.spotify.com/album/4cbPKbOL44gO5thTS0Tm7H"
+        "name": "The Great American Songbook",
+        "url": "https://open.spotify.com/album/3AiEMTv9oFDRaDjqv93mOU"
       },
       "artists": [
         {
@@ -72,9 +72,9 @@
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
         }
       ],
-      "duration_ms": 212026,
-      "name": "La vie en rose",
-      "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR"
+      "duration_ms": 201466,
+      "name": "Mack the Knife",
+      "url": "https://open.spotify.com/track/0RNxWy0PC3AyH4ThH3aGK6"
     },
     {
       "added_at": null,
@@ -95,8 +95,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Great American Songbook",
-        "url": "https://open.spotify.com/album/3AiEMTv9oFDRaDjqv93mOU"
+        "name": "BD Music Presents Louis Armstrong",
+        "url": "https://open.spotify.com/album/4cbPKbOL44gO5thTS0Tm7H"
       },
       "artists": [
         {
@@ -104,9 +104,9 @@
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
         }
       ],
-      "duration_ms": 201466,
-      "name": "Mack the Knife",
-      "url": "https://open.spotify.com/track/0RNxWy0PC3AyH4ThH3aGK6"
+      "duration_ms": 212026,
+      "name": "La vie en rose",
+      "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR"
     },
     {
       "added_at": null,
@@ -511,22 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Volume 1: Rhythm Saved The World (1935-1936)",
-        "url": "https://open.spotify.com/album/2ce0x6CSfBLGz5QIOYKlc4"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        }
-      ],
-      "duration_ms": 164066,
-      "name": "Thanks A Million - Single Version",
-      "url": "https://open.spotify.com/track/5YC4L8ovbwq4iwzk3Ng0hm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Louis Under The Stars",
         "url": "https://open.spotify.com/album/75C4EhW6oQjXpDvbKQwbpM"
       },
@@ -539,6 +523,22 @@
       "duration_ms": 256026,
       "name": "I Only Have Eyes For You",
       "url": "https://open.spotify.com/track/77Aqjy8Kcd5GK1ZORCTNnF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Volume 1: Rhythm Saved The World (1935-1936)",
+        "url": "https://open.spotify.com/album/2ce0x6CSfBLGz5QIOYKlc4"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "duration_ms": 164066,
+      "name": "Thanks A Million - Single Version",
+      "url": "https://open.spotify.com/track/5YC4L8ovbwq4iwzk3Ng0hm"
     },
     {
       "added_at": null,
@@ -583,6 +583,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Ella And Louis Again",
+        "url": "https://open.spotify.com/album/4zWqQOob980K9drUrUGM8M"
+      },
+      "artists": [
+        {
+          "name": "Ella Fitzgerald",
+          "url": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
+        },
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "duration_ms": 234986,
+      "name": "A Fine Romance",
+      "url": "https://open.spotify.com/track/0s0AGaTAOfQnvmGKq54oUR"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Volume 1: Rhythm Saved The World (1935-1936)",
         "url": "https://open.spotify.com/album/2ce0x6CSfBLGz5QIOYKlc4"
       },
@@ -615,26 +635,6 @@
       "duration_ms": 202106,
       "name": "Georgia On My Mind",
       "url": "https://open.spotify.com/track/1Vkab3Yn1NjKBMtXHgfimR"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Ella And Louis Again",
-        "url": "https://open.spotify.com/album/4zWqQOob980K9drUrUGM8M"
-      },
-      "artists": [
-        {
-          "name": "Ella Fitzgerald",
-          "url": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
-        },
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        }
-      ],
-      "duration_ms": 234986,
-      "name": "A Fine Romance",
-      "url": "https://open.spotify.com/track/0s0AGaTAOfQnvmGKq54oUR"
     },
     {
       "added_at": null,
@@ -759,26 +759,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Best Of The Decca Years Volume One: The Singer",
-        "url": "https://open.spotify.com/album/1z3T9KhIbOb7k2sBVCsn6p"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Bing Crosby",
-          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
-        }
-      ],
-      "duration_ms": 150160,
-      "name": "Gone Fishin' - Single Version",
-      "url": "https://open.spotify.com/track/3IDuZQtbMDYu7icCo98D4t"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bing & Satchmo",
         "url": "https://open.spotify.com/album/5QqqOp93onGPoxXQyszq6L"
       },
@@ -795,6 +775,26 @@
       "duration_ms": 313040,
       "name": "Sugar (That Sugar Baby O' Mine)",
       "url": "https://open.spotify.com/track/0GS9KVmvaknZf8WhW9uq2U"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Best Of The Decca Years Volume One: The Singer",
+        "url": "https://open.spotify.com/album/1z3T9KhIbOb7k2sBVCsn6p"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+        }
+      ],
+      "duration_ms": 150160,
+      "name": "Gone Fishin' - Single Version",
+      "url": "https://open.spotify.com/track/3IDuZQtbMDYu7icCo98D4t"
     },
     {
       "added_at": null,

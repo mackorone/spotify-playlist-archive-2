@@ -6817,6 +6817,28 @@
     },
     {
       "album": {
+        "name": "Kiss Me",
+        "url": "https://open.spotify.com/album/41hVDuP1Tgac4Jfi3nLWGV"
+      },
+      "artists": [
+        {
+          "name": "Felipe Amorim",
+          "url": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
+        },
+        {
+          "name": "T\u00edlia",
+          "url": "https://open.spotify.com/artist/0YaewQrKXrfODqVgpZDloo"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130393,
+      "name": "Buggy",
+      "url": "https://open.spotify.com/track/0u1dCDFqAuH1eVSsqGPMfI"
+    },
+    {
+      "album": {
         "name": "As Mais Tocadas Danilo e Davi - 2026 (Ao Vivo)",
         "url": "https://open.spotify.com/album/4G63vFnBqGtw2bhGZDT2k8"
       },
@@ -8466,7 +8488,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 161298,
       "name": "Cheiro De Culpado - Ao Vivo",
       "url": "https://open.spotify.com/track/1JdG3r5dEOF9viojUqwX7W"
@@ -9206,7 +9228,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 426666,
       "name": "Contagem Regressiva 2",
       "url": "https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef"
@@ -13418,7 +13440,7 @@
       ],
       "date_added": "2024-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190276,
       "name": "Entregador de Flor - Ao Vivo em Bras\u00edlia",
       "url": "https://open.spotify.com/track/5aMgTcyBPH90hWHhbNKTwR"
@@ -26910,7 +26932,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 167399,
       "name": "Nem Balancei",
       "url": "https://open.spotify.com/track/05DdX8vwi9kiPbWr3fkeZp"
@@ -43006,7 +43028,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 162580,
       "name": "Tubar\u00f5es - Ao Vivo",
       "url": "https://open.spotify.com/track/3JojUdNlifAfB5J9dLvJ9H"

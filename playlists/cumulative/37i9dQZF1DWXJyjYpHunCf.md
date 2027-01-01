@@ -4,7 +4,7 @@
 
 > The best of folk\-infused pop and singer\-songwriter\. Cover: Buffalo Traffic Jam
 
-658 songs - 1 day 13 hr 11 min
+661 songs - 1 day 13 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -186,10 +186,11 @@
 | [Fallen Angel](https://open.spotify.com/track/6IUvnywluytD4Q0XLaneQ9) | [Deyaz](https://open.spotify.com/artist/1wHWfSUySUXQV73PnpUBUc) | [The Ghost of Our Past](https://open.spotify.com/album/5F2AUeavouVLCvaGEm7LaT) | 2:44 | 2024-07-12 | 2025-08-16 |
 | [Falling Faster](https://open.spotify.com/track/08mpiFeuRWQeJsswcdSTDl) | [Dylan Espeseth](https://open.spotify.com/artist/7wS3LzIpvpoPcpZKFpFAv0) | [Falling Faster](https://open.spotify.com/album/55Kd1nwppQaWjuKmphoeih) | 1:32 | 2024-05-17 | 2026-01-31 |
 | [Fault Line](https://open.spotify.com/track/3sThVFtOmlfOUh3yE2ObQd) | [Sophie Holohan](https://open.spotify.com/artist/4kpaI92KQcPABQj9qxIopw) | [The Space Between](https://open.spotify.com/album/3RDaPTTnQLcL2HuI5HQb2s) | 3:07 | 2022-10-14 | 2023-07-29 |
+| [Feed My Fire](https://open.spotify.com/track/5nT4KKKfDUGs8qFGFItHyh) | [Harrison Goodell](https://open.spotify.com/artist/2IY6ezHqtKxzl3UGEP2ddy) | [Feed My Fire](https://open.spotify.com/album/2yRvOq9UMDEXYbO3eY6XG0) | 4:10 | 2027-01-01 |  |
 | [Feel the Night](https://open.spotify.com/track/0FeMcfh8VQJGqwxA43wDfV) | [Tom Speight](https://open.spotify.com/artist/02U4dXZhGSo07f66l8JZ91) | [Feel the Night](https://open.spotify.com/album/5wlRaLX971FI816pA5ubb7) | 3:10 | 2021-11-12 | 2022-07-29 |
 | [Feels](https://open.spotify.com/track/5bk2qz4ydMCEBhNONsaRGZ) | [Son Mieux](https://open.spotify.com/artist/1BCBAzjX8J0qpvNTPRDCLc) | [Easy](https://open.spotify.com/album/5NhzKPy0eiRmH3PfOsGmtF) | 3:26 | 2021-11-12 | 2022-07-06 |
 | [Feels](https://open.spotify.com/track/6x7WJwbHiNoCKoKtGWawsZ) | [Son Mieux](https://open.spotify.com/artist/1BCBAzjX8J0qpvNTPRDCLc) | [Easy](https://open.spotify.com/album/0fG9xxdKyq4ArHAuucm4oX) | 3:26 | 2022-03-12 | 2023-02-03 |
-| [FICTION](https://open.spotify.com/track/7IY4M3WEpr2LLZUETkcVIR) | [Adam Klobi](https://open.spotify.com/artist/1qxyhXlGfhiCzhNitLgSbI) | [FICTION](https://open.spotify.com/album/1beFAyrk1kXl23nA0oUJDU) | 4:07 | 2026-01-23 |  |
+| [FICTION](https://open.spotify.com/track/7IY4M3WEpr2LLZUETkcVIR) | [Adam Klobi](https://open.spotify.com/artist/1qxyhXlGfhiCzhNitLgSbI) | [FICTION](https://open.spotify.com/album/1beFAyrk1kXl23nA0oUJDU) | 4:07 | 2026-01-23 | 2027-01-01 |
 | [fifth avenue](https://open.spotify.com/track/1IE79nIDouMaDGHEapWTUj) | [asiris](https://open.spotify.com/artist/4YFxglwXwymzvkPYndX3G2) | [fifth avenue](https://open.spotify.com/album/5pOGpCTL403o4QYXoZQ9zh) | 2:53 | 2023-11-10 | 2024-02-15 |
 | [Fight and Fall](https://open.spotify.com/track/4pIqoJTPOAEffsWw1CW1RU) | [Voyageur](https://open.spotify.com/artist/4e96iK3tKVtBuCdQPjoik8) | [My Only Love](https://open.spotify.com/album/3rlDdjSbvHmIYzQgBhPMsN) | 4:47 | 2021-11-12 | 2022-07-29 |
 | [Fighter](https://open.spotify.com/track/2rCp1guc98g6pxqWELfh2b) | [JOSEPH](https://open.spotify.com/artist/5Wfvw7rDz7HA6gE2z6QhqO) | [Good Luck, Kid](https://open.spotify.com/album/4Nz2TKH4snc8EZMhsMDjgi) | 3:41 | 2021-11-12 | 2022-07-29 |
@@ -310,6 +311,7 @@
 | [i need you more](https://open.spotify.com/track/0PI8WpeKqf32pC0X1jmNYc) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2), [Henrik](https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC) | [i need you more](https://open.spotify.com/album/6DQbYfEsxLuUMcdNZ9uULz) | 3:11 | 2024-08-02 | 2026-01-24 |
 | [I Wish I Knew Jesus \- Like You Do](https://open.spotify.com/track/4AA8t1KeyuycKusIjHcAYE) | [Cattle & Cane](https://open.spotify.com/artist/6a1PrMzNmhNE8HrO8burHc) | [I Wish I Knew Jesus \(Like You Do\)](https://open.spotify.com/album/0WyUvt3wn8s2BKxDcBCr3m) | 2:55 | 2021-11-12 | 2022-07-29 |
 | [I Won’t Be There Waiting For You](https://open.spotify.com/track/0c8XsPbm9w5fCsMXxTJEu8) | [Bo Staloch](https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh) | [I Won’t Be There Waiting For You](https://open.spotify.com/album/7giFDQWTJPCEVshvReKhvX) | 4:13 | 2026-09-04 |  |
+| [I'll Be Your Rock and Roll](https://open.spotify.com/track/0NFNFTFV6MSfzfiw6cKLd7) | [The Sways](https://open.spotify.com/artist/0RgOfcMyPmviqRc3KgDmw3) | [I'll Be Your Rock and Roll](https://open.spotify.com/album/5JPDCXz0TDeHGcSXNeyJwg) | 3:06 | 2027-01-01 |  |
 | [I'm The Sinner](https://open.spotify.com/track/24abicT0hYd3pdJufYNI1b) | [Jared Benjamin](https://open.spotify.com/artist/0pu0ZEMZtgePMOE6m19Cne) | [I'm The Sinner](https://open.spotify.com/album/47r9vuxBzDCn7oENWLPBlr) | 2:12 | 2024-03-06 | 2025-07-05 |
 | [If I Didn’t Love You](https://open.spotify.com/track/2Zy7SjGT12yzvFohfAKWDq) | [Ben Abraham](https://open.spotify.com/artist/3FfbgiZhcCkoiI7IzOwXlI) | [If I Didn’t Love You](https://open.spotify.com/album/3dS67NuXz81GhplmI45iEG) | 4:06 | 2022-02-21 | 2023-08-02 |
 | [If It's Cool With You, I'm Cool With Being Through](https://open.spotify.com/track/0shbrNXspWANKNatl7E4OD) | [This Wild Life](https://open.spotify.com/artist/3eoazmwspxeKFenMP1PQva) | [If It's Cool With You, I'm Cool With Being Through](https://open.spotify.com/album/0ny7XUdcuKAHbTWRAKTjwA) | 3:39 | 2022-02-21 | 2022-06-08 |
@@ -325,6 +327,7 @@
 | [Isabelle Fly](https://open.spotify.com/track/4jrlNVzdotW3tpcaVqVnuv) | [The Lumineers](https://open.spotify.com/artist/16oZKvXb6WkQlVAjwo2Wbg) | [Isabelle Fly](https://open.spotify.com/album/5uE4ERkkeXvR051RYx5L22) | 3:29 | 2026-09-11 |  |
 | [It Takes a Village](https://open.spotify.com/track/4JtMzcsJc7nAzxX6I2MJuY) | [Late Night Thoughts](https://open.spotify.com/artist/71o2qG4Qam85pPaPlw4zhN) | [It Takes a Village](https://open.spotify.com/album/3OugHLgxMWbfRNQbvpel77) | 3:20 | 2026-11-20 |  |
 | [It's Not Easy \(Falling In Love\)](https://open.spotify.com/track/0C9GRYGgChsl5aHBxSEJoX) | [Medium Build](https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn) | [King of Having Fun](https://open.spotify.com/album/6qvLeDfqPRk1w73Vh885S3) | 2:26 | 2026-09-04 |  |
+| [Ivy](https://open.spotify.com/track/2JzxbM9iZd1aND1IuSOOUB) | [William Fitzsimmons](https://open.spotify.com/artist/41FEVJCBGidsJwbjq0KfgM) | [Ivy](https://open.spotify.com/album/0wt1T1Kg9aeYBtP9ABSmIl) | 4:17 | 2027-01-01 |  |
 | [James](https://open.spotify.com/track/64PvmmEK0qTUaVUVvrYR7W) | [Sam Brookes](https://open.spotify.com/artist/2QfiISy54lQqFOiZV5f1Zh) | [Kairos](https://open.spotify.com/album/1pL3wgi9NPJFviJ6dnNs8k) | 3:31 | 2022-03-12 | 2022-10-20 |
 | [Jealous](https://open.spotify.com/track/4VoESjczqnT6gLmDjLL8Jx) | [Ian Harrison](https://open.spotify.com/artist/5KNwR0B4tskwLbpfPtt1LG) | [Jealous](https://open.spotify.com/album/5H6ltN6xXMtchKrw0sVdhi) | 2:42 | 2026-05-22 |  |
 | [Jesse C'mon \- Acoustic](https://open.spotify.com/track/6CuHpRIWEXLscIhPioqw7e) | [KAWALA](https://open.spotify.com/artist/58bHgbHOExsHSOGlf0uUkL) | [Jesse C'mon](https://open.spotify.com/album/3hwLmu6RDKLKCzlI0htPUg) | 2:41 | 2022-03-12 | 2022-07-27 |
@@ -346,7 +349,7 @@
 | [L\-Train](https://open.spotify.com/track/5uDxY7uEOSHI8OOqYphnr4) | [TOLEDO](https://open.spotify.com/artist/2xK3hBpuuHSxmHr96TzgDO) | [L\-Train](https://open.spotify.com/album/3HqA2mPPC5Uadvdt9AU0HO) | 3:47 | 2022-08-19 | 2022-10-06 |
 | [labour](https://open.spotify.com/track/2Ggr9IfS70wYQacW8nZKPG) | [Paris Paloma](https://open.spotify.com/artist/2EXpthNgSeTDeX8nGwxppp) | [labour](https://open.spotify.com/album/4h7ERA3MzqEh9B3edziLAn) | 3:57 | 2023-09-22 | 2026-07-04 |
 | [Landmine](https://open.spotify.com/track/4YjTwBC1T231kB5AEOK8vf) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | [AUSTIN](https://open.spotify.com/album/4wiL1pYcgXSvhbaGuM1Xxo) | 3:04 | 2023-07-28 | 2025-06-21 |
-| [Last Flight Out](https://open.spotify.com/track/4ua6aPbpQwfsR27GtL7OpP) | [Jake Scott](https://open.spotify.com/artist/0DxPHf2flBAcV2SnZPg3SV) | [Last Flight Out](https://open.spotify.com/album/1p0ku7lZCa66cJJG1AxrqR) | 3:54 | 2025-10-24 |  |
+| [Last Flight Out](https://open.spotify.com/track/4ua6aPbpQwfsR27GtL7OpP) | [Jake Scott](https://open.spotify.com/artist/0DxPHf2flBAcV2SnZPg3SV) | [Last Flight Out](https://open.spotify.com/album/1p0ku7lZCa66cJJG1AxrqR) | 3:54 | 2025-10-24 | 2027-01-01 |
 | [Late Texts](https://open.spotify.com/track/36RPbRMFf8h79OUpEyjveD) | [Darren Kiely](https://open.spotify.com/artist/15Cdd3Wai5nQZATxnbEtK9) | [Late Texts](https://open.spotify.com/album/1PTPDyzku0kwaY55kZJLW0) | 3:21 | 2024-09-20 | 2026-02-21 |
 | [Leave](https://open.spotify.com/track/0Z375dvneNK9D6Bc5JnjhF) | [Kingfishr](https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f) | [Leave](https://open.spotify.com/album/2zwQsQOUckjqeOZ8Id2hVL) | 3:22 | 2024-01-19 | 2024-04-19 |
 | [Leave It Better Than You Found It](https://open.spotify.com/track/73OY8N8vCvK9iKuPoEtSNG) | [Judah & the Lion](https://open.spotify.com/artist/3wWtfT7S2uVJJ3hGZlOLkZ), [Ruston Kelly](https://open.spotify.com/artist/5zuqnTZOeJzI0N0yQ7XA7I) | [Leave It Better Than You Found It](https://open.spotify.com/album/5rGQr2kYqMdISOjXQJkul8) | 4:45 | 2023-12-15 | 2025-04-12 |
@@ -612,7 +615,7 @@
 | [Waterfall](https://open.spotify.com/track/65g1gHMTYxsYWdN4QGyNLE) | [Morningsiders](https://open.spotify.com/artist/5hPR4Atp3QY2ztiAcz1inl) | [I've Got a Song](https://open.spotify.com/album/4z3NrWP94ySfz0W3dDmQs7) | 3:32 | 2022-03-12 | 2023-11-23 |
 | [Waves](https://open.spotify.com/track/5luLMIQajTbWm2Zz4EsO9D) | [The 502s](https://open.spotify.com/artist/4sIuoDOzSlBqeiNJl631zX) | [Waves](https://open.spotify.com/album/5ZO7Yhx5k8r4513DjUb0GO) | 2:16 | 2022-08-19 | 2024-03-29 |
 | [Way back](https://open.spotify.com/track/4vmfvFr3BOExcNIqj5KYl9) | [Henrik](https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC) | [Way back](https://open.spotify.com/album/4cPUhTixpDCnoTsxQjDU8O) | 2:39 | 2024-06-07 | 2025-03-15 |
-| [WE WERE NEVER JUST FRIENDS](https://open.spotify.com/track/6m1xSwhafZ2vY2q2lcuzVP) | [Adam Klobi](https://open.spotify.com/artist/1qxyhXlGfhiCzhNitLgSbI) | [WE WERE NEVER JUST FRIENDS](https://open.spotify.com/album/2Vhcxlcy08wXEpJceDuRPt) | 2:52 | 2025-12-05 |  |
+| [WE WERE NEVER JUST FRIENDS](https://open.spotify.com/track/6m1xSwhafZ2vY2q2lcuzVP) | [Adam Klobi](https://open.spotify.com/artist/1qxyhXlGfhiCzhNitLgSbI) | [WE WERE NEVER JUST FRIENDS](https://open.spotify.com/album/2Vhcxlcy08wXEpJceDuRPt) | 2:52 | 2025-12-05 | 2027-01-01 |
 | [We Were Young](https://open.spotify.com/track/7jvbxB4On47Hl33C0qA88B) | [RIVVRS](https://open.spotify.com/artist/5T3N5ks9c3L7D4aXw54DVs) | [We Were Young](https://open.spotify.com/album/6AATZIM9hLK5zcTCVHHf7M) | 3:24 | 2021-11-12 | 2022-07-27 |
 | [Weatherman](https://open.spotify.com/track/4i3ayapBXkyHJZLVOUqTmc) | [Hush Kids](https://open.spotify.com/artist/4XzsOuqFltgBcdHF3RZQbh) | [Weatherman](https://open.spotify.com/album/4GkmkJSF88GEnP2LFuCl0r) | 3:31 | 2021-11-12 | 2023-07-25 |
 | [Weatherman](https://open.spotify.com/track/4yEkhMRfKJVYVgFmO1dLuj) | [Zach Hood](https://open.spotify.com/artist/5aHlyw2WWqZW0HLICBuv7U) | [Weatherman](https://open.spotify.com/album/6YZiUZWUDdRigGpPW4O4SB) | 2:55 | 2024-05-10 | 2024-07-19 |

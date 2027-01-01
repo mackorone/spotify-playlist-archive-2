@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEL3CUGjoKId.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/7yrGNtrGiJfVh8TSrPHSiE">Christine McVie</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 564 likes - 93 songs - 6 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 566 likes - 93 songs - 6 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,8 +73,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEL3CUGjoKId.md) - [plain]
 | 63 | [It's You I Miss](https://open.spotify.com/track/0jnXNaf1SFUucJtrGPvTv5) | [Fleetwood Mac](https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X) | [Crazy About the Blues](https://open.spotify.com/album/0S9mjaLKoH28jETRQnqTAz) | 3:48 |
 | 64 | [Why Hate](https://open.spotify.com/track/19DP1DQrUyBSOwWXVPN7Sz) | [Nardo Wick](https://open.spotify.com/artist/0Njy6yR9LykNKYg9yE23QN) | [WICK](https://open.spotify.com/album/4y5vG1udERB0K1sDyeENa2) | 2:59 |
 | 65 | [Put a Candle in the Window \- Run\-Through](https://open.spotify.com/track/7ov33VPWWSzizqcgHrSbkB) | [Fleetwood Mac](https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X) | [Mirage \(Deluxe Edition\)](https://open.spotify.com/album/522AeeuDbMVZ4eUIRwMRQh) | 2:21 |
-| 66 | [Close to Me](https://open.spotify.com/track/0y87oAL47YM055KdTV3kC7) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2) | [The Legendary Christine Perfect Album](https://open.spotify.com/album/5EZHyzIkskrqQwH8OrMlgp) | 2:42 |
-| 67 | [Slow Down](https://open.spotify.com/track/6gkBLLr4ZSKfj8OyEPBrJa) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2), [Glyn Johns](https://open.spotify.com/artist/2KLFXkMKYQNYvYyuRc5JmP) | [Songbird \(A Solo Collection\)](https://open.spotify.com/album/1kcIjjBURni0UFgY1t2XPb) | 3:22 |
+| 66 | [Slow Down](https://open.spotify.com/track/6gkBLLr4ZSKfj8OyEPBrJa) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2), [Glyn Johns](https://open.spotify.com/artist/2KLFXkMKYQNYvYyuRc5JmP) | [Songbird \(A Solo Collection\)](https://open.spotify.com/album/1kcIjjBURni0UFgY1t2XPb) | 3:22 |
+| 67 | [Close to Me](https://open.spotify.com/track/0y87oAL47YM055KdTV3kC7) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2) | [The Legendary Christine Perfect Album](https://open.spotify.com/album/5EZHyzIkskrqQwH8OrMlgp) | 2:42 |
 | 68 | [So Excited](https://open.spotify.com/track/5qlDB1bQrKsgLDfbuVHTRE) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2) | [Christine McVie](https://open.spotify.com/album/6qSmsdv6UxrqaB3oflB5Yy) | 4:05 |
 | 69 | [Wait and See](https://open.spotify.com/track/04xnk6T5lYD27l2ZbP11Zp) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2) | [The Legendary Christine Perfect Album](https://open.spotify.com/album/5EZHyzIkskrqQwH8OrMlgp) | 3:16 |
 | 70 | [Liquid Love](https://open.spotify.com/track/4QXxVtk9ZY8YafvofHznBh) | [Shy Child](https://open.spotify.com/artist/6w9ED7WnjSscMaY2RCVOHh) | [Liquid Love](https://open.spotify.com/album/4n9xO3tVJDJmsGFSXiHFnJ) | 4:50 |
@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEL3CUGjoKId.md) - [plain]
 | 92 | [Sweet Revenge](https://open.spotify.com/track/469gfzBdPNs6FfZ9SMEvlw) | [Christine Mcvie](https://open.spotify.com/artist/37vxFfgCPJ4ATpZjGPVWY2) | [In The Meantime](https://open.spotify.com/album/0fCzPs9l2rPF3eLPrEiQ9H) | 3:50 |
 | 93 | [Forgiveness](https://open.spotify.com/track/04559tmz2gEFOrlcIzvpw2) | [Christine Mcvie](https://open.spotify.com/artist/37vxFfgCPJ4ATpZjGPVWY2) | [In The Meantime](https://open.spotify.com/album/0fCzPs9l2rPF3eLPrEiQ9H) | 3:44 |
 
-Snapshot ID: `AcluigAAAABViPDYUEB81apJKnAgDqzQ`
+Snapshot ID: `Acl0XAAAAAA0YKbIfkSf9/lW5oQljc7t`

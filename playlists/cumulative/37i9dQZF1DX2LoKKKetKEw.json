@@ -3656,7 +3656,7 @@
       ],
       "date_added": "2025-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 136672,
       "name": "Defender",
       "url": "https://open.spotify.com/track/2MxTRGUSHOOyUhPLjXAANm"
@@ -9764,7 +9764,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 252630,
       "name": "Miracles Like Lies",
       "url": "https://open.spotify.com/track/1xHczeiVLFFYxrdAQLVteY"
@@ -13678,6 +13678,32 @@
       "duration_ms": 141818,
       "name": "Soji",
       "url": "https://open.spotify.com/track/10scp515H3OQXr4aT3CoID"
+    },
+    {
+      "album": {
+        "name": "Kairogenesis",
+        "url": "https://open.spotify.com/album/6LE4wqE8BSA5XEmNys2T5S"
+      },
+      "artists": [
+        {
+          "name": "Tariee",
+          "url": "https://open.spotify.com/artist/5SoIX1tmK5I0xpS06fHKEW"
+        },
+        {
+          "name": "Damiwiththepreach!",
+          "url": "https://open.spotify.com/artist/2xE57LDykY09Gq8TGT3uJF"
+        },
+        {
+          "name": "Oluwatooobi",
+          "url": "https://open.spotify.com/artist/4XW2irKIzFtz95FXAjxThq"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209014,
+      "name": "Solace",
+      "url": "https://open.spotify.com/track/5tCIylMKxvUzNZC6DaNyg3"
     },
     {
       "album": {

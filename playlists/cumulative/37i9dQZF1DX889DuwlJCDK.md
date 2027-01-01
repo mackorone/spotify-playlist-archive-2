@@ -4,7 +4,7 @@
 
 > 新進気鋭の邦ロックサウンドをひとつのプレイリストに。cover: なきごと
 
-2,114 songs - 5 day 7 hr 47 min
+2,115 songs - 5 day 7 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1562,7 +1562,7 @@
 | [優しさなんてバカみたい](https://open.spotify.com/track/0q8ZYt9hIveik8xDPeJi6R) | [ポンツクピーヤ](https://open.spotify.com/artist/0j56Vr9S3Iq3Inp8pLX02Q) | [優しさなんてバカみたい](https://open.spotify.com/album/5788QGE3Oexe1OZwtnk7ov) | 2:27 | 2026-03-10 | 2026-03-18 |
 | [元気で](https://open.spotify.com/track/3VqNOJ8aYcUm4St8q04294) | [超右腕](https://open.spotify.com/artist/4V5wNkJX2HLGA5gqOuLtWt) | [OBAKE IN TSUSHIMA\-NAKA](https://open.spotify.com/album/3y3wyQ4KDF48J7fZwBawVK) | 2:18 | 2023-12-19 | 2023-12-21 |
 | [先輩](https://open.spotify.com/track/6gLRCBorathPRQIRqC2Ia3) | [乃紫](https://open.spotify.com/artist/2rUfBClgdqQ4Svcg0A6gIl) | [先輩](https://open.spotify.com/album/00WH277LOlgulDE2dA4xoA) | 3:21 | 2024-04-16 | 2024-12-18 |
-| [光](https://open.spotify.com/track/2loQacScMV2AD7gsiR4JCk) | [三四少女](https://open.spotify.com/artist/5vvyC8VELrIam8i6hKfyBS) | [光](https://open.spotify.com/album/7164p8emSekXHOtgGC6cxc) | 3:09 | 2026-11-17 |  |
+| [光](https://open.spotify.com/track/2loQacScMV2AD7gsiR4JCk) | [三四少女](https://open.spotify.com/artist/5vvyC8VELrIam8i6hKfyBS) | [光](https://open.spotify.com/album/7164p8emSekXHOtgGC6cxc) | 3:09 | 2026-11-17 | 2027-01-01 |
 | [光る写真](https://open.spotify.com/track/7tFuva14TgtQjwALpLD6v3) | [YAJICO GIRL](https://open.spotify.com/artist/0Tf7tr107S3YnHo2BIOPX4) | [光る写真](https://open.spotify.com/album/6ORHPFfw9b4Ompwfmt8mCC) | 3:34 | 2026-03-17 | 2026-04-22 |
 | [光を迎えに行こう](https://open.spotify.com/track/0xqySIjnf29mmmt4YPCSJw) | [Teikokukissa](https://open.spotify.com/artist/3Ea1v0dzfa8Q8hVc4qWqFQ) | [光を迎えに行こう](https://open.spotify.com/album/2CjIqVUiomIdPor6EB39dN) | 3:58 | 2024-09-10 | 2024-09-18 |
 | [克己心](https://open.spotify.com/track/6yFMWYm58u166jylc5T1vZ) | [Mr.ふぉるて](https://open.spotify.com/artist/4JmNcZTOHBnR8PYl4LfIX6) | [克己心](https://open.spotify.com/album/0Wlqk9zfvANGyN3ipKKe9F) | 3:06 | 2023-09-26 | 2023-09-28 |
@@ -2081,6 +2081,7 @@
 | [隣愛](https://open.spotify.com/track/55lSYn8928dCWPcUP2vDLq) | [Be my Girl](https://open.spotify.com/artist/0f1g7262npe7ZCidh6zdEx) | [隣愛](https://open.spotify.com/album/1mCdkc5C4rsQHN3DJDtpp5) | 5:17 | 2026-11-10 | 2026-12-15 |
 | [離さないでいて](https://open.spotify.com/track/5UIbX3mRkgJ6NZbPRvw29F) | [AKASAKI](https://open.spotify.com/artist/2VcWFvgGxVdma52qB5DSDw) | [離さないでいて](https://open.spotify.com/album/57uP8IjOsKGwHVqAls2bWo) | 4:01 | 2026-06-16 | 2026-09-30 |
 | [雨に打たれて](https://open.spotify.com/track/55HMKYZOKMYc58naFdvCMc) | [Lavt](https://open.spotify.com/artist/3kurKHNGI2UWzHksW45bnn) | [雨に打たれて](https://open.spotify.com/album/7FnpL2blQQRVKEIiY8gC7c) | 3:18 | 2025-06-24 | 2025-12-14 |
+| [雨の中だろうと踊ろうよ](https://open.spotify.com/track/5Qhy3K83rozbxJDLKJfQDb) | [Mr.ふぉるて](https://open.spotify.com/artist/4JmNcZTOHBnR8PYl4LfIX6) | [雨の中だろうと踊ろうよ](https://open.spotify.com/album/3CXVFz9cfRrn2JQPOxK2xi) | 3:07 | 2026-12-22 |  |
 | [雨の降る町](https://open.spotify.com/track/4itG0yWd73gnhFreIu7SHA) | [家主](https://open.spotify.com/artist/2rLK1nmuxeVG9mtZMWf3GB) | [NORM](https://open.spotify.com/album/2HqRQNUYtonTi5BK3eeneq) | 5:35 | 2025-08-19 | 2025-09-12 |
 | [雪月花](https://open.spotify.com/track/6jR9HOKraeOqG9QK0oNTbH) | [yangskinny](https://open.spotify.com/artist/3VVMRDGpbQR2SK9nHX3DW5) | [不器用な私だから](https://open.spotify.com/album/1GRLI4o90USPkzZOHLULka) | 5:15 | 2024-03-12 | 2024-04-24 |
 | [青いの。](https://open.spotify.com/track/1XqGNBbV15PgSZayE4b3tO) | [go!go!vanillas](https://open.spotify.com/artist/0aqPTOZlKG6ltJHv7BNlsm) | [青いの。](https://open.spotify.com/album/5VgcEbE9sd4J9uRFJgQToH) | 4:07 | 2024-04-30 | 2024-11-11 |

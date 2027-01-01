@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65394,
+  "num_followers": 65402,
   "original_name": "This Is Mastodon",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADHj1DkrkUg6Ims8rhdsdyc",
+  "snapshot_id": "azRJgAAAAABxQrKQWCtSJE/O1BllzyhA",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Supernaut",
-        "url": "https://open.spotify.com/album/5LXxx6mqbKfwoSKeTSbjJE"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 304782,
-      "name": "Supernaut",
-      "url": "https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC"
-    },
     {
       "added_at": null,
       "album": {
@@ -103,6 +87,22 @@
       "duration_ms": 411932,
       "name": "More Than I Could Chew",
       "url": "https://open.spotify.com/track/50cqylMZEIcdJu3XDm1Tro"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Supernaut",
+        "url": "https://open.spotify.com/album/5LXxx6mqbKfwoSKeTSbjJE"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 304782,
+      "name": "Supernaut",
+      "url": "https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC"
     },
     {
       "added_at": null,
@@ -219,8 +219,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blood Mountain",
-        "url": "https://open.spotify.com/album/1n8QZFcwx5aQ2LIIlj0iYe"
+        "name": "Leviathan",
+        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
       },
       "artists": [
         {
@@ -228,9 +228,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 336293,
-      "name": "Sleeping Giant",
-      "url": "https://open.spotify.com/track/1Ph2EtzV2wW7I4AC2YjoJn"
+      "duration_ms": 183013,
+      "name": "Iron Tusk",
+      "url": "https://open.spotify.com/track/7zF8QWnnpQ1xNTWmCdsQCX"
     },
     {
       "added_at": null,
@@ -251,8 +251,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Leviathan",
-        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
+        "name": "Blood Mountain",
+        "url": "https://open.spotify.com/album/1n8QZFcwx5aQ2LIIlj0iYe"
       },
       "artists": [
         {
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 183013,
-      "name": "Iron Tusk",
-      "url": "https://open.spotify.com/track/7zF8QWnnpQ1xNTWmCdsQCX"
+      "duration_ms": 336293,
+      "name": "Sleeping Giant",
+      "url": "https://open.spotify.com/track/1Ph2EtzV2wW7I4AC2YjoJn"
     },
     {
       "added_at": null,
@@ -279,6 +279,38 @@
       "duration_ms": 314040,
       "name": "Tread Lightly",
       "url": "https://open.spotify.com/track/46PDxEshU0SPeKY36Pu3FY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Leviathan",
+        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 165853,
+      "name": "I Am Ahab",
+      "url": "https://open.spotify.com/track/0gr97EET1vP85jcFESMYRK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Marrow Deep",
+        "url": "https://open.spotify.com/album/0vg1J7pmgC1X7ZeGllEQGz"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 297619,
+      "name": "Snakes for Dinner",
+      "url": "https://open.spotify.com/track/3FEEsBpTwblEPqoraW8N4p"
     },
     {
       "added_at": null,
@@ -303,38 +335,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Marrow Deep",
-        "url": "https://open.spotify.com/album/0vg1J7pmgC1X7ZeGllEQGz"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 297619,
-      "name": "Snakes for Dinner",
-      "url": "https://open.spotify.com/track/3FEEsBpTwblEPqoraW8N4p"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Leviathan",
-        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 165853,
-      "name": "I Am Ahab",
-      "url": "https://open.spotify.com/track/0gr97EET1vP85jcFESMYRK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Once More 'Round the Sun",
         "url": "https://open.spotify.com/album/7mEkBi9a2p2f1WQbnH8Qk5"
       },
@@ -347,38 +347,6 @@
       "duration_ms": 372640,
       "name": "Asleep in the Deep",
       "url": "https://open.spotify.com/track/6yiFbPkFbHzuzQsEatSc03"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Emperor of Sand",
-        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 249533,
-      "name": "Sultan's Curse",
-      "url": "https://open.spotify.com/track/4X5g2t99BTuLQIRdjGw1Fn"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Marrow Deep",
-        "url": "https://open.spotify.com/album/0vg1J7pmgC1X7ZeGllEQGz"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 338902,
-      "name": "Out Like a Lamb",
-      "url": "https://open.spotify.com/track/64QhhtLUgQpAmvJ4gP4tbq"
     },
     {
       "added_at": null,
@@ -399,8 +367,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Once More 'Round the Sun",
-        "url": "https://open.spotify.com/album/7mEkBi9a2p2f1WQbnH8Qk5"
+        "name": "Marrow Deep",
+        "url": "https://open.spotify.com/album/0vg1J7pmgC1X7ZeGllEQGz"
       },
       "artists": [
         {
@@ -408,9 +376,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 299066,
-      "name": "Ember City",
-      "url": "https://open.spotify.com/track/6rjuwrocj624fmnVvPTzAP"
+      "duration_ms": 338902,
+      "name": "Out Like a Lamb",
+      "url": "https://open.spotify.com/track/64QhhtLUgQpAmvJ4gP4tbq"
     },
     {
       "added_at": null,
@@ -424,15 +392,15 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 476426,
-      "name": "Jaguar God",
-      "url": "https://open.spotify.com/track/7lGOFEVWK0jzpLMFuR4ANh"
+      "duration_ms": 249533,
+      "name": "Sultan's Curse",
+      "url": "https://open.spotify.com/track/4X5g2t99BTuLQIRdjGw1Fn"
     },
     {
       "added_at": null,
       "album": {
-        "name": "The Hunter (Deluxe)",
-        "url": "https://open.spotify.com/album/7lObP1GanG65wToWzufQtq"
+        "name": "Once More 'Round the Sun",
+        "url": "https://open.spotify.com/album/7mEkBi9a2p2f1WQbnH8Qk5"
       },
       "artists": [
         {
@@ -440,9 +408,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 330880,
-      "name": "The Sparrow",
-      "url": "https://open.spotify.com/track/68LvFcDLqo1cejJi9oVVOV"
+      "duration_ms": 299066,
+      "name": "Ember City",
+      "url": "https://open.spotify.com/track/6rjuwrocj624fmnVvPTzAP"
     },
     {
       "added_at": null,
@@ -463,6 +431,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Hunter (Deluxe)",
+        "url": "https://open.spotify.com/album/7lObP1GanG65wToWzufQtq"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 330880,
+      "name": "The Sparrow",
+      "url": "https://open.spotify.com/track/68LvFcDLqo1cejJi9oVVOV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Emperor of Sand",
+        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 476426,
+      "name": "Jaguar God",
+      "url": "https://open.spotify.com/track/7lGOFEVWK0jzpLMFuR4ANh"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Hushed and Grim",
         "url": "https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC"
       },
@@ -479,8 +479,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Emperor of Sand",
-        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
+        "name": "Leviathan",
+        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
       },
       "artists": [
         {
@@ -488,9 +488,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 225640,
-      "name": "Precious Stones",
-      "url": "https://open.spotify.com/track/4GPne3vf5okCDszbmeCUZz"
+      "duration_ms": 222266,
+      "name": "Naked Burn",
+      "url": "https://open.spotify.com/track/348pOMYZ4f4j8bkbX0hQcZ"
     },
     {
       "added_at": null,
@@ -511,8 +511,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Leviathan",
-        "url": "https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b"
+        "name": "Emperor of Sand",
+        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
       },
       "artists": [
         {
@@ -520,9 +520,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 222266,
-      "name": "Naked Burn",
-      "url": "https://open.spotify.com/track/348pOMYZ4f4j8bkbX0hQcZ"
+      "duration_ms": 225640,
+      "name": "Precious Stones",
+      "url": "https://open.spotify.com/track/4GPne3vf5okCDszbmeCUZz"
     },
     {
       "added_at": null,
@@ -559,22 +559,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Emperor of Sand",
-        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 294440,
-      "name": "Ancient Kingdom",
-      "url": "https://open.spotify.com/track/0k8CNAD5ADcMCOdTOMxUHk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Crack the Skye",
         "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
       },
@@ -591,8 +575,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hushed and Grim",
-        "url": "https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC"
+        "name": "Emperor of Sand",
+        "url": "https://open.spotify.com/album/1VzmKgEG38fsUBZVe15wuF"
       },
       "artists": [
         {
@@ -600,25 +584,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 377695,
-      "name": "Sickle and Peace",
-      "url": "https://open.spotify.com/track/47RRcu032tugUTX8i6OGlt"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Blood Mountain",
-        "url": "https://open.spotify.com/album/1n8QZFcwx5aQ2LIIlj0iYe"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 259693,
-      "name": "Colony of Birchmen",
-      "url": "https://open.spotify.com/track/6nmsnhkJYvyYu8TheUa0Xf"
+      "duration_ms": 294440,
+      "name": "Ancient Kingdom",
+      "url": "https://open.spotify.com/track/0k8CNAD5ADcMCOdTOMxUHk"
     },
     {
       "added_at": null,
@@ -639,6 +607,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Blood Mountain",
+        "url": "https://open.spotify.com/album/1n8QZFcwx5aQ2LIIlj0iYe"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 259693,
+      "name": "Colony of Birchmen",
+      "url": "https://open.spotify.com/track/6nmsnhkJYvyYu8TheUa0Xf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Hushed and Grim",
+        "url": "https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 377695,
+      "name": "Sickle and Peace",
+      "url": "https://open.spotify.com/track/47RRcu032tugUTX8i6OGlt"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Cold Dark Place",
         "url": "https://open.spotify.com/album/6uSD9SU0j8xgQAIxzPg0Fv"
       },
@@ -655,8 +655,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hushed and Grim",
-        "url": "https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC"
+        "name": "Crack the Skye",
+        "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
       },
       "artists": [
         {
@@ -664,9 +664,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 209932,
-      "name": "Pushing the Tides",
-      "url": "https://open.spotify.com/track/0svFlmFdw4sxlJzsLTXeTo"
+      "duration_ms": 654293,
+      "name": "The Czar: Usurper / Escape / Martyr / Spiral",
+      "url": "https://open.spotify.com/track/2LMjQnKH7sQzOD0l8q6eWz"
     },
     {
       "added_at": null,
@@ -687,8 +687,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Crack the Skye",
-        "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
+        "name": "Hushed and Grim",
+        "url": "https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC"
       },
       "artists": [
         {
@@ -696,9 +696,9 @@
           "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
         }
       ],
-      "duration_ms": 654293,
-      "name": "The Czar: Usurper / Escape / Martyr / Spiral",
-      "url": "https://open.spotify.com/track/2LMjQnKH7sQzOD0l8q6eWz"
+      "duration_ms": 209932,
+      "name": "Pushing the Tides",
+      "url": "https://open.spotify.com/track/0svFlmFdw4sxlJzsLTXeTo"
     },
     {
       "added_at": null,

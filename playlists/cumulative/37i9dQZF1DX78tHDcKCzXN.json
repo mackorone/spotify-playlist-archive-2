@@ -24,6 +24,24 @@
     {
       "album": {
         "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216866,
+      "name": "1, 2, 7 (Time Stops)",
+      "url": "https://open.spotify.com/track/34AqlVJAe7l15LFCDV8lSX"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
         "url": "https://open.spotify.com/album/6p80QT3z7kOHpYdnsItQTQ"
       },
       "artists": [
@@ -34,7 +52,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 216866,
       "name": "1, 2, 7 (Time Stops)",
       "url": "https://open.spotify.com/track/3bPwNEZ0yLDT1j06XD4I9X"
@@ -52,10 +70,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 230293,
       "name": "2 Baddies",
       "url": "https://open.spotify.com/track/1WKLxJpDqkQ9x1qEDNutoX"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230293,
+      "name": "2 Baddies",
+      "url": "https://open.spotify.com/track/7035sowF3NNYDfRUO8GF9H"
     },
     {
       "album": {
@@ -78,6 +114,24 @@
     {
       "album": {
         "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184280,
+      "name": "Angel Eyes",
+      "url": "https://open.spotify.com/track/0HGDybE0gMT2wEmyjmA9nd"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
         "url": "https://open.spotify.com/album/0BJU07UQiBbB2bLLJg2ktr"
       },
       "artists": [
@@ -88,7 +142,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184280,
       "name": "Angel Eyes",
       "url": "https://open.spotify.com/track/2bOrjwAmNpzLZBIe51FAUq"
@@ -214,10 +268,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218400,
       "name": "Black Clouds",
       "url": "https://open.spotify.com/track/1n3XdyPzDSbbVoRUb9QSW7"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218400,
+      "name": "Black Clouds",
+      "url": "https://open.spotify.com/track/5oJPdiNvMjlaETsqj9yIuD"
     },
     {
       "album": {
@@ -268,10 +340,28 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 212613,
       "name": "Breakfast",
       "url": "https://open.spotify.com/track/5gVCEqLQrHkZPQzLw8pTXC"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212613,
+      "name": "Breakfast",
+      "url": "https://open.spotify.com/track/7kc18MyDGLhUGvKflOwBo1"
     },
     {
       "album": {
@@ -286,10 +376,28 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 222160,
       "name": "Bring The Noize",
       "url": "https://open.spotify.com/track/0qrI2HZIHthFCBjnS7t2jp"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222160,
+      "name": "Bring The Noize",
+      "url": "https://open.spotify.com/track/6ItCueFMTt3KOgCnISTDr8"
     },
     {
       "album": {
@@ -304,10 +412,28 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 185480,
       "name": "Can't Help Myself",
       "url": "https://open.spotify.com/track/59ggUNdwKdHlBktzeGJ11V"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185480,
+      "name": "Can't Help Myself",
+      "url": "https://open.spotify.com/track/6OJx3LJM1kqvXgB8D5gXQz"
     },
     {
       "album": {
@@ -412,10 +538,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 204800,
       "name": "Crash Landing",
       "url": "https://open.spotify.com/track/66eZq38bO1ofzmpNa02XiL"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204800,
+      "name": "Crash Landing",
+      "url": "https://open.spotify.com/track/76VjpzbwSVBbksf7PIUAE1"
     },
     {
       "album": {
@@ -474,6 +618,24 @@
     {
       "album": {
         "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237080,
+      "name": "Designer",
+      "url": "https://open.spotify.com/track/2kpRx8j7G8LXCG7j3uXfWs"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
         "url": "https://open.spotify.com/album/6p80QT3z7kOHpYdnsItQTQ"
       },
       "artists": [
@@ -484,7 +646,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 237080,
       "name": "Designer",
       "url": "https://open.spotify.com/track/4axTxw4EXSVSGm6f6vxTdZ"
@@ -528,6 +690,24 @@
     {
       "album": {
         "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209160,
+      "name": "Dreamer",
+      "url": "https://open.spotify.com/track/0u9IsnJI27kuhXQcxZaWBU"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
         "url": "https://open.spotify.com/album/6nYbIKGcTmKM5BAlJPPcad"
       },
       "artists": [
@@ -538,7 +718,7 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 209160,
       "name": "Dreamer",
       "url": "https://open.spotify.com/track/2dGQn6Dqb5PPLqtbmvfcFf"
@@ -592,10 +772,46 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184653,
       "name": "Fact Check",
       "url": "https://open.spotify.com/track/5EtiQveQFQy0R05hLVDyKv"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184653,
+      "name": "Fact Check",
+      "url": "https://open.spotify.com/track/5H46gVYLDwpxbsIgPoihO4"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216573,
+      "name": "Far",
+      "url": "https://open.spotify.com/track/3CMEMtGA7b6DXg8pSm4Q9N"
     },
     {
       "album": {
@@ -610,7 +826,7 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 216573,
       "name": "Far",
       "url": "https://open.spotify.com/track/3HxtdKRmw0BNUs4VM7uYvE"
@@ -628,10 +844,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 170626,
       "name": "Faster",
       "url": "https://open.spotify.com/track/46hCrsB4mC1IWcYOMQqNWA"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170626,
+      "name": "Faster",
+      "url": "https://open.spotify.com/track/74SstVplYcMI0iK8ptXQ1w"
     },
     {
       "album": {
@@ -718,10 +952,28 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 204706,
       "name": "Focus",
       "url": "https://open.spotify.com/track/3OXAycDk6KZnCfYA0LABUr"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204706,
+      "name": "Focus",
+      "url": "https://open.spotify.com/track/6xkrKjAKDPJJk86s3MgFZz"
     },
     {
       "album": {
@@ -790,10 +1042,28 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 202200,
       "name": "Gas",
       "url": "https://open.spotify.com/track/1HBtZm5srKphqI5McJazE1"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202200,
+      "name": "Gas",
+      "url": "https://open.spotify.com/track/4Y6hN1ysoo2pNk0zHrCtG5"
     },
     {
       "album": {
@@ -826,10 +1096,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 249613,
       "name": "Gold Dust",
       "url": "https://open.spotify.com/track/0Hj4YtlD0Q5O0srdZxJUtl"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249613,
+      "name": "Gold Dust",
+      "url": "https://open.spotify.com/track/10zLKJygB4PLd9I3qZSlx4"
     },
     {
       "album": {
@@ -960,6 +1248,24 @@
     {
       "album": {
         "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151680,
+      "name": "Intro: Wall to Wall",
+      "url": "https://open.spotify.com/track/2Jx5EFgTbzO3D6G17dfTSA"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
         "url": "https://open.spotify.com/album/1iep1fjubMic2G5ItHxwpb"
       },
       "artists": [
@@ -970,7 +1276,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 151680,
       "name": "Intro: Wall to Wall",
       "url": "https://open.spotify.com/track/3nQvVRDYbEpeYCEn4w8370"
@@ -988,10 +1294,28 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 215826,
       "name": "Je Ne Sais Quoi",
       "url": "https://open.spotify.com/track/0RRulrevan6sxj7KfMBi6k"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215826,
+      "name": "Je Ne Sais Quoi",
+      "url": "https://open.spotify.com/track/4dPqtJO7Dd7hDVqILHTPXu"
     },
     {
       "album": {
@@ -1086,6 +1410,24 @@
     {
       "album": {
         "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190066,
+      "name": "Lemonade",
+      "url": "https://open.spotify.com/track/21C8u2VFhCC8NAyoaR6rVC"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
         "url": "https://open.spotify.com/album/6nYbIKGcTmKM5BAlJPPcad"
       },
       "artists": [
@@ -1096,7 +1438,7 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190066,
       "name": "Lemonade",
       "url": "https://open.spotify.com/track/6txVOdSbg928oeGhlVUrdK"
@@ -1166,10 +1508,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 219533,
       "name": "LOL (Laugh-Out-Loud)",
       "url": "https://open.spotify.com/track/5P188CGPr5TKnhTrTGWme1"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219533,
+      "name": "LOL (Laugh-Out-Loud)",
+      "url": "https://open.spotify.com/track/6K2l6IFGP7ufF5GUe7WlyC"
     },
     {
       "album": {
@@ -1184,10 +1544,28 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 288533,
       "name": "Love is a beauty",
       "url": "https://open.spotify.com/track/2TleatXgsMdOYwV9dxmDjL"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288533,
+      "name": "Love is a beauty",
+      "url": "https://open.spotify.com/track/3qdmw5LJMhGQQHy2LJyeQE"
     },
     {
       "album": {
@@ -1372,6 +1750,24 @@
     {
       "album": {
         "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218146,
+      "name": "Magic Carpet Ride",
+      "url": "https://open.spotify.com/track/13CDU2AlrwsYOP5U7ePifB"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
         "url": "https://open.spotify.com/album/6nYbIKGcTmKM5BAlJPPcad"
       },
       "artists": [
@@ -1382,10 +1778,28 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218146,
       "name": "Magic Carpet Ride",
       "url": "https://open.spotify.com/track/6F2wRUS8oe71Hs9O58dMKb"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167746,
+      "name": "Meaning of Love",
+      "url": "https://open.spotify.com/track/2F0wFQzNVlrzSYUdMAJuge"
     },
     {
       "album": {
@@ -1400,10 +1814,28 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 167746,
       "name": "Meaning of Love",
       "url": "https://open.spotify.com/track/2t9wq6E2UsLEIMh7qrUWOS"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237746,
+      "name": "Misty",
+      "url": "https://open.spotify.com/track/1MSin8W8PeC0PENl6ERspn"
     },
     {
       "album": {
@@ -1418,7 +1850,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 237746,
       "name": "Misty",
       "url": "https://open.spotify.com/track/3PEUcbHPhmnlG5w1EmjyWC"
@@ -1480,6 +1912,24 @@
     {
       "album": {
         "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193920,
+      "name": "No Clue",
+      "url": "https://open.spotify.com/track/0K287Fqm0bwv3VV6IDSlqF"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
         "url": "https://open.spotify.com/album/1iep1fjubMic2G5ItHxwpb"
       },
       "artists": [
@@ -1490,7 +1940,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 193920,
       "name": "No Clue",
       "url": "https://open.spotify.com/track/318j8A7m6WKm399MCY89HP"
@@ -1588,6 +2038,24 @@
     {
       "album": {
         "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206013,
+      "name": "Orange Seoul",
+      "url": "https://open.spotify.com/track/1zVXWub11FqFPesezNI2Nv"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
         "url": "https://open.spotify.com/album/1iep1fjubMic2G5ItHxwpb"
       },
       "artists": [
@@ -1598,7 +2066,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 206013,
       "name": "Orange Seoul",
       "url": "https://open.spotify.com/track/3cs53NVZI8CI63bckadPCw"
@@ -1642,6 +2110,24 @@
     {
       "album": {
         "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205466,
+      "name": "Parade",
+      "url": "https://open.spotify.com/track/19vYdEsJDDZ0hYcCViImeU"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
         "url": "https://open.spotify.com/album/0BJU07UQiBbB2bLLJg2ktr"
       },
       "artists": [
@@ -1652,7 +2138,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 205466,
       "name": "Parade",
       "url": "https://open.spotify.com/track/4YGjBlNqjaUinn2aRkWcLG"
@@ -1714,6 +2200,24 @@
     {
       "album": {
         "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192546,
+      "name": "Playback",
+      "url": "https://open.spotify.com/track/0E3voRC8eda7avWe8QdP0z"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
         "url": "https://open.spotify.com/album/6p80QT3z7kOHpYdnsItQTQ"
       },
       "artists": [
@@ -1724,10 +2228,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 192546,
       "name": "Playback",
       "url": "https://open.spotify.com/track/2138nuFxkpawpBEkhyzZee"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178013,
+      "name": "Pricey",
+      "url": "https://open.spotify.com/track/2zCQRK0OyiBaVBW2CPTCZb"
     },
     {
       "album": {
@@ -1742,7 +2264,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 178013,
       "name": "Pricey",
       "url": "https://open.spotify.com/track/4uRVcibeCmYZW6HXtB21cP"
@@ -1760,10 +2282,28 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 211160,
       "name": "Promise You",
       "url": "https://open.spotify.com/track/5LuX3XQmdRG327lafv1p50"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211160,
+      "name": "Promise You",
+      "url": "https://open.spotify.com/track/6NgnzFTrGz9jINgUmZiqfx"
     },
     {
       "album": {
@@ -1804,6 +2344,24 @@
     {
       "album": {
         "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175106,
+      "name": "Rain Drop",
+      "url": "https://open.spotify.com/track/1CdLFdAlwli6drVr8gbOcB"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
         "url": "https://open.spotify.com/album/1iep1fjubMic2G5ItHxwpb"
       },
       "artists": [
@@ -1814,10 +2372,28 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 175106,
       "name": "Rain Drop",
       "url": "https://open.spotify.com/track/1GPKkJLR3BdkPaCDQ0kLPV"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212320,
+      "name": "Real Life",
+      "url": "https://open.spotify.com/track/2meJO2Azsdwr89IuUD66CW"
     },
     {
       "album": {
@@ -1832,7 +2408,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 212320,
       "name": "Real Life",
       "url": "https://open.spotify.com/track/5eVxIY8kTGe9czhM5SCeR0"
@@ -1894,6 +2470,24 @@
     {
       "album": {
         "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215053,
+      "name": "Road Trip",
+      "url": "https://open.spotify.com/track/0jS4qKkqJYcWduWv02JFKI"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
         "url": "https://open.spotify.com/album/6nYbIKGcTmKM5BAlJPPcad"
       },
       "artists": [
@@ -1904,7 +2498,7 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 215053,
       "name": "Road Trip",
       "url": "https://open.spotify.com/track/2OoG4BqX926Te1vGdMFB2F"
@@ -2012,10 +2606,28 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 188266,
       "name": "Space",
       "url": "https://open.spotify.com/track/4M27cSWrLO7bVW8ISJXwNU"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188266,
+      "name": "Space",
+      "url": "https://open.spotify.com/track/5CqcuGHXO9rfizbWAz3hoP"
     },
     {
       "album": {
@@ -2030,10 +2642,46 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227773,
       "name": "Sticker",
       "url": "https://open.spotify.com/track/1iGQpclvzonFNzy7Ko89V7"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227773,
+      "name": "Sticker",
+      "url": "https://open.spotify.com/track/4bEa9VAnyVJWBxOUyVvzie"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177373,
+      "name": "Suddenly",
+      "url": "https://open.spotify.com/track/06cBPPf1eHdGj4XieaM6eC"
     },
     {
       "album": {
@@ -2048,7 +2696,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 177373,
       "name": "Suddenly",
       "url": "https://open.spotify.com/track/1YyAEulvcLP3FaaU5sMWtk"
@@ -2178,10 +2826,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214746,
       "name": "Tasty",
       "url": "https://open.spotify.com/track/3NVskN6estUcP26ZaMcMMu"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214746,
+      "name": "Tasty",
+      "url": "https://open.spotify.com/track/5RUQgnYbGLIpRrLybVM2tm"
     },
     {
       "album": {
@@ -2196,10 +2862,46 @@
       ],
       "date_added": "2021-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 199026,
       "name": "The Rainy Night",
       "url": "https://open.spotify.com/track/0AY4qmK5YRpqSpGsnjskDK"
+    },
+    {
+      "album": {
+        "name": "Sticker - The 3rd Album",
+        "url": "https://open.spotify.com/album/7sf7G0C6NuW8GjQbWwJlGk"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199026,
+      "name": "The Rainy Night",
+      "url": "https://open.spotify.com/track/0LsojmTfkL9zaV0vcrL8cz"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176626,
+      "name": "Time Capsule",
+      "url": "https://open.spotify.com/track/0yxXHD3z9Zy5wBWNpTQlKg"
     },
     {
       "album": {
@@ -2214,7 +2916,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 176626,
       "name": "Time Capsule",
       "url": "https://open.spotify.com/track/4TYqUfYXoGDwpQJKnKcKz9"
@@ -2222,7 +2924,7 @@
     {
       "album": {
         "name": "2 Baddies - The 4th Album",
-        "url": "https://open.spotify.com/album/6p80QT3z7kOHpYdnsItQTQ"
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
       },
       "artists": [
         {
@@ -2230,12 +2932,12 @@
           "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
         }
       ],
-      "date_added": "2022-09-16",
+      "date_added": "2025-05-13",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 215306,
       "name": "Time Lapse",
-      "url": "https://open.spotify.com/track/3FxGTxebY5j4Etl1KbIIZl"
+      "url": "https://open.spotify.com/track/2nQTnCuBuUNAhWdbClb6cj"
     },
     {
       "album": {
@@ -2250,7 +2952,43 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-01",
+      "duration_ms": 215306,
+      "name": "Time Lapse",
+      "url": "https://open.spotify.com/track/3FxGTxebY5j4Etl1KbIIZl"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6PMZEFLrGOUBBn4BtLBp0F"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 184386,
+      "name": "Vitamin",
+      "url": "https://open.spotify.com/track/6kI1XulTtWBDPnOsiRGOfb"
+    },
+    {
+      "album": {
+        "name": "2 Baddies - The 4th Album",
+        "url": "https://open.spotify.com/album/6p80QT3z7kOHpYdnsItQTQ"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2022-09-16",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-01",
       "duration_ms": 184386,
       "name": "Vitamin",
       "url": "https://open.spotify.com/track/71mbhY822FlcBmxMgeuUgA"
@@ -2276,6 +3014,24 @@
     {
       "album": {
         "name": "WALK - The 6th Album",
+        "url": "https://open.spotify.com/album/1awTeiNvKPg5ZIVHrK0QML"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191826,
+      "name": "Walk",
+      "url": "https://open.spotify.com/track/5o5mfjvxzxRChb45hbWuuw"
+    },
+    {
+      "album": {
+        "name": "WALK - The 6th Album",
         "url": "https://open.spotify.com/album/1iep1fjubMic2G5ItHxwpb"
       },
       "artists": [
@@ -2286,7 +3042,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 191826,
       "name": "Walk",
       "url": "https://open.spotify.com/track/78ZYPq0f3afyzdYdpTOG9C"
@@ -2412,10 +3168,28 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187653,
       "name": "Yacht",
       "url": "https://open.spotify.com/track/0kMTK6RqBkUojGARhbQkaq"
+    },
+    {
+      "album": {
+        "name": "Fact Check - The 5th Album",
+        "url": "https://open.spotify.com/album/4TUYG0oaiFCP03hYlE5Exw"
+      },
+      "artists": [
+        {
+          "name": "NCT 127",
+          "url": "https://open.spotify.com/artist/7f4ignuCJhLXfZ9giKT7rH"
+        }
+      ],
+      "date_added": "2025-05-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187653,
+      "name": "Yacht",
+      "url": "https://open.spotify.com/track/4VEWOgSIh3BVgcl4mMzr3m"
     },
     {
       "album": {

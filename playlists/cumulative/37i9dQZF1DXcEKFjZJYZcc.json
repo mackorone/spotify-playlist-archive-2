@@ -3311,6 +3311,24 @@
     },
     {
       "album": {
+        "name": "Morning Light",
+        "url": "https://open.spotify.com/album/4xIl3OIbDhX0RVmOx4TXPD"
+      },
+      "artists": [
+        {
+          "name": "Rosenkalla",
+          "url": "https://open.spotify.com/artist/0MbWSSyQVHyA2HNPHcc1Kz"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155076,
+      "name": "Morning Light",
+      "url": "https://open.spotify.com/track/0lOfnnupih8o1eIQJ7c3gf"
+    },
+    {
+      "album": {
         "name": "Mornings",
         "url": "https://open.spotify.com/album/71U2C4uF4c9CdvtwbLev7o"
       },

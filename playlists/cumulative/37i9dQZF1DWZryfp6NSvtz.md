@@ -4,7 +4,7 @@
 
 > The best new rock & alternative tracks every week\. Cover: mercury
 
-12,924 songs - 30 day 18 hr 41 min
+12,929 songs - 30 day 18 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2675,6 +2675,7 @@
 | [Day Of Conquest](https://open.spotify.com/track/4aRUShwBYzKTub81apNczL) | [Temples](https://open.spotify.com/artist/4ogwGU9VPWrnVBs1GEwZVV) | [Day Of Conquest](https://open.spotify.com/album/4fJgmPJsicQfiQld8WcE9c) | 2:57 | 2024-09-13 | 2024-09-21 |
 | [Day of Reckoning](https://open.spotify.com/track/3n0fwzC2WPK5CnzW2Q6jGR) | [Von Hertzen Brothers](https://open.spotify.com/artist/5QA702pGd9qa2oWvp21ofG) | [Red Alert In The Blue Forest](https://open.spotify.com/album/6meNaKwbmCyc3VJ4MBbCE3) | 4:38 | 2022-03-18 | 2022-03-25 |
 | [Day One](https://open.spotify.com/track/3gm5NScTs2JFzfoDbfUD1e) | [Panchiko](https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [Cotillon](https://open.spotify.com/artist/0yeQiKm1Prh60QcQuDCoUK) | [Day One](https://open.spotify.com/album/5CGYYkjkcsYQHhYjrLNQ5x) | 2:46 | 2026-11-20 | 2026-12-11 |
+| [Day Turns to Night](https://open.spotify.com/track/4foevxetU7WO9fkszkuqPJ) | [High June](https://open.spotify.com/artist/3i1A5Z9zQQApPx49tr0B2f) | [Day Turns to Night](https://open.spotify.com/album/4BchSCQlGFp5IJuKix8cJb) | 3:52 | 2027-01-01 |  |
 | [Daydream](https://open.spotify.com/track/0jUWRLkmsC8drD2MzvpUh4) | [In Her Own Words](https://open.spotify.com/artist/3NBHNlkwYabSLvnisILPSI) | [Daydream](https://open.spotify.com/album/0Eyfkkig31BEWVqS1QrBUY) | 4:00 | 2022-04-28 | 2022-05-06 |
 | [Daydreamer](https://open.spotify.com/track/2oZvlHmJnpx4d0SuQGl76U) | [Bilk](https://open.spotify.com/artist/5ryYQaYPltS7u7tjByRM3K) | [Daydreamer](https://open.spotify.com/album/5DZnP4fiqolkGo1kPPnzHP) | 3:42 | 2022-03-24 | 2022-04-01 |
 | [Daydreaming](https://open.spotify.com/track/7o3F7Q0AHlWZdrjpmsUg6P) | [Motel Cecil](https://open.spotify.com/artist/5AaaaiuLFShXMWKTw0KpSL) | [Daydreaming](https://open.spotify.com/album/6pGxD33snYWGuKhNgWeuH5) | 2:25 | 2026-01-23 | 2026-02-14 |
@@ -6206,6 +6207,7 @@
 | [Kinda Mean](https://open.spotify.com/track/5E5OiMSypgElvW4a3R1bpa) | [Girlfriend, Wife](https://open.spotify.com/artist/7zvFSAz5RYFZcNQyHixDDM) | [God Made Me A Star](https://open.spotify.com/album/3of0Vme1gW9RXOvoPSq6qt) | 3:22 | 2026-06-26 | 2026-07-11 |
 | [kinda smacks](https://open.spotify.com/track/4cwi0Yd3pq1GfvHj7FLMdn) | [Royal & the Serpent](https://open.spotify.com/artist/64EHXDoln95lnccszdPum0), [GAYLE](https://open.spotify.com/artist/2VSHKHBTiXWplO8lxcnUC9) | [kinda smacks](https://open.spotify.com/album/09Aw6tRqufmeBbVjR5kHrm) | 2:16 | 2024-02-16 | 2024-02-24 |
 | [Kinda the Same](https://open.spotify.com/track/0GpYM1IxBnEaMGUB4HgLOT) | [It It Anita](https://open.spotify.com/artist/2KIWKzkuz5AX8k5UTk86yH) | [Mouche](https://open.spotify.com/album/01Rjzhj8Ye1VgqdaV24hgw) | 3:40 | 2023-10-13 | 2023-10-21 |
+| [kindofwhitetiger](https://open.spotify.com/track/3LwS0DFnxQGvnuRqbDaOgn) | [dating](https://open.spotify.com/artist/0QQVIa2HLva5kThegLR2h9) | [kindofwhitetiger](https://open.spotify.com/album/19dFRrybdkf2Xnx5L1kctn) | 3:35 | 2027-01-01 |  |
 | [King](https://open.spotify.com/track/1VSngtLdJhrlfHkLxTyOXK) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [King](https://open.spotify.com/album/1kGXtKuYw5WuWUsMKKsTOE) | 4:40 | 2022-02-24 | 2022-03-04 |
 | [King Again](https://open.spotify.com/track/0bcR64thFgUY0VYDum0qkX) | [Redlight King](https://open.spotify.com/artist/6hha7AM7ao3kNpN0VwOXgD) | [King Again](https://open.spotify.com/album/6KPzfQECfRnaNOvuRgTJZS) | 3:13 | 2022-11-11 | 2022-11-19 |
 | [King B](https://open.spotify.com/track/5i4bf9vuP235Qhjgqo78nM) | [DZ Deathrays](https://open.spotify.com/artist/0qGPycvPHafmEPTOm4M7Tu) | [King B](https://open.spotify.com/album/5ZzynEKb0pettc13vWULTE) | 3:20 | 2023-02-17 | 2023-02-25 |
@@ -9001,6 +9003,7 @@
 | [Recognize You](https://open.spotify.com/track/7hJ0oqscjJIrGPyiKenpcx) | [Porch Light](https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH) | [Recognize You](https://open.spotify.com/album/5jhawCgrp2Lv5E3dyMEOzs) | 4:31 | 2025-10-10 | 2025-11-08 |
 | [Recommence à zéro](https://open.spotify.com/track/64qzJ2H0hq8M7dSOIj1bDo) | [Pogo Car Crash Control](https://open.spotify.com/artist/5wPxorJlp9dg5u4l3L3ITD) | [Recommence à zéro / Tourne pas rond](https://open.spotify.com/album/7hiJjC36MAW9BMqyyoQXXE) | 3:58 | 2022-05-26 | 2022-06-03 |
 | [Reconcile](https://open.spotify.com/track/5zKSAeW37infPkROOsspcl) | [Lacey Sturm](https://open.spotify.com/artist/09LCTrVGnMsGbxexUFJoap) | [Reconcile](https://open.spotify.com/album/2y3qKglDxxrKcVaYSFq2jo) | 3:59 | 2023-07-07 | 2023-07-15 |
+| [Recordar \(feat\. Besmaya\)](https://open.spotify.com/track/6CATJ6Xpji6FqWIsfJi0VK) | [bby](https://open.spotify.com/artist/04PoYcw0Zcevr7MQC0kzUM), [Besmaya](https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97) | [i just want next year to be better](https://open.spotify.com/album/3wr0SXnNdJbnlw8rRrxSpd) | 3:47 | 2027-01-01 |  |
 | [Records](https://open.spotify.com/track/23ZmKlucJRQrdR0QItAafL) | [Weezer](https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu) | [SZNZ: Summer](https://open.spotify.com/album/1DvBf2E2OgU8HAjgInLT6H) | 3:28 | 2022-06-23 | 2022-07-01 |
 | [RECOVER](https://open.spotify.com/track/2k7lPTbMXcVLDoHqTE2Yzt) | [Point North](https://open.spotify.com/artist/5Vp7LqcfAtx2U1RfIX8i7r) | [RECOVER](https://open.spotify.com/album/2ClSrGoU8x1kY3wL6cgl6r) | 3:22 | 2022-08-12 | 2022-08-20 |
 | [Recover](https://open.spotify.com/track/3SZwS9XqxnL8wzHL2GgDtW) | [The Gospel Youth](https://open.spotify.com/artist/5EWAtvRDy8I6sSYlMjD6g0) | [Recover](https://open.spotify.com/album/4E8EMrim3oDXjmxmuRWKQI) | 3:02 | 2022-02-03 | 2022-02-11 |
@@ -9090,6 +9093,7 @@
 | [Retributioner](https://open.spotify.com/track/3TCz47OzCVAiw3UWbD3z2X) | [Currents](https://open.spotify.com/artist/5pqvAI85RMxL9K0xHvSwGu) | [Retributioner](https://open.spotify.com/album/1FA93MgH91LJC4hp6d5rOM) | 4:22 | 2026-10-30 | 2026-11-20 |
 | [Return My Head](https://open.spotify.com/track/7hbvq2vHYcYTgRs2tJgiel) | [The Murder Capital](https://open.spotify.com/artist/18M7pJRsgFVjEBZ5ufmJAp) | [Return My Head](https://open.spotify.com/album/7268G8ZBtoLP1tU5y4FtBW) | 2:45 | 2023-01-06 | 2023-01-14 |
 | [Return of the Return of the Fire Trick Star](https://open.spotify.com/track/4OFpO6i5NUzXfyALMBTsr1) | [Deerhoof](https://open.spotify.com/artist/7AZwAitWq1KcFoIJhRWb6V) | [Noble and Godlike in Ruin](https://open.spotify.com/album/5rCUhhrIRCEIng1jJ04BSv) | 2:35 | 2025-04-25 | 2025-05-10 |
+| [RETURN TO ONE](https://open.spotify.com/track/29g4kBk8gi7t2kObaXJX9H) | [Ninth Key](https://open.spotify.com/artist/4lcvro3hYRhGU6BtcNIIYx), [Ekoh](https://open.spotify.com/artist/5lC7N2Mm9i92KSfW4opawO), [Lø Spirit](https://open.spotify.com/artist/7cImXesjInq0e25gQLHWoV) | [RETURN TO ONE](https://open.spotify.com/album/4WXJ98YDq1g02fyQbi1EIh) | 1:04 | 2027-01-01 |  |
 | [Return To Sender](https://open.spotify.com/track/3oVKmjGaOuqGwwLubWGv3o) | [MX LONELY](https://open.spotify.com/artist/7JrQ7OeohqbGyqXwuLLEpW) | [Return To Sender](https://open.spotify.com/album/32h0kqaH1LeNVKEZnHsi7b) | 4:40 | 2026-01-09 | 2026-01-24 |
 | [Reunion](https://open.spotify.com/track/1RkJs3Tyq9kbtrc01uWw2v) | [Korea Girl](https://open.spotify.com/artist/1Z5bekaSxinwyB2pxG6pks) | [Korea Girl: Renovated](https://open.spotify.com/album/2GvdbEYAD6nl55dVWIqwQn) | 4:26 | 2026-01-09 | 2026-01-24 |
 | [Revelation](https://open.spotify.com/track/4fCpWnOoknyMRZQaGL3tWt) | [Stone Broken](https://open.spotify.com/artist/1QEH7baR1m6qrr3atI0w1l) | [Revelation](https://open.spotify.com/album/5Z1UhmhiCVlbtou41VXwP8) | 3:10 | 2022-01-13 | 2022-01-21 |
@@ -9458,6 +9462,7 @@
 | [Say What You Want](https://open.spotify.com/track/1fz0JgLEsOgUemAGSEJ674) | [Dear Seattle](https://open.spotify.com/artist/5gWPNlps947GENk32pRV3S) | [Say What You Want](https://open.spotify.com/album/2aJN8Kj5T0zRvgoGbNJbx1) | 3:30 | 2024-11-08 | 2024-11-16 |
 | [Say Yes](https://open.spotify.com/track/1bopIBCYnfkvWuMXVaaugp) | [Weezer](https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu) | [Weezer](https://open.spotify.com/album/4X3LhfPfmdcMQblc5k11WC) | 3:04 | 2026-08-21 | 2026-09-05 |
 | [Say Your Prayers](https://open.spotify.com/track/7dMev0fBdUJA7GnEHNyYLs) | [Bass Drum of Death](https://open.spotify.com/artist/5LtAyeDVOVcydj65LvgICY) | [Say Your Prayers](https://open.spotify.com/album/1p0G9DmCQfmkl1IGUrAqUm) | 2:59 | 2022-09-15 | 2022-09-23 |
+| [saying goodbye](https://open.spotify.com/track/0NJTAMSN1WYVhwJ0iHjgAd) | [Rare Americans](https://open.spotify.com/artist/0e5Rda7VQAY786739xp0Jt) | [saying goodbye](https://open.spotify.com/album/6HWB8H52LMAeuVJvNZRzuj) | 2:50 | 2027-01-01 |  |
 | [saying nothing](https://open.spotify.com/track/32o8FBhOmzSqUCgR8HcDu4) | [bugsy](https://open.spotify.com/artist/550HK4Z4yrcThhCm0An7NZ) | [saying nothing](https://open.spotify.com/album/4afFnONTSPRV0X8cCLCIuE) | 4:41 | 2026-10-16 | 2026-11-07 |
 | [Sayonara](https://open.spotify.com/track/7wMQ1YFWDu3EbpHEX7gBef) | [the burbank police department](https://open.spotify.com/artist/7IwFDbhYJr7vUAGg14ApdU) | [Sayonara](https://open.spotify.com/album/6pH6ASB1jZ4h1jO3LMuCEo) | 5:01 | 2026-09-04 | 2026-09-19 |
 | [Scales Are Falling](https://open.spotify.com/track/2Wb33vEP4HJiPpI5J7s4Ha) | [Alter Bridge](https://open.spotify.com/artist/4DWX7u8BV0vZIQSpJQQDWU) | [Scales Are Falling](https://open.spotify.com/album/4r9bwqnjDl2oKbQHBWybNv) | 5:52 | 2026-01-09 | 2026-01-24 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 362,
+  "num_followers": 363,
   "original_name": "This Is BAYLI",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAACaYfvEqR0c/SGOrJMZeQd3",
+  "snapshot_id": "azRJgAAAAAAqYwnVA6o2VN/klWzMFxvW",
   "tracks": [
     {
       "added_at": null,
@@ -419,22 +419,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "stories from new york",
-        "url": "https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI"
-      },
-      "artists": [
-        {
-          "name": "BAYLI",
-          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
-        }
-      ],
-      "duration_ms": 137104,
-      "name": "say it back",
-      "url": "https://open.spotify.com/track/6VbD1cKFOkL1ScX02MwOEx"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "act up",
         "url": "https://open.spotify.com/album/0o384u0H638iKJSUdW6zc3"
       },
@@ -467,6 +451,22 @@
       "duration_ms": 166688,
       "name": "Monster",
       "url": "https://open.spotify.com/track/3gfmmGwODGiOxkGMz8DYlx"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "stories from new york",
+        "url": "https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI"
+      },
+      "artists": [
+        {
+          "name": "BAYLI",
+          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
+        }
+      ],
+      "duration_ms": 137104,
+      "name": "say it back",
+      "url": "https://open.spotify.com/track/6VbD1cKFOkL1ScX02MwOEx"
     },
     {
       "added_at": null,

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-25",
-  "description": "De nieuwste pop songs. Cover: Josua Peter",
+  "description": "De nieuwste pop songs. Cover: AD\u00c9LA",
   "name": "Fresh Pop",
   "tracks": [
     {
@@ -1866,6 +1866,24 @@
       "duration_ms": 170400,
       "name": "bad taste",
       "url": "https://open.spotify.com/track/3TDVbddsKv0TrYdnLdrZZs"
+    },
+    {
+      "album": {
+        "name": "Bandaid",
+        "url": "https://open.spotify.com/album/2wwPixmpH82ogzWlNk03CK"
+      },
+      "artists": [
+        {
+          "name": "December 10",
+          "url": "https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201967,
+      "name": "Bandaid",
+      "url": "https://open.spotify.com/track/1ihkwY0tNYgH6pUP35N4Pt"
     },
     {
       "album": {
@@ -4996,7 +5014,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 172877,
       "name": "Company",
       "url": "https://open.spotify.com/track/1VixD42StOF93a1naJMGnb"
@@ -10247,6 +10265,24 @@
     },
     {
       "album": {
+        "name": "Goat Sight",
+        "url": "https://open.spotify.com/album/1Qs6HQG9MXnGctHm1AcBi9"
+      },
+      "artists": [
+        {
+          "name": "Rom\u00e9e Avril",
+          "url": "https://open.spotify.com/artist/5NNIEvvzg9aYRADDP10uEd"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142016,
+      "name": "Goat Sight",
+      "url": "https://open.spotify.com/track/0iyqs8VscZX8EbyWbKXPsE"
+    },
+    {
+      "album": {
         "name": "God Went Crazy",
         "url": "https://open.spotify.com/album/43mGt3jmmeOnJE4bC0Ulls"
       },
@@ -13756,7 +13792,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214559,
       "name": "i think he's got a girl",
       "url": "https://open.spotify.com/track/5KJwFcJc0m1u4F8mVkwT5Y"
@@ -15546,7 +15582,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198930,
       "name": "Kissing you away",
       "url": "https://open.spotify.com/track/1bMBYi2vwf7zDhbakuH9KO"
@@ -19068,6 +19104,24 @@
       "duration_ms": 149508,
       "name": "Narcissist",
       "url": "https://open.spotify.com/track/0fayxbip7asGIBze5wWZnu"
+    },
+    {
+      "album": {
+        "name": "Nasty Dirty Gross",
+        "url": "https://open.spotify.com/album/1QSz7FKDJyq8OCZSi5nmhT"
+      },
+      "artists": [
+        {
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138797,
+      "name": "Nasty Dirty Gross",
+      "url": "https://open.spotify.com/track/3y6bEMrr1mSIR10J8fiOVl"
     },
     {
       "album": {
@@ -27162,7 +27216,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 278629,
       "name": "That's Why I Love You (feat. Bruno Mars)",
       "url": "https://open.spotify.com/track/4vsJcyJ3hbCaSx2GCkAtRq"
@@ -28232,6 +28286,24 @@
       "duration_ms": 196260,
       "name": "To Love Someone",
       "url": "https://open.spotify.com/track/3PsHulD1zewglcTPcEPnlk"
+    },
+    {
+      "album": {
+        "name": "To Speak or To Die",
+        "url": "https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl"
+      },
+      "artists": [
+        {
+          "name": "Mulaa Joans",
+          "url": "https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217778,
+      "name": "To Speak or To Die",
+      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x"
     },
     {
       "album": {

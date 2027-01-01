@@ -9975,6 +9975,24 @@
     },
     {
       "album": {
+        "name": "RIP to my broke days.",
+        "url": "https://open.spotify.com/album/12aQVxdTKZfvFDT5X8spWy"
+      },
+      "artists": [
+        {
+          "name": "Saggypants Shimba",
+          "url": "https://open.spotify.com/artist/75R2U62H9bf08CifLZqTSG"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124904,
+      "name": "After I get rich",
+      "url": "https://open.spotify.com/track/3BAtThkuRwwBczgEfMGQKy"
+    },
+    {
+      "album": {
         "name": "After Party",
         "url": "https://open.spotify.com/album/6Dlr3gWMOmQXTmjoS0QJFp"
       },

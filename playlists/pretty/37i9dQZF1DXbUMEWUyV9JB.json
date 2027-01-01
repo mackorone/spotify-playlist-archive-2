@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Mu\u00e9vete al ritmo de las Cumbias! \nCover: Mariangela",
-  "num_followers": 278322,
+  "num_followers": 278345,
   "original_name": "Super Cumbias",
   "owner": {
     "name": "Spotify",
@@ -1263,6 +1263,22 @@
     {
       "added_at": "2026-09-14 07:02:39",
       "album": {
+        "name": "La Colombiana",
+        "url": "https://open.spotify.com/album/5gf2EKYxwU4CG0tKuR93Ju"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        }
+      ],
+      "duration_ms": 166875,
+      "name": "La Colombiana",
+      "url": "https://open.spotify.com/track/0L4vNSaf47SbElTWneJUU5"
+    },
+    {
+      "added_at": "2026-09-14 07:02:39",
+      "album": {
         "name": "La Bandera",
         "url": "https://open.spotify.com/album/73o8i8GdGPqeetj2WkQhit"
       },
@@ -1279,22 +1295,6 @@
       "duration_ms": 160006,
       "name": "La Bandera",
       "url": "https://open.spotify.com/track/1yY11odB1K0id6dtJQXT4j"
-    },
-    {
-      "added_at": "2026-09-14 07:02:39",
-      "album": {
-        "name": "La Colombiana",
-        "url": "https://open.spotify.com/album/5gf2EKYxwU4CG0tKuR93Ju"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        }
-      ],
-      "duration_ms": 166875,
-      "name": "La Colombiana",
-      "url": "https://open.spotify.com/track/0L4vNSaf47SbElTWneJUU5"
     },
     {
       "added_at": "2026-09-14 07:02:39",
@@ -1647,26 +1647,6 @@
     {
       "added_at": "2026-09-14 07:02:39",
       "album": {
-        "name": "Ni T\u00fa Te La Crees",
-        "url": "https://open.spotify.com/album/0UXob1CZDnJOJTiW5mbQWj"
-      },
-      "artists": [
-        {
-          "name": "Los Socios Del Ritmo",
-          "url": "https://open.spotify.com/artist/7bzt5lHL6bzLO3c9mkxNMW"
-        },
-        {
-          "name": "Raymix",
-          "url": "https://open.spotify.com/artist/0hHT2BH7XTm3ZdZb6CX064"
-        }
-      ],
-      "duration_ms": 175831,
-      "name": "Ni T\u00fa Te La Crees",
-      "url": "https://open.spotify.com/track/2QgfJ8VgT54FX8RhsgSyqw"
-    },
-    {
-      "added_at": "2026-09-14 07:02:39",
-      "album": {
         "name": "Cokita De Vidrio",
         "url": "https://open.spotify.com/album/0lHZ8abaIjknwuvWWEEZOU"
       },
@@ -1683,6 +1663,26 @@
       "duration_ms": 177482,
       "name": "Cokita De Vidrio",
       "url": "https://open.spotify.com/track/1YNAR75TjRjD1Lorvo2HhL"
+    },
+    {
+      "added_at": "2026-09-14 07:02:39",
+      "album": {
+        "name": "Ni T\u00fa Te La Crees",
+        "url": "https://open.spotify.com/album/0UXob1CZDnJOJTiW5mbQWj"
+      },
+      "artists": [
+        {
+          "name": "Los Socios Del Ritmo",
+          "url": "https://open.spotify.com/artist/7bzt5lHL6bzLO3c9mkxNMW"
+        },
+        {
+          "name": "Raymix",
+          "url": "https://open.spotify.com/artist/0hHT2BH7XTm3ZdZb6CX064"
+        }
+      ],
+      "duration_ms": 175831,
+      "name": "Ni T\u00fa Te La Crees",
+      "url": "https://open.spotify.com/track/2QgfJ8VgT54FX8RhsgSyqw"
     },
     {
       "added_at": "2026-09-14 07:02:39",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 679840,
+  "num_followers": 679910,
   "original_name": "This Is Aventura",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABgIgIhBwEcyfGabzbfScaE",
+  "snapshot_id": "azRJgAAAAACxRdKXEXJH7gy8INV4T1kM",
   "tracks": [
     {
       "added_at": null,
@@ -392,9 +392,9 @@
           "url": "https://open.spotify.com/artist/1qto4hHid1P71emI6Fd8xi"
         }
       ],
-      "duration_ms": 210773,
-      "name": "Cuando Volveras",
-      "url": "https://open.spotify.com/track/7vXKZJy7buchKnncu1meOh"
+      "duration_ms": 244880,
+      "name": "La Novelita",
+      "url": "https://open.spotify.com/track/0UuMzFglgjKnYuAmkICf1P"
     },
     {
       "added_at": null,
@@ -456,9 +456,9 @@
           "url": "https://open.spotify.com/artist/1qto4hHid1P71emI6Fd8xi"
         }
       ],
-      "duration_ms": 244880,
-      "name": "La Novelita",
-      "url": "https://open.spotify.com/track/0UuMzFglgjKnYuAmkICf1P"
+      "duration_ms": 210773,
+      "name": "Cuando Volveras",
+      "url": "https://open.spotify.com/track/7vXKZJy7buchKnncu1meOh"
     },
     {
       "added_at": null,

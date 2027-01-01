@@ -2,7 +2,7 @@
 
 ### [Grand Hit](https://open.spotify.com/playlist/37i9dQZF1DXcSPhLAnCjoM)
 
-> "D'or et d'étain" de Vianney est le Grand Hit de la semaine.
+> "Chaussures Roses" de TeddyBear est le Grand Hit de la semaine.
 
 360 songs - 18 hr 24 min
 

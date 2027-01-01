@@ -1,13 +1,33 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 232588,
+  "num_followers": 232579,
   "original_name": "This Is Danna Paola",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADAuaSGBvh+HcvgJSPLnerm",
+  "snapshot_id": "azRJgAAAAACM+pS4SzFWxgsuTWryRgW5",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "HiROQUEST 2: Double Helix",
+        "url": "https://open.spotify.com/album/4pkSnhESY9LSZUk1n0pLTT"
+      },
+      "artists": [
+        {
+          "name": "Steve Aoki",
+          "url": "https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Paranoia",
+      "url": "https://open.spotify.com/track/3fteNuQG0KtROKx1Egd5NT"
+    },
     {
       "added_at": null,
       "album": {
@@ -31,26 +51,6 @@
       "duration_ms": 184000,
       "name": "Santer\u00eda",
       "url": "https://open.spotify.com/track/6h3e3vc3bzGqAtEPV7vh2s"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "HiROQUEST 2: Double Helix",
-        "url": "https://open.spotify.com/album/4pkSnhESY9LSZUk1n0pLTT"
-      },
-      "artists": [
-        {
-          "name": "Steve Aoki",
-          "url": "https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs"
-        },
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Paranoia",
-      "url": "https://open.spotify.com/track/3fteNuQG0KtROKx1Egd5NT"
     },
     {
       "added_at": null,
@@ -115,8 +115,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fresh Finds Hits",
-        "url": "https://open.spotify.com/album/2gtSd14b8h4A6M0llkdG87"
+        "name": "BAREE?",
+        "url": "https://open.spotify.com/album/1gZW7IiLxwvWx0VAR9HK3X"
       },
       "artists": [
         {
@@ -128,19 +128,19 @@
           "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 197550,
       "name": "Si Tu Vuelas - Hadal Ahbek [Alok Remix]",
-      "url": "https://open.spotify.com/track/5I9V9CKa0czqhqiySv8L0S"
+      "url": "https://open.spotify.com/track/5UzmjsUHQDr6hYuZbXfXoT"
     },
     {
       "added_at": null,
       "album": {
         "name": "Mexico",
-        "url": "https://open.spotify.com/album/05fpdfFa3XDb7gA5X822JO"
+        "url": "https://open.spotify.com/album/6dn1PltXAnQZB5i5jJoeN6"
       },
       "artists": [
         {
@@ -152,13 +152,17 @@
           "url": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "Dimitri Vegas",
+          "url": "https://open.spotify.com/artist/2HkAI0YrEcgoR8QdaURqhO"
+        },
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 153109,
       "name": "Mexico",
-      "url": "https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460"
+      "url": "https://open.spotify.com/track/6yTaG6eJDi6T0VSawfMTQy"
     },
     {
       "added_at": null,
@@ -187,8 +191,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pop Latino Buen\u00edsimo",
-        "url": "https://open.spotify.com/album/5pq52qRxMcHTYJDDeihwtg"
+        "name": "alpha",
+        "url": "https://open.spotify.com/album/7itZH9cqWCweOqCGsjWlLx"
       },
       "artists": [
         {
@@ -196,84 +200,24 @@
           "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 181426,
       "name": "AQYNE",
-      "url": "https://open.spotify.com/track/1died6rm8iDFQEIdzDvfap"
+      "url": "https://open.spotify.com/track/3dFu4LIz5TqqWRISI7CJj1"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Ahorita Cantando",
-        "url": "https://open.spotify.com/album/1oMF3bHPC4biPNGYCNFsZK"
+        "name": "Mundo de sensaciones",
+        "url": "https://open.spotify.com/album/208xN3MJN2AyKDwDVxxLSL"
       },
       "artists": [
         {
-          "name": "Morat",
-          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
-        },
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 184189,
-      "name": "Idiota",
-      "url": "https://open.spotify.com/track/0MO6tZ8W5xga55XOUyObe7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 234773,
-      "name": "Lo Que No Sabes",
-      "url": "https://open.spotify.com/track/0WMeFfdrLoRjDoVX0vTFnG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dance The Night Away (Cross Mix)",
-        "url": "https://open.spotify.com/album/0CZoR4lMOCFVKC2rTV1q0t"
-      },
-      "artists": [
-        {
-          "name": "AtellaGali",
-          "url": "https://open.spotify.com/artist/64kJmYlYPeykl8UgCGLbFp"
-        },
-        {
-          "name": "Amanda Renee",
-          "url": "https://open.spotify.com/artist/2JzUs8Q17CMTfP24SFCYd1"
-        },
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 218093,
-      "name": "Dance The Night Away - Cross MIx",
-      "url": "https://open.spotify.com/track/64DfgImKmWZnLyISCWCLSg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cantemos Juntos!",
-        "url": "https://open.spotify.com/album/6Dlz2DGCVCx9mM8vzjXLgZ"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Noel Schajris",
@@ -282,118 +226,114 @@
       ],
       "duration_ms": 225240,
       "name": "No Es Cierto",
-      "url": "https://open.spotify.com/track/4Ha1sioCwumr6RWj78uaq0"
+      "url": "https://open.spotify.com/track/4g95lWdMAjjnIMNPnnx1kB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 213133,
+      "name": "Dos Extra\u00f1os",
+      "url": "https://open.spotify.com/track/776D0NXlV6o3QpntAxFmwt"
     },
     {
       "added_at": null,
       "album": {
         "name": "A Un Beso",
-        "url": "https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03"
+        "url": "https://open.spotify.com/album/5x4CHqbGKiDrkE8CNcdlwk"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 217000,
       "name": "A Un Beso",
-      "url": "https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO"
+      "url": "https://open.spotify.com/track/5c8KTKmAo3zlqBSsvnQrmB"
     },
     {
       "added_at": null,
       "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 182466,
-      "name": "Mala Fama",
-      "url": "https://open.spotify.com/track/2LVWDR1oEthhLIOtT4hHih"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Atardeceres de Verano",
-        "url": "https://open.spotify.com/album/3QU6brOObs54Jq7bzFttcu"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 194506,
       "name": "Valientes",
-      "url": "https://open.spotify.com/track/6IudR7OBnluTKlVEQqyW3A"
+      "url": "https://open.spotify.com/track/7Fyobg4Z7w4IWA36f8Sx0G"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Final Feliz",
-        "url": "https://open.spotify.com/album/7yskYPx7h5lDnkodIustQX"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        },
-        {
-          "name": "Barloe Team",
-          "url": "https://open.spotify.com/artist/4okiIReqptfBJ5UULmWycZ"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 185091,
+      "duration_ms": 184760,
       "name": "Final Feliz",
-      "url": "https://open.spotify.com/track/38iq8FKQMjISfPQegqNcKQ"
+      "url": "https://open.spotify.com/track/3e9V8vS2oviXYWtj09DkJP"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Latin Hits Refrescantes Vol. 4",
-        "url": "https://open.spotify.com/album/5TUsc500VVN393ummI7E8Z"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 182600,
+      "name": "Mala Fama",
+      "url": "https://open.spotify.com/track/2D9itdl85AQVNpTfrxvUGj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Verano Danna",
+        "url": "https://open.spotify.com/album/169hGsYdZtmGkNayeeQPeg"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 219693,
       "name": "Ag\u00fcita",
-      "url": "https://open.spotify.com/track/4vYcR1Q8JLdJbE9hLtwD59"
+      "url": "https://open.spotify.com/track/7g3sbyEBe6nHkmwu1TGSaD"
     },
     {
       "added_at": null,
       "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 213120,
-      "name": "Dos Extra\u00f1os",
-      "url": "https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "LATINO TOP 50",
-        "url": "https://open.spotify.com/album/7bvYT4W4KQf9xWEqpxDS8y"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "SANTU",
@@ -408,20 +348,20 @@
           "url": "https://open.spotify.com/artist/1akovilveREPmx1E535jJU"
         }
       ],
-      "duration_ms": 205560,
+      "duration_ms": 204000,
       "name": "Polo A Tierra",
-      "url": "https://open.spotify.com/track/19GuJdnT0szVmn2r47lgP1"
+      "url": "https://open.spotify.com/track/5lhrcKbHyhPjlxEzzL9HPm"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Bailotea en pijama",
-        "url": "https://open.spotify.com/album/5saOZMArTYyH9hVwpR4Rcd"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Sebastian Yatra",
@@ -430,61 +370,61 @@
       ],
       "duration_ms": 182813,
       "name": "No Bailes Sola",
-      "url": "https://open.spotify.com/track/7JO9jOf7cyP6ii9LaekOsl"
+      "url": "https://open.spotify.com/track/411nmd0QMzty1UjCWSo3rc"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Mueve el cuerpo",
-        "url": "https://open.spotify.com/album/29n4ha67Fx1fN0SbUBl2aG"
+        "name": "Chiquita Pero Picosa",
+        "url": "https://open.spotify.com/album/1KA4HvOgc7mbV6AxLRq56J"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 246320,
-      "name": "Late Mi Coraz\u00f3n - Version Pop Pista",
-      "url": "https://open.spotify.com/track/3W2mfcWILVwQegPiJjmPdi"
+      "duration_ms": 242906,
+      "name": "Late Mi Coraz\u00f3n - Version Pop",
+      "url": "https://open.spotify.com/track/6wxVXPjXMQraLaunMi91QK"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Lo Mejor Del Pop",
-        "url": "https://open.spotify.com/album/5bzCTP7gtYObiJGBjYTB8r"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 177746,
+      "duration_ms": 177533,
       "name": "Oye Pablo",
-      "url": "https://open.spotify.com/track/0eQEebn9COvlAudSxOvbeJ"
+      "url": "https://open.spotify.com/track/6vruVVMkk7YGKzkuIrtOWz"
     },
     {
       "added_at": null,
       "album": {
-        "name": "HOLA 2024",
-        "url": "https://open.spotify.com/album/3D8npaARfn8ymXZMXTBFuy"
+        "name": "CHILDSTAR",
+        "url": "https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 201106,
+      "duration_ms": 200706,
       "name": "1TRAGO",
-      "url": "https://open.spotify.com/track/0S7A2bKpipgJ7uVrIjOYBy"
+      "url": "https://open.spotify.com/track/5t4YUyO8Y45tKUiiKJbB2l"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Perreo Insaciable Vol. 3",
-        "url": "https://open.spotify.com/album/3hGoJrRuoLmPWiHt1fTj8W"
+        "name": "Malibu",
+        "url": "https://open.spotify.com/album/05JQChm5ZKQLFvBeywelCU"
       },
       "artists": [
         {
@@ -492,56 +432,56 @@
           "url": "https://open.spotify.com/artist/5DUlefCLzVRzNWaNURTFpK"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 174026,
+      "duration_ms": 173613,
       "name": "Nada",
-      "url": "https://open.spotify.com/track/1xnRBcJdtFxnDTsjP36jvU"
+      "url": "https://open.spotify.com/track/1U7QlWG6O98xgsJtVjYREj"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Qu\u00edmica Del Perreo Vol. 3",
-        "url": "https://open.spotify.com/album/34O8ubVgnX0GWaSdpZ2wqy"
+        "name": "CHILDSTAR",
+        "url": "https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 219440,
       "name": "XT4S1S",
-      "url": "https://open.spotify.com/track/0vkqzNEFLiOPmY1FKWBlST"
+      "url": "https://open.spotify.com/track/3snQoH7rfd9ho1sejpFeJ1"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Pachang\u00f3n Latino Vol. 3",
-        "url": "https://open.spotify.com/album/2XdkAYjEXy0FodVSbtK77U"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 187373,
+      "duration_ms": 186946,
       "name": "Sodio",
-      "url": "https://open.spotify.com/track/0eOvFlUmXV705Ot7AbxZ7Y"
+      "url": "https://open.spotify.com/track/7jYZU1CIruZU3puB5tiYiW"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Explota el dpto",
-        "url": "https://open.spotify.com/album/4W9A5E1o17DXYClFAwnl39"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Lu\u00edsa Sonza",
@@ -554,29 +494,49 @@
       ],
       "duration_ms": 208773,
       "name": "Friend De Semana",
-      "url": "https://open.spotify.com/track/3JB33liqRviKwSM1pQTYOR"
+      "url": "https://open.spotify.com/track/3VxQC3iXh0rDVy5jhv8j71"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Fiesta Picante Vol. 4",
-        "url": "https://open.spotify.com/album/7lrvx4PqMFGNXW9W6Cb8oN"
+        "name": "\u00bfA D\u00f3nde Vamos?",
+        "url": "https://open.spotify.com/album/01R2vYq9iDhn4ZXtM5dd7i"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "Morat",
+          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
+        },
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 183693,
+      "name": "Idiota",
+      "url": "https://open.spotify.com/track/0cS0bJ0oBylj3TFtz6x9pC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 161813,
       "name": "Calla T\u00fa",
-      "url": "https://open.spotify.com/track/2m18GJBDCUJw1E4WP0qBy5"
+      "url": "https://open.spotify.com/track/7jL2tCE0Xn2tunqWayBkte"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Bombastic Love",
-        "url": "https://open.spotify.com/album/5RH1w5i63rgEctqaT7jbUn"
+        "name": "Vuelve, Vuelve",
+        "url": "https://open.spotify.com/album/4xTMKZ0p01gSgO0YW5aJud"
       },
       "artists": [
         {
@@ -584,67 +544,67 @@
           "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 167741,
       "name": "Vuelve, Vuelve",
-      "url": "https://open.spotify.com/track/0EUgBeJKKwusq2PvL1flCm"
+      "url": "https://open.spotify.com/track/5EjRxRZTIpJP1nOdowCFbZ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Perreo Efervescente Vol. 5",
-        "url": "https://open.spotify.com/album/6yQ2yETGW32Symv28Uz50Y"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 172226,
       "name": "TQ Y YA",
-      "url": "https://open.spotify.com/track/22gBJ03MRJDA878TycFeC1"
+      "url": "https://open.spotify.com/track/5DRHPNxyFaeYKLOD0i0q8z"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Desata La Energ\u00eda Al 100 Vol. 5",
-        "url": "https://open.spotify.com/album/48GAGkJIV04OZMtZh9hzcg"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 160413,
       "name": "Contigo",
-      "url": "https://open.spotify.com/track/21tgiHKm1j0DGfKZQ6MZ8x"
+      "url": "https://open.spotify.com/track/1v71LKD93imwKLGEVdajW5"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Noche de Bar",
-        "url": "https://open.spotify.com/album/0JpiuZgRSkc9vClXoHTp78"
+        "name": "Verano Danna",
+        "url": "https://open.spotify.com/album/169hGsYdZtmGkNayeeQPeg"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 190293,
       "name": "M\u00cdA",
-      "url": "https://open.spotify.com/track/3B4aAXggHyumR0S9YAPVi3"
+      "url": "https://open.spotify.com/track/1HvUBeu356fV8zQg4uaSCh"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Pop Posesi\u00f3n Vol. 3",
-        "url": "https://open.spotify.com/album/7pnbazVEcFl7y2tRKrLmFc"
+        "name": "Rockea Bien Duro",
+        "url": "https://open.spotify.com/album/34vemP8xTFy8VhTvwCDcLN"
       },
       "artists": [
         {
@@ -652,35 +612,35 @@
           "url": "https://open.spotify.com/artist/5XsWrYhwadPBjW20qYbdZg"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 234973,
       "name": "S\u00f3lo Qu\u00e9date En Silencio",
-      "url": "https://open.spotify.com/track/4FRPlHTb9rhzMBlBgr25hg"
+      "url": "https://open.spotify.com/track/1xnxZtx5pcXC6UpPZydZr3"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Noche POP",
-        "url": "https://open.spotify.com/album/55RkPo0b9go8SnPOcN73KA"
+        "name": "Kaprichosa",
+        "url": "https://open.spotify.com/album/398f6bMojV8IIh3FXd3q0o"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 200826,
       "name": "Kaprichosa",
-      "url": "https://open.spotify.com/track/1ZMwNlcmJZBEqzXOepOO5t"
+      "url": "https://open.spotify.com/track/11iYGnLvPxB2O9k0xGmPvq"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Poder Popero",
-        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/4CRoaYnahZXOI7zsM14Ca1"
       },
       "artists": [
         {
@@ -688,35 +648,35 @@
           "url": "https://open.spotify.com/artist/73SBwOgH6mrS09OyFHdR62"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 131671,
       "name": "Sugar Mami",
-      "url": "https://open.spotify.com/track/0whabBnkru7WfduYjDWEvM"
+      "url": "https://open.spotify.com/track/5sUoZwdTnrjxcBL2oSfb6z"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Amigas & Pijamada",
-        "url": "https://open.spotify.com/album/45gss0VPxPdRC5x4ta5lEc"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 190373,
+      "duration_ms": 190360,
       "name": "Amor Ordinario",
-      "url": "https://open.spotify.com/track/2illVjcSJUcvXh0hg2fV6N"
+      "url": "https://open.spotify.com/track/4WbKmrxCQ8gp8qEjyRpXtb"
     },
     {
       "added_at": null,
       "album": {
-        "name": "To' La Noche Con Reggaeton Vol. 3",
-        "url": "https://open.spotify.com/album/2VI7lSf8L2KhBLVArpBTd3"
+        "name": "La Movida",
+        "url": "https://open.spotify.com/album/7JX96Ff9zr74IvC1qGyBvM"
       },
       "artists": [
         {
@@ -724,8 +684,8 @@
           "url": "https://open.spotify.com/artist/3ATyg4fGC9F8trfb0GRWmX"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "NASRI",
@@ -734,97 +694,97 @@
       ],
       "duration_ms": 183786,
       "name": "Everything",
-      "url": "https://open.spotify.com/track/3RJljgp5aCWK4jwLIbh7Fo"
+      "url": "https://open.spotify.com/track/0fx9L2QDi387TQQOVnm91O"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Cantando con los peques",
-        "url": "https://open.spotify.com/album/6h9Mw87nqdKy5n9VjFjkeQ"
+        "name": "Danna Paola",
+        "url": "https://open.spotify.com/album/67RD8Z8LQDbT41v2UoJzV5"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 234506,
       "name": "M\u00e1s Que Amigos",
-      "url": "https://open.spotify.com/track/6nHfavKwkQw5mw0jOBsHSs"
+      "url": "https://open.spotify.com/track/1sM3oeYsaW7YrhRXCwrTMT"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Poder Popero",
-        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 225213,
       "name": "Siento Amor",
-      "url": "https://open.spotify.com/track/4LrlYGwlrgHzpfaC9CaZwE"
+      "url": "https://open.spotify.com/track/0ibeIOUgU6EIipiKs12BWd"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Juegos y Baile",
-        "url": "https://open.spotify.com/album/6kny2JrOE9yTXdU9hA6DkC"
+        "name": "Danna Paola",
+        "url": "https://open.spotify.com/album/3bKufeowSc6jxSMn1vnGGN"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 230440,
+      "duration_ms": 233560,
       "name": "Mundo De Caramelo",
-      "url": "https://open.spotify.com/track/3iS8gQ9NcB5c4ZZ7sZYqKA"
+      "url": "https://open.spotify.com/track/2s0TZZRqvJ1OZv949BRMI4"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Mimos para peques",
-        "url": "https://open.spotify.com/album/7398zkmq6j19rKe5DTCWVa"
+        "name": "Viaje A La Luz (De \"M\u00e1s All\u00e1 De La Luna\" Soundtrack)",
+        "url": "https://open.spotify.com/album/29hfMCh9vKqYakjav3UU4Y"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 137413,
       "name": "Viaje A La Luz",
-      "url": "https://open.spotify.com/track/22cnE0Ul5mYg8xeQUnj88Z"
+      "url": "https://open.spotify.com/track/7mQbHLZzQLP1kD3cOiAlMJ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Cl\u00e1sicos de Cuna",
-        "url": "https://open.spotify.com/album/26Mie4crEmuWPq3iGbkxXU"
+        "name": "Oceano",
+        "url": "https://open.spotify.com/album/5iAoXLCv9W934n9OooUER9"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Tatiana",
           "url": "https://open.spotify.com/artist/60alJNnwGVBdNXrx4kOfW0"
         }
       ],
-      "duration_ms": 216613,
+      "duration_ms": 218680,
       "name": "Azul Como El Cielo",
-      "url": "https://open.spotify.com/track/789JcJns6FfSw5TFiDPjcT"
+      "url": "https://open.spotify.com/track/3UZCOP7Srxq1yZSbqUmJDt"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Show Popero Vol. 3",
-        "url": "https://open.spotify.com/album/7yLyQQCV1VBRZ8YnbIUmhR"
+        "name": "Cuatro Estaciones",
+        "url": "https://open.spotify.com/album/6Ur6AsWdJDIdihiDWqNz7m"
       },
       "artists": [
         {
@@ -832,40 +792,40 @@
           "url": "https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd"
         },
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
       "duration_ms": 192066,
       "name": "Subt\u00edtulos",
-      "url": "https://open.spotify.com/track/0H7Q6VIL51MCS0tLRUAQTh"
+      "url": "https://open.spotify.com/track/3GXLEtcY0SsmpRoiGWGuZM"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Canciones para Ni\u00f1os",
-        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+        "name": "Oceano",
+        "url": "https://open.spotify.com/album/5iAoXLCv9W934n9OooUER9"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 249160,
+      "duration_ms": 250960,
       "name": "Principe Azul",
-      "url": "https://open.spotify.com/track/5Hrh5H6N0DhoUjCQrZ2Ww7"
+      "url": "https://open.spotify.com/track/7nJxqlektBmILCsGgw2TZu"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Mimos para peques",
-        "url": "https://open.spotify.com/album/7398zkmq6j19rKe5DTCWVa"
+        "name": "Atrevete A So\u00f1ar (Original Sountrack)",
+        "url": "https://open.spotify.com/album/2xxdR4FrSukKWJ18NuKfgu"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Mateo",
@@ -874,66 +834,82 @@
       ],
       "duration_ms": 162440,
       "name": "Quiero Quedarme Aqui",
-      "url": "https://open.spotify.com/track/3Cdtu8nzkLB2wJy6wvqNx5"
+      "url": "https://open.spotify.com/track/5NbKBvXnw5YhkHbzMkfJSM"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Latidos de Pop Vol. 1",
-        "url": "https://open.spotify.com/album/2DDP0nJfEIbLwBaBwAPT5S"
+        "name": "K.O.",
+        "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 185560,
+      "duration_ms": 185573,
       "name": "Sola",
-      "url": "https://open.spotify.com/track/0deRqPZ00M95Wum7f4M8gU"
+      "url": "https://open.spotify.com/track/2cjSAsmn2oTNyeAVVum23R"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Poder Popero",
-        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 179720,
+      "duration_ms": 179040,
       "name": "So Good",
-      "url": "https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG"
+      "url": "https://open.spotify.com/track/1X7tgvV6BX9I1wRkVX48jq"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Canciones para Ni\u00f1os",
-        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+        "name": "Chiquita Pero Picosa",
+        "url": "https://open.spotify.com/album/1KA4HvOgc7mbV6AxLRq56J"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         }
       ],
-      "duration_ms": 208133,
+      "duration_ms": 204760,
       "name": "Chiquita Pero Picosa - Versi\u00f3n Pop",
-      "url": "https://open.spotify.com/track/5sUkfv8Bhpv82qTmHPrC7X"
+      "url": "https://open.spotify.com/track/1QvlAPfK49vbEoqO0eWAaO"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Soccer World Championship 2022",
-        "url": "https://open.spotify.com/album/0B3B9TOLKZ4qKAEQvly6vg"
+        "name": "SIE7E +",
+        "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
       "artists": [
         {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 234760,
+      "name": "Lo Que No Sabes",
+      "url": "https://open.spotify.com/track/0N0AD9mvFdUn4eEpLskdzV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "A Kind Of Magic (Coke Studio Mix for the FIFA World Cup 2022\u2122)",
+        "url": "https://open.spotify.com/album/2KtBif02TzJqevLk0ApO4J"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
         },
         {
           "name": "Felukah",
@@ -946,7 +922,23 @@
       ],
       "duration_ms": 140356,
       "name": "A Kind Of Magic (Coke Studio Mix for the FIFA World Cup 2022\u2122)",
-      "url": "https://open.spotify.com/track/02YjMLYnFepAd4eqmKuOEr"
+      "url": "https://open.spotify.com/track/07CDjBvpGNoTosJS7zcvnq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Danna Paola",
+        "url": "https://open.spotify.com/album/67RD8Z8LQDbT41v2UoJzV5"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 190093,
+      "name": "N.U.N.C.A.",
+      "url": "https://open.spotify.com/track/59EGadecV5Y8Tm5ctMOfiJ"
     }
   ],
   "unique_name": "This Is Danna Paola",

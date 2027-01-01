@@ -4911,6 +4911,24 @@
     },
     {
       "album": {
+        "name": "White Gate",
+        "url": "https://open.spotify.com/album/4k4WAUAoZcApHbrx9AmXVb"
+      },
+      "artists": [
+        {
+          "name": "Elian Morel",
+          "url": "https://open.spotify.com/artist/1ipmhTUevpHeyRQPbrugqC"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148307,
+      "name": "White Gate",
+      "url": "https://open.spotify.com/track/0k0AZmm4G7KnfF8GqgzQCM"
+    },
+    {
+      "album": {
         "name": "Because You Were The Universe",
         "url": "https://open.spotify.com/album/2se5cnO8caL1zD8qrJucKo"
       },

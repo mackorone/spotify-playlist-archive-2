@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/37i9dQZF1DWXXRO8Hsxc4q.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWXXRO8Hsxc4q) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWXXRO8Hsxc4q)
 
-### [Deep Meditation 2026](https://open.spotify.com/playlist/37i9dQZF1DWXXRO8Hsxc4q)
+### [Deep Meditation 2027](https://open.spotify.com/playlist/37i9dQZF1DWXXRO8Hsxc4q)
 
 > Create new habits in the new year with gentle Ambient meditations.
 
-162 songs - 7 hr 21 min
+174 songs - 7 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -29,10 +29,12 @@
 | [Boundaries](https://open.spotify.com/track/42yvO8wRPOE5STErplCfEV) | [Sheila's Disciples](https://open.spotify.com/artist/6fVRZUOhSnwc3dtmooHbkO) | [Boundaries](https://open.spotify.com/album/4nUZ0gFFsQHp6HMu0kNOG4) | 2:27 | 2026-02-04 |  |
 | [Breathtone](https://open.spotify.com/track/7zSSuppCT8nWKnXbklj896) | [Nimara](https://open.spotify.com/artist/7CXl2o7bsSWCVfw670J1TZ) | [Breathtone](https://open.spotify.com/album/7GnfpQALrWpGHSfS7OQx7q) | 2:34 | 2026-11-27 |  |
 | [Butterfly](https://open.spotify.com/track/2g9sxJx7MBqlBAf6DSD2SX) | [Elijah Edwards](https://open.spotify.com/artist/33e4XNrceV0ftUpzWWJWqS) | [Butterfly](https://open.spotify.com/album/3MzgdXI2ivOFdzRAmQYFsp) | 2:47 | 2026-11-27 |  |
+| [Celestial Equator](https://open.spotify.com/track/5e5L600nlVClP0Xiu7Gooi) | [Infinite Field](https://open.spotify.com/artist/4k5wUzbeVt1nviNANoqMI2) | [Celestial Equator](https://open.spotify.com/album/4PMxCaYEuW2r0HVAKm560o) | 3:20 | 2027-01-01 |  |
 | [Celestial Glowing](https://open.spotify.com/track/1fikcKMRk4qFECQkk08b0e) | [La Luce](https://open.spotify.com/artist/3GgQUiR9rcJjnnColZJFTz) | [Celestial Glowing](https://open.spotify.com/album/4BCdfkLMcz30i1U7dlKIfs) | 2:37 | 2026-11-27 |  |
 | [Cherished](https://open.spotify.com/track/0FlUS5nOWAuv1X4pEOG4kw) | [Stillgarden](https://open.spotify.com/artist/6NKUqC8TcyhtHenPgTRTvt) | [Cherished](https://open.spotify.com/album/3C1vQcBUMpohPkGIjWTlZ4) | 2:37 | 2026-02-04 |  |
 | [Colors beyond](https://open.spotify.com/track/2O6ov7LuKxqIe7pMVqU0rK) | [Ramses Ravi](https://open.spotify.com/artist/0y0JV9mFY0qSk7Ka9zQAbs) | [Colors beyond](https://open.spotify.com/album/09HhXteCGRifpYZFptBwFB) | 2:38 | 2026-05-13 |  |
 | [Compasiva](https://open.spotify.com/track/1hSjNgMBHra6UkCj9fKtet) | [Interspaces](https://open.spotify.com/artist/2EWOWYo7on9DF7RLOLcia3) | [Compasiva](https://open.spotify.com/album/5aomacJN4WJMwZRwjpVNTR) | 2:39 | 2026-02-04 | 2026-05-14 |
+| [Continental Exhaust](https://open.spotify.com/track/658kNYA7ZWU3i95YHszAOU) | [Kichiro Acone](https://open.spotify.com/artist/53SjHBIMAXANrkkv8OOwL5) | [Continental Exhaust](https://open.spotify.com/album/3MC2DTL9qxa1UbLM53njqQ) | 2:18 | 2027-01-01 |  |
 | [Corteza](https://open.spotify.com/track/6vp33wEX0zDZbBAENobz5m) | [Sonic Waterfall](https://open.spotify.com/artist/3dYazD43M85TR46lQcHzyO) | [Corteza](https://open.spotify.com/album/3LlTM3Ygm5XB3pNyssqT95) | 3:17 | 2026-02-04 |  |
 | [Cosmic Dust](https://open.spotify.com/track/2EsFZT8OJnb5PFCww6pm6o) | [Atlantic Horizon](https://open.spotify.com/artist/3SLHGw6mPRgN333BnW7VO0) | [Cosmic Dust](https://open.spotify.com/album/5YC2M6N7WpoAN77D5CmQnS) | 2:40 | 2026-02-04 |  |
 | [Deep Down](https://open.spotify.com/track/3uThbfJQuku1zuzf3YCIZS) | [Luca Kerr](https://open.spotify.com/artist/2jhFEyMpycPOddBCSQYjap) | [Deep Down](https://open.spotify.com/album/6qjdc35hxX2cL5HtJcP8tx) | 2:57 | 2026-02-04 |  |
@@ -51,11 +53,12 @@
 | [Effortless Elevation](https://open.spotify.com/track/6KRvdB6Z22sVh2bWsUygpV) | [Najia](https://open.spotify.com/artist/4qgxof0FH2zmybTkwjzuw1) | [Effortless Elevation](https://open.spotify.com/album/17Vojtcm2uTAqFjfbOySRI) | 2:26 | 2026-02-04 |  |
 | [Elementary](https://open.spotify.com/track/5T3RgzkKqFZCDvKD1COCvG) | [Now & Anatma](https://open.spotify.com/artist/6RJUE6sgw2xb5nVYXhKxE9) | [Elementary](https://open.spotify.com/album/4ZrhQ6nrneKjveFdTKcpjK) | 3:08 | 2026-02-04 |  |
 | [Elevated](https://open.spotify.com/track/0Pmh2p6tvo4nr1T1f9rzEE) | [different spaces](https://open.spotify.com/artist/5TGuPLjK2IVw8eDuJ9oZ1K) | [Elevated](https://open.spotify.com/album/4zoLhdFOUlIjo68auXJeYG) | 2:45 | 2026-02-04 |  |
-| [Elfic Mantra](https://open.spotify.com/track/089t8knhOvdhOaMphM09Ch) | [Solstice Soundwave](https://open.spotify.com/artist/3Cd3adDx2xIATvRvypEoGG) | [Elfic Mantra](https://open.spotify.com/album/5YzrnkkE3mbDTmtYcXKusG) | 3:18 | 2026-02-04 |  |
+| [Elfic Mantra](https://open.spotify.com/track/089t8knhOvdhOaMphM09Ch) | [Solstice Soundwave](https://open.spotify.com/artist/3Cd3adDx2xIATvRvypEoGG) | [Elfic Mantra](https://open.spotify.com/album/5YzrnkkE3mbDTmtYcXKusG) | 3:18 | 2026-02-04 | 2027-01-01 |
 | [Embracing](https://open.spotify.com/track/1q9QXa4pyaTQZJ7oKxO0Jr) | [turquoise waters](https://open.spotify.com/artist/3N7b5YuDB0LngChyXbKZZK) | [Embracing](https://open.spotify.com/album/64R56nyk5oofdU1v8JKbS9) | 2:24 | 2026-02-04 | 2026-11-28 |
 | [Escapement](https://open.spotify.com/track/5Wx3QldB0On1Z7TZ39p7e3) | [Montrefall](https://open.spotify.com/artist/0yxk0UYnzbg3244OIWTcm3) | [Escapement](https://open.spotify.com/album/5yYeZIaVjpwm9KkCA3Zq0Q) | 2:11 | 2026-09-14 |  |
 | [Esoteric](https://open.spotify.com/track/1CS8gyzijBq8WVr87aWQYk) | [Elio Moreno](https://open.spotify.com/artist/1EXbdr1s2LkGffmFbmPAC1) | [Esoteric](https://open.spotify.com/album/0CCa3J5cHdMNIBNiqFIQHv) | 2:43 | 2026-02-04 |  |
 | [Eternal Light](https://open.spotify.com/track/4jdDINU5fK1rrTJdJrnYXD) | [Sonical Serenity](https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM) | [Eternal Light](https://open.spotify.com/album/4UkNQIz6Jkx1DWgnPn4PKW) | 2:28 | 2026-09-14 |  |
+| [Ethereal Horizon](https://open.spotify.com/track/3dPch7wUdA0J3Ru1J2SccP) | [Astral Explorer](https://open.spotify.com/artist/1fjKsjdXzZamHF2i4egX3N) | [Ethereal Horizon](https://open.spotify.com/album/7hWbYSfzVDcbVuKUY9jH6S) | 2:47 | 2027-01-01 |  |
 | [Ethereal Reverie](https://open.spotify.com/track/6pcZQoQvKJqVl4wlY5ld8E) | [Insomnian](https://open.spotify.com/artist/1ujgOwCmxg2Rf7IShLE4mQ) | [Ethereal Reverie](https://open.spotify.com/album/5JWh8VfwqevVxMAqXdnjvH) | 2:22 | 2026-02-04 |  |
 | [Ever Flowing](https://open.spotify.com/track/5QPMUrDEKqMmPENtBeZkko) | [River Source](https://open.spotify.com/artist/7vdPHL1JSFaXHlGuNgHpxh) | [Ever Flowing](https://open.spotify.com/album/58iCZj0uHpm1n6SDMqqEP2) | 2:38 | 2026-11-27 |  |
 | [Fade To Green](https://open.spotify.com/track/7g6H3w5ZR6LltDkD2iRISL) | [Sacred Orb](https://open.spotify.com/artist/3wo048mZLUY53Pp4KNXIQH) | [Slumber](https://open.spotify.com/album/0RVAtmxNwwR7lOimtJQAvY) | 2:28 | 2026-02-04 |  |
@@ -66,8 +69,11 @@
 | [Floating Away](https://open.spotify.com/track/4z3Dfe3JlOacY1z8CBSVIu) | [Nocturna Blooms](https://open.spotify.com/artist/7nt4oCLUZ8EKZiHo1h6g9V) | [Floating Away](https://open.spotify.com/album/2IGkrOs2x2IDETW18OX497) | 2:32 | 2026-02-04 |  |
 | [Floating on Feathers](https://open.spotify.com/track/2Yh8Hgc3Q0B3WRFhKkADZf) | [Moon Lit](https://open.spotify.com/artist/75jx9HI2w6eOB1ZcWLky5D) | [Floating on Feathers](https://open.spotify.com/album/6KGKIoLYNsyjPt5rETnrmy) | 3:04 | 2026-02-04 | 2026-11-28 |
 | [Flow](https://open.spotify.com/track/4fme0XkJS8gV1teVDzdNb4) | [Soulström](https://open.spotify.com/artist/2H7U5wNVjayzK341jIHaM6) | [Flow](https://open.spotify.com/album/6KfMPw1YcglyQRpS2cUTXi) | 2:57 | 2026-11-27 |  |
+| [Forgiveness](https://open.spotify.com/track/4Arx9qzYLy4OHGfY9gLL2W) | [Johann Eder](https://open.spotify.com/artist/0aCbxLi0ypSIj30oAT4T3o) | [Forgiveness](https://open.spotify.com/album/47pHxqxaZThkyd4vPJRNXh) | 2:53 | 2027-01-01 |  |
 | [Forgotten Memories](https://open.spotify.com/track/0ubTMbsYK5wnoSGhzMUD2w) | [The Endity](https://open.spotify.com/artist/5byrQ0NUcEyy0c3U5xPBdm) | [Forgotten Memories](https://open.spotify.com/album/51AuwMNupaeJ0guXR97oMG) | 2:42 | 2026-02-04 |  |
 | [Fragments of Dawn](https://open.spotify.com/track/5oQQ40UbAi8Ta1kCNtftE5) | [Emberlace](https://open.spotify.com/artist/7a7GAIop7VfMQgWiSphyQC) | [Fragments of Dawn](https://open.spotify.com/album/3u33s5ufkJxsgsX4wqTXO2) | 3:15 | 2026-02-04 |  |
+| [Gentle Air](https://open.spotify.com/track/6c0HYnt1CQmoK29ubDi8Zv) | [August Cole](https://open.spotify.com/artist/6eHsrWVVrIr0IlQTbMJE8O) | [Gentle Air](https://open.spotify.com/album/5lLmThQWFLEqQl5LVLDnez) | 2:28 | 2027-01-01 |  |
+| [Gentle Soul](https://open.spotify.com/track/46lH4l3YkP9IwtoEjwkYm1) | [Howling Winds](https://open.spotify.com/artist/3oRIhCYM75fKWEx2IQUPB0) | [Gentle Soul](https://open.spotify.com/album/5lL7TMuGt2xl4wTsZzAvov) | 2:41 | 2027-01-01 |  |
 | [Geometry](https://open.spotify.com/track/25zZRBMjMGxzg75vtJe0AE) | [Solitary Sun](https://open.spotify.com/artist/04SEbGYbxfXBnXj8kvXyVg) | [Geometry](https://open.spotify.com/album/4yfWSwSTAAk41Y4T5FddVf) | 2:48 | 2026-02-04 |  |
 | [Glass Veil](https://open.spotify.com/track/2iVg3fhEupmSVvd4BcMW7k) | [Drone](https://open.spotify.com/artist/4g3KE7YbVpqmgxg2zhxzXb) | [Glass Veil](https://open.spotify.com/album/5ltZD6zCMLBWfUWG8tf6aD) | 3:16 | 2026-02-04 |  |
 | [glowing aura](https://open.spotify.com/track/2Oln7IKNcflZzS8Z9WMj5f) | [oh, the joy.](https://open.spotify.com/artist/6kqOxJqJ4r4cIlbYR4GbP4) | [glowing aura](https://open.spotify.com/album/1stXAsb8qN1pDW5FLj1Kd9) | 3:29 | 2026-02-04 |  |
@@ -89,10 +95,12 @@
 | [Laminya](https://open.spotify.com/track/0N1lU4TfpoTenh9EIfStpy) | [Lóni Alma](https://open.spotify.com/artist/4RHP8exT811Zult13Shp7n) | [Laminya](https://open.spotify.com/album/2EIzHumvQvilD9Y0PENABf) | 3:04 | 2026-02-04 |  |
 | [Late Shadows](https://open.spotify.com/track/3Fm2Bfn5735y2C9loa6Rxm) | [August Cole](https://open.spotify.com/artist/6eHsrWVVrIr0IlQTbMJE8O) | [Late Shadows](https://open.spotify.com/album/6VGDLxbdo40Svphx5NHleQ) | 2:44 | 2026-09-14 |  |
 | [Lethe](https://open.spotify.com/track/6Cmb7gj7OucjhOUZ7nm7YU) | [Drift State](https://open.spotify.com/artist/5AtLRQGCNysxJF5JQIzBRV) | [Lethe](https://open.spotify.com/album/4xYHFpYfmR8XMjhQw24CkO) | 2:39 | 2026-02-04 |  |
-| [Lumination](https://open.spotify.com/track/14qEOt6tE09O8QbrA4EkIJ) | [Ethérno](https://open.spotify.com/artist/2UEDhQKWM42g1kvzCE4nOS) | [Lumination](https://open.spotify.com/album/6lfzqWfiV0etiC87ZU0r7l) | 3:27 | 2026-02-04 |  |
+| [Light](https://open.spotify.com/track/7aBoJSeSWakraNsxKk2xBs) | [Orchestrate the Universe](https://open.spotify.com/artist/1zNZgpcWzRGBIxYh815Mim) | [Light](https://open.spotify.com/album/49HYyMccjy2rPwnhyWxQMP) | 2:33 | 2027-01-01 |  |
+| [Lumination](https://open.spotify.com/track/14qEOt6tE09O8QbrA4EkIJ) | [Ethérno](https://open.spotify.com/artist/2UEDhQKWM42g1kvzCE4nOS) | [Lumination](https://open.spotify.com/album/6lfzqWfiV0etiC87ZU0r7l) | 3:27 | 2026-02-04 | 2027-01-01 |
 | [Luminescent Pools](https://open.spotify.com/track/4NoT55hbCqxXcqj8HhIaUt) | [pkwy.](https://open.spotify.com/artist/7JeUbmzK5mOEkmEGlNKRaP) | [Luminescent Pools](https://open.spotify.com/album/6baiWyYxlzngFFqdCsiYeq) | 2:58 | 2026-02-04 |  |
 | [Luminous Blue](https://open.spotify.com/track/1I8H6GV4RfzfGOW1SIVEDm) | [Silas Luminance](https://open.spotify.com/artist/1DIbK2TCw2wS7DagbMu8jp) | [Luminous Blue](https://open.spotify.com/album/4cEmvcnNtUDYRFzS3Ha7R6) | 2:27 | 2026-02-04 | 2026-11-28 |
 | [Lumna](https://open.spotify.com/track/6b75MLRzKDteXZbuvDYBeh) | [Laurent Leflaive](https://open.spotify.com/artist/1K6IUmUWctc8O5yiCU1Qaf) | [Lumna](https://open.spotify.com/album/4nhlj2bgTqQU21h5VRoaVa) | 2:21 | 2026-05-13 |  |
+| [Lunar Meadow](https://open.spotify.com/track/4MncNchHlmyP71V8KVjqwd) | [Vallis Somnia](https://open.spotify.com/artist/1wUbzegTKNtb4LULjtBZL2) | [Lunar Meadow](https://open.spotify.com/album/6oxL4xBP0RXdOAgJS0j8TV) | 2:10 | 2027-01-01 |  |
 | [Lunaris Nocturno](https://open.spotify.com/track/7HTINvlqAbbnG4KZfQoNky) | [Joudinoire](https://open.spotify.com/artist/5mZP1quYaLv8h8ppurtqaX) | [Lunaris Nocturno](https://open.spotify.com/album/4GAUkMd6A7aeCh7jpQw62m) | 2:16 | 2026-02-04 |  |
 | [Lunawood](https://open.spotify.com/track/2susFplH25O3d8rIsMxipV) | [Somnia Flow](https://open.spotify.com/artist/5r14VhQ7URvz9IclyYvrZl) | [Lunawood](https://open.spotify.com/album/3uA8xE2dfCQDwSC9DqwBeR) | 2:47 | 2026-02-04 |  |
 | [Manitoba](https://open.spotify.com/track/0bPvqnt9L5FNrHAMO7MdMh) | [Benjamin Rhey](https://open.spotify.com/artist/1hD3DmoEBRAveULl3BCFGe) | [Manitoba](https://open.spotify.com/album/3IlPtuf3cP1V6QdqJgeMsb) | 2:21 | 2026-02-04 |  |
@@ -119,10 +127,12 @@
 | [Petrichor](https://open.spotify.com/track/2AbDczXdLHAnW1xK4YhrCc) | [Amos Stovall](https://open.spotify.com/artist/2rCj2TSCYy40ehzMZ0F5lS) | [Petrichor](https://open.spotify.com/album/6plhBrRDrAnoTdydocl8DL) | 2:31 | 2026-02-04 |  |
 | [Phases](https://open.spotify.com/track/2XeWlMiIQS3XWPGMMYQvzF) | [Los Sobriles](https://open.spotify.com/artist/3JST5hIfjYPRqhKMJXqku2) | [Phases](https://open.spotify.com/album/30ndsnaX3nz9Iv6bSzyp4b) | 2:40 | 2026-02-04 |  |
 | [Phonics](https://open.spotify.com/track/018p4vNYhHq0o1S3D1lcx1) | [Noah Moon](https://open.spotify.com/artist/6kXZd2PVpbPLWi6P0QQeQ8) | [Phonics](https://open.spotify.com/album/2MwJM6A8eCj10s0dDVBgD6) | 2:45 | 2026-02-04 |  |
+| [Phonographies](https://open.spotify.com/track/3G5qhR7cxhD1URJzrpJdoy) | [Eumaios](https://open.spotify.com/artist/4jmJxpfH7oYor0jsLOIAE8) | [Phonographies](https://open.spotify.com/album/2z0MHSfnZaEVR1wL20zU7D) | 2:04 | 2027-01-01 |  |
 | [Point of View](https://open.spotify.com/track/3ZzOr8m5EjFoXMah705Kk2) | [Seth Sands](https://open.spotify.com/artist/1EcwJ494z7gVanrsuDjNs8) | [Point of View](https://open.spotify.com/album/20GrGDlErhsCRGZDN2UOlu) | 2:21 | 2026-02-04 |  |
 | [Ponderosa](https://open.spotify.com/track/5uLwuiDxMzH5bmeNIStkpG) | [New Lab](https://open.spotify.com/artist/2JERrrG5RDWd8oVOhpPl2F) | [Ponderosa](https://open.spotify.com/album/3bRDDJYtuT0O6uMzvgZJSn) | 3:02 | 2026-02-04 |  |
 | [Positive Flow](https://open.spotify.com/track/2miELLIoKaIqx9mpyWn55j) | [Silence Concertos](https://open.spotify.com/artist/4LryoteCJZPv9bdisFtRFX) | [Positive Flow](https://open.spotify.com/album/649O2yNGlkg9bfo39lqrU5) | 2:37 | 2026-11-27 |  |
 | [Quiet Depths](https://open.spotify.com/track/7IE0pjvoVorJBfditxlvPo) | [Orbit Of Zen](https://open.spotify.com/artist/75twMG8C6XM6AK3Q13MAFs) | [Quiet Depths](https://open.spotify.com/album/2WQbjhtswP0btvM7bNFZcA) | 2:39 | 2026-02-04 |  |
+| [Quiet Phase](https://open.spotify.com/track/4jBefxc0cusHAm21FJjn5p) | [Aquaimo](https://open.spotify.com/artist/0TVxrxLRIiSOUrJdmjgg4f) | [Quiet Phase](https://open.spotify.com/album/14pg4pkXtY9dM6tMVKBAw4) | 2:19 | 2027-01-01 |  |
 | [Quietude](https://open.spotify.com/track/366fi1CKx8JMEpwHh1LrN7) | [Les Cieu](https://open.spotify.com/artist/2AOAPIy3omNL5qYIgep3TB) | [Quietude](https://open.spotify.com/album/16jFHJbD2MjwsMpAqrvxnn) | 2:43 | 2026-02-04 |  |
 | [Rajamti](https://open.spotify.com/track/3NGlLiIqBdte0whJyU1GFR) | [Gabriel Carter](https://open.spotify.com/artist/7c8zAMsbkEZVGDiwloByHr) | [Rajamti](https://open.spotify.com/album/7z2Kye3ZSihpwWm5XndccI) | 2:59 | 2026-02-04 |  |
 | [Reality](https://open.spotify.com/track/6aFkocMc8DruHQocIyMMFi) | [Aural Veneer](https://open.spotify.com/artist/2KxXrvu8Ji2aHsMLwrE0Go) | [Reality](https://open.spotify.com/album/2hhN0BhSiM9MgBickzVA3k) | 3:04 | 2026-02-04 |  |
@@ -136,6 +146,7 @@
 | [Significance](https://open.spotify.com/track/5GMHaE1YHEU3my5xZBNduE) | [Chasing Storms](https://open.spotify.com/artist/12Gz0AKNrCzOwYPuURs7ux) | [Significance](https://open.spotify.com/album/273lakU830IgJxsqvZye6d) | 2:34 | 2026-02-04 | 2026-11-28 |
 | [Silver Raindrops](https://open.spotify.com/track/10lIMqGB4GEhwy00s75Mff) | [Through Quiet Tides](https://open.spotify.com/artist/2eHOuxkLbI8rJGWwAN41Gi) | [Silver Raindrops](https://open.spotify.com/album/0YiHpSWYb7ng68g43eb8qy) | 2:59 | 2026-02-04 |  |
 | [Similarities](https://open.spotify.com/track/7rVzvyU7kX76Io48DBfs6r) | [Benny Dawn](https://open.spotify.com/artist/49ouFefWiDJtR7J8fn7Zqk) | [Similarities](https://open.spotify.com/album/2ITuZdG2V43N5pS2f2KXZb) | 2:38 | 2026-02-04 |  |
+| [Sleep Tides](https://open.spotify.com/track/66uX9WdKVdyDMqpWTeBksi) | [Somnifera](https://open.spotify.com/artist/2AkFwZieZKlkDtvZxaOL2b) | [Sleep Tides](https://open.spotify.com/album/1I40uQk8PbLzKuWcMTWH9A) | 2:50 | 2027-01-01 |  |
 | [Soft Silence](https://open.spotify.com/track/7yg5waOHNjXVl3cdCGeL8D) | [Emberlace](https://open.spotify.com/artist/7a7GAIop7VfMQgWiSphyQC) | [Soft Silence](https://open.spotify.com/album/7k6hb8gseKUUQ91UWAlVmv) | 2:34 | 2026-02-04 |  |
 | [Soft Sky](https://open.spotify.com/track/4fQVzBgjBG5EgGOpW7IDLe) | [Siestaphonic](https://open.spotify.com/artist/0Yq3eHs1DRXkUOwMoJyfap) | [Soft Sky](https://open.spotify.com/album/6uK20Ot6zllADVfMruvFbk) | 2:43 | 2026-11-27 |  |
 | [Solace](https://open.spotify.com/track/7grINDu0QdO9ASJGEHtnbr) | [Alboran](https://open.spotify.com/artist/0pSHJFQEatQAHY3yOJpLAi) | [Solace](https://open.spotify.com/album/12HBHGWvMRQ8qpuSAra7Df) | 2:50 | 2026-11-27 |  |
@@ -163,6 +174,7 @@
 | [Tres](https://open.spotify.com/track/2ujT6O03oU9z3lQTTItyLN) | [Dyfi Francis](https://open.spotify.com/artist/1JKh71Pj7aGLigPUqmoeqj) | [Tres](https://open.spotify.com/album/51BHW3ijLUBlChCvHkP1n2) | 2:59 | 2026-02-04 |  |
 | [Tundra](https://open.spotify.com/track/7tOex27iWX5qFhBCP5JBqb) | [Soothing Dreamscapes](https://open.spotify.com/artist/2E7ynirvqKf8ZF7ATxFkTG) | [Tundra](https://open.spotify.com/album/3Jo31sCMMryhkskKpmUtBQ) | 2:43 | 2026-02-04 |  |
 | [Up North](https://open.spotify.com/track/5hZWVcLXqiF80CeUH5xujt) | [Seraphine](https://open.spotify.com/artist/1ZZeGCPBOTM8xb5M2xV8Sl) | [Up North](https://open.spotify.com/album/2Hzi2CKxLWRuniuEYlymXq) | 2:12 | 2026-02-04 |  |
+| [Velora](https://open.spotify.com/track/5FmqfSO2BqjKSUduFmjX3E) | [Moon Waves](https://open.spotify.com/artist/4culOc37QVV7jSX09VKt96) | [Velora](https://open.spotify.com/album/3QmCPFL926ECODftHtIB6N) | 2:35 | 2027-01-01 |  |
 | [Vernal](https://open.spotify.com/track/3ZIKJyWSsS6yYdU3CMUieO) | [Fhye](https://open.spotify.com/artist/4OkwpFJVN2Zp05JhlkDnGb) | [Vernal](https://open.spotify.com/album/0xN7VLbL10RZCV4jBdaTtv) | 2:38 | 2026-11-27 |  |
 | [Weightless](https://open.spotify.com/track/0xl3djkgHtT2SnDlbfreNk) | [nightfall](https://open.spotify.com/artist/2bxsey6NsNogSPVrrlFZGx) | [Weightless](https://open.spotify.com/album/4Go9oVGPsQ6iwe86Dyuc9b) | 2:29 | 2026-09-14 |  |
 | [Weightless Skies](https://open.spotify.com/track/0wzX5vIyCKnqWbHJQS93uk) | [Civian](https://open.spotify.com/artist/4yaZWyVYNm5cP3GnG3tj1p) | [Weightless Skies](https://open.spotify.com/album/4XiPA5DsVsokKWAYYH6wWT) | 2:17 | 2026-09-14 |  |

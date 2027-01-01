@@ -4,7 +4,7 @@
 
 > 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351442">連動記事</a>をSPICEでチェック!
 
-17,424 songs - 46 day 8 hr 40 min
+17,425 songs - 46 day 8 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -537,6 +537,7 @@
 | [after clap](https://open.spotify.com/track/3XOzrxqLgHDe7ZnUDNsjtQ) | [accobin](https://open.spotify.com/artist/6rGKtjbJfGY3atTJhJIoZx) | [AMIYAMUMA](https://open.spotify.com/album/7oVlV0bCdr9zqDrzSzNGn2) | 4:09 | 2023-12-19 | 2023-12-27 |
 | [After Ghost](https://open.spotify.com/track/5QHPBbOBlyPe3SBfQJnDFQ) | [Qujila Yoluno Machi](https://open.spotify.com/artist/3hdtbNgPSlPKcE082xdCMq) | [After Ghost](https://open.spotify.com/album/6QQlgfmk6HGmS1OKzUOgZP) | 3:41 | 2025-04-29 | 2025-05-07 |
 | [After Hours](https://open.spotify.com/track/3ZwaCmECVfLO0H2kSXERcc) | [角松 敏生](https://open.spotify.com/artist/3sQKcUtvMwpzlc7j0wSkxJ) | [Inherit The Life II](https://open.spotify.com/album/4m8N9WoRsk1JJ58neXOFC4) | 4:28 | 2023-05-16 | 2023-05-24 |
+| [After I get rich](https://open.spotify.com/track/3BAtThkuRwwBczgEfMGQKy) | [Saggypants Shimba](https://open.spotify.com/artist/75R2U62H9bf08CifLZqTSG) | [RIP to my broke days.](https://open.spotify.com/album/12aQVxdTKZfvFDT5X8spWy) | 2:04 | 2026-12-29 |  |
 | [After Party](https://open.spotify.com/track/2eq9zlqLn7RqWkZrF85Ox4) | [Shunské G](https://open.spotify.com/artist/7nyrTOgHPowmRqSRPQML1B), [MILES WORD](https://open.spotify.com/artist/4zGeEscPCPkHGctsIivzOz) | [After Party](https://open.spotify.com/album/6Dlr3gWMOmQXTmjoS0QJFp) | 4:12 | 2023-04-04 | 2023-04-12 |
 | [AFTER RAIN](https://open.spotify.com/track/2l58XxJRiMfls9Oh1Zc0qs) | [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn), [☆Taku Takahashi](https://open.spotify.com/artist/13FGWDOwAoQyIBuZLtCjN9) | [AFTER RAIN](https://open.spotify.com/album/0g7AjHgTMrjzsmmzB7uAF3) | 2:52 | 2026-08-25 | 2026-09-02 |
 | [After Summer is Let's Go](https://open.spotify.com/track/2W0NozFTyU85B3vlbxKFpd) | [ODD Foot Works](https://open.spotify.com/artist/4QBaxNPLrpxn48GQpBvNgn) | [After Summer is Let's Go](https://open.spotify.com/album/3P760MBu2HlZUlnzqx5eVZ) | 2:19 | 2026-10-06 | 2026-10-14 |

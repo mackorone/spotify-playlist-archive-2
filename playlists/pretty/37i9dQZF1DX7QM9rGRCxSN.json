@@ -1,6 +1,6 @@
 {
   "description": "La  selecci\u00f3n  musical de la inconmensurable tristeza latina bajo la mirada de un simple editor de Spotify",
-  "num_followers": 39698,
+  "num_followers": 39697,
   "original_name": "Emo En Tu Idioma",
   "owner": {
     "name": "Spotify",
@@ -527,6 +527,22 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
+        "name": "El Mejor Regalo De Nuestras Vidas",
+        "url": "https://open.spotify.com/album/4twfyKaFL5bFXEqUbeLx5q"
+      },
+      "artists": [
+        {
+          "name": "Procrastinaci\u00f3n 1 Yo 0",
+          "url": "https://open.spotify.com/artist/1MSazhd5p3dgnK1WBLduaT"
+        }
+      ],
+      "duration_ms": 176896,
+      "name": "Santa Rosa",
+      "url": "https://open.spotify.com/track/59pr4mXuQU6VbpXQjVoN5L"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
         "name": "Peter Brown",
         "url": "https://open.spotify.com/album/0NJuZCHjKCxyRK78AMttIQ"
       },
@@ -543,22 +559,6 @@
       "duration_ms": 200823,
       "name": "Mot Hulligan",
       "url": "https://open.spotify.com/track/6en3tPpGj4vfkHnGDsEq9x"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
-        "name": "El Mejor Regalo De Nuestras Vidas",
-        "url": "https://open.spotify.com/album/4twfyKaFL5bFXEqUbeLx5q"
-      },
-      "artists": [
-        {
-          "name": "Procrastinaci\u00f3n 1 Yo 0",
-          "url": "https://open.spotify.com/artist/1MSazhd5p3dgnK1WBLduaT"
-        }
-      ],
-      "duration_ms": 176896,
-      "name": "Santa Rosa",
-      "url": "https://open.spotify.com/track/59pr4mXuQU6VbpXQjVoN5L"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -659,6 +659,22 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
+        "name": "Sociedad De Socorro Mutuo",
+        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
+      },
+      "artists": [
+        {
+          "name": "El Sue\u00f1o de Alicia",
+          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
+        }
+      ],
+      "duration_ms": 165992,
+      "name": "Miedo a Perder",
+      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
         "name": "Ya no hay m\u00e1s",
         "url": "https://open.spotify.com/album/4tm3JmX8uqBXxuEYigY1kf"
       },
@@ -675,22 +691,6 @@
       "duration_ms": 143000,
       "name": "Ya no hay m\u00e1s",
       "url": "https://open.spotify.com/track/42zkb6cGrZQubw2uz8dBKK"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
-        "name": "Sociedad De Socorro Mutuo",
-        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
-      },
-      "artists": [
-        {
-          "name": "El Sue\u00f1o de Alicia",
-          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
-        }
-      ],
-      "duration_ms": 165992,
-      "name": "Miedo a Perder",
-      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
     },
     {
       "added_at": "2026-12-04 06:00:24",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXybqtAlSut8.md) - [plain]
 
 > Christian instrumental worship for moments of calm, relaxation and reflection.
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,742 likes - 82 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,781 likes - 82 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,17 +12,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXybqtAlSut8.md) - [plain]
 | 2 | [Upon arising](https://open.spotify.com/track/0mjJd9JwaIF6MPaqm04PDT) | [Christian Janssen](https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1) | [Upon arising](https://open.spotify.com/album/1vaVict2D2c1gGhRnJxamu) | 2:07 |
 | 3 | [Crown Him with Many Crowns](https://open.spotify.com/track/6cRf0fLWpr8iuKDXynHRrh) | [Keys To The Kingdom](https://open.spotify.com/artist/19WGr3r6eAlKXoa0lKazuK) | [Crown Him with Many Crowns](https://open.spotify.com/album/3Pok9iryP0o4C6LBYS1ebi) | 2:44 |
 | 4 | [Gathered By the Holly](https://open.spotify.com/track/2KrIc4hWgqEFO8GnPgjiFj) | [Mijongya](https://open.spotify.com/artist/7GPrD3dPYED5wENCMHirj7) | [Gathered By the Holly](https://open.spotify.com/album/1I0NYv8m3sFCFhV5dXgt1t) | 2:00 |
-| 5 | [Untitled Hymn \(Come to Jesus\)](https://open.spotify.com/track/7yXnAtAICdYFUXtDOWXUHa) | [Keys To The Kingdom](https://open.spotify.com/artist/19WGr3r6eAlKXoa0lKazuK) | [Piano, Praise, & Worship](https://open.spotify.com/album/55RN3pz6Fis6vPBHbrnlnu) | 2:25 |
-| 6 | [Holy One Where Art Though](https://open.spotify.com/track/37GBu2M1RWkoO0Y4LTOo5Q) | [J Stepan](https://open.spotify.com/artist/2uF3aGwBsOYAxyCSCQuQzz) | [Holy One Where Art Though](https://open.spotify.com/album/1PkymTV6ZLDaGIAyJExwht) | 2:03 |
-| 7 | [All People That On Earth Do Dwell \(Old 100th\) \- Piano](https://open.spotify.com/track/4FHD0MYyJg3BNNUZnUmlsF) | [Light His Way](https://open.spotify.com/artist/2fRpXEF0tpwUBty1zyXDP7) | [Season of Worship \(Piano\)](https://open.spotify.com/album/0gWl3xtKjxGjmkToyF41g0) | 2:10 |
-| 8 | [Awake! The Voice is Calling Us](https://open.spotify.com/track/1jWzAMYmK7ARcZKLvgmsAT) | [Gabriel Hart](https://open.spotify.com/artist/1PF8nm4oU1vVqzWLehmjrr) | [Awake! The Voice is Calling Us](https://open.spotify.com/album/6fWkX8xZnKydG5JichMXdn) | 2:31 |
-| 9 | [We Shall Reap By and By](https://open.spotify.com/track/7B9nOuxyO77FBCpiCnOWOt) | [Gabriel Hart](https://open.spotify.com/artist/1PF8nm4oU1vVqzWLehmjrr) | [We Shall Reap By and By](https://open.spotify.com/album/2zghx3x2JuQlFUwMfzXhht) | 2:19 |
-| 10 | [No Greater Love](https://open.spotify.com/track/4me8tutXpgrJiHkTglCQwZ) | [Alain Charles](https://open.spotify.com/artist/2L2Vb334f3AI43K4SLIw5R) | [No Greater Love](https://open.spotify.com/album/16yHu5SWHmcf813RZSKycw) | 2:17 |
-| 11 | [Gloria in the Evening](https://open.spotify.com/track/1guFphU5YoqqAOtm4KshF8) | [Panner Garlix](https://open.spotify.com/artist/64ixo2TVhbwcDgM7n4koOR) | [Gloria in the Evening](https://open.spotify.com/album/2J3Xe1lu4qElUEsYHYNCK4) | 2:34 |
-| 12 | [Say Yes To The Lord](https://open.spotify.com/track/7nyuf6l22METYVRhTBjujN) | [Emberiza Bruni](https://open.spotify.com/artist/1FKmGiNUrIXlzbSSDOzG92) | [Say Yes To The Lord](https://open.spotify.com/album/7hKRccvptU7r7bUShRTLnc) | 2:46 |
-| 13 | [Gateway to peace](https://open.spotify.com/track/0rVB2OiZHIxZifUVllP2iV) | [Alto Fernando](https://open.spotify.com/artist/0KQn5sR0L1mcSUicDjMtiK) | [Gateway to peace](https://open.spotify.com/album/6McNuhNx2BztWLtb1wcJhW) | 2:04 |
-| 14 | [On to the promised land](https://open.spotify.com/track/6i6tjd1ddfHB59qQNHZP52) | [Christian Janssen](https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1) | [On to the promised land](https://open.spotify.com/album/797N00lEybHN2ofaRaejbH) | 2:12 |
-| 15 | [For the Beauty of the Earth](https://open.spotify.com/track/4rOHXWkT78oVmJeEfxCx9r) | [Matthew Reid](https://open.spotify.com/artist/0TrkVAcqxuyL1XWjaee9rD) | [For the Beauty of the Earth](https://open.spotify.com/album/673UnWvq6Uq88Aaxp1yLVw) | 2:00 |
+| 5 | [Holy One Where Art Though](https://open.spotify.com/track/37GBu2M1RWkoO0Y4LTOo5Q) | [J Stepan](https://open.spotify.com/artist/2uF3aGwBsOYAxyCSCQuQzz) | [Holy One Where Art Though](https://open.spotify.com/album/1PkymTV6ZLDaGIAyJExwht) | 2:03 |
+| 6 | [All People That On Earth Do Dwell \(Old 100th\) \- Piano](https://open.spotify.com/track/4FHD0MYyJg3BNNUZnUmlsF) | [Light His Way](https://open.spotify.com/artist/2fRpXEF0tpwUBty1zyXDP7) | [Season of Worship \(Piano\)](https://open.spotify.com/album/0gWl3xtKjxGjmkToyF41g0) | 2:10 |
+| 7 | [Awake! The Voice is Calling Us](https://open.spotify.com/track/1jWzAMYmK7ARcZKLvgmsAT) | [Gabriel Hart](https://open.spotify.com/artist/1PF8nm4oU1vVqzWLehmjrr) | [Awake! The Voice is Calling Us](https://open.spotify.com/album/6fWkX8xZnKydG5JichMXdn) | 2:31 |
+| 8 | [We Shall Reap By and By](https://open.spotify.com/track/7B9nOuxyO77FBCpiCnOWOt) | [Gabriel Hart](https://open.spotify.com/artist/1PF8nm4oU1vVqzWLehmjrr) | [We Shall Reap By and By](https://open.spotify.com/album/2zghx3x2JuQlFUwMfzXhht) | 2:19 |
+| 9 | [No Greater Love](https://open.spotify.com/track/4me8tutXpgrJiHkTglCQwZ) | [Alain Charles](https://open.spotify.com/artist/2L2Vb334f3AI43K4SLIw5R) | [No Greater Love](https://open.spotify.com/album/16yHu5SWHmcf813RZSKycw) | 2:17 |
+| 10 | [Gloria in the Evening](https://open.spotify.com/track/1guFphU5YoqqAOtm4KshF8) | [Panner Garlix](https://open.spotify.com/artist/64ixo2TVhbwcDgM7n4koOR) | [Gloria in the Evening](https://open.spotify.com/album/2J3Xe1lu4qElUEsYHYNCK4) | 2:34 |
+| 11 | [Say Yes To The Lord](https://open.spotify.com/track/7nyuf6l22METYVRhTBjujN) | [Emberiza Bruni](https://open.spotify.com/artist/1FKmGiNUrIXlzbSSDOzG92) | [Say Yes To The Lord](https://open.spotify.com/album/7hKRccvptU7r7bUShRTLnc) | 2:46 |
+| 12 | [Gateway to peace](https://open.spotify.com/track/0rVB2OiZHIxZifUVllP2iV) | [Alto Fernando](https://open.spotify.com/artist/0KQn5sR0L1mcSUicDjMtiK) | [Gateway to peace](https://open.spotify.com/album/6McNuhNx2BztWLtb1wcJhW) | 2:04 |
+| 13 | [On to the promised land](https://open.spotify.com/track/6i6tjd1ddfHB59qQNHZP52) | [Christian Janssen](https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1) | [On to the promised land](https://open.spotify.com/album/797N00lEybHN2ofaRaejbH) | 2:12 |
+| 14 | [For the Beauty of the Earth](https://open.spotify.com/track/4rOHXWkT78oVmJeEfxCx9r) | [Matthew Reid](https://open.spotify.com/artist/0TrkVAcqxuyL1XWjaee9rD) | [For the Beauty of the Earth](https://open.spotify.com/album/673UnWvq6Uq88Aaxp1yLVw) | 2:00 |
+| 15 | [Untitled Hymn \(Come to Jesus\)](https://open.spotify.com/track/7yXnAtAICdYFUXtDOWXUHa) | [Keys To The Kingdom](https://open.spotify.com/artist/19WGr3r6eAlKXoa0lKazuK) | [Piano, Praise, & Worship](https://open.spotify.com/album/55RN3pz6Fis6vPBHbrnlnu) | 2:25 |
 | 16 | [The Shepherd's Care](https://open.spotify.com/track/5Hbmc9t7MJRklxkcLtMmzN) | [Sigrid Vega](https://open.spotify.com/artist/5mK058CiyrTC9IJtBMGixs) | [The Shepherd's Care](https://open.spotify.com/album/5hWNR6ANfj8LVG5Fb2I6S6) | 2:23 |
 | 17 | [In Quiet Praise](https://open.spotify.com/track/11KdY8OnXEnuj2yDgvMHx1) | [Dan Albury](https://open.spotify.com/artist/5Nx2auersK3ZC3CoypE9H3) | [In Quiet Praise](https://open.spotify.com/album/2HIr2JzqFgnrYqam8GRCnQ) | 2:49 |
 | 18 | [On Christ the Solid Rock](https://open.spotify.com/track/2sC35ViT6ofyi4hgMYMC12) | [Ivory Gospel](https://open.spotify.com/artist/3pFauni8fnHnLzziMVuDPD) | [On Christ the Solid Rock](https://open.spotify.com/album/52TIZAtQ6M8MODOBDjbsGY) | 2:20 |
@@ -91,4 +91,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXybqtAlSut8.md) - [plain]
 | 81 | [Why Me Lord](https://open.spotify.com/track/411ZfwAK5QeHY9CZQoCmrt) | [Domino Praise](https://open.spotify.com/artist/2ndypNpmwkNBOuaFqMgt5s) | [Why Me Lord](https://open.spotify.com/album/0OjPxdEnCQusHAwbxeyUxX) | 2:33 |
 | 82 | [Great Is Thy Faithfulness \- Piano](https://open.spotify.com/track/3hEKZyuIDnGt7ms7o7jjp9) | [Tranquil Devotion](https://open.spotify.com/artist/4xzY7ryoLAbEBbKRAGTfjR) | [How Great Is He \(Piano\)](https://open.spotify.com/album/03MTLAQqwFFdfj0LeTRUkT) | 2:03 |
 
-Snapshot ID: `AAAAAEL5ftFltlx/ricCqrFTH74CDJsC`
+Snapshot ID: `AAAAABt4gJQNXR3ignl77IwP167K8XkP`

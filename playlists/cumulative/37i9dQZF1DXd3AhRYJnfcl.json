@@ -749,6 +749,24 @@
     },
     {
       "album": {
+        "name": "Ana Wala Karhak",
+        "url": "https://open.spotify.com/album/11RNUJr6A9HwiKR3wG2XW6"
+      },
+      "artists": [
+        {
+          "name": "Dergaly",
+          "url": "https://open.spotify.com/artist/7z9opFTCQFhgM7MzsIxcj2"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188225,
+      "name": "Ana Wala Karhak",
+      "url": "https://open.spotify.com/track/5btLwKcdiJ6dPHgaXDzUIY"
+    },
+    {
+      "album": {
         "name": "Ana Wel Amar",
         "url": "https://open.spotify.com/album/3OFebAR7SW8jFbBSHwd0oA"
       },
@@ -3566,7 +3584,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 212692,
       "name": "Lola El Banat",
       "url": "https://open.spotify.com/track/0Vo4u6tAmqikBgieiJ3Nca"

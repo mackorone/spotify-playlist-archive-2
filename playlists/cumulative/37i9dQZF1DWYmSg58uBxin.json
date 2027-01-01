@@ -1941,6 +1941,24 @@
     },
     {
       "album": {
+        "name": "For a While",
+        "url": "https://open.spotify.com/album/6AdonxIP0stYUgzczaeH1g"
+      },
+      "artists": [
+        {
+          "name": "Caelan Frost",
+          "url": "https://open.spotify.com/artist/6OqbVGXzvq4SR7JrxoYxKg"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132534,
+      "name": "For a While",
+      "url": "https://open.spotify.com/track/3CMVPU45pcCWsgF3LlGD04"
+    },
+    {
+      "album": {
         "name": "Foreseeable Future",
         "url": "https://open.spotify.com/album/5fH8yNs6J9KbiAFO1gKL36"
       },

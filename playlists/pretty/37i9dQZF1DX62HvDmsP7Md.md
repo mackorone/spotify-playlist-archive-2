@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX62HvDmsP7Md.md) - [plain]
 
 ### [Bling Era](https://open.spotify.com/playlist/37i9dQZF1DX62HvDmsP7Md)
 
-> Party like it's the early 2000s\. 🔊
+> Party like it's the early 2000s 🔊 mixed by human Spotify editors.
 
-[Spotify](https://open.spotify.com/user/spotify) - 309,511 likes - 70 songs - 4 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 310,078 likes - 70 songs - 4 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX62HvDmsP7Md.md) - [plain]
 | 69 | [Is That Yo Bitch](https://open.spotify.com/track/5PhUfEu7VYoIFgJQh1KprV) | [JAŸ\-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB), [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ) | [Vol\. 3..\. Life And Times Of S\. Carter](https://open.spotify.com/album/3rWJsuu7ukoZZhp7YYkjNZ) | 4:34 |
 | 70 | [Thong Song](https://open.spotify.com/track/5Mmk2ii6laakqfeCT7OnVD) | [Sisqo](https://open.spotify.com/artist/6x9QLdzo6eBZxJ1bHsDkjg) | [Unleash The Dragon](https://open.spotify.com/album/0nyora4kbjBGE4d1B9gxnm) | 4:13 |
 
-Snapshot ID: `AAAAANr2w+kOcRVTWWNdKZx+Vhjz3Fzj`
+Snapshot ID: `AAAAAHuNCvCsgRJpN/dxgwgSSfS238Qz`

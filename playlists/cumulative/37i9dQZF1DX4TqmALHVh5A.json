@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: St Graal.",
+  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: Persephone.",
   "name": "Courant Alternatif",
   "tracks": [
     {
@@ -1786,7 +1786,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 195121,
       "name": "Cayenne",
       "url": "https://open.spotify.com/track/0DO7v4CyK57TKT4y4ll5OQ"
@@ -2594,6 +2594,24 @@
       "duration_ms": 173684,
       "name": "Dannazione",
       "url": "https://open.spotify.com/track/3bgPcv0jVe1OSPwNe4VLzR"
+    },
+    {
+      "album": {
+        "name": "Dans le spot",
+        "url": "https://open.spotify.com/album/4AznI9iS6fIsFbubEAd7MS"
+      },
+      "artists": [
+        {
+          "name": "Louison",
+          "url": "https://open.spotify.com/artist/27scE3kQUClw5XM1lho2kG"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142349,
+      "name": "Dans le spot",
+      "url": "https://open.spotify.com/track/2PzqtqrwXQAbUyoHumNx2S"
     },
     {
       "album": {
@@ -6080,7 +6098,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 224026,
       "name": "laplusbelle",
       "url": "https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb"
@@ -6940,6 +6958,24 @@
       "duration_ms": 165626,
       "name": "L\u00c9TAL",
       "url": "https://open.spotify.com/track/7dOi1Ewgw5nTOCE2NsB26c"
+    },
+    {
+      "album": {
+        "name": "M'arracher la peau",
+        "url": "https://open.spotify.com/album/7GOmfg82AD0zRonHZHYsJt"
+      },
+      "artists": [
+        {
+          "name": "Ilo Navahy",
+          "url": "https://open.spotify.com/artist/2B8583NKrQuwd8qexP4ZPt"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181874,
+      "name": "M'arracher la peau",
+      "url": "https://open.spotify.com/track/0zI5VTDaKH0uCFUmJuG7lA"
     },
     {
       "album": {
@@ -9962,7 +9998,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190576,
       "name": "SAGE",
       "url": "https://open.spotify.com/track/2Y2AM1c3d3S6XzLeUG2Grh"
@@ -11050,6 +11086,24 @@
       "duration_ms": 169446,
       "name": "Tapis de course",
       "url": "https://open.spotify.com/track/4QIpe91NInAuUEEAddIk9M"
+    },
+    {
+      "album": {
+        "name": "tfkpourlafindumonde?",
+        "url": "https://open.spotify.com/album/2O7il6THwvPuCUfyVXiS8q"
+      },
+      "artists": [
+        {
+          "name": "sean",
+          "url": "https://open.spotify.com/artist/7CxSejERLJhkuYRU6D1d8C"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249708,
+      "name": "taspasunfeu?",
+      "url": "https://open.spotify.com/track/03CngwQno3FraEwLhy7rdY"
     },
     {
       "album": {

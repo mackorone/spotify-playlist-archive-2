@@ -2,7 +2,7 @@
 
 ### [Exception Française](https://open.spotify.com/playlist/37i9dQZF1DWTIykNHRogOx)
 
-> Les  meilleures nouveautés de la chanson française avec Noor.
+> Les  meilleures nouveautés de la chanson française avec Pomme.
 
 437 songs - 23 hr 55 min
 

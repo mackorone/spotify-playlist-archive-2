@@ -238,7 +238,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 236010,
       "name": "All I Want For Christmas Is You",
       "url": "https://open.spotify.com/track/0XSzsXxRtHARGF0wuULAUG"
@@ -422,7 +422,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 191074,
       "name": "Animal",
       "url": "https://open.spotify.com/track/4j3YeF9Jll295K6dIvA7gR"
@@ -701,6 +701,24 @@
     },
     {
       "album": {
+        "name": "BAILE INoLVIDABLE",
+        "url": "https://open.spotify.com/album/4yooEeZDR0jWXyKymFwgDC"
+      },
+      "artists": [
+        {
+          "name": "Bad Bunny",
+          "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 378846,
+      "name": "BAILE INoLVIDABLE",
+      "url": "https://open.spotify.com/track/4Ptv7RR39ziYEr2eesvPb9"
+    },
+    {
+      "album": {
         "name": "Baj\u00f3n Emocional",
         "url": "https://open.spotify.com/album/6RxCLTFBUwtjKmmRSOixfM"
       },
@@ -924,7 +942,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 295850,
       "name": "Billie Jean",
       "url": "https://open.spotify.com/track/6ubVGK4Dvg60vwuLsI2925"
@@ -2982,7 +3000,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 293376,
       "name": "Gabriela",
       "url": "https://open.spotify.com/track/5x2kR0EpPMXF2C8EnPR7kU"
@@ -4646,7 +4664,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 128298,
       "name": "Let's Get Back",
       "url": "https://open.spotify.com/track/4dytFhGu7hQNseLaQ5DDll"
@@ -4736,7 +4754,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 164759,
       "name": "LNMLDM",
       "url": "https://open.spotify.com/track/358lNRd5ysplKPxkREtsn5"
@@ -6050,7 +6068,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 185365,
       "name": "Ordinary",
       "url": "https://open.spotify.com/track/22CA8GnsXHYdTmuuF4ZGOb"
@@ -6712,7 +6730,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 166299,
       "name": "Romansexx del Ruido",
       "url": "https://open.spotify.com/track/5k7YbzaNBXaZykwdim92Jf"
@@ -7139,6 +7157,24 @@
     },
     {
       "album": {
+        "name": "Si Antes Te Hubiera Conocido",
+        "url": "https://open.spotify.com/album/6XCUEebM9ZmuFE6UaKgkSp"
+      },
+      "artists": [
+        {
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274800,
+      "name": "Si Antes Te Hubiera Conocido",
+      "url": "https://open.spotify.com/track/5geixbM9crd2eA3vU6Rsgl"
+    },
+    {
+      "album": {
         "name": "SIETE",
         "url": "https://open.spotify.com/album/2FGrwdcJf7SLMNGKqxmGgL"
       },
@@ -7150,7 +7186,7 @@
       ],
       "date_added": "2026-12-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 152414,
       "name": "SIETE",
       "url": "https://open.spotify.com/track/6KfC0ErxIamnZZTmFsF48x"
@@ -7352,7 +7388,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 172266,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/4478hK5vl9IVnYr2pxW7jP"
@@ -7370,7 +7406,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 196928,
       "name": "So Easy (To Fall In Love)",
       "url": "https://open.spotify.com/track/3YjIBOS1cdMpr5vyKMIxUJ"
@@ -8366,7 +8402,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 138521,
       "name": "Touch",
       "url": "https://open.spotify.com/track/15dlnZCOoJgNh6C2kIe3z4"

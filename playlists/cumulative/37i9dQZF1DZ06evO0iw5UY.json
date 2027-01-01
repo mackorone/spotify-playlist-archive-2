@@ -218,7 +218,7 @@
       ],
       "date_added": "2023-05-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 236806,
       "name": "Anxiety",
       "url": "https://open.spotify.com/track/3MIDI56fBQenFrMMz2cO7i"
@@ -254,7 +254,7 @@
       ],
       "date_added": "2026-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 227422,
       "name": "Bad Liar",
       "url": "https://open.spotify.com/track/1TjeNSGBKsuw2ECOw0MHDW"
@@ -534,6 +534,24 @@
     {
       "album": {
         "name": "The Body Never Lies",
+        "url": "https://open.spotify.com/album/0p6PZU8xBYM1YgxxX1zlRc"
+      },
+      "artists": [
+        {
+          "name": "Krewella",
+          "url": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230704,
+      "name": "Drive Away",
+      "url": "https://open.spotify.com/track/6iOf5C39HNq0DLyYWYE8T1"
+    },
+    {
+      "album": {
+        "name": "The Body Never Lies",
         "url": "https://open.spotify.com/album/2xNgUtEGxaLSq5d9VGhhWy"
       },
       "artists": [
@@ -544,7 +562,7 @@
       ],
       "date_added": "2024-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240000,
       "name": "Drive Away",
       "url": "https://open.spotify.com/track/408UEGA6FV2nvQjr1nt1VT"
@@ -836,10 +854,28 @@
       ],
       "date_added": "2023-05-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 162442,
       "name": "Greenlights",
       "url": "https://open.spotify.com/track/0ZPfoFzZ4qmdyzYmG8whmn"
+    },
+    {
+      "album": {
+        "name": "zer0",
+        "url": "https://open.spotify.com/album/543lzQmNfU2ej1J4gPvdwV"
+      },
+      "artists": [
+        {
+          "name": "Krewella",
+          "url": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162442,
+      "name": "Greenlights",
+      "url": "https://open.spotify.com/track/5lGaMMxGmwxf0e4jSAtdfv"
     },
     {
       "album": {
@@ -1718,10 +1754,32 @@
       ],
       "date_added": "2023-05-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 179014,
       "name": "Rewind",
       "url": "https://open.spotify.com/track/0lzwqIfqmTXRl5mpM6zSiY"
+    },
+    {
+      "album": {
+        "name": "Rewind",
+        "url": "https://open.spotify.com/album/5gtdvhoC6ES3HeeS84UlzE"
+      },
+      "artists": [
+        {
+          "name": "Krewella",
+          "url": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr"
+        },
+        {
+          "name": "Yellow Claw",
+          "url": "https://open.spotify.com/artist/47z7ZrgFoBvVpCnElCE3Zh"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179014,
+      "name": "Rewind",
+      "url": "https://open.spotify.com/track/20uwTb9SxdV5Oplb8ImS7H"
     },
     {
       "album": {

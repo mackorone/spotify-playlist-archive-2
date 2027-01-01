@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,557 songs - 7 day 18 hr 44 min
+3,560 songs - 7 day 18 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1703,6 +1703,7 @@
 | [Let Me Be](https://open.spotify.com/track/41Ir2rcucfSbu6dgB0KxFZ) | [Reminiscence](https://open.spotify.com/artist/2Mcl7mXh5xTr0cD3vmI0l0) | [Let Me Be](https://open.spotify.com/album/1AxeH7bobwhPrQSTwKcVXh) | 3:45 | 2026-01-03 | 2026-02-05 |
 | [Let me be the man](https://open.spotify.com/track/5H8xcHIqViOPOlfm8viIwg) | [Inia Samson](https://open.spotify.com/artist/4dtYIdhDNtFZERXLPRKbKy) | [Let me be the man](https://open.spotify.com/album/1mhxnDB17wdB6jgnkLpJfr) | 2:32 | 2026-12-19 |  |
 | [Let Me Breathe](https://open.spotify.com/track/7cTXnjvFXFOCxYvAMZ9hdS) | [mmrtynn](https://open.spotify.com/artist/2DMLsj0YoBIxj8yZyQs2rL) | [Let Me Breathe](https://open.spotify.com/album/7nJwj96mOPhK19tmYQGvkF) | 3:29 | 2026-12-29 |  |
+| [Let Me Find Me](https://open.spotify.com/track/7DHgJJHJ0ZLojFHb6J9zlW) | [Triaba](https://open.spotify.com/artist/4M3BML0WnMOTslql17Y3O2) | [Tinted Embers](https://open.spotify.com/album/12pnaZaiHmHGcbt5skuMoK) | 2:56 | 2026-12-31 |  |
 | [Let Me Help](https://open.spotify.com/track/1APBPxPO2Tw3N94ucbRDbb) | [Raging Depths](https://open.spotify.com/artist/4Lkiay1vShJkvVFAWHQbQX) | [Act 1 \(Chapter One\)](https://open.spotify.com/album/12DeMW5vKAI69NylXQGKvD) | 3:59 | 2025-12-30 | 2026-02-03 |
 | [Let Me Live](https://open.spotify.com/track/7bsWqs25Lu3WNobiRD7MZr) | [Jubu Jay](https://open.spotify.com/artist/7JDL067mOucmPWiUCDjHSJ) | [Let Me Live](https://open.spotify.com/album/62fCBPLzeDgmvipMEulA9K) | 2:45 | 2025-11-17 | 2025-12-19 |
 | [Let Me Say](https://open.spotify.com/track/1x46yBZ9I2Q3nlzTB1q6dm) | [Karan Singh](https://open.spotify.com/artist/4pis00P1368zgXORX6cWwE) | [Let Me Say](https://open.spotify.com/album/4E0SJoLGJ02zLPZKnSpzlH) | 1:57 | 2026-04-21 | 2026-05-23 |
@@ -2561,6 +2562,7 @@
 | [Sanctuary Of My Peace](https://open.spotify.com/track/7xvGZGpGjxffiKm0UsBYtv) | [Not Old Memories Only Sound](https://open.spotify.com/artist/5GDg1Ud6FtW8kFUbiErvB2) | [Bitter Sky 2.0](https://open.spotify.com/album/7wfT88HcttuRxtnhn2lcXF) | 4:20 | 2026-03-11 | 2026-04-13 |
 | [Sandcastles](https://open.spotify.com/track/5ZGKWGwU54Q5d5QlcqMsu3) | [Mick Overmere](https://open.spotify.com/artist/6XqFmDwHlTAPK2cn5Z69Jk) | [Sandcastles](https://open.spotify.com/album/5L9cG04SEISJ6jjR4w7jhD) | 2:42 | 2026-08-28 | 2026-09-29 |
 | [Sandy Feet](https://open.spotify.com/track/7bma8yjiFQ8xLd5dSYueIR) | [Olivia Farabaugh](https://open.spotify.com/artist/1tmqcd1USna0bubmfMsNoP) | [Sandy Feet](https://open.spotify.com/album/1s2v9i6kqewNywDwc547e8) | 3:21 | 2026-06-20 | 2026-07-22 |
+| [Sangsue](https://open.spotify.com/track/0hZUUzqrqsn3ysQIWftuOK) | [Le Beauregard](https://open.spotify.com/artist/5KbdY03npybua1utAjhmPr) | [Sangsue](https://open.spotify.com/album/1DV6npo9B4VSr66NLDSzvi) | 4:09 | 2026-12-31 |  |
 | [Santa Look Away](https://open.spotify.com/track/06kGja0MOlivYKzuZocAvD) | [DANICO](https://open.spotify.com/artist/4muyTf4rhYUHUu6jtR3XU8), [Tabba](https://open.spotify.com/artist/71QfjBjd0okDeICcxMhf9C) | [Santa Look Away](https://open.spotify.com/album/5gGZ3rnLoGD0GdQofKbHnH) | 2:34 | 2026-11-22 | 2026-12-23 |
 | [Santa, fly tonight](https://open.spotify.com/track/0uMnD5hnZxZEY9MUSrNKq0) | [A MAZE ING](https://open.spotify.com/artist/2fFSfjyrKI972ehst3G6lT) | [Santa, fly tonight](https://open.spotify.com/album/6q38QX2anSoEUNY4KHJfim) | 3:24 | 2025-11-10 | 2025-12-11 |
 | [Saphiro](https://open.spotify.com/track/6721XvDHDrQxaWFoQEimDS) | [Nelida Oyma](https://open.spotify.com/artist/0Lz7pU7JVdR7ZA8K4m264J) | [Saphiro](https://open.spotify.com/album/1dFZJtaYitHtKF5XPWqpmp) | 4:28 | 2026-01-23 | 2026-02-24 |
@@ -2705,6 +2707,7 @@
 | [Snow in the air](https://open.spotify.com/track/05CrvcstO9MsMhO93l6MVL) | [HERCULEZZ](https://open.spotify.com/artist/1PVA15YvDWvEDQ9n3jYIPB) | [Snow in the air](https://open.spotify.com/album/1NvMC24PON2T4k7T38tIAU) | 2:51 | 2025-11-27 | 2025-12-31 |
 | [Snowflakes](https://open.spotify.com/track/6CTBCWSE4tmCwTnzX7h0Jz) | [ENILSounds](https://open.spotify.com/artist/4OzICHv6oK0sL7gco6JibF) | [Snowflakes](https://open.spotify.com/album/31fzXR0LbgWXaeiVja3Iw9) | 2:56 | 2025-11-23 | 2025-12-25 |
 | [So Damn Good](https://open.spotify.com/track/1gFM2zQ2FKyiFwmk8BqDm8) | [GeeJai](https://open.spotify.com/artist/1azCbqp0yxM3FeCbIbw7Od), [RazeGauge](https://open.spotify.com/artist/5sI7BuO7mWInkJ4TA7vpKu) | [I was gonna name this something else but didn't wanna burn a bridge.](https://open.spotify.com/album/6ZT1tfZ8GUtZLPkuTVnRpY) | 2:51 | 2025-12-21 | 2026-01-22 |
+| [So Easy \(To Fall In Love\) \- Cover](https://open.spotify.com/track/30zNWYAvtPvvj3iMBAbsEJ) | [MLLN](https://open.spotify.com/artist/6cm9fsI3WSMNSJkJp74L1e) | [Covers](https://open.spotify.com/album/2DiHaEWvPkkIZpTbaSLHUf) | 3:18 | 2026-12-31 |  |
 | [So high](https://open.spotify.com/track/0VqDc00khQM0Ank1hBXRq0) | [D 1](https://open.spotify.com/artist/71iEBzFIwsBxIwrCqFncYA), [NewEra Sounds](https://open.spotify.com/artist/5Xo2h5aCyrlE0vSiHg7LlD) | [So high](https://open.spotify.com/album/3rQZJGk8rtITdl37FWZdXr) | 1:51 | 2025-12-14 | 2026-01-15 |
 | [so in love](https://open.spotify.com/track/4jcDXgf11u9AsFLOKZaTTy) | [DeMonte Lavon](https://open.spotify.com/artist/417b6aqhC6zWo0I5iD8Q9K) | [so in love](https://open.spotify.com/album/1Tc2zMCcdr1TPmRpqPRTJD) | 3:29 | 2026-06-16 | 2026-07-17 |
 | [So Long Juliet](https://open.spotify.com/track/7t3j91VsPX4avsQNhSsZfo) | [GHOST PURPLE](https://open.spotify.com/artist/1zI9DQR0RwGTkxVessv2S9) | [So Long Juliet](https://open.spotify.com/album/6wlz9JE6JcB9CtABh4cdMF) | 2:20 | 2026-04-09 | 2026-05-10 |

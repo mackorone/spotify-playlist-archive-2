@@ -2,9 +2,9 @@
 
 ### [Courant Alternatif](https://open.spotify.com/playlist/37i9dQZF1DX4TqmALHVh5A)
 
-> La scène française branchée sur courant alternatif\. Photo: St Graal.
+> La scène française branchée sur courant alternatif\. Photo: Persephone.
 
-672 songs - 1 day 10 hr 7 min
+675 songs - 1 day 10 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@
 | [casse\-toi](https://open.spotify.com/track/35kqz8xHX5TqbTEzahFIqh) | [Liv del Estal](https://open.spotify.com/artist/2QFqSnoWpKrh7zmNrFQltY) | [casse\-toi](https://open.spotify.com/album/69GGNe1eRUmwJKtublYwVu) | 3:01 | 2025-04-10 | 2025-09-19 |
 | [Catch Me](https://open.spotify.com/track/3aAmbkmw4wGiCAIn1Ktwlv) | [Balm](https://open.spotify.com/artist/4hI6ww0nRIy2qtXh48yKlp) | [Lavender](https://open.spotify.com/album/4nCf0hlINNS0mF6LeK0Cmh) | 3:43 | 2023-09-28 | 2024-01-19 |
 | [CAVALE! CAVALE!](https://open.spotify.com/track/0ZQLRkRyn3300WyapdPoWT) | [THÉA](https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL) | [CAVALE! CAVALE!](https://open.spotify.com/album/68AEssE8c18RfEo7e8XTMZ) | 2:29 | 2024-11-07 | 2025-04-04 |
-| [Cayenne](https://open.spotify.com/track/0DO7v4CyK57TKT4y4ll5OQ) | [Piero](https://open.spotify.com/artist/3HqtDt5Dc85FRuObSs5omX) | [Cayenne](https://open.spotify.com/album/6geuAb0FDJInjjwPcIDI1r) | 3:15 | 2026-11-12 |  |
+| [Cayenne](https://open.spotify.com/track/0DO7v4CyK57TKT4y4ll5OQ) | [Piero](https://open.spotify.com/artist/3HqtDt5Dc85FRuObSs5omX) | [Cayenne](https://open.spotify.com/album/6geuAb0FDJInjjwPcIDI1r) | 3:15 | 2026-11-12 | 2027-01-01 |
 | [Ce monde où tu n'existes pas](https://open.spotify.com/track/1rBhr3qkZxueavxEc5xnov) | [ascendant vierge](https://open.spotify.com/artist/3IMOGrM63og03I4jMYo35G) | [Une Nouvelle Chance](https://open.spotify.com/album/2y0CqT7wxeJ4xXGEt9OpEl) | 3:17 | 2023-11-16 | 2024-09-06 |
 | [Ce que la lune éclaire](https://open.spotify.com/track/3m5pD1dbGn5UoWUAiKyg8A) | [Zed Yun Pavarotti](https://open.spotify.com/artist/2TM7WyJwjfD5wKyX9OtIWJ) | [Ce que la lune éclaire](https://open.spotify.com/album/6I9VmoqM3N8NtEotua9LVH) | 3:45 | 2023-09-28 | 2023-10-06 |
 | [Cendrier](https://open.spotify.com/track/4YEU26a5jxNdgMZZyKcqbv) | [TERRIER](https://open.spotify.com/artist/3GdYpfWMn7epxH2sHheonJ) | [Cendrier](https://open.spotify.com/album/7eoZifUGGHBHRgIP0U0mqu) | 3:24 | 2023-12-08 | 2024-01-12 |
@@ -148,6 +148,7 @@
 | [CŒUR TITANE](https://open.spotify.com/track/1UfqVe7OZltMAJxyvkoLw7) | [Liv del Estal](https://open.spotify.com/artist/2QFqSnoWpKrh7zmNrFQltY) | [CŒUR TITANE](https://open.spotify.com/album/0kmPpZo26WeThAFctGflS6) | 3:36 | 2026-03-05 | 2026-06-12 |
 | [Dania](https://open.spotify.com/track/4PjbnxON54kfrRtur51R8L) | [Sans Lactose](https://open.spotify.com/artist/5o9bgsy6gISpQ7FJszf34L) | [Dania](https://open.spotify.com/album/5zBWA42QHQwCuroHrhwCCB) | 2:15 | 2025-06-12 | 2025-11-07 |
 | [Dannazione](https://open.spotify.com/track/3bgPcv0jVe1OSPwNe4VLzR) | [MaMaMa](https://open.spotify.com/artist/4cyoA6TEaCkcI6ue37dJpw) | [Dannazione](https://open.spotify.com/album/77MBshYT8ncsvdWfOff8uq) | 2:53 | 2024-01-26 | 2024-10-11 |
+| [Dans le spot](https://open.spotify.com/track/2PzqtqrwXQAbUyoHumNx2S) | [Louison](https://open.spotify.com/artist/27scE3kQUClw5XM1lho2kG) | [Dans le spot](https://open.spotify.com/album/4AznI9iS6fIsFbubEAd7MS) | 2:22 | 2026-12-31 |  |
 | [Dans quelques années](https://open.spotify.com/track/7iTKzfE7lcUMPfqNyeKQcE) | [Arca M](https://open.spotify.com/artist/4qVGCiHNMFQPWATwj7stKg) | [Dans quelques années](https://open.spotify.com/album/4XYeMFN1EkDkn3BMDrZACn) | 3:19 | 2025-05-15 | 2025-10-03 |
 | [DANS SES YEUX](https://open.spotify.com/track/20SeuXMY4OisUyQSFcCdL8) | [Moyà](https://open.spotify.com/artist/1Xvap7Au9MqLcUJUCPcJp1) | [DANS SES YEUX](https://open.spotify.com/album/4lakbu7ear8AfSjl9VZf3w) | 2:09 | 2024-06-06 | 2024-11-08 |
 | [Dansé](https://open.spotify.com/track/4WBy4mNSb3ytse4qR2BjkG) | [Exsonvaldes](https://open.spotify.com/artist/4x1cLsIXGk0UN4RMtMtgJb) | [Dansé](https://open.spotify.com/album/44DuXaXwALoylbk0vUgC8o) | 2:51 | 2023-09-28 | 2023-11-10 |
@@ -336,7 +337,7 @@
 | [Laisse moi le chat](https://open.spotify.com/track/2zUjP87cBGoW49OPUH8y1H) | [Johan Papaconstantino](https://open.spotify.com/artist/7xuc5o2ysVzV0UDiGordzO) | [Laisse moi le chat](https://open.spotify.com/album/2KqwI0E1dIt9aHnJuLIxMt) | 3:25 | 2023-10-05 | 2023-12-08 |
 | [laisse partir](https://open.spotify.com/track/7xjOOiOfUU5EoMLnTAF69N) | [L'enfant](https://open.spotify.com/artist/5imgjumuHUmnzZF3vOEmso) | [laisse partir](https://open.spotify.com/album/7fO2DuOSwHQDevVaaLIPx4) | 2:34 | 2026-06-25 | 2026-08-28 |
 | [LAISSE\-MOI T'AIDER](https://open.spotify.com/track/68Isw7yVpfgVSSjKHbrRJR) | [Lonepsi](https://open.spotify.com/artist/5iu7PzNW2d8xKOE8IsXgef) | [LAISSE\-MOI T'AIDER](https://open.spotify.com/album/6vJSoIr2S10bWW1FDQJFlC) | 3:49 | 2026-03-19 | 2026-06-19 |
-| [laplusbelle](https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb) | [Louve](https://open.spotify.com/artist/3x5sBirhNbWXVt1DwivDOI) | [adieux](https://open.spotify.com/album/4LsxfNvGLLSgzyYKRCL8F3) | 3:44 | 2026-11-19 |  |
+| [laplusbelle](https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb) | [Louve](https://open.spotify.com/artist/3x5sBirhNbWXVt1DwivDOI) | [adieux](https://open.spotify.com/album/4LsxfNvGLLSgzyYKRCL8F3) | 3:44 | 2026-11-19 | 2027-01-01 |
 | [Le + beau des hasards](https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et) | [Samson](https://open.spotify.com/artist/77iNi69gKE9UE8S8XobyOO) | [Le + beau des hasards](https://open.spotify.com/album/3Gr56HY8VFrnJ1g3hJh4X7) | 2:56 | 2026-11-05 | 2026-12-18 |
 | [LE BAR](https://open.spotify.com/track/0yeBYOM0O0IOoC2fajIKjZ) | [JOËN](https://open.spotify.com/artist/5FQRFB6WYZLVKAALf2Vqqx) | [LE BAR](https://open.spotify.com/album/10cvRHol744gMED4YKcIpX) | 2:28 | 2026-08-27 | 2026-09-25 |
 | [LE COMMUN DES MORTELS](https://open.spotify.com/track/6RylbNLcJxC2mwdbV984Tt) | [Laylow](https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S), [snuggle](https://open.spotify.com/artist/3hD5jCWM1Kzj6BqhnwICTa) | [Intense](https://open.spotify.com/album/642aznE6EwcuwiQM7Ja1gk) | 3:23 | 2026-12-03 |  |
@@ -383,6 +384,7 @@
 | [LUX](https://open.spotify.com/track/5dfT5UGtX9EoksFWuUTr7k) | [Liv Oddman](https://open.spotify.com/artist/1yEA4XZdXmdaNG6lLd9RKg) | [SAHA](https://open.spotify.com/album/2BKeidyYKdVtO4Le8o7Uc7) | 3:49 | 2024-06-13 | 2025-01-31 |
 | [Léopard](https://open.spotify.com/track/4sIdhUvB6ElG2OcPoqSmFa) | [Louise XIV](https://open.spotify.com/artist/0JScgHZQDr0hurXOyUrK6V) | [Léopard](https://open.spotify.com/album/6qITI8ylTPWwQezC2goMvh) | 3:02 | 2026-06-04 | 2026-08-14 |
 | [LÉTAL](https://open.spotify.com/track/7dOi1Ewgw5nTOCE2NsB26c) | [THÉA](https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL), [Rebeka Warrior](https://open.spotify.com/artist/0VPogECnuuH2xbYP3Rmpd4) | [LÉTAL](https://open.spotify.com/album/2H12z9QcXd3MiahYo3WsNj) | 2:45 | 2026-09-17 | 2026-10-02 |
+| [M'arracher la peau](https://open.spotify.com/track/0zI5VTDaKH0uCFUmJuG7lA) | [Ilo Navahy](https://open.spotify.com/artist/2B8583NKrQuwd8qexP4ZPt) | [M'arracher la peau](https://open.spotify.com/album/7GOmfg82AD0zRonHZHYsJt) | 3:01 | 2026-12-31 |  |
 | [MA CLAQUE](https://open.spotify.com/track/3xqk6PwiujpbLeblkD02hb) | [KALIKA](https://open.spotify.com/artist/0UgxFqJmwkpojz4mHBsRpD) | [MA CLAQUE](https://open.spotify.com/album/0CI5Sv3BtwmyDrUeL07qgf) | 1:52 | 2026-03-12 | 2026-05-08 |
 | [Ma new bb m'attend](https://open.spotify.com/track/0mlNdXS3V7MHctPCW7ZnM0) | [Lakna](https://open.spotify.com/artist/4KPdER6eNWruPkJ8ps4f6c) | [Ma new bb m'attend](https://open.spotify.com/album/2h42JSDjJIAT28kCKoaA5l) | 2:07 | 2026-06-25 | 2026-07-24 |
 | [Ma routine sur Vivastreet](https://open.spotify.com/track/6NGKyrt8m0cnhVY3EGGuCY) | [Stanislas](https://open.spotify.com/artist/2mMDZnQTQpFY2pfahHvXK1) | [Ma routine sur Vivastreet](https://open.spotify.com/album/63iXUyOAAGlvf2r59NzxUI) | 2:55 | 2026-07-16 | 2026-10-02 |
@@ -545,7 +547,7 @@
 | [RÊVES](https://open.spotify.com/track/0cvQgykWnezK58jPRB8kBe) | [Venus VNR](https://open.spotify.com/artist/1VNVb5UAADT5TLDjQ1oGZW) | [RÊVES](https://open.spotify.com/album/1uBZ6ZYFcFFP26QuX06Bmu) | 2:08 | 2025-05-22 | 2025-10-17 |
 | [Rôles](https://open.spotify.com/track/2RihAENLznkliKDPEWV5qJ) | [Moyà](https://open.spotify.com/artist/1Xvap7Au9MqLcUJUCPcJp1), [MDNS](https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA) | [Rôles](https://open.spotify.com/album/3Obub0X33yuxKfEVvSAjXi) | 2:44 | 2023-11-23 | 2024-04-26 |
 | [Sa musique préférée](https://open.spotify.com/track/3MOjw2NvdXvNkgCkcLdLvf) | [TheFrenchKris](https://open.spotify.com/artist/3mMx6lCCOvQZheRBZ3CTQs) | [Sa musique préférée](https://open.spotify.com/album/3zs8IOYRdbsP4O1wWS2Ivf) | 2:31 | 2026-04-23 | 2026-06-05 |
-| [SAGE](https://open.spotify.com/track/2Y2AM1c3d3S6XzLeUG2Grh) | [emma bergmann](https://open.spotify.com/artist/3gVhN8wuf94KtCRlmmkK2F) | [disque dur](https://open.spotify.com/album/6vhC77UmydGZU2BJM7Rg5r) | 3:10 | 2026-11-19 |  |
+| [SAGE](https://open.spotify.com/track/2Y2AM1c3d3S6XzLeUG2Grh) | [emma bergmann](https://open.spotify.com/artist/3gVhN8wuf94KtCRlmmkK2F) | [disque dur](https://open.spotify.com/album/6vhC77UmydGZU2BJM7Rg5r) | 3:10 | 2026-11-19 | 2027-01-01 |
 | [Saint Laurent](https://open.spotify.com/track/6eM39F9Uv0Ss7LUWZYJoA0) | [Marguerite Thiam](https://open.spotify.com/artist/0q8xRKBXrsCAzK5Ynq4U8B) | [Saint Laurent](https://open.spotify.com/album/36WU86fpaWvRhJSwXyOMSl) | 2:31 | 2026-06-04 | 2026-08-14 |
 | [SAISON](https://open.spotify.com/track/6y4BWKRQkHYBDYHmMFzjyK) | [Rok.wav](https://open.spotify.com/artist/34AMiSMNdLIBS0NapVfzLz), [Dudu.wav](https://open.spotify.com/artist/2fyTjHpxa1sFTxYYIgV7YO) | [COLÈRE BÉTON](https://open.spotify.com/album/4gbPXvWyiKHcwUpXqvdsbC) | 2:25 | 2026-11-19 |  |
 | [Sang sur le jean](https://open.spotify.com/track/58viLn4Q1Zvg86M7SxgMCa) | [JusteNiels](https://open.spotify.com/artist/5Dw4UeEYTZDnYxqMA7cxJ5) | [Sang sur le jean](https://open.spotify.com/album/1X29XAdw8as8iD4eWytKQf) | 3:10 | 2026-09-17 | 2026-11-06 |
@@ -604,6 +606,7 @@
 | [Tango Montrouge](https://open.spotify.com/track/4ALUui623wOZZhsJ1h3M2V) | [Olkan & La Vipère Rouge](https://open.spotify.com/artist/7HhOFqVLUdzGOuLgazZhAC) | [Tango Montrouge](https://open.spotify.com/album/5AXn24BfwO7rlfQlLnPjKc) | 3:11 | 2025-11-20 | 2026-02-20 |
 | [Tant que t'es là](https://open.spotify.com/track/2NWzZYh8EGZGpbLhZve0wc) | [Stanislas](https://open.spotify.com/artist/2mMDZnQTQpFY2pfahHvXK1) | [Tant que t'es là](https://open.spotify.com/album/4wWfqcZVnJQU3GOfm2Iu2U) | 3:06 | 2026-05-28 | 2026-06-26 |
 | [Tapis de course](https://open.spotify.com/track/4QIpe91NInAuUEEAddIk9M) | [Andéol](https://open.spotify.com/artist/3lWweK5IAJrNMXazhS5oV3), [arøne](https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8) | [Tapis de course](https://open.spotify.com/album/4pP8miFNFdl6vAtU5IEoTB) | 2:49 | 2026-11-05 |  |
+| [taspasunfeu?](https://open.spotify.com/track/03CngwQno3FraEwLhy7rdY) | [sean](https://open.spotify.com/artist/7CxSejERLJhkuYRU6D1d8C) | [tfkpourlafindumonde?](https://open.spotify.com/album/2O7il6THwvPuCUfyVXiS8q) | 4:09 | 2026-12-31 |  |
 | [Te faire du bien](https://open.spotify.com/track/1mfJZL86cyw9jvI8LgoO9Z) | [Simia](https://open.spotify.com/artist/57dGH4c5aKHr46UJqCDEev) | [Te faire du bien](https://open.spotify.com/album/7tpemkZD9vVWCZEZtg79sM) | 3:37 | 2026-06-18 | 2026-08-14 |
 | [Techno boom boom](https://open.spotify.com/track/2wANJq48Tuxs3KUn4Qe7Pg) | [St Graal](https://open.spotify.com/artist/7Kgv8CorcAKsG4of90vA5I) | [Techno boom boom](https://open.spotify.com/album/1vEKjUDnxmdOGRVtmHthP4) | 2:57 | 2025-12-04 | 2026-03-06 |
 | [tellement que jmen fiche :\)](https://open.spotify.com/track/2pz7x6wZwlDgDe38zDf0pG) | [Liv del Estal](https://open.spotify.com/artist/2QFqSnoWpKrh7zmNrFQltY) | [tellement que jmen fiche :\)](https://open.spotify.com/album/4OSewRcz07w6ToOAT6pXiu) | 2:27 | 2024-09-17 | 2024-11-22 |

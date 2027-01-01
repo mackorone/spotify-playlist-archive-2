@@ -4,7 +4,7 @@
 
 > Stay relaxed with these low\-key beats and instrumentals.
 
-601 songs - 1 day 1 hr 5 min
+602 songs - 1 day 1 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@
 | [Black Tea](https://open.spotify.com/track/0gylr1Mi75MBEijrP2r20A) | [Soul Food Horns](https://open.spotify.com/artist/42gnrsSSKKNNmfAJ0o3oyN), [Søren Søstrom](https://open.spotify.com/artist/2F5B5YgPDinjL9x35lkkke), [Slug](https://open.spotify.com/artist/2E14TlP0N4RU8X3Y2i2Pq3), [Yasper](https://open.spotify.com/artist/1axdL80XjVHdInGsJbURyt) | [Black Tea](https://open.spotify.com/album/3tcY2wCBIhAAi7ft7Qmr1M) | 2:39 | 2021-06-16 |  |
 | [Blingblingbling](https://open.spotify.com/track/35qlk8sTjO4xHAVilmMjli) | [quickly, quickly](https://open.spotify.com/artist/5XTn5Az9AcSKu0oaauC5ES) | [Paths](https://open.spotify.com/album/2G2msv2JnORLxq0EDlv7Ch) | 1:44 | 2019-05-26\* | 2020-03-27 |
 | [Blue and Green](https://open.spotify.com/track/5kJAk6KD2SH3Dz8K3EfIhc) | [Harris Cole](https://open.spotify.com/artist/6DnF6PBcTSsEZuEjXpK0gX), [Aso](https://open.spotify.com/artist/45Ui3GdcxzbdJhhTtZLXO8) | [Colors](https://open.spotify.com/album/3Oez1z22gULW1pAYTCkINr) | 2:54 | 2019-05-26\* | 2021-10-16 |
-| [Blue Moon](https://open.spotify.com/track/5RKxNmzhoC9gyVxUAETYBf) | [Tokimeki Records](https://open.spotify.com/artist/73vrL9RiKlSaQFo2izavC1), [DLJ](https://open.spotify.com/artist/3chQixmxhv9UmwQc8aBApA) | [Blue Moon](https://open.spotify.com/album/1Q8T8tXs48kiQLIcvzMD5y) | 2:39 | 2024-05-09 |  |
+| [Blue Moon](https://open.spotify.com/track/5RKxNmzhoC9gyVxUAETYBf) | [Tokimeki Records](https://open.spotify.com/artist/73vrL9RiKlSaQFo2izavC1), [DLJ](https://open.spotify.com/artist/3chQixmxhv9UmwQc8aBApA) | [Blue Moon](https://open.spotify.com/album/1Q8T8tXs48kiQLIcvzMD5y) | 2:39 | 2024-05-09 | 2027-01-01 |
 | [Bopatron](https://open.spotify.com/track/0nyKpt36pWK435Sa7LKk6P) | [Cloudchord](https://open.spotify.com/artist/5EjKjFGvMmVUGCfAyDY2lG), [Soul Food Horns](https://open.spotify.com/artist/42gnrsSSKKNNmfAJ0o3oyN) | [Bopatron](https://open.spotify.com/album/4ElIeFUepcchZx9vj6HCzO) | 3:16 | 2022-07-28 | 2022-12-01 |
 | [Bopatron](https://open.spotify.com/track/3VYPsUPZMaf6lYOFoYwoB6) | [Cloudchord](https://open.spotify.com/artist/5EjKjFGvMmVUGCfAyDY2lG), [Soul Food Horns](https://open.spotify.com/artist/42gnrsSSKKNNmfAJ0o3oyN) | [Bopatron](https://open.spotify.com/album/2Ghoxbvga4VuaGzBTcEVHg) | 3:16 | 2022-12-01 | 2024-04-19 |
 | [Bopatron](https://open.spotify.com/track/3wmzPOq6M32euNqqOVd0eb) | [Cloudchord](https://open.spotify.com/artist/5EjKjFGvMmVUGCfAyDY2lG), [Soul Food Horns](https://open.spotify.com/artist/42gnrsSSKKNNmfAJ0o3oyN) | [Bopatron](https://open.spotify.com/album/5C43Ud4wj7T3TYbS7LpKh2) | 3:16 | 2019-05-26\* | 2022-07-23 |
@@ -556,6 +556,7 @@
 | [Two Colours](https://open.spotify.com/track/5p39ZChrnnpFDnhlv5OT7w) | [Nokiaa](https://open.spotify.com/artist/0ikgHu560bYMZOOXFQnRLN), [Nofeels](https://open.spotify.com/artist/3Qn4P4XWpnaL8MfK237Mjl) | [Two Colours](https://open.spotify.com/album/7zl7DRsfq3JYpHvOi2y2lB) | 2:01 | 2020-06-19 | 2021-09-10 |
 | [UH OH](https://open.spotify.com/track/48JxEAGsZtyzRPvX2PCbyC) | [twuan](https://open.spotify.com/artist/5T0wPeBVC0F7uEbIr8JKE5) | [UH OH](https://open.spotify.com/album/2DbeT39Hbj8CLOssoeQBZB) | 1:50 | 2019-06-14 | 2026-05-29 |
 | [Umlati](https://open.spotify.com/track/5PWV0tcxhQFZjEsN1UBKCf) | [Glimlip](https://open.spotify.com/artist/5wEF5my54dE5vMMmSUz2q3), [ØDYSSEE](https://open.spotify.com/artist/6f2Y46Pw2IYGoURJREJDiA) | [Umlati](https://open.spotify.com/album/4JBsCt61aaOkSIykAb0idJ) | 2:12 | 2020-06-19 | 2021-10-29 |
+| [UNDERCOVER](https://open.spotify.com/track/6bMuJAvNKVOjKnYeMtCUVS) | [SSIR](https://open.spotify.com/artist/68aVwfoV4wmRwYhRhaze7t) | [UNDERCOVER](https://open.spotify.com/album/0FOrUWbzgGEg5PpnU9PIBN) | 1:43 | 2026-11-15 |  |
 | [Undercurrent](https://open.spotify.com/track/2TC8zSdhsE7Rd5SmVTRFwd) | [LESKY](https://open.spotify.com/artist/7eMZ8gfgZq14cbSR52vBy6), [Waywell](https://open.spotify.com/artist/00AJqMNUixOtYt9itiUDZj) | [Undercurrent](https://open.spotify.com/album/4MJ3GzvCQ78ky7ghnhkjzv) | 2:07 | 2021-10-30 | 2022-10-21 |
 | [Undercurrent](https://open.spotify.com/track/7vg8AtIAyXzJK1fKKK8CZO) | [LESKY](https://open.spotify.com/artist/7eMZ8gfgZq14cbSR52vBy6), [Waywell](https://open.spotify.com/artist/00AJqMNUixOtYt9itiUDZj) | [Whitecaps](https://open.spotify.com/album/5wVxz4mhomoVmStrjnt4F0) | 2:07 | 2022-12-01 | 2024-04-19 |
 | [unstable](https://open.spotify.com/track/70IWLuFvDpuEkChta4PpjG) | [invisible design](https://open.spotify.com/artist/0PGLAS23Jf5WcA4xaCmxLM) | [unstable](https://open.spotify.com/album/5Bt7UlXSx1G75ieZIH3s10) | 2:20 | 2026-11-15 | 2026-12-10 |

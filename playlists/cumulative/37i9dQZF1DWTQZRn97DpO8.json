@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Jah\u00efem Solo",
+  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Nu Linh",
   "name": "le miel",
   "tracks": [
     {
@@ -522,7 +522,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 231500,
       "name": "Another Day",
       "url": "https://open.spotify.com/track/6PDC2aRCsLxpbz2HSM6MoX"
@@ -4528,7 +4528,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 204600,
       "name": "Hauteur",
       "url": "https://open.spotify.com/track/4SzrnrK1JA1LLyOPp0NrOx"
@@ -5502,6 +5502,24 @@
       "duration_ms": 195964,
       "name": "J'TE PARLERAI DE...",
       "url": "https://open.spotify.com/track/0elyu4cJKMm5c2b6pQtKGK"
+    },
+    {
+      "album": {
+        "name": "j'veux croire en l'amour",
+        "url": "https://open.spotify.com/album/1BeKEeBkW1HFsYpQWyFcR5"
+      },
+      "artists": [
+        {
+          "name": "Awa Lemen",
+          "url": "https://open.spotify.com/artist/2Q3dL2MjiG85qgYsQNrxXH"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "j'veux croire en l'amour",
+      "url": "https://open.spotify.com/track/3BrbROWi0mXJDzw7YKAmuT"
     },
     {
       "album": {
@@ -7715,6 +7733,24 @@
     },
     {
       "album": {
+        "name": "MES R\u00caVES",
+        "url": "https://open.spotify.com/album/3ODAAYoA0hDfRqvSt2lu4v"
+      },
+      "artists": [
+        {
+          "name": "Douda",
+          "url": "https://open.spotify.com/artist/6y1aLMxP9vgLQzPuNwiSam"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167875,
+      "name": "MES R\u00caVES",
+      "url": "https://open.spotify.com/track/73ePoS4yT0Sm60bsxlWAP7"
+    },
+    {
+      "album": {
         "name": "Message pour son ex",
         "url": "https://open.spotify.com/album/0XSQjM0ilEjDeO5MJ2DVir"
       },
@@ -9644,7 +9680,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 194845,
       "name": "Pour \u00e7a",
       "url": "https://open.spotify.com/track/14jggAhUA2GoyMQACYQEf7"
@@ -10202,6 +10238,24 @@
       "duration_ms": 153833,
       "name": "Reste",
       "url": "https://open.spotify.com/track/6ZUaxEotWXSf5px1BEIloX"
+    },
+    {
+      "album": {
+        "name": "Winter Tape",
+        "url": "https://open.spotify.com/album/6GMxSUdI69rmMshuoCdD4S"
+      },
+      "artists": [
+        {
+          "name": "Nu Linh",
+          "url": "https://open.spotify.com/artist/3R0sHWu5AWsvgzjbPqovK1"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186055,
+      "name": "Reste avec moi, pt. 1",
+      "url": "https://open.spotify.com/track/2c1rkpmxzvFIcv99oXnkm4"
     },
     {
       "album": {
@@ -11315,6 +11369,24 @@
     },
     {
       "album": {
+        "name": "Slowly",
+        "url": "https://open.spotify.com/album/45uuZ6bKLsgRjMLRrgSVBe"
+      },
+      "artists": [
+        {
+          "name": "Ja\u00efa Rose",
+          "url": "https://open.spotify.com/artist/3uwTDwvi4L9Zo18M5oiZ3Y"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176931,
+      "name": "Slowly",
+      "url": "https://open.spotify.com/track/6oUnfuwwkds8ZfTxQqd6Ve"
+    },
+    {
+      "album": {
         "name": "SmB006 (le Dilemme)",
         "url": "https://open.spotify.com/album/6n81YWRJIHC1NEJMctXPqX"
       },
@@ -11630,7 +11702,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 175200,
       "name": "Summertime",
       "url": "https://open.spotify.com/track/7qTxMVfRnR8TUb48L4zyud"

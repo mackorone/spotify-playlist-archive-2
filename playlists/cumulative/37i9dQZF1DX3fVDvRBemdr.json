@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "De nieuwste Hollands & Volkspop. Cover: Daymian van Os",
+  "description": "De nieuwste Hollands & Volkspop. Cover: FLEMMING & Mart Hoogkamer",
   "name": "Liever Hollands",
   "tracks": [
     {
@@ -3788,7 +3788,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 172424,
       "name": "Doe Niet Zo Stom 2.0",
       "url": "https://open.spotify.com/track/0sgAW7do5nbPmssmIkxhPi"
@@ -4148,7 +4148,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 141149,
       "name": "Een Droom",
       "url": "https://open.spotify.com/track/0GO9dV7Tk8uV5n5khaH7VA"
@@ -7187,6 +7187,24 @@
     },
     {
       "album": {
+        "name": "Ik Huil Ook Voor Jou",
+        "url": "https://open.spotify.com/album/0th6k9IP5TJvEBglMq3wL8"
+      },
+      "artists": [
+        {
+          "name": "Frans Duijts",
+          "url": "https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184949,
+      "name": "Ik Huil Ook Voor Jou",
+      "url": "https://open.spotify.com/track/6Ba7NSi4h4XE8ABkL5N1aL"
+    },
+    {
+      "album": {
         "name": "Ik Kan Je Niet Peilen",
         "url": "https://open.spotify.com/album/5AHVgSQSFBnVQCeJwkFyVB"
       },
@@ -8166,7 +8184,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 177381,
       "name": "In Het Zicht Van De Haven",
       "url": "https://open.spotify.com/track/6b8pxVFeLkZZ6O5NWyBxg8"
@@ -8858,6 +8876,24 @@
       "duration_ms": 154472,
       "name": "Jij Maakt Mij Een Ander Mens",
       "url": "https://open.spotify.com/track/6oPDtkLPH5e4jJISWpW0nQ"
+    },
+    {
+      "album": {
+        "name": "Jij Mag Alles Van Mij Houden (2.0)",
+        "url": "https://open.spotify.com/album/1k4TKfDshcCL1c2BonlXth"
+      },
+      "artists": [
+        {
+          "name": "Henk Bernard",
+          "url": "https://open.spotify.com/artist/6DEJqlSyKBB7mYf2v59dVO"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156067,
+      "name": "Jij Mag Alles Van Mij Houden - 2.0",
+      "url": "https://open.spotify.com/track/5c7lWNA7MoIcYjV0cHf06w"
     },
     {
       "album": {
@@ -10128,6 +10164,28 @@
       "duration_ms": 166406,
       "name": "Lekker Ding",
       "url": "https://open.spotify.com/track/5ic3AIxWoxlC2iCjhRJbkr"
+    },
+    {
+      "album": {
+        "name": "Lekker Gaan",
+        "url": "https://open.spotify.com/album/4Dq6u4xqcHR0vGrKFohx0D"
+      },
+      "artists": [
+        {
+          "name": "FLEMMING",
+          "url": "https://open.spotify.com/artist/0YLlTW9rW7ZCy2cA2u3RYk"
+        },
+        {
+          "name": "Mart Hoogkamer",
+          "url": "https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128854,
+      "name": "Lekker Gaan",
+      "url": "https://open.spotify.com/track/0XqAKp1MjRj4xKDRwLRFvK"
     },
     {
       "album": {

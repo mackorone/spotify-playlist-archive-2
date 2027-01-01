@@ -1,6 +1,6 @@
 {
   "description": "Lo mejor del rock de aqu\u00ed, como Estopa.",
-  "num_followers": 621792,
+  "num_followers": 621845,
   "original_name": "Rock Espa\u00f1ol",
   "owner": {
     "name": "Spotify",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Negociando gasolina",
-        "url": "https://open.spotify.com/album/1hCwejZJomHEdOP7sZmGUR"
-      },
-      "artists": [
-        {
-          "name": "La Fuga",
-          "url": "https://open.spotify.com/artist/5YyScSZOuBHpoFhGvHFedc"
-        }
-      ],
-      "duration_ms": 208839,
-      "name": "Buscando en la basura",
-      "url": "https://open.spotify.com/track/46Yp4JsZIh8ceg5WBqW1ZB"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Nacha Pop",
         "url": "https://open.spotify.com/album/5scxi8dzsvkrH6TamZv6NP"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 208026,
       "name": "Chica de ayer",
       "url": "https://open.spotify.com/track/4chpfrjIqrOPshlDU4ZrKe"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Negociando gasolina",
+        "url": "https://open.spotify.com/album/1hCwejZJomHEdOP7sZmGUR"
+      },
+      "artists": [
+        {
+          "name": "La Fuga",
+          "url": "https://open.spotify.com/artist/5YyScSZOuBHpoFhGvHFedc"
+        }
+      ],
+      "duration_ms": 208839,
+      "name": "Buscando en la basura",
+      "url": "https://open.spotify.com/track/46Yp4JsZIh8ceg5WBqW1ZB"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Tragas o Escupes",
-        "url": "https://open.spotify.com/album/654eDsgy2UItWWpSOly0U7"
-      },
-      "artists": [
-        {
-          "name": "Jarabe De Palo",
-          "url": "https://open.spotify.com/artist/5B6H1Dq77AV1LZWrbNsuH5"
-        }
-      ],
-      "duration_ms": 214553,
-      "name": "Eso Que T\u00fa Me Das",
-      "url": "https://open.spotify.com/track/40tFJtuES1da2fg0OurUdI"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Muy Deficiente",
         "url": "https://open.spotify.com/album/6nSNoI4zgtfMm1H9NXI4r1"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 250093,
       "name": "El roce de tu cuerpo",
       "url": "https://open.spotify.com/track/3EPd9riN2R8Zjl6GkrxxGl"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Tragas o Escupes",
+        "url": "https://open.spotify.com/album/654eDsgy2UItWWpSOly0U7"
+      },
+      "artists": [
+        {
+          "name": "Jarabe De Palo",
+          "url": "https://open.spotify.com/artist/5B6H1Dq77AV1LZWrbNsuH5"
+        }
+      ],
+      "duration_ms": 214553,
+      "name": "Eso Que T\u00fa Me Das",
+      "url": "https://open.spotify.com/track/40tFJtuES1da2fg0OurUdI"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "A Puerta Cerrada",
-        "url": "https://open.spotify.com/album/5oEdjJV5w3M9Odc7y2pWS1"
-      },
-      "artists": [
-        {
-          "name": "Fito y Fitipaldis",
-          "url": "https://open.spotify.com/artist/1tZ99AnqyjgrmPwLfGU5eo"
-        }
-      ],
-      "duration_ms": 224133,
-      "name": "Rojitas las orejas",
-      "url": "https://open.spotify.com/track/42R5irny7qThOYUThAL7VW"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Patchanka",
         "url": "https://open.spotify.com/album/1i6RiKDCLS9KqgwfCQ1mRQ"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 174973,
       "name": "Mala Vida",
       "url": "https://open.spotify.com/track/0UY0JLj9kxOlgF6FHogCmX"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "A Puerta Cerrada",
+        "url": "https://open.spotify.com/album/5oEdjJV5w3M9Odc7y2pWS1"
+      },
+      "artists": [
+        {
+          "name": "Fito y Fitipaldis",
+          "url": "https://open.spotify.com/artist/1tZ99AnqyjgrmPwLfGU5eo"
+        }
+      ],
+      "duration_ms": 224133,
+      "name": "Rojitas las orejas",
+      "url": "https://open.spotify.com/track/42R5irny7qThOYUThAL7VW"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Gigante",
-        "url": "https://open.spotify.com/album/3jf4hE1DY8n3eE8p7KpBVO"
-      },
-      "artists": [
-        {
-          "name": "Leiva",
-          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
-        }
-      ],
-      "duration_ms": 218781,
-      "name": "Cuarenta Mil",
-      "url": "https://open.spotify.com/track/5m8gxrOo5vlwntpyn75eHF"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "La Rosa De Los Vientos",
         "url": "https://open.spotify.com/album/51ohZ4F4nZ40R8eGyK7tZT"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 275026,
       "name": "El Limite",
       "url": "https://open.spotify.com/track/0NFcUhw2uKzX0zqH81tWOu"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Gigante",
+        "url": "https://open.spotify.com/album/3jf4hE1DY8n3eE8p7KpBVO"
+      },
+      "artists": [
+        {
+          "name": "Leiva",
+          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
+        }
+      ],
+      "duration_ms": 218781,
+      "name": "Cuarenta Mil",
+      "url": "https://open.spotify.com/track/5m8gxrOo5vlwntpyn75eHF"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Hasta que me quede sin voz",
-        "url": "https://open.spotify.com/album/1a9zBNjuot6DwC0KElxQQx"
-      },
-      "artists": [
-        {
-          "name": "Leiva",
-          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
-        }
-      ],
-      "duration_ms": 306861,
-      "name": "Hasta que me quede sin voz",
-      "url": "https://open.spotify.com/track/6kQQ1rfAoHNPPi5TAwxZ1v"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Veo Veo Mamoneo",
         "url": "https://open.spotify.com/album/7u66tmYVMMEgIRbSrvKNVI"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 243040,
       "name": "Masculino singular",
       "url": "https://open.spotify.com/track/52QD2RqoYu47mKA1gs4I3M"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Hasta que me quede sin voz",
+        "url": "https://open.spotify.com/album/1a9zBNjuot6DwC0KElxQQx"
+      },
+      "artists": [
+        {
+          "name": "Leiva",
+          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
+        }
+      ],
+      "duration_ms": 306861,
+      "name": "Hasta que me quede sin voz",
+      "url": "https://open.spotify.com/track/6kQQ1rfAoHNPPi5TAwxZ1v"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1355,6 +1355,22 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
+        "name": "Turnedo (versi\u00f3n 2025)",
+        "url": "https://open.spotify.com/album/2qfp7ki85DSCNX5SEUQRCK"
+      },
+      "artists": [
+        {
+          "name": "Ivan Ferreiro",
+          "url": "https://open.spotify.com/artist/3qUrABCNqnkb5gc2YmPVzP"
+        }
+      ],
+      "duration_ms": 191189,
+      "name": "Turnedo - versi\u00f3n 2025",
+      "url": "https://open.spotify.com/track/7LlPW9MCyp7YqbCRvNFe1V"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
         "name": "Un Encuentro",
         "url": "https://open.spotify.com/album/3OQX2EwYNN3FVKuUVLkVOL"
       },
@@ -1383,22 +1399,6 @@
       "duration_ms": 237346,
       "name": "20 de abril - En directo 1997",
       "url": "https://open.spotify.com/track/4bavcis6bApsKI8YkKg3Cx"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
-        "name": "Turnedo (versi\u00f3n 2025)",
-        "url": "https://open.spotify.com/album/2qfp7ki85DSCNX5SEUQRCK"
-      },
-      "artists": [
-        {
-          "name": "Ivan Ferreiro",
-          "url": "https://open.spotify.com/artist/3qUrABCNqnkb5gc2YmPVzP"
-        }
-      ],
-      "duration_ms": 191189,
-      "name": "Turnedo - versi\u00f3n 2025",
-      "url": "https://open.spotify.com/track/7LlPW9MCyp7YqbCRvNFe1V"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1519,22 +1519,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Gigante",
-        "url": "https://open.spotify.com/album/4GQpWhe2XtYdluFaDjqRup"
-      },
-      "artists": [
-        {
-          "name": "Leiva",
-          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
-        }
-      ],
-      "duration_ms": 252874,
-      "name": "Gigante",
-      "url": "https://open.spotify.com/track/2utHyBwLp3ONsYUkGoWoPw"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Insurreccion (En Directo)",
         "url": "https://open.spotify.com/album/5focapBHI0lsefUUz46XxG"
       },
@@ -1547,6 +1531,22 @@
       "duration_ms": 134200,
       "name": "Insurreccion (En Directo)",
       "url": "https://open.spotify.com/track/4SafR3a8senZ2r65hZWMKN"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Gigante",
+        "url": "https://open.spotify.com/album/4GQpWhe2XtYdluFaDjqRup"
+      },
+      "artists": [
+        {
+          "name": "Leiva",
+          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
+        }
+      ],
+      "duration_ms": 252874,
+      "name": "Gigante",
+      "url": "https://open.spotify.com/track/2utHyBwLp3ONsYUkGoWoPw"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1799,22 +1799,6 @@
     {
       "added_at": "2026-12-24 23:00:14",
       "album": {
-        "name": "Perfecto Desastre",
-        "url": "https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf"
-      },
-      "artists": [
-        {
-          "name": "Landa",
-          "url": "https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2"
-        }
-      ],
-      "duration_ms": 230037,
-      "name": "Mala gente",
-      "url": "https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
         "name": "Me est\u00e1s atrapando otra vez (feat. Travis Birds)",
         "url": "https://open.spotify.com/album/6YsoUB3rxLFFB8fhnG7pT5"
       },
@@ -1831,6 +1815,22 @@
       "duration_ms": 268585,
       "name": "Me est\u00e1s atrapando otra vez (feat. Travis Birds)",
       "url": "https://open.spotify.com/track/5Ei2bBuvqWVS4F3HyXct5C"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "Perfecto Desastre",
+        "url": "https://open.spotify.com/album/6m6rmpMb1mJVLrZJFmuQpf"
+      },
+      "artists": [
+        {
+          "name": "Landa",
+          "url": "https://open.spotify.com/artist/1LjCaKfQwZug2T5TzuT2G2"
+        }
+      ],
+      "duration_ms": 230037,
+      "name": "Mala gente",
+      "url": "https://open.spotify.com/track/5ZexVibdvEJ2I5r46jXZ9h"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1867,22 +1867,6 @@
       "duration_ms": 221794,
       "name": "Yo y mi manager",
       "url": "https://open.spotify.com/track/2n4iCJiPQTlUtPZL9s7T72"
-    },
-    {
-      "added_at": "2026-12-24 23:00:14",
-      "album": {
-        "name": "SOY VIEJO PERO PUNKY",
-        "url": "https://open.spotify.com/album/0KCgDxIIkoAXOffX6D4A2Q"
-      },
-      "artists": [
-        {
-          "name": "Celtas Cortos",
-          "url": "https://open.spotify.com/artist/3hIPQBm8PBt8B5aahP6cVP"
-        }
-      ],
-      "duration_ms": 241608,
-      "name": "SOY VIEJO PERO PUNKY",
-      "url": "https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE"
     },
     {
       "added_at": "2026-12-24 23:00:14",
@@ -1955,6 +1939,22 @@
       "duration_ms": 238426,
       "name": "En alg\u00fan lugar (feat. Santi Balmes & V\u00edctor Cabezuelo)",
       "url": "https://open.spotify.com/track/2nL8UGrQoCfbZTtWfmmoqe"
+    },
+    {
+      "added_at": "2026-12-24 23:00:14",
+      "album": {
+        "name": "SOY VIEJO PERO PUNKY",
+        "url": "https://open.spotify.com/album/0KCgDxIIkoAXOffX6D4A2Q"
+      },
+      "artists": [
+        {
+          "name": "Celtas Cortos",
+          "url": "https://open.spotify.com/artist/3hIPQBm8PBt8B5aahP6cVP"
+        }
+      ],
+      "duration_ms": 241608,
+      "name": "SOY VIEJO PERO PUNKY",
+      "url": "https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE"
     },
     {
       "added_at": "2026-12-24 23:00:14",

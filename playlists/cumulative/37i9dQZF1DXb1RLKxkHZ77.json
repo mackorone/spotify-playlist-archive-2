@@ -147,6 +147,28 @@
     },
     {
       "album": {
+        "name": "4EVER",
+        "url": "https://open.spotify.com/album/7LvRr6qXffTdAZUC8sbKxl"
+      },
+      "artists": [
+        {
+          "name": "K1O",
+          "url": "https://open.spotify.com/artist/5222gtAqkQGUSpSJOrSlPs"
+        },
+        {
+          "name": "Eemrun",
+          "url": "https://open.spotify.com/artist/3SzEQ3hsRWErsfXFGImVEe"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204721,
+      "name": "4EVER",
+      "url": "https://open.spotify.com/track/0tiB3UPfqZCiykN30pcIeL"
+    },
+    {
+      "album": {
         "name": "501",
         "url": "https://open.spotify.com/album/21oMZRVDxc8O5DnDyUtZXO"
       },
@@ -2375,6 +2397,24 @@
     },
     {
       "album": {
+        "name": "Belum mulai sudah selesai (b.m.s.s)",
+        "url": "https://open.spotify.com/album/4hT709523uVUAirAX3sIWP"
+      },
+      "artists": [
+        {
+          "name": "Aisha Retno",
+          "url": "https://open.spotify.com/artist/1eizIry8svwmH0cSjLUEYy"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226769,
+      "name": "Belum mulai sudah selesai (b.m.s.s)",
+      "url": "https://open.spotify.com/track/546Y1iEZfaWmPUei16ziTa"
+    },
+    {
+      "album": {
         "name": "Belum Siap Kehilangan",
         "url": "https://open.spotify.com/album/07GSDlyuAPsCKtqTmyN80x"
       },
@@ -4424,7 +4464,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 229033,
       "name": "Cinta Berlalu",
       "url": "https://open.spotify.com/track/4pvLiFj1h1DfAavjpghLc9"
@@ -7404,6 +7444,24 @@
     {
       "album": {
         "name": "Hilang",
+        "url": "https://open.spotify.com/album/3xntTy6uI0rMN48sflu4lU"
+      },
+      "artists": [
+        {
+          "name": "Irfan Haris",
+          "url": "https://open.spotify.com/artist/0k30WyXe7aXAIgFKgUVAtP"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224006,
+      "name": "Hilang",
+      "url": "https://open.spotify.com/track/4OyY2n7vZVFXFrMx5EOlpT"
+    },
+    {
+      "album": {
+        "name": "Hilang",
         "url": "https://open.spotify.com/album/75edk9IuOsxG4ydh0VloAb"
       },
       "artists": [
@@ -7936,7 +7994,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 234229,
       "name": "iqro'",
       "url": "https://open.spotify.com/track/2YRHj7X19faZv4WZZ3JnZq"
@@ -8534,7 +8592,7 @@
       ],
       "date_added": "2024-06-12",
       "date_added_asterisk": false,
-      "date_removed": "2025-03-06",
+      "date_removed": null,
       "duration_ms": 201014,
       "name": "Janji",
       "url": "https://open.spotify.com/track/3hOpwGiUyGB4sWvXLX5yGU"
@@ -10536,7 +10594,7 @@
       ],
       "date_added": "2025-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 269937,
       "name": "kota ini tak sama tanpamu (with Aziz Harun & Aisha Retno)",
       "url": "https://open.spotify.com/track/75DnXTAoFiorMrqkPVbjSH"
@@ -10714,6 +10772,24 @@
       "duration_ms": 206711,
       "name": "Kukira Kau Rumah",
       "url": "https://open.spotify.com/track/1xdp8tXLTGbPeUSEODP9N7"
+    },
+    {
+      "album": {
+        "name": "Melankolia Radikal",
+        "url": "https://open.spotify.com/album/7dlxVHTaBEFpG8FVikgRfx"
+      },
+      "artists": [
+        {
+          "name": "Dongker",
+          "url": "https://open.spotify.com/artist/6sf1OnuDZM48bgFQvPkbYm"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206489,
+      "name": "Kukubur Trauma",
+      "url": "https://open.spotify.com/track/55kZ0Lgsye6PaaxPH7gZwI"
     },
     {
       "album": {
@@ -12522,7 +12598,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 336652,
       "name": "Memori Sekuntum Rindu",
       "url": "https://open.spotify.com/track/6FhUExy5AMcO2FvNORA6sI"
@@ -14946,7 +15022,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 245930,
       "name": "Pinta",
       "url": "https://open.spotify.com/track/4px0J9gnerS8ecx1mMYO5G"
@@ -18739,6 +18815,24 @@
     },
     {
       "album": {
+        "name": "Sinar Cinta",
+        "url": "https://open.spotify.com/album/1IfyDwxyR03guKpqnlZbPk"
+      },
+      "artists": [
+        {
+          "name": "Hafiz Suip",
+          "url": "https://open.spotify.com/artist/08nApps9ThD6cZD2jXC4vW"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247741,
+      "name": "Sinar Cinta",
+      "url": "https://open.spotify.com/track/4pU4uu8FExUjnNT15wGynT"
+    },
+    {
+      "album": {
         "name": "Sinar Pelangi",
         "url": "https://open.spotify.com/album/5vYx34KJAnkiWJKO78NOzb"
       },
@@ -21352,7 +21446,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 258440,
       "name": "Tiwikarma",
       "url": "https://open.spotify.com/track/1na13IdUEvCU6Hb6IaE3ei"

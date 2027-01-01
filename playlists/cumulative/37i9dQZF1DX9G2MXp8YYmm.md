@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Ayla Çelik
 
-863 songs - 1 day 20 hr 6 min
+864 songs - 1 day 20 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@
 | [Alev Alev](https://open.spotify.com/track/1WdxT2e911rVjftB39zwGN) | [Göksel](https://open.spotify.com/artist/4i4ALRtQQmFxn3BCIB6iC0) | [Alev Alev](https://open.spotify.com/album/5oZIUTaTxhRE63CdtpWI0z) | 2:45 | 2026-03-26 | 2026-04-10 |
 | [Allı Turnam](https://open.spotify.com/track/3b1O9F4zjQZCTP5WSTUDQi) | [Baran Mengüç](https://open.spotify.com/artist/07eEGn8bSAJF9sUqeTtAmN) | [Allı Turnam](https://open.spotify.com/album/5LXJSwRHsMcsq47ZcFIW5i) | 2:28 | 2025-07-31 | 2025-08-16 |
 | [Alışılır Mı Aşka](https://open.spotify.com/track/7fjvSBdeQlJW3eN0wc1IeQ) | [Sena Şener](https://open.spotify.com/artist/7CW2eGwAuElNq09rVtZYsM) | [Alışılır Mı Aşka](https://open.spotify.com/album/4jLEKJNdK6VO0Wjdoq0GY7) | 3:48 | 2026-09-15 | 2026-11-11 |
-| [Alışırım Sandım](https://open.spotify.com/track/1kjfCYd1x5zF4dm0z9qxqv) | [Ceren Sagu](https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX) | [Alışırım Sandım](https://open.spotify.com/album/4lfjn6Sthh7q4R5d3i1Sog) | 2:50 | 2026-09-22 |  |
+| [Alışırım Sandım](https://open.spotify.com/track/1kjfCYd1x5zF4dm0z9qxqv) | [Ceren Sagu](https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX) | [Alışırım Sandım](https://open.spotify.com/album/4lfjn6Sthh7q4R5d3i1Sog) | 2:50 | 2026-09-22 | 2027-01-01 |
 | [Ama Yine Sen](https://open.spotify.com/track/0Kg4pWKYkIIgjNOSaQdqJQ) | [Burak Bulut](https://open.spotify.com/artist/2a2YSCx78HHWVOsCuMpeXz) | [Ama Yine Sen](https://open.spotify.com/album/2fizaOAFU7kItJMC944eAj) | 2:14 | 2024-11-07 | 2026-07-03 |
 | [Amman Aman](https://open.spotify.com/track/1PCPc7qtVtlZ9sFof0hsYE) | [Hande Ünsal](https://open.spotify.com/artist/6YapGsI8u59kfewJjjJ2LJ) | [Amman Aman](https://open.spotify.com/album/6Dgfx1PzYcgCnqPVvGHW0d) | 2:44 | 2026-10-20 | 2026-11-11 |
 | [Anahtar](https://open.spotify.com/track/5soHIW4p5gs0txChuTl8sZ) | [Ozan Bayraşa](https://open.spotify.com/artist/7uvZiKlqJAqWz1ldB1iZ1X), [Simge](https://open.spotify.com/artist/4StjyzjcmZ7a9QncHVf0pu) | [Anahtar](https://open.spotify.com/album/5HgrSDS7Q9XhCleuATRkXT) | 3:11 | 2025-02-27 | 2026-07-03 |
@@ -99,6 +99,7 @@
 | [Babil](https://open.spotify.com/track/53DRdoRp8ihlGH2XZwqv6a) | [Nil Karaibrahimgil](https://open.spotify.com/artist/1PpRPZXSS5ka7m5NW2TO7q) | [Babil](https://open.spotify.com/album/5laJzLzpppiMQo5EvwTMc7) | 2:20 | 2024-11-28 | 2024-12-30 |
 | [Badem](https://open.spotify.com/track/2x3Sioq1PLzQmomVYvXaui) | [Melek Mosso](https://open.spotify.com/artist/5IAxUWLiTMsvc1oWPrczNj) | [Badem](https://open.spotify.com/album/5NhE8aUF0EHa5lh9YijL8B) | 3:43 | 2025-08-21 | 2025-09-02 |
 | [Bahanesi Yok](https://open.spotify.com/track/44MZe5MnxxXKHngM74p40n) | [Mustafa Mert Koç](https://open.spotify.com/artist/7EEw1AEDeS0ldNfmixIOqi) | [Bahanesi Yok](https://open.spotify.com/album/6w6QjuKQXtk9jH4ME4rCVE) | 2:55 | 2026-06-12 | 2026-07-31 |
+| [Bahçenin Tek Gülü](https://open.spotify.com/track/4d9I8wzEeGYShorbt4P3V9) | [Velet](https://open.spotify.com/artist/7bchfd9ZihGesFniE7tM71) | [Bahçenin Tek Gülü](https://open.spotify.com/album/6cWaIR1Tblps3bpOoJz3OE) | 3:10 | 2026-12-29 |  |
 | [Bak Dönüyor Dünya](https://open.spotify.com/track/3RdKD3wm6kek88IA63CTnl) | [İkilem](https://open.spotify.com/artist/4hjJDrv2KkIEW1AslTEtv3) | [Bak Dönüyor Dünya](https://open.spotify.com/album/12CMUzJenwQUW0khZBysNs) | 2:42 | 2026-07-09 |  |
 | [Bakmam Hiç Ardıma](https://open.spotify.com/track/3nTyAe71gHUMids3cx2DiH) | [Sezer Sarıgöz](https://open.spotify.com/artist/4itYEciRGKzdy6XwBQeaYl) | [Bakmam Hiç Ardıma](https://open.spotify.com/album/4i6Qj4lUlaFzyw8AxXVrjN) | 2:57 | 2026-10-13 | 2026-11-25 |
 | [Bakmasaydım Sana](https://open.spotify.com/track/4DMGsK1XexsafYMkyQJTJS) | [Mavi Gri](https://open.spotify.com/artist/4otJVkrLLqDF8OxFJOigme), [Mert Tunçmakas](https://open.spotify.com/artist/1OYIIzg7yzOwPicLYnmrBS) | [Bakmasaydım Sana](https://open.spotify.com/album/7HUFAcq8mp4pAYDHHGzqUZ) | 2:16 | 2026-07-31 | 2026-08-13 |

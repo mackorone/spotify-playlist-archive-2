@@ -1,12 +1,12 @@
 {
   "description": "The best new music by independent artists and labels from the MENA region. Updates every Wednesday. Cover: Jacklin. Artwork: Isu Kim",
-  "num_followers": 16331,
+  "num_followers": 16370,
   "original_name": "Fresh Finds Arabia",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABU62ozRGIPNs5oM9SvP6yBomhaY",
+  "snapshot_id": "AAAAAEjvyTelZP4e/kE9OH4xjmxGaccg",
   "tracks": [
     {
       "added_at": "2026-12-16 01:00:16",
@@ -143,6 +143,22 @@
       "duration_ms": 212000,
       "name": "Fe Sanya",
       "url": "https://open.spotify.com/track/6aigpacaG47ZngBSVckCh8"
+    },
+    {
+      "added_at": "2026-12-31 06:57:01",
+      "album": {
+        "name": "ANHEDONIAC",
+        "url": "https://open.spotify.com/album/2SGBpS5ANbcAYzHkACUf1u"
+      },
+      "artists": [
+        {
+          "name": "salondeuxdeux",
+          "url": "https://open.spotify.com/artist/5lBgkZBVDc7Kf43Ssgadm9"
+        }
+      ],
+      "duration_ms": 66136,
+      "name": "NSTAHL",
+      "url": "https://open.spotify.com/track/3BaTh48EKYMFEqjMgDVXlF"
     },
     {
       "added_at": "2026-12-16 01:00:16",
@@ -419,22 +435,6 @@
       "duration_ms": 275534,
       "name": "Ala Babek",
       "url": "https://open.spotify.com/track/1Nsa6NekAdqfr3cQRUV3fx"
-    },
-    {
-      "added_at": "2026-12-16 01:00:16",
-      "album": {
-        "name": "Eclipse",
-        "url": "https://open.spotify.com/album/26do3rDYRpKSptiGGBEKPy"
-      },
-      "artists": [
-        {
-          "name": "Ryukk",
-          "url": "https://open.spotify.com/artist/6W3wT7AX1kxceaifuk54iP"
-        }
-      ],
-      "duration_ms": 225874,
-      "name": "Eclipse",
-      "url": "https://open.spotify.com/track/6PLlafCH5IqQkJHX3pBllr"
     },
     {
       "added_at": "2026-12-16 01:00:16",

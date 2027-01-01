@@ -2,9 +2,9 @@
 
 ### [New Boots](https://open.spotify.com/playlist/37i9dQZF1DX8S0uQvJ4gaa)
 
-> Break them in, wear them out\. Cover: Kane Brown
+> Break them in, wear them out\. Cover: Jon Pardi
 
-3,341 songs - 7 day 13 hr 19 min
+3,342 songs - 7 day 13 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1807,7 +1807,7 @@
 | [Made In A Bottle](https://open.spotify.com/track/3XxVB46IAWBOq4d4mjKFOQ) | [Dustin Lynch](https://open.spotify.com/artist/1dID9zgn0OV0Y8ud7Mh2tS) | [Made In A Bottle](https://open.spotify.com/album/5UITiarbJBEceyWdo4gaR2) | 2:51 | 2026-09-04 | 2026-10-02 |
 | [Made It A Memory](https://open.spotify.com/track/4L7KOhvgtGcu18mj8CfX95) | [Luke Bryan](https://open.spotify.com/artist/0BvkDsjIUla7X0k6CSWh1I) | [Made It A Memory](https://open.spotify.com/album/5ZojbJskxTCjqKjzvrdxXK) | 3:45 | 2026-06-26 | 2026-08-08 |
 | [Made Me A Man](https://open.spotify.com/track/5cStFcDU3aWHtvY4TqJ4Bd) | [Ian Munsick](https://open.spotify.com/artist/7HjGPPtdNuHcK8crc7iNkn) | [The Mountain Goat](https://open.spotify.com/album/75Bd99WLCgvlqE6LLaRUVU) | 3:25 | 2026-08-21 | 2026-10-09 |
-| [Made You Cry \(feat\. Bebe Stockwell\)](https://open.spotify.com/track/50H938wW4ngRykPuacsj7I) | [Charles Wesley Godwin](https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC), [Bebe Stockwell](https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9) | [Made You Cry](https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF) | 3:41 | 2026-12-11 |  |
+| [Made You Cry \(feat\. Bebe Stockwell\)](https://open.spotify.com/track/50H938wW4ngRykPuacsj7I) | [Charles Wesley Godwin](https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC), [Bebe Stockwell](https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9) | [Made You Cry](https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF) | 3:41 | 2026-12-11 | 2027-01-01 |
 | [Made You Look](https://open.spotify.com/track/2PNFJjCgX9FYjkpGttjZbC) | [Hudson Westbrook](https://open.spotify.com/artist/0C4gtx1iHMfuaQ73GKWvtZ) | [Made You Look](https://open.spotify.com/album/5jz9JF2g8WpsGqfc36R48A) | 3:03 | 2026-08-14 | 2026-09-26 |
 | [Madeline \(feat\. Gabriella Rose\)](https://open.spotify.com/track/2DDo2QqElDO9PgOHeGtQiy) | [Zach Bryan](https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2), [Gabriella Rose](https://open.spotify.com/artist/4Ff6AJhOGPhMC1wezoZNTj) | [Madeline \(feat\. Gabriella Rose\)](https://open.spotify.com/album/6GtkOiEX7Hp8N21AFhmafQ) | 2:25 | 2025-07-18 | 2025-07-26 |
 | [Madness](https://open.spotify.com/track/77aohFCZBpaYI4fQrCayIZ) | [Maddie & Tae](https://open.spotify.com/artist/34bhyY8jfKez7uKakMfy4y) | [Madness](https://open.spotify.com/album/1vRyPVAXSmoetQ3HysW46B) | 3:25 | 2021-10-30 | 2022-03-05 |
@@ -2981,6 +2981,7 @@
 | [Two Things](https://open.spotify.com/track/13zH3KnJYNaPbF8R0tfHPW) | [Kelsea Ballerini](https://open.spotify.com/artist/3RqBeV12Tt7A8xH3zBDDUF) | [Two Things](https://open.spotify.com/album/2zsmwdFND80TtWAYkrN6SA) | 3:35 | 2024-09-20 | 2024-11-09 |
 | [Two Things Can Be True](https://open.spotify.com/track/6heFQ3lxjSyJ7YdQJ4Uz9O) | [Miranda Lambert](https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0) | [Two Things Can Be True](https://open.spotify.com/album/1jLuYCpBpqQDEj3eNs6EN5) | 3:18 | 2026-09-18 |  |
 | [Two Tone Trippin'](https://open.spotify.com/track/58JH7sFoz0CBYQymsE3KXL) | [Chase Rice](https://open.spotify.com/artist/6pBNfggcZZDCmb0p92OnGn), [Wyatt McCubbin](https://open.spotify.com/artist/4HxnSRFjP0vKzW7z21kuPf) | [Two Tone Trippin’](https://open.spotify.com/album/5nOY1NZ7xwR8gr99sdmHTX) | 2:12 | 2025-07-04 | 2025-08-16 |
+| [Two Truths and a Lie](https://open.spotify.com/track/5LwRkJP0XiTk6L0ndUEa5z) | [Jon Pardi](https://open.spotify.com/artist/4MoAOfV4ROWofLG3a3hhBN) | [Two Truths and a Lie](https://open.spotify.com/album/20QUWRjiuH1XrxK9i84au6) | 2:24 | 2027-01-01 |  |
 | [U Gurl](https://open.spotify.com/track/61Win0t38OfuaEWDUl03Fz) | [Walker Hayes](https://open.spotify.com/artist/7sKxqpSqbIzphAKAhrqvlf) | [U Gurl](https://open.spotify.com/album/1244WqGK8W762Vw4PZcMXf) | 2:32 | 2021-10-23 | 2021-12-04 |
 | [Unbecoming](https://open.spotify.com/track/4i8qtmA24GECXY98t8reqM) | [Tenille Arts](https://open.spotify.com/artist/0gSAxSvAApQc71cTpoXDFu) | [Unbecoming](https://open.spotify.com/album/3O17GWIWMvwHsAlXtJyWG0) | 2:48 | 2025-05-16 | 2025-06-28 |
 | [Unbreak You](https://open.spotify.com/track/4YkSAqidkhDwByn5Vp65JE) | [Davisson Brothers Band](https://open.spotify.com/artist/6RpyMVMX7C09kLgABdwJ1d) | [Unbreak You](https://open.spotify.com/album/0RLtV857TEa5RDepx0VmxV) | 4:29 | 2019-06-02 | 2019-06-30 |

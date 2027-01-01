@@ -1,6 +1,6 @@
 {
   "description": "A look back at this fruitful era comprising trip-hop heavyweights, electronica's vanguard and everything in between.",
-  "num_followers": 236247,
+  "num_followers": 236295,
   "original_name": "Chillout Classics",
   "owner": {
     "name": "Spotify",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2024-07-12 16:10:01",
       "album": {
+        "name": "The Campfire Headphase",
+        "url": "https://open.spotify.com/album/0wBiN0fKhy0ywx732SpgUs"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 324906,
+      "name": "Peacock Tail",
+      "url": "https://open.spotify.com/track/2HHAxkrJbuWZ7JWdxYbsWO"
+    },
+    {
+      "added_at": "2024-07-12 16:10:01",
+      "album": {
         "name": "Gran Hotel Buenos Aires",
         "url": "https://open.spotify.com/album/0LYqd7PjpehWx9sptTEPJW"
       },
@@ -1403,22 +1419,6 @@
     {
       "added_at": "2024-07-12 16:10:01",
       "album": {
-        "name": "Maim That Tune",
-        "url": "https://open.spotify.com/album/1UruvVOmEgsZ8WNv8IxiQF"
-      },
-      "artists": [
-        {
-          "name": "Fila Brazillia",
-          "url": "https://open.spotify.com/artist/2wss0kNi7zdZTrxnCFxSQW"
-        }
-      ],
-      "duration_ms": 566146,
-      "name": "A Zed And Two L's",
-      "url": "https://open.spotify.com/track/0zaNoKovmrdck2PeLdGpeQ"
-    },
-    {
-      "added_at": "2024-07-12 16:10:01",
-      "album": {
         "name": "The Richest Man In Babylon",
         "url": "https://open.spotify.com/album/7qJaVqhgiBtPLb9MOzwmZA"
       },
@@ -1435,18 +1435,18 @@
     {
       "added_at": "2024-07-12 16:10:01",
       "album": {
-        "name": "The Campfire Headphase",
-        "url": "https://open.spotify.com/album/0wBiN0fKhy0ywx732SpgUs"
+        "name": "Maim That Tune",
+        "url": "https://open.spotify.com/album/1UruvVOmEgsZ8WNv8IxiQF"
       },
       "artists": [
         {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+          "name": "Fila Brazillia",
+          "url": "https://open.spotify.com/artist/2wss0kNi7zdZTrxnCFxSQW"
         }
       ],
-      "duration_ms": 324906,
-      "name": "Peacock Tail",
-      "url": "https://open.spotify.com/track/2HHAxkrJbuWZ7JWdxYbsWO"
+      "duration_ms": 566146,
+      "name": "A Zed And Two L's",
+      "url": "https://open.spotify.com/track/0zaNoKovmrdck2PeLdGpeQ"
     },
     {
       "added_at": "2024-07-12 16:10:01",

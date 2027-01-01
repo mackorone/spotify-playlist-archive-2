@@ -256,7 +256,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 1325991,
       "name": "Amen - Live",
       "url": "https://open.spotify.com/track/3gcQanI215bf0s6WSiGq3K"
@@ -2380,6 +2380,28 @@
       "duration_ms": 394000,
       "name": "Hallelujah Forever II",
       "url": "https://open.spotify.com/track/6EvVoIoVcau7a9XdcpBrA6"
+    },
+    {
+      "album": {
+        "name": "Halleluyah (Live)",
+        "url": "https://open.spotify.com/album/0oHWRuOt3e2VqbiseN1tNx"
+      },
+      "artists": [
+        {
+          "name": "Minister Prudence",
+          "url": "https://open.spotify.com/artist/1nyFNgSDFMVOez6h1v8Ya5"
+        },
+        {
+          "name": "Rejoice Eweama",
+          "url": "https://open.spotify.com/artist/7rosDzthN2cvfKH3O9Hokg"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 538295,
+      "name": "Halleluyah - Live",
+      "url": "https://open.spotify.com/track/5D9etNiMl8CsAJebGwxwU2"
     },
     {
       "album": {

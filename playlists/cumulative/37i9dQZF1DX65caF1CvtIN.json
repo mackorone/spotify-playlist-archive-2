@@ -3877,6 +3877,24 @@
     },
     {
       "album": {
+        "name": "Saudade",
+        "url": "https://open.spotify.com/album/3RL6V9Ekcf7yzZQfQFqcFb"
+      },
+      "artists": [
+        {
+          "name": "Rudy Bloom",
+          "url": "https://open.spotify.com/artist/6kw1TTFYSs8rMUKWOm7kTI"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153903,
+      "name": "Saudade",
+      "url": "https://open.spotify.com/track/4P3L7RQHNPJXgWNIByr0IW"
+    },
+    {
+      "album": {
         "name": "Scelta del percorso",
         "url": "https://open.spotify.com/album/2gZekZwpvqoTHPG6zRpVRv"
       },

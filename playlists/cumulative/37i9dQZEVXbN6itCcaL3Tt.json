@@ -2682,7 +2682,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 165714,
       "name": "Adieu",
       "url": "https://open.spotify.com/track/6LchyI3DOmqz4oyUMGuv1v"
@@ -18834,7 +18834,7 @@
       ],
       "date_added": "2023-04-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 256000,
       "name": "FALA",
       "url": "https://open.spotify.com/track/4pRmXzB5gkQXkfEOLfwJQx"
@@ -23184,7 +23184,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 128365,
       "name": "HA\u0141AS",
       "url": "https://open.spotify.com/track/5SPIMeZ4jHZX4jYnflSyqy"
@@ -24634,7 +24634,7 @@
       ],
       "date_added": "2026-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 162090,
       "name": "housewife",
       "url": "https://open.spotify.com/track/5drxIX4PavwzJ899R4XXUZ"
@@ -34896,7 +34896,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 188678,
       "name": "Mallorca",
       "url": "https://open.spotify.com/track/6qtep64mtHs98Hj3FwBYu9"
@@ -48420,7 +48420,7 @@
       ],
       "date_added": "2025-11-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 192134,
       "name": "Plan B",
       "url": "https://open.spotify.com/track/0TfBoSPyJlGOGYtFXeGQnH"
@@ -49942,7 +49942,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 173760,
       "name": "poza Tob\u0105 nic",
       "url": "https://open.spotify.com/track/4fxmxMlrViwVyolXZJUJ8Z"
@@ -54236,7 +54236,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 164615,
       "name": "Saudi",
       "url": "https://open.spotify.com/track/2Fwd5lTA2HqUg4xqzX5EOM"
@@ -64249,6 +64249,32 @@
     },
     {
       "album": {
+        "name": "Voyage Voyage (Electro Edit)",
+        "url": "https://open.spotify.com/album/6w6YpPxV3mfPqjDmZUjN9w"
+      },
+      "artists": [
+        {
+          "name": "Desireless",
+          "url": "https://open.spotify.com/artist/1yjAx9cww4f1QuAaN3dUI2"
+        },
+        {
+          "name": "DJ Allan Back",
+          "url": "https://open.spotify.com/artist/5l8lFU1X66ZSyzEmRsHy66"
+        },
+        {
+          "name": "DJ WS",
+          "url": "https://open.spotify.com/artist/3mcfN3reZOX31g2z3IAjkD"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192393,
+      "name": "Voyage Voyage - Electro Edit",
+      "url": "https://open.spotify.com/track/6e8DPt4moZCcdqLrOGsFKB"
+    },
+    {
+      "album": {
         "name": "VULTURES 1",
         "url": "https://open.spotify.com/album/0k7ALIqqds5oGFtpMsaHLK"
       },
@@ -68930,7 +68956,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190104,
       "name": "Zakochany kundel",
       "url": "https://open.spotify.com/track/2S0tIyYwk80XvzJzYqMiNV"

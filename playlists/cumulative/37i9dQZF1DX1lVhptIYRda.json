@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-05-26",
-  "description": "Today's top country hits. Cover: Ella Langley",
+  "description": "Today's top country hits. Cover: Lainey Wilson",
   "name": "Hot Country",
   "tracks": [
     {
@@ -7740,7 +7740,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190157,
       "name": "Hits Me",
       "url": "https://open.spotify.com/track/7hbsfi6jiydEHGmXSQWA2m"
@@ -14203,6 +14203,24 @@
     },
     {
       "album": {
+        "name": "Ride All Night",
+        "url": "https://open.spotify.com/album/0HSljgpd946bo9b0umHlKT"
+      },
+      "artists": [
+        {
+          "name": "Lainey Wilson",
+          "url": "https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218048,
+      "name": "Ride All Night",
+      "url": "https://open.spotify.com/track/6gqRYAMPTVlpdG5muC5lZo"
+    },
+    {
+      "album": {
         "name": "Ridin' Roads",
         "url": "https://open.spotify.com/album/5k9qdzeVjlGweGxnb4cnGd"
       },
@@ -17748,10 +17766,28 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 204013,
       "name": "Turn This Truck Around",
       "url": "https://open.spotify.com/track/6Yvrv046xNsQXX3MirnO8l"
+    },
+    {
+      "album": {
+        "name": "Two Truths and a Lie",
+        "url": "https://open.spotify.com/album/20QUWRjiuH1XrxK9i84au6"
+      },
+      "artists": [
+        {
+          "name": "Jon Pardi",
+          "url": "https://open.spotify.com/artist/4MoAOfV4ROWofLG3a3hhBN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144133,
+      "name": "Two Truths and a Lie",
+      "url": "https://open.spotify.com/track/5LwRkJP0XiTk6L0ndUEa5z"
     },
     {
       "album": {

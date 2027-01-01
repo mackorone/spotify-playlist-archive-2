@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FuvFkGbjhs.md) - [plain]
 
 > Beyond titles, beyond genre\. Cover: Serebii
 
-[Spotify](https://open.spotify.com/user/spotify) - 196,811 likes - 80 songs - 4 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 196,806 likes - 80 songs - 4 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FuvFkGbjhs.md) - [plain]
 | 79 | [Mitsubishi](https://open.spotify.com/track/5XYQSJNuTtZYcndBeWWBcy) | [Friedberg](https://open.spotify.com/artist/0lqPfG8vAR30UX3cWDbCEn) | [Mitsubishi](https://open.spotify.com/album/2YfhqE39VRMHtgJStHe7BF) | 2:37 |
 | 80 | [The Rot](https://open.spotify.com/track/0BXd8OZonjsjn6VelekrpD) | [Mother Soki](https://open.spotify.com/artist/08W3G3y83p0TLqqjiyKXBk) | [The Rot](https://open.spotify.com/album/04TXLv2JHrjWwedE0e4BvF) | 3:16 |
 
-Snapshot ID: `AAAAAOsKCSL3BNKjSv4CGjZc7JEKI3Zv`
+Snapshot ID: `AAAAAKBplpjyH+y7afP7OeRMgFHETPP0`

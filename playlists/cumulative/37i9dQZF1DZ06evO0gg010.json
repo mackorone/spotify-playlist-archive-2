@@ -2398,7 +2398,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 177474,
       "name": "Piensa en M\u00ed",
       "url": "https://open.spotify.com/track/1I0TEuMT3RznZoHsTONMM4"
@@ -2740,6 +2740,24 @@
       "duration_ms": 191703,
       "name": "QUE ONDA",
       "url": "https://open.spotify.com/track/61vlMpyFxXmxvahvA7Bi3z"
+    },
+    {
+      "album": {
+        "name": "Pisteando Con La Regida, Vol. 4",
+        "url": "https://open.spotify.com/album/7ohb6ZBhMJDQy97UgWdoJz"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180346,
+      "name": "Qui\u00e9n De Los Dos Ser\u00e1",
+      "url": "https://open.spotify.com/track/1f1aBN7SB9J7sjUFnX6Sis"
     },
     {
       "album": {
@@ -3684,6 +3702,24 @@
     {
       "album": {
         "name": "Pisteando Con La Regida, Vol. 4",
+        "url": "https://open.spotify.com/album/7ohb6ZBhMJDQy97UgWdoJz"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196670,
+      "name": "Y Todo Para Qu\u00e9",
+      "url": "https://open.spotify.com/track/2bbnREXvyxNbK4HZppl9Yl"
+    },
+    {
+      "album": {
+        "name": "Pisteando Con La Regida, Vol. 4",
         "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB"
       },
       "artists": [
@@ -3694,7 +3730,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 196670,
       "name": "Y Todo Para Qu\u00e9",
       "url": "https://open.spotify.com/track/7rrtinKUBiydgVXhjfH4ag"

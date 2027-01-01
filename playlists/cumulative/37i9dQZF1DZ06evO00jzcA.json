@@ -484,7 +484,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227645,
       "name": "Detroit Rock City",
       "url": "https://open.spotify.com/track/4kFDcNuEXF7xArUklWSKF2"
@@ -506,6 +506,24 @@
       "duration_ms": 228560,
       "name": "Detroit Rock City",
       "url": "https://open.spotify.com/track/3uz0O62HqYoyRiWZjS61KK"
+    },
+    {
+      "album": {
+        "name": "KISS: End of The Road (Songs from the Documentary)",
+        "url": "https://open.spotify.com/album/4o0OYHDFMeiaDukDsegERn"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217638,
+      "name": "Detroit Rock City - Edit",
+      "url": "https://open.spotify.com/track/5uauHE9ZUxptMEf0ZBoNAz"
     },
     {
       "album": {
@@ -1576,7 +1594,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198933,
       "name": "Mr. Speed - Eddie Kramer 2026 Mix",
       "url": "https://open.spotify.com/track/3XHLc3Visn57QAi1wUR7xG"
@@ -1872,7 +1890,7 @@
       ],
       "date_added": "2025-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 135918,
       "name": "Rock And Roll All Nite - MOONLGHT Remix",
       "url": "https://open.spotify.com/track/2eTYcP7pFAnFZOMfXlpXO4"

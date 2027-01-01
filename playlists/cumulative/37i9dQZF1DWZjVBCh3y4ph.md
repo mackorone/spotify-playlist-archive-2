@@ -2,7 +2,7 @@
 
 ### [Zouk Station](https://open.spotify.com/playlist/37i9dQZF1DWZjVBCh3y4ph)
 
-> Les hits zouk & kompa du moment\. Photo : DJ Kawest x Oswald
+> Les hits zouk & kompa du moment\. Photo : LÉA CHURROS x Mik L
 
 520 songs - 1 day 3 hr 21 min
 

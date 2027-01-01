@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 183806,
+  "num_followers": 183817,
   "original_name": "This Is Grateful Dead",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADw0gmqKVLcAcRn5qNFs9x6",
+  "snapshot_id": "azRJgAAAAAAp2vdXUSnfDCP4H+xciiBC",
   "tracks": [
     {
       "added_at": null,
@@ -283,22 +283,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Reckoning (Live)",
-        "url": "https://open.spotify.com/album/1T7YIthjEvwsxbUHZ7NdBD"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 293893,
-      "name": "Deep Elem Blues - Live",
-      "url": "https://open.spotify.com/track/2tu3n4gB1LUbuvnjrmb4Xw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Europe '72 (Live; 2001 Remaster)",
         "url": "https://open.spotify.com/album/09fKoRSQnIP9SAWKSZkWa9"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 303440,
       "name": "I Know You Rider - Live in Paris, 1972; 2001 Remaster",
       "url": "https://open.spotify.com/track/2M7u9Anw0WbTLsCIHxRoV3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Reckoning (Live)",
+        "url": "https://open.spotify.com/album/1T7YIthjEvwsxbUHZ7NdBD"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 293893,
+      "name": "Deep Elem Blues - Live",
+      "url": "https://open.spotify.com/track/2tu3n4gB1LUbuvnjrmb4Xw"
     },
     {
       "added_at": null,
@@ -523,8 +523,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Workingman's Dead",
-        "url": "https://open.spotify.com/album/4jxokHekH1qSad1DcC82ku"
+        "name": "Shakedown Street",
+        "url": "https://open.spotify.com/album/0MLCxvyIfAuh5xwPORv8p6"
       },
       "artists": [
         {
@@ -532,9 +532,9 @@
           "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
         }
       ],
-      "duration_ms": 299089,
-      "name": "Easy Wind - 2013 Remaster",
-      "url": "https://open.spotify.com/track/4n9pxaY7bTDMnw9biuCkhu"
+      "duration_ms": 291342,
+      "name": "Good Lovin' - 2013 Remaster",
+      "url": "https://open.spotify.com/track/3ARngx4lU4zYSWTiXm4Yag"
     },
     {
       "added_at": null,
@@ -555,8 +555,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shakedown Street",
-        "url": "https://open.spotify.com/album/0MLCxvyIfAuh5xwPORv8p6"
+        "name": "Workingman's Dead",
+        "url": "https://open.spotify.com/album/4jxokHekH1qSad1DcC82ku"
       },
       "artists": [
         {
@@ -564,9 +564,9 @@
           "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
         }
       ],
-      "duration_ms": 291342,
-      "name": "Good Lovin' - 2013 Remaster",
-      "url": "https://open.spotify.com/track/3ARngx4lU4zYSWTiXm4Yag"
+      "duration_ms": 299089,
+      "name": "Easy Wind - 2013 Remaster",
+      "url": "https://open.spotify.com/track/4n9pxaY7bTDMnw9biuCkhu"
     },
     {
       "added_at": null,
@@ -619,22 +619,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Merriweather 6/30/85 (Live)",
-        "url": "https://open.spotify.com/album/0IfSmvlOPU5y4FYaRXVFNn"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 251500,
-      "name": "Big Railroad Blues - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
-      "url": "https://open.spotify.com/track/4SJ4n0n3Rq2lWFv3JvfYpj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Aoxomoxoa (2013 Remaster)",
         "url": "https://open.spotify.com/album/2IZe9ttqeMqwkv3dRXJRkd"
       },
@@ -651,6 +635,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Merriweather 6/30/85 (Live)",
+        "url": "https://open.spotify.com/album/0IfSmvlOPU5y4FYaRXVFNn"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 251500,
+      "name": "Big Railroad Blues - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
+      "url": "https://open.spotify.com/track/4SJ4n0n3Rq2lWFv3JvfYpj"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "From the Mars Hotel",
         "url": "https://open.spotify.com/album/68jAZmtRB51enSAufOJBtJ"
       },
@@ -663,6 +663,22 @@
       "duration_ms": 328920,
       "name": "Ship of Fools - 2013 Remaster",
       "url": "https://open.spotify.com/track/5ks4ht7EDua6UsaI4Dk7Lz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Go to Heaven",
+        "url": "https://open.spotify.com/album/6x3mttp1a5pLHj8rDDSEbT"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 216569,
+      "name": "Alabama Getaway - 2013 Remaster",
+      "url": "https://open.spotify.com/track/5WVF1Ftv5oxspRac9km99R"
     },
     {
       "added_at": null,
@@ -695,22 +711,6 @@
       "duration_ms": 277933,
       "name": "Keep On Growing - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
       "url": "https://open.spotify.com/track/6gVXbdpPlzU6VMcH3Wbi7a"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Go to Heaven",
-        "url": "https://open.spotify.com/album/6x3mttp1a5pLHj8rDDSEbT"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 216569,
-      "name": "Alabama Getaway - 2013 Remaster",
-      "url": "https://open.spotify.com/track/5WVF1Ftv5oxspRac9km99R"
     },
     {
       "added_at": null,
@@ -775,22 +775,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fox Theatre, St. Louis, MO (12/10/71) [Live]",
-        "url": "https://open.spotify.com/album/0DS10mXgRXMkkQSxGpfADQ"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 218782,
-      "name": "Run Rudolph Run - Live at the Fox Theatre, St. Louis, MO 12/10/71",
-      "url": "https://open.spotify.com/track/2dAIPTyMzZHAyrErJlsgvJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Blues for Allah (2013 Remaster)",
         "url": "https://open.spotify.com/album/5BwjVdVJ4aOmbIYomznfCv"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 316433,
       "name": "Mexicali Blues - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
       "url": "https://open.spotify.com/track/3LZFM0DpHUpg3pZ0zlv2vZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fox Theatre, St. Louis, MO (12/10/71) [Live]",
+        "url": "https://open.spotify.com/album/0DS10mXgRXMkkQSxGpfADQ"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 218782,
+      "name": "Run Rudolph Run - Live at the Fox Theatre, St. Louis, MO 12/10/71",
+      "url": "https://open.spotify.com/track/2dAIPTyMzZHAyrErJlsgvJ"
     },
     {
       "added_at": null,

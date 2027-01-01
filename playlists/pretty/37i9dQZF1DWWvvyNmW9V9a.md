@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvvyNmW9V9a.md) - [plain]
 
 > 2027 is for Say Now
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,075,025 likes - 95 songs - 5 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,074,895 likes - 95 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

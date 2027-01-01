@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10587,
+  "num_followers": 10590,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -443,6 +443,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "Bon Enfant",
+        "url": "https://open.spotify.com/album/1P7IsjNlc4iV1uVnkswe7a"
+      },
+      "artists": [
+        {
+          "name": "Bon Enfant",
+          "url": "https://open.spotify.com/artist/0hkdPMjJkZqjDwE7j5XAYb"
+        }
+      ],
+      "duration_ms": 270174,
+      "name": "Magie",
+      "url": "https://open.spotify.com/track/75bADfbznyB12DPm6Ggn2K"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Bizarre",
         "url": "https://open.spotify.com/album/7CJeCJ9Y4pMuvgqK3fifyU"
       },
@@ -463,22 +479,6 @@
       "duration_ms": 168000,
       "name": "Bizarre",
       "url": "https://open.spotify.com/track/3zCIRrV7eP0GaauWNDjOjs"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Bon Enfant",
-        "url": "https://open.spotify.com/album/1P7IsjNlc4iV1uVnkswe7a"
-      },
-      "artists": [
-        {
-          "name": "Bon Enfant",
-          "url": "https://open.spotify.com/artist/0hkdPMjJkZqjDwE7j5XAYb"
-        }
-      ],
-      "duration_ms": 270174,
-      "name": "Magie",
-      "url": "https://open.spotify.com/track/75bADfbznyB12DPm6Ggn2K"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -675,22 +675,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Fun ways to get to heaven",
-        "url": "https://open.spotify.com/album/5hxnVQA8krtRxIPjzuYxPA"
-      },
-      "artists": [
-        {
-          "name": "Deadin Dogyears",
-          "url": "https://open.spotify.com/artist/1zB26j1lx6VfX3DW48Gc4N"
-        }
-      ],
-      "duration_ms": 136375,
-      "name": "Again & again & again",
-      "url": "https://open.spotify.com/track/2GOjLejkasSISpi2YKpbVy"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Soleil",
         "url": "https://open.spotify.com/album/7CUa6VocVNePJHKTSLdruZ"
       },
@@ -703,6 +687,22 @@
       "duration_ms": 254053,
       "name": "Soleil",
       "url": "https://open.spotify.com/track/75uP9bwpxidn9hSIBGfzG9"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Fun ways to get to heaven",
+        "url": "https://open.spotify.com/album/5hxnVQA8krtRxIPjzuYxPA"
+      },
+      "artists": [
+        {
+          "name": "Deadin Dogyears",
+          "url": "https://open.spotify.com/artist/1zB26j1lx6VfX3DW48Gc4N"
+        }
+      ],
+      "duration_ms": 136375,
+      "name": "Again & again & again",
+      "url": "https://open.spotify.com/track/2GOjLejkasSISpi2YKpbVy"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Empress",
-        "url": "https://open.spotify.com/album/1MOxaB9cJV6vq4wHu4ZeWi"
-      },
-      "artists": [
-        {
-          "name": "Love Altar",
-          "url": "https://open.spotify.com/artist/1BPR2Z8VZCLQLefEXGVIjv"
-        }
-      ],
-      "duration_ms": 225414,
-      "name": "Out Of Time",
-      "url": "https://open.spotify.com/track/7fEw1bP7Um7XOumh3Zz1gM"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
         "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
       },
@@ -787,18 +771,34 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Le vice et le culte",
-        "url": "https://open.spotify.com/album/4xh2GifjucHWM2RKWbQbQm"
+        "name": "Empress",
+        "url": "https://open.spotify.com/album/1MOxaB9cJV6vq4wHu4ZeWi"
       },
       "artists": [
         {
-          "name": "zouz",
-          "url": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi"
+          "name": "Love Altar",
+          "url": "https://open.spotify.com/artist/1BPR2Z8VZCLQLefEXGVIjv"
         }
       ],
-      "duration_ms": 177212,
-      "name": "Le vice et le culte",
-      "url": "https://open.spotify.com/track/3BM2r7uipntVCC8kLw6ghc"
+      "duration_ms": 225414,
+      "name": "Out Of Time",
+      "url": "https://open.spotify.com/track/7fEw1bP7Um7XOumh3Zz1gM"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Amaro",
+        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+      },
+      "artists": [
+        {
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+        }
+      ],
+      "duration_ms": 188111,
+      "name": "Amaro",
+      "url": "https://open.spotify.com/track/7ju5clDlfi2w1Busf1TjJT"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -819,18 +819,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Amaro",
-        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+        "name": "Le vice et le culte",
+        "url": "https://open.spotify.com/album/4xh2GifjucHWM2RKWbQbQm"
       },
       "artists": [
         {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+          "name": "zouz",
+          "url": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi"
         }
       ],
-      "duration_ms": 188111,
-      "name": "Amaro",
-      "url": "https://open.spotify.com/track/7ju5clDlfi2w1Busf1TjJT"
+      "duration_ms": 177212,
+      "name": "Le vice et le culte",
+      "url": "https://open.spotify.com/track/3BM2r7uipntVCC8kLw6ghc"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "White Claw Addict",
-        "url": "https://open.spotify.com/album/2VzRYpxNzoqq534enPB2RH"
-      },
-      "artists": [
-        {
-          "name": "Brat Star",
-          "url": "https://open.spotify.com/artist/75paBOTrEufCOCKV1n4Cn8"
-        }
-      ],
-      "duration_ms": 187384,
-      "name": "White Claw Addict",
-      "url": "https://open.spotify.com/track/3B4SgphwnsLtf1umaZVa0k"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Smash Combat",
         "url": "https://open.spotify.com/album/3gRHlB9fJy1hnnMyXDBh5s"
       },
@@ -1047,18 +1031,34 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Romance",
-        "url": "https://open.spotify.com/album/355hrVSmpRBMP0PJRso5u6"
+        "name": "White Claw Addict",
+        "url": "https://open.spotify.com/album/2VzRYpxNzoqq534enPB2RH"
       },
       "artists": [
         {
-          "name": "Yuki B",
-          "url": "https://open.spotify.com/artist/1Ag1DdfWNtnGdm83G5iYXr"
+          "name": "Brat Star",
+          "url": "https://open.spotify.com/artist/75paBOTrEufCOCKV1n4Cn8"
         }
       ],
-      "duration_ms": 212773,
-      "name": "Access Denied",
-      "url": "https://open.spotify.com/track/1v4lNngx8BSkg1J4ZGndse"
+      "duration_ms": 187384,
+      "name": "White Claw Addict",
+      "url": "https://open.spotify.com/track/3B4SgphwnsLtf1umaZVa0k"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Unessential Oils",
+        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
+      },
+      "artists": [
+        {
+          "name": "Unessential Oils",
+          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
+        }
+      ],
+      "duration_ms": 334333,
+      "name": "Overwhelmed and Unprepared",
+      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1079,18 +1079,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Unessential Oils",
-        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
+        "name": "Romance",
+        "url": "https://open.spotify.com/album/355hrVSmpRBMP0PJRso5u6"
       },
       "artists": [
         {
-          "name": "Unessential Oils",
-          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
+          "name": "Yuki B",
+          "url": "https://open.spotify.com/artist/1Ag1DdfWNtnGdm83G5iYXr"
         }
       ],
-      "duration_ms": 334333,
-      "name": "Overwhelmed and Unprepared",
-      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+      "duration_ms": 212773,
+      "name": "Access Denied",
+      "url": "https://open.spotify.com/track/1v4lNngx8BSkg1J4ZGndse"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1143,6 +1143,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "\u00c9ther",
+        "url": "https://open.spotify.com/album/1n2uhtZob0c4Zq6Xvixb5A"
+      },
+      "artists": [
+        {
+          "name": "Peter Peter",
+          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
+        }
+      ],
+      "duration_ms": 255333,
+      "name": "Lisbonne",
+      "url": "https://open.spotify.com/track/4xo1V1DvrBvgrgizr5b2m0"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Wicked Game",
         "url": "https://open.spotify.com/album/1NxSaYXzNFn0sg53ZhSa6t"
       },
@@ -1163,18 +1179,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "\u00c9ther",
-        "url": "https://open.spotify.com/album/1n2uhtZob0c4Zq6Xvixb5A"
+        "name": "Correct",
+        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
       },
       "artists": [
         {
-          "name": "Peter Peter",
-          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
+          "name": "Les Louanges",
+          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
         }
       ],
-      "duration_ms": 255333,
-      "name": "Lisbonne",
-      "url": "https://open.spotify.com/track/4xo1V1DvrBvgrgizr5b2m0"
+      "duration_ms": 286128,
+      "name": "Correct",
+      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1191,22 +1207,6 @@
       "duration_ms": 213269,
       "name": "Living Light",
       "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Correct",
-        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
-      },
-      "artists": [
-        {
-          "name": "Les Louanges",
-          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
-        }
-      ],
-      "duration_ms": 286128,
-      "name": "Correct",
-      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1407,22 +1407,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Nir Wactenama",
-        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
-      },
-      "artists": [
-        {
-          "name": "Laura Niquay",
-          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
-        }
-      ],
-      "duration_ms": 245813,
-      "name": "Mikwetc",
-      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Junior",
         "url": "https://open.spotify.com/album/5kedqTpxG8Dd9FwFqZyuZr"
       },
@@ -1435,6 +1419,22 @@
       "duration_ms": 277539,
       "name": "Domino",
       "url": "https://open.spotify.com/track/5qtFKisp6GhBvSoHMH630f"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Amaro",
+        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+      },
+      "artists": [
+        {
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+        }
+      ],
+      "duration_ms": 178200,
+      "name": "Washing Machine",
+      "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1463,18 +1463,34 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Amaro",
-        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+        "name": "Nir Wactenama",
+        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
       },
       "artists": [
         {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+          "name": "Laura Niquay",
+          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
         }
       ],
-      "duration_ms": 178200,
-      "name": "Washing Machine",
-      "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
+      "duration_ms": 245813,
+      "name": "Mikwetc",
+      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Seul",
+        "url": "https://open.spotify.com/album/3veZxdSOEopgxyOxouEvXj"
+      },
+      "artists": [
+        {
+          "name": "Choses Sauvages",
+          "url": "https://open.spotify.com/artist/0V9SOqHRWOifVZQLFyDfG9"
+        }
+      ],
+      "duration_ms": 214618,
+      "name": "Seul",
+      "url": "https://open.spotify.com/track/5E68WhqLfnLPXEHJe9JH1I"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1527,22 +1543,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Seul",
-        "url": "https://open.spotify.com/album/3veZxdSOEopgxyOxouEvXj"
-      },
-      "artists": [
-        {
-          "name": "Choses Sauvages",
-          "url": "https://open.spotify.com/artist/0V9SOqHRWOifVZQLFyDfG9"
-        }
-      ],
-      "duration_ms": 214618,
-      "name": "Seul",
-      "url": "https://open.spotify.com/track/5E68WhqLfnLPXEHJe9JH1I"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "La fin du monde",
         "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
       },
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Joey",
-        "url": "https://open.spotify.com/album/40a1v9kfK7wrFJzgZj0iRd"
-      },
-      "artists": [
-        {
-          "name": "Wizaard",
-          "url": "https://open.spotify.com/artist/1z4KX6U3ieDwUjKDwMz4IK"
-        }
-      ],
-      "duration_ms": 190179,
-      "name": "Joey",
-      "url": "https://open.spotify.com/track/6w36CLMZhG5kyyKR6K44QS"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Du soleil dans l\u2019oeil",
         "url": "https://open.spotify.com/album/4WaP4xIVuZcUhJM2yXCdIe"
       },
@@ -1611,6 +1595,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "Joey",
+        "url": "https://open.spotify.com/album/40a1v9kfK7wrFJzgZj0iRd"
+      },
+      "artists": [
+        {
+          "name": "Wizaard",
+          "url": "https://open.spotify.com/artist/1z4KX6U3ieDwUjKDwMz4IK"
+        }
+      ],
+      "duration_ms": 190179,
+      "name": "Joey",
+      "url": "https://open.spotify.com/track/6w36CLMZhG5kyyKR6K44QS"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Oniromancie",
         "url": "https://open.spotify.com/album/3qlJTfFLMf536LZ8gUbhKe"
       },
@@ -1627,18 +1627,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "SANS TOi",
-        "url": "https://open.spotify.com/album/2jeZaqhXELmmWfFx0TFOfY"
+        "name": "SUBSTRATUM",
+        "url": "https://open.spotify.com/album/55EPVp8bKNNa5pjKJWqqw2"
       },
       "artists": [
         {
-          "name": "No\u00ebm",
-          "url": "https://open.spotify.com/artist/6fiZDVQvW1lOkWfH6PV30w"
+          "name": "Madior",
+          "url": "https://open.spotify.com/artist/3cdwLYdGtZInbXDeKrFy2b"
         }
       ],
-      "duration_ms": 203005,
-      "name": "SANS TOi",
-      "url": "https://open.spotify.com/track/7ibt9DCVtXqnygrvPPSIG7"
+      "duration_ms": 132923,
+      "name": "SUBSTRATUM",
+      "url": "https://open.spotify.com/track/34eUeC0plRGfQddzrav04N"
     }
   ],
   "unique_name": "ALT_QC",

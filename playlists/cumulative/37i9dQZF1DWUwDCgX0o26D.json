@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u5168\u53f0\u6700\u7d05\u897f\u6d0b\u6b4c\u55ae\uff01\u71b1\u9580\u76e1\u5728\u6b64\uff01Cover:  F3miii",
+  "description": "\u5168\u53f0\u6700\u7d05\u897f\u6d0b\u6b4c\u55ae\uff01\u71b1\u9580\u76e1\u5728\u6b64\uff01Cover: AD\u00c9LA",
   "name": "\u6700Hit\u897f\u6d0b\u699c",
   "tracks": [
     {
@@ -8672,7 +8672,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223935,
       "name": "expectations (feat. Chappell Roan)",
       "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD"
@@ -8944,7 +8944,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 335367,
       "name": "Favor",
       "url": "https://open.spotify.com/track/0aPzjD5yzdjz1simTm9mdL"
@@ -11966,6 +11966,32 @@
       "duration_ms": 171757,
       "name": "her",
       "url": "https://open.spotify.com/track/7d6zoOnSVP1s5GAuPzcuoX"
+    },
+    {
+      "album": {
+        "name": "her (from her pov) (feat. salem ilese & Taylor Felt)",
+        "url": "https://open.spotify.com/album/5apspe4HvXIaX094tAh2tM"
+      },
+      "artists": [
+        {
+          "name": "JVKE",
+          "url": "https://open.spotify.com/artist/164Uj4eKjl6zTBKfJLFKKK"
+        },
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        },
+        {
+          "name": "Taylor Felt",
+          "url": "https://open.spotify.com/artist/2GZNHvjlxnJsei5BJFRto7"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185868,
+      "name": "her (from her pov) (feat. salem ilese & Taylor Felt)",
+      "url": "https://open.spotify.com/track/54Jowm6aP3xrXrblE6pPKK"
     },
     {
       "album": {
@@ -15417,6 +15443,24 @@
     },
     {
       "album": {
+        "name": "GIRLJUNK MIXTAPE",
+        "url": "https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd"
+      },
+      "artists": [
+        {
+          "name": "Doja Cat",
+          "url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184333,
+      "name": "kink (anything)",
+      "url": "https://open.spotify.com/track/5l0PaCRC4gvxsCerREnfzU"
+    },
+    {
+      "album": {
         "name": "Kiss",
         "url": "https://open.spotify.com/album/0ZLsgnTsexXc2QvVeUlI6s"
       },
@@ -16854,7 +16898,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180686,
       "name": "Love Depressed",
       "url": "https://open.spotify.com/track/7dob6HYh8OhMqUXdklI9l5"
@@ -18907,6 +18951,24 @@
     },
     {
       "album": {
+        "name": "My Day Just Got Better",
+        "url": "https://open.spotify.com/album/7m1J44Lgsyv5SUgVedkeLq"
+      },
+      "artists": [
+        {
+          "name": "Walk off the Earth",
+          "url": "https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154819,
+      "name": "My Day Just Got Better",
+      "url": "https://open.spotify.com/track/16543pjcJ0nYutcWQtGRJO"
+    },
+    {
+      "album": {
         "name": "my forever",
         "url": "https://open.spotify.com/album/0zYPWZaDr4iGlGENr3V8El"
       },
@@ -18976,6 +19038,28 @@
       "duration_ms": 137773,
       "name": "My Love Mine All Mine",
       "url": "https://open.spotify.com/track/3vkCueOmm7xQDoJ17W1Pm3"
+    },
+    {
+      "album": {
+        "name": "My Muse (Remix)",
+        "url": "https://open.spotify.com/album/1OCTXmN9UvLiZkvzpqdBu4"
+      },
+      "artists": [
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271111,
+      "name": "My Muse - Remix",
+      "url": "https://open.spotify.com/track/08Ra5zNZl9qMoOK7z1PZqg"
     },
     {
       "album": {
@@ -19120,6 +19204,24 @@
       "duration_ms": 176027,
       "name": "Nasty",
       "url": "https://open.spotify.com/track/6NjWCIYu1W8xa3HIvcIhd4"
+    },
+    {
+      "album": {
+        "name": "Nasty Dirty Gross",
+        "url": "https://open.spotify.com/album/1QSz7FKDJyq8OCZSi5nmhT"
+      },
+      "artists": [
+        {
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138797,
+      "name": "Nasty Dirty Gross",
+      "url": "https://open.spotify.com/track/3y6bEMrr1mSIR10J8fiOVl"
     },
     {
       "album": {
@@ -19701,6 +19803,24 @@
     },
     {
       "album": {
+        "name": "No Ordinary Love",
+        "url": "https://open.spotify.com/album/1w6v42WH6PhgSbdoO5OkMa"
+      },
+      "artists": [
+        {
+          "name": "Naomi Kimpenu",
+          "url": "https://open.spotify.com/artist/3k86tPTadNVbaxe89rFo1C"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "No Ordinary Love",
+      "url": "https://open.spotify.com/track/1SF1crcdJ1dXDxmjVz0qtW"
+    },
+    {
+      "album": {
         "name": "No Punctuation",
         "url": "https://open.spotify.com/album/6uQ5idHs3nbfHwh6U1sims"
       },
@@ -19712,7 +19832,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197373,
       "name": "No Punctuation",
       "url": "https://open.spotify.com/track/6eZdZWIjhIGU7OR0FhmvqJ"
@@ -20346,7 +20466,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 236548,
       "name": "On Me",
       "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
@@ -21178,7 +21298,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 225868,
       "name": "Patient Zero",
       "url": "https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub"
@@ -21200,6 +21320,24 @@
       "duration_ms": 167553,
       "name": "Pay That Toll",
       "url": "https://open.spotify.com/track/27vUVky3YOxLK8o7mGlCyp"
+    },
+    {
+      "album": {
+        "name": "people in the back",
+        "url": "https://open.spotify.com/album/7iPyBbUnznGodcOYATVJmd"
+      },
+      "artists": [
+        {
+          "name": "boy pablo",
+          "url": "https://open.spotify.com/artist/7wbkl3zgDZEoZer357mVIw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174750,
+      "name": "people in the back",
+      "url": "https://open.spotify.com/track/5C8EKOTxYcdu3DC6rKRAdT"
     },
     {
       "album": {
@@ -25944,7 +26082,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198840,
       "name": "Stop The Wedding!",
       "url": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T"
@@ -30730,7 +30868,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 206466,
       "name": "WHEREVER YOU ARE",
       "url": "https://open.spotify.com/track/2iOKMCvIUuekNonIJHDDKi"
@@ -31462,6 +31600,24 @@
       "duration_ms": 224604,
       "name": "you",
       "url": "https://open.spotify.com/track/7lN47qgmZ7Y2l9Kh80sLlx"
+    },
+    {
+      "album": {
+        "name": "You & Charlie",
+        "url": "https://open.spotify.com/album/0bfBbxcbJONcQN0fHxf9Tc"
+      },
+      "artists": [
+        {
+          "name": "CHINCHILLA",
+          "url": "https://open.spotify.com/artist/7iNrvS80wnHDGVxw3qNRiI"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224354,
+      "name": "You & Charlie",
+      "url": "https://open.spotify.com/track/7rxDYMMKyc3Dp6TqmnjJz0"
     },
     {
       "album": {

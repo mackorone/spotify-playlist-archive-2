@@ -1,6 +1,6 @@
 {
   "description": "New & best K-Electronic music is here. (Cover: YOUNA)",
-  "num_followers": 38629,
+  "num_followers": 38646,
   "original_name": "Electronii[K]",
   "owner": {
     "name": "Spotify",
@@ -399,22 +399,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "White cat",
-        "url": "https://open.spotify.com/album/0wKyLvLwd7pKw97y5vqjrQ"
-      },
-      "artists": [
-        {
-          "name": "Yves",
-          "url": "https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce"
-        }
-      ],
-      "duration_ms": 202000,
-      "name": "White cat",
-      "url": "https://open.spotify.com/track/7fVSxx6LFcAVhBgDbCvV15"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "I Hear You",
         "url": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 298469,
       "name": "Back To One",
       "url": "https://open.spotify.com/track/1kOg8OXkYhsoaCuDppNyxF"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "White cat",
+        "url": "https://open.spotify.com/album/0wKyLvLwd7pKw97y5vqjrQ"
+      },
+      "artists": [
+        {
+          "name": "Yves",
+          "url": "https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce"
+        }
+      ],
+      "duration_ms": 202000,
+      "name": "White cat",
+      "url": "https://open.spotify.com/track/7fVSxx6LFcAVhBgDbCvV15"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -983,6 +983,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "mysterious boy",
+        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
+      },
+      "artists": [
+        {
+          "name": "iiso",
+          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
+        }
+      ],
+      "duration_ms": 118800,
+      "name": "mysterious boy",
+      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "Recovering",
         "url": "https://open.spotify.com/album/0DRadaDO3K3abLFLdx4P6p"
       },
@@ -999,22 +1015,6 @@
       "duration_ms": 325176,
       "name": "Recovering 3",
       "url": "https://open.spotify.com/track/3Lkn5wpbWbEYmaoZgBawx0"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "mysterious boy",
-        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
-      },
-      "artists": [
-        {
-          "name": "iiso",
-          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
-        }
-      ],
-      "duration_ms": 118800,
-      "name": "mysterious boy",
-      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1387,22 +1387,18 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "INSA",
-        "url": "https://open.spotify.com/album/6OXsPmbBUVrlVFr6QJGVLK"
+        "name": "Unstable",
+        "url": "https://open.spotify.com/album/2lp0ashMLchbxZpnu4pDkI"
       },
       "artists": [
         {
-          "name": "LIM KIM",
-          "url": "https://open.spotify.com/artist/4kGuk6HkL6hwuQrgSWISBv"
-        },
-        {
-          "name": "Bree Runway",
-          "url": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
+          "name": "Itzel",
+          "url": "https://open.spotify.com/artist/2st3D0ujBWZdRUKJf5jE3O"
         }
       ],
-      "duration_ms": 159146,
-      "name": "INSA",
-      "url": "https://open.spotify.com/track/5GxNvIDQiYLzGVtjz85OUj"
+      "duration_ms": 174000,
+      "name": "Unstable",
+      "url": "https://open.spotify.com/track/3r9wYjqmVN43nsJ52DSEpp"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1431,6 +1427,26 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "INSA",
+        "url": "https://open.spotify.com/album/6OXsPmbBUVrlVFr6QJGVLK"
+      },
+      "artists": [
+        {
+          "name": "LIM KIM",
+          "url": "https://open.spotify.com/artist/4kGuk6HkL6hwuQrgSWISBv"
+        },
+        {
+          "name": "Bree Runway",
+          "url": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
+        }
+      ],
+      "duration_ms": 159146,
+      "name": "INSA",
+      "url": "https://open.spotify.com/track/5GxNvIDQiYLzGVtjz85OUj"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "iScreaM Vol.11 : Queendom Remix",
         "url": "https://open.spotify.com/album/7uCTBsGC6JHlwmmrOCIUBw"
       },
@@ -1447,22 +1463,6 @@
       "duration_ms": 194754,
       "name": "Queendom - Demicat Remix",
       "url": "https://open.spotify.com/track/76fqR3nf37J4WQ3K8NrXMM"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "Unstable",
-        "url": "https://open.spotify.com/album/2lp0ashMLchbxZpnu4pDkI"
-      },
-      "artists": [
-        {
-          "name": "Itzel",
-          "url": "https://open.spotify.com/artist/2st3D0ujBWZdRUKJf5jE3O"
-        }
-      ],
-      "duration_ms": 174000,
-      "name": "Unstable",
-      "url": "https://open.spotify.com/track/3r9wYjqmVN43nsJ52DSEpp"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1523,6 +1523,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
+        "name": "silkysmooth 01",
+        "url": "https://open.spotify.com/album/0ozNLYHixaeddRLPLL9o8S"
+      },
+      "artists": [
+        {
+          "name": "Silly Silky",
+          "url": "https://open.spotify.com/artist/4IHSCHg3UPSy0rBSHi3c5s"
+        }
+      ],
+      "duration_ms": 242014,
+      "name": "murmur",
+      "url": "https://open.spotify.com/track/6KqF60TpACu4mtCCvqkNoN"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
         "name": "There For You (Club Mix)",
         "url": "https://open.spotify.com/album/7meNcaWJISNWfOJv4gLv3Q"
       },
@@ -1539,22 +1555,6 @@
       "duration_ms": 190238,
       "name": "There For You - Club Mix",
       "url": "https://open.spotify.com/track/4gObgFsFGdKd1qgNEYfNLt"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
-        "name": "silkysmooth 01",
-        "url": "https://open.spotify.com/album/0ozNLYHixaeddRLPLL9o8S"
-      },
-      "artists": [
-        {
-          "name": "Silly Silky",
-          "url": "https://open.spotify.com/artist/4IHSCHg3UPSy0rBSHi3c5s"
-        }
-      ],
-      "duration_ms": 242014,
-      "name": "murmur",
-      "url": "https://open.spotify.com/track/6KqF60TpACu4mtCCvqkNoN"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1595,18 +1595,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "Lucky Star",
-        "url": "https://open.spotify.com/album/18CDp77BRitLM2EWJG48OR"
+        "name": "iScreaM Vol.25 : Red Flavor Remix",
+        "url": "https://open.spotify.com/album/10M8ccltzArj4gzfYQu9hn"
       },
       "artists": [
         {
-          "name": "The Deep",
-          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
+          "name": "Red Velvet",
+          "url": "https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM"
+        },
+        {
+          "name": "MAR VISTA",
+          "url": "https://open.spotify.com/artist/52jyvbzmj80qTr2NEWhczo"
         }
       ],
-      "duration_ms": 162681,
-      "name": "Lucky Star",
-      "url": "https://open.spotify.com/track/3dmcBgER1RS6vTFbQVVVjt"
+      "duration_ms": 216386,
+      "name": "Red Flavor - Mar Vista Remix",
+      "url": "https://open.spotify.com/track/5yQEgFSwf12O3n5flJjcgX"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1627,22 +1631,18 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "iScreaM Vol.25 : Red Flavor Remix",
-        "url": "https://open.spotify.com/album/10M8ccltzArj4gzfYQu9hn"
+        "name": "Lucky Star",
+        "url": "https://open.spotify.com/album/18CDp77BRitLM2EWJG48OR"
       },
       "artists": [
         {
-          "name": "Red Velvet",
-          "url": "https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM"
-        },
-        {
-          "name": "MAR VISTA",
-          "url": "https://open.spotify.com/artist/52jyvbzmj80qTr2NEWhczo"
+          "name": "The Deep",
+          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
         }
       ],
-      "duration_ms": 216386,
-      "name": "Red Flavor - Mar Vista Remix",
-      "url": "https://open.spotify.com/track/5yQEgFSwf12O3n5flJjcgX"
+      "duration_ms": 162681,
+      "name": "Lucky Star",
+      "url": "https://open.spotify.com/track/3dmcBgER1RS6vTFbQVVVjt"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1711,26 +1711,6 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "MOONLIGHT (MOTi Remix)",
-        "url": "https://open.spotify.com/album/4n9rf9FyzaBtH9PvOyPrN2"
-      },
-      "artists": [
-        {
-          "name": "HENRY LAU",
-          "url": "https://open.spotify.com/artist/1sjw4xq2pAWy5Vdgba5QAt"
-        },
-        {
-          "name": "MOTi",
-          "url": "https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W"
-        }
-      ],
-      "duration_ms": 163500,
-      "name": "MOONLIGHT - MOTi Remix",
-      "url": "https://open.spotify.com/track/3N5IHH758ozxFH5Q5QfexW"
-    },
-    {
-      "added_at": "2026-12-18 00:49:51",
-      "album": {
         "name": "firefly",
         "url": "https://open.spotify.com/album/6POxibMWodpZmXdkkV97Lf"
       },
@@ -1747,18 +1727,22 @@
     {
       "added_at": "2026-12-18 00:49:51",
       "album": {
-        "name": "Into the Light",
-        "url": "https://open.spotify.com/album/3zx7uivDY6DW2UrvPs9wua"
+        "name": "MOONLIGHT (MOTi Remix)",
+        "url": "https://open.spotify.com/album/4n9rf9FyzaBtH9PvOyPrN2"
       },
       "artists": [
         {
-          "name": "Solid",
-          "url": "https://open.spotify.com/artist/5QxwwdnZNkIl7AyFEPZxX5"
+          "name": "HENRY LAU",
+          "url": "https://open.spotify.com/artist/1sjw4xq2pAWy5Vdgba5QAt"
+        },
+        {
+          "name": "MOTi",
+          "url": "https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W"
         }
       ],
-      "duration_ms": 243165,
-      "name": "\ucc9c\uc0dd\uc5f0\ubd84 Destiny (Fyke Remix)",
-      "url": "https://open.spotify.com/track/0BZgJV9s7ib3ysp75hSW8x"
+      "duration_ms": 163500,
+      "name": "MOONLIGHT - MOTi Remix",
+      "url": "https://open.spotify.com/track/3N5IHH758ozxFH5Q5QfexW"
     },
     {
       "added_at": "2026-12-18 00:49:51",
@@ -1783,6 +1767,22 @@
       "duration_ms": 215168,
       "name": "The Chase - 0to Remix",
       "url": "https://open.spotify.com/track/32yoamnHf2sqYvzZIN9OJr"
+    },
+    {
+      "added_at": "2026-12-18 00:49:51",
+      "album": {
+        "name": "Into the Light",
+        "url": "https://open.spotify.com/album/3zx7uivDY6DW2UrvPs9wua"
+      },
+      "artists": [
+        {
+          "name": "Solid",
+          "url": "https://open.spotify.com/artist/5QxwwdnZNkIl7AyFEPZxX5"
+        }
+      ],
+      "duration_ms": 243165,
+      "name": "\ucc9c\uc0dd\uc5f0\ubd84 Destiny (Fyke Remix)",
+      "url": "https://open.spotify.com/track/0BZgJV9s7ib3ysp75hSW8x"
     },
     {
       "added_at": "2026-12-18 00:49:51",

@@ -1031,6 +1031,24 @@
     },
     {
       "album": {
+        "name": "Sapte Trandafiri",
+        "url": "https://open.spotify.com/album/72inoCyLNtml3ne1uyn2Nt"
+      },
+      "artists": [
+        {
+          "name": "Florin Salam",
+          "url": "https://open.spotify.com/artist/6Ujb9g9pljLl91qELsPZYo"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249240,
+      "name": "7 Trandafiri",
+      "url": "https://open.spotify.com/track/7mWHJKiDs7J8g8ReenOu1o"
+    },
+    {
+      "album": {
         "name": "7 zile",
         "url": "https://open.spotify.com/album/7IMnhD1xz0UtpQVYsnlgqE"
       },
@@ -2482,7 +2500,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 188307,
       "name": "Alo, Scuze!",
       "url": "https://open.spotify.com/track/3SJ4jIR6QGX8QSth1NDwuw"
@@ -2642,7 +2660,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182307,
       "name": "Am si haz",
       "url": "https://open.spotify.com/track/7L8qjpSEkDItxrcjoJrUlj"
@@ -6338,7 +6356,7 @@
       ],
       "date_added": "2025-04-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 159157,
       "name": "Bipolar\u0103",
       "url": "https://open.spotify.com/track/66elBtZzxgKPrj2FvKrQ3R"
@@ -11632,7 +11650,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 183439,
       "name": "Cum e sa-ti pacalesti inima",
       "url": "https://open.spotify.com/track/4ZyzJTyO9YGBcmewiXP7n4"
@@ -11912,7 +11930,7 @@
       ],
       "date_added": "2025-04-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 161142,
       "name": "C\u00e2t vrei tu",
       "url": "https://open.spotify.com/track/1yEqRiWmIaETc2FRHn7Jnr"
@@ -16514,7 +16532,7 @@
       ],
       "date_added": "2026-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 160000,
       "name": "Ete na",
       "url": "https://open.spotify.com/track/1l0NygyEIIHNHsaz8aawqn"
@@ -19836,7 +19854,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 135439,
       "name": "Ghici cine s-a-ntors",
       "url": "https://open.spotify.com/track/4MUByJrT9VVUf04G1YhW7X"
@@ -39252,7 +39270,7 @@
       ],
       "date_added": "2024-06-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 160450,
       "name": "P\u0103i naa",
       "url": "https://open.spotify.com/track/3BAZCKKEbilNdQgTSLBca9"
@@ -45654,7 +45672,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 161818,
       "name": "Sticle",
       "url": "https://open.spotify.com/track/0VCbcPWnCcZ1mF7YIDQWd4"
@@ -47686,6 +47704,28 @@
       "duration_ms": 222347,
       "name": "Te Fac Sa Mori De Mine",
       "url": "https://open.spotify.com/track/6BgYIu4nTu8t17YdozyQWK"
+    },
+    {
+      "album": {
+        "name": "Unde Esti",
+        "url": "https://open.spotify.com/album/6ke5ZQ5XCYrTBiydBbz6Ox"
+      },
+      "artists": [
+        {
+          "name": "Denisa",
+          "url": "https://open.spotify.com/artist/0oVPkWNbumncQOxR3qjAGN"
+        },
+        {
+          "name": "Mr. Juve",
+          "url": "https://open.spotify.com/artist/3Mpgf08uPOZUYMnFDRSRV8"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239253,
+      "name": "Te Iubesc",
+      "url": "https://open.spotify.com/track/0K0DuZPwoyirYrKIeGt1Vd"
     },
     {
       "album": {
@@ -51342,7 +51382,7 @@
       ],
       "date_added": "2025-08-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 151448,
       "name": "Uneori",
       "url": "https://open.spotify.com/track/5QiaV79p5avdlQj03zQCul"
@@ -51616,7 +51656,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 132793,
       "name": "Uuh",
       "url": "https://open.spotify.com/track/2MLg3Rw6rXH8YKBfp6zGWd"
@@ -55184,7 +55224,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 247111,
       "name": "\u00cenapoi",
       "url": "https://open.spotify.com/track/4szVVLf2Rb7C7u0cSxK0qt"

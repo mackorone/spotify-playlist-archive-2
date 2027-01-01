@@ -1,6 +1,6 @@
 {
   "description": "Discover the amazing world of Japanese City Pop from the \u201870s./ \u30cb\u30e5\u30fc\u30df\u30e5\u30fc\u30b8\u30c3\u30af\u3068\u3082\u4e00\u7dda\u3092\u753b\u3059\u3001\u90fd\u4f1a\u7684\u3067\u6d17\u7df4\u3055\u308c\u305f\u97f3\u697d\uff1d\u30b7\u30c6\u30a3\u30dd\u30c3\u30d7 \u306e\u8a95\u751f\u3002\u9ece\u660e\u671f\u306e\u8f1d\u304d\u306f\u6c38\u9060\u306b\u3002",
-  "num_followers": 72705,
+  "num_followers": 72716,
   "original_name": "City Pop '70s",
   "owner": {
     "name": "Spotify",
@@ -323,22 +323,6 @@
     {
       "added_at": "2024-06-27 02:23:42",
       "album": {
-        "name": "\u30aa\u30f3\u30fb\u30b6\u30fb\u30e0\u30fc\u30f4",
-        "url": "https://open.spotify.com/album/4AZTW2PtZazbRpUtt1owwz"
-      },
-      "artists": [
-        {
-          "name": "Jun Fukamachi",
-          "url": "https://open.spotify.com/artist/488oRgvtKkBufay6VMpULR"
-        }
-      ],
-      "duration_ms": 299160,
-      "name": "LETTER TO NEW YORK",
-      "url": "https://open.spotify.com/track/7zCIXu0Ekri6cVDEzbFysM"
-    },
-    {
-      "added_at": "2024-06-27 02:23:42",
-      "album": {
         "name": "A COOL EVENING",
         "url": "https://open.spotify.com/album/3KKRt1QoS69x2mTuuY24l3"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 367000,
       "name": "\u3053\u306e\u8efd\u3044\u611f\u3058\u304c\u2026",
       "url": "https://open.spotify.com/track/2xVHIeH1pLMuaxpeh0p8HE"
+    },
+    {
+      "added_at": "2024-06-27 02:23:42",
+      "album": {
+        "name": "\u30aa\u30f3\u30fb\u30b6\u30fb\u30e0\u30fc\u30f4",
+        "url": "https://open.spotify.com/album/4AZTW2PtZazbRpUtt1owwz"
+      },
+      "artists": [
+        {
+          "name": "Jun Fukamachi",
+          "url": "https://open.spotify.com/artist/488oRgvtKkBufay6VMpULR"
+        }
+      ],
+      "duration_ms": 299160,
+      "name": "LETTER TO NEW YORK",
+      "url": "https://open.spotify.com/track/7zCIXu0Ekri6cVDEzbFysM"
     },
     {
       "added_at": "2024-06-27 02:23:42",
@@ -407,22 +407,6 @@
     {
       "added_at": "2024-06-27 02:23:42",
       "album": {
-        "name": "SUNSHOWER",
-        "url": "https://open.spotify.com/album/1tirkouCp0ofWI1IADUvy2"
-      },
-      "artists": [
-        {
-          "name": "Taeko Onuki",
-          "url": "https://open.spotify.com/artist/5QeCklzEEYSSLWeUxuWeBy"
-        }
-      ],
-      "duration_ms": 270733,
-      "name": "Summer Connection",
-      "url": "https://open.spotify.com/track/4MghcTKk0rLdBuiEOuY77j"
-    },
-    {
-      "added_at": "2024-06-27 02:23:42",
-      "album": {
         "name": "\u30ad\u30e3\u30e9\u30e1\u30eb\u30fb\u30de\u30de",
         "url": "https://open.spotify.com/album/5Spc2oCDj38mKA33NpsfzG"
       },
@@ -435,6 +419,22 @@
       "duration_ms": 209053,
       "name": "\u30bd\u30d0\u30ab\u30b9\u306e\u3042\u308b\u5c11\u5973",
       "url": "https://open.spotify.com/track/76ZN3sUxFdm1DS4HWmR0Tx"
+    },
+    {
+      "added_at": "2024-06-27 02:23:42",
+      "album": {
+        "name": "SUNSHOWER",
+        "url": "https://open.spotify.com/album/1tirkouCp0ofWI1IADUvy2"
+      },
+      "artists": [
+        {
+          "name": "Taeko Onuki",
+          "url": "https://open.spotify.com/artist/5QeCklzEEYSSLWeUxuWeBy"
+        }
+      ],
+      "duration_ms": 270733,
+      "name": "Summer Connection",
+      "url": "https://open.spotify.com/track/4MghcTKk0rLdBuiEOuY77j"
     },
     {
       "added_at": "2024-06-27 02:23:42",

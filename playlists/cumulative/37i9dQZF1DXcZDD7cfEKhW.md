@@ -4,7 +4,7 @@
 
 > Remixed pop and <a href="spotify:genre:edm\_dance">dance</a> collabs\. Cover: ADÉLA
 
-571 songs - 1 day 6 hr 33 min
+572 songs - 1 day 6 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -242,6 +242,7 @@
 | [Honesty \- \(Jersey Club Remix\)](https://open.spotify.com/track/3J0vtBWWTwKUzwgvQrR4yM) | [Pink Sweat$](https://open.spotify.com/artist/1W7FNibLa0O0b572tB2w7t), [JIDDY](https://open.spotify.com/artist/2pVWwaFwgfOc1pwlDoj1uA) | [Honesty \(Jersey Club Remix\)](https://open.spotify.com/album/1jlifOkBFmYB1xQPjfddGR) | 2:10 | 2021-01-23 | 2021-05-26 |
 | [Hot In It \- Riton Remix](https://open.spotify.com/track/1jIfRDKyt4jn7tQ5ekmkoM) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Charli XCX](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5), [Riton](https://open.spotify.com/artist/7i9j813KFoSBMldGqlh2Z1) | [Hot In It \(Riton Remix\)](https://open.spotify.com/album/1UPYb9AJxXfJuPl8cDsPuO) | 2:47 | 2022-09-02 | 2022-11-18 |
 | [Houdini \- Adam Port Mix](https://open.spotify.com/track/5bGNsC7FTQ3WZzz0XYOmvZ) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [Adam Port](https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk) | [Houdini \(Adam Port Mix\)](https://open.spotify.com/album/5PFMZUwGykBJr2o2G63RAG) | 3:22 | 2023-12-22 | 2024-12-16 |
+| [Housewife \- Peggy Gou Remix](https://open.spotify.com/track/08kYAEPylNj9VzfXZlJUW5) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym), [Peggy Gou](https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN) | [Housewife \(Peggy Gou Remix\)](https://open.spotify.com/album/39AuS0b46qFEe7E8icEAPn) | 5:08 | 2026-12-31 |  |
 | [How Do I Make You Love Me? \- Sebastian Ingrosso & Salvatore Ganacci Remix](https://open.spotify.com/track/1DQGIcihPgi4kDCdx1fEn0) | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Sebastian Ingrosso](https://open.spotify.com/artist/6hyMWrxGBsOx6sWcVj1DqP), [Salvatore Ganacci](https://open.spotify.com/artist/5PdkRVDASsw6P7QoqRpz0F) | [How Do I Make You Love Me? \(Sebastian Ingrosso & Salvatore Ganacci Remix\)](https://open.spotify.com/album/181WKxuhHzTyjMcYdI7UUe) | 3:37 | 2022-07-29 | 2023-07-01 |
 | [How Do I Say Goodbye \- Tiësto Remix](https://open.spotify.com/track/2gCyxh8Q7Sj1t7pU5IrE7A) | [Dean Lewis](https://open.spotify.com/artist/3QSQFmccmX81fWCUSPTS7y), [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z) | [How Do I Say Goodbye \(Tiësto Remix\)](https://open.spotify.com/album/6XjTK78pOsk3RcetfMXNUe) | 3:45 | 2023-01-27 | 2023-03-02 |
 | [How Do I Say Goodbye \- Tiësto Remix](https://open.spotify.com/track/1ps5972g02HgOtvjE8OMfz) | [Dean Lewis](https://open.spotify.com/artist/3QSQFmccmX81fWCUSPTS7y), [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z) | [How Do I Say Goodbye \(Tiësto Remix\)](https://open.spotify.com/album/2l9HABqiwDkL7oVGAiW2mV) | 3:45 | 2023-02-17 | 2023-10-01 |

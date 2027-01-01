@@ -1420,7 +1420,7 @@
       ],
       "date_added": "2025-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 189262,
       "name": "Can I Tell You a Secret",
       "url": "https://open.spotify.com/track/6taRJdzTh60z4O3Z4Ksj6m"
@@ -2380,6 +2380,28 @@
       "duration_ms": 181565,
       "name": "Fall Again",
       "url": "https://open.spotify.com/track/3UZvF50rHDH8zPSS02Jojx"
+    },
+    {
+      "album": {
+        "name": "Fall Into Me Now",
+        "url": "https://open.spotify.com/album/3xWdGH21tzwECNtsoXt6Iv"
+      },
+      "artists": [
+        {
+          "name": "Lonely in the Rain",
+          "url": "https://open.spotify.com/artist/42KUul1wLmOdQCEYf3MweS"
+        },
+        {
+          "name": "K McGill",
+          "url": "https://open.spotify.com/artist/5ZLLIF1pClFtTnzxWFivUp"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145603,
+      "name": "Fall Into Me Now",
+      "url": "https://open.spotify.com/track/5JmtgBmed2vt5wa11G4cPY"
     },
     {
       "album": {
@@ -4633,6 +4655,28 @@
     },
     {
       "album": {
+        "name": "Love You Better",
+        "url": "https://open.spotify.com/album/6tcx0vK6fbzoq0dXVkEnXy"
+      },
+      "artists": [
+        {
+          "name": "LU2VYK",
+          "url": "https://open.spotify.com/artist/6XfxrlXxNCk5pI7eaXQO2L"
+        },
+        {
+          "name": "LUSOR",
+          "url": "https://open.spotify.com/artist/6lTxcxVeBKjXEHVR2vSLLh"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144761,
+      "name": "Love You Better",
+      "url": "https://open.spotify.com/track/0SJX9tr9er9kdhuNpD132n"
+    },
+    {
+      "album": {
         "name": "Lovely Day",
         "url": "https://open.spotify.com/album/5GJ7UOeLP5BlV6mr3yTaLY"
       },
@@ -6838,7 +6882,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 256284,
       "name": "Rather Be You",
       "url": "https://open.spotify.com/track/7jgkFZqE6Qw1F2Ru5zcZoY"

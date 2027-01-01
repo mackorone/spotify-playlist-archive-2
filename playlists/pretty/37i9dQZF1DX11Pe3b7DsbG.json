@@ -1,6 +1,6 @@
 {
   "description": "Um bom sambinha para acompanhar cada gole.",
-  "num_followers": 233840,
+  "num_followers": 233914,
   "original_name": "Caipirinha",
   "owner": {
     "name": "Spotify",
@@ -551,6 +551,22 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
+        "name": "Jorge 70: Ao Vivo em S\u00e3o Paulo, Pt. 1",
+        "url": "https://open.spotify.com/album/2E1JGC6suXlgoQQqGYgqQ8"
+      },
+      "artists": [
+        {
+          "name": "Jorge Arag\u00e3o",
+          "url": "https://open.spotify.com/artist/2cAooeeHKk2UvzUgIxpS0y"
+        }
+      ],
+      "duration_ms": 251850,
+      "name": "Eu e Voc\u00ea Sempre - Ao Vivo",
+      "url": "https://open.spotify.com/track/2XXa3wavj9vwz353ezqLUx"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
         "name": "Roda de Samba do Fundo de Quintal no Cacique de Ramos (Ao Vivo)",
         "url": "https://open.spotify.com/album/7t8nVY3TatDEUVFRMSkEA5"
       },
@@ -571,18 +587,18 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Jorge 70: Ao Vivo em S\u00e3o Paulo, Pt. 1",
-        "url": "https://open.spotify.com/album/2E1JGC6suXlgoQQqGYgqQ8"
+        "name": "A Voz Do Samba (Disco 03)",
+        "url": "https://open.spotify.com/album/5YhN39hwkvR7TLaFJihcsR"
       },
       "artists": [
         {
-          "name": "Jorge Arag\u00e3o",
-          "url": "https://open.spotify.com/artist/2cAooeeHKk2UvzUgIxpS0y"
+          "name": "Jamel\u00e3o",
+          "url": "https://open.spotify.com/artist/4PirWL5JYf8HerMVvmwuD0"
         }
       ],
-      "duration_ms": 251850,
-      "name": "Eu e Voc\u00ea Sempre - Ao Vivo",
-      "url": "https://open.spotify.com/track/2XXa3wavj9vwz353ezqLUx"
+      "duration_ms": 189080,
+      "name": "Exalta\u00e7\u00e3o \u00e0 mangueira",
+      "url": "https://open.spotify.com/track/1LUL95mWeAqJExfFImkub9"
     },
     {
       "added_at": "2026-11-27 03:01:39",
@@ -599,22 +615,6 @@
       "duration_ms": 185120,
       "name": "No Pagode Do Vav\u00e1",
       "url": "https://open.spotify.com/track/3X4JN049J3iPAkwkHVPJxD"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
-        "name": "A Voz Do Samba (Disco 03)",
-        "url": "https://open.spotify.com/album/5YhN39hwkvR7TLaFJihcsR"
-      },
-      "artists": [
-        {
-          "name": "Jamel\u00e3o",
-          "url": "https://open.spotify.com/artist/4PirWL5JYf8HerMVvmwuD0"
-        }
-      ],
-      "duration_ms": 189080,
-      "name": "Exalta\u00e7\u00e3o \u00e0 mangueira",
-      "url": "https://open.spotify.com/track/1LUL95mWeAqJExfFImkub9"
     },
     {
       "added_at": "2026-11-27 03:01:39",
@@ -671,22 +671,6 @@
     {
       "added_at": "2026-11-27 03:01:39",
       "album": {
-        "name": "Cora\u00e7\u00e3o Leviano",
-        "url": "https://open.spotify.com/album/22OU59k6Hqx07gF2tqd7cy"
-      },
-      "artists": [
-        {
-          "name": "Paulinho Da Viola",
-          "url": "https://open.spotify.com/artist/0t2xdTxRXnffsmpMamH8Ls"
-        }
-      ],
-      "duration_ms": 172329,
-      "name": "Cora\u00e7\u00e3o Leviano",
-      "url": "https://open.spotify.com/track/3byAfeclgYBN1cdyVc76Uh"
-    },
-    {
-      "added_at": "2026-11-27 03:01:39",
-      "album": {
         "name": "O Samba Em Mim (Ao Vivo Na Lapa)",
         "url": "https://open.spotify.com/album/2wv5WDVgqmtwqCcVok5eyr"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 226694,
       "name": "\u00c9 Corpo, \u00c9 Alma, \u00c9 Religi\u00e3o - Ao Vivo Na Lapa",
       "url": "https://open.spotify.com/track/1Titm76tFsIqqjjITUYRfx"
+    },
+    {
+      "added_at": "2026-11-27 03:01:39",
+      "album": {
+        "name": "Cora\u00e7\u00e3o Leviano",
+        "url": "https://open.spotify.com/album/22OU59k6Hqx07gF2tqd7cy"
+      },
+      "artists": [
+        {
+          "name": "Paulinho Da Viola",
+          "url": "https://open.spotify.com/artist/0t2xdTxRXnffsmpMamH8Ls"
+        }
+      ],
+      "duration_ms": 172329,
+      "name": "Cora\u00e7\u00e3o Leviano",
+      "url": "https://open.spotify.com/track/3byAfeclgYBN1cdyVc76Uh"
     },
     {
       "added_at": "2026-11-27 03:01:39",

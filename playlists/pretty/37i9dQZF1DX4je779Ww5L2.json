@@ -1,6 +1,6 @@
 {
   "description": "de sfeer van 6 uur in de ochtend in de buitenlucht",
-  "num_followers": 189459,
+  "num_followers": 189443,
   "original_name": "rustig aan",
   "owner": {
     "name": "Spotify",
@@ -59,18 +59,22 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Grandma Song",
-        "url": "https://open.spotify.com/album/48eCxWORHd5e5rKLtU5b7I"
+        "name": "Safe and Sound",
+        "url": "https://open.spotify.com/album/4ww7KYNPOFZBtP60Mj7hPq"
       },
       "artists": [
         {
-          "name": "Rex Orange County",
-          "url": "https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL"
+          "name": "S10",
+          "url": "https://open.spotify.com/artist/1zT9SWCzN45r7oVhy0VYLK"
+        },
+        {
+          "name": "Oscar and the Wolf",
+          "url": "https://open.spotify.com/artist/0dLWSYE7my9AbpQYNJ0ABV"
         }
       ],
-      "duration_ms": 183000,
-      "name": "Grandma Song",
-      "url": "https://open.spotify.com/track/7ELw4A1MnqcOMVndn9R86G"
+      "duration_ms": 193766,
+      "name": "Safe and Sound",
+      "url": "https://open.spotify.com/track/1rPiYTqwFEgpIw9F1Anu0d"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -91,22 +95,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Safe and Sound",
-        "url": "https://open.spotify.com/album/4ww7KYNPOFZBtP60Mj7hPq"
+        "name": "Grandma Song",
+        "url": "https://open.spotify.com/album/48eCxWORHd5e5rKLtU5b7I"
       },
       "artists": [
         {
-          "name": "S10",
-          "url": "https://open.spotify.com/artist/1zT9SWCzN45r7oVhy0VYLK"
-        },
-        {
-          "name": "Oscar and the Wolf",
-          "url": "https://open.spotify.com/artist/0dLWSYE7my9AbpQYNJ0ABV"
+          "name": "Rex Orange County",
+          "url": "https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL"
         }
       ],
-      "duration_ms": 193766,
-      "name": "Safe and Sound",
-      "url": "https://open.spotify.com/track/1rPiYTqwFEgpIw9F1Anu0d"
+      "duration_ms": 183000,
+      "name": "Grandma Song",
+      "url": "https://open.spotify.com/track/7ELw4A1MnqcOMVndn9R86G"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Pride",
-        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
-      },
-      "artists": [
-        {
-          "name": "Dressed Like Boys",
-          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
-        }
-      ],
-      "duration_ms": 244421,
-      "name": "Pride",
-      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "Never Again",
         "url": "https://open.spotify.com/album/4ThezZScitRuZONCfkJewe"
       },
@@ -883,6 +867,22 @@
       "duration_ms": 172920,
       "name": "Never Again",
       "url": "https://open.spotify.com/track/0KwMTCtE9g1K3e6VoOjf0A"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "Pride",
+        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "duration_ms": 244421,
+      "name": "Pride",
+      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "walk the line",
-        "url": "https://open.spotify.com/album/3ix30TIxlRGD2wN5xUofq8"
-      },
-      "artists": [
-        {
-          "name": "AKA lisa",
-          "url": "https://open.spotify.com/artist/0WTTqGh79njNF2o4Cgklc1"
-        }
-      ],
-      "duration_ms": 215253,
-      "name": "walk the line",
-      "url": "https://open.spotify.com/track/7t7P4Qy8zyjmS8dPbhst9y"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "Something Ain't Right (Acoustic)",
         "url": "https://open.spotify.com/album/1d0d9udPhXSTJEyWD0A3Cx"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 160523,
       "name": "Something Ain't Right - Acoustic",
       "url": "https://open.spotify.com/track/2K5t7RDYD1C11XZmmT3KtT"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "walk the line",
+        "url": "https://open.spotify.com/album/3ix30TIxlRGD2wN5xUofq8"
+      },
+      "artists": [
+        {
+          "name": "AKA lisa",
+          "url": "https://open.spotify.com/artist/0WTTqGh79njNF2o4Cgklc1"
+        }
+      ],
+      "duration_ms": 215253,
+      "name": "walk the line",
+      "url": "https://open.spotify.com/track/7t7P4Qy8zyjmS8dPbhst9y"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1067,18 +1067,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Opening Night",
-        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+        "name": "o pen bro ken",
+        "url": "https://open.spotify.com/album/1dzccMWjUHy2txBbOTo6oZ"
       },
       "artists": [
         {
-          "name": "Ocie Elliott",
-          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+          "name": "Luwten",
+          "url": "https://open.spotify.com/artist/4cm8GrJ4fx7P2h9shNhUia"
         }
       ],
-      "duration_ms": 211027,
-      "name": "Opening Night",
-      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
+      "duration_ms": 223764,
+      "name": "o pen bro ken",
+      "url": "https://open.spotify.com/track/1XPB97GokrgncK64pDwPoW"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1103,18 +1103,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "o pen bro ken",
-        "url": "https://open.spotify.com/album/1dzccMWjUHy2txBbOTo6oZ"
+        "name": "Opening Night",
+        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
       },
       "artists": [
         {
-          "name": "Luwten",
-          "url": "https://open.spotify.com/artist/4cm8GrJ4fx7P2h9shNhUia"
+          "name": "Ocie Elliott",
+          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
         }
       ],
-      "duration_ms": 223764,
-      "name": "o pen bro ken",
-      "url": "https://open.spotify.com/track/1XPB97GokrgncK64pDwPoW"
+      "duration_ms": 211027,
+      "name": "Opening Night",
+      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1251,18 +1251,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Try Try Try (Acoustic Version)",
-        "url": "https://open.spotify.com/album/0hcMwG9nEiYXMlm5o15Rff"
+        "name": "Boat",
+        "url": "https://open.spotify.com/album/27Df3AJdoQ94z0CD6XmKqA"
       },
       "artists": [
         {
-          "name": "No\u00e9mie Wolfs",
-          "url": "https://open.spotify.com/artist/5sJWIuRMqeiMooXNf6pavo"
+          "name": "RAMAN.",
+          "url": "https://open.spotify.com/artist/5AwiKiIdwyrjQtRt0C0I86"
         }
       ],
-      "duration_ms": 179981,
-      "name": "Try Try Try - Acoustic Version",
-      "url": "https://open.spotify.com/track/3tW8fWg7hHY62dPs8qxyjc"
+      "duration_ms": 308293,
+      "name": "Boat",
+      "url": "https://open.spotify.com/track/2nWj5r88reOB7RXxZc3DvE"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1283,18 +1283,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Boat",
-        "url": "https://open.spotify.com/album/27Df3AJdoQ94z0CD6XmKqA"
+        "name": "Try Try Try (Acoustic Version)",
+        "url": "https://open.spotify.com/album/0hcMwG9nEiYXMlm5o15Rff"
       },
       "artists": [
         {
-          "name": "RAMAN.",
-          "url": "https://open.spotify.com/artist/5AwiKiIdwyrjQtRt0C0I86"
+          "name": "No\u00e9mie Wolfs",
+          "url": "https://open.spotify.com/artist/5sJWIuRMqeiMooXNf6pavo"
         }
       ],
-      "duration_ms": 308293,
-      "name": "Boat",
-      "url": "https://open.spotify.com/track/2nWj5r88reOB7RXxZc3DvE"
+      "duration_ms": 179981,
+      "name": "Try Try Try - Acoustic Version",
+      "url": "https://open.spotify.com/track/3tW8fWg7hHY62dPs8qxyjc"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "Too Late To Be Confused",
-        "url": "https://open.spotify.com/album/6v3Ew5GuZZEnCEF1hTIqRI"
-      },
-      "artists": [
-        {
-          "name": "Julia Adriana",
-          "url": "https://open.spotify.com/artist/2EiAH8EU1rWo8ZWaivtwvc"
-        }
-      ],
-      "duration_ms": 172617,
-      "name": "Too Late To Be Confused",
-      "url": "https://open.spotify.com/track/6vD91Em9Qy6lmabfBT0RuB"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "love so blind (night tapes)",
         "url": "https://open.spotify.com/album/5Y6nFYEEHfToj1cXpCd5VT"
       },
@@ -1343,6 +1327,22 @@
       "duration_ms": 245714,
       "name": "love so blind - night tapes",
       "url": "https://open.spotify.com/track/2Y1WTJudhihzTMydbK49jF"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "Too Late To Be Confused",
+        "url": "https://open.spotify.com/album/6v3Ew5GuZZEnCEF1hTIqRI"
+      },
+      "artists": [
+        {
+          "name": "Julia Adriana",
+          "url": "https://open.spotify.com/artist/2EiAH8EU1rWo8ZWaivtwvc"
+        }
+      ],
+      "duration_ms": 172617,
+      "name": "Too Late To Be Confused",
+      "url": "https://open.spotify.com/track/6vD91Em9Qy6lmabfBT0RuB"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1395,22 +1395,6 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "I do",
-        "url": "https://open.spotify.com/album/2NgybCTiLpld17LTGcDymR"
-      },
-      "artists": [
-        {
-          "name": "RAMAN.",
-          "url": "https://open.spotify.com/artist/5AwiKiIdwyrjQtRt0C0I86"
-        }
-      ],
-      "duration_ms": 221373,
-      "name": "I do",
-      "url": "https://open.spotify.com/track/0QlMBEVCrI1fwarVSG2mO1"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
         "name": "More than a warning",
         "url": "https://open.spotify.com/album/6mDTQhx9rC4e7fnRv9qgOW"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 301417,
       "name": "More than a warning",
       "url": "https://open.spotify.com/track/2WyoxWAgDvsGzqKOWIhxPv"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
+        "name": "I do",
+        "url": "https://open.spotify.com/album/2NgybCTiLpld17LTGcDymR"
+      },
+      "artists": [
+        {
+          "name": "RAMAN.",
+          "url": "https://open.spotify.com/artist/5AwiKiIdwyrjQtRt0C0I86"
+        }
+      ],
+      "duration_ms": 221373,
+      "name": "I do",
+      "url": "https://open.spotify.com/track/0QlMBEVCrI1fwarVSG2mO1"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1559,6 +1559,22 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
+        "name": "AT LEAST SOMETHING IS PROTECTING YOU",
+        "url": "https://open.spotify.com/album/4gSBN4HJksGUFxXVsdcAX0"
+      },
+      "artists": [
+        {
+          "name": "Cero Ismael",
+          "url": "https://open.spotify.com/artist/2Nj4ggzoUqfVAiE9sVRmSo"
+        }
+      ],
+      "duration_ms": 217949,
+      "name": "EMBERS",
+      "url": "https://open.spotify.com/track/5F1sWEiHVBYUbVQ178MZ5d"
+    },
+    {
+      "added_at": "2026-12-15 12:33:59",
+      "album": {
         "name": "BB II",
         "url": "https://open.spotify.com/album/2JlAPW0XsIVE5zh4JaBws3"
       },
@@ -1579,18 +1595,18 @@
     {
       "added_at": "2026-12-15 12:33:59",
       "album": {
-        "name": "AT LEAST SOMETHING IS PROTECTING YOU",
-        "url": "https://open.spotify.com/album/4gSBN4HJksGUFxXVsdcAX0"
+        "name": "Truth Is We'll Never Know",
+        "url": "https://open.spotify.com/album/5UHNWSiKJQn3KS9XM9DHX3"
       },
       "artists": [
         {
-          "name": "Cero Ismael",
-          "url": "https://open.spotify.com/artist/2Nj4ggzoUqfVAiE9sVRmSo"
+          "name": "Gildor",
+          "url": "https://open.spotify.com/artist/2DyS2mSsaFkj5nFB3P6KqU"
         }
       ],
-      "duration_ms": 217949,
-      "name": "EMBERS",
-      "url": "https://open.spotify.com/track/5F1sWEiHVBYUbVQ178MZ5d"
+      "duration_ms": 306766,
+      "name": "Garden of Eden (In Memory Of Guus-Jan Lieberwerth)",
+      "url": "https://open.spotify.com/track/4SnQhzOyj4POLPq8HCBs5B"
     },
     {
       "added_at": "2026-12-15 12:33:59",
@@ -1607,22 +1623,6 @@
       "duration_ms": 238542,
       "name": "Kaleidoscope Eyes",
       "url": "https://open.spotify.com/track/3RKrbJIppvkKbfqltaSOgo"
-    },
-    {
-      "added_at": "2026-12-15 12:33:59",
-      "album": {
-        "name": "Truth Is We'll Never Know",
-        "url": "https://open.spotify.com/album/5UHNWSiKJQn3KS9XM9DHX3"
-      },
-      "artists": [
-        {
-          "name": "Gildor",
-          "url": "https://open.spotify.com/artist/2DyS2mSsaFkj5nFB3P6KqU"
-        }
-      ],
-      "duration_ms": 306766,
-      "name": "Garden of Eden (In Memory Of Guus-Jan Lieberwerth)",
-      "url": "https://open.spotify.com/track/4SnQhzOyj4POLPq8HCBs5B"
     },
     {
       "added_at": "2026-12-15 12:33:59",

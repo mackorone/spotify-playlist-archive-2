@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-05-10",
-  "description": "Get served with the best Nigerian worship songs. Cover: Kaestrings",
+  "description": "Get served with the best Nigerian worship songs. Cover: Mercy Chinwo",
   "name": "Naija Worship",
   "tracks": [
     {
@@ -70,7 +70,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 150144,
       "name": "Adah",
       "url": "https://open.spotify.com/track/5HEz6909gQO6WONCfWaeXt"
@@ -2120,7 +2120,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 306470,
       "name": "Empty",
       "url": "https://open.spotify.com/track/6pxVg4hiauSl9KgLmEZ4qw"
@@ -4225,6 +4225,24 @@
     },
     {
       "album": {
+        "name": "I WILL PRAY (II)",
+        "url": "https://open.spotify.com/album/3ndb7SCqZNhmOaeNoJeamn"
+      },
+      "artists": [
+        {
+          "name": "Ebuka Songs",
+          "url": "https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 918257,
+      "name": "I WILL PRAY (II)",
+      "url": "https://open.spotify.com/track/4FhNhPUcXSTYVnUzaj51yi"
+    },
+    {
+      "album": {
         "name": "I Will Wait",
         "url": "https://open.spotify.com/album/4DPUyVkh2fltVsJIWf6p3N"
       },
@@ -4474,7 +4492,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 427740,
       "name": "In Alignment",
       "url": "https://open.spotify.com/track/36dTH9M4YGFmRNStZCSUsY"
@@ -5832,6 +5850,28 @@
       "duration_ms": 720129,
       "name": "Most High God - Live",
       "url": "https://open.spotify.com/track/3qkicluLq6dTSaIqb8jkrD"
+    },
+    {
+      "album": {
+        "name": "Moving in the Holyghost",
+        "url": "https://open.spotify.com/album/4ZfT3Yu81vMz4Bp5IC8rEK"
+      },
+      "artists": [
+        {
+          "name": "Innocent Daniel",
+          "url": "https://open.spotify.com/artist/3WLiQuUqWDjcZH0nFl8jO5"
+        },
+        {
+          "name": "THEOPHILUS SUNDAY",
+          "url": "https://open.spotify.com/artist/4cPMN7Bzz4cSb3KilevhaB"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 983809,
+      "name": "Moving in the Holyghost",
+      "url": "https://open.spotify.com/track/3mMWYH5UXkn69jBoJZCFZf"
     },
     {
       "album": {
@@ -8588,6 +8628,28 @@
       "duration_ms": 504001,
       "name": "Unto The Lord",
       "url": "https://open.spotify.com/track/2Gzy8qkrlxYl95ZBKd73ux"
+    },
+    {
+      "album": {
+        "name": "Uwem Nmi",
+        "url": "https://open.spotify.com/album/6w4TejRjzJIp2WpP5cBlw9"
+      },
+      "artists": [
+        {
+          "name": "Mercy Chinwo",
+          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+        },
+        {
+          "name": "Chris Vic",
+          "url": "https://open.spotify.com/artist/6GYgcFohDhphpAFSjxn82n"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 493077,
+      "name": "Uwem Nmi",
+      "url": "https://open.spotify.com/track/7zB46vlBaibVQJONnDozbd"
     },
     {
       "album": {

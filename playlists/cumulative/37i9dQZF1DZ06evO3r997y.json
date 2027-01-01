@@ -1456,7 +1456,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180480,
       "name": "HYPE ALIVE",
       "url": "https://open.spotify.com/track/1jsVXC1HPMtL6hYvOw96Ej"
@@ -1474,7 +1474,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 180480,
       "name": "HYPE ALIVE",
       "url": "https://open.spotify.com/track/28L7x5dJ7BmMUkieFUdCep"
@@ -2094,7 +2094,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 211613,
       "name": "Shinya Sentimental",
       "url": "https://open.spotify.com/track/0Dldbowt1gRRcvLufi5VmB"
@@ -3036,6 +3036,24 @@
       "duration_ms": 211613,
       "name": "\u6df1\u591c\u30bb\u30f3\u30c1\u30e1\u30f3\u30bf\u30eb",
       "url": "https://open.spotify.com/track/1VFiqzQ8xiq7fdbM9q4kxN"
+    },
+    {
+      "album": {
+        "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211613,
+      "name": "\u6df1\u591c\u30bb\u30f3\u30c1\u30e1\u30f3\u30bf\u30eb",
+      "url": "https://open.spotify.com/track/4zUI6XcVepqlR3ieJzQO77"
     },
     {
       "album": {

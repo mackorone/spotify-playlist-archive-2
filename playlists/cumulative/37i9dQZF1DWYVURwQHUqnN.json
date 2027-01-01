@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Photo : Le Crime x GIMS",
+  "description": "Photo : L2B",
   "name": "Best Life",
   "tracks": [
     {
@@ -9443,6 +9443,28 @@
     },
     {
       "album": {
+        "name": "Papa No\u00ebl (4 Pt. 2)",
+        "url": "https://open.spotify.com/album/1rTtjk1irHAI4yh4tzJjer"
+      },
+      "artists": [
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        },
+        {
+          "name": "iDS",
+          "url": "https://open.spotify.com/artist/6FIkk8GqVuqCHg2vMKWKqm"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149065,
+      "name": "Papa No\u00ebl - 4 Pt. 2",
+      "url": "https://open.spotify.com/track/1s6H2NtgGY6Phs8WEAK90C"
+    },
+    {
+      "album": {
         "name": "Pygmalion",
         "url": "https://open.spotify.com/album/7IBIYHkyHgpQ8xXxx9sUiA"
       },
@@ -11992,7 +12014,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 151560,
       "name": "SPECIALE",
       "url": "https://open.spotify.com/track/6pdTLChnzGW3zOv4gwFJQ0"

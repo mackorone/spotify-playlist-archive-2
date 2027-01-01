@@ -4,7 +4,7 @@
 
 > Soothing piano and strings to help you concentrate.
 
-348 songs - 15 hr 44 min
+349 songs - 15 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -114,6 +114,7 @@
 | [Fiesso d’Artico](https://open.spotify.com/track/5GbvPWxgru1Pxx7vLuyZmO) | [Joviano Carrera](https://open.spotify.com/artist/7CP9gWsfC3ZmfDnGdspj93) | [Fiesso d’Artico](https://open.spotify.com/album/1v7IPSwcdq7wcIFDfcFJSs) | 2:39 | 2024-04-17 |  |
 | [Flower Wings](https://open.spotify.com/track/0Q9AH52EwC19MjsaJpVf9S) | [Léon Mignard](https://open.spotify.com/artist/1qwQOqXTSElUUKTCdwkfHL) | [Flower Wings](https://open.spotify.com/album/40VuQEGGWo9QHWSHQiUhWv) | 2:18 | 2024-04-17 |  |
 | [Following a Bark Boat](https://open.spotify.com/track/45p8aONeFVLbkK10UmVxEy) | [Franz Gordon](https://open.spotify.com/artist/6c9mrV72IOeJ5imCUK281g) | [Flirting at the Masquerade](https://open.spotify.com/album/3ZswBFfSj9IiHpwqPFwyaB) | 3:00 | 2020-10-20\* | 2023-09-09 |
+| [For a While](https://open.spotify.com/track/3CMVPU45pcCWsgF3LlGD04) | [Caelan Frost](https://open.spotify.com/artist/6OqbVGXzvq4SR7JrxoYxKg) | [For a While](https://open.spotify.com/album/6AdonxIP0stYUgzczaeH1g) | 2:12 | 2027-01-01 |  |
 | [Foreseeable Future](https://open.spotify.com/track/31yTOwrJEks6Uz9Vz25WWR) | [Gina Ordonieva](https://open.spotify.com/artist/3MMGcm0uz164HFTE1Dp5Jh) | [Foreseeable Future](https://open.spotify.com/album/5fH8yNs6J9KbiAFO1gKL36) | 2:14 | 2023-09-26 | 2026-05-23 |
 | [Forever Right Now](https://open.spotify.com/track/0RKSDqAbLoKCWBEn7a4UWR) | [Tom Brown Sterling](https://open.spotify.com/artist/5QFEyJpaEKyXqrXJbZQRiY) | [Forever Right Now](https://open.spotify.com/album/6XeAvtLpu79R5eMwsXft7j) | 2:16 | 2020-10-20\* | 2021-10-21 |
 | [Fra Eide](https://open.spotify.com/track/2LKivBGoJpoGKVHgcCyFAr) | [Jorulf](https://open.spotify.com/artist/6x2A1plCACc4NHUpQm90EO) | [Fra Eide](https://open.spotify.com/album/7z72Epn9rgwDYqcF5Tglqe) | 2:39 | 2023-09-08 | 2026-11-06 |

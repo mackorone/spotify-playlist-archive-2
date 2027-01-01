@@ -110,7 +110,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 245772,
       "name": "Artificial Love",
       "url": "https://open.spotify.com/track/2aeDN3PkBPJB8cCi59aQS5"
@@ -128,7 +128,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 245772,
       "name": "Artificial Love",
       "url": "https://open.spotify.com/track/7JsdxIrUXhCJUCaX2ZhSNl"
@@ -290,7 +290,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 211013,
       "name": "CALL ME BABY",
       "url": "https://open.spotify.com/track/4jdiqVbH1eUwc4MzDV7GMu"
@@ -308,7 +308,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 211013,
       "name": "CALL ME BABY",
       "url": "https://open.spotify.com/track/6Rx0ORYPP3GH9rTvGS5Vy8"
@@ -452,7 +452,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 214380,
       "name": "Don't Go",
       "url": "https://open.spotify.com/track/1Acgi7wxVD9OF3iQnFe8Q4"
@@ -488,7 +488,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 239597,
       "name": "EL DORADO",
       "url": "https://open.spotify.com/track/5il5nd4tIALwu7G1DBjdOq"
@@ -506,7 +506,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 239597,
       "name": "EL DORADO",
       "url": "https://open.spotify.com/track/5vaor8pp494Z8AZtIpmpda"
@@ -691,6 +691,28 @@
     },
     {
       "album": {
+        "name": "Romantic Doctor 2 (Original Television Soundtrack), Pt.3",
+        "url": "https://open.spotify.com/album/55o1to1moBLbCeYgPY5cAW"
+      },
+      "artists": [
+        {
+          "name": "CHANYEOL",
+          "url": "https://open.spotify.com/artist/6jV25rzTKQ2zMgrqHha1V5"
+        },
+        {
+          "name": "Punch",
+          "url": "https://open.spotify.com/artist/2FgZrgTMX6Sk0VNcOsEPmm"
+        }
+      ],
+      "date_added": "2026-02-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229651,
+      "name": "Go away go away",
+      "url": "https://open.spotify.com/track/3j3cALaBMHWAFlziAe73gq"
+    },
+    {
+      "album": {
         "name": "Dr. Romantic 2 OST Part.3",
         "url": "https://open.spotify.com/album/3Hogb2UeRoLqF8B7KLTZN0"
       },
@@ -706,7 +728,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 229651,
       "name": "Go away go away",
       "url": "https://open.spotify.com/track/6m6PTfVXdPZT6scb1TaONP"
@@ -778,7 +800,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 207053,
       "name": "Growl",
       "url": "https://open.spotify.com/track/4pi0Elz7B7cLfw37J3bYm9"
@@ -796,7 +818,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 232332,
       "name": "happy",
       "url": "https://open.spotify.com/track/0D9AvynVM5S1cbNgOl06l8"
@@ -818,6 +840,24 @@
       "duration_ms": 232332,
       "name": "happy",
       "url": "https://open.spotify.com/track/42vjv9XG4joOCBajzAFRaN"
+    },
+    {
+      "album": {
+        "name": "Do You Like Brahms? (Original Television Soundtrack) Pt. 11",
+        "url": "https://open.spotify.com/album/6KaeNMLgj2peu09Jglj2Kh"
+      },
+      "artists": [
+        {
+          "name": "BAEKHYUN",
+          "url": "https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl"
+        }
+      ],
+      "date_added": "2026-02-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232332,
+      "name": "happy",
+      "url": "https://open.spotify.com/track/5gtHD92XwqpSdI5oGrbuCO"
     },
     {
       "album": {
@@ -850,7 +890,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 225823,
       "name": "Heaven",
       "url": "https://open.spotify.com/track/64wBH2x7lTYxhwUzoS5gvt"
@@ -868,7 +908,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 225823,
       "name": "Heaven",
       "url": "https://open.spotify.com/track/7wlPyCWaTMfkYyalMq5jU2"
@@ -911,6 +951,24 @@
     },
     {
       "album": {
+        "name": "GIRLS",
+        "url": "https://open.spotify.com/album/4rMH4zG5fuxIjOQxdLWBUs"
+      },
+      "artists": [
+        {
+          "name": "EXO-CBX",
+          "url": "https://open.spotify.com/artist/3Lz3vEN23Fw0hIelrYEzUD"
+        }
+      ],
+      "date_added": "2026-02-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199346,
+      "name": "Hey Mama!",
+      "url": "https://open.spotify.com/track/5bBPa0y62OFGf6ftgHUIKi"
+    },
+    {
+      "album": {
         "name": "Hey Mama!\u2013 The 1st Mini Album",
         "url": "https://open.spotify.com/album/7qXTHawuBsARg5NdkZM5cU"
       },
@@ -940,7 +998,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 199796,
       "name": "Hey Mama!",
       "url": "https://open.spotify.com/track/7JHiyIBneG5971rM9QFoOD"
@@ -1088,7 +1146,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 138600,
       "name": "Joker",
       "url": "https://open.spotify.com/track/3r1Ct1TfhTo1ERSO5yn2bQ"
@@ -1106,7 +1164,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 138600,
       "name": "Joker",
       "url": "https://open.spotify.com/track/7yVsn705mElzqZfuxoZSjv"
@@ -1196,7 +1254,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 184935,
       "name": "LIGHTSABER",
       "url": "https://open.spotify.com/track/0WgIKcomgCpfSvTHRT43aW"
@@ -1214,7 +1272,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184935,
       "name": "LIGHTSABER - Bonus Track",
       "url": "https://open.spotify.com/track/06SGUlo2pYQLmg8h2CsTzO"
@@ -1250,7 +1308,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 189774,
       "name": "Lotto",
       "url": "https://open.spotify.com/track/63obpKLYuY1q2QP7Cbf29a"
@@ -1268,7 +1326,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 189774,
       "name": "Lotto",
       "url": "https://open.spotify.com/track/6ukWoX4AHV76JdYVdKRPk8"
@@ -1322,7 +1380,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 205128,
       "name": "LOVE ME RIGHT",
       "url": "https://open.spotify.com/track/1kFevEv3s7Gf6o5xSDR5DL"
@@ -1340,7 +1398,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 205128,
       "name": "LOVE ME RIGHT",
       "url": "https://open.spotify.com/track/3F76FuWseLvGkcgatzTD9q"
@@ -1394,7 +1452,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227485,
       "name": "Lucky One",
       "url": "https://open.spotify.com/track/4vnzhkrgM7PH6RwTW3afZw"
@@ -1412,7 +1470,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 227485,
       "name": "Lucky One",
       "url": "https://open.spotify.com/track/6F07dfBaUEcylJdL3gky7y"
@@ -1448,7 +1506,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 270452,
       "name": "Mama",
       "url": "https://open.spotify.com/track/0h6wNxwKqle9va4isnnBXn"
@@ -1466,7 +1524,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 270452,
       "name": "MAMA",
       "url": "https://open.spotify.com/track/1EvB6tE5CHluLZaWm3r0bT"
@@ -1502,7 +1560,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 221341,
       "name": "Monster",
       "url": "https://open.spotify.com/track/6lM6yIDZ7kxFsgQCCfaLE2"
@@ -1520,7 +1578,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 221341,
       "name": "Monster",
       "url": "https://open.spotify.com/track/7GbUWl6qLW1gdngbEV2WDJ"
@@ -1574,7 +1632,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 193930,
       "name": "My Love",
       "url": "https://open.spotify.com/track/1RMUSljuiZKUNaf6xskK9n"
@@ -1772,7 +1830,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 205611,
       "name": "Overdose",
       "url": "https://open.spotify.com/track/5NSPsOGVNWYOMeeyZPF7HY"
@@ -1808,7 +1866,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 212132,
       "name": "PLAYBOY",
       "url": "https://open.spotify.com/track/06KYwRJKN3IKOKzaWuP3ea"
@@ -1826,7 +1884,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 212132,
       "name": "PLAYBOY",
       "url": "https://open.spotify.com/track/14xRAc1zbSZZzKaYgkwqdY"
@@ -2400,7 +2458,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 182321,
       "name": "Unfair",
       "url": "https://open.spotify.com/track/78bSWIqoNPdJB8QpCVkv0K"
@@ -2494,7 +2552,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 230600,
       "name": "Wolf",
       "url": "https://open.spotify.com/track/7n0D1iLva5zp4JcnlIMeVa"
@@ -2512,7 +2570,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 186017,
       "name": "XOXO",
       "url": "https://open.spotify.com/track/3Fm1KdUH8FmJOdtFi8MBvx"
@@ -2530,7 +2588,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 186017,
       "name": "XOXO (Kisses & Hugs)",
       "url": "https://open.spotify.com/track/6S4S55KPkSB2OEzVrBe3ez"
@@ -2573,6 +2631,24 @@
     },
     {
       "album": {
+        "name": "Do You Like Brahms? (Original Television Soundtrack) Pt. 3",
+        "url": "https://open.spotify.com/album/7xL3LbgIqZz3Qs0mS92aqn"
+      },
+      "artists": [
+        {
+          "name": "CHEN",
+          "url": "https://open.spotify.com/artist/0UEP2XBR9aC5NBKcAKnBIq"
+        }
+      ],
+      "date_added": "2026-02-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223041,
+      "name": "Your moonlight",
+      "url": "https://open.spotify.com/track/4jHFb5nHFkMGfigj6Cz83t"
+    },
+    {
+      "album": {
         "name": "Do You Like Brahms? OST Part.3",
         "url": "https://open.spotify.com/album/6aWsKj6LX7pXpVdmhjFPHC"
       },
@@ -2584,7 +2660,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223041,
       "name": "Your moonlight",
       "url": "https://open.spotify.com/track/6iuqiQSsoSyYzwUdYTdAzo"
@@ -2650,10 +2726,28 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214380,
       "name": "\ub098\ube44\uc18c\ub140 (Don't Go)",
       "url": "https://open.spotify.com/track/1vXsCZjGd1LW6EVwcPhMc7"
+    },
+    {
+      "album": {
+        "name": "Romantic Doctor 2 (Original Television Soundtrack) Pt. 1",
+        "url": "https://open.spotify.com/album/4WevrOTsLa3OPIisPiHwhy"
+      },
+      "artists": [
+        {
+          "name": "BAEKHYUN",
+          "url": "https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl"
+        }
+      ],
+      "date_added": "2026-02-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193930,
+      "name": "\ub108\ub97c \uc0ac\ub791\ud558\uace0 \uc788\uc5b4",
+      "url": "https://open.spotify.com/track/0zYSouS7sBynMxN858L2V5"
     },
     {
       "album": {
@@ -2740,7 +2834,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 230600,
       "name": "\ub291\ub300\uc640 \ubbf8\ub140 (Wolf)",
       "url": "https://open.spotify.com/track/7kOHvrxpc31hHZMDXvqEqQ"
@@ -2758,7 +2852,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182321,
       "name": "\ubd88\uacf5\ud3c9\ud574 Unfair",
       "url": "https://open.spotify.com/track/6AsyiVAciYZmXBj3l6jp4l"
@@ -2776,7 +2870,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 207053,
       "name": "\uc73c\ub974\ub801 Growl",
       "url": "https://open.spotify.com/track/6xy9JYFKcpb9L62PRNnYW5"
@@ -2794,7 +2888,7 @@
       ],
       "date_added": "2021-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 205611,
       "name": "\uc911\ub3c5 Overdose",
       "url": "https://open.spotify.com/track/7MirWQBco3ZiuwvcdYaNSe"

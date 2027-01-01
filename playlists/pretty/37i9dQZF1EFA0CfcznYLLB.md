@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3QX3YzE51B2iuT5ol1U6BC">Murda Beatz</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,837 likes - 321 songs - 16 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,836 likes - 321 songs - 16 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -301,8 +301,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 | 291 | [Come Wit It](https://open.spotify.com/track/4rBe7NOIF9luQSnJyPntAV) | [Prime Boys](https://open.spotify.com/artist/2Vwtx6d4E2wAj3ERVjLTZD) | [Koba World](https://open.spotify.com/album/7nQkpkUNXGOLcQeFnTrOmC) | 2:55 |
 | 292 | [Money](https://open.spotify.com/track/7ziuH9wraFdqL16ftH23uW) | [Gucci Mane](https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo) | [Episodes](https://open.spotify.com/album/1ilQqLfaXbyZB7sldz26Ox) | 3:20 |
 | 293 | [My Last Breath](https://open.spotify.com/track/7ntUiOKzqJq7ZRIrfHNPsA) | [Konrad OldMoney](https://open.spotify.com/artist/2iUZ7aGjaOQ1aXVfkK4lfl), [PAID!NFULL](https://open.spotify.com/artist/7B37NUWYcRkxnAc0YO84ue), [EA SPORTS UFC](https://open.spotify.com/artist/1Gup2WmuAlyzTzznis0A4s), [Bipolar Sunshine](https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H) | [My Last Breath](https://open.spotify.com/album/5VcD6Qz1hga1DMqVfunb7i) | 2:11 |
-| 294 | [Look Fear In The Eyes](https://open.spotify.com/track/7gc4pjDiOzg3lSQEr5udpk) | [Konrad OldMoney](https://open.spotify.com/artist/2iUZ7aGjaOQ1aXVfkK4lfl), [EA SPORTS UFC](https://open.spotify.com/artist/1Gup2WmuAlyzTzznis0A4s), [Bipolar Sunshine](https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H) | [Look Fear In The Eyes](https://open.spotify.com/album/6OikY1sexKi2gbfRyEbW7U) | 2:23 |
-| 295 | [I Just \(feat\. Quavo\)](https://open.spotify.com/track/5qIGM1uXfltFvP2uwL1QPo) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 1:36 |
+| 294 | [I Just \(feat\. Quavo\)](https://open.spotify.com/track/5qIGM1uXfltFvP2uwL1QPo) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 1:36 |
+| 295 | [Look Fear In The Eyes](https://open.spotify.com/track/7gc4pjDiOzg3lSQEr5udpk) | [Konrad OldMoney](https://open.spotify.com/artist/2iUZ7aGjaOQ1aXVfkK4lfl), [EA SPORTS UFC](https://open.spotify.com/artist/1Gup2WmuAlyzTzznis0A4s), [Bipolar Sunshine](https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H) | [Look Fear In The Eyes](https://open.spotify.com/album/6OikY1sexKi2gbfRyEbW7U) | 2:23 |
 | 296 | [Promises](https://open.spotify.com/track/77EvGL5sPisf8KFGtDZcMR) | [Adam Halliday](https://open.spotify.com/artist/4Jd67PsMBBh5YEZlToYLAh), [Murda Beatz](https://open.spotify.com/artist/781KgQAVIOdvM4yE2DnylS) | [About a Girl](https://open.spotify.com/album/2HHwfUxbEu8pbOeaqm0vvk) | 2:44 |
 | 297 | [I Want War](https://open.spotify.com/track/7yn6VmqXSV92zaRdBY73zu) | [Konrad OldMoney](https://open.spotify.com/artist/2iUZ7aGjaOQ1aXVfkK4lfl), [PAID!NFULL](https://open.spotify.com/artist/7B37NUWYcRkxnAc0YO84ue), [EA SPORTS UFC](https://open.spotify.com/artist/1Gup2WmuAlyzTzznis0A4s), [Bipolar Sunshine](https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H) | [I Want War](https://open.spotify.com/album/4kgvJeUeG2yD2K8AyVLDoW) | 2:18 |
 | 298 | [Heard](https://open.spotify.com/track/0lONjaf6LdcxXsOya7USLm) | [Gucci Mane](https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo) | [Episodes](https://open.spotify.com/album/1ilQqLfaXbyZB7sldz26Ox) | 3:05 |
@@ -330,4 +330,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 | 320 | [City Girls](https://open.spotify.com/track/3eGXiQ0xwjzu5B4bdxE14e) | [Todd Beasley](https://open.spotify.com/artist/4udSYVL9DLYtvOHnNYNN5R) | [City Girls](https://open.spotify.com/album/0zb9WXHVd14zSKmDjZwcmi) | 3:29 |
 | 321 | [Intro](https://open.spotify.com/track/0KOQyCvzxbEiiORyTOx1Hn) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 0:22 |
 
-Snapshot ID: `AclulAAAAACkj3fC1PvqfyPajpkHlqIJ`
+Snapshot ID: `Acl0XAAAAABsKjlGN2+5kdOgF79Gd7/2`

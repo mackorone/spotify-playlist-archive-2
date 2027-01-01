@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQi0ZCT7HlO.md) - [plain]
 
 > Cozy Christmas piano and a crackling log fire.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,163 likes - 69 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,147 likes - 69 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,17 +21,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQi0ZCT7HlO.md) - [plain]
 | 11 | [Walking in a Winter Wonderland](https://open.spotify.com/track/3n3or2ujocN20GzYqgcHLM) | [Karla Debeljak](https://open.spotify.com/artist/5WDw9Se5TtNtU0i2ltnSkN) | [Walking in a Winter Wonderland](https://open.spotify.com/album/0p8oVtr8UkvfR1kXVGIcCw) | 2:42 |
 | 12 | [Frosty the Snowman \(Fireplace Piano Version\)](https://open.spotify.com/track/6pIuvivHv7ZxZYbOHvJrJV) | [Matthew L\. Fisher](https://open.spotify.com/artist/2ih4rjK8ZgiEpVu3BJ6sUb) | [Frosty the Snowman \(Fireplace Piano Version\)](https://open.spotify.com/album/6AQsf0YqdrrELZdnE6yzo2) | 2:04 |
 | 13 | [Sussex Carol \- Cosy Fireplace](https://open.spotify.com/track/1QF8liNdcjjoODGETrFONz) | [Stian Jarrell](https://open.spotify.com/artist/7xbTF9Vk9lIWrYFwZgeX9v) | [Seven Joys Of Mary \(Cosy Fireplace version\)](https://open.spotify.com/album/43oT1uFGVoZMr2x81XX6ca) | 2:24 |
-| 14 | [I Heard the Bells on Christmas Day](https://open.spotify.com/track/4BT4Wk0PWYFSoJdiBzZPqU) | [The Guy Downstairs](https://open.spotify.com/artist/4xE3jQ2KgDqoKkz4F4GFud) | [I Heard the Bells on Christmas Day](https://open.spotify.com/album/09SAMjkZHbIuK3QGmBH4fE) | 2:50 |
-| 15 | [Good King Wenceslas](https://open.spotify.com/track/5fm9gX1b8jRAt5mxbFICpL) | [Rowan Hart](https://open.spotify.com/artist/1jGkEXEO2ApXkQTdlTCre5) | [Good King Wenceslas](https://open.spotify.com/album/4bL0VFyRr4U52yCyNUpzir) | 2:34 |
-| 16 | [Angels We Have Heard on High \(fireplace version\)](https://open.spotify.com/track/2prwIqbkZ3JL9JDWpgcxfk) | [Vølaire](https://open.spotify.com/artist/6cYOKoIvU6FGklAGv8aA1u) | [Angels We Have Heard on High \(fireplace version\)](https://open.spotify.com/album/6jmYl8v3dprongArx0ztIw) | 2:23 |
-| 17 | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/track/6tNrUddtY2PP7KogBTPcpL) | [Camille Laurent](https://open.spotify.com/artist/7abyHm5fBQV0OD8QJn2NOd) | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/album/1kD935yfuCwNWyksbOylDy) | 2:48 |
-| 18 | [The Holly and The Ivy \(Fireside\)](https://open.spotify.com/track/0Fww3slJnym75KjhMkfBwv) | [Malachai Rourke](https://open.spotify.com/artist/6hj1rD7WdtFagcZaW8utH2) | [The Holly and The Ivy \(Fireside\)](https://open.spotify.com/album/3OzmpB2nW8bXOEXcyL1wuY) | 1:27 |
-| 19 | [I Saw Three Ships](https://open.spotify.com/track/7JsHhz4CdAXQ7Xdc6geA6W) | [Marika Miklos](https://open.spotify.com/artist/40ojVTGr5E5WA9QeAZp6wm) | [I Saw Three Ships](https://open.spotify.com/album/4azgQ5dDrHVqu0paYV9r0G) | 1:56 |
-| 20 | [O Little Town of Bethlehem](https://open.spotify.com/track/7C5oY169IzDYFHKlVQASYr) | [Pauline Bogdanova](https://open.spotify.com/artist/4LEA78680e0ts04JhCzMHJ) | [O Little Town of Bethlehem](https://open.spotify.com/album/0I4PJXo1L3ivkFvfes7pOL) | 2:25 |
-| 21 | [Joy to the World](https://open.spotify.com/track/2w16u8KnBgnLJbDSWRqqzL) | [Joren Wilde](https://open.spotify.com/artist/5CzFN3onXTVhYoAqQPvkgU) | [Joy to the World](https://open.spotify.com/album/35lJQVxu2LctFC09uvKg9m) | 1:57 |
-| 22 | [Do You Hear What I Hear \- Fireplace](https://open.spotify.com/track/7tlBeryJIvr9ZjpWmfFGUV) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [Do You Hear What I Hear](https://open.spotify.com/album/5211ajJwXcxcWkP9gX0sKf) | 3:18 |
-| 23 | [Santa Tell Me](https://open.spotify.com/track/2BEwC1vSpl2TLtAjGDnSGs) | [Kacie Forbes](https://open.spotify.com/artist/2oMpD3MpMa55N05W5vatrB) | [Santa Tell Me](https://open.spotify.com/album/5YIUlGeaoRrkj5CBAc74b7) | 2:22 |
-| 24 | [It's the Most Wonderful Time of the Year](https://open.spotify.com/track/5it9Z272FqQFDkRTo5JIqq) | [Cooper Sams](https://open.spotify.com/artist/5dQtzw5YaP9ZCMv0GWymws) | [It's the Most Wonderful Time of the Year](https://open.spotify.com/album/4WEUmGx0qpvRmrF5RM691l) | 3:22 |
+| 14 | [Good King Wenceslas](https://open.spotify.com/track/5fm9gX1b8jRAt5mxbFICpL) | [Rowan Hart](https://open.spotify.com/artist/1jGkEXEO2ApXkQTdlTCre5) | [Good King Wenceslas](https://open.spotify.com/album/4bL0VFyRr4U52yCyNUpzir) | 2:34 |
+| 15 | [Angels We Have Heard on High \(fireplace version\)](https://open.spotify.com/track/2prwIqbkZ3JL9JDWpgcxfk) | [Vølaire](https://open.spotify.com/artist/6cYOKoIvU6FGklAGv8aA1u) | [Angels We Have Heard on High \(fireplace version\)](https://open.spotify.com/album/6jmYl8v3dprongArx0ztIw) | 2:23 |
+| 16 | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/track/6tNrUddtY2PP7KogBTPcpL) | [Camille Laurent](https://open.spotify.com/artist/7abyHm5fBQV0OD8QJn2NOd) | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/album/1kD935yfuCwNWyksbOylDy) | 2:48 |
+| 17 | [The Holly and The Ivy \(Fireside\)](https://open.spotify.com/track/0Fww3slJnym75KjhMkfBwv) | [Malachai Rourke](https://open.spotify.com/artist/6hj1rD7WdtFagcZaW8utH2) | [The Holly and The Ivy \(Fireside\)](https://open.spotify.com/album/3OzmpB2nW8bXOEXcyL1wuY) | 1:27 |
+| 18 | [I Saw Three Ships](https://open.spotify.com/track/7JsHhz4CdAXQ7Xdc6geA6W) | [Marika Miklos](https://open.spotify.com/artist/40ojVTGr5E5WA9QeAZp6wm) | [I Saw Three Ships](https://open.spotify.com/album/4azgQ5dDrHVqu0paYV9r0G) | 1:56 |
+| 19 | [O Little Town of Bethlehem](https://open.spotify.com/track/7C5oY169IzDYFHKlVQASYr) | [Pauline Bogdanova](https://open.spotify.com/artist/4LEA78680e0ts04JhCzMHJ) | [O Little Town of Bethlehem](https://open.spotify.com/album/0I4PJXo1L3ivkFvfes7pOL) | 2:25 |
+| 20 | [Joy to the World](https://open.spotify.com/track/2w16u8KnBgnLJbDSWRqqzL) | [Joren Wilde](https://open.spotify.com/artist/5CzFN3onXTVhYoAqQPvkgU) | [Joy to the World](https://open.spotify.com/album/35lJQVxu2LctFC09uvKg9m) | 1:57 |
+| 21 | [Do You Hear What I Hear \- Fireplace](https://open.spotify.com/track/7tlBeryJIvr9ZjpWmfFGUV) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [Do You Hear What I Hear](https://open.spotify.com/album/5211ajJwXcxcWkP9gX0sKf) | 3:18 |
+| 22 | [Santa Tell Me](https://open.spotify.com/track/2BEwC1vSpl2TLtAjGDnSGs) | [Kacie Forbes](https://open.spotify.com/artist/2oMpD3MpMa55N05W5vatrB) | [Santa Tell Me](https://open.spotify.com/album/5YIUlGeaoRrkj5CBAc74b7) | 2:22 |
+| 23 | [It's the Most Wonderful Time of the Year](https://open.spotify.com/track/5it9Z272FqQFDkRTo5JIqq) | [Cooper Sams](https://open.spotify.com/artist/5dQtzw5YaP9ZCMv0GWymws) | [It's the Most Wonderful Time of the Year](https://open.spotify.com/album/4WEUmGx0qpvRmrF5RM691l) | 3:22 |
+| 24 | [I Heard the Bells on Christmas Day](https://open.spotify.com/track/4BT4Wk0PWYFSoJdiBzZPqU) | [The Guy Downstairs](https://open.spotify.com/artist/4xE3jQ2KgDqoKkz4F4GFud) | [I Heard the Bells on Christmas Day](https://open.spotify.com/album/09SAMjkZHbIuK3QGmBH4fE) | 2:50 |
 | 25 | [Deck The Halls](https://open.spotify.com/track/5YMtjxtGrZQbAUTm93HclS) | [Noel Newman](https://open.spotify.com/artist/2DfgtFKS0D6r8nCklevapF) | [Fireside Carols](https://open.spotify.com/album/7jOTah3laFV4llZQoTtEAw) | 2:19 |
 | 26 | [That Christmas Feeling](https://open.spotify.com/track/0UMt7MtTwUdRHfJgWzs5yw) | [Alistair Corby](https://open.spotify.com/artist/2AOoX147NTTg0AmU9MmyVE) | [That Christmas Feeling](https://open.spotify.com/album/4NKIVOWRXBKTpFJaBZpAhX) | 1:59 |
 | 27 | [Little Drummer Boy](https://open.spotify.com/track/17kHOhEqAh1N0pkSLBzBDe) | [Linda Stephenson](https://open.spotify.com/artist/0BIkcSmX3Ghgcz8TADTocv) | [Little Drummer Boy](https://open.spotify.com/album/1sz7pdgbh4PhGBv8xul4Mj) | 2:27 |
@@ -78,4 +78,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQi0ZCT7HlO.md) - [plain]
 | 68 | [White Christmas](https://open.spotify.com/track/3pgyIgscqoLhhv2jCZQqUE) | [Tony Delvin](https://open.spotify.com/artist/2PeMIKslHDxZGDTOlOoCIh) | [A Cozy Christmas Evening](https://open.spotify.com/album/38mNvJT8lj4ay5g7moUgHW) | 2:20 |
 | 69 | [Go Tell It on the Mountain](https://open.spotify.com/track/01XBz40kq9A8lOT9IQtPsg) | [Emil Weber](https://open.spotify.com/artist/0rdRMUSbxULvNOcWG7UJhi) | [Go Tell It on the Mountain](https://open.spotify.com/album/2rHwXkXBo8QiffS6A0yLAr) | 2:24 |
 
-Snapshot ID: `AAAAAJeWRIngzRN16RUfLbnhKc2ZbVjr`
+Snapshot ID: `AAAAAA9c4P6x/hCRyIyrjrkKFi5JaZ7Q`

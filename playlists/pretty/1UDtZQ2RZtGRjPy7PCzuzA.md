@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain](/playlists/plain/1UDtZQ2RZtGRjPy7PCzuzA) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/1UDtZQ2RZtGRjPy7PCzuzA)
 
-### [ a little bit of everything](https://open.spotify.com/playlist/1UDtZQ2RZtGRjPy7PCzuzA)
+### [ a little bit of everythingᵗ᷒ᵗ᷒ᰰ •˚꒰୭ ˚\. ](https://open.spotify.com/playlist/1UDtZQ2RZtGRjPy7PCzuzA)
 
 > 
 
-[𝒿𝓊𝓁𝒾𝒶](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 4 likes - 1,355 songs - 3 day 8 hr 45 min
+[𝒿𝓊𝓁𝒾𝒶](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 4 likes - 1,356 songs - 3 day 8 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1363,5 +1363,6 @@ pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain]
 | 1353 | [Waiting On A Friend \- Remastered 2009](https://open.spotify.com/track/4Wd9pEtEnZNDjgiswGOpJb) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Tattoo You \(2009 Re\-Mastered\)](https://open.spotify.com/album/15XNBzVWARPMlu0sEbfBjJ) | 4:34 |
 | 1354 | [Under My Thumb](https://open.spotify.com/track/5lmGgOaixbwKHtpTzjJoqx) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Aftermath](https://open.spotify.com/album/72qrnM4yUNMDDlWiqKc8iY) | 3:41 |
 | 1355 | [In The Stars](https://open.spotify.com/track/2NxvINbGnBMtcphlpX3UDE) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Foreign Tongues](https://open.spotify.com/album/6jfU2DEetUUo8nmxrzwkhc) | 4:13 |
+| 1356 | [Happy New Year](https://open.spotify.com/track/4AsvGVDWs16fqIiIdDzyvX) | [ABBA](https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV) | [Super Trouper](https://open.spotify.com/album/3ZdkT5buYFi1WQaB0XNNtf) | 4:23 |
 
-Snapshot ID: `AAARjaMyp/a5KTQGbIkKpHs06qsSW/0A`
+Snapshot ID: `AAARjyMlyD0BuvlvMwYqPfD9uLsjE+XP`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,099 likes - 284 songs - 18 hr 6 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,101 likes - 287 songs - 18 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -292,5 +292,8 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 282 | [Garage Rock](https://open.spotify.com/track/60XWSyawC2jS9eY2AU06XQ) | [Akayama João](https://open.spotify.com/artist/3ElN1hJYpFJ3hPwu5tVLDZ) | [Garage Rock](https://open.spotify.com/album/6rHPWwPhbhqDJELGJLChbU) | 3:13 |
 | 283 | [Asas de Madeira](https://open.spotify.com/track/1NRDO1RE5MefOWs8tpyrAm) | [DuLeite](https://open.spotify.com/artist/5IZeqMLijBXZDPO7dbFgmV) | [Histórias Incríveis](https://open.spotify.com/album/7fzse1NBB8liNwK5JN9Rn2) | 4:42 |
 | 284 | [Asabi](https://open.spotify.com/track/0676qNwWqrcuqv3fMoFH5G) | [Carbit](https://open.spotify.com/artist/0o4E00ASJ7LXtnAFHO8HUX) | [Asabi](https://open.spotify.com/album/0ILw00BXd9mDEL2EOcw2G8) | 3:40 |
+| 285 | [One Of Those Days](https://open.spotify.com/track/6ZbLcxy486dQgu0jIm3nye) | [Mainstreet](https://open.spotify.com/artist/2ieJa56Y6rxabwudx9GqlJ) | [One Of Those Days](https://open.spotify.com/album/0UCiaP620oJhVvVzeikehi) | 4:15 |
+| 286 | [Nevika](https://open.spotify.com/track/6jboGYcEUPAaGMFwxOnNFR) | [Edoardo Tincani](https://open.spotify.com/artist/76cMAkIwyKyBUx8GbW3qXF), [Lookin4](https://open.spotify.com/artist/7y3kmt9FzXFDBh8hfC0wOv) | [Nevika](https://open.spotify.com/album/4fc4OAgArphJ4G4mDP6M6V) | 2:57 |
+| 287 | [Messages From Spirit \(When We Fall When They Weep\)](https://open.spotify.com/track/2IPyDWbk0Y10Pwu6l6zfQ8) | [GNFINITY ART](https://open.spotify.com/artist/02OizNqP8GUjrQpBqfuYcO) | [INDIE DREAMS](https://open.spotify.com/album/48vsMWD9CrpxCm7y9BlJ5z) | 4:18 |
 
-Snapshot ID: `AAAOPfss/W1TwMOHVS7GuneL3TDI4CBV`
+Snapshot ID: `AAAOQCQU5D0snYBNIQA+cm4EOwsz0o1s`

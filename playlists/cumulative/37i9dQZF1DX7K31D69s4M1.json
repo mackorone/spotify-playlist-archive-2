@@ -14983,6 +14983,24 @@
     },
     {
       "album": {
+        "name": "Lasting Bay",
+        "url": "https://open.spotify.com/album/2I5XUZ1QoA7QZ0ARoBsLbg"
+      },
+      "artists": [
+        {
+          "name": "Lunaria",
+          "url": "https://open.spotify.com/artist/2n1J5axfcdot1GmkiKIfOQ"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Lasting Bay",
+      "url": "https://open.spotify.com/track/0yQox2Im4N2uwCrbzZ5jpf"
+    },
+    {
+      "album": {
         "name": "Lasting Sun",
         "url": "https://open.spotify.com/album/5REPgXHjdINZAW11xWVQEq"
       },

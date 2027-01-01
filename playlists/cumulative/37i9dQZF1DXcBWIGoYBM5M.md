@@ -2,7 +2,7 @@
 
 ### [Today’s Top Hits](https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M)
 
-> The hottest 50\. Cover: Karol G
+> The hottest 50\. Cover: SIENNA SPIRO
 
 1,457 songs - 3 day 6 hr 11 min
 

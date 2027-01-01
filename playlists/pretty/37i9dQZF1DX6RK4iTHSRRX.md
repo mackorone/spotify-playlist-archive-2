@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RK4iTHSRRX.md) - [plain]
 
 > Instrumental acoustic guitar renditions of the Christmas songs you love.
 
-[Spotify](https://open.spotify.com/user/spotify) - 147,179 likes - 84 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 147,154 likes - 84 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,10 +12,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RK4iTHSRRX.md) - [plain]
 | 2 | [Fairytale of New York](https://open.spotify.com/track/0fJUaPpv1uciNMANFHvTND) | [Finlep](https://open.spotify.com/artist/1CIIFCOCvjPkzlNRxw0XNp) | [Fairytale of New York](https://open.spotify.com/album/6pvMnOZo7wxTyY5C9npWng) | 2:39 |
 | 3 | [Silent Night](https://open.spotify.com/track/3v3hEXCevO5ad0ted7txoG) | [Somerset Kent](https://open.spotify.com/artist/4Mh07BnVno64HfPVnpy1aw) | [Silent Night](https://open.spotify.com/album/5JVn6yOVLqFqlAFD0ds7i0) | 1:49 |
 | 4 | [Let It Snow](https://open.spotify.com/track/3CYQ5CLgRMAIZcriPtkOfF) | [Still Tides](https://open.spotify.com/artist/4DnWRs5XJ6CES9GbwP0BNP) | [Let It Snow](https://open.spotify.com/album/4FI4gSfytb5pqvImHDHtYC) | 2:29 |
-| 5 | [We Wish You A Merry Christmas](https://open.spotify.com/track/1qdYOwnoXdWJJFNSRSRkZT) | [Ceriumidis](https://open.spotify.com/artist/0TQDBKDiAKkrSUASMLOyDQ) | [We Wish You A Merry Christmas](https://open.spotify.com/album/6wd1lVSwuy1vV5WvrONGGR) | 1:28 |
-| 6 | [O Come All Ye Faithful](https://open.spotify.com/track/2YahtbkRZgJca59Zwynzhb) | [Lewis Knight](https://open.spotify.com/artist/7gLoi2AS98NhhbhJBxd3bn) | [O Come All Ye Faithful](https://open.spotify.com/album/1aSRGQmhjPwBUAijeLCaXV) | 2:52 |
-| 7 | [White Christmas](https://open.spotify.com/track/2RTvegdv7A79tqC8FLmgOn) | [Patrick Leon](https://open.spotify.com/artist/7EU9C8bv0IKb2lRUxzhAXO) | [White Christmas](https://open.spotify.com/album/2ji6NjJQjc56GhF9s8TlOG) | 2:24 |
-| 8 | [The First Noel \(Arr\. for Guitar by Gerard Cousins\) \[Bedtime Guitar Version\]](https://open.spotify.com/track/7brubAmLoPnMe5OHcxdCv0) | [William Sandys](https://open.spotify.com/artist/2OTHUt04L2FYG3yoZAQ9sj), [Gerard Cousins](https://open.spotify.com/artist/3WKXj3RFryJ1fOr8jrj58V) | [The First Noel \(Arr\. for Guitar by Gerard Cousins\) \[Bedtime Guitar Version\]](https://open.spotify.com/album/1RP8VaYIYKjeuo4s9Nzz93) | 3:06 |
+| 5 | [The First Noel \(Arr\. for Guitar by Gerard Cousins\) \[Bedtime Guitar Version\]](https://open.spotify.com/track/7brubAmLoPnMe5OHcxdCv0) | [William Sandys](https://open.spotify.com/artist/2OTHUt04L2FYG3yoZAQ9sj), [Gerard Cousins](https://open.spotify.com/artist/3WKXj3RFryJ1fOr8jrj58V) | [The First Noel \(Arr\. for Guitar by Gerard Cousins\) \[Bedtime Guitar Version\]](https://open.spotify.com/album/1RP8VaYIYKjeuo4s9Nzz93) | 3:06 |
+| 6 | [We Wish You A Merry Christmas](https://open.spotify.com/track/1qdYOwnoXdWJJFNSRSRkZT) | [Ceriumidis](https://open.spotify.com/artist/0TQDBKDiAKkrSUASMLOyDQ) | [We Wish You A Merry Christmas](https://open.spotify.com/album/6wd1lVSwuy1vV5WvrONGGR) | 1:28 |
+| 7 | [O Come All Ye Faithful](https://open.spotify.com/track/2YahtbkRZgJca59Zwynzhb) | [Lewis Knight](https://open.spotify.com/artist/7gLoi2AS98NhhbhJBxd3bn) | [O Come All Ye Faithful](https://open.spotify.com/album/1aSRGQmhjPwBUAijeLCaXV) | 2:52 |
+| 8 | [White Christmas](https://open.spotify.com/track/2RTvegdv7A79tqC8FLmgOn) | [Patrick Leon](https://open.spotify.com/artist/7EU9C8bv0IKb2lRUxzhAXO) | [White Christmas](https://open.spotify.com/album/2ji6NjJQjc56GhF9s8TlOG) | 2:24 |
 | 9 | [Oh Christmas Tree](https://open.spotify.com/track/74tw0bOTkQxx8VcUcEz9ec) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Oh Christmas Tree](https://open.spotify.com/album/3YlVYVVYDgVSr3GxGzvs50) | 1:42 |
 | 10 | [Little Drummer Boy](https://open.spotify.com/track/5HZZkNOzjZnPPtrmwg6eQI) | [Leon Arms](https://open.spotify.com/artist/6k3VpzOQdieancZ2fYYhRj) | [White Christmas](https://open.spotify.com/album/0uZsVQn1yY3hO9w2qn1H3g) | 2:43 |
 | 11 | [O Come All Ye Faithful](https://open.spotify.com/track/2Xbwz90RmiyjxpEwb7mDBB) | [Benjamin Kind](https://open.spotify.com/artist/0BA7zez00ansnG7yhRhHGo) | [Christmas Gems](https://open.spotify.com/album/5xYvzhwYal0LGfQxkcyXGx) | 2:19 |
@@ -93,4 +93,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RK4iTHSRRX.md) - [plain]
 | 83 | [All I Want For Christmas \(Is My Two Front Teeth\)](https://open.spotify.com/track/05nDWMKbb0Kr39EazJlCbw) | [Max Laugland](https://open.spotify.com/artist/7ASrnmDyLPEBiO97unM9AC) | [All I Want For Christmas \(Is My Two Front Teeth\)](https://open.spotify.com/album/6XTqe4kwzC01JL9xxEa74L) | 2:01 |
 | 84 | [The Chipmunk Song \(Christmas Don't Be Late\) \[Instrumental Version\]](https://open.spotify.com/track/5EVvYH2ockerMq5ric8BT5) | [Acoustic Guitar Songs,Classical Guitar Masters & Classical Christmas Music](https://open.spotify.com/artist/5XdbiV13oxsZNUdwgXZnhn), [Christmas Hits,Christmas Songs & Christmas](https://open.spotify.com/artist/5q54Ivn39BGY46s48SsktP), [Instrumental Christmas Music](https://open.spotify.com/artist/6BE55tLQQGp0TeQpicxL1P) | [It's the Most Wonderful Time of the Year \- Christmas Guitar](https://open.spotify.com/album/4rHmFEhmly9U7FAV7GLsmp) | 2:21 |
 
-Snapshot ID: `AAAAAE2RtV7G7nYSbagoBvZyshzR6T2n`
+Snapshot ID: `AAAAALEuewxW8OYFh+DCmw2FIk4hlWim`

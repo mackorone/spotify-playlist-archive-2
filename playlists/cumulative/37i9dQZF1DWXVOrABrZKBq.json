@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-09",
-  "description": "Les nouveaut\u00e9s rap franco sans fronti\u00e8res. Photo: White-B",
+  "description": "Les nouveaut\u00e9s rap franco sans fronti\u00e8res. Photo: La Rvfleuze",
   "name": "Rap francophone",
   "tracks": [
     {
@@ -734,7 +734,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187000,
       "name": "4ever",
       "url": "https://open.spotify.com/track/6RMJFaTPjaRY9RwtPzel2X"
@@ -1534,6 +1534,24 @@
       "duration_ms": 217456,
       "name": "AURA",
       "url": "https://open.spotify.com/track/5rJkCx0L99pPxv4p6OCqQU"
+    },
+    {
+      "album": {
+        "name": "AUTOUR DE MOI",
+        "url": "https://open.spotify.com/album/58HRgBLSiVN8EbjFUM0oZT"
+      },
+      "artists": [
+        {
+          "name": "Ona",
+          "url": "https://open.spotify.com/artist/67Q6BDri4TWwLa3AZ8DH6Z"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149538,
+      "name": "AUTOUR DE MOI",
+      "url": "https://open.spotify.com/track/4ckDlHBVQuydvj5LgbLaGf"
     },
     {
       "album": {
@@ -3754,7 +3772,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 200568,
       "name": "Chrono",
       "url": "https://open.spotify.com/track/6lHLrrfGM8qyWUHxQa4NN6"
@@ -9502,7 +9520,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 149004,
       "name": "LESSOUSEFFACENTLESSOUVENIRS",
       "url": "https://open.spotify.com/track/4S1QvmLpzIMUbhBXhJjjeS"
@@ -14001,6 +14019,24 @@
     },
     {
       "album": {
+        "name": "Monsi Bieber",
+        "url": "https://open.spotify.com/album/1n0csPhHhgvk3PtBXX5PN0"
+      },
+      "artists": [
+        {
+          "name": "Monsi",
+          "url": "https://open.spotify.com/artist/0ibqn4D8ETh0ZSmdqGw002"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177815,
+      "name": "Rarri",
+      "url": "https://open.spotify.com/track/2lVXCG5nxZi7QuvDcNtHfp"
+    },
+    {
+      "album": {
         "name": "RATATA",
         "url": "https://open.spotify.com/album/22dlDdmFV7p4UaFso2PhHo"
       },
@@ -15626,7 +15662,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 161613,
       "name": "SPLINTER CELL",
       "url": "https://open.spotify.com/track/6QNDPaWXcuACe9jlYZzZcQ"
@@ -16661,6 +16697,28 @@
     },
     {
       "album": {
+        "name": "TRAJET",
+        "url": "https://open.spotify.com/album/7608cHXjGSGjojg2Lp0cPr"
+      },
+      "artists": [
+        {
+          "name": "FRE5H",
+          "url": "https://open.spotify.com/artist/3wHBt5vw5plrufZh1DdQVe"
+        },
+        {
+          "name": "rbeu",
+          "url": "https://open.spotify.com/artist/7g6jwMS9OSVx56n31fqE8q"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157999,
+      "name": "TRAJET",
+      "url": "https://open.spotify.com/track/2mh5WszAjUfXGfoha63MFY"
+    },
+    {
+      "album": {
         "name": "Dieu Donne, J'utilise part.2",
         "url": "https://open.spotify.com/album/6vA5LeB2ybi78YZpqhg1yN"
       },
@@ -17549,6 +17607,24 @@
     },
     {
       "album": {
+        "name": "WLR, Vol. 1",
+        "url": "https://open.spotify.com/album/0lWN3jKXZhO4V3hDhNrbDm"
+      },
+      "artists": [
+        {
+          "name": "DA Uzi",
+          "url": "https://open.spotify.com/artist/3xEJ7cDz5rdg6VM8E6Mqhf"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136000,
+      "name": "WESTEROS",
+      "url": "https://open.spotify.com/track/6DDZA312vH9S9ZzffZQDvV"
+    },
+    {
+      "album": {
         "name": "WORLDWIDE",
         "url": "https://open.spotify.com/album/1oORX9hYXQsMsggq3hcWo4"
       },
@@ -17908,7 +17984,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 167832,
       "name": "\u00c9lastique",
       "url": "https://open.spotify.com/track/5ofA8lpQ9k8BOIIWH9CyYM"

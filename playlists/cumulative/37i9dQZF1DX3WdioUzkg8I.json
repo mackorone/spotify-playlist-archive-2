@@ -4697,6 +4697,24 @@
     },
     {
       "album": {
+        "name": "Silent Cure",
+        "url": "https://open.spotify.com/album/4StfJYZ4166k9sD1LqLW6W"
+      },
+      "artists": [
+        {
+          "name": "Dreamscaper",
+          "url": "https://open.spotify.com/artist/1TGL84E8oiiO2ygE0a2Ml6"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "Silent Cure",
+      "url": "https://open.spotify.com/track/3wW87nwvn4wFSvtZU0SyWg"
+    },
+    {
+      "album": {
         "name": "Silent joy",
         "url": "https://open.spotify.com/album/29NkfVf1QGHv64uleVpGqo"
       },

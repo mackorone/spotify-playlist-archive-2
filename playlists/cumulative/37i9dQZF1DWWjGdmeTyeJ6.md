@@ -4,7 +4,7 @@
 
 > The best new music from independent artists and labels\.  Featuring yuni\. Curated with love by human Spotify editors.
 
-10,404 songs - 23 day 9 hr 41 min
+10,405 songs - 23 day 9 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -8383,6 +8383,7 @@
 | [Speedracer](https://open.spotify.com/track/1553AbLOOvznLdnApxX2dO) | [Harrison Lipton](https://open.spotify.com/artist/7q6t9qQSTlcUpHLqTyCSLP), [Hadji Gaviota](https://open.spotify.com/artist/4eX6XMjx0GK6eCr59261Q7), [Ivy Sole](https://open.spotify.com/artist/4NcMrSi3B8eUVy6e1Ni3wu) | [Speedracer](https://open.spotify.com/album/6DfhecdmHLG4t9vcBYXroX) | 3:15 | 2022-07-20 | 2022-07-28 |
 | [Speedrunning](https://open.spotify.com/track/0fsvjq664RFmqcDgEb3Gho) | [Pande](https://open.spotify.com/artist/2OQcIPraP5gL4IhN5WuWS0) | [Speedrunning](https://open.spotify.com/album/1GgpDDqtRkygehaB7VivCV) | 2:46 | 2023-05-31 | 2023-06-08 |
 | [Spell](https://open.spotify.com/track/79rRYcDexHm5kkDnqKJyC9) | [Joyer](https://open.spotify.com/artist/6h4r9Vtm0iLRTFyJrj6zcF) | [Spell](https://open.spotify.com/album/6qq0MDruNsMkWORGeHY4by) | 3:02 | 2025-09-03 | 2025-11-08 |
+| [spell](https://open.spotify.com/track/2hjjoDde11jBdmZRWm9ibk) | [mmj](https://open.spotify.com/artist/2z3i4Tv6kGYHyLrfk6lVQp) | [spell](https://open.spotify.com/album/5k1WQlUcSBGwprdia4LSac) | 2:54 | 2026-12-31 |  |
 | [Spell on Me](https://open.spotify.com/track/2mdDWv8WriSYY8Z5XwzfC9) | [Salome](https://open.spotify.com/artist/5DxbeMKmMhAE6j80lDhUxq), [Hunter Yerrell](https://open.spotify.com/artist/6v8sw8c85yxp5UCdk92MeI) | [Spell on Me](https://open.spotify.com/album/4I4Zpw6pNnxhSYPqy4FU4S) | 2:42 | 2022-03-16 | 2022-03-24 |
 | [Spell on U](https://open.spotify.com/track/1YD769nlAIp0r6WkOJFtsP) | [Rachel Philipp](https://open.spotify.com/artist/60WHjR0n6Taxp26VQMOtZm) | [Spell on U](https://open.spotify.com/album/6qBEVuno8Y9yRc74I7I4Hk) | 3:24 | 2022-10-19 | 2022-10-27 |
 | [SPELL.](https://open.spotify.com/track/1lUkfQKu3aPvZd0N55GkPv) | [ROMME](https://open.spotify.com/artist/2aqdsufak4kt3gKjeqwDCP) | [SPELL.](https://open.spotify.com/album/5nGKfCjXK4KIH7VaAWKhGe) | 2:25 | 2026-09-30 | 2026-11-19 |

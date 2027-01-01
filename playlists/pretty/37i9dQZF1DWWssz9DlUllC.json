@@ -1,6 +1,6 @@
 {
   "description": "Where afrobeats meets amapiano.\nCover:  Kweku Smoke",
-  "num_followers": 106403,
+  "num_followers": 106457,
   "original_name": "afro-piano",
   "owner": {
     "name": "Spotify",
@@ -339,18 +339,26 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "SWAGUU",
-        "url": "https://open.spotify.com/album/5TWK8IJLfQ7cxGm5g6WYtr"
+        "name": "I Know Who I Be (with JAZZWRLD & GL_Ceejay)",
+        "url": "https://open.spotify.com/album/7dR22XlVbfSAhTSltPiU7g"
       },
       "artists": [
         {
-          "name": "Seyi Vibez",
-          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+          "name": "Davido",
+          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+        },
+        {
+          "name": "JAZZWRLD",
+          "url": "https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz"
+        },
+        {
+          "name": "GL_Ceejay",
+          "url": "https://open.spotify.com/artist/3KC80ll13daYYiCUGEoXSh"
         }
       ],
-      "duration_ms": 152347,
-      "name": "Melanin",
-      "url": "https://open.spotify.com/track/4nTBa40V8ccRMzUHPyOAxk"
+      "duration_ms": 233976,
+      "name": "I Know Who I Be (with JAZZWRLD & GL_Ceejay)",
+      "url": "https://open.spotify.com/track/1TglprKNjHw9rmTNgVZpUu"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -395,26 +403,18 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "I Know Who I Be (with JAZZWRLD & GL_Ceejay)",
-        "url": "https://open.spotify.com/album/7dR22XlVbfSAhTSltPiU7g"
+        "name": "SWAGUU",
+        "url": "https://open.spotify.com/album/5TWK8IJLfQ7cxGm5g6WYtr"
       },
       "artists": [
         {
-          "name": "Davido",
-          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
-        },
-        {
-          "name": "JAZZWRLD",
-          "url": "https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz"
-        },
-        {
-          "name": "GL_Ceejay",
-          "url": "https://open.spotify.com/artist/3KC80ll13daYYiCUGEoXSh"
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
         }
       ],
-      "duration_ms": 233976,
-      "name": "I Know Who I Be (with JAZZWRLD & GL_Ceejay)",
-      "url": "https://open.spotify.com/track/1TglprKNjHw9rmTNgVZpUu"
+      "duration_ms": 152347,
+      "name": "Melanin",
+      "url": "https://open.spotify.com/track/4nTBa40V8ccRMzUHPyOAxk"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "Waist",
-        "url": "https://open.spotify.com/album/4aRqZD1I60EoU85eNCVAil"
-      },
-      "artists": [
-        {
-          "name": "OMAH LAY",
-          "url": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
-        }
-      ],
-      "duration_ms": 165625,
-      "name": "Waist",
-      "url": "https://open.spotify.com/track/3sW9XZW5xK95CXBHrwNFiK"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
         "name": "STATE OF MIND",
         "url": "https://open.spotify.com/album/5qTP3Akjr05OV0ZdSH7Mcx"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 192227,
       "name": "STATE OF MIND",
       "url": "https://open.spotify.com/track/6jHxHUv9jF1ss5NAkG6JPo"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
+        "name": "Waist",
+        "url": "https://open.spotify.com/album/4aRqZD1I60EoU85eNCVAil"
+      },
+      "artists": [
+        {
+          "name": "OMAH LAY",
+          "url": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
+        }
+      ],
+      "duration_ms": 165625,
+      "name": "Waist",
+      "url": "https://open.spotify.com/track/3sW9XZW5xK95CXBHrwNFiK"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -771,22 +771,6 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "I Can't Look Away",
-        "url": "https://open.spotify.com/album/2HEGk0UAA3nUK0SEOoj53T"
-      },
-      "artists": [
-        {
-          "name": "Mr. P",
-          "url": "https://open.spotify.com/artist/4JiEictrOAo2rWNEiPwruJ"
-        }
-      ],
-      "duration_ms": 186428,
-      "name": "I Can't Look Away",
-      "url": "https://open.spotify.com/track/3MOyzHlWaBeOj1PmA2mI9k"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
         "name": "WHY LOVE",
         "url": "https://open.spotify.com/album/5bQKiaMHTdJcn4fxPs9MCk"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 210000,
       "name": "WHY LOVE",
       "url": "https://open.spotify.com/track/4uLBwGnr1U3ctcDZrnVEgK"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
+        "name": "I Can't Look Away",
+        "url": "https://open.spotify.com/album/2HEGk0UAA3nUK0SEOoj53T"
+      },
+      "artists": [
+        {
+          "name": "Mr. P",
+          "url": "https://open.spotify.com/artist/4JiEictrOAo2rWNEiPwruJ"
+        }
+      ],
+      "duration_ms": 186428,
+      "name": "I Can't Look Away",
+      "url": "https://open.spotify.com/track/3MOyzHlWaBeOj1PmA2mI9k"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1219,30 +1219,6 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "ENJOYMENT",
-        "url": "https://open.spotify.com/album/6XeFNGknKUSeZh7Gboegur"
-      },
-      "artists": [
-        {
-          "name": "Poco Lee",
-          "url": "https://open.spotify.com/artist/63NVCM00HP3vWokNnWQAIc"
-        },
-        {
-          "name": "Mavo",
-          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
-        },
-        {
-          "name": "Diamond Boy",
-          "url": "https://open.spotify.com/artist/2Mr8ln1UwCpIFb1KeeS5TE"
-        }
-      ],
-      "duration_ms": 175714,
-      "name": "ENJOYMENT",
-      "url": "https://open.spotify.com/track/54ZS9DcCVy0jcsTqHSFLyi"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
         "name": "Turn Off The Lights",
         "url": "https://open.spotify.com/album/6muXgX86KpOiFDo0P07e7d"
       },
@@ -1271,6 +1247,30 @@
       "duration_ms": 263683,
       "name": "Yebo",
       "url": "https://open.spotify.com/track/3GLF4uV3uS1ImSEPyhLZLp"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
+        "name": "ENJOYMENT",
+        "url": "https://open.spotify.com/album/6XeFNGknKUSeZh7Gboegur"
+      },
+      "artists": [
+        {
+          "name": "Poco Lee",
+          "url": "https://open.spotify.com/artist/63NVCM00HP3vWokNnWQAIc"
+        },
+        {
+          "name": "Mavo",
+          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+        },
+        {
+          "name": "Diamond Boy",
+          "url": "https://open.spotify.com/artist/2Mr8ln1UwCpIFb1KeeS5TE"
+        }
+      ],
+      "duration_ms": 175714,
+      "name": "ENJOYMENT",
+      "url": "https://open.spotify.com/track/54ZS9DcCVy0jcsTqHSFLyi"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1351,6 +1351,30 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "KING COAL",
+        "url": "https://open.spotify.com/album/6KPqebNAhpIVGeDzjaATxr"
+      },
+      "artists": [
+        {
+          "name": "Wande Coal",
+          "url": "https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla"
+        },
+        {
+          "name": "Ruger",
+          "url": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
+        },
+        {
+          "name": "BNXN",
+          "url": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        }
+      ],
+      "duration_ms": 188803,
+      "name": "GBESUNMO",
+      "url": "https://open.spotify.com/track/4erCeMYq7wsuiKTpBF69hH"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Gbewa",
         "url": "https://open.spotify.com/album/5LdDFKxukpwLfgEa8lwPU1"
       },
@@ -1387,30 +1411,6 @@
       "duration_ms": 188571,
       "name": "Amapiano",
       "url": "https://open.spotify.com/track/6w4J9f2gDOyBoKr2Rux5jF"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "KING COAL",
-        "url": "https://open.spotify.com/album/6KPqebNAhpIVGeDzjaATxr"
-      },
-      "artists": [
-        {
-          "name": "Wande Coal",
-          "url": "https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla"
-        },
-        {
-          "name": "Ruger",
-          "url": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
-        },
-        {
-          "name": "BNXN",
-          "url": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
-        }
-      ],
-      "duration_ms": 188803,
-      "name": "GBESUNMO",
-      "url": "https://open.spotify.com/track/4erCeMYq7wsuiKTpBF69hH"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1455,18 +1455,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "Therapy",
-        "url": "https://open.spotify.com/album/72n0SWvOXmuOknE5agQXxU"
+        "name": "Fuji Convoy (Remix) [with Olamide]",
+        "url": "https://open.spotify.com/album/6yUvqrLcgIePDq82v6AGTg"
       },
       "artists": [
         {
-          "name": "Ema Onigah",
-          "url": "https://open.spotify.com/artist/3xl6xQ0sIWIWE6tiUW3hwD"
+          "name": "LYRXX",
+          "url": "https://open.spotify.com/artist/6IP3yCr9AOjbbB3CdXq06G"
+        },
+        {
+          "name": "Olamide",
+          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
         }
       ],
-      "duration_ms": 163993,
-      "name": "Therapy",
-      "url": "https://open.spotify.com/track/6kHHEy1fKfQVmtvqiMupzQ"
+      "duration_ms": 140613,
+      "name": "Fuji Convoy (with Olamide) - Remix",
+      "url": "https://open.spotify.com/track/5WgxLmxBRtkhTXyHKy56of"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1487,6 +1491,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Therapy",
+        "url": "https://open.spotify.com/album/72n0SWvOXmuOknE5agQXxU"
+      },
+      "artists": [
+        {
+          "name": "Ema Onigah",
+          "url": "https://open.spotify.com/artist/3xl6xQ0sIWIWE6tiUW3hwD"
+        }
+      ],
+      "duration_ms": 163993,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/6kHHEy1fKfQVmtvqiMupzQ"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Cash Flow (feat. Wizkid)",
         "url": "https://open.spotify.com/album/5KAL8vFHHE5cbRZaPfDx8F"
       },
@@ -1503,26 +1523,6 @@
       "duration_ms": 174628,
       "name": "Cash Flow (feat. Wizkid)",
       "url": "https://open.spotify.com/track/4SjfsqsR3TIR3SO7kcTlFX"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Fuji Convoy (Remix) [with Olamide]",
-        "url": "https://open.spotify.com/album/6yUvqrLcgIePDq82v6AGTg"
-      },
-      "artists": [
-        {
-          "name": "LYRXX",
-          "url": "https://open.spotify.com/artist/6IP3yCr9AOjbbB3CdXq06G"
-        },
-        {
-          "name": "Olamide",
-          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
-        }
-      ],
-      "duration_ms": 140613,
-      "name": "Fuji Convoy (with Olamide) - Remix",
-      "url": "https://open.spotify.com/track/5WgxLmxBRtkhTXyHKy56of"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1551,6 +1551,26 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Gazo (Trap Dreams)",
+        "url": "https://open.spotify.com/album/6yRyqG0ge0sKL01dbi8QUV"
+      },
+      "artists": [
+        {
+          "name": "Teee Dollar",
+          "url": "https://open.spotify.com/artist/5oOifbswnej7XvdPuZ9ktd"
+        },
+        {
+          "name": "Kpee",
+          "url": "https://open.spotify.com/artist/0R0U0reEPZrIBPCu9dp1Jf"
+        }
+      ],
+      "duration_ms": 128987,
+      "name": "Gazo - Trap Dreams",
+      "url": "https://open.spotify.com/track/1hRuogsc4wKZ5Voipr64zz"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Dance for Jesus",
         "url": "https://open.spotify.com/album/12pkgxsoiyh5Kq7DreKBxp"
       },
@@ -1571,26 +1591,6 @@
       "duration_ms": 200948,
       "name": "Dance for Jesus",
       "url": "https://open.spotify.com/track/7ARtgoelqoU6QGi7fuoQnR"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Gazo (Trap Dreams)",
-        "url": "https://open.spotify.com/album/6yRyqG0ge0sKL01dbi8QUV"
-      },
-      "artists": [
-        {
-          "name": "Teee Dollar",
-          "url": "https://open.spotify.com/artist/5oOifbswnej7XvdPuZ9ktd"
-        },
-        {
-          "name": "Kpee",
-          "url": "https://open.spotify.com/artist/0R0U0reEPZrIBPCu9dp1Jf"
-        }
-      ],
-      "duration_ms": 128987,
-      "name": "Gazo - Trap Dreams",
-      "url": "https://open.spotify.com/track/1hRuogsc4wKZ5Voipr64zz"
     },
     {
       "added_at": "2026-12-11 00:01:42",

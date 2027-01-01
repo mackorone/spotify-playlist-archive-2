@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 210804,
+  "num_followers": 210806,
   "original_name": "This Is Macklemore",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADatH/Tw8OwLPNOMXfTpsd0",
+  "snapshot_id": "azRJgAAAAAAg23kljVwciy5Z0ATQmRy2",
   "tracks": [
     {
       "added_at": null,
@@ -527,6 +527,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "GEMINI",
+        "url": "https://open.spotify.com/album/72qA6s4fjF8Y2VX1UDMfp2"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        },
+        {
+          "name": "Eric Nally",
+          "url": "https://open.spotify.com/artist/3NoeRIxHApi6qe4yan2Vnn"
+        }
+      ],
+      "duration_ms": 214720,
+      "name": "Ain't Gonna Die Tonight (feat. Eric Nally)",
+      "url": "https://open.spotify.com/track/1FgmP7AOTcn7MGYmImj0kn"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
         "url": "https://open.spotify.com/album/3hnZUQIXpDRh3o9IYhkmae"
       },
@@ -551,26 +571,6 @@
       "duration_ms": 317725,
       "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
       "url": "https://open.spotify.com/track/77BOEFqrLR4GorhMHwUYoG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "GEMINI",
-        "url": "https://open.spotify.com/album/72qA6s4fjF8Y2VX1UDMfp2"
-      },
-      "artists": [
-        {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-        },
-        {
-          "name": "Eric Nally",
-          "url": "https://open.spotify.com/artist/3NoeRIxHApi6qe4yan2Vnn"
-        }
-      ],
-      "duration_ms": 214720,
-      "name": "Ain't Gonna Die Tonight (feat. Eric Nally)",
-      "url": "https://open.spotify.com/track/1FgmP7AOTcn7MGYmImj0kn"
     },
     {
       "added_at": null,
@@ -847,22 +847,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wednesday Morning",
-        "url": "https://open.spotify.com/album/49wNLtuTxXQtzmDV4rsmNp"
-      },
-      "artists": [
-        {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-        }
-      ],
-      "duration_ms": 235409,
-      "name": "Wednesday Morning",
-      "url": "https://open.spotify.com/track/5Kuw0zF0A3nOSgwu8XLBsY"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Lesser Oceans",
         "url": "https://open.spotify.com/album/3BHWgxELnhUxh6O3MnNKTp"
       },
@@ -883,6 +867,22 @@
       "duration_ms": 235557,
       "name": "Arrows (feat. Macklemore & Ryan Lewis)",
       "url": "https://open.spotify.com/track/6nTqAwkbh7I2ij0N52dxiw"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Wednesday Morning",
+        "url": "https://open.spotify.com/album/49wNLtuTxXQtzmDV4rsmNp"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        }
+      ],
+      "duration_ms": 235409,
+      "name": "Wednesday Morning",
+      "url": "https://open.spotify.com/track/5Kuw0zF0A3nOSgwu8XLBsY"
     },
     {
       "added_at": null,

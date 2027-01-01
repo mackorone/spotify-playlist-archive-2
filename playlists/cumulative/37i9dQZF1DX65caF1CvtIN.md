@@ -4,7 +4,7 @@
 
 > Quiet piano for hope and acceptance in times of hardship.
 
-298 songs - 13 hr 5 min
+299 songs - 13 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -222,6 +222,7 @@
 | [Sail Away](https://open.spotify.com/track/44BFfYMUdKogtMSJJZAhvk) | [Matthew L\. Fisher](https://open.spotify.com/artist/2ih4rjK8ZgiEpVu3BJ6sUb) | [Sail Away](https://open.spotify.com/album/52H4dLx4r4FowOjCJ83v3h) | 2:19 | 2026-05-08 |  |
 | [San Siro](https://open.spotify.com/track/2XXnGBKuvfcpfVvRgBEdvP) | [Finley Rhone](https://open.spotify.com/artist/03Usizud7onAiPocQkcK5V) | [San Remo](https://open.spotify.com/album/7n4ZFIcNUM7GjyLd9FWNnA) | 2:50 | 2022-08-03 | 2026-08-28 |
 | [Satie: Gymnopédie No.1](https://open.spotify.com/track/5aRTQmLKpQ7tqW7HL5jS1h) | [Erik Satie](https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK), [Émilie Austen](https://open.spotify.com/artist/0VBM7sf39UxouwL5uw0tdf) | [Satie for Reading](https://open.spotify.com/album/5nQ5rhLxxdpwN6Zd8kH1Ie) | 3:52 | 2022-08-03 | 2025-01-15 |
+| [Saudade](https://open.spotify.com/track/4P3L7RQHNPJXgWNIByr0IW) | [Rudy Bloom](https://open.spotify.com/artist/6kw1TTFYSs8rMUKWOm7kTI) | [Saudade](https://open.spotify.com/album/3RL6V9Ekcf7yzZQfQFqcFb) | 2:33 | 2027-01-01 |  |
 | [Scelta del percorso](https://open.spotify.com/track/2n5aztOAXcDEw7ssl1ORkN) | [Riccardo Lettiere](https://open.spotify.com/artist/5umUIBjnV8j12Qu5Zeni2x) | [Scelta del percorso](https://open.spotify.com/album/2gZekZwpvqoTHPG6zRpVRv) | 2:06 | 2022-08-03 |  |
 | [Schouderklopje](https://open.spotify.com/track/75lSZRCyAUovkaOe3r2cdg) | [Bádji](https://open.spotify.com/artist/45BoSxjlYeE9ApOqoiWkNC) | [Schouderklopje](https://open.spotify.com/album/5FXrD9YWeB5uw3lROmynq0) | 2:26 | 2022-08-03 | 2024-12-04 |
 | [Se Réveiller](https://open.spotify.com/track/5NZHO5vtIllEHntPiTwfwd) | [Eugène Arnaud](https://open.spotify.com/artist/41MsWLfnAsYZTlfNAllHa8) | [Se Réveiller](https://open.spotify.com/album/6zGXtuaQh1J6UHyd2Su7zt) | 3:03 | 2022-08-03 | 2024-10-01 |

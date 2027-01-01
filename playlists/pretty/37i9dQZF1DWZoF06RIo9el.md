@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 
 > Las favoritas de diciembre 2026\. Cover: Hamilton & Sech
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,531,273 likes - 55 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,531,127 likes - 55 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 | 8 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 9 | [Amor De Antes](https://open.spotify.com/track/2YyYPBsc4aBgtTTWZka90i) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [Herencia De Grandes](https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz) | [Amor De Antes](https://open.spotify.com/album/6QvRIL67RYsbP5ZOsED6rD) | 3:02 |
 | 10 | [Dreamer Hats](https://open.spotify.com/track/1ZTBkD8l4rsiZUfsxDjMRI) | [Omar Camacho](https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ) | [Dreamer Hats](https://open.spotify.com/album/3fyvfbMSBjVFB5jHq5Dvqb) | 2:18 |
-| 11 | [Es de Tejas](https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Pisteando Con La Regida, Vol\. 4](https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB) | 3:21 |
-| 12 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
+| 11 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
+| 12 | [Es de Tejas](https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Pisteando Con La Regida, Vol\. 4](https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB) | 3:21 |
 | 13 | [La Falda](https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd) | [Judeline](https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q) | [La Falda](https://open.spotify.com/album/0tbf8UBDFwP0zMfcc7zqJh) | 2:35 |
 | 14 | [carita linda ;\)](https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL) | [Alleh](https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p) | [carita linda ;\)](https://open.spotify.com/album/3al9PBD5XqE5XWYPfySKdx) | 3:30 |
 | 15 | [CUÍDATE MIJO](https://open.spotify.com/track/70PpZcWYl120zIZBu8dwq3) | [Ovi](https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv), [Victor Mendivil](https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce), [Kris R.](https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK) | [CUÍDATE MIJO](https://open.spotify.com/album/6jX8T0A5DwfBIdAo8h9P1H) | 5:41 |
@@ -51,8 +51,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZoF06RIo9el.md) - [plain]
 | 41 | [DR\. STRANGE](https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8) | [Anakin Larios](https://open.spotify.com/artist/4odik7BzbLv2khRorJG2Lh), [Diferente Nivel](https://open.spotify.com/artist/5dHdCFMXwl9JofjKjS1MW0) | [DR\. STRANGE](https://open.spotify.com/album/67WRjyo3MxIFQ1iAd2tPrz) | 2:43 |
 | 42 | [bark bark bark](https://open.spotify.com/track/6Ik4yw27YQfVhhTt1tOtmV) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [bark bark bark](https://open.spotify.com/album/0PindUKbZh2ZFkgILpvTH6) | 2:26 |
 | 43 | [SOBREVALORADO](https://open.spotify.com/track/5d4A5YskfqBAFcIAny3zVm) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp) | [CARISMA](https://open.spotify.com/album/0AAfjNV5Nf9ATaMKXR5fQt) | 3:03 |
-| 44 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
-| 45 | [De Cero](https://open.spotify.com/track/3nr0sRIoRugpqeF1PUYt6k) | [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [De Cero](https://open.spotify.com/album/0hskREe3oBksLnJHnawkk6) | 2:50 |
+| 44 | [De Cero](https://open.spotify.com/track/3nr0sRIoRugpqeF1PUYt6k) | [Martox](https://open.spotify.com/artist/2kt9iXyIMY6yv45SapEw5r) | [De Cero](https://open.spotify.com/album/0hskREe3oBksLnJHnawkk6) | 2:50 |
+| 45 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
 | 46 | [HEELS](https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2) | [fidoisblue](https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI) | [HEELS](https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S) | 2:31 |
 | 47 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 48 | [me cuidas!](https://open.spotify.com/track/4Qo3BGa95WkK0wEssoM15X) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [me cuidas!](https://open.spotify.com/album/5clxHG7ty01B6ZS2Vdy0uH) | 3:12 |

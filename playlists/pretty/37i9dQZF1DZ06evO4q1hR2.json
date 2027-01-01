@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 86603,
+  "num_followers": 86639,
   "original_name": "This Is El Coyote Y Su Banda Tierra Santa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADQUI8DOE+YNdOExTPkH5CO",
+  "snapshot_id": "azRJgAAAAAAHopyqHCQxYyrlFRL5+JkP",
   "tracks": [
     {
       "added_at": null,
@@ -399,22 +399,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Evolucion De Una Estrella",
-        "url": "https://open.spotify.com/album/6k7d21DElnpqLJJZ9f1TEl"
-      },
-      "artists": [
-        {
-          "name": "El Coyote Y Su Banda Tierra Santa",
-          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
-        }
-      ],
-      "duration_ms": 179853,
-      "name": "Pu\u00f1o De Tierra",
-      "url": "https://open.spotify.com/track/6nAwNfJ1kxO5r2EWClqW1b"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "El Rancho Grande",
         "url": "https://open.spotify.com/album/2EsT6h6uz0AUyozpqoJh7e"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 121026,
       "name": "El \u00daltimo Trago",
       "url": "https://open.spotify.com/track/20UlSvvTAh3C0Mdxetu5OU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Evolucion De Una Estrella",
+        "url": "https://open.spotify.com/album/6k7d21DElnpqLJJZ9f1TEl"
+      },
+      "artists": [
+        {
+          "name": "El Coyote Y Su Banda Tierra Santa",
+          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
+        }
+      ],
+      "duration_ms": 179853,
+      "name": "Pu\u00f1o De Tierra",
+      "url": "https://open.spotify.com/track/6nAwNfJ1kxO5r2EWClqW1b"
     },
     {
       "added_at": null,
@@ -519,22 +519,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Concedeme",
-        "url": "https://open.spotify.com/album/74dTTdKKCU5SXZpJvdSygY"
-      },
-      "artists": [
-        {
-          "name": "El Coyote Y Su Banda Tierra Santa",
-          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
-        }
-      ],
-      "duration_ms": 146533,
-      "name": "Amargo Dolor",
-      "url": "https://open.spotify.com/track/40Xi96Q11Z05FmQJCLqH2G"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "3 Grandes De La Banda En Homenaje A Jos\u00e9 Alfredo Jim\u00e9nez",
         "url": "https://open.spotify.com/album/7MqSnitKxSy1vMXb35250u"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 170856,
       "name": "Correteando El Sue\u00f1o",
       "url": "https://open.spotify.com/track/3p35HhV0nqCaIsZKRC7uqB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Concedeme",
+        "url": "https://open.spotify.com/album/74dTTdKKCU5SXZpJvdSygY"
+      },
+      "artists": [
+        {
+          "name": "El Coyote Y Su Banda Tierra Santa",
+          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
+        }
+      ],
+      "duration_ms": 146533,
+      "name": "Amargo Dolor",
+      "url": "https://open.spotify.com/track/40Xi96Q11Z05FmQJCLqH2G"
     },
     {
       "added_at": null,
@@ -651,6 +651,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "D\u00e9cimo Aniversario",
+        "url": "https://open.spotify.com/album/31w209dWhowxYQiiTqA83o"
+      },
+      "artists": [
+        {
+          "name": "El Coyote Y Su Banda Tierra Santa",
+          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
+        }
+      ],
+      "duration_ms": 199862,
+      "name": "El Muchacho Alegre",
+      "url": "https://open.spotify.com/track/01LeEyv86LvofZivnABTXN"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Coleccion Suprema",
         "url": "https://open.spotify.com/album/5IUhaLA9PFfj1UgknJ0I5f"
       },
@@ -679,22 +695,6 @@
       "duration_ms": 174840,
       "name": "Amor Imposible",
       "url": "https://open.spotify.com/track/6QxIAW54300NHUEpSCOfRq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "D\u00e9cimo Aniversario",
-        "url": "https://open.spotify.com/album/31w209dWhowxYQiiTqA83o"
-      },
-      "artists": [
-        {
-          "name": "El Coyote Y Su Banda Tierra Santa",
-          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
-        }
-      ],
-      "duration_ms": 199862,
-      "name": "El Muchacho Alegre",
-      "url": "https://open.spotify.com/track/01LeEyv86LvofZivnABTXN"
     },
     {
       "added_at": null,

@@ -193,6 +193,24 @@
     },
     {
       "album": {
+        "name": "Misadventures",
+        "url": "https://open.spotify.com/album/4wIX07SiESzMbSLCK3qCWQ"
+      },
+      "artists": [
+        {
+          "name": "Pierce The Veil",
+          "url": "https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284666,
+      "name": "Bedless",
+      "url": "https://open.spotify.com/track/3bkkbLyK4GIeg4wxIz4ajY"
+    },
+    {
+      "album": {
         "name": "bedrott",
         "url": "https://open.spotify.com/album/0a9A5YTj5U1wBb9PwxSkMU"
       },

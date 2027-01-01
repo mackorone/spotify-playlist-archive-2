@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 
 > 1M x 0 🔫,  comprar a casa da mãe
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,550,693 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,550,672 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 | 49 | [AMAPIANO](https://open.spotify.com/track/54WDtiswuc64xwQLgeAnYp) | [Tevito](https://open.spotify.com/artist/6CWmfPTRsOY4dVgOjaMimf), [Fahel](https://open.spotify.com/artist/6eBQDBWq5rlP76s4TpOHCC) | [AMAPIANO](https://open.spotify.com/album/7HAMSpW7LYgEsvfpzgfADk) | 2:08 |
 | 50 | [menó ruim](https://open.spotify.com/track/50eSvPxeeBFWTEIgJD5TaW) | [KayG](https://open.spotify.com/artist/23FGpj6N9wtORIuMoXu9Uk), [MIB](https://open.spotify.com/artist/4xosFqu0sMEWvyR5Ye567q) | [menó ruim](https://open.spotify.com/album/7Bt3Y7l2TXrCtxBEpuSkeU) | 2:13 |
 
-Snapshot ID: `AAAAAAtp6csocGc9xD0T8MCmsBy0mNy5`
+Snapshot ID: `AAAAAHKT42mBH7pirKIE/a4Grz2gXmXm`

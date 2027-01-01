@@ -1,12 +1,12 @@
 {
   "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
-  "num_followers": 77612,
+  "num_followers": 77622,
   "original_name": "Latest Kannada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPDwHfmbGZ5KEPzd6cBo6Mw2ma20",
+  "snapshot_id": "AAAAAEM+mHfiETRS3GWXLkMjGNaM70fl",
   "tracks": [
     {
       "added_at": "2026-12-04 10:50:32",
@@ -179,6 +179,26 @@
       "duration_ms": 203452,
       "name": "Rise Song - From \"Slum Dog 33 Temple Road - Kannada\"",
       "url": "https://open.spotify.com/track/6FqkEOox8TeiOCgsNVasNv"
+    },
+    {
+      "added_at": "2026-12-31 08:01:05",
+      "album": {
+        "name": "Raaga Of Love (From \"Hosajeevana\")",
+        "url": "https://open.spotify.com/album/5cgNkjq4jYFAZ0evNtuEAU"
+      },
+      "artists": [
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        },
+        {
+          "name": "Sumukha Rao",
+          "url": "https://open.spotify.com/artist/5qFoe8VUYO7e3tqO25GTyQ"
+        }
+      ],
+      "duration_ms": 260263,
+      "name": "Raaga Of Love - From \"Hosajeevana\"",
+      "url": "https://open.spotify.com/track/5885fOV5zS7ofOLwdKuUf7"
     },
     {
       "added_at": "2026-12-15 07:25:45",
@@ -2277,34 +2297,6 @@
       "url": "https://open.spotify.com/track/0kguiyaUGu1cjy5XjcR6FC"
     },
     {
-      "added_at": "2026-10-05 15:06:02",
-      "album": {
-        "name": "Sakhiye (From \"SHANKARABHARANNA\")",
-        "url": "https://open.spotify.com/album/7mnoccQFJOGjOn88ZIBT5Q"
-      },
-      "artists": [
-        {
-          "name": "Charanraj MR",
-          "url": "https://open.spotify.com/artist/002yVW3Yn595KWy74buQ1k"
-        },
-        {
-          "name": "Dhananjay Ranjan",
-          "url": "https://open.spotify.com/artist/3lCmfZPOZc1x3kmphuR96p"
-        },
-        {
-          "name": "Karthik Chennoji Rao",
-          "url": "https://open.spotify.com/artist/5KgNFugdTwo3Ut6cO4rBKu"
-        },
-        {
-          "name": "Sid Sriram",
-          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
-        }
-      ],
-      "duration_ms": 263000,
-      "name": "Sakhiye (From \"SHANKARABHARANNA\")",
-      "url": "https://open.spotify.com/track/0aUrQaw7LwOifp2ZLw3SH2"
-    },
-    {
       "added_at": "2026-10-13 11:06:58",
       "album": {
         "name": "Parapancha Dundu Dundu (From \"Hulibeera\")",
@@ -2351,34 +2343,6 @@
       "duration_ms": 266144,
       "name": "Neenillade",
       "url": "https://open.spotify.com/track/1AnfXISgiKDaXLYHYuPSvn"
-    },
-    {
-      "added_at": "2026-10-05 15:06:02",
-      "album": {
-        "name": "Lavalavike (From \"PARTNER\")",
-        "url": "https://open.spotify.com/album/6Yvq4vLSxmBiKfccEDGJhT"
-      },
-      "artists": [
-        {
-          "name": "Nakul Abhyankar",
-          "url": "https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD"
-        },
-        {
-          "name": "Kaviraj",
-          "url": "https://open.spotify.com/artist/4QGaxjeQKdSWgWzzwUa1tM"
-        },
-        {
-          "name": "Karthik",
-          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
-        },
-        {
-          "name": "Ramya Abhyankar",
-          "url": "https://open.spotify.com/artist/4YbZOWepERv4Ezd1U0gbLH"
-        }
-      ],
-      "duration_ms": 283144,
-      "name": "Lavalavike (From \"PARTNER\")",
-      "url": "https://open.spotify.com/track/23q3LTssZyS2ejL9BbUNue"
     },
     {
       "added_at": "2026-10-05 15:06:02",

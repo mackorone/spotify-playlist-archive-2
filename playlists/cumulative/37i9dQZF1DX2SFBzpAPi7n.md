@@ -4,7 +4,7 @@
 
 > K'ID = Korean ID\. Welcome to the K\-Rock anthem! \(Cover: DASUTT\) \(핫한 국내 록 음악을 만나보세요!\)
 
-1,246 songs - 3 day 3 hr 53 min
+1,247 songs - 3 day 3 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -623,7 +623,7 @@
 | [Love is No Sin](https://open.spotify.com/track/1kpRu51hGlJmBbJoQMchoJ) | [SORAN](https://open.spotify.com/artist/7eZGd0sv1TxpOwzyKc9P4R) | [DREAM](https://open.spotify.com/album/1MlNC3YWsy0afgtXfmRXaU) | 3:03 | 2025-10-20 |  |
 | [Love Language](https://open.spotify.com/track/6w9SgpKIzB54R2xHml1UPP) | [Kim Min Seok \(MeloMance\)](https://open.spotify.com/artist/3CHn74oCO6xiThDGQcDMeA) | [Can This Love Be Translated? \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/5Qg2iNuV6zTCGlIYunvvTd) | 3:05 | 2026-01-19 | 2026-12-18 |
 | [Love Me or Hate Me](https://open.spotify.com/track/2Qv01mVwY3815XuoXm6Upc) | [Song Soo Woo](https://open.spotify.com/artist/4X7gkJU9fcWMHeUS5BLWsr) | [Love Me or Hate Me](https://open.spotify.com/album/1yNeoN1SL2MCc1fef56l5y) | 2:39 | 2022-04-22 | 2022-07-29 |
-| [Love me or Leave me](https://open.spotify.com/track/4MwsWZDbTS2vUwfiwKW3c1) | [DAY6](https://open.spotify.com/artist/5TnQc2N1iKlFjYD7CPGvFc) | [The Book of Us : The Demon](https://open.spotify.com/album/1h59ktsm36nQJcnporccIt) | 3:42 | 2025-03-17 |  |
+| [Love me or Leave me](https://open.spotify.com/track/4MwsWZDbTS2vUwfiwKW3c1) | [DAY6](https://open.spotify.com/artist/5TnQc2N1iKlFjYD7CPGvFc) | [The Book of Us : The Demon](https://open.spotify.com/album/1h59ktsm36nQJcnporccIt) | 3:42 | 2025-03-17 | 2027-01-01 |
 | [LOVE OF MY LIFE](https://open.spotify.com/track/5BbGmPkxTB60Ojn7Diu4pY) | [Cha Woo Joo](https://open.spotify.com/artist/6mScVyqAyNG48yrL20Rdd4) | [LOVE OF MY LIFE](https://open.spotify.com/album/64lsqGTxNQfp8di15Xjplv) | 3:04 | 2024-11-12 | 2024-12-24 |
 | [Love Scene](https://open.spotify.com/track/4msc0gNZXxZYWdRUlQgDsj) | [ANDOR](https://open.spotify.com/artist/1N4zN6Xe63rCtdDUDdnIDL) | [Love Scene](https://open.spotify.com/album/32qhbNn4vBYHQGlmN33BP4) | 5:32 | 2022-07-22 | 2022-08-02 |
 | [LOVE TODAY](https://open.spotify.com/track/1oyuzoohgPr3SXcVa3gS4g) | [BTOB](https://open.spotify.com/artist/2hcsKca6hCfFMwwdbFvenJ) | [BTODAY](https://open.spotify.com/album/6zL4ZHKGmKkzQktkjGOq1K) | 3:07 | 2025-03-06 | 2025-04-12 |
@@ -778,6 +778,7 @@
 | [PARTY](https://open.spotify.com/track/2jtWXVlL3KBa174BjXJi3s) | [KARDI](https://open.spotify.com/artist/6v8xPUDPu5hQlu0GrYHyOE) | [PARTY](https://open.spotify.com/album/0kDkTW1381ddDzzjq181Eo) | 3:20 | 2023-06-22 | 2023-07-25 |
 | [PASS](https://open.spotify.com/track/0V32dVXNkIfrRrenhbR0Sz) | [AxMxP](https://open.spotify.com/artist/2XUQUIfzPtEZtkjU0D9y8C) | [Amplify My Way](https://open.spotify.com/album/7IuDZgFQceNCdHLYNUGCZD) | 2:38 | 2026-01-22 | 2026-02-02 |
 | [Password 486](https://open.spotify.com/track/1KrreL8nKfx44ibk9sd9Cu) | [BIGONE](https://open.spotify.com/artist/0bQhUyXffQjkd6horP6fKX) | [Password 486](https://open.spotify.com/album/6pZdY6TKxDTkk6Ndi3eOt1) | 3:18 | 2022-09-01 | 2022-10-01 |
+| [Pause](https://open.spotify.com/track/6mwnhpSXiGjlbkLAUX7TQU) | [Eddie and the Bricks](https://open.spotify.com/artist/2FSpLqT9FBl8OX4J3IWTto) | [EXchange3, Pt\. 3 \(Original Soundtrack\)](https://open.spotify.com/album/3aGd05iXdo8XsIU4lWaF9C) | 2:49 | 2026-12-30 |  |
 | [PDSG](https://open.spotify.com/track/7h64srBKgw9bmocbk3EmGQ) | [April 2nd](https://open.spotify.com/artist/6p2HEgiJp6Dr0DI9p5n7nr) | [PDSG](https://open.spotify.com/album/1Owmn3lrAQzRTMtnlNfhCd) | 4:03 | 2022-05-11 | 2022-06-26 |
 | [Peachy](https://open.spotify.com/track/7m9TTtjVC8QOByp3SKFf6s) | [MRCH](https://open.spotify.com/artist/4S0q5n7ZzNzeiW0dAUnYHl) | [Peachy](https://open.spotify.com/album/5yu53vfvfv6IE6lZ98xViM) | 3:29 | 2025-08-21 | 2025-09-06 |
 | [Peanut Butter & Tears](https://open.spotify.com/track/05QrjMU5kHV7dpyNmSxqdv) | [DPR IAN](https://open.spotify.com/artist/2o8gT0fQmFxGNbowbdgeZe) | [Peanut Butter & Tears](https://open.spotify.com/album/7FxcCo8w3LEpJsZuFhsO4I) | 3:45 | 2024-06-05 | 2024-11-07 |

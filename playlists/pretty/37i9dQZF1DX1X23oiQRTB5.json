@@ -1,31 +1,15 @@
 {
-  "description": "SDM au top de la premi\u00e8re playlist de rap fran\u00e7ais.",
-  "num_followers": 2413341,
+  "description": "Ninho au top de la premi\u00e8re playlist de rap fran\u00e7ais.",
+  "num_followers": 2413060,
   "original_name": "PVNCHLNRS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI1qNCbETe8q/LURKHAi73Ce+u23",
+  "snapshot_id": "AAAAADg+ZNVOvxtcjoLL2F8h5dE7SpF0",
   "tracks": [
     {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "IN INFINITUM",
-        "url": "https://open.spotify.com/album/0TTw79ACe1zYcMGZxuFhM0"
-      },
-      "artists": [
-        {
-          "name": "SDM",
-          "url": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
-        }
-      ],
-      "duration_ms": 187880,
-      "name": "\u00c7A CHAUFFE",
-      "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "M.I.L.S 4 (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2dYzdvprtQxTjRERTd4XsD"
@@ -41,7 +25,39 @@
       "url": "https://open.spotify.com/track/5dIeUtbhqDLrT61OmVis32"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "IN INFINITUM",
+        "url": "https://open.spotify.com/album/0TTw79ACe1zYcMGZxuFhM0"
+      },
+      "artists": [
+        {
+          "name": "SDM",
+          "url": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+        }
+      ],
+      "duration_ms": 187880,
+      "name": "\u00c7A CHAUFFE",
+      "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "CYBERTESLA",
+        "url": "https://open.spotify.com/album/5gYCJP14fCtr33zvD0dhdI"
+      },
+      "artists": [
+        {
+          "name": "L2B",
+          "url": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+        }
+      ],
+      "duration_ms": 178645,
+      "name": "CYBERTESLA",
+      "url": "https://open.spotify.com/track/30XuVaQikcrhVfiNRvbqfr"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Fille \u00e0 Papa",
         "url": "https://open.spotify.com/album/6WJKMOUNc5MI0l5CUp5fhl"
@@ -61,39 +77,39 @@
       "url": "https://open.spotify.com/track/2x7ItKbPQXhqXad1SwVnwS"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "Roman\u00e9e-Conti",
-        "url": "https://open.spotify.com/album/38n7kPXqXKoiqY3fR5b1Im"
+        "name": "NEPHILIM, pt. 1",
+        "url": "https://open.spotify.com/album/5BInayfWsCRPcpoREh5mcn"
       },
       "artists": [
         {
-          "name": "SCH",
-          "url": "https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2"
+          "name": "Zed",
+          "url": "https://open.spotify.com/artist/4reog9Hn84AuUWvGX5a2Yq"
         }
       ],
-      "duration_ms": 156778,
-      "name": "Roman\u00e9e-Conti",
-      "url": "https://open.spotify.com/track/4xoRewbqiYpq33SWfYGBN2"
+      "duration_ms": 134493,
+      "name": "Wetin Day",
+      "url": "https://open.spotify.com/track/29RDlOhGIcBo4Ydpz0NKHQ"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "CYBERTESLA",
-        "url": "https://open.spotify.com/album/5gYCJP14fCtr33zvD0dhdI"
+        "name": "BIR HAKEIM",
+        "url": "https://open.spotify.com/album/4bXz2X0dtOv60AdBf1TcB9"
       },
       "artists": [
         {
-          "name": "L2B",
-          "url": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+          "name": "Cherry Pie",
+          "url": "https://open.spotify.com/artist/6CLK013UumRbFXYJIYvRnz"
         }
       ],
-      "duration_ms": 178645,
-      "name": "CYBERTESLA",
-      "url": "https://open.spotify.com/track/30XuVaQikcrhVfiNRvbqfr"
+      "duration_ms": 243891,
+      "name": "BIR HAKEIM",
+      "url": "https://open.spotify.com/track/7kn0PLcflNzx1tC2dRm0BX"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "IN INFINITUM",
         "url": "https://open.spotify.com/album/0TTw79ACe1zYcMGZxuFhM0"
@@ -113,55 +129,7 @@
       "url": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "NEPHILIM, pt. 1",
-        "url": "https://open.spotify.com/album/5BInayfWsCRPcpoREh5mcn"
-      },
-      "artists": [
-        {
-          "name": "Zed",
-          "url": "https://open.spotify.com/artist/4reog9Hn84AuUWvGX5a2Yq"
-        }
-      ],
-      "duration_ms": 134493,
-      "name": "Wetin Day",
-      "url": "https://open.spotify.com/track/29RDlOhGIcBo4Ydpz0NKHQ"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "BIR HAKEIM",
-        "url": "https://open.spotify.com/album/4bXz2X0dtOv60AdBf1TcB9"
-      },
-      "artists": [
-        {
-          "name": "Cherry Pie",
-          "url": "https://open.spotify.com/artist/6CLK013UumRbFXYJIYvRnz"
-        }
-      ],
-      "duration_ms": 243891,
-      "name": "BIR HAKEIM",
-      "url": "https://open.spotify.com/track/7kn0PLcflNzx1tC2dRm0BX"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "J'peux pas reculer",
-        "url": "https://open.spotify.com/album/2RfovGYjGuShea8XyIdr1g"
-      },
-      "artists": [
-        {
-          "name": "Bouss",
-          "url": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
-        }
-      ],
-      "duration_ms": 161280,
-      "name": "Naomi Campbell",
-      "url": "https://open.spotify.com/track/1VClVW9jBWCuggaSXvakPJ"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Lululemon",
         "url": "https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P"
@@ -177,7 +145,7 @@
       "url": "https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "WpointM",
         "url": "https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8"
@@ -197,23 +165,23 @@
       "url": "https://open.spotify.com/track/2fsZNGcGb7KVfcp3PlXgcD"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "Memento MORI",
-        "url": "https://open.spotify.com/album/0YNsQqSz3F3sgNFXVjkxOd"
+        "name": "Roman\u00e9e-Conti",
+        "url": "https://open.spotify.com/album/38n7kPXqXKoiqY3fR5b1Im"
       },
       "artists": [
         {
-          "name": "Josman",
-          "url": "https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR"
+          "name": "SCH",
+          "url": "https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2"
         }
       ],
-      "duration_ms": 169049,
-      "name": "Memento MORI",
-      "url": "https://open.spotify.com/track/3u3NHYIAedYOLJ78nUYYLv"
+      "duration_ms": 156778,
+      "name": "Roman\u00e9e-Conti",
+      "url": "https://open.spotify.com/track/4xoRewbqiYpq33SWfYGBN2"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "BRACELET",
         "url": "https://open.spotify.com/album/4L898G8nVXcQJ6hkc9NYw6"
@@ -233,7 +201,23 @@
       "url": "https://open.spotify.com/track/6S8erJASTt3KImpljxcQiR"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "J'peux pas reculer",
+        "url": "https://open.spotify.com/album/2RfovGYjGuShea8XyIdr1g"
+      },
+      "artists": [
+        {
+          "name": "Bouss",
+          "url": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
+        }
+      ],
+      "duration_ms": 161280,
+      "name": "Naomi Campbell",
+      "url": "https://open.spotify.com/track/1VClVW9jBWCuggaSXvakPJ"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Noum\u00e9a",
         "url": "https://open.spotify.com/album/7lqhAywP57SUAnUBbR803I"
@@ -253,7 +237,91 @@
       "url": "https://open.spotify.com/track/6bTiBd9SYQxF4MbELTekG7"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "M\u00e9lo D\u00e9cal\u00e9",
+        "url": "https://open.spotify.com/album/0CPYOg6Axx4W3qFGqqbNcc"
+      },
+      "artists": [
+        {
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        }
+      ],
+      "duration_ms": 156066,
+      "name": "M\u00e9lo D\u00e9cal\u00e9",
+      "url": "https://open.spotify.com/track/4Olg35ikUrPTvhqwFWveRL"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "Roulette Russe",
+        "url": "https://open.spotify.com/album/16YcNlsPPEW1GaGw6G8ou9"
+      },
+      "artists": [
+        {
+          "name": "Lagui",
+          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+        }
+      ],
+      "duration_ms": 151384,
+      "name": "Roulette Russe",
+      "url": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "MANNSCHAFT",
+        "url": "https://open.spotify.com/album/5K2r7yCXWwPn4zGWZHuQFC"
+      },
+      "artists": [
+        {
+          "name": "JKSN",
+          "url": "https://open.spotify.com/artist/7IHsnK4J6QJQTjFNAxwERE"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Spow",
+      "url": "https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "FAST LIFE",
+        "url": "https://open.spotify.com/album/6veJjIj238yfsTg137hv4C"
+      },
+      "artists": [
+        {
+          "name": "L2B",
+          "url": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+        }
+      ],
+      "duration_ms": 140160,
+      "name": "Chanel",
+      "url": "https://open.spotify.com/track/0jyGEBJvHMxZhoI8768SIz"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "Sexy Nana",
+        "url": "https://open.spotify.com/album/0u7kWFTWJv57axLNMFxw30"
+      },
+      "artists": [
+        {
+          "name": "Aya Nakamura",
+          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+        },
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "duration_ms": 156254,
+      "name": "Sexy Nana",
+      "url": "https://open.spotify.com/track/0at2jRhqZ9lhzEILevQxkZ"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Diff\u00e9rent",
         "url": "https://open.spotify.com/album/7oIYfGvrSN74YK9cKCyxGq"
@@ -269,7 +337,39 @@
       "url": "https://open.spotify.com/track/2FuofUVE32dk7jRIvqirxU"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "NO SYSTEM",
+        "url": "https://open.spotify.com/album/5gmNwxHFLiaDNawNIDOAvQ"
+      },
+      "artists": [
+        {
+          "name": "Timar",
+          "url": "https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D"
+        }
+      ],
+      "duration_ms": 144715,
+      "name": "TON P\u00c8RE",
+      "url": "https://open.spotify.com/track/4dPCai0UbSSKt5TXM6EUfM"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "WpointM",
+        "url": "https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8"
+      },
+      "artists": [
+        {
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        }
+      ],
+      "duration_ms": 180186,
+      "name": "C\u0153ur De Pirate",
+      "url": "https://open.spotify.com/track/3KfdpLKJxBGrUnCw8KBOCR"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Mode de vie",
         "url": "https://open.spotify.com/album/0y9ISqbbVCaDmSZF7KgPsL"
@@ -289,87 +389,7 @@
       "url": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "M\u00e9lo D\u00e9cal\u00e9",
-        "url": "https://open.spotify.com/album/0CPYOg6Axx4W3qFGqqbNcc"
-      },
-      "artists": [
-        {
-          "name": "Tiakola",
-          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
-        }
-      ],
-      "duration_ms": 156066,
-      "name": "M\u00e9lo D\u00e9cal\u00e9",
-      "url": "https://open.spotify.com/track/4Olg35ikUrPTvhqwFWveRL"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "NO SYSTEM",
-        "url": "https://open.spotify.com/album/5gmNwxHFLiaDNawNIDOAvQ"
-      },
-      "artists": [
-        {
-          "name": "Timar",
-          "url": "https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D"
-        }
-      ],
-      "duration_ms": 144715,
-      "name": "TON P\u00c8RE",
-      "url": "https://open.spotify.com/track/4dPCai0UbSSKt5TXM6EUfM"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "FAST LIFE",
-        "url": "https://open.spotify.com/album/6veJjIj238yfsTg137hv4C"
-      },
-      "artists": [
-        {
-          "name": "L2B",
-          "url": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
-        }
-      ],
-      "duration_ms": 140160,
-      "name": "Chanel",
-      "url": "https://open.spotify.com/track/0jyGEBJvHMxZhoI8768SIz"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "Roulette Russe",
-        "url": "https://open.spotify.com/album/16YcNlsPPEW1GaGw6G8ou9"
-      },
-      "artists": [
-        {
-          "name": "Lagui",
-          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
-        }
-      ],
-      "duration_ms": 151384,
-      "name": "Roulette Russe",
-      "url": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "Et si j'\u00e9choue ?",
-        "url": "https://open.spotify.com/album/13DOol2YIm4SV5opoucJpu"
-      },
-      "artists": [
-        {
-          "name": "Bouss",
-          "url": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
-        }
-      ],
-      "duration_ms": 176146,
-      "name": "Cote \u00e0 la hausse",
-      "url": "https://open.spotify.com/track/3Kh2CbaeNyUp5PbjCh8PP5"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "ATL",
         "url": "https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2"
@@ -393,79 +413,27 @@
       "url": "https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "WpointM",
-        "url": "https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8"
+        "name": "Amiri",
+        "url": "https://open.spotify.com/album/6hV6hjrXHXpACouXF1LeAa"
       },
       "artists": [
         {
-          "name": "Tiakola",
-          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
-        }
-      ],
-      "duration_ms": 180186,
-      "name": "C\u0153ur De Pirate",
-      "url": "https://open.spotify.com/track/3KfdpLKJxBGrUnCw8KBOCR"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "MACAN GTS (feat. Lagui)",
-        "url": "https://open.spotify.com/album/33ZoJ6ORVsdZ6PYyeYMhkX"
-      },
-      "artists": [
-        {
-          "name": "HOUZ",
-          "url": "https://open.spotify.com/artist/2P5XNsALI1wxi2eZfSPPC8"
+          "name": "Le Crime",
+          "url": "https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX"
         },
         {
-          "name": "Lagui",
-          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+          "name": "Gambi",
+          "url": "https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ"
         }
       ],
-      "duration_ms": 185193,
-      "name": "MACAN GTS (feat. Lagui)",
-      "url": "https://open.spotify.com/track/6QxU7xpEW54id8eqeXeZkw"
+      "duration_ms": 176190,
+      "name": "Amiri",
+      "url": "https://open.spotify.com/track/1rRMf5yOHijWyYICSRkxxT"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "APR\u00c8S LA SAISIE",
-        "url": "https://open.spotify.com/album/6OrWqWuu9UlS0DEiETSIPs"
-      },
-      "artists": [
-        {
-          "name": "Heuss L'enfoir\u00e9",
-          "url": "https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE"
-        },
-        {
-          "name": "PLK",
-          "url": "https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m"
-        }
-      ],
-      "duration_ms": 167741,
-      "name": "600K",
-      "url": "https://open.spotify.com/track/1Awm1OB4Sd2eOBfKpp2UhQ"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "RANIA",
-        "url": "https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV"
-      },
-      "artists": [
-        {
-          "name": "Niro",
-          "url": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q"
-        }
-      ],
-      "duration_ms": 222369,
-      "name": "RANIA",
-      "url": "https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Allo Doudou",
         "url": "https://open.spotify.com/album/46wfAT112nlHK5bOeQIF2U"
@@ -489,7 +457,7 @@
       "url": "https://open.spotify.com/track/7ifMy6is2OsYKY21l12BKk"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "En Croix",
         "url": "https://open.spotify.com/album/2W1UqRYHgB4vEG4dEdtbhv"
@@ -505,127 +473,43 @@
       "url": "https://open.spotify.com/track/6UThEXDDl7N3CWeFxYTMnm"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "Amiri",
-        "url": "https://open.spotify.com/album/6hV6hjrXHXpACouXF1LeAa"
+        "name": "APR\u00c8S LA SAISIE",
+        "url": "https://open.spotify.com/album/6OrWqWuu9UlS0DEiETSIPs"
       },
       "artists": [
         {
-          "name": "Le Crime",
-          "url": "https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX"
+          "name": "Heuss L'enfoir\u00e9",
+          "url": "https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE"
         },
         {
-          "name": "Gambi",
-          "url": "https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ"
+          "name": "PLK",
+          "url": "https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m"
         }
       ],
-      "duration_ms": 176190,
-      "name": "Amiri",
-      "url": "https://open.spotify.com/track/1rRMf5yOHijWyYICSRkxxT"
+      "duration_ms": 167741,
+      "name": "600K",
+      "url": "https://open.spotify.com/track/1Awm1OB4Sd2eOBfKpp2UhQ"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "Sexy Nana",
-        "url": "https://open.spotify.com/album/0u7kWFTWJv57axLNMFxw30"
+        "name": "Et si j'\u00e9choue ?",
+        "url": "https://open.spotify.com/album/13DOol2YIm4SV5opoucJpu"
       },
       "artists": [
         {
-          "name": "Aya Nakamura",
-          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
-        },
-        {
-          "name": "La Rvfleuze",
-          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+          "name": "Bouss",
+          "url": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
         }
       ],
-      "duration_ms": 156254,
-      "name": "Sexy Nana",
-      "url": "https://open.spotify.com/track/0at2jRhqZ9lhzEILevQxkZ"
+      "duration_ms": 176146,
+      "name": "Cote \u00e0 la hausse",
+      "url": "https://open.spotify.com/track/3Kh2CbaeNyUp5PbjCh8PP5"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "REQUIEM : MIEUX QU'HIER",
-        "url": "https://open.spotify.com/album/7qWj5GRoz5L7e1YIb0QCmz"
-      },
-      "artists": [
-        {
-          "name": "Timar",
-          "url": "https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D"
-        }
-      ],
-      "duration_ms": 153490,
-      "name": "EXPLICIT 69",
-      "url": "https://open.spotify.com/track/5j1XxBRRoYYdL4l85Xj5WP"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "Sarah B.",
-        "url": "https://open.spotify.com/album/3aBWGrSwqmQwcEGpCvXXLu"
-      },
-      "artists": [
-        {
-          "name": "Bello&Dallas",
-          "url": "https://open.spotify.com/artist/2zW6nGPGBEaGNENvqaw9lo"
-        }
-      ],
-      "duration_ms": 187200,
-      "name": "Prohib\u00e9",
-      "url": "https://open.spotify.com/track/7oNYzT2f496mdWLzE4J7XK"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "Mati\u00e8re Noire",
-        "url": "https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A"
-      },
-      "artists": [
-        {
-          "name": "Djadja & Dinaz",
-          "url": "https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v"
-        }
-      ],
-      "duration_ms": 210091,
-      "name": "Maman ne dort pas",
-      "url": "https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "FINIS-LES",
-        "url": "https://open.spotify.com/album/5dMhvGdEwPkCTWuPdPqOCd"
-      },
-      "artists": [
-        {
-          "name": "La F\u00e8ve",
-          "url": "https://open.spotify.com/artist/2sBKOwN0fSjx39VtL2WpjJ"
-        }
-      ],
-      "duration_ms": 135653,
-      "name": "FINIS-LES",
-      "url": "https://open.spotify.com/track/33tefvqbNE3zVlXxVHZ3Dm"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
-      "album": {
-        "name": "Macronie",
-        "url": "https://open.spotify.com/album/2wdiFkGKgrvWoPxg2uw9jO"
-      },
-      "artists": [
-        {
-          "name": "Niska",
-          "url": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV"
-        }
-      ],
-      "duration_ms": 169860,
-      "name": "Macronie",
-      "url": "https://open.spotify.com/track/5PEFCh1GU2LteiIJzYrvE0"
-    },
-    {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "MMA",
         "url": "https://open.spotify.com/album/13YlohPU6p4IDbvnAnfchZ"
@@ -645,23 +529,39 @@
       "url": "https://open.spotify.com/track/5710Bjo45p2Bo1PWkhr4pC"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
-        "name": "D\u00e9gun",
-        "url": "https://open.spotify.com/album/41PYeXwfA8Tenh0HajTLud"
+        "name": "REQUIEM : MIEUX QU'HIER",
+        "url": "https://open.spotify.com/album/7qWj5GRoz5L7e1YIb0QCmz"
       },
       "artists": [
         {
-          "name": "Lagui",
-          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+          "name": "Timar",
+          "url": "https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D"
         }
       ],
-      "duration_ms": 178000,
-      "name": "D\u00e9gun",
-      "url": "https://open.spotify.com/track/42KE76b1zWzeyFYYz6xKTF"
+      "duration_ms": 153490,
+      "name": "EXPLICIT 69",
+      "url": "https://open.spotify.com/track/5j1XxBRRoYYdL4l85Xj5WP"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "RANIA",
+        "url": "https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV"
+      },
+      "artists": [
+        {
+          "name": "Niro",
+          "url": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q"
+        }
+      ],
+      "duration_ms": 222369,
+      "name": "RANIA",
+      "url": "https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Le taf du loup",
         "url": "https://open.spotify.com/album/17qj9fSKiQmV4lTyVZKvwM"
@@ -677,7 +577,107 @@
       "url": "https://open.spotify.com/track/2kp4i1IJXmmPcanUa6ncU6"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "MACAN GTS (feat. Lagui)",
+        "url": "https://open.spotify.com/album/33ZoJ6ORVsdZ6PYyeYMhkX"
+      },
+      "artists": [
+        {
+          "name": "HOUZ",
+          "url": "https://open.spotify.com/artist/2P5XNsALI1wxi2eZfSPPC8"
+        },
+        {
+          "name": "Lagui",
+          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+        }
+      ],
+      "duration_ms": 185193,
+      "name": "MACAN GTS (feat. Lagui)",
+      "url": "https://open.spotify.com/track/6QxU7xpEW54id8eqeXeZkw"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "Sarah B.",
+        "url": "https://open.spotify.com/album/3aBWGrSwqmQwcEGpCvXXLu"
+      },
+      "artists": [
+        {
+          "name": "Bello&Dallas",
+          "url": "https://open.spotify.com/artist/2zW6nGPGBEaGNENvqaw9lo"
+        }
+      ],
+      "duration_ms": 187200,
+      "name": "Prohib\u00e9",
+      "url": "https://open.spotify.com/track/7oNYzT2f496mdWLzE4J7XK"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "Mati\u00e8re Noire",
+        "url": "https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A"
+      },
+      "artists": [
+        {
+          "name": "Djadja & Dinaz",
+          "url": "https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v"
+        }
+      ],
+      "duration_ms": 210091,
+      "name": "Maman ne dort pas",
+      "url": "https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "Memento MORI",
+        "url": "https://open.spotify.com/album/0YNsQqSz3F3sgNFXVjkxOd"
+      },
+      "artists": [
+        {
+          "name": "Josman",
+          "url": "https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR"
+        }
+      ],
+      "duration_ms": 169049,
+      "name": "Memento MORI",
+      "url": "https://open.spotify.com/track/3u3NHYIAedYOLJ78nUYYLv"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "FINIS-LES",
+        "url": "https://open.spotify.com/album/5dMhvGdEwPkCTWuPdPqOCd"
+      },
+      "artists": [
+        {
+          "name": "La F\u00e8ve",
+          "url": "https://open.spotify.com/artist/2sBKOwN0fSjx39VtL2WpjJ"
+        }
+      ],
+      "duration_ms": 135653,
+      "name": "FINIS-LES",
+      "url": "https://open.spotify.com/track/33tefvqbNE3zVlXxVHZ3Dm"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
+      "album": {
+        "name": "D\u00e9gun",
+        "url": "https://open.spotify.com/album/41PYeXwfA8Tenh0HajTLud"
+      },
+      "artists": [
+        {
+          "name": "Lagui",
+          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+        }
+      ],
+      "duration_ms": 178000,
+      "name": "D\u00e9gun",
+      "url": "https://open.spotify.com/track/42KE76b1zWzeyFYYz6xKTF"
+    },
+    {
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "Mati\u00e8re Noire",
         "url": "https://open.spotify.com/album/1peyUGGTK1VCTcX13D9pkr"
@@ -693,7 +693,7 @@
       "url": "https://open.spotify.com/track/4DOmaofCT3iUb6dMllhWBc"
     },
     {
-      "added_at": "2026-12-17 23:01:10",
+      "added_at": "2026-12-31 23:00:32",
       "album": {
         "name": "C'EST NOUS",
         "url": "https://open.spotify.com/album/7xS9tt6smNa4H2Olu9yz63"

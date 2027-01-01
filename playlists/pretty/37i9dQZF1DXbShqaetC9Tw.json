@@ -1,6 +1,6 @@
 {
   "description": "\uc0c8\ubcbd \uac10\uc131. Issa Vibe.",
-  "num_followers": 145365,
+  "num_followers": 145362,
   "original_name": "4:00 AM GROOVE",
   "owner": {
     "name": "Spotify",
@@ -591,6 +591,22 @@
     {
       "added_at": "2026-07-24 08:46:42",
       "album": {
+        "name": "You",
+        "url": "https://open.spotify.com/album/76fraD9FgQyrUO96cnMtSd"
+      },
+      "artists": [
+        {
+          "name": "blah",
+          "url": "https://open.spotify.com/artist/0agqtoeQB2zKMFX1kgt5Hg"
+        }
+      ],
+      "duration_ms": 208320,
+      "name": "You",
+      "url": "https://open.spotify.com/track/6ztc7DgMKjJ9uHwX86LrXW"
+    },
+    {
+      "added_at": "2026-07-24 08:46:42",
+      "album": {
         "name": "SOULBYSEL Compilation 03",
         "url": "https://open.spotify.com/album/290gHiDTfO5EEP1j4VX7za"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 153686,
       "name": "nvrmnd",
       "url": "https://open.spotify.com/track/0xxtbKIRlFwQ8bZ16u7wJ4"
-    },
-    {
-      "added_at": "2026-07-24 08:46:42",
-      "album": {
-        "name": "You",
-        "url": "https://open.spotify.com/album/76fraD9FgQyrUO96cnMtSd"
-      },
-      "artists": [
-        {
-          "name": "blah",
-          "url": "https://open.spotify.com/artist/0agqtoeQB2zKMFX1kgt5Hg"
-        }
-      ],
-      "duration_ms": 208320,
-      "name": "You",
-      "url": "https://open.spotify.com/track/6ztc7DgMKjJ9uHwX86LrXW"
     },
     {
       "added_at": "2026-07-24 08:46:42",

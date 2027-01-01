@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,351 likes - 195 songs - 11 hr 45 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,352 likes - 202 songs - 12 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -203,5 +203,12 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 193 | [Plan B](https://open.spotify.com/track/6PKCdXGqatRFpxjw6TEk9x) | [ELEKTROWAN](https://open.spotify.com/artist/6PAHshSRQPQLC0UWb9v43v) | [Plan B](https://open.spotify.com/album/3Uhp9S24c8Pgps7XA4INUL) | 3:34 |
 | 194 | [Rombient](https://open.spotify.com/track/3BcstrX3F8tyMAQ8yveg0z) | [DJ Okay](https://open.spotify.com/artist/3pmFBfQSNpyyWrNLI0907a), [DJ Speedy Macchiato](https://open.spotify.com/artist/0DSdGntAi53SBkmEx9AT9z) | [Rombient](https://open.spotify.com/album/6LaNfoe3LwtbEl4zDFR6J0) | 4:16 |
 | 195 | [Sei tu](https://open.spotify.com/track/5GjRtSAqytZa40Aahycaf6) | [Ethan Guerrero](https://open.spotify.com/artist/1SegVhDBAYI2Ek5HgMownJ) | [Sei tu](https://open.spotify.com/album/6AVgDJZNSL4aSvmjNKpcmm) | 3:07 |
+| 196 | [Copenhagen Girl](https://open.spotify.com/track/2iBFWRKktlZjAm9GFzo7Cw) | [Neil Wells](https://open.spotify.com/artist/1II894supggID2amUinnsf) | [Copenhagen Girl](https://open.spotify.com/album/1as2GbCxDN0uwWext61URZ) | 3:47 |
+| 197 | [Yo Soy](https://open.spotify.com/track/1Ski943fF2keDuLM1syka2) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Yo Soy](https://open.spotify.com/album/35RSdCBm2EF24yc8nXkJTP) | 5:54 |
+| 198 | [Du är du](https://open.spotify.com/track/3kRMw8WjXkgb8ph1VHP4rK) | [Micke Stridsberg](https://open.spotify.com/artist/65Iuuf89376MO53uCWS5yc) | [Du är du](https://open.spotify.com/album/2M8MFXLvCdqFSNy3x0HCEC) | 3:58 |
+| 199 | [Asas de Madeira](https://open.spotify.com/track/1NRDO1RE5MefOWs8tpyrAm) | [DuLeite](https://open.spotify.com/artist/5IZeqMLijBXZDPO7dbFgmV) | [Histórias Incríveis](https://open.spotify.com/album/7fzse1NBB8liNwK5JN9Rn2) | 4:42 |
+| 200 | [Le Brise Larme](https://open.spotify.com/track/2UUO4Plp9TwbRG3z7nKf3R) | [Vilvorde](https://open.spotify.com/artist/5yUlTmFQZKjySPxb5fbqRN), [Milla](https://open.spotify.com/artist/6rE5eLk3qCfZo8LDBKuYxN) | [Le Brise Larme](https://open.spotify.com/album/2WpFGkJ1Pxk06js7EF35AP) | 3:28 |
+| 201 | [조금 늦어도 나를 기다려줄래?](https://open.spotify.com/track/2ix6v6xCdGT8LYmnsymJHG) | [ssongssong](https://open.spotify.com/artist/2rutOe5BzgBNMmn5zPwK2n) | [조금 늦어도 나를 기다려줄래?](https://open.spotify.com/album/7K8qK7GLzbOCR2PI4Xs1fq) | 3:21 |
+| 202 | [Raise A Glass To New Year](https://open.spotify.com/track/74YsmDOvlGHOEd94fEdPLq) | [Keith McLoughlin](https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A) | [Raise A Glass To New Year](https://open.spotify.com/album/5f4gjHAKAInPr52HssYaJn) | 3:15 |
 
-Snapshot ID: `AAAas127ZsCBffefSFXjWHoTBcW9CilQ`
+Snapshot ID: `AAAauhLzgmvnkUCh+SzVP0Sba9B9flEa`

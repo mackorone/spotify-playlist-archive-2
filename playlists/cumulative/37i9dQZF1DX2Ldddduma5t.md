@@ -4,7 +4,7 @@
 
 > Check out the best new music videos from around the world\. Music videos only available on Premium.
 
-183 songs - 10 hr 29 min
+185 songs - 10 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [my b!tch](https://open.spotify.com/track/5wcZJjjSsM8ypq6hRJdR8T) | [Yung Gravy](https://open.spotify.com/artist/2YOYua8FpudSEiB9s88IgQ) | [my b!tch](https://open.spotify.com/album/6D8ZsWZ3qBD1ypVrK4dUfj) | 2:30 | 2026-08-25 | 2026-09-22 |
 | [My Whole World](https://open.spotify.com/track/2tfc81XZfVReM0kYQqv7o3) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [My Whole World](https://open.spotify.com/album/5J4m4brX6zUdVXeQbSpFpe) | 4:07 | 2026-09-11 | 2026-10-01 |
 | [MYSTERY OF RAW](https://open.spotify.com/track/2v4NP088R6LUgFBDF9JqBg) | [Michael Bibi](https://open.spotify.com/artist/4cvdQRyHmkSQSakUrW2oxv), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Wu\-Tang Clan](https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk) | [MYSTERY OF RAW](https://open.spotify.com/album/4bIsm7G40iX21BGY567Xaw) | 3:48 | 2026-08-17 | 2026-09-05 |
+| [Nasty Dirty Gross](https://open.spotify.com/track/3y6bEMrr1mSIR10J8fiOVl) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [Nasty Dirty Gross](https://open.spotify.com/album/1QSz7FKDJyq8OCZSi5nmhT) | 2:18 | 2026-12-31 |  |
 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 | 2026-12-04 |  |
 | [Never Said Goodbye](https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Never Said Goodbye](https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht) | 3:19 | 2026-12-14 |  |
 | [new trick](https://open.spotify.com/track/5GKBPdWbW4RQtx9VkQ6xKO) | [ROSÉ](https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9) | [new trick](https://open.spotify.com/album/1KDCZPL93TEvA8yMMRFKcw) | 3:02 | 2026-09-21 | 2026-10-10 |
@@ -147,6 +148,7 @@
 | [SELF AFFIRMATIONS](https://open.spotify.com/track/2PK1AxjQ6huoCTqIo9GBzc) | [Winona Fighter](https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ) | [SELF AFFIRMATIONS](https://open.spotify.com/album/5IIes1ikmfgx0PttqMpZ59) | 3:02 | 2026-12-04 |  |
 | [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 | 2026-12-14 |  |
 | [She’s the Best](https://open.spotify.com/track/4q5EIdR3ONbaq6GvO9FV61) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [She’s the Best](https://open.spotify.com/album/46RpDXDGV1091r0rLvPh93) | 4:14 | 2026-08-17 | 2026-09-05 |
+| [SIETE](https://open.spotify.com/track/0bo1esRcY72bU3d9QpEy5W) | [Clave Especial](https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26) | [SIETE](https://open.spotify.com/album/1cZZZULk54koNoeTDPpGNg) | 2:16 | 2026-12-31 |  |
 | [Silencio](https://open.spotify.com/track/6eVoCbEtFjzfYeWJjkD3gP) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [Silencio](https://open.spotify.com/album/4Hl2KEhHL8HVL9fWlcbWBB) | 2:35 | 2026-09-25 | 2026-10-10 |
 | [Silver Jubilee](https://open.spotify.com/track/5KjJYrM3UXmvhqtQntrsJM) | [Audrey Hobert](https://open.spotify.com/artist/4N0TAwz9vhnQtjCqS65aKS) | [Who's the Clown?](https://open.spotify.com/album/6unMpOoIJqsLxuoTEFqdfP) | 2:58 | 2026-08-13 | 2026-09-05 |
 | [Slow Down, Slow Down](https://open.spotify.com/track/6oivtFX28rYGXmritxchYv) | [Max McNown](https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp) | [Leave On A Light](https://open.spotify.com/album/1FOgMp0gqpG3UGcFxxgyhG) | 2:36 | 2026-09-25 | 2026-10-17 |

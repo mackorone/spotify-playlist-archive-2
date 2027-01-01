@@ -222,10 +222,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 185845,
       "name": "Big Boys",
       "url": "https://open.spotify.com/track/2Srwzgs6tbJDB4Sm8lUDI0"
+    },
+    {
+      "album": {
+        "name": "CHUCK",
+        "url": "https://open.spotify.com/album/717ZRdAmw0l75LcAGDfgnu"
+      },
+      "artists": [
+        {
+          "name": "Chuck Berry",
+          "url": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185845,
+      "name": "Big Boys",
+      "url": "https://open.spotify.com/track/4UnO9E4OCQaBjxmljYCiWu"
     },
     {
       "album": {
@@ -2236,7 +2254,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 163226,
       "name": "You Can't Catch Me",
       "url": "https://open.spotify.com/track/7LlGJpTtwBiggiZAkoh69U"
@@ -2254,7 +2272,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-23",
+      "date_removed": null,
       "duration_ms": 163960,
       "name": "You Can't Catch Me",
       "url": "https://open.spotify.com/track/2LqlFFdnXyKky01Y2WKnFH"

@@ -4,7 +4,7 @@
 
 > The home of Latin R&B ❤️ La casa del R&B Latino\. Cover: Dalex
 
-551 songs - 1 day 4 hr 32 min
+555 songs - 1 day 4 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Ajá](https://open.spotify.com/track/7B0Vml7GTmw8ffpfSUjVzl) | [Sael](https://open.spotify.com/artist/6Itjwvv5YmsC8ZcI5N4Jux) | [Ajá](https://open.spotify.com/album/71gL6gQiyTWMmbLcsn0MS4) | 2:22 | 2022-07-26 | 2023-05-13 |
 | [Al menos lo intenté](https://open.spotify.com/track/3Qsm7eU8vIs2UUYOGTGa9q) | [A.C.O](https://open.spotify.com/artist/0x2z4hugJaiGdTP0lzhxvO) | [Traductor del amor en los tiempos modernos Vol.1](https://open.spotify.com/album/6KeIkUOMEEZCkRcbuji6gh) | 2:35 | 2026-10-02 |  |
 | [Al Revés](https://open.spotify.com/track/56q9dVA6Fo4s0BAhUJRip8) | [FERCHO](https://open.spotify.com/artist/5MkJLgGk2KS4XihPHuEXOU) | [Al Revés](https://open.spotify.com/album/2CkrTRjWLytC0Ihmm6GBQR) | 2:18 | 2023-03-10 | 2025-03-08 |
+| [Aleluya](https://open.spotify.com/track/3xInKuFKBFehD3YlNsyYZd) | [El Duke](https://open.spotify.com/artist/4MIrBvsjKljo2a7yrO65Zw) | [Aleluya](https://open.spotify.com/album/0TRhO5bMSGaugtFcS1B3Cc) | 2:40 | 2026-12-31 |  |
 | [alexademie](https://open.spotify.com/track/3St7sFGXYDJqgbdxnT9gwR) | [Svarez](https://open.spotify.com/artist/1CtE7kcqimHMARnwm2Hb23), [Cruz Cafuné](https://open.spotify.com/artist/0jeYkqwckGJoHQhhXwgzk3) | [alexademie](https://open.spotify.com/album/1BfuhqJvGSzRfswonWNmRf) | 2:47 | 2024-03-08 | 2025-04-12 |
 | [algo así \(remix\)](https://open.spotify.com/track/0z0IEbMRvIEjj9Iif4doxD) | [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9), [Mora](https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S) | [algo así \(remix\)](https://open.spotify.com/album/38q60hmzuFy1xa8Dexc2eX) | 3:43 | 2022-09-23 | 2025-03-08 |
 | [Algodón](https://open.spotify.com/track/4h7c7tqYjCBdWz8SPZh3bw) | [Lasso](https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd) | [Algodón](https://open.spotify.com/album/35XG5qlu93AXHV56U8tKZm) | 2:52 | 2022-09-06 | 2026-04-11 |
@@ -110,6 +111,7 @@
 | [Carta de Despedida](https://open.spotify.com/track/7In4Lnz4mpkFkG5zOAzLuE) | [LIT killah](https://open.spotify.com/artist/1vqR17Iv8VFdzure1TAXEq), [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [RONNY J](https://open.spotify.com/artist/3TKCdsX8yNNoiC1gesn6or) | [Carta de Despedida](https://open.spotify.com/album/1BQAi9dnZNj2102wIIcDzd) | 3:04 | 2024-04-19 | 2025-10-18 |
 | [Cerezos II](https://open.spotify.com/track/2yw2lAqQveFFWzr8Bu6uHG) | [Sara Ontaneda](https://open.spotify.com/artist/3gNLzb7aAJ0ZfUkyEvomsC) | [Experimento](https://open.spotify.com/album/74gTwPmW6qHE5TpKh5kPud) | 4:01 | 2022-02-11 | 2022-09-15 |
 | [Cerquita del Mar](https://open.spotify.com/track/5l6VAepfKDFDa2sR0fAELo) | [Immasoul](https://open.spotify.com/artist/21neefJLiFuSR6sQlHDblG) | [Cerquita del Mar](https://open.spotify.com/album/5GouiabFEFinoSTOy0DqQM) | 3:21 | 2022-08-05 | 2023-05-13 |
+| [CHEFFA](https://open.spotify.com/track/6uj0LD8QVIrTxzq40hgGoW) | [Lemuell](https://open.spotify.com/artist/1K24hVea1ECJAvdH8fuqSB) | [CHEFFA](https://open.spotify.com/album/60RwE4Ke5Vnne6NgXWJtmw) | 2:02 | 2026-12-31 |  |
 | [chill like that ft\. Jesse Baez](https://open.spotify.com/track/1z64753zgOTLJ4Q4FSPSlu) | [VALÉ](https://open.spotify.com/artist/3iyja6ErhSJ4NplEsdlzyE), [Jesse Baez](https://open.spotify.com/artist/4rriNpL1lxpoysDDctWgl3) | [chill like that ft\. Jesse Baez](https://open.spotify.com/album/0i1sMjimCOJt4zTrwkT0qJ) | 2:34 | 2024-05-17 |  |
 | [Chilling](https://open.spotify.com/track/7IFVhvCIOErs01u8YvBSZg) | [Yng Naz](https://open.spotify.com/artist/3pGStZwQq6wzCgCPjT8YOC), [DannyLux](https://open.spotify.com/artist/6ElqtIfQsAkEYypgfJIjeK) | [De Moda](https://open.spotify.com/album/5kH5Ko4QOTDkihrWaTBhoz) | 2:04 | 2025-01-31 | 2026-04-11 |
 | [Chimbita](https://open.spotify.com/track/1s8LnjztT2IIxezpn0JP7H) | [Amenazzy](https://open.spotify.com/artist/6kq4GHwUcUojGIu0ziSNXf) | [Chimbita](https://open.spotify.com/album/4q0baF6ACF19h9lFRz3Dit) | 2:45 | 2022-08-05 | 2024-03-30 |
@@ -215,6 +217,7 @@
 | [ESTÁ CABRÓN](https://open.spotify.com/track/16IWSpLVWetjwwkYdNPkVB) | [Juan Fe Pulido](https://open.spotify.com/artist/2DtRrh7GKTiW1X6XZ09uw8), [Belmar](https://open.spotify.com/artist/5vDnG2WZMxXkNboI8AJ3af) | [ESTÁ CABRÓN](https://open.spotify.com/album/65BLPWnC704r35AXW5j5cl) | 3:04 | 2023-05-12 | 2025-04-12 |
 | [Exclusiva](https://open.spotify.com/track/3KIOV7fY2DUXLy8D8fGq2e) | [Leo X](https://open.spotify.com/artist/3W4km1swUPuED74s4dPH3A) | [Exclusiva](https://open.spotify.com/album/3OVU3glh2YcviFoqAh1Ur9) | 3:09 | 2022-05-20 | 2022-07-08 |
 | [F4U](https://open.spotify.com/track/5CamuKfTZg23HHPvOWaEWc) | [DIA](https://open.spotify.com/artist/7xVUa8mqwCgdu4mQn3geCY), [Melii](https://open.spotify.com/artist/4udfTw7V8jI4AHi7PEfJfj) | [F4U](https://open.spotify.com/album/6jGkjx9XeJTztHL9v7ZmY1) | 3:00 | 2025-07-18 |  |
+| [Farándula](https://open.spotify.com/track/07pdLVfQ80iCcnlwxmguiO) | [Poiison](https://open.spotify.com/artist/6Prl5LNyVQkrzhiYmA9T1s) | [Farándula](https://open.spotify.com/album/64VuVR50w7Nr9NVQ9b72Mw) | 1:53 | 2026-12-31 |  |
 | [Febrero Azul](https://open.spotify.com/track/11VHpYlyZsLhYfr66QUzPJ) | [Samantha Barrón](https://open.spotify.com/artist/0zfvfy9XlborSqXNRhi8Bk), [Rich Vagos](https://open.spotify.com/artist/1FCItwxfRieMGhR0eRxotU) | [Febrero Azul](https://open.spotify.com/album/1VrhwgwkE6jjjJcweMdSoY) | 3:34 | 2022-02-11 | 2022-09-07 |
 | [Fenix](https://open.spotify.com/track/54sKcWmfXD5XDv8dHe42h7) | [Digiannia](https://open.spotify.com/artist/7h4VlNeXe4xN4uRWnYn875) | [Fenix](https://open.spotify.com/album/3GXUV3l50OWhtZWlzILak5) | 3:28 | 2025-01-31 | 2025-09-27 |
 | [Fine 4Me](https://open.spotify.com/track/0f3admp88H8QV2ljYWczx9) | [Faus K](https://open.spotify.com/artist/4Dp9S8ukWAo7FOIloXG2mp), [Ivan Armesto](https://open.spotify.com/artist/2JCTGC05daU0leldfrJg0d) | [Fine 4Me](https://open.spotify.com/album/35BPFn1y5fQXlb1HaKh674) | 2:34 | 2026-08-07 |  |
@@ -381,6 +384,7 @@
 | [NUDE](https://open.spotify.com/track/5LZEvEjAzndBZUaHrp1o0L) | [Kidd Keo](https://open.spotify.com/artist/0VZrPa7mWAYXH4CwmYk8Km) | [NUDE](https://open.spotify.com/album/3U89lACWYtEdnV1UTke0CP) | 2:55 | 2022-12-30 |  |
 | [nuestra historia](https://open.spotify.com/track/66gTt3LAz9w8Xlrlj3zoJU) | [Quelle Rox](https://open.spotify.com/artist/4iDXgOhz2OE5TjrvCyNZc7) | [coffee & a cig](https://open.spotify.com/album/4NefaGha9X5oeSKH2UHG1d) | 4:01 | 2022-02-11 | 2022-07-27 |
 | [Nébula](https://open.spotify.com/track/7tEjGRlhJmbMvn392vLNYm) | [Self Sabotage](https://open.spotify.com/artist/77KBS3GEO7sQRlaBQ7dDMN) | [Nébula](https://open.spotify.com/album/1ZZwFyP0WM5IphedsSgS44) | 2:30 | 2023-05-12 | 2023-06-28 |
+| [ocean park](https://open.spotify.com/track/0O3eYz5ZFNJYQuCBFJxArx) | [Rubí](https://open.spotify.com/artist/0DA4L4QIuO2hKNrMURuEHJ) | [ocean park](https://open.spotify.com/album/7Dnl4xgsggSuk9zCsGZO1C) | 2:28 | 2026-12-31 |  |
 | [Odiame o Quiereme](https://open.spotify.com/track/1rLwwHaXkZUOBQU1vd2pPt) | [Randy](https://open.spotify.com/artist/7qYeIN2r4H1kBvr0Gm9Iav), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Odiame o Quiereme](https://open.spotify.com/album/0cMIt86ttp5wqaYlhlk83N) | 4:34 | 2022-02-11 | 2022-05-20 |
 | [Offline](https://open.spotify.com/track/4STNoDYDV4JzJcaL6ZocSU) | [Liana Malva](https://open.spotify.com/artist/56plP53XqguNv08lDJUeTt) | [Offline](https://open.spotify.com/album/7cLPoW0K3uRzKQyFlclq3w) | 2:50 | 2023-10-06 | 2024-05-18 |
 | [Ojos Tristes \(feat\. Karin B.\)](https://open.spotify.com/track/4LyInTQ5BgnQuDud2JAUdf) | [Juan Pablo Vega](https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0), [Karin B.](https://open.spotify.com/artist/0bjRjeUe0JxWX6s8sxnZsc) | [Ojos Tristes \(feat\. Karin B.\)](https://open.spotify.com/album/2pyPc0slNJ0OLxrN3owx9E) | 3:38 | 2022-02-11 | 2022-09-07 |

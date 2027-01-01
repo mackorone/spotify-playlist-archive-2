@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 188985,
       "name": "2",
       "url": "https://open.spotify.com/track/2YyNFk4HBKXrqgsvPDNJtO"
@@ -210,6 +210,24 @@
       "duration_ms": 221974,
       "name": "Carried Away",
       "url": "https://open.spotify.com/track/7dA5TuziQNiseDqFTyVWzi"
+    },
+    {
+      "album": {
+        "name": "H.E.R.",
+        "url": "https://open.spotify.com/album/0pV0Mx07aMApIpF19oSQgY"
+      },
+      "artists": [
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213749,
+      "name": "Changes",
+      "url": "https://open.spotify.com/track/6hSjs8T4KVAjGCkyw3sK2w"
     },
     {
       "album": {

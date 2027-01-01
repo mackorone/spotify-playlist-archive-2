@@ -2,9 +2,9 @@
 
 ### [R&Bae](https://open.spotify.com/playlist/37i9dQZF1DX2LoIIQLAhdb)
 
-> Le R&B français, nouvelle ère\. Photo : Ronisia
+> Le R&B français, nouvelle ère\. Photo : Tayc
 
-853 songs - 1 day 15 hr 58 min
+854 songs - 1 day 16 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -401,7 +401,7 @@
 | [LA LETTRE](https://open.spotify.com/track/5aohxIJEXgvO3Z7StnmzMn) | [Ruthee](https://open.spotify.com/artist/43Lkhar9oQ9sIpFXzwhe0T) | [TOUT BRÛLE SAUF MOI](https://open.spotify.com/album/2gvFuE72tJBglPdowmjeLW) | 3:06 | 2025-06-12 | 2025-09-19 |
 | [LA LOI \(feat\. Franglish\)](https://open.spotify.com/track/5fZvfkA6x85Ie2YtvRrB1Q) | [Prototype](https://open.spotify.com/artist/3igykO7sW43wfhSjvnETTo), [Franglish](https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw) | [FAREWELL](https://open.spotify.com/album/5LjYtn7feCJfP3vpaHw7s5) | 2:56 | 2023-07-06 | 2023-10-13 |
 | [LA NUIT](https://open.spotify.com/track/4pHVdkN98bY0UoEHcvGVMw) | [Abou Tall](https://open.spotify.com/artist/2AD97sdXTycPyTc9rHN2s2), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [MONSIEUR SAUDADE II](https://open.spotify.com/album/4oOAczTfPAahAERfNmWEAt) | 3:53 | 2025-12-04 | 2026-03-27 |
-| [La peine d'essayer](https://open.spotify.com/track/0SZ4CSwolCEGUhE4jpUFnR) | [Cikey](https://open.spotify.com/artist/0N97AyCm8eLH5cE59BvSUm) | [La peine d'essayer](https://open.spotify.com/album/6mmOiUQFxfTJYH5dYL6Eun) | 3:05 | 2026-11-19 |  |
+| [La peine d'essayer](https://open.spotify.com/track/0SZ4CSwolCEGUhE4jpUFnR) | [Cikey](https://open.spotify.com/artist/0N97AyCm8eLH5cE59BvSUm) | [La peine d'essayer](https://open.spotify.com/album/6mmOiUQFxfTJYH5dYL6Eun) | 3:05 | 2026-11-19 | 2027-01-01 |
 | [La Pluie](https://open.spotify.com/track/2PcRPX3wHqfNYCo7gmD4Zp) | [Franglish](https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw), [Dinos](https://open.spotify.com/artist/1QPdp5duV6lV4XINCzjwQ2) | [La Pluie](https://open.spotify.com/album/2OKLI9R3wAUhLghQ9u0FaZ) | 3:55 | 2025-02-20 | 2025-10-17 |
 | [La pétasse](https://open.spotify.com/track/2FGUvuu07YxBUcK4fQ0nom) | [Aya Nakamura](https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg) | [Destinée Supremacy](https://open.spotify.com/album/2f9TdSgcGOxbjziCQKwf2t) | 2:30 | 2026-06-04 | 2026-11-13 |
 | [La vie de rêve](https://open.spotify.com/track/7KjwR9ijEbm3BCVM3CrKnO) | [Lisandro Cuxi](https://open.spotify.com/artist/18B188KE3gPEhXfx15XnhY) | [BTLV](https://open.spotify.com/album/0RVI6Nf64FsFvG8yZJ7JNR) | 2:49 | 2023-02-23 | 2023-03-31 |
@@ -492,6 +492,7 @@
 | [Million](https://open.spotify.com/track/5tNnTsANJKQBHJbuL044Um) | [Louzio](https://open.spotify.com/artist/1RpZELzUnXRdGMTrKB72WU) | [Million](https://open.spotify.com/album/2hfKxKBHOfrdHe34tOEJdh) | 2:34 | 2024-12-05 | 2025-01-10 |
 | [Million](https://open.spotify.com/track/21RVxDOoKFOW9txnVZrNfh) | [Maud Elka](https://open.spotify.com/artist/2U3zSgyMqytkWn9ZmX94ZR) | [Drama](https://open.spotify.com/album/34UNcJ8FrAvdViz1AzSvyE) | 2:50 | 2022-11-24 | 2022-12-16 |
 | [Mini Moi](https://open.spotify.com/track/77lEiVLxXAwof70K4ohabm) | [Kim](https://open.spotify.com/artist/1bufaOa1xsdvxGxeqQJtzW) | [Reine \(Deluxe\)](https://open.spotify.com/album/5ysyXw3W6VgSCCHxGPjlnm) | 2:24 | 2025-06-26 | 2025-08-22 |
+| [Mission](https://open.spotify.com/track/3g7tZL63j05Uq1azzsM2Uc) | [LÜZLO](https://open.spotify.com/artist/019ufnK32dBUQLEHa8CUv5) | [Mission](https://open.spotify.com/album/6C4UYLlUVGgwzJz4fJAiX7) | 2:34 | 2026-12-31 |  |
 | [Mistakes](https://open.spotify.com/track/4f4jkb9MYqeuwWvazzyOdd) | [Blynk](https://open.spotify.com/artist/5QudGDXQi1yGCjENRjMNeQ) | [Mistakes](https://open.spotify.com/album/0Z08bUOG6QXnGWnamsjtTA) | 2:35 | 2026-11-26 |  |
 | [MJ Style](https://open.spotify.com/track/1wz3kQevRiisr0T3r1sOqS) | [Arma Jackson](https://open.spotify.com/artist/22I8wvU1Zw6EMiOt4W98BN) | [MJ Style](https://open.spotify.com/album/3onnxrMPAwLQuqO82H5z27) | 2:42 | 2025-11-20 | 2026-01-16 |
 | [Mode Avion](https://open.spotify.com/track/49CGlc4laVFyI6VTcHioal) | [Lynda](https://open.spotify.com/artist/2GlEiSHYEKlq9cUYDa9oZb) | [Mode Avion](https://open.spotify.com/album/1cORx4mYsAQarJb9aoCHLJ) | 2:22 | 2026-02-05 | 2026-04-24 |

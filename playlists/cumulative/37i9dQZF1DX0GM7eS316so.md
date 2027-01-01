@@ -2,7 +2,7 @@
 
 ### [NYE Bounce](https://open.spotify.com/playlist/37i9dQZF1DX0GM7eS316so)
 
-> Loosen up your soul for 2027\. 💃 ✨ 🕺
+> Loosen up your soul for 2027 💃 ✨ 🕺 mixed by human Spotify editors.
 
 70 songs - 5 hr 44 min
 

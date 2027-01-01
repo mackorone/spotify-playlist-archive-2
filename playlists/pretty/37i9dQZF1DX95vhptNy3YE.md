@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX95vhptNy3YE.md) - [plain]
 
 > Diggo e mais artistas da cultura preta brasileira, puxando o bonde pra geral ganhar o mundão.
 
-[Spotify](https://open.spotify.com/user/spotify) - 441,030 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 441,006 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,8 +43,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX95vhptNy3YE.md) - [plain]
 | 33 | [Me Deixa Dançar](https://open.spotify.com/track/10b5KxX4KZ8ghA2Fp9csCL) | [Duquesa](https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx), [Go Dassisti](https://open.spotify.com/artist/6dHnnLJitCxdFTt9QmSQ8G), [DJ Cozy](https://open.spotify.com/artist/5BOdodqtMRKYUiHpa27C4G), [Paullo Balla](https://open.spotify.com/artist/0SKMVEN72ddn8vUDuxc7BM) | [Me Deixa Dançar](https://open.spotify.com/album/4uZ5vN5LCCMZxxU3193aga) | 2:20 |
 | 34 | [Como Descobrir](https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8) | [Pitiko](https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn), [OfcNgtl](https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU), [Pedro Apoema](https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0) | [Como Descobrir](https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra) | 2:56 |
 | 35 | [Yeezy Slide "REMIX"](https://open.spotify.com/track/3BdG3O9MCiJEWTJDIevhXi) | [Rock Danger](https://open.spotify.com/artist/1mjuRRMumbLmGmHmYvMDcb), [LEALL](https://open.spotify.com/artist/4h52MPCFvx56uhmH254Uqz), [MC Marlon PH](https://open.spotify.com/artist/3uSPe0aATQvPSLWin1kZsQ), [ANTCONSTANTINO](https://open.spotify.com/artist/0ncGcxcuCgFZ9vIMEMYQ30), [$amuka](https://open.spotify.com/artist/2rgAT15zhmX8wrjbYcXTFj) | [Yeezy Slide "REMIX"](https://open.spotify.com/album/61SPqXJSxF2WozUy1KLRrD) | 2:18 |
-| 36 | [Whiskey Com Água de Choro](https://open.spotify.com/track/3EX5wGiv3N2iAwvpgk4d9E) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Fragmentos](https://open.spotify.com/album/1DWhHgH2ra49Hr6Lml6WJb) | 2:45 |
-| 37 | [Cancelado \- Ao Vivo](https://open.spotify.com/track/0I3qO1WoxLiCvEqmrxnO9T) | [Marvvila](https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz), [Gamadinho](https://open.spotify.com/artist/5midJ0agDR5PUU5QbBswDt) | [Instinto / Cancelado \(Ao Vivo\)](https://open.spotify.com/album/231P6DLf8gwN0frya1Z56y) | 2:49 |
+| 36 | [Cancelado \- Ao Vivo](https://open.spotify.com/track/0I3qO1WoxLiCvEqmrxnO9T) | [Marvvila](https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz), [Gamadinho](https://open.spotify.com/artist/5midJ0agDR5PUU5QbBswDt) | [Instinto / Cancelado \(Ao Vivo\)](https://open.spotify.com/album/231P6DLf8gwN0frya1Z56y) | 2:49 |
+| 37 | [Whiskey Com Água de Choro](https://open.spotify.com/track/3EX5wGiv3N2iAwvpgk4d9E) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Fragmentos](https://open.spotify.com/album/1DWhHgH2ra49Hr6Lml6WJb) | 2:45 |
 | 38 | [Fiz Quase Tudo \- Ao Vivo](https://open.spotify.com/track/4hGOK7jRgsZAMb4w5VDnWU) | [Grupo Benzadeus](https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy) | [Fiz Quase Tudo \(Ao Vivo\)](https://open.spotify.com/album/7qj7BH0zCD1HM9l9dzWz48) | 2:47 |
 | 39 | [Visão](https://open.spotify.com/track/6g9JV5MY93ZaUd8n9kxxL4) | [IZA](https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes), [Rafa Chagas](https://open.spotify.com/artist/5E6d0spG1AuXwfawbh02i9) | [ZAZA](https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM) | 4:04 |
 | 40 | [Sob a luz do seu olhar](https://open.spotify.com/track/68SClB1WYtJnapn6I7Spmk) | [AJULLIACOSTA](https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd), [Alt Niss](https://open.spotify.com/artist/4UKDR0VnScWEJFCmtdEjC6), [Cheek](https://open.spotify.com/artist/0JgRvvrS6TEtj3t3cvEXE3), [Galdino](https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj) | [Novo Testamento](https://open.spotify.com/album/490tyTcKwuwqzxLu3ij7D5) | 2:36 |

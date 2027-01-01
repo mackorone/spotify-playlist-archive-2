@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 109498,
+  "num_followers": 109503,
   "original_name": "This Is Andre Hazes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAACopPqJnHA8qBKLZJdAAb8I",
+  "snapshot_id": "azRJgAAAAACfGY2CB9Z57fOaWsLO2ptS",
   "tracks": [
     {
       "added_at": null,
@@ -59,8 +59,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Zomer",
-        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+        "name": "Jij En Ik",
+        "url": "https://open.spotify.com/album/5Ibu92sALcWMs5IY7NwYFQ"
       },
       "artists": [
         {
@@ -70,7 +70,7 @@
       ],
       "duration_ms": 213773,
       "name": "Ik Meen 't",
-      "url": "https://open.spotify.com/track/5ogJmBKDMq5ccvRKDDPm6o"
+      "url": "https://open.spotify.com/track/3TCynxSXwASYJ8YSugdEek"
     },
     {
       "added_at": null,
@@ -91,8 +91,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "Voor Jou",
+        "url": "https://open.spotify.com/album/0CGICmUeaDosEWgHfNu2IZ"
       },
       "artists": [
         {
@@ -102,13 +102,13 @@
       ],
       "duration_ms": 259026,
       "name": "Geef Mij Je Angst",
-      "url": "https://open.spotify.com/track/3cPvxIHSPJWrqKoULI7bek"
+      "url": "https://open.spotify.com/track/0taBVXnPJpCucnlj8Xi9V6"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Zomer",
-        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+        "name": "Met Heel Mijn Hart",
+        "url": "https://open.spotify.com/album/1O66zmJwQw98cKjVzdRAiD"
       },
       "artists": [
         {
@@ -116,15 +116,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 207040,
+      "duration_ms": 209600,
       "name": "Uit M'n Bol",
-      "url": "https://open.spotify.com/track/4UA6ARhhBkKtNell6Ci5Ct"
+      "url": "https://open.spotify.com/track/0uCGho2Tyzcq3vTKerkWiQ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "N Vriend",
+        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
       "artists": [
         {
@@ -132,9 +132,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 212786,
+      "duration_ms": 216400,
       "name": "Wat Is Dan Liefde",
-      "url": "https://open.spotify.com/track/0VfWllC0olWNzqazT2hUs3"
+      "url": "https://open.spotify.com/track/7lzSUHVotlqj0JSWIe5Q6D"
     },
     {
       "added_at": null,
@@ -155,22 +155,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mama",
-        "url": "https://open.spotify.com/album/1KmfMEVjKEN6uYbvYWlHnP"
-      },
-      "artists": [
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 219573,
-      "name": "De Vlieger",
-      "url": "https://open.spotify.com/track/0Ggi3OHlk3VOcFzUPZjrL5"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Met Liefde",
         "url": "https://open.spotify.com/album/0TAI03BMFuXUpu04Um3Od0"
       },
@@ -187,8 +171,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hazes Is De Basis 1",
-        "url": "https://open.spotify.com/album/7EadW6yWsZa8lB19OfbW5N"
+        "name": "Alle 40 Goed",
+        "url": "https://open.spotify.com/album/176ACFYhpCwXy4vy6FS0yc"
       },
       "artists": [
         {
@@ -196,9 +180,25 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 288506,
+      "duration_ms": 219573,
+      "name": "De Vlieger",
+      "url": "https://open.spotify.com/track/6cMVopr4k5Fexl6zjB2EDr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Met Heel Mijn Hart",
+        "url": "https://open.spotify.com/album/1O66zmJwQw98cKjVzdRAiD"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 290666,
       "name": "Ik Leef M'n Eigen Leven",
-      "url": "https://open.spotify.com/track/4gvHibFC0sjTWrw9MswuFH"
+      "url": "https://open.spotify.com/track/7qwNSHctECC8wPqFwUZsGo"
     },
     {
       "added_at": null,
@@ -219,8 +219,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels 1977-1985",
-        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+        "name": "N Vriend",
+        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
       "artists": [
         {
@@ -230,13 +230,13 @@
       ],
       "duration_ms": 240133,
       "name": "Waarom",
-      "url": "https://open.spotify.com/track/21OqjAlPQMH4TY6yu80qp6"
+      "url": "https://open.spotify.com/track/2uVNFzJr9uzO0Nsi6G6oa1"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "Met Liefde",
+        "url": "https://open.spotify.com/album/0TAI03BMFuXUpu04Um3Od0"
       },
       "artists": [
         {
@@ -246,13 +246,13 @@
       ],
       "duration_ms": 226333,
       "name": "Amor, Amor, Amor",
-      "url": "https://open.spotify.com/track/58jEdm4JwlmaEs7sr5MaWg"
+      "url": "https://open.spotify.com/track/4j8nikxlbjLnJPT7dvxTYs"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels: 1986-1995",
-        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+        "name": "Samen",
+        "url": "https://open.spotify.com/album/2u9B11BYyxQGBvSzY3UPin"
       },
       "artists": [
         {
@@ -262,7 +262,7 @@
       ],
       "duration_ms": 216866,
       "name": "'t Rode Licht",
-      "url": "https://open.spotify.com/track/6fknA3wpVnH6QDv5OTgrxV"
+      "url": "https://open.spotify.com/track/0VSTRdAYubh3VsMF3HS41i"
     },
     {
       "added_at": null,
@@ -283,8 +283,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "N Vriend",
+        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
       "artists": [
         {
@@ -292,9 +292,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 244840,
+      "duration_ms": 246706,
       "name": "Het Is Koud Zonder Jou",
-      "url": "https://open.spotify.com/track/5lRbrSHskqkuPkwojm5132"
+      "url": "https://open.spotify.com/track/3K9DdzUlsLa1SynqM5XhLj"
     },
     {
       "added_at": null,
@@ -319,8 +319,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hazes Is De Basis 3",
-        "url": "https://open.spotify.com/album/4lzNIOt1NmOBN6aablUPOd"
+        "name": "Liefde, Leven, Geven",
+        "url": "https://open.spotify.com/album/2qiU6dDOf76eL1Py7zfqvi"
       },
       "artists": [
         {
@@ -328,9 +328,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 248480,
+      "duration_ms": 251306,
       "name": "Als Je Alles Weet",
-      "url": "https://open.spotify.com/track/7h0lbpy2m01Xe9Cy00lXzx"
+      "url": "https://open.spotify.com/track/5kp7N9D8kbw3ig9jvp5oe7"
     },
     {
       "added_at": null,
@@ -351,8 +351,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Hazes Is De Basis 2",
-        "url": "https://open.spotify.com/album/4Jfy13znX5Yg1U3kOrMdSB"
+        "name": "N Vriend",
+        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
       },
       "artists": [
         {
@@ -360,9 +360,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 292306,
+      "duration_ms": 297333,
       "name": "'n Vriend",
-      "url": "https://open.spotify.com/track/5uFwOlciR0cbW1uTlRd1uC"
+      "url": "https://open.spotify.com/track/08uynYGHmW0iPtuiQkrQM5"
     },
     {
       "added_at": null,
@@ -383,8 +383,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels: 1986-1995",
-        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+        "name": "Liefde, Leven, Geven",
+        "url": "https://open.spotify.com/album/2qiU6dDOf76eL1Py7zfqvi"
       },
       "artists": [
         {
@@ -394,7 +394,7 @@
       ],
       "duration_ms": 197866,
       "name": "Bedankt Mijn Vriend",
-      "url": "https://open.spotify.com/track/6peOTg59QFz7XdA4VC35ci"
+      "url": "https://open.spotify.com/track/2f8rXpUhlKYsK1zUnHeSJj"
     },
     {
       "added_at": null,
@@ -475,8 +475,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "In De Kroeg",
-        "url": "https://open.spotify.com/album/3AcA4z1ZihQA6OLsVeRWvT"
+        "name": "Met Liefde",
+        "url": "https://open.spotify.com/album/0TAI03BMFuXUpu04Um3Od0"
       },
       "artists": [
         {
@@ -484,15 +484,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 229266,
+      "duration_ms": 227693,
       "name": "Diep In Mijn Hart",
-      "url": "https://open.spotify.com/track/18933EfNH1PahmFnH6HDEc"
+      "url": "https://open.spotify.com/track/64Q455tYVAbZsRsPuqpW8s"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels 1977-1985",
-        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+        "name": "Voor Jou",
+        "url": "https://open.spotify.com/album/0CGICmUeaDosEWgHfNu2IZ"
       },
       "artists": [
         {
@@ -502,13 +502,13 @@
       ],
       "duration_ms": 203933,
       "name": "Ik Weet 'T Zeker",
-      "url": "https://open.spotify.com/track/6rNMMaXN4qWjFRBxMLhYp4"
+      "url": "https://open.spotify.com/track/3HMqLTb4D0l3D7vgMPofZX"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "Jij Bent Alles",
+        "url": "https://open.spotify.com/album/15mOfcMsTYi6chFIA0jyXH"
       },
       "artists": [
         {
@@ -518,13 +518,13 @@
       ],
       "duration_ms": 287066,
       "name": "Jij Bent Alles",
-      "url": "https://open.spotify.com/track/5KiBE4nmMoqTpt01jUPRKf"
+      "url": "https://open.spotify.com/track/6GbvTKd2CcWta7qezSzdOJ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels: 1996-2005",
-        "url": "https://open.spotify.com/album/42kjEjGMe0vYK0o07WPCBo"
+        "name": "Vaag En Stil",
+        "url": "https://open.spotify.com/album/6datZIaGAIGyW2JSYvAVi4"
       },
       "artists": [
         {
@@ -534,13 +534,13 @@
       ],
       "duration_ms": 211293,
       "name": "Vaag En Stil",
-      "url": "https://open.spotify.com/track/5DBeXyQidpl0lwZaQ9Z0wh"
+      "url": "https://open.spotify.com/track/0BVy4Py6rXaTjPagS1L7z3"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Papa",
-        "url": "https://open.spotify.com/album/556yGjjNoctdrfpvvyngPI"
+        "name": "Samen",
+        "url": "https://open.spotify.com/album/2u9B11BYyxQGBvSzY3UPin"
       },
       "artists": [
         {
@@ -550,13 +550,13 @@
       ],
       "duration_ms": 234533,
       "name": "Leef Nu Maar Je Eigen Leven",
-      "url": "https://open.spotify.com/track/7cOnTYcSdKYzQkIKW4tNY0"
+      "url": "https://open.spotify.com/track/3ZAvKrfjxPKvzrxxgywVe8"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Meer Hazes",
-        "url": "https://open.spotify.com/album/4ZpP05j7WhkhQ2LKjetwGl"
+        "name": "De Hazes 100",
+        "url": "https://open.spotify.com/album/06eur57GeYWvei9L0hlduF"
       },
       "artists": [
         {
@@ -564,9 +564,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 197773,
+      "duration_ms": 197800,
       "name": "De Glimlach Van Een Kind",
-      "url": "https://open.spotify.com/track/2R1MvCUIipMeHzM0xyAFoC"
+      "url": "https://open.spotify.com/track/3rmeMUVPieGjJDFPZ2SurK"
     },
     {
       "added_at": null,
@@ -607,8 +607,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live - In Concertgebouw Amsterdam 1982",
-        "url": "https://open.spotify.com/album/2u4oe0NW3tztZYhf8n7fY9"
+        "name": "Met Liefde",
+        "url": "https://open.spotify.com/album/0TAI03BMFuXUpu04Um3Od0"
       },
       "artists": [
         {
@@ -616,15 +616,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 200013,
-      "name": "Ik Heb 'T Altijd Al Geweten - Live",
-      "url": "https://open.spotify.com/track/3o2hUWrraQEOcIT1mWe47z"
+      "duration_ms": 194025,
+      "name": "Ik Heb 'T Altijd Al Geweten",
+      "url": "https://open.spotify.com/track/2yxvyBcNRXbb7Y0AfBpdTF"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Zonder Zorgen",
-        "url": "https://open.spotify.com/album/3ybsR0gB9lBGKTXVBn0q1S"
+        "name": "De Hazes 100",
+        "url": "https://open.spotify.com/album/06eur57GeYWvei9L0hlduF"
       },
       "artists": [
         {
@@ -632,15 +632,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 208066,
+      "duration_ms": 210400,
       "name": "Wees Zuinig Op M'n Meissie",
-      "url": "https://open.spotify.com/track/0lrcoahMImTcBIH79asfgd"
+      "url": "https://open.spotify.com/track/1ZKArL3MUbctYbDA0aA70M"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels: 1986-1995",
-        "url": "https://open.spotify.com/album/5eRxzEC7OW1pPTVwGzR4oA"
+        "name": "Samen",
+        "url": "https://open.spotify.com/album/2u9B11BYyxQGBvSzY3UPin"
       },
       "artists": [
         {
@@ -648,9 +648,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 188706,
-      "name": "Wat 'N Ander Ook Zegt",
-      "url": "https://open.spotify.com/track/3DCBs32thz48GNfh8mYe6o"
+      "duration_ms": 218826,
+      "name": "Zomer",
+      "url": "https://open.spotify.com/track/1C9vjvS6R8Qj8coU2Ifz6m"
     },
     {
       "added_at": null,
@@ -671,8 +671,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mama",
-        "url": "https://open.spotify.com/album/1KmfMEVjKEN6uYbvYWlHnP"
+        "name": "Op De Schoorsteen Staat Een Foto",
+        "url": "https://open.spotify.com/album/0Nk4GNiqWreg8WsiAqO3xF"
       },
       "artists": [
         {
@@ -682,13 +682,13 @@
       ],
       "duration_ms": 190853,
       "name": "Op De Schoorsteen Staat Een Foto",
-      "url": "https://open.spotify.com/track/0pwabVyMkxDAshzSVhj5vy"
+      "url": "https://open.spotify.com/track/5ewmVlEnJYVa0iNGQ522vn"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Meer Hazes",
-        "url": "https://open.spotify.com/album/4ZpP05j7WhkhQ2LKjetwGl"
+        "name": "De Hazes 100",
+        "url": "https://open.spotify.com/album/06eur57GeYWvei9L0hlduF"
       },
       "artists": [
         {
@@ -696,15 +696,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 263520,
+      "duration_ms": 264146,
       "name": "Zo Heb Ik Het Nooit Bedoeld",
-      "url": "https://open.spotify.com/track/0F45Ox3dOGJ78dTjucCtrw"
+      "url": "https://open.spotify.com/track/1xDJChqZ4KB7aWFBrOvfLT"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Zomer",
-        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
+        "name": "Samen",
+        "url": "https://open.spotify.com/album/2u9B11BYyxQGBvSzY3UPin"
       },
       "artists": [
         {
@@ -712,15 +712,15 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 218826,
-      "name": "Zomer",
-      "url": "https://open.spotify.com/track/3EIlFFR0KXJVWqVaQtawnL"
+      "duration_ms": 188706,
+      "name": "Wat 'N Ander Ook Zegt",
+      "url": "https://open.spotify.com/track/6fKTN4aND8vkJvYdFoVuyk"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Verborgen Parels 1977-1985",
-        "url": "https://open.spotify.com/album/6qZp0G6MZDIoetFNUYQRhU"
+        "name": "Alleen Met Jou",
+        "url": "https://open.spotify.com/album/7FHnCZ6jfC0iJ0FiZosHhL"
       },
       "artists": [
         {
@@ -728,25 +728,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 242586,
+      "duration_ms": 244106,
       "name": "Al Jouw Woorden Zijn Teveel",
-      "url": "https://open.spotify.com/track/47bEd7IVOYtjjtMKabejKA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Zomer",
-        "url": "https://open.spotify.com/album/36JzCOQzhTvkR83zRCKRoN"
-      },
-      "artists": [
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 220093,
-      "name": "Volare",
-      "url": "https://open.spotify.com/track/4Mmxigv2FP6xXqM9tdzhIi"
+      "url": "https://open.spotify.com/track/6AmRofHZG72v4ATIsD8Rj1"
     },
     {
       "added_at": null,
@@ -763,6 +747,22 @@
       "duration_ms": 194640,
       "name": "Hoogste Tijd",
       "url": "https://open.spotify.com/track/6LQXoQIP2Ijz143UWP6chf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Innamorato",
+        "url": "https://open.spotify.com/album/7nNeE8tvYt6Ut7PrxYVwAD"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 220093,
+      "name": "Volare",
+      "url": "https://open.spotify.com/track/4QEPyEkLKDiqlhiLaeCUFI"
     },
     {
       "added_at": null,

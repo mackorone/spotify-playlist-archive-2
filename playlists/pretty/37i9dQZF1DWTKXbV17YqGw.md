@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTKXbV17YqGw.md) - [plain]
 
 > 2026 Detty December anthems selected by Spotify editors\. <br/>Cover: TxC
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,991 likes - 50 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 39,801 likes - 50 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,15 +42,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTKXbV17YqGw.md) - [plain]
 | 32 | [WHY LOVE](https://open.spotify.com/track/520i30ojT5W068M8KYqQwI) | [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [M$NEY](https://open.spotify.com/album/07iqzVICrgPFOpXem6MEpU) | 3:30 |
 | 33 | [BALOTELLI \(SUPA\)](https://open.spotify.com/track/1XOUhnk0aG87PZ4c7MhHfU) | [Kofi Mole](https://open.spotify.com/artist/7zB3I7PBh39rcwg2haB5Ac) | [4 DA POPPIN'](https://open.spotify.com/album/7hKjdSxPxbEumo52i77huI) | 2:56 |
 | 34 | [FRE$H](https://open.spotify.com/track/5PU6gIDtiehjkK1iKWU4KR) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [FRE$H](https://open.spotify.com/album/573iquT83sDj4mpGM6lZT3) | 2:18 |
-| 35 | [MOVE](https://open.spotify.com/track/7CaTezgzShsRBV7dnxZVWa) | [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [MOVE](https://open.spotify.com/album/72Blq4pbnoc6togBVawf3K) | 1:56 |
-| 36 | [OGBA II](https://open.spotify.com/track/0eQO09wwx0e5r46luN813H) | [Jamie Black](https://open.spotify.com/artist/4bwQ3Q006BkMrImg3JPWr9), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [OGBA II](https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG) | 3:49 |
+| 35 | [OGBA II](https://open.spotify.com/track/0eQO09wwx0e5r46luN813H) | [Jamie Black](https://open.spotify.com/artist/4bwQ3Q006BkMrImg3JPWr9), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [OGBA II](https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG) | 3:49 |
+| 36 | [MOVE](https://open.spotify.com/track/7CaTezgzShsRBV7dnxZVWa) | [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [MOVE](https://open.spotify.com/album/72Blq4pbnoc6togBVawf3K) | 1:56 |
 | 37 | [SNOKONOKO](https://open.spotify.com/track/1F6HMPZd1izYjwGoFsh7Ny) | [Al Xapo](https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y), [Benzoo](https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3), [EeQue](https://open.spotify.com/artist/4VqCBSJ9fvJ1XDQUd7K2Ft) | [SNOKONOKO](https://open.spotify.com/album/2ZoXRaK0N0KUTGH6L23CBp) | 6:39 |
 | 38 | [Mofe](https://open.spotify.com/track/2A6DuyzYvsKhBw2Y6MOUoy) | [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Business](https://open.spotify.com/album/0PFTMjw4ODWOQFOoiiadKI) | 3:05 |
 | 39 | [Shela](https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI) | [Sam Deep](https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq), [Nia Pearl](https://open.spotify.com/artist/7kIugQ8wJXbh4k72hgMuyK), [Boohle](https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4), [Mano](https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um) | [Who I Am](https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE) | 6:19 |
 | 40 | [IMALI](https://open.spotify.com/track/1mAGl96vHVnDc0iDDuR0J5) | [Fireboy DML](https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY), [JAZZWRLD](https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz), [Thukuthela](https://open.spotify.com/artist/4yNx0crmKm3VRGTjWR1L3n) | [ZUKO!](https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG) | 4:43 |
 | 41 | [Dangerous](https://open.spotify.com/track/7dk2sVgiQzXyEp0VjlQbQS) | [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Starrgirl](https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma) | 2:06 |
-| 42 | [Waist](https://open.spotify.com/track/3sW9XZW5xK95CXBHrwNFiK) | [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO) | [Waist](https://open.spotify.com/album/4aRqZD1I60EoU85eNCVAil) | 2:45 |
-| 43 | [I'll Be Okay](https://open.spotify.com/track/3iEeNYIyBFyyEm4VziydNz) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X) | [Alusa Continua](https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K) | 3:19 |
+| 42 | [I'll Be Okay](https://open.spotify.com/track/3iEeNYIyBFyyEm4VziydNz) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X) | [Alusa Continua](https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K) | 3:19 |
+| 43 | [Waist](https://open.spotify.com/track/3sW9XZW5xK95CXBHrwNFiK) | [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO) | [Waist](https://open.spotify.com/album/4aRqZD1I60EoU85eNCVAil) | 2:45 |
 | 44 | [Gen Z](https://open.spotify.com/track/5RsAzTqMKaOHAKVvkyzIP4) | [Fameye](https://open.spotify.com/artist/3qzyWumjTf8agsBgNTkx7L) | [Gen Z](https://open.spotify.com/album/34STIRb3phz57BiNq4JV3l) | 2:25 |
 | 45 | [Puul](https://open.spotify.com/track/5JGGx9Lv5VqXSGsuiOtIfZ) | [Lasmid](https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI) | [Puul](https://open.spotify.com/album/7KKdwqiI0wG0pzpaDN7cTj) | 2:52 |
 | 46 | [Dont Come Too Close II](https://open.spotify.com/track/5FRl2U5EK7qeGnuDT6g2cE) | [Okese1](https://open.spotify.com/artist/6ZaoSztNvTtjLLRWm60tPc), [DarkoVibes](https://open.spotify.com/artist/5a3kizlLAxR0P6qZEti8T8), [Sista Afia](https://open.spotify.com/artist/62sda22OXnPueH8d35gZKf), [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ) | [Dont Come Too Close II](https://open.spotify.com/album/3VtifBX5zk5yli3yDvvuAR) | 3:06 |

@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sUqRygj0gf.md) - [plain](/playlists/plain/37i9dQZF1DX3sUqRygj0gf) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX3sUqRygj0gf)
 
-### [Cozy Christmas Covers 2026](https://open.spotify.com/playlist/37i9dQZF1DX3sUqRygj0gf)
+### [Cozy Christmas Covers 2027](https://open.spotify.com/playlist/37i9dQZF1DX3sUqRygj0gf)
 
 > Warm acoustic covers of your favourite Christmas songs to get cozy, shop, wrap, cook or study to🎄🎁
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,978 likes - 49 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,989 likes - 49 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sUqRygj0gf.md) - [plain]
 | 48 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/6k4ay4fFySwUAIbfHnT4FK) | [Mark Jacobsen](https://open.spotify.com/artist/5KxXsQXx6s5DeW4oUaiqBR) | [God Rest Ye Merry Gentlemen](https://open.spotify.com/album/1nfSsAZndSGQM4pMXV5qEV) | 2:55 |
 | 49 | [Twelve Days Of Christmas](https://open.spotify.com/track/67BkXkBDWcPVWVNkBGiFvA) | [The Rose Thorns](https://open.spotify.com/artist/74vreNdorDoDuid4Jgmy7p) | [Twelve Days Of Christmas](https://open.spotify.com/album/2Y40iENowik3TeGiUpXQSI) | 3:28 |
 
-Snapshot ID: `AAAAAC6F/tmtPsl68rww1TtEdnFfLS4b`
+Snapshot ID: `AAAAABNyLDBbPzgNAeCmm9w1i2qr0NMA`

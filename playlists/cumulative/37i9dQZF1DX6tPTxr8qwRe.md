@@ -4,7 +4,7 @@
 
 > sweet\. sharp\. unbothered \- Ella Red on the cover
 
-1,205 songs - 2 day 8 hr 3 min
+1,206 songs - 2 day 8 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -421,6 +421,7 @@
 | [God Is A Freak](https://open.spotify.com/track/4cqj8FIWkyR5A2XBtcqRMU) | [Peach PRC](https://open.spotify.com/artist/006j2rer9tZJCYniu7SaWS) | [God Is A Freak](https://open.spotify.com/album/1MNgeaQuHhr47jSmqQH47e) | 3:07 | 2022-02-04 | 2022-03-26 |
 | [god sent me as karma](https://open.spotify.com/track/6Y3AYLsKkGaMYCRC0OGzy3) | [emlyn](https://open.spotify.com/artist/1qMJAm3nqZq6AsqeaAk2m1) | [god sent me as karma](https://open.spotify.com/album/7jUoT7TNoh0SdI4yS5K6tp) | 3:06 | 2021-10-29 | 2022-05-20 |
 | [GOD'S FAVORITE](https://open.spotify.com/track/701Ti7VhAddNs8HtYEfAfU) | [herCULES](https://open.spotify.com/artist/4iyOHW8Bcc3JakQFGw8H0S) | [SHE IS herCULES](https://open.spotify.com/album/7mznu4HTr6liGB7QMrAM6y) | 2:20 | 2026-06-26 | 2026-10-24 |
+| [GOD'S LIPS](https://open.spotify.com/track/0BhnIaggV4gvItcNKCveOQ) | [KINGS](https://open.spotify.com/artist/6YQuBpbzdPGNFnyADC9QC3) | [GOD'S LIPS](https://open.spotify.com/album/49bdjHPGJIS9ifVW1Zxn3x) | 2:52 | 2027-01-01 |  |
 | [GODDESS](https://open.spotify.com/track/2Yyf3awGJQnm70qSVoA9In) | [PVRIS](https://open.spotify.com/artist/6oFs3qk4VepIVFdoD4jmsy) | [GODDESS](https://open.spotify.com/album/33oQ9C3SzYpP9d21X3BAkl) | 2:32 | 2023-01-27 | 2023-05-06 |
 | [gold](https://open.spotify.com/track/5i5q4FAgCuktMvdyEdNpbJ) | [Ashley Sienna](https://open.spotify.com/artist/2dfNhCW7cElnUBvmDvKGGi) | [gold](https://open.spotify.com/album/6TBuustrEb2bHAzt2aduZa) | 2:43 | 2024-08-30 | 2024-10-05 |
 | [gold star](https://open.spotify.com/track/61BvDWK5JRzPhdn0qWqtvR) | [Ūla](https://open.spotify.com/artist/47NHOjhVH9I5BO31wxwpt8) | [gold star](https://open.spotify.com/album/30AyS7pdsIF8h0pOgzfM0G) | 3:06 | 2022-10-28 | 2022-11-19 |
@@ -959,7 +960,7 @@
 | [Slap On The Wrist](https://open.spotify.com/track/54t4eAvCmdEWh2QwelmCXC) | [girli](https://open.spotify.com/artist/4XX9YjNQrHTZfZz3DCX6DP) | [Slap On The Wrist](https://open.spotify.com/album/7hVghiFPHSveuIwK8YzQWt) | 2:38 | 2026-01-23 | 2026-04-18 |
 | [SLEEPING WITH KARMA](https://open.spotify.com/track/3yJDEWDY4mj4fslXhVLcLx) | [Ella Collier](https://open.spotify.com/artist/7wMFyA2xgxiMiM2ev2DVfJ) | [SLEEPING WITH KARMA](https://open.spotify.com/album/0wb2E0nDn3qfxsgupyqqOx) | 2:44 | 2025-06-13 | 2025-07-26 |
 | [SLOW DOWN](https://open.spotify.com/track/0RnKHcb6dnWIBBuiipNx2o) | [Jessica Baio](https://open.spotify.com/artist/0VMFTqmv0hYlWruyBERT95) | [SLOW DOWN](https://open.spotify.com/album/5Ej7j1DuYx8vqML3Ewtxtx) | 2:28 | 2024-05-24 | 2024-07-27 |
-| [Small Town Girls](https://open.spotify.com/track/4EvIeYaNzKCIGLGic8lEB3) | [MINOE](https://open.spotify.com/artist/1ck1DG8KEmO1b0DrJsbyKi) | [Small Town Girls](https://open.spotify.com/album/3ssYRKS8GZ3Q4yeA8UiT81) | 3:48 | 2026-10-02 |  |
+| [Small Town Girls](https://open.spotify.com/track/4EvIeYaNzKCIGLGic8lEB3) | [MINOE](https://open.spotify.com/artist/1ck1DG8KEmO1b0DrJsbyKi) | [Small Town Girls](https://open.spotify.com/album/3ssYRKS8GZ3Q4yeA8UiT81) | 3:48 | 2026-10-02 | 2027-01-01 |
 | [Smells Like Teen Spirit](https://open.spotify.com/track/1gnSosKDAUGYPTkTLiG5DW) | [Malia J](https://open.spotify.com/artist/6iY5faxtqPs0eA1OeSvsAQ) | [Smells Like Teen Spirit](https://open.spotify.com/album/6TIj4zX0PCftJPdTKsk6As) | 3:59 | 2021-09-10 | 2022-03-18 |
 | [smf](https://open.spotify.com/track/4puf4S5FOtHR4YRLCEIdOD) | [margø](https://open.spotify.com/artist/2yClxSQHoqAeiYVhafSWKU) | [smf](https://open.spotify.com/album/270FPAyktre5aNsnX0tZQd) | 2:16 | 2026-08-07 | 2026-11-13 |
 | [SMH](https://open.spotify.com/track/07I8k93iDfq3yZMZPyvUJ1) | [Emi Grace](https://open.spotify.com/artist/0U6MHJ9KRB5A1M7iHN06sS) | [SMH](https://open.spotify.com/album/3KUImf8fghGXzP2YpmRWmy) | 2:13 | 2026-07-17 | 2026-08-28 |

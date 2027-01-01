@@ -4,7 +4,7 @@
 
 > The best new music by independent artists and labels from the MENA region\. Updates every Wednesday\. Cover: Jacklin\. Artwork: Isu Kim
 
-559 songs - 1 day 5 hr 17 min
+560 songs - 1 day 5 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -128,7 +128,7 @@
 | [Dog](https://open.spotify.com/track/1WWtxXDnHFJQJXqSr0wZ4D) | [Farrah Hanna](https://open.spotify.com/artist/2IbXHOUXZmrRTByaOaRn8Z) | [Dog](https://open.spotify.com/album/1mB8S3VcFKPk5fP5dMTeRg) | 2:51 | 2023-01-17 | 2023-05-10 |
 | [DONYA](https://open.spotify.com/track/4W4cXk5mSDHx0mo2bApZmw) | [ZAF](https://open.spotify.com/artist/0HuChNNYu7zlI19O9ncr6f) | [DONYA](https://open.spotify.com/album/6yEYt57146HAo5yskSJ5dr) | 1:11 | 2024-08-13 | 2024-11-07 |
 | [Dream Merchant](https://open.spotify.com/track/12lCB896GPVWOTIAq0JAiY) | [Tac](https://open.spotify.com/artist/1IEcJewQlzlvd07P8wzG40) | [Dream Merchant](https://open.spotify.com/album/2C0705Y1tvu30snlIOE1yT) | 2:57 | 2023-06-06 | 2023-09-07 |
-| [Eclipse](https://open.spotify.com/track/6PLlafCH5IqQkJHX3pBllr) | [Ryukk](https://open.spotify.com/artist/6W3wT7AX1kxceaifuk54iP) | [Eclipse](https://open.spotify.com/album/26do3rDYRpKSptiGGBEKPy) | 3:45 | 2025-06-17 |  |
+| [Eclipse](https://open.spotify.com/track/6PLlafCH5IqQkJHX3pBllr) | [Ryukk](https://open.spotify.com/artist/6W3wT7AX1kxceaifuk54iP) | [Eclipse](https://open.spotify.com/album/26do3rDYRpKSptiGGBEKPy) | 3:45 | 2025-06-17 | 2027-01-01 |
 | [Eh El Kalam](https://open.spotify.com/track/4YO4We8kDddlQB1KXF5hKr) | [DAL!A](https://open.spotify.com/artist/08EnT3I7K1Z8P6knbWaDt7) | [Eh El Kalam](https://open.spotify.com/album/6rJieMMnrDfp57u4OBEG8d) | 2:36 | 2026-04-28 |  |
 | [El 3elba](https://open.spotify.com/track/3HMGWElTSffEE4MAZi8s9l) | [Ma\-Beyn](https://open.spotify.com/artist/56BacvMJfiNke5Sb6VOcQR), [Kamikazem](https://open.spotify.com/artist/0FAbIDfnnY3RRlj97zPj6h), [Felukah](https://open.spotify.com/artist/0nmukaO2zzwRPEevPJph1F) | [El 3elba](https://open.spotify.com/album/40rnzvnxdna70I5ENxUABY) | 3:29 | 2022-09-20 | 2022-11-09 |
 | [El 3ks](https://open.spotify.com/track/65R0EmcHSnr2dCLdEaol9C) | [Shadi Oskar](https://open.spotify.com/artist/4o7krFiVVz5QONfNTS28wX) | [El 3ks](https://open.spotify.com/album/7AfAzjjLeyR9UmbZHI4peJ) | 2:50 | 2026-04-01 |  |
@@ -353,6 +353,7 @@
 | [Novacane](https://open.spotify.com/track/1yNlHjQG9oCwkRzMjlrXQ8) | [Adam Nabeel](https://open.spotify.com/artist/1Kfnrd9yf69MJpGLEsk7ZC) | [Novacane](https://open.spotify.com/album/20UY9yYwSUAt15SqbXeoAv) | 2:31 | 2022-10-11 | 2023-03-08 |
 | [Nowhere To Hide](https://open.spotify.com/track/1sNXgwTc5yfPqTbOgW3Lud) | [Japan, Man](https://open.spotify.com/artist/54MEW8n5kP8oN7qSvb72Nb) | [Nowhere To Hide](https://open.spotify.com/album/3XeyOY3regBOt5t7SdYqHT) | 3:31 | 2023-08-01 | 2024-02-21 |
 | [NSAY](https://open.spotify.com/track/11VT3trAQIQEu7eoAohlgu) | [Ayoub Hattab](https://open.spotify.com/artist/718mVE4zMicra6iqqKY5h3) | [NSAY](https://open.spotify.com/album/0gPZzBI5DxJPzSxH75EuIR) | 3:47 | 2025-01-22 | 2025-09-10 |
+| [NSTAHL](https://open.spotify.com/track/3BaTh48EKYMFEqjMgDVXlF) | [salondeuxdeux](https://open.spotify.com/artist/5lBgkZBVDc7Kf43Ssgadm9) | [ANHEDONIAC](https://open.spotify.com/album/2SGBpS5ANbcAYzHkACUf1u) | 1:06 | 2026-12-31 |  |
 | [Nuba](https://open.spotify.com/track/5Rww2ayeOPenb1neGq4fV3) | [Mvndila](https://open.spotify.com/artist/4xChDGJOSeebJva9pcvmSJ), [Rotation](https://open.spotify.com/artist/3juZpBl6TvM4KdFKFRj4So) | [Nuba](https://open.spotify.com/album/5GAeFMPBckZec9KiQDmy4P) | 4:08 | 2024-01-16 | 2024-05-23 |
 | [nVr Mind](https://open.spotify.com/track/6QLlPyH3DqfoCiyzQfdxl2) | [TheKiddEast](https://open.spotify.com/artist/6QBV3lqWQWduZNIdi4yrhG) | [nVr Mind](https://open.spotify.com/album/7Awre3qsiQ0JrUS5XVwW1x) | 2:49 | 2022-12-13 | 2023-05-03 |
 | [OBSESSED](https://open.spotify.com/track/7k2nyUIUCK6lZGeA6zdj8Z) | [Zahraa](https://open.spotify.com/artist/2dEne6fzRqdfeUce061gtr) | [OBSESSED](https://open.spotify.com/album/6E9QcKgzS7TYqFmENIBkiG) | 2:54 | 2023-03-07 | 2023-07-19 |

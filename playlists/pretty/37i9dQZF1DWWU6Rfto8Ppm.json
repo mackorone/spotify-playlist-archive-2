@@ -1,6 +1,6 @@
 {
   "description": "Reggaet\u00f3n de antes y de siempre. Celebrando los 20 a\u00f1os del \"Se\u00f1or de la Noche\" con Don Omar.",
-  "num_followers": 4189603,
+  "num_followers": 4190643,
   "original_name": "Reggaet\u00f3n Viejito",
   "owner": {
     "name": "Spotify",
@@ -1687,6 +1687,22 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
+        "name": "A La Reconquista",
+        "url": "https://open.spotify.com/album/1XVsXN3JiO0pM3CeiYSNTv"
+      },
+      "artists": [
+        {
+          "name": "Hector & Tito",
+          "url": "https://open.spotify.com/artist/5aB4SpKYteOJ8pAleoKkg7"
+        }
+      ],
+      "duration_ms": 216440,
+      "name": "Felina",
+      "url": "https://open.spotify.com/track/3QLApyuGYQdSQZTmBXFaSt"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
         "name": "12 Discipulos",
         "url": "https://open.spotify.com/album/7txBx0XCrl5IhJuTNgNV4w"
       },
@@ -1735,18 +1751,18 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "A La Reconquista",
-        "url": "https://open.spotify.com/album/1XVsXN3JiO0pM3CeiYSNTv"
+        "name": "El Abayarde",
+        "url": "https://open.spotify.com/album/6Q1kiSijkaHwoCwZUHW6IY"
       },
       "artists": [
         {
-          "name": "Hector & Tito",
-          "url": "https://open.spotify.com/artist/5aB4SpKYteOJ8pAleoKkg7"
+          "name": "Tego Calder\u00f3n",
+          "url": "https://open.spotify.com/artist/3SUT1jjM5hzZj9TLfLZGIP"
         }
       ],
-      "duration_ms": 216440,
-      "name": "Felina",
-      "url": "https://open.spotify.com/track/3QLApyuGYQdSQZTmBXFaSt"
+      "duration_ms": 240200,
+      "name": "Guasa, Guasa",
+      "url": "https://open.spotify.com/track/6sfBQReZH9v9tYSs82Xt1O"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -1775,22 +1791,6 @@
       "duration_ms": 228053,
       "name": "Nadie Te Amar\u00e1 Como Yo (Remix) (feat. Zion & Arc\u00e1ngel)",
       "url": "https://open.spotify.com/track/1eoAytqST4MVGz4xdTDqPj"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
-        "name": "El Abayarde",
-        "url": "https://open.spotify.com/album/6Q1kiSijkaHwoCwZUHW6IY"
-      },
-      "artists": [
-        {
-          "name": "Tego Calder\u00f3n",
-          "url": "https://open.spotify.com/artist/3SUT1jjM5hzZj9TLfLZGIP"
-        }
-      ],
-      "duration_ms": 240200,
-      "name": "Guasa, Guasa",
-      "url": "https://open.spotify.com/track/6sfBQReZH9v9tYSs82Xt1O"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2187,26 +2187,6 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "Cipote Carnaval 2011",
-        "url": "https://open.spotify.com/album/14zQ8tAtR4VKcFjIvxop3l"
-      },
-      "artists": [
-        {
-          "name": "Tony Dize",
-          "url": "https://open.spotify.com/artist/3LKXWvXFWrkwUzJWxzwVpW"
-        },
-        {
-          "name": "Plan B",
-          "url": "https://open.spotify.com/artist/2jSGzJw0ebJLu7OLVSOcBP"
-        }
-      ],
-      "duration_ms": 189653,
-      "name": "Solos (feat. Plan B)",
-      "url": "https://open.spotify.com/track/0I1mau5VjFZGDmLCpMfTyP"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
         "name": "Contra la Corriente",
         "url": "https://open.spotify.com/album/0Fwze3uCIDKHwOUFSeY8VY"
       },
@@ -2223,6 +2203,26 @@
       "duration_ms": 213577,
       "name": "Si Te Vas (feat. Kartiel)",
       "url": "https://open.spotify.com/track/2idYorcqrno522ANO7mDhY"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
+        "name": "Cipote Carnaval 2011",
+        "url": "https://open.spotify.com/album/14zQ8tAtR4VKcFjIvxop3l"
+      },
+      "artists": [
+        {
+          "name": "Tony Dize",
+          "url": "https://open.spotify.com/artist/3LKXWvXFWrkwUzJWxzwVpW"
+        },
+        {
+          "name": "Plan B",
+          "url": "https://open.spotify.com/artist/2jSGzJw0ebJLu7OLVSOcBP"
+        }
+      ],
+      "duration_ms": 189653,
+      "name": "Solos (feat. Plan B)",
+      "url": "https://open.spotify.com/track/0I1mau5VjFZGDmLCpMfTyP"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2303,22 +2303,6 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "Nerdside",
-        "url": "https://open.spotify.com/album/34KerrXrPoanlVl1MtO2HG"
-      },
-      "artists": [
-        {
-          "name": "Jiggy Drama",
-          "url": "https://open.spotify.com/artist/2wJhXMulep4to8JaxUYjeY"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "La Fuga",
-      "url": "https://open.spotify.com/track/4fhjhwazrEfayRC7l52TZ0"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
         "name": "Mis Ojos Lloran Por Ti",
         "url": "https://open.spotify.com/album/5o36XrjVl3YdBYqt0p57Gc"
       },
@@ -2339,18 +2323,18 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "El Movimiento: The Mixtape",
-        "url": "https://open.spotify.com/album/2ouuoBa8BHjrwj68lftlaZ"
+        "name": "Nerdside",
+        "url": "https://open.spotify.com/album/34KerrXrPoanlVl1MtO2HG"
       },
       "artists": [
         {
-          "name": "J Alvarez",
-          "url": "https://open.spotify.com/artist/6XFITTl7cFTdopDY3lUdlY"
+          "name": "Jiggy Drama",
+          "url": "https://open.spotify.com/artist/2wJhXMulep4to8JaxUYjeY"
         }
       ],
-      "duration_ms": 209120,
-      "name": "Ponte Pa Mi",
-      "url": "https://open.spotify.com/track/4NCLHXgKBCuFAf6m20sFKj"
+      "duration_ms": 240000,
+      "name": "La Fuga",
+      "url": "https://open.spotify.com/track/4fhjhwazrEfayRC7l52TZ0"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2367,6 +2351,22 @@
       "duration_ms": 176853,
       "name": "Papi Chulo... Te Traigo El Mmmm - Original",
       "url": "https://open.spotify.com/track/54imcQLSCe7MxGGJ7idPtt"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
+        "name": "El Movimiento: The Mixtape",
+        "url": "https://open.spotify.com/album/2ouuoBa8BHjrwj68lftlaZ"
+      },
+      "artists": [
+        {
+          "name": "J Alvarez",
+          "url": "https://open.spotify.com/artist/6XFITTl7cFTdopDY3lUdlY"
+        }
+      ],
+      "duration_ms": 209120,
+      "name": "Ponte Pa Mi",
+      "url": "https://open.spotify.com/track/4NCLHXgKBCuFAf6m20sFKj"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2419,22 +2419,6 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "12 Discipulos",
-        "url": "https://open.spotify.com/album/7txBx0XCrl5IhJuTNgNV4w"
-      },
-      "artists": [
-        {
-          "name": "Eddie Dee",
-          "url": "https://open.spotify.com/artist/7zLcnirfgw1VEHHshuGcDR"
-        }
-      ],
-      "duration_ms": 238890,
-      "name": "Si No Cuidas Tu Mujer",
-      "url": "https://open.spotify.com/track/40AGTob7V8pCDvvXERrCu3"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
         "name": "Casa De Leones",
         "url": "https://open.spotify.com/album/63vg9JvOEbbKJo1cVIGj5A"
       },
@@ -2447,6 +2431,22 @@
       "duration_ms": 203666,
       "name": "Dos Palgas",
       "url": "https://open.spotify.com/track/1ohrqIMhros7Gi7mX80WB6"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
+        "name": "12 Discipulos",
+        "url": "https://open.spotify.com/album/7txBx0XCrl5IhJuTNgNV4w"
+      },
+      "artists": [
+        {
+          "name": "Eddie Dee",
+          "url": "https://open.spotify.com/artist/7zLcnirfgw1VEHHshuGcDR"
+        }
+      ],
+      "duration_ms": 238890,
+      "name": "Si No Cuidas Tu Mujer",
+      "url": "https://open.spotify.com/track/40AGTob7V8pCDvvXERrCu3"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2467,26 +2467,6 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "Los Verdaderos",
-        "url": "https://open.spotify.com/album/3jsGdxB4wVM7iT4w21fPtH"
-      },
-      "artists": [
-        {
-          "name": "Zion",
-          "url": "https://open.spotify.com/artist/68Yelg8HOZqYn4EjOnXsZy"
-        },
-        {
-          "name": "Lennox",
-          "url": "https://open.spotify.com/artist/7BOLXRhKCofrP6ESS7Owuo"
-        }
-      ],
-      "duration_ms": 244680,
-      "name": "Amor Genuino",
-      "url": "https://open.spotify.com/track/0CyUWy7lIuWwYEeoRJlxND"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
         "name": "The Pitbulls",
         "url": "https://open.spotify.com/album/3OGa8iAHFfNXNT6wngG1eH"
       },
@@ -2503,6 +2483,26 @@
       "duration_ms": 189480,
       "name": "Ag\u00e1rrale el Pantal\u00f3n (feat. Zion & Lennox)",
       "url": "https://open.spotify.com/track/3Wd4Yl2TjjTxkvlJCHWvB9"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
+        "name": "Los Verdaderos",
+        "url": "https://open.spotify.com/album/3jsGdxB4wVM7iT4w21fPtH"
+      },
+      "artists": [
+        {
+          "name": "Zion",
+          "url": "https://open.spotify.com/artist/68Yelg8HOZqYn4EjOnXsZy"
+        },
+        {
+          "name": "Lennox",
+          "url": "https://open.spotify.com/artist/7BOLXRhKCofrP6ESS7Owuo"
+        }
+      ],
+      "duration_ms": 244680,
+      "name": "Amor Genuino",
+      "url": "https://open.spotify.com/track/0CyUWy7lIuWwYEeoRJlxND"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -2827,6 +2827,22 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
+        "name": "Tranquilo",
+        "url": "https://open.spotify.com/album/3VWuyqHFsqjlV20zjKvE9W"
+      },
+      "artists": [
+        {
+          "name": "Latin Fresh",
+          "url": "https://open.spotify.com/artist/1NRrKr08wLdYUdSOnNDs7M"
+        }
+      ],
+      "duration_ms": 212401,
+      "name": "Ella Se Arrebata",
+      "url": "https://open.spotify.com/track/0oQJSzRRp9K5qbrSuzqACz"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
         "name": "The Royalty",
         "url": "https://open.spotify.com/album/7j07WDJHBIEwhu7mkbT9bI"
       },
@@ -2879,22 +2895,6 @@
       "duration_ms": 229694,
       "name": "Mi Gatita y Yo",
       "url": "https://open.spotify.com/track/3SNi0cgDGKJxUOZbbnAn7w"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
-        "name": "Tranquilo",
-        "url": "https://open.spotify.com/album/3VWuyqHFsqjlV20zjKvE9W"
-      },
-      "artists": [
-        {
-          "name": "Latin Fresh",
-          "url": "https://open.spotify.com/artist/1NRrKr08wLdYUdSOnNDs7M"
-        }
-      ],
-      "duration_ms": 212401,
-      "name": "Ella Se Arrebata",
-      "url": "https://open.spotify.com/track/0oQJSzRRp9K5qbrSuzqACz"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -3667,26 +3667,6 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "Yo Se Que Tu Quieres (feat. \u00d1engo Flow)",
-        "url": "https://open.spotify.com/album/01PhXmyyzAVc5bkcgS2cms"
-      },
-      "artists": [
-        {
-          "name": "Sammy & Falsetto",
-          "url": "https://open.spotify.com/artist/6AT27ojKlBuZToFIGwQZDc"
-        },
-        {
-          "name": "\u00d1engo Flow",
-          "url": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz"
-        }
-      ],
-      "duration_ms": 208117,
-      "name": "Yo Se Que Tu Quieres (feat. \u00d1engo Flow)",
-      "url": "https://open.spotify.com/track/3fNnPoIaVT16aLZnswQdCV"
-    },
-    {
-      "added_at": "2026-11-20 17:48:08",
-      "album": {
         "name": "La Misi\u00f3n 4",
         "url": "https://open.spotify.com/album/05vrChqlagPD4ALM4L3TAG"
       },
@@ -3703,18 +3683,22 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "DIVA- Platinum Edition",
-        "url": "https://open.spotify.com/album/0Sv18KP8WCk1eHGnhJqTrb"
+        "name": "Yo Se Que Tu Quieres (feat. \u00d1engo Flow)",
+        "url": "https://open.spotify.com/album/01PhXmyyzAVc5bkcgS2cms"
       },
       "artists": [
         {
-          "name": "Ivy Queen",
-          "url": "https://open.spotify.com/artist/6p2442ymrT9lZEuCZJdYcH"
+          "name": "Sammy & Falsetto",
+          "url": "https://open.spotify.com/artist/6AT27ojKlBuZToFIGwQZDc"
+        },
+        {
+          "name": "\u00d1engo Flow",
+          "url": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz"
         }
       ],
-      "duration_ms": 175533,
-      "name": "Quiero Saber",
-      "url": "https://open.spotify.com/track/4VKI2yBkCE4mWhFBwZp0LU"
+      "duration_ms": 208117,
+      "name": "Yo Se Que Tu Quieres (feat. \u00d1engo Flow)",
+      "url": "https://open.spotify.com/track/3fNnPoIaVT16aLZnswQdCV"
     },
     {
       "added_at": "2026-11-20 17:48:08",
@@ -3739,6 +3723,22 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
+        "name": "e5",
+        "url": "https://open.spotify.com/album/50m6CwGzwKsAcVPz9SCMrp"
+      },
+      "artists": [
+        {
+          "name": "Ivy Queen",
+          "url": "https://open.spotify.com/artist/6p2442ymrT9lZEuCZJdYcH"
+        }
+      ],
+      "duration_ms": 183053,
+      "name": "Quiero Bailar",
+      "url": "https://open.spotify.com/track/4HNlRF6Nux7jU68kTpX7CP"
+    },
+    {
+      "added_at": "2026-11-20 17:48:08",
+      "album": {
         "name": "Los Bacatranes",
         "url": "https://open.spotify.com/album/6L3AvTd86IFDOEcPCLUmf7"
       },
@@ -3759,18 +3759,18 @@
     {
       "added_at": "2026-11-20 17:48:08",
       "album": {
-        "name": "Reggaeton Simply The Best",
-        "url": "https://open.spotify.com/album/77bdlkmKZ719XLIOnmftMP"
+        "name": "Alex Gargolas Greatest Hits",
+        "url": "https://open.spotify.com/album/6JmEk1yaNPn4LFx9YPcZXv"
       },
       "artists": [
         {
-          "name": "R.K.M & Ken-Y",
-          "url": "https://open.spotify.com/artist/3jFjgKOGfVLWfXX8q5wrsg"
+          "name": "Randy Nota Loca",
+          "url": "https://open.spotify.com/artist/7qYeIN2r4H1kBvr0Gm9Iav"
         }
       ],
-      "duration_ms": 225693,
-      "name": "Down",
-      "url": "https://open.spotify.com/track/09QZbXkrHRww7Epv7qSnL0"
+      "duration_ms": 188918,
+      "name": "Soy Una Gargola",
+      "url": "https://open.spotify.com/track/6g8su55d5ZpbMw01J7YrgE"
     }
   ],
   "unique_name": "Reggaet\u00f3n Viejito",

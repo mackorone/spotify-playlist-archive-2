@@ -1535,6 +1535,24 @@
     },
     {
       "album": {
+        "name": "Heavy Blanket Brown Noise",
+        "url": "https://open.spotify.com/album/1FAotCKngwJcTTjPetshY5"
+      },
+      "artists": [
+        {
+          "name": "Softest Touch",
+          "url": "https://open.spotify.com/artist/3KhvtbZ15VlSNiTyaiB9Ks"
+        }
+      ],
+      "date_added": "2026-03-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220714,
+      "name": "Heavy Blanket Brown Noise",
+      "url": "https://open.spotify.com/track/6DwrO562Ue1r5834XDPELs"
+    },
+    {
+      "album": {
         "name": "Humming Brown Noise",
         "url": "https://open.spotify.com/album/58dbO45TAMhze7Gm31koOs"
       },
@@ -1888,7 +1906,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 185491,
       "name": "Ruido De Aviones Freq 238 Hz Q 0.5 - Seamless",
       "url": "https://open.spotify.com/track/7IULbyfSZ5rViyx7qKCrdZ"

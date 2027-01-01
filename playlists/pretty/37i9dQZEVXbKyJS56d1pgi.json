@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Portugal.",
-  "num_followers": 223981,
+  "num_followers": 223980,
   "original_name": "Top 50 - Portugal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MsiZIAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MsnvUAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -25,23 +25,7 @@
       "url": "https://open.spotify.com/track/2J6QDCcopQ5MMTY3PVr4j4"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 222257,
-      "name": "Isaltino",
-      "url": "https://open.spotify.com/track/60JLAo6EBNUxHIHkBQlNDt"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "BATE COXA",
         "url": "https://open.spotify.com/album/5aahVQcv2kxJweYk4dFaho"
@@ -69,7 +53,23 @@
       "url": "https://open.spotify.com/track/3gnZz7pYaSiZIrsQGvNh8P"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 222257,
+      "name": "Isaltino",
+      "url": "https://open.spotify.com/track/60JLAo6EBNUxHIHkBQlNDt"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -85,35 +85,55 @@
       "url": "https://open.spotify.com/track/6rG8S8xF6kmHS5zS0ColJC"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
-        "name": "Quem Quer F1 Com o G?",
-        "url": "https://open.spotify.com/album/4fkmsXc6PvWwgNJJ5yzW4E"
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
       },
       "artists": [
         {
-          "name": "MC GP",
-          "url": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
-        },
-        {
-          "name": "MC Jvila",
-          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-        },
-        {
-          "name": "MC LUUKY",
-          "url": "https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7"
-        },
-        {
-          "name": "Dj Yuri Pedrada",
-          "url": "https://open.spotify.com/artist/3EYuWIltJb3kzoKyRzcTsi"
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
         }
       ],
-      "duration_ms": 195572,
-      "name": "300 no 7",
-      "url": "https://open.spotify.com/track/6YdJ2jJOo143KhXT9qvQVe"
+      "duration_ms": 157094,
+      "name": "Sic\u00e1rio",
+      "url": "https://open.spotify.com/track/2hsVEUdk2qG7t9nkL2NTW8"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 167858,
+      "name": "CR7",
+      "url": "https://open.spotify.com/track/7dg3JBafoISze8RxBFmiG2"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 204195,
+      "name": "Gra\u00e7as a Deus",
+      "url": "https://open.spotify.com/track/0CWtCehACf622OilM8rR2p"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Dona Maria",
         "url": "https://open.spotify.com/album/4QxjVNXc9HiHBqpZOKcFH4"
@@ -133,23 +153,7 @@
       "url": "https://open.spotify.com/track/0kJZkAFvEoNqZH1n3MP8DH"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 157094,
-      "name": "Sic\u00e1rio",
-      "url": "https://open.spotify.com/track/2hsVEUdk2qG7t9nkL2NTW8"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Resenha 011",
         "url": "https://open.spotify.com/album/1LhebDO6XtaZgHniXxYL6q"
@@ -209,39 +213,35 @@
       "url": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+        "name": "Quem Quer F1 Com o G?",
+        "url": "https://open.spotify.com/album/4fkmsXc6PvWwgNJJ5yzW4E"
       },
       "artists": [
         {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 167858,
-      "name": "CR7",
-      "url": "https://open.spotify.com/track/7dg3JBafoISze8RxBFmiG2"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
+          "name": "MC GP",
+          "url": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
+        },
         {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "MC LUUKY",
+          "url": "https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7"
+        },
+        {
+          "name": "Dj Yuri Pedrada",
+          "url": "https://open.spotify.com/artist/3EYuWIltJb3kzoKyRzcTsi"
         }
       ],
-      "duration_ms": 204195,
-      "name": "Gra\u00e7as a Deus",
-      "url": "https://open.spotify.com/track/0CWtCehACf622OilM8rR2p"
+      "duration_ms": 195572,
+      "name": "300 no 7",
+      "url": "https://open.spotify.com/track/6YdJ2jJOo143KhXT9qvQVe"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -257,7 +257,7 @@
       "url": "https://open.spotify.com/track/2bXe9PzPvDl62JesWX3D2t"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "94",
         "url": "https://open.spotify.com/album/0NqDtwq1iiuEqNrL0mkePy"
@@ -277,23 +277,7 @@
       "url": "https://open.spotify.com/track/7gHPjqCdGSstIBz1knykYn"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 211809,
-      "name": "Eu Pr\u00f3prio Contra Mim",
-      "url": "https://open.spotify.com/track/15HjKW0ZWZ8D7PetkMJ9KV"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Ilha do Arrocha, Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/5qjR3lMaqF61ZNQeWPhIMt"
@@ -313,7 +297,23 @@
       "url": "https://open.spotify.com/track/6ad36mVIDEoBOwhnlnjhcl"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 211809,
+      "name": "Eu Pr\u00f3prio Contra Mim",
+      "url": "https://open.spotify.com/track/15HjKW0ZWZ8D7PetkMJ9KV"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -329,87 +329,7 @@
       "url": "https://open.spotify.com/track/2zMCyUCPlvA2v7unZSSdVl"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Geme Baixo",
-        "url": "https://open.spotify.com/album/4MsuC0Qn8mMVQD7U9dBpRX"
-      },
-      "artists": [
-        {
-          "name": "MC Jvila",
-          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-        },
-        {
-          "name": "Menor MC",
-          "url": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
-        },
-        {
-          "name": "DJ Dael",
-          "url": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
-        },
-        {
-          "name": "G.A",
-          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
-        },
-        {
-          "name": "DJ JO\u00c3O PEREIRA",
-          "url": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt"
-        },
-        {
-          "name": "Galdino",
-          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
-        },
-        {
-          "name": "Honaiser",
-          "url": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
-        }
-      ],
-      "duration_ms": 243692,
-      "name": "Geme Baixo",
-      "url": "https://open.spotify.com/track/1YHEv0Afxh1TqrnuWtBENJ"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Lapa Rockstar",
-        "url": "https://open.spotify.com/album/2aipUGuhEFf6no6DBJoBYx"
-      },
-      "artists": [
-        {
-          "name": "Bas\u00edlio Teles",
-          "url": "https://open.spotify.com/artist/6XwHOjPtA2xWTBz46IoqI5"
-        },
-        {
-          "name": "Zigarro",
-          "url": "https://open.spotify.com/artist/1VCW4Jb8zoJLddJBQ75VJq"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Discoteca (feat. Zigarro)",
-      "url": "https://open.spotify.com/track/5JRmBCbV936idX0G1mS0Pd"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Elephant In The Room",
-        "url": "https://open.spotify.com/album/55aRlTcoJzesDzpi4qlbua"
-      },
-      "artists": [
-        {
-          "name": "Richie Campbell",
-          "url": "https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS"
-        },
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 188746,
-      "name": "C'est La Vie (feat. Plutonio)",
-      "url": "https://open.spotify.com/track/4AsunK9lRTECqAcdwLcFf2"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Resenha dos Amigos 2.0 ( Especial )",
         "url": "https://open.spotify.com/album/2C9dlY2KoeQhFNoaKCQoAi"
@@ -453,7 +373,103 @@
       "url": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 208162,
+      "name": "Sexto Sentido",
+      "url": "https://open.spotify.com/track/1Gur62EVdZOoYF49NRpB3H"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Elephant In The Room",
+        "url": "https://open.spotify.com/album/55aRlTcoJzesDzpi4qlbua"
+      },
+      "artists": [
+        {
+          "name": "Richie Campbell",
+          "url": "https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS"
+        },
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 188746,
+      "name": "C'est La Vie (feat. Plutonio)",
+      "url": "https://open.spotify.com/track/4AsunK9lRTECqAcdwLcFf2"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Lapa Rockstar",
+        "url": "https://open.spotify.com/album/2aipUGuhEFf6no6DBJoBYx"
+      },
+      "artists": [
+        {
+          "name": "Bas\u00edlio Teles",
+          "url": "https://open.spotify.com/artist/6XwHOjPtA2xWTBz46IoqI5"
+        },
+        {
+          "name": "Zigarro",
+          "url": "https://open.spotify.com/artist/1VCW4Jb8zoJLddJBQ75VJq"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Discoteca (feat. Zigarro)",
+      "url": "https://open.spotify.com/track/5JRmBCbV936idX0G1mS0Pd"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Geme Baixo",
+        "url": "https://open.spotify.com/album/4MsuC0Qn8mMVQD7U9dBpRX"
+      },
+      "artists": [
+        {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "Menor MC",
+          "url": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
+        },
+        {
+          "name": "DJ Dael",
+          "url": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
+        },
+        {
+          "name": "G.A",
+          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+        },
+        {
+          "name": "DJ JO\u00c3O PEREIRA",
+          "url": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt"
+        },
+        {
+          "name": "Galdino",
+          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
+        },
+        {
+          "name": "Honaiser",
+          "url": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
+        }
+      ],
+      "duration_ms": 243692,
+      "name": "Geme Baixo",
+      "url": "https://open.spotify.com/track/1YHEv0Afxh1TqrnuWtBENJ"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "J\u00e1 Virei Lenda Aqui",
         "url": "https://open.spotify.com/album/1zBrs91xffe9UfAyMICwt2"
@@ -497,7 +513,43 @@
       "url": "https://open.spotify.com/track/5nzn9neUXxZhv0WPYMbBQw"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Na Contram\u00e3o",
+        "url": "https://open.spotify.com/album/0zMJoB9PzAqOu3ejesaxnM"
+      },
+      "artists": [
+        {
+          "name": "MC Leozinho ZS",
+          "url": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
+        },
+        {
+          "name": "MC Murilo MT",
+          "url": "https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP"
+        },
+        {
+          "name": "Mc DR",
+          "url": "https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG"
+        },
+        {
+          "name": "DJ JHOW BEATS",
+          "url": "https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe"
+        },
+        {
+          "name": "MC RN do Cap\u00e3o",
+          "url": "https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB"
+        },
+        {
+          "name": "Mc Pelourinho",
+          "url": "https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx"
+        }
+      ],
+      "duration_ms": 276230,
+      "name": "Ta Pedindo Toma",
+      "url": "https://open.spotify.com/track/5GAAx9l33gDaECUMPcEP7y"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -508,12 +560,60 @@
           "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
         }
       ],
-      "duration_ms": 208162,
-      "name": "Sexto Sentido",
-      "url": "https://open.spotify.com/track/1Gur62EVdZOoYF49NRpB3H"
+      "duration_ms": 228405,
+      "name": "Bicarbonato",
+      "url": "https://open.spotify.com/track/4MUSXsqSaLqI3p1PtxONdY"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "No Sentimento em Bras\u00edlia Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj"
+      },
+      "artists": [
+        {
+          "name": "Felipe e Rodrigo",
+          "url": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
+        }
+      ],
+      "duration_ms": 175577,
+      "name": "P\u00f3s - Ao Vivo",
+      "url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Babydoll",
+        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
+      },
+      "artists": [
+        {
+          "name": "Jamie Miller",
+          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+        }
+      ],
+      "duration_ms": 178822,
+      "name": "Babydoll",
+      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 221933,
+      "name": "Mariposa",
+      "url": "https://open.spotify.com/track/5WVPSLObsRboOHfDaDetr5"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Resenha dos Amigos 4.0",
         "url": "https://open.spotify.com/album/7l7DnfaV8d80E3XR5LG8np"
@@ -577,75 +677,7 @@
       "url": "https://open.spotify.com/track/7xLy44zC4Ox0nCn4Orlwgu"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "No Sentimento em Bras\u00edlia Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj"
-      },
-      "artists": [
-        {
-          "name": "Felipe e Rodrigo",
-          "url": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
-        }
-      ],
-      "duration_ms": 175577,
-      "name": "P\u00f3s - Ao Vivo",
-      "url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Na Contram\u00e3o",
-        "url": "https://open.spotify.com/album/0zMJoB9PzAqOu3ejesaxnM"
-      },
-      "artists": [
-        {
-          "name": "MC Leozinho ZS",
-          "url": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
-        },
-        {
-          "name": "MC Murilo MT",
-          "url": "https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP"
-        },
-        {
-          "name": "Mc DR",
-          "url": "https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG"
-        },
-        {
-          "name": "DJ JHOW BEATS",
-          "url": "https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe"
-        },
-        {
-          "name": "MC RN do Cap\u00e3o",
-          "url": "https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB"
-        },
-        {
-          "name": "Mc Pelourinho",
-          "url": "https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx"
-        }
-      ],
-      "duration_ms": 276230,
-      "name": "Ta Pedindo Toma",
-      "url": "https://open.spotify.com/track/5GAAx9l33gDaECUMPcEP7y"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 256605,
-      "name": "Propaganda",
-      "url": "https://open.spotify.com/track/4MPZOOjk5SvNt0ZJ9Cl4Fg"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "NO ME ARREPIENTO DE SENTIR TANTO",
         "url": "https://open.spotify.com/album/7a0lnWtCz0eW15WsWu3dHQ"
@@ -669,7 +701,7 @@
       "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -680,124 +712,28 @@
           "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
         }
       ],
-      "duration_ms": 221933,
-      "name": "Mariposa",
-      "url": "https://open.spotify.com/track/5WVPSLObsRboOHfDaDetr5"
+      "duration_ms": 256605,
+      "name": "Propaganda",
+      "url": "https://open.spotify.com/track/4MPZOOjk5SvNt0ZJ9Cl4Fg"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+        "name": "V\u00cdCIOS",
+        "url": "https://open.spotify.com/album/1mIlESlfdl2mhi9lLy4xm9"
       },
       "artists": [
         {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+          "name": "Chico da Tina",
+          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
         }
       ],
-      "duration_ms": 228405,
-      "name": "Bicarbonato",
-      "url": "https://open.spotify.com/track/4MUSXsqSaLqI3p1PtxONdY"
+      "duration_ms": 154799,
+      "name": "V\u00cdCIOS",
+      "url": "https://open.spotify.com/track/4VmjNuq8Ux0VGWEn9SajwY"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Housewife",
-        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
-      },
-      "artists": [
-        {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-        }
-      ],
-      "duration_ms": 208810,
-      "name": "Housewife",
-      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 183143,
-      "name": "Vice-versa",
-      "url": "https://open.spotify.com/track/4nawq8igY81xihFd5jabcO"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Babydoll",
-        "url": "https://open.spotify.com/album/2FRSDXehsQLDy2rYnZ9Drq"
-      },
-      "artists": [
-        {
-          "name": "Jamie Miller",
-          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
-        }
-      ],
-      "duration_ms": 178822,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Carta de Alforria",
-        "url": "https://open.spotify.com/album/6i3SrOREpyMOAs6771y7tm"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 188593,
-      "name": "Interestelar",
-      "url": "https://open.spotify.com/track/12j1Mq9Of1xfONYvGzhayD"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 189405,
-      "name": "Cavalo De Troia",
-      "url": "https://open.spotify.com/track/6vICzp7gTewurjaRV5ubNW"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "VENDETTA: Veni, Vidi, Vici",
-        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 204895,
-      "name": "Enquanto Eu Puder",
-      "url": "https://open.spotify.com/track/22po07GSVRt99ReIYESf47"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Posso At\u00e9 N\u00e3o Te Dar Flores",
         "url": "https://open.spotify.com/album/33n7tqtuoOf2t3ENdixO7B"
@@ -829,23 +765,39 @@
       "url": "https://open.spotify.com/track/4tYCyoSpv0Ujpfwcneb02l"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
-        "name": "The Girl Of Your Dreams",
-        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
+        "name": "Housewife",
+        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
       },
       "artists": [
         {
-          "name": "Ashe",
-          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
         }
       ],
-      "duration_ms": 199460,
-      "name": "Stop The Wedding!",
-      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
+      "duration_ms": 208810,
+      "name": "Housewife",
+      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Carta de Alforria",
+        "url": "https://open.spotify.com/album/6i3SrOREpyMOAs6771y7tm"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 188593,
+      "name": "Interestelar",
+      "url": "https://open.spotify.com/track/12j1Mq9Of1xfONYvGzhayD"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "JETSKI",
         "url": "https://open.spotify.com/album/4pjiSoP1rvrhDRsD1Hey6o"
@@ -869,7 +821,23 @@
       "url": "https://open.spotify.com/track/3jhyw60F61gc7nC4dblqtC"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 183143,
+      "name": "Vice-versa",
+      "url": "https://open.spotify.com/track/4nawq8igY81xihFd5jabcO"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Cuida do Pet",
         "url": "https://open.spotify.com/album/3NzIzRMF8NaWNqTHmS7R3a"
@@ -909,39 +877,7 @@
       "url": "https://open.spotify.com/track/2gbEvM5IwVIwJFpTVPUXV5"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "V\u00cdCIOS",
-        "url": "https://open.spotify.com/album/1mIlESlfdl2mhi9lLy4xm9"
-      },
-      "artists": [
-        {
-          "name": "Chico da Tina",
-          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
-        }
-      ],
-      "duration_ms": 154799,
-      "name": "V\u00cdCIOS",
-      "url": "https://open.spotify.com/track/4VmjNuq8Ux0VGWEn9SajwY"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Sacrif\u00edcio: Sangue, L\u00e1grimas, Suor",
-        "url": "https://open.spotify.com/album/0idaWuicDvUkpA6I3NOJDN"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 237679,
-      "name": "Somos Iguais",
-      "url": "https://open.spotify.com/track/1X3ltingEVNGRoJf1dvZfQ"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -957,7 +893,123 @@
       "url": "https://open.spotify.com/track/7gfX1hXWpsgpcqf1MsDCwL"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 189405,
+      "name": "Cavalo De Troia",
+      "url": "https://open.spotify.com/track/6vICzp7gTewurjaRV5ubNW"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "The Girl Of Your Dreams",
+        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
+      },
+      "artists": [
+        {
+          "name": "Ashe",
+          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "duration_ms": 199460,
+      "name": "Stop The Wedding!",
+      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "VENDETTA: Veni, Vidi, Vici",
+        "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 204895,
+      "name": "Enquanto Eu Puder",
+      "url": "https://open.spotify.com/track/22po07GSVRt99ReIYESf47"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Pe\u00e3o Todo Tatuado",
+        "url": "https://open.spotify.com/album/1K4G4HwbkRTxwhlEOy9HWL"
+      },
+      "artists": [
+        {
+          "name": "Jeninho",
+          "url": "https://open.spotify.com/artist/6MV2UXdX8Pqy25rI7dl6os"
+        },
+        {
+          "name": "Mariana Fagundes",
+          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
+        }
+      ],
+      "duration_ms": 133563,
+      "name": "Pe\u00e3o Todo Tatuado",
+      "url": "https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Devia Ir",
+        "url": "https://open.spotify.com/album/1Tpc5QlSXkYW30RsLIQhoL"
+      },
+      "artists": [
+        {
+          "name": "Wet Bed Gang",
+          "url": "https://open.spotify.com/artist/5jfz7uWPwf03hdEewW8AI8"
+        }
+      ],
+      "duration_ms": 293748,
+      "name": "Devia Ir",
+      "url": "https://open.spotify.com/track/5KZJORKMEkrsNRD4dfBw1X"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "PEGA OU LARGA",
+        "url": "https://open.spotify.com/album/2VX6c4eIikqcEYRd7qN4GQ"
+      },
+      "artists": [
+        {
+          "name": "Chico da Tina",
+          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
+        }
+      ],
+      "duration_ms": 167000,
+      "name": "PEGA OU LARGA",
+      "url": "https://open.spotify.com/track/2KFdCxV6nVqHaQogMnCkio"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
+      "album": {
+        "name": "Sacrif\u00edcio: Sangue, L\u00e1grimas, Suor",
+        "url": "https://open.spotify.com/album/0idaWuicDvUkpA6I3NOJDN"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 237679,
+      "name": "Somos Iguais",
+      "url": "https://open.spotify.com/track/1X3ltingEVNGRoJf1dvZfQ"
+    },
+    {
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Resenha 062",
         "url": "https://open.spotify.com/album/6joSz2OTpTdK8hUxiLwaVP"
@@ -1049,7 +1101,7 @@
       "url": "https://open.spotify.com/track/1D3LCb0GE9wFLBLm0jVrTV"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "J\u00e1 Virei Lenda Aqui",
         "url": "https://open.spotify.com/album/1zBrs91xffe9UfAyMICwt2"
@@ -1077,7 +1129,7 @@
       "url": "https://open.spotify.com/track/1aAF2xWL9xuD6X3JjiljnR"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "Ao Vivo em Goi\u00e2nia - Ep.2",
         "url": "https://open.spotify.com/album/5cW3Mva0Gob5jJEbG157FF"
@@ -1097,23 +1149,7 @@
       "url": "https://open.spotify.com/track/4RuRAwMmuBxw4QsKeFVhxh"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Devia Ir",
-        "url": "https://open.spotify.com/album/1Tpc5QlSXkYW30RsLIQhoL"
-      },
-      "artists": [
-        {
-          "name": "Wet Bed Gang",
-          "url": "https://open.spotify.com/artist/5jfz7uWPwf03hdEewW8AI8"
-        }
-      ],
-      "duration_ms": 293748,
-      "name": "Devia Ir",
-      "url": "https://open.spotify.com/track/5KZJORKMEkrsNRD4dfBw1X"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -1129,43 +1165,7 @@
       "url": "https://open.spotify.com/track/2fgvhhgLdIcBB3vRaVko1A"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "PEGA OU LARGA",
-        "url": "https://open.spotify.com/album/2VX6c4eIikqcEYRd7qN4GQ"
-      },
-      "artists": [
-        {
-          "name": "Chico da Tina",
-          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
-        }
-      ],
-      "duration_ms": 167000,
-      "name": "PEGA OU LARGA",
-      "url": "https://open.spotify.com/track/2KFdCxV6nVqHaQogMnCkio"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
-      "album": {
-        "name": "Pe\u00e3o Todo Tatuado",
-        "url": "https://open.spotify.com/album/1K4G4HwbkRTxwhlEOy9HWL"
-      },
-      "artists": [
-        {
-          "name": "Jeninho",
-          "url": "https://open.spotify.com/artist/6MV2UXdX8Pqy25rI7dl6os"
-        },
-        {
-          "name": "Mariana Fagundes",
-          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
-        }
-      ],
-      "duration_ms": 133563,
-      "name": "Pe\u00e3o Todo Tatuado",
-      "url": "https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ"
-    },
-    {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
         "name": "VENDETTA: Veni, Vidi, Vici",
         "url": "https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs"
@@ -1181,20 +1181,24 @@
       "url": "https://open.spotify.com/track/7CGZzzDvRoQUoiUp8WtLJk"
     },
     {
-      "added_at": "2026-12-30 16:21:17",
+      "added_at": "2026-12-31 16:00:09",
       "album": {
-        "name": "SOU GRANDE NO AMOR",
-        "url": "https://open.spotify.com/album/6CWgwUXIjsD7TWLK24hP0x"
+        "name": "Salamanca",
+        "url": "https://open.spotify.com/album/2BOr6WeR5evl9xAURPbDk4"
       },
       "artists": [
         {
-          "name": "Chico da Tina",
-          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
+          "name": "Isak",
+          "url": "https://open.spotify.com/artist/7kG7pv7ChRRM7UvWANusR7"
+        },
+        {
+          "name": "Armando Teles",
+          "url": "https://open.spotify.com/artist/1fgTXVfHGvor0DgoVJXaka"
         }
       ],
-      "duration_ms": 160993,
-      "name": "SOU GRANDE NO AMOR",
-      "url": "https://open.spotify.com/track/3ODDkzwIsHPRxTmtjP4DCs"
+      "duration_ms": 150006,
+      "name": "Ruff Baby",
+      "url": "https://open.spotify.com/track/1XigDlg4UuSK950Njc9ORk"
     }
   ],
   "unique_name": "Top 50 - Portugal",

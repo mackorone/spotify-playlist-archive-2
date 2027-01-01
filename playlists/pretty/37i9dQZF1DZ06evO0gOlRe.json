@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 37996,
+  "num_followers": 38000,
   "original_name": "This Is Alexander Stewart",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABBGirQRhT7lh3JYhF9S18y",
+  "snapshot_id": "azRJgAAAAACV1/md8grjwEbzTfk3XA/l",
   "tracks": [
     {
       "added_at": null,
@@ -83,6 +83,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Temporary",
+        "url": "https://open.spotify.com/album/4S4a9LgBwoQPRtgLasP5Vh"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "duration_ms": 154927,
+      "name": "Temporary",
+      "url": "https://open.spotify.com/track/6oe1NvIn5P8zX5HwGAU9Nr"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "zombie",
         "url": "https://open.spotify.com/album/6lU6lWL0VEng3czSpQPstH"
       },
@@ -103,22 +119,6 @@
       "duration_ms": 181872,
       "name": "zombie",
       "url": "https://open.spotify.com/track/32igac7UX96WwPlOOjAGlT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Temporary",
-        "url": "https://open.spotify.com/album/4S4a9LgBwoQPRtgLasP5Vh"
-      },
-      "artists": [
-        {
-          "name": "Alexander Stewart",
-          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
-        }
-      ],
-      "duration_ms": 154927,
-      "name": "Temporary",
-      "url": "https://open.spotify.com/track/6oe1NvIn5P8zX5HwGAU9Nr"
     },
     {
       "added_at": null,
@@ -399,22 +399,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Filing for Love (Original Television Soundtrack) Pt.2",
-        "url": "https://open.spotify.com/album/75h2R18FDmCQW7WDF5Q5Rw"
-      },
-      "artists": [
-        {
-          "name": "Alexander Stewart",
-          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
-        }
-      ],
-      "duration_ms": 207000,
-      "name": "Home",
-      "url": "https://open.spotify.com/track/3lkGPWPtEXbI691YLJyJnv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Backwards",
         "url": "https://open.spotify.com/album/6aoNAm8yGoOu1E0ct0gsOi"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 172500,
       "name": "Backwards",
       "url": "https://open.spotify.com/track/0DsIoA5io9H9ViOl2YNLcR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Filing for Love (Original Television Soundtrack) Pt.2",
+        "url": "https://open.spotify.com/album/75h2R18FDmCQW7WDF5Q5Rw"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "duration_ms": 207000,
+      "name": "Home",
+      "url": "https://open.spotify.com/track/3lkGPWPtEXbI691YLJyJnv"
     },
     {
       "added_at": null,
@@ -463,6 +463,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Backwards",
+        "url": "https://open.spotify.com/album/6aoNAm8yGoOu1E0ct0gsOi"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "duration_ms": 232340,
+      "name": "Best Damn Thing",
+      "url": "https://open.spotify.com/track/6i71yrjuQ9f1zUSVfEChem"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "birthday cake (duet)",
         "url": "https://open.spotify.com/album/6G3MPHbJfxqlNCC5VB6e3k"
       },
@@ -479,22 +495,6 @@
       "duration_ms": 205280,
       "name": "birthday cake (duet)",
       "url": "https://open.spotify.com/track/5XgX3fuwz4BumeRyzQKW0S"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Backwards",
-        "url": "https://open.spotify.com/album/6aoNAm8yGoOu1E0ct0gsOi"
-      },
-      "artists": [
-        {
-          "name": "Alexander Stewart",
-          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
-        }
-      ],
-      "duration_ms": 232340,
-      "name": "Best Damn Thing",
-      "url": "https://open.spotify.com/track/6i71yrjuQ9f1zUSVfEChem"
     },
     {
       "added_at": null,

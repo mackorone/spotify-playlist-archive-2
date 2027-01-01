@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 
 > A calm and relaxing Christmas piano soundtrack for the Holidays
 
-[Spotify](https://open.spotify.com/user/spotify) - 764,073 likes - 109 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 764,000 likes - 109 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,8 +22,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 | 12 | [Angels We Have Heard on High](https://open.spotify.com/track/0MFDDSZA2QumFI8DAj8ZHe) | [Aisen Voight](https://open.spotify.com/artist/6qP2qRYduH4bCfMcSMiglb) | [Angels We Have Heard on High](https://open.spotify.com/album/1Vo65jqLBxbaxKYZZ0rpJW) | 2:53 |
 | 13 | [Sleigh Ride](https://open.spotify.com/track/26gU6lFi6s9ABljPdJsEmt) | [Ren Lockhart](https://open.spotify.com/artist/2o6Pj478mXZrEZbEFnAbXp) | [Sleigh Ride](https://open.spotify.com/album/21ofpdXq8DCYrbYLD5Z4j0) | 2:19 |
 | 14 | [In The Bleak Midwinter](https://open.spotify.com/track/56vU62AXRxpTTQO7IIevtg) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [Winter Wishes](https://open.spotify.com/album/2JeI1mJ8OZU0dnoZw9Gyqy) | 2:23 |
-| 15 | [The Christmas Porch Light](https://open.spotify.com/track/2lIYR0O29LSN4ZHCXaJUbL) | [Petit Lilou](https://open.spotify.com/artist/6TjSQf8b2FKQ0iLI9F1l1v) | [Christmas Night Light](https://open.spotify.com/album/4JjXVd6LF7jMPflOFg1slK) | 2:22 |
-| 16 | [White Christmas](https://open.spotify.com/track/2k4Hlixkc0dQ9bKOMSVIdr) | [Quinn Harrington](https://open.spotify.com/artist/5D5E3KJhdrPoOEKfLJ8qk4) | [White Christmas](https://open.spotify.com/album/4cix9KsE3GFgDnPs4ilWPj) | 1:49 |
+| 15 | [White Christmas](https://open.spotify.com/track/2k4Hlixkc0dQ9bKOMSVIdr) | [Quinn Harrington](https://open.spotify.com/artist/5D5E3KJhdrPoOEKfLJ8qk4) | [White Christmas](https://open.spotify.com/album/4cix9KsE3GFgDnPs4ilWPj) | 1:49 |
+| 16 | [The Christmas Porch Light](https://open.spotify.com/track/2lIYR0O29LSN4ZHCXaJUbL) | [Petit Lilou](https://open.spotify.com/artist/6TjSQf8b2FKQ0iLI9F1l1v) | [Christmas Night Light](https://open.spotify.com/album/4JjXVd6LF7jMPflOFg1slK) | 2:22 |
 | 17 | [Santa Claus Is Coming To Town](https://open.spotify.com/track/0iRjqJGFUdspvVJxgEsFwh) | [Sebastian Young](https://open.spotify.com/artist/5WQMqq5sG5zabwkK07At6G) | [Santa Claus Is Coming To Town](https://open.spotify.com/album/22ZIP3zp04IkPhCUICMEJQ) | 3:01 |
 | 18 | [Hark! The Herald Angels Sing \(Arr\. Gjeilo for Piano\)](https://open.spotify.com/track/1CaIfgBwRh5nHK29YG9FEU) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Hark! The Herald Angels Sing \(Arr\. Gjeilo for Piano\)](https://open.spotify.com/album/53CF1tWuLjgxYyUDUot2Al) | 2:15 |
 | 19 | [A Holly Jolly Christmas](https://open.spotify.com/track/6osAqMWKAOBU51UAFRphkS) | [Emmanuel Sapphire](https://open.spotify.com/artist/1Xk9H6dztBzvOCUfFUaxRQ) | [A Holly Jolly Christmas](https://open.spotify.com/album/0FBXCB1URgy0Be0jWL0QZj) | 2:15 |
@@ -118,4 +118,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 | 108 | [I'll Send You a Letter](https://open.spotify.com/track/5kRFyS1djRYnDQfIf9gZBY) | [Johannes Bornlöf](https://open.spotify.com/artist/1yLIaxyVkZnLMXhfRSYEjV) | [I'll Send You a Letter](https://open.spotify.com/album/7M5nfPmJ94z1NlhlNRond9) | 2:15 |
 | 109 | [The Wexford Carol 2024 version](https://open.spotify.com/track/5CiW6ybF3sPkaU3rORji2F) | [Closed Lids](https://open.spotify.com/artist/3Ikd9nfnykzwJ0f189yHtg) | [The Wexford Carol 2024 version](https://open.spotify.com/album/3UySU1aGsZGdZkUzproFBG) | 2:13 |
 
-Snapshot ID: `AAAAAF3Ewkg285LoWvqmXASNfp21IJWb`
+Snapshot ID: `AAAAAMy6Mt/8pESqOXEMwIdNxNqdbNIf`

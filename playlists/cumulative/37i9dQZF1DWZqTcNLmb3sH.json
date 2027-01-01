@@ -26940,7 +26940,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 283144,
       "name": "Lavalavike (From \"PARTNER\")",
       "url": "https://open.spotify.com/track/23q3LTssZyS2ejL9BbUNue"
@@ -43171,6 +43171,28 @@
     },
     {
       "album": {
+        "name": "Raaga Of Love (From \"Hosajeevana\")",
+        "url": "https://open.spotify.com/album/5cgNkjq4jYFAZ0evNtuEAU"
+      },
+      "artists": [
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        },
+        {
+          "name": "Sumukha Rao",
+          "url": "https://open.spotify.com/artist/5qFoe8VUYO7e3tqO25GTyQ"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260263,
+      "name": "Raaga Of Love - From \"Hosajeevana\"",
+      "url": "https://open.spotify.com/track/5885fOV5zS7ofOLwdKuUf7"
+    },
+    {
+      "album": {
         "name": "Malaikottai Vaaliban (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/2Wrhc8VB162sVUxsDgWIBu"
       },
@@ -45642,7 +45664,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 263000,
       "name": "Sakhiye (From \"SHANKARABHARANNA\")",
       "url": "https://open.spotify.com/track/0aUrQaw7LwOifp2ZLw3SH2"

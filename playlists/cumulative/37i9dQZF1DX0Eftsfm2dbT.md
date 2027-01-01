@@ -4,7 +4,7 @@
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Pxrge Trxxxper, Masato Hayashi / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-3,314 songs - 6 day 20 hr 58 min
+3,316 songs - 6 day 21 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -147,6 +147,7 @@
 | [AF](https://open.spotify.com/track/5XHcIhrsGmwtSoK8hxsHgS) | [FUJI TRILL](https://open.spotify.com/artist/3WXMyBNTXNz3CzgF1xfBmG), [042ghxst](https://open.spotify.com/artist/2qFj0xavjiYws9KyyfKytb), [Yvng Patra](https://open.spotify.com/artist/2gkb6UKhXZeuEN5EBQkQv8), [YDIZZY](https://open.spotify.com/artist/7IhH3sGwKqQCdtYylRSewz), [krynX](https://open.spotify.com/artist/1py5oZLR8kK3me6CZFcaQo) | [EXODUS COMPILATION](https://open.spotify.com/album/69amJ3So0XYMgDFsZ3JmLH) | 3:02 | 2026-12-24 |  |
 | [AF1](https://open.spotify.com/track/0GjGtDz1dzde1NLTHBTnX8) | [eyden](https://open.spotify.com/artist/0WfL2PHijCihsWmlnwYjtj), [YZERR](https://open.spotify.com/artist/7z8eFxohsIg2Tu5evbNXXo) | [AF1](https://open.spotify.com/album/4203tuNSB0zcayawmwH49f) | 4:07 | 2026-07-31 | 2026-08-26 |
 | [AF1](https://open.spotify.com/track/2ItYVnKYY0jkd6Kx0ulYCE) | [NUMA BEATZ](https://open.spotify.com/artist/4u2wvkKdZfhiZLx59wVQHZ), [GioGio](https://open.spotify.com/artist/2ak8BuJIDBr42JHPiehyLi) | [AF1](https://open.spotify.com/album/5iB6XpHzXOjpuWHTGmohWC) | 4:13 | 2025-02-04 | 2025-02-19 |
+| [After I get rich](https://open.spotify.com/track/3BAtThkuRwwBczgEfMGQKy) | [Saggypants Shimba](https://open.spotify.com/artist/75R2U62H9bf08CifLZqTSG) | [RIP to my broke days.](https://open.spotify.com/album/12aQVxdTKZfvFDT5X8spWy) | 2:04 | 2026-12-29 |  |
 | [After Rain](https://open.spotify.com/track/32FxgKpdCSvukEaWh0iYxU) | [5278](https://open.spotify.com/artist/4lobdaLMOWVqvGjhel5S9m), [MuKuRo](https://open.spotify.com/artist/7tTAJHjW4myAy5ivdgwhJc), [OSAMI](https://open.spotify.com/artist/5wKEj2ICoq0Va6spZNvfTr) | [After Rain](https://open.spotify.com/album/50UiIbZ3n3nEisylfX4VO4) | 2:48 | 2024-09-12 | 2024-09-25 |
 | [After Summer](https://open.spotify.com/track/2R9BkDcdVgzsUhDa063sXW) | [Bark](https://open.spotify.com/artist/6bCDvJKQCr3404Fe1j7egd), [Rashel](https://open.spotify.com/artist/7asBfEyd6XdZfC3agkULGl) | [After Summer](https://open.spotify.com/album/5oObnSfrkcEvzLnjTx6hL7) | 3:28 | 2026-10-02 | 2026-11-11 |
 | [AGA](https://open.spotify.com/track/3sLVbx2GX2Sg4qdIxD7N7z) | [MFS](https://open.spotify.com/artist/09JmqY14D3mV8CglLRQLWd) | [AGA](https://open.spotify.com/album/0aF1FxcAnVb5f3PX7Zaxbj) | 3:25 | 2025-06-24 | 2025-08-27 |
@@ -1618,7 +1619,7 @@
 | [Midnight Hours](https://open.spotify.com/track/6DJkF1IGxkWEOn8eYOtDLL) | [J1rock](https://open.spotify.com/artist/0nuCtZ6ZHTKzQAI21HNh74), [WillHalo](https://open.spotify.com/artist/2ftpnp4cnsC34IHuwrOsPx) | [Midnight Hours](https://open.spotify.com/album/2qvGeXt9okSWD7C36sIkYe) | 2:00 | 2025-01-21 | 2025-01-25 |
 | [MIHARA YASUHIRO](https://open.spotify.com/track/5Px9EbUI1woQguu3OCDZ09) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36) | [MIHARA YASUHIRO](https://open.spotify.com/album/3C334Hm2o4WaPmX9KZOAvM) | 2:02 | 2026-04-28 | 2026-05-27 |
 | [Miite](https://open.spotify.com/track/3uWZxSe9r4YvDL0k34Fc0d) | [Elle Teresa](https://open.spotify.com/artist/3eP3EbQEnina3kh1UTNvbj) | [Miite](https://open.spotify.com/album/4RZ2DtH747A5CX5mAGEAV0) | 2:35 | 2023-10-12 | 2023-11-16 |
-| [MIKIMOTO](https://open.spotify.com/track/6tcw6Jhs2gQGrdOyJEvST6) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [MADE 1N](https://open.spotify.com/album/4dlMK4VDOFGRcLX996X0Tf) | 2:11 | 2026-12-29 |  |
+| [MIKIMOTO](https://open.spotify.com/track/6tcw6Jhs2gQGrdOyJEvST6) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [MADE 1N](https://open.spotify.com/album/4dlMK4VDOFGRcLX996X0Tf) | 2:11 | 2026-12-29 | 2027-01-01 |
 | [MIKOTO \~SUN NO KUNI\~ \- Remix](https://open.spotify.com/track/6y3QFp5X44UH1FDAzLICUh) | [OZworld](https://open.spotify.com/artist/34tJ8UnaAbWcrug3Nym7ZO), [shuto](https://open.spotify.com/artist/4KqAfO6NT87MBLMWm46GlZ), [Chouji](https://open.spotify.com/artist/6leswF8mA8jGw7BXRU6yQu) | [UTAGE2.5](https://open.spotify.com/album/0CiehQDCt3h1nGl7TJ4J9s) | 3:54 | 2024-09-12 | 2024-11-06 |
 | [Million](https://open.spotify.com/track/6R2zqPaVc4kwZZ2UzoaR9L) | [27AM](https://open.spotify.com/artist/2is0dsRjGdhfOeHUnFfJFm) | [Million](https://open.spotify.com/album/3jCkefT1PBT1pTzcRlc69Z) | 1:38 | 2026-09-29 | 2026-11-11 |
 | [MILLION](https://open.spotify.com/track/5rBTNtBUO3Ws6Jfdv4QMUu) | [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [MILLION](https://open.spotify.com/album/0ZfQ25a2qyC6jEpBoXpSNb) | 2:36 | 2025-02-25 | 2025-05-01 |
@@ -2998,6 +2999,7 @@
 | [こんな日は](https://open.spotify.com/track/7HKhGLOcEBQoRLOCZqhcg5) | [LANA](https://open.spotify.com/artist/4dEHIhldHT2U8CMQ6nNgDT), [Elle Teresa](https://open.spotify.com/artist/3eP3EbQEnina3kh1UTNvbj) | [こんな日は](https://open.spotify.com/album/2G0dlVPEasPaP53aWvS9Z9) | 3:07 | 2026-03-17 | 2026-07-01 |
 | [さいわい](https://open.spotify.com/track/7ijZPuMcgOupG4jlhfDcdy) | [VOLOJZA](https://open.spotify.com/artist/4668NHC8JYfpDOCBKAW5md) | [さいわい](https://open.spotify.com/album/6ppBcqPjlkkXiLhGs3fQuq) | 2:16 | 2024-08-07 | 2024-08-21 |
 | [さなぎ](https://open.spotify.com/track/2TwgPsYzfrAsMKNuup3s4H) | [Yaffle](https://open.spotify.com/artist/2BbGifSrMGEgvUXLypUWzV), [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [ブルーピリオド\(Music From The Motion Picture\)](https://open.spotify.com/album/0ScXALKmtqwtcpjkoaJTyz) | 2:37 | 2024-08-07 | 2024-09-04 |
+| [しゃあない](https://open.spotify.com/track/36GbFgeYK7VE2ldiMWGj55) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [MADE 1N](https://open.spotify.com/album/7IHEv9B2zzwdZO6OHBtPFy) | 2:06 | 2026-12-31 |  |
 | [しゃーねーわ \(feat\. Yog\*\)](https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Yog\*](https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:50 | 2026-12-16 |  |
 | [しょうがない \(feat\. Jellyy\)](https://open.spotify.com/track/2pfwEVhSY8grQUdmkGZ0o0) | [Nagatomi](https://open.spotify.com/artist/5LyOGpd5lN1H7H6yaMyss4), [jellyy](https://open.spotify.com/artist/5dSu6mjOtLlmE209ifesMt) | [NAGATOMI; PART ONE](https://open.spotify.com/album/7G8PyFLtYfgqKcEeND7ZVr) | 3:05 | 2026-12-01 |  |
 | [ずっとフロウ](https://open.spotify.com/track/3Gr9mtAwzuZ5bvWD9P9KQQ) | [Nyture](https://open.spotify.com/artist/21WTkPiS6pwSvpdwhzXyUJ) | [ずっとフロウ](https://open.spotify.com/album/4WYQObkTiYyFHqcNHooTRp) | 2:14 | 2024-07-30 | 2024-08-07 |

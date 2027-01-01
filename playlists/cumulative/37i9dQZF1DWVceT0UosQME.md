@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DWVceT0UosQME.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWVceT0UosQME) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWVceT0UosQME)
 
-### [study music 2026 \(no lyrics\)](https://open.spotify.com/playlist/37i9dQZF1DWVceT0UosQME)
+### [study music 2027 \(no lyrics\)](https://open.spotify.com/playlist/37i9dQZF1DWVceT0UosQME)
 
 > instrumental study beats for deep focus and concentration\. lock in, max productivity 📚 🎧 u got this!
 
@@ -54,7 +54,7 @@
 | [Backwards](https://open.spotify.com/track/3kiPyaxjjdXnR7SAvQvy5W) | [Lazy Lama](https://open.spotify.com/artist/2OIClIFaDrHXq6ilh3bICZ) | [Backwards](https://open.spotify.com/album/4uRWNT5GJ4dq1Nym8N1uFN) | 2:42 | 2024-01-05 | 2025-01-01 |
 | [Baleari](https://open.spotify.com/track/2FzjrkecNKLDLGKYCyR0WF) | [Valhallz](https://open.spotify.com/artist/5lIQiCIm32WqGlcDYxJRWh) | [Baleari](https://open.spotify.com/album/5a4Mfj0XeE99KXxIJlf34Y) | 3:29 | 2024-01-05 | 2025-08-22 |
 | [Bamboo](https://open.spotify.com/track/2AK8kyq8K9OpoB2lT0H86q) | [El Pel](https://open.spotify.com/artist/5AMJNJ5AEsjYybY4u2tJ3D) | [Bamboo](https://open.spotify.com/album/6nCxm8p5a7itjBMRb6J3iO) | 2:22 | 2024-01-05 | 2025-08-22 |
-| [Bar Breeze](https://open.spotify.com/track/4cPDwwClSmyI85odEgVVgm) | [Hammocks & Lime](https://open.spotify.com/artist/3sHx5xJC4akld5WXlIis2Y) | [Bar Breeze](https://open.spotify.com/album/58Igwkq1QIk5dfnfoqaB5M) | 2:18 | 2024-01-05 |  |
+| [Bar Breeze](https://open.spotify.com/track/4cPDwwClSmyI85odEgVVgm) | [Hammocks & Lime](https://open.spotify.com/artist/3sHx5xJC4akld5WXlIis2Y) | [Bar Breeze](https://open.spotify.com/album/58Igwkq1QIk5dfnfoqaB5M) | 2:18 | 2024-01-05 | 2027-01-01 |
 | [Bareru Rōru](https://open.spotify.com/track/2euw7YmuTYRuBx0DQTgvqq) | [d.w.h](https://open.spotify.com/artist/2Mv14rolxu9z56WEkPIhZd) | [Bareru Rōru](https://open.spotify.com/album/4UDE3AKNXjv7rFvv4T5KKO) | 2:38 | 2024-01-05 |  |
 | [Battle Scars](https://open.spotify.com/track/5Dad8McLnbvlcMgatup13k) | [Kelly Kane](https://open.spotify.com/artist/39HLOML84ZP6Bp6EqsTswD) | [Purpose](https://open.spotify.com/album/2pXYL4dh76enhCxUGMCoF2) | 2:03 | 2024-01-05 | 2025-09-26 |
 | [Beachday](https://open.spotify.com/track/586J6JJVXILOxqF6XApzVQ) | [mellow rhino](https://open.spotify.com/artist/2fNtlz2vENfPEcrapnws9u) | [Beachday](https://open.spotify.com/album/7m19ffqNN9zxOT26Sw9EFS) | 2:08 | 2025-03-21 | 2025-08-22 |
@@ -398,7 +398,7 @@
 | [Nostalgic Noodles](https://open.spotify.com/track/639IKfmKDbCl4mVt02t1Wa) | [Vidstige](https://open.spotify.com/artist/1VT2USJnh1iwDdgyhMoWTR) | [Nostalgic Noodles](https://open.spotify.com/album/7wcmvwXKitFGIE9yIPm5Cj) | 1:59 | 2024-01-05 | 2025-12-09 |
 | [Not At All](https://open.spotify.com/track/030TYbsWclN7rk1jv2Sd2R) | [entsy](https://open.spotify.com/artist/6UKGPZKVaXj8xmtkGLKuUX) | [Not At All](https://open.spotify.com/album/69poJpRRslIWZkiasD6wHj) | 2:23 | 2024-01-05 | 2025-08-22 |
 | [Oasis](https://open.spotify.com/track/0H5Ev0vFWpqqLlWAwfUpOC) | [Kival](https://open.spotify.com/artist/4mYPgSEfNEHOG0QfdJuMwp) | [Oasis](https://open.spotify.com/album/6nQNTDHsAzKwD63yJ8znXV) | 2:44 | 2024-01-05 | 2025-08-22 |
-| [Off We Go](https://open.spotify.com/track/7eQLmNuILoeE8i9IOh75F6) | [Muroki](https://open.spotify.com/artist/1AeSPGqAkY1Me6ed49vb0n) | [Off We Go](https://open.spotify.com/album/4XJnTF0DlozKpzDsn5NMag) | 2:13 | 2026-11-27 |  |
+| [Off We Go](https://open.spotify.com/track/7eQLmNuILoeE8i9IOh75F6) | [Muroki](https://open.spotify.com/artist/1AeSPGqAkY1Me6ed49vb0n) | [Off We Go](https://open.spotify.com/album/4XJnTF0DlozKpzDsn5NMag) | 2:13 | 2026-11-27 | 2027-01-01 |
 | [Old Friends](https://open.spotify.com/track/4ipco4orDngfmTXSaiBm4x) | [Oroshi](https://open.spotify.com/artist/3gqs8fHrmLkMfjT5BI1bNh) | [Old Friends](https://open.spotify.com/album/7MgEFOHLuO16karUWsZ19V) | 2:33 | 2025-09-25 |  |
 | [On Empty](https://open.spotify.com/track/1UNiVCuUcoKHRol0ykFlBr) | [wovels tune](https://open.spotify.com/artist/2Q0DvYlO2XM5FrZy2dSJYX) | [On Empty](https://open.spotify.com/album/1YMJQUp4mQo2yrtIZ85keu) | 2:12 | 2024-01-05 | 2025-09-26 |
 | [On my mind](https://open.spotify.com/track/0DUhu1xEepWHTXupbUDgGt) | [Jolly Jordan](https://open.spotify.com/artist/4lpUkhOmmsVncY2vxf2UuZ) | [On my mind](https://open.spotify.com/album/5IKftGnn54xtTSbGuw9C5Q) | 3:14 | 2024-01-05 | 2025-09-26 |
@@ -431,7 +431,7 @@
 | [Peaceful Ghost](https://open.spotify.com/track/0xHlJoGrK2vxMT4rBOGqy5) | [Salvador](https://open.spotify.com/artist/2wdEmmyhUHZQNXj8iRoXXY), [Nick's chill factory](https://open.spotify.com/artist/3QJraihPHVrl3gSNaXLEr9) | [Peaceful Ghost](https://open.spotify.com/album/0F5PTu1lq5AbjV8ZSr7Qzx) | 2:21 | 2024-01-05 | 2024-06-08 |
 | [Peaches And Cream](https://open.spotify.com/track/14oGzCDd0Vc8zAmy4XZo9s) | [Extatics](https://open.spotify.com/artist/4iGRANB0bQlyjiewj4ZFs6) | [Peaches And Cream](https://open.spotify.com/album/35UfPfsj9bf6I90OS16Xqe) | 2:20 | 2024-01-05 | 2025-08-22 |
 | [Peachy](https://open.spotify.com/track/2WRKH5AuRG6c0uG1dQs9rh) | [cloud minor](https://open.spotify.com/artist/3l5LfIhzi10fJD4DJzW4ll) | [Peachy](https://open.spotify.com/album/1Hy7DveUNMzyX0dxU2BAYS) | 3:04 | 2024-11-07 |  |
-| [peanut butter shake](https://open.spotify.com/track/6qlRjxUAkxCTVtbEIntkEZ) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [longing for](https://open.spotify.com/album/2P0nMU7WLtITurnReYqaH3) | 2:45 | 2024-07-19 | 2026-10-06 |
+| [peanut butter shake](https://open.spotify.com/track/6qlRjxUAkxCTVtbEIntkEZ) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [longing for](https://open.spotify.com/album/2P0nMU7WLtITurnReYqaH3) | 2:45 | 2024-07-19 |  |
 | [peanut dream shake](https://open.spotify.com/track/32R8uRLa9uf1ffKWhVrdFR) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [longing for](https://open.spotify.com/album/7aqITKpq0WfAmXYwNCwj9u) | 2:45 | 2024-01-05 | 2024-04-19 |
 | [Pen Pal](https://open.spotify.com/track/5Oo2QK56CJN3scvaXVdaOR) | [Siegburg West](https://open.spotify.com/artist/06QqgeWBB7omtNKDJk773W) | [Pen Pal](https://open.spotify.com/album/3IeuMsDTGxhx94xO2UdSPO) | 2:18 | 2024-01-05 | 2025-08-22 |
 | [Pendulum](https://open.spotify.com/track/2LB3xquVei6eQEJYSofh0z) | [Vidstige](https://open.spotify.com/artist/1VT2USJnh1iwDdgyhMoWTR) | [Pendulum](https://open.spotify.com/album/7yTNsaO89jgkGBajDI3r9y) | 2:15 | 2024-01-05 | 2025-08-22 |
@@ -473,7 +473,7 @@
 | [Rich Moon](https://open.spotify.com/track/5hGpUWc68UG2WXvuwQHuhK) | [LYXOc](https://open.spotify.com/artist/3VLfve633bKsqmdN7bYujc) | [Rich Moon](https://open.spotify.com/album/2HS55rjaGAOo5oxBpSdqfe) | 2:03 | 2024-01-05 | 2025-08-22 |
 | [ridges](https://open.spotify.com/track/7lwYPqf2Ks5Ydzo8GXC82b) | [Random Dinu](https://open.spotify.com/artist/3mfI1TXFW4tXPQEklMqSsP) | [Ridges](https://open.spotify.com/album/1dyQhJtFcxuPqdgRrDe6Ha) | 1:40 | 2024-01-05 | 2024-11-08 |
 | [RIP Skippy](https://open.spotify.com/track/4MfCG6VMu4JSF4O9PI7qXr) | [1930](https://open.spotify.com/artist/04qLskUo3x0vMixvZxCK78) | [RIP Skippy](https://open.spotify.com/album/6AYiDIfdBvxhyGRPuUYh69) | 1:54 | 2024-01-05 | 2025-08-22 |
-| [roadtrip](https://open.spotify.com/track/0V54RaK7KhF3vzydplIOyk) | [Trixie Muff](https://open.spotify.com/artist/4ot82BIcenSoR26rIlbvDd) | [roadtrip](https://open.spotify.com/album/7tRFa38uNSAOwEiZsEgnbu) | 2:19 | 2024-01-05 |  |
+| [roadtrip](https://open.spotify.com/track/0V54RaK7KhF3vzydplIOyk) | [Trixie Muff](https://open.spotify.com/artist/4ot82BIcenSoR26rIlbvDd) | [roadtrip](https://open.spotify.com/album/7tRFa38uNSAOwEiZsEgnbu) | 2:19 | 2024-01-05 | 2027-01-01 |
 | [Rododendron](https://open.spotify.com/track/7bPT9pBJaTdl5L4J5SfAI5) | [Nacho Datúr](https://open.spotify.com/artist/5tqsx6BPIV6KA02eum8i5m) | [Tripping At The Amusement Park Vol\. 2](https://open.spotify.com/album/7aUrSHxhKcltENe45QHYkG) | 2:09 | 2024-01-05 | 2025-09-26 |
 | [rolling](https://open.spotify.com/track/6b0G1mrrgS9isDGFnd8yCd) | [Collinsworthy](https://open.spotify.com/artist/1jkH0Xi5BqfUwlIaEu3VNr) | [rolling](https://open.spotify.com/album/0LMHOwkYVvz59LiHohbFtj) | 2:08 | 2024-03-01 | 2025-12-09 |
 | [Rosé For Breakfast](https://open.spotify.com/track/7cO2sDDjsSG6altNBcy8h6) | [PIÑA PINK](https://open.spotify.com/artist/7L2I1AuvyRXd2ysLSTeKZX) | [Rosé For Breakfast](https://open.spotify.com/album/0afijbIAtcutNiEJZRwinE) | 2:44 | 2024-01-05 | 2025-09-26 |

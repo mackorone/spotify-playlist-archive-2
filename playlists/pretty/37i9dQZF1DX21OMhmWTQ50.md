@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX21OMhmWTQ50.md) - [plain]
 
 > Gentle festive piano music to keep you focused this holiday season☕️✨
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,598 likes - 62 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,609 likes - 62 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Hark The Herald Angels Sing](https://open.spotify.com/track/6vD4DVOnhf5N2NKkozKQlR) | [Les Moray](https://open.spotify.com/artist/3oJtOPrahfYye5Ffs05pYR) | [Hark The Herald Angels Sing](https://open.spotify.com/album/4Dnkr99I1KiZluOWg9z5Ai) | 2:35 |
 | 2 | [Away In A Manger](https://open.spotify.com/track/70UZ9eGOLGzhbihYLmlffr) | [Ferragno](https://open.spotify.com/artist/6V5Qb50Rc4RxLMVRgLyD2W) | [Away In A Manger](https://open.spotify.com/album/2zZFomEZg7L9D6d2o055ez) | 2:05 |
 | 3 | [Winter Wonderland](https://open.spotify.com/track/6B0B31rzHq9nESGo2FOA2o) | [Zale Foster](https://open.spotify.com/artist/27JTZNNeGNDXRnzNH8w4On) | [Winter Wonderland](https://open.spotify.com/album/2BFqWPVHQTRDZBNLQVtSFF) | 2:10 |
-| 4 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/1DD6tgTJSEHiBLQiKprFWc) | [Nils Olov](https://open.spotify.com/artist/1dgIBgGAPHKb49Cao2Z5U9) | [God Rest Ye Merry Gentlemen](https://open.spotify.com/album/4GvNoOWaHkYuBFXSOhPPXh) | 1:40 |
-| 5 | [Good King Wenceslas](https://open.spotify.com/track/25vdlTYdZPJssQbXU8qUsg) | [Chris Beard](https://open.spotify.com/artist/7hTEeJAMokCNuBxW8GtFKp) | [We Three Kings](https://open.spotify.com/album/5Ppd2aIzY3YD2ug3FMI7sg) | 2:02 |
+| 4 | [Good King Wenceslas](https://open.spotify.com/track/25vdlTYdZPJssQbXU8qUsg) | [Chris Beard](https://open.spotify.com/artist/7hTEeJAMokCNuBxW8GtFKp) | [We Three Kings](https://open.spotify.com/album/5Ppd2aIzY3YD2ug3FMI7sg) | 2:02 |
+| 5 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/1DD6tgTJSEHiBLQiKprFWc) | [Nils Olov](https://open.spotify.com/artist/1dgIBgGAPHKb49Cao2Z5U9) | [God Rest Ye Merry Gentlemen](https://open.spotify.com/album/4GvNoOWaHkYuBFXSOhPPXh) | 1:40 |
 | 6 | [Have Yourself A Merry Christmas](https://open.spotify.com/track/2aGVfXfUUmiuBV9F4O0S0z) | [Hayra](https://open.spotify.com/artist/6oMgepLVpTpiwfghDHRfZi) | [Have Yourself A Merry Christmas](https://open.spotify.com/album/4pCfVz5xFFnzos3Jx3KyPp) | 2:42 |
 | 7 | [Do You Hear What I Hear](https://open.spotify.com/track/4cchwOn0AJBffk0mlB8wmU) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [I Heard The Bells On Christmas Day](https://open.spotify.com/album/3GfMZyyP8eMXxsNrU9jFPA) | 3:20 |
 | 8 | [Let It Snow](https://open.spotify.com/track/1EpPBRJZrLhSqnwiMmaoNQ) | [Blake Hollow](https://open.spotify.com/artist/4UvYi8W3Tfi1FOeLN6rHZ7) | [Let It Snow](https://open.spotify.com/album/2JBtwMSiePArwqHG0Mmfrh) | 1:59 |
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX21OMhmWTQ50.md) - [plain]
 | 61 | [See You Again](https://open.spotify.com/track/5DIbLerPdwMXuMsAvF4qIK) | [Eunike Tanzil](https://open.spotify.com/artist/78XsqB0fsyDU7wR2w4zVuA) | [Cozy Winter](https://open.spotify.com/album/7cTitLE9bGWbvhczWrNgF7) | 3:13 |
 | 62 | [The Coventry Carol](https://open.spotify.com/track/1qRLuNPkZL4NcTvhbrn6yI) | [Stian Jarrell](https://open.spotify.com/artist/7xbTF9Vk9lIWrYFwZgeX9v) | [Seven Joys Of Mary](https://open.spotify.com/album/5rkt6ySKd4ozKi1xXOWj3m) | 2:16 |
 
-Snapshot ID: `AAAAANacK7E6aFA1d36NQ/aqpFXZD/Th`
+Snapshot ID: `AAAAAMo0u5EWs4ae0khYpmvMVAxGchSe`

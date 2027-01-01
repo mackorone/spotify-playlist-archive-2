@@ -1,6 +1,6 @@
 {
   "description": "Instrumental bliss beyond genre classification.",
-  "num_followers": 469618,
+  "num_followers": 469621,
   "original_name": "Genre Glitch",
   "owner": {
     "name": "Spotify",
@@ -275,26 +275,18 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "nothing",
-        "url": "https://open.spotify.com/album/1hD0obPJIc7yi3RwwREblP"
+        "name": "EVEN COLDER SPRING",
+        "url": "https://open.spotify.com/album/4zqz0CmtPzxWriY0bTdvxg"
       },
       "artists": [
         {
-          "name": "Louis Cole",
-          "url": "https://open.spotify.com/artist/6uIst176jhzooPMetg2rtH"
-        },
-        {
-          "name": "Metropole Orkest",
-          "url": "https://open.spotify.com/artist/7JYdpWAsiqzrmMB3qxkEbI"
-        },
-        {
-          "name": "Jules Buckley",
-          "url": "https://open.spotify.com/artist/5gGbAKDXhDoBXIJe8SuBvX"
+          "name": "Cities Aviv",
+          "url": "https://open.spotify.com/artist/4m0HRALRlPxbZp5SwvktFX"
         }
       ],
-      "duration_ms": 210750,
-      "name": "Weird Moments",
-      "url": "https://open.spotify.com/track/3WFGkSKtU8ahwFluCrUb6n"
+      "duration_ms": 270165,
+      "name": "Even Colder Spring - Part 1",
+      "url": "https://open.spotify.com/track/4AEmW7EX7ixgxZvoWs6VqD"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -315,18 +307,26 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "EVEN COLDER SPRING",
-        "url": "https://open.spotify.com/album/4zqz0CmtPzxWriY0bTdvxg"
+        "name": "nothing",
+        "url": "https://open.spotify.com/album/1hD0obPJIc7yi3RwwREblP"
       },
       "artists": [
         {
-          "name": "Cities Aviv",
-          "url": "https://open.spotify.com/artist/4m0HRALRlPxbZp5SwvktFX"
+          "name": "Louis Cole",
+          "url": "https://open.spotify.com/artist/6uIst176jhzooPMetg2rtH"
+        },
+        {
+          "name": "Metropole Orkest",
+          "url": "https://open.spotify.com/artist/7JYdpWAsiqzrmMB3qxkEbI"
+        },
+        {
+          "name": "Jules Buckley",
+          "url": "https://open.spotify.com/artist/5gGbAKDXhDoBXIJe8SuBvX"
         }
       ],
-      "duration_ms": 270165,
-      "name": "Even Colder Spring - Part 1",
-      "url": "https://open.spotify.com/track/4AEmW7EX7ixgxZvoWs6VqD"
+      "duration_ms": 210750,
+      "name": "Weird Moments",
+      "url": "https://open.spotify.com/track/3WFGkSKtU8ahwFluCrUb6n"
     },
     {
       "added_at": "2026-11-06 06:00:11",

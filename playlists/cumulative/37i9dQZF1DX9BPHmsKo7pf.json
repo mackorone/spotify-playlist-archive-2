@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Cele mai de succes 50 de hituri \u00een Rom\u00e2nia. Cover: Aerozen",
+  "description": "Cele mai de succes 50 de hituri \u00een Rom\u00e2nia. Cover: Ian",
   "name": "Hot Hits Rom\u00e2nia",
   "tracks": [
     {
@@ -1613,6 +1613,32 @@
     },
     {
       "album": {
+        "name": "IANIX",
+        "url": "https://open.spotify.com/album/2ExVeIQp7EaGZbvcKAYzkY"
+      },
+      "artists": [
+        {
+          "name": "Ian",
+          "url": "https://open.spotify.com/artist/0GoJXmDr5UBG8ValCZe4om"
+        },
+        {
+          "name": "Amuly",
+          "url": "https://open.spotify.com/artist/03eZ4y8baXNaR68hpkkDoq"
+        },
+        {
+          "name": "Azteca",
+          "url": "https://open.spotify.com/artist/5ysOQVQHHU9GJZBKmZMRHv"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196000,
+      "name": "Ce-i un sclav",
+      "url": "https://open.spotify.com/track/6cKgVRMgSwXVgZMIeHaXZY"
+    },
+    {
+      "album": {
         "name": "Ceai langa tine",
         "url": "https://open.spotify.com/album/3mXZJCP3IYgC22xLx1OC0D"
       },
@@ -2875,6 +2901,24 @@
     },
     {
       "album": {
+        "name": "Ete na",
+        "url": "https://open.spotify.com/album/1D61ZNlgTKDPhHHdnlsPjy"
+      },
+      "artists": [
+        {
+          "name": "Alberto Guta",
+          "url": "https://open.spotify.com/artist/5GvO1pU9enFaGlqtEbqV2P"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Ete na",
+      "url": "https://open.spotify.com/track/1l0NygyEIIHNHsaz8aawqn"
+    },
+    {
+      "album": {
         "name": "MUSIC",
         "url": "https://open.spotify.com/album/0fSfkmx0tdPqFYkJuNX74a"
       },
@@ -3256,7 +3300,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 154909,
       "name": "Genul \u0103la",
       "url": "https://open.spotify.com/track/1gwsXF1G0j7uOS53KtRQYu"
@@ -5132,7 +5176,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 127257,
       "name": "Nebun de legat",
       "url": "https://open.spotify.com/track/0ayUkmcKhWe5gf2matXLpe"
@@ -5756,7 +5800,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 178285,
       "name": "Pionierul",
       "url": "https://open.spotify.com/track/5cH7uvJuZ77pulhMY1hLiL"
@@ -5910,7 +5954,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 139333,
       "name": "PRINCESS",
       "url": "https://open.spotify.com/track/2ZNB1QNtHS0bUqqUfIiTqz"
@@ -6108,7 +6152,7 @@
       ],
       "date_added": "2026-05-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 122608,
       "name": "Regele pe reggaeton",
       "url": "https://open.spotify.com/track/6iPBnOlhX2VSN8uVG3UEbo"
@@ -7649,6 +7693,42 @@
     },
     {
       "album": {
+        "name": "VINOVAT",
+        "url": "https://open.spotify.com/album/1GpkVlh4ZgBFPgWB60e9E9"
+      },
+      "artists": [
+        {
+          "name": "VANILLA",
+          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180277,
+      "name": "VINOVAT",
+      "url": "https://open.spotify.com/track/3YkBwuBdPVoYk5MnclfgCT"
+    },
+    {
+      "album": {
+        "name": "IANIX",
+        "url": "https://open.spotify.com/album/2ExVeIQp7EaGZbvcKAYzkY"
+      },
+      "artists": [
+        {
+          "name": "Ian",
+          "url": "https://open.spotify.com/artist/0GoJXmDr5UBG8ValCZe4om"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230277,
+      "name": "Vinted/NCSA",
+      "url": "https://open.spotify.com/track/3fBAIpkxqbZ3HGTd8FKtLl"
+    },
+    {
+      "album": {
         "name": "Z CLASS",
         "url": "https://open.spotify.com/album/1RIkS7qJEXc9po7PQ664nf"
       },
@@ -8126,6 +8206,24 @@
       "duration_ms": 146938,
       "name": "\u00cemi place c\u00e2nd - From \"Situationship\"",
       "url": "https://open.spotify.com/track/7rW05NyJEhmDDSmSP0Lt0L"
+    },
+    {
+      "album": {
+        "name": "\u0218i ce dac\u0103 sunt \u021bigan",
+        "url": "https://open.spotify.com/album/0R6u5MA3AoysL8Nu64ALNY"
+      },
+      "artists": [
+        {
+          "name": "Ursaru",
+          "url": "https://open.spotify.com/artist/3bxxzWVZpk4rfuuQUESsAy"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137872,
+      "name": "\u0218i ce dac\u0103 sunt \u021bigan",
+      "url": "https://open.spotify.com/track/3vEGGFXGPjqW2p40wOX3Xj"
     },
     {
       "album": {

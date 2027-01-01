@@ -115,6 +115,28 @@
     },
     {
       "album": {
+        "name": "A Winter Evening: Music by Bach and More",
+        "url": "https://open.spotify.com/album/6ymMZx7loeqzSd1Z9ug7FM"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195746,
+      "name": "4 Klavierst\u00fccke, Op. 119: No. 1, Intermezzo in B Minor",
+      "url": "https://open.spotify.com/track/4GHgIjbzpJ5syvBbZSYha6"
+    },
+    {
+      "album": {
         "name": "\"An Era of Classical\": Piano and Orchestral Works",
         "url": "https://open.spotify.com/album/5CEHCB6KsbNnQbkDRrCV4D"
       },
@@ -1886,7 +1908,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-15",
+      "date_removed": null,
       "duration_ms": 44653,
       "name": "Mozart: Piano Concerto No. 21 in C Major, K. 467: I. Allegro maestoso, Pt. 2",
       "url": "https://open.spotify.com/track/1twdkBmhBRRc4MaKXAXhNm"
@@ -2787,6 +2809,28 @@
     },
     {
       "album": {
+        "name": "Transcriptions",
+        "url": "https://open.spotify.com/album/5CC14WI5xTrntGvChRQ4ai"
+      },
+      "artists": [
+        {
+          "name": "Roger Quilter",
+          "url": "https://open.spotify.com/artist/3uFNhCH4eh3y1BN0sPwQzC"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 91413,
+      "name": "Quilter: 6 Songs, Op. 25: No. 2, The Fuchsia Tree (Arr. Hough for Piano)",
+      "url": "https://open.spotify.com/track/5DBPXQni5jfig9I6gGKqBN"
+    },
+    {
+      "album": {
         "name": "Reflection (Arr. Hough for Piano) [From \"Mulan\"]",
         "url": "https://open.spotify.com/album/6v2uCx9zVpGxPv5H7DYENJ"
       },
@@ -3010,7 +3054,7 @@
       ],
       "date_added": "2026-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 259333,
       "name": "Th\u00e8me vari\u00e9 in A Major, Op. 89",
       "url": "https://open.spotify.com/track/1jiEeswWiRzDDAUzmWO7L1"

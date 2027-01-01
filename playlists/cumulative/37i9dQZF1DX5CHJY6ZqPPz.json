@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "LEMONADE - The 2nd Album (KARINA Special Version)",
+        "url": "https://open.spotify.com/album/3dUrT5Fo4xOTALDH7vX05C"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203000,
+      "name": "'Til We Die",
+      "url": "https://open.spotify.com/track/1H4lxENdA43X7xBq3cDA2m"
+    },
+    {
+      "album": {
         "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
       },
@@ -70,10 +88,46 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 195408,
       "name": "Angel #48",
       "url": "https://open.spotify.com/track/5I6LZLgCnUkHmUtyj7BpIN"
+    },
+    {
+      "album": {
+        "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195408,
+      "name": "Angel #48",
+      "url": "https://open.spotify.com/track/721VUrqzx4JvJb2lSOBjPu"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196466,
+      "name": "Armageddon",
+      "url": "https://open.spotify.com/track/4b2fMv44GAYpsDSK4ihbsI"
     },
     {
       "album": {
@@ -88,10 +142,76 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 196466,
       "name": "Armageddon",
       "url": "https://open.spotify.com/track/6i8MbzVn4nzyjUcSoVcz7B"
+    },
+    {
+      "album": {
+        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
+        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "2Spade",
+          "url": "https://open.spotify.com/artist/4pgbuGIiSAJXvW5TeXPkfn"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "Armageddon (2Spade Remix)",
+      "url": "https://open.spotify.com/track/7KHVgThSlUCtMzvnze3Tye"
+    },
+    {
+      "album": {
+        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
+        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Flava D",
+          "url": "https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247641,
+      "name": "Armageddon (Flava D Remix)",
+      "url": "https://open.spotify.com/track/79YRHM4e97AF4s4xo60p4y"
+    },
+    {
+      "album": {
+        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
+        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Mount XLR",
+          "url": "https://open.spotify.com/artist/7EwMRcLv8TJpfEsGDc5JwJ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224640,
+      "name": "Armageddon (Mount XLR Remix)",
+      "url": "https://open.spotify.com/track/5flRqe1GBBRSyKVbh7GSJy"
     },
     {
       "album": {
@@ -110,7 +230,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 188000,
       "name": "Armageddon - 2Spade Remix",
       "url": "https://open.spotify.com/track/6yeafctTvo9al34RfVpT3e"
@@ -132,7 +252,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 247641,
       "name": "Armageddon - Flava D Remix",
       "url": "https://open.spotify.com/track/6ZSUXDASDxfude4QKF7fqp"
@@ -154,7 +274,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 224640,
       "name": "Armageddon - Mount XLR Remix",
       "url": "https://open.spotify.com/track/4z58YfbLph7Z7l7DhkdctO"
@@ -172,10 +292,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190533,
       "name": "BAHAMA",
       "url": "https://open.spotify.com/track/1dY5W7IZHUSpvTuCUWeXNE"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190533,
+      "name": "BAHAMA",
+      "url": "https://open.spotify.com/track/5WSO7bxmmQjk1lqrLDIcTs"
     },
     {
       "album": {
@@ -219,6 +357,24 @@
     },
     {
       "album": {
+        "name": "LEMONADE - The 2nd Album (GISELLE Special Version)",
+        "url": "https://open.spotify.com/album/7ED3mOUgYLjyvtRDrrSyrn"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "Bite",
+      "url": "https://open.spotify.com/track/0hYLJktdtDXX5NjUMvTzsJ"
+    },
+    {
+      "album": {
         "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
       },
@@ -230,7 +386,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 192000,
       "name": "Bite",
       "url": "https://open.spotify.com/track/37knIg7UCjFDfj3424CuAl"
@@ -310,6 +466,24 @@
     {
       "album": {
         "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150259,
+      "name": "Bubble",
+      "url": "https://open.spotify.com/track/5QddRTeZt6iWhEBZfyJOdk"
+    },
+    {
+      "album": {
+        "name": "Rich Man - The 6th Mini Album",
         "url": "https://open.spotify.com/album/7FxdJyW8SaXRMR9d7pdDv2"
       },
       "artists": [
@@ -320,7 +494,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 150259,
       "name": "Bubble",
       "url": "https://open.spotify.com/track/7jFJAE7kgapsVLd4b5Vsam"
@@ -345,6 +519,24 @@
     },
     {
       "album": {
+        "name": "LEMONADE - The 2nd Album (WINTER Special Version)",
+        "url": "https://open.spotify.com/album/73SHpMyZYowaI7hCBo0rSQ"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "Camouflage",
+      "url": "https://open.spotify.com/track/09AB2vxe0jwbcxGxYLuhfM"
+    },
+    {
+      "album": {
         "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
       },
@@ -356,7 +548,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187000,
       "name": "Camouflage",
       "url": "https://open.spotify.com/track/49AIIOIUgUYq6xju0yXtYy"
@@ -392,10 +584,28 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 181000,
       "name": "Can't Help Myself",
       "url": "https://open.spotify.com/track/16V4forbj3d0AwOrpzzJlw"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (WINTER Special Version)",
+        "url": "https://open.spotify.com/album/73SHpMyZYowaI7hCBo0rSQ"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "Can't Help Myself",
+      "url": "https://open.spotify.com/track/1SaaP6cNtcV0bzaPYNneBG"
     },
     {
       "album": {
@@ -418,6 +628,24 @@
     {
       "album": {
         "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213332,
+      "name": "Count On Me",
+      "url": "https://open.spotify.com/track/1lHO8xV5n8sV3JzBkdExv7"
+    },
+    {
+      "album": {
+        "name": "Rich Man - The 6th Mini Album",
         "url": "https://open.spotify.com/album/7FxdJyW8SaXRMR9d7pdDv2"
       },
       "artists": [
@@ -428,7 +656,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 213332,
       "name": "Count On Me",
       "url": "https://open.spotify.com/track/42UXtKXbWkK4AkqeoS3V4e"
@@ -446,10 +674,28 @@
       ],
       "date_added": "2024-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197560,
       "name": "Count On Me",
       "url": "https://open.spotify.com/track/0CExKnGUdMZkttFmZAuwdr"
+    },
+    {
+      "album": {
+        "name": "The Midnight Studio (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/4FPvObXH23MF4Wk0Debri3"
+      },
+      "artists": [
+        {
+          "name": "NINGNING",
+          "url": "https://open.spotify.com/artist/5t1uryofgueHrjrryqX8vM"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197560,
+      "name": "Count On Me",
+      "url": "https://open.spotify.com/track/3RfdP5Jz4UxJtFo96jZqtU"
     },
     {
       "album": {
@@ -552,6 +798,28 @@
     {
       "album": {
         "name": "Dirty Work (Remixes)",
+        "url": "https://open.spotify.com/album/1jf3bu8VaZDzWCymhsWUZj"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "2Spade",
+          "url": "https://open.spotify.com/artist/4pgbuGIiSAJXvW5TeXPkfn"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177647,
+      "name": "Dirty Work - 2Spade Remix",
+      "url": "https://open.spotify.com/track/0BLMrAU6GUY7FlGzJ1eF1h"
+    },
+    {
+      "album": {
+        "name": "Dirty Work (Remixes)",
         "url": "https://open.spotify.com/album/1bV9UJSiCQOg5S786s2T9g"
       },
       "artists": [
@@ -566,10 +834,32 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 177647,
       "name": "Dirty Work - 2Spade Remix",
       "url": "https://open.spotify.com/track/21tsRwilbdY4zybfafpt9n"
+    },
+    {
+      "album": {
+        "name": "Dirty Work (Remixes)",
+        "url": "https://open.spotify.com/album/1jf3bu8VaZDzWCymhsWUZj"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Arkins",
+          "url": "https://open.spotify.com/artist/0U5VaBswRTkquQ6rXxzjVH"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196652,
+      "name": "Dirty Work - Arkins Remix",
+      "url": "https://open.spotify.com/track/5aVWIMg129JMXbyvalzvgK"
     },
     {
       "album": {
@@ -588,7 +878,7 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 196652,
       "name": "Dirty Work - Arkins Remix",
       "url": "https://open.spotify.com/track/6bh0MGGMNKeyjN8yWkImVQ"
@@ -610,10 +900,32 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 201454,
       "name": "Dirty Work - RayRay Remix",
       "url": "https://open.spotify.com/track/4WlnsX6Mpgv1tZ3Vwtrdsc"
+    },
+    {
+      "album": {
+        "name": "Dirty Work (Remixes)",
+        "url": "https://open.spotify.com/album/1jf3bu8VaZDzWCymhsWUZj"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "RayRay",
+          "url": "https://open.spotify.com/artist/4FS6bomikvJR2E9JHNwiAM"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201454,
+      "name": "Dirty Work - RayRay Remix",
+      "url": "https://open.spotify.com/track/6Fe3pz7dVdcgcflL9SfPls"
     },
     {
       "album": {
@@ -718,10 +1030,28 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 177874,
       "name": "Drift",
       "url": "https://open.spotify.com/track/3qEqmnOldrSIkRGAP8H42r"
+    },
+    {
+      "album": {
+        "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177874,
+      "name": "Drift",
+      "url": "https://open.spotify.com/track/70Jzsx8m0ClyLfzaEDxIIL"
     },
     {
       "album": {
@@ -736,7 +1066,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 181666,
       "name": "Flights, Not Feelings",
       "url": "https://open.spotify.com/track/1aRyIsgzfUdSGAGz8zgFR2"
@@ -744,6 +1074,24 @@
     {
       "album": {
         "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181666,
+      "name": "Flights, Not Feelings",
+      "url": "https://open.spotify.com/track/1bZLdKcMQFGyrhGX65n69b"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
         "url": "https://open.spotify.com/album/3OaW4df1SA62k0arNpn6bK"
       },
       "artists": [
@@ -754,10 +1102,28 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190733,
       "name": "Flowers",
       "url": "https://open.spotify.com/track/4u9cOL7R5OjAmlWkeEFXzf"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190733,
+      "name": "Flowers",
+      "url": "https://open.spotify.com/track/7polyembHZBHwSveAXE4cX"
     },
     {
       "album": {
@@ -790,7 +1156,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240440,
       "name": "Girls",
       "url": "https://open.spotify.com/track/07fqC2Puj13frv9iYtlcri"
@@ -808,7 +1174,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 240440,
       "name": "Girls",
       "url": "https://open.spotify.com/track/2WTHLEVjfefbGoW7F3dXIg"
@@ -1032,6 +1398,24 @@
     {
       "album": {
         "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184266,
+      "name": "Just Another Girl",
+      "url": "https://open.spotify.com/track/0DWbt2kGzf4s0xeKZcBLfP"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
         "url": "https://open.spotify.com/album/3OaW4df1SA62k0arNpn6bK"
       },
       "artists": [
@@ -1042,7 +1426,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184266,
       "name": "Just Another Girl",
       "url": "https://open.spotify.com/track/3Oi1pDSYLVkz3i8jOXaQdt"
@@ -1090,6 +1474,24 @@
     {
       "album": {
         "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199626,
+      "name": "Kill It",
+      "url": "https://open.spotify.com/track/60u6wNYu9GySSZIXZl3cBY"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
         "url": "https://open.spotify.com/album/3OaW4df1SA62k0arNpn6bK"
       },
       "artists": [
@@ -1100,7 +1502,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 199626,
       "name": "Kill It",
       "url": "https://open.spotify.com/track/7dYEUpcXJLDcI22m0dgmnH"
@@ -1118,10 +1520,46 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 166000,
       "name": "KISS N TELL",
       "url": "https://open.spotify.com/track/3RbRMYqa4Gj00llC5UWuJa"
+    },
+    {
+      "album": {
+        "name": "KISS N TELL (\u2606Taku Takahashi Remix)",
+        "url": "https://open.spotify.com/album/7fCaNxPQDrIPzt7sfXPMZH"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "KISS N TELL",
+      "url": "https://open.spotify.com/track/3rBuvPQL8wiW5fBXKflqyN"
+    },
+    {
+      "album": {
+        "name": "KISS N TELL (English Version)",
+        "url": "https://open.spotify.com/album/45dSVkSmXeH8z22JiEKS47"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "KISS N TELL - English Version",
+      "url": "https://open.spotify.com/track/0u7TQ71vI5VihvgBZcFdeb"
     },
     {
       "album": {
@@ -1136,7 +1574,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 166000,
       "name": "KISS N TELL - English Version",
       "url": "https://open.spotify.com/track/4RFLQTqwM3CYgBGzpuc3cG"
@@ -1154,10 +1592,50 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 213000,
       "name": "KISS N TELL - \u2606Taku Takahashi Remix",
       "url": "https://open.spotify.com/track/41Kz1pkopl16VYXCQUlv72"
+    },
+    {
+      "album": {
+        "name": "KISS N TELL (\u2606Taku Takahashi Remix)",
+        "url": "https://open.spotify.com/album/7fCaNxPQDrIPzt7sfXPMZH"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "\u2606Taku Takahashi",
+          "url": "https://open.spotify.com/artist/13FGWDOwAoQyIBuZLtCjN9"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "KISS N TELL - \u2606Taku Takahashi Remix",
+      "url": "https://open.spotify.com/track/17P54bku3tExjCV1eV9wDa"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (NINGNING Special Version)",
+        "url": "https://open.spotify.com/album/437o5FFGCf3CszTjO3wVAi"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "LEMONADE",
+      "url": "https://open.spotify.com/track/1Hv8KIKhK6Dz02ROKT63lV"
     },
     {
       "album": {
@@ -1190,10 +1668,32 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187000,
       "name": "LEMONADE",
       "url": "https://open.spotify.com/track/6vjt2smGK75oc9r2OGFfgp"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (NINGNING Special Version)",
+        "url": "https://open.spotify.com/album/437o5FFGCf3CszTjO3wVAi"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Becky G",
+          "url": "https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "LEMONADE (feat. Becky G)",
+      "url": "https://open.spotify.com/track/02Q0SXOsk74oV4hesiL6JW"
     },
     {
       "album": {
@@ -1212,7 +1712,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187000,
       "name": "LEMONADE (feat. Becky G)",
       "url": "https://open.spotify.com/track/2lhb54bqNr3ULCk9EO66iK"
@@ -1318,10 +1818,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 158933,
       "name": "Licorice",
       "url": "https://open.spotify.com/track/2llGaRhftbXIr1UgbpQpWq"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158933,
+      "name": "Licorice",
+      "url": "https://open.spotify.com/track/5c4dovE81ZHTUC0FBSZcxc"
     },
     {
       "album": {
@@ -1336,7 +1854,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 178133,
       "name": "Life's Too Short",
       "url": "https://open.spotify.com/track/0WiadRUdgEIjgmYFAmTttb"
@@ -1354,7 +1872,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 178133,
       "name": "Life's Too Short",
       "url": "https://open.spotify.com/track/1uIN3VCVKzMXqF2A2Qlw5q"
@@ -1390,7 +1908,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 156866,
       "name": "Lingo",
       "url": "https://open.spotify.com/track/39rKshOzz44Im0LtEj9Ut2"
@@ -1408,10 +1926,28 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 156866,
       "name": "Lingo",
       "url": "https://open.spotify.com/track/3tB10LUdisNWISpLw5gPCk"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159133,
+      "name": "Live My Life",
+      "url": "https://open.spotify.com/track/04DdQ3wZVyWl9pxCQWzjjz"
     },
     {
       "album": {
@@ -1426,7 +1962,7 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 159133,
       "name": "Live My Life",
       "url": "https://open.spotify.com/track/3ybJERCKs3Jf3aT7xU1Vs4"
@@ -1444,10 +1980,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 195786,
       "name": "Long Chat (#\u2665)",
       "url": "https://open.spotify.com/track/1l4aQeJKuPVUVtMVZw1fTf"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195786,
+      "name": "Long Chat (#\u2665)",
+      "url": "https://open.spotify.com/track/6PzrJGDWrHMIz18iV7uuIr"
     },
     {
       "album": {
@@ -1480,10 +2034,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 187853,
       "name": "Melody",
       "url": "https://open.spotify.com/track/359PtQmNRwnI5tUhbpI6kz"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187853,
+      "name": "Melody",
+      "url": "https://open.spotify.com/track/3ENnho5kINuTN4XwjXheMB"
     },
     {
       "album": {
@@ -1498,10 +2070,46 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 193253,
       "name": "Mine",
       "url": "https://open.spotify.com/track/1tDvNjVn4dRAMwp9nSpndC"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193253,
+      "name": "Mine",
+      "url": "https://open.spotify.com/track/3Gq1PIjejGetgZWQ0vkw4P"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (WINTER Special Version)",
+        "url": "https://open.spotify.com/album/73SHpMyZYowaI7hCBo0rSQ"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "My Plan",
+      "url": "https://open.spotify.com/track/3w1oGMcqjixpBeXChP128n"
     },
     {
       "album": {
@@ -1534,7 +2142,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 192000,
       "name": "My Plan",
       "url": "https://open.spotify.com/track/5vuiScahsReWVuvYJoi883"
@@ -1684,6 +2292,24 @@
     {
       "album": {
         "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146546,
+      "name": "Pink Hoodie",
+      "url": "https://open.spotify.com/track/0PWrrNqHoOnNHnUvQBiPhn"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
         "url": "https://open.spotify.com/album/3OaW4df1SA62k0arNpn6bK"
       },
       "artists": [
@@ -1694,7 +2320,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 146546,
       "name": "Pink Hoodie",
       "url": "https://open.spotify.com/track/2Kf6WQmc6TU4bYIu3Szsz2"
@@ -1712,10 +2338,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 194120,
       "name": "Prologue",
       "url": "https://open.spotify.com/track/4stu4P8xHdm8ywpX1YpdFJ"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194120,
+      "name": "Prologue",
+      "url": "https://open.spotify.com/track/6CAb4UZwQ515bATnwULOJ8"
     },
     {
       "album": {
@@ -1748,15 +2392,15 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197578,
       "name": "Rich Man",
       "url": "https://open.spotify.com/track/1sUjTLLCJzcxC15GUBrOlg"
     },
     {
       "album": {
-        "name": "Rich Man (English Version)",
-        "url": "https://open.spotify.com/album/7LVy2GtmquicG5pNZBDpse"
+        "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
       },
       "artists": [
         {
@@ -1764,12 +2408,12 @@
           "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
         }
       ],
-      "date_added": "2025-09-12",
+      "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2025-09-16",
+      "date_removed": null,
       "duration_ms": 197578,
-      "name": "Rich Man (English Version)",
-      "url": "https://open.spotify.com/track/4SfkxptnEx8vnp8wQWalc8"
+      "name": "Rich Man",
+      "url": "https://open.spotify.com/track/2lzb0dgTFAfrHfzlZA9Hxw"
     },
     {
       "album": {
@@ -1788,7 +2432,7 @@
       ],
       "date_added": "2025-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197578,
       "name": "Rich Man (feat. Sevdaliza)",
       "url": "https://open.spotify.com/track/1FexQn5DAwW3E67peikWY3"
@@ -1810,7 +2454,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2025-09-16",
+      "date_removed": null,
       "duration_ms": 197578,
       "name": "Rich Man (feat. Sevdaliza)",
       "url": "https://open.spotify.com/track/6UW6Gvem9YVXTcf41eAIey"
@@ -1832,10 +2476,32 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 160753,
       "name": "Rich Man - DPR ARTIC Remix",
       "url": "https://open.spotify.com/track/19pIRUHsmwb5K5nuyKsC8F"
+    },
+    {
+      "album": {
+        "name": "Rich Man (Remixes)",
+        "url": "https://open.spotify.com/album/5EDMSi5MEpIayk0J4kMKxh"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "DPR ARTIC",
+          "url": "https://open.spotify.com/artist/6IeQ8QiuP3yQ2MGCsSuIFQ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160753,
+      "name": "Rich Man - DPR ARTIC Remix",
+      "url": "https://open.spotify.com/track/19q3bXHCo6rp6ZRzaFfyFn"
     },
     {
       "album": {
@@ -1858,10 +2524,54 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197652,
       "name": "Rich Man - DPR CREAM & h4rdy Remix",
       "url": "https://open.spotify.com/track/2jF9yuE0uFBcFaz8DPvQiA"
+    },
+    {
+      "album": {
+        "name": "Rich Man (Remixes)",
+        "url": "https://open.spotify.com/album/5EDMSi5MEpIayk0J4kMKxh"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "DPR CREAM",
+          "url": "https://open.spotify.com/artist/7bPplWv4cZ1q26UY2Wmcvw"
+        },
+        {
+          "name": "h4rdy",
+          "url": "https://open.spotify.com/artist/7JvaJdbpBgiVUWfxTal27Z"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197652,
+      "name": "Rich Man - DPR CREAM & h4rdy Remix",
+      "url": "https://open.spotify.com/track/36Dg1BTUyxjnPv0DFqcTET"
+    },
+    {
+      "album": {
+        "name": "Rich Man (English Version)",
+        "url": "https://open.spotify.com/album/7LVy2GtmquicG5pNZBDpse"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2025-09-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197578,
+      "name": "Rich Man - English Version",
+      "url": "https://open.spotify.com/track/4SfkxptnEx8vnp8wQWalc8"
     },
     {
       "album": {
@@ -1876,10 +2586,32 @@
       ],
       "date_added": "2025-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197578,
       "name": "Rich Man - English Version",
       "url": "https://open.spotify.com/track/5Y2Zz76NXZe2xyOVQ9s7lQ"
+    },
+    {
+      "album": {
+        "name": "Rich Man (Remixes)",
+        "url": "https://open.spotify.com/album/5EDMSi5MEpIayk0J4kMKxh"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Yellow Claw",
+          "url": "https://open.spotify.com/artist/47z7ZrgFoBvVpCnElCE3Zh"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190370,
+      "name": "Rich Man - Yellow Claw Remix",
+      "url": "https://open.spotify.com/track/32hTq85uIG4YtY1cR7TOCC"
     },
     {
       "album": {
@@ -1898,10 +2630,28 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190370,
       "name": "Rich Man - Yellow Claw Remix",
       "url": "https://open.spotify.com/track/3cs4cGO4EgZDATiKgoAqpO"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (KARINA Special Version)",
+        "url": "https://open.spotify.com/album/3dUrT5Fo4xOTALDH7vX05C"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Roll",
+      "url": "https://open.spotify.com/track/0pQMevPMXZQ94u85AhaKwO"
     },
     {
       "album": {
@@ -1934,7 +2684,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 159000,
       "name": "Roll",
       "url": "https://open.spotify.com/track/3uK80N9ZFMhtQlICXx3uS2"
@@ -2046,10 +2796,28 @@
       ],
       "date_added": "2024-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 202533,
       "name": "Set The Tone",
       "url": "https://open.spotify.com/track/1qVOxNk88HMDXteLce4fyD"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202533,
+      "name": "Set The Tone",
+      "url": "https://open.spotify.com/track/3uQwkc9qiawGYRdVAstEXl"
     },
     {
       "album": {
@@ -2064,10 +2832,28 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 162000,
       "name": "SHAKIN'",
       "url": "https://open.spotify.com/track/0wjpgJJu1146xAIctZAbLY"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (GISELLE Special Version)",
+        "url": "https://open.spotify.com/album/7ED3mOUgYLjyvtRDrrSyrn"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "SHAKIN'",
+      "url": "https://open.spotify.com/track/2Ugoj3QlYp6zjntf9RcNvw"
     },
     {
       "album": {
@@ -2194,10 +2980,72 @@
       ],
       "date_added": "2024-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 178880,
       "name": "Supernova",
       "url": "https://open.spotify.com/track/2nPYPc5Ww4Nunu0FNCccPF"
+    },
+    {
+      "album": {
+        "name": "Armageddon - The 1st Album",
+        "url": "https://open.spotify.com/album/4SboBpuYojDm02qS4iFeJC"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178880,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/5lKnZbdGCBViitE1Ce5TZh"
+    },
+    {
+      "album": {
+        "name": "iScreaM Vol.33 : Supernova / Armageddon Remixes",
+        "url": "https://open.spotify.com/album/3aLbyAljCs2NI9AdjfRPqc"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Grimes",
+          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227677,
+      "name": "Supernova (Grimes Remix)",
+      "url": "https://open.spotify.com/track/4cebwm6DwAPkyOKbNT6RmL"
+    },
+    {
+      "album": {
+        "name": "RE:WORKS",
+        "url": "https://open.spotify.com/album/006UXCEdNTfhQXQgQ19HG0"
+      },
+      "artists": [
+        {
+          "name": "KENZIE",
+          "url": "https://open.spotify.com/artist/0ZZtYIiyXvgRAKrTh6mCOd"
+        },
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212440,
+      "name": "Supernova (KENZIE RE:WORKS)",
+      "url": "https://open.spotify.com/track/7pMALX8aW6XLTqSKhs9S33"
     },
     {
       "album": {
@@ -2216,7 +3064,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227677,
       "name": "Supernova - Grimes Remix",
       "url": "https://open.spotify.com/track/21HriDvqeoSKkZxbM5mVTw"
@@ -2238,10 +3086,32 @@
       ],
       "date_added": "2024-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 212440,
       "name": "Supernova - KENZIE RE:WORKS",
       "url": "https://open.spotify.com/track/0n9tJMt5qtXOoPVlaNPvIM"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (GISELLE Special Version)",
+        "url": "https://open.spotify.com/album/7ED3mOUgYLjyvtRDrrSyrn"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Ty Dolla $ign",
+          "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Switchblade (feat. Ty Dolla $ign)",
+      "url": "https://open.spotify.com/track/27Vku9m1VA4ooCpTgJM57e"
     },
     {
       "album": {
@@ -2282,7 +3152,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182000,
       "name": "Switchblade (feat. Ty Dolla $ign)",
       "url": "https://open.spotify.com/track/5qT9j6imm9f15dadR6n9CR"
@@ -2318,10 +3188,28 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214535,
       "name": "To The Girls",
       "url": "https://open.spotify.com/track/05g3a9Nh3eGMB6PafAR1aC"
+    },
+    {
+      "album": {
+        "name": "Rich Man - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/3rUhGAdzBVzicwTPAVQjXu"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214535,
+      "name": "To The Girls",
+      "url": "https://open.spotify.com/track/3wmMaBaxNnWvV6tsHrrC9A"
     },
     {
       "album": {
@@ -2394,10 +3282,32 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 174000,
       "name": "WDA (Whole Different Animal) (feat. G-DRAGON)",
       "url": "https://open.spotify.com/track/2J7Q2si9UvUHeylSTqWDEQ"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album (NINGNING Special Version)",
+        "url": "https://open.spotify.com/album/437o5FFGCf3CszTjO3wVAi"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "G-DRAGON",
+          "url": "https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "WDA (Whole Different Animal) (feat. G-DRAGON)",
+      "url": "https://open.spotify.com/track/3sVtFtx8Xis8EZrwHHLGlF"
     },
     {
       "album": {
@@ -2482,6 +3392,24 @@
     {
       "album": {
         "name": "Whiplash - The 5th Mini Album",
+        "url": "https://open.spotify.com/album/7J41hCLBI2kEwL6RVSxfNx"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183226,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/3coRPMnFg2dJcPu5RMloa9"
+    },
+    {
+      "album": {
+        "name": "Whiplash - The 5th Mini Album",
         "url": "https://open.spotify.com/album/3OaW4df1SA62k0arNpn6bK"
       },
       "artists": [
@@ -2492,7 +3420,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 183226,
       "name": "Whiplash",
       "url": "https://open.spotify.com/track/6uPnrBgweGOcwjFL4ItAvV"
@@ -2640,7 +3568,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 203000,
       "name": "\u2019Til We Die",
       "url": "https://open.spotify.com/track/3x4srZzJo9HrM2A3FYgJd5"

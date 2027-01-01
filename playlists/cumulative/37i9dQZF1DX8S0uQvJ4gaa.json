@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-05-26",
-  "description": "Break them in, wear them out. Cover: Kane Brown",
+  "description": "Break them in, wear them out. Cover: Jon Pardi",
   "name": "New Boots",
   "tracks": [
     {
@@ -33462,7 +33462,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 221032,
       "name": "Made You Cry (feat. Bebe Stockwell)",
       "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
@@ -55280,6 +55280,24 @@
       "duration_ms": 132135,
       "name": "Two Tone Trippin'",
       "url": "https://open.spotify.com/track/58JH7sFoz0CBYQymsE3KXL"
+    },
+    {
+      "album": {
+        "name": "Two Truths and a Lie",
+        "url": "https://open.spotify.com/album/20QUWRjiuH1XrxK9i84au6"
+      },
+      "artists": [
+        {
+          "name": "Jon Pardi",
+          "url": "https://open.spotify.com/artist/4MoAOfV4ROWofLG3a3hhBN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144133,
+      "name": "Two Truths and a Lie",
+      "url": "https://open.spotify.com/track/5LwRkJP0XiTk6L0ndUEa5z"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1351,
+  "num_followers": 1352,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAas127ZsCBffefSFXjWHoTBcW9CilQ",
+  "snapshot_id": "AAAauhLzgmvnkUCh+SzVP0Sba9B9flEa",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -3215,6 +3215,122 @@
       "duration_ms": 187346,
       "name": "Sei tu",
       "url": "https://open.spotify.com/track/5GjRtSAqytZa40Aahycaf6"
+    },
+    {
+      "added_at": "2026-12-31 15:54:48",
+      "album": {
+        "name": "Copenhagen Girl",
+        "url": "https://open.spotify.com/album/1as2GbCxDN0uwWext61URZ"
+      },
+      "artists": [
+        {
+          "name": "Neil Wells",
+          "url": "https://open.spotify.com/artist/1II894supggID2amUinnsf"
+        }
+      ],
+      "duration_ms": 227446,
+      "name": "Copenhagen Girl",
+      "url": "https://open.spotify.com/track/2iBFWRKktlZjAm9GFzo7Cw"
+    },
+    {
+      "added_at": "2026-12-31 15:55:21",
+      "album": {
+        "name": "Yo Soy",
+        "url": "https://open.spotify.com/album/35RSdCBm2EF24yc8nXkJTP"
+      },
+      "artists": [
+        {
+          "name": "LuzAzuL",
+          "url": "https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I"
+        }
+      ],
+      "duration_ms": 354799,
+      "name": "Yo Soy",
+      "url": "https://open.spotify.com/track/1Ski943fF2keDuLM1syka2"
+    },
+    {
+      "added_at": "2026-12-31 15:55:30",
+      "album": {
+        "name": "Du \u00e4r du",
+        "url": "https://open.spotify.com/album/2M8MFXLvCdqFSNy3x0HCEC"
+      },
+      "artists": [
+        {
+          "name": "Micke Stridsberg",
+          "url": "https://open.spotify.com/artist/65Iuuf89376MO53uCWS5yc"
+        }
+      ],
+      "duration_ms": 238800,
+      "name": "Du \u00e4r du",
+      "url": "https://open.spotify.com/track/3kRMw8WjXkgb8ph1VHP4rK"
+    },
+    {
+      "added_at": "2026-12-31 15:55:34",
+      "album": {
+        "name": "Hist\u00f3rias Incr\u00edveis",
+        "url": "https://open.spotify.com/album/7fzse1NBB8liNwK5JN9Rn2"
+      },
+      "artists": [
+        {
+          "name": "DuLeite",
+          "url": "https://open.spotify.com/artist/5IZeqMLijBXZDPO7dbFgmV"
+        }
+      ],
+      "duration_ms": 282760,
+      "name": "Asas de Madeira",
+      "url": "https://open.spotify.com/track/1NRDO1RE5MefOWs8tpyrAm"
+    },
+    {
+      "added_at": "2026-12-31 15:55:36",
+      "album": {
+        "name": "Le Brise Larme",
+        "url": "https://open.spotify.com/album/2WpFGkJ1Pxk06js7EF35AP"
+      },
+      "artists": [
+        {
+          "name": "Vilvorde",
+          "url": "https://open.spotify.com/artist/5yUlTmFQZKjySPxb5fbqRN"
+        },
+        {
+          "name": "Milla",
+          "url": "https://open.spotify.com/artist/6rE5eLk3qCfZo8LDBKuYxN"
+        }
+      ],
+      "duration_ms": 208789,
+      "name": "Le Brise Larme",
+      "url": "https://open.spotify.com/track/2UUO4Plp9TwbRG3z7nKf3R"
+    },
+    {
+      "added_at": "2026-12-31 15:55:37",
+      "album": {
+        "name": "\uc870\uae08 \ub2a6\uc5b4\ub3c4 \ub098\ub97c \uae30\ub2e4\ub824\uc904\ub798?",
+        "url": "https://open.spotify.com/album/7K8qK7GLzbOCR2PI4Xs1fq"
+      },
+      "artists": [
+        {
+          "name": "ssongssong",
+          "url": "https://open.spotify.com/artist/2rutOe5BzgBNMmn5zPwK2n"
+        }
+      ],
+      "duration_ms": 201735,
+      "name": "\uc870\uae08 \ub2a6\uc5b4\ub3c4 \ub098\ub97c \uae30\ub2e4\ub824\uc904\ub798?",
+      "url": "https://open.spotify.com/track/2ix6v6xCdGT8LYmnsymJHG"
+    },
+    {
+      "added_at": "2026-12-31 15:55:38",
+      "album": {
+        "name": "Raise A Glass To New Year",
+        "url": "https://open.spotify.com/album/5f4gjHAKAInPr52HssYaJn"
+      },
+      "artists": [
+        {
+          "name": "Keith McLoughlin",
+          "url": "https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A"
+        }
+      ],
+      "duration_ms": 195471,
+      "name": "Raise A Glass To New Year",
+      "url": "https://open.spotify.com/track/74YsmDOvlGHOEd94fEdPLq"
     }
   ],
   "unique_name": "New Indie Music",

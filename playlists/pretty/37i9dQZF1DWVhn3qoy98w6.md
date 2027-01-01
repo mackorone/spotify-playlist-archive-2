@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 
 > Todos los miércoles, lo nuevo de la escena independiente española\. Foto: SVSTO
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,273 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,279 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 | 49 | [Llena de Amor](https://open.spotify.com/track/7iBYBdXsq1v6WosJl7BzLO) | [Grumpys](https://open.spotify.com/artist/30uS6uTZMPgrYiWNNusppW) | [Llena de Amor](https://open.spotify.com/album/3y3kf1f07adc57Gal8fEfv) | 4:10 |
 | 50 | [Azul, Rosa y Amarillo](https://open.spotify.com/track/2zLTz6tIWQ7vPN5FQVOTnf) | [PRENDA](https://open.spotify.com/artist/4CZAm9Ahn8YEemHClytQKk) | [Ahora Que El Mundo Termina](https://open.spotify.com/album/68kIW278tRqp2Xwfbt32iq) | 3:11 |
 
-Snapshot ID: `AAAAABWT8/D6X+dQ+wp3KBSF8zkuy+Go`
+Snapshot ID: `AAAAABfw4G+9SaHQpaVC6I349q1USkZS`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,591 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,605 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 9 | [Anything](https://open.spotify.com/track/3htz0sRGLYHbbAS9QeEqpy) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Anything](https://open.spotify.com/album/0ULXa77Rw81AiaU4xymLiW) | 3:35 |
 | 10 | [Tell By Now](https://open.spotify.com/track/2w0OKrLtcYiNnlWTyclS2c) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Tell By Now](https://open.spotify.com/album/5oKOibgo73GCh3VlOjy7cw) | 3:46 |
 | 11 | [ACES](https://open.spotify.com/track/2sCwIkIPsvrZXbHNQWkvo8) | [Fall Out Boy](https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX) | [ACES](https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH) | 3:31 |
-| 12 | [Hell Nah](https://open.spotify.com/track/4hqYSmz7ZNXPJwhiNDV3hb) | [Mez](https://open.spotify.com/artist/30C5wgn4celhRP3Tytv7R6), [J\. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Electric Future Gangster](https://open.spotify.com/album/1TQAwsDbmpDimK8nMyxZU7) | 4:32 |
-| 13 | [The Vacation Song](https://open.spotify.com/track/65m7niEXFiqqUB7spmOPGX) | [Kacey Musgraves](https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424) | [The Vacation Song](https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK) | 3:27 |
+| 12 | [The Vacation Song](https://open.spotify.com/track/65m7niEXFiqqUB7spmOPGX) | [Kacey Musgraves](https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424) | [The Vacation Song](https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK) | 3:27 |
+| 13 | [Hell Nah](https://open.spotify.com/track/4hqYSmz7ZNXPJwhiNDV3hb) | [Mez](https://open.spotify.com/artist/30C5wgn4celhRP3Tytv7R6), [J\. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Electric Future Gangster](https://open.spotify.com/album/1TQAwsDbmpDimK8nMyxZU7) | 4:32 |
 | 14 | [Lavender Buds](https://open.spotify.com/track/3755f0ihUO09qh3dg7AH5A) | [El Michels Affair](https://open.spotify.com/artist/0cLrgpG3pW4MX4nD8h6qCc) | [Lavender Buds b/w Nettle Leaves](https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M) | 3:28 |
 | 15 | [WORLDWIDE](https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX) | [PAWSA](https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS) | [WORLDWIDE](https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup) | 3:57 |
 | 16 | [Got Dat \(from GTAVI: The Album\)](https://open.spotify.com/track/4PlN6xgZ7euLu99Os37I9r) | [Pooh Shiesty](https://open.spotify.com/artist/5F1aAS1duwlzExnPs3l2Xe), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Got Dat \(from GTAVI: The Album\)](https://open.spotify.com/album/7HTYPpa7ushILkz8nsUpxg) | 3:10 |
@@ -40,8 +40,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 30 | [HERE NOW](https://open.spotify.com/track/2DKudvFN7v0ppq0nFPZb8i) | [KatzPascale](https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H) | [HERE NOW / FRANK](https://open.spotify.com/album/1VHLQVhoFUUT8b8nRF1RG5) | 2:47 |
 | 31 | [River Of Dust](https://open.spotify.com/track/6XkDXZgP5X44aTnlqpZc7h) | [Dermot Henry](https://open.spotify.com/artist/0RhsllRA8vVKWSiBxuF77H) | [Bad Throw, Good Catch](https://open.spotify.com/album/70fJvZsO9wMxqcHzhgzVBX) | 3:35 |
 | 32 | [Nobody Can Know Me Like You Do](https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u) | [Mura Masa](https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot) | [Nobody Can Know Me Like You Do](https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6) | 3:00 |
-| 33 | [Do Right By Me \(with Trouble\)](https://open.spotify.com/track/1gkVuPJcxSix7YYc9JBnbr) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83), [Trouble](https://open.spotify.com/artist/0701LAQrkY5Il5vt06uNnC) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 2:47 |
-| 34 | [I Spend My Time Crying](https://open.spotify.com/track/6bvcSEgoD9I42gqqi0UjyM) | [Twisted Teens](https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv) | [The Holy Cross Tigers](https://open.spotify.com/album/34rN1EeWCYWzPCwIaUXqQr) | 2:57 |
+| 33 | [I Spend My Time Crying](https://open.spotify.com/track/6bvcSEgoD9I42gqqi0UjyM) | [Twisted Teens](https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv) | [The Holy Cross Tigers](https://open.spotify.com/album/34rN1EeWCYWzPCwIaUXqQr) | 2:57 |
+| 34 | [Do Right By Me \(with Trouble\)](https://open.spotify.com/track/1gkVuPJcxSix7YYc9JBnbr) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83), [Trouble](https://open.spotify.com/artist/0701LAQrkY5Il5vt06uNnC) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 2:47 |
 | 35 | [Olivia Newton\-John](https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq) | [Sydney Ross Mitchell](https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr) | [Olivia Newton\-John](https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy) | 2:54 |
 | 36 | [California Hills](https://open.spotify.com/track/79Yf8Z0lLWKFs4lUI3oA9Q) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ), [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:53 |
 | 37 | [Perfect](https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Perfect](https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs) | 3:49 |

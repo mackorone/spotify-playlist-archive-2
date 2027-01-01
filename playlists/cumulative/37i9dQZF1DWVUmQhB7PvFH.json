@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-21",
-  "description": "\u5343\u79a7\u5f8c\u7b2c\u4e00\u500b\u5341\u5e74\uff0c\u8b93\u6211\u5011\u85c9\u8457\u65cb\u5f8b\u56de\u5473...Cover: \u8521\u4f9d\u6797 (JOLIN)",
+  "description": "\u821e\u66f2\u653e\u96fb\u3001R&B\u8f49\u97f3\u3001\u563b\u54c8\u62bc\u97fb\u3001\u4e2d\u570b\u98a8\u5f26\u6a02\u3001\u6a02\u5718\u7cbe\u795e\u8207\u6292\u60c5\u6416\u6efe\u8f2a\uff0c\u53c8\u751c\u53c8\u8fa3\u53c8\u6562\u8b8a\u7684\u6d41\u884c\u5927\u7206\u767c\u3002Cover: \u8521\u4f9d\u6797 JOLIN",
   "name": "2000\u5e74\u4ee3\u83ef\u8a9e\u91d1\u66f2",
   "tracks": [
     {
@@ -358,7 +358,7 @@
       ],
       "date_added": "2026-02-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240386,
       "name": "\u4e00\u6a23\u7684\u6708\u5149",
       "url": "https://open.spotify.com/track/4wRYpv96z3nmsiC9f3BdWh"
@@ -488,7 +488,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 237426,
       "name": "\u4e09\u4eba\u904a",
       "url": "https://open.spotify.com/track/0ZkoOzNcWkxXaeWzuBFWPU"
@@ -968,7 +968,7 @@
       ],
       "date_added": "2024-01-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 242440,
       "name": "\u4f60\u8981\u7684\u611b",
       "url": "https://open.spotify.com/track/2AwYywTNbeiWqQcLqt8UwP"
@@ -2223,6 +2223,24 @@
     },
     {
       "album": {
+        "name": "\u5fe0\u5b5d\u6771\u8def\u8d70\u4e5d\u904d",
+        "url": "https://open.spotify.com/album/4QFQFIpq2drStUz2yPphHw"
+      },
+      "artists": [
+        {
+          "name": "Power Station",
+          "url": "https://open.spotify.com/artist/6zCAdMK7SVxKyGMnAc26Cy"
+        }
+      ],
+      "date_added": "2026-02-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292133,
+      "name": "\u5fe0\u5b5d\u6771\u8def\u8d70\u4e5d\u904d",
+      "url": "https://open.spotify.com/track/5vdLbWLiR9dH7uWoFQH6cf"
+    },
+    {
+      "album": {
         "name": "Wu Ha",
         "url": "https://open.spotify.com/album/4iTeGtAOrglcpzYxhmO9Le"
       },
@@ -2682,6 +2700,24 @@
       "duration_ms": 238826,
       "name": "\u611b\u932f",
       "url": "https://open.spotify.com/track/4vdX5mQE0oXkflFqsqQkUP"
+    },
+    {
+      "album": {
+        "name": "Man And Woman",
+        "url": "https://open.spotify.com/album/5M5oLzpXobp8FMBYXOqHLA"
+      },
+      "artists": [
+        {
+          "name": "\u674e\u5fc3\u6f54",
+          "url": "https://open.spotify.com/artist/3mdOic6sQLr3yxovwyDoub"
+        }
+      ],
+      "date_added": "2026-02-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 325400,
+      "name": "\u611b\u932f",
+      "url": "https://open.spotify.com/track/5nRzLbPT8JA2QXP5AiPhSg"
     },
     {
       "album": {
@@ -3460,7 +3496,7 @@
       ],
       "date_added": "2025-02-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 277026,
       "name": "\u6953",
       "url": "https://open.spotify.com/track/2lIb7a074DL4RLCPAaGdnu"
@@ -4766,7 +4802,7 @@
       ],
       "date_added": "2025-02-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-21",
+      "date_removed": null,
       "duration_ms": 226533,
       "name": "\u8aaa\u611b\u4f60",
       "url": "https://open.spotify.com/track/6u4QtlkKJ879ElNlgw0R7M"
@@ -4936,6 +4972,24 @@
       "duration_ms": 260000,
       "name": "\u9032\u884c\u5f0f",
       "url": "https://open.spotify.com/track/7ynuV9Ktrjr0RrsVCPAnbz"
+    },
+    {
+      "album": {
+        "name": "2001 \u84ee",
+        "url": "https://open.spotify.com/album/0VVCqjLjr1uc2PSc0kR9X1"
+      },
+      "artists": [
+        {
+          "name": "Sandy Lam",
+          "url": "https://open.spotify.com/artist/3K2hOAx9MPhduvDf2qguro"
+        }
+      ],
+      "date_added": "2026-02-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222693,
+      "name": "\u9060\u8d70\u9ad8\u98db",
+      "url": "https://open.spotify.com/track/2JMNA26jO8Yp6hN54xvhAv"
     },
     {
       "album": {

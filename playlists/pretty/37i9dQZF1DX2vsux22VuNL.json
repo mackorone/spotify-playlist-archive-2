@@ -1,6 +1,6 @@
 {
   "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Maui",
-  "num_followers": 288361,
+  "num_followers": 288351,
   "original_name": "brisa",
   "owner": {
     "name": "Spotify",
@@ -211,6 +211,30 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
+        "name": "Achei que era Doce",
+        "url": "https://open.spotify.com/album/7H5BPDj13U6ZyohcUtFQyX"
+      },
+      "artists": [
+        {
+          "name": "R\u00f4 Rosa",
+          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
+        },
+        {
+          "name": "Patricio Sid",
+          "url": "https://open.spotify.com/artist/2A6L9Ua0JdmmELX1hz2HVu"
+        },
+        {
+          "name": "EME Lab",
+          "url": "https://open.spotify.com/artist/6TgbJAk2afcSDlDc212f48"
+        }
+      ],
+      "duration_ms": 175135,
+      "name": "Achei que era Doce",
+      "url": "https://open.spotify.com/track/2NoqX00Ko6Fa9H0xqgyRb9"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
         "name": "Trama",
         "url": "https://open.spotify.com/album/0cjiJLtUVvsUtxuDfWn2a7"
       },
@@ -235,30 +259,6 @@
       "duration_ms": 259591,
       "name": "Trama",
       "url": "https://open.spotify.com/track/3aJ2s11rSi5r13qiegTs1o"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
-        "name": "Achei que era Doce",
-        "url": "https://open.spotify.com/album/7H5BPDj13U6ZyohcUtFQyX"
-      },
-      "artists": [
-        {
-          "name": "R\u00f4 Rosa",
-          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
-        },
-        {
-          "name": "Patricio Sid",
-          "url": "https://open.spotify.com/artist/2A6L9Ua0JdmmELX1hz2HVu"
-        },
-        {
-          "name": "EME Lab",
-          "url": "https://open.spotify.com/artist/6TgbJAk2afcSDlDc212f48"
-        }
-      ],
-      "duration_ms": 175135,
-      "name": "Achei que era Doce",
-      "url": "https://open.spotify.com/track/2NoqX00Ko6Fa9H0xqgyRb9"
     },
     {
       "added_at": "2026-12-18 15:45:05",
@@ -299,6 +299,26 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
+        "name": "Chegou o Ver\u00e3o",
+        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
+      },
+      "artists": [
+        {
+          "name": "Voraz",
+          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
+        },
+        {
+          "name": "Tx\u00e9llo",
+          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
+        }
+      ],
+      "duration_ms": 161216,
+      "name": "Chegou o Ver\u00e3o",
+      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
         "name": "Cintilante",
         "url": "https://open.spotify.com/album/4cMDOUCrWlntv3wlOtRgxR"
       },
@@ -319,26 +339,6 @@
       "duration_ms": 144000,
       "name": "Passando as Horas",
       "url": "https://open.spotify.com/track/7JSziiXMmuMwX9yp5HnutR"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
-        "name": "Chegou o Ver\u00e3o",
-        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
-      },
-      "artists": [
-        {
-          "name": "Voraz",
-          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
-        },
-        {
-          "name": "Tx\u00e9llo",
-          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
-        }
-      ],
-      "duration_ms": 161216,
-      "name": "Chegou o Ver\u00e3o",
-      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
     },
     {
       "added_at": "2026-12-18 15:45:05",
@@ -499,6 +499,26 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
+        "name": "Camisa Vintage",
+        "url": "https://open.spotify.com/album/24537ToUynGliJJ9K0l23v"
+      },
+      "artists": [
+        {
+          "name": "Gavi",
+          "url": "https://open.spotify.com/artist/0IEc1sMwme68hLsuPaCkgw"
+        },
+        {
+          "name": "Riff",
+          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
+        }
+      ],
+      "duration_ms": 144095,
+      "name": "Camisa Vintage",
+      "url": "https://open.spotify.com/track/35REdBtOnxQnGNKqNcBEcb"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
         "name": "Permita-se",
         "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
       },
@@ -523,26 +543,6 @@
       "duration_ms": 177600,
       "name": "Pra Qu\u00ea?",
       "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
-        "name": "Camisa Vintage",
-        "url": "https://open.spotify.com/album/24537ToUynGliJJ9K0l23v"
-      },
-      "artists": [
-        {
-          "name": "Gavi",
-          "url": "https://open.spotify.com/artist/0IEc1sMwme68hLsuPaCkgw"
-        },
-        {
-          "name": "Riff",
-          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
-        }
-      ],
-      "duration_ms": 144095,
-      "name": "Camisa Vintage",
-      "url": "https://open.spotify.com/track/35REdBtOnxQnGNKqNcBEcb"
     },
     {
       "added_at": "2026-12-18 15:45:05",
@@ -1475,30 +1475,6 @@
     {
       "added_at": "2026-12-18 15:45:05",
       "album": {
-        "name": "Inseguran\u00e7a",
-        "url": "https://open.spotify.com/album/56Cys7wpKwA7K4BTj7R3x7"
-      },
-      "artists": [
-        {
-          "name": "GVBE",
-          "url": "https://open.spotify.com/artist/2MHy3p4PeBgsb7WMIftgpM"
-        },
-        {
-          "name": "Lukinhas",
-          "url": "https://open.spotify.com/artist/0vsOB7tW4ItHtdZBzKQZxp"
-        },
-        {
-          "name": "Fresh Records",
-          "url": "https://open.spotify.com/artist/3shBNuvo8XyNthoiWNaCYc"
-        }
-      ],
-      "duration_ms": 190243,
-      "name": "Inseguran\u00e7a",
-      "url": "https://open.spotify.com/track/48a7MGZKXcq4MQCkXJBB0k"
-    },
-    {
-      "added_at": "2026-12-18 15:45:05",
-      "album": {
         "name": "Me Lambuza",
         "url": "https://open.spotify.com/album/36JyRntWIUUFRegvNWav8N"
       },
@@ -1519,6 +1495,30 @@
       "duration_ms": 138823,
       "name": "Me Lambuza",
       "url": "https://open.spotify.com/track/6LiaxE7yvTeFgYq7QsNMcU"
+    },
+    {
+      "added_at": "2026-12-18 15:45:05",
+      "album": {
+        "name": "Inseguran\u00e7a",
+        "url": "https://open.spotify.com/album/56Cys7wpKwA7K4BTj7R3x7"
+      },
+      "artists": [
+        {
+          "name": "GVBE",
+          "url": "https://open.spotify.com/artist/2MHy3p4PeBgsb7WMIftgpM"
+        },
+        {
+          "name": "Lukinhas",
+          "url": "https://open.spotify.com/artist/0vsOB7tW4ItHtdZBzKQZxp"
+        },
+        {
+          "name": "Fresh Records",
+          "url": "https://open.spotify.com/artist/3shBNuvo8XyNthoiWNaCYc"
+        }
+      ],
+      "duration_ms": 190243,
+      "name": "Inseguran\u00e7a",
+      "url": "https://open.spotify.com/track/48a7MGZKXcq4MQCkXJBB0k"
     },
     {
       "added_at": "2026-12-18 15:45:05",

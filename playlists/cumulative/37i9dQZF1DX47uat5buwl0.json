@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2025-07-20",
   "description": "Banger na banger. Cover: Turfy Gang",
-  "name": "Studenten Hits 2026",
+  "name": "Studenten Hits 2027",
   "tracks": [
     {
       "album": {
@@ -427,6 +427,24 @@
     },
     {
       "album": {
+        "name": "Bitch Ik Ben Ok\u00e9",
+        "url": "https://open.spotify.com/album/4j6XWBLWjyMt1TsA0pUpOc"
+      },
+      "artists": [
+        {
+          "name": "Flaire",
+          "url": "https://open.spotify.com/artist/24prX5FxY9YygEvM0AkXOH"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158382,
+      "name": "Bitch Ik Ben Ok\u00e9",
+      "url": "https://open.spotify.com/track/7pPPXDQMeMLz8u1XOtffFL"
+    },
+    {
+      "album": {
         "name": "Bitterzoet",
         "url": "https://open.spotify.com/album/5Y2YwJG3v0WISIGLxoAbbR"
       },
@@ -610,7 +628,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 152000,
       "name": "Bon Bini",
       "url": "https://open.spotify.com/track/2b8b6hpLWKD2MKiblkqhYN"
@@ -1264,6 +1282,24 @@
       "duration_ms": 141517,
       "name": "Donkerblauwe Deuntjes",
       "url": "https://open.spotify.com/track/6dXVnLOCoKZHjDhYm5Ayrx"
+    },
+    {
+      "album": {
+        "name": "Bitch Ik Ben Ok\u00e9",
+        "url": "https://open.spotify.com/album/4j6XWBLWjyMt1TsA0pUpOc"
+      },
+      "artists": [
+        {
+          "name": "Flaire",
+          "url": "https://open.spotify.com/artist/24prX5FxY9YygEvM0AkXOH"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162911,
+      "name": "Dood In Handen",
+      "url": "https://open.spotify.com/track/7qJdacnpwCkFVCh0lcVJC9"
     },
     {
       "album": {
@@ -5008,7 +5044,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 140625,
       "name": "Waar De Ladies Zijn",
       "url": "https://open.spotify.com/track/1RBAmptvCgOBmUQorOiT31"

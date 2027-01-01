@@ -1,13 +1,157 @@
 {
   "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Helena Deland",
-  "num_followers": 886769,
+  "num_followers": 886789,
   "original_name": "Fresh Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIjLWh0q/uwZrMsYSSLSUf04thA5",
+  "snapshot_id": "AAAAAB8TBTKvKhxxxR9WiiJDJPMGtebO",
   "tracks": [
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "I'll Be Your Rock and Roll",
+        "url": "https://open.spotify.com/album/5JPDCXz0TDeHGcSXNeyJwg"
+      },
+      "artists": [
+        {
+          "name": "The Sways",
+          "url": "https://open.spotify.com/artist/0RgOfcMyPmviqRc3KgDmw3"
+        }
+      ],
+      "duration_ms": 186253,
+      "name": "I'll Be Your Rock and Roll",
+      "url": "https://open.spotify.com/track/0NFNFTFV6MSfzfiw6cKLd7"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "Half Moon (Deluxe)",
+        "url": "https://open.spotify.com/album/1SxyOt7P0jEj7nh64P7lXg"
+      },
+      "artists": [
+        {
+          "name": "Maggie Rose",
+          "url": "https://open.spotify.com/artist/4FrAfXWWNZapoX4O1LEoLn"
+        }
+      ],
+      "duration_ms": 196840,
+      "name": "Still Me",
+      "url": "https://open.spotify.com/track/4C0X3dEcUqWMH4ya7TfdxK"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "STAR",
+        "url": "https://open.spotify.com/album/0oRO8VPKhNutvazbnT7ntV"
+      },
+      "artists": [
+        {
+          "name": "Runnner",
+          "url": "https://open.spotify.com/artist/7adlRX57hqe6Pc4YHrSGG0"
+        }
+      ],
+      "duration_ms": 245471,
+      "name": "STAR",
+      "url": "https://open.spotify.com/track/5r8KNGFYe1VsVHqMA9PLbw"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "Where Have We Gone?",
+        "url": "https://open.spotify.com/album/3G6mSUtKRPkH8RjoJ8RrtJ"
+      },
+      "artists": [
+        {
+          "name": "Garrett Kato",
+          "url": "https://open.spotify.com/artist/4S3VOqqGguEZu3vbJMig4t"
+        }
+      ],
+      "duration_ms": 177701,
+      "name": "Where Have We Gone?",
+      "url": "https://open.spotify.com/track/019EXP0uz3xvArNp2ivN7L"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "i almost loved you this morning",
+        "url": "https://open.spotify.com/album/4iIZvnv7Xzi0nTKbCew5zm"
+      },
+      "artists": [
+        {
+          "name": "Philip Brooks",
+          "url": "https://open.spotify.com/artist/6Bo5UEoUopq42HZX3apU1w"
+        }
+      ],
+      "duration_ms": 209000,
+      "name": "i almost loved you this morning",
+      "url": "https://open.spotify.com/track/2jkppFXjnVvUGTHOJBWZmL"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "All the Smoke/Hill House",
+        "url": "https://open.spotify.com/album/0iLx1Ae5d4UsSZQm7y1086"
+      },
+      "artists": [
+        {
+          "name": "Bay Ledges",
+          "url": "https://open.spotify.com/artist/7FhRUp59cBzPaxobsRY1Nc"
+        }
+      ],
+      "duration_ms": 145640,
+      "name": "All the Smoke/Hill House",
+      "url": "https://open.spotify.com/track/6u3RD2eAposUAluGpR6bxX"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "Tiny Eyes",
+        "url": "https://open.spotify.com/album/5FabPCqhSJ2j19wyfYuVtU"
+      },
+      "artists": [
+        {
+          "name": "This Is The Kit",
+          "url": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo"
+        }
+      ],
+      "duration_ms": 121200,
+      "name": "Tiny Eyes",
+      "url": "https://open.spotify.com/track/0pXewjmXimquRVFb3HkB8v"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "ONE",
+        "url": "https://open.spotify.com/album/3BmomGJrSQCnzg1dQuoQAb"
+      },
+      "artists": [
+        {
+          "name": "AHI",
+          "url": "https://open.spotify.com/artist/08Uextujt6ZT2iQmSYAJfH"
+        }
+      ],
+      "duration_ms": 228325,
+      "name": "ONE",
+      "url": "https://open.spotify.com/track/3M0H8g5lzYh1XQIzAOJXAg"
+    },
+    {
+      "added_at": "2027-01-01 05:00:23",
+      "album": {
+        "name": "Swailing",
+        "url": "https://open.spotify.com/album/4jwhubqJn6KKO5msziI3fM"
+      },
+      "artists": [
+        {
+          "name": "Jake Fine",
+          "url": "https://open.spotify.com/artist/43Bw9eMbgU3flCZxlk238n"
+        }
+      ],
+      "duration_ms": 193421,
+      "name": "Swailing",
+      "url": "https://open.spotify.com/track/5EXtalC4vGMQZUdxgrmEMc"
+    },
     {
       "added_at": "2026-12-25 05:00:38",
       "album": {

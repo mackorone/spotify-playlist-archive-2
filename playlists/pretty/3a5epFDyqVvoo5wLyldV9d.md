@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 
 > 
 
-[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 927 songs - 3 day 0 hr 25 min
+[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 929 songs - 3 day 0 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -935,5 +935,7 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 | 925 | [Diverge Grid](https://open.spotify.com/track/10u9dzRjXnJNBoX6G8o9C9) | [Satoshi & Makoto](https://open.spotify.com/artist/4DoCz7g09pGItevU36MmPr) | [Mirage Cafe](https://open.spotify.com/album/7vN7wbPFR4WXMH82LGVB2m) | 5:39 |
 | 926 | [Lambada \- Original Version 1989](https://open.spotify.com/track/6xepovPqjvrkEw9Y5AMmTm) | [Kaoma](https://open.spotify.com/artist/1LsXqDdYVyONhrjAORENbu) | [Lambada \- Les originaux No\. 1 de l'été \(Original 1989\)](https://open.spotify.com/album/0Lku5Y0I5aGcRSgeo2mOJm) | 3:27 |
 | 927 | [มันแปลกดีนะ](https://open.spotify.com/track/3vTTmNlC3WyHwO9xJZPbCZ) | [Ter Rewat](https://open.spotify.com/artist/0edoXHzI1rCbDSkMj8xYWz) | [เรวัต พุทธินันทน์ เต๋อ 2](https://open.spotify.com/album/1nOoT8fcd1kHyPNUu9MthW) | 3:13 |
+| 928 | [Ahora Te Puedes Marchar](https://open.spotify.com/track/1uKjQoh8JZj9ryuYRhpd7E) | [Luis Miguel](https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW) | [Soy Como Quiero Ser](https://open.spotify.com/album/2dJCC5WZDKqQbXmUJeLe9Z) | 3:11 |
+| 929 | [Metti una sera a cena](https://open.spotify.com/track/3MRGSdxYWgMxjFHZzei7wK) | [Ennio Morricone](https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C) | [Metti una sera a cena \(Gold Tracks\)](https://open.spotify.com/album/1zUPzH4VyC0Lwt3TvhYYZc) | 4:31 |
 
-Snapshot ID: `AAAEJsGjdY3duJeG+4Eod/kVc1UEmytt`
+Snapshot ID: `AAAEKCvBbdgy3zWaBwAgJoWWYfzT54XA`

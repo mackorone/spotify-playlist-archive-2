@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the popular Korean Cyworld bgm that embroidered the 2000s and 2010s. (\ud55c \uc2dc\uc808 \uac10\uc131\uc744 \ub300\ud45c\ud588\ub358 \uc2f8\uc774\uc6d4\ub4dc BGM\uc744 \uac10\uc0c1\ud574\ubcf4\uc138\uc694.)",
-  "num_followers": 41920,
+  "num_followers": 41925,
   "original_name": "CYWORLD BGM (\uc2f8\uc774\uc6d4\ub4dc BGM)",
   "owner": {
     "name": "Spotify",
@@ -415,6 +415,22 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
+        "name": "\uc601\ubbfc",
+        "url": "https://open.spotify.com/album/3yQ7TxvLguE04t7eTYE7mF"
+      },
+      "artists": [
+        {
+          "name": "Tim",
+          "url": "https://open.spotify.com/artist/1H0rJYjO99jtsKOtaXmYTY"
+        }
+      ],
+      "duration_ms": 228946,
+      "name": "\uc0ac\ub791\ud569\ub2c8\ub2e4...",
+      "url": "https://open.spotify.com/track/4t1DWpmfKVCv4ValVniwfc"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
         "name": "Hexagonal",
         "url": "https://open.spotify.com/album/1J3p9Wwgh06N7nq0Ds2ZZS"
       },
@@ -431,22 +447,6 @@
       "duration_ms": 284626,
       "name": "\ud5e4\uc5b4\uc9c0\uc9c0 \ubabb\ud558\ub294 \uc5ec\uc790, \ub5a0\ub098\uac00\uc9c0 \ubabb\ud558\ub294 \ub0a8\uc790 Can't Breakup Girl, Can't Breakaway Boy (feat. \uc815\uc778 Jung In)",
       "url": "https://open.spotify.com/track/3Gpdzw72aBVJSrm5J1leVK"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
-        "name": "\uc601\ubbfc",
-        "url": "https://open.spotify.com/album/3yQ7TxvLguE04t7eTYE7mF"
-      },
-      "artists": [
-        {
-          "name": "Tim",
-          "url": "https://open.spotify.com/artist/1H0rJYjO99jtsKOtaXmYTY"
-        }
-      ],
-      "duration_ms": 228946,
-      "name": "\uc0ac\ub791\ud569\ub2c8\ub2e4...",
-      "url": "https://open.spotify.com/track/4t1DWpmfKVCv4ValVniwfc"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -555,22 +555,6 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Morning Of Buzz",
-        "url": "https://open.spotify.com/album/0ZEhWeY6nR0uGZddxRpLGX"
-      },
-      "artists": [
-        {
-          "name": "BUZZ",
-          "url": "https://open.spotify.com/artist/4SdXXEHKFa5NSoh10QxeN2"
-        }
-      ],
-      "duration_ms": 259799,
-      "name": "Monologue",
-      "url": "https://open.spotify.com/track/0ay8fHEeIE1n4Mt6qKaTyt"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
         "name": "Like The Bible",
         "url": "https://open.spotify.com/album/4eBXK4EXrxjzSaAonbyRSe"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 299426,
       "name": "\uccb4\ub150",
       "url": "https://open.spotify.com/track/2GQNIuqbHbsSJPjvp91AJg"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
+        "name": "Morning Of Buzz",
+        "url": "https://open.spotify.com/album/0ZEhWeY6nR0uGZddxRpLGX"
+      },
+      "artists": [
+        {
+          "name": "BUZZ",
+          "url": "https://open.spotify.com/artist/4SdXXEHKFa5NSoh10QxeN2"
+        }
+      ],
+      "duration_ms": 259799,
+      "name": "Monologue",
+      "url": "https://open.spotify.com/track/0ay8fHEeIE1n4Mt6qKaTyt"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -1123,22 +1123,6 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Choose My Life-U",
-        "url": "https://open.spotify.com/album/7apoRHFUdYNuaR5tRrOnPd"
-      },
-      "artists": [
-        {
-          "name": "S.E.S.",
-          "url": "https://open.spotify.com/artist/61HUG80Xma4rnXsqfZkzeM"
-        }
-      ],
-      "duration_ms": 213533,
-      "name": "\ub2ec\ub9ac\uae30",
-      "url": "https://open.spotify.com/track/6PxV0qSZZ4Wv4mtv4UcKWo"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
         "name": "Reason 4 breathing?",
         "url": "https://open.spotify.com/album/7yl1TSdq0B20VPe75Y8XAa"
       },
@@ -1155,18 +1139,18 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "The Wind, The Sea, The Rain",
-        "url": "https://open.spotify.com/album/51NQxu89Z3tkaiLN4GX3lL"
+        "name": "Choose My Life-U",
+        "url": "https://open.spotify.com/album/7apoRHFUdYNuaR5tRrOnPd"
       },
       "artists": [
         {
-          "name": "BROWN EYED SOUL",
-          "url": "https://open.spotify.com/artist/7AVa6rcpTQWVqgy91llPP5"
+          "name": "S.E.S.",
+          "url": "https://open.spotify.com/artist/61HUG80Xma4rnXsqfZkzeM"
         }
       ],
-      "duration_ms": 263533,
-      "name": "Nothing Better",
-      "url": "https://open.spotify.com/track/1c3YKD6HDervPsw0nHxlhh"
+      "duration_ms": 213533,
+      "name": "\ub2ec\ub9ac\uae30",
+      "url": "https://open.spotify.com/track/6PxV0qSZZ4Wv4mtv4UcKWo"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -1183,6 +1167,22 @@
       "duration_ms": 243749,
       "name": "Promise U (Original Ver.)",
       "url": "https://open.spotify.com/track/0xal1TDjG4hQRt6poGvoml"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
+        "name": "The Wind, The Sea, The Rain",
+        "url": "https://open.spotify.com/album/51NQxu89Z3tkaiLN4GX3lL"
+      },
+      "artists": [
+        {
+          "name": "BROWN EYED SOUL",
+          "url": "https://open.spotify.com/artist/7AVa6rcpTQWVqgy91llPP5"
+        }
+      ],
+      "duration_ms": 263533,
+      "name": "Nothing Better",
+      "url": "https://open.spotify.com/track/1c3YKD6HDervPsw0nHxlhh"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -1535,22 +1535,6 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "TAKE",
-        "url": "https://open.spotify.com/album/78VoNmapJTpUoSgUcJN93v"
-      },
-      "artists": [
-        {
-          "name": "TAKE",
-          "url": "https://open.spotify.com/artist/2lNzqnNwPiE1mqUeZhrjMv"
-        }
-      ],
-      "duration_ms": 269731,
-      "name": "Butterfly Grave (2015)",
-      "url": "https://open.spotify.com/track/0e4dVbS45E8d7eB8QtaZAn"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
         "name": "\uadf8\ub140\uc5d0\uac8c",
         "url": "https://open.spotify.com/album/3NH17WsgFpPm10ZKT9ngxg"
       },
@@ -1563,6 +1547,22 @@
       "duration_ms": 242848,
       "name": "\uadf8\ub140\uc5d0\uac8c",
       "url": "https://open.spotify.com/track/4mqg37DS6OofRxxXTBmWPC"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
+        "name": "TAKE",
+        "url": "https://open.spotify.com/album/78VoNmapJTpUoSgUcJN93v"
+      },
+      "artists": [
+        {
+          "name": "TAKE",
+          "url": "https://open.spotify.com/artist/2lNzqnNwPiE1mqUeZhrjMv"
+        }
+      ],
+      "duration_ms": 269731,
+      "name": "Butterfly Grave (2015)",
+      "url": "https://open.spotify.com/track/0e4dVbS45E8d7eB8QtaZAn"
     },
     {
       "added_at": "2022-06-13 13:22:46",

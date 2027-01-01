@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MuOvUqmxDz.md) - [plain]
 
 > Celebrate the Holiday Season with your favorite country artists\. Cover: Dan + Shay
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,403 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,301 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MuOvUqmxDz.md) - [plain]
 | 99 | [Away In A Manger](https://open.spotify.com/track/11DjZxVPNtD6wdfOktzJLa) | [Carrie Underwood](https://open.spotify.com/artist/4xFUf1FHVy696Q1JQZMTRj) | [My Gift \(Special Edition\)](https://open.spotify.com/album/7m0f2Km7Zlc7quAIvCYPMr) | 2:41 |
 | 100 | [Mary, Did You Know?](https://open.spotify.com/track/51g3B7QraMeZoSQnOxBZZt) | [The Creekers](https://open.spotify.com/artist/2Ee2dvrxHJvnpWgaqC5T0i), [The Band Loula](https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i) | [Mary, Did You Know?](https://open.spotify.com/album/5g27oMpku2qrueMxkG85gB) | 3:14 |
 
-Snapshot ID: `AAAAAPbrwB0rWRCXg6wdXTgDVxc2CQTt`
+Snapshot ID: `AAAAAPlivkJdj6xLh1sLa7a67SRKJSII`

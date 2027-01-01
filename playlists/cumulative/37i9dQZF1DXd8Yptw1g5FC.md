@@ -4,7 +4,7 @@
 
 > Madrigal ve haftanın en iyi çıkışları!
 
-11,795 songs - 25 day 5 hr 2 min
+11,796 songs - 25 day 5 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -9262,6 +9262,7 @@
 | [SOPA](https://open.spotify.com/track/1dcpalUaL39X5kluBsfk3h) | [Parham A.G](https://open.spotify.com/artist/4O3SAIAWxsNuwl5TSxvuYx), [Emaskülatör](https://open.spotify.com/artist/689cz5DGYDKCK0KuEUXNV0) | [SOPA](https://open.spotify.com/album/70ZvN8iAm0X8kD5lrOI6uR) | 3:12 | 2025-04-24 | 2025-05-02 |
 | [Sor Bana](https://open.spotify.com/track/4VR2HssvJFXCyaZQchcXJy) | [Feride Hilal Akın](https://open.spotify.com/artist/2dLBhX7dIdWL6Fsk9l0n1n) | [Sor Bana](https://open.spotify.com/album/110eedqqHFMiIWFL1eaKxW) | 2:28 | 2025-09-25 | 2025-10-04 |
 | [Sor Bana Bana](https://open.spotify.com/track/1FueqEOr7NlXKmxarrKOs1) | [Barlas](https://open.spotify.com/artist/7svcr7IGuCyKZYwilzgx4n) | [Sor Bana Bana](https://open.spotify.com/album/1bqdrHJW8QIyk5QOGAyG1p) | 2:42 | 2025-10-16 | 2025-10-24 |
+| [Sor Sor](https://open.spotify.com/track/1sjBuDdNUg1aOcAjkL9k1J) | [Gülden Esen](https://open.spotify.com/artist/0oNxxM5U3ySoqWW1NUhyPC) | [Sor Sor](https://open.spotify.com/album/6Tn5KpwYXtCHhYJD3myCE5) | 3:06 | 2026-12-24 |  |
 | [Sor Sor Bizi Sor Bizi Sor](https://open.spotify.com/track/0mzVOFGzZSmUFRHs3IKGx0) | [Sözer Sepetçi](https://open.spotify.com/artist/2XhoHXwVMX0BKE0tBjtzI0) | [Sor Sor Bizi Sor Bizi Sor](https://open.spotify.com/album/7sT80NZ3AwGaE940oxeHbO) | 3:05 | 2026-08-27 | 2026-09-04 |
 | [Sor Yıllara](https://open.spotify.com/track/4TBbVvc8tFaXgpoqS7hRPh) | [Sagopa Kajmer](https://open.spotify.com/artist/1KXTegXtnCPKXjRaX1llcD) | [Sor Yıllara](https://open.spotify.com/album/2jmUD1lBXEhTcXUzhgub1T) | 4:00 | 2026-09-24 | 2026-10-02 |
 | [Soracaklar](https://open.spotify.com/track/400Bdkx76RnRnYsTDwXYQB) | [Pınar Soykan](https://open.spotify.com/artist/7pTztLjOOA9VWk2E0rYQkJ) | [Soracaklar](https://open.spotify.com/album/3mZnk8OCuaUb33czz1FWSV) | 2:42 | 2026-08-20 | 2026-08-28 |

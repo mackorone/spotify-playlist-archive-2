@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u786c\u5730\u4e3b\u6d41\u90fd\u5728\u958b\u82b1\uff01Cover: \u7ac7\u9756\u7ae5 Leah Dou",
+  "description": "\u786c\u5730\u4e3b\u6d41\u90fd\u5728\u958b\u82b1\uff01Cover: \u73c2\u62c9\u742a Collage",
   "name": "\u7368\u7acb\u4e4b\u8072",
   "tracks": [
     {
@@ -4190,7 +4190,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240000,
       "name": "Rebirth",
       "url": "https://open.spotify.com/track/4H01BTePpg4ttAjnqj2ElL"
@@ -5459,6 +5459,36 @@
     },
     {
       "album": {
+        "name": "Time Flies",
+        "url": "https://open.spotify.com/album/4baeAlvAITZ6KH73iet1no"
+      },
+      "artists": [
+        {
+          "name": "\u91ce\u5de2 Nosu",
+          "url": "https://open.spotify.com/artist/30pJXiYdUEUSVVbizHKjTs"
+        },
+        {
+          "name": "Y\u025bn",
+          "url": "https://open.spotify.com/artist/7EHytZ4e008wRTunhmV9kl"
+        },
+        {
+          "name": "Oscar Brady",
+          "url": "https://open.spotify.com/artist/5nnVzBrMrnDmIm1Rhz8qLt"
+        },
+        {
+          "name": "Donsman a.k.a. Smokey Goe",
+          "url": "https://open.spotify.com/artist/64HfTr4d4ypmz2gJffc8us"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 313846,
+      "name": "Time Flies",
+      "url": "https://open.spotify.com/track/4ECrA0iTdLc8HtBsXMPPsR"
+    },
+    {
+      "album": {
         "name": "Time With You",
         "url": "https://open.spotify.com/album/3Mb5kzYUfoaKeIF2szdDgM"
       },
@@ -5562,6 +5592,24 @@
       "duration_ms": 232941,
       "name": "TOGETHER",
       "url": "https://open.spotify.com/track/1eZaOlCzrXwiUmhUugv2xO"
+    },
+    {
+      "album": {
+        "name": "TSA",
+        "url": "https://open.spotify.com/album/49TSQwOKQoVHk12Za9FyNJ"
+      },
+      "artists": [
+        {
+          "name": "The Crane",
+          "url": "https://open.spotify.com/artist/7naloiyHdmw1HsJd95OYDL"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169306,
+      "name": "TSA",
+      "url": "https://open.spotify.com/track/0pY96ZG7nECGJDyncoMOdE"
     },
     {
       "album": {
@@ -6214,7 +6262,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 207777,
       "name": "\u4e00\u8d77\u53bb\u770b\u97f3\u6a02\u796d",
       "url": "https://open.spotify.com/track/3e8EiNGCpBoQSfJeV4j5kY"
@@ -7738,7 +7786,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 169557,
       "name": "\u4fdd\u6301\u5584\u826f",
       "url": "https://open.spotify.com/track/7dDTpmlLw5LskoNC8a6xse"
@@ -8527,6 +8575,24 @@
     },
     {
       "album": {
+        "name": "\u5225\u838a\u898b\u738b",
+        "url": "https://open.spotify.com/album/2TzF7nWVXi6v47A7SfuiTM"
+      },
+      "artists": [
+        {
+          "name": "\u73c2\u62c9\u742a Collage",
+          "url": "https://open.spotify.com/artist/1YtYHaWLV0IU7SwhvG6Luk"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230426,
+      "name": "\u5225\u838a\u898b\u738b",
+      "url": "https://open.spotify.com/track/1VRCrJK34tftIremKo0g8Y"
+    },
+    {
+      "album": {
         "name": "\u5225\u8aaa\u518d\u898b",
         "url": "https://open.spotify.com/album/0mbf32Kb2naP1gDMiieqjc"
       },
@@ -9028,6 +9094,24 @@
       "duration_ms": 311706,
       "name": "\u53d1\u72c2\u7684\u5b63\u8282",
       "url": "https://open.spotify.com/track/2oGyoFQy04AN5DdKwAFKSp"
+    },
+    {
+      "album": {
+        "name": "\u53d7",
+        "url": "https://open.spotify.com/album/5FQAghhUbqrbBrIYqMYEZj"
+      },
+      "artists": [
+        {
+          "name": "\u963f\u5bc6\u7279",
+          "url": "https://open.spotify.com/artist/2WpN5ddRbqM9mb2Xjxcy5l"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240306,
+      "name": "\u53d7",
+      "url": "https://open.spotify.com/track/5IXwR3H9OmIGZWby1RIUcM"
     },
     {
       "album": {
@@ -9664,7 +9748,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 250946,
       "name": "\u5728\u7a7a\u6a94\u5beb\u8a69",
       "url": "https://open.spotify.com/track/046tamz6yQT7mXXBwh0t1x"
@@ -10534,7 +10618,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 157268,
       "name": "\u5ba2\u5ba2\u6c23\u6c23 COURTESY",
       "url": "https://open.spotify.com/track/3aZIGAzaPiZY3CXpWLYHfq"
@@ -13035,6 +13119,24 @@
     },
     {
       "album": {
+        "name": "\u6293\u6f0f\u597d\u52e2",
+        "url": "https://open.spotify.com/album/5WIpvieW3nR3t3dZ2YryRV"
+      },
+      "artists": [
+        {
+          "name": "Kid King",
+          "url": "https://open.spotify.com/artist/62mb8p77zZnWfTasLfBF4D"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216644,
+      "name": "\u6293\u6f0f\u597d\u52e2",
+      "url": "https://open.spotify.com/track/5ioOLAE6YE0SfzJ2KiSawo"
+    },
+    {
+      "album": {
         "name": "\u62b1\u62b1\u6211",
         "url": "https://open.spotify.com/album/01zJ9d6EJ53Jrq3W9HGJwH"
       },
@@ -13474,6 +13576,24 @@
       "duration_ms": 280107,
       "name": "\u65c5\u5f92",
       "url": "https://open.spotify.com/track/4kW2QiG6ihBssg4nI58bBr"
+    },
+    {
+      "album": {
+        "name": "Soft Reboot",
+        "url": "https://open.spotify.com/album/67brn3PmmqfqFk3NQcz64Z"
+      },
+      "artists": [
+        {
+          "name": "\u5357\u74dc\u59ae\u6b4c\u8ff7\u4ff1\u6a02\u90e8",
+          "url": "https://open.spotify.com/artist/0bOeyvNd7Y87TJ15SH2HnS"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155446,
+      "name": "\u65e5\u82b1 Jit-hue",
+      "url": "https://open.spotify.com/track/0D5UwRZtPvQuCBBclJS8HJ"
     },
     {
       "album": {
@@ -16004,7 +16124,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 228107,
       "name": "\u731c\u62f3 (R.P.S)",
       "url": "https://open.spotify.com/track/5Knhgn2VEphczoDTzpU7WD"
@@ -17554,7 +17674,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 261000,
       "name": "\u8070\u660e",
       "url": "https://open.spotify.com/track/02fAnBiiFKhBjpPVswbdQv"
@@ -18305,6 +18425,24 @@
     },
     {
       "album": {
+        "name": "\u5728\u6c23\u606f\u62b5\u9054\u4e4b\u524d Sensing Scents",
+        "url": "https://open.spotify.com/album/2JEP0FUJGPCBFwFtu7oYz5"
+      },
+      "artists": [
+        {
+          "name": "\u6feb\u60c5\u6e38\u6cf3\u6c60 Sentimental Pool",
+          "url": "https://open.spotify.com/artist/3hbyW2QARfv5v99ihiqFr3"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273845,
+      "name": "\u8a31\u9858",
+      "url": "https://open.spotify.com/track/44Uf17NQT9RroAj6yEezIK"
+    },
+    {
+      "album": {
         "name": "\u8a69\u5c71\u90ed\u5fe0\u798f",
         "url": "https://open.spotify.com/album/16ql0oejBYDJJC8fNHdpK0"
       },
@@ -18428,6 +18566,24 @@
       "duration_ms": 355436,
       "name": "\u8aaa\u51fa\u6211\u7684\u540d\u5b57",
       "url": "https://open.spotify.com/track/1JQw48L55xvdeS9WenilnB"
+    },
+    {
+      "album": {
+        "name": "3\u2070",
+        "url": "https://open.spotify.com/album/4j92ZQ9w6nLCnEiIwrW6g2"
+      },
+      "artists": [
+        {
+          "name": "\u963f\u5bc6\u7279",
+          "url": "https://open.spotify.com/artist/2WpN5ddRbqM9mb2Xjxcy5l"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272106,
+      "name": "\u8ac7\u65e5\u591c",
+      "url": "https://open.spotify.com/track/6sq4iiWvp26Dy4j0sKedBb"
     },
     {
       "album": {
@@ -20716,7 +20872,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 183829,
       "name": "\u9ede\u5fc3",
       "url": "https://open.spotify.com/track/2RTvSWF6sArDqtk8HDF8vF"

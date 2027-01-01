@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The hottest Afrobeats, Afropop and Afro-Caribbean hits, all in one place. Cover: Rsko x Mauvais djo",
+  "description": "The hottest Afrobeats, Afropop and Afro-Caribbean hits, all in one place. Cover: Aya Nakamura",
   "name": "Afro Hits",
   "tracks": [
     {
@@ -5932,7 +5932,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227080,
       "name": "Doucement",
       "url": "https://open.spotify.com/track/5oooP3k9wgJPSi1VL31J6Q"
@@ -7196,6 +7196,28 @@
       "duration_ms": 177632,
       "name": "Fimbu",
       "url": "https://open.spotify.com/track/12rxH5rW5Do2hFcxSDpgyV"
+    },
+    {
+      "album": {
+        "name": "Fin D\u00e9cembre",
+        "url": "https://open.spotify.com/album/7EkS524xVsAKVuth2kAne1"
+      },
+      "artists": [
+        {
+          "name": "KeBlack",
+          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+        },
+        {
+          "name": "Didi B",
+          "url": "https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162649,
+      "name": "Fin D\u00e9cembre",
+      "url": "https://open.spotify.com/track/6AHOXX8B2Eycv292wpGNnX"
     },
     {
       "album": {
@@ -11950,7 +11972,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 192000,
       "name": "Maladie",
       "url": "https://open.spotify.com/track/0wuhzkktDMxALsD9kBri80"
@@ -14855,6 +14877,28 @@
     },
     {
       "album": {
+        "name": "Papa No\u00ebl (4 Pt. 2)",
+        "url": "https://open.spotify.com/album/1rTtjk1irHAI4yh4tzJjer"
+      },
+      "artists": [
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        },
+        {
+          "name": "iDS",
+          "url": "https://open.spotify.com/artist/6FIkk8GqVuqCHg2vMKWKqm"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149065,
+      "name": "Papa No\u00ebl - 4 Pt. 2",
+      "url": "https://open.spotify.com/track/1s6H2NtgGY6Phs8WEAK90C"
+    },
+    {
+      "album": {
         "name": "Paparazzi",
         "url": "https://open.spotify.com/album/6vubUxTvzpnhLVGIrLnhoN"
       },
@@ -17188,7 +17232,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 136076,
       "name": "Sentiment Moko",
       "url": "https://open.spotify.com/track/62RfM8Sr48JIZ1SHDavP88"
@@ -18072,6 +18116,24 @@
       "duration_ms": 176333,
       "name": "Stubborn (with Asake)",
       "url": "https://open.spotify.com/track/4cpxSBb2TRx8WJhQM1Jdpk"
+    },
+    {
+      "album": {
+        "name": "Sugar Daddy",
+        "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl"
+      },
+      "artists": [
+        {
+          "name": "Mr Eazi",
+          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Sugar Daddy",
+      "url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69"
     },
     {
       "album": {

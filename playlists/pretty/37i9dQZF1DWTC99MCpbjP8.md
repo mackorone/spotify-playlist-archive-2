@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTC99MCpbjP8.md) - [plain]
 
 > Slow down and relax with a mix of calming piano music.
 
-[Spotify](https://open.spotify.com/user/spotify) - 447,181 likes - 150 songs - 6 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 447,215 likes - 150 songs - 6 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,12 +12,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTC99MCpbjP8.md) - [plain]
 | 2 | [Hushlight](https://open.spotify.com/track/2TefdBJEQN69Z1etKyiFOf) | [Teemu Aalto](https://open.spotify.com/artist/4V5fIfGp2rq34skkSpvKt5) | [Hushlight](https://open.spotify.com/album/6qI21u3HU92wn7Y2qmsnDs) | 2:56 |
 | 3 | [Reverence](https://open.spotify.com/track/7wfkbC82DE5sFIX6rfLdU8) | [Valter Soll](https://open.spotify.com/artist/1gD9cydWC0yCBMG8Bn6tau) | [Reverence](https://open.spotify.com/album/5wU9CnNzhorHj8k6Y1aPq9) | 2:55 |
 | 4 | [Cold Dawn](https://open.spotify.com/track/1ZE9hTO3bS3bybi2HcYm73) | [Sage Brixton](https://open.spotify.com/artist/3rhzUkQMyxte5jspEmXbmg) | [Cold Dawn](https://open.spotify.com/album/2ZflfGljtifJh5WnEVhETw) | 2:29 |
-| 5 | [Love of My Life](https://open.spotify.com/track/1k43yZUlrZlWLlLSE9HSFC) | [Goratie](https://open.spotify.com/artist/3WuT8leyL0ikW55vAra4rD) | [Love of My Life](https://open.spotify.com/album/10mjFWOlFE2Vr0ZrgPNXYZ) | 2:19 |
-| 6 | [Dream Residue](https://open.spotify.com/track/66psQH5NhF48bBYJMZYi7a) | [Aquilegia](https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ) | [Dream Residue](https://open.spotify.com/album/7A4KyA0JhZdmKdLuGhYsVJ) | 2:24 |
-| 7 | [Echoes of a Dream](https://open.spotify.com/track/2NFeT0ncQU4cmsdPBse7Dn) | [Aron E\. Ross](https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4) | [Echoes of a Dream](https://open.spotify.com/album/15W1S3iV9CWzagW4w50bIm) | 2:31 |
-| 8 | [Driftwood](https://open.spotify.com/track/5maukxNOv9UXj6hvFlzt6M) | [André Dívou](https://open.spotify.com/artist/1MIy4clJ09eOtu2W7wcC7T) | [Driftwood](https://open.spotify.com/album/1C5QiNTNToKnyP10nISiJQ) | 2:38 |
-| 9 | [Hidden Verge](https://open.spotify.com/track/7ExEiFZXtjYilQ53u5WG39) | [Sorellien](https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr) | [Hidden Verge](https://open.spotify.com/album/7meCVHiHXU9wD7PXgy26oI) | 2:36 |
-| 10 | [Quiet Horizon](https://open.spotify.com/track/1W6HdGbCDr27POMPFLT4Td) | [Ludovic Agnes](https://open.spotify.com/artist/4l07zQkuiR10PftXNbieYZ) | [Quiet Horizon](https://open.spotify.com/album/6LTkgc9DbSpW143pvDEZ1v) | 2:32 |
+| 5 | [Quiet Horizon](https://open.spotify.com/track/1W6HdGbCDr27POMPFLT4Td) | [Ludovic Agnes](https://open.spotify.com/artist/4l07zQkuiR10PftXNbieYZ) | [Quiet Horizon](https://open.spotify.com/album/6LTkgc9DbSpW143pvDEZ1v) | 2:32 |
+| 6 | [Love of My Life](https://open.spotify.com/track/1k43yZUlrZlWLlLSE9HSFC) | [Goratie](https://open.spotify.com/artist/3WuT8leyL0ikW55vAra4rD) | [Love of My Life](https://open.spotify.com/album/10mjFWOlFE2Vr0ZrgPNXYZ) | 2:19 |
+| 7 | [Dream Residue](https://open.spotify.com/track/66psQH5NhF48bBYJMZYi7a) | [Aquilegia](https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ) | [Dream Residue](https://open.spotify.com/album/7A4KyA0JhZdmKdLuGhYsVJ) | 2:24 |
+| 8 | [Echoes of a Dream](https://open.spotify.com/track/2NFeT0ncQU4cmsdPBse7Dn) | [Aron E\. Ross](https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4) | [Echoes of a Dream](https://open.spotify.com/album/15W1S3iV9CWzagW4w50bIm) | 2:31 |
+| 9 | [Driftwood](https://open.spotify.com/track/5maukxNOv9UXj6hvFlzt6M) | [André Dívou](https://open.spotify.com/artist/1MIy4clJ09eOtu2W7wcC7T) | [Driftwood](https://open.spotify.com/album/1C5QiNTNToKnyP10nISiJQ) | 2:38 |
+| 10 | [Hidden Verge](https://open.spotify.com/track/7ExEiFZXtjYilQ53u5WG39) | [Sorellien](https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr) | [Hidden Verge](https://open.spotify.com/album/7meCVHiHXU9wD7PXgy26oI) | 2:36 |
 | 11 | [Quiescence](https://open.spotify.com/track/3TVJ6saUoVBh9Ltrob3qzy) | [Gabriela Ohm](https://open.spotify.com/artist/3UvBxuvjgjOfzdIM84Pm2g) | [Quiescence](https://open.spotify.com/album/5WUcVO8qaropiO4GrClY5Z) | 2:21 |
 | 12 | [Solace](https://open.spotify.com/track/4Jsgy7qBam1hLdeGMSsjBZ) | [Freya Bagger](https://open.spotify.com/artist/5eXjvPNzzT9oZcbK0zuSj7) | [Solace](https://open.spotify.com/album/022d17fNu5mmhqcrsQ0mJA) | 2:47 |
 | 13 | [Coincidences](https://open.spotify.com/track/6LTeyPlB34Vj3jkQ5k3l7Y) | [Ella Davies](https://open.spotify.com/artist/41ZN6cpScLI4JidZW7f47H) | [Coincidences](https://open.spotify.com/album/4AvpqF3vABdDNJYO7WvXzd) | 2:45 |
@@ -25,21 +25,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTC99MCpbjP8.md) - [plain]
 | 15 | [Beyond](https://open.spotify.com/track/7LI2fD9JTssq4v5oDgIkeq) | [Goratie](https://open.spotify.com/artist/3WuT8leyL0ikW55vAra4rD) | [Beyond](https://open.spotify.com/album/2gflztD0uo7P987eJrykqF) | 2:25 |
 | 16 | [Grey Water](https://open.spotify.com/track/2P741Yxi3YjddCbffCS5aD) | [Axel Bennett](https://open.spotify.com/artist/3cbNP4ir2UsDvVi8kbd1qz) | [Grey Water](https://open.spotify.com/album/3gUoRf1886czsbsVT47LQd) | 3:00 |
 | 17 | [Subtilité](https://open.spotify.com/track/4XAWOAaJmeKM2NIW0sgsf4) | [Bodi Lukasz](https://open.spotify.com/artist/6FhL947nyB3vI5QUecgylC) | [Subtilité](https://open.spotify.com/album/7FkDLH5UgeB61WWgIfgN3s) | 2:55 |
-| 18 | [In Motion](https://open.spotify.com/track/2Fbfj4Rhz7B3bOyZF6WX1P) | [Finn Dubois](https://open.spotify.com/artist/2ek3AbMb8PTzYmJP69gpBE) | [In Motion](https://open.spotify.com/album/4DnJD5772Z0jQKZIPUvSIQ) | 2:44 |
-| 19 | [New Light](https://open.spotify.com/track/5XaDdPqb8MTApJ5kqReqgg) | [Dalby](https://open.spotify.com/artist/5ai5w9rMxwvqSY4rrDof73) | [New Light](https://open.spotify.com/album/5CUoTSDPsTd5mfpJsWIbz3) | 2:26 |
-| 20 | [Elaris](https://open.spotify.com/track/0VSCOcwy0rAKMGiM6BS2JP) | [Sorellien](https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr) | [Elaris](https://open.spotify.com/album/1qRNsnj5JkBE3fNhtYsnKG) | 2:19 |
-| 21 | [Pacífico](https://open.spotify.com/track/48NKvaN1zc5pCUaqGLc82G) | [Hues of Ruby](https://open.spotify.com/artist/2mDOYcn8NaX5VXn6DAECyW) | [Pacífico](https://open.spotify.com/album/6iFHWlxXAT6HQ8QS5prOCD) | 2:33 |
-| 22 | [When You Go](https://open.spotify.com/track/4GisKzPibWBZumwEoe6yV3) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [When You Go](https://open.spotify.com/album/2RraZIbc5VB8AhtRGBpMSs) | 2:28 |
-| 23 | [Broken Shores](https://open.spotify.com/track/77oWSWsQCozPMFfDU63lKM) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [Broken Shores](https://open.spotify.com/album/49U4k8jpRUidVGgr16PgM1) | 2:22 |
-| 24 | [Echoed Moments](https://open.spotify.com/track/46AaLDUJ5zhIittkS2Rq9E) | [Miriam Juno](https://open.spotify.com/artist/1W4zQyEDpirI3RZbQbhUTw) | [Echoed Moments](https://open.spotify.com/album/4BWp3fr1sVwO2E7PJK7jMd) | 2:24 |
-| 25 | [Innuendo](https://open.spotify.com/track/4UMNMqgfKoo7Y9MEBZp1hQ) | [Mindy Thurma](https://open.spotify.com/artist/6EGDXCYZx9z4BxMPCvU7ui) | [Innuendo](https://open.spotify.com/album/0ozQ3mioNGLLNUHi4PntsU) | 2:11 |
-| 26 | [Whispering Willow](https://open.spotify.com/track/71NBn3kY25GCHpOPrckEnf) | [Fringilla coelebs](https://open.spotify.com/artist/2aJhtzB2xk0L8GcdzdREz1) | [Whispering Willow](https://open.spotify.com/album/6bedXNIvBvKyIowfWkiKbi) | 2:37 |
-| 27 | [Pavane for the Hopeful](https://open.spotify.com/track/3ineGTZI37fvfO6DHekqjO) | [Gustav Potter](https://open.spotify.com/artist/26s4OPUnJXERdx6o2KGIL6) | [Pavane for the Hopeful](https://open.spotify.com/album/5VEOX0fhugyP5O7lFRzFic) | 2:41 |
-| 28 | [Ashfall](https://open.spotify.com/track/6ftwSPoxBAoAk41eQeen4w) | [Eigil Leuc](https://open.spotify.com/artist/7nseZgS00tkLotjF6GbGrt) | [Ashfall](https://open.spotify.com/album/5xQ0f2SQpsoHHLGDGypcWB) | 2:49 |
-| 29 | [On The Ridge](https://open.spotify.com/track/3rCmVMaCKOXiKlpKgH0A51) | [Teemu Aalto](https://open.spotify.com/artist/4V5fIfGp2rq34skkSpvKt5) | [On The Ridge](https://open.spotify.com/album/1qunovNqlV1a2gdJnf7qHL) | 2:26 |
-| 30 | [Bayou](https://open.spotify.com/track/4n5uhVSaDjV9nSHhfcbJ0B) | [Melvin Hull](https://open.spotify.com/artist/634GUifoC5N8X7DNM4M8Mz) | [Bayou](https://open.spotify.com/album/0WK8UlUY7Q9xNOv5Y6cVkj) | 2:46 |
-| 31 | [Daylight Saving](https://open.spotify.com/track/3SaIAk237mEa2tt2ije1JR) | [Ferragno](https://open.spotify.com/artist/6V5Qb50Rc4RxLMVRgLyD2W) | [Daylight Saving](https://open.spotify.com/album/6lMTV5tFejaXj9fGgEBsVF) | 2:42 |
-| 32 | [Endlich](https://open.spotify.com/track/0QzBw7xBO5q6plc8hX5z7B) | [Arata Rin](https://open.spotify.com/artist/61cavYEyS6y1T99hc6gjYI) | [Endlich](https://open.spotify.com/album/6EYlet7J4aCY3zTqqhl8eB) | 2:10 |
+| 18 | [New Light](https://open.spotify.com/track/5XaDdPqb8MTApJ5kqReqgg) | [Dalby](https://open.spotify.com/artist/5ai5w9rMxwvqSY4rrDof73) | [New Light](https://open.spotify.com/album/5CUoTSDPsTd5mfpJsWIbz3) | 2:26 |
+| 19 | [Elaris](https://open.spotify.com/track/0VSCOcwy0rAKMGiM6BS2JP) | [Sorellien](https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr) | [Elaris](https://open.spotify.com/album/1qRNsnj5JkBE3fNhtYsnKG) | 2:19 |
+| 20 | [Pacífico](https://open.spotify.com/track/48NKvaN1zc5pCUaqGLc82G) | [Hues of Ruby](https://open.spotify.com/artist/2mDOYcn8NaX5VXn6DAECyW) | [Pacífico](https://open.spotify.com/album/6iFHWlxXAT6HQ8QS5prOCD) | 2:33 |
+| 21 | [When You Go](https://open.spotify.com/track/4GisKzPibWBZumwEoe6yV3) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [When You Go](https://open.spotify.com/album/2RraZIbc5VB8AhtRGBpMSs) | 2:28 |
+| 22 | [Echoed Moments](https://open.spotify.com/track/46AaLDUJ5zhIittkS2Rq9E) | [Miriam Juno](https://open.spotify.com/artist/1W4zQyEDpirI3RZbQbhUTw) | [Echoed Moments](https://open.spotify.com/album/4BWp3fr1sVwO2E7PJK7jMd) | 2:24 |
+| 23 | [Innuendo](https://open.spotify.com/track/4UMNMqgfKoo7Y9MEBZp1hQ) | [Mindy Thurma](https://open.spotify.com/artist/6EGDXCYZx9z4BxMPCvU7ui) | [Innuendo](https://open.spotify.com/album/0ozQ3mioNGLLNUHi4PntsU) | 2:11 |
+| 24 | [Whispering Willow](https://open.spotify.com/track/71NBn3kY25GCHpOPrckEnf) | [Fringilla coelebs](https://open.spotify.com/artist/2aJhtzB2xk0L8GcdzdREz1) | [Whispering Willow](https://open.spotify.com/album/6bedXNIvBvKyIowfWkiKbi) | 2:37 |
+| 25 | [Pavane for the Hopeful](https://open.spotify.com/track/3ineGTZI37fvfO6DHekqjO) | [Gustav Potter](https://open.spotify.com/artist/26s4OPUnJXERdx6o2KGIL6) | [Pavane for the Hopeful](https://open.spotify.com/album/5VEOX0fhugyP5O7lFRzFic) | 2:41 |
+| 26 | [Ashfall](https://open.spotify.com/track/6ftwSPoxBAoAk41eQeen4w) | [Eigil Leuc](https://open.spotify.com/artist/7nseZgS00tkLotjF6GbGrt) | [Ashfall](https://open.spotify.com/album/5xQ0f2SQpsoHHLGDGypcWB) | 2:49 |
+| 27 | [In Motion](https://open.spotify.com/track/2Fbfj4Rhz7B3bOyZF6WX1P) | [Finn Dubois](https://open.spotify.com/artist/2ek3AbMb8PTzYmJP69gpBE) | [In Motion](https://open.spotify.com/album/4DnJD5772Z0jQKZIPUvSIQ) | 2:44 |
+| 28 | [On The Ridge](https://open.spotify.com/track/3rCmVMaCKOXiKlpKgH0A51) | [Teemu Aalto](https://open.spotify.com/artist/4V5fIfGp2rq34skkSpvKt5) | [On The Ridge](https://open.spotify.com/album/1qunovNqlV1a2gdJnf7qHL) | 2:26 |
+| 29 | [Bayou](https://open.spotify.com/track/4n5uhVSaDjV9nSHhfcbJ0B) | [Melvin Hull](https://open.spotify.com/artist/634GUifoC5N8X7DNM4M8Mz) | [Bayou](https://open.spotify.com/album/0WK8UlUY7Q9xNOv5Y6cVkj) | 2:46 |
+| 30 | [Daylight Saving](https://open.spotify.com/track/3SaIAk237mEa2tt2ije1JR) | [Ferragno](https://open.spotify.com/artist/6V5Qb50Rc4RxLMVRgLyD2W) | [Daylight Saving](https://open.spotify.com/album/6lMTV5tFejaXj9fGgEBsVF) | 2:42 |
+| 31 | [Endlich](https://open.spotify.com/track/0QzBw7xBO5q6plc8hX5z7B) | [Arata Rin](https://open.spotify.com/artist/61cavYEyS6y1T99hc6gjYI) | [Endlich](https://open.spotify.com/album/6EYlet7J4aCY3zTqqhl8eB) | 2:10 |
+| 32 | [Broken Shores](https://open.spotify.com/track/77oWSWsQCozPMFfDU63lKM) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [Broken Shores](https://open.spotify.com/album/49U4k8jpRUidVGgr16PgM1) | 2:22 |
 | 33 | [A Way Forward](https://open.spotify.com/track/7wMckEgxWuP0FhwUvpVNsf) | [Naskal](https://open.spotify.com/artist/2vpioEdP5cRy9DiJpF90i2) | [A Way Forward](https://open.spotify.com/album/1NR5CRihxGz7dsNoaaot1W) | 2:14 |
 | 34 | [Emberline](https://open.spotify.com/track/6NG7PoE0dcstZY4cdM7McF) | [Nivellea](https://open.spotify.com/artist/6fV1zumElkmOdLFGwBLr7f) | [Emberline](https://open.spotify.com/album/2SR68CyFVSf66b8JTGU65f) | 2:32 |
 | 35 | [Essence](https://open.spotify.com/track/0bYqs6RGJxU7WEtEYlT5oo) | [Chris Rusak](https://open.spotify.com/artist/7pLo6CiE9wZsJTKW8rNIZC) | [Essence](https://open.spotify.com/album/2R6bC0uQkXATAcP9L2o8a6) | 2:21 |
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTC99MCpbjP8.md) - [plain]
 | 149 | [Down The Line](https://open.spotify.com/track/25DsngbeW7QvMTuPJBy8ww) | [Cassandra Millen](https://open.spotify.com/artist/1UMCj1ixpKQ4Bg9VWsqQel) | [Down The Line](https://open.spotify.com/album/5dx9rLR3Lqfx8zh6XWklKw) | 2:26 |
 | 150 | [Quiet Eyes](https://open.spotify.com/track/2oafUifmaR1uBS3o9o7uLO) | [Davignon](https://open.spotify.com/artist/6X9fOKgbMi7PCa7ZuB7ktE) | [Quiet Eyes](https://open.spotify.com/album/1KnEqKgjw9ryJcHvIgKHL0) | 2:21 |
 
-Snapshot ID: `AAAAAMHFnLC3AlBizZ8njtF4rMK/MOAt`
+Snapshot ID: `AAAAABjYf3RDdBkRlWVY3Tg7CL4wS50z`

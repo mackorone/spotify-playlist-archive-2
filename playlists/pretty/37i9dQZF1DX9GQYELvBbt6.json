@@ -667,22 +667,6 @@
     {
       "added_at": "2026-02-18 05:27:52",
       "album": {
-        "name": "FANTASY CLUB",
-        "url": "https://open.spotify.com/album/4J0ksIXuqCi3gdFh9qqOII"
-      },
-      "artists": [
-        {
-          "name": "tofubeats",
-          "url": "https://open.spotify.com/artist/2FzqIT8JP1gd3Tlo6ix1fT"
-        }
-      ],
-      "duration_ms": 236483,
-      "name": "LONELY NIGHTS",
-      "url": "https://open.spotify.com/track/40It4gOs70ssV0IFMRuul1"
-    },
-    {
-      "added_at": "2026-02-18 05:27:52",
-      "album": {
         "name": "\u6587\u5316",
         "url": "https://open.spotify.com/album/1CwKQljJ7biZM8t01FiQ1d"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 238180,
       "name": "\u30c9\u30e9\u30de\u30c4\u30eb\u30ae\u30fc",
       "url": "https://open.spotify.com/track/44i0yotEYW72i9QbpWcn6y"
+    },
+    {
+      "added_at": "2026-02-18 05:27:52",
+      "album": {
+        "name": "FANTASY CLUB",
+        "url": "https://open.spotify.com/album/4J0ksIXuqCi3gdFh9qqOII"
+      },
+      "artists": [
+        {
+          "name": "tofubeats",
+          "url": "https://open.spotify.com/artist/2FzqIT8JP1gd3Tlo6ix1fT"
+        }
+      ],
+      "duration_ms": 236483,
+      "name": "LONELY NIGHTS",
+      "url": "https://open.spotify.com/track/40It4gOs70ssV0IFMRuul1"
     },
     {
       "added_at": "2026-02-18 05:27:52",

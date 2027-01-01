@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2025-07-20",
   "description": "Wekelijkse update! Cover: Franky Rizardo",
-  "name": "New Dance 2026",
+  "name": "New Dance 2027",
   "tracks": [
     {
       "album": {
@@ -3140,7 +3140,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218826,
       "name": "BbY WOW - John Summit Remix",
       "url": "https://open.spotify.com/track/6i0mauyUtfJ6Wb3QLVxKc6"
@@ -4704,7 +4704,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 164341,
       "name": "Bring It Back",
       "url": "https://open.spotify.com/track/0LM4L4P3luMCKquyn1WIVu"
@@ -7554,7 +7554,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 112781,
       "name": "Dansen Klootzak",
       "url": "https://open.spotify.com/track/4rpGtk9wFUJpHH7CY9Y0Ub"
@@ -12538,7 +12538,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 190500,
       "name": "Go All Night",
       "url": "https://open.spotify.com/track/7g44gG5ob8pZSsScVqQJv0"
@@ -13744,6 +13744,24 @@
       "duration_ms": 189090,
       "name": "Here In My Arms (Enjoy The Silence)",
       "url": "https://open.spotify.com/track/1rwOLMfAwW4M6sehYf7Lop"
+    },
+    {
+      "album": {
+        "name": "Here Right Now",
+        "url": "https://open.spotify.com/album/4zredsDaAeseh9Sjz3pq3a"
+      },
+      "artists": [
+        {
+          "name": "MOTi",
+          "url": "https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190746,
+      "name": "Here Right Now",
+      "url": "https://open.spotify.com/track/6nqxEI4L8GRhMBo5UZ0BJE"
     },
     {
       "album": {
@@ -18324,7 +18342,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 162894,
       "name": "Last Night On Earth",
       "url": "https://open.spotify.com/track/4fcxX5mglxYQdd4Wv251Yw"
@@ -19658,6 +19676,28 @@
       "duration_ms": 153321,
       "name": "Looking For A Friend",
       "url": "https://open.spotify.com/track/61AB4RyNVZoaNvOreGsH62"
+    },
+    {
+      "album": {
+        "name": "Looking Good, Feeling Better, Smelling Best",
+        "url": "https://open.spotify.com/album/6L5Uvb4rNCB7xfnGgLs3Vc"
+      },
+      "artists": [
+        {
+          "name": "LoMalo",
+          "url": "https://open.spotify.com/artist/7eI1cqfGN3bZijbM1rr9RN"
+        },
+        {
+          "name": "Toni Caggiano",
+          "url": "https://open.spotify.com/artist/7sD8pMLJoxqQ3VyYTfscGV"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125538,
+      "name": "Looking Good, Feeling Better, Smelling Best",
+      "url": "https://open.spotify.com/track/7jakA33onv4sXkGzCvYmCT"
     },
     {
       "album": {
@@ -22389,6 +22429,28 @@
     },
     {
       "album": {
+        "name": "Move Your Body (Jengi Remix)",
+        "url": "https://open.spotify.com/album/2Ln3UtYKmPu4ME3Ra7S8qu"
+      },
+      "artists": [
+        {
+          "name": "Marshall Jefferson",
+          "url": "https://open.spotify.com/artist/2Di8r9df6xjyj6CVOqbGVz"
+        },
+        {
+          "name": "Jengi",
+          "url": "https://open.spotify.com/artist/4lgrPvofm0IT605L9OrOTN"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192947,
+      "name": "Move Your Body - Jengi Remix",
+      "url": "https://open.spotify.com/track/6AlWtdcZoTOcKVa9s7brtM"
+    },
+    {
+      "album": {
         "name": "MOVEMENT",
         "url": "https://open.spotify.com/album/1Ai8Fe6169Y9K0sXUHbEyQ"
       },
@@ -22482,6 +22544,28 @@
       "duration_ms": 206279,
       "name": "Multiply",
       "url": "https://open.spotify.com/track/5SJ3ZtFs6e5ILLnMb4g6lN"
+    },
+    {
+      "album": {
+        "name": "MULTIPLY",
+        "url": "https://open.spotify.com/album/0RN3DijlGyev7gQ7nuCtDr"
+      },
+      "artists": [
+        {
+          "name": "Walker & Royce",
+          "url": "https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV"
+        },
+        {
+          "name": "Nathan Nicholson",
+          "url": "https://open.spotify.com/artist/4q8SjmBr5X7DUmVvrnNrsd"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208875,
+      "name": "MULTIPLY",
+      "url": "https://open.spotify.com/track/0zAaNxtzeWA5z3xjc5DZ1t"
     },
     {
       "album": {
@@ -24154,7 +24238,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182815,
       "name": "Now Until Forever",
       "url": "https://open.spotify.com/track/645dyFc48f9xfzUCeXwSdJ"
@@ -24176,7 +24260,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 266000,
       "name": "Now We Are Strangers",
       "url": "https://open.spotify.com/track/1Uda389AsyXdaWZx9GdBi8"
@@ -24520,6 +24604,24 @@
       "duration_ms": 199384,
       "name": "On A Wave",
       "url": "https://open.spotify.com/track/3muLFpPgteeIB5djrsEjk6"
+    },
+    {
+      "album": {
+        "name": "On da Block",
+        "url": "https://open.spotify.com/album/5wJy6ScmGGq2UoERsm38w2"
+      },
+      "artists": [
+        {
+          "name": "M-High",
+          "url": "https://open.spotify.com/artist/5lNjdR9GxHHF3twNE6ayJW"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231078,
+      "name": "On da Block",
+      "url": "https://open.spotify.com/track/5SiMLU420kYSrjLtziqycN"
     },
     {
       "album": {
@@ -26190,6 +26292,24 @@
       "duration_ms": 236634,
       "name": "PRAY",
       "url": "https://open.spotify.com/track/24rM9ZhG46LWAUSCXgZa2a"
+    },
+    {
+      "album": {
+        "name": "Pressure",
+        "url": "https://open.spotify.com/album/0C34yCgTfKFDo2VzxD2CgC"
+      },
+      "artists": [
+        {
+          "name": "AVE",
+          "url": "https://open.spotify.com/artist/65aOyzXKa857ZYymGRKmqE"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203538,
+      "name": "Pressure",
+      "url": "https://open.spotify.com/track/0Ruue3ozUbI2Ryezm1la7h"
     },
     {
       "album": {
@@ -28455,6 +28575,28 @@
     },
     {
       "album": {
+        "name": "Samba De Janeiro EP",
+        "url": "https://open.spotify.com/album/37rIARaJtpnjFUGD46d2me"
+      },
+      "artists": [
+        {
+          "name": "Marc Benjamin",
+          "url": "https://open.spotify.com/artist/05KjvP5zdwtEIgEazqblZw"
+        },
+        {
+          "name": "PRMGH",
+          "url": "https://open.spotify.com/artist/6nqz95uxMOeoqYmei7GiV9"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109028,
+      "name": "Samba De Janeiro",
+      "url": "https://open.spotify.com/track/78m8GglhFn6BGNFfnp59Ei"
+    },
+    {
+      "album": {
         "name": "Sambinha (ft. Marie So)",
         "url": "https://open.spotify.com/album/2ff3DCG35RlbCUmpjrLKwI"
       },
@@ -30250,7 +30392,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 176387,
       "name": "Smoke & Lazers",
       "url": "https://open.spotify.com/track/01cObaMJGaLj0UMPfm9OgD"
@@ -30902,6 +31044,32 @@
       "duration_ms": 150560,
       "name": "Soundboy",
       "url": "https://open.spotify.com/track/38uXNRg6EgLTc0ZkmnrMU0"
+    },
+    {
+      "album": {
+        "name": "South West North East (Spijt Komt Later)",
+        "url": "https://open.spotify.com/album/2qBLqfC6oZtCkB6OIwD8ob"
+      },
+      "artists": [
+        {
+          "name": "Isab\u00e8l Usher",
+          "url": "https://open.spotify.com/artist/66Q9dkZ7EXdwU2h6tEkUdC"
+        },
+        {
+          "name": "Armin van Buuren",
+          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+        },
+        {
+          "name": "EV",
+          "url": "https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169852,
+      "name": "South West North East (Spijt Komt Later)",
+      "url": "https://open.spotify.com/track/2NtQt9KhPPeTZ0q80lFOIs"
     },
     {
       "album": {
@@ -34084,7 +34252,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 165451,
       "name": "tie me d^wn",
       "url": "https://open.spotify.com/track/5H2sF8TtiDMYKQyWz7uu4l"
@@ -34322,6 +34490,24 @@
       "duration_ms": 250376,
       "name": "Time to Party",
       "url": "https://open.spotify.com/track/08lKWR8JNqZdlNOvyE7O1s"
+    },
+    {
+      "album": {
+        "name": "Timebreak",
+        "url": "https://open.spotify.com/album/3c8ViYDe8JErldDpRaNmbt"
+      },
+      "artists": [
+        {
+          "name": "Joyhauser",
+          "url": "https://open.spotify.com/artist/59a1Bp0JQfL2mGnpL0lW2Y"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235557,
+      "name": "Timebreak",
+      "url": "https://open.spotify.com/track/5va8q9Mi5iKg7jn8V5guqA"
     },
     {
       "album": {

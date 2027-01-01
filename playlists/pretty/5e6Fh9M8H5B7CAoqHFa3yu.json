@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAM2r/EFVQNveqkCvJbGHl+27mDk+CL",
+  "snapshot_id": "AAAM31IGCA8GNTNqKtXEmj1O2kYEEiT1",
   "tracks": [
     {
       "added_at": "2026-12-25 23:01:56",
@@ -52243,6 +52243,98 @@
       "duration_ms": 166999,
       "name": "Sotto la Pioggia",
       "url": "https://open.spotify.com/track/4glX2WqzHoTeVykfDZSmLt"
+    },
+    {
+      "added_at": "2026-12-31 08:35:28",
+      "album": {
+        "name": "One Beat, One Chance",
+        "url": "https://open.spotify.com/album/1Q27eFirIp7nlfyNIqw6kC"
+      },
+      "artists": [
+        {
+          "name": "Prova MI",
+          "url": "https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb"
+        },
+        {
+          "name": "DJ MIKY",
+          "url": "https://open.spotify.com/artist/6PicgxyeAhjzXUeLiZ1mfb"
+        }
+      ],
+      "duration_ms": 166120,
+      "name": "One Beat, One Chance",
+      "url": "https://open.spotify.com/track/2vnE0QdT6XUl6K8U1A06FT"
+    },
+    {
+      "added_at": "2026-12-31 20:18:17",
+      "album": {
+        "name": "Chase you",
+        "url": "https://open.spotify.com/album/0Xj6AUH0qKF4rS9e7FNFf9"
+      },
+      "artists": [
+        {
+          "name": "artistname",
+          "url": "https://open.spotify.com/artist/6lJuazd163oUL67IL0YKmR"
+        },
+        {
+          "name": "NotGmail",
+          "url": "https://open.spotify.com/artist/6ABLpSFplLRK7c12ouoSuK"
+        },
+        {
+          "name": "k0nakys",
+          "url": "https://open.spotify.com/artist/48rGZDLWqM6fb8RkJt0p8S"
+        }
+      ],
+      "duration_ms": 132501,
+      "name": "Chase you",
+      "url": "https://open.spotify.com/track/0fCVuDD9JTdfsG8k7oXZz0"
+    },
+    {
+      "added_at": "2026-12-31 20:21:48",
+      "album": {
+        "name": "Hustle",
+        "url": "https://open.spotify.com/album/4TfKKDtyHmO5PwieEK7zDW"
+      },
+      "artists": [
+        {
+          "name": "XGee",
+          "url": "https://open.spotify.com/artist/3O63QS5bGscvAG6LMpmT7T"
+        }
+      ],
+      "duration_ms": 145449,
+      "name": "Hustle",
+      "url": "https://open.spotify.com/track/1cMWVLJ89ESAURkAEhAR4s"
+    },
+    {
+      "added_at": "2026-12-31 22:11:17",
+      "album": {
+        "name": "Strange Pair of Dice",
+        "url": "https://open.spotify.com/album/2501GpckBSRZHhIA1cM7f6"
+      },
+      "artists": [
+        {
+          "name": "David Bluefield",
+          "url": "https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0"
+        }
+      ],
+      "duration_ms": 142880,
+      "name": "Strange Pair of Dice",
+      "url": "https://open.spotify.com/track/5w7eltKVmStoGzhDmbudin"
+    },
+    {
+      "added_at": "2027-01-01 01:15:09",
+      "album": {
+        "name": "FIRST ONE YEAR",
+        "url": "https://open.spotify.com/album/00ChBp1WfkR5FqEGsBykR1"
+      },
+      "artists": [
+        {
+          "name": "The Mark & Freddy Band",
+          "url": "https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno"
+        }
+      ],
+      "duration_ms": 192240,
+      "name": "FIRST ONE YEAR",
+      "url": "https://open.spotify.com/track/6vYPWUcqetMxIsVwki2pFe"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

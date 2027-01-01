@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Die Mannequin, Eileen Noise, Bif Naked and more",
+  "description": "With Eileen Noise, Sarah Thomson Oficial, Die Mannequin and more",
   "name": "Renee Cassar Radio",
   "tracks": [
     {
@@ -416,7 +416,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 159285,
       "name": "All or Nothing",
       "url": "https://open.spotify.com/track/0wD2zvN5F2PIHGSruEI7Z0"
@@ -960,7 +960,7 @@
       ],
       "date_added": "2026-04-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 264037,
       "name": "Bad Bitch (Bonus Track)",
       "url": "https://open.spotify.com/track/4pCkOPhDf0jHYpAmSOFYg2"
@@ -1068,7 +1068,7 @@
       ],
       "date_added": "2026-03-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 209600,
       "name": "Bad Medicine",
       "url": "https://open.spotify.com/track/1PQbJ1dzfFfN8tOYKj3KsO"
@@ -1122,7 +1122,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 181413,
       "name": "Bad to the Bone - Radio Edit",
       "url": "https://open.spotify.com/track/7ajf21UEH44o3xfK4Yt6hl"
@@ -1248,7 +1248,7 @@
       ],
       "date_added": "2026-01-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 204255,
       "name": "Because I'm Awesome (2012)",
       "url": "https://open.spotify.com/track/6ddZ5TbkVjlT72M6ueeitR"
@@ -1360,7 +1360,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 181613,
       "name": "Best Of Me",
       "url": "https://open.spotify.com/track/1JhmW4NdVThYhB6W5Af9OU"
@@ -1630,7 +1630,7 @@
       ],
       "date_added": "2026-05-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-26",
+      "date_removed": null,
       "duration_ms": 198000,
       "name": "Bite Your Kiss",
       "url": "https://open.spotify.com/track/5QsheJokkVxMHE560aBZJN"
@@ -2534,7 +2534,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 131535,
       "name": "cat fight",
       "url": "https://open.spotify.com/track/3EFLNfJtqy4sTEVdppqJrM"
@@ -2930,7 +2930,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 172973,
       "name": "Comin' Around",
       "url": "https://open.spotify.com/track/35aCtgxXl9naFeiaWcgCDS"
@@ -3171,6 +3171,24 @@
     },
     {
       "album": {
+        "name": "Cuz I Like It",
+        "url": "https://open.spotify.com/album/5igPZFcCIUokqXEqHHwgt3"
+      },
+      "artists": [
+        {
+          "name": "Mia Morris",
+          "url": "https://open.spotify.com/artist/2H62q6PF7z71FxZxACxg7H"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203340,
+      "name": "Cuz I Like It",
+      "url": "https://open.spotify.com/track/1TMqkbBUwDJvRxF6uRXlWY"
+    },
+    {
+      "album": {
         "name": "Back To Daytime",
         "url": "https://open.spotify.com/album/42sGKNgO9O0NZXOQL9nl6d"
       },
@@ -3290,7 +3308,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 191240,
       "name": "Dead Honey",
       "url": "https://open.spotify.com/track/1UClxw7v1bRhB6GpoVmO3O"
@@ -3654,7 +3672,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 170700,
       "name": "Don't Call Me Darling",
       "url": "https://open.spotify.com/track/7wywiJZm2fah1vX1UxrMzZ"
@@ -4566,7 +4584,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 278528,
       "name": "Feast On Scraps",
       "url": "https://open.spotify.com/track/3cz5frNekuhEuyrEe9XPgJ"
@@ -4638,7 +4656,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 270535,
       "name": "Find what you would die for",
       "url": "https://open.spotify.com/track/6gkbpDvy20VvSSafVCN5Ws"
@@ -6252,7 +6270,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 245635,
       "name": "Hey Lover",
       "url": "https://open.spotify.com/track/1Hqp81DZW0bFnP3PGiTV3t"
@@ -6342,7 +6360,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 232793,
       "name": "Hold On",
       "url": "https://open.spotify.com/track/19U1SdJzxk1t02mY2aHJHF"
@@ -6490,7 +6508,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 230277,
       "name": "Horizon",
       "url": "https://open.spotify.com/track/75lBy9S2GMbcDxLuJLV1BT"
@@ -6962,7 +6980,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 166588,
       "name": "I DONT WANT YOU",
       "url": "https://open.spotify.com/track/17VL4zOgpjUG8vL5zGpNoE"
@@ -7622,7 +7640,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 202720,
       "name": "It's My Fault",
       "url": "https://open.spotify.com/track/0pSXgHNh2SmmjpI8HyDMVM"
@@ -7846,7 +7864,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-18",
+      "date_removed": null,
       "duration_ms": 165706,
       "name": "Jet Black Heart",
       "url": "https://open.spotify.com/track/7Av8x0kgq2MbfL6c1dtcoh"
@@ -7976,7 +7994,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 140368,
       "name": "Kennedy's Dad",
       "url": "https://open.spotify.com/track/5g7NRsc4Vk4H5F1gTze3ZU"
@@ -8632,6 +8650,24 @@
       "duration_ms": 212973,
       "name": "Live and Learn",
       "url": "https://open.spotify.com/track/3h9ZD4Z1faqKZzTJlDO2a9"
+    },
+    {
+      "album": {
+        "name": "Peace Sex & Tea - Single",
+        "url": "https://open.spotify.com/album/6GrOZrGSsxcWC2q7nNVYey"
+      },
+      "artists": [
+        {
+          "name": "TAT",
+          "url": "https://open.spotify.com/artist/1sdjlyYJxbkz7zeFjvwiCG"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154464,
+      "name": "Live For Rock",
+      "url": "https://open.spotify.com/track/1ce5KKzJNbeKt5VADFPE5Z"
     },
     {
       "album": {
@@ -9432,7 +9468,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182426,
       "name": "Miss Americvnt",
       "url": "https://open.spotify.com/track/0f5GbhBWi6BReYANrvg3N8"
@@ -9594,7 +9630,7 @@
       ],
       "date_added": "2026-06-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 187413,
       "name": "Mother Mother",
       "url": "https://open.spotify.com/track/3jboU6xVRN7HvArTydWO8v"
@@ -9630,7 +9666,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 238013,
       "name": "Mr Colson",
       "url": "https://open.spotify.com/track/3slvBytOocmwtxDCR4Q12p"
@@ -9684,7 +9720,7 @@
       ],
       "date_added": "2026-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214104,
       "name": "Mr. Knockout",
       "url": "https://open.spotify.com/track/2mgiIg0KnQOrsU2yebKPwc"
@@ -9742,6 +9778,24 @@
       "duration_ms": 193500,
       "name": "Music Box",
       "url": "https://open.spotify.com/track/5HyR65g6KFChlWIIMpNX90"
+    },
+    {
+      "album": {
+        "name": "My Engine",
+        "url": "https://open.spotify.com/album/1odinbhGePPFPERupbo1kQ"
+      },
+      "artists": [
+        {
+          "name": "Jessie On the Rocks",
+          "url": "https://open.spotify.com/artist/2AgaeyeFPt1Pu0IerACNbH"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180954,
+      "name": "My Engine",
+      "url": "https://open.spotify.com/track/5zkSvKlMVBRXUaAFPElV9I"
     },
     {
       "album": {
@@ -9850,7 +9904,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 189440,
       "name": "My Last Whiskey Tears",
       "url": "https://open.spotify.com/track/15vy0QlGkcdgXMpA4AjSVx"
@@ -10516,7 +10570,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 161337,
       "name": "Nowhere",
       "url": "https://open.spotify.com/track/636c7OvIPTIkj8kPrgOxlS"
@@ -10744,7 +10798,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 180963,
       "name": "On The Highway",
       "url": "https://open.spotify.com/track/3eWn15LutQT7fCQscpYbFr"
@@ -11338,7 +11392,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223506,
       "name": "Perfect Girl",
       "url": "https://open.spotify.com/track/0WiW34L3UJ1GLxwZ7Jr3Hx"
@@ -12080,7 +12134,7 @@
       ],
       "date_added": "2026-05-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218200,
       "name": "Rich and Filthy",
       "url": "https://open.spotify.com/track/5VEDnh2r5F5st6psB40wdf"
@@ -12350,7 +12404,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 219035,
       "name": "Samantha Jones",
       "url": "https://open.spotify.com/track/5Tad9eZngUURpHtneQ4Ulh"
@@ -12422,7 +12476,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 258251,
       "name": "Satisfy Your Queen",
       "url": "https://open.spotify.com/track/5QtOWorbdAvulCkjmy7ZTk"
@@ -12444,6 +12498,24 @@
       "duration_ms": 70290,
       "name": "Savage Flex Riot",
       "url": "https://open.spotify.com/track/3xBH0Wkv5uNBiJrA9bbHCq"
+    },
+    {
+      "album": {
+        "name": "Say It Once",
+        "url": "https://open.spotify.com/album/1xnRP6P8whLMqFieRQdwUS"
+      },
+      "artists": [
+        {
+          "name": "Say Lonely",
+          "url": "https://open.spotify.com/artist/4BVh46oTkjOB339o9FcZPr"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234117,
+      "name": "Say It Once",
+      "url": "https://open.spotify.com/track/0QxUhFm7Q4lDnSzr665hEA"
     },
     {
       "album": {
@@ -12530,7 +12602,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223818,
       "name": "Sex & Patchouli",
       "url": "https://open.spotify.com/track/5cXZTvqMPs4VwtPD5teMQg"
@@ -13464,7 +13536,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 185600,
       "name": "Stereotype",
       "url": "https://open.spotify.com/track/2FGcyDOf4ATVreY6yEnwAO"
@@ -13500,7 +13572,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 175435,
       "name": "Stfu",
       "url": "https://open.spotify.com/track/2pfrfu9M4ynsEWA0bUAoc2"
@@ -14086,7 +14158,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-29",
+      "date_removed": null,
       "duration_ms": 208385,
       "name": "The Clock",
       "url": "https://open.spotify.com/track/54lXd0GcFZShE6K8QCC1UF"
@@ -14104,7 +14176,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 192611,
       "name": "The Day",
       "url": "https://open.spotify.com/track/5eJmcYqLv5UkXMdcKhqtBO"
@@ -14212,7 +14284,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 177187,
       "name": "The One",
       "url": "https://open.spotify.com/track/1qURvQI23nMGYzRyt8dGNF"
@@ -14266,7 +14338,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 266386,
       "name": "The Pretender",
       "url": "https://open.spotify.com/track/5aWZYkmFgLC9XAUNJimLjz"
@@ -14908,7 +14980,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 202235,
       "name": "Turbulence",
       "url": "https://open.spotify.com/track/3YOy7On03yuVoIEBEcqsGl"
@@ -14944,7 +15016,7 @@
       ],
       "date_added": "2026-08-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 135163,
       "name": "Turn You Off",
       "url": "https://open.spotify.com/track/11V3BXeXgGUSE5y3JEwXqe"
@@ -15358,7 +15430,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 214365,
       "name": "Watch Your Back",
       "url": "https://open.spotify.com/track/3ZJ0WxCCmaNT21AH1irYZQ"
@@ -15466,7 +15538,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198570,
       "name": "Welcome To The Badlands",
       "url": "https://open.spotify.com/track/0eKlJZz9cE2DAhjOSqehCS"
@@ -15898,7 +15970,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-28",
+      "date_removed": null,
       "duration_ms": 199186,
       "name": "Wolves at the Door",
       "url": "https://open.spotify.com/track/6a727qR2qmlyHgw7wLE3sV"
@@ -16024,7 +16096,7 @@
       ],
       "date_added": "2026-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 230978,
       "name": "You Deserve This",
       "url": "https://open.spotify.com/track/4wm85dBad1N1rTWOaQWWez"

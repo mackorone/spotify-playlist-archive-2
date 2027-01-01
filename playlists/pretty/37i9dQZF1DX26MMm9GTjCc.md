@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX26MMm9GTjCc.md) - [plain]
 
 > The soundtrack to your festive get\-together!
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,958 likes - 50 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,933 likes - 50 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,8 +54,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX26MMm9GTjCc.md) - [plain]
 | 44 | [I Saw Mommy Kissing Santa Claus \- Live At Union Chapel / BBC Radio 2](https://open.spotify.com/track/4lcOoKiLjBddCcg9FkeIJL) | [Amy Winehouse](https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR) | [I Saw Mommy Kissing Santa Claus \(Live At Union Chapel / BBC Radio 2\)](https://open.spotify.com/album/6dqlzQqdAogeEjI8ORSXAj) | 2:12 |
 | 45 | [What Christmas Means to Me](https://open.spotify.com/track/3AvstMypDHgQBvNUE3Y7U9) | [The Womack Sisters](https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s) | [Holiday Blend](https://open.spotify.com/album/6ltWoqWSm61bzF0fK7EdKD) | 2:47 |
 | 46 | [Christmas Wrapping \- Single Edit](https://open.spotify.com/track/3WLX1Cs8PHIWJFAyUwDuhk) | [The Waitresses](https://open.spotify.com/artist/57AKOY1SF1062tuVzgAPv8) | [Deluxe Special](https://open.spotify.com/album/23tDoFtY91BNu8laE4I1Sy) | 4:34 |
-| 47 | [Is This Christmas? \- Radio Edit](https://open.spotify.com/track/4yifcWyiH6bbJbhKAgRZLb) | [The Wombats](https://open.spotify.com/artist/0Ya43ZKWHTKkAbkoJJkwIB) | [Is This Christmas? \(2\-track DMD\)](https://open.spotify.com/album/4ve8TbXdEBLPthEFkSXdrr) | 3:37 |
-| 48 | [Here Comes Santa Claus \(Right Down Santa Claus Lane\)](https://open.spotify.com/track/2WRGElMRMJG8BsivwviL80) | [Elvis Presley](https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE), [LeAnn Rimes](https://open.spotify.com/artist/2d3VHzlOEwXvmBdS4pzOPL) | [Elvis Presley Christmas Duets](https://open.spotify.com/album/0dZHOzNT3CYfHmK2yOW7oV) | 1:56 |
+| 47 | [Here Comes Santa Claus \(Right Down Santa Claus Lane\)](https://open.spotify.com/track/2WRGElMRMJG8BsivwviL80) | [Elvis Presley](https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE), [LeAnn Rimes](https://open.spotify.com/artist/2d3VHzlOEwXvmBdS4pzOPL) | [Elvis Presley Christmas Duets](https://open.spotify.com/album/0dZHOzNT3CYfHmK2yOW7oV) | 1:56 |
+| 48 | [Is This Christmas? \- Radio Edit](https://open.spotify.com/track/4yifcWyiH6bbJbhKAgRZLb) | [The Wombats](https://open.spotify.com/artist/0Ya43ZKWHTKkAbkoJJkwIB) | [Is This Christmas? \(2\-track DMD\)](https://open.spotify.com/album/4ve8TbXdEBLPthEFkSXdrr) | 3:37 |
 | 49 | [Baby It's Cold Outside \(with Michael Bublé\)](https://open.spotify.com/track/7gtf27x5BZ183iSHMIlyV8) | [Idina Menzel](https://open.spotify.com/artist/73Np75Wv2tju61Eo9Zw4IR), [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas Wishes](https://open.spotify.com/album/2PPk3TptgPXwwo2qhRP7lI) | 2:46 |
 | 50 | [At Christmas](https://open.spotify.com/track/461LN3UXOCqznSTqapFzL0) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [Kylie Christmas \(Snow Queen Edition\)](https://open.spotify.com/album/6zfJrXI8K0Rc2Qxrs11uWC) | 3:46 |
 

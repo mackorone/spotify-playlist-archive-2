@@ -2,9 +2,9 @@
 
 ### [Best Life](https://open.spotify.com/playlist/37i9dQZF1DWYVURwQHUqnN)
 
-> Photo : Le Crime x GIMS
+> Photo : L2B
 
-693 songs - 1 day 7 hr 43 min
+694 songs - 1 day 7 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -467,6 +467,7 @@
 | [Paddle](https://open.spotify.com/track/3tIib0N5bPFPlt9DmUwLvh) | [TKS 2G](https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa), [Maureen](https://open.spotify.com/artist/2r78U7GOo9XMOVbpFkXtYD) | [Paddle](https://open.spotify.com/album/3N0kExPq7hOiPnp3oRfecd) | 2:18 | 2025-10-09 | 2026-04-10 |
 | [Panama](https://open.spotify.com/track/2HimJmsy7QZOauXXvlCd2m) | [Kaaris](https://open.spotify.com/artist/1ntQKIMIgESKpKoNXVBvQg), [Hamza](https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh) | [Day One](https://open.spotify.com/album/3nbNEZbsGU2DuuXHnscx0L) | 3:45 | 2024-01-11 | 2024-07-12 |
 | [Paname](https://open.spotify.com/track/78i1JB5SkEtZRcWICr2ViU) | [Zokush](https://open.spotify.com/artist/61O1t9W4rYDRcGF9DJUTJw), [Lacrim](https://open.spotify.com/artist/7DUTsWY3RBd64vh8UtgtYA) | [Du jour au lendemain](https://open.spotify.com/album/1nb50MXfGmvmDXUTMR48oh) | 2:53 | 2024-06-27 | 2024-07-12 |
+| [Papa Noël \- 4 Pt\. 2](https://open.spotify.com/track/1s6H2NtgGY6Phs8WEAK90C) | [Mauvais djo](https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9), [iDS](https://open.spotify.com/artist/6FIkk8GqVuqCHg2vMKWKqm) | [Papa Noël \(4 Pt\. 2\)](https://open.spotify.com/album/1rTtjk1irHAI4yh4tzJjer) | 2:29 | 2026-12-31 |  |
 | [Paparigo](https://open.spotify.com/track/1FHE8HWaTOW9vMXBuJOsS6) | [Vacra](https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu) | [Pygmalion](https://open.spotify.com/album/7IBIYHkyHgpQ8xXxx9sUiA) | 2:51 | 2024-11-28 | 2025-01-17 |
 | [PAPILLON](https://open.spotify.com/track/1LYPU9jseBsrW8LMNrInLT) | [GIGIO](https://open.spotify.com/artist/5QB62hs2rcNhER3gHzKIcg) | [PAPILLON](https://open.spotify.com/album/1L07dcPZtI9eVu4tPylTtD) | 2:54 | 2026-10-15 | 2026-11-13 |
 | [Papillon](https://open.spotify.com/track/7h1tB4DIanO22TlRxbnTcc) | [RK](https://open.spotify.com/artist/2s7fZ34RK8RUJQ2ewsh6I5), [Gradur](https://open.spotify.com/artist/2tcoLkA9Hexz70Kuc1NTUl) | [Papillon](https://open.spotify.com/album/5k2ytou7kc4qjcmQQ0uaRr) | 3:20 | 2026-06-25 | 2026-11-06 |
@@ -590,7 +591,7 @@
 | [Solo Mi Madre](https://open.spotify.com/track/22LPuqKITi7z503Yj6XbX2) | [daviid\_328](https://open.spotify.com/artist/4mxv3XnN0fRgjMBdSWNSlP) | [Solo Mi Madre](https://open.spotify.com/album/4KS1K2A4w3ZvER8S9n765m) | 3:20 | 2023-11-30 | 2023-12-02 |
 | [Souvenir](https://open.spotify.com/track/6a20iVTnMEjuLKtOFSUms1) | [Heuss L'enfoiré](https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE), [DYSTINCT](https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG), [Unleaded](https://open.spotify.com/artist/3zWMcT8MOIAnQMbGFmMFun) | [Souvenir](https://open.spotify.com/album/6PaR3f33lA3iXdy59U7g2m) | 2:46 | 2024-01-25 | 2024-05-10 |
 | [SPA](https://open.spotify.com/track/5UpupDvr2w93ccnEmmhS5q) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [Theodora](https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2) | [SPA](https://open.spotify.com/album/7DthnLIimaB9bJH6ABmbvd) | 3:03 | 2026-01-15 | 2026-07-10 |
-| [SPECIALE](https://open.spotify.com/track/6pdTLChnzGW3zOv4gwFJQ0) | [Ashvma](https://open.spotify.com/artist/46fYppQRc2dAeDAMnrVb6R) | [SPECIALE](https://open.spotify.com/album/485ggsKTOooU8NylzCCeN8) | 2:31 | 2026-10-01 |  |
+| [SPECIALE](https://open.spotify.com/track/6pdTLChnzGW3zOv4gwFJQ0) | [Ashvma](https://open.spotify.com/artist/46fYppQRc2dAeDAMnrVb6R) | [SPECIALE](https://open.spotify.com/album/485ggsKTOooU8NylzCCeN8) | 2:31 | 2026-10-01 | 2027-01-01 |
 | [SPIDER](https://open.spotify.com/track/2fFTn0f94EopgZyfSGQuyK) | [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK), [DYSTINCT](https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG) | [SPIDER](https://open.spotify.com/album/5stpXgOAVPkVA7WDPB4IZf) | 3:08 | 2024-05-09 | 2024-12-20 |
 | [Sponsor](https://open.spotify.com/track/2eFdz9mNw2D2SrZDDcD4sm) | [Skima](https://open.spotify.com/artist/5r2YHdPg2immGqpgMbA3ov) | [Sponsor](https://open.spotify.com/album/40ygXfAn1eeUBqFYm4uml5) | 2:32 | 2026-09-17 |  |
 | [SQB](https://open.spotify.com/track/0aTEVqOJYf9TlstFHuthn0) | [Biwaï](https://open.spotify.com/artist/3ydKJWfVcxb3hOECejiAYi) | [Remontada 2](https://open.spotify.com/album/7uV6AzMTStVEsRoaIeMctI) | 2:44 | 2024-05-09 | 2024-05-17 |

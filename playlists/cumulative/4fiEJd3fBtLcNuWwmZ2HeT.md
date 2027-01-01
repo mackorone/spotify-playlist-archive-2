@@ -4,7 +4,7 @@
 
 > Adicta a mi novia
 
-585 songs - 1 day 10 hr 21 min
+588 songs - 1 day 10 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -99,6 +99,7 @@
 | [Dec.](https://open.spotify.com/track/7iYrP7trNTMlH9fbRAnexx) | [Kanaria](https://open.spotify.com/artist/1k5LyiTCRzPjORzcgHqJxF) | [Dec.](https://open.spotify.com/album/2Ym8AuIyzuVjSgxq81gIvp) | 2:12 | 2025-08-31 |  |
 | [Deep Breath Deep Breath \-Reload\-](https://open.spotify.com/track/44U2jUczRzLNme3lweF2Rs) | [Lotus Juice](https://open.spotify.com/artist/0HM4KuHUJ5ww5DdOGi3FEf), [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN), [ATLUS GAME MUSIC](https://open.spotify.com/artist/7tUDDR0lAc9PLMPHPfzaqI) | [Persona 3 Reload Original Soundtrack](https://open.spotify.com/album/20Bf2RVERC5Bc2eo3vyvJv) | 2:55 | 2024-06-20 |  |
 | [Delusion](https://open.spotify.com/track/09jUEiCTmG8Ec4zDmmFjV4) | [Andora](https://open.spotify.com/artist/65UVZimR43krwnW1JaScHi), [juu](https://open.spotify.com/artist/6YDsIjHPnVrYoZRbqlbxAw) | [Delusion](https://open.spotify.com/album/4hHSg9VVMEIyXVH5WUJA47) | 3:18 | 2023-02-02 |  |
+| [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 | 2027-01-01 |  |
 | [Destruction](https://open.spotify.com/track/486OJ5rXesJKnMb21D8P44) | [Megurimeguru](https://open.spotify.com/artist/5z8DugoSIrKIjVw0i8DTFk) | [Destruction](https://open.spotify.com/album/1YWkFs5TxO3dxv5tWuBPcx) | 2:50 | 2025-02-17 |  |
 | [Disconnected](https://open.spotify.com/track/1GCjGQ2zBYumwdSF3uVCfX) | [Azumi Takahashi](https://open.spotify.com/artist/4VeqFgWkP7P9eEGwzPuXcM), [Lotus Juice](https://open.spotify.com/artist/0HM4KuHUJ5ww5DdOGi3FEf), [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN), [ATLUS GAME MUSIC](https://open.spotify.com/artist/7tUDDR0lAc9PLMPHPfzaqI) | [Persona 3 Reload: Episode Aigis Original Soundtrack](https://open.spotify.com/album/7Ic5fXfxRtYiRgyqNj1iyN) | 4:46 | 2024-09-10 |  |
 | [Dive Back In Time \- 动画《时光代理人》片头曲](https://open.spotify.com/track/5MDff48720BZmPEOs3kHpF) | [BaishaJAWS](https://open.spotify.com/artist/1Urg6a4MvccwltzRKTwtgv) | [时光代理人 \(动画《时光代理人》原声带\)](https://open.spotify.com/album/21PcXK6X2irUZ1KSNwk3jy) | 2:54 | 2023-03-21 |  |
@@ -175,6 +176,8 @@
 | [Inochi No Tabekata](https://open.spotify.com/track/0maSUktGFelOHPjTP8c1Kd) | [Eve](https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf) | [Smile](https://open.spotify.com/album/6A6B0189k4kfQlSy1NzAsx) | 3:44 | 2023-01-29 |  |
 | [Instant](https://open.spotify.com/track/08hbdRyBT1P1SutVtzfnUP) | [BIN](https://open.spotify.com/artist/7sDDtZP2I0BT5GwatnM0gk) | [COLONY](https://open.spotify.com/album/495aKAiAHJRIia2Ks5fRCK) | 3:04 | 2023-11-27 |  |
 | [Instant death](https://open.spotify.com/track/6rKylVi61F1yekVG19hVE0) | [kakizaki yuta](https://open.spotify.com/artist/2hOaj54S74mHupUa8fZ9Em) | [Instant death](https://open.spotify.com/album/23LZUfEMmcstJAVP0WS0Mz) | 2:25 | 2024-07-23 |  |
+| [INTERNET OVERDOSE](https://open.spotify.com/track/5oEoZdIrz0izZwqFCy6gDa) | [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K), [KOTOKO](https://open.spotify.com/artist/06F1MiFx0dHLHEPQBIrcr9), [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr) | [INTERNET OVERDOSE](https://open.spotify.com/album/32ptrNs6rq8yRSYPBTLs2L) | 3:40 | 2027-01-01 |  |
+| [INTERNET YAMERO](https://open.spotify.com/track/4F2NudCv50tC2Bqc3dgn9v) | [NEEDY GIRL OVERDOSE](https://open.spotify.com/artist/2N5EgsGVfPXKFH835Fc65K), [KOTOKO](https://open.spotify.com/artist/06F1MiFx0dHLHEPQBIrcr9), [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr) | [INTERNET YAMERO](https://open.spotify.com/album/5TYShHQcZ3IpmwFec9tFmr) | 4:01 | 2027-01-01 |  |
 | [Into The Night](https://open.spotify.com/track/2vwzbB62VEfzCARNu9Nrrm) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [E\-SIDE](https://open.spotify.com/album/2Il38p3xyKeLHM5tHa4b6R) | 4:19 | 2023-01-29 |  |
 | [IRIS OUT](https://open.spotify.com/track/59hVbgr8rfYkDbHfr8RcGI) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [IRIS OUT](https://open.spotify.com/album/06re45NBDCPah74jnVOISQ) | 2:31 | 2025-09-26 |  |
 | [It's Going Down Now](https://open.spotify.com/track/3w8v6xU26DY0LiQr3QAFjl) | [Azumi Takahashi](https://open.spotify.com/artist/4VeqFgWkP7P9eEGwzPuXcM), [Lotus Juice](https://open.spotify.com/artist/0HM4KuHUJ5ww5DdOGi3FEf), [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN), [ATLUS GAME MUSIC](https://open.spotify.com/artist/7tUDDR0lAc9PLMPHPfzaqI) | [Persona 3 Reload Original Soundtrack](https://open.spotify.com/album/0ou89XjahTvTUm8mJu8go6) | 3:06 | 2024-03-29 |  |

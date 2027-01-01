@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-21",
-  "description": "\u6700\u65b0\u6700 HITO \u7684\u83ef\u8a9e\u6d41\u884c\u6b4c\u66f2\u5c31\u5728\u9019\uff01Cover: \u738b\u83f2",
+  "description": "\u6700\u65b0\u6700 HITO \u7684\u83ef\u8a9e\u6d41\u884c\u6b4c\u66f2\u5c31\u5728\u9019\uff01Cover: A-Lin",
   "name": "\u6700Hit\u83ef\u8a9e\u699c",
   "tracks": [
     {
@@ -338,7 +338,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 217954,
       "name": "All For You - \u300a\u8718\u86db\u4eba\uff1a\u91cd\u751f\u65e5\u300b\u96fb\u5f71\u7247\u5c3e\u66f2",
       "url": "https://open.spotify.com/track/7nDEuBtwQmqv2tQm7EREyb"
@@ -11918,7 +11918,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184396,
       "name": "\u5fae\u91ba\u7684\u611b - \u5f71\u96c6\u300a\u5fae\u91ba\u5927\u98ef\u5e971980s\u300b\u63d2\u66f2",
       "url": "https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH"
@@ -14184,6 +14184,24 @@
       "duration_ms": 193225,
       "name": "\u6211\u5c31\u8981\u611b\u4f60 (\u300aTVBS \u539f\u5275\u5287\u96c6 \u7955\u66f8\u4ff1\u6a02\u90e8\u300b\u63d2\u66f2)",
       "url": "https://open.spotify.com/track/0uHSRD9vEzymEaMcoJZedd"
+    },
+    {
+      "album": {
+        "name": "\u4f60",
+        "url": "https://open.spotify.com/album/0kldKWBzvUT2ZTNO6Pv7Rb"
+      },
+      "artists": [
+        {
+          "name": "A-Lin",
+          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214537,
+      "name": "\u6211\u5f88\u760b\u4e5f\u53ef\u4ee5\u9b27",
+      "url": "https://open.spotify.com/track/3wpd1qntNteEgWUpALOzre"
     },
     {
       "album": {
@@ -17206,7 +17224,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 221001,
       "name": "\u67d0\u4eba",
       "url": "https://open.spotify.com/track/6SSO8Pc3rkJINjTS4wcsig"
@@ -20593,6 +20611,24 @@
     },
     {
       "album": {
+        "name": "\u7d66\u6211\u4e00\u9ede\u6642\u9593",
+        "url": "https://open.spotify.com/album/3U4qky5Xm7vhgxulXRav59"
+      },
+      "artists": [
+        {
+          "name": "Soft Lipa",
+          "url": "https://open.spotify.com/artist/3Xp3DA50zRP4TYOtNR7k1T"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270250,
+      "name": "\u7d66\u6211\u4e00\u9ede\u6642\u9593",
+      "url": "https://open.spotify.com/track/5tUP67woyWpICvGT2RQswh"
+    },
+    {
+      "album": {
         "name": "\u7db2\u6200",
         "url": "https://open.spotify.com/album/7c5kSTJ06llP2THkB3CRmm"
       },
@@ -21032,6 +21068,24 @@
       "duration_ms": 168141,
       "name": "\u8150\u673d\u7684\u5fc3\u9084\u5728\u51cc\u6668\u56db\u9ede",
       "url": "https://open.spotify.com/track/4BFBwkKwBRq9IGhdQnl2zJ"
+    },
+    {
+      "album": {
+        "name": "\u300a\u563b\u54c8\u7cf6\u624b STRAIGHT OUTTA FISHTOWN\u300b\u96fb\u5f71\u539f\u8072\u5e36",
+        "url": "https://open.spotify.com/album/5ygWQxGmsBRh3Az8Ldc9wU"
+      },
+      "artists": [
+        {
+          "name": "Gummy B",
+          "url": "https://open.spotify.com/artist/041GibkKYtPdNlIAqxs1gs"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177789,
+      "name": "\u8173\u5370",
+      "url": "https://open.spotify.com/track/2mVPzodooVaGVdz7tyeAS2"
     },
     {
       "album": {
@@ -22188,7 +22242,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 199338,
       "name": "\u8a9e\u97f3\u9234\u8072",
       "url": "https://open.spotify.com/track/2lraKbtNwjVzT7Md0rHsGv"
@@ -22224,7 +22278,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 240750,
       "name": "\u8aaa\u5206\u624b\u7684\u4eba\u4e5f\u6703\u96e3\u904e - \u5f71\u96c6\u300a\u63a5\u62db\u5427\uff01\u88fd\u4f5c\u4eba\u300b\u55ae\u5143\u66f2",
       "url": "https://open.spotify.com/track/5DHfXnAmGzJAbZt6OHQvb4"
@@ -23975,6 +24029,24 @@
     },
     {
       "album": {
+        "name": "Reborn",
+        "url": "https://open.spotify.com/album/26OVUZNwcnGIudqCmkkS3c"
+      },
+      "artists": [
+        {
+          "name": "\u9673\u83ef",
+          "url": "https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232500,
+      "name": "\u966a\u4f60\u5230\u9019",
+      "url": "https://open.spotify.com/track/4whZV38gICpaKnj4QMgBxt"
+    },
+    {
+      "album": {
         "name": "\u7535\u89c6\u5267\u300a\u96be\u54c4\u300b\u5f71\u89c6\u539f\u58f0\u5e26\u00b7\u53ea\u559c\u6b22\u4f60Love Moments",
         "url": "https://open.spotify.com/album/7hcotSWQZpoxnAmA04vCOr"
       },
@@ -24044,6 +24116,24 @@
       "duration_ms": 204029,
       "name": "\u96b1\u5f62\u7684\u7fc5\u8180",
       "url": "https://open.spotify.com/track/3M1kN6BQz4DUPGxir35oas"
+    },
+    {
+      "album": {
+        "name": "\u5973\u4e5f 2",
+        "url": "https://open.spotify.com/album/28VsZ33DyIvq8JgpM11dpz"
+      },
+      "artists": [
+        {
+          "name": "Sandee Chan",
+          "url": "https://open.spotify.com/artist/50DjkxUjr341CAWEf6mEXS"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204872,
+      "name": "\u96cc\u96c4\u540c\u9ad4",
+      "url": "https://open.spotify.com/track/06G92vitQqLHJInvT7UO0w"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-26",
-  "description": "Kumpulan lagu yang sedang menyebar luas. Cover: Tenxi",
+  "description": "Kumpulan lagu yang sedang menyebar luas. Cover: Meidra",
   "name": "Lagi Viral",
   "tracks": [
     {
@@ -1422,6 +1422,24 @@
       "duration_ms": 210447,
       "name": "All I Need To Hear",
       "url": "https://open.spotify.com/track/5WdMBJD7V5CVBTBdE2at2D"
+    },
+    {
+      "album": {
+        "name": "Lemonade",
+        "url": "https://open.spotify.com/album/7dK54iZuOxXFarGhXwEXfF"
+      },
+      "artists": [
+        {
+          "name": "Beyonc\u00e9",
+          "url": "https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 322000,
+      "name": "All Night",
+      "url": "https://open.spotify.com/track/7oAuqs6akGnPU3Tb00ZmyM"
     },
     {
       "album": {
@@ -4376,7 +4394,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-01",
+      "date_removed": null,
       "duration_ms": 189725,
       "name": "Body to Body",
       "url": "https://open.spotify.com/track/2rKkfc4VZ74FQDc1FF1Zo6"
@@ -6964,7 +6982,7 @@
       ],
       "date_added": "2023-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 218954,
       "name": "December",
       "url": "https://open.spotify.com/track/4oVdhvxZrKQTM9ZsUIZa3S"
@@ -13314,7 +13332,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-15",
+      "date_removed": null,
       "duration_ms": 227660,
       "name": "Into the Sun",
       "url": "https://open.spotify.com/track/1ZNolq7VI7efGlh2hb2VVr"
@@ -16347,6 +16365,24 @@
     },
     {
       "album": {
+        "name": "Lilin Kecil",
+        "url": "https://open.spotify.com/album/1evgcozyizlWSO604TXv3g"
+      },
+      "artists": [
+        {
+          "name": "Monica Christiana",
+          "url": "https://open.spotify.com/artist/2GqWsg2YJM3SRdIreM7f2h"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237321,
+      "name": "Lilin Kecil",
+      "url": "https://open.spotify.com/track/2nzziBrm3ibJX6JblNxoww"
+    },
+    {
+      "album": {
         "name": "GABRIEL",
         "url": "https://open.spotify.com/album/1WVIJaAboRSwJOe4u0n0Q7"
       },
@@ -17060,7 +17096,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 197000,
       "name": "Lugu",
       "url": "https://open.spotify.com/track/0VpYj9jndkaPDthq4edPyE"
@@ -18040,7 +18076,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 252200,
       "name": "Maukah Kau Menikah Denganku?",
       "url": "https://open.spotify.com/track/003fbsliPwJfMgylqwcoyV"
@@ -18182,6 +18218,24 @@
       "duration_ms": 196477,
       "name": "mejikuhibiniu",
       "url": "https://open.spotify.com/track/278PwGlIm7MxVTZud18Rx4"
+    },
+    {
+      "album": {
+        "name": "Lebih Indah",
+        "url": "https://open.spotify.com/album/0Gxnglx23wEe59QoWMux3x"
+      },
+      "artists": [
+        {
+          "name": "Adera",
+          "url": "https://open.spotify.com/artist/5puPe9ODwSfnmqy5cx90TC"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231520,
+      "name": "Melewatkanmu",
+      "url": "https://open.spotify.com/track/5oawnHJTadFBnI2SVSKhnf"
     },
     {
       "album": {
@@ -18376,7 +18430,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 263800,
       "name": "Mengapa",
       "url": "https://open.spotify.com/track/1QgYZyDzY22JkXbAuoYZBe"
@@ -20522,7 +20576,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 147500,
       "name": "Not Enough",
       "url": "https://open.spotify.com/track/2XiGA4e1c6xfISpypmJwGR"
@@ -21142,7 +21196,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182000,
       "name": "One More Time",
       "url": "https://open.spotify.com/track/0NURkwfi6Ys1KjAsEAUlTf"
@@ -26528,7 +26582,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 209552,
       "name": "Sio Nona",
       "url": "https://open.spotify.com/track/3NeXQoh5xzwjUQMrvd2GCC"
@@ -28178,7 +28232,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-11",
+      "date_removed": null,
       "duration_ms": 159007,
       "name": "SWIM",
       "url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712"
@@ -31417,6 +31471,24 @@
     },
     {
       "album": {
+        "name": "UNETHICAL",
+        "url": "https://open.spotify.com/album/32mbphXeA1oLTvew8yqmAy"
+      },
+      "artists": [
+        {
+          "name": "Faouzia",
+          "url": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219028,
+      "name": "UNETHICAL",
+      "url": "https://open.spotify.com/track/3uYyao8zgN91LptoaxnPZd"
+    },
+    {
+      "album": {
         "name": "Moments",
         "url": "https://open.spotify.com/album/1dLgjbdIu9r6PwJPj16GLo"
       },
@@ -31664,7 +31736,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 257828,
       "name": "Virus",
       "url": "https://open.spotify.com/track/0NBJqji0UphBMxLcoWjVc2"
@@ -31784,6 +31856,28 @@
       "duration_ms": 227552,
       "name": "Waktu",
       "url": "https://open.spotify.com/track/550cRAUyFceGpRSoOM5jv4"
+    },
+    {
+      "album": {
+        "name": "Tempat Aku Pulang",
+        "url": "https://open.spotify.com/album/0taklnqHpxYXy45sy5xaX3"
+      },
+      "artists": [
+        {
+          "name": "Fiersa Besari",
+          "url": "https://open.spotify.com/artist/06QVnTCdjs4jPKO0487EGV"
+        },
+        {
+          "name": "Thantri Sundari",
+          "url": "https://open.spotify.com/artist/5jVRSr4hRxxwEFeG3uWFGV"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 323956,
+      "name": "Waktu Yang Salah",
+      "url": "https://open.spotify.com/track/60yEWP8rZOK1ve27nt1Jy8"
     },
     {
       "album": {

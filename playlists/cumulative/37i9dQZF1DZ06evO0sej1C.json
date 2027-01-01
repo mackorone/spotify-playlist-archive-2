@@ -2187,6 +2187,28 @@
     },
     {
       "album": {
+        "name": "PAC-MAN",
+        "url": "https://open.spotify.com/album/6ZzjwxtJlBjhnN9IEba6Nr"
+      },
+      "artists": [
+        {
+          "name": "Yoss Bones",
+          "url": "https://open.spotify.com/artist/0SmgVe3giVHaJjGmIz8xA4"
+        },
+        {
+          "name": "Alan Dazmel",
+          "url": "https://open.spotify.com/artist/3C1SUHXW7THF8hkOP7Rekm"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188387,
+      "name": "PAC-MAN",
+      "url": "https://open.spotify.com/track/79xj5a1RMazSDaLwFLwKBQ"
+    },
+    {
+      "album": {
         "name": "Piensa En Mis Labios",
         "url": "https://open.spotify.com/album/28uLx5hVcVsqpS1vfW7szR"
       },
@@ -2392,7 +2414,7 @@
       ],
       "date_added": "2026-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 163960,
       "name": "Respira y ya",
       "url": "https://open.spotify.com/track/27BWtWPohMX3xWtcq2tKok"

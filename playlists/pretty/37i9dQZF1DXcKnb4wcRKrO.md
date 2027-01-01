@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcKnb4wcRKrO.md) - [plain]
 
 > Golden hour, apéritif, cozy time, beach wind\-down🍹 jazzy vibes & relaxed house beats
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,925 likes - 175 songs - 7 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 132,025 likes - 175 songs - 7 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

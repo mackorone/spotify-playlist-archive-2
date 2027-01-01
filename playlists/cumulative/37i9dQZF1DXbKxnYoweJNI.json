@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: BZARCO",
+  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover:  Gareth.T \u6e6f\u4ee4\u5c71",
   "name": "\u8072\u6027\u4e0d\u7f88",
   "tracks": [
     {
@@ -9154,7 +9154,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 216714,
       "name": "Hard to Compete",
       "url": "https://open.spotify.com/track/32apjrTDpeojTRwfrHrorG"
@@ -10266,7 +10266,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 136000,
       "name": "I love you so much",
       "url": "https://open.spotify.com/track/0J7qw1ytCPgMb5Z1JbDtFE"
@@ -12186,7 +12186,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223369,
       "name": "Leave Me Alone",
       "url": "https://open.spotify.com/track/3M8Ug4bbHuyEnM9BSmfAN6"
@@ -20312,7 +20312,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 164857,
       "name": "Superpower",
       "url": "https://open.spotify.com/track/5PITdnuRFeYVqpzLYMgvQl"
@@ -35159,6 +35159,24 @@
     },
     {
       "album": {
+        "name": "\u5348\u6642\u82b1",
+        "url": "https://open.spotify.com/album/35cEJofijx7bUvxtpfrOll"
+      },
+      "artists": [
+        {
+          "name": "OBSESS",
+          "url": "https://open.spotify.com/artist/1CnX88uQKiTPRNeFInBey9"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272000,
+      "name": "\u5348\u6642\u82b1",
+      "url": "https://open.spotify.com/track/4FVHveXHMWvkKGElpbebXr"
+    },
+    {
+      "album": {
         "name": "\u4ed9\u4eba\u638c\u65e5\u62a5\u793e",
         "url": "https://open.spotify.com/album/3UGuGErZdWgcVOOKqp9qSW"
       },
@@ -46340,7 +46358,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 202191,
       "name": "\u602a\u7269",
       "url": "https://open.spotify.com/track/6E0xUS0eYDbE7GuOmLZQei"
@@ -48518,7 +48536,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 182857,
       "name": "\u611b\u7684\u90a3\u6df1\u591c",
       "url": "https://open.spotify.com/track/5yMO9HIFYhqSLp9n8z0p0t"
@@ -54351,6 +54369,24 @@
     },
     {
       "album": {
+        "name": "\u4f60\u4e5f\u662f\u5922\u60f3\u5bb6",
+        "url": "https://open.spotify.com/album/6zxzXCIyZrIKWsb6FjAuJj"
+      },
+      "artists": [
+        {
+          "name": "Fire EX.",
+          "url": "https://open.spotify.com/artist/7qBIgabdHdcr6NLujDxWAU"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147919,
+      "name": "\u65b0\u6b4c\u4e03\u865f",
+      "url": "https://open.spotify.com/track/65LnjD9ZbADbB0tIepg82X"
+    },
+    {
+      "album": {
         "name": "\u65b0\u809d\u5bf6\u8c9d",
         "url": "https://open.spotify.com/album/3CWXEXu2DHz5fs3SLwv6EK"
       },
@@ -55170,7 +55206,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223907,
       "name": "\u661f\u6d77 Stardrift",
       "url": "https://open.spotify.com/track/55sR0BYnI9fuspTxUdRcz3"
@@ -57722,6 +57758,24 @@
       "duration_ms": 241878,
       "name": "\u671f\u76fc\u5c0d\u73fe\u5be6",
       "url": "https://open.spotify.com/track/6MbEeybTJH6NPX5ejJ2lEe"
+    },
+    {
+      "album": {
+        "name": "3\u2070",
+        "url": "https://open.spotify.com/album/4j92ZQ9w6nLCnEiIwrW6g2"
+      },
+      "artists": [
+        {
+          "name": "\u963f\u5bc6\u7279",
+          "url": "https://open.spotify.com/artist/2WpN5ddRbqM9mb2Xjxcy5l"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163626,
+      "name": "\u6728\u982d\u4eba",
+      "url": "https://open.spotify.com/track/6kcISGZgiQqkdrVdnlRN5b"
     },
     {
       "album": {
@@ -67377,6 +67431,24 @@
     },
     {
       "album": {
+        "name": "\u7b28\u86cb\u523a\u9752",
+        "url": "https://open.spotify.com/album/4CTfJQ0CGVBYzoNct9v3HB"
+      },
+      "artists": [
+        {
+          "name": "\u90b1\u6587\u5584",
+          "url": "https://open.spotify.com/artist/0RYU8HaUXF6QMqhqKwomIU"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189752,
+      "name": "\u7b28\u86cb\u523a\u9752",
+      "url": "https://open.spotify.com/track/3NvtOL6OP0HVEHawUaAv8p"
+    },
+    {
+      "album": {
         "name": "\u7b2c\u4e00\u5c01\u60c5\u66f8",
         "url": "https://open.spotify.com/album/1tDN1Y6T5UJur79ahhvMiX"
       },
@@ -70573,6 +70645,24 @@
     },
     {
       "album": {
+        "name": "\u6d6e\u6d6a\u8005:THE VAGRANTS",
+        "url": "https://open.spotify.com/album/2gNXCpsSREUlTTuAosbQK1"
+      },
+      "artists": [
+        {
+          "name": "CROSS METAL",
+          "url": "https://open.spotify.com/artist/1SQOv5L7mAZAw4igizn462"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253055,
+      "name": "\u82b1\u6703\u958b\u662f\u56e0\u6211\u5011\u7684\u773c\u6dda",
+      "url": "https://open.spotify.com/track/0croUIBi5NwDgygYXFVWPL"
+    },
+    {
+      "album": {
         "name": "\u82b1\u671f",
         "url": "https://open.spotify.com/album/1f9XBNl26V72W6yX8r7WzD"
       },
@@ -72308,6 +72398,28 @@
       "duration_ms": 236324,
       "name": "\u89c0\u4e16\u97f3",
       "url": "https://open.spotify.com/track/6om3Oj7Lv4loQiBhkOyxQS"
+    },
+    {
+      "album": {
+        "name": "\u89c0\u4e16\u97f3\u83e9\u85a9",
+        "url": "https://open.spotify.com/album/7hgwOOwPPQB1Hljho5Qh65"
+      },
+      "artists": [
+        {
+          "name": "Flesh Juicer",
+          "url": "https://open.spotify.com/artist/78ltY2tUrZpkWJ9CWYGZfl"
+        },
+        {
+          "name": "\u9673\u4e9e\u862d",
+          "url": "https://open.spotify.com/artist/3XxVdSWDoDukvxYG9aSssX"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 311503,
+      "name": "\u89c0\u4e16\u97f3\u83e9\u85a9",
+      "url": "https://open.spotify.com/track/4KZkUxznWbZSedAQSEkAUQ"
     },
     {
       "album": {
@@ -76870,6 +76982,24 @@
       "duration_ms": 230480,
       "name": "\u9084\u6c92\u505a\u7684\u4e8b",
       "url": "https://open.spotify.com/track/4I4VK5tjaajYZZnG3gVcEI"
+    },
+    {
+      "album": {
+        "name": "03",
+        "url": "https://open.spotify.com/album/5EToK7CNxl5CayNsJeU0fe"
+      },
+      "artists": [
+        {
+          "name": "Gareth.T",
+          "url": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161106,
+      "name": "\u9084\u6c92\u9867\u597d\u6211\u81ea\u5df1\uff0c\u600e\u6a23\u597d\u597d\u7167\u9867\u59b3",
+      "url": "https://open.spotify.com/track/1Mt4MVwPiT442PyEuARNhe"
     },
     {
       "album": {

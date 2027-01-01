@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-103 songs - 3 hr 47 min
+105 songs - 3 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -46,11 +46,13 @@
 | [Fureur juvénile](https://open.spotify.com/track/0WZumi2mX4GC80VEmJWnBY) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [La Bataille de Gaulle \- L'Âge de fer \(Bande originale du film\)](https://open.spotify.com/album/5LC1praIA0pjCadXz4oi1g) | 2:35 | 2026-10-03 | 2026-10-24 |
 | [Happier Than Ever](https://open.spotify.com/track/6fWZccypNFkuqyHxDBDHsr) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 1:31 | 2026-10-13 | 2026-11-01 |
 | [Home is with Me \(From "Lion" Soundtrack\)](https://open.spotify.com/track/5ZHJmO38v8A345OirQcdeG) | [Dustin O'Halloran](https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq), [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Lion \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6UtJtWa2IqLnRYHRPIhaNC) | 3:15 | 2026-10-03 | 2026-11-25 |
+| [How Does This Sound?](https://open.spotify.com/track/18kcW5I1cHwC2HmRdsyf8M) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 1:02 | 2027-01-01 |  |
 | [I Hope That I Don't Fall in Love with You \(From "Adrift" Soundtrack\)](https://open.spotify.com/track/5I1UFaot9CKa5BA26yGePX) | [Emilíana Torrini](https://open.spotify.com/artist/08j69Ndyx1P7RLO3Janb5P), [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Adrift \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/35GBJFBQHC4SEkI4Y4XUjd) | 3:42 | 2026-10-03 |  |
 | [I Want You](https://open.spotify.com/track/4bOIqLNSQnQVfAaQ7kSrim) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 1:17 | 2026-10-19 | 2026-11-02 |
-| [I Will Go](https://open.spotify.com/track/1m9U7DyLvuBtOo15EPQ6q7) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Stowaway \(Music from the Netflix Film\)](https://open.spotify.com/album/3DCXB1BcqnaRnvJLEiAlBs) | 2:16 | 2026-12-14 |  |
+| [I Will Go](https://open.spotify.com/track/1m9U7DyLvuBtOo15EPQ6q7) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Stowaway \(Music from the Netflix Film\)](https://open.spotify.com/album/3DCXB1BcqnaRnvJLEiAlBs) | 2:16 | 2026-12-14 | 2027-01-01 |
 | [I Would Choose John](https://open.spotify.com/track/0GTaPSdoGPwwaUXjyP2rqq) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Conclave \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N) | 0:47 | 2026-11-05 |  |
 | [Inclination Is Flattening](https://open.spotify.com/track/0kLA70O8edOE6qDHIGIzcB) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [A House Of Dynamite \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/1hUQ6j8EMIi4LZ4WjZtnmm) | 2:46 | 2026-10-03 |  |
+| [Into the Solar Storm](https://open.spotify.com/track/4WkXnyltEKtChpF2EB3pe4) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Stowaway \(Music from the Netflix Film\)](https://open.spotify.com/album/3DCXB1BcqnaRnvJLEiAlBs) | 3:28 | 2027-01-01 |  |
 | [Ironic](https://open.spotify.com/track/5zbhm8VEsrcIsdmSNvgJNI) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Classical Piano \- Peaceful music to fall asleep](https://open.spotify.com/album/7tUACpaBwLPreYrkYG5DWk) | 1:52 | 2026-12-11 |  |
 | [June 4th](https://open.spotify.com/track/0eoahcjjuYaUhmOuxGjgd6) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Pressure \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K) | 1:38 | 2026-11-05 | 2026-11-18 |
 | [Just a Message](https://open.spotify.com/track/6Aqre0DFOeILYYMDt2lQzo) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Clayface \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M) | 2:10 | 2026-10-31 | 2026-12-18 |

@@ -1,6 +1,6 @@
 {
   "description": "Your ultimate gym playlist featuring upbeat Marathi tracks.",
-  "num_followers": 40570,
+  "num_followers": 40581,
   "original_name": "Marathi Workout",
   "owner": {
     "name": "Spotify",
@@ -427,22 +427,6 @@
     {
       "added_at": "2026-12-15 07:40:38",
       "album": {
-        "name": "Angar Bhangar Nay Rr - Single",
-        "url": "https://open.spotify.com/album/0tbwtoIOv2PyS1hPr5kwRg"
-      },
-      "artists": [
-        {
-          "name": "Madhur Milind Shinde",
-          "url": "https://open.spotify.com/artist/0H2K4pNnOqpTXf4eVCvk5J"
-        }
-      ],
-      "duration_ms": 217253,
-      "name": "Angaar Bhangar Nai Rr",
-      "url": "https://open.spotify.com/track/4FXuuc4lb1CfTOfcKny9G1"
-    },
-    {
-      "added_at": "2026-12-15 07:40:38",
-      "album": {
         "name": "Mamachya Gavala - Kratex Remix",
         "url": "https://open.spotify.com/album/6BNKdnEmPOqzRauarspPCQ"
       },
@@ -459,6 +443,22 @@
       "duration_ms": 195234,
       "name": "Mamachya Gavala - Kratex Remix",
       "url": "https://open.spotify.com/track/2a0SIkpwz7tWP9fKrNrx07"
+    },
+    {
+      "added_at": "2026-12-15 07:40:38",
+      "album": {
+        "name": "Angar Bhangar Nay Rr - Single",
+        "url": "https://open.spotify.com/album/0tbwtoIOv2PyS1hPr5kwRg"
+      },
+      "artists": [
+        {
+          "name": "Madhur Milind Shinde",
+          "url": "https://open.spotify.com/artist/0H2K4pNnOqpTXf4eVCvk5J"
+        }
+      ],
+      "duration_ms": 217253,
+      "name": "Angaar Bhangar Nai Rr",
+      "url": "https://open.spotify.com/track/4FXuuc4lb1CfTOfcKny9G1"
     },
     {
       "added_at": "2026-12-15 07:40:38",
@@ -523,6 +523,26 @@
     {
       "added_at": "2026-12-15 07:40:38",
       "album": {
+        "name": "Zapuk Zupuk (From \"Zapuk Zupuk\")",
+        "url": "https://open.spotify.com/album/24KadeH1xYQHcrxaiFsY8n"
+      },
+      "artists": [
+        {
+          "name": "Kratex",
+          "url": "https://open.spotify.com/artist/3Gowc3dedLQgQAt4y0gPBo"
+        },
+        {
+          "name": "PATYA THE DOC",
+          "url": "https://open.spotify.com/artist/67bgYV3B0briff1AeDe5O0"
+        }
+      ],
+      "duration_ms": 154137,
+      "name": "Zapuk Zupuk (From \"Zapuk Zupuk\")",
+      "url": "https://open.spotify.com/track/5tR33Cc72be8P3iDW38TMC"
+    },
+    {
+      "added_at": "2026-12-15 07:40:38",
+      "album": {
         "name": "Ghotala Ghotala Zala (From \"Partu\")",
         "url": "https://open.spotify.com/album/5hIPPeiKwlJlVx9oPVWGZK"
       },
@@ -543,26 +563,6 @@
       "duration_ms": 261120,
       "name": "Ghotala Ghotala Zala - From \"Partu\"",
       "url": "https://open.spotify.com/track/6OAtCKHAwyxfUK3Jw8ggNw"
-    },
-    {
-      "added_at": "2026-12-15 07:40:38",
-      "album": {
-        "name": "Zapuk Zupuk (From \"Zapuk Zupuk\")",
-        "url": "https://open.spotify.com/album/24KadeH1xYQHcrxaiFsY8n"
-      },
-      "artists": [
-        {
-          "name": "Kratex",
-          "url": "https://open.spotify.com/artist/3Gowc3dedLQgQAt4y0gPBo"
-        },
-        {
-          "name": "PATYA THE DOC",
-          "url": "https://open.spotify.com/artist/67bgYV3B0briff1AeDe5O0"
-        }
-      ],
-      "duration_ms": 154137,
-      "name": "Zapuk Zupuk (From \"Zapuk Zupuk\")",
-      "url": "https://open.spotify.com/track/5tR33Cc72be8P3iDW38TMC"
     },
     {
       "added_at": "2026-12-15 07:40:38",

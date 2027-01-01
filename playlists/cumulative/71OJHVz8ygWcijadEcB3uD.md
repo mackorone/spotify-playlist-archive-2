@@ -4,7 +4,7 @@
 
 > Listen to the best Rock musics🔥.
 
-555 songs - 1 day 9 hr 44 min
+557 songs - 1 day 9 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -133,6 +133,7 @@
 | [Echoes Of You](https://open.spotify.com/track/31acji34PHBBhRghyzOslO) | [Woytinek AI Music](https://open.spotify.com/artist/6klSDm3TJW4K2iJgXhOShO) | [Echoes Of You](https://open.spotify.com/album/2szjVkJIog1a6V01GynIrT) | 3:39 | 2026-12-08 |  |
 | [Eclipsed](https://open.spotify.com/track/6qlo6MM1bgDs9CXogcv36I) | [Sol Marineris](https://open.spotify.com/artist/6fLLkzsoaz9ceyLoGYmUIP) | [Intergral](https://open.spotify.com/album/7JEu5A8qrgZfy3o0PDKKeS) | 7:39 | 2025-05-16 | 2026-12-05 |
 | [Efimero Amor](https://open.spotify.com/track/6Ms8BHznJ328BEW4hGPEo1) | [Kort Funes](https://open.spotify.com/artist/5C5AL8ee4M0UzxPxjK1oLQ) | [Efimero Amor](https://open.spotify.com/album/1CGTRd3Gm6f8d5tQTqcvtR) | 4:44 | 2025-07-19 | 2026-12-09 |
+| [Eimaste Kati](https://open.spotify.com/track/7ptX88NyQcOBJ0vDW2Cb95) | [O KANENAS](https://open.spotify.com/artist/0gW8xjhBaC0eO8xyS5lZDa) | [Ikaros](https://open.spotify.com/album/6Qado2dLei7Ds5PNmstEc2) | 2:38 | 2026-12-31 |  |
 | [El Aroma](https://open.spotify.com/track/2ybADiuLbB1QmHl7OCwr0d) | [Macías](https://open.spotify.com/artist/12tb38v6ePm4N3MSLWQVzu) | [El Aroma](https://open.spotify.com/album/1rXoeuRFsnBsUbpsTJWW6b) | 5:16 | 2025-07-19 | 2026-12-05 |
 | [El Desquiciado](https://open.spotify.com/track/3aib3IBNttRzfjmN0kWDNH) | [Delta III](https://open.spotify.com/artist/7vnVUSuq3nO1HtxrmnCu9C) | [El Desquiciado](https://open.spotify.com/album/2GIqlknsxnwlKFb8BLgg6s) | 3:43 | 2026-12-08 |  |
 | [elvira](https://open.spotify.com/track/1MN0j7rkRyjKHNnpPrRI6p) | [The Links](https://open.spotify.com/artist/2TFSpXVPNjJAFyFbzitt3c) | [elvira](https://open.spotify.com/album/51zYMlPIqJDH3m6h0QdJrI) | 4:13 | 2025-05-16 | 2026-12-05 |
@@ -213,6 +214,7 @@
 | [Hole](https://open.spotify.com/track/1iDaDysxZIFXMV5zsaAtQO) | [GLDN](https://open.spotify.com/artist/7DFqTND6l3CivKuXFL7zfW) | [Hole](https://open.spotify.com/album/1guyh9GvPGbcSapfaLQXp6) | 4:06 | 2025-04-06 | 2026-12-05 |
 | [Hollywood Driving](https://open.spotify.com/track/7aSHhcdRp841uT4ZnARyeo) | [Nick Snow](https://open.spotify.com/artist/5N7waesGmq9Hjt9A3wjwoD) | [Hollywood Driving](https://open.spotify.com/album/6gOY4u6Fznu1g93BGlbUkB) | 3:17 | 2025-07-19 | 2026-12-09 |
 | [Hometown Zeroes for 2](https://open.spotify.com/track/2e96ZZJK46C2CcWu8MoHdL) | [Transmission Lost](https://open.spotify.com/artist/00gOHpiyGX2hk8A0CokPHA) | [Hometown Zeroes for 2](https://open.spotify.com/album/423XKUAAYtHruYFOf5cZv4) | 3:51 | 2025-04-06 | 2026-12-05 |
+| [Hurricane](https://open.spotify.com/track/6VNJ3lVUQe1fxE0Xj0KHGq) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Hurricane](https://open.spotify.com/album/1PJK4bgT3KLWU3Knc1EiCz) | 5:13 | 2026-12-31 |  |
 | [Hurt \- Acoustic version](https://open.spotify.com/track/7oHo2ZVZv7qdh9QQWzBqAE) | [Juan El Grande](https://open.spotify.com/artist/1EKGn7PcgUA19OXlhZ7xgS) | [ACOUSTICA](https://open.spotify.com/album/76DhNiFLObT6yMpRpyBzM4) | 3:59 | 2025-07-19 | 2026-12-09 |
 | [Hyperbolic Teenage Lovesong](https://open.spotify.com/track/2pQDIWaiXHOZfWu9oFTcEU) | [Zachary Friederich](https://open.spotify.com/artist/63vqahfTVk1h3kpU2o7JKk) | [Power Pop](https://open.spotify.com/album/21Y2kLg41ALfI4rXoReJHE) | 4:53 | 2025-08-01 | 2026-12-05 |
 | [Hysterical](https://open.spotify.com/track/7rJg8NQKTudRHeZtKx3mIS) | [Breathing Tales](https://open.spotify.com/artist/2ZFi7bp6R1cFiPxT0Q7P0I) | [Hysterical](https://open.spotify.com/album/3YMHuGtsMnpOQZhQl6rMME) | 4:19 | 2025-07-19 | 2026-12-05 |

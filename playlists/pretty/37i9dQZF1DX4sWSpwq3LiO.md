@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4sWSpwq3LiO.md) - [plain]
 
 > Peaceful piano to help you slow down, breathe, and relax.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,920,522 likes - 125 songs - 5 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,920,517 likes - 125 songs - 5 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,27 +27,27 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4sWSpwq3LiO.md) - [plain]
 | 17 | [The Long Way Home](https://open.spotify.com/track/0as3Ar1l4C2iHxQhhy7GIS) | [Elio Esyro](https://open.spotify.com/artist/6pYzoU8lYhRzfHPGAJkVe6) | [The Long Way Home](https://open.spotify.com/album/7xPC0t2qN4l3dIrh8vfWTY) | 2:05 |
 | 18 | [After Behind](https://open.spotify.com/track/4YshxqoJx1FabSZY7hTSDl) | [Martes Fiore](https://open.spotify.com/artist/4iyGWBpdODMrJp3DRotA9W) | [After Behind](https://open.spotify.com/album/2RHzlA9S4Vkj0IExS3X8MP) | 2:15 |
 | 19 | [Soft Rain](https://open.spotify.com/track/3C1YOgC9O7ecXCnlkkQAVR) | [Saverio Lobeone](https://open.spotify.com/artist/0nAp5pLclY53Fdzm3cdm5N) | [Soft Rain](https://open.spotify.com/album/0hvw1dqFx2BgQ8GGtTbH5y) | 2:16 |
-| 20 | [The Rain Comes](https://open.spotify.com/track/7ssNeiUcAO5XIHLX4YOvwR) | [Terracciano](https://open.spotify.com/artist/0Kk92lO49EF9Bk39qRycLl) | [The Rain Comes](https://open.spotify.com/album/3qLRl19QP6bwOvwhT849td) | 2:55 |
-| 21 | [Arbor](https://open.spotify.com/track/0BDaM0EnJiCl6jmWAIERk3) | [Samuel Kees](https://open.spotify.com/artist/6KGVoP7dCFZ2FILUCCj4rn) | [Arbor](https://open.spotify.com/album/3UqI8H7dI34eg3yTf7aa1C) | 2:35 |
-| 22 | [At The Edge Of Light](https://open.spotify.com/track/3BNfBGWpsyOF3JPl1QxfkQ) | [Arlo Thiem](https://open.spotify.com/artist/7eUaOSOuEptG91onQNFSCd) | [At The Edge Of Light](https://open.spotify.com/album/0v48kH9FPiWsImYzQZ0LXi) | 2:43 |
-| 23 | [The Quiet Between](https://open.spotify.com/track/0BWcCMkMw75STcuMW8eW1a) | [Lucien Vallière](https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G) | [The Quiet Between](https://open.spotify.com/album/55yv2sPr3hft3RFBqI6Ff3) | 3:01 |
-| 24 | [Vy](https://open.spotify.com/track/3Zx0Tl2eWcJbQGH5bAxZjP) | [Andreas Björkstrand](https://open.spotify.com/artist/4C0SwV2WJqRW290Xz2HIfV) | [Vy](https://open.spotify.com/album/59ErMAvHeDcEtrvaC0Gw3T) | 2:37 |
-| 25 | [Introspection](https://open.spotify.com/track/3FcaSznqduNCvDmQOXF4aE) | [Kyo Himura](https://open.spotify.com/artist/3zJyClRhsSeHXs3PAHMRC1) | [Introspection](https://open.spotify.com/album/7BZ6Sdo0vSiolntOc2xTtk) | 2:20 |
-| 26 | [Last Light](https://open.spotify.com/track/3932goXgKPODhBKfAIaeuo) | [Alexandru Andrei Popescu](https://open.spotify.com/artist/7mDY8ZdBUwI5RNx8LZWbzp) | [Last Light](https://open.spotify.com/album/587YrMwGDJoET6yIwDaNUA) | 2:31 |
-| 27 | [Veranda](https://open.spotify.com/track/4XoxeBjlebxva3UpSBULCl) | [Silvenna](https://open.spotify.com/artist/0EpNnTSU5DHuYwSdMMRyfw) | [Veranda](https://open.spotify.com/album/3GZqBOHrpOyPFQu1ux6n2F) | 2:21 |
-| 28 | [Before We Knew](https://open.spotify.com/track/6U20TztvUrp7ccU75MAvIX) | [Eigil Leuc](https://open.spotify.com/artist/7nseZgS00tkLotjF6GbGrt) | [Before We Knew](https://open.spotify.com/album/5Gt05duxvTbV2BIsNCGxgY) | 2:46 |
-| 29 | [Norvind](https://open.spotify.com/track/4oKCvwy2l6AscLtYB4BHlE) | [Waylen Orson](https://open.spotify.com/artist/0MiPwC4KkJlyM17wLHZViw) | [Norvind](https://open.spotify.com/album/37CoYcioNl1f7xqO1ouUK4) | 2:25 |
-| 30 | [This Moment](https://open.spotify.com/track/7xyIb53JCp8AK3KAZBa52g) | [Henry Flower](https://open.spotify.com/artist/297mB3xOXz7lxYcIY6Ur5E) | [This Moment](https://open.spotify.com/album/0PgYMfeVwjDiOAbrO8h8ce) | 2:08 |
-| 31 | [Moonwashed](https://open.spotify.com/track/1WRLkUlswmzxHQXRGCzSV4) | [Nerina Fiore](https://open.spotify.com/artist/3e6xOwpoOPEZGZsIuMcvRS) | [Moonwashed](https://open.spotify.com/album/4pPHdwOeEto1E9eKshWzeb) | 3:07 |
-| 32 | [Traces of You](https://open.spotify.com/track/4OQgJlKMVBPX4FnLjb8TSZ) | [Cole Neumann](https://open.spotify.com/artist/74auvTTfi03X3mGsJxUqEi) | [Traces of You](https://open.spotify.com/album/4BHGf8ANbCZsRjcsaoaI6h) | 3:08 |
-| 33 | [Moving on](https://open.spotify.com/track/6G8LanLXd3GVoae2jwx4bE) | [Tankeflukt](https://open.spotify.com/artist/5AlAiT9n6MGUG2Lron7jB1) | [Moving on](https://open.spotify.com/album/2YbzBN9aTNdoV4g5nj1iB7) | 2:52 |
-| 34 | [Serelle](https://open.spotify.com/track/3ZeQ7nVHkmKpbJAE7GXEIf) | [Gregory Velvet](https://open.spotify.com/artist/59NyDOVfIi9ytVaEicIVrm) | [Serelle](https://open.spotify.com/album/2mTyq2gfRiFP07DMwLhLpy) | 2:34 |
-| 35 | [Wet Pavement](https://open.spotify.com/track/1auOHHVxDzL9gGj3Tg4rlk) | [Lina Emsen](https://open.spotify.com/artist/1zwP5uOqLuMBII0dRnkBqX) | [Wet Pavement](https://open.spotify.com/album/0K1dL5n76pd9ZpOOC7C2dM) | 3:04 |
-| 36 | [Vows](https://open.spotify.com/track/4sUMe29O588OnzPopccTpz) | [Thomas Perceval](https://open.spotify.com/artist/42lfxltT65SVNLR6kypDU5) | [Vows](https://open.spotify.com/album/2riHc7KNEL07eltyfYqza1) | 2:24 |
-| 37 | [Echoes of You](https://open.spotify.com/track/2hSUqh1OczGasf8R2Oz1lj) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [Echoes of You](https://open.spotify.com/album/418jOiUHb4MVmVWidMsURU) | 2:51 |
-| 38 | [Iris Dreams](https://open.spotify.com/track/5J6F9xmKo1gTw5IUjVTOx8) | [Sander Von](https://open.spotify.com/artist/0RVOnkqRPANxZjA0PWhY6t) | [Iris Dreams](https://open.spotify.com/album/4ugFb5qHziqHnAHWG8GZ9v) | 2:21 |
-| 39 | [Peaceful Joy](https://open.spotify.com/track/6tjTkfFbTufMZb0JgO6mQm) | [Sander Von](https://open.spotify.com/artist/0RVOnkqRPANxZjA0PWhY6t) | [Peaceful Joy](https://open.spotify.com/album/6dlqvlMru8YE49a4AgpnJk) | 2:37 |
-| 40 | [Silent Currents](https://open.spotify.com/track/14ef9hqfpbc1aLkDs9gnf8) | [Sine Hats](https://open.spotify.com/artist/3QotXq2Hkg6Shoivd6GP71) | [Silent Currents](https://open.spotify.com/album/1DX172AwlZMpWRtCrT9M7p) | 2:02 |
+| 20 | [Arbor](https://open.spotify.com/track/0BDaM0EnJiCl6jmWAIERk3) | [Samuel Kees](https://open.spotify.com/artist/6KGVoP7dCFZ2FILUCCj4rn) | [Arbor](https://open.spotify.com/album/3UqI8H7dI34eg3yTf7aa1C) | 2:35 |
+| 21 | [At The Edge Of Light](https://open.spotify.com/track/3BNfBGWpsyOF3JPl1QxfkQ) | [Arlo Thiem](https://open.spotify.com/artist/7eUaOSOuEptG91onQNFSCd) | [At The Edge Of Light](https://open.spotify.com/album/0v48kH9FPiWsImYzQZ0LXi) | 2:43 |
+| 22 | [The Quiet Between](https://open.spotify.com/track/0BWcCMkMw75STcuMW8eW1a) | [Lucien Vallière](https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G) | [The Quiet Between](https://open.spotify.com/album/55yv2sPr3hft3RFBqI6Ff3) | 3:01 |
+| 23 | [Vy](https://open.spotify.com/track/3Zx0Tl2eWcJbQGH5bAxZjP) | [Andreas Björkstrand](https://open.spotify.com/artist/4C0SwV2WJqRW290Xz2HIfV) | [Vy](https://open.spotify.com/album/59ErMAvHeDcEtrvaC0Gw3T) | 2:37 |
+| 24 | [Introspection](https://open.spotify.com/track/3FcaSznqduNCvDmQOXF4aE) | [Kyo Himura](https://open.spotify.com/artist/3zJyClRhsSeHXs3PAHMRC1) | [Introspection](https://open.spotify.com/album/7BZ6Sdo0vSiolntOc2xTtk) | 2:20 |
+| 25 | [Last Light](https://open.spotify.com/track/3932goXgKPODhBKfAIaeuo) | [Alexandru Andrei Popescu](https://open.spotify.com/artist/7mDY8ZdBUwI5RNx8LZWbzp) | [Last Light](https://open.spotify.com/album/587YrMwGDJoET6yIwDaNUA) | 2:31 |
+| 26 | [Veranda](https://open.spotify.com/track/4XoxeBjlebxva3UpSBULCl) | [Silvenna](https://open.spotify.com/artist/0EpNnTSU5DHuYwSdMMRyfw) | [Veranda](https://open.spotify.com/album/3GZqBOHrpOyPFQu1ux6n2F) | 2:21 |
+| 27 | [Before We Knew](https://open.spotify.com/track/6U20TztvUrp7ccU75MAvIX) | [Eigil Leuc](https://open.spotify.com/artist/7nseZgS00tkLotjF6GbGrt) | [Before We Knew](https://open.spotify.com/album/5Gt05duxvTbV2BIsNCGxgY) | 2:46 |
+| 28 | [Norvind](https://open.spotify.com/track/4oKCvwy2l6AscLtYB4BHlE) | [Waylen Orson](https://open.spotify.com/artist/0MiPwC4KkJlyM17wLHZViw) | [Norvind](https://open.spotify.com/album/37CoYcioNl1f7xqO1ouUK4) | 2:25 |
+| 29 | [This Moment](https://open.spotify.com/track/7xyIb53JCp8AK3KAZBa52g) | [Henry Flower](https://open.spotify.com/artist/297mB3xOXz7lxYcIY6Ur5E) | [This Moment](https://open.spotify.com/album/0PgYMfeVwjDiOAbrO8h8ce) | 2:08 |
+| 30 | [Moonwashed](https://open.spotify.com/track/1WRLkUlswmzxHQXRGCzSV4) | [Nerina Fiore](https://open.spotify.com/artist/3e6xOwpoOPEZGZsIuMcvRS) | [Moonwashed](https://open.spotify.com/album/4pPHdwOeEto1E9eKshWzeb) | 3:07 |
+| 31 | [Traces of You](https://open.spotify.com/track/4OQgJlKMVBPX4FnLjb8TSZ) | [Cole Neumann](https://open.spotify.com/artist/74auvTTfi03X3mGsJxUqEi) | [Traces of You](https://open.spotify.com/album/4BHGf8ANbCZsRjcsaoaI6h) | 3:08 |
+| 32 | [Moving on](https://open.spotify.com/track/6G8LanLXd3GVoae2jwx4bE) | [Tankeflukt](https://open.spotify.com/artist/5AlAiT9n6MGUG2Lron7jB1) | [Moving on](https://open.spotify.com/album/2YbzBN9aTNdoV4g5nj1iB7) | 2:52 |
+| 33 | [Serelle](https://open.spotify.com/track/3ZeQ7nVHkmKpbJAE7GXEIf) | [Gregory Velvet](https://open.spotify.com/artist/59NyDOVfIi9ytVaEicIVrm) | [Serelle](https://open.spotify.com/album/2mTyq2gfRiFP07DMwLhLpy) | 2:34 |
+| 34 | [Wet Pavement](https://open.spotify.com/track/1auOHHVxDzL9gGj3Tg4rlk) | [Lina Emsen](https://open.spotify.com/artist/1zwP5uOqLuMBII0dRnkBqX) | [Wet Pavement](https://open.spotify.com/album/0K1dL5n76pd9ZpOOC7C2dM) | 3:04 |
+| 35 | [Vows](https://open.spotify.com/track/4sUMe29O588OnzPopccTpz) | [Thomas Perceval](https://open.spotify.com/artist/42lfxltT65SVNLR6kypDU5) | [Vows](https://open.spotify.com/album/2riHc7KNEL07eltyfYqza1) | 2:24 |
+| 36 | [Echoes of You](https://open.spotify.com/track/2hSUqh1OczGasf8R2Oz1lj) | [Friedrich Hahn](https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C) | [Echoes of You](https://open.spotify.com/album/418jOiUHb4MVmVWidMsURU) | 2:51 |
+| 37 | [Iris Dreams](https://open.spotify.com/track/5J6F9xmKo1gTw5IUjVTOx8) | [Sander Von](https://open.spotify.com/artist/0RVOnkqRPANxZjA0PWhY6t) | [Iris Dreams](https://open.spotify.com/album/4ugFb5qHziqHnAHWG8GZ9v) | 2:21 |
+| 38 | [Peaceful Joy](https://open.spotify.com/track/6tjTkfFbTufMZb0JgO6mQm) | [Sander Von](https://open.spotify.com/artist/0RVOnkqRPANxZjA0PWhY6t) | [Peaceful Joy](https://open.spotify.com/album/6dlqvlMru8YE49a4AgpnJk) | 2:37 |
+| 39 | [Silent Currents](https://open.spotify.com/track/14ef9hqfpbc1aLkDs9gnf8) | [Sine Hats](https://open.spotify.com/artist/3QotXq2Hkg6Shoivd6GP71) | [Silent Currents](https://open.spotify.com/album/1DX172AwlZMpWRtCrT9M7p) | 2:02 |
+| 40 | [The Rain Comes](https://open.spotify.com/track/7ssNeiUcAO5XIHLX4YOvwR) | [Terracciano](https://open.spotify.com/artist/0Kk92lO49EF9Bk39qRycLl) | [The Rain Comes](https://open.spotify.com/album/3qLRl19QP6bwOvwhT849td) | 2:55 |
 | 41 | [Touch](https://open.spotify.com/track/5KqPklnt0motIzsG1mJkWc) | [Caye Skye](https://open.spotify.com/artist/3ocLLPDmkfgvjHZ5Yn10oW) | [Touch](https://open.spotify.com/album/6RJGBTIExhdmcKAThYYNuy) | 2:23 |
 | 42 | [Lake Hillier](https://open.spotify.com/track/54A6RJHyIqUXbBQGDDJ0M7) | [Damien May](https://open.spotify.com/artist/0WTFaMNzMsXGgCGJpYX3Ou) | [Lake Hillier](https://open.spotify.com/album/0SDEFlWrBcdHIxtQcQyLrg) | 2:02 |
 | 43 | [The Distance Between Us](https://open.spotify.com/track/4d9ORvnSV7lkOtobYvaOvx) | [Sigrid Vega](https://open.spotify.com/artist/5mK058CiyrTC9IJtBMGixs) | [The Distance Between Us](https://open.spotify.com/album/1src0xqncI2UNcI0wp2uAi) | 2:03 |
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4sWSpwq3LiO.md) - [plain]
 | 124 | [Through The Blue \- Piano Version](https://open.spotify.com/track/5gbZe9oyXXQDMLXFGsR4YC) | [Roger Eno](https://open.spotify.com/artist/7JCthCuu5Wmxv2avqVFolo) | [Through The Blue \(Piano Version\)](https://open.spotify.com/album/3Qq8Z12Xl0i4mWhwNljTFx) | 3:45 |
 | 125 | [Resta Con Me](https://open.spotify.com/track/11kyoJkQePM8zW2kEozhFu) | [Niwa Nova](https://open.spotify.com/artist/0R0y4nv4vZlqcgbNYVhwIo) | [Resta Con Me](https://open.spotify.com/album/2BHogXZFHfpMP5qpGYwdqg) | 2:09 |
 
-Snapshot ID: `AAAAACsdTft656LLqPCAK4AIs1hhwxti`
+Snapshot ID: `AAAAAEl0dTEfutN/rq3pHAOGws4TUo8l`

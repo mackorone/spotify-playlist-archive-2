@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2026-03-01",
   "description": "Create new habits in the new year with gentle Ambient meditations. ",
-  "name": "Deep Meditation 2026",
+  "name": "Deep Meditation 2027",
   "tracks": [
     {
       "album": {
@@ -387,6 +387,24 @@
     },
     {
       "album": {
+        "name": "Celestial Equator",
+        "url": "https://open.spotify.com/album/4PMxCaYEuW2r0HVAKm560o"
+      },
+      "artists": [
+        {
+          "name": "Infinite Field",
+          "url": "https://open.spotify.com/artist/4k5wUzbeVt1nviNANoqMI2"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200338,
+      "name": "Celestial Equator",
+      "url": "https://open.spotify.com/track/5e5L600nlVClP0Xiu7Gooi"
+    },
+    {
+      "album": {
         "name": "Celestial Glowing",
         "url": "https://open.spotify.com/album/4BCdfkLMcz30i1U7dlKIfs"
       },
@@ -456,6 +474,24 @@
       "duration_ms": 159250,
       "name": "Compasiva",
       "url": "https://open.spotify.com/track/1hSjNgMBHra6UkCj9fKtet"
+    },
+    {
+      "album": {
+        "name": "Continental Exhaust",
+        "url": "https://open.spotify.com/album/3MC2DTL9qxa1UbLM53njqQ"
+      },
+      "artists": [
+        {
+          "name": "Kichiro Acone",
+          "url": "https://open.spotify.com/artist/53SjHBIMAXANrkkv8OOwL5"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "Continental Exhaust",
+      "url": "https://open.spotify.com/track/658kNYA7ZWU3i95YHszAOU"
     },
     {
       "album": {
@@ -794,7 +830,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 198857,
       "name": "Elfic Mantra",
       "url": "https://open.spotify.com/track/089t8knhOvdhOaMphM09Ch"
@@ -870,6 +906,24 @@
       "duration_ms": 148524,
       "name": "Eternal Light",
       "url": "https://open.spotify.com/track/4jdDINU5fK1rrTJdJrnYXD"
+    },
+    {
+      "album": {
+        "name": "Ethereal Horizon",
+        "url": "https://open.spotify.com/album/7hWbYSfzVDcbVuKUY9jH6S"
+      },
+      "artists": [
+        {
+          "name": "Astral Explorer",
+          "url": "https://open.spotify.com/artist/1fjKsjdXzZamHF2i4egX3N"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167375,
+      "name": "Ethereal Horizon",
+      "url": "https://open.spotify.com/track/3dPch7wUdA0J3Ru1J2SccP"
     },
     {
       "album": {
@@ -1053,6 +1107,24 @@
     },
     {
       "album": {
+        "name": "Forgiveness",
+        "url": "https://open.spotify.com/album/47pHxqxaZThkyd4vPJRNXh"
+      },
+      "artists": [
+        {
+          "name": "Johann Eder",
+          "url": "https://open.spotify.com/artist/0aCbxLi0ypSIj30oAT4T3o"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173664,
+      "name": "Forgiveness",
+      "url": "https://open.spotify.com/track/4Arx9qzYLy4OHGfY9gLL2W"
+    },
+    {
+      "album": {
         "name": "Forgotten Memories",
         "url": "https://open.spotify.com/album/51AuwMNupaeJ0guXR97oMG"
       },
@@ -1086,6 +1158,42 @@
       "duration_ms": 195200,
       "name": "Fragments of Dawn",
       "url": "https://open.spotify.com/track/5oQQ40UbAi8Ta1kCNtftE5"
+    },
+    {
+      "album": {
+        "name": "Gentle Air",
+        "url": "https://open.spotify.com/album/5lLmThQWFLEqQl5LVLDnez"
+      },
+      "artists": [
+        {
+          "name": "August Cole",
+          "url": "https://open.spotify.com/artist/6eHsrWVVrIr0IlQTbMJE8O"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148500,
+      "name": "Gentle Air",
+      "url": "https://open.spotify.com/track/6c0HYnt1CQmoK29ubDi8Zv"
+    },
+    {
+      "album": {
+        "name": "Gentle Soul",
+        "url": "https://open.spotify.com/album/5lL7TMuGt2xl4wTsZzAvov"
+      },
+      "artists": [
+        {
+          "name": "Howling Winds",
+          "url": "https://open.spotify.com/artist/3oRIhCYM75fKWEx2IQUPB0"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161013,
+      "name": "Gentle Soul",
+      "url": "https://open.spotify.com/track/46lH4l3YkP9IwtoEjwkYm1"
     },
     {
       "album": {
@@ -1467,6 +1575,24 @@
     },
     {
       "album": {
+        "name": "Light",
+        "url": "https://open.spotify.com/album/49HYyMccjy2rPwnhyWxQMP"
+      },
+      "artists": [
+        {
+          "name": "Orchestrate the Universe",
+          "url": "https://open.spotify.com/artist/1zNZgpcWzRGBIxYh815Mim"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153437,
+      "name": "Light",
+      "url": "https://open.spotify.com/track/7aBoJSeSWakraNsxKk2xBs"
+    },
+    {
+      "album": {
         "name": "Lumination",
         "url": "https://open.spotify.com/album/6lfzqWfiV0etiC87ZU0r7l"
       },
@@ -1478,7 +1604,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 207692,
       "name": "Lumination",
       "url": "https://open.spotify.com/track/14qEOt6tE09O8QbrA4EkIJ"
@@ -1536,6 +1662,24 @@
       "duration_ms": 141000,
       "name": "Lumna",
       "url": "https://open.spotify.com/track/6b75MLRzKDteXZbuvDYBeh"
+    },
+    {
+      "album": {
+        "name": "Lunar Meadow",
+        "url": "https://open.spotify.com/album/6oxL4xBP0RXdOAgJS0j8TV"
+      },
+      "artists": [
+        {
+          "name": "Vallis Somnia",
+          "url": "https://open.spotify.com/artist/1wUbzegTKNtb4LULjtBZL2"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130000,
+      "name": "Lunar Meadow",
+      "url": "https://open.spotify.com/track/4MncNchHlmyP71V8KVjqwd"
     },
     {
       "album": {
@@ -2007,6 +2151,24 @@
     },
     {
       "album": {
+        "name": "Phonographies",
+        "url": "https://open.spotify.com/album/2z0MHSfnZaEVR1wL20zU7D"
+      },
+      "artists": [
+        {
+          "name": "Eumaios",
+          "url": "https://open.spotify.com/artist/4jmJxpfH7oYor0jsLOIAE8"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124359,
+      "name": "Phonographies",
+      "url": "https://open.spotify.com/track/3G5qhR7cxhD1URJzrpJdoy"
+    },
+    {
+      "album": {
         "name": "Point of View",
         "url": "https://open.spotify.com/album/20GrGDlErhsCRGZDN2UOlu"
       },
@@ -2076,6 +2238,24 @@
       "duration_ms": 159000,
       "name": "Quiet Depths",
       "url": "https://open.spotify.com/track/7IE0pjvoVorJBfditxlvPo"
+    },
+    {
+      "album": {
+        "name": "Quiet Phase",
+        "url": "https://open.spotify.com/album/14pg4pkXtY9dM6tMVKBAw4"
+      },
+      "artists": [
+        {
+          "name": "Aquaimo",
+          "url": "https://open.spotify.com/artist/0TVxrxLRIiSOUrJdmjgg4f"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139838,
+      "name": "Quiet Phase",
+      "url": "https://open.spotify.com/track/4jBefxc0cusHAm21FJjn5p"
     },
     {
       "album": {
@@ -2310,6 +2490,24 @@
       "duration_ms": 158000,
       "name": "Similarities",
       "url": "https://open.spotify.com/track/7rVzvyU7kX76Io48DBfs6r"
+    },
+    {
+      "album": {
+        "name": "Sleep Tides",
+        "url": "https://open.spotify.com/album/1I40uQk8PbLzKuWcMTWH9A"
+      },
+      "artists": [
+        {
+          "name": "Somnifera",
+          "url": "https://open.spotify.com/artist/2AkFwZieZKlkDtvZxaOL2b"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170898,
+      "name": "Sleep Tides",
+      "url": "https://open.spotify.com/track/66uX9WdKVdyDMqpWTeBksi"
     },
     {
       "album": {
@@ -2796,6 +2994,24 @@
       "duration_ms": 132947,
       "name": "Up North",
       "url": "https://open.spotify.com/track/5hZWVcLXqiF80CeUH5xujt"
+    },
+    {
+      "album": {
+        "name": "Velora",
+        "url": "https://open.spotify.com/album/3QmCPFL926ECODftHtIB6N"
+      },
+      "artists": [
+        {
+          "name": "Moon Waves",
+          "url": "https://open.spotify.com/artist/4culOc37QVV7jSX09VKt96"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155018,
+      "name": "Velora",
+      "url": "https://open.spotify.com/track/5FmqfSO2BqjKSUduFmjX3E"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX99gNWyxQ2OR.md) - [plain]
 
 > A complete collection of Chopin's Nocturnes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 165,390 likes - 22 songs - 1 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 165,412 likes - 22 songs - 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,4 +31,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX99gNWyxQ2OR.md) - [plain]
 | 21 | [Nocturne in G Major, Op\. 37 No\. 2: Nocturne No\. 12 in G Major, Op\. 37, No\. 2](https://open.spotify.com/track/2QPzPGD9PnzWqnrOGP8yBp) | [Frédéric Chopin](https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4), [Idil Biret](https://open.spotify.com/artist/5SBOWUBQdfga0xprPVBxOr) | [Chopin: Nocturnes, Vol\. 2](https://open.spotify.com/album/0FP9XagwY9S38aFqtqYJGC) | 5:43 |
 | 22 | [Nocturne in C Minor, Op\. 48 No\. 1](https://open.spotify.com/track/02ZlhYcvzcBnsULXpsAMlj) | [Frédéric Chopin](https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4), [Ingrid Fliter](https://open.spotify.com/artist/7iUbgcO0RSM8jJHbXNnrdq) | [Chopin: Nocturnes](https://open.spotify.com/album/7k54RTWZdOVQqMR5torR0n) | 6:09 |
 
-Snapshot ID: `AAAAAGz728sKfDjuNU2a88sLg/qDkj0t`
+Snapshot ID: `AAAAAE/g3zigkFf5jMklfV35u9GqpcQa`

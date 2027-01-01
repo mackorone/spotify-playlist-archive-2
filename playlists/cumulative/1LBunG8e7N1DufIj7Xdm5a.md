@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,612 songs - 13 day 2 hr 9 min
+5,613 songs - 13 day 2 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2980,6 +2980,7 @@
 | [MAPS](https://open.spotify.com/track/6cInTWiLuUzfegInu4IyAt) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [404 Love Not Found](https://open.spotify.com/album/6W1kWmXKLg6sKQPvzfjfLK) | 2:49 | 2025-08-28 |  |
 | [Marble Floors](https://open.spotify.com/track/30S82dxldXsPbuj4ShyVBK) | [Summrs](https://open.spotify.com/artist/5L15t6I0PQS9SBXbiklPEN) | [Marble Floors](https://open.spotify.com/album/4XkbqXgTN2KeJRixyLKm4o) | 3:28 | 2025-07-28 |  |
 | [Marea](https://open.spotify.com/track/6pupcYuNdojFc5W4o26BdJ) | [MadEleine](https://open.spotify.com/artist/0qecsDJMNlyALgNFKoTtpi) | [Marea](https://open.spotify.com/album/3j9RYKrmygjLkdZNKDX1Sl) | 2:49 | 2025-06-08 |  |
+| [Margot](https://open.spotify.com/track/1FldKQAUlxOs8DyU5KaKOw) | [Mai](https://open.spotify.com/artist/32leutpuLB0T041S8WR4wb) | [Margot](https://open.spotify.com/album/5ViWit9WpvmEYdLCsRpYyO) | 4:11 | 2027-01-01 |  |
 | [Mario Brega](https://open.spotify.com/track/17cIBuL0AZiiqzFUWKTmat) | [SanDy su Marte](https://open.spotify.com/artist/5bgxaxEuigmSQJM9XzPKUb) | [La Cava delle Chiacchiere Inutili](https://open.spotify.com/album/3KA43AzmcbRsMm4T43YShV) | 3:33 | 2025-04-04 |  |
 | [Mariposa Traicionera](https://open.spotify.com/track/0Pjsm4AaJGPOXHoB6xCgJB) | [Maná](https://open.spotify.com/artist/7okwEbXzyT2VffBmyQBWLz) | [Revolución De Amor](https://open.spotify.com/album/6HrRHewMLfZLSkwJyZgr3V) | 4:24 | 2026-11-03 |  |
 | [Mariposa Traicionera](https://open.spotify.com/track/2USyvcBpPjhW0rgiD2R8Bp) | [Maná](https://open.spotify.com/artist/7okwEbXzyT2VffBmyQBWLz) | [Six Pack: Maná \- EP](https://open.spotify.com/album/7gBsvCKyShR2OQ6h0RXF28) | 4:24 | 2026-11-03 |  |

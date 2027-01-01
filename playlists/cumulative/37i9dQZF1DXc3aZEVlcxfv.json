@@ -1056,7 +1056,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-04",
+      "date_removed": null,
       "duration_ms": 1615365,
       "name": "BASKET OF PRAISE 3.0",
       "url": "https://open.spotify.com/track/6qpKHL8qjscYrzfYoSJoG9"
@@ -2577,6 +2577,32 @@
     },
     {
       "album": {
+        "name": "Count Your Blessings (CYB)",
+        "url": "https://open.spotify.com/album/5vliBdyB5a1EjmlSSgt1le"
+      },
+      "artists": [
+        {
+          "name": "KobbySalm",
+          "url": "https://open.spotify.com/artist/0O4MEIc9HB5MiTfQX5eKNB"
+        },
+        {
+          "name": "Dj Paloma",
+          "url": "https://open.spotify.com/artist/5L31WvhLuzazGRQsLWc9pR"
+        },
+        {
+          "name": "Big Jhoe",
+          "url": "https://open.spotify.com/artist/6iMnF5pxh3OgVVYvp2p9SE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136456,
+      "name": "Count Your Blessings (CYB)",
+      "url": "https://open.spotify.com/track/5XqCiHqdVodvY47v3UAJTb"
+    },
+    {
+      "album": {
         "name": "Counting My Blessings",
         "url": "https://open.spotify.com/album/5GJhEpZBXUSYQLgok38ZEK"
       },
@@ -2760,7 +2786,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180036,
       "name": "Daddy Daddy",
       "url": "https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt"
@@ -3488,7 +3514,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 223966,
       "name": "Enough",
       "url": "https://open.spotify.com/track/1SPeUtWyImKQQ8LyeXEKI2"
@@ -4908,7 +4934,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 186428,
       "name": "God's Got Me",
       "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
@@ -5286,7 +5312,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 469985,
       "name": "Grace and Mercy - Live",
       "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
@@ -5926,7 +5952,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180799,
       "name": "Heaven",
       "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
@@ -6064,7 +6090,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 277000,
       "name": "Hollow of Your Hands",
       "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
@@ -6300,6 +6326,28 @@
       "duration_ms": 371305,
       "name": "I Carry Fire",
       "url": "https://open.spotify.com/track/3OqtPMbBFOs3kxCzsG3lYL"
+    },
+    {
+      "album": {
+        "name": "I CONCUR II",
+        "url": "https://open.spotify.com/album/2YKXPxHgh9BuGXcqm6erT9"
+      },
+      "artists": [
+        {
+          "name": "Moses Onofeghara",
+          "url": "https://open.spotify.com/artist/5kGx50WZX5gqEa706mmOqT"
+        },
+        {
+          "name": "Bidemi Olaoba",
+          "url": "https://open.spotify.com/artist/6zgGhksQtJmJzAOalAeUSV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182788,
+      "name": "I CONCUR II",
+      "url": "https://open.spotify.com/track/63s1t51ObsAynLoNuwBl9F"
     },
     {
       "album": {
@@ -6540,7 +6588,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 156860,
       "name": "I NO FORGET",
       "url": "https://open.spotify.com/track/6vhpXXG5KH1eYPgJAv6zNr"
@@ -7402,7 +7450,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 194571,
       "name": "Jehovah-Melech (Saviour)",
       "url": "https://open.spotify.com/track/4hCALdCvXYQr5jmrCy9wGM"
@@ -7893,6 +7941,24 @@
     },
     {
       "album": {
+        "name": "Kiki Ope",
+        "url": "https://open.spotify.com/album/6RT60THWIjouUUI64MWeeM"
+      },
+      "artists": [
+        {
+          "name": "Rotimikeys",
+          "url": "https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188750,
+      "name": "Kiki Ope",
+      "url": "https://open.spotify.com/track/2rpn6hGAo4JQWjbHIkmMsU"
+    },
+    {
+      "album": {
         "name": "Kumama",
         "url": "https://open.spotify.com/album/0rE7B3Buwz2JCQjdPZWLXw"
       },
@@ -8328,7 +8394,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 304921,
       "name": "LORD I'M GRATEFUL",
       "url": "https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or"
@@ -9404,7 +9470,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 336585,
       "name": "My Daddy Loves Me",
       "url": "https://open.spotify.com/track/0h5LOYHokBrfBKHDd1S0Bf"
@@ -10532,7 +10598,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-24",
+      "date_removed": null,
       "duration_ms": 336448,
       "name": "OINS MOI ENCORE",
       "url": "https://open.spotify.com/track/6Nr1IHqWZllh494l9DIxEM"
@@ -10788,7 +10854,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-17",
+      "date_removed": null,
       "duration_ms": 164696,
       "name": "Only You",
       "url": "https://open.spotify.com/track/7AAVNwpxVjSysgKs0St8bX"
@@ -11010,7 +11076,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 227000,
       "name": "Oruko",
       "url": "https://open.spotify.com/track/3pKSt41GhJwhCn5JFIeEcf"
@@ -11116,7 +11182,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-24",
+      "date_removed": null,
       "duration_ms": 130285,
       "name": "Overflow",
       "url": "https://open.spotify.com/track/3tlvLZKwCJ5OHGqnWzroLt"
@@ -11586,7 +11652,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 186318,
       "name": "Reign Jesus",
       "url": "https://open.spotify.com/track/4QHPE3bbVO88z8hVlezd0f"
@@ -11728,7 +11794,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-18",
+      "date_removed": null,
       "duration_ms": 312407,
       "name": "Rooted",
       "url": "https://open.spotify.com/track/06T6Pl96e1I83rtCFJYah9"
@@ -12144,7 +12210,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 183925,
       "name": "Steps",
       "url": "https://open.spotify.com/track/6Y38oLBkVNVhKxZyi8A6Dv"
@@ -12166,7 +12232,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-27",
+      "date_removed": null,
       "duration_ms": 198518,
       "name": "Subscribed - Live",
       "url": "https://open.spotify.com/track/4PH7CkhsXd4hlc1iTnUV4p"
@@ -12636,7 +12702,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 244137,
       "name": "Thank You (Psalm 7:17)",
       "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
@@ -12654,7 +12720,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-24",
+      "date_removed": null,
       "duration_ms": 442423,
       "name": "Thank You for Answering Me - Live",
       "url": "https://open.spotify.com/track/5ohAamICIisi460hJ8dN29"
@@ -12712,7 +12778,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 291235,
       "name": "Thank You Lord",
       "url": "https://open.spotify.com/track/1VmZVKjhyh8d1jAEMMcW33"
@@ -13535,6 +13601,24 @@
     },
     {
       "album": {
+        "name": "Urhobo - Isoko Ebio Praise Medley (Live)",
+        "url": "https://open.spotify.com/album/5H9SHdlMmSa4pfLKdwjb4N"
+      },
+      "artists": [
+        {
+          "name": "Naomi Classik",
+          "url": "https://open.spotify.com/artist/6UvgdnOto2BWiiK8ycagqW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 674340,
+      "name": "Urhobo - Isoko Ebio Praise Medley - Live",
+      "url": "https://open.spotify.com/track/13KhfurHU60kv2MU0Z1bq6"
+    },
+    {
+      "album": {
         "name": "Uweno",
         "url": "https://open.spotify.com/album/6Wj8krPXKaSpxINm7TE2Sd"
       },
@@ -13984,7 +14068,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 222162,
       "name": "When I Walk (Psalm 23) - World Version",
       "url": "https://open.spotify.com/track/5qN1eGLDxoLPxp2TQGDGmA"
@@ -14323,6 +14407,24 @@
     },
     {
       "album": {
+        "name": "YeYe",
+        "url": "https://open.spotify.com/album/3KoaEkA17XqgnfkrVcfwYV"
+      },
+      "artists": [
+        {
+          "name": "E-Daniels",
+          "url": "https://open.spotify.com/artist/03upCtYnA658rlthncydHW"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220206,
+      "name": "YeYe",
+      "url": "https://open.spotify.com/track/4tRyDdXvym0REXcMIiT1xR"
+    },
+    {
+      "album": {
         "name": "You",
         "url": "https://open.spotify.com/album/5yveYWC5QD8qO0fYR5MPS1"
       },
@@ -14416,7 +14518,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 144000,
       "name": "You are the reason",
       "url": "https://open.spotify.com/track/4oRAFhEZxc9j3uXjTxkgJC"
@@ -15064,7 +15166,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 904000,
       "name": "\u1e62'AY\u00c9 - Live",
       "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"

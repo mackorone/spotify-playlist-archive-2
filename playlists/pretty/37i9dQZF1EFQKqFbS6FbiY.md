@@ -336,8 +336,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 326 | [Perdido e Apaixonado](https://open.spotify.com/track/0yuP8QS7J8gpjNXEUsZAAf) | [Léo Magalhães](https://open.spotify.com/artist/4B0rppbJilYfZOPPEgpPtz) | [Eu Tô a Fim de Alguém](https://open.spotify.com/album/26Gp00VBhLtY7VVJEp1q27) | 2:55 |
 | 327 | [Volta Amor Pra Mim](https://open.spotify.com/track/2hWcWUpqKxXiGILzpnb6G2) | [Lucas Rocha](https://open.spotify.com/artist/3AVAHN33h8JppZF2w6RUng) | [Volta Amor Pra Mim](https://open.spotify.com/album/3p1HBR1IxVd0upTZ7r0DIf) | 2:49 |
 | 328 | [Depois Da Sua Cama](https://open.spotify.com/track/49mZTOxSbyZOjNoxQmpHBk) | [Carol Villa](https://open.spotify.com/artist/1nr8Q8WNEAb3znVkAlZGOO) | [Depois Da Sua Cama](https://open.spotify.com/album/1U3kr6pxUwMw0LJgpsCQ1Y) | 3:05 |
-| 329 | [Gostou do Mel \- Ao Vivo](https://open.spotify.com/track/1mlMUQ5zxqDAuwxC2PSIYw) | [Thales Lessa](https://open.spotify.com/artist/3kz1MToxXOeJU18hzSRbRm) | [Thales Lessa in casa \(Ao Vivo\)](https://open.spotify.com/album/2ZgMygpxpBIcZ6aqfaZQcq) | 2:29 |
-| 330 | [A Ferro e Fogo](https://open.spotify.com/track/5COqVUf0BcvIYQUHLwu4Im) | [Silvanno Salles](https://open.spotify.com/artist/0HFoOA61ShFCVKyKUPoN6B) | [Volume 05](https://open.spotify.com/album/3qCbZqJfFVvgEJLkVChC3N) | 4:23 |
+| 329 | [A Ferro e Fogo](https://open.spotify.com/track/5COqVUf0BcvIYQUHLwu4Im) | [Silvanno Salles](https://open.spotify.com/artist/0HFoOA61ShFCVKyKUPoN6B) | [Volume 05](https://open.spotify.com/album/3qCbZqJfFVvgEJLkVChC3N) | 4:23 |
+| 330 | [Gostou do Mel \- Ao Vivo](https://open.spotify.com/track/1mlMUQ5zxqDAuwxC2PSIYw) | [Thales Lessa](https://open.spotify.com/artist/3kz1MToxXOeJU18hzSRbRm) | [Thales Lessa in casa \(Ao Vivo\)](https://open.spotify.com/album/2ZgMygpxpBIcZ6aqfaZQcq) | 2:29 |
 | 331 | [Por Entre a Multidão](https://open.spotify.com/track/7tx6En8pHolpfIOrCkYYYF) | [Alan e Aladim](https://open.spotify.com/artist/6lrgtZI2qTutbZMppO9NJd) | [Sol e Lua](https://open.spotify.com/album/03s2BAuRk2zXWLXaiqj3Sg) | 3:24 |
 | 332 | [Fica Titi Não](https://open.spotify.com/track/2LrCHoYfT9UeOK4PWnxV7O) | [Rafa e Junior](https://open.spotify.com/artist/583d9476xT4d6A0pADiRJg) | [Fica Titi Não](https://open.spotify.com/album/7icDlIsubwdOBAfPwRyoNu) | 2:44 |
 | 333 | [Só Vem Quando Lá Não Tem](https://open.spotify.com/track/5EPMFWASTUfr6yS48cXvyZ) | [Lorrane Araújo](https://open.spotify.com/artist/1a8K8Hakz1xR4C5yCZuKy7) | [Só Vem Quando Lá Não Tem](https://open.spotify.com/album/7b0uWgI42QsCh8ThSj3Jga) | 2:45 |
@@ -494,4 +494,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 484 | [Atriz](https://open.spotify.com/track/1MQpRk7UufrJcbGaZz0bAO) | [Raffaow](https://open.spotify.com/artist/0sKN6JacROezQegp6odXKB), [DJ mussa](https://open.spotify.com/artist/2pCvidAw5BIyIdpaYJose1) | [Atriz](https://open.spotify.com/album/2nhQW4WrGNgKN9XIhbLEY4) | 2:16 |
 | 485 | [Empatado](https://open.spotify.com/track/2R2VmRrz86KaWp8bfXFXVQ) | [João Barreto Oficial](https://open.spotify.com/artist/7bTjPVV03uXGSwNaumEmtY) | [Arrochando no São João](https://open.spotify.com/album/21yJnJ6IuFwiDLSD10CiAX) | 2:27 |
 
-Snapshot ID: `AclugAAAAADekSbsUiqkUcLF45pnnoFj`
+Snapshot ID: `Acl0XAAAAAD6XfDZKrLUOpqjihC/I1Mp`

@@ -207,6 +207,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "Sunrise",
+        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
+      },
+      "artists": [
+        {
+          "name": "Swimming Paul",
+          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
+        }
+      ],
+      "duration_ms": 215086,
+      "name": "Sunrise",
+      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "Dogfight",
         "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
       },
@@ -231,22 +247,6 @@
       "duration_ms": 149634,
       "name": "Dogfight",
       "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Sunrise",
-        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
-      },
-      "artists": [
-        {
-          "name": "Swimming Paul",
-          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
-        }
-      ],
-      "duration_ms": 215086,
-      "name": "Sunrise",
-      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
     },
     {
       "added_at": "2026-12-18 00:00:39",

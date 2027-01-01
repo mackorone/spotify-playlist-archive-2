@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,838 songs - 15 day 22 hr 48 min
+6,839 songs - 15 day 22 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3748,6 +3748,7 @@
 | [Me duele un montón](https://open.spotify.com/track/1lzk67LEh5IWxQayZDY0UF) | [Hernán Díaz](https://open.spotify.com/artist/2UumHGkOHG9aifrUKl2I1h) | [Me duele un montón](https://open.spotify.com/album/5lWmYeoEYddLHLOZrudh6c) | 2:59 | 2023-08-04 | 2023-08-28 |
 | [Me Gustan Todas](https://open.spotify.com/track/2UgtLIaT6m6LjV9hZbG2Nl) | [Jay Kabalan](https://open.spotify.com/artist/3CY1f5QW3qx9FmbkQGOwbm) | [Me Gustan Todas](https://open.spotify.com/album/4vLfiDDveF5DE1vCKg3g5F) | 3:22 | 2023-09-22 | 2023-12-14 |
 | [Me Levantare](https://open.spotify.com/track/5dxEwHuC4TO8zoenQGJLHB) | [Pablo Pastor](https://open.spotify.com/artist/22LX0GIeZSiIMBpOJB29TG), [Cristian Elias Anderson](https://open.spotify.com/artist/0IOeA85IZipqcsCi6kAObI) | [Me Levantare](https://open.spotify.com/album/6tRVgAwWKeXOv1JpzN1zdF) | 4:03 | 2023-07-24 | 2023-08-02 |
+| [Me Llaman La Muerte](https://open.spotify.com/track/4txXK30Jtnp2deBAkZYPYY) | [La Bandada](https://open.spotify.com/artist/03gCsxKd0lRA9Wobwepibb) | [Me Llaman La Muerte](https://open.spotify.com/album/0J645UYziSQs62I2jtc7dC) | 3:15 | 2026-12-31 |  |
 | [Me Over U](https://open.spotify.com/track/3RcGZX9u5iD6oOuvOkSK7e) | [Tamera King](https://open.spotify.com/artist/2sIXeQKiKVwb9luhJ4Y1XS) | [Me Over U](https://open.spotify.com/album/7bsh09CHZWfL3MbuQHI70K) | 3:30 | 2021-09-05 | 2021-09-21 |
 | [Me Quema](https://open.spotify.com/track/5kBXDgpvDhmduRMJclmDAT) | [William Villaseñor](https://open.spotify.com/artist/7usFhAUwNfxFtXoGBF0d0c) | [Me Quema](https://open.spotify.com/album/0OAUTWe5AnbK8DnBLLJqAP) | 2:49 | 2024-08-23 | 2024-09-01 |
 | [Me Resulta Atractivo](https://open.spotify.com/track/3C19LXkdPe0Upa0WGxs5oO) | [FlowChapur](https://open.spotify.com/artist/1xsBADJgB3Y9PG92z55WJW) | [Me Resulta Atractivo](https://open.spotify.com/album/6AMHFoEKccKwmTSZ8DwLSb) | 2:22 | 2026-10-05 | 2026-10-17 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbIeCFU20wRm.md) - [plain]
 
 > Enter another dimension of classical music with these atmospheric Sci\-fi soundtracks.
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,979 likes - 55 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 763,030 likes - 55 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,11 +13,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbIeCFU20wRm.md) - [plain]
 | 3 | [Time](https://open.spotify.com/track/6ZFbXIJkuI1dVNWvzJzown) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Inception \(Music from the Motion Picture\)](https://open.spotify.com/album/2qvA7HmSg1iM6XMiFF76dp) | 4:35 |
 | 4 | [A Moment \- from "Project Hail Mary"](https://open.spotify.com/track/12YJ22eobkNvns5hYqt2Ye) | [Daniel Pemberton](https://open.spotify.com/artist/7LbEDjJKrmWoMcN3OpaNnR) | [Project Hail Mary \(Original Motion Picture Score\)](https://open.spotify.com/album/47Kmv7voPLipz2zbyD8v84) | 3:21 |
 | 5 | [Luke and Leia \- From "Star Wars: Return Of The Jedi"](https://open.spotify.com/track/0bYiHGOcXqFaxa0H6ru88X) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb), [Anne\-Sophie Mutter](https://open.spotify.com/artist/6pzfUmBsQAKxOhy0NSi8zn), [The Recording Arts Orchestra of Los Angeles](https://open.spotify.com/artist/3AoVnyEmfQVpxlVQOfooj1) | [Across The Stars](https://open.spotify.com/album/6UY5OurZWrE8FVVBFMvn7K) | 5:01 |
-| 6 | [Overture](https://open.spotify.com/track/1wlLWCKOYy3o2GlVR1szY2) | [Daft Punk](https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi) | [TRON: Legacy](https://open.spotify.com/album/2GC8kfyiyPjyheUUWyEY8F) | 2:28 |
-| 7 | [Sweet and Simple \(feat\. Amanda Achen\)](https://open.spotify.com/track/3VtWQ4yV182Das2PyfpHeZ) | [Matthew Atticus Berger](https://open.spotify.com/artist/6oWf19KLD6crt5vbQsWiWE), [Amanda Achen](https://open.spotify.com/artist/3O5CsKfeQzMKYqbQVqHa9Y) | [April X \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4LTqFbriZSMgd4mMD2w64T) | 1:48 |
-| 8 | [Memory Is A Voyager](https://open.spotify.com/track/6p5OZvP8NGfKSjdqr5o3g8) | [Max Richter](https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW) | [Spaceman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1hdVK33BZMAAtFM428XGqr) | 2:56 |
-| 9 | [2099](https://open.spotify.com/track/3MknQcHTDajzGhtSY4UONk) | [Leopold Ross](https://open.spotify.com/artist/0UM4gJJKawZSZuJxYcIwJS) | [Blade Runner 2099 \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/1U6JpBYgfjeNzRyyQgxYhi) | 4:35 |
-| 10 | [dive…](https://open.spotify.com/track/0W7jTQS0yq88lV5hDbIRtC) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Disclosure Day \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3KUEZUv5r736E70poNm7Eu) | 4:37 |
+| 6 | [dive…](https://open.spotify.com/track/0W7jTQS0yq88lV5hDbIRtC) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Disclosure Day \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3KUEZUv5r736E70poNm7Eu) | 4:37 |
+| 7 | [Overture](https://open.spotify.com/track/1wlLWCKOYy3o2GlVR1szY2) | [Daft Punk](https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi) | [TRON: Legacy](https://open.spotify.com/album/2GC8kfyiyPjyheUUWyEY8F) | 2:28 |
+| 8 | [Sweet and Simple \(feat\. Amanda Achen\)](https://open.spotify.com/track/3VtWQ4yV182Das2PyfpHeZ) | [Matthew Atticus Berger](https://open.spotify.com/artist/6oWf19KLD6crt5vbQsWiWE), [Amanda Achen](https://open.spotify.com/artist/3O5CsKfeQzMKYqbQVqHa9Y) | [April X \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4LTqFbriZSMgd4mMD2w64T) | 1:48 |
+| 9 | [Memory Is A Voyager](https://open.spotify.com/track/6p5OZvP8NGfKSjdqr5o3g8) | [Max Richter](https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW) | [Spaceman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1hdVK33BZMAAtFM428XGqr) | 2:56 |
+| 10 | [2099](https://open.spotify.com/track/3MknQcHTDajzGhtSY4UONk) | [Leopold Ross](https://open.spotify.com/artist/0UM4gJJKawZSZuJxYcIwJS) | [Blade Runner 2099 \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/1U6JpBYgfjeNzRyyQgxYhi) | 4:35 |
 | 11 | [solari](https://open.spotify.com/track/1yp9xapvzXJ6b7jin86HjO) | [Ryuichi Sakamoto](https://open.spotify.com/artist/1tcgfoMTT1szjUeaikxRjA), [Hayato Sumino](https://open.spotify.com/artist/1jVpYW7JYxh4mWzrFVjipz) | [solari](https://open.spotify.com/album/5pweojtaklLhDo7qdNVEBr) | 2:45 |
 | 12 | [Make History](https://open.spotify.com/track/3cs78hXzKzrsx2xexZZYHr) | [Danny Bensi and Saunder Jurriaans](https://open.spotify.com/artist/7fO0iCzJh7IvVEFiFYfOC2) | [Night Sky \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/2nmesQ2rKBppaPu8kcKf62) | 1:13 |
 | 13 | [Heptapod B](https://open.spotify.com/track/0wvldPbWwuellRqCfzL4eu) | [Jóhann Jóhannsson](https://open.spotify.com/artist/3IpQziA6YwD53PQ5xbwgLF) | [Arrival \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3GDfBsNm22NeGSP2vQDWnO) | 3:42 |
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbIeCFU20wRm.md) - [plain]
 | 54 | [Dimensions](https://open.spotify.com/track/1F3pzdYyCJlnQoCM9gFzaU) | [Arcade Fire](https://open.spotify.com/artist/3kjuyTCjPG1WMFCiyc5IuB), [Owen Pallett](https://open.spotify.com/artist/77Rj6PHmQJFb8nbSH62y68) | [Her \(Original Score\)](https://open.spotify.com/album/7xBJ2XXlDFfACXAnOE86t8) | 5:39 |
 | 55 | [Benno](https://open.spotify.com/track/3XiRUEgCkrXI42GqHaUkZw) | [Howard Shore](https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7), [Metric](https://open.spotify.com/artist/1rCIEwPp5OnXW0ornlSsRl) | [Cosmopolis \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3ZODeTWdmP8gtOKt4j7oOB) | 6:52 |
 
-Snapshot ID: `AAAAAAHo5QJTB+dbeaoyYcnqMBAEiQCM`
+Snapshot ID: `AAAAANskShbqBr6PVZskkHjWK+OGnQu0`

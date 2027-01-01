@@ -4,7 +4,7 @@
 
 > ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を特集。J\-Hip Hopの最新トレンドは<a href="https://open.spotify.com/playlist/37i9dQZF1DX0Eftsfm2dbT">+81 Connect</a>プレイリストでチェックしよう。
 
-532 songs - 1 day 1 hr 10 min
+533 songs - 1 day 1 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [9's SOUL](https://open.spotify.com/track/4DTk4QENo1c0RtebuhHFPi) | [Kay\-on](https://open.spotify.com/artist/2F81r2H2weMXa83CD2VD9H) | [9's SOUL](https://open.spotify.com/album/1ZIlT9iY0JoCIm02obryyh) | 2:14 | 2023-10-24 | 2024-01-10 |
 | [ABUNAI!](https://open.spotify.com/track/7Fbsl9kQc0lFcLiWSqUwjZ) | [Slay4](https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc) | [Dilemma](https://open.spotify.com/album/45sTdFnC8KhpeN355ehhps) | 1:48 | 2026-10-06 | 2026-11-04 |
 | [ACHICHI](https://open.spotify.com/track/2p5KOcFHMJVYru5GbtKyCi) | [Carz](https://open.spotify.com/artist/2C8Pd4hyOnljituQXkTLZn) | [ACHICHI](https://open.spotify.com/album/24pGifMFw8ulwmUtXFLxbX) | 2:28 | 2024-07-04 | 2026-10-07 |
+| [After I get rich](https://open.spotify.com/track/3BAtThkuRwwBczgEfMGQKy) | [Saggypants Shimba](https://open.spotify.com/artist/75R2U62H9bf08CifLZqTSG) | [RIP to my broke days.](https://open.spotify.com/album/12aQVxdTKZfvFDT5X8spWy) | 2:04 | 2026-12-29 |  |
 | [AFTER PARTY](https://open.spotify.com/track/53qIwFIfZRNWiEkaQNS4j4) | [diegodiablo](https://open.spotify.com/artist/4EBF7NkckAgSddl10Rh8IJ), [krynX](https://open.spotify.com/artist/1py5oZLR8kK3me6CZFcaQo) | [AFTER PARTY](https://open.spotify.com/album/0mFsC1TyHah3KBM9CJ3o9N) | 2:32 | 2026-10-20 |  |
 | [AI](https://open.spotify.com/track/0dV2Oko9MulxkW3sxmdB3m) | [Liza](https://open.spotify.com/artist/2lt6QQR32fKGBooeTvd2wd), [SEEDA](https://open.spotify.com/artist/3L1EmlKEdboomQtlRj4XtY) | [AI](https://open.spotify.com/album/1lbxJmXXiwvQgZ8nWaGW7a) | 4:08 | 2023-10-24 | 2024-04-19 |
 | [Ain't gonna wasted](https://open.spotify.com/track/6pdWvyjQScrTAFXFS8frz3) | [BIBIONATRACK](https://open.spotify.com/artist/6NAhBhukIE3WXD1pyV4sgg) | [0](https://open.spotify.com/album/4c3jsIZDoscsVZdH2BJaiN) | 1:58 | 2026-10-06 | 2026-10-14 |

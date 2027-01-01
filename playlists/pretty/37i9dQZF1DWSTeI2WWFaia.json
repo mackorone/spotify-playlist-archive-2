@@ -1,6 +1,6 @@
 {
   "description": "Lyrical, lo-fi, and lowlife raps. Cover: Westside Gunn",
-  "num_followers": 1539987,
+  "num_followers": 1539845,
   "original_name": "Spilled Ink",
   "owner": {
     "name": "Spotify",
@@ -563,6 +563,22 @@
     {
       "added_at": "2026-12-11 21:59:21",
       "album": {
+        "name": "GNX",
+        "url": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW"
+      },
+      "artists": [
+        {
+          "name": "Kendrick Lamar",
+          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+        }
+      ],
+      "duration_ms": 233173,
+      "name": "man at the garden",
+      "url": "https://open.spotify.com/track/5ho7VSXSmI2KM2nDjcnLyz"
+    },
+    {
+      "added_at": "2026-12-11 21:59:21",
+      "album": {
         "name": "Heavy Is The Crown",
         "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq"
       },
@@ -579,22 +595,6 @@
       "duration_ms": 175021,
       "name": "58th Floor",
       "url": "https://open.spotify.com/track/3txiqZvN8fITJXmoKXhW9M"
-    },
-    {
-      "added_at": "2026-12-11 21:59:21",
-      "album": {
-        "name": "GNX",
-        "url": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW"
-      },
-      "artists": [
-        {
-          "name": "Kendrick Lamar",
-          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
-        }
-      ],
-      "duration_ms": 233173,
-      "name": "man at the garden",
-      "url": "https://open.spotify.com/track/5ho7VSXSmI2KM2nDjcnLyz"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -760,9 +760,9 @@
           "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
         }
       ],
-      "duration_ms": 159271,
-      "name": "Crown",
-      "url": "https://open.spotify.com/track/2imgEKscNLv6OKGP1HUckh"
+      "duration_ms": 183388,
+      "name": "Godfather II",
+      "url": "https://open.spotify.com/track/6GgQiSyhTWqmmBy9V5Blob"
     },
     {
       "added_at": "2026-12-11 21:59:21",
@@ -868,9 +868,9 @@
           "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
         }
       ],
-      "duration_ms": 183388,
-      "name": "Godfather II",
-      "url": "https://open.spotify.com/track/6GgQiSyhTWqmmBy9V5Blob"
+      "duration_ms": 159271,
+      "name": "Crown",
+      "url": "https://open.spotify.com/track/2imgEKscNLv6OKGP1HUckh"
     },
     {
       "added_at": "2026-12-11 21:59:21",

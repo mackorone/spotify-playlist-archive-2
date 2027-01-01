@@ -1,12 +1,12 @@
 {
   "description": "",
   "num_followers": 4,
-  "original_name": " a little bit of everything",
+  "original_name": " a little bit of everything\u1d57\u1dd2\u1d57\u1dd2\u1c30 \u2022\u02da\ua4b0\u0b6d \u02da. ",
   "owner": {
     "name": "\ud835\udcbf\ud835\udcca\ud835\udcc1\ud835\udcbe\ud835\udcb6",
     "url": "https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu"
   },
-  "snapshot_id": "AAARjaMyp/a5KTQGbIkKpHs06qsSW/0A",
+  "snapshot_id": "AAARjyMlyD0BuvlvMwYqPfD9uLsjE+XP",
   "tracks": [
     {
       "added_at": "2026-08-15 08:53:39",
@@ -26043,8 +26043,24 @@
       "duration_ms": 253266,
       "name": "In The Stars",
       "url": "https://open.spotify.com/track/2NxvINbGnBMtcphlpX3UDE"
+    },
+    {
+      "added_at": "2026-12-31 12:05:07",
+      "album": {
+        "name": "Super Trouper",
+        "url": "https://open.spotify.com/album/3ZdkT5buYFi1WQaB0XNNtf"
+      },
+      "artists": [
+        {
+          "name": "ABBA",
+          "url": "https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV"
+        }
+      ],
+      "duration_ms": 263693,
+      "name": "Happy New Year",
+      "url": "https://open.spotify.com/track/4AsvGVDWs16fqIiIdDzyvX"
     }
   ],
-  "unique_name": " a little bit of everything",
+  "unique_name": " a little bit of everything\u1d57\u1dd2\u1d57\u1dd2\u1c30 \u2022\u02da\ua4b0\u0b6d \u02da. ",
   "url": "https://open.spotify.com/playlist/1UDtZQ2RZtGRjPy7PCzuzA"
 }

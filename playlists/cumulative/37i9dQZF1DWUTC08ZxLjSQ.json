@@ -2264,7 +2264,7 @@
       ],
       "date_added": "2025-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 225874,
       "name": "Eclipse",
       "url": "https://open.spotify.com/track/6PLlafCH5IqQkJHX3pBllr"
@@ -6520,6 +6520,24 @@
       "duration_ms": 227104,
       "name": "NSAY",
       "url": "https://open.spotify.com/track/11VT3trAQIQEu7eoAohlgu"
+    },
+    {
+      "album": {
+        "name": "ANHEDONIAC",
+        "url": "https://open.spotify.com/album/2SGBpS5ANbcAYzHkACUf1u"
+      },
+      "artists": [
+        {
+          "name": "salondeuxdeux",
+          "url": "https://open.spotify.com/artist/5lBgkZBVDc7Kf43Ssgadm9"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 66136,
+      "name": "NSTAHL",
+      "url": "https://open.spotify.com/track/3BaTh48EKYMFEqjMgDVXlF"
     },
     {
       "album": {

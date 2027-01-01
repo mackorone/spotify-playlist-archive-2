@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-127 songs - 5 hr 46 min
+128 songs - 5 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,7 +19,8 @@
 | [Berry Picking](https://open.spotify.com/track/6F4aIzp1hASqm61oknBrBQ) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [CHUCK BERRY INTEGRAL 1955 \- 1962](https://open.spotify.com/album/43qi03EaHt7m1qEogvhCQ0) | 2:31 | 2023-12-16 | 2024-06-04 |
 | [Betty Jean](https://open.spotify.com/track/6ZOsXHXXUg8hvyyGDIo47L) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Rock 'N' Roll Rarities](https://open.spotify.com/album/1DILNh7maaYyKxe15V9xLq) | 2:31 | 2022-12-03 | 2023-02-01 |
 | [Betty Jean \- Alternate Take 17](https://open.spotify.com/track/5qtEZ5zWDO3Hk1Ul7TgzZ7) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Johnny B\. Goode: His Complete '50s Chess Recordings](https://open.spotify.com/album/0ph1JYIJWpKRtnStdeAqMy) | 2:38 | 2023-02-10 | 2023-03-27 |
-| [Big Boys](https://open.spotify.com/track/2Srwzgs6tbJDB4Sm8lUDI0) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Chuck](https://open.spotify.com/album/74y5Z8TjHts4ATRMPZ7NLi) | 3:05 | 2022-09-17 |  |
+| [Big Boys](https://open.spotify.com/track/2Srwzgs6tbJDB4Sm8lUDI0) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Chuck](https://open.spotify.com/album/74y5Z8TjHts4ATRMPZ7NLi) | 3:05 | 2022-09-17 | 2027-01-01 |
+| [Big Boys](https://open.spotify.com/track/4UnO9E4OCQaBjxmljYCiWu) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [CHUCK](https://open.spotify.com/album/717ZRdAmw0l75LcAGDfgnu) | 3:05 | 2027-01-01 |  |
 | [Bio](https://open.spotify.com/track/0bfxTlDQs6QGfwGNCiXVWE) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Bio](https://open.spotify.com/album/1xp040eLv4xv5lP1JOOeFU) | 4:24 | 2022-09-17 | 2024-10-15 |
 | [Blue Feeling](https://open.spotify.com/track/5nufXDYNNysRenPf1Kbm0C) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [One Dozen Berry's](https://open.spotify.com/album/7CwgdWMtqOgQRzOdzHMwiQ) | 2:59 | 2022-10-06 | 2022-10-09 |
 | [Blues For Hawaiians](https://open.spotify.com/track/0FvO7DbDxOr5LKyKhMAwe9) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Berry Is On Top](https://open.spotify.com/album/6eedtCtCjibu80yOhylSGL) | 3:23 | 2022-09-18 | 2024-07-23 |
@@ -130,8 +131,8 @@
 | [Worried Life Blues](https://open.spotify.com/track/1329OxVQDaX1fRbgBz4z9N) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Rockin' At The Hops](https://open.spotify.com/album/48jzxU4WCz6726keexOGoe) | 2:08 | 2022-09-22 | 2022-10-07 |
 | [You Can't Catch Me](https://open.spotify.com/track/4xPPWZKEMw6u2cfmqcswSP) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [The Great Twenty\-Eight](https://open.spotify.com/album/4hQtcgvaybCqBsTrfiL1jC) | 2:42 | 2022-09-18 | 2024-05-10 |
 | [You Can't Catch Me](https://open.spotify.com/track/7N0JjLQsEClnTFrl6EgWXj) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [CHUCK BERRY INTEGRAL 1955 \- 1962](https://open.spotify.com/album/43qi03EaHt7m1qEogvhCQ0) | 2:42 | 2024-05-12 | 2026-01-15 |
-| [You Can't Catch Me](https://open.spotify.com/track/7LlGJpTtwBiggiZAkoh69U) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Rock and Roll Music \(Enregistrements originaux\)](https://open.spotify.com/album/7xz7W4YesM8zIwiQkDt93n) | 2:43 | 2026-02-23 |  |
-| [You Can't Catch Me](https://open.spotify.com/track/2LqlFFdnXyKky01Y2WKnFH) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [The Chess Box](https://open.spotify.com/album/2U6uSo9qSTzQ9HytKNIZuO) | 2:43 | 2026-01-15 | 2026-02-23 |
+| [You Can't Catch Me](https://open.spotify.com/track/7LlGJpTtwBiggiZAkoh69U) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [Rock and Roll Music \(Enregistrements originaux\)](https://open.spotify.com/album/7xz7W4YesM8zIwiQkDt93n) | 2:43 | 2026-02-23 | 2027-01-01 |
+| [You Can't Catch Me](https://open.spotify.com/track/2LqlFFdnXyKky01Y2WKnFH) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [The Chess Box](https://open.spotify.com/album/2U6uSo9qSTzQ9HytKNIZuO) | 2:43 | 2026-01-15 |  |
 | [You Never Can Tell](https://open.spotify.com/track/6FT83pFXKhDlXDsNJFAHWz) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [St\. Louis To Liverpool](https://open.spotify.com/album/6ITR4bqkKZGyanAlQgXtyK) | 2:41 | 2022-09-18 |  |
 | [You Two](https://open.spotify.com/track/3TuiKidTSxOK2bk9RPhrpN) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [St\. Louis To Liverpool](https://open.spotify.com/album/6ITR4bqkKZGyanAlQgXtyK) | 2:09 | 2022-09-17 | 2026-09-07 |
 | [Your Lick](https://open.spotify.com/track/3BchXG7kCMnk8wtZ6rXDmO) | [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR) | [San Francisco Dues](https://open.spotify.com/album/1gx9zPpDsECgKU5TUc7PbR) | 2:35 | 2026-08-26 | 2026-08-28 |

@@ -4,7 +4,7 @@
 
 > Chill to these laid\-back classical covers.
 
-343 songs - 18 hr 37 min
+344 songs - 18 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -229,6 +229,7 @@
 | [Oops!...i Did It Again](https://open.spotify.com/track/0L0UVibaypf3j5IIkHcUXJ) | [DisCovered](https://open.spotify.com/artist/07FxfwSU3s0RwrN5ooGt8y) | [Oops!...i Did It Again](https://open.spotify.com/album/3hIspTjVavy9I21EmWEc8K) | 2:06 | 2024-11-12 |  |
 | [Ordinary](https://open.spotify.com/track/09lSfcBUDhinOxgJXPxFeF) | [Jonka Tribute](https://open.spotify.com/artist/3RBASZuevPXGYdPtyltxT9) | [Ordinary](https://open.spotify.com/album/4merxPnN6pGKGnOeodxp8g) | 3:02 | 2025-06-10 | 2025-07-17 |
 | [Papa, Can You Hear Me?](https://open.spotify.com/track/3ZfBUAzlJwJzctLtxykX5b) | [Elliott Jack Sansom](https://open.spotify.com/artist/22WxwAyT9U9wWsKA7ToO7K) | [Papa, Can You Hear Me?](https://open.spotify.com/album/0s8h7hCUsE7sXp9ZtV4FFK) | 4:41 | 2022-07-08 | 2024-12-20 |
+| [Paradise](https://open.spotify.com/track/1fqNGb2Xd8YxrbgUjrJZYW) | [Rufus Alden](https://open.spotify.com/artist/36fs4RvpAyGEbv0hcFOVcs) | [Paradise](https://open.spotify.com/album/5hL6yu7Xfk4xejQXhFaLLe) | 3:08 | 2027-01-01 |  |
 | [Perfect](https://open.spotify.com/track/6clv20tpXFKLevFO7Tcdno) | [Junior Carrol](https://open.spotify.com/artist/2Scv3DFwZ724kkR09uNKbv) | [Perfect](https://open.spotify.com/album/7554ixwW94p7WaGD2mtO4G) | 3:49 | 2024-08-20 | 2025-03-29 |
 | [Perfect \- Acoustic Guitar](https://open.spotify.com/track/1QsTMEruwcaYNMVF2qzq6E) | [Benjamin Martins](https://open.spotify.com/artist/5oqbogYQRxno77NT1FFrt5) | [Perfect \(Acoustic Guitar\)](https://open.spotify.com/album/7e5oQEy3tCFFY53HRJqZCe) | 3:56 | 2025-02-25 |  |
 | [Photograph](https://open.spotify.com/track/38bPQvz2gp0uTG1bI6rVlT) | [Alana Westwood](https://open.spotify.com/artist/47zZi1jCukxxJhWcg39xVb) | [Photograph](https://open.spotify.com/album/5IK0TUzQUiNdOqwIqRIbEv) | 3:08 | 2023-03-07 |  |

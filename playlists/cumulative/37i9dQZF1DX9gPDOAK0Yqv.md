@@ -4,7 +4,7 @@
 
 > A hypnotic journey through Melodic Techno\. Photographer: Kevin Mazur via Getty Images
 
-976 songs - 2 day 22 hr 38 min
+977 songs - 2 day 22 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -132,6 +132,7 @@
 | [Captain Nemo \- Edit](https://open.spotify.com/track/0vwwoC3JkR0Cinl4i3DqU6) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Captain Nemo](https://open.spotify.com/album/7cfkSlQnFIzK5T5ZT8Q1mu) | 4:03 | 2022-12-02 | 2025-01-17 |
 | [Cathedral](https://open.spotify.com/track/4c5dHcZ79J0bASxB7LenyG) | [DJ Kuba](https://open.spotify.com/artist/1dhLLX9IY5DD8uElJwjZFX), [Neitan](https://open.spotify.com/artist/0zKD9ej0a7KR2evA0Hu0KG), [DJ Terry](https://open.spotify.com/artist/49vRRr0jNCPO794NATNr3j) | [Cathedral](https://open.spotify.com/album/6PIgMhoYlh3bN6HBlyOIqs) | 3:13 | 2025-08-08 | 2026-02-13 |
 | [Change With Me](https://open.spotify.com/track/1ySN6MUzUh37rKzKsrLX8O) | [Belocca](https://open.spotify.com/artist/3jcvzSheHd14vjraXHLGPN) | [Change With Me](https://open.spotify.com/album/09xbN5iMMIuelffXYAKEbS) | 6:41 | 2022-12-02 | 2023-01-21 |
+| [Chanji](https://open.spotify.com/track/0JWNZUUdtsve3VvAVNgqcx) | [Deniz Bul](https://open.spotify.com/artist/4H267HByup3kdzVdYLhp21) | [Chanji](https://open.spotify.com/album/1hIhXKDt6u9KHEI6oIfLr4) | 3:36 | 2026-11-26 |  |
 | [Chant](https://open.spotify.com/track/4daZhPGurT3004o6mc0ugU) | [Goom Gum](https://open.spotify.com/artist/6D36JCiONtO40ykvT5RBec) | [Chant](https://open.spotify.com/album/6akYo6V8wGbrleyeMMI5na) | 7:20 | 2023-05-23 | 2023-06-01 |
 | [CHAOS](https://open.spotify.com/track/6TUM2nFzvR7QKDHVWcOCnT) | [RUBACK](https://open.spotify.com/artist/2fdRphXxW7ncxOnkX4J3Pg) | [THE ARRIVAL](https://open.spotify.com/album/6zzd8C9lb4iKK3D8AFIP19) | 4:41 | 2023-10-20 | 2023-12-18 |
 | [Chase The Sun](https://open.spotify.com/track/7vivBn7vAWW7XXyIi9I7qz) | [Anakim](https://open.spotify.com/artist/5Fkwv4f0Cec48ywsb8DnwJ) | [Chase The Sun](https://open.spotify.com/album/55Rm9scQS7hPzJ2XkBG6hG) | 4:28 | 2024-08-23 | 2024-12-08 |
@@ -348,7 +349,7 @@
 | [Glowing](https://open.spotify.com/track/2lL7pDoVpRcHSkAbpoe2Yi) | [CAMELPHAT](https://open.spotify.com/artist/240wlM8vDrf6S4zCyzGj2W), [Massano](https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ), [David O'Dowda](https://open.spotify.com/artist/0kgnPJElpccT4mc6IMZ653) | [Oblivion](https://open.spotify.com/album/2K5l5X07mVNjRbJ0myFG9X) | 3:17 | 2024-10-24 | 2026-09-19 |
 | [Glutes](https://open.spotify.com/track/6n85CqZrqbMjwQImS02tQx) | [Patrice Bäumel](https://open.spotify.com/artist/5OvpF1A65DXs93M9NfPIjT) | [Glutes](https://open.spotify.com/album/5d62LwcW0OFVIHaE9IRlqM) | 7:29 | 2022-11-23 | 2022-12-17 |
 | [God Don't Leave Me Alone \(Adam Sellouk Remix\)](https://open.spotify.com/track/19VAPErGs8MwGm6Dxw0j1G) | [Giolì & Assia](https://open.spotify.com/artist/6mM9a86Nrw0y7f9MaJGbpU), [Adam Sellouk](https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq) | [God Don't Leave Me Alone \(Adam Sellouk Remix\)](https://open.spotify.com/album/79rBQeuaASi0jgqLmijs2z) | 4:57 | 2024-06-06 | 2024-08-02 |
-| [Goddess](https://open.spotify.com/track/3VdkjUOiLFiUOPyKK03F19) | [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [What U Like EP](https://open.spotify.com/album/2M4V0ZkJQocpTyjyOh6FuX) | 3:13 | 2026-07-09 |  |
+| [Goddess](https://open.spotify.com/track/3VdkjUOiLFiUOPyKK03F19) | [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [What U Like EP](https://open.spotify.com/album/2M4V0ZkJQocpTyjyOh6FuX) | 3:13 | 2026-07-09 | 2027-01-01 |
 | [Going Under](https://open.spotify.com/track/4b3tHFus0ulksoyDpSrGYY) | [biskuwi](https://open.spotify.com/artist/2wdY7YDYVddKtVbbgh1fCT), [Andrea Botez](https://open.spotify.com/artist/2Csf1qoijHi5nMt2mMJcjd), [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [Going Under](https://open.spotify.com/album/18qd9Qz8xCZzTnsWnHkp7v) | 2:41 | 2025-04-03 | 2025-06-06 |
 | [Good Morning Angels](https://open.spotify.com/track/7nYtsGxrvBZSkqopZWCcbk) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [BLR](https://open.spotify.com/artist/6eZxwKfQWK4d5sLOlauR1Y) | [Good Morning Angels](https://open.spotify.com/album/5dAEOyJCKVoMXfjPCRq7xy) | 2:23 | 2026-04-02 | 2026-05-15 |
 | [Good Time](https://open.spotify.com/track/1jm4IAFkPTpenVwLSURpIG) | [Avision](https://open.spotify.com/artist/25L7U77b5R5fO5pRjDP1Cj) | [Good Time / So High \(You Get Me\)](https://open.spotify.com/album/0uhxOD0lit7bsUE1BQFwey) | 4:27 | 2024-03-07 | 2024-03-16 |

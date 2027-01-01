@@ -1,13 +1,341 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1377,
+  "num_followers": 1378,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGwbfw5cm2sJ6I9p8tKLm/nfM7Sl+R",
+  "snapshot_id": "AAAG1hDcwxsUW8sAU+iZbzxM8yxIf7OJ",
   "tracks": [
+    {
+      "added_at": "2026-12-23 15:22:40",
+      "album": {
+        "name": "Take Your Time",
+        "url": "https://open.spotify.com/album/1598zzlXILb4bWwAVKpsBy"
+      },
+      "artists": [
+        {
+          "name": "SPIRIT LINK",
+          "url": "https://open.spotify.com/artist/4k42mHalwBTdZWvAy3ucTc"
+        },
+        {
+          "name": "fearozzles",
+          "url": "https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns"
+        }
+      ],
+      "duration_ms": 166285,
+      "name": "Take Your Time",
+      "url": "https://open.spotify.com/track/2aaKfYOPduYLZuZpGzWsr1"
+    },
+    {
+      "added_at": "2026-06-30 21:58:18",
+      "album": {
+        "name": "EVERY SECOND COUNTS",
+        "url": "https://open.spotify.com/album/5tK1KX4H4QicRcrlKgSm72"
+      },
+      "artists": [
+        {
+          "name": "flatroom !!",
+          "url": "https://open.spotify.com/artist/3oeqmvHqZaCf0gdCK0Eo4C"
+        }
+      ],
+      "duration_ms": 262285,
+      "name": "EVERY SECOND COUNTS",
+      "url": "https://open.spotify.com/track/37efM38CJZTstn8l7ZrufL"
+    },
+    {
+      "added_at": "2026-10-26 04:20:55",
+      "album": {
+        "name": "PUPPYLUV!!!",
+        "url": "https://open.spotify.com/album/3DIJwrwD4Q05nEV6mWoxQT"
+      },
+      "artists": [
+        {
+          "name": "passengerprincess",
+          "url": "https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3"
+        }
+      ],
+      "duration_ms": 176888,
+      "name": "DOG SHOW",
+      "url": "https://open.spotify.com/track/1UXoz4ZN0RxWmsNnh3Wd46"
+    },
+    {
+      "added_at": "2026-11-26 01:33:44",
+      "album": {
+        "name": "SCHOOLYARD UNDERDOG",
+        "url": "https://open.spotify.com/album/2mkocqj5zNy1BWQ2hm0JPA"
+      },
+      "artists": [
+        {
+          "name": "Fur:Trash",
+          "url": "https://open.spotify.com/artist/1jp7cmyHDn5nuP3MMSwm1m"
+        },
+        {
+          "name": "RavePuppy",
+          "url": "https://open.spotify.com/artist/6cPAGYmKP81QfU9CLPRHWJ"
+        }
+      ],
+      "duration_ms": 245629,
+      "name": "AWOO",
+      "url": "https://open.spotify.com/track/13iiAgKF6nW3IGH0HlhCE2"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "all these faces",
+        "url": "https://open.spotify.com/album/4mbDXws5cJGdqkVDLcOM66"
+      },
+      "artists": [
+        {
+          "name": "GABUISLOST",
+          "url": "https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH"
+        }
+      ],
+      "duration_ms": 191232,
+      "name": "PUNCTURE WOUND",
+      "url": "https://open.spotify.com/track/1DzXQOUVglLBTHxr34qwUQ"
+    },
+    {
+      "added_at": "2026-07-10 07:42:00",
+      "album": {
+        "name": "iPop",
+        "url": "https://open.spotify.com/album/0y62AVbc0vCZwEye11xE5P"
+      },
+      "artists": [
+        {
+          "name": "Musa",
+          "url": "https://open.spotify.com/artist/4YNFxyTiP2AS188pQ2eKQE"
+        }
+      ],
+      "duration_ms": 175000,
+      "name": "iPop",
+      "url": "https://open.spotify.com/track/2N8s7lPPUSNfsi5ARpmJmC"
+    },
+    {
+      "added_at": "2026-11-14 02:33:33",
+      "album": {
+        "name": "FEELGUD!",
+        "url": "https://open.spotify.com/album/1gsbdrJGc6eDtHi3NspUJm"
+      },
+      "artists": [
+        {
+          "name": "Biscuit",
+          "url": "https://open.spotify.com/artist/75RaPp7xp9Czh1CpzWyUUR"
+        },
+        {
+          "name": "ghostsocial",
+          "url": "https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN"
+        }
+      ],
+      "duration_ms": 232551,
+      "name": "FEELGUD!",
+      "url": "https://open.spotify.com/track/1wbhtuiPPuS9KBzV9pbBYa"
+    },
+    {
+      "added_at": "2026-11-11 23:29:03",
+      "album": {
+        "name": "wayhome",
+        "url": "https://open.spotify.com/album/3GVyax479TWJmm5eFGrlE5"
+      },
+      "artists": [
+        {
+          "name": "Velaspace",
+          "url": "https://open.spotify.com/artist/5eFAOInRxqFXiGs4myARXW"
+        },
+        {
+          "name": "Ima",
+          "url": "https://open.spotify.com/artist/24E1bMe5hd2ZbhWjCZasWT"
+        }
+      ],
+      "duration_ms": 257538,
+      "name": "how do i tell you",
+      "url": "https://open.spotify.com/track/6rl6Deyy8Utz8HEWEVs07k"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "POM-POM GUILLOTINE",
+        "url": "https://open.spotify.com/album/5sPglyjvgeRbUqP4HdkYXJ"
+      },
+      "artists": [
+        {
+          "name": "lizzy's personal army",
+          "url": "https://open.spotify.com/artist/6cakL54DPLwi90i79FrKal"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "POLLY POCKET",
+      "url": "https://open.spotify.com/track/4GE1D72H9NvtQrrovIINeF"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "friends",
+        "url": "https://open.spotify.com/album/4ru2KsLvRuIDc8sWvnycEk"
+      },
+      "artists": [
+        {
+          "name": "GABUISLOST",
+          "url": "https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH"
+        }
+      ],
+      "duration_ms": 130285,
+      "name": "crush on you",
+      "url": "https://open.spotify.com/track/76olX1Q3j5mumCBBeUEYyD"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "Robin Hood",
+        "url": "https://open.spotify.com/album/5lx5UeqilTSBCzoPh6v87E"
+      },
+      "artists": [
+        {
+          "name": "$leazy EZ",
+          "url": "https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT"
+        }
+      ],
+      "duration_ms": 199436,
+      "name": "Robin Hood",
+      "url": "https://open.spotify.com/track/6K9smrlakXex53vhl5r5dC"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "set fire to the world",
+        "url": "https://open.spotify.com/album/4g4nM95APkdGw3EzqOyLEK"
+      },
+      "artists": [
+        {
+          "name": "sharkbarksss",
+          "url": "https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS"
+        },
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "duration_ms": 257551,
+      "name": "liar, liar",
+      "url": "https://open.spotify.com/track/65fE7bg2WdZZAxHt4A8JEn"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "SPOTS",
+        "url": "https://open.spotify.com/album/6xchgBoEKNZjRGaM9EydBo"
+      },
+      "artists": [
+        {
+          "name": "snuffles",
+          "url": "https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6"
+        }
+      ],
+      "duration_ms": 146564,
+      "name": "SPOTS",
+      "url": "https://open.spotify.com/track/4xHxs1KKLOntFjaTyzB6aW"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "Crazy For U",
+        "url": "https://open.spotify.com/album/1hotKksSV4kEgIo9wyvt3M"
+      },
+      "artists": [
+        {
+          "name": "Sylvver",
+          "url": "https://open.spotify.com/artist/6benA6onjBBMuXMxzP8HCB"
+        },
+        {
+          "name": "Trey Husk",
+          "url": "https://open.spotify.com/artist/557mWkaCfEfpnEGuNSlG2d"
+        }
+      ],
+      "duration_ms": 163500,
+      "name": "Crazy For U",
+      "url": "https://open.spotify.com/track/4R6Ha3buGUWh55Gc6jswsD"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "mutt county",
+        "url": "https://open.spotify.com/album/4Jc4ExxRw4sMNLJWfgRzZr"
+      },
+      "artists": [
+        {
+          "name": "ghostsocial",
+          "url": "https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN"
+        }
+      ],
+      "duration_ms": 99848,
+      "name": "ember",
+      "url": "https://open.spotify.com/track/12ItWZIjCZ62hZJEtow1YT"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "skeleton",
+        "url": "https://open.spotify.com/album/5wgc9OU0XuIYtRJAiRJRS2"
+      },
+      "artists": [
+        {
+          "name": "snazzyvaka",
+          "url": "https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2"
+        }
+      ],
+      "duration_ms": 152400,
+      "name": "skeleton",
+      "url": "https://open.spotify.com/track/5CpFnf53jOpKvPiOxse77C"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "My Dreams Are Real",
+        "url": "https://open.spotify.com/album/6soBQtjobykfuHBvghbfcm"
+      },
+      "artists": [
+        {
+          "name": "Ian Martyn",
+          "url": "https://open.spotify.com/artist/2Cr72BRpUOdDM2Bt3YCmvB"
+        }
+      ],
+      "duration_ms": 291789,
+      "name": "We Built Pillow Forts",
+      "url": "https://open.spotify.com/track/7gCEHgBxNJQElU2AInPSHM"
+    },
+    {
+      "added_at": "2026-10-27 23:12:13",
+      "album": {
+        "name": "out of luv",
+        "url": "https://open.spotify.com/album/3UfyiOqsYM9jdIq92nTiBE"
+      },
+      "artists": [
+        {
+          "name": "alexx",
+          "url": "https://open.spotify.com/artist/0AmAHEoSgWULygymmiY5AI"
+        }
+      ],
+      "duration_ms": 147277,
+      "name": "out of luv",
+      "url": "https://open.spotify.com/track/3NP3mCoQWnZGUWtPUfCg6y"
+    },
+    {
+      "added_at": "2026-12-21 23:57:09",
+      "album": {
+        "name": "roots",
+        "url": "https://open.spotify.com/album/3CfZ1cEQTU4SxJTA2lm3U5"
+      },
+      "artists": [
+        {
+          "name": "lillybug",
+          "url": "https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U"
+        }
+      ],
+      "duration_ms": 255384,
+      "name": "roots",
+      "url": "https://open.spotify.com/track/5TzBch1n0o6r7Ww0Swt5Ew"
+    },
     {
       "added_at": "2026-12-24 02:02:40",
       "album": {
@@ -35,82 +363,6 @@
       "duration_ms": 302604,
       "name": "No Matter What - 2026",
       "url": "https://open.spotify.com/track/3CP7pmfH0P5xlWJvbA5458"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "RUDOLPH REINDEER BOY",
-        "url": "https://open.spotify.com/album/17U7c7NQ4sQNYYCevBywkI"
-      },
-      "artists": [
-        {
-          "name": "alottadogs",
-          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
-        },
-        {
-          "name": "r u s s e l b u c k",
-          "url": "https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2"
-        }
-      ],
-      "duration_ms": 140076,
-      "name": "RUDOLPH REINDEER BOY",
-      "url": "https://open.spotify.com/track/77UiDteFZF5JDw5ZdSMiMZ"
-    },
-    {
-      "added_at": "2026-12-21 23:57:09",
-      "album": {
-        "name": "roots",
-        "url": "https://open.spotify.com/album/3CfZ1cEQTU4SxJTA2lm3U5"
-      },
-      "artists": [
-        {
-          "name": "lillybug",
-          "url": "https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U"
-        }
-      ],
-      "duration_ms": 255384,
-      "name": "roots",
-      "url": "https://open.spotify.com/track/5TzBch1n0o6r7Ww0Swt5Ew"
-    },
-    {
-      "added_at": "2026-12-23 15:22:40",
-      "album": {
-        "name": "Take Your Time",
-        "url": "https://open.spotify.com/album/1598zzlXILb4bWwAVKpsBy"
-      },
-      "artists": [
-        {
-          "name": "SPIRIT LINK",
-          "url": "https://open.spotify.com/artist/4k42mHalwBTdZWvAy3ucTc"
-        },
-        {
-          "name": "fearozzles",
-          "url": "https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns"
-        }
-      ],
-      "duration_ms": 166285,
-      "name": "Take Your Time",
-      "url": "https://open.spotify.com/track/2aaKfYOPduYLZuZpGzWsr1"
-    },
-    {
-      "added_at": "2026-12-23 15:24:49",
-      "album": {
-        "name": "Catch",
-        "url": "https://open.spotify.com/album/4ftXW7dTyMcG5ggVvBt7Vj"
-      },
-      "artists": [
-        {
-          "name": "lleenine",
-          "url": "https://open.spotify.com/artist/5SvHZexlEJKf2Jmk8lgh85"
-        },
-        {
-          "name": "Jaylaflame",
-          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
-        }
-      ],
-      "duration_ms": 132413,
-      "name": "Take My Time",
-      "url": "https://open.spotify.com/track/1XKmcmvHOZ7akF5jy9iXtO"
     },
     {
       "added_at": "2026-03-05 04:42:47",
@@ -199,6 +451,26 @@
       "duration_ms": 180841,
       "name": "KATNIP",
       "url": "https://open.spotify.com/track/3rOUry9wvlrVbs8DrktT2t"
+    },
+    {
+      "added_at": "2026-12-23 15:24:49",
+      "album": {
+        "name": "Catch",
+        "url": "https://open.spotify.com/album/4ftXW7dTyMcG5ggVvBt7Vj"
+      },
+      "artists": [
+        {
+          "name": "lleenine",
+          "url": "https://open.spotify.com/artist/5SvHZexlEJKf2Jmk8lgh85"
+        },
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        }
+      ],
+      "duration_ms": 132413,
+      "name": "Take My Time",
+      "url": "https://open.spotify.com/track/1XKmcmvHOZ7akF5jy9iXtO"
     },
     {
       "added_at": "2026-12-11 14:05:52",
@@ -339,26 +611,6 @@
       "duration_ms": 316000,
       "name": "Outside in",
       "url": "https://open.spotify.com/track/7DqOPF90kzKS5P2sxeOhQg"
-    },
-    {
-      "added_at": "2026-11-26 01:33:44",
-      "album": {
-        "name": "SCHOOLYARD UNDERDOG",
-        "url": "https://open.spotify.com/album/2mkocqj5zNy1BWQ2hm0JPA"
-      },
-      "artists": [
-        {
-          "name": "Fur:Trash",
-          "url": "https://open.spotify.com/artist/1jp7cmyHDn5nuP3MMSwm1m"
-        },
-        {
-          "name": "RavePuppy",
-          "url": "https://open.spotify.com/artist/6cPAGYmKP81QfU9CLPRHWJ"
-        }
-      ],
-      "duration_ms": 245629,
-      "name": "AWOO",
-      "url": "https://open.spotify.com/track/13iiAgKF6nW3IGH0HlhCE2"
     },
     {
       "added_at": "2026-12-13 17:36:23",
@@ -709,6 +961,26 @@
       "url": "https://open.spotify.com/track/54UtOQ2B4Ip9bucZLRYrxQ"
     },
     {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "RUDOLPH REINDEER BOY",
+        "url": "https://open.spotify.com/album/17U7c7NQ4sQNYYCevBywkI"
+      },
+      "artists": [
+        {
+          "name": "alottadogs",
+          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
+        },
+        {
+          "name": "r u s s e l b u c k",
+          "url": "https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2"
+        }
+      ],
+      "duration_ms": 140076,
+      "name": "RUDOLPH REINDEER BOY",
+      "url": "https://open.spotify.com/track/77UiDteFZF5JDw5ZdSMiMZ"
+    },
+    {
       "added_at": "2026-11-15 05:53:22",
       "album": {
         "name": "Party Favor",
@@ -727,46 +999,6 @@
       "duration_ms": 195236,
       "name": "Party Favor",
       "url": "https://open.spotify.com/track/2aHxRQGqUH58sUptShLRWP"
-    },
-    {
-      "added_at": "2026-11-14 02:33:33",
-      "album": {
-        "name": "FEELGUD!",
-        "url": "https://open.spotify.com/album/1gsbdrJGc6eDtHi3NspUJm"
-      },
-      "artists": [
-        {
-          "name": "Biscuit",
-          "url": "https://open.spotify.com/artist/75RaPp7xp9Czh1CpzWyUUR"
-        },
-        {
-          "name": "ghostsocial",
-          "url": "https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN"
-        }
-      ],
-      "duration_ms": 232551,
-      "name": "FEELGUD!",
-      "url": "https://open.spotify.com/track/1wbhtuiPPuS9KBzV9pbBYa"
-    },
-    {
-      "added_at": "2026-11-11 23:29:03",
-      "album": {
-        "name": "wayhome",
-        "url": "https://open.spotify.com/album/3GVyax479TWJmm5eFGrlE5"
-      },
-      "artists": [
-        {
-          "name": "Velaspace",
-          "url": "https://open.spotify.com/artist/5eFAOInRxqFXiGs4myARXW"
-        },
-        {
-          "name": "Ima",
-          "url": "https://open.spotify.com/artist/24E1bMe5hd2ZbhWjCZasWT"
-        }
-      ],
-      "duration_ms": 257538,
-      "name": "how do i tell you",
-      "url": "https://open.spotify.com/track/6rl6Deyy8Utz8HEWEVs07k"
     },
     {
       "added_at": "2026-11-14 02:22:16",
@@ -887,42 +1119,6 @@
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
-        "name": "Crazy For U",
-        "url": "https://open.spotify.com/album/1hotKksSV4kEgIo9wyvt3M"
-      },
-      "artists": [
-        {
-          "name": "Sylvver",
-          "url": "https://open.spotify.com/artist/6benA6onjBBMuXMxzP8HCB"
-        },
-        {
-          "name": "Trey Husk",
-          "url": "https://open.spotify.com/artist/557mWkaCfEfpnEGuNSlG2d"
-        }
-      ],
-      "duration_ms": 163500,
-      "name": "Crazy For U",
-      "url": "https://open.spotify.com/track/4R6Ha3buGUWh55Gc6jswsD"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "all these faces",
-        "url": "https://open.spotify.com/album/4mbDXws5cJGdqkVDLcOM66"
-      },
-      "artists": [
-        {
-          "name": "GABUISLOST",
-          "url": "https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH"
-        }
-      ],
-      "duration_ms": 191232,
-      "name": "PUNCTURE WOUND",
-      "url": "https://open.spotify.com/track/1DzXQOUVglLBTHxr34qwUQ"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
         "name": "anxiety",
         "url": "https://open.spotify.com/album/7FB48AGZIDX4JkMqsOjWlX"
       },
@@ -1001,22 +1197,6 @@
       "url": "https://open.spotify.com/track/1s0ffiqNxK5PKtC6vIb7qg"
     },
     {
-      "added_at": "2026-10-27 23:12:13",
-      "album": {
-        "name": "out of luv",
-        "url": "https://open.spotify.com/album/3UfyiOqsYM9jdIq92nTiBE"
-      },
-      "artists": [
-        {
-          "name": "alexx",
-          "url": "https://open.spotify.com/artist/0AmAHEoSgWULygymmiY5AI"
-        }
-      ],
-      "duration_ms": 147277,
-      "name": "out of luv",
-      "url": "https://open.spotify.com/track/3NP3mCoQWnZGUWtPUfCg6y"
-    },
-    {
       "added_at": "2026-10-31 19:09:15",
       "album": {
         "name": "CHAMPION",
@@ -1079,22 +1259,6 @@
       "duration_ms": 165600,
       "name": "Life at the Cemetery",
       "url": "https://open.spotify.com/track/6ObwlDeZ55HUfptbjflreb"
-    },
-    {
-      "added_at": "2026-10-26 04:20:55",
-      "album": {
-        "name": "PUPPYLUV!!!",
-        "url": "https://open.spotify.com/album/3DIJwrwD4Q05nEV6mWoxQT"
-      },
-      "artists": [
-        {
-          "name": "passengerprincess",
-          "url": "https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3"
-        }
-      ],
-      "duration_ms": 176888,
-      "name": "DOG SHOW",
-      "url": "https://open.spotify.com/track/1UXoz4ZN0RxWmsNnh3Wd46"
     },
     {
       "added_at": "2026-10-30 05:39:18",
@@ -1657,22 +1821,6 @@
       "url": "https://open.spotify.com/track/38IqesD1n3xjDi7m460g4R"
     },
     {
-      "added_at": "2026-06-30 21:58:18",
-      "album": {
-        "name": "EVERY SECOND COUNTS",
-        "url": "https://open.spotify.com/album/5tK1KX4H4QicRcrlKgSm72"
-      },
-      "artists": [
-        {
-          "name": "flatroom !!",
-          "url": "https://open.spotify.com/artist/3oeqmvHqZaCf0gdCK0Eo4C"
-        }
-      ],
-      "duration_ms": 262285,
-      "name": "EVERY SECOND COUNTS",
-      "url": "https://open.spotify.com/track/37efM38CJZTstn8l7ZrufL"
-    },
-    {
       "added_at": "2026-07-17 07:43:03",
       "album": {
         "name": "Our Summer Dreams",
@@ -2139,22 +2287,6 @@
       "duration_ms": 189900,
       "name": "b-b-BASS DOWN LOW - Maple Remix",
       "url": "https://open.spotify.com/track/5gBRwn2eD1U6CQuBy4QE47"
-    },
-    {
-      "added_at": "2026-07-10 07:42:00",
-      "album": {
-        "name": "iPop",
-        "url": "https://open.spotify.com/album/0y62AVbc0vCZwEye11xE5P"
-      },
-      "artists": [
-        {
-          "name": "Musa",
-          "url": "https://open.spotify.com/artist/4YNFxyTiP2AS188pQ2eKQE"
-        }
-      ],
-      "duration_ms": 175000,
-      "name": "iPop",
-      "url": "https://open.spotify.com/track/2N8s7lPPUSNfsi5ARpmJmC"
     },
     {
       "added_at": "2026-04-27 23:05:49",
@@ -2795,38 +2927,6 @@
       "duration_ms": 203714,
       "name": "Eighteen Mile Hike",
       "url": "https://open.spotify.com/track/7z812HS2zeD5Rn9mmNQmdQ"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "skeleton",
-        "url": "https://open.spotify.com/album/5wgc9OU0XuIYtRJAiRJRS2"
-      },
-      "artists": [
-        {
-          "name": "snazzyvaka",
-          "url": "https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2"
-        }
-      ],
-      "duration_ms": 152400,
-      "name": "skeleton",
-      "url": "https://open.spotify.com/track/5CpFnf53jOpKvPiOxse77C"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "My Dreams Are Real",
-        "url": "https://open.spotify.com/album/6soBQtjobykfuHBvghbfcm"
-      },
-      "artists": [
-        {
-          "name": "Ian Martyn",
-          "url": "https://open.spotify.com/artist/2Cr72BRpUOdDM2Bt3YCmvB"
-        }
-      ],
-      "duration_ms": 291789,
-      "name": "We Built Pillow Forts",
-      "url": "https://open.spotify.com/track/7gCEHgBxNJQElU2AInPSHM"
     },
     {
       "added_at": "2026-03-05 04:42:47",
@@ -3975,22 +4075,6 @@
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
-        "name": "SPOTS",
-        "url": "https://open.spotify.com/album/6xchgBoEKNZjRGaM9EydBo"
-      },
-      "artists": [
-        {
-          "name": "snuffles",
-          "url": "https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6"
-        }
-      ],
-      "duration_ms": 146564,
-      "name": "SPOTS",
-      "url": "https://open.spotify.com/track/4xHxs1KKLOntFjaTyzB6aW"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
         "name": "ON MY BODY",
         "url": "https://open.spotify.com/album/5pEGqmCiP46dHKMIS9I2PA"
       },
@@ -4467,38 +4551,6 @@
       "duration_ms": 197817,
       "name": "Dashcam",
       "url": "https://open.spotify.com/track/5ERWwximXbQ0djxnudZf3Q"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "Robin Hood",
-        "url": "https://open.spotify.com/album/5lx5UeqilTSBCzoPh6v87E"
-      },
-      "artists": [
-        {
-          "name": "$leazy EZ",
-          "url": "https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT"
-        }
-      ],
-      "duration_ms": 199436,
-      "name": "Robin Hood",
-      "url": "https://open.spotify.com/track/6K9smrlakXex53vhl5r5dC"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "mutt county",
-        "url": "https://open.spotify.com/album/4Jc4ExxRw4sMNLJWfgRzZr"
-      },
-      "artists": [
-        {
-          "name": "ghostsocial",
-          "url": "https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN"
-        }
-      ],
-      "duration_ms": 99848,
-      "name": "ember",
-      "url": "https://open.spotify.com/track/12ItWZIjCZ62hZJEtow1YT"
     },
     {
       "added_at": "2026-03-05 04:42:47",
@@ -6399,38 +6451,6 @@
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
-        "name": "POM-POM GUILLOTINE",
-        "url": "https://open.spotify.com/album/5sPglyjvgeRbUqP4HdkYXJ"
-      },
-      "artists": [
-        {
-          "name": "lizzy's personal army",
-          "url": "https://open.spotify.com/artist/6cakL54DPLwi90i79FrKal"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "POLLY POCKET",
-      "url": "https://open.spotify.com/track/4GE1D72H9NvtQrrovIINeF"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "friends",
-        "url": "https://open.spotify.com/album/4ru2KsLvRuIDc8sWvnycEk"
-      },
-      "artists": [
-        {
-          "name": "GABUISLOST",
-          "url": "https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH"
-        }
-      ],
-      "duration_ms": 130285,
-      "name": "crush on you",
-      "url": "https://open.spotify.com/track/76olX1Q3j5mumCBBeUEYyD"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
         "name": "867",
         "url": "https://open.spotify.com/album/58Llb22QYZsh84c79agEnc"
       },
@@ -6895,26 +6915,6 @@
       "duration_ms": 91304,
       "name": "BALENCIAGA DOGS",
       "url": "https://open.spotify.com/track/2yKcOKn9AkFsE40HrjO320"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "set fire to the world",
-        "url": "https://open.spotify.com/album/4g4nM95APkdGw3EzqOyLEK"
-      },
-      "artists": [
-        {
-          "name": "sharkbarksss",
-          "url": "https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS"
-        },
-        {
-          "name": "Pent Up Pup",
-          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
-        }
-      ],
-      "duration_ms": 257551,
-      "name": "liar, liar",
-      "url": "https://open.spotify.com/track/65fE7bg2WdZZAxHt4A8JEn"
     },
     {
       "added_at": "2026-03-05 04:42:47",

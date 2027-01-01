@@ -1,12 +1,12 @@
 {
   "description": "The BEST new music every Friday, by INDIE EDITORS Cover: Helena Deland",
-  "num_followers": 1284755,
+  "num_followers": 1284729,
   "original_name": "All New Indie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAILmoXQRZSMXcMypnBlYY6V4LMfM",
+  "snapshot_id": "AAAAAFedpj4H1zItQTBGAtLvYo6mDFh1",
   "tracks": [
     {
       "added_at": "2026-12-18 05:01:38",
@@ -23,22 +23,6 @@
       "duration_ms": 302887,
       "name": "Great Dreams",
       "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
-    },
-    {
-      "added_at": "2026-12-18 05:01:38",
-      "album": {
-        "name": "lost demos",
-        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
-      },
-      "artists": [
-        {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
-        }
-      ],
-      "duration_ms": 108791,
-      "name": "bobby\u2019s theme",
-      "url": "https://open.spotify.com/track/1zUzr7zQJnCj3BbfIPAMP6"
     },
     {
       "added_at": "2026-12-28 22:33:13",
@@ -81,6 +65,26 @@
       "url": "https://open.spotify.com/track/5fmQbRN7SGGARXXSsCyz1E"
     },
     {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "i just want next year to be better",
+        "url": "https://open.spotify.com/album/3wr0SXnNdJbnlw8rRrxSpd"
+      },
+      "artists": [
+        {
+          "name": "bby",
+          "url": "https://open.spotify.com/artist/04PoYcw0Zcevr7MQC0kzUM"
+        },
+        {
+          "name": "Besmaya",
+          "url": "https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97"
+        }
+      ],
+      "duration_ms": 227586,
+      "name": "Recordar (feat. Besmaya)",
+      "url": "https://open.spotify.com/track/6CATJ6Xpji6FqWIsfJi0VK"
+    },
+    {
       "added_at": "2026-12-18 05:01:38",
       "album": {
         "name": "hate this city / goodbye to love",
@@ -97,20 +101,24 @@
       "url": "https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy"
     },
     {
-      "added_at": "2026-12-18 05:01:38",
+      "added_at": "2027-01-01 05:00:25",
       "album": {
-        "name": "Who Knows Where the Time Goes",
-        "url": "https://open.spotify.com/album/1VEake7aR7CMeri3iIXkhQ"
+        "name": "Karma",
+        "url": "https://open.spotify.com/album/6Y3f12GSxoEcLuVt0SDUk5"
       },
       "artists": [
         {
-          "name": "Kelsey Lu",
-          "url": "https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5"
+          "name": "Sace",
+          "url": "https://open.spotify.com/artist/7reSsIosg88LaPnn8KKlJA"
+        },
+        {
+          "name": "True Blue",
+          "url": "https://open.spotify.com/artist/43c8bw6Z0PmKc7zJoMnfdW"
         }
       ],
-      "duration_ms": 288318,
-      "name": "Who Knows Where the Time Goes",
-      "url": "https://open.spotify.com/track/06ENbnSIt8P3vBOuS2wBgU"
+      "duration_ms": 204927,
+      "name": "Karma",
+      "url": "https://open.spotify.com/track/3foflyWkYUUHeK4z10S8Cb"
     },
     {
       "added_at": "2026-12-18 05:01:38",
@@ -127,6 +135,166 @@
       "duration_ms": 174144,
       "name": "When the Angel Hits the Pavement",
       "url": "https://open.spotify.com/track/2ByOCn4CtoJkI5h30vR1et"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "spell",
+        "url": "https://open.spotify.com/album/5k1WQlUcSBGwprdia4LSac"
+      },
+      "artists": [
+        {
+          "name": "mmj",
+          "url": "https://open.spotify.com/artist/2z3i4Tv6kGYHyLrfk6lVQp"
+        }
+      ],
+      "duration_ms": 174691,
+      "name": "spell",
+      "url": "https://open.spotify.com/track/2hjjoDde11jBdmZRWm9ibk"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "people in the back",
+        "url": "https://open.spotify.com/album/7iPyBbUnznGodcOYATVJmd"
+      },
+      "artists": [
+        {
+          "name": "boy pablo",
+          "url": "https://open.spotify.com/artist/7wbkl3zgDZEoZer357mVIw"
+        }
+      ],
+      "duration_ms": 174750,
+      "name": "people in the back",
+      "url": "https://open.spotify.com/track/5C8EKOTxYcdu3DC6rKRAdT"
+    },
+    {
+      "added_at": "2026-12-18 05:01:38",
+      "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 108791,
+      "name": "bobby\u2019s theme",
+      "url": "https://open.spotify.com/track/1zUzr7zQJnCj3BbfIPAMP6"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "Waterworld (Deluxe)",
+        "url": "https://open.spotify.com/album/0NiHRj3G3SFbJ71A8AmWrg"
+      },
+      "artists": [
+        {
+          "name": "Seb Wildblood",
+          "url": "https://open.spotify.com/artist/51Rlwvwkj8L3zakIRr6dUV"
+        }
+      ],
+      "duration_ms": 163244,
+      "name": "away for a bit",
+      "url": "https://open.spotify.com/track/1FohgCzGcBhhpHdMpDx0Wx"
+    },
+    {
+      "added_at": "2026-12-25 05:00:27",
+      "album": {
+        "name": "hardly here",
+        "url": "https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc"
+      },
+      "artists": [
+        {
+          "name": "Shye",
+          "url": "https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T"
+        }
+      ],
+      "duration_ms": 194157,
+      "name": "hardly here",
+      "url": "https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "Just Another Brick in the Wall (music for growth)",
+        "url": "https://open.spotify.com/album/7r4LZX5ObQdIyHOdZcwTR3"
+      },
+      "artists": [
+        {
+          "name": "Cooking",
+          "url": "https://open.spotify.com/artist/3gWXhfn00q4wlVzYAoJXxi"
+        }
+      ],
+      "duration_ms": 264968,
+      "name": "settled for the night",
+      "url": "https://open.spotify.com/track/0afzEaOIK9rqV89rqw0mtp"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "Sinner",
+        "url": "https://open.spotify.com/album/6sccgXdxJApFzAiO05JP2q"
+      },
+      "artists": [
+        {
+          "name": "an00k",
+          "url": "https://open.spotify.com/artist/5Hz9QzUFgsTi3kuOzaoEUB"
+        }
+      ],
+      "duration_ms": 140314,
+      "name": "Sinner",
+      "url": "https://open.spotify.com/track/41eEwD2sn1PYnsYY354CvR"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "TIRED!",
+        "url": "https://open.spotify.com/album/7Hz0GIFS9PRK5rY3LQCaMe"
+      },
+      "artists": [
+        {
+          "name": "Softee",
+          "url": "https://open.spotify.com/artist/3uWJaTLnUnp0wZfB5xcdJy"
+        }
+      ],
+      "duration_ms": 226099,
+      "name": "Sims 3",
+      "url": "https://open.spotify.com/track/3Xi0w4ZFxc1LR3YIu01cBr"
+    },
+    {
+      "added_at": "2027-01-01 05:00:25",
+      "album": {
+        "name": "nonsense",
+        "url": "https://open.spotify.com/album/6dLSmLTJ3VQzjR8ARedNXn"
+      },
+      "artists": [
+        {
+          "name": "backyardaughter",
+          "url": "https://open.spotify.com/artist/0cxWOtF4A8OGrziwQa3wtR"
+        }
+      ],
+      "duration_ms": 163469,
+      "name": "nonsense",
+      "url": "https://open.spotify.com/track/3vMWXtAjEzVeeIGi8Mez9y"
+    },
+    {
+      "added_at": "2026-12-18 05:01:38",
+      "album": {
+        "name": "Who Knows Where the Time Goes",
+        "url": "https://open.spotify.com/album/1VEake7aR7CMeri3iIXkhQ"
+      },
+      "artists": [
+        {
+          "name": "Kelsey Lu",
+          "url": "https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5"
+        }
+      ],
+      "duration_ms": 288318,
+      "name": "Who Knows Where the Time Goes",
+      "url": "https://open.spotify.com/track/06ENbnSIt8P3vBOuS2wBgU"
     },
     {
       "added_at": "2026-12-18 05:01:38",
@@ -159,22 +327,6 @@
       "duration_ms": 189276,
       "name": "Warning Sound",
       "url": "https://open.spotify.com/track/2ckWpgzInWgqnF9QZ1Pd38"
-    },
-    {
-      "added_at": "2026-12-25 05:00:27",
-      "album": {
-        "name": "hardly here",
-        "url": "https://open.spotify.com/album/5FRartOO63pgLEyVG0EZbc"
-      },
-      "artists": [
-        {
-          "name": "Shye",
-          "url": "https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T"
-        }
-      ],
-      "duration_ms": 194157,
-      "name": "hardly here",
-      "url": "https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ"
     },
     {
       "added_at": "2026-12-25 05:00:27",
@@ -3219,270 +3371,6 @@
       "duration_ms": 202546,
       "name": "Concrete Cowboy",
       "url": "https://open.spotify.com/track/2cubmkSK7KZDiJ063MzViO"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Creek",
-        "url": "https://open.spotify.com/album/4ZHCgrvfu9ayQNQ0agDrVO"
-      },
-      "artists": [
-        {
-          "name": "waterbaby",
-          "url": "https://open.spotify.com/artist/7ig7r3UikvL9qJe7pQvCBn"
-        }
-      ],
-      "duration_ms": 113266,
-      "name": "Creek",
-      "url": "https://open.spotify.com/track/6pahtfyWIYs5qYHNrx9Yjv"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Awesome",
-        "url": "https://open.spotify.com/album/57oQdezrz5wZM4nAJBVqmj"
-      },
-      "artists": [
-        {
-          "name": "Heathers",
-          "url": "https://open.spotify.com/artist/4ece8MHBxffv0dw7gThk6M"
-        }
-      ],
-      "duration_ms": 192352,
-      "name": "Carry On",
-      "url": "https://open.spotify.com/track/787iEwjOYLfWLqHubGDyYR"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Weakened (MJ Lenderman Version)",
-        "url": "https://open.spotify.com/album/0kTt4hTyVvqEUjDWsyec2V"
-      },
-      "artists": [
-        {
-          "name": "Lambchop",
-          "url": "https://open.spotify.com/artist/2Lhs0asnFQiLuntn3s8p78"
-        },
-        {
-          "name": "MJ Lenderman",
-          "url": "https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT"
-        }
-      ],
-      "duration_ms": 352960,
-      "name": "Weakened - MJ Lenderman Version",
-      "url": "https://open.spotify.com/track/0O48nGAhdWJcz9o9W1BRz1"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "2 Hands",
-        "url": "https://open.spotify.com/album/1W8dfBIAzmCLLctGK7V64l"
-      },
-      "artists": [
-        {
-          "name": "Mei Semones",
-          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
-        }
-      ],
-      "duration_ms": 232133,
-      "name": "2 Hands",
-      "url": "https://open.spotify.com/track/0YrQ3IEz9gune1OWHEvwnX"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "hold me, don't hold back!",
-        "url": "https://open.spotify.com/album/5ZcevGakdEaDIK8R2JSH1r"
-      },
-      "artists": [
-        {
-          "name": "Jahson Paynter",
-          "url": "https://open.spotify.com/artist/73SbrIktK3Na0OTmhZpMy8"
-        }
-      ],
-      "duration_ms": 142068,
-      "name": "hold me!",
-      "url": "https://open.spotify.com/track/2ykWnVHY5hiqZiMPhv4YOY"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Southern Ontario Gothic",
-        "url": "https://open.spotify.com/album/7bf6QpwPckalVCvbiGSYtO"
-      },
-      "artists": [
-        {
-          "name": "Brat Star",
-          "url": "https://open.spotify.com/artist/75paBOTrEufCOCKV1n4Cn8"
-        }
-      ],
-      "duration_ms": 204407,
-      "name": "Aritzia Sweater",
-      "url": "https://open.spotify.com/track/18ftfb0u6bSa2Dks47ohTC"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "1,2,3",
-        "url": "https://open.spotify.com/album/1tMPaXMpEEWTYeDEiAlcVv"
-      },
-      "artists": [
-        {
-          "name": "RIP Magic",
-          "url": "https://open.spotify.com/artist/34VnmMzwkbqk09L8Gk1LyM"
-        }
-      ],
-      "duration_ms": 217517,
-      "name": "Loverboy",
-      "url": "https://open.spotify.com/track/7btpQxdsqyH5FSuYJrTdlZ"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "No Future Pt. 1 & 2",
-        "url": "https://open.spotify.com/album/4PCEsDczbclVjbIm8FlY4c"
-      },
-      "artists": [
-        {
-          "name": "Meiv",
-          "url": "https://open.spotify.com/artist/1VyP8YxgrdqUxSEPf59kq2"
-        },
-        {
-          "name": "Armand Hammer",
-          "url": "https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C"
-        }
-      ],
-      "duration_ms": 224516,
-      "name": "No Future Pt. 1 & 2",
-      "url": "https://open.spotify.com/track/2OMqyY8BPKykmt17kaE9f8"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Chronic",
-        "url": "https://open.spotify.com/album/0YYn6m0Q0u2Y2iYlrt8PsD"
-      },
-      "artists": [
-        {
-          "name": "William Mcgee",
-          "url": "https://open.spotify.com/artist/1cJ33JB6MnN7qEv6AC4DOq"
-        }
-      ],
-      "duration_ms": 88910,
-      "name": "Chronic",
-      "url": "https://open.spotify.com/track/5x1YXMCBDoA9NKHQn7Efjd"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Illinois Again (Again)",
-        "url": "https://open.spotify.com/album/4inIJ7F9AL4xcwIe2gyNHN"
-      },
-      "artists": [
-        {
-          "name": "Sorcha Richardson",
-          "url": "https://open.spotify.com/artist/04Zh21lNHZb2MCCcRcN2pc"
-        }
-      ],
-      "duration_ms": 247893,
-      "name": "Illinois Again (Again)",
-      "url": "https://open.spotify.com/track/2YJSzCc4AAnTGF0rJxtwFx"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Damage",
-        "url": "https://open.spotify.com/album/1p5NI6fP2VaY7QrKjHXhlB"
-      },
-      "artists": [
-        {
-          "name": "John Errol",
-          "url": "https://open.spotify.com/artist/7MU7z25m2sJNFKeFlNVIRP"
-        }
-      ],
-      "duration_ms": 351620,
-      "name": "God Today",
-      "url": "https://open.spotify.com/track/63Y3YE8Jy72hDPj8jj1Kyu"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Golden Cats",
-        "url": "https://open.spotify.com/album/7w8ue5fygzOdgw2U2kVIvi"
-      },
-      "artists": [
-        {
-          "name": "Golden Cats",
-          "url": "https://open.spotify.com/artist/2jmo1S0qDb6WzvNfTf6PUr"
-        }
-      ],
-      "duration_ms": 154603,
-      "name": "Little Bit - Light",
-      "url": "https://open.spotify.com/track/4qjdKveJWAQQxE8kQtbBPU"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Save As",
-        "url": "https://open.spotify.com/album/30RFBvHSXe6qHIS2w9hz3f"
-      },
-      "artists": [
-        {
-          "name": "Ex:Re",
-          "url": "https://open.spotify.com/artist/3FIsBWNLmqLvTQnhJLAWUJ"
-        }
-      ],
-      "duration_ms": 216426,
-      "name": "Am I Even Real?",
-      "url": "https://open.spotify.com/track/6cHT6EzgesM7DUpKwdIriL"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "your hand in mine",
-        "url": "https://open.spotify.com/album/4XapD00kJ6twsXysur20Jp"
-      },
-      "artists": [
-        {
-          "name": "Lola Blue",
-          "url": "https://open.spotify.com/artist/6qdCzMXnKVyrxoa0ibl1at"
-        }
-      ],
-      "duration_ms": 177270,
-      "name": "your hand in mine",
-      "url": "https://open.spotify.com/track/77MB8bA6c2fUHVgUD2SeI5"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "baritone",
-        "url": "https://open.spotify.com/album/1FMsp9EcBAvuNbvu1Qn1t3"
-      },
-      "artists": [
-        {
-          "name": "Sjowgren",
-          "url": "https://open.spotify.com/artist/32Ko3nL0210QAt14S3Rs4Y"
-        }
-      ],
-      "duration_ms": 160495,
-      "name": "baritone",
-      "url": "https://open.spotify.com/track/7xaHr05cylW5ivQAMslLlu"
-    },
-    {
-      "added_at": "2026-10-30 04:01:31",
-      "album": {
-        "name": "Lost In The Night",
-        "url": "https://open.spotify.com/album/3nt3G4RFOSqdGTTA60VMrg"
-      },
-      "artists": [
-        {
-          "name": "Dead Man's Bones",
-          "url": "https://open.spotify.com/artist/66uU7VPJQ8eC06LAZyqYYk"
-        }
-      ],
-      "duration_ms": 300000,
-      "name": "Lost In The Night",
-      "url": "https://open.spotify.com/track/1PxXhbDslbSNzO1SvqzQ4o"
     }
   ],
   "unique_name": "All New Indie",

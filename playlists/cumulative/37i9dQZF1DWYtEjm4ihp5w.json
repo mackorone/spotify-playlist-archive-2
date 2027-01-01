@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-11-17",
-  "description": "Cover: Shaw",
+  "description": "Cover: ElGrandeToto, ISSAM, Snor",
   "name": "ABAT\u2211RA",
   "tracks": [
     {
@@ -4092,6 +4092,32 @@
       "duration_ms": 164000,
       "name": "GHALTAN",
       "url": "https://open.spotify.com/track/7lBNVJiEh3YTyGNsgFR5dy"
+    },
+    {
+      "album": {
+        "name": "GHAN CH3ALHA",
+        "url": "https://open.spotify.com/album/1pvNTtERZFxsMgUhUgOHEw"
+      },
+      "artists": [
+        {
+          "name": "ISSAM",
+          "url": "https://open.spotify.com/artist/37lslcg6zP6eAQAONiYvWN"
+        },
+        {
+          "name": "ElGrandeToto",
+          "url": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx"
+        },
+        {
+          "name": "Snor",
+          "url": "https://open.spotify.com/artist/7LC7LQ1f1CzaRLobFcblZN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133133,
+      "name": "GHAN CH3ALHA",
+      "url": "https://open.spotify.com/track/6ix1HmtcTZC2qHBPcuwR8h"
     },
     {
       "album": {
@@ -11690,7 +11716,7 @@
       ],
       "date_added": "2026-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 184512,
       "name": "Zone De Confort",
       "url": "https://open.spotify.com/track/37yXgJjCGtxlgdUUja8oZH"

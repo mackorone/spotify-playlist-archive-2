@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1211520,
+  "num_followers": 1211560,
   "original_name": "This Is Amy Winehouse",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAAABuu/9AwlY1d8UQO5DtR8a",
+  "snapshot_id": "azRJgAAAAAAxSd4GoULS8pab1vyWR5BF",
   "tracks": [
     {
       "added_at": null,
@@ -603,22 +603,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back To Black (20th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 275640,
-      "name": "Close To The Front",
-      "url": "https://open.spotify.com/track/5pdIwZWegOJLUCGi2Uo6XP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sirens of Song",
         "url": "https://open.spotify.com/album/6V2rjEdJenqFpZDug9maSA"
       },
@@ -635,6 +619,22 @@
       "duration_ms": 165440,
       "name": "Monkey Man",
       "url": "https://open.spotify.com/track/5JSJQNIlsfrfuXhjKTAfDa"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Back To Black (20th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 275640,
+      "name": "Close To The Front",
+      "url": "https://open.spotify.com/track/5pdIwZWegOJLUCGi2Uo6XP"
     },
     {
       "added_at": null,
@@ -662,27 +662,15 @@
         {
           "name": "Amy Winehouse",
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 154680,
-      "name": "Lullaby Of Birdland - Live From The Stables / 2004",
-      "url": "https://open.spotify.com/track/52nsOnLZuRQSNJr7940Xyb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Back To Black (20th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
-      },
-      "artists": [
+        },
         {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+          "name": "Jools Holland",
+          "url": "https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e"
         }
       ],
-      "duration_ms": 193586,
-      "name": "I've Been Drinkin' - Just Friends / Alternative Version",
-      "url": "https://open.spotify.com/track/36Y00tjSwYowJizmnj9q69"
+      "duration_ms": 198080,
+      "name": "Teach Me Tonight - Live On Jools Holland Hootenanny / 2004",
+      "url": "https://open.spotify.com/track/1U0cCrP1EhDFlmB6CTRh5O"
     },
     {
       "added_at": null,
@@ -707,6 +695,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Back To Black (20th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 193586,
+      "name": "I've Been Drinkin' - Just Friends / Alternative Version",
+      "url": "https://open.spotify.com/track/36Y00tjSwYowJizmnj9q69"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Frank",
         "url": "https://open.spotify.com/album/3kGbxqlVl3LqjifxlubtcT"
       },
@@ -716,9 +720,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 253059,
-      "name": "Brother",
-      "url": "https://open.spotify.com/track/56Arzti6qoYbWlU5cM5xQ9"
+      "duration_ms": 130080,
+      "name": "I Heard Love Is Blind",
+      "url": "https://open.spotify.com/track/6hNQwu4W67RNkPOTiQe3iZ"
     },
     {
       "added_at": null,
@@ -730,15 +734,11 @@
         {
           "name": "Amy Winehouse",
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        },
-        {
-          "name": "Jools Holland",
-          "url": "https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e"
         }
       ],
-      "duration_ms": 198080,
-      "name": "Teach Me Tonight - Live On Jools Holland Hootenanny / 2004",
-      "url": "https://open.spotify.com/track/1U0cCrP1EhDFlmB6CTRh5O"
+      "duration_ms": 154680,
+      "name": "Lullaby Of Birdland - Live From The Stables / 2004",
+      "url": "https://open.spotify.com/track/52nsOnLZuRQSNJr7940Xyb"
     },
     {
       "added_at": null,
@@ -784,9 +784,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 130080,
-      "name": "I Heard Love Is Blind",
-      "url": "https://open.spotify.com/track/6hNQwu4W67RNkPOTiQe3iZ"
+      "duration_ms": 253059,
+      "name": "Brother",
+      "url": "https://open.spotify.com/track/56Arzti6qoYbWlU5cM5xQ9"
     },
     {
       "added_at": null,

@@ -2,9 +2,9 @@
 
 ### [+852 Rising](https://open.spotify.com/playlist/37i9dQZF1DX5JZ2TewQjUr)
 
-> 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:   COPAK
+> 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:   XTIE
 
-1,808 songs - 4 day 6 hr 1 min
+1,814 songs - 4 day 6 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -509,6 +509,7 @@
 | [Inside Wanna Out](https://open.spotify.com/track/6UXqcSW9E1WVMaaUiykWQJ) | [lut](https://open.spotify.com/artist/5sBywQe9mQOArGxfF5i30R) | [Inside Wanna Out](https://open.spotify.com/album/7sxd4XHLaSYliu2AVdS5uw) | 3:30 | 2024-07-18 | 2024-11-15 |
 | [Instant Comfort](https://open.spotify.com/track/6ZSRPiXmN5USVRs2Rl3GhX) | [Lucid Express](https://open.spotify.com/artist/0WwjT0WO2JQSXIq7EeDxXf) | [Instant Comfort](https://open.spotify.com/album/2EL8CUKGvqUGoFPMizI7fK) | 4:46 | 2026-02-19 | 2026-09-18 |
 | [Internecine](https://open.spotify.com/track/4lQhTDGRGyiRfKm3RkgcaT) | [Noisy Charlie](https://open.spotify.com/artist/64O9yp0OG3PUKs11YjcAWN) | [Internecine](https://open.spotify.com/album/3pHGC384OfVDqnlTBFKqrH) | 4:02 | 2025-05-09 | 2025-11-21 |
+| [It Girl Playbook](https://open.spotify.com/track/7g8YORyh1Kb2dLLh88NMIZ) | [XTIE](https://open.spotify.com/artist/4CTOMcrGypQOoxVO3yFlE9) | [It Girl Playbook](https://open.spotify.com/album/0APAsEx62Zh3C4fiMAGwsu) | 2:59 | 2026-12-31 |  |
 | [It's all just coming back...](https://open.spotify.com/track/74w9yu737MPyC80EspUWni) | [CHRIS KENG](https://open.spotify.com/artist/3DbMgFXRrouUdW92AD9pdu) | [It's all just coming back...](https://open.spotify.com/album/73OvVDkLfASBQBTv5beZOT) | 2:43 | 2024-05-02 | 2024-11-15 |
 | [IT'S NOT FAIR](https://open.spotify.com/track/7iSA06OJesdMPXCVOaXy1n) | [sanjay.](https://open.spotify.com/artist/3gWt5GuzFWCmAHwWVvs4rw) | [SMILE THROUGH TRAGEDY](https://open.spotify.com/album/7BCfXgpqtdlrjQFNkW5jfp) | 2:29 | 2026-11-19 |  |
 | [It's Starting to Rain](https://open.spotify.com/track/0EwaVbFSx9crgupRCW5ybI) | [Joya](https://open.spotify.com/artist/0eVN99QzrUY98uCiqa3vcu) | [It's Starting to Rain](https://open.spotify.com/album/1z60IEouly3HMUxVRHY5U8) | 3:33 | 2023-05-25 | 2023-07-14 |
@@ -758,6 +759,7 @@
 | [OOTB](https://open.spotify.com/track/4slCroq2mhooCM14dndiRE) | [SENZA A Cappella](https://open.spotify.com/artist/2CQcJ2puP32r60KacgJdyW) | [OOTB](https://open.spotify.com/album/6lgRKOi4P1DGPAoaFkim4b) | 2:49 | 2026-04-23 | 2026-10-24 |
 | [Orange Form](https://open.spotify.com/track/0bQB2nzHzeaHRHwcDOYFU2) | [Byejack](https://open.spotify.com/artist/0yknwn0XnsbFLagS80AA0n), [HIJACK](https://open.spotify.com/artist/0oKLpxMpjlPi53LWu3HQko), [asiatic.wav](https://open.spotify.com/artist/3tGCfr3ALXtQrYHPOm9OTx) | [Orange Form](https://open.spotify.com/album/2SPikt4OfYU79pcvHwvaBG) | 2:31 | 2023-03-09 | 2023-07-14 |
 | [Orange lights](https://open.spotify.com/track/6nU7LtybOqRwAEWKuvuHkd) | [Drotoch](https://open.spotify.com/artist/1gkL2IZQpyIM7qXG1Zep7U) | [Fair impairment.](https://open.spotify.com/album/2Gip6OW3WvtNjn1zfr21lI) | 3:37 | 2025-03-20 | 2025-07-11 |
+| [ORDINATEUR](https://open.spotify.com/track/4FmL0ri3kRz0dqR1i2uA8B) | [freshcut jeans](https://open.spotify.com/artist/6EUTES0jTmhl8x3xHgyPeH) | [ORDINATEUR](https://open.spotify.com/album/3pHE8B0NsCAn0ArqbS0967) | 2:49 | 2026-12-31 |  |
 | [Osaka](https://open.spotify.com/track/45AyfL1P77FOYRaiku6SX3) | [Tani 湯盈](https://open.spotify.com/artist/7h46HJnWIp7nU2hYEqWA6h) | [Osaka](https://open.spotify.com/album/6qczBA8YSS0eKY1JEkrPwQ) | 4:09 | 2026-12-25 |  |
 | [Other Side of Blue](https://open.spotify.com/track/3u4a6YVWokTxrbzPMeHxig) | [Kevin Kaho Tsui](https://open.spotify.com/artist/71Q8MlYcb2SiGxqyEAjBgX) | [Other Side of Blue](https://open.spotify.com/album/1KhtihjNSdFIH0gHEwoCzp) | 3:05 | 2024-06-20 | 2024-11-15 |
 | [out of sight out of mind](https://open.spotify.com/track/1OKWPUyUmRYeKv0uUhMcAD) | [Dizparity](https://open.spotify.com/artist/0DYcDpgiVTcXJszxcswVce), [SOPHY](https://open.spotify.com/artist/5Hx1PRV6i7vQdc8gAGE8eq) | [out of sight out of mind](https://open.spotify.com/album/11DROtu8TL8qmYMNTlG5nQ) | 3:10 | 2025-03-13 | 2025-07-11 |
@@ -1232,6 +1234,7 @@
 | [人](https://open.spotify.com/track/0S0kOIu1c594H7nV6B2ttS) | [The Hertz](https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b) | [人](https://open.spotify.com/album/1K3lYhwpjsjnbDplT3euXy) | 4:00 | 2022-05-26 | 2022-07-29 |
 | [人之初](https://open.spotify.com/track/2BQQvQ0GBYnJszRGBlR8lc) | [CHOR 鍾楚翹](https://open.spotify.com/artist/1suU5Q1KQaybOiJbBsNk51) | [人之初](https://open.spotify.com/album/4XhyEqhuoAAMkWou84Ogao) | 3:30 | 2023-06-15 | 2023-11-03 |
 | [人定勝天](https://open.spotify.com/track/3nLa9OZAdHrEaBgA4ExBxE) | [Billy Choi](https://open.spotify.com/artist/1tHLv9kMiqAZhpMEGZ4rFw) | [人定勝天](https://open.spotify.com/album/1Jbin4xZOGCJa5Aw1BCWxd) | 2:13 | 2024-11-22 | 2025-03-14 |
+| [人心有萬千的籌謀](https://open.spotify.com/track/7ry68dGuzrNylMkckAmCi7) | [Hinry Lau](https://open.spotify.com/artist/2zXC8KJUXCefhFtsiNRiLZ) | [人心有萬千的籌謀](https://open.spotify.com/album/4WSI5g3mzBIxG1w0Kbc6gp) | 3:44 | 2026-12-31 |  |
 | [人格面具 Alok Leung remix](https://open.spotify.com/track/0zeslRzGiRZUgx7knmlZdt) | [Eli](https://open.spotify.com/artist/3oYkROPQowrbb7bxbGWUVU), [Alok Leung](https://open.spotify.com/artist/63OH6lyisfqqI9loN2iv02) | [人格面具 Alok Leung remix](https://open.spotify.com/album/3BTPMIhjqataYDmhbwguSY) | 3:44 | 2023-06-22 | 2023-11-03 |
 | [人海 \- REMIX](https://open.spotify.com/track/4n5ZljEuXRSYJ7TykaIQPw) | [J Jelly](https://open.spotify.com/artist/6P03BlZWRPQGNSyiauTllj), [ANSONBEAN](https://open.spotify.com/artist/1SwnEZ4IUZF2CEsWOM0E2L) | [人海 \(REMIX\)](https://open.spotify.com/album/1oBuFAakGTJ8qY5rvCOeu4) | 2:53 | 2026-03-26 | 2026-09-18 |
 | [人若海](https://open.spotify.com/track/3OkPxR6SOO8QKGS1brNmWN) | [dorothy 劉君冬](https://open.spotify.com/artist/1qjsjBF6F451KY2MB5tSKQ) | [人若海](https://open.spotify.com/album/0t5tBgasdVVPco3oTbhyJb) | 3:09 | 2023-12-14 | 2024-02-16 |
@@ -1481,6 +1484,7 @@
 | [收皮](https://open.spotify.com/track/06fq4rnJDwcEg7PkeiG6fX) | [MelRose](https://open.spotify.com/artist/5cYQq8aJgT0gzFjfBjEn0X) | [收皮](https://open.spotify.com/album/0L2rGP8m6U8XcRZjurXA4S) | 3:05 | 2024-05-23 | 2024-11-15 |
 | [敲門磚](https://open.spotify.com/track/1EbG25OYb6mf54tw30AzLV) | [Lay\-zG](https://open.spotify.com/artist/4NH6YkxBQW8mfgNLPwnzgE) | [敲門磚](https://open.spotify.com/album/5pongT1I4ceo9R7LfnZm5e) | 2:20 | 2023-12-28 | 2024-05-10 |
 | [數十晚](https://open.spotify.com/track/2PpOyjqnLSkT3iH6ukCG2x) | [Goochan](https://open.spotify.com/artist/1zn9DyqLyJO3M25GcVqnTn), [Byejack](https://open.spotify.com/artist/0yknwn0XnsbFLagS80AA0n) | [數十晚](https://open.spotify.com/album/6PFHAhK9sdtz19R2KjmxjQ) | 3:27 | 2023-12-14 | 2024-02-16 |
+| [斯文敗類](https://open.spotify.com/track/7DFus2zDKoSxethrXaOS37) | [FOODBOIII](https://open.spotify.com/artist/62WRNFz4ZTVj8Dt1fdvlEP) | [斯文敗類](https://open.spotify.com/album/54ePBtgQBkW2iPImJQX9C9) | 1:56 | 2026-12-31 |  |
 | [新しい夢](https://open.spotify.com/track/6EiynkTuHZlV4pZNDa0gVs) | [乙女シンドリーム](https://open.spotify.com/artist/1Efsbqw7CE223XEihVWRFU) | [新しい夢/恋のおまじない我愛你](https://open.spotify.com/album/3YMFOov3nRBGTnyHj99NIC) | 3:47 | 2022-10-06 | 2023-03-18 |
 | [新人一樣](https://open.spotify.com/track/6db0M7RIAFNt5zGwducPRD) | [CONSTANCE](https://open.spotify.com/artist/3d1QXYgWNVRHT5V5j5NozP) | [新人一樣](https://open.spotify.com/album/0mogeA6CTAVlvOHbtY4T0n) | 2:10 | 2026-01-08 | 2026-07-24 |
 | [新的世界 New World](https://open.spotify.com/track/6a3lZEaqHnRoda9XBON1Ue) | [J Ho](https://open.spotify.com/artist/3hLoyLpu0vKQwSQ63c3xcy), [AP潘宇謙](https://open.spotify.com/artist/6KXppww2ejV1wfMVOkY3tZ) | [新的世界 New World](https://open.spotify.com/album/4RadJm3zCzJkD9D0jObPs0) | 2:41 | 2022-09-08 | 2023-01-06 |
@@ -1625,6 +1629,7 @@
 | [煩惱吃掉白日夢](https://open.spotify.com/track/05FRKsVTxx4oigV33g1dFg) | [KOWLOON K](https://open.spotify.com/artist/0hmfp5p9Xie3HMadrJbjFl) | [煩惱吃掉白日夢](https://open.spotify.com/album/61GZLTgxm4d9KDkDJuxUve) | 3:50 | 2025-12-19 | 2026-06-12 |
 | [熱帶期](https://open.spotify.com/track/6UfrKZVwPTqWMYBw7xQXzh) | [Kai Yannis](https://open.spotify.com/artist/57VXud4dgLlGv5cXGs9ccA) | [熱帶期](https://open.spotify.com/album/6seEn1xsdfLj2VgtVahQLV) | 3:43 | 2026-07-02 | 2026-12-18 |
 | [爛](https://open.spotify.com/track/63fnY0Ic24TkyHBgRrjyfg) | [ORANGE VS CURIOUS](https://open.spotify.com/artist/30uTGGyCxcKCg3X8Wy5dIO), [Mike Orange](https://open.spotify.com/artist/16CT77nyCx37z4iQkTx0vs), [Jan Curious](https://open.spotify.com/artist/1DxU7yGnE1XPeLYzOHdKSy) | [爛](https://open.spotify.com/album/5pyEYBMr25nHpJBQeQcTvW) | 3:19 | 2025-11-13 | 2026-05-08 |
+| [爽](https://open.spotify.com/track/5t6wpyQ6FbGkCQwW2OVY37) | [KID ALVIN](https://open.spotify.com/artist/7ypKMq4idveSB1ax6PjCIo) | [爽](https://open.spotify.com/album/0oQUXb7kS3C1fip8KqjWKF) | 1:59 | 2026-12-31 |  |
 | [片尾曲 （微電影《柴灣電影會》主題曲）](https://open.spotify.com/track/1EQCNrJfk4nkJLEbcggqrI) | [Charming Way](https://open.spotify.com/artist/1us1dhuQC9cgSiJT3qEQJb) | [片尾曲 （微電影《柴灣電影會》主題曲）](https://open.spotify.com/album/1TsmcuW7CWtfTLipntZpqD) | 3:29 | 2025-02-06 | 2025-03-14 |
 | [牙痛文學](https://open.spotify.com/track/6ThuO6qlnxScrGXOyz2z3t) | [N9](https://open.spotify.com/artist/3POd6Qa84pvklcv3bDWd0J) | [牙痛文學](https://open.spotify.com/album/6C2jBhr7mOAC5xvT8YomW0) | 4:22 | 2023-09-07 | 2023-12-01 |
 | [牡丹樓](https://open.spotify.com/track/7KQ2rcbPpgqIIBAdjSrgiq) | [東涌事發](https://open.spotify.com/artist/6ClTWrZnl5uWikZC82fhAT) | [牡丹樓](https://open.spotify.com/album/1HqCPhAR9KxHbJ5LAn1MRk) | 3:32 | 2023-09-14 | 2023-11-03 |
@@ -1766,6 +1771,7 @@
 | [鎮魂序](https://open.spotify.com/track/46EAXcNQMmW0K7OEk6TY9B) | [甦白](https://open.spotify.com/artist/1LDjW6AqsCyheJUNyXFKyf) | [鎮魂序](https://open.spotify.com/album/7yQl21U8CtsaDoCv5Mfkwp) | 2:56 | 2024-06-13 | 2024-11-15 |
 | [開朗咗 Fantastic](https://open.spotify.com/track/7M4QQtHG0KtgJBXOBbI4Np) | [SINK!](https://open.spotify.com/artist/3SO5eXhcmQ6XIrblMK20si) | [開朗咗 Fantastic](https://open.spotify.com/album/1aScUtpMgve7K6bTtOU4f1) | 2:23 | 2023-02-16 | 2023-03-18 |
 | [阿姐今年已經30歲](https://open.spotify.com/track/6zqysqnKJv93lCU4LgPil3) | [Salty Chick](https://open.spotify.com/artist/37gag5BhRpch91IX5dEf5A), [Gwenji](https://open.spotify.com/artist/6Plwm4XDEK2qBannPfy1LC) | [阿姐今年已經30歲](https://open.spotify.com/album/2OFMhoYXMpQZlZTEJeJcZX) | 3:40 | 2024-08-15 | 2024-12-13 |
+| [阿馮 Yap 記](https://open.spotify.com/track/1C4jiEihXKnAXkeI7g0TUW) | [Hugo Fung](https://open.spotify.com/artist/0ETLkfgKGd2mJTsS5XbjzV) | [阿馮 Yap 記](https://open.spotify.com/album/7oU3eyiIuk1ysOD35wMM7q) | 3:44 | 2026-12-31 |  |
 | [附屬藍圖 \(the blank side\)](https://open.spotify.com/track/2rwmmdfA3rVmggtLoLjc4c) | [Kudos Lam](https://open.spotify.com/artist/2HeMjjQtquPvkToAGftuS7) | [附屬藍圖 \(the blank side\)](https://open.spotify.com/album/4Q5Ue6ZCpGiMLW5UceQYvv) | 3:12 | 2026-11-06 |  |
 | [除夕與你過\(I'm Falling in Love\)](https://open.spotify.com/track/5It7vSIsHHmQb2O11Mmhjg) | [Modern Children](https://open.spotify.com/artist/4IZzgVRtODTBz4WzplETIi) | [除夕與你過\(I'm Falling in Love\)](https://open.spotify.com/album/4rAQqSl9dO0TOP2Ll3xs4P) | 2:29 | 2024-12-19 | 2025-04-25 |
 | [陰天慢慢去](https://open.spotify.com/track/5CgK08UjYQRvoBJfXsVy5G) | [COPAK](https://open.spotify.com/artist/1sHepQ4XjdF9ReWrHFAQTo) | [陰天慢慢去](https://open.spotify.com/album/4KA2ihEdF8VeYbarnhjhLO) | 3:40 | 2026-12-17 |  |

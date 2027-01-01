@@ -3027,6 +3027,24 @@
     },
     {
       "album": {
+        "name": "RIP to my broke days.",
+        "url": "https://open.spotify.com/album/12aQVxdTKZfvFDT5X8spWy"
+      },
+      "artists": [
+        {
+          "name": "Saggypants Shimba",
+          "url": "https://open.spotify.com/artist/75R2U62H9bf08CifLZqTSG"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124904,
+      "name": "After I get rich",
+      "url": "https://open.spotify.com/track/3BAtThkuRwwBczgEfMGQKy"
+    },
+    {
+      "album": {
         "name": "After Rain",
         "url": "https://open.spotify.com/album/50UiIbZ3n3nEisylfX4VO4"
       },
@@ -35568,7 +35586,7 @@
       ],
       "date_added": "2026-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 131265,
       "name": "MIKIMOTO",
       "url": "https://open.spotify.com/track/6tcw6Jhs2gQGrdOyJEvST6"
@@ -65790,6 +65808,24 @@
       "duration_ms": 157680,
       "name": "\u3055\u306a\u304e",
       "url": "https://open.spotify.com/track/2TwgPsYzfrAsMKNuup3s4H"
+    },
+    {
+      "album": {
+        "name": "MADE 1N",
+        "url": "https://open.spotify.com/album/7IHEv9B2zzwdZO6OHBtPFy"
+      },
+      "artists": [
+        {
+          "name": "MADEINBEN10",
+          "url": "https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126086,
+      "name": "\u3057\u3083\u3042\u306a\u3044",
+      "url": "https://open.spotify.com/track/36GbFgeYK7VE2ldiMWGj55"
     },
     {
       "album": {

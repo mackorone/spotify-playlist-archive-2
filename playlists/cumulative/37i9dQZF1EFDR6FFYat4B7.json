@@ -2350,10 +2350,28 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 216080,
       "name": "No Goodbyes",
       "url": "https://open.spotify.com/track/12grGnX6l3xbwdlozK4tQE"
+    },
+    {
+      "album": {
+        "name": "Dua Lipa (Deluxe)",
+        "url": "https://open.spotify.com/album/3SXqs6UQiQyIOnk1TeodLo"
+      },
+      "artists": [
+        {
+          "name": "Dua Lipa",
+          "url": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216080,
+      "name": "No Goodbyes",
+      "url": "https://open.spotify.com/track/589jgzHuDTw2XHzyjzsjxI"
     },
     {
       "album": {

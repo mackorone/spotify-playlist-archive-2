@@ -4,7 +4,7 @@
 
 > Piano music to accompany and inspire your writing.
 
-611 songs - 1 day 2 hr 18 min
+612 songs - 1 day 2 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -338,6 +338,7 @@
 | [Moonlight](https://open.spotify.com/track/13b7swHOlTGpZoDgtTWFIc) | [Kiara Leonard](https://open.spotify.com/artist/0fAevrRhdDPOCXbd7FYR8P) | [Moonlight](https://open.spotify.com/album/1bRqYfdj4ipHdK3JXuhxQz) | 2:20 | 2022-04-14 | 2022-04-28 |
 | [Moonlight Reverie](https://open.spotify.com/track/1F4LTsUjpZImXSgt4FI2Dy) | [Ellie\-May Robertson](https://open.spotify.com/artist/7Ce1uDyyat0uJpzu7CDaEI) | [Moonlight Reverie](https://open.spotify.com/album/1EqwtiMH4fQsiTNmBVbWpY) | 3:00 | 2023-10-24 | 2026-05-23 |
 | [Morning Holds You](https://open.spotify.com/track/2rHY7pShPnrELEL8RSXkfU) | [Nadav Amir\-Himmel](https://open.spotify.com/artist/1gLEDK37zrK7KasVpnQZsZ) | [Morning Holds You](https://open.spotify.com/album/42YBcLggWSjmRmorsKnXSt) | 2:12 | 2026-05-22 |  |
+| [Morning Light](https://open.spotify.com/track/5EAeG8kSsHSDQTIn3XRLB2) | [Emile Valadon](https://open.spotify.com/artist/3ZcrcpwVpdp0nHKwf2l8eS) | [Morning Light](https://open.spotify.com/album/5L2UJgrZg1mkHu3kNc2az6) | 2:34 | 2027-01-01 |  |
 | [Morning Sun](https://open.spotify.com/track/6mlqTL4FdN645uNsvnblcD) | [Halgeir Nielsen](https://open.spotify.com/artist/5unSFFq9c0x8o8COUnghjh) | [Morning Sun](https://open.spotify.com/album/1xnzCbETLtHNY7GF5ldEtl) | 2:26 | 2025-06-10 | 2026-12-19 |
 | [Mount Guaza](https://open.spotify.com/track/3gO7mPIHuvVQvAihiRN74I) | [Isora Hill](https://open.spotify.com/artist/4tH9SDj4I06E9hy5FaZ1mM) | [Mount Guaza](https://open.spotify.com/album/5rr2vtbGGnng5jwqwCwros) | 2:27 | 2026-05-15 |  |
 | [Moving on](https://open.spotify.com/track/6G8LanLXd3GVoae2jwx4bE) | [Tankeflukt](https://open.spotify.com/artist/5AlAiT9n6MGUG2Lron7jB1) | [Moving on](https://open.spotify.com/album/2YbzBN9aTNdoV4g5nj1iB7) | 2:52 | 2024-05-15 | 2026-08-28 |

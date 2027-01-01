@@ -2,7 +2,7 @@
 
 ### [Fresh Variété](https://open.spotify.com/playlist/37i9dQZF1DWSBZhfF4ZHr8)
 
-> Les meilleures nouveautés de la variété française avec Adèle Castillon.
+> Les meilleures nouveautés de la variété française avec Jeck.
 
 645 songs - 1 day 7 hr 47 min
 

@@ -196,7 +196,7 @@
       ],
       "date_added": "2023-01-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 143400,
       "name": "Act Of Reconciling",
       "url": "https://open.spotify.com/track/3iTgM3cDPpZCQ4GL1pP0Ss"
@@ -484,7 +484,7 @@
       ],
       "date_added": "2023-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 157995,
       "name": "At A Glance",
       "url": "https://open.spotify.com/track/2UsLov7NMKkN1Uh9WUBEw9"
@@ -1176,10 +1176,28 @@
       ],
       "date_added": "2023-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 146035,
       "name": "Displacement",
       "url": "https://open.spotify.com/track/2nUvXZC2yPa7tv9lfwNgDm"
+    },
+    {
+      "album": {
+        "name": "Distillation",
+        "url": "https://open.spotify.com/album/5uVrofEqUAN3FZKnLow0nX"
+      },
+      "artists": [
+        {
+          "name": "Atmosponder",
+          "url": "https://open.spotify.com/artist/2tf17PKeYRzoOqZK0Szono"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175914,
+      "name": "Distillation",
+      "url": "https://open.spotify.com/track/797c2dcMxKhhgWaXcnkCZ7"
     },
     {
       "album": {
@@ -1338,7 +1356,7 @@
       ],
       "date_added": "2023-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 139515,
       "name": "Dreamt, far hope...",
       "url": "https://open.spotify.com/track/5tC7qnCutl9HLMAOeUaZxo"
@@ -3694,7 +3712,7 @@
       ],
       "date_added": "2022-07-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 180000,
       "name": "Ocean View",
       "url": "https://open.spotify.com/track/6TeajBISE83AbcnnhMmvhN"
@@ -4162,7 +4180,7 @@
       ],
       "date_added": "2025-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 158000,
       "name": "rose",
       "url": "https://open.spotify.com/track/6MnZYdwZQ42JTat9wH7Zfz"
@@ -5354,7 +5372,7 @@
       ],
       "date_added": "2023-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 172000,
       "name": "To The Mountain",
       "url": "https://open.spotify.com/track/4NsXmzeH7XZQx01TOF99zN"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-05-22",
-  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Tkandz",
+  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Digga",
   "name": "Rap UK",
   "tracks": [
     {
@@ -8674,7 +8674,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 120149,
       "name": "CAN'T RELATE",
       "url": "https://open.spotify.com/track/1wdHkUwLL5yAx3Dl6dfdUc"
@@ -9302,6 +9302,24 @@
       "duration_ms": 182828,
       "name": "Cemetery Walks",
       "url": "https://open.spotify.com/track/5sunkMkYj9jU4uC4EtysRY"
+    },
+    {
+      "album": {
+        "name": "Censored Greeze",
+        "url": "https://open.spotify.com/album/2ZtncUmx3cScK3ltTySGI8"
+      },
+      "artists": [
+        {
+          "name": "Digga",
+          "url": "https://open.spotify.com/artist/57n1OF36WvtOeATY6WQ6iw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141769,
+      "name": "Censored Greeze",
+      "url": "https://open.spotify.com/track/0nQSRASdKMh8I7GnNwGeUI"
     },
     {
       "album": {
@@ -24215,6 +24233,40 @@
     },
     {
       "album": {
+        "name": "Knock Knock / Black Card",
+        "url": "https://open.spotify.com/album/3jciSIzLkUh35vbK7K2lLS"
+      },
+      "artists": [
+        {
+          "name": "namesbliss",
+          "url": "https://open.spotify.com/artist/69NBSJxkHyagyCv9K902iM"
+        },
+        {
+          "name": "db.",
+          "url": "https://open.spotify.com/artist/1G0EC1iC9XLhQ03JyKEFSW"
+        },
+        {
+          "name": "Dylan Hingston",
+          "url": "https://open.spotify.com/artist/4rG2Yk2nM1rVtTlMKS91jX"
+        },
+        {
+          "name": "Melvillous",
+          "url": "https://open.spotify.com/artist/0rP1JrlHuwm3oS32Hpli8J"
+        },
+        {
+          "name": "t.o",
+          "url": "https://open.spotify.com/artist/3VPVf2I5XVZGmTp5WHva68"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195428,
+      "name": "Knock Knock",
+      "url": "https://open.spotify.com/track/2BVqJffPuwn415JmOIhTGC"
+    },
+    {
+      "album": {
         "name": "Knock Knock",
         "url": "https://open.spotify.com/album/4QrN6qO8WQQ9Y5HBV4GcbG"
       },
@@ -29430,7 +29482,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 200477,
       "name": "Moonlight",
       "url": "https://open.spotify.com/track/2fQpJcpE7EoVLVi7qoRcwQ"
@@ -29724,7 +29776,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 163333,
       "name": "Motion",
       "url": "https://open.spotify.com/track/1gboL1yZBq5PjgKqBI6AEJ"
@@ -37362,6 +37414,24 @@
       "duration_ms": 221001,
       "name": "Rent Free",
       "url": "https://open.spotify.com/track/67d06dwsaf897D0dJl4nGz"
+    },
+    {
+      "album": {
+        "name": "Repeat",
+        "url": "https://open.spotify.com/album/4X9suYcoYI4RZzwkQF8DQc"
+      },
+      "artists": [
+        {
+          "name": "Kidwild",
+          "url": "https://open.spotify.com/artist/5IR3SxDdtCCw6KD1aoF6w9"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130140,
+      "name": "Repeat",
+      "url": "https://open.spotify.com/track/2J34CdKusyPpS5Ce1sL33r"
     },
     {
       "album": {

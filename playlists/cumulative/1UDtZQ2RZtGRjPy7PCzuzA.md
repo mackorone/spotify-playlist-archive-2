@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/1UDtZQ2RZtGRjPy7PCzuzA.md) - cumulative - [plain](/playlists/plain/1UDtZQ2RZtGRjPy7PCzuzA) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/1UDtZQ2RZtGRjPy7PCzuzA)
 
-### [ a little bit of everything](https://open.spotify.com/playlist/1UDtZQ2RZtGRjPy7PCzuzA)
+### [ a little bit of everythingᵗ᷒ᵗ᷒ᰰ •˚꒰୭ ˚\. ](https://open.spotify.com/playlist/1UDtZQ2RZtGRjPy7PCzuzA)
 
 > 
 
-2,472 songs - 5 day 23 hr 38 min
+2,473 songs - 5 day 23 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -851,6 +851,7 @@
 | [Happy and Well](https://open.spotify.com/track/2rvOxVntJo33lFlMF9ExiW) | [Thee Sacred Souls](https://open.spotify.com/artist/0oK5D6uPhGu4Jk2dbZfodU) | [Thee Sacred Souls](https://open.spotify.com/album/6ofJrAZaaX0iWTXYXObUxE) | 3:23 | 2026-09-07 | 2026-09-22 |
 | [Happy Being Lonely](https://open.spotify.com/track/4vTffCDzth7KrieDrRFSKp) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Casual](https://open.spotify.com/album/7MeIQyHw8RrZnHNglyyHvx) | 1:55 | 2026-12-11 |  |
 | [Happy Birthday, Johnny](https://open.spotify.com/track/0pY9xoiH9hNo166spIpQWt) | [St\. Vincent](https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6) | [MASSEDUCTION](https://open.spotify.com/album/4RoOGpdrgfiIUyv0kLaC4e) | 2:58 | 2026-10-28 |  |
+| [Happy New Year](https://open.spotify.com/track/4AsvGVDWs16fqIiIdDzyvX) | [ABBA](https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV) | [Super Trouper](https://open.spotify.com/album/3ZdkT5buYFi1WQaB0XNNtf) | 4:23 | 2026-12-31 |  |
 | [Happy With It](https://open.spotify.com/track/6JcsP5IHMUxrwph3K7nQhv) | [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Loveland](https://open.spotify.com/album/3fnrOzZsn9MnYR5NMVyYv1) | 3:17 | 2026-07-26 | 2026-12-10 |
 | [Hard Times](https://open.spotify.com/track/7JPmhsHbjaDGmTCKBZxVVU) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Preacher’s Daughter](https://open.spotify.com/album/3WmujGwOS0ANHkJRnMH6n8) | 5:03 | 2026-04-15 |  |
 | [Hard to Sleep](https://open.spotify.com/track/3ofi5ZcJjLuRgS3FX4U6yG) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [This Is What It Feels Like](https://open.spotify.com/album/7l2g05NyprwonSFIs2y8at) | 4:15 | 2025-06-11 | 2026-06-28 |

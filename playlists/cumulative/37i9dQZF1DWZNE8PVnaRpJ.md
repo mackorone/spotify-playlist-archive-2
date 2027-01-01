@@ -2,7 +2,7 @@
 
 ### [Bonne Année 2027 !](https://open.spotify.com/playlist/37i9dQZF1DWZNE8PVnaRpJ)
 
-> Voici la playlist ultime de votre réveillon.
+> Voici la playlist ultime de votre réveillon mixée par nos éditos.
 
 299 songs - 16 hr 54 min
 

@@ -4,7 +4,7 @@
 
 > Frequências calmantes para relaxamento
 
-128 songs - 6 hr 16 min
+129 songs - 6 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -93,6 +93,7 @@
 | [Glowing Brown Noise](https://open.spotify.com/track/2BrJ6ymWa1KZXd2EjsfhsT) | [Wavymotion](https://open.spotify.com/artist/6ES9uL57SKu54jh3TlY3ce) | [Glowing Brown Noise](https://open.spotify.com/album/2LQEP2qyr3EsVi0aYsVIEQ) | 2:23 | 2026-03-31 |  |
 | [Golden Brown Echoes](https://open.spotify.com/track/2LIp6fuLWaugFn9zyVQmvk) | [Holuka](https://open.spotify.com/artist/2vhp6YYXzpAZKMTJ7Gor9u) | [Golden Brown Echoes](https://open.spotify.com/album/4qXvG19QRrIDWKIHWqtaed) | 3:01 | 2026-03-31 |  |
 | [Heavenly Brrown Noise](https://open.spotify.com/track/20GpL0Svq98inYQf6vbApr) | [Sleep Waves](https://open.spotify.com/artist/5YwgJh6Sx2jIZ0NTqzYCDW) | [Brown Noise Slumber](https://open.spotify.com/album/7MfF4606e53wyaYA3gRDuv) | 2:13 | 2026-03-31 |  |
+| [Heavy Blanket Brown Noise](https://open.spotify.com/track/6DwrO562Ue1r5834XDPELs) | [Softest Touch](https://open.spotify.com/artist/3KhvtbZ15VlSNiTyaiB9Ks) | [Heavy Blanket Brown Noise](https://open.spotify.com/album/1FAotCKngwJcTTjPetshY5) | 3:40 | 2026-03-31 |  |
 | [Humming Brown Noise](https://open.spotify.com/track/1NCoyaBjVYHuvP4rv8KEfX) | [Symphony of Noises](https://open.spotify.com/artist/0gju4pLAHiP2XhvPXy5Irj) | [Humming Brown Noise](https://open.spotify.com/album/58dbO45TAMhze7Gm31koOs) | 2:58 | 2026-03-31 |  |
 | [Hypnotic Brown Noise](https://open.spotify.com/track/5Trwo3UnaX0v8k20YZQRxZ) | [Hypnotronica](https://open.spotify.com/artist/4V6Upc3fY4gIqOH6AogDCW) | [Hypnotic Brown](https://open.spotify.com/album/0gUZ0E2U52x1rX81dJEGwT) | 3:21 | 2026-03-31 |  |
 | [Jasper Tale](https://open.spotify.com/track/1dPXmNElPoWiU3YWAr1S0b) | [Au\-Gustí](https://open.spotify.com/artist/3ji2V5xxzUdLIdss19kBp7) | [Jasper Tale](https://open.spotify.com/album/3pY8KqslgWqp8rhuD843PD) | 2:44 | 2026-03-31 |  |
@@ -112,7 +113,7 @@
 | [Relaxing Brown Noise](https://open.spotify.com/track/76jlu6pr45PmRDeZirYVJk) | [Bits & Noise](https://open.spotify.com/artist/7kcK3nZZHSgYrQLdexefpQ) | [Deep Sleep Brown Noise](https://open.spotify.com/album/45CPZsTjYpn8I3A5KI7iR7) | 2:49 | 2026-03-31 |  |
 | [Relaxing Brown Noise 256 Hz Smooth Q](https://open.spotify.com/track/1gwLjpvAbu6IVmVdAfPJ0G) | [Jane Color](https://open.spotify.com/artist/5IHSYO8kKxpkIphS2vmEuX) | [Relaxing Brown Noise 256 Hz](https://open.spotify.com/album/7y17IKdJ8sgnE1l38ov0xb) | 2:59 | 2026-03-31 |  |
 | [Rich Brown Noise](https://open.spotify.com/track/7qOQY7YsWw7gIAkqzrSMuQ) | [Jón Andrisson](https://open.spotify.com/artist/2INFUFmTfDlGW021heaq4k) | [Rich Brown Noise](https://open.spotify.com/album/3OVgobfGESWwYdMEwNhXCf) | 3:03 | 2026-03-31 |  |
-| [Ruido De Aviones Freq 238 Hz Q 0.5 \- Seamless](https://open.spotify.com/track/7IULbyfSZ5rViyx7qKCrdZ) | [Ardeon](https://open.spotify.com/artist/7IG0fEAR9mz2PBckWjAfS8) | [Ruido De Aviones](https://open.spotify.com/album/4DA3h0stpjokKVyHVL0Z8y) | 3:05 | 2026-03-31 |  |
+| [Ruido De Aviones Freq 238 Hz Q 0.5 \- Seamless](https://open.spotify.com/track/7IULbyfSZ5rViyx7qKCrdZ) | [Ardeon](https://open.spotify.com/artist/7IG0fEAR9mz2PBckWjAfS8) | [Ruido De Aviones](https://open.spotify.com/album/4DA3h0stpjokKVyHVL0Z8y) | 3:05 | 2026-03-31 | 2027-01-01 |
 | [Settled Space](https://open.spotify.com/track/4xy5BNBKn8ohlVmq1jysqM) | [Lavender Balm](https://open.spotify.com/artist/4N8OrA1MLAkEU05eVyYyFa) | [Settled Space](https://open.spotify.com/album/6e3oVwcSRrAWUI4wDXHFqq) | 2:45 | 2026-03-31 |  |
 | [Skillful Brown Noise](https://open.spotify.com/track/6uN3ogxpUcVm8rOXMVkZcY) | [Xella Machina](https://open.spotify.com/artist/66uHiAJ1D3MCLQmX9xYJqI) | [Skillful Brown Noise](https://open.spotify.com/album/0BousaMV8qezDef0zcckjo) | 3:04 | 2026-03-31 |  |
 | [Sleepwalking Brown Noise](https://open.spotify.com/track/5UzeH0rIlZMuDR05koSVyM) | [Train Travlz](https://open.spotify.com/artist/1XCfyWOdIZPEFbFsUSGGtC) | [Sleepwalking Brown Noise](https://open.spotify.com/album/28wqWGyRf6YausB1SXayMy) | 3:16 | 2026-03-31 |  |

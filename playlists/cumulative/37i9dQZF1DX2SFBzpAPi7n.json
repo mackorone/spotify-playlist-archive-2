@@ -11426,7 +11426,7 @@
       ],
       "date_added": "2025-03-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 222765,
       "name": "Love me or Leave me",
       "url": "https://open.spotify.com/track/4MwsWZDbTS2vUwfiwKW3c1"
@@ -14254,6 +14254,24 @@
       "duration_ms": 198600,
       "name": "Password 486",
       "url": "https://open.spotify.com/track/1KrreL8nKfx44ibk9sd9Cu"
+    },
+    {
+      "album": {
+        "name": "EXchange3, Pt. 3 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/3aGd05iXdo8XsIU4lWaF9C"
+      },
+      "artists": [
+        {
+          "name": "Eddie and the Bricks",
+          "url": "https://open.spotify.com/artist/2FSpLqT9FBl8OX4J3IWTto"
+        }
+      ],
+      "date_added": "2026-12-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169301,
+      "name": "Pause",
+      "url": "https://open.spotify.com/track/6mwnhpSXiGjlbkLAUX7TQU"
     },
     {
       "album": {

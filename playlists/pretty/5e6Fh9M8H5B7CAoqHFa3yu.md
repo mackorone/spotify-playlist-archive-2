@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,066 songs - 7 day 10 hr 29 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,071 songs - 7 day 10 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3074,5 +3074,10 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3064 | [Sardinia](https://open.spotify.com/track/3lkp3sSCmdcanN3mrMpoUv) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [Meditherranea](https://open.spotify.com/artist/6ILfkoygH2iQwWrR0H0gHe), [José Sechi](https://open.spotify.com/artist/39DFyqpdOgrYNQbTBCK3hi) | [BALLOS SARDOS](https://open.spotify.com/album/0XgcACPHAfBFdbzGR5h9WJ) | 3:32 |
 | 3065 | [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 |
 | 3066 | [Sotto la Pioggia](https://open.spotify.com/track/4glX2WqzHoTeVykfDZSmLt) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sotto la Pioggia](https://open.spotify.com/album/7hdxREsR2h2LGv5PyqzU9X) | 2:46 |
+| 3067 | [One Beat, One Chance](https://open.spotify.com/track/2vnE0QdT6XUl6K8U1A06FT) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [DJ MIKY](https://open.spotify.com/artist/6PicgxyeAhjzXUeLiZ1mfb) | [One Beat, One Chance](https://open.spotify.com/album/1Q27eFirIp7nlfyNIqw6kC) | 2:46 |
+| 3068 | [Chase you](https://open.spotify.com/track/0fCVuDD9JTdfsG8k7oXZz0) | [artistname](https://open.spotify.com/artist/6lJuazd163oUL67IL0YKmR), [NotGmail](https://open.spotify.com/artist/6ABLpSFplLRK7c12ouoSuK), [k0nakys](https://open.spotify.com/artist/48rGZDLWqM6fb8RkJt0p8S) | [Chase you](https://open.spotify.com/album/0Xj6AUH0qKF4rS9e7FNFf9) | 2:12 |
+| 3069 | [Hustle](https://open.spotify.com/track/1cMWVLJ89ESAURkAEhAR4s) | [XGee](https://open.spotify.com/artist/3O63QS5bGscvAG6LMpmT7T) | [Hustle](https://open.spotify.com/album/4TfKKDtyHmO5PwieEK7zDW) | 2:25 |
+| 3070 | [Strange Pair of Dice](https://open.spotify.com/track/5w7eltKVmStoGzhDmbudin) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Strange Pair of Dice](https://open.spotify.com/album/2501GpckBSRZHhIA1cM7f6) | 2:22 |
+| 3071 | [FIRST ONE YEAR](https://open.spotify.com/track/6vYPWUcqetMxIsVwki2pFe) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ONE YEAR](https://open.spotify.com/album/00ChBp1WfkR5FqEGsBykR1) | 3:12 |
 
-Snapshot ID: `AAAM2r/EFVQNveqkCvJbGHl+27mDk+CL`
+Snapshot ID: `AAAM31IGCA8GNTNqKtXEmj1O2kYEEiT1`

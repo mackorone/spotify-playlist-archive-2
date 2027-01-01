@@ -1,6 +1,6 @@
 {
   "description": "Turn traffic stops into jam sessions.",
-  "num_followers": 150928,
+  "num_followers": 150960,
   "original_name": "Traffic Jams Naija ",
   "owner": {
     "name": "Spotify",
@@ -331,8 +331,8 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "E-Mortal Boy",
-        "url": "https://open.spotify.com/album/4r6kHpL8Ql8O6FvfvdjVwg"
+        "name": "FUN",
+        "url": "https://open.spotify.com/album/46QsilgIDjNfmkhXQltZmZ"
       },
       "artists": [
         {
@@ -340,9 +340,9 @@
           "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
         }
       ],
-      "duration_ms": 167057,
-      "name": "Velvet",
-      "url": "https://open.spotify.com/track/46eFAhTemPWwNG0Z8yIsKl"
+      "duration_ms": 188981,
+      "name": "FUN",
+      "url": "https://open.spotify.com/track/0qlu7Te2J2BuAGFcwb3rjn"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -451,8 +451,8 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "FUN",
-        "url": "https://open.spotify.com/album/46QsilgIDjNfmkhXQltZmZ"
+        "name": "E-Mortal Boy",
+        "url": "https://open.spotify.com/album/4r6kHpL8Ql8O6FvfvdjVwg"
       },
       "artists": [
         {
@@ -460,9 +460,9 @@
           "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
         }
       ],
-      "duration_ms": 188981,
-      "name": "FUN",
-      "url": "https://open.spotify.com/track/0qlu7Te2J2BuAGFcwb3rjn"
+      "duration_ms": 167057,
+      "name": "Velvet",
+      "url": "https://open.spotify.com/track/46eFAhTemPWwNG0Z8yIsKl"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -723,22 +723,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "WHITE LAMBO",
-        "url": "https://open.spotify.com/album/3FaUK0uSyAxqfdfW26VuZv"
-      },
-      "artists": [
-        {
-          "name": "Shoday",
-          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
-        }
-      ],
-      "duration_ms": 162352,
-      "name": "WHITE LAMBO",
-      "url": "https://open.spotify.com/track/1tTWlIdLDCWepo55CRkU0w"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "Oriad\u00e9",
         "url": "https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 206224,
       "name": "Already Falling",
       "url": "https://open.spotify.com/track/3ozNRKWMwoVDoFSsamwJ5e"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "WHITE LAMBO",
+        "url": "https://open.spotify.com/album/3FaUK0uSyAxqfdfW26VuZv"
+      },
+      "artists": [
+        {
+          "name": "Shoday",
+          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
+        }
+      ],
+      "duration_ms": 162352,
+      "name": "WHITE LAMBO",
+      "url": "https://open.spotify.com/track/1tTWlIdLDCWepo55CRkU0w"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "M$NEY",
-        "url": "https://open.spotify.com/album/07iqzVICrgPFOpXem6MEpU"
-      },
-      "artists": [
-        {
-          "name": "Asake",
-          "url": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
-        }
-      ],
-      "duration_ms": 167349,
-      "name": "Oba",
-      "url": "https://open.spotify.com/track/59zlaPDhvE414BZ82AFjH5"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "Thy Kingdom Come",
         "url": "https://open.spotify.com/album/6vDpE1RVZLgUZ1cfm3EzQ8"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 154909,
       "name": "Karma",
       "url": "https://open.spotify.com/track/3YQafPGbk2L1McXXJ43iMv"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "M$NEY",
+        "url": "https://open.spotify.com/album/07iqzVICrgPFOpXem6MEpU"
+      },
+      "artists": [
+        {
+          "name": "Asake",
+          "url": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+        }
+      ],
+      "duration_ms": 167349,
+      "name": "Oba",
+      "url": "https://open.spotify.com/track/59zlaPDhvE414BZ82AFjH5"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -899,22 +899,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "Omo Ologo",
-        "url": "https://open.spotify.com/album/2j1BVbjLs3HSsRGN1LpihP"
-      },
-      "artists": [
-        {
-          "name": "Zinoleesky",
-          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "Omo Ologo",
-      "url": "https://open.spotify.com/track/5UziHRcYKB8foeAnfqy8sC"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "GTA",
         "url": "https://open.spotify.com/album/5U7HlyYuQLT3gE5RNVQTzN"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 155441,
       "name": "GTA",
       "url": "https://open.spotify.com/track/0xirG2M5QtFIzgkJCgpOnc"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "Omo Ologo",
+        "url": "https://open.spotify.com/album/2j1BVbjLs3HSsRGN1LpihP"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "Omo Ologo",
+      "url": "https://open.spotify.com/track/5UziHRcYKB8foeAnfqy8sC"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -991,22 +991,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "BIG PERFORMER",
-        "url": "https://open.spotify.com/album/4y79lgs0VpuvJqcd4oREYJ"
-      },
-      "artists": [
-        {
-          "name": "Blaqbonez",
-          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
-        }
-      ],
-      "duration_ms": 169655,
-      "name": "BIG PERFORMER",
-      "url": "https://open.spotify.com/track/7LzipcGtpXs2oSu9D86Uf0"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "Back 2 U",
         "url": "https://open.spotify.com/album/6kcf7BlqJJFW62YaOsQ00C"
       },
@@ -1019,6 +1003,22 @@
       "duration_ms": 162296,
       "name": "Back 2 U",
       "url": "https://open.spotify.com/track/2lhdZrEfgsTjxqjCRXSer0"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "BIG PERFORMER",
+        "url": "https://open.spotify.com/album/4y79lgs0VpuvJqcd4oREYJ"
+      },
+      "artists": [
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        }
+      ],
+      "duration_ms": 169655,
+      "name": "BIG PERFORMER",
+      "url": "https://open.spotify.com/track/7LzipcGtpXs2oSu9D86Uf0"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "Time and Space",
-        "url": "https://open.spotify.com/album/0DHDiiApo6bKBpz1UfZuQH"
-      },
-      "artists": [
-        {
-          "name": "Olamide",
-          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
-        }
-      ],
-      "duration_ms": 147610,
-      "name": "Skoskola",
-      "url": "https://open.spotify.com/track/7wT93fcw6XSim76fnj5PBm"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "Before I Blow",
         "url": "https://open.spotify.com/album/3KXJjWAeS9wJt5e7NvrELr"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 160776,
       "name": "Gobe",
       "url": "https://open.spotify.com/track/3dbLZHZTVgF75iVNqM0Iik"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "Time and Space",
+        "url": "https://open.spotify.com/album/0DHDiiApo6bKBpz1UfZuQH"
+      },
+      "artists": [
+        {
+          "name": "Olamide",
+          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
+        }
+      ],
+      "duration_ms": 147610,
+      "name": "Skoskola",
+      "url": "https://open.spotify.com/track/7wT93fcw6XSim76fnj5PBm"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -1231,22 +1231,18 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "Sunita",
-        "url": "https://open.spotify.com/album/6AHQyihE6ZzqkXM1a2yub8"
+        "name": "December",
+        "url": "https://open.spotify.com/album/5qXvLI5gVq6rnv9dfdIiEq"
       },
       "artists": [
         {
-          "name": "Rybeena",
-          "url": "https://open.spotify.com/artist/37boLTfLUXAgVkSyzah72X"
-        },
-        {
-          "name": "Tml Vibez",
-          "url": "https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL"
+          "name": "Kizz Daniel",
+          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
         }
       ],
-      "duration_ms": 184607,
-      "name": "Sunita",
-      "url": "https://open.spotify.com/track/56knZKB3FZe2abU33OrsJN"
+      "duration_ms": 128416,
+      "name": "December",
+      "url": "https://open.spotify.com/track/0kvKYB3JR9tGV4niaLf7gt"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -1271,6 +1267,26 @@
       "duration_ms": 197777,
       "name": "Top Swag",
       "url": "https://open.spotify.com/track/7Dj8uoNSgsnJiNvCfN2jdy"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "Sunita",
+        "url": "https://open.spotify.com/album/6AHQyihE6ZzqkXM1a2yub8"
+      },
+      "artists": [
+        {
+          "name": "Rybeena",
+          "url": "https://open.spotify.com/artist/37boLTfLUXAgVkSyzah72X"
+        },
+        {
+          "name": "Tml Vibez",
+          "url": "https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL"
+        }
+      ],
+      "duration_ms": 184607,
+      "name": "Sunita",
+      "url": "https://open.spotify.com/track/56knZKB3FZe2abU33OrsJN"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -1315,18 +1331,22 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "December",
-        "url": "https://open.spotify.com/album/5qXvLI5gVq6rnv9dfdIiEq"
+        "name": "OGBA II",
+        "url": "https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG"
       },
       "artists": [
         {
-          "name": "Kizz Daniel",
-          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
+          "name": "Jamie Black",
+          "url": "https://open.spotify.com/artist/4bwQ3Q006BkMrImg3JPWr9"
+        },
+        {
+          "name": "Mavo",
+          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
         }
       ],
-      "duration_ms": 128416,
-      "name": "December",
-      "url": "https://open.spotify.com/track/0kvKYB3JR9tGV4niaLf7gt"
+      "duration_ms": 229830,
+      "name": "OGBA II",
+      "url": "https://open.spotify.com/track/0eQO09wwx0e5r46luN813H"
     },
     {
       "added_at": "2026-12-18 00:01:55",
@@ -1367,46 +1387,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "OGBA II",
-        "url": "https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG"
-      },
-      "artists": [
-        {
-          "name": "Jamie Black",
-          "url": "https://open.spotify.com/artist/4bwQ3Q006BkMrImg3JPWr9"
-        },
-        {
-          "name": "Mavo",
-          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
-        }
-      ],
-      "duration_ms": 229830,
-      "name": "OGBA II",
-      "url": "https://open.spotify.com/track/0eQO09wwx0e5r46luN813H"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
-        "name": "Yasin",
-        "url": "https://open.spotify.com/album/6LnkJOm9rFcZG0l49BUerD"
-      },
-      "artists": [
-        {
-          "name": "Khaid",
-          "url": "https://open.spotify.com/artist/2mM6BxFQCd6BHzW4W7VhQP"
-        },
-        {
-          "name": "King Dr. Saheed Osupa",
-          "url": "https://open.spotify.com/artist/44bzPvFDA5djUYE6cvumyu"
-        }
-      ],
-      "duration_ms": 168827,
-      "name": "Yasin",
-      "url": "https://open.spotify.com/track/1D4K1ZjVcVTO7nretlnoUl"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "ANGELS",
         "url": "https://open.spotify.com/album/66rFXjuBIQl029QAVfpSpM"
       },
@@ -1431,22 +1411,6 @@
     {
       "added_at": "2026-12-18 00:01:55",
       "album": {
-        "name": "Time and Space",
-        "url": "https://open.spotify.com/album/0DHDiiApo6bKBpz1UfZuQH"
-      },
-      "artists": [
-        {
-          "name": "Olamide",
-          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
-        }
-      ],
-      "duration_ms": 229513,
-      "name": "Say Less",
-      "url": "https://open.spotify.com/track/4lNf03MYaedHjati4YsRNR"
-    },
-    {
-      "added_at": "2026-12-18 00:01:55",
-      "album": {
         "name": "Lifestyle (YA MAN)",
         "url": "https://open.spotify.com/album/2d6ZBsNkOyYoYI2gSN535T"
       },
@@ -1459,6 +1423,42 @@
       "duration_ms": 135000,
       "name": "Lifestyle (YA MAN)",
       "url": "https://open.spotify.com/track/6ubxq6y4rAkRhb1j8rGA2Q"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "Yasin",
+        "url": "https://open.spotify.com/album/6LnkJOm9rFcZG0l49BUerD"
+      },
+      "artists": [
+        {
+          "name": "Khaid",
+          "url": "https://open.spotify.com/artist/2mM6BxFQCd6BHzW4W7VhQP"
+        },
+        {
+          "name": "King Dr. Saheed Osupa",
+          "url": "https://open.spotify.com/artist/44bzPvFDA5djUYE6cvumyu"
+        }
+      ],
+      "duration_ms": 168827,
+      "name": "Yasin",
+      "url": "https://open.spotify.com/track/1D4K1ZjVcVTO7nretlnoUl"
+    },
+    {
+      "added_at": "2026-12-18 00:01:55",
+      "album": {
+        "name": "Time and Space",
+        "url": "https://open.spotify.com/album/0DHDiiApo6bKBpz1UfZuQH"
+      },
+      "artists": [
+        {
+          "name": "Olamide",
+          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
+        }
+      ],
+      "duration_ms": 229513,
+      "name": "Say Less",
+      "url": "https://open.spotify.com/track/4lNf03MYaedHjati4YsRNR"
     },
     {
       "added_at": "2026-12-18 00:01:55",

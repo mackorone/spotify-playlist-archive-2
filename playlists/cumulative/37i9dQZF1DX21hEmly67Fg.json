@@ -4011,6 +4011,24 @@
     },
     {
       "album": {
+        "name": "Paradise",
+        "url": "https://open.spotify.com/album/5hL6yu7Xfk4xejQXhFaLLe"
+      },
+      "artists": [
+        {
+          "name": "Rufus Alden",
+          "url": "https://open.spotify.com/artist/36fs4RvpAyGEbv0hcFOVcs"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188250,
+      "name": "Paradise",
+      "url": "https://open.spotify.com/track/1fqNGb2Xd8YxrbgUjrJZYW"
+    },
+    {
+      "album": {
         "name": "Perfect",
         "url": "https://open.spotify.com/album/7554ixwW94p7WaGD2mtO4G"
       },

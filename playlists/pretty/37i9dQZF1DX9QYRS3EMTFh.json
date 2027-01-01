@@ -1,55 +1,123 @@
 {
-  "description": "Les hits dancehall, shatta, bouyon & dembow du moment. Photo : Blaiz Fayah x Jok'air",
-  "num_followers": 258615,
+  "description": "Les hits dancehall, shatta, bouyon & dembow du moment. Photo : Meryl",
+  "num_followers": 258625,
   "original_name": "Dancehall Station",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM5ncYvvyQotjZuZcHBNW+NIxitP",
+  "snapshot_id": "AAAAAOevaJitqb2ge0/C521SqhmfHtCk",
   "tracks": [
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Rockstar",
-        "url": "https://open.spotify.com/album/1CfupvV2mk0iWMJoU7AYdP"
+        "name": "Boss",
+        "url": "https://open.spotify.com/album/05rvHy2DwAcmER2H1udQV4"
       },
       "artists": [
         {
-          "name": "Blaiz Fayah",
-          "url": "https://open.spotify.com/artist/2WyypmYjOdaXg0bXDP67j7"
+          "name": "Meryl",
+          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
         },
         {
-          "name": "Jok'air",
-          "url": "https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua"
+          "name": "LeJuh",
+          "url": "https://open.spotify.com/artist/65UTbF7a4NYGfMAZwe279i"
         }
       ],
-      "duration_ms": 141354,
-      "name": "Rockstar",
-      "url": "https://open.spotify.com/track/3TcNEVwi1JrQd4Hb52XrI5"
+      "duration_ms": 154049,
+      "name": "Boss",
+      "url": "https://open.spotify.com/track/0pz9Nm8wMv50rUffkzfwqD"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Tun Up",
-        "url": "https://open.spotify.com/album/7zR3YngjWwmBFCWmKVjr0j"
+        "name": "M\u00e8m si (Doudou)",
+        "url": "https://open.spotify.com/album/15JqPPc93sMs9mwiOes3vq"
       },
       "artists": [
         {
-          "name": "Stefflon Don",
-          "url": "https://open.spotify.com/artist/2ExGrw6XpbtUAJHTLtUXUD"
+          "name": "Staniski",
+          "url": "https://open.spotify.com/artist/1QRTYLIPAn0oA3Fus7sviT"
         },
         {
-          "name": "French Montana",
-          "url": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
+          "name": "Scory Kovitch",
+          "url": "https://open.spotify.com/artist/2nzTQ304dMho2rPgMhPXq8"
+        },
+        {
+          "name": "N'Ken",
+          "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
+        },
+        {
+          "name": "Matieu White",
+          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
         }
       ],
-      "duration_ms": 186956,
-      "name": "Tun Up",
-      "url": "https://open.spotify.com/track/4nhIuKbcLgwc0XWdGVkjEb"
+      "duration_ms": 215074,
+      "name": "M\u00e8m si - Doudou",
+      "url": "https://open.spotify.com/track/6b17tacwa5AMfcKtsW6LUu"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Bad",
+        "url": "https://open.spotify.com/album/2hvDcEaSZpbkQuA4djiLcu"
+      },
+      "artists": [
+        {
+          "name": "Kima",
+          "url": "https://open.spotify.com/artist/0hp836fJ9Dleva1XuehHiS"
+        },
+        {
+          "name": "X-Man",
+          "url": "https://open.spotify.com/artist/4VYr2jD1AzhmEyT2L8xTg4"
+        }
+      ],
+      "duration_ms": 142000,
+      "name": "Bad",
+      "url": "https://open.spotify.com/track/31F6qHhydlh0c7lHs4DmQe"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "TONIGHT",
+        "url": "https://open.spotify.com/album/1OTfJFoGv5Rl6O67eiN6M0"
+      },
+      "artists": [
+        {
+          "name": "TKS 2G",
+          "url": "https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa"
+        }
+      ],
+      "duration_ms": 161547,
+      "name": "Nikki",
+      "url": "https://open.spotify.com/track/5yWthlFYMiTdL5l80OpqV1"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Real Shatta Gyal",
+        "url": "https://open.spotify.com/album/5kdEfC0L1xWkuMNK04bfgv"
+      },
+      "artists": [
+        {
+          "name": "B\u00efgmig\u00fc",
+          "url": "https://open.spotify.com/artist/2GoyXkyjqYuc5nclEYw6pE"
+        },
+        {
+          "name": "Ayewai",
+          "url": "https://open.spotify.com/artist/2vWk6xDLXH6q0aqIfqMwM3"
+        },
+        {
+          "name": "R\u00e9gi",
+          "url": "https://open.spotify.com/artist/3u2GD1YqwD8nbIc3ShtG63"
+        }
+      ],
+      "duration_ms": 172710,
+      "name": "Real Shatta Gyal",
+      "url": "https://open.spotify.com/track/0PQM3XYCgWBg4q26PqnHyP"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "TTN",
         "url": "https://open.spotify.com/album/7yySkCyB7zsDmiZoyEfJ1v"
@@ -73,7 +141,171 @@
       "url": "https://open.spotify.com/track/3QqDXTzciS0a0qQFWomKvz"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "S\u00e9 Li #TopShatta",
+        "url": "https://open.spotify.com/album/2U6li2uWEIupq3BP5aK95v"
+      },
+      "artists": [
+        {
+          "name": "Le J\u00e8m'ss",
+          "url": "https://open.spotify.com/artist/4jHxx44qWURhTlbw0Dmygp"
+        },
+        {
+          "name": "DJ Tixtox",
+          "url": "https://open.spotify.com/artist/6CmCgKWbL1CIpepaOr1MrQ"
+        },
+        {
+          "name": "DJ Sown",
+          "url": "https://open.spotify.com/artist/54WyjrEzRfxtF0fEAg3uqT"
+        }
+      ],
+      "duration_ms": 141470,
+      "name": "S\u00e9 Li #TopShatta",
+      "url": "https://open.spotify.com/track/4ZUkPSVsjUlzHwWUhbKH8M"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Rockstar",
+        "url": "https://open.spotify.com/album/1CfupvV2mk0iWMJoU7AYdP"
+      },
+      "artists": [
+        {
+          "name": "Blaiz Fayah",
+          "url": "https://open.spotify.com/artist/2WyypmYjOdaXg0bXDP67j7"
+        },
+        {
+          "name": "Jok'air",
+          "url": "https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua"
+        }
+      ],
+      "duration_ms": 141354,
+      "name": "Rockstar",
+      "url": "https://open.spotify.com/track/3TcNEVwi1JrQd4Hb52XrI5"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "QUI VA LA",
+        "url": "https://open.spotify.com/album/0InuMr8hxqBOAC3DcPNJuS"
+      },
+      "artists": [
+        {
+          "name": "K-Rosif",
+          "url": "https://open.spotify.com/artist/5gFPNO9iQl6MI5vUawFGcV"
+        },
+        {
+          "name": "Shaz",
+          "url": "https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9"
+        }
+      ],
+      "duration_ms": 131538,
+      "name": "QUI VA LA",
+      "url": "https://open.spotify.com/track/77xD93Q3IWJoL5ZOrTNiqZ"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "I LOVE YOU",
+        "url": "https://open.spotify.com/album/6EXHOBkvdtb1qKhlnUOYKv"
+      },
+      "artists": [
+        {
+          "name": "Gtnn",
+          "url": "https://open.spotify.com/artist/4GY0LEXNOvfA1TIR8IFquk"
+        }
+      ],
+      "duration_ms": 130909,
+      "name": "I LOVE YOU",
+      "url": "https://open.spotify.com/track/1DUARax0ijpPDA5i3Lv2hX"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Tun Up",
+        "url": "https://open.spotify.com/album/7zR3YngjWwmBFCWmKVjr0j"
+      },
+      "artists": [
+        {
+          "name": "Stefflon Don",
+          "url": "https://open.spotify.com/artist/2ExGrw6XpbtUAJHTLtUXUD"
+        },
+        {
+          "name": "French Montana",
+          "url": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
+        }
+      ],
+      "duration_ms": 186956,
+      "name": "Tun Up",
+      "url": "https://open.spotify.com/track/4nhIuKbcLgwc0XWdGVkjEb"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Bobo",
+        "url": "https://open.spotify.com/album/2266x7U3u0WVTOsbbiCTgA"
+      },
+      "artists": [
+        {
+          "name": "Meryl",
+          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
+        },
+        {
+          "name": "Natoxie",
+          "url": "https://open.spotify.com/artist/1Wqloe5S1i29Ff7YiWg0x5"
+        },
+        {
+          "name": "Lamasa",
+          "url": "https://open.spotify.com/artist/1uUK444FLjdUxGArP7aOgN"
+        }
+      ],
+      "duration_ms": 139604,
+      "name": "Bobo",
+      "url": "https://open.spotify.com/track/4xfzyZozGFxFcClEoIxGVm"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Miss me",
+        "url": "https://open.spotify.com/album/4l0oOaA7vuKNzetO884ykc"
+      },
+      "artists": [
+        {
+          "name": "LML",
+          "url": "https://open.spotify.com/artist/2wyqzsz9zkdrQzU0iF5pyB"
+        },
+        {
+          "name": "Yanishi",
+          "url": "https://open.spotify.com/artist/2XngitiMW1vEd1VL0CQg2x"
+        },
+        {
+          "name": "litleboy lsbeats767",
+          "url": "https://open.spotify.com/artist/63eOPc8OECJcJQDoNrD4zY"
+        }
+      ],
+      "duration_ms": 197468,
+      "name": "Miss me",
+      "url": "https://open.spotify.com/track/4a8M7P3L2HeNXIOo44sfjE"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Miss Baddie",
+        "url": "https://open.spotify.com/album/2QMwDlhaaRq8Dn99p3XLUv"
+      },
+      "artists": [
+        {
+          "name": "Lhiroyd",
+          "url": "https://open.spotify.com/artist/30ISUZ5Xkto4CyeClftpG8"
+        }
+      ],
+      "duration_ms": 131071,
+      "name": "Miss Baddie",
+      "url": "https://open.spotify.com/track/3PUWvxwJKXzQskLdRUJ8bk"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Frass Worldwide",
         "url": "https://open.spotify.com/album/4uMwULA3rFHb3qnogTzOQ1"
@@ -105,303 +337,7 @@
       "url": "https://open.spotify.com/track/3qeULFWUaWKEwtKN2j7okl"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Cuenta (feat. Meryl & Shay)",
-        "url": "https://open.spotify.com/album/3weZpGpJ469y9iAN7i7wXU"
-      },
-      "artists": [
-        {
-          "name": "Ronisia",
-          "url": "https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV"
-        },
-        {
-          "name": "Meryl",
-          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
-        },
-        {
-          "name": "Shay",
-          "url": "https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU"
-        }
-      ],
-      "duration_ms": 183720,
-      "name": "Cuenta (feat. Meryl & Shay)",
-      "url": "https://open.spotify.com/track/1JAigfQReciQ8yK8XikLEr"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "OhOhOh #Oui!",
-        "url": "https://open.spotify.com/album/3EtxWYaZmXpvcKXNCIxzyc"
-      },
-      "artists": [
-        {
-          "name": "Le J\u00e8m'ss",
-          "url": "https://open.spotify.com/artist/4jHxx44qWURhTlbw0Dmygp"
-        },
-        {
-          "name": "Yo Joshy",
-          "url": "https://open.spotify.com/artist/6nqbsvHdj0s0m3JVobStqm"
-        }
-      ],
-      "duration_ms": 153349,
-      "name": "OhOhOh #Oui!",
-      "url": "https://open.spotify.com/track/2TP6YLEMiOjc51NyMKYFp0"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "TONIGHT",
-        "url": "https://open.spotify.com/album/1OTfJFoGv5Rl6O67eiN6M0"
-      },
-      "artists": [
-        {
-          "name": "TKS 2G",
-          "url": "https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa"
-        }
-      ],
-      "duration_ms": 161547,
-      "name": "Nikki",
-      "url": "https://open.spotify.com/track/5yWthlFYMiTdL5l80OpqV1"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "LI\u00c9S",
-        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
-      },
-      "artists": [
-        {
-          "name": "Matieu White",
-          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
-        },
-        {
-          "name": "Maurane Voyer",
-          "url": "https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351"
-        }
-      ],
-      "duration_ms": 184053,
-      "name": "IDKW",
-      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "San Ou (Sans Toi)",
-        "url": "https://open.spotify.com/album/3gYtoYS6C7PAksbI9x5lUK"
-      },
-      "artists": [
-        {
-          "name": "DJ TFIISH",
-          "url": "https://open.spotify.com/artist/5BqbVPzkQxOSlCEGswwFyf"
-        },
-        {
-          "name": "Jahyanai",
-          "url": "https://open.spotify.com/artist/09FXva53dWku8Gu5N73rR8"
-        },
-        {
-          "name": "N'Ken",
-          "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
-        }
-      ],
-      "duration_ms": 135976,
-      "name": "San Ou (Sans Toi)",
-      "url": "https://open.spotify.com/track/5nqQ1vA6oDMK5xUjVXGlE3"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "GIMMIE THAT",
-        "url": "https://open.spotify.com/album/20zn1DBrLexlGE9LvInEob"
-      },
-      "artists": [
-        {
-          "name": "Lucky lukee",
-          "url": "https://open.spotify.com/artist/0nkpIYM3zrDKfNgveXJexG"
-        },
-        {
-          "name": "DJ SKYLIGHT",
-          "url": "https://open.spotify.com/artist/1I9DYlsXZiKfFwJTe5qqzJ"
-        }
-      ],
-      "duration_ms": 135124,
-      "name": "GIMMIE THAT",
-      "url": "https://open.spotify.com/track/4EIbLyhSKXppCIlKFKSqdf"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "QUI VA LA",
-        "url": "https://open.spotify.com/album/0InuMr8hxqBOAC3DcPNJuS"
-      },
-      "artists": [
-        {
-          "name": "K-Rosif",
-          "url": "https://open.spotify.com/artist/5gFPNO9iQl6MI5vUawFGcV"
-        },
-        {
-          "name": "Shaz",
-          "url": "https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9"
-        }
-      ],
-      "duration_ms": 131538,
-      "name": "QUI VA LA",
-      "url": "https://open.spotify.com/track/77xD93Q3IWJoL5ZOrTNiqZ"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Miss Baddie",
-        "url": "https://open.spotify.com/album/2QMwDlhaaRq8Dn99p3XLUv"
-      },
-      "artists": [
-        {
-          "name": "Lhiroyd",
-          "url": "https://open.spotify.com/artist/30ISUZ5Xkto4CyeClftpG8"
-        }
-      ],
-      "duration_ms": 131071,
-      "name": "Miss Baddie",
-      "url": "https://open.spotify.com/track/3PUWvxwJKXzQskLdRUJ8bk"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Boss",
-        "url": "https://open.spotify.com/album/05rvHy2DwAcmER2H1udQV4"
-      },
-      "artists": [
-        {
-          "name": "Meryl",
-          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
-        },
-        {
-          "name": "LeJuh",
-          "url": "https://open.spotify.com/artist/65UTbF7a4NYGfMAZwe279i"
-        }
-      ],
-      "duration_ms": 154049,
-      "name": "Boss",
-      "url": "https://open.spotify.com/track/0pz9Nm8wMv50rUffkzfwqD"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Real Shatta Gyal",
-        "url": "https://open.spotify.com/album/5kdEfC0L1xWkuMNK04bfgv"
-      },
-      "artists": [
-        {
-          "name": "B\u00efgmig\u00fc",
-          "url": "https://open.spotify.com/artist/2GoyXkyjqYuc5nclEYw6pE"
-        },
-        {
-          "name": "Ayewai",
-          "url": "https://open.spotify.com/artist/2vWk6xDLXH6q0aqIfqMwM3"
-        },
-        {
-          "name": "R\u00e9gi",
-          "url": "https://open.spotify.com/artist/3u2GD1YqwD8nbIc3ShtG63"
-        }
-      ],
-      "duration_ms": 172710,
-      "name": "Real Shatta Gyal",
-      "url": "https://open.spotify.com/track/0PQM3XYCgWBg4q26PqnHyP"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Bad",
-        "url": "https://open.spotify.com/album/2hvDcEaSZpbkQuA4djiLcu"
-      },
-      "artists": [
-        {
-          "name": "Kima",
-          "url": "https://open.spotify.com/artist/0hp836fJ9Dleva1XuehHiS"
-        },
-        {
-          "name": "X-Man",
-          "url": "https://open.spotify.com/artist/4VYr2jD1AzhmEyT2L8xTg4"
-        }
-      ],
-      "duration_ms": 142000,
-      "name": "Bad",
-      "url": "https://open.spotify.com/track/31F6qHhydlh0c7lHs4DmQe"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "No pain no gain",
-        "url": "https://open.spotify.com/album/5JvmDrKA9Gvbr2HX1bvdK3"
-      },
-      "artists": [
-        {
-          "name": "Lov'nee",
-          "url": "https://open.spotify.com/artist/2XHk8hsNkttV09BnFR7rTG"
-        },
-        {
-          "name": "Fside",
-          "url": "https://open.spotify.com/artist/00ZDcRvFcW61HAEYNH0lG9"
-        }
-      ],
-      "duration_ms": 163213,
-      "name": "No pain no gain",
-      "url": "https://open.spotify.com/track/3Weh5LBtJLGnD7EcMKdRkM"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "M\u00e8m si (Doudou)",
-        "url": "https://open.spotify.com/album/15JqPPc93sMs9mwiOes3vq"
-      },
-      "artists": [
-        {
-          "name": "Staniski",
-          "url": "https://open.spotify.com/artist/1QRTYLIPAn0oA3Fus7sviT"
-        },
-        {
-          "name": "Scory Kovitch",
-          "url": "https://open.spotify.com/artist/2nzTQ304dMho2rPgMhPXq8"
-        },
-        {
-          "name": "N'Ken",
-          "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
-        },
-        {
-          "name": "Matieu White",
-          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
-        }
-      ],
-      "duration_ms": 215074,
-      "name": "M\u00e8m si - Doudou",
-      "url": "https://open.spotify.com/track/6b17tacwa5AMfcKtsW6LUu"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "S\u00e9 Li #TopShatta",
-        "url": "https://open.spotify.com/album/2U6li2uWEIupq3BP5aK95v"
-      },
-      "artists": [
-        {
-          "name": "Le J\u00e8m'ss",
-          "url": "https://open.spotify.com/artist/4jHxx44qWURhTlbw0Dmygp"
-        },
-        {
-          "name": "DJ Tixtox",
-          "url": "https://open.spotify.com/artist/6CmCgKWbL1CIpepaOr1MrQ"
-        },
-        {
-          "name": "DJ Sown",
-          "url": "https://open.spotify.com/artist/54WyjrEzRfxtF0fEAg3uqT"
-        }
-      ],
-      "duration_ms": 141470,
-      "name": "S\u00e9 Li #TopShatta",
-      "url": "https://open.spotify.com/track/4ZUkPSVsjUlzHwWUhbKH8M"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "MAKA SHIT",
         "url": "https://open.spotify.com/album/6RTVWlWTi0is0FaOeGj0Lf"
@@ -417,51 +353,7 @@
       "url": "https://open.spotify.com/track/2fDX1Eqrqf7M1L8vTd4I1L"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Bobo",
-        "url": "https://open.spotify.com/album/2266x7U3u0WVTOsbbiCTgA"
-      },
-      "artists": [
-        {
-          "name": "Meryl",
-          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
-        },
-        {
-          "name": "Natoxie",
-          "url": "https://open.spotify.com/artist/1Wqloe5S1i29Ff7YiWg0x5"
-        },
-        {
-          "name": "Lamasa",
-          "url": "https://open.spotify.com/artist/1uUK444FLjdUxGArP7aOgN"
-        }
-      ],
-      "duration_ms": 139604,
-      "name": "Bobo",
-      "url": "https://open.spotify.com/track/4xfzyZozGFxFcClEoIxGVm"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Ma Go",
-        "url": "https://open.spotify.com/album/2ylAJNLcx3NUNRz1exBscP"
-      },
-      "artists": [
-        {
-          "name": "cecinelle",
-          "url": "https://open.spotify.com/artist/2qU3ETtkQqxFy6JZyMucBh"
-        },
-        {
-          "name": "N'Ken",
-          "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
-        }
-      ],
-      "duration_ms": 159230,
-      "name": "Ma Go",
-      "url": "https://open.spotify.com/track/2R8DEMokzcLENs8ol3qLWY"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "JAB",
         "url": "https://open.spotify.com/album/63t6q5oRqWZRsdGLn6Ntpk"
@@ -485,23 +377,51 @@
       "url": "https://open.spotify.com/track/5K6175MZ5IOgb3vLFx4M2o"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Hold Up",
-        "url": "https://open.spotify.com/album/2M4tV0hDgK68qExR6CtXEK"
+        "name": "Cuenta (feat. Meryl & Shay)",
+        "url": "https://open.spotify.com/album/3weZpGpJ469y9iAN7i7wXU"
       },
       "artists": [
         {
-          "name": "Yo Joshy",
-          "url": "https://open.spotify.com/artist/6nqbsvHdj0s0m3JVobStqm"
+          "name": "Ronisia",
+          "url": "https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV"
+        },
+        {
+          "name": "Meryl",
+          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
+        },
+        {
+          "name": "Shay",
+          "url": "https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU"
         }
       ],
-      "duration_ms": 106971,
-      "name": "Hold Up",
-      "url": "https://open.spotify.com/track/4QaH5AN60V9pRL3E5qM1RZ"
+      "duration_ms": 183720,
+      "name": "Cuenta (feat. Meryl & Shay)",
+      "url": "https://open.spotify.com/track/1JAigfQReciQ8yK8XikLEr"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "TEK IT",
+        "url": "https://open.spotify.com/album/7G7CGKShjAYTlP0Xqts0GF"
+      },
+      "artists": [
+        {
+          "name": "LESTEF KJF BOYZ",
+          "url": "https://open.spotify.com/artist/1AEYRTRXesrGseS8nUFExp"
+        },
+        {
+          "name": "Atox",
+          "url": "https://open.spotify.com/artist/1pCPBjCuoDW82ARRsloSNE"
+        }
+      ],
+      "duration_ms": 172914,
+      "name": "TEK IT",
+      "url": "https://open.spotify.com/track/64yFAbKc8ENWyUePbDke4c"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Pow Pow / Allo Doudou",
         "url": "https://open.spotify.com/album/5mnRbWynBTViMMW10m1nlB"
@@ -525,7 +445,83 @@
       "url": "https://open.spotify.com/track/4hTc2VnvYoOJwS8QXXhT0p"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Hold Up",
+        "url": "https://open.spotify.com/album/2M4tV0hDgK68qExR6CtXEK"
+      },
+      "artists": [
+        {
+          "name": "Yo Joshy",
+          "url": "https://open.spotify.com/artist/6nqbsvHdj0s0m3JVobStqm"
+        }
+      ],
+      "duration_ms": 106971,
+      "name": "Hold Up",
+      "url": "https://open.spotify.com/track/4QaH5AN60V9pRL3E5qM1RZ"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "San Ou (Sans Toi)",
+        "url": "https://open.spotify.com/album/3gYtoYS6C7PAksbI9x5lUK"
+      },
+      "artists": [
+        {
+          "name": "DJ TFIISH",
+          "url": "https://open.spotify.com/artist/5BqbVPzkQxOSlCEGswwFyf"
+        },
+        {
+          "name": "Jahyanai",
+          "url": "https://open.spotify.com/artist/09FXva53dWku8Gu5N73rR8"
+        },
+        {
+          "name": "N'Ken",
+          "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
+        }
+      ],
+      "duration_ms": 135976,
+      "name": "San Ou (Sans Toi)",
+      "url": "https://open.spotify.com/track/5nqQ1vA6oDMK5xUjVXGlE3"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Nous on a vraiment boss\u00e9 beaucoup",
+        "url": "https://open.spotify.com/album/0NIwMQ0x4AawbwMhba3DLZ"
+      },
+      "artists": [
+        {
+          "name": "Meryl",
+          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "Nous on a vraiment boss\u00e9 beaucoup",
+      "url": "https://open.spotify.com/track/6vxx7W2zwPCqW1OyROxev5"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "OhOhOh #Oui!",
+        "url": "https://open.spotify.com/album/3EtxWYaZmXpvcKXNCIxzyc"
+      },
+      "artists": [
+        {
+          "name": "Le J\u00e8m'ss",
+          "url": "https://open.spotify.com/artist/4jHxx44qWURhTlbw0Dmygp"
+        },
+        {
+          "name": "Yo Joshy",
+          "url": "https://open.spotify.com/artist/6nqbsvHdj0s0m3JVobStqm"
+        }
+      ],
+      "duration_ms": 153349,
+      "name": "OhOhOh #Oui!",
+      "url": "https://open.spotify.com/track/2TP6YLEMiOjc51NyMKYFp0"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Bobby",
         "url": "https://open.spotify.com/album/7FGEDylp02UQgThormU2Kl"
@@ -545,43 +541,47 @@
       "url": "https://open.spotify.com/track/2kuk910PZqPNCXFcVR78O2"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Intemporel",
-        "url": "https://open.spotify.com/album/54RgsnVMeFUr5Uja6PAFdy"
+        "name": "LI\u00c9S",
+        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
       },
       "artists": [
         {
-          "name": "SA\u00cfK",
-          "url": "https://open.spotify.com/artist/395spUELWr54gJKYr3EE0I"
+          "name": "Matieu White",
+          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
+        },
+        {
+          "name": "Maurane Voyer",
+          "url": "https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351"
         }
       ],
-      "duration_ms": 148101,
-      "name": "Best Life",
-      "url": "https://open.spotify.com/track/0rryQ8lzY0TIFdVGQVZIDh"
+      "duration_ms": 184053,
+      "name": "IDKW",
+      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "COMME MOI",
-        "url": "https://open.spotify.com/album/3pDU6WwxDraKJNE9sDZDJa"
+        "name": "Ma Go",
+        "url": "https://open.spotify.com/album/2ylAJNLcx3NUNRz1exBscP"
       },
       "artists": [
         {
-          "name": "Shannon",
-          "url": "https://open.spotify.com/artist/0n0XMIJ9TmRlxUjWTEUwoH"
+          "name": "cecinelle",
+          "url": "https://open.spotify.com/artist/2qU3ETtkQqxFy6JZyMucBh"
         },
         {
           "name": "N'Ken",
           "url": "https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p"
         }
       ],
-      "duration_ms": 167966,
-      "name": "COMME MOI",
-      "url": "https://open.spotify.com/track/6R8ZtjLansGD3zgpI1YnFO"
+      "duration_ms": 159230,
+      "name": "Ma Go",
+      "url": "https://open.spotify.com/track/2R8DEMokzcLENs8ol3qLWY"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Bruk Out",
         "url": "https://open.spotify.com/album/10WwNtINKl6G0AgP5LdneO"
@@ -605,23 +605,7 @@
       "url": "https://open.spotify.com/track/2orzQOODmU0MrB3ABFT51g"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Nous on a vraiment boss\u00e9 beaucoup",
-        "url": "https://open.spotify.com/album/0NIwMQ0x4AawbwMhba3DLZ"
-      },
-      "artists": [
-        {
-          "name": "Meryl",
-          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
-        }
-      ],
-      "duration_ms": 153600,
-      "name": "Nous on a vraiment boss\u00e9 beaucoup",
-      "url": "https://open.spotify.com/track/6vxx7W2zwPCqW1OyROxev5"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Vono Dose",
         "url": "https://open.spotify.com/album/3uLA93JE0K8uoDBUngPeEq"
@@ -645,23 +629,87 @@
       "url": "https://open.spotify.com/track/5Or4RIioZ4sU5CqOImDY3Y"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Mi Wan It",
-        "url": "https://open.spotify.com/album/29rtmnqPXG47eaEN4oG13g"
+        "name": "Kiai",
+        "url": "https://open.spotify.com/album/5aBPKmh4FOHHBJnGQdFhG4"
       },
       "artists": [
         {
-          "name": "Its Natascha",
-          "url": "https://open.spotify.com/artist/6r5nslEUXZRMW9qpxKvxV6"
+          "name": "KENZY DONA",
+          "url": "https://open.spotify.com/artist/3tVOuuZqPW4toF0vFTERMl"
+        },
+        {
+          "name": "Still Fresh",
+          "url": "https://open.spotify.com/artist/3AGggQTwJaSofLcpDlYhV4"
         }
       ],
-      "duration_ms": 137536,
-      "name": "Mi Wan It",
-      "url": "https://open.spotify.com/track/6qxlHYOWCDDm1yGgKdD56b"
+      "duration_ms": 163980,
+      "name": "Kiai",
+      "url": "https://open.spotify.com/track/1jCyFNNGys73uyBjgxfWqX"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "VIENS",
+        "url": "https://open.spotify.com/album/2yIA1VILvndwa5FIix5XSo"
+      },
+      "artists": [
+        {
+          "name": "26keuss",
+          "url": "https://open.spotify.com/artist/2BLicRE8Fcc5L2qthULtMi"
+        },
+        {
+          "name": "Shaz",
+          "url": "https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9"
+        }
+      ],
+      "duration_ms": 123636,
+      "name": "VIENS",
+      "url": "https://open.spotify.com/track/1okXkMZoG6Pg8tUQFDinZM"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Intemporel",
+        "url": "https://open.spotify.com/album/54RgsnVMeFUr5Uja6PAFdy"
+      },
+      "artists": [
+        {
+          "name": "SA\u00cfK",
+          "url": "https://open.spotify.com/artist/395spUELWr54gJKYr3EE0I"
+        }
+      ],
+      "duration_ms": 148101,
+      "name": "Best Life",
+      "url": "https://open.spotify.com/track/0rryQ8lzY0TIFdVGQVZIDh"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "APL TON PAPA",
+        "url": "https://open.spotify.com/album/0FL1ir0YMgnv7Y8PP4bUwj"
+      },
+      "artists": [
+        {
+          "name": "Dcamp",
+          "url": "https://open.spotify.com/artist/0EBLKsDlJJByOW4vjFJ9bw"
+        },
+        {
+          "name": "Lewismelo",
+          "url": "https://open.spotify.com/artist/256KfGVTWcYVULdfl97En2"
+        },
+        {
+          "name": "#TUKS",
+          "url": "https://open.spotify.com/artist/4ZpWvzEYDHCzUXVPPLd4EK"
+        }
+      ],
+      "duration_ms": 157500,
+      "name": "APL TON PAPA",
+      "url": "https://open.spotify.com/track/5jxdOXCTXVGWPoJFjHigeW"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "P\u00e9tasse",
         "url": "https://open.spotify.com/album/4culMC71D8kGehVlRvTNsA"
@@ -689,7 +737,163 @@
       "url": "https://open.spotify.com/track/1MKvyJAan3aRJor3oXgFi8"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Mi Wan It",
+        "url": "https://open.spotify.com/album/29rtmnqPXG47eaEN4oG13g"
+      },
+      "artists": [
+        {
+          "name": "Its Natascha",
+          "url": "https://open.spotify.com/artist/6r5nslEUXZRMW9qpxKvxV6"
+        }
+      ],
+      "duration_ms": 137536,
+      "name": "Mi Wan It",
+      "url": "https://open.spotify.com/track/6qxlHYOWCDDm1yGgKdD56b"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "GIMMIE THAT",
+        "url": "https://open.spotify.com/album/20zn1DBrLexlGE9LvInEob"
+      },
+      "artists": [
+        {
+          "name": "Lucky lukee",
+          "url": "https://open.spotify.com/artist/0nkpIYM3zrDKfNgveXJexG"
+        },
+        {
+          "name": "DJ SKYLIGHT",
+          "url": "https://open.spotify.com/artist/1I9DYlsXZiKfFwJTe5qqzJ"
+        }
+      ],
+      "duration_ms": 135124,
+      "name": "GIMMIE THAT",
+      "url": "https://open.spotify.com/track/4EIbLyhSKXppCIlKFKSqdf"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Club M\u00e8d",
+        "url": "https://open.spotify.com/album/452v16QxrDeTsHr1M5XjPz"
+      },
+      "artists": [
+        {
+          "name": "Kaf Malbar",
+          "url": "https://open.spotify.com/artist/1id4EoPVo5qfzdP5gMf5U3"
+        },
+        {
+          "name": "#TUKS",
+          "url": "https://open.spotify.com/artist/4ZpWvzEYDHCzUXVPPLd4EK"
+        }
+      ],
+      "duration_ms": 170382,
+      "name": "Club M\u00e8d",
+      "url": "https://open.spotify.com/track/6EzJSnMcMviX2aHRKeCWbO"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Fully Aktiv",
+        "url": "https://open.spotify.com/album/54uF96lxlMJwOV8a9h8m8C"
+      },
+      "artists": [
+        {
+          "name": "Tiwony",
+          "url": "https://open.spotify.com/artist/6hHVAKBvEYH2fVGqxwvPXB"
+        },
+        {
+          "name": "808 Delavega",
+          "url": "https://open.spotify.com/artist/3dPuXCO7uQLHphYgFzUXCJ"
+        }
+      ],
+      "duration_ms": 146880,
+      "name": "Fully Aktiv",
+      "url": "https://open.spotify.com/track/1UuBlngSfOB9D7NRDl6mNR"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Mamie",
+        "url": "https://open.spotify.com/album/3FxtSc65QFqATTFxC1RHB1"
+      },
+      "artists": [
+        {
+          "name": "LIANKY",
+          "url": "https://open.spotify.com/artist/7sFXoYRHKDhA5YvYvjM6HU"
+        }
+      ],
+      "duration_ms": 204535,
+      "name": "Mamie",
+      "url": "https://open.spotify.com/track/7rQ2oM7BVDAPaTQgiXhQ2g"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "METACOGNITION",
+        "url": "https://open.spotify.com/album/6IpDPk0MxZnqW9C45yUhrU"
+      },
+      "artists": [
+        {
+          "name": "Admiral T",
+          "url": "https://open.spotify.com/artist/4TEnXYHvYwoMopWqxeAnTE"
+        }
+      ],
+      "duration_ms": 187586,
+      "name": "METACOGNITION",
+      "url": "https://open.spotify.com/track/180oIsubvMF1FbLVwWfW2a"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Jack Daniel's",
+        "url": "https://open.spotify.com/album/7Eo7Y94yf8dtQCproJa4TR"
+      },
+      "artists": [
+        {
+          "name": "Black-T",
+          "url": "https://open.spotify.com/artist/1nFZ21xwCakE48rU514Ao6"
+        },
+        {
+          "name": "T-Matt",
+          "url": "https://open.spotify.com/artist/4TBNXLrjYTkQKZ88FFU2cm"
+        },
+        {
+          "name": "Dj Bob",
+          "url": "https://open.spotify.com/artist/0z1wvKVGi6CfS3SI7BfN5f"
+        },
+        {
+          "name": "DJ PHIL",
+          "url": "https://open.spotify.com/artist/2Yc5AMLoJadf2uqow6ex9G"
+        }
+      ],
+      "duration_ms": 134285,
+      "name": "Jack Daniel's",
+      "url": "https://open.spotify.com/track/1GgrO8TRJo2jJPnYs0LVZC"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "TONIGHT",
+        "url": "https://open.spotify.com/album/1OTfJFoGv5Rl6O67eiN6M0"
+      },
+      "artists": [
+        {
+          "name": "TKS 2G",
+          "url": "https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa"
+        },
+        {
+          "name": "DJ Kawest",
+          "url": "https://open.spotify.com/artist/3kEcQwpYE06lQJAAA3fVAA"
+        }
+      ],
+      "duration_ms": 148195,
+      "name": "La Mousse",
+      "url": "https://open.spotify.com/track/3NvfdGkCGLjsaHiuIDdLfP"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Mwaka Land",
         "url": "https://open.spotify.com/album/1nvXbIvcazQHGLqBepHghx"
@@ -709,23 +913,59 @@
       "url": "https://open.spotify.com/track/5jfwkHufvLWpjGeuVllyfJ"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Paname",
-        "url": "https://open.spotify.com/album/1t5ImKShntckUElyYNcryD"
+        "name": "No pain no gain",
+        "url": "https://open.spotify.com/album/5JvmDrKA9Gvbr2HX1bvdK3"
       },
       "artists": [
         {
-          "name": "Jahlys",
-          "url": "https://open.spotify.com/artist/4AcFhqecUgQOUNmdcdngEq"
+          "name": "Lov'nee",
+          "url": "https://open.spotify.com/artist/2XHk8hsNkttV09BnFR7rTG"
+        },
+        {
+          "name": "Fside",
+          "url": "https://open.spotify.com/artist/00ZDcRvFcW61HAEYNH0lG9"
         }
       ],
-      "duration_ms": 187200,
-      "name": "Paname",
-      "url": "https://open.spotify.com/track/4A1EGyrbGBMrvmfzWsjZAy"
+      "duration_ms": 163213,
+      "name": "No pain no gain",
+      "url": "https://open.spotify.com/track/3Weh5LBtJLGnD7EcMKdRkM"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "T\u00e9trapode",
+        "url": "https://open.spotify.com/album/1AeVLOFvifKIHW9P5SQdlY"
+      },
+      "artists": [
+        {
+          "name": "Mekza",
+          "url": "https://open.spotify.com/artist/1OUG74Rrb5XI1o4SXhOjoT"
+        }
+      ],
+      "duration_ms": 120000,
+      "name": "T\u00e9trapode",
+      "url": "https://open.spotify.com/track/2wCykJF1nFkzmgng4DcOjL"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
+      "album": {
+        "name": "Mi Nou (6h30)",
+        "url": "https://open.spotify.com/album/7DJsHCTBhOMQH4AQ1Niyum"
+      },
+      "artists": [
+        {
+          "name": "Carla Genus",
+          "url": "https://open.spotify.com/artist/2o7RrZDvas49cCUKDkC56r"
+        }
+      ],
+      "duration_ms": 130285,
+      "name": "Mi Nou (6h30)",
+      "url": "https://open.spotify.com/track/0kXcj98USSjGQp9pxRy5N8"
+    },
+    {
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Lowkey (with Skillibeng & Shenseea)",
         "url": "https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy"
@@ -757,159 +997,7 @@
       "url": "https://open.spotify.com/track/4k30FYXVB3zXIr6oAJmam3"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Don't Come Back",
-        "url": "https://open.spotify.com/album/1ZQzPKf1DXUEeJaXbGGejW"
-      },
-      "artists": [
-        {
-          "name": "BLM",
-          "url": "https://open.spotify.com/artist/6jnTfem670sE9Hn2H5iCsk"
-        }
-      ],
-      "duration_ms": 137142,
-      "name": "Don't Come Back",
-      "url": "https://open.spotify.com/track/6u60y1X8M7pWPAn2pMxhLA"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "TONIGHT",
-        "url": "https://open.spotify.com/album/1OTfJFoGv5Rl6O67eiN6M0"
-      },
-      "artists": [
-        {
-          "name": "TKS 2G",
-          "url": "https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa"
-        },
-        {
-          "name": "DJ Kawest",
-          "url": "https://open.spotify.com/artist/3kEcQwpYE06lQJAAA3fVAA"
-        }
-      ],
-      "duration_ms": 148195,
-      "name": "La Mousse",
-      "url": "https://open.spotify.com/track/3NvfdGkCGLjsaHiuIDdLfP"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Kiai",
-        "url": "https://open.spotify.com/album/5aBPKmh4FOHHBJnGQdFhG4"
-      },
-      "artists": [
-        {
-          "name": "KENZY DONA",
-          "url": "https://open.spotify.com/artist/3tVOuuZqPW4toF0vFTERMl"
-        },
-        {
-          "name": "Still Fresh",
-          "url": "https://open.spotify.com/artist/3AGggQTwJaSofLcpDlYhV4"
-        }
-      ],
-      "duration_ms": 163980,
-      "name": "Kiai",
-      "url": "https://open.spotify.com/track/1jCyFNNGys73uyBjgxfWqX"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "APL TON PAPA",
-        "url": "https://open.spotify.com/album/0FL1ir0YMgnv7Y8PP4bUwj"
-      },
-      "artists": [
-        {
-          "name": "Dcamp",
-          "url": "https://open.spotify.com/artist/0EBLKsDlJJByOW4vjFJ9bw"
-        },
-        {
-          "name": "Lewismelo",
-          "url": "https://open.spotify.com/artist/256KfGVTWcYVULdfl97En2"
-        },
-        {
-          "name": "#TUKS",
-          "url": "https://open.spotify.com/artist/4ZpWvzEYDHCzUXVPPLd4EK"
-        }
-      ],
-      "duration_ms": 157500,
-      "name": "APL TON PAPA",
-      "url": "https://open.spotify.com/track/5jxdOXCTXVGWPoJFjHigeW"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Fully Aktiv",
-        "url": "https://open.spotify.com/album/54uF96lxlMJwOV8a9h8m8C"
-      },
-      "artists": [
-        {
-          "name": "Tiwony",
-          "url": "https://open.spotify.com/artist/6hHVAKBvEYH2fVGqxwvPXB"
-        },
-        {
-          "name": "808 Delavega",
-          "url": "https://open.spotify.com/artist/3dPuXCO7uQLHphYgFzUXCJ"
-        }
-      ],
-      "duration_ms": 146880,
-      "name": "Fully Aktiv",
-      "url": "https://open.spotify.com/track/1UuBlngSfOB9D7NRDl6mNR"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Ou v\u00e9 Dot'",
-        "url": "https://open.spotify.com/album/1xQsABbJxotnMolkRMXV23"
-      },
-      "artists": [
-        {
-          "name": "Saa'Turn",
-          "url": "https://open.spotify.com/artist/79oiLTBpm8FkKnqWHmtr1Z"
-        }
-      ],
-      "duration_ms": 139638,
-      "name": "Ou v\u00e9 Dot'",
-      "url": "https://open.spotify.com/track/4JtCyT7EROouQEAnnL0ni5"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "VIENS",
-        "url": "https://open.spotify.com/album/2yIA1VILvndwa5FIix5XSo"
-      },
-      "artists": [
-        {
-          "name": "26keuss",
-          "url": "https://open.spotify.com/artist/2BLicRE8Fcc5L2qthULtMi"
-        },
-        {
-          "name": "Shaz",
-          "url": "https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9"
-        }
-      ],
-      "duration_ms": 123636,
-      "name": "VIENS",
-      "url": "https://open.spotify.com/track/1okXkMZoG6Pg8tUQFDinZM"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "METACOGNITION",
-        "url": "https://open.spotify.com/album/6IpDPk0MxZnqW9C45yUhrU"
-      },
-      "artists": [
-        {
-          "name": "Admiral T",
-          "url": "https://open.spotify.com/artist/4TEnXYHvYwoMopWqxeAnTE"
-        }
-      ],
-      "duration_ms": 187586,
-      "name": "METACOGNITION",
-      "url": "https://open.spotify.com/track/180oIsubvMF1FbLVwWfW2a"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
         "name": "Je sais merci",
         "url": "https://open.spotify.com/album/1xcB5vqcI4lMPkW4Eswtst"
@@ -929,124 +1017,36 @@
       "url": "https://open.spotify.com/track/4NZniDyyhqFvim9xK9L1gk"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "T\u00e9trapode",
-        "url": "https://open.spotify.com/album/1AeVLOFvifKIHW9P5SQdlY"
+        "name": "Don't Come Back",
+        "url": "https://open.spotify.com/album/1ZQzPKf1DXUEeJaXbGGejW"
       },
       "artists": [
         {
-          "name": "Mekza",
-          "url": "https://open.spotify.com/artist/1OUG74Rrb5XI1o4SXhOjoT"
+          "name": "BLM",
+          "url": "https://open.spotify.com/artist/6jnTfem670sE9Hn2H5iCsk"
         }
       ],
-      "duration_ms": 120000,
-      "name": "T\u00e9trapode",
-      "url": "https://open.spotify.com/track/2wCykJF1nFkzmgng4DcOjL"
+      "duration_ms": 137142,
+      "name": "Don't Come Back",
+      "url": "https://open.spotify.com/track/6u60y1X8M7pWPAn2pMxhLA"
     },
     {
-      "added_at": "2026-12-17 23:00:48",
+      "added_at": "2026-12-31 23:00:41",
       "album": {
-        "name": "Club M\u00e8d",
-        "url": "https://open.spotify.com/album/452v16QxrDeTsHr1M5XjPz"
+        "name": "Ou v\u00e9 Dot'",
+        "url": "https://open.spotify.com/album/1xQsABbJxotnMolkRMXV23"
       },
       "artists": [
         {
-          "name": "Kaf Malbar",
-          "url": "https://open.spotify.com/artist/1id4EoPVo5qfzdP5gMf5U3"
-        },
-        {
-          "name": "#TUKS",
-          "url": "https://open.spotify.com/artist/4ZpWvzEYDHCzUXVPPLd4EK"
+          "name": "Saa'Turn",
+          "url": "https://open.spotify.com/artist/79oiLTBpm8FkKnqWHmtr1Z"
         }
       ],
-      "duration_ms": 170382,
-      "name": "Club M\u00e8d",
-      "url": "https://open.spotify.com/track/6EzJSnMcMviX2aHRKeCWbO"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Real",
-        "url": "https://open.spotify.com/album/5xKBhH2wj5miqIgbt6O88S"
-      },
-      "artists": [
-        {
-          "name": "Krys",
-          "url": "https://open.spotify.com/artist/6d4N9S0QxevupZo0FNXx0D"
-        },
-        {
-          "name": "Fside",
-          "url": "https://open.spotify.com/artist/00ZDcRvFcW61HAEYNH0lG9"
-        },
-        {
-          "name": "DJ Bryan",
-          "url": "https://open.spotify.com/artist/4u2bmSwMR8J1Ft2mkXFwQM"
-        }
-      ],
-      "duration_ms": 173465,
-      "name": "Real",
-      "url": "https://open.spotify.com/track/2WTKNrWYfy6oXDJQHJ8bd6"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Mi Nou (6h30)",
-        "url": "https://open.spotify.com/album/7DJsHCTBhOMQH4AQ1Niyum"
-      },
-      "artists": [
-        {
-          "name": "Carla Genus",
-          "url": "https://open.spotify.com/artist/2o7RrZDvas49cCUKDkC56r"
-        }
-      ],
-      "duration_ms": 130285,
-      "name": "Mi Nou (6h30)",
-      "url": "https://open.spotify.com/track/0kXcj98USSjGQp9pxRy5N8"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Jack Daniel's",
-        "url": "https://open.spotify.com/album/7Eo7Y94yf8dtQCproJa4TR"
-      },
-      "artists": [
-        {
-          "name": "Black-T",
-          "url": "https://open.spotify.com/artist/1nFZ21xwCakE48rU514Ao6"
-        },
-        {
-          "name": "T-Matt",
-          "url": "https://open.spotify.com/artist/4TBNXLrjYTkQKZ88FFU2cm"
-        },
-        {
-          "name": "Dj Bob",
-          "url": "https://open.spotify.com/artist/0z1wvKVGi6CfS3SI7BfN5f"
-        },
-        {
-          "name": "DJ PHIL",
-          "url": "https://open.spotify.com/artist/2Yc5AMLoJadf2uqow6ex9G"
-        }
-      ],
-      "duration_ms": 134285,
-      "name": "Jack Daniel's",
-      "url": "https://open.spotify.com/track/1GgrO8TRJo2jJPnYs0LVZC"
-    },
-    {
-      "added_at": "2026-12-17 23:00:48",
-      "album": {
-        "name": "Mamie",
-        "url": "https://open.spotify.com/album/3FxtSc65QFqATTFxC1RHB1"
-      },
-      "artists": [
-        {
-          "name": "LIANKY",
-          "url": "https://open.spotify.com/artist/7sFXoYRHKDhA5YvYvjM6HU"
-        }
-      ],
-      "duration_ms": 204535,
-      "name": "Mamie",
-      "url": "https://open.spotify.com/track/7rQ2oM7BVDAPaTQgiXhQ2g"
+      "duration_ms": 139638,
+      "name": "Ou v\u00e9 Dot'",
+      "url": "https://open.spotify.com/track/4JtCyT7EROouQEAnnL0ni5"
     }
   ],
   "unique_name": "Dancehall Station",

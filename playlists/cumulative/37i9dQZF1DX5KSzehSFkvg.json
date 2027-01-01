@@ -3235,6 +3235,24 @@
     },
     {
       "album": {
+        "name": "Moulay",
+        "url": "https://open.spotify.com/album/40CMMoG4sfVqoXrhYWaVqh"
+      },
+      "artists": [
+        {
+          "name": "Salma Rachid",
+          "url": "https://open.spotify.com/artist/4pHZS56EczdBUlgPuUypUa"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142285,
+      "name": "Moulay",
+      "url": "https://open.spotify.com/track/1a9fH9rbX0lh5ZtRn6cRko"
+    },
+    {
+      "album": {
         "name": "Mriyech",
         "url": "https://open.spotify.com/album/4eLxm3sq1QQ8y22wZi7n2H"
       },

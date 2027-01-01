@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2373,
+  "num_followers": 2372,
   "original_name": "This Is Akari Kito",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADobGbsi22O1LKwecv5Y54L",
+  "snapshot_id": "azRJgAAAAADgCHdhQSPq+AEoPi59yGsB",
   "tracks": [
     {
       "added_at": null,
@@ -171,22 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Luminous",
-        "url": "https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 308786,
-      "name": "Esquisse",
-      "url": "https://open.spotify.com/track/28dtGCWRS4qTSbXr4h4Oop"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "STYLE",
         "url": "https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n"
       },
@@ -219,6 +203,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Luminous",
+        "url": "https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 308786,
+      "name": "Esquisse",
+      "url": "https://open.spotify.com/track/28dtGCWRS4qTSbXr4h4Oop"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Journey",
         "url": "https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf"
       },
@@ -231,22 +231,6 @@
       "duration_ms": 246000,
       "name": "Magie Magie",
       "url": "https://open.spotify.com/track/0ihmL4DaZLwHt8pZ3gWEJO"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Kaleidoscope",
-        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 262920,
-      "name": "Follow me!",
-      "url": "https://open.spotify.com/track/47btcjhmHRTzTdcy98g9Cy"
     },
     {
       "added_at": null,
@@ -267,40 +251,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Luminous",
-        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 204986,
-      "name": "Oxidation",
-      "url": "https://open.spotify.com/track/6xEJPEwO6OGs1onc86eEZz"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Journey",
-        "url": "https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 260906,
-      "name": "Dear Doze Days",
-      "url": "https://open.spotify.com/track/7CqlLEZpUu2cZRo8I9Aywz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Kaleidoscope",
-        "url": "https://open.spotify.com/album/0PcUc7jSq3jpnS94QO50A5"
+        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
       },
       "artists": [
         {
@@ -308,25 +260,9 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
-      "duration_ms": 211613,
-      "name": "Shinya Sentimental",
-      "url": "https://open.spotify.com/track/0Dldbowt1gRRcvLufi5VmB"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "STYLE",
-        "url": "https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 241160,
-      "name": "INNOCENT",
-      "url": "https://open.spotify.com/track/4MaXnvZ72Rs9aSCGzKw4Yc"
+      "duration_ms": 251773,
+      "name": "V!vace",
+      "url": "https://open.spotify.com/track/06NDHdW5y0kZiNrMk69knd"
     },
     {
       "added_at": null,
@@ -356,15 +292,15 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
-      "duration_ms": 274093,
-      "name": "any if",
-      "url": "https://open.spotify.com/track/28bvEQdgCoc2V8PTaTABEY"
+      "duration_ms": 260906,
+      "name": "Dear Doze Days",
+      "url": "https://open.spotify.com/track/7CqlLEZpUu2cZRo8I9Aywz"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Luminous",
-        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
+        "name": "STYLE",
+        "url": "https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n"
       },
       "artists": [
         {
@@ -372,25 +308,9 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
-      "duration_ms": 257799,
-      "name": "\u30c8\u30a6\u30e1\u30a4\u30ca\u30e6\u30e1",
-      "url": "https://open.spotify.com/track/700tLYWjHvCHphUil0BUMU"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Style",
-        "url": "https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 209693,
-      "name": "Swinging Heart",
-      "url": "https://open.spotify.com/track/28T5PGEqP87KsxjSrxGVCp"
+      "duration_ms": 241160,
+      "name": "INNOCENT",
+      "url": "https://open.spotify.com/track/4MaXnvZ72Rs9aSCGzKw4Yc"
     },
     {
       "added_at": null,
@@ -404,31 +324,15 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
-      "duration_ms": 251773,
-      "name": "V!vace",
-      "url": "https://open.spotify.com/track/06NDHdW5y0kZiNrMk69knd"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Light Me Up",
-        "url": "https://open.spotify.com/album/5APG9tmgTjocMcFYvzucxV"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 180480,
-      "name": "HYPE ALIVE",
-      "url": "https://open.spotify.com/track/1jsVXC1HPMtL6hYvOw96Ej"
+      "duration_ms": 262920,
+      "name": "Follow me!",
+      "url": "https://open.spotify.com/track/47btcjhmHRTzTdcy98g9Cy"
     },
     {
       "added_at": null,
       "album": {
         "name": "Luminous",
-        "url": "https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s"
+        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
       },
       "artists": [
         {
@@ -436,9 +340,25 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
-      "duration_ms": 231866,
-      "name": "Dead or Call My Name",
-      "url": "https://open.spotify.com/track/4rk3uryIHj14r7DAbxV3cr"
+      "duration_ms": 204986,
+      "name": "Oxidation",
+      "url": "https://open.spotify.com/track/6xEJPEwO6OGs1onc86eEZz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Journey",
+        "url": "https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 274093,
+      "name": "any if",
+      "url": "https://open.spotify.com/track/28bvEQdgCoc2V8PTaTABEY"
     },
     {
       "added_at": null,
@@ -468,9 +388,89 @@
           "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
         }
       ],
+      "duration_ms": 211613,
+      "name": "\u6df1\u591c\u30bb\u30f3\u30c1\u30e1\u30f3\u30bf\u30eb",
+      "url": "https://open.spotify.com/track/4zUI6XcVepqlR3ieJzQO77"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Luminous",
+        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 257799,
+      "name": "\u30c8\u30a6\u30e1\u30a4\u30ca\u30e6\u30e1",
+      "url": "https://open.spotify.com/track/700tLYWjHvCHphUil0BUMU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "\u5149\u3088\u3001\u50d5\u306b\u3002",
+        "url": "https://open.spotify.com/album/3Ai4Zc0mhEjrTS4pVOQ6U3"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 180480,
+      "name": "HYPE ALIVE",
+      "url": "https://open.spotify.com/track/28L7x5dJ7BmMUkieFUdCep"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Style",
+        "url": "https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 209693,
+      "name": "Swinging Heart",
+      "url": "https://open.spotify.com/track/28T5PGEqP87KsxjSrxGVCp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
       "duration_ms": 295200,
       "name": "The One",
       "url": "https://open.spotify.com/track/6eWwKlCu96JP5cF3Exm7U5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Luminous",
+        "url": "https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 231866,
+      "name": "Dead or Call My Name",
+      "url": "https://open.spotify.com/track/4rk3uryIHj14r7DAbxV3cr"
     },
     {
       "added_at": null,
@@ -487,22 +487,6 @@
       "duration_ms": 209213,
       "name": "FLAMES",
       "url": "https://open.spotify.com/track/43fyRZedN2kshQCs1NxZAL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Luminous",
-        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
-      },
-      "artists": [
-        {
-          "name": "Akari Kito",
-          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
-        }
-      ],
-      "duration_ms": 215146,
-      "name": "Dive to World",
-      "url": "https://open.spotify.com/track/1HrWiTSiesllvIPvc74QzQ"
     },
     {
       "added_at": null,
@@ -535,6 +519,22 @@
       "duration_ms": 240466,
       "name": "Crescent Lullaby - Akari Kito Billboard Live 2026 2nd Stage",
       "url": "https://open.spotify.com/track/28Lx2pnfHGZ5vsK3JG2vkO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Luminous",
+        "url": "https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "duration_ms": 215146,
+      "name": "Dive to World",
+      "url": "https://open.spotify.com/track/1HrWiTSiesllvIPvc74QzQ"
     },
     {
       "added_at": null,

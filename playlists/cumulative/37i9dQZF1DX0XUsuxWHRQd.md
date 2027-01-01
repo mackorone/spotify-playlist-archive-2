@@ -2,9 +2,9 @@
 
 ### [RapCaviar](https://open.spotify.com/playlist/37i9dQZF1DX0XUsuxWHRQd)
 
-> Music from Don Toliver, BigXthaPlug and YoungBoy Never Broke Again.
+> Music from Travis Scott, Don Toliver and Doja Cat.
 
-2,959 songs - 6 day 9 hr 32 min
+2,960 songs - 6 day 9 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [$100,000,000](https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:27 | 2026-12-11 |  |
 | [02.02.99](https://open.spotify.com/track/582YxhgpJEY0aEHQtVQFhO) | [That Mexican OT](https://open.spotify.com/artist/3BAgmPNIK5IJl7zMK1wvMA) | [02.02.99](https://open.spotify.com/album/079OfpydEQxerHZRJD3Or9) | 2:42 | 2024-03-01 | 2024-06-08 |
 | [06 Gucci \(feat\. DaBaby & 21 Savage\)](https://open.spotify.com/track/4mWbFYZ9P14Ulf1LIFZGhH) | [Gucci Mane](https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo), [DaBaby](https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk), [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft) | [06 Gucci \(feat\. DaBaby & 21 Savage\)](https://open.spotify.com/album/6K67robZZpglKEFuNQWtsr) | 2:58 | 2023-03-31 | 2023-07-15 |
+| [09](https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3) | [Doja Cat](https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5) | [GIRLJUNK MIXTAPE](https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd) | 2:35 | 2027-01-01 |  |
 | [10 Bands](https://open.spotify.com/track/4dGLMiOBMUD74iiAGQ17cK) | [Joyner Lucas](https://open.spotify.com/artist/6C1ohJrd5VydigQtaGy5Wa), [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ) | [10 Bands](https://open.spotify.com/album/2vD6NN9RCmTwoNsM7k1LLf) | 3:34 | 2019-07-12 | 2019-07-26 |
 | [100 Bands \(feat\. Quavo, 21 Savage, YG & Meek Mill\)](https://open.spotify.com/track/5duCElafuovM4ZSmkQL4hn) | [Mustard](https://open.spotify.com/artist/0YinUQ50QDB7ZxSCLyQ40k), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY), [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc) | [100 Bands \(feat\. Quavo, 21 Savage, YG & Meek Mill\)](https://open.spotify.com/album/1Q5yQIQXBLDWTSIYXF2oJc) | 2:59 | 2019-05-26\* | 2019-06-15 |
 | [100 Shooters \(feat\. Meek Mill\)](https://open.spotify.com/track/2j7mcsEz4n5XxMMqqjjB6p) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Doe Boy](https://open.spotify.com/artist/6aLoJJxz7MV2iZ423S8tJC), [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc) | [100 Shooters \(feat\. Meek Mill\)](https://open.spotify.com/album/5M1abRnhUWaLZdgd29gQ6M) | 3:29 | 2019-07-12 | 2019-10-04 |
@@ -197,7 +198,7 @@
 | [B.M.F\. \(Blowin' Money Fast\)](https://open.spotify.com/track/35QGdv6aFbIaLM0Ozr3rHt) | [Rick Ross](https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a), [Styles P](https://open.spotify.com/artist/2x8KDZdSONA3872CnhaAlX) | [Teflon Don](https://open.spotify.com/album/0jipZxGtkTDHjVerLkzO80) | 4:10 | 2023-01-26 | 2025-07-12 |
 | [B.O.M.B.S.](https://open.spotify.com/track/6W5rgkVivgzHJaKeqbpwuB) | [Fabolous](https://open.spotify.com/artist/0YWxKQj2Go9CGHCp77UOyy) | [B.O.M.B.S.](https://open.spotify.com/album/40XAEEFSy4O0i5C9OYAqq4) | 3:04 | 2019-11-15 | 2019-11-22 |
 | [B.R.O\. \(Better Ride Out\) \[feat\. Roddy Ricch\]](https://open.spotify.com/track/23pGZ6n6Xd3yV7qK4xw7dx) | [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I), [Roddy Ricch](https://open.spotify.com/artist/757aE44tKEUQEqRuT6GnEB) | [B.R.O\. \(Better Ride Out\) \[feat\. Roddy Ricch\]](https://open.spotify.com/album/0tk8XMpaIuk587IlC8aIfP) | 2:58 | 2022-10-07 | 2022-11-26 |
-| [BA \(feat\. Future\)](https://open.spotify.com/track/4dcIixtgEW2bs2RapmQlQ3) | [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [QRÖMELIFE](https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT) | 2:29 | 2026-10-02 |  |
+| [BA \(feat\. Future\)](https://open.spotify.com/track/4dcIixtgEW2bs2RapmQlQ3) | [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [QRÖMELIFE](https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT) | 2:29 | 2026-10-02 | 2027-01-01 |
 | [Babushka Boi](https://open.spotify.com/track/643PW82aBMUa1FiWi5VQY7) | [A$AP Rocky](https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca) | [Babushka Boi](https://open.spotify.com/album/3zOkSAbg9o7gQ3yXtZhx5v) | 3:07 | 2019-08-29 | 2019-10-26 |
 | [Baby](https://open.spotify.com/track/2nKYHpmwjLaEOXS3o7QMiz) | [Quality Control](https://open.spotify.com/artist/6i392l38cR3uBPF0DbNs7S), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK), [DaBaby](https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk) | [Baby](https://open.spotify.com/album/0ssH9wMngti9j73Rb9kcfO) | 2:22 | 2019-07-17 | 2019-11-22 |
 | [Baby Birkin](https://open.spotify.com/track/0BOmhToQ03yOdpzYKMEnAg) | [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ) | [Drip or Drown 2](https://open.spotify.com/album/1oUzjom2A9xtyRM1SdOAGj) | 3:01 | 2019-08-09 | 2019-11-15 |

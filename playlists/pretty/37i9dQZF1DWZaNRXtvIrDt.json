@@ -1,6 +1,6 @@
 {
   "description": "A new world of alternative electronic music. Cover: Hybrid Man",
-  "num_followers": 127880,
+  "num_followers": 127877,
   "original_name": "Portal",
   "owner": {
     "name": "Spotify",
@@ -413,22 +413,6 @@
       "url": "https://open.spotify.com/track/7J4EeyDpz2z8LuDFTuxskK"
     },
     {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "Archangel",
-        "url": "https://open.spotify.com/album/2EEBcfRDbyyZQDESqiT48d"
-      },
-      "artists": [
-        {
-          "name": "KETTAMA",
-          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
-        }
-      ],
-      "duration_ms": 281500,
-      "name": "Man With a Second Face",
-      "url": "https://open.spotify.com/track/2vf8mbUbkwCMnW1jqRcKSO"
-    },
-    {
       "added_at": "2026-12-17 13:00:38",
       "album": {
         "name": "U & I",
@@ -443,6 +427,22 @@
       "duration_ms": 237969,
       "name": "U & I",
       "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
+    },
+    {
+      "added_at": "2026-05-06 00:22:41",
+      "album": {
+        "name": "Archangel",
+        "url": "https://open.spotify.com/album/2EEBcfRDbyyZQDESqiT48d"
+      },
+      "artists": [
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
+        }
+      ],
+      "duration_ms": 281500,
+      "name": "Man With a Second Face",
+      "url": "https://open.spotify.com/track/2vf8mbUbkwCMnW1jqRcKSO"
     },
     {
       "added_at": "2026-05-06 00:22:41",
@@ -741,42 +741,6 @@
       "url": "https://open.spotify.com/track/4Y4U1NdAExAYEqYALEgWU2"
     },
     {
-      "added_at": "2026-12-17 13:00:38",
-      "album": {
-        "name": "Ringer LP",
-        "url": "https://open.spotify.com/album/0v1lxTxsUvONYVB0ZMer4m"
-      },
-      "artists": [
-        {
-          "name": "Four Tet",
-          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
-        }
-      ],
-      "duration_ms": 293078,
-      "name": "Trancer - 2026 Remaster",
-      "url": "https://open.spotify.com/track/3dndeeod2usZLPLPUj69wO"
-    },
-    {
-      "added_at": "2026-11-20 02:02:00",
-      "album": {
-        "name": "FENIAN (Kelly Lee Owens Remix)",
-        "url": "https://open.spotify.com/album/60grdchXScXK66zWuIOKZl"
-      },
-      "artists": [
-        {
-          "name": "KNEECAP",
-          "url": "https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU"
-        },
-        {
-          "name": "Kelly Lee Owens",
-          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
-        }
-      ],
-      "duration_ms": 263767,
-      "name": "FENIAN - Kelly Lee Owens Remix",
-      "url": "https://open.spotify.com/track/3tluYXdw0zK3VAaXXH1jwD"
-    },
-    {
       "added_at": "2026-05-06 00:22:41",
       "album": {
         "name": "What You Like (feat. yun\u00e8 pinku)",
@@ -811,6 +775,42 @@
       "duration_ms": 167535,
       "name": "Groovy Thang",
       "url": "https://open.spotify.com/track/7eAGNIkuwnEfdIG0X4XzaP"
+    },
+    {
+      "added_at": "2026-12-17 13:00:38",
+      "album": {
+        "name": "Ringer LP",
+        "url": "https://open.spotify.com/album/0v1lxTxsUvONYVB0ZMer4m"
+      },
+      "artists": [
+        {
+          "name": "Four Tet",
+          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
+        }
+      ],
+      "duration_ms": 293078,
+      "name": "Trancer - 2026 Remaster",
+      "url": "https://open.spotify.com/track/3dndeeod2usZLPLPUj69wO"
+    },
+    {
+      "added_at": "2026-11-20 02:02:00",
+      "album": {
+        "name": "FENIAN (Kelly Lee Owens Remix)",
+        "url": "https://open.spotify.com/album/60grdchXScXK66zWuIOKZl"
+      },
+      "artists": [
+        {
+          "name": "KNEECAP",
+          "url": "https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU"
+        },
+        {
+          "name": "Kelly Lee Owens",
+          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
+        }
+      ],
+      "duration_ms": 263767,
+      "name": "FENIAN - Kelly Lee Owens Remix",
+      "url": "https://open.spotify.com/track/3tluYXdw0zK3VAaXXH1jwD"
     },
     {
       "added_at": "2026-10-16 04:02:25",

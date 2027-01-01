@@ -1,28 +1,60 @@
 {
-  "description": "\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u6211\u662f\u6a5f\u8eca\u5c11\u5973 I'mdifficult",
-  "num_followers": 140685,
+  "description": "\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u5f90\u4f73\u7469 ",
+  "num_followers": 140683,
   "original_name": "\u9ad8\u4eba\u6c23MV",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADITEpt02spRYRgPJ5eQDCR3ru8P",
+  "snapshot_id": "AAAAAKKDNvcgr5z/s3PeS3g5JBZ6BFrR",
   "tracks": [
     {
-      "added_at": "2026-12-18 08:00:29",
+      "added_at": "2027-01-01 04:00:40",
       "album": {
-        "name": "Fighter",
-        "url": "https://open.spotify.com/album/0rOPRAZVuKBlpDEBU10KV2"
+        "name": "\u8072\u97f3\u7684\u96b1\u55bb",
+        "url": "https://open.spotify.com/album/5LFhJfK26lPIHaHtuH7b4U"
       },
       "artists": [
         {
-          "name": "\u6211\u662f\u6a5f\u8eca\u5c11\u5973",
-          "url": "https://open.spotify.com/artist/00RNgtcAow7k32rk5KiUcl"
+          "name": "LaLa Hsu",
+          "url": "https://open.spotify.com/artist/3dI4Io8XE33J2o04ZwjR0Y"
         }
       ],
-      "duration_ms": 235242,
-      "name": "\u8ca1\u5bcc",
-      "url": "https://open.spotify.com/track/1xBPrM50OhOasqKHyotaOV"
+      "duration_ms": 266580,
+      "name": "\u8072\u97f3\u7684\u96b1\u55bb",
+      "url": "https://open.spotify.com/track/6V3XoMrmMNyaVrJhhqIxT5"
+    },
+    {
+      "added_at": "2027-01-01 04:00:40",
+      "album": {
+        "name": "SiGNAL",
+        "url": "https://open.spotify.com/album/4bKaime0XLPsTDHYDQw7Fc"
+      },
+      "artists": [
+        {
+          "name": "KAXA",
+          "url": "https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG"
+        }
+      ],
+      "duration_ms": 198403,
+      "name": "SiGN",
+      "url": "https://open.spotify.com/track/6OGtAigBgxWlVmmwHoalOg"
+    },
+    {
+      "added_at": "2027-01-01 04:00:40",
+      "album": {
+        "name": "Y2K",
+        "url": "https://open.spotify.com/album/1JEza322swSWKxkpmNeiOA"
+      },
+      "artists": [
+        {
+          "name": "\u9811\u7ae5Mj116",
+          "url": "https://open.spotify.com/artist/7aMQdNM05rPkcHS1ethHUx"
+        }
+      ],
+      "duration_ms": 154772,
+      "name": "Y2K",
+      "url": "https://open.spotify.com/track/4TgoxqaCbWB5zs6fyeignO"
     },
     {
       "added_at": "2026-12-18 08:00:29",
@@ -55,6 +87,22 @@
       "duration_ms": 193431,
       "name": "\u8f15\u60b2\u5287",
       "url": "https://open.spotify.com/track/7ljTVxPBAA9vxQhYqsuPdG"
+    },
+    {
+      "added_at": "2027-01-01 04:00:40",
+      "album": {
+        "name": "\u8072\u97f3\u7684\u96b1\u55bb",
+        "url": "https://open.spotify.com/album/5LFhJfK26lPIHaHtuH7b4U"
+      },
+      "artists": [
+        {
+          "name": "LaLa Hsu",
+          "url": "https://open.spotify.com/artist/3dI4Io8XE33J2o04ZwjR0Y"
+        }
+      ],
+      "duration_ms": 266875,
+      "name": "\u767e\u5e74\u597d\u5408",
+      "url": "https://open.spotify.com/track/0wN4JFIFCvDKNkGPUjRzZx"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -105,6 +153,22 @@
       "url": "https://open.spotify.com/track/0v3FP3xJN9rr4dxGXfku8n"
     },
     {
+      "added_at": "2026-12-18 08:00:29",
+      "album": {
+        "name": "Fighter",
+        "url": "https://open.spotify.com/album/0rOPRAZVuKBlpDEBU10KV2"
+      },
+      "artists": [
+        {
+          "name": "\u6211\u662f\u6a5f\u8eca\u5c11\u5973",
+          "url": "https://open.spotify.com/artist/00RNgtcAow7k32rk5KiUcl"
+        }
+      ],
+      "duration_ms": 235242,
+      "name": "\u8ca1\u5bcc",
+      "url": "https://open.spotify.com/track/1xBPrM50OhOasqKHyotaOV"
+    },
+    {
       "added_at": "2026-10-08 16:00:08",
       "album": {
         "name": "\u4e00\u6a23\u6703\u611b\u4e0a\u4f60",
@@ -139,6 +203,22 @@
       "duration_ms": 259907,
       "name": "\u5206\u5225\u662f",
       "url": "https://open.spotify.com/track/3EXKJtOU26av9KalUKagm7"
+    },
+    {
+      "added_at": "2027-01-01 04:00:40",
+      "album": {
+        "name": "Rock Star 1 \u6f14\u5531\u6703\u7cbe\u9078\u5be6\u9304 (Live)",
+        "url": "https://open.spotify.com/album/6DRe9NIGQMS5WQtNh84EEp"
+      },
+      "artists": [
+        {
+          "name": "Wu Bai",
+          "url": "https://open.spotify.com/artist/5H8TJITZE1sPjVR2ACzXNS"
+        }
+      ],
+      "duration_ms": 289773,
+      "name": "\u5144\u5f1f",
+      "url": "https://open.spotify.com/track/2sxxSaTiEDZsM9SdABUJdo"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -227,6 +307,22 @@
       "duration_ms": 355000,
       "name": "\u751f\u4efd\u7684\u4f60",
       "url": "https://open.spotify.com/track/0keUZCFIzoX7InK33b3XzX"
+    },
+    {
+      "added_at": "2027-01-01 04:00:40",
+      "album": {
+        "name": "\u80fd\u4e0d\u80fd\u548c\u6211\u7559\u5728\u53f0\u5317 ( \u966a\u6211\u5e7e\u5929 )",
+        "url": "https://open.spotify.com/album/1dJKc7tL64EpUoqEj2f0JB"
+      },
+      "artists": [
+        {
+          "name": "icyball \u51b0\u7403\u6a02\u5718",
+          "url": "https://open.spotify.com/artist/4GsjZQZJ3viOq4Uw8wZDbW"
+        }
+      ],
+      "duration_ms": 243000,
+      "name": "\u80fd\u4e0d\u80fd\u548c\u6211\u7559\u5728\u53f0\u5317\uff08\u966a\u6211\u5e7e\u5929\uff09",
+      "url": "https://open.spotify.com/track/63N9fNPJ5kkbvtntCwgIbm"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -415,26 +511,6 @@
       "duration_ms": 261906,
       "name": "\u4e0d\u66fe\u5be7\u975c\u7684\u591c",
       "url": "https://open.spotify.com/track/5K7IQItZvV8YBf7yyryiX0"
-    },
-    {
-      "added_at": "2026-11-20 08:00:07",
-      "album": {
-        "name": "\u611b\u706b\u5c71\u7684\u4eba",
-        "url": "https://open.spotify.com/album/1UuBp91OqIh6XOhMYn6nfT"
-      },
-      "artists": [
-        {
-          "name": "\u5f90\u6690\u7fd4",
-          "url": "https://open.spotify.com/artist/2xZkWvVTxC65o3dqETdfPm"
-        },
-        {
-          "name": "\u95bb\u5955\u683c Janice Yan",
-          "url": "https://open.spotify.com/artist/3r5bFY2H54Y0YGIDzAo1xp"
-        }
-      ],
-      "duration_ms": 223500,
-      "name": "\u4e0d\u8981\u6551\u6211 (feat. \u95bb\u5955\u683c Janice Yan)",
-      "url": "https://open.spotify.com/track/3yulMGySYFO4J7psHZocsr"
     },
     {
       "added_at": "2026-11-27 08:00:16",
@@ -937,38 +1013,6 @@
       "url": "https://open.spotify.com/track/5Q4IGbHiua8uVqhu7aZX6y"
     },
     {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "\u5730\u7403\u662f\u5e73\u7684",
-        "url": "https://open.spotify.com/album/4wO32uSdt4EssIFdEDYKsH"
-      },
-      "artists": [
-        {
-          "name": "Firdhaus",
-          "url": "https://open.spotify.com/artist/6fOqdhRNsMQqtwRwgo3NUv"
-        }
-      ],
-      "duration_ms": 285004,
-      "name": "\u5730\u7403\u662f\u5e73\u7684",
-      "url": "https://open.spotify.com/track/6K5g4gKvdJHPVeCGA5Ok09"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "\u5225\u70ba\u96e3 The Edge of Us",
-        "url": "https://open.spotify.com/album/1Ysln3HNawCk0oywWPDZCx"
-      },
-      "artists": [
-        {
-          "name": "\u90b1\u92d2\u6fa4 Feng Ze",
-          "url": "https://open.spotify.com/artist/6QYehwA9q6UQEMs1Vak0uy"
-        }
-      ],
-      "duration_ms": 264666,
-      "name": "\u5225\u70ba\u96e3 The Edge of Us",
-      "url": "https://open.spotify.com/track/3jXwe24BTMP4Tnq3wtKs6g"
-    },
-    {
       "added_at": "2026-11-20 08:00:07",
       "album": {
         "name": "\u8cb4\u5f97\u53ef\u4ee5",
@@ -1015,22 +1059,6 @@
       "duration_ms": 211629,
       "name": "\u4e0d\u60f3\u60f3\u592a\u591a",
       "url": "https://open.spotify.com/track/68kEMcsGiRMoVbjXVdc7zr"
-    },
-    {
-      "added_at": "2026-10-22 16:00:30",
-      "album": {
-        "name": "\u7121\u754f (FEARLESS)",
-        "url": "https://open.spotify.com/album/4bHLRVYe1TrhwKZMcvMUGu"
-      },
-      "artists": [
-        {
-          "name": "Niel",
-          "url": "https://open.spotify.com/artist/1wPvrQKu6dJBeLimAntEuH"
-        }
-      ],
-      "duration_ms": 221111,
-      "name": "\u7121\u754f (FEARLESS)",
-      "url": "https://open.spotify.com/track/5ccfyvWroBJmCkGXa4VqRB"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -1095,42 +1123,6 @@
       "duration_ms": 155813,
       "name": "BAD IDEA",
       "url": "https://open.spotify.com/track/0MQQUWilQ2IauNHm3xUtXv"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "i don't wanna be friends",
-        "url": "https://open.spotify.com/album/7ExQm1otwU7COqKrbpi7kn"
-      },
-      "artists": [
-        {
-          "name": "\u90b1\u92d2\u6fa4 Feng Ze",
-          "url": "https://open.spotify.com/artist/6QYehwA9q6UQEMs1Vak0uy"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "i don't wanna be friends",
-      "url": "https://open.spotify.com/track/26lVLCkpUqionmb7R26jmf"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "\u534a\u7cd6\u53bb\u51b0",
-        "url": "https://open.spotify.com/album/6twrevNOErBXmx0inLEoNG"
-      },
-      "artists": [
-        {
-          "name": "Tr33",
-          "url": "https://open.spotify.com/artist/5CkI8NcGv6BgLBOaKtgZws"
-        },
-        {
-          "name": "Edan \u5442\u7235\u5b89",
-          "url": "https://open.spotify.com/artist/5jewGMrZtMNJk5OsZ61Cpo"
-        }
-      ],
-      "duration_ms": 232500,
-      "name": "\u534a\u7cd6\u53bb\u51b0",
-      "url": "https://open.spotify.com/track/5j0f4iKWdpPoqVwDROJgan"
     },
     {
       "added_at": "2026-10-08 16:00:08",

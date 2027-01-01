@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 96645,
+  "num_followers": 96642,
   "original_name": "This Is BL\u00d8F",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAADq3dvdMx+flzE2FC7XPaJo",
+  "snapshot_id": "azRJgAAAAADSUiu9Odq+HnIVQHd7kz//",
   "tracks": [
     {
       "added_at": null,
@@ -131,6 +131,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Zo Stil",
+        "url": "https://open.spotify.com/album/18DX3wMUWFEVCVx0xDOgss"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 240030,
+      "name": "Zo Stil",
+      "url": "https://open.spotify.com/track/6W74Ymk7rKgYBWfoG4tuKk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Hier - Het Beste Van 20 Jaar BL\u00d8F",
         "url": "https://open.spotify.com/album/5JhhV6NYORFNFjJ7Xy270v"
       },
@@ -147,22 +163,6 @@
       "duration_ms": 232666,
       "name": "Holiday In Spain",
       "url": "https://open.spotify.com/track/5OaQpcK7S28EitZlVQbWBQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Zo Stil",
-        "url": "https://open.spotify.com/album/18DX3wMUWFEVCVx0xDOgss"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 240030,
-      "name": "Zo Stil",
-      "url": "https://open.spotify.com/track/6W74Ymk7rKgYBWfoG4tuKk"
     },
     {
       "added_at": null,
@@ -291,22 +291,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Boven",
-        "url": "https://open.spotify.com/album/198mMFxiYJihAoJzn7cRO6"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 284706,
-      "name": "Zaterdag",
-      "url": "https://open.spotify.com/track/141mW0BgAlJLZugUvKQuyM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Blauwe Ruis",
         "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 261133,
       "name": "Dichterbij Dan Ooit",
       "url": "https://open.spotify.com/track/7GUINjT9Hi5zxqL4MgVtwY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Boven",
+        "url": "https://open.spotify.com/album/198mMFxiYJihAoJzn7cRO6"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 284706,
+      "name": "Zaterdag",
+      "url": "https://open.spotify.com/track/141mW0BgAlJLZugUvKQuyM"
     },
     {
       "added_at": null,
@@ -339,22 +339,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Aan",
-        "url": "https://open.spotify.com/album/0tTV2cKaA2TXTUOE642C59"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 250506,
-      "name": "Over De Dam",
-      "url": "https://open.spotify.com/track/5a6UWbPBj1cAipfZzwDXRj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Alles Is Liefde",
         "url": "https://open.spotify.com/album/00t8725Mi7kTI3vspkGvfQ"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 209755,
       "name": "Alles Is Liefde",
       "url": "https://open.spotify.com/track/0cKngKox9JinYgGOSNIT3A"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Aan",
+        "url": "https://open.spotify.com/album/0tTV2cKaA2TXTUOE642C59"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 250506,
+      "name": "Over De Dam",
+      "url": "https://open.spotify.com/track/5a6UWbPBj1cAipfZzwDXRj"
     },
     {
       "added_at": null,
@@ -523,22 +523,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Levenslang",
-        "url": "https://open.spotify.com/album/6SgbamvUI8Nzuhw7NIEW5s"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 224844,
-      "name": "Levenslang",
-      "url": "https://open.spotify.com/track/1Vk4hsnhJAgZxZDRG9jThx"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Aan",
         "url": "https://open.spotify.com/album/0tTV2cKaA2TXTUOE642C59"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 249253,
       "name": "Wereld Van Verschil (feat. Typhoon)",
       "url": "https://open.spotify.com/track/1iAWatZzKkLOEarFBs8Fmt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Levenslang",
+        "url": "https://open.spotify.com/album/6SgbamvUI8Nzuhw7NIEW5s"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 224844,
+      "name": "Levenslang",
+      "url": "https://open.spotify.com/track/1Vk4hsnhJAgZxZDRG9jThx"
     },
     {
       "added_at": null,
@@ -595,22 +595,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alles Blijft Anders",
-        "url": "https://open.spotify.com/album/5xuqk16tOPkwrru4oiwRCC"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 365026,
-      "name": "Was Je Maar Hier",
-      "url": "https://open.spotify.com/track/1zbwO2duYX0GQbfv717iat"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bitterzoet",
         "url": "https://open.spotify.com/album/2EbPeDwO72ys18Q6PD2hoB"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 227840,
       "name": "Bitterzoet",
       "url": "https://open.spotify.com/track/21Kz5NrURIthNXPwgO9AaM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Alles Blijft Anders",
+        "url": "https://open.spotify.com/album/5xuqk16tOPkwrru4oiwRCC"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 365026,
+      "name": "Was Je Maar Hier",
+      "url": "https://open.spotify.com/track/1zbwO2duYX0GQbfv717iat"
     },
     {
       "added_at": null,

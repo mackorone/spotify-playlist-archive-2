@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 74674,
+  "num_followers": 74721,
   "original_name": "This Is Silvana Estrada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azGmgAAAAABNS7PIbnNUAOUdpm5voS5d",
+  "snapshot_id": "azRJgAAAAABdBoCI9N5NvU1hvIfFAmrH",
   "tracks": [
     {
       "added_at": null,
@@ -179,18 +179,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Marchita",
-        "url": "https://open.spotify.com/album/2fvOC8dzZ0BMVzCG6X2g7Y"
+        "name": "Cosas de los vivientes",
+        "url": "https://open.spotify.com/album/00gE14v4P0wQj8Qicor3yu"
       },
       "artists": [
+        {
+          "name": "El Kanka",
+          "url": "https://open.spotify.com/artist/4Byu6VBhuMYzcoIUrIyLuL"
+        },
         {
           "name": "Silvana Estrada",
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 207786,
-      "name": "Ser de Ti",
-      "url": "https://open.spotify.com/track/1t7DZ1hrqkV1BVaxBPQwB1"
+      "duration_ms": 222946,
+      "name": "Para vivir",
+      "url": "https://open.spotify.com/track/6SFt1kzei45M8plu3VVdtT"
     },
     {
       "added_at": null,
@@ -227,22 +231,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Cosas de los vivientes",
-        "url": "https://open.spotify.com/album/00gE14v4P0wQj8Qicor3yu"
+        "name": "Marchita",
+        "url": "https://open.spotify.com/album/2fvOC8dzZ0BMVzCG6X2g7Y"
       },
       "artists": [
-        {
-          "name": "El Kanka",
-          "url": "https://open.spotify.com/artist/4Byu6VBhuMYzcoIUrIyLuL"
-        },
         {
           "name": "Silvana Estrada",
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 222946,
-      "name": "Para vivir",
-      "url": "https://open.spotify.com/track/6SFt1kzei45M8plu3VVdtT"
+      "duration_ms": 207786,
+      "name": "Ser de Ti",
+      "url": "https://open.spotify.com/track/1t7DZ1hrqkV1BVaxBPQwB1"
     },
     {
       "added_at": null,
@@ -419,6 +419,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Brindo",
+        "url": "https://open.spotify.com/album/5L5R2hZwnVfJxegcskK5n6"
+      },
+      "artists": [
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "duration_ms": 198293,
+      "name": "Brindo",
+      "url": "https://open.spotify.com/track/5hPCcl7zLURnhKU1myysEq"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Antes De Ti",
         "url": "https://open.spotify.com/album/6JiWQWTacqRsUBxXRdlffm"
       },
@@ -435,22 +451,6 @@
       "duration_ms": 176580,
       "name": "Antes De Ti",
       "url": "https://open.spotify.com/track/6TXz1UlA506DmViur6o8o5"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Brindo",
-        "url": "https://open.spotify.com/album/5L5R2hZwnVfJxegcskK5n6"
-      },
-      "artists": [
-        {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        }
-      ],
-      "duration_ms": 198293,
-      "name": "Brindo",
-      "url": "https://open.spotify.com/track/5hPCcl7zLURnhKU1myysEq"
     },
     {
       "added_at": null,
@@ -631,6 +631,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "El Perro Feroz",
+        "url": "https://open.spotify.com/album/7IZ6Ez4uj3Vo0WPQrrGXlp"
+      },
+      "artists": [
+        {
+          "name": "Anthony Escand\u00f3n",
+          "url": "https://open.spotify.com/artist/2eaNtiW6LwYMhyGIxmJ90J"
+        },
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "duration_ms": 140928,
+      "name": "Diente de Le\u00f3n",
+      "url": "https://open.spotify.com/track/2gdBOt1AKjkoZyO7C3MUFy"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Abrazo",
         "url": "https://open.spotify.com/album/6SYAiWdrjFilRkDeT2ygsh"
       },
@@ -643,6 +663,22 @@
       "duration_ms": 172386,
       "name": "Aqu\u00ed",
       "url": "https://open.spotify.com/track/6Dl4YchtNJFRswO95gyZMl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Marchita",
+        "url": "https://open.spotify.com/album/2fvOC8dzZ0BMVzCG6X2g7Y"
+      },
+      "artists": [
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "duration_ms": 135306,
+      "name": "M\u00e1s o Menos Antes",
+      "url": "https://open.spotify.com/track/0yozlAb1wVR4UFJf28XXjx"
     },
     {
       "added_at": null,
@@ -663,22 +699,6 @@
       "duration_ms": 175610,
       "name": "Los D\u00edas",
       "url": "https://open.spotify.com/track/4xbe3iVH32qzMo3b4zT0jT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Marchita",
-        "url": "https://open.spotify.com/album/2fvOC8dzZ0BMVzCG6X2g7Y"
-      },
-      "artists": [
-        {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        }
-      ],
-      "duration_ms": 135306,
-      "name": "M\u00e1s o Menos Antes",
-      "url": "https://open.spotify.com/track/0yozlAb1wVR4UFJf28XXjx"
     },
     {
       "added_at": null,
@@ -715,26 +735,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lo Sagrado",
-        "url": "https://open.spotify.com/album/2S6If8uEdoGMoIPgChe9T2"
-      },
-      "artists": [
-        {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        },
-        {
-          "name": "Charlie Hunter",
-          "url": "https://open.spotify.com/artist/0si9BxvM2C33fAIkr1pgUc"
-        }
-      ],
-      "duration_ms": 123114,
-      "name": "La Despedida",
-      "url": "https://open.spotify.com/track/6yxrZLNJAYmhLJ1QXikSkM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Libro Abierto",
         "url": "https://open.spotify.com/album/3v0R5k1cEFL2NQRcmaBkD6"
       },
@@ -751,6 +751,26 @@
       "duration_ms": 161739,
       "name": "D\u00edas Que No Lloro",
       "url": "https://open.spotify.com/track/4l1pNkgYLk0Qsdvku8D9nL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lo Sagrado",
+        "url": "https://open.spotify.com/album/2S6If8uEdoGMoIPgChe9T2"
+      },
+      "artists": [
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        },
+        {
+          "name": "Charlie Hunter",
+          "url": "https://open.spotify.com/artist/0si9BxvM2C33fAIkr1pgUc"
+        }
+      ],
+      "duration_ms": 123114,
+      "name": "La Despedida",
+      "url": "https://open.spotify.com/track/6yxrZLNJAYmhLJ1QXikSkM"
     },
     {
       "added_at": null,
@@ -775,6 +795,22 @@
       "duration_ms": 370946,
       "name": "La Llorona",
       "url": "https://open.spotify.com/track/1WcVu6GCEcThyJBBZovFNv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "M\u00fasica por Mi M\u00e9xico",
+        "url": "https://open.spotify.com/album/2DNB5RNYoffk6eLSYaeIVr"
+      },
+      "artists": [
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "duration_ms": 170790,
+      "name": "Dios Nunca Muere",
+      "url": "https://open.spotify.com/track/4n6WuF8iQ8zELVtwjdyzV0"
     },
     {
       "added_at": null,
@@ -806,27 +842,19 @@
         {
           "name": "Silvana Estrada",
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        }
-      ],
-      "duration_ms": 170790,
-      "name": "Dios Nunca Muere",
-      "url": "https://open.spotify.com/track/4n6WuF8iQ8zELVtwjdyzV0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Spotify Singles",
-        "url": "https://open.spotify.com/album/1KFVMgFxBDhf1fprYdbxHl"
-      },
-      "artists": [
+        },
         {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+          "name": "Xinto Stevenz",
+          "url": "https://open.spotify.com/artist/1uEiRl4WQ98wcfAdLX0Xgg"
+        },
+        {
+          "name": "Juan Cubas",
+          "url": "https://open.spotify.com/artist/7mhLvp0kBLclELTbMTRcY1"
         }
       ],
-      "duration_ms": 209746,
-      "name": "Clandestina - Spotify Singles",
-      "url": "https://open.spotify.com/track/1Oie9uASbo83OrEkZ2whEM"
+      "duration_ms": 403941,
+      "name": "La Ca\u00f1a",
+      "url": "https://open.spotify.com/track/6gSwd2DF4CvniStQTuk1fi"
     },
     {
       "added_at": null,
@@ -847,30 +875,6 @@
       "duration_ms": 210720,
       "name": "Lo Sagrado",
       "url": "https://open.spotify.com/track/6bhAUwtrHTPLuFRY2GYCdL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "M\u00fasica por Mi M\u00e9xico",
-        "url": "https://open.spotify.com/album/2DNB5RNYoffk6eLSYaeIVr"
-      },
-      "artists": [
-        {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        },
-        {
-          "name": "Xinto Stevenz",
-          "url": "https://open.spotify.com/artist/1uEiRl4WQ98wcfAdLX0Xgg"
-        },
-        {
-          "name": "Juan Cubas",
-          "url": "https://open.spotify.com/artist/7mhLvp0kBLclELTbMTRcY1"
-        }
-      ],
-      "duration_ms": 403941,
-      "name": "La Ca\u00f1a",
-      "url": "https://open.spotify.com/track/6gSwd2DF4CvniStQTuk1fi"
     }
   ],
   "unique_name": "This Is Silvana Estrada",

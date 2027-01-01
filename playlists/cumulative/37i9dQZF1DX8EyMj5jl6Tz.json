@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2025-07-20",
   "description": "Dance remixes of popular songs!",
-  "name": "Remix Party 2026",
+  "name": "Remix Party 2027",
   "tracks": [
     {
       "album": {
@@ -742,6 +742,24 @@
       "duration_ms": 171871,
       "name": "Carnaval Do Brasil",
       "url": "https://open.spotify.com/track/0sH9GexrcK3yhMCREq2OOX"
+    },
+    {
+      "album": {
+        "name": "Cheri Cheri Lady",
+        "url": "https://open.spotify.com/album/1RlzGsx1HLHyKSgGEXtloI"
+      },
+      "artists": [
+        {
+          "name": "Alphajack",
+          "url": "https://open.spotify.com/artist/16QqxKys1labZDMzVuZ8D9"
+        }
+      ],
+      "date_added": "2026-12-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138046,
+      "name": "Cheri Cheri Lady",
+      "url": "https://open.spotify.com/track/3cpCOuFMPxn28Y3BLTTp9x"
     },
     {
       "album": {
@@ -2478,7 +2496,7 @@
       ],
       "date_added": "2025-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-01",
       "duration_ms": 188760,
       "name": "Llorando Se Fue (Lambada)",
       "url": "https://open.spotify.com/track/5xKjvOO3TX8A9UsurpAOb2"

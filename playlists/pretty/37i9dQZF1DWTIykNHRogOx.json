@@ -1,28 +1,28 @@
 {
-  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Noor.",
-  "num_followers": 444241,
+  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Pomme.",
+  "num_followers": 444219,
   "original_name": "Exception Fran\u00e7aise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN8wF3edzFfLFaTZmStQMmwV3UJj",
+  "snapshot_id": "AAAAAO2f8uCeEZ2DSlxrv8wPdFp1vh6Y",
   "tracks": [
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "1900 jours",
-        "url": "https://open.spotify.com/album/2XbDLC9ZtqgrZoftlf5j3q"
+        "name": "la forteresse",
+        "url": "https://open.spotify.com/album/2POSTbp0bu75bHYaJXkX6f"
       },
       "artists": [
         {
-          "name": "Noor",
-          "url": "https://open.spotify.com/artist/3fguWOo99xwsT4VgVeSvJO"
+          "name": "Pomme",
+          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
         }
       ],
-      "duration_ms": 217338,
-      "name": "Que reste-t-il de moi ?",
-      "url": "https://open.spotify.com/track/3a0qWLvCFukamkr8vNAu7w"
+      "duration_ms": 227760,
+      "name": "lumi\u00e8re bleue",
+      "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -75,6 +75,22 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
+        "name": "1900 jours",
+        "url": "https://open.spotify.com/album/2XbDLC9ZtqgrZoftlf5j3q"
+      },
+      "artists": [
+        {
+          "name": "Noor",
+          "url": "https://open.spotify.com/artist/3fguWOo99xwsT4VgVeSvJO"
+        }
+      ],
+      "duration_ms": 217338,
+      "name": "Que reste-t-il de moi ?",
+      "url": "https://open.spotify.com/track/3a0qWLvCFukamkr8vNAu7w"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
         "name": "Voir la mer",
         "url": "https://open.spotify.com/album/0synaRkeUsZP3UbdzoeK0T"
       },
@@ -87,54 +103,6 @@
       "duration_ms": 205383,
       "name": "Mes doutes avec toi",
       "url": "https://open.spotify.com/track/2kfX3ueJBbaJ6ZTXAt7htf"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "Qui je suis",
-        "url": "https://open.spotify.com/album/4FkRIXP7dxVHUYzUsfuYTV"
-      },
-      "artists": [
-        {
-          "name": "Montemarco",
-          "url": "https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq"
-        }
-      ],
-      "duration_ms": 181733,
-      "name": "Qui je suis",
-      "url": "https://open.spotify.com/track/4rsfYBYSSgPM7gLjLJ4TXg"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "Ici No\u00e9",
-        "url": "https://open.spotify.com/album/7vdPcR5eHr8WjKcY7bgOkc"
-      },
-      "artists": [
-        {
-          "name": "No\u00e9 Preszow",
-          "url": "https://open.spotify.com/artist/6CZhbpXpR3VJNQWFkwd2Ic"
-        }
-      ],
-      "duration_ms": 219960,
-      "name": "Debout",
-      "url": "https://open.spotify.com/track/1wk6Zve0KRioYIbDVmR3tS"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "Utopia",
-        "url": "https://open.spotify.com/album/4SAMTDLXx4e4kzCIQaX11Y"
-      },
-      "artists": [
-        {
-          "name": "Clara Ys\u00e9",
-          "url": "https://open.spotify.com/artist/5resnspF60fUdkKmQHn8em"
-        }
-      ],
-      "duration_ms": 118516,
-      "name": "Utopia",
-      "url": "https://open.spotify.com/track/5YG55gPOs7frnVNySOP6xa"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -227,22 +195,6 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "la forteresse",
-        "url": "https://open.spotify.com/album/2POSTbp0bu75bHYaJXkX6f"
-      },
-      "artists": [
-        {
-          "name": "Pomme",
-          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
-        }
-      ],
-      "duration_ms": 227760,
-      "name": "lumi\u00e8re bleue",
-      "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
         "name": "les solitudes extr\u00eames",
         "url": "https://open.spotify.com/album/7MWKgRebujrZsGumgrF1RZ"
       },
@@ -255,6 +207,54 @@
       "duration_ms": 233452,
       "name": "les solitudes extr\u00eames",
       "url": "https://open.spotify.com/track/558N9BuWPKmkck0jBu3B3P"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "CHANTER",
+        "url": "https://open.spotify.com/album/3scvdGDkxJLuF3KolQaDrT"
+      },
+      "artists": [
+        {
+          "name": "Anabel",
+          "url": "https://open.spotify.com/artist/50L9hhqxqvBX5FjcBV5t8P"
+        }
+      ],
+      "duration_ms": 196026,
+      "name": "CHANTER",
+      "url": "https://open.spotify.com/track/5wqp2pdY6R9Gf3KiRDQaIM"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "Qui je suis",
+        "url": "https://open.spotify.com/album/4FkRIXP7dxVHUYzUsfuYTV"
+      },
+      "artists": [
+        {
+          "name": "Montemarco",
+          "url": "https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq"
+        }
+      ],
+      "duration_ms": 181733,
+      "name": "Qui je suis",
+      "url": "https://open.spotify.com/track/4rsfYBYSSgPM7gLjLJ4TXg"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "Ici No\u00e9",
+        "url": "https://open.spotify.com/album/7vdPcR5eHr8WjKcY7bgOkc"
+      },
+      "artists": [
+        {
+          "name": "No\u00e9 Preszow",
+          "url": "https://open.spotify.com/artist/6CZhbpXpR3VJNQWFkwd2Ic"
+        }
+      ],
+      "duration_ms": 219960,
+      "name": "Debout",
+      "url": "https://open.spotify.com/track/1wk6Zve0KRioYIbDVmR3tS"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -275,6 +275,38 @@
       "duration_ms": 231320,
       "name": "Ton silence",
       "url": "https://open.spotify.com/track/0paG03UHBFUMUqAcZrlZTa"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "Utopia",
+        "url": "https://open.spotify.com/album/4SAMTDLXx4e4kzCIQaX11Y"
+      },
+      "artists": [
+        {
+          "name": "Clara Ys\u00e9",
+          "url": "https://open.spotify.com/artist/5resnspF60fUdkKmQHn8em"
+        }
+      ],
+      "duration_ms": 118516,
+      "name": "Utopia",
+      "url": "https://open.spotify.com/track/5YG55gPOs7frnVNySOP6xa"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "mononoke",
+        "url": "https://open.spotify.com/album/3vAbOmWlcBq56XtkiRcLAm"
+      },
+      "artists": [
+        {
+          "name": "Pomme",
+          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
+        }
+      ],
+      "duration_ms": 239613,
+      "name": "mononoke",
+      "url": "https://open.spotify.com/track/53oxxT1yPpRlGiF6svD17o"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -311,22 +343,6 @@
       "duration_ms": 175893,
       "name": "Ailleurs",
       "url": "https://open.spotify.com/track/3RTQFIpITuWmeh0N4DpcFc"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "CHANTER",
-        "url": "https://open.spotify.com/album/3scvdGDkxJLuF3KolQaDrT"
-      },
-      "artists": [
-        {
-          "name": "Anabel",
-          "url": "https://open.spotify.com/artist/50L9hhqxqvBX5FjcBV5t8P"
-        }
-      ],
-      "duration_ms": 196026,
-      "name": "CHANTER",
-      "url": "https://open.spotify.com/track/5wqp2pdY6R9Gf3KiRDQaIM"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -383,22 +399,6 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "mononoke",
-        "url": "https://open.spotify.com/album/3vAbOmWlcBq56XtkiRcLAm"
-      },
-      "artists": [
-        {
-          "name": "Pomme",
-          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
-        }
-      ],
-      "duration_ms": 239613,
-      "name": "mononoke",
-      "url": "https://open.spotify.com/track/53oxxT1yPpRlGiF6svD17o"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
         "name": "Toute petite",
         "url": "https://open.spotify.com/album/6az46amYWZEnt0Wr1qtNYv"
       },
@@ -411,22 +411,6 @@
       "duration_ms": 201333,
       "name": "Toute petite",
       "url": "https://open.spotify.com/track/668rCHv7ge4zx6iwsb02ca"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "Comme Les Grands",
-        "url": "https://open.spotify.com/album/0E1faWHqxDFfhGk5QQLSEL"
-      },
-      "artists": [
-        {
-          "name": "Sam Sauvage",
-          "url": "https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL"
-        }
-      ],
-      "duration_ms": 173489,
-      "name": "Comme Les Grands",
-      "url": "https://open.spotify.com/track/7dUSBPzL053R3aI9iCXw68"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -463,6 +447,38 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
+        "name": "Il faut que tu m'attendes",
+        "url": "https://open.spotify.com/album/5gYAmd2Y2Q9xaFiYZASJ3E"
+      },
+      "artists": [
+        {
+          "name": "Johnny Jane",
+          "url": "https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr"
+        }
+      ],
+      "duration_ms": 186613,
+      "name": "Il faut que tu m'attendes",
+      "url": "https://open.spotify.com/track/1m2gwUIMW2EtbqgmUhn9jo"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "Comme Les Grands",
+        "url": "https://open.spotify.com/album/0E1faWHqxDFfhGk5QQLSEL"
+      },
+      "artists": [
+        {
+          "name": "Sam Sauvage",
+          "url": "https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL"
+        }
+      ],
+      "duration_ms": 173489,
+      "name": "Comme Les Grands",
+      "url": "https://open.spotify.com/track/7dUSBPzL053R3aI9iCXw68"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
         "name": "\u00c7a va aller",
         "url": "https://open.spotify.com/album/0YASajIcAWeDV3jZyjWBf1"
       },
@@ -475,6 +491,22 @@
       "duration_ms": 198270,
       "name": "\u00c7a va aller",
       "url": "https://open.spotify.com/track/7nY6EBFa15rKcz626aLiw4"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "Dispara\u00eetre",
+        "url": "https://open.spotify.com/album/0JHe5X2xIUozToFlOLKzIL"
+      },
+      "artists": [
+        {
+          "name": "Tout le monde s'appelle clara",
+          "url": "https://open.spotify.com/artist/5kgtXjB4gzuQbcMMNV6z3n"
+        }
+      ],
+      "duration_ms": 164643,
+      "name": "Dispara\u00eetre",
+      "url": "https://open.spotify.com/track/2w8zt3mBOcgD9AftcMaUtI"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -507,22 +539,6 @@
       "duration_ms": 186000,
       "name": "flou",
       "url": "https://open.spotify.com/track/0rOhvG8dRlXc0jwA9B0HTJ"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "Dispara\u00eetre",
-        "url": "https://open.spotify.com/album/0JHe5X2xIUozToFlOLKzIL"
-      },
-      "artists": [
-        {
-          "name": "Tout le monde s'appelle clara",
-          "url": "https://open.spotify.com/artist/5kgtXjB4gzuQbcMMNV6z3n"
-        }
-      ],
-      "duration_ms": 164643,
-      "name": "Dispara\u00eetre",
-      "url": "https://open.spotify.com/track/2w8zt3mBOcgD9AftcMaUtI"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -675,54 +691,6 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "BATMAN",
-        "url": "https://open.spotify.com/album/6uARLMmJtcFedhaCV500Sj"
-      },
-      "artists": [
-        {
-          "name": "Steve Ibrahim",
-          "url": "https://open.spotify.com/artist/0LO2e5fJCBLFn4Ua1IPszs"
-        }
-      ],
-      "duration_ms": 226749,
-      "name": "BATMAN",
-      "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "LA FOUDRE",
-        "url": "https://open.spotify.com/album/2VvPIsb2nd1cZuK9qnAdU5"
-      },
-      "artists": [
-        {
-          "name": "Alo\u00efse Sauvage",
-          "url": "https://open.spotify.com/artist/5LYSuLVsB6OVxkDY107AyQ"
-        }
-      ],
-      "duration_ms": 185746,
-      "name": "k.o. (sale atterrissage)",
-      "url": "https://open.spotify.com/track/4wR2ueWgpEzprelpKiX1ib"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
-        "name": "oreiller froid",
-        "url": "https://open.spotify.com/album/1dWWUkcGsFJJzkotmAEjLP"
-      },
-      "artists": [
-        {
-          "name": "Jean Castel",
-          "url": "https://open.spotify.com/artist/1mNalEbDGiL0rHTGwagfr1"
-        }
-      ],
-      "duration_ms": 145781,
-      "name": "oreiller froid",
-      "url": "https://open.spotify.com/track/0eloccyjeMx4sOfVcNGuS4"
-    },
-    {
-      "added_at": "2026-12-17 23:01:03",
-      "album": {
         "name": "Maman travaille trop",
         "url": "https://open.spotify.com/album/6nDXRhzA8UopxeGIeaQePJ"
       },
@@ -739,18 +707,18 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "la maison s'effondre",
-        "url": "https://open.spotify.com/album/1WOYjbzToKQ2v1KgwHBeZP"
+        "name": "BATMAN",
+        "url": "https://open.spotify.com/album/6uARLMmJtcFedhaCV500Sj"
       },
       "artists": [
         {
-          "name": "Alma Rechtman",
-          "url": "https://open.spotify.com/artist/2OzA28ZGJJEA8lzMockPcN"
+          "name": "Steve Ibrahim",
+          "url": "https://open.spotify.com/artist/0LO2e5fJCBLFn4Ua1IPszs"
         }
       ],
-      "duration_ms": 189426,
-      "name": "baisers puissants",
-      "url": "https://open.spotify.com/track/0oiXMt5EJNWdw6CZjbIm3O"
+      "duration_ms": 226749,
+      "name": "BATMAN",
+      "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -771,6 +739,22 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
+        "name": "LA FOUDRE",
+        "url": "https://open.spotify.com/album/2VvPIsb2nd1cZuK9qnAdU5"
+      },
+      "artists": [
+        {
+          "name": "Alo\u00efse Sauvage",
+          "url": "https://open.spotify.com/artist/5LYSuLVsB6OVxkDY107AyQ"
+        }
+      ],
+      "duration_ms": 185746,
+      "name": "k.o. (sale atterrissage)",
+      "url": "https://open.spotify.com/track/4wR2ueWgpEzprelpKiX1ib"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
         "name": "10 ans plus tard (R\u00e9\u00e9dition)",
         "url": "https://open.spotify.com/album/2yOq5UCNtm5pY7bmXtUJwU"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 133773,
       "name": "Haussmann \u00e0 l'envers - R\u00e9\u00e9dition",
       "url": "https://open.spotify.com/track/2Cgu9iQtiAdCu0Q3nonUQP"
+    },
+    {
+      "added_at": "2026-12-17 23:01:03",
+      "album": {
+        "name": "la maison s'effondre",
+        "url": "https://open.spotify.com/album/1WOYjbzToKQ2v1KgwHBeZP"
+      },
+      "artists": [
+        {
+          "name": "Alma Rechtman",
+          "url": "https://open.spotify.com/artist/2OzA28ZGJJEA8lzMockPcN"
+        }
+      ],
+      "duration_ms": 189426,
+      "name": "baisers puissants",
+      "url": "https://open.spotify.com/track/0oiXMt5EJNWdw6CZjbIm3O"
     },
     {
       "added_at": "2026-12-17 23:01:03",
@@ -803,18 +803,18 @@
     {
       "added_at": "2026-12-17 23:01:03",
       "album": {
-        "name": "Il faut que tu m'attendes",
-        "url": "https://open.spotify.com/album/5gYAmd2Y2Q9xaFiYZASJ3E"
+        "name": "oreiller froid",
+        "url": "https://open.spotify.com/album/1dWWUkcGsFJJzkotmAEjLP"
       },
       "artists": [
         {
-          "name": "Johnny Jane",
-          "url": "https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr"
+          "name": "Jean Castel",
+          "url": "https://open.spotify.com/artist/1mNalEbDGiL0rHTGwagfr1"
         }
       ],
-      "duration_ms": 186613,
-      "name": "Il faut que tu m'attendes",
-      "url": "https://open.spotify.com/track/1m2gwUIMW2EtbqgmUhn9jo"
+      "duration_ms": 145781,
+      "name": "oreiller froid",
+      "url": "https://open.spotify.com/track/0eloccyjeMx4sOfVcNGuS4"
     },
     {
       "added_at": "2026-12-17 23:01:03",

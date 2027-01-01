@@ -1,12 +1,12 @@
 {
   "description": "FREE SUBMISSIONS - Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music. Just submit via my linktree: https:&#x2F;&#x2F;linktr.ee&#x2F;Anythings.Possible.Music",
-  "num_followers": 6360,
+  "num_followers": 6359,
   "original_name": "All New Music",
   "owner": {
     "name": "Anything's Possible Music",
     "url": "https://open.spotify.com/user/ashdown1981"
   },
-  "snapshot_id": "AAA/VWu+hwHM4IMbVg2jkW6G1REIRBGn",
+  "snapshot_id": "AAA/WDET4O/RJBi7weI5GuW6n9aUGwaj",
   "tracks": [
     {
       "added_at": "2026-10-10 05:54:07",
@@ -3791,6 +3791,54 @@
       "duration_ms": 239919,
       "name": "chroma_001",
       "url": "https://open.spotify.com/track/5VVYLSL248iZFrch4ZxMjO"
+    },
+    {
+      "added_at": "2026-12-31 10:26:06",
+      "album": {
+        "name": "Covers",
+        "url": "https://open.spotify.com/album/2DiHaEWvPkkIZpTbaSLHUf"
+      },
+      "artists": [
+        {
+          "name": "MLLN",
+          "url": "https://open.spotify.com/artist/6cm9fsI3WSMNSJkJp74L1e"
+        }
+      ],
+      "duration_ms": 198062,
+      "name": "So Easy (To Fall In Love) - Cover",
+      "url": "https://open.spotify.com/track/30zNWYAvtPvvj3iMBAbsEJ"
+    },
+    {
+      "added_at": "2026-12-31 10:26:24",
+      "album": {
+        "name": "Tinted Embers",
+        "url": "https://open.spotify.com/album/12pnaZaiHmHGcbt5skuMoK"
+      },
+      "artists": [
+        {
+          "name": "Triaba",
+          "url": "https://open.spotify.com/artist/4M3BML0WnMOTslql17Y3O2"
+        }
+      ],
+      "duration_ms": 176800,
+      "name": "Let Me Find Me",
+      "url": "https://open.spotify.com/track/7DHgJJHJ0ZLojFHb6J9zlW"
+    },
+    {
+      "added_at": "2026-12-31 10:28:19",
+      "album": {
+        "name": "Sangsue",
+        "url": "https://open.spotify.com/album/1DV6npo9B4VSr66NLDSzvi"
+      },
+      "artists": [
+        {
+          "name": "Le Beauregard",
+          "url": "https://open.spotify.com/artist/5KbdY03npybua1utAjhmPr"
+        }
+      ],
+      "duration_ms": 249988,
+      "name": "Sangsue",
+      "url": "https://open.spotify.com/track/0hZUUzqrqsn3ysQIWftuOK"
     }
   ],
   "unique_name": "All New Music",

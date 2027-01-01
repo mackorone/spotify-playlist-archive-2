@@ -1,63 +1,15 @@
 {
-  "description": "Mga nangunguna sa mundo ng OPM. Cover: Zack Tabudlo",
-  "num_followers": 2021568,
+  "description": "Mga nangunguna sa mundo ng OPM. Cover: nicole",
+  "num_followers": 2021437,
   "original_name": "Tatak Pinoy",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABBnoAEf5+IvElo+9FyrCB/K6MKZ",
+  "snapshot_id": "AAAAALRB7xtcAlg2dEuZw6r5EtNGBQCV",
   "tracks": [
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "ako ang bagyo",
-        "url": "https://open.spotify.com/album/1NbossHYBFf6JNb9CJx0LO"
-      },
-      "artists": [
-        {
-          "name": "SHEAN",
-          "url": "https://open.spotify.com/artist/254t4pEFzwyr6bnd1GCSKz"
-        }
-      ],
-      "duration_ms": 273214,
-      "name": "ako ang bagyo",
-      "url": "https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Na Para Bang",
-        "url": "https://open.spotify.com/album/3PEV15iBgqpsdyUVT5pj4x"
-      },
-      "artists": [
-        {
-          "name": "Mariah Deborah",
-          "url": "https://open.spotify.com/artist/37Wy0h3oMjblxPn4bLXqyv"
-        }
-      ],
-      "duration_ms": 228131,
-      "name": "Na Para Bang",
-      "url": "https://open.spotify.com/track/5U3UOiWDos9P2NWV7xTNwJ"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Tsaka Nalang",
-        "url": "https://open.spotify.com/album/2HEYlaK6YDhO1AgwFdRIHg"
-      },
-      "artists": [
-        {
-          "name": "Zack Tabudlo",
-          "url": "https://open.spotify.com/artist/67IN4cLJ7798gUapyZlmac"
-        }
-      ],
-      "duration_ms": 198250,
-      "name": "Tsaka Nalang",
-      "url": "https://open.spotify.com/track/6j05nGDZcNBOO5Wanwg9uQ"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Alice",
         "url": "https://open.spotify.com/album/5ILL97a3SShg3yVwkYN3Wt"
@@ -73,7 +25,23 @@
       "url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "ako ang bagyo",
+        "url": "https://open.spotify.com/album/1NbossHYBFf6JNb9CJx0LO"
+      },
+      "artists": [
+        {
+          "name": "SHEAN",
+          "url": "https://open.spotify.com/artist/254t4pEFzwyr6bnd1GCSKz"
+        }
+      ],
+      "duration_ms": 273214,
+      "name": "ako ang bagyo",
+      "url": "https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "ULTI AGAD",
         "url": "https://open.spotify.com/album/4msbv0bSAlCG6xFPLn1IXI"
@@ -89,7 +57,87 @@
       "url": "https://open.spotify.com/track/2XIKcmOQ5Q2QEIVK73tA3b"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Kalendaryo",
+        "url": "https://open.spotify.com/album/2qgaoTnz2VcnJmg2JCdd84"
+      },
+      "artists": [
+        {
+          "name": "nicole",
+          "url": "https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp"
+        }
+      ],
+      "duration_ms": 208004,
+      "name": "Kalendaryo",
+      "url": "https://open.spotify.com/track/3979LHIoFI5gBUdLFn1e3T"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Na Para Bang",
+        "url": "https://open.spotify.com/album/3PEV15iBgqpsdyUVT5pj4x"
+      },
+      "artists": [
+        {
+          "name": "Mariah Deborah",
+          "url": "https://open.spotify.com/artist/37Wy0h3oMjblxPn4bLXqyv"
+        }
+      ],
+      "duration_ms": 228131,
+      "name": "Na Para Bang",
+      "url": "https://open.spotify.com/track/5U3UOiWDos9P2NWV7xTNwJ"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Tsaka Nalang",
+        "url": "https://open.spotify.com/album/2HEYlaK6YDhO1AgwFdRIHg"
+      },
+      "artists": [
+        {
+          "name": "Zack Tabudlo",
+          "url": "https://open.spotify.com/artist/67IN4cLJ7798gUapyZlmac"
+        }
+      ],
+      "duration_ms": 198250,
+      "name": "Tsaka Nalang",
+      "url": "https://open.spotify.com/track/6j05nGDZcNBOO5Wanwg9uQ"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Closer",
+        "url": "https://open.spotify.com/album/2WkAmRyQh7XqtnVRUWzX30"
+      },
+      "artists": [
+        {
+          "name": "GEHLEE",
+          "url": "https://open.spotify.com/artist/1OfZxFJgP1iSUivDRJRzr7"
+        }
+      ],
+      "duration_ms": 162244,
+      "name": "Closer",
+      "url": "https://open.spotify.com/track/7D2ZnXa4KgOg68ojItelCe"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Mahal Magmahal",
+        "url": "https://open.spotify.com/album/7FMzUetRt2XYjFEq1T5R0r"
+      },
+      "artists": [
+        {
+          "name": "Esremborak",
+          "url": "https://open.spotify.com/artist/3LiUry0ss8UpPzbBmM9bDP"
+        }
+      ],
+      "duration_ms": 294816,
+      "name": "Mahal Magmahal",
+      "url": "https://open.spotify.com/track/0D5huw4lFGtUfCkf91rGvQ"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Buenos Dias",
         "url": "https://open.spotify.com/album/47OBptQQJZdsSVRQXcTjzP"
@@ -109,39 +157,23 @@
       "url": "https://open.spotify.com/track/2gJ9yQunku9U74uOkWK2og"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "Closer",
-        "url": "https://open.spotify.com/album/2WkAmRyQh7XqtnVRUWzX30"
+        "name": "Sino",
+        "url": "https://open.spotify.com/album/4lFNyQL0QZ1350DDxiksmc"
       },
       "artists": [
         {
-          "name": "GEHLEE",
-          "url": "https://open.spotify.com/artist/1OfZxFJgP1iSUivDRJRzr7"
+          "name": "Sintala",
+          "url": "https://open.spotify.com/artist/4HgrdGmmnGzCNqHwSzsYjY"
         }
       ],
-      "duration_ms": 162244,
-      "name": "Closer",
-      "url": "https://open.spotify.com/track/7D2ZnXa4KgOg68ojItelCe"
+      "duration_ms": 230635,
+      "name": "Sino",
+      "url": "https://open.spotify.com/track/2hRl5Nm0XLKNrypmNwGrUv"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Mahal Magmahal",
-        "url": "https://open.spotify.com/album/7FMzUetRt2XYjFEq1T5R0r"
-      },
-      "artists": [
-        {
-          "name": "Esremborak",
-          "url": "https://open.spotify.com/artist/3LiUry0ss8UpPzbBmM9bDP"
-        }
-      ],
-      "duration_ms": 294816,
-      "name": "Mahal Magmahal",
-      "url": "https://open.spotify.com/track/0D5huw4lFGtUfCkf91rGvQ"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "BUMPIN",
         "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
@@ -161,7 +193,23 @@
       "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "For Keeps",
+        "url": "https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4"
+      },
+      "artists": [
+        {
+          "name": "Panty Droppaz League",
+          "url": "https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD"
+        }
+      ],
+      "duration_ms": 310000,
+      "name": "Yakap 2018",
+      "url": "https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Weng Weng",
         "url": "https://open.spotify.com/album/6OtupUNjShdvKageqJHimo"
@@ -181,23 +229,7 @@
       "url": "https://open.spotify.com/track/6740F9FsmpoNCjbOchwM8o"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Sino",
-        "url": "https://open.spotify.com/album/4lFNyQL0QZ1350DDxiksmc"
-      },
-      "artists": [
-        {
-          "name": "Sintala",
-          "url": "https://open.spotify.com/artist/4HgrdGmmnGzCNqHwSzsYjY"
-        }
-      ],
-      "duration_ms": 230635,
-      "name": "Sino",
-      "url": "https://open.spotify.com/track/2hRl5Nm0XLKNrypmNwGrUv"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Baby 123",
         "url": "https://open.spotify.com/album/6z2T61xva7VFBk7a2rUmrx"
@@ -217,23 +249,7 @@
       "url": "https://open.spotify.com/track/3chBLXLQgj1KB2h1KgQxmF"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Muli (Secret Verse)",
-        "url": "https://open.spotify.com/album/5vVmtJ5IMEbqsFruJ51LBm"
-      },
-      "artists": [
-        {
-          "name": "Ace Banzuelo",
-          "url": "https://open.spotify.com/artist/3f0X043zSojego7Qn4Yi6U"
-        }
-      ],
-      "duration_ms": 288754,
-      "name": "Muli (Secret Verse)",
-      "url": "https://open.spotify.com/track/3XPhjx5P6Le2hPtVggY38F"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Totoong tayo",
         "url": "https://open.spotify.com/album/5Ftd3Rg6FB7A0cvmDMyShR"
@@ -249,7 +265,23 @@
       "url": "https://open.spotify.com/track/3Fu4WzdH4SpUUPLroN4qyS"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Muli (Secret Verse)",
+        "url": "https://open.spotify.com/album/5vVmtJ5IMEbqsFruJ51LBm"
+      },
+      "artists": [
+        {
+          "name": "Ace Banzuelo",
+          "url": "https://open.spotify.com/artist/3f0X043zSojego7Qn4Yi6U"
+        }
+      ],
+      "duration_ms": 288754,
+      "name": "Muli (Secret Verse)",
+      "url": "https://open.spotify.com/track/3XPhjx5P6Le2hPtVggY38F"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Tenchu",
         "url": "https://open.spotify.com/album/3fkVoiyeZHUly0szR3MLRC"
@@ -265,23 +297,23 @@
       "url": "https://open.spotify.com/track/16E9xFP8csyjHwFhKmpGMj"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "Kahit Na Umulan",
-        "url": "https://open.spotify.com/album/3ox7wTdG2LreH3lsq8rSnG"
+        "name": "Andalucia",
+        "url": "https://open.spotify.com/album/3rK5A6he7WDayWPDm3ttSh"
       },
       "artists": [
         {
-          "name": "Fern.",
-          "url": "https://open.spotify.com/artist/7KoTRIhjkIQy2L8RjWDpfF"
+          "name": "IV OF SPADES",
+          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
         }
       ],
-      "duration_ms": 242285,
-      "name": "Kahit Na Umulan",
-      "url": "https://open.spotify.com/track/43AjF7Xceu7Jr8hH2vriS1"
+      "duration_ms": 207920,
+      "name": "Kabisado",
+      "url": "https://open.spotify.com/track/4z928BtE4j1bjhcX9RU44M"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Dito Ang Tingin",
         "url": "https://open.spotify.com/album/5EeCXk17cEknDJKrvIXSg3"
@@ -297,7 +329,55 @@
       "url": "https://open.spotify.com/track/2KebdacoSV1MaE8QvkiL9o"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Kahit Na Umulan",
+        "url": "https://open.spotify.com/album/3ox7wTdG2LreH3lsq8rSnG"
+      },
+      "artists": [
+        {
+          "name": "Fern.",
+          "url": "https://open.spotify.com/artist/7KoTRIhjkIQy2L8RjWDpfF"
+        }
+      ],
+      "duration_ms": 242285,
+      "name": "Kahit Na Umulan",
+      "url": "https://open.spotify.com/track/43AjF7Xceu7Jr8hH2vriS1"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Nine",
+        "url": "https://open.spotify.com/album/1rTn3zCq7RQkG8qqfR4d8J"
+      },
+      "artists": [
+        {
+          "name": "Ben&Ben",
+          "url": "https://open.spotify.com/artist/4DAcJXcjX0zlQAZAPAx4Zb"
+        }
+      ],
+      "duration_ms": 303719,
+      "name": "Maybe The Night (Reimagined)",
+      "url": "https://open.spotify.com/track/5umey4hh3HtdIbpUBG8Ap6"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Kupido",
+        "url": "https://open.spotify.com/album/31qHI9HuPqfVpvTPhvjZy5"
+      },
+      "artists": [
+        {
+          "name": "The Red Strings",
+          "url": "https://open.spotify.com/artist/1OReprh6WpboerPxNxuQjO"
+        }
+      ],
+      "duration_ms": 183024,
+      "name": "Kupido",
+      "url": "https://open.spotify.com/track/2ORqUATcWTPab0J6a0cEya"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Bodybag",
         "url": "https://open.spotify.com/album/65jQ1Xwa19VsxBZIGmM8s1"
@@ -317,91 +397,23 @@
       "url": "https://open.spotify.com/track/1wlIPAmudv2w1jVkKSBl8m"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "Kalendaryo",
-        "url": "https://open.spotify.com/album/2qgaoTnz2VcnJmg2JCdd84"
+        "name": "Paruparo",
+        "url": "https://open.spotify.com/album/65rlezL24NL4KyTumGVKSP"
       },
       "artists": [
         {
-          "name": "nicole",
-          "url": "https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp"
+          "name": "Wilbert Ross",
+          "url": "https://open.spotify.com/artist/6bVVssXSh08il9SKx18XOA"
         }
       ],
-      "duration_ms": 208004,
-      "name": "Kalendaryo",
-      "url": "https://open.spotify.com/track/3979LHIoFI5gBUdLFn1e3T"
+      "duration_ms": 251279,
+      "name": "Paruparo",
+      "url": "https://open.spotify.com/track/4rpt9pIlyijhR9NJwcZzoO"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Sarah (feat. John Roa)",
-        "url": "https://open.spotify.com/album/3TyD8VNfjNrFE5FOR8q4VU"
-      },
-      "artists": [
-        {
-          "name": "Dionela",
-          "url": "https://open.spotify.com/artist/1chOgh5tgwfiyJ2zhUHwBj"
-        },
-        {
-          "name": "John Roa",
-          "url": "https://open.spotify.com/artist/2U5mF0PZqGu6glnz55yY0y"
-        }
-      ],
-      "duration_ms": 149400,
-      "name": "Sarah (feat. John Roa)",
-      "url": "https://open.spotify.com/track/5pGakYfgEiE29pBEeUUbyB"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Andalucia",
-        "url": "https://open.spotify.com/album/3rK5A6he7WDayWPDm3ttSh"
-      },
-      "artists": [
-        {
-          "name": "IV OF SPADES",
-          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
-        }
-      ],
-      "duration_ms": 207920,
-      "name": "Kabisado",
-      "url": "https://open.spotify.com/track/4z928BtE4j1bjhcX9RU44M"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "For Keeps",
-        "url": "https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4"
-      },
-      "artists": [
-        {
-          "name": "Panty Droppaz League",
-          "url": "https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD"
-        }
-      ],
-      "duration_ms": 310000,
-      "name": "Yakap 2018",
-      "url": "https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Nine",
-        "url": "https://open.spotify.com/album/1rTn3zCq7RQkG8qqfR4d8J"
-      },
-      "artists": [
-        {
-          "name": "Ben&Ben",
-          "url": "https://open.spotify.com/artist/4DAcJXcjX0zlQAZAPAx4Zb"
-        }
-      ],
-      "duration_ms": 303719,
-      "name": "Maybe The Night (Reimagined)",
-      "url": "https://open.spotify.com/track/5umey4hh3HtdIbpUBG8Ap6"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Blow My Mind",
         "url": "https://open.spotify.com/album/2NCPWqgqasKDH9u3QdZChQ"
@@ -421,55 +433,7 @@
       "url": "https://open.spotify.com/track/6bznn1zsUOWLka1k0XqNPc"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Lifetime (Reimagined)",
-        "url": "https://open.spotify.com/album/66mI9LxUO2orGDAKd5135x"
-      },
-      "artists": [
-        {
-          "name": "Ben&Ben",
-          "url": "https://open.spotify.com/artist/4DAcJXcjX0zlQAZAPAx4Zb"
-        }
-      ],
-      "duration_ms": 278413,
-      "name": "Lifetime (Reimagined)",
-      "url": "https://open.spotify.com/track/2c5JKO8gPaOFVxQ0elwXEG"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Kupido",
-        "url": "https://open.spotify.com/album/31qHI9HuPqfVpvTPhvjZy5"
-      },
-      "artists": [
-        {
-          "name": "The Red Strings",
-          "url": "https://open.spotify.com/artist/1OReprh6WpboerPxNxuQjO"
-        }
-      ],
-      "duration_ms": 183024,
-      "name": "Kupido",
-      "url": "https://open.spotify.com/track/2ORqUATcWTPab0J6a0cEya"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Paruparo",
-        "url": "https://open.spotify.com/album/65rlezL24NL4KyTumGVKSP"
-      },
-      "artists": [
-        {
-          "name": "Wilbert Ross",
-          "url": "https://open.spotify.com/artist/6bVVssXSh08il9SKx18XOA"
-        }
-      ],
-      "duration_ms": 251279,
-      "name": "Paruparo",
-      "url": "https://open.spotify.com/track/4rpt9pIlyijhR9NJwcZzoO"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Leaves (Reimagined)",
         "url": "https://open.spotify.com/album/3aScrLHSKGCyo8MRiyJop0"
@@ -485,43 +449,27 @@
       "url": "https://open.spotify.com/track/4WgfuNwzjQPRmvqz7GGAmf"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "Panata",
-        "url": "https://open.spotify.com/album/0ejwXq9GcS9hYIG5IqsXNa"
+        "name": "Sarah (feat. John Roa)",
+        "url": "https://open.spotify.com/album/3TyD8VNfjNrFE5FOR8q4VU"
       },
       "artists": [
         {
-          "name": "mrld",
-          "url": "https://open.spotify.com/artist/31fsDbpNPKe346urriO4ma"
-        }
-      ],
-      "duration_ms": 227368,
-      "name": "Panata",
-      "url": "https://open.spotify.com/track/0v6IfrakYWcxlqDGGHOL1c"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "KABADO",
-        "url": "https://open.spotify.com/album/6QirzdlEJWXYgPEXJk6u07"
-      },
-      "artists": [
-        {
-          "name": "Dro Perez",
-          "url": "https://open.spotify.com/artist/1Qwm4EmOYuY34nAFfeEUOa"
+          "name": "Dionela",
+          "url": "https://open.spotify.com/artist/1chOgh5tgwfiyJ2zhUHwBj"
         },
         {
-          "name": "Sol",
-          "url": "https://open.spotify.com/artist/5X0TyKrix2K8jKMDNAxGUT"
+          "name": "John Roa",
+          "url": "https://open.spotify.com/artist/2U5mF0PZqGu6glnz55yY0y"
         }
       ],
-      "duration_ms": 226666,
-      "name": "KABADO",
-      "url": "https://open.spotify.com/track/1BpZI7nnmuBDkKq0kRDtw7"
+      "duration_ms": 149400,
+      "name": "Sarah (feat. John Roa)",
+      "url": "https://open.spotify.com/track/5pGakYfgEiE29pBEeUUbyB"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Bahagya",
         "url": "https://open.spotify.com/album/4xHpN7YcAzmbmHZnUJlERm"
@@ -537,23 +485,7 @@
       "url": "https://open.spotify.com/track/526rzqbY2yTDMcnkF60iwC"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "IKAW NA PALA",
-        "url": "https://open.spotify.com/album/1Vn3jjy3XFso8HQyfJpCgb"
-      },
-      "artists": [
-        {
-          "name": "The Juans",
-          "url": "https://open.spotify.com/artist/1YlibpAvhJBbMZMBwN1KGv"
-        }
-      ],
-      "duration_ms": 197823,
-      "name": "IKAW NA PALA",
-      "url": "https://open.spotify.com/track/1EsVDGzgMtuCea8TJOYIbu"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "TMA",
         "url": "https://open.spotify.com/album/2ej8VukKGOr9GAYmcFTtlM"
@@ -581,39 +513,39 @@
       "url": "https://open.spotify.com/track/71b7gpfBHekpvpZMSxqMTT"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "tayo lang.",
-        "url": "https://open.spotify.com/album/6ngWf0tH5Hbrp4ugRfDqCW"
+        "name": "Panata",
+        "url": "https://open.spotify.com/album/0ejwXq9GcS9hYIG5IqsXNa"
       },
       "artists": [
         {
-          "name": "Angela Ken",
-          "url": "https://open.spotify.com/artist/7yaaxrkMOWJZXpIYHkppDH"
+          "name": "mrld",
+          "url": "https://open.spotify.com/artist/31fsDbpNPKe346urriO4ma"
         }
       ],
-      "duration_ms": 195633,
-      "name": "tayo lang.",
-      "url": "https://open.spotify.com/track/0kg1WyoI9K5KddghT3FrbW"
+      "duration_ms": 227368,
+      "name": "Panata",
+      "url": "https://open.spotify.com/track/0v6IfrakYWcxlqDGGHOL1c"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
-        "name": "Ayoko Maging Kaibigan",
-        "url": "https://open.spotify.com/album/4Ys1gxmMQim8Zay3p9UNhf"
+        "name": "IKAW NA PALA",
+        "url": "https://open.spotify.com/album/1Vn3jjy3XFso8HQyfJpCgb"
       },
       "artists": [
         {
-          "name": "kiddotin",
-          "url": "https://open.spotify.com/artist/3xiz68yzDrgtVF0ikJ3dQL"
+          "name": "The Juans",
+          "url": "https://open.spotify.com/artist/1YlibpAvhJBbMZMBwN1KGv"
         }
       ],
-      "duration_ms": 166129,
-      "name": "Ayoko Maging Kaibigan",
-      "url": "https://open.spotify.com/track/6AIACiACh45NhUyAWKwqql"
+      "duration_ms": 197823,
+      "name": "IKAW NA PALA",
+      "url": "https://open.spotify.com/track/1EsVDGzgMtuCea8TJOYIbu"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Hindi Ako Mawawala",
         "url": "https://open.spotify.com/album/1FkqjwumDwRvmeMNzAbGi4"
@@ -629,7 +561,43 @@
       "url": "https://open.spotify.com/track/641ziS4ZkW1oWwkAP13kWD"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Ayoko Maging Kaibigan",
+        "url": "https://open.spotify.com/album/4Ys1gxmMQim8Zay3p9UNhf"
+      },
+      "artists": [
+        {
+          "name": "kiddotin",
+          "url": "https://open.spotify.com/artist/3xiz68yzDrgtVF0ikJ3dQL"
+        }
+      ],
+      "duration_ms": 166129,
+      "name": "Ayoko Maging Kaibigan",
+      "url": "https://open.spotify.com/track/6AIACiACh45NhUyAWKwqql"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "KABADO",
+        "url": "https://open.spotify.com/album/6QirzdlEJWXYgPEXJk6u07"
+      },
+      "artists": [
+        {
+          "name": "Dro Perez",
+          "url": "https://open.spotify.com/artist/1Qwm4EmOYuY34nAFfeEUOa"
+        },
+        {
+          "name": "Sol",
+          "url": "https://open.spotify.com/artist/5X0TyKrix2K8jKMDNAxGUT"
+        }
+      ],
+      "duration_ms": 226666,
+      "name": "KABADO",
+      "url": "https://open.spotify.com/track/1BpZI7nnmuBDkKq0kRDtw7"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Alabang",
         "url": "https://open.spotify.com/album/5vpv5UyG63jmMWoxOUZ5KH"
@@ -645,7 +613,55 @@
       "url": "https://open.spotify.com/track/3TCKsNjab1MhAJvCAmNEEd"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "tayo lang.",
+        "url": "https://open.spotify.com/album/6ngWf0tH5Hbrp4ugRfDqCW"
+      },
+      "artists": [
+        {
+          "name": "Angela Ken",
+          "url": "https://open.spotify.com/artist/7yaaxrkMOWJZXpIYHkppDH"
+        }
+      ],
+      "duration_ms": 195633,
+      "name": "tayo lang.",
+      "url": "https://open.spotify.com/track/0kg1WyoI9K5KddghT3FrbW"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Ating Panahon",
+        "url": "https://open.spotify.com/album/3eLIaoG4yf8sJyUbBXVdt4"
+      },
+      "artists": [
+        {
+          "name": "Amiel Sol",
+          "url": "https://open.spotify.com/artist/4iXntje546XRJmmMTjTO7g"
+        }
+      ],
+      "duration_ms": 248613,
+      "name": "Ating Panahon",
+      "url": "https://open.spotify.com/track/0drQHJ1k4Ski9KKwbY6T62"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Saliw Padamdam",
+        "url": "https://open.spotify.com/album/6s6FXsgGlBUwhQILpn1juS"
+      },
+      "artists": [
+        {
+          "name": "Adie",
+          "url": "https://open.spotify.com/artist/1DlYnIiliftt6R21Y5NOW2"
+        }
+      ],
+      "duration_ms": 241153,
+      "name": "Musta?",
+      "url": "https://open.spotify.com/track/0jJNDqQkfbZBkOdYTAlESy"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Muli",
         "url": "https://open.spotify.com/album/3r1MhKagLgXCvuYyb4BYoc"
@@ -665,123 +681,7 @@
       "url": "https://open.spotify.com/track/6qk3GlOPZfMZ40aPv3KO23"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Saliw Padamdam",
-        "url": "https://open.spotify.com/album/6s6FXsgGlBUwhQILpn1juS"
-      },
-      "artists": [
-        {
-          "name": "Adie",
-          "url": "https://open.spotify.com/artist/1DlYnIiliftt6R21Y5NOW2"
-        }
-      ],
-      "duration_ms": 241153,
-      "name": "Musta?",
-      "url": "https://open.spotify.com/track/0jJNDqQkfbZBkOdYTAlESy"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Ating Panahon",
-        "url": "https://open.spotify.com/album/3eLIaoG4yf8sJyUbBXVdt4"
-      },
-      "artists": [
-        {
-          "name": "Amiel Sol",
-          "url": "https://open.spotify.com/artist/4iXntje546XRJmmMTjTO7g"
-        }
-      ],
-      "duration_ms": 248613,
-      "name": "Ating Panahon",
-      "url": "https://open.spotify.com/track/0drQHJ1k4Ski9KKwbY6T62"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Isang Tulad Mo",
-        "url": "https://open.spotify.com/album/3LSeOwRsVlU5pV32BHeMZp"
-      },
-      "artists": [
-        {
-          "name": "Zack Tabudlo",
-          "url": "https://open.spotify.com/artist/67IN4cLJ7798gUapyZlmac"
-        }
-      ],
-      "duration_ms": 214545,
-      "name": "Isang Tulad Mo",
-      "url": "https://open.spotify.com/track/65WIhwtA96b2qzmxCYUqRM"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Dumating",
-        "url": "https://open.spotify.com/album/1qKSMYPNbb7SEbZlreO5lk"
-      },
-      "artists": [
-        {
-          "name": "Yeng Constantino",
-          "url": "https://open.spotify.com/artist/0DnjaQqb436AH1idffI6CQ"
-        }
-      ],
-      "duration_ms": 269348,
-      "name": "Dumating",
-      "url": "https://open.spotify.com/track/62Gu9IhnnUm2hCJ5VDYT7z"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Waiting For You",
-        "url": "https://open.spotify.com/album/56iFNpX7kiX5Gv3jPVHpwi"
-      },
-      "artists": [
-        {
-          "name": "Le John",
-          "url": "https://open.spotify.com/artist/2SKZZzdGrOcdb8q3IguugV"
-        },
-        {
-          "name": "ApMontyy",
-          "url": "https://open.spotify.com/artist/4Fme6fUX56OGZvgE55ph5E"
-        }
-      ],
-      "duration_ms": 229233,
-      "name": "Waiting For You",
-      "url": "https://open.spotify.com/track/5U1UoeR6Dh0BwzoRtcXhvc"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Susundan",
-        "url": "https://open.spotify.com/album/7bldiRBl0ZqRO2mNMp8ZUL"
-      },
-      "artists": [
-        {
-          "name": "IV OF SPADES",
-          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
-        }
-      ],
-      "duration_ms": 171120,
-      "name": "Susundan",
-      "url": "https://open.spotify.com/track/2FQGKVBZ58hhCG8aiFApq9"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Rollercoaster",
-        "url": "https://open.spotify.com/album/4RFfpRkcYY9Y8liNLyWPoR"
-      },
-      "artists": [
-        {
-          "name": "IV OF SPADES",
-          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
-        }
-      ],
-      "duration_ms": 273375,
-      "name": "Rollercoaster",
-      "url": "https://open.spotify.com/track/0zGnH3NbrPSP22g87xOKxZ"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Handa Akong Subukan",
         "url": "https://open.spotify.com/album/0OsnjgTr0MiIECsFdbSl7s"
@@ -801,7 +701,7 @@
       "url": "https://open.spotify.com/track/6bRkgC6JZoGfHTIAtFPkcg"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Delulu",
         "url": "https://open.spotify.com/album/3TICp7MvHSsvLeKzfo4k2Y"
@@ -817,23 +717,7 @@
       "url": "https://open.spotify.com/track/4HNgH6XdGCgIuP0WSWdJwd"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
-      "album": {
-        "name": "Tropical Dream",
-        "url": "https://open.spotify.com/album/7ozJy8A6a2P1DqNYTn72uh"
-      },
-      "artists": [
-        {
-          "name": "IV OF SPADES",
-          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
-        }
-      ],
-      "duration_ms": 239424,
-      "name": "Lumbay",
-      "url": "https://open.spotify.com/track/16f2aEL4JM8BCrFqudN3Ez"
-    },
-    {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Nagkatitigan",
         "url": "https://open.spotify.com/album/1fRl0GsGvrkTPPvjspxkVV"
@@ -849,7 +733,39 @@
       "url": "https://open.spotify.com/track/0ecqrzkSkdr4YTLLUtX7B6"
     },
     {
-      "added_at": "2026-12-25 04:01:25",
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Tropical Dream",
+        "url": "https://open.spotify.com/album/7ozJy8A6a2P1DqNYTn72uh"
+      },
+      "artists": [
+        {
+          "name": "IV OF SPADES",
+          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
+        }
+      ],
+      "duration_ms": 239424,
+      "name": "Lumbay",
+      "url": "https://open.spotify.com/track/16f2aEL4JM8BCrFqudN3Ez"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Susundan",
+        "url": "https://open.spotify.com/album/7bldiRBl0ZqRO2mNMp8ZUL"
+      },
+      "artists": [
+        {
+          "name": "IV OF SPADES",
+          "url": "https://open.spotify.com/artist/4k9wp4ipHdA1bu1T4x1ZTG"
+        }
+      ],
+      "duration_ms": 171120,
+      "name": "Susundan",
+      "url": "https://open.spotify.com/track/2FQGKVBZ58hhCG8aiFApq9"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
       "album": {
         "name": "Kailan",
         "url": "https://open.spotify.com/album/25aSspo3Xi43y8j69qnePc"
@@ -863,6 +779,94 @@
       "duration_ms": 213578,
       "name": "Kailan",
       "url": "https://open.spotify.com/track/24hniz6vqUhR2YNm4Pu3Et"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Dumating",
+        "url": "https://open.spotify.com/album/1qKSMYPNbb7SEbZlreO5lk"
+      },
+      "artists": [
+        {
+          "name": "Yeng Constantino",
+          "url": "https://open.spotify.com/artist/0DnjaQqb436AH1idffI6CQ"
+        }
+      ],
+      "duration_ms": 269348,
+      "name": "Dumating",
+      "url": "https://open.spotify.com/track/62Gu9IhnnUm2hCJ5VDYT7z"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Isang Tulad Mo",
+        "url": "https://open.spotify.com/album/3LSeOwRsVlU5pV32BHeMZp"
+      },
+      "artists": [
+        {
+          "name": "Zack Tabudlo",
+          "url": "https://open.spotify.com/artist/67IN4cLJ7798gUapyZlmac"
+        }
+      ],
+      "duration_ms": 214545,
+      "name": "Isang Tulad Mo",
+      "url": "https://open.spotify.com/track/65WIhwtA96b2qzmxCYUqRM"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Sabihin Mo Sa Akin",
+        "url": "https://open.spotify.com/album/4CufKm1moRVpHXe805mgKO"
+      },
+      "artists": [
+        {
+          "name": "Wilbert Ross",
+          "url": "https://open.spotify.com/artist/6bVVssXSh08il9SKx18XOA"
+        }
+      ],
+      "duration_ms": 243451,
+      "name": "Sabihin Mo Sa Akin",
+      "url": "https://open.spotify.com/track/6s5PtChvrNJTURzL33mPH3"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Waiting For You",
+        "url": "https://open.spotify.com/album/56iFNpX7kiX5Gv3jPVHpwi"
+      },
+      "artists": [
+        {
+          "name": "Le John",
+          "url": "https://open.spotify.com/artist/2SKZZzdGrOcdb8q3IguugV"
+        },
+        {
+          "name": "ApMontyy",
+          "url": "https://open.spotify.com/artist/4Fme6fUX56OGZvgE55ph5E"
+        }
+      ],
+      "duration_ms": 229233,
+      "name": "Waiting For You",
+      "url": "https://open.spotify.com/track/5U1UoeR6Dh0BwzoRtcXhvc"
+    },
+    {
+      "added_at": "2027-01-01 04:00:23",
+      "album": {
+        "name": "Panaginip",
+        "url": "https://open.spotify.com/album/00ZozRrRa924pjTLxJbEH5"
+      },
+      "artists": [
+        {
+          "name": "Eliza Maturan",
+          "url": "https://open.spotify.com/artist/3C1ER0cuXc8dLtaI8RvLI6"
+        },
+        {
+          "name": "Sugarcane",
+          "url": "https://open.spotify.com/artist/61OfH8eB8aJIc9T98cecNT"
+        }
+      ],
+      "duration_ms": 232421,
+      "name": "Panaginip",
+      "url": "https://open.spotify.com/track/4wdl4NSDH6Ps171mUWs0R2"
     }
   ],
   "unique_name": "Tatak Pinoy",

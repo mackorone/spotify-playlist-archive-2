@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/4PTwL8zhsUOQU9yYVJjn8N.md) - [plain]
 
 ### [^\_^ All kittydog songs](https://open.spotify.com/playlist/4PTwL8zhsUOQU9yYVJjn8N)
 
-> Includes instrumentals , collabs, ect blahblah balb yeah their other songs are on her soundcloud ! These r js all the song they made on spotify — I DONT SUPPORT KITTYDOG!!😅😅
+> !!! I DONT SUPPORT KITTYDOG AND NEITHER SHOULD YOU !!! Includes instrumentals , collabs, ect blahblah balb yeah their other songs are on her soundcloud ! These r js all the song they made on spotify
 
-[sharpness](https://open.spotify.com/user/31chgttghqjpipwv6lmleig6cssq) - 434 likes - 277 songs - 8 hr 52 min
+[sharpness](https://open.spotify.com/user/31chgttghqjpipwv6lmleig6cssq) - 434 likes - 275 songs - 8 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -276,14 +276,12 @@ pretty - [cumulative](/playlists/cumulative/4PTwL8zhsUOQU9yYVJjn8N.md) - [plain]
 | 266 | [23 skidoo \(My 23rd Birthday song\)](https://open.spotify.com/track/2NwY0T1T7TeKORCA6WoBSu) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [23 skidoo \(My 23rd Birthday song\)](https://open.spotify.com/album/5YS75TyDzP63G8RyvBVXZe) | 1:49 |
 | 267 | [telephone line](https://open.spotify.com/track/4ugixbUYTzeWMco1CD5AEl) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [telephone line](https://open.spotify.com/album/59FYDC9ZQXgBG0rUdpWalY) | 3:58 |
 | 268 | [telephone line \- Instrumental](https://open.spotify.com/track/0RxEplR64yF2XYADiYZmug) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [telephone line](https://open.spotify.com/album/59FYDC9ZQXgBG0rUdpWalY) | 3:58 |
-| 269 | [Naked \(Take It Off\)](https://open.spotify.com/track/7JK1S7nir9iTilzLYnJMun) | [Ari Angel](https://open.spotify.com/artist/1ghLMZERLxfWGY22QMtTfv) | [ANGEL](https://open.spotify.com/album/6mYJ8HjTRs8fvLryZyEnmb) | 2:50 |
-| 270 | [SWITCH](https://open.spotify.com/track/54gve2xZ1LCFuwKfZ2hiw5) | [SWITZERRWOWW](https://open.spotify.com/artist/1cAqPn7GhcWCZnd3YUKBhy), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [IVE UPLOADED MY BRAIN TO THE INTERNET](https://open.spotify.com/album/4oGowVcmtIKR7X3291GRTd) | 2:26 |
-| 271 | [Naked \(Take It Off\)](https://open.spotify.com/track/0eOFAi3pkOtr0RTtwZbj95) | [Ari Angel](https://open.spotify.com/artist/1ghLMZERLxfWGY22QMtTfv), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [Naked \(Take It Off\)](https://open.spotify.com/album/6DOz94e6FkAs114bbe3DQ9) | 2:50 |
-| 272 | [LIFE IS TRANSACTIONAL](https://open.spotify.com/track/1YKtKH6goYFFo1RJ7ZnRmA) | [Meowmaid Squad](https://open.spotify.com/artist/0ICDi877v90BpOrAGuCZAO), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [LIFE IS TRANSACTIONAL](https://open.spotify.com/album/1YDfV0UBp40232etcnBn69) | 3:24 |
-| 273 | [Tell me!!](https://open.spotify.com/track/4vSZYU5TduuNGLbSLOJaKU) | [Learke](https://open.spotify.com/artist/5rEAVvM5n9AgQAmkVSdn8A), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [Tell me!! with Need to know \(interlude\)](https://open.spotify.com/album/2YP8V2O4uD8e35mHjAbHTJ) | 3:13 |
-| 274 | [certainty](https://open.spotify.com/track/2n9lbKY8FPhfmirHBjod0S) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [certainty](https://open.spotify.com/album/334EmXRssysLd5AxVPw5gi) | 5:11 |
-| 275 | [certainty \- Instrumental Version](https://open.spotify.com/track/5orraFYE7POHB2nRzgTzMb) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [certainty](https://open.spotify.com/album/334EmXRssysLd5AxVPw5gi) | 5:11 |
-| 276 | [FREEMYSOUL](https://open.spotify.com/track/4H7n1ZRInTptvHZ5Qpl0RP) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [FREEMYSOUL](https://open.spotify.com/album/5RrHs976XuFkbzJBzR2DKA) | 1:36 |
-| 277 | [lost in The Moment!!!](https://open.spotify.com/track/3hWFwUUzJfKDPXmftJOjHI) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [lost in The Moment!!!](https://open.spotify.com/album/5bOB6F46GPIgJ73jigYkfz) | 2:42 |
+| 269 | [SWITCH](https://open.spotify.com/track/54gve2xZ1LCFuwKfZ2hiw5) | [SWITZERRWOWW](https://open.spotify.com/artist/1cAqPn7GhcWCZnd3YUKBhy), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [IVE UPLOADED MY BRAIN TO THE INTERNET](https://open.spotify.com/album/4oGowVcmtIKR7X3291GRTd) | 2:26 |
+| 270 | [LIFE IS TRANSACTIONAL](https://open.spotify.com/track/1YKtKH6goYFFo1RJ7ZnRmA) | [Meowmaid Squad](https://open.spotify.com/artist/0ICDi877v90BpOrAGuCZAO), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [LIFE IS TRANSACTIONAL](https://open.spotify.com/album/1YDfV0UBp40232etcnBn69) | 3:24 |
+| 271 | [Tell me!!](https://open.spotify.com/track/4vSZYU5TduuNGLbSLOJaKU) | [Learke](https://open.spotify.com/artist/5rEAVvM5n9AgQAmkVSdn8A), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [Tell me!! with Need to know \(interlude\)](https://open.spotify.com/album/2YP8V2O4uD8e35mHjAbHTJ) | 3:13 |
+| 272 | [certainty](https://open.spotify.com/track/2n9lbKY8FPhfmirHBjod0S) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [certainty](https://open.spotify.com/album/334EmXRssysLd5AxVPw5gi) | 5:11 |
+| 273 | [certainty \- Instrumental Version](https://open.spotify.com/track/5orraFYE7POHB2nRzgTzMb) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [certainty](https://open.spotify.com/album/334EmXRssysLd5AxVPw5gi) | 5:11 |
+| 274 | [FREEMYSOUL](https://open.spotify.com/track/4H7n1ZRInTptvHZ5Qpl0RP) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [FREEMYSOUL](https://open.spotify.com/album/5RrHs976XuFkbzJBzR2DKA) | 1:36 |
+| 275 | [lost in The Moment!!!](https://open.spotify.com/track/3hWFwUUzJfKDPXmftJOjHI) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [lost in The Moment!!!](https://open.spotify.com/album/5bOB6F46GPIgJ73jigYkfz) | 2:42 |
 
-Snapshot ID: `AAAAu2//pF3a/ozIJl+luDROrh9OtbgH`
+Snapshot ID: `AAAAvtlzK0OtIDhikHoUT/lt7ZrUOlU3`
