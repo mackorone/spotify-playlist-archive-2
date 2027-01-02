@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAM31IGCA8GNTNqKtXEmj1O2kYEEiT1",
+  "snapshot_id": "AAAM42zfK/nUAbJnOyOsHTadUl+EP6Of",
   "tracks": [
     {
       "added_at": "2026-12-25 23:01:56",
@@ -52335,6 +52335,70 @@
       "duration_ms": 192240,
       "name": "FIRST ONE YEAR",
       "url": "https://open.spotify.com/track/6vYPWUcqetMxIsVwki2pFe"
+    },
+    {
+      "added_at": "2027-01-01 07:45:29",
+      "album": {
+        "name": "Ballin' Like This",
+        "url": "https://open.spotify.com/album/4zWjYegSmheUlwqcRSAVLv"
+      },
+      "artists": [
+        {
+          "name": "CLYDE",
+          "url": "https://open.spotify.com/artist/1Umiu5dlQGNpocDqQ4xp6U"
+        }
+      ],
+      "duration_ms": 139520,
+      "name": "Ballin' Like This",
+      "url": "https://open.spotify.com/track/2AHH2l3Z5h2JdK9U6B481j"
+    },
+    {
+      "added_at": "2027-01-01 11:14:55",
+      "album": {
+        "name": "Passione Artificiale",
+        "url": "https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "duration_ms": 175159,
+      "name": "Chica Saudade",
+      "url": "https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp"
+    },
+    {
+      "added_at": "2027-01-01 15:52:11",
+      "album": {
+        "name": "LA DANZA",
+        "url": "https://open.spotify.com/album/48I3tSDKxAgv6RccZfuaFA"
+      },
+      "artists": [
+        {
+          "name": "Andrea Belli",
+          "url": "https://open.spotify.com/artist/65buRrCpNVkMbkKspjt5iR"
+        }
+      ],
+      "duration_ms": 172815,
+      "name": "LA DANZA - Radio Edit",
+      "url": "https://open.spotify.com/track/0priqxx8f3xdj0Ia7w5mpA"
+    },
+    {
+      "added_at": "2027-01-01 18:10:37",
+      "album": {
+        "name": "NUEVA",
+        "url": "https://open.spotify.com/album/1RHkRAcHJAwRRQP07ueVPe"
+      },
+      "artists": [
+        {
+          "name": "Dia Malai",
+          "url": "https://open.spotify.com/artist/3EqbFKPbarLgtE4i8vG9RM"
+        }
+      ],
+      "duration_ms": 168676,
+      "name": "NUEVA",
+      "url": "https://open.spotify.com/track/1Vbts0mZYfkp4VjMhhKn79"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

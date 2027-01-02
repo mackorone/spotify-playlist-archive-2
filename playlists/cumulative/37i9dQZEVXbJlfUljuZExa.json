@@ -352,7 +352,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 326490,
       "name": "About You",
       "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg"
@@ -424,7 +424,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 305357,
       "name": "Ada titik-titik di ujung doa",
       "url": "https://open.spotify.com/track/1E7zLPDdqo0OvzVmGj5aoV"
@@ -5254,7 +5254,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 243623,
       "name": "Cinta Ini Membunuhku",
       "url": "https://open.spotify.com/track/3jqOKTYh4XH9khpOXQp89Y"
@@ -7496,7 +7496,7 @@
       ],
       "date_added": "2026-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 151500,
       "name": "Earrings",
       "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ"
@@ -11236,7 +11236,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 223013,
       "name": "honeybee",
       "url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2"
@@ -19585,6 +19585,24 @@
     },
     {
       "album": {
+        "name": "Pasti",
+        "url": "https://open.spotify.com/album/7HSrZhoqXOodiyrOD2W18u"
+      },
+      "artists": [
+        {
+          "name": "Cherpen",
+          "url": "https://open.spotify.com/artist/0mIwHAnTvHsfd3055G7gaQ"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221628,
+      "name": "Pasti",
+      "url": "https://open.spotify.com/track/7MtGrAL5mPrTuYuqgkDodI"
+    },
+    {
+      "album": {
         "name": "The Life of a Showgirl: The Encore",
         "url": "https://open.spotify.com/album/4hF2gTGuPYlykYuphDxi8J"
       },
@@ -21412,7 +21430,7 @@
       ],
       "date_added": "2026-03-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 244222,
       "name": "Romancinta",
       "url": "https://open.spotify.com/track/5XCNHa4uhsI3zYdbVHZaGE"
@@ -22826,7 +22844,7 @@
       ],
       "date_added": "2022-02-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 251714,
       "name": "Sempurna",
       "url": "https://open.spotify.com/track/67C6LHREqmytK923Ak6R0I"

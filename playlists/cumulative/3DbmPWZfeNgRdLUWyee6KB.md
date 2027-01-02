@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,867 songs - 4 day 13 hr 23 min
+1,869 songs - 4 day 13 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1472,6 +1472,7 @@
 | [Stranger \- English Version](https://open.spotify.com/track/5WUuYDnzHZfxSeHDP0cdUE) | [ALTSOUND SRB](https://open.spotify.com/artist/4OZruhUi24VNQTmHMkU2lA) | [Stranger \(English Version\)](https://open.spotify.com/album/3soyBxYSGs1H4vcdmQi406) | 3:13 | 2026-05-12 | 2026-07-03 |
 | [Straßenkinder im Herzen](https://open.spotify.com/track/1as05FGgInqFZCcsdQNqrT) | [Yung NaHLa](https://open.spotify.com/artist/6OnXfA6nlQrKpUDYnBFONU), [ELMO](https://open.spotify.com/artist/60lew9ztVJt4bLPe7Iagxz) | [Straßenkinder im Herzen](https://open.spotify.com/album/1eSdGuevvrP7FuBNYFs4Ud) | 3:14 | 2026-03-31 | 2026-05-03 |
 | [Strength In The Love](https://open.spotify.com/track/2fDSv7s0g8i7yAIQlqPP72) | [Vicz GeoHam](https://open.spotify.com/artist/1t5itTb1ZUb5ToCBQR9V1R), [Lamiera Marsa](https://open.spotify.com/artist/3tjvt2MFGwpKkxcrub2VfT) | [Strength In The Love](https://open.spotify.com/album/4XGEiu2PDdtNIiXY5PToc0) | 2:01 | 2026-11-18 |  |
+| [Stupida domenica](https://open.spotify.com/track/4I41rIoc9tKkHk37oBAmLZ) | [Tommaso Giusti](https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a) | [Stupida domenica](https://open.spotify.com/album/0U3XrBlzXYxr2sLYHhCKkk) | 2:42 | 2027-01-01 |  |
 | [Suelto y confío](https://open.spotify.com/track/5drexCN3QLbB5gQOkLSwlT) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Suelto y confío](https://open.spotify.com/album/2L8Iefk4mOcE8eWhNcyr8X) | 3:56 | 2026-07-13 | 2026-08-10 |
 | [Suerte](https://open.spotify.com/track/3Ep75XNkKEz3meQlzCjJ3M) | [Los de Marte](https://open.spotify.com/artist/3IswqnIMsJKqBzGplTP91r) | [Suerte](https://open.spotify.com/album/0BX5xTASG4jk84rbv4Y1Pr) | 2:47 | 2026-08-15 | 2026-09-17 |
 | [Suffocation](https://open.spotify.com/track/6PgbBc05GDqJij9ilR9RAq) | [Motom Beats](https://open.spotify.com/artist/40x1m6mMmfEvUO4k1RwkaS), [Crisisbeatzz](https://open.spotify.com/artist/4477MF4pLmodsnC5bLBM4x) | [Fight My Demons](https://open.spotify.com/album/4IyPCqRvou8VDSMWIzRMSD) | 2:29 | 2025-09-11 | 2025-12-21 |
@@ -1511,6 +1512,7 @@
 | [Taurus](https://open.spotify.com/track/2b6zhMIRbsqrIkQhl0nPQf) | [Erodoto Project](https://open.spotify.com/artist/0xRMcCIFa30RXvMGpTaDir) | [Stories: Lands, Men and Gods](https://open.spotify.com/album/28lSO60QhDMkpAaRWJDjme) | 5:02 | 2023-04-27 | 2025-11-29 |
 | [TAXI](https://open.spotify.com/track/2OwQ3G2XqOakVEDZ7wF78U) | [Kristýna Pejcharová](https://open.spotify.com/artist/225szxG4SqVKPU6hfOGiD5) | [TAXI](https://open.spotify.com/album/0Es6W4uPJPAyAj8qlXk1p4) | 2:03 | 2026-08-25 | 2026-09-20 |
 | [Taxi a Arenales](https://open.spotify.com/track/35malk9KXRyc4rcZn3RSf7) | [Alejandro Fernandez Lecce](https://open.spotify.com/artist/5gaUw9fLlbZiMuLE00w8re) | [Buenos Aires Lounge Deluxe Vol\. 1](https://open.spotify.com/album/66LHz8fhFosaTNeBl8A02G) | 3:53 | 2024-09-19 | 2025-12-21 |
+| [Te Falta Verdade](https://open.spotify.com/track/4D1JkrlvykZhG0HRXL8Vax) | [RAPHA CAMELO](https://open.spotify.com/artist/4rAGmMQdavjk8pIexzzDbN) | [Te Falta Verdade](https://open.spotify.com/album/5KwCqZqf2FWGG8P55dhy7p) | 3:45 | 2027-01-01 |  |
 | [Teal Waves And Rum Nights](https://open.spotify.com/track/0mLFAl3zHncCDtAhjF3Pjh) | [The Florida Shipwreckers](https://open.spotify.com/artist/1BMsaOL5sPmOIbec8WUFl4) | [Daiquiris and Sandy Knees](https://open.spotify.com/album/73iwb1DaCm4T15RTf77lAj) | 4:04 | 2026-01-26 | 2026-02-28 |
 | [Tears](https://open.spotify.com/track/71KWkDcT5lwG1dG2mCf5vu) | [T\-WINNN](https://open.spotify.com/artist/5DgJEIByQ2L0y5Nmzw4zq0) | [Tears](https://open.spotify.com/album/1aF7rNMvxmQxTxRkGy6pUi) | 3:29 | 2026-03-18 | 2026-04-22 |
 | [Telephone \(Demo\)](https://open.spotify.com/track/41xiEeepKURMhIFOtBahiM) | [Trent Schmit](https://open.spotify.com/artist/7xwUob9itrByfnnGyHEIGQ) | [Telephone \(Demo\)](https://open.spotify.com/album/2bwSulBGn57LB3ftljJgYb) | 4:07 | 2026-09-04 | 2026-10-03 |

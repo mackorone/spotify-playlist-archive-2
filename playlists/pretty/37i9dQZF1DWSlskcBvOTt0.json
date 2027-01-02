@@ -1,6 +1,6 @@
 {
   "description": "Hypnotic melodic and afro <a href=\"spotify:genre:house\">house</a> to light up the night.",
-  "num_followers": 595996,
+  "num_followers": 596003,
   "original_name": "Tantra",
   "owner": {
     "name": "Spotify",
@@ -911,22 +911,26 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Show Me Love",
-        "url": "https://open.spotify.com/album/4gyYKUIAOEcP50RM1Sjzj6"
+        "name": "Lovers",
+        "url": "https://open.spotify.com/album/3MjRE5eFyHhuw6VMwKRtzl"
       },
       "artists": [
         {
-          "name": "WizTheMc",
-          "url": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
+          "name": "WhoMadeWho",
+          "url": "https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM"
         },
         {
-          "name": "bees & honey",
-          "url": "https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi"
+          "name": "UVITA",
+          "url": "https://open.spotify.com/artist/4lAkDxZ9sgjZD3mDPRgM4B"
+        },
+        {
+          "name": "LAMPETEE",
+          "url": "https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7"
         }
       ],
-      "duration_ms": 176965,
-      "name": "Show Me Love",
-      "url": "https://open.spotify.com/track/5ITV0zqzjOYfFWpW0xBmRa"
+      "duration_ms": 257585,
+      "name": "Lovers",
+      "url": "https://open.spotify.com/track/2uvaT1XcYghqv7nuwzYn0G"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -951,26 +955,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Lovers",
-        "url": "https://open.spotify.com/album/3MjRE5eFyHhuw6VMwKRtzl"
+        "name": "Show Me Love",
+        "url": "https://open.spotify.com/album/4gyYKUIAOEcP50RM1Sjzj6"
       },
       "artists": [
         {
-          "name": "WhoMadeWho",
-          "url": "https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM"
+          "name": "WizTheMc",
+          "url": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
         },
         {
-          "name": "UVITA",
-          "url": "https://open.spotify.com/artist/4lAkDxZ9sgjZD3mDPRgM4B"
-        },
-        {
-          "name": "LAMPETEE",
-          "url": "https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7"
+          "name": "bees & honey",
+          "url": "https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi"
         }
       ],
-      "duration_ms": 257585,
-      "name": "Lovers",
-      "url": "https://open.spotify.com/track/2uvaT1XcYghqv7nuwzYn0G"
+      "duration_ms": 176965,
+      "name": "Show Me Love",
+      "url": "https://open.spotify.com/track/5ITV0zqzjOYfFWpW0xBmRa"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1315,8 +1315,8 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Heart Spin EP",
-        "url": "https://open.spotify.com/album/5p7Zfw7MUNPxXg1dWmYSl6"
+        "name": "Burnin\u2019",
+        "url": "https://open.spotify.com/album/346v48psajNjK5sLdY78de"
       },
       "artists": [
         {
@@ -1324,13 +1324,13 @@
           "url": "https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0"
         },
         {
-          "name": "JUNO (DE)",
-          "url": "https://open.spotify.com/artist/6H0Lbuc95DxzpDkKdwnYQ3"
+          "name": "Mosoo",
+          "url": "https://open.spotify.com/artist/4tb4RmDN2nG89wOo7SQLzh"
         }
       ],
-      "duration_ms": 264000,
-      "name": "Heart Spin",
-      "url": "https://open.spotify.com/track/116fzo1wS2gAtGYYdx30C8"
+      "duration_ms": 243391,
+      "name": "Burnin\u2019",
+      "url": "https://open.spotify.com/track/5u7x59PqCM2jqQt6iDreY8"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1403,6 +1403,42 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "For You (Assiove)",
+        "url": "https://open.spotify.com/album/1HKmis3cCV0zCvfwfIRatZ"
+      },
+      "artists": [
+        {
+          "name": "Rool\u00e9h",
+          "url": "https://open.spotify.com/artist/7zCwvjLktz2o5LFYvTquJu"
+        }
+      ],
+      "duration_ms": 203671,
+      "name": "For You (Assiove)",
+      "url": "https://open.spotify.com/track/03JFIC1mWhGPewQu08Sf46"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Heart Spin EP",
+        "url": "https://open.spotify.com/album/5p7Zfw7MUNPxXg1dWmYSl6"
+      },
+      "artists": [
+        {
+          "name": "Samm",
+          "url": "https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0"
+        },
+        {
+          "name": "JUNO (DE)",
+          "url": "https://open.spotify.com/artist/6H0Lbuc95DxzpDkKdwnYQ3"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Heart Spin",
+      "url": "https://open.spotify.com/track/116fzo1wS2gAtGYYdx30C8"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "On The Nature of Daylight",
         "url": "https://open.spotify.com/album/3pKgMneLiOBin4ygIyoKki"
       },
@@ -1419,42 +1455,6 @@
       "duration_ms": 311015,
       "name": "On The Nature of Daylight",
       "url": "https://open.spotify.com/track/5heSNnVgYDTDeDOBolDoZu"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "Burnin\u2019",
-        "url": "https://open.spotify.com/album/346v48psajNjK5sLdY78de"
-      },
-      "artists": [
-        {
-          "name": "Samm",
-          "url": "https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0"
-        },
-        {
-          "name": "Mosoo",
-          "url": "https://open.spotify.com/artist/4tb4RmDN2nG89wOo7SQLzh"
-        }
-      ],
-      "duration_ms": 243391,
-      "name": "Burnin\u2019",
-      "url": "https://open.spotify.com/track/5u7x59PqCM2jqQt6iDreY8"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "For You (Assiove)",
-        "url": "https://open.spotify.com/album/1HKmis3cCV0zCvfwfIRatZ"
-      },
-      "artists": [
-        {
-          "name": "Rool\u00e9h",
-          "url": "https://open.spotify.com/artist/7zCwvjLktz2o5LFYvTquJu"
-        }
-      ],
-      "duration_ms": 203671,
-      "name": "For You (Assiove)",
-      "url": "https://open.spotify.com/track/03JFIC1mWhGPewQu08Sf46"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1663,26 +1663,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Shawang",
-        "url": "https://open.spotify.com/album/1mPWolzevQqrqirwqqlbkA"
-      },
-      "artists": [
-        {
-          "name": "Jamie Jones",
-          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
-        },
-        {
-          "name": "Emmanuel Jal",
-          "url": "https://open.spotify.com/artist/2yWskGGwMOlBGeIAVgfsgm"
-        }
-      ],
-      "duration_ms": 172258,
-      "name": "Shawang",
-      "url": "https://open.spotify.com/track/43XlZxYh17GWdA5JoqHzEf"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "YELE",
         "url": "https://open.spotify.com/album/6YAcuaZ4lkpoqnDAeBmWZ8"
       },
@@ -1703,22 +1683,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Jingo",
-        "url": "https://open.spotify.com/album/71SPavyVb5rk56A8wRx2xy"
+        "name": "Shawang",
+        "url": "https://open.spotify.com/album/1mPWolzevQqrqirwqqlbkA"
       },
       "artists": [
         {
-          "name": "Ginton",
-          "url": "https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy"
+          "name": "Jamie Jones",
+          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
         },
         {
-          "name": "Austin Millz",
-          "url": "https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k"
+          "name": "Emmanuel Jal",
+          "url": "https://open.spotify.com/artist/2yWskGGwMOlBGeIAVgfsgm"
         }
       ],
-      "duration_ms": 200000,
-      "name": "Jingo",
-      "url": "https://open.spotify.com/track/3BXDFXG7Reepaek3iJxmwG"
+      "duration_ms": 172258,
+      "name": "Shawang",
+      "url": "https://open.spotify.com/track/43XlZxYh17GWdA5JoqHzEf"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1739,6 +1719,26 @@
       "duration_ms": 251480,
       "name": "Wtfa",
       "url": "https://open.spotify.com/track/49dsbe6B35KEXuaAGNUove"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Jingo",
+        "url": "https://open.spotify.com/album/71SPavyVb5rk56A8wRx2xy"
+      },
+      "artists": [
+        {
+          "name": "Ginton",
+          "url": "https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy"
+        },
+        {
+          "name": "Austin Millz",
+          "url": "https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k"
+        }
+      ],
+      "duration_ms": 200000,
+      "name": "Jingo",
+      "url": "https://open.spotify.com/track/3BXDFXG7Reepaek3iJxmwG"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1839,6 +1839,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "8pm",
+        "url": "https://open.spotify.com/album/0NNBgo3NYs9eUXnEC0wC3a"
+      },
+      "artists": [
+        {
+          "name": "Walid Martinez",
+          "url": "https://open.spotify.com/artist/1JRdXMJIEbwd3vVl0cnxY6"
+        }
+      ],
+      "duration_ms": 354098,
+      "name": "8pm",
+      "url": "https://open.spotify.com/track/3mlUchN9dQr9Ybu3linuGK"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "Flotando",
         "url": "https://open.spotify.com/album/2Cf1aTm4Lq8W5Gus37qAsA"
       },
@@ -1871,22 +1887,6 @@
       "duration_ms": 343414,
       "name": "Doin' It All For The Culture",
       "url": "https://open.spotify.com/track/40fHcs9WzWosKvLO0dq3O8"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "8pm",
-        "url": "https://open.spotify.com/album/0NNBgo3NYs9eUXnEC0wC3a"
-      },
-      "artists": [
-        {
-          "name": "Walid Martinez",
-          "url": "https://open.spotify.com/artist/1JRdXMJIEbwd3vVl0cnxY6"
-        }
-      ],
-      "duration_ms": 354098,
-      "name": "8pm",
-      "url": "https://open.spotify.com/track/3mlUchN9dQr9Ybu3linuGK"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -1947,26 +1947,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Anything",
-        "url": "https://open.spotify.com/album/08nPdQC8Ll6Y1P6j3x1Yj7"
-      },
-      "artists": [
-        {
-          "name": "Wakyin",
-          "url": "https://open.spotify.com/artist/2CnJJITnV40TB5UtCRhwIZ"
-        },
-        {
-          "name": "SWV",
-          "url": "https://open.spotify.com/artist/2NmK5FyrQ18HOPXq1UBzqa"
-        }
-      ],
-      "duration_ms": 225937,
-      "name": "Anything",
-      "url": "https://open.spotify.com/track/4iXHYz7d3hJkksp7Cvffjn"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "Repeat",
         "url": "https://open.spotify.com/album/4rRMaeeAaqfbT5WXEnv6lv"
       },
@@ -1983,6 +1963,26 @@
       "duration_ms": 200275,
       "name": "Repeat",
       "url": "https://open.spotify.com/track/5s8W9kVGieuKlxDsECr7aP"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Anything",
+        "url": "https://open.spotify.com/album/08nPdQC8Ll6Y1P6j3x1Yj7"
+      },
+      "artists": [
+        {
+          "name": "Wakyin",
+          "url": "https://open.spotify.com/artist/2CnJJITnV40TB5UtCRhwIZ"
+        },
+        {
+          "name": "SWV",
+          "url": "https://open.spotify.com/artist/2NmK5FyrQ18HOPXq1UBzqa"
+        }
+      ],
+      "duration_ms": 225937,
+      "name": "Anything",
+      "url": "https://open.spotify.com/track/4iXHYz7d3hJkksp7Cvffjn"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2059,22 +2059,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Ordem Micelial",
-        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
-      },
-      "artists": [
-        {
-          "name": "Ninos Du Brasil",
-          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
-        }
-      ],
-      "duration_ms": 266786,
-      "name": "Vermelho e Branco",
-      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "More (Marten Lou Remix)",
         "url": "https://open.spotify.com/album/3t2TM1HgGnVj7xASVVYohS"
       },
@@ -2127,6 +2111,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
+        "name": "Ordem Micelial",
+        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
+      },
+      "artists": [
+        {
+          "name": "Ninos Du Brasil",
+          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
+        }
+      ],
+      "duration_ms": 266786,
+      "name": "Vermelho e Branco",
+      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
         "name": "A.I.E.",
         "url": "https://open.spotify.com/album/1BgxyiNB6EdE2TjkGUUj7g"
       },
@@ -2143,26 +2143,6 @@
       "duration_ms": 166707,
       "name": "A.I.E.",
       "url": "https://open.spotify.com/track/1IKARclHbrqdFf2XdQ6KlK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
-        "name": "Let's Get Down",
-        "url": "https://open.spotify.com/album/0zCxFXy6hVSLLmXPDKfb0R"
-      },
-      "artists": [
-        {
-          "name": "Yulia Niko",
-          "url": "https://open.spotify.com/artist/3RUNl0j2ISAQdC2Fxhj2q3"
-        },
-        {
-          "name": "Supafly",
-          "url": "https://open.spotify.com/artist/2uBSo6TqjuddKVUp5MVqfV"
-        }
-      ],
-      "duration_ms": 195692,
-      "name": "Let's Get Down",
-      "url": "https://open.spotify.com/track/5jEgK8fb8NT3DlFqG7dqRx"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2187,6 +2167,26 @@
       "duration_ms": 159555,
       "name": "Campanera",
       "url": "https://open.spotify.com/track/48PDWlo207BD9XDRZzFhR7"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Let's Get Down",
+        "url": "https://open.spotify.com/album/0zCxFXy6hVSLLmXPDKfb0R"
+      },
+      "artists": [
+        {
+          "name": "Yulia Niko",
+          "url": "https://open.spotify.com/artist/3RUNl0j2ISAQdC2Fxhj2q3"
+        },
+        {
+          "name": "Supafly",
+          "url": "https://open.spotify.com/artist/2uBSo6TqjuddKVUp5MVqfV"
+        }
+      ],
+      "duration_ms": 195692,
+      "name": "Let's Get Down",
+      "url": "https://open.spotify.com/track/5jEgK8fb8NT3DlFqG7dqRx"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2375,26 +2375,6 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Blower",
-        "url": "https://open.spotify.com/album/2pK3RhDVE9XvD12aZGJJUE"
-      },
-      "artists": [
-        {
-          "name": "JANAKEY",
-          "url": "https://open.spotify.com/artist/24udzsxakjNTTMYETGtOMx"
-        },
-        {
-          "name": "Cem Seckin",
-          "url": "https://open.spotify.com/artist/7mPKbXLm5SyzOwTQ99hel4"
-        }
-      ],
-      "duration_ms": 208524,
-      "name": "Blower",
-      "url": "https://open.spotify.com/track/0fC67A99zxU0gzhLibyTsK"
-    },
-    {
-      "added_at": "2026-12-18 05:00:55",
-      "album": {
         "name": "Macho",
         "url": "https://open.spotify.com/album/3UjAbo0BXxVm8YASitir9v"
       },
@@ -2415,22 +2395,22 @@
     {
       "added_at": "2026-12-18 05:00:55",
       "album": {
-        "name": "Nite Rite Eta",
-        "url": "https://open.spotify.com/album/50PrKUstFCre7bm7nqWY14"
+        "name": "Blower",
+        "url": "https://open.spotify.com/album/2pK3RhDVE9XvD12aZGJJUE"
       },
       "artists": [
         {
-          "name": "Mason",
-          "url": "https://open.spotify.com/artist/307erl4VjT1dZDMYpneZqd"
+          "name": "JANAKEY",
+          "url": "https://open.spotify.com/artist/24udzsxakjNTTMYETGtOMx"
         },
         {
-          "name": "Tigerlight",
-          "url": "https://open.spotify.com/artist/01vSmhUgSriqhRCQOYTad4"
+          "name": "Cem Seckin",
+          "url": "https://open.spotify.com/artist/7mPKbXLm5SyzOwTQ99hel4"
         }
       ],
-      "duration_ms": 161250,
-      "name": "Nite Rite Eta",
-      "url": "https://open.spotify.com/track/0oA8zIzpY4XTsQxztvpEEu"
+      "duration_ms": 208524,
+      "name": "Blower",
+      "url": "https://open.spotify.com/track/0fC67A99zxU0gzhLibyTsK"
     },
     {
       "added_at": "2026-12-18 05:00:55",
@@ -2447,6 +2427,26 @@
       "duration_ms": 380625,
       "name": "The Whistle Tune",
       "url": "https://open.spotify.com/track/5P51136ZswyO6Qp6HCOUqx"
+    },
+    {
+      "added_at": "2026-12-18 05:00:55",
+      "album": {
+        "name": "Nite Rite Eta",
+        "url": "https://open.spotify.com/album/50PrKUstFCre7bm7nqWY14"
+      },
+      "artists": [
+        {
+          "name": "Mason",
+          "url": "https://open.spotify.com/artist/307erl4VjT1dZDMYpneZqd"
+        },
+        {
+          "name": "Tigerlight",
+          "url": "https://open.spotify.com/artist/01vSmhUgSriqhRCQOYTad4"
+        }
+      ],
+      "duration_ms": 161250,
+      "name": "Nite Rite Eta",
+      "url": "https://open.spotify.com/track/0oA8zIzpY4XTsQxztvpEEu"
     },
     {
       "added_at": "2026-12-18 05:00:55",

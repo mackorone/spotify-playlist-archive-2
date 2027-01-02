@@ -1,13 +1,29 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 388,
+  "num_followers": 390,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAAp2AoatjBGK/7YJ0MuSYVs",
+  "snapshot_id": "azWbAAAAAADOzygak5cuzwkyFtQL4wZm",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "Serial Romantic",
+        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 206016,
+      "name": "Won't Force You",
+      "url": "https://open.spotify.com/track/4c7awiaRsAal1uZXPDbpBr"
+    },
     {
       "added_at": null,
       "album": {
@@ -27,22 +43,6 @@
       "duration_ms": 199997,
       "name": "Miss Thing",
       "url": "https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Serial Romantic",
-        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 206016,
-      "name": "Won't Force You",
-      "url": "https://open.spotify.com/track/4c7awiaRsAal1uZXPDbpBr"
     },
     {
       "added_at": null,
@@ -423,22 +423,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Mine",
-        "url": "https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 208261,
-      "name": "All Mine",
-      "url": "https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Death of a Black Girl",
         "url": "https://open.spotify.com/album/60xqp6M0V9taSTnnScMoDR"
       },
@@ -455,6 +439,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "All Mine",
+        "url": "https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 208261,
+      "name": "All Mine",
+      "url": "https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Southern Delicacy",
         "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
       },
@@ -467,6 +467,26 @@
       "duration_ms": 180795,
       "name": "Take Me Higher",
       "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SAVE!",
+        "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
+      },
+      "artists": [
+        {
+          "name": "Nahree",
+          "url": "https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv"
+        },
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 150393,
+      "name": "Rescue",
+      "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
     },
     {
       "added_at": null,
@@ -503,26 +523,6 @@
       "duration_ms": 400391,
       "name": "Fall",
       "url": "https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "SAVE!",
-        "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
-      },
-      "artists": [
-        {
-          "name": "Nahree",
-          "url": "https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv"
-        },
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 150393,
-      "name": "Rescue",
-      "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
     },
     {
       "added_at": null,

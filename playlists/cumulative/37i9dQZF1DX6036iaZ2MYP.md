@@ -2,9 +2,9 @@
 
 ### [Afro Station](https://open.spotify.com/playlist/37i9dQZF1DX6036iaZ2MYP)
 
-> Tracks popping off in the Afro scene\. Cover: Seyi Vibez
+> Tracks popping off in the Afro scene\. Cover: Adekunle Gold
 
-1,499 songs - 2 day 21 hr 36 min
+1,500 songs - 2 day 21 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1011,6 +1011,7 @@
 | [NOBODY](https://open.spotify.com/track/1e7ISo687yyU8cqHMQouTx) | [Martin's](https://open.spotify.com/artist/1JUh2vspiMKZOhq2e2Upj8) | [NOBODY](https://open.spotify.com/album/4r418b9a0xUwn3OCzvqzYs) | 2:33 | 2023-08-24 | 2023-10-20 |
 | [Noche](https://open.spotify.com/track/6B2ly4YtSOCibwfbQVbd4c) | [DIMA DIMA](https://open.spotify.com/artist/5eb7nRgBZmN9EIBVLLZjbu) | [Noche](https://open.spotify.com/album/6ETBTsvMYK6o24y0YzNYDy) | 3:03 | 2023-06-29 | 2023-09-15 |
 | [Non Living Thing \(feat\. Oxlade\)](https://open.spotify.com/track/5Ky8pIlNDaSQtxfY45dqMw) | [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8), [Oxlade](https://open.spotify.com/artist/3WTrdbZU99dgTtt3ZkyamT) | [No Pressure](https://open.spotify.com/album/3yg34MqlH23DzPdIGFNwQU) | 3:49 | 2022-07-13 | 2022-09-15 |
+| [Normally](https://open.spotify.com/track/6KABPqxp06PM7mSpfXwRSO) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Normally](https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS) | 2:18 | 2027-01-01 |  |
 | [Nous 2](https://open.spotify.com/track/5vnt3kyqgY75N0TpGmN5AU) | [Shannon](https://open.spotify.com/artist/0n0XMIJ9TmRlxUjWTEUwoH), [Gold Up](https://open.spotify.com/artist/5ht4EDZMGo7d1K4czZTUYa) | [Nous 2](https://open.spotify.com/album/7GYISxrx84oYZTFXX78ExH) | 2:10 | 2026-01-29 | 2026-02-20 |
 | [NOUS 2 \(feat\. SenSey'\)](https://open.spotify.com/track/0QtynC35E7FswfeHCN8xPT) | [SEYSEY](https://open.spotify.com/artist/1vMCydfeqfc5BdxolssKxU), [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [NOUS 2 \(feat\. SenSey'\)](https://open.spotify.com/album/7vBfFiwiQiGu8UluLFua26) | 2:07 | 2026-01-22 | 2026-03-27 |
 | [NOUS DEUX](https://open.spotify.com/track/4885mbXb3Nku47lqtvKzr7) | [Goulam](https://open.spotify.com/artist/3n13dmLc3HY0wL5zwfuOsC), [Jeady Jay](https://open.spotify.com/artist/4hXDK6hpOhP5dW2kuWZ6my) | [NOUS DEUX](https://open.spotify.com/album/4xqAP3XIKNtdrj1JTF90dV) | 3:05 | 2026-04-09 | 2026-05-01 |

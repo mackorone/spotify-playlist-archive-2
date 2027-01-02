@@ -1,6 +1,6 @@
 {
   "description": "A ponerse a tono con los mejores cumbiones. Foto: Coraz\u00f3n Serrano, Maria Becerra",
-  "num_followers": 138004,
+  "num_followers": 138027,
   "original_name": "Cumbias de Oro",
   "owner": {
     "name": "Spotify",
@@ -631,6 +631,22 @@
     {
       "added_at": "2026-12-11 05:02:38",
       "album": {
+        "name": "El Tirul\u00e1",
+        "url": "https://open.spotify.com/album/14sGuXKkPTy3BXhXKrFEXG"
+      },
+      "artists": [
+        {
+          "name": "Puro Sentimiento",
+          "url": "https://open.spotify.com/artist/4MBeeopIanwGkcInADRzvR"
+        }
+      ],
+      "duration_ms": 191085,
+      "name": "Si Saben Como Me Pongo Pa Que Me Invitan",
+      "url": "https://open.spotify.com/track/1FaXpzvwFxDhvvuIAW3nAA"
+    },
+    {
+      "added_at": "2026-12-11 05:02:38",
+      "album": {
         "name": "The World Meets Los Mirlos",
         "url": "https://open.spotify.com/album/0WDu5tUg69jIZRrIy9dsLx"
       },
@@ -647,22 +663,6 @@
       "duration_ms": 185051,
       "name": "De Jueves a Jueves",
       "url": "https://open.spotify.com/track/69eH4RW7DqhhOo1zhlGwRG"
-    },
-    {
-      "added_at": "2026-12-11 05:02:38",
-      "album": {
-        "name": "El Tirul\u00e1",
-        "url": "https://open.spotify.com/album/14sGuXKkPTy3BXhXKrFEXG"
-      },
-      "artists": [
-        {
-          "name": "Puro Sentimiento",
-          "url": "https://open.spotify.com/artist/4MBeeopIanwGkcInADRzvR"
-        }
-      ],
-      "duration_ms": 191085,
-      "name": "Si Saben Como Me Pongo Pa Que Me Invitan",
-      "url": "https://open.spotify.com/track/1FaXpzvwFxDhvvuIAW3nAA"
     },
     {
       "added_at": "2026-12-11 05:02:38",
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-12-11 05:02:38",
       "album": {
-        "name": "A..estilo propio y jaranero",
-        "url": "https://open.spotify.com/album/27FrtbVRNzJw0yXBENTm8D"
-      },
-      "artists": [
-        {
-          "name": "Los Campesinos de Bambamarca",
-          "url": "https://open.spotify.com/artist/5UmukQI0Wc2h7pHjF1tT9m"
-        }
-      ],
-      "duration_ms": 365493,
-      "name": "La Chismosa",
-      "url": "https://open.spotify.com/track/7o5AxqP9cym90ZeEIqmS9i"
-    },
-    {
-      "added_at": "2026-12-11 05:02:38",
-      "album": {
         "name": "Embri\u00e1game Suavecito/Los Reyes De La Cumbia",
         "url": "https://open.spotify.com/album/6g8caHNdGCEXRDJrt18ofY"
       },
@@ -859,6 +843,22 @@
       "duration_ms": 211480,
       "name": "Necesito un Amor",
       "url": "https://open.spotify.com/track/2lo3RrKfwqrIQfD6JBJyfX"
+    },
+    {
+      "added_at": "2026-12-11 05:02:38",
+      "album": {
+        "name": "A..estilo propio y jaranero",
+        "url": "https://open.spotify.com/album/27FrtbVRNzJw0yXBENTm8D"
+      },
+      "artists": [
+        {
+          "name": "Los Campesinos de Bambamarca",
+          "url": "https://open.spotify.com/artist/5UmukQI0Wc2h7pHjF1tT9m"
+        }
+      ],
+      "duration_ms": 365493,
+      "name": "La Chismosa",
+      "url": "https://open.spotify.com/track/7o5AxqP9cym90ZeEIqmS9i"
     }
   ],
   "unique_name": "Cumbias de Oro",

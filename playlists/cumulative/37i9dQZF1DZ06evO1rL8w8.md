@@ -4,14 +4,15 @@
 
 > The essential tracks, all in one playlist.
 
-118 songs - 5 hr 44 min
+119 songs - 5 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [100 Balazos Al Blindaje](https://open.spotify.com/track/06d8TRNC7WLP1kpyTmoD40) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Archivo Privado](https://open.spotify.com/album/7uHF1rtc9LSIMa6gjrMqVG) | 2:39 | 2024-01-29 |  |
 | [A Mi Me Interesa](https://open.spotify.com/track/1YZkwuliEh6c0rv7gmumCG) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Detras Del Miedo](https://open.spotify.com/album/6AIaxMBkR2dK1NzgZEgIc9) | 3:09 | 2024-01-29 |  |
 | [Abusamos Del Alcohol](https://open.spotify.com/track/5nLlnNeNJtTkum4E0iXOYi) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Belico](https://open.spotify.com/album/7ugXiQHIHbREwSZUyS8iuY) | 3:50 | 2024-01-29 |  |
-| [Amado Carrillo](https://open.spotify.com/track/227X7GnGSMjX57IbSTSZmX) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Amado Carrillo](https://open.spotify.com/album/06flLCpK0Kb4C06j3Z1eYV) | 2:20 | 2024-01-29 |  |
+| [Amado Carrillo](https://open.spotify.com/track/0TEcvSj84bBs8DwXeIHEpR) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Amado Carrillo](https://open.spotify.com/album/52TV7yo01f6m8F9ejXGfti) | 2:20 | 2027-01-02 |  |
+| [Amado Carrillo](https://open.spotify.com/track/227X7GnGSMjX57IbSTSZmX) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Amado Carrillo](https://open.spotify.com/album/06flLCpK0Kb4C06j3Z1eYV) | 2:20 | 2024-01-29 | 2027-01-02 |
 | [Aqui Sigo de Pie](https://open.spotify.com/track/3YUzUpV8Hv0Ceq3kcloU2K) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Aqui Sigo de Pie](https://open.spotify.com/album/1pU4hKqSUPPhksUUvaCx1q) | 2:12 | 2024-01-29 | 2024-02-19 |
 | [Aquí Sigo De Pie \- En Vivo](https://open.spotify.com/track/7fKCHFiNyh2W6QoxfJefv8) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [En Vivo Desde Mis Caballerizas, Vol\. 2](https://open.spotify.com/album/15Y3CvqU96xvLxfQruinm3) | 2:32 | 2024-05-04 | 2024-05-12 |
 | [Aunque Me Duela Más Que A Ti](https://open.spotify.com/track/6lKsATQEaiTY1SjRrXZcHr) | [El Komander](https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr) | [Aunque Me Duela Más Que A Ti](https://open.spotify.com/album/0WUefHmDtO80pHC6KzK7ya) | 3:20 | 2026-04-26 | 2026-05-10 |

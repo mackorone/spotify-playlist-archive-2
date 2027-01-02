@@ -132,6 +132,24 @@
     {
       "album": {
         "name": "The Book of Taliesyn",
+        "url": "https://open.spotify.com/album/3OVOaWSqmvNyBvIGTQBYeD"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 391866,
+      "name": "Anthem",
+      "url": "https://open.spotify.com/track/5pNfCUg5umxq52UTEro5UG"
+    },
+    {
+      "album": {
+        "name": "The Book of Taliesyn",
         "url": "https://open.spotify.com/album/4pFFGEuoEmxtOTbp22tva9"
       },
       "artists": [
@@ -142,7 +160,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 391866,
       "name": "Anthem - 2000 Remaster",
       "url": "https://open.spotify.com/track/5Umq1zAmNYuE2o9oG6R1bR"
@@ -268,10 +286,28 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 198546,
       "name": "Arrogant Boy",
       "url": "https://open.spotify.com/track/3iDbPy9e8hwazrRR3YujRm"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/5ZbFqFJFLaNnmmZiIJ1I5Q"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198546,
+      "name": "Arrogant Boy",
+      "url": "https://open.spotify.com/track/54sI1ERoJK6wFEbRsSGV1Z"
     },
     {
       "album": {
@@ -329,6 +365,24 @@
     },
     {
       "album": {
+        "name": "The Very Best of Deep Purple",
+        "url": "https://open.spotify.com/album/0I84E9cRfRO8rrT1mTtufq"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207466,
+      "name": "Black Night",
+      "url": "https://open.spotify.com/track/7yn7rpRvg6XCq10B94etIp"
+    },
+    {
+      "album": {
         "name": "Deep Purple in Rock (Anniversary Edition)",
         "url": "https://open.spotify.com/album/2bjTVISSsvwia7uxrrEsuQ"
       },
@@ -340,7 +394,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 209400,
       "name": "Black Night - 1995 Remaster",
       "url": "https://open.spotify.com/track/2c1ccPqUnFYD8W7LY65bKG"
@@ -365,6 +419,24 @@
     },
     {
       "album": {
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 364746,
+      "name": "Burn - 2002 Remaster",
+      "url": "https://open.spotify.com/track/5s8IEEjgCTrujK3aUalvfF"
+    },
+    {
+      "album": {
         "name": "Burn (30th Anniversary Edition)",
         "url": "https://open.spotify.com/album/3wR7UC2ij2dx0TbtiMP4J9"
       },
@@ -376,7 +448,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 364933,
       "name": "Burn - Remastered 2004",
       "url": "https://open.spotify.com/track/1iW2ktyrQHNKZwFTvgP0Ta"
@@ -527,6 +599,24 @@
     },
     {
       "album": {
+        "name": "The Very Best of Deep Purple",
+        "url": "https://open.spotify.com/album/0I84E9cRfRO8rrT1mTtufq"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 323360,
+      "name": "Demon's Eye",
+      "url": "https://open.spotify.com/track/3FNnraNXJlSVvrDtjv6UfI"
+    },
+    {
+      "album": {
         "name": "Fireball (25th Anniversary Edition)",
         "url": "https://open.spotify.com/album/7nn5IUsa4aqi16o3U0qik6"
       },
@@ -538,7 +628,7 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 321333,
       "name": "Demon's Eye - 1996 Remaster",
       "url": "https://open.spotify.com/track/6bofgga9Ld54uPgEHlr0Ne"
@@ -592,10 +682,28 @@
       ],
       "date_added": "2026-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 196497,
       "name": "Diablo",
       "url": "https://open.spotify.com/track/4Ror9FLIzN2CAA55gGaPiW"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/5ZbFqFJFLaNnmmZiIJ1I5Q"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196497,
+      "name": "Diablo",
+      "url": "https://open.spotify.com/track/5noVwqnzGoXTVCga9hq0sX"
     },
     {
       "album": {
@@ -647,6 +755,24 @@
     },
     {
       "album": {
+        "name": "Fireball",
+        "url": "https://open.spotify.com/album/3oitf8NRK5tSDhCRVcOewu"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204666,
+      "name": "Fireball",
+      "url": "https://open.spotify.com/track/1kgMmFE3YdaxnSg4WyaWsx"
+    },
+    {
+      "album": {
         "name": "Fireball (25th Anniversary Edition)",
         "url": "https://open.spotify.com/album/7nn5IUsa4aqi16o3U0qik6"
       },
@@ -658,7 +784,7 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204133,
       "name": "Fireball - 1996 Remaster",
       "url": "https://open.spotify.com/track/3bLfteEOjNnH7Gpa2NgSlF"
@@ -784,10 +910,28 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 215232,
       "name": "Guinnesis - Live at Montreux Jazz Festival 2026",
       "url": "https://open.spotify.com/track/15ObPideH9gbaXb3zYe6ZV"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/3LJOWWY01BTCu444lYSU0D"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215232,
+      "name": "Guinnesis - Live at Montreux Jazz Festival 2026",
+      "url": "https://open.spotify.com/track/4dw61BmcJFclVFoAO0MEuF"
     },
     {
       "album": {
@@ -899,6 +1043,24 @@
     },
     {
       "album": {
+        "name": "Machine Head",
+        "url": "https://open.spotify.com/album/1EK3a0Yctg4d3nGQzE4Uty"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 368506,
+      "name": "Highway Star",
+      "url": "https://open.spotify.com/track/4gVTozEmzwAUXpwj3jEetX"
+    },
+    {
+      "album": {
         "name": "Lazy Sod",
         "url": "https://open.spotify.com/album/1PA7VgAvDvCGJ6DbGhel10"
       },
@@ -928,7 +1090,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 366136,
       "name": "Highway Star - Remastered 2012",
       "url": "https://open.spotify.com/track/3uMmllZo1AfoEnVT4ENCD3"
@@ -1000,10 +1162,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 266840,
       "name": "Hush - 1998 Remaster",
       "url": "https://open.spotify.com/track/2Vim06YsRb4uJRpbeq6NR6"
+    },
+    {
+      "album": {
+        "name": "Deepest Purple (30th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/4OjTMhCfhJHdUDdIT1wi6D"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253493,
+      "name": "Hush - 1998 Remix",
+      "url": "https://open.spotify.com/track/4sTUkIe8cha0RCcTKvfc2J"
     },
     {
       "album": {
@@ -1224,6 +1404,24 @@
     {
       "album": {
         "name": "Deep Purple",
+        "url": "https://open.spotify.com/album/3N4W4cON8HKHBTICnJK1oi"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305760,
+      "name": "Lalena",
+      "url": "https://open.spotify.com/track/3E6nfgaW7hbfStGCEk8Rkk"
+    },
+    {
+      "album": {
+        "name": "Deep Purple",
         "url": "https://open.spotify.com/album/4vjBkjJeJByK2swq4DnuPc"
       },
       "artists": [
@@ -1234,10 +1432,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 305773,
       "name": "Lalena - 2000 Remaster",
       "url": "https://open.spotify.com/track/4mBXB13NhpYnPqP7TepGsl"
+    },
+    {
+      "album": {
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260399,
+      "name": "Lay Down, Stay Down",
+      "url": "https://open.spotify.com/track/44GUzE7g9AbwoPRsC5n7Cc"
     },
     {
       "album": {
@@ -1252,10 +1468,28 @@
       ],
       "date_added": "2022-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 260466,
       "name": "Lay Down, Stay Down - Remastered 2004",
       "url": "https://open.spotify.com/track/1oFprMb1Z5ngadqfFeWgjZ"
+    },
+    {
+      "album": {
+        "name": "Machine Head",
+        "url": "https://open.spotify.com/album/1EK3a0Yctg4d3nGQzE4Uty"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 442626,
+      "name": "Lazy",
+      "url": "https://open.spotify.com/track/0ZAPlh9j5ixbKfaMFMN0be"
     },
     {
       "album": {
@@ -1270,7 +1504,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 442840,
       "name": "Lazy - Remastered 2012",
       "url": "https://open.spotify.com/track/27WqFiOFm2u1hax2ksdyqK"
@@ -1421,8 +1655,8 @@
     },
     {
       "album": {
-        "name": "Burn (30th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3wR7UC2ij2dx0TbtiMP4J9"
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
       },
       "artists": [
         {
@@ -1430,12 +1664,12 @@
           "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
         }
       ],
-      "date_added": "2022-09-17",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 280466,
-      "name": "Might Just Take Your Life - Remastered 2004",
-      "url": "https://open.spotify.com/track/2CCabtrP0Y8JNYuV0mo8w8"
+      "duration_ms": 280333,
+      "name": "Might Just Take Your Life",
+      "url": "https://open.spotify.com/track/1MJD989fIavFGxWJlnAbdO"
     },
     {
       "album": {
@@ -1450,7 +1684,43 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 280466,
+      "name": "Might Just Take Your Life - Remastered 2004",
+      "url": "https://open.spotify.com/track/2CCabtrP0Y8JNYuV0mo8w8"
+    },
+    {
+      "album": {
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 448080,
+      "name": "Mistreated",
+      "url": "https://open.spotify.com/track/58FNOB9kNzDxUjRN2KRhDB"
+    },
+    {
+      "album": {
+        "name": "Burn (30th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3wR7UC2ij2dx0TbtiMP4J9"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2022-09-17",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 448333,
       "name": "Mistreated - Remastered 2004",
       "url": "https://open.spotify.com/track/34RISamoO5iubsOanSlpQo"
@@ -1655,6 +1925,24 @@
     },
     {
       "album": {
+        "name": "Machine Head (2016 Version)",
+        "url": "https://open.spotify.com/album/3vf9XhG5wL3J0kVZhCEumf"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304120,
+      "name": "Pictures of Home - 2012 Remaster",
+      "url": "https://open.spotify.com/track/0gRlov9umk0PHEEpAw5pzi"
+    },
+    {
+      "album": {
         "name": "Machine Head (Remastered)",
         "url": "https://open.spotify.com/album/32NQ56VZDTXSH3SMv4XSGN"
       },
@@ -1666,7 +1954,7 @@
       ],
       "date_added": "2022-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 303894,
       "name": "Pictures Of Home - Remastered 2012",
       "url": "https://open.spotify.com/track/5cXKhFw5kjRSfifazrnPbp"
@@ -1799,6 +2087,24 @@
     },
     {
       "album": {
+        "name": "A Fire in the Sky",
+        "url": "https://open.spotify.com/album/5BCR0lgFAWkHYSOVuuoYj2"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324440,
+      "name": "Rat Bat Blue - 2002 Remaster",
+      "url": "https://open.spotify.com/track/28C7MmbvS1tNAiaFKTrb7A"
+    },
+    {
+      "album": {
         "name": "Who Do We Think We Are (Remastered)",
         "url": "https://open.spotify.com/album/4xTuiyvyE5Df9JwgXjIY2y"
       },
@@ -1810,7 +2116,7 @@
       ],
       "date_added": "2024-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 326906,
       "name": "Rat Bat Blue - Remastered",
       "url": "https://open.spotify.com/track/7eUDIVvnoFyhkNqxXsmaqr"
@@ -1864,10 +2170,46 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 212933,
       "name": "Sacred Land",
       "url": "https://open.spotify.com/track/0zqwVmMHGh5Imgw2eoALli"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/5ZbFqFJFLaNnmmZiIJ1I5Q"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212933,
+      "name": "Sacred Land",
+      "url": "https://open.spotify.com/track/1xkPET8irsJxFzFgkk1mmC"
+    },
+    {
+      "album": {
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 352093,
+      "name": "Sail Away",
+      "url": "https://open.spotify.com/track/7xEvYlb3prZPWY3UgSaGan"
     },
     {
       "album": {
@@ -1882,7 +2224,7 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 352293,
       "name": "Sail Away - Remastered 2004",
       "url": "https://open.spotify.com/track/29cnidbkZ13mYcNXnpqlre"
@@ -1979,6 +2321,24 @@
     },
     {
       "album": {
+        "name": "Machine Head",
+        "url": "https://open.spotify.com/album/1EK3a0Yctg4d3nGQzE4Uty"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342173,
+      "name": "Smoke on the Water",
+      "url": "https://open.spotify.com/track/5SAUIWdZ04OxYfJFDchC7S"
+    },
+    {
+      "album": {
         "name": "Machine Head - 25th Anniversary Edition",
         "url": "https://open.spotify.com/album/3XXboc1gvm976jCATDdunA"
       },
@@ -2008,10 +2368,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 340742,
       "name": "Smoke On The Water - Remastered 2012",
       "url": "https://open.spotify.com/track/5MMnwYs0hIxkENRsbkWJ2G"
+    },
+    {
+      "album": {
+        "name": "Stormbringer",
+        "url": "https://open.spotify.com/album/5v7E58jgi8CGlLlVtuxwVg"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193653,
+      "name": "Soldier of Fortune",
+      "url": "https://open.spotify.com/track/5NDyPVjcjK0hw2sUjjWFIO"
     },
     {
       "album": {
@@ -2026,7 +2404,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204880,
       "name": "Soldier Of Fortune - 2009 Digital Remaster",
       "url": "https://open.spotify.com/track/60ifqqPhbselSwXyGrGyMK"
@@ -2069,6 +2447,24 @@
     },
     {
       "album": {
+        "name": "Machine Head",
+        "url": "https://open.spotify.com/album/1EK3a0Yctg4d3nGQzE4Uty"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274440,
+      "name": "Space Truckin'",
+      "url": "https://open.spotify.com/track/44lAQJzaUI6hcpHEFqp2mJ"
+    },
+    {
+      "album": {
         "name": "Machine Head (Remastered)",
         "url": "https://open.spotify.com/album/32NQ56VZDTXSH3SMv4XSGN"
       },
@@ -2080,7 +2476,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 272996,
       "name": "Space Truckin' - Remastered 2012",
       "url": "https://open.spotify.com/track/5S126DaCBZ8z6yh7B1Lszr"
@@ -2123,6 +2519,24 @@
     },
     {
       "album": {
+        "name": "Stormbringer",
+        "url": "https://open.spotify.com/album/5v7E58jgi8CGlLlVtuxwVg"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246186,
+      "name": "Stormbringer",
+      "url": "https://open.spotify.com/track/1JtH2MUufNfhV6350BC1Wp"
+    },
+    {
+      "album": {
         "name": "Stormbringer (Remastered)",
         "url": "https://open.spotify.com/album/3k4Sw1t7tzEaE0LAR1J4YU"
       },
@@ -2134,7 +2548,7 @@
       ],
       "date_added": "2022-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 246773,
       "name": "Stormbringer - 2009 Digital Remaster",
       "url": "https://open.spotify.com/track/5xu6aPH06QRtfTqwckG7Pb"
@@ -2177,6 +2591,24 @@
     },
     {
       "album": {
+        "name": "Fireball",
+        "url": "https://open.spotify.com/album/3oitf8NRK5tSDhCRVcOewu"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247000,
+      "name": "Strange Kind of Woman",
+      "url": "https://open.spotify.com/track/7hL6agG1sFTvFnwdARW4Mo"
+    },
+    {
+      "album": {
         "name": "The Platinum Collection",
         "url": "https://open.spotify.com/album/6ivsgcVBWi6Etm2EldytF4"
       },
@@ -2188,7 +2620,7 @@
       ],
       "date_added": "2025-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 231640,
       "name": "Strange Kind of Woman - 2002 Remaster",
       "url": "https://open.spotify.com/track/3T6TEPxUsMFw9SejwRFe6z"
@@ -2224,10 +2656,46 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 240693,
       "name": "The Beating of Wings",
       "url": "https://open.spotify.com/track/0dO7lK0fEqZPbTmVNEvS87"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/5ZbFqFJFLaNnmmZiIJ1I5Q"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240693,
+      "name": "The Beating Of Wings",
+      "url": "https://open.spotify.com/track/5KG7yXKhDqJShdOMwY3jIo"
+    },
+    {
+      "album": {
+        "name": "Stormbringer",
+        "url": "https://open.spotify.com/album/5v7E58jgi8CGlLlVtuxwVg"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242586,
+      "name": "The Gypsy",
+      "url": "https://open.spotify.com/track/01DTZuPlJeZNOSKQQhajIj"
     },
     {
       "album": {
@@ -2242,7 +2710,7 @@
       ],
       "date_added": "2023-03-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 245400,
       "name": "The Gypsy - 2009 Digital Remaster",
       "url": "https://open.spotify.com/track/3I0S6fO1aypYu55X3M2cHL"
@@ -2268,6 +2736,24 @@
     {
       "album": {
         "name": "SPLAT!",
+        "url": "https://open.spotify.com/album/5ZbFqFJFLaNnmmZiIJ1I5Q"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281693,
+      "name": "The Only Horse In Town",
+      "url": "https://open.spotify.com/track/0Cx7nTtBZTo8tEPNf3FMkQ"
+    },
+    {
+      "album": {
+        "name": "SPLAT!",
         "url": "https://open.spotify.com/album/4vRdiUShnNZj9eBQ65sDny"
       },
       "artists": [
@@ -2278,7 +2764,7 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 281693,
       "name": "The Only Horse in Town",
       "url": "https://open.spotify.com/track/0lhdngV98D9kCOkKvInA41"
@@ -2350,10 +2836,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 218693,
       "name": "Throw My Bones",
       "url": "https://open.spotify.com/track/4W1SllpK1wf1I2YeW3tG0D"
+    },
+    {
+      "album": {
+        "name": "Whoosh!",
+        "url": "https://open.spotify.com/album/6gqzcKMZ178mqS5Bd51MDf"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218693,
+      "name": "Throw My Bones",
+      "url": "https://open.spotify.com/track/5DmQnsW4ubHlAKK1IwmMA8"
     },
     {
       "album": {
@@ -2483,6 +2987,24 @@
     },
     {
       "album": {
+        "name": "Machine Head (2016 Version)",
+        "url": "https://open.spotify.com/album/3vf9XhG5wL3J0kVZhCEumf"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211400,
+      "name": "When a Blind Man Cries - B-Side; 2012 Remaster",
+      "url": "https://open.spotify.com/track/6LVkntQPrL5GUZKgN6E1fC"
+    },
+    {
+      "album": {
         "name": "Machine Head (Remastered)",
         "url": "https://open.spotify.com/album/32NQ56VZDTXSH3SMv4XSGN"
       },
@@ -2494,10 +3016,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 209246,
       "name": "When A Blind Man Cries - Remastered",
       "url": "https://open.spotify.com/track/0JtcFIgrkSagrM5JdFakeO"
+    },
+    {
+      "album": {
+        "name": "Turning to Crime",
+        "url": "https://open.spotify.com/album/0GJfQCiFblbnuWaoKKH51R"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 293213,
+      "name": "White Room",
+      "url": "https://open.spotify.com/track/0nKS5kPZyoQxqMxVhLwCck"
     },
     {
       "album": {
@@ -2530,10 +3070,28 @@
       ],
       "date_added": "2026-01-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 293213,
       "name": "White Room",
       "url": "https://open.spotify.com/track/3nWDytplyudbnv36JdKmeW"
+    },
+    {
+      "album": {
+        "name": "Who Do We Think We Are",
+        "url": "https://open.spotify.com/album/1RQWFGjiaPfoxuOt2YaVqA"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 348640,
+      "name": "Woman from Tokyo",
+      "url": "https://open.spotify.com/track/6aqWPEhtxJaPbSabre2fdx"
     },
     {
       "album": {
@@ -2548,7 +3106,7 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 351693,
       "name": "Woman From Tokyo - Remastered 2000",
       "url": "https://open.spotify.com/track/6hzu1SR1YbSRIzfSFSsGhh"
@@ -2591,6 +3149,24 @@
     },
     {
       "album": {
+        "name": "Burn (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/5mImvIZcP7Pc23RhSZajsC"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287693,
+      "name": "You Fool No One",
+      "url": "https://open.spotify.com/track/5UXX9TjjfbjULIyrhlWKcR"
+    },
+    {
+      "album": {
         "name": "Burn (30th Anniversary Edition)",
         "url": "https://open.spotify.com/album/3wR7UC2ij2dx0TbtiMP4J9"
       },
@@ -2602,10 +3178,28 @@
       ],
       "date_added": "2023-01-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 287906,
       "name": "You Fool No One - Remastered 2004",
       "url": "https://open.spotify.com/track/1rbWklbXlVEDjCL5uuWuVg"
+    },
+    {
+      "album": {
+        "name": "Come Taste the Band",
+        "url": "https://open.spotify.com/album/6cShl77TjfWE5uC2Qv7ryb"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 319013,
+      "name": "You Keep on Moving",
+      "url": "https://open.spotify.com/track/6MR80JMJLba1AlcXxJQifA"
     },
     {
       "album": {
@@ -2620,7 +3214,7 @@
       ],
       "date_added": "2022-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 324733,
       "name": "You Keep On Moving - 2010 Digital Remaster",
       "url": "https://open.spotify.com/track/7CsEBPiG2z6gR3S0fstZ1T"

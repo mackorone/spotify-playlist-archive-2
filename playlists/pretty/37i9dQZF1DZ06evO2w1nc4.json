@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 150922,
+  "num_followers": 150930,
   "original_name": "This Is Pierce The Veil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAACFYbWqlTkqmM+32REaCmyN",
+  "snapshot_id": "azWbAAAAAADRvx42LtPvBK+u/P6M61DV",
   "tracks": [
     {
       "added_at": null,
@@ -547,26 +547,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "worm food",
-        "url": "https://open.spotify.com/album/6esicDmiVKUGrff14ahfrK"
+        "name": "Karma Police",
+        "url": "https://open.spotify.com/album/0lsE84fafmngJgIwvVcr8S"
       },
       "artists": [
         {
-          "name": "Cavetown",
-          "url": "https://open.spotify.com/artist/2hR4h1Cao2ueuI7Cx9c7V8"
-        },
-        {
           "name": "Pierce The Veil",
           "url": "https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv"
-        },
-        {
-          "name": "Vic Fuentes",
-          "url": "https://open.spotify.com/artist/1cIpVfuKuPdekPuNqj3icx"
         }
       ],
-      "duration_ms": 247013,
-      "name": "a kind thing to do (feat. Vic Fuentes)",
-      "url": "https://open.spotify.com/track/4NlRBHQFKKgTJiDWG02fIV"
+      "duration_ms": 268005,
+      "name": "Karma Police",
+      "url": "https://open.spotify.com/track/2GBeNjgz5HSvBkE7dRryxk"
     },
     {
       "added_at": null,
@@ -587,18 +579,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Karma Police",
-        "url": "https://open.spotify.com/album/0lsE84fafmngJgIwvVcr8S"
+        "name": "worm food",
+        "url": "https://open.spotify.com/album/6esicDmiVKUGrff14ahfrK"
       },
       "artists": [
         {
+          "name": "Cavetown",
+          "url": "https://open.spotify.com/artist/2hR4h1Cao2ueuI7Cx9c7V8"
+        },
+        {
           "name": "Pierce The Veil",
           "url": "https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv"
+        },
+        {
+          "name": "Vic Fuentes",
+          "url": "https://open.spotify.com/artist/1cIpVfuKuPdekPuNqj3icx"
         }
       ],
-      "duration_ms": 268005,
-      "name": "Karma Police",
-      "url": "https://open.spotify.com/track/2GBeNjgz5HSvBkE7dRryxk"
+      "duration_ms": 247013,
+      "name": "a kind thing to do (feat. Vic Fuentes)",
+      "url": "https://open.spotify.com/track/4NlRBHQFKKgTJiDWG02fIV"
     },
     {
       "added_at": null,

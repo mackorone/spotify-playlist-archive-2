@@ -1,6 +1,6 @@
 {
   "description": "Grandes hinos da m\u00fasica brasileira para animar sua pista de dan\u00e7a! ",
-  "num_followers": 487038,
+  "num_followers": 487080,
   "original_name": "Festa Brasileira",
   "owner": {
     "name": "Spotify",
@@ -371,18 +371,18 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Divino Maravilhoso - Gal Costa Interpreta Caetano Veloso",
-        "url": "https://open.spotify.com/album/0g95IMqM1BNSjYWwHEW0FZ"
+        "name": "Sandra de S\u00e1 - 1982",
+        "url": "https://open.spotify.com/album/7wB73SnTyYvV1PV0XNP9ol"
       },
       "artists": [
         {
-          "name": "Gal Costa",
-          "url": "https://open.spotify.com/artist/1b8kpp4DUwt1hWaxTiWQhD"
+          "name": "Sandra S\u00e1",
+          "url": "https://open.spotify.com/artist/5Rxz1EE4Jj08mu40vlrqHv"
         }
       ],
-      "duration_ms": 230493,
-      "name": "Voc\u00ea N\u00e3o Entende Nada",
-      "url": "https://open.spotify.com/track/2vlaOc3YYt7WLYIYxoJgYB"
+      "duration_ms": 267266,
+      "name": "Olhos Coloridos",
+      "url": "https://open.spotify.com/track/45XopGhwYSgooiewaZNsSd"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -403,18 +403,18 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Sandra de S\u00e1 - 1982",
-        "url": "https://open.spotify.com/album/7wB73SnTyYvV1PV0XNP9ol"
+        "name": "Divino Maravilhoso - Gal Costa Interpreta Caetano Veloso",
+        "url": "https://open.spotify.com/album/0g95IMqM1BNSjYWwHEW0FZ"
       },
       "artists": [
         {
-          "name": "Sandra S\u00e1",
-          "url": "https://open.spotify.com/artist/5Rxz1EE4Jj08mu40vlrqHv"
+          "name": "Gal Costa",
+          "url": "https://open.spotify.com/artist/1b8kpp4DUwt1hWaxTiWQhD"
         }
       ],
-      "duration_ms": 267266,
-      "name": "Olhos Coloridos",
-      "url": "https://open.spotify.com/track/45XopGhwYSgooiewaZNsSd"
+      "duration_ms": 230493,
+      "name": "Voc\u00ea N\u00e3o Entende Nada",
+      "url": "https://open.spotify.com/track/2vlaOc3YYt7WLYIYxoJgYB"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -587,22 +587,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Samba de Raiz - Ao Vivo",
-        "url": "https://open.spotify.com/album/6T58aKZn3iMSizSYaF2pTc"
-      },
-      "artists": [
-        {
-          "name": "Samba De Raiz",
-          "url": "https://open.spotify.com/artist/0EtwDFzbxPxghUdhwfo9R4"
-        }
-      ],
-      "duration_ms": 195573,
-      "name": "Vou Festejar - Ao Vivo",
-      "url": "https://open.spotify.com/track/3v6nNd7zI8EPlHflsy2UtC"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "O Canto da Cidade",
         "url": "https://open.spotify.com/album/6RVTNpx6xpxRIXEVSrI3hl"
       },
@@ -615,6 +599,22 @@
       "duration_ms": 204093,
       "name": "O Canto da Cidade",
       "url": "https://open.spotify.com/track/55ZjdmU2X8iClV61wAdHX6"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "Samba de Raiz - Ao Vivo",
+        "url": "https://open.spotify.com/album/6T58aKZn3iMSizSYaF2pTc"
+      },
+      "artists": [
+        {
+          "name": "Samba De Raiz",
+          "url": "https://open.spotify.com/artist/0EtwDFzbxPxghUdhwfo9R4"
+        }
+      ],
+      "duration_ms": 195573,
+      "name": "Vou Festejar - Ao Vivo",
+      "url": "https://open.spotify.com/track/3v6nNd7zI8EPlHflsy2UtC"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -683,22 +683,6 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
-        "name": "Nos Botequins Da Vida",
-        "url": "https://open.spotify.com/album/5jrnGYZ7bHuFqOG2GusH50"
-      },
-      "artists": [
-        {
-          "name": "Beth Carvalho",
-          "url": "https://open.spotify.com/artist/56TkPi7rpmU8jTpkcK7FY3"
-        }
-      ],
-      "duration_ms": 190106,
-      "name": "Olho por Olho",
-      "url": "https://open.spotify.com/track/6P71LmKrWTwnGBe4BYK5IG"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
         "name": "Um dos Poetas do Samba",
         "url": "https://open.spotify.com/album/5tQPQGa137XeVTd3vYn1No"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 201666,
       "name": "O Feij\u00e3o de Dona Nen\u00e9m",
       "url": "https://open.spotify.com/track/5G74LW4IB7XUaOzpH0VpEz"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
+        "name": "Nos Botequins Da Vida",
+        "url": "https://open.spotify.com/album/5jrnGYZ7bHuFqOG2GusH50"
+      },
+      "artists": [
+        {
+          "name": "Beth Carvalho",
+          "url": "https://open.spotify.com/artist/56TkPi7rpmU8jTpkcK7FY3"
+        }
+      ],
+      "duration_ms": 190106,
+      "name": "Olho por Olho",
+      "url": "https://open.spotify.com/track/6P71LmKrWTwnGBe4BYK5IG"
     },
     {
       "added_at": "2021-11-26 03:18:52",
@@ -835,6 +835,22 @@
     {
       "added_at": "2021-11-26 03:18:52",
       "album": {
+        "name": "Eu Sou O Samba",
+        "url": "https://open.spotify.com/album/5F3t6SwYT1S8RITt8lvHd6"
+      },
+      "artists": [
+        {
+          "name": "Paulinho Da Viola",
+          "url": "https://open.spotify.com/artist/0t2xdTxRXnffsmpMamH8Ls"
+        }
+      ],
+      "duration_ms": 155466,
+      "name": "Foi Um Rio Que Passou Em Minha Vida",
+      "url": "https://open.spotify.com/track/7mkvi46DO25BAkcD9OWrpz"
+    },
+    {
+      "added_at": "2021-11-26 03:18:52",
+      "album": {
         "name": "Jo\u00e3o do Vale",
         "url": "https://open.spotify.com/album/6tA5JMhnFRvDkanKAuPsCV"
       },
@@ -851,22 +867,6 @@
       "duration_ms": 138626,
       "name": "Carcar\u00e1",
       "url": "https://open.spotify.com/track/5E4xOrXaLsApvCSqleHT46"
-    },
-    {
-      "added_at": "2021-11-26 03:18:52",
-      "album": {
-        "name": "Eu Sou O Samba",
-        "url": "https://open.spotify.com/album/5F3t6SwYT1S8RITt8lvHd6"
-      },
-      "artists": [
-        {
-          "name": "Paulinho Da Viola",
-          "url": "https://open.spotify.com/artist/0t2xdTxRXnffsmpMamH8Ls"
-        }
-      ],
-      "duration_ms": 155466,
-      "name": "Foi Um Rio Que Passou Em Minha Vida",
-      "url": "https://open.spotify.com/track/7mkvi46DO25BAkcD9OWrpz"
     },
     {
       "added_at": "2021-11-26 03:18:52",

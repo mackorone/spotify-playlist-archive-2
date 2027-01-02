@@ -300,7 +300,7 @@
       ],
       "date_added": "2025-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 167441,
       "name": "Antonio Tuttle",
       "url": "https://open.spotify.com/track/0IEP5dQOX5Km8IG626FG9Q"
@@ -536,6 +536,32 @@
       "duration_ms": 120187,
       "name": "Big George Bombs",
       "url": "https://open.spotify.com/track/5Ts0RBQLHGiDhCDsSJNSm6"
+    },
+    {
+      "album": {
+        "name": "Shark Tank 2 (Deluxe)",
+        "url": "https://open.spotify.com/album/1vAE1sTwjopq7GRdMzN5uJ"
+      },
+      "artists": [
+        {
+          "name": "Sha Hef",
+          "url": "https://open.spotify.com/artist/3XipPEWLHzVV2ayiUkXELp"
+        },
+        {
+          "name": "Nicholas Craven",
+          "url": "https://open.spotify.com/artist/2RBojylM3CJMcaQzNoXOzB"
+        },
+        {
+          "name": "LIFEOFTHOM",
+          "url": "https://open.spotify.com/artist/3Lp8bQ9iwGj3ndkd1Wn2Me"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151648,
+      "name": "Blind Lead the Blind",
+      "url": "https://open.spotify.com/track/0LJfJngwZekN0ooUXG1tbe"
     },
     {
       "album": {
@@ -1196,6 +1222,28 @@
       "duration_ms": 211973,
       "name": "Designer Drugs",
       "url": "https://open.spotify.com/track/2f36pRZBYcLOqEDEhqSnmI"
+    },
+    {
+      "album": {
+        "name": "Shark Tank 2 (Deluxe)",
+        "url": "https://open.spotify.com/album/1vAE1sTwjopq7GRdMzN5uJ"
+      },
+      "artists": [
+        {
+          "name": "Sha Hef",
+          "url": "https://open.spotify.com/artist/3XipPEWLHzVV2ayiUkXELp"
+        },
+        {
+          "name": "Nicholas Craven",
+          "url": "https://open.spotify.com/artist/2RBojylM3CJMcaQzNoXOzB"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121846,
+      "name": "Deuce Ellington",
+      "url": "https://open.spotify.com/track/0SzYKQUD6nHtQe0J9rPt1E"
     },
     {
       "album": {
@@ -2398,7 +2446,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 132787,
       "name": "Lost His Way",
       "url": "https://open.spotify.com/track/6eqnVQb0Ct5Eg8Aziveyh2"
@@ -3528,7 +3576,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204497,
       "name": "Scrabble",
       "url": "https://open.spotify.com/track/63oUxKSMNovNJiLxgrSmWU"
@@ -4462,7 +4510,7 @@
       ],
       "date_added": "2025-11-08",
       "date_added_asterisk": false,
-      "date_removed": "2027-01-01",
+      "date_removed": null,
       "duration_ms": 254345,
       "name": "Town & Country",
       "url": "https://open.spotify.com/track/3BKRY8JerLCMr3Ral9JjGP"

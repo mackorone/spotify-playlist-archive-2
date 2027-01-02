@@ -1,6 +1,6 @@
 {
   "description": "Mulheres que marcaram o ano de 2026 na m\u00fasica - pelas nossas editoras. Ou\u00e7a no volume m\u00e1ximo! ",
-  "num_followers": 195965,
+  "num_followers": 195960,
   "original_name": "O Melhor de EQUAL Brasil 2026",
   "owner": {
     "name": "Spotify",
@@ -383,22 +383,6 @@
     {
       "added_at": "2026-12-02 12:18:03",
       "album": {
-        "name": "assumo os riscos",
-        "url": "https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5"
-      },
-      "artists": [
-        {
-          "name": "Carol Biazin",
-          "url": "https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN"
-        }
-      ],
-      "duration_ms": 157445,
-      "name": "BH",
-      "url": "https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c"
-    },
-    {
-      "added_at": "2026-12-02 12:18:03",
-      "album": {
         "name": "Do Meu Jeito (Ao Vivo)",
         "url": "https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM"
       },
@@ -411,6 +395,22 @@
       "duration_ms": 302549,
       "name": "Carta Branca / Tr\u00eas Palavras / Nem Pensar - Ao Vivo",
       "url": "https://open.spotify.com/track/3ogXYZ71jgO9hxfhIkfkDp"
+    },
+    {
+      "added_at": "2026-12-02 12:18:03",
+      "album": {
+        "name": "assumo os riscos",
+        "url": "https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5"
+      },
+      "artists": [
+        {
+          "name": "Carol Biazin",
+          "url": "https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN"
+        }
+      ],
+      "duration_ms": 157445,
+      "name": "BH",
+      "url": "https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c"
     },
     {
       "added_at": "2026-12-02 12:18:03",

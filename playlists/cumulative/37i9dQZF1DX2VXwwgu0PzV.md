@@ -2,9 +2,9 @@
 
 ### [Youth Service](https://open.spotify.com/playlist/37i9dQZF1DX2VXwwgu0PzV)
 
-> Music for when you've got your Jesus on and your swag up \. Cover: yoyo michael
+> Music for when you've got your Jesus on and your swag up \. Cover: nina shezz
 
-2,124 songs - 4 day 15 hr 42 min
+2,125 songs - 4 day 15 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -240,6 +240,7 @@
 | [Body & Soul](https://open.spotify.com/track/3HG2yLKrJiTwfuinQWzA4n) | [Drakare](https://open.spotify.com/artist/0BoOl61L5Z9Movl0eAI1Be) | [Body & Soul](https://open.spotify.com/album/6vzjHA4QBGNYYwd5zK9slo) | 2:55 | 2026-08-28 | 2026-10-02 |
 | [Bonk'abantu](https://open.spotify.com/track/5NhTHoojMsw6eUlR5zLMef) | [We Will Worship](https://open.spotify.com/artist/1GDdTeLX9EAledKnHJaZ7i), [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj), [Mussie Fisseha](https://open.spotify.com/artist/0pqfLLrl7qVsHhCjwXqVOw) | [Bonk'abantu](https://open.spotify.com/album/6dnUVcCPU4AWxzFc1sbVui) | 4:05 | 2023-06-16 | 2023-07-07 |
 | [Bop!](https://open.spotify.com/track/0Ygwqxev3dRPnyX4ilPTyS) | [Clinton Flames](https://open.spotify.com/artist/3LEYSk47eQzeiwihi4f1Ye), [Baron Jay](https://open.spotify.com/artist/3I92MLYQY4V30w9jXnKhbv), [CXB](https://open.spotify.com/artist/20I36sF24lOQyI50K3YiIP) | [Bop!](https://open.spotify.com/album/0r2W7bUxRiiFxTYPmf8ouI) | 2:18 | 2026-12-11 |  |
+| [Born to win](https://open.spotify.com/track/1P7lgbbryrN09lKnFalfQE) | [Taiwo Oshin](https://open.spotify.com/artist/7hZuTavDZ9G7EcIaPgpC8U) | [Born to Win](https://open.spotify.com/album/048VfUlyz2EyHqgOtuVPLP) | 3:08 | 2027-01-01 |  |
 | [Bouncing in the lord \(BITL\)](https://open.spotify.com/track/1OxCvhC4uPa8YVMyDD76TL) | [Jaydeon](https://open.spotify.com/artist/4TKL6tvNPdDA9tgFDk5yOr), [Protek Illasheva](https://open.spotify.com/artist/5E8DCdcnM0P7tHQP9CjXcP) | [Bouncing in the lord \(BITL\)](https://open.spotify.com/album/5W0MX8i402PO8DAriGIPPn) | 2:52 | 2023-02-10 | 2023-03-31 |
 | [BOUNDLESS LOVE](https://open.spotify.com/track/037nCZ4isleHMcRyeAIv6C) | [Princeton South](https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn) | [LAMB](https://open.spotify.com/album/1bZ52j2YLxloVYBdVJJgGn) | 2:48 | 2026-10-30 |  |
 | [Brand New](https://open.spotify.com/track/4WCBSb5NDE838b3ipKbJ0K) | [Baron Jay](https://open.spotify.com/artist/3I92MLYQY4V30w9jXnKhbv), [Clinton Flames](https://open.spotify.com/artist/3LEYSk47eQzeiwihi4f1Ye), [Mairos](https://open.spotify.com/artist/6magWqKDY1pnK2maOgtH6s) | [Brand New](https://open.spotify.com/album/2fjjqAlBO9REDateIMizaX) | 3:01 | 2025-09-12 | 2025-10-03 |
@@ -1353,7 +1354,7 @@
 | [Nobody](https://open.spotify.com/track/6OLL50q31uu23zvlCc4MtY) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5) | [Nobody](https://open.spotify.com/album/1sc4DA0c5sY2Pr0EZxX2p6) | 2:34 | 2023-03-30 | 2023-06-16 |
 | [NOBODY](https://open.spotify.com/track/5Jf1U7ne9nukbiu3cvJ15B) | [LC Beatz](https://open.spotify.com/artist/5XkBrq2jCva8S9IKRphUVi), [Rehmahz](https://open.spotify.com/artist/2n4Cjxgsst568zKdsmsEnY) | [NOBODY](https://open.spotify.com/album/4Ol0vyjNORjlXdMzS5zNp7) | 2:29 | 2023-11-24 | 2023-12-30 |
 | [Nobody](https://open.spotify.com/track/3OjNHsBXP8V1ABRru6tsoZ) | [SS City](https://open.spotify.com/artist/4OpSoBF444VaTHCWmhEzWn), [Thombee](https://open.spotify.com/artist/0KF8JaRrXlN4Bs9BH6KtNp), [Chuks Paschal](https://open.spotify.com/artist/3pUYC0FslPFdR87XdMggxE) | [Nobody](https://open.spotify.com/album/4JUJnWsPI7CAdTmg2pZ0iz) | 2:41 | 2026-01-09 | 2026-09-11 |
-| [Nobody Be Like You](https://open.spotify.com/track/1fw2po67qTZxKMORvvRacD) | [Chizie](https://open.spotify.com/artist/0lRLfkXoAdbBLSfokQH9xE) | [The Jesus Anthem](https://open.spotify.com/album/4QKhkYIbsFwGgcAf2YooK7) | 3:00 | 2026-11-20 |  |
+| [Nobody Be Like You](https://open.spotify.com/track/1fw2po67qTZxKMORvvRacD) | [Chizie](https://open.spotify.com/artist/0lRLfkXoAdbBLSfokQH9xE) | [The Jesus Anthem](https://open.spotify.com/album/4QKhkYIbsFwGgcAf2YooK7) | 3:00 | 2026-11-20 | 2027-01-02 |
 | [Nobody Be Like You](https://open.spotify.com/track/6OdsMqq3y4wwaVp5KdroaC) | [Chizie](https://open.spotify.com/artist/0lRLfkXoAdbBLSfokQH9xE) | [Nobody Be Like You](https://open.spotify.com/album/47ZoXmzm0kWFEOp42o6HZF) | 3:00 | 2026-07-24 | 2026-11-06 |
 | [NOBODY BETTER](https://open.spotify.com/track/50BOHK5CSjdQQ00IL3UJ8C) | [King Dareal](https://open.spotify.com/artist/2Fh0nGDeyjps1Y1L4bayKY), [The Love Trybe](https://open.spotify.com/artist/7JUHFG3LARPNiGoFqRuEjJ) | [NOBODY BETTER](https://open.spotify.com/album/6pQySyUxDkg0FMHQprwYUz) | 2:59 | 2023-08-25 | 2023-10-06 |
 | [None Compares](https://open.spotify.com/track/0eDt9XqzdjpduHuJ56GO9y) | [Miracle Paul](https://open.spotify.com/artist/6ZvSmcIH1micTn33U67yU0) | [None Compares](https://open.spotify.com/album/7xZIdcFunsWS57BtBeHOOW) | 3:04 | 2026-10-02 | 2026-10-23 |

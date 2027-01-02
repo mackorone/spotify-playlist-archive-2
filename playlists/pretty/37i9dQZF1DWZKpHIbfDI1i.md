@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZKpHIbfDI1i.md) - [plain]
 
 > La playlist con los más grandes éxitos de nuestrxs artistas mexicanxs\. Omar Camacho en portada
 
-[Spotify](https://open.spotify.com/user/spotify) - 887,866 likes - 75 songs - 4 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 888,624 likes - 75 songs - 4 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,8 +73,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZKpHIbfDI1i.md) - [plain]
 | 63 | [Jungla De Metal](https://open.spotify.com/track/107uZT9KTYNltb5iT0BcFG) | [Grupo Marca Registrada](https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC) | [Jungla De Metal](https://open.spotify.com/album/2KmWai1pEjoKYU07BqEkwX) | 4:06 |
 | 64 | [Hombre De Bien](https://open.spotify.com/track/2FkhJgD9FUnaoAxbWv6cyy) | [Nsqk](https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu) | [Hombre De Bien](https://open.spotify.com/album/6tUMEhQHiTN8kzVz8lfCQ3) | 3:01 |
 | 65 | [La Morrita](https://open.spotify.com/track/29YP167FTBz8m3937YbKDw) | [Xavi](https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1), [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ) | [La Morrita](https://open.spotify.com/album/3vQe3Bm2uOfECFYjWnxmev) | 2:34 |
-| 66 | [Es Triiste](https://open.spotify.com/track/04245jmXa38WxGA4clZMXC) | [Cachirula](https://open.spotify.com/artist/5vcFoQxKd0ZpA178xDU12G), [Kreamly](https://open.spotify.com/artist/3g9MKjIP9xrMTY5Pbwr6Nk) | [Es Triiste](https://open.spotify.com/album/2bmyBADrmrhJ9XZjRaRXFw) | 3:05 |
-| 67 | [Oveja Negra](https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3), [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8) | [Oveja Negra](https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC) | 2:23 |
+| 66 | [Oveja Negra](https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3), [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8) | [Oveja Negra](https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC) | 2:23 |
+| 67 | [Es Triiste](https://open.spotify.com/track/04245jmXa38WxGA4clZMXC) | [Cachirula](https://open.spotify.com/artist/5vcFoQxKd0ZpA178xDU12G), [Kreamly](https://open.spotify.com/artist/3g9MKjIP9xrMTY5Pbwr6Nk) | [Es Triiste](https://open.spotify.com/album/2bmyBADrmrhJ9XZjRaRXFw) | 3:05 |
 | 68 | [Perdonarte, ¿Para Qué?](https://open.spotify.com/track/3lJpgC9I7R3Botguwpi6j8) | [Dylan Coronel](https://open.spotify.com/artist/3oBZXbSQHXnxp9sWJcUT7j), [Adrian L Santos](https://open.spotify.com/artist/2KtMgfc6pR6Jpovuqrs8Ac) | [Perdonarte, ¿Para Qué?](https://open.spotify.com/album/3LLzCUi4FDCG7C3HYyENn8) | 3:13 |
 | 69 | [Louis](https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Louis](https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k) | 3:35 |
 | 70 | [HD](https://open.spotify.com/track/6IH0VPpPDcXjxPflZEyzvo) | [Xavi](https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1), [Lenin Ramírez](https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U) | [HD](https://open.spotify.com/album/5EKxnTPqRJgagk80jG0WNC) | 3:13 |

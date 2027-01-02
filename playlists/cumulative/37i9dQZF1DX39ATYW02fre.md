@@ -4,7 +4,7 @@
 
 > Beautiful electronic music for melancholy moments.
 
-309 songs - 21 hr 29 min
+310 songs - 21 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -224,7 +224,7 @@
 | [Radiance](https://open.spotify.com/track/6JVoUf0sa2kWW2gEDQGqYd) | [miru](https://open.spotify.com/artist/5GFvevb4OXfukH41D0wKSy) | [Anjunadeep 11 Sampler: Part 1](https://open.spotify.com/album/4n7SfPsObpTMEZtLyePGLH) | 6:35 | 2020-06-12 | 2022-07-28 |
 | [Retrograde](https://open.spotify.com/track/03CLsFk6JSz301bKuukPSD) | [James Blake](https://open.spotify.com/artist/53KwLdlmrlCelAZMaLVZqU) | [Overgrown](https://open.spotify.com/album/12ExNn0hx85F8UNzoKCyCD) | 3:43 | 2021-03-21 | 2021-10-16 |
 | [Retrograde](https://open.spotify.com/track/2IqjKEBiz0CdLKdkXhxw84) | [James Blake](https://open.spotify.com/artist/53KwLdlmrlCelAZMaLVZqU) | [Overgrown](https://open.spotify.com/album/53FEYOXnplxBWoQMmWn82U) | 3:43 | 2022-05-30 | 2024-04-19 |
-| [Return to Ojai](https://open.spotify.com/track/3g70GmoZQlHPOTIkPUxLd9) | [Catching Flies](https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ), [TEED](https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN) | [Return to Ojai](https://open.spotify.com/album/5HiSFg20JTQ5KTcD5Xsini) | 4:19 | 2026-08-20 |  |
+| [Return to Ojai](https://open.spotify.com/track/3g70GmoZQlHPOTIkPUxLd9) | [Catching Flies](https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ), [TEED](https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN) | [Return to Ojai](https://open.spotify.com/album/5HiSFg20JTQ5KTcD5Xsini) | 4:19 | 2026-08-20 | 2027-01-02 |
 | [Rev8617](https://open.spotify.com/track/0i3lQKL6ODCnegkzNGqCPB) | [Skee Mask](https://open.spotify.com/artist/2qwi0hBvI2GrbkurOnw3hZ) | [Compro](https://open.spotify.com/album/3yXIkSJWpudtgF0TZuB16U) | 3:44 | 2021-01-31 | 2022-06-29 |
 | [Ride At Dawn](https://open.spotify.com/track/55Q7oDS8Y4e6dYyqZKax7d) | [Above & Beyond](https://open.spotify.com/artist/10gzBoINW3cLJfZUka8Zoe), [Zoë Johnston](https://open.spotify.com/artist/3dWyWwLvZWsWtXZHhmAiFL) | [Ride At Dawn](https://open.spotify.com/album/7DiasgKMXc817JWAUi1org) | 2:53 | 2025-10-03 |  |
 | [Road](https://open.spotify.com/track/6kckNpuM5oXZrObLExRg6d) | [Lane 8](https://open.spotify.com/artist/27gtK7m9vYwCyJ04zz0kIb), [Arctic Lake](https://open.spotify.com/artist/0IEPb9ily3E5IAYMSkwtQ6) | [Brightest Lights](https://open.spotify.com/album/6EdbqQvOCialJuOjEEUlsL) | 3:58 | 2020-06-05\* |  |
@@ -307,6 +307,7 @@
 | [What's a Girl to Do](https://open.spotify.com/track/5N720bYInxSsiUDvBOLM3C) | [Fatima Yamaha](https://open.spotify.com/artist/7eZRt08LoDy0nfIS6OwyMP) | [A Girl Between Two Worlds](https://open.spotify.com/album/4MGNcuX4Vvhv2hhn1FwtDW) | 7:26 | 2020-06-12 | 2025-01-11 |
 | [When The Sun Bursts](https://open.spotify.com/track/0ymqsjwzrRptmRLsLULXiC) | [Catching Flies](https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ) | [Silver Linings](https://open.spotify.com/album/0JPGUlvwYA8enb1XhaUIbh) | 4:19 | 2020-06-05\* | 2022-07-28 |
 | [With You](https://open.spotify.com/track/1G5APoTLndLof2DsggGPzz) | [Alex Baker](https://open.spotify.com/artist/0U6Adu2ODsqB9urN7BslVo), [Hanging Valleys](https://open.spotify.com/artist/6KGv0PaZVxmtUozMBfsOaO) | [With You](https://open.spotify.com/album/2ALEn1ILPaPj885QMF9C4O) | 3:42 | 2025-04-17 |  |
+| [With You](https://open.spotify.com/track/23NsaeC0oKF5ki7gDXIMmb) | [Sound Quelle](https://open.spotify.com/artist/5mdTuNl23tON1WlsVbvD18), [Lily Denning](https://open.spotify.com/artist/3gY5phLoPwEPBcHXck53XX) | [Higher Note](https://open.spotify.com/album/0Jlm4EJqBKBUtm9sNtTwFe) | 4:11 | 2026-11-13 |  |
 | [Without You \- Original Mix](https://open.spotify.com/track/0uIhwubdgZm8f8WebdhtQQ) | [John Talabot](https://open.spotify.com/artist/1YvN5uOGQkHVUUlZUcnotD) | [Without You](https://open.spotify.com/album/00GWXlduqhosgQD8imNuE0) | 5:08 | 2020-06-12 | 2021-05-26 |
 | [WORRY.](https://open.spotify.com/track/4tb0xoNHvIhUsrx7GFcxzf) | [Catching Flies](https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ) | [WORRY.](https://open.spotify.com/album/687CLrjAQcz01r18Eo9bXn) | 4:03 | 2024-11-01 |  |
 | [Worth It](https://open.spotify.com/track/0eLkNPumzKxZED8L44g2G3) | [Moses Sumney](https://open.spotify.com/artist/5W10uJRsbt9bROJDKoI1Wn) | [Worth It](https://open.spotify.com/album/5mfyfEDClnj51NAnqH5yIO) | 3:05 | 2021-03-18 | 2021-05-27 |

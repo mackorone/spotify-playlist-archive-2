@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAauhLzgmvnkUCh+SzVP0Sba9B9flEa",
+  "snapshot_id": "AAAavMzfKS/A7bLoc8MO4O2qTYWS+8yi",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -3331,6 +3331,38 @@
       "duration_ms": 195471,
       "name": "Raise A Glass To New Year",
       "url": "https://open.spotify.com/track/74YsmDOvlGHOEd94fEdPLq"
+    },
+    {
+      "added_at": "2027-01-01 18:20:05",
+      "album": {
+        "name": "Te Falta Verdade",
+        "url": "https://open.spotify.com/album/5KwCqZqf2FWGG8P55dhy7p"
+      },
+      "artists": [
+        {
+          "name": "RAPHA CAMELO",
+          "url": "https://open.spotify.com/artist/4rAGmMQdavjk8pIexzzDbN"
+        }
+      ],
+      "duration_ms": 225750,
+      "name": "Te Falta Verdade",
+      "url": "https://open.spotify.com/track/4D1JkrlvykZhG0HRXL8Vax"
+    },
+    {
+      "added_at": "2027-01-01 18:20:06",
+      "album": {
+        "name": "Stupida domenica",
+        "url": "https://open.spotify.com/album/0U3XrBlzXYxr2sLYHhCKkk"
+      },
+      "artists": [
+        {
+          "name": "Tommaso Giusti",
+          "url": "https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a"
+        }
+      ],
+      "duration_ms": 162800,
+      "name": "Stupida domenica",
+      "url": "https://open.spotify.com/track/4I41rIoc9tKkHk37oBAmLZ"
     }
   ],
   "unique_name": "New Indie Music",

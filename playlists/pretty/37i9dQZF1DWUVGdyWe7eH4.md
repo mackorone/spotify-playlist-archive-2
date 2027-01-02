@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUVGdyWe7eH4.md) - [plain]
 
 > Cozy instrumental fantasy vibes for your study session.
 
-[Spotify](https://open.spotify.com/user/spotify) - 58 likes - 60 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 190 likes - 60 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

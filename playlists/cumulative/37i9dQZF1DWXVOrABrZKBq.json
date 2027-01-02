@@ -4854,7 +4854,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 173324,
       "name": "Devin Booker",
       "url": "https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT"
@@ -10302,7 +10302,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-15",
+      "date_removed": null,
       "duration_ms": 150679,
       "name": "Marsellus Wallace",
       "url": "https://open.spotify.com/track/1bvYpfabzNITCIx3xr0dfC"
@@ -13428,6 +13428,24 @@
       "duration_ms": 182559,
       "name": "Poupette",
       "url": "https://open.spotify.com/track/3eWusNcbxRcHPCSJlFjB2O"
+    },
+    {
+      "album": {
+        "name": "Poup\u00e9e",
+        "url": "https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0"
+      },
+      "artists": [
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201230,
+      "name": "Poup\u00e9e",
+      "url": "https://open.spotify.com/track/1n5gBpAwupaKQlPUdW9wVB"
     },
     {
       "album": {

@@ -60,6 +60,24 @@
     {
       "album": {
         "name": "Amado Carrillo",
+        "url": "https://open.spotify.com/album/52TV7yo01f6m8F9ejXGfti"
+      },
+      "artists": [
+        {
+          "name": "El Komander",
+          "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140750,
+      "name": "Amado Carrillo",
+      "url": "https://open.spotify.com/track/0TEcvSj84bBs8DwXeIHEpR"
+    },
+    {
+      "album": {
+        "name": "Amado Carrillo",
         "url": "https://open.spotify.com/album/06flLCpK0Kb4C06j3Z1eYV"
       },
       "artists": [
@@ -70,7 +88,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 140750,
       "name": "Amado Carrillo",
       "url": "https://open.spotify.com/track/227X7GnGSMjX57IbSTSZmX"

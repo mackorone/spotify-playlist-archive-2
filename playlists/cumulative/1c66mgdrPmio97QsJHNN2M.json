@@ -9969,6 +9969,24 @@
     },
     {
       "album": {
+        "name": "Yours Faithfully",
+        "url": "https://open.spotify.com/album/7oDVVQVjUEI7CbKQp1VIkK"
+      },
+      "artists": [
+        {
+          "name": "OneNamedPeter",
+          "url": "https://open.spotify.com/artist/5EUbQiDdmrCT0DY3JKebv7"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198500,
+      "name": "Click",
+      "url": "https://open.spotify.com/track/3o0sfERZ8D0ODiwaxVu0z7"
+    },
+    {
+      "album": {
         "name": "Close by the heart",
         "url": "https://open.spotify.com/album/0jefqQ97JARoqbvqsnxNot"
       },
@@ -11630,7 +11648,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 163607,
       "name": "Crystal Christmas",
       "url": "https://open.spotify.com/track/0fkBh8EJMjZGPzaFEuGGBA"
@@ -27531,6 +27549,24 @@
     },
     {
       "album": {
+        "name": "I'm Ready Now for Good Times to Start",
+        "url": "https://open.spotify.com/album/0kITcQVYKiSjzBXRwPiIx0"
+      },
+      "artists": [
+        {
+          "name": "Dwayne",
+          "url": "https://open.spotify.com/artist/4Fkrc3E27PvGz0ng0t3lrf"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220985,
+      "name": "I'm Ready Now for Good Times to Start",
+      "url": "https://open.spotify.com/track/0CD2O9pSr8lMqKhUnL8QVa"
+    },
+    {
+      "album": {
         "name": "I'm Scared",
         "url": "https://open.spotify.com/album/0MktNoLt3y1N6iaGeVKxHb"
       },
@@ -27888,7 +27924,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 166282,
       "name": "If You're Happy And You Know It",
       "url": "https://open.spotify.com/track/49zEj34PwUcW3sQFZVMVDk"
@@ -30668,7 +30704,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 205258,
       "name": "Lady Di",
       "url": "https://open.spotify.com/track/3xisaLafTyDVoQOaJQOHu4"
@@ -31122,7 +31158,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 168000,
       "name": "Lavender Clouds",
       "url": "https://open.spotify.com/track/3dg3Eefuwa8heHChGDI9Iw"
@@ -39762,7 +39798,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 136666,
       "name": "Not The Same Soul",
       "url": "https://open.spotify.com/track/6zM32JvDuJ6Va6ZULHBcAl"
@@ -44812,7 +44848,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 150500,
       "name": "Queens",
       "url": "https://open.spotify.com/track/1hBlH795KtvFUjTd1qgD7W"
@@ -46351,6 +46387,28 @@
     },
     {
       "album": {
+        "name": "Rise Again",
+        "url": "https://open.spotify.com/album/6UjufxXOOMvYvVc4HiCUop"
+      },
+      "artists": [
+        {
+          "name": "Marlov",
+          "url": "https://open.spotify.com/artist/6KIxmSNLh3R34fonYarNX6"
+        },
+        {
+          "name": "Deima",
+          "url": "https://open.spotify.com/artist/4pWS7BTmoxR3KNXa4YFVKY"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179124,
+      "name": "Rise Again",
+      "url": "https://open.spotify.com/track/7KrVayOUgG6zvBJsZRiW6a"
+    },
+    {
+      "album": {
         "name": "Rise Like Fire",
         "url": "https://open.spotify.com/album/4Vj3XPXOOOpzY3Vjei7fas"
       },
@@ -46478,7 +46536,7 @@
       ],
       "date_added": "2025-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 211698,
       "name": "Roar (Instrumental)",
       "url": "https://open.spotify.com/track/5Pu3DsBzhrdr33ZV7oHxzB"
@@ -48614,7 +48672,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 174396,
       "name": "She Ain't Even Real",
       "url": "https://open.spotify.com/track/3tjyTh42UG4z7T7zajwSra"
@@ -51826,7 +51884,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 153900,
       "name": "Storm A-Coming",
       "url": "https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA"
@@ -60488,7 +60546,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 170817,
       "name": "Vital",
       "url": "https://open.spotify.com/track/6nwgWplnlzm3GumA4Qxaas"
@@ -62526,7 +62584,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 187390,
       "name": "Where did you go ?",
       "url": "https://open.spotify.com/track/1wwx5RXn7d982ndARPu8S3"
@@ -65234,7 +65292,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 256079,
       "name": "You're my Christmas Wish!",
       "url": "https://open.spotify.com/track/0zCUVgVCWbjf0z53BsjbBk"

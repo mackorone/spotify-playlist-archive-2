@@ -4,7 +4,7 @@
 
 > solo le tracce con l'aura migliore 👾 Don Pero in cover
 
-1,412 songs - 2 day 17 hr 52 min
+1,413 songs - 2 day 17 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -781,7 +781,7 @@
 | [Mon Amour](https://open.spotify.com/track/32MSyU9DbEBSmUGQWJm9Q4) | [PRINCIPE](https://open.spotify.com/artist/4HMDZbjY9Z61hRXh4ggzPH) | [Mon Amour](https://open.spotify.com/album/1k9M6MbGeVeSmDCB5BRKix) | 2:17 | 2025-11-13 | 2026-01-16 |
 | [MON AMOUR](https://open.spotify.com/track/7qTjqNsPs7q695006WGLuN) | [SaintPaul](https://open.spotify.com/artist/6xg4tPVaXpFnl8Y7ejHSVT) | [MON AMOUR](https://open.spotify.com/album/5UPDDAJK5nG58V7NvrOipw) | 3:16 | 2025-09-04 | 2025-10-17 |
 | [Mondo Fiorito](https://open.spotify.com/track/4N8drGsZx0X0vMyqgpE8GI) | [Lea Gavino](https://open.spotify.com/artist/5MQsxFq3dAF5ujx3DJjiCL) | [Mondo Fiorito / Figli](https://open.spotify.com/album/61LlDLOsyCKvph4asP7kwt) | 2:33 | 2025-10-09 | 2025-12-05 |
-| [MONDO NUOVO \(feat\. fil, SELMI & Sairo\)](https://open.spotify.com/track/1VhVjtTujywwxS7lutlBcM) | [TALEA](https://open.spotify.com/artist/1QPMclfrcuAtIuKgXmvP00), [fil](https://open.spotify.com/artist/2Dgp0r5wvNCnj5XdvGaK7u), [SELMI](https://open.spotify.com/artist/52ckPP690n7mGS4jQIDbys), [Sairo](https://open.spotify.com/artist/38ghVFP8xwyGcMQET8kA7L) | [MOLTI MODI DI ESSERE UMANI](https://open.spotify.com/album/07F5bFeCRLSGycjmxaMinf) | 3:13 | 2026-11-05 |  |
+| [MONDO NUOVO \(feat\. fil, SELMI & Sairo\)](https://open.spotify.com/track/1VhVjtTujywwxS7lutlBcM) | [TALEA](https://open.spotify.com/artist/1QPMclfrcuAtIuKgXmvP00), [fil](https://open.spotify.com/artist/2Dgp0r5wvNCnj5XdvGaK7u), [SELMI](https://open.spotify.com/artist/52ckPP690n7mGS4jQIDbys), [Sairo](https://open.spotify.com/artist/38ghVFP8xwyGcMQET8kA7L) | [MOLTI MODI DI ESSERE UMANI](https://open.spotify.com/album/07F5bFeCRLSGycjmxaMinf) | 3:13 | 2026-11-05 | 2027-01-02 |
 | [Monete e bottoni](https://open.spotify.com/track/3MVod6kqB2E2VU1xrK9Hyj) | [centomilacarie](https://open.spotify.com/artist/0SqAMjiB62nTuKn7DHctSa) | [Monete e bottoni](https://open.spotify.com/album/2ABh9W1UkXpNfCHkvrs2hB) | 3:14 | 2026-09-24 | 2026-10-30 |
 | [Moonlight \(feat\. Tony Boy\)](https://open.spotify.com/track/3QiRgLsRUWrErKPrWiD3NS) | [Sfera Ebbasta](https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [PUROSANGUE](https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw) | 3:13 | 2026-11-19 |  |
 | [MORIRE DI ME](https://open.spotify.com/track/0zaHyWplrMOq51H7bShC4e) | [Flaza](https://open.spotify.com/artist/5jnf9se8FZG6U9NeP6r1fH) | [MORIRE DI ME](https://open.spotify.com/album/0lTQnegcGdJiLW5l6FLja3) | 3:01 | 2026-04-30 | 2026-05-22 |
@@ -1252,6 +1252,7 @@
 | [Testa o Croce](https://open.spotify.com/track/3YrI7ZCMy655cpdMQUWCoE) | [Mose](https://open.spotify.com/artist/6MxxMir5Ey3h9QxsGDfg4L) | [Testa o Croce](https://open.spotify.com/album/42c4lSMW3xF0ilUS65Kw38) | 2:27 | 2024-07-04 | 2024-10-18 |
 | [TESTACODA](https://open.spotify.com/track/4ZDBuHhuqmW4591082AfNr) | [Werdn](https://open.spotify.com/artist/3nHhNTw0xLkmgPbbTJ3HqC) | [TESTACODA](https://open.spotify.com/album/4wLiHRAD0lMpPAiAGoZYdE) | 2:42 | 2025-01-23 | 2025-04-01 |
 | [TI AMO E NON LO SAI](https://open.spotify.com/track/5qJxdzS42qg8quay4i4kZE) | [Berna](https://open.spotify.com/artist/62uNuiJTDTVObzXP4gQLXT) | [TI AMO E NON LO SAI](https://open.spotify.com/album/2o6QoLo9MSGFa6vRYwFYLU) | 2:28 | 2023-06-08 | 2023-06-16 |
+| [Ti amo ti odio](https://open.spotify.com/track/7pJlTBo3Xj2CzZtSfXzKqf) | [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [CURA](https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n) | 3:13 | 2027-01-02 |  |
 | [Ti capita mai ?](https://open.spotify.com/track/7sSnuo46bJGN0J5JWuidjX) | [Ludovica Caniglia](https://open.spotify.com/artist/6TT6vgXfMLov8l1gUqgRhe) | [Ti capita mai ?](https://open.spotify.com/album/171tZsXcKhSQh0TlIcl0cS) | 3:17 | 2025-10-30 | 2025-11-14 |
 | [ti ho cercata \(felicità\)](https://open.spotify.com/track/6mRL0OobMlS8E8oiQq4EcX) | [sangiovanni](https://open.spotify.com/artist/7dL0nOHwnSAsNAwpkPSGWP) | [ti ho cercata \(felicità\)](https://open.spotify.com/album/7EoXAfQj0sL4LTPqFxObig) | 3:23 | 2026-09-24 | 2026-10-30 |
 | [TI HO VISTO ENTRARE NELLA MIA VITA](https://open.spotify.com/track/01zwb3TqJG9A6rZlxBsoiF) | [Carla Hero](https://open.spotify.com/artist/75zVVFZrepdsKuXaKDvJWu) | [TI HO VISTO ENTRARE NELLA MIA VITA](https://open.spotify.com/album/12l8jpz0HIffBdQZjHJNRN) | 3:44 | 2026-06-18 | 2026-07-10 |

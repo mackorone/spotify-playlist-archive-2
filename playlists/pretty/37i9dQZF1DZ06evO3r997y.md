@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3r997y.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,372 likes - 39 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,372 likes - 39 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,29 +23,29 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3r997y.md) - [plain]
 | 13 | [Esquisse](https://open.spotify.com/track/28dtGCWRS4qTSbXr4h4Oop) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s) | 5:08 |
 | 14 | [Magie Magie](https://open.spotify.com/track/0ihmL4DaZLwHt8pZ3gWEJO) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Journey](https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf) | 4:06 |
 | 15 | [君の花を祈ろう](https://open.spotify.com/track/53kyRMOGMctpR9swDSGolZ) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [STYLE](https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n) | 4:19 |
-| 16 | [V!vace](https://open.spotify.com/track/06NDHdW5y0kZiNrMk69knd) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 4:11 |
+| 16 | [Follow me!](https://open.spotify.com/track/47btcjhmHRTzTdcy98g9Cy) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 4:22 |
 | 17 | [青の一コマ](https://open.spotify.com/track/1by4qBYSNksXBnmZGEehZU) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:20 |
 | 18 | [Dear Doze Days](https://open.spotify.com/track/7CqlLEZpUu2cZRo8I9Aywz) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Journey](https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf) | 4:20 |
 | 19 | [INNOCENT](https://open.spotify.com/track/4MaXnvZ72Rs9aSCGzKw4Yc) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [STYLE](https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n) | 4:01 |
-| 20 | [Follow me!](https://open.spotify.com/track/47btcjhmHRTzTdcy98g9Cy) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 4:22 |
-| 21 | [Oxidation](https://open.spotify.com/track/6xEJPEwO6OGs1onc86eEZz) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4) | 3:24 |
+| 20 | [V!vace](https://open.spotify.com/track/06NDHdW5y0kZiNrMk69knd) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 4:11 |
+| 21 | [トウメイナユメ](https://open.spotify.com/track/700tLYWjHvCHphUil0BUMU) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4) | 4:17 |
 | 22 | [any if](https://open.spotify.com/track/28bvEQdgCoc2V8PTaTABEY) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Journey](https://open.spotify.com/album/42V5bMew9rzNjiFWFlOjQf) | 4:34 |
 | 23 | [Drawing a Wish](https://open.spotify.com/track/4POrGeDbLIDolkVFYLLa2h) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Style](https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T) | 3:15 |
-| 24 | [深夜センチメンタル](https://open.spotify.com/track/4zUI6XcVepqlR3ieJzQO77) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 3:31 |
-| 25 | [トウメイナユメ](https://open.spotify.com/track/700tLYWjHvCHphUil0BUMU) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4) | 4:17 |
+| 24 | [Shinya Sentimental](https://open.spotify.com/track/0Dldbowt1gRRcvLufi5VmB) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/0PcUc7jSq3jpnS94QO50A5) | 3:31 |
+| 25 | [Oxidation](https://open.spotify.com/track/6xEJPEwO6OGs1onc86eEZz) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4) | 3:24 |
 | 26 | [HYPE ALIVE](https://open.spotify.com/track/28L7x5dJ7BmMUkieFUdCep) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [光よ、僕に。](https://open.spotify.com/album/3Ai4Zc0mhEjrTS4pVOQ6U3) | 3:00 |
-| 27 | [Swinging Heart](https://open.spotify.com/track/28T5PGEqP87KsxjSrxGVCp) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Style](https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T) | 3:29 |
+| 27 | [Fly\-High\-Five!](https://open.spotify.com/track/5CX6WiubZWii0jT6Ab4SxW) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [STYLE](https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n) | 4:24 |
 | 28 | [The One](https://open.spotify.com/track/6eWwKlCu96JP5cF3Exm7U5) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kaleidoscope](https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8) | 4:55 |
 | 29 | [Dead or Call My Name](https://open.spotify.com/track/4rk3uryIHj14r7DAbxV3cr) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s) | 3:51 |
-| 30 | [FLAMES](https://open.spotify.com/track/43fyRZedN2kshQCs1NxZAL) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:29 |
+| 30 | [Rock the Floor](https://open.spotify.com/track/7yw41qtxrLnpgadBA46UYr) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:36 |
 | 31 | [Closer](https://open.spotify.com/track/1Gq61CqMgCHjUiMsOGrSV8) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Desire Again](https://open.spotify.com/album/3fxrUdvYmXVYcDrdmsj2m8) | 3:18 |
 | 32 | [Crescent Lullaby \- Akari Kito Billboard Live 2026 2nd Stage](https://open.spotify.com/track/28Lx2pnfHGZ5vsK3JG2vkO) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Akari Kito Billboard Live 2026](https://open.spotify.com/album/6LGlanfxVFzvXHoDfxLsua) | 4:00 |
 | 33 | [Dive to World](https://open.spotify.com/track/1HrWiTSiesllvIPvc74QzQ) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/2kiGoOf0UO5KQWadmu8cA4) | 3:35 |
-| 34 | [Rock the Floor](https://open.spotify.com/track/7yw41qtxrLnpgadBA46UYr) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:36 |
+| 34 | [FLAMES](https://open.spotify.com/track/43fyRZedN2kshQCs1NxZAL) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:29 |
 | 35 | [23時の春雷少女 Live at 名古屋市公会堂 2020/10/3](https://open.spotify.com/track/6UlS8qU6OyXMHI7LkiwyhR) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [鬼頭明里 1st LIVE TOUR「Colorful Closet」Stream Selection](https://open.spotify.com/album/6QVsSElEJnjlZO0uNqUfzE) | 4:18 |
 | 36 | [マンガ＝超ヴァイブル \(feat\. 緒方恵美 & 鬼頭明里\)](https://open.spotify.com/track/2Nfu4bapsMgcsaT0G8MgSv) | [ANCHOR](https://open.spotify.com/artist/2fviXTiNm3w2YSp6qYdnlh), [Megumi Ogata](https://open.spotify.com/artist/2j8sQGmlCNu84Hm1KzmUMH), [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [マンガ＝超ヴァイブル \(feat\. 緒方恵美 & 鬼頭明里\)](https://open.spotify.com/album/2zczWnJd08hK0nGsaoOHWA) | 3:52 |
 | 37 | [キャンバス](https://open.spotify.com/track/7yMgWOUXKbj6wgx6AsEr13) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:58 |
 | 38 | [キミのとなりで Live at 名古屋市公会堂 2020/10/3](https://open.spotify.com/track/1NmGeXILbZ0MWQPH3bJHr8) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [鬼頭明里 1st LIVE TOUR「Colorful Closet」Stream Selection](https://open.spotify.com/album/6QVsSElEJnjlZO0uNqUfzE) | 4:53 |
 | 39 | [Unchained mind](https://open.spotify.com/track/4MAUb2zvJmGD3q2MsoKNql) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Give Me Five!](https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW) | 3:45 |
 
-Snapshot ID: `azRJgAAAAADgCHdhQSPq+AEoPi59yGsB`
+Snapshot ID: `azWbAAAAAABfeHO7Q9kK3DfZmxUIiXv6`

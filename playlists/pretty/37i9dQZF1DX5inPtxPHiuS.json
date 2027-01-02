@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Disfruta con los grandes del rock colombiano! Foto: Aterciopelados",
-  "num_followers": 91533,
+  "num_followers": 91532,
   "original_name": "Rock Colombia",
   "owner": {
     "name": "Spotify",
@@ -547,22 +547,6 @@
     {
       "added_at": "2026-12-11 05:02:39",
       "album": {
-        "name": "El Reflejo",
-        "url": "https://open.spotify.com/album/6VawC8yDOjAfD168H2a3Vo"
-      },
-      "artists": [
-        {
-          "name": "Ekhymosis",
-          "url": "https://open.spotify.com/artist/4gOoiVWzfjPtXK3ohuEy0M"
-        }
-      ],
-      "duration_ms": 218700,
-      "name": "El Reflejo",
-      "url": "https://open.spotify.com/track/1HcYDA5dwLeWHVTmNQf6XO"
-    },
-    {
-      "added_at": "2026-12-11 05:02:39",
-      "album": {
         "name": "Te Valgo",
         "url": "https://open.spotify.com/album/3kmz323e83bfjWbXuRVcAk"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 198545,
       "name": "Te Valgo",
       "url": "https://open.spotify.com/track/6ZaupuaHRssvSlkz9NrD4p"
+    },
+    {
+      "added_at": "2026-12-11 05:02:39",
+      "album": {
+        "name": "El Reflejo",
+        "url": "https://open.spotify.com/album/6VawC8yDOjAfD168H2a3Vo"
+      },
+      "artists": [
+        {
+          "name": "Ekhymosis",
+          "url": "https://open.spotify.com/artist/4gOoiVWzfjPtXK3ohuEy0M"
+        }
+      ],
+      "duration_ms": 218700,
+      "name": "El Reflejo",
+      "url": "https://open.spotify.com/track/1HcYDA5dwLeWHVTmNQf6XO"
     },
     {
       "added_at": "2026-12-11 05:02:39",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-12-11 05:02:39",
       "album": {
-        "name": "Sed",
-        "url": "https://open.spotify.com/album/0G7nexrpLnddOAHIoyEIxn"
-      },
-      "artists": [
-        {
-          "name": "Lucio Feuillet",
-          "url": "https://open.spotify.com/artist/5cV9Dza9Slv8jlGAzYYiCy"
-        }
-      ],
-      "duration_ms": 299116,
-      "name": "Sed",
-      "url": "https://open.spotify.com/track/5NIiEaXpBzGAUVNPwWqZJg"
-    },
-    {
-      "added_at": "2026-12-11 05:02:39",
-      "album": {
         "name": "Rocal",
         "url": "https://open.spotify.com/album/4ihD17BMxTDcCfwcC2TlfC"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 197886,
       "name": "Prende",
       "url": "https://open.spotify.com/track/1MkRoo0Vr7Ol8BMQ6bMbGs"
+    },
+    {
+      "added_at": "2026-12-11 05:02:39",
+      "album": {
+        "name": "Sed",
+        "url": "https://open.spotify.com/album/0G7nexrpLnddOAHIoyEIxn"
+      },
+      "artists": [
+        {
+          "name": "Lucio Feuillet",
+          "url": "https://open.spotify.com/artist/5cV9Dza9Slv8jlGAzYYiCy"
+        }
+      ],
+      "duration_ms": 299116,
+      "name": "Sed",
+      "url": "https://open.spotify.com/track/5NIiEaXpBzGAUVNPwWqZJg"
     },
     {
       "added_at": "2026-12-11 05:02:39",
@@ -831,22 +831,6 @@
     {
       "added_at": "2026-12-11 05:02:39",
       "album": {
-        "name": "El Silencio",
-        "url": "https://open.spotify.com/album/7oMs3PmmJsccmhFWImH8wE"
-      },
-      "artists": [
-        {
-          "name": "Encarta 98",
-          "url": "https://open.spotify.com/artist/28Am1s75o5KAGaAwCQ22mv"
-        }
-      ],
-      "duration_ms": 340017,
-      "name": "El Silencio",
-      "url": "https://open.spotify.com/track/1C6NglWjiovt1lUrITZEIo"
-    },
-    {
-      "added_at": "2026-12-11 05:02:39",
-      "album": {
         "name": "Estallados",
         "url": "https://open.spotify.com/album/0bKbPtDXlXn07olVlaIAnr"
       },
@@ -859,6 +843,22 @@
       "duration_ms": 270000,
       "name": "Estallados",
       "url": "https://open.spotify.com/track/3FO2k1oUkFBsU63BqVIGRS"
+    },
+    {
+      "added_at": "2026-12-11 05:02:39",
+      "album": {
+        "name": "El Silencio",
+        "url": "https://open.spotify.com/album/7oMs3PmmJsccmhFWImH8wE"
+      },
+      "artists": [
+        {
+          "name": "Encarta 98",
+          "url": "https://open.spotify.com/artist/28Am1s75o5KAGaAwCQ22mv"
+        }
+      ],
+      "duration_ms": 340017,
+      "name": "El Silencio",
+      "url": "https://open.spotify.com/track/1C6NglWjiovt1lUrITZEIo"
     },
     {
       "added_at": "2026-12-11 05:02:39",
@@ -983,6 +983,22 @@
     {
       "added_at": "2026-12-11 05:02:39",
       "album": {
+        "name": "Piel de Cobre",
+        "url": "https://open.spotify.com/album/4zYOTjZnyKCWLfqi91QbTx"
+      },
+      "artists": [
+        {
+          "name": "Kraken",
+          "url": "https://open.spotify.com/artist/5jpxHIXfXFhFje656LMlpC"
+        }
+      ],
+      "duration_ms": 278360,
+      "name": "Lenguaje de Mi Piel",
+      "url": "https://open.spotify.com/track/2OzYLQAGN7VY1e3HEkvlzU"
+    },
+    {
+      "added_at": "2026-12-11 05:02:39",
+      "album": {
         "name": "Perro Come Perro",
         "url": "https://open.spotify.com/album/7Bww9cUgtmlbdXpkSWp67A"
       },
@@ -999,22 +1015,6 @@
       "duration_ms": 197334,
       "name": "Perro Come Perro",
       "url": "https://open.spotify.com/track/6yFINQXuZLwCLgfHCtv2sv"
-    },
-    {
-      "added_at": "2026-12-11 05:02:39",
-      "album": {
-        "name": "Alg\u00fan Contexto",
-        "url": "https://open.spotify.com/album/1Tx2sSctUPvcy544ZgvM4a"
-      },
-      "artists": [
-        {
-          "name": "Armenia",
-          "url": "https://open.spotify.com/artist/4FmrAtWfKHAIysakSpmatx"
-        }
-      ],
-      "duration_ms": 174939,
-      "name": "Alg\u00fan Contexto",
-      "url": "https://open.spotify.com/track/2sDpADDQsdwl9VFQdhbcm1"
     }
   ],
   "unique_name": "Rock Colombia",

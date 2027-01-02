@@ -1,6 +1,6 @@
 {
   "description": "O R&B com tempero e gostinho brasileiro para voc\u00ea ouvir. Foto: Yan Cloud, Ryan Fidelis",
-  "num_followers": 192534,
+  "num_followers": 192545,
   "original_name": "R&B Brasil",
   "owner": {
     "name": "Spotify",
@@ -707,6 +707,22 @@
     {
       "added_at": "2026-12-22 13:36:36",
       "album": {
+        "name": "Que Confus\u00e3o, Amor - Spotify Singles",
+        "url": "https://open.spotify.com/album/0EWMAQNKdQnyvlumh8GOEF"
+      },
+      "artists": [
+        {
+          "name": "Bela Maria",
+          "url": "https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv"
+        }
+      ],
+      "duration_ms": 174417,
+      "name": "Que Confus\u00e3o, Amor - Spotify Singles",
+      "url": "https://open.spotify.com/track/5ZXuUeesGs5adylptucGn6"
+    },
+    {
+      "added_at": "2026-12-22 13:36:36",
+      "album": {
         "name": "Toda Minha Vida Dedico A Te Amar",
         "url": "https://open.spotify.com/album/3J4fJ7Z7H4bHFQPTzAICwT"
       },
@@ -727,22 +743,6 @@
       "duration_ms": 170000,
       "name": "Onde Mora O Teu Desejo",
       "url": "https://open.spotify.com/track/7eNj4C8zycfCk4Uj0n1KX6"
-    },
-    {
-      "added_at": "2026-12-22 13:36:36",
-      "album": {
-        "name": "Que Confus\u00e3o, Amor - Spotify Singles",
-        "url": "https://open.spotify.com/album/0EWMAQNKdQnyvlumh8GOEF"
-      },
-      "artists": [
-        {
-          "name": "Bela Maria",
-          "url": "https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv"
-        }
-      ],
-      "duration_ms": 174417,
-      "name": "Que Confus\u00e3o, Amor - Spotify Singles",
-      "url": "https://open.spotify.com/track/5ZXuUeesGs5adylptucGn6"
     },
     {
       "added_at": "2026-12-22 13:36:36",

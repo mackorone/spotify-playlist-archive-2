@@ -828,7 +828,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 85333,
       "name": "Pursuing My True Self",
       "url": "https://open.spotify.com/track/6jo9qbCPbl2fjoUFNXM48G"
@@ -1280,6 +1280,24 @@
       "duration_ms": 260679,
       "name": "\u30ab\u30bf\u30de\u30ea\u30aa\u30f3\u30b6\u30c9\u30a5\u30f3",
       "url": "https://open.spotify.com/track/3FBTQuDHKqO35Tbu8yElfK"
+    },
+    {
+      "album": {
+        "name": "\u30e2\u30f3\u30b9\u30bf\u30fc\u30cf\u30f3\u30bf\u30fc\u30e9\u30a4\u30ba \u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
+        "url": "https://open.spotify.com/album/6C3H0enK3G3BbSqnvR3TpN"
+      },
+      "artists": [
+        {
+          "name": "\u88cf\u8c37\u73b2\u592e",
+          "url": "https://open.spotify.com/artist/50lUudPsXCGEe4dn6aKTdb"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240480,
+      "name": "\u30ab\u30e0\u30e9\u7953\u3048\u6b4c",
+      "url": "https://open.spotify.com/track/15oqxn7qJwvwYml5p61g3f"
     },
     {
       "album": {

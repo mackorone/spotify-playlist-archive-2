@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-96 songs - 5 hr 40 min
+97 songs - 5 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,7 +64,8 @@
 | [Mammas Don't Let Your Babies Grow Up to Be Cowboys \- Live at Nassau Coliseum, Uniondale, NY \- March 1990](https://open.spotify.com/track/4yxlMScRJzhghqmccPhgQP) | [The Highwaymen](https://open.spotify.com/artist/6e7QpHYqEiyJGiM98IysLa), [Willie Nelson](https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3), [Johnny Cash](https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x), [Waylon Jennings](https://open.spotify.com/artist/7wCjDgV6nqBsHguQXPAaIM), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Live \- American Outlaws](https://open.spotify.com/album/3chopONx6vQ8Ky4q5xqtbR) | 2:27 | 2024-09-30 |  |
 | [Me and Bobby McGee](https://open.spotify.com/track/5iHj1kYn5Biw6SFtnkSiAr) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Those Were the Days](https://open.spotify.com/album/4afclf1PXcwWZYU1B1wie1) | 3:51 | 2026-09-18 | 2026-09-19 |
 | [Me and Bobby McGee](https://open.spotify.com/track/5GDiNqMe76rDS5ZgPaI03R) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [The Essential Kris Kristofferson](https://open.spotify.com/album/0gGq5EiYpLZaJNYwEoPRY3) | 4:20 | 2024-09-30 | 2026-01-15 |
-| [Me and Bobby McGee](https://open.spotify.com/track/68p2wVoGWkDKGJtdsRZDP6) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Kristofferson](https://open.spotify.com/album/4HN8SWymMSOxquR6wY2vke) | 4:24 | 2026-01-15 |  |
+| [Me and Bobby McGee](https://open.spotify.com/track/4TeHK3Qa4GwGRZAt6YBbPZ) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Kristofferson](https://open.spotify.com/album/7eK1jlJMyUTNTcpAms9vZu) | 4:24 | 2027-01-02 |  |
+| [Me and Bobby McGee](https://open.spotify.com/track/68p2wVoGWkDKGJtdsRZDP6) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Kristofferson](https://open.spotify.com/album/4HN8SWymMSOxquR6wY2vke) | 4:24 | 2026-01-15 | 2027-01-02 |
 | [Me and Bobby McGee \- Live at Nassau Coliseum, Uniondale, NY \- March 1990](https://open.spotify.com/track/0Hb9GMc1lWt8FTnBCzELtr) | [The Highwaymen](https://open.spotify.com/artist/6e7QpHYqEiyJGiM98IysLa), [Willie Nelson](https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3), [Johnny Cash](https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x), [Waylon Jennings](https://open.spotify.com/artist/7wCjDgV6nqBsHguQXPAaIM), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Live \- American Outlaws](https://open.spotify.com/album/3chopONx6vQ8Ky4q5xqtbR) | 4:56 | 2024-09-30 |  |
 | [Nobody Wins](https://open.spotify.com/track/7FpRYdpA3Qg3c0Q1ZXN905) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [The Austin Sessions](https://open.spotify.com/album/32A8UJ6MXprzzhpLA9J2hA) | 4:06 | 2026-04-22 | 2026-12-28 |
 | [On My Way to Heaven](https://open.spotify.com/track/3jxm3qgTSupK8sjlqgqPl6) | [Tanya Tucker](https://open.spotify.com/artist/7dmeVSH4lJqxXU7C87dKIB), [Dennis Quaid](https://open.spotify.com/artist/4Xc8wZYmacomrp1afX6ajP), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [On My Way to Heaven](https://open.spotify.com/album/33cycgV7UVqjr7S4qxGRXP) | 4:09 | 2026-06-28 |  |

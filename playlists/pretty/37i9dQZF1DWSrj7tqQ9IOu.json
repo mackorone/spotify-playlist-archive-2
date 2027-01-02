@@ -1,6 +1,6 @@
 {
   "description": "Les \u00e9ditos Spotify vous pr\u00e9sentent leurs coups de c\u0153ur des mois de Novembre et D\u00e9cembre 2026.",
-  "num_followers": 401063,
+  "num_followers": 401057,
   "original_name": "Coups de c\u0153ur de l'\u00e9quipe \u00e9ditoriale : Novembre & D\u00e9cembre 2026",
   "owner": {
     "name": "Spotify",
@@ -155,22 +155,6 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
-        "name": "WORLDWIDE",
-        "url": "https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup"
-      },
-      "artists": [
-        {
-          "name": "PAWSA",
-          "url": "https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS"
-        }
-      ],
-      "duration_ms": 237151,
-      "name": "WORLDWIDE",
-      "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
         "name": "FC vs. KP",
         "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
       },
@@ -187,6 +171,22 @@
       "duration_ms": 164307,
       "name": "Flaurrr",
       "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
+        "name": "WORLDWIDE",
+        "url": "https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup"
+      },
+      "artists": [
+        {
+          "name": "PAWSA",
+          "url": "https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS"
+        }
+      ],
+      "duration_ms": 237151,
+      "name": "WORLDWIDE",
+      "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
     },
     {
       "added_at": "2026-12-31 23:00:49",
@@ -323,22 +323,6 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
-        "name": "PLAN B",
-        "url": "https://open.spotify.com/album/3E0ahKh2jLZA3R7hgEPVNu"
-      },
-      "artists": [
-        {
-          "name": "Alpha Wann",
-          "url": "https://open.spotify.com/artist/7yeFMUrYTY5cAZx0GKXnti"
-        }
-      ],
-      "duration_ms": 184226,
-      "name": "PLAN B",
-      "url": "https://open.spotify.com/track/3FJ2zRiOvv1ADkvpvWGIO9"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
         "name": "les solitudes extr\u00eames",
         "url": "https://open.spotify.com/album/7MWKgRebujrZsGumgrF1RZ"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 233452,
       "name": "les solitudes extr\u00eames",
       "url": "https://open.spotify.com/track/558N9BuWPKmkck0jBu3B3P"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
+        "name": "PLAN B",
+        "url": "https://open.spotify.com/album/3E0ahKh2jLZA3R7hgEPVNu"
+      },
+      "artists": [
+        {
+          "name": "Alpha Wann",
+          "url": "https://open.spotify.com/artist/7yeFMUrYTY5cAZx0GKXnti"
+        }
+      ],
+      "duration_ms": 184226,
+      "name": "PLAN B",
+      "url": "https://open.spotify.com/track/3FJ2zRiOvv1ADkvpvWGIO9"
     },
     {
       "added_at": "2026-12-31 23:00:49",
@@ -427,22 +427,6 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
-        "name": "Senro",
-        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
-      },
-      "artists": [
-        {
-          "name": "Mei Semones",
-          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
-        }
-      ],
-      "duration_ms": 308933,
-      "name": "Senro",
-      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
         "name": "Rendez-vous avec toi / Rendez-vous in your arms",
         "url": "https://open.spotify.com/album/2mROGvypd4sVFJ4p8OrGAw"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 252146,
       "name": "Rendez-vous avec toi",
       "url": "https://open.spotify.com/track/7hRlKQepxO18TKr5DreeET"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
+        "name": "Senro",
+        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
+      },
+      "artists": [
+        {
+          "name": "Mei Semones",
+          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
+        }
+      ],
+      "duration_ms": 308933,
+      "name": "Senro",
+      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
     },
     {
       "added_at": "2026-12-31 23:00:49",
@@ -627,6 +627,30 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
+        "name": "TRIPLE IT",
+        "url": "https://open.spotify.com/album/5HXvseoMlxFHwdyoB15Ofb"
+      },
+      "artists": [
+        {
+          "name": "Marco Strous",
+          "url": "https://open.spotify.com/artist/56HtyYJoZvYc5aVdqDd94i"
+        },
+        {
+          "name": "Gabe",
+          "url": "https://open.spotify.com/artist/0WoUrE9CjbROyWCMMdGMqu"
+        },
+        {
+          "name": "Cailin Russo",
+          "url": "https://open.spotify.com/artist/2org0PubBAxTvjVvLo9PJ0"
+        }
+      ],
+      "duration_ms": 193846,
+      "name": "TRIPLE IT",
+      "url": "https://open.spotify.com/track/6A28lR2NLDb7qaLo2sZLLH"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
         "name": "Unmiracle",
         "url": "https://open.spotify.com/album/1jyf2NrGIafTZcQADpKjsH"
       },
@@ -655,30 +679,6 @@
       "duration_ms": 299400,
       "name": "Your Guess is as Good as Mine",
       "url": "https://open.spotify.com/track/20gGoiodW0wb62oF4x1l2q"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
-        "name": "TRIPLE IT",
-        "url": "https://open.spotify.com/album/5HXvseoMlxFHwdyoB15Ofb"
-      },
-      "artists": [
-        {
-          "name": "Marco Strous",
-          "url": "https://open.spotify.com/artist/56HtyYJoZvYc5aVdqDd94i"
-        },
-        {
-          "name": "Gabe",
-          "url": "https://open.spotify.com/artist/0WoUrE9CjbROyWCMMdGMqu"
-        },
-        {
-          "name": "Cailin Russo",
-          "url": "https://open.spotify.com/artist/2org0PubBAxTvjVvLo9PJ0"
-        }
-      ],
-      "duration_ms": 193846,
-      "name": "TRIPLE IT",
-      "url": "https://open.spotify.com/track/6A28lR2NLDb7qaLo2sZLLH"
     },
     {
       "added_at": "2026-12-31 23:00:49",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
+        "name": "Tous les cr\u00e9puscules",
+        "url": "https://open.spotify.com/album/3Z8HsmJ5j5a1NLEQDkl17r"
+      },
+      "artists": [
+        {
+          "name": "Anton Oak",
+          "url": "https://open.spotify.com/artist/1TjiO2KsHWSCQrdqSbl4kA"
+        }
+      ],
+      "duration_ms": 227240,
+      "name": "Un point de couture",
+      "url": "https://open.spotify.com/track/7bpfKSTuDSzPgDsIkqFoH4"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
         "name": "Feel So Good Around U (Deluxe)",
         "url": "https://open.spotify.com/album/2ZiYIyubMv9b39mDMVRqmh"
       },
@@ -751,22 +767,6 @@
       "duration_ms": 144120,
       "name": "Bad Entry",
       "url": "https://open.spotify.com/track/2uQO8I8SwBisUZiq11zH1l"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
-        "name": "Tous les cr\u00e9puscules",
-        "url": "https://open.spotify.com/album/3Z8HsmJ5j5a1NLEQDkl17r"
-      },
-      "artists": [
-        {
-          "name": "Anton Oak",
-          "url": "https://open.spotify.com/artist/1TjiO2KsHWSCQrdqSbl4kA"
-        }
-      ],
-      "duration_ms": 227240,
-      "name": "Un point de couture",
-      "url": "https://open.spotify.com/track/7bpfKSTuDSzPgDsIkqFoH4"
     },
     {
       "added_at": "2026-12-31 23:00:49",
@@ -831,22 +831,6 @@
     {
       "added_at": "2026-12-31 23:00:49",
       "album": {
-        "name": "123 - EP",
-        "url": "https://open.spotify.com/album/5vkFs4mdRiivSdC2MLXdw0"
-      },
-      "artists": [
-        {
-          "name": "Astr\u00f8nne",
-          "url": "https://open.spotify.com/artist/2DOAWdT8xBtf0aLDS5U8yN"
-        }
-      ],
-      "duration_ms": 270448,
-      "name": "L6VE",
-      "url": "https://open.spotify.com/track/3Jxp900UBKJ1mrdfRX5mB7"
-    },
-    {
-      "added_at": "2026-12-31 23:00:49",
-      "album": {
         "name": "Dancing On Your Grave (Louis The Child Remix)",
         "url": "https://open.spotify.com/album/70mYWrbvcw4MZ5JjtDT4uc"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 189318,
       "name": "Dancing On Your Grave - Louis The Child Remix",
       "url": "https://open.spotify.com/track/6YyylBbKa4nj5OctRIBJVC"
+    },
+    {
+      "added_at": "2026-12-31 23:00:49",
+      "album": {
+        "name": "123 - EP",
+        "url": "https://open.spotify.com/album/5vkFs4mdRiivSdC2MLXdw0"
+      },
+      "artists": [
+        {
+          "name": "Astr\u00f8nne",
+          "url": "https://open.spotify.com/artist/2DOAWdT8xBtf0aLDS5U8yN"
+        }
+      ],
+      "duration_ms": 270448,
+      "name": "L6VE",
+      "url": "https://open.spotify.com/track/3Jxp900UBKJ1mrdfRX5mB7"
     },
     {
       "added_at": "2026-12-31 23:00:49",

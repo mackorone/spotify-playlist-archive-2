@@ -597,6 +597,24 @@
     },
     {
       "album": {
+        "name": "Z\u0142ota Kolekcja",
+        "url": "https://open.spotify.com/album/461wx0obZjky69s0QO9Tof"
+      },
+      "artists": [
+        {
+          "name": "T.Love",
+          "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
+        }
+      ],
+      "date_added": "2025-10-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 309373,
+      "name": "I Love You - 2008 Remaster",
+      "url": "https://open.spotify.com/track/04DHPYhhRkbv5ln3rworik"
+    },
+    {
+      "album": {
         "name": "Puls",
         "url": "https://open.spotify.com/album/17OqmEqHKm76hZ1z9n5LeF"
       },
@@ -1106,7 +1124,7 @@
       ],
       "date_added": "2025-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 207666,
       "name": "Nad Przepascia",
       "url": "https://open.spotify.com/track/47gQdrNAx9rRkdAZNTOq83"

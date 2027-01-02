@@ -448,7 +448,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 177230,
       "name": "20 de Fapte",
       "url": "https://open.spotify.com/track/167zfRPauGTyijJogxooNk"
@@ -4116,7 +4116,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 154160,
       "name": "A\u0219a \u0219i a\u0219a",
       "url": "https://open.spotify.com/track/1MlChz5MNNWw0MZwFZu7ho"
@@ -6830,10 +6830,28 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 179304,
       "name": "Bolnavi am\u00e2ndoi",
       "url": "https://open.spotify.com/track/2rZhXHx9kCsT8jkRbUKsDE"
+    },
+    {
+      "album": {
+        "name": "Prieten Periculos",
+        "url": "https://open.spotify.com/album/4xA2EjfAxsZ6vh8LevOO9v"
+      },
+      "artists": [
+        {
+          "name": "Tzanca Uraganu",
+          "url": "https://open.spotify.com/artist/5h0wBmd25qPcGSInl3dp66"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245680,
+      "name": "Bombele",
+      "url": "https://open.spotify.com/track/7gs5MWgcqA1HpYL6sEU2Dy"
     },
     {
       "album": {
@@ -9054,7 +9072,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 196000,
       "name": "Ce-i un sclav",
       "url": "https://open.spotify.com/track/6cKgVRMgSwXVgZMIeHaXZY"
@@ -9634,6 +9652,24 @@
       "duration_ms": 134787,
       "name": "CHEEKY",
       "url": "https://open.spotify.com/track/7k3if0qnazNcZEOd0J4LpZ"
+    },
+    {
+      "album": {
+        "name": "Bomba Manele 2004",
+        "url": "https://open.spotify.com/album/1heg14D2ZnIqLlYuF46Vb3"
+      },
+      "artists": [
+        {
+          "name": "Adrian Minune",
+          "url": "https://open.spotify.com/artist/6nU9Rg6157nS2p7zUfZJ6p"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252983,
+      "name": "Chef De Chef",
+      "url": "https://open.spotify.com/track/4hdg80Edv29cihIMseUEjd"
     },
     {
       "album": {
@@ -10706,7 +10742,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 258857,
       "name": "Colt de rai",
       "url": "https://open.spotify.com/track/2noAaFEMSINNOsPnMqTZC0"
@@ -11595,6 +11631,24 @@
     },
     {
       "album": {
+        "name": "A Iesit Soarele Din Nori",
+        "url": "https://open.spotify.com/album/0QHzykYLP3YGtTk6TKpilF"
+      },
+      "artists": [
+        {
+          "name": "Florin Salam",
+          "url": "https://open.spotify.com/artist/6Ujb9g9pljLl91qELsPZYo"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197224,
+      "name": "Cuba, Cuba",
+      "url": "https://open.spotify.com/track/7xGZxLaLEM6GfW11N6zhfO"
+    },
+    {
+      "album": {
         "name": "Cum Am \u0218tiut",
         "url": "https://open.spotify.com/album/0qbcaaHKkwHdhPnMoNvcqf"
       },
@@ -12268,7 +12322,7 @@
       ],
       "date_added": "2025-04-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-17",
+      "date_removed": null,
       "duration_ms": 157693,
       "name": "Damelo",
       "url": "https://open.spotify.com/track/37h8o6hEV5jdmiNpZkFxRF"
@@ -12898,7 +12952,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 119951,
       "name": "De la",
       "url": "https://open.spotify.com/track/66k886SmKGc6CVhp51SNBg"
@@ -14168,7 +14222,7 @@
       ],
       "date_added": "2026-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 272394,
       "name": "Do I Wanna Know?",
       "url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst"
@@ -14372,7 +14426,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-03",
+      "date_removed": null,
       "duration_ms": 218186,
       "name": "Doar Pentru Tine Amore",
       "url": "https://open.spotify.com/track/6La13QvdEXNkgvGdqaLnPX"
@@ -14838,7 +14892,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 187936,
       "name": "Downfall",
       "url": "https://open.spotify.com/track/6IQyjw6QdeFZAZ5cBNRvdz"
@@ -15536,7 +15590,7 @@
       ],
       "date_added": "2025-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-02",
+      "date_removed": null,
       "duration_ms": 141539,
       "name": "E Mult, E Greu!",
       "url": "https://open.spotify.com/track/6OfGAcaOGhkgXWWrSsRpzj"
@@ -17010,7 +17064,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 149333,
       "name": "Facem Cashu",
       "url": "https://open.spotify.com/track/24gbqgmvpmun9PeGPiDtHt"
@@ -24861,6 +24915,24 @@
     },
     {
       "album": {
+        "name": "Iti Aduc Toti Trandafirii",
+        "url": "https://open.spotify.com/album/4o3Y0ybLBVC1B5hgfAfRhU"
+      },
+      "artists": [
+        {
+          "name": "Petronel",
+          "url": "https://open.spotify.com/artist/6vfJwjJxeXAhCPURCTkeoZ"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189727,
+      "name": "Iti Aduc Toti Trandafirii",
+      "url": "https://open.spotify.com/track/6s6bEPDWfukPOOc2pCT0SP"
+    },
+    {
+      "album": {
         "name": "Iubire in Rate",
         "url": "https://open.spotify.com/album/6iMotwXkWDRigOW0ZHgRpU"
       },
@@ -30746,7 +30818,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 160122,
       "name": "MI AMOR",
       "url": "https://open.spotify.com/track/2fpArW4gdskbBMyeNSmhJ4"
@@ -31694,7 +31766,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 137500,
       "name": "Mor dup\u0103 tine",
       "url": "https://open.spotify.com/track/3ia9wVJVCCxpixci3dXlxB"
@@ -32966,7 +33038,7 @@
       ],
       "date_added": "2026-04-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 149677,
       "name": "Nebunatica",
       "url": "https://open.spotify.com/track/78g749RHeyfqGl1KUZ2ugK"
@@ -37772,7 +37844,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 156631,
       "name": "Poala mea",
       "url": "https://open.spotify.com/track/0O9sVjHhmFyyUeWmUFtg4h"
@@ -38578,7 +38650,7 @@
       ],
       "date_added": "2022-04-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 161048,
       "name": "Printesa Din Dubai",
       "url": "https://open.spotify.com/track/03OWoQY55BtX46zAu6ente"
@@ -39568,7 +39640,7 @@
       ],
       "date_added": "2025-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-08",
+      "date_removed": null,
       "duration_ms": 197730,
       "name": "Ramai talent",
       "url": "https://open.spotify.com/track/4TDbfzHz8qOg1GWtaQVt4y"
@@ -41680,7 +41752,7 @@
       ],
       "date_added": "2024-01-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 210808,
       "name": "Saint Tropez",
       "url": "https://open.spotify.com/track/5L3dE30wwebKXn4lwUQkoC"
@@ -42742,7 +42814,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 225209,
       "name": "Semnale mixte",
       "url": "https://open.spotify.com/track/4m23vso2lT633BTtWxBj91"
@@ -46414,7 +46486,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 122165,
       "name": "Suparat",
       "url": "https://open.spotify.com/track/2aQWTDFdujYurP6t2WnvIP"
@@ -49350,7 +49422,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204255,
       "name": "TNT",
       "url": "https://open.spotify.com/track/1PCr5dGMszuVZTiAnic16Z"
@@ -50342,7 +50414,7 @@
       ],
       "date_added": "2026-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 138750,
       "name": "TRECI PESTE",
       "url": "https://open.spotify.com/track/0qeJlzTP4ElGNqleALaeR2"
@@ -50656,7 +50728,7 @@
       ],
       "date_added": "2025-08-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-19",
+      "date_removed": null,
       "duration_ms": 145184,
       "name": "Tu blondina,eu brunet",
       "url": "https://open.spotify.com/track/3Xu2k2FS97eGmK7OOTfPHH"
@@ -51382,7 +51454,7 @@
       ],
       "date_added": "2025-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 151448,
       "name": "Uneori",
       "url": "https://open.spotify.com/track/5QiaV79p5avdlQj03zQCul"
@@ -52282,7 +52354,7 @@
       ],
       "date_added": "2024-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 180393,
       "name": "Vino s\u0103 te f",
       "url": "https://open.spotify.com/track/2AKfAnct7MFEglIueZ7ROM"
@@ -52318,7 +52390,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 180277,
       "name": "VINOVAT",
       "url": "https://open.spotify.com/track/3YkBwuBdPVoYk5MnclfgCT"
@@ -52394,7 +52466,7 @@
       ],
       "date_added": "2026-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 196250,
       "name": "Visu lucid",
       "url": "https://open.spotify.com/track/1Y6dfabLrIw0zE0jUSkyIK"

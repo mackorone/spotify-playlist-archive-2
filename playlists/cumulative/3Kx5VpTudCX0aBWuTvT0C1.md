@@ -4,7 +4,7 @@
 
 > 🔀 Hit shuffle &amp; meet new artists &amp; pop rock song\. ✚ Each track also joins tailored playlists\.  By @faceless.diversum 📸 Insta\. Follow, save &amp; share ! Submit here :
 
-226 songs - 13 hr 11 min
+227 songs - 13 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Blue Money Bills](https://open.spotify.com/track/3cNEkCAFg82SSWqkyNdwRp) | [Steve Larkman](https://open.spotify.com/artist/451tRc86Zp28twMLVHv22v) | [Blue Money Bills](https://open.spotify.com/album/36zqHa3fQZ0kROvyzvl33L) | 3:23 | 2025-10-29 | 2025-12-09 |
 | [Bonfire](https://open.spotify.com/track/5e0BHKevSDHIAdq0LCwB7M) | [Califortune](https://open.spotify.com/artist/1GLEJCnZZn6s7jjiP6xVyo) | [Bonfire](https://open.spotify.com/album/4zNR5UI6guqnwSpwR5aXfe) | 4:35 | 2026-03-06 |  |
 | [Broken Soul](https://open.spotify.com/track/3uF5OHTajylu7acBQfqGCj) | [Brandon Bing](https://open.spotify.com/artist/3iZ4FWTAjIRDhQI9El9dlR) | [Huckleberry](https://open.spotify.com/album/72jB7XjZSEevzrGC9GaikJ) | 3:11 | 2025-11-18 |  |
+| [Burst My Bubble](https://open.spotify.com/track/16XWIDiCWQ2rlPEDYOZ4YK) | [Shelley Star](https://open.spotify.com/artist/0DpEnyu2by7imgz4Wuexcz) | [Burst My Bubble](https://open.spotify.com/album/1dXpOEvwvOwAMMi1AGqwOd) | 4:24 | 2027-01-01 |  |
 | [by the look in my eyes \(rock your body\)](https://open.spotify.com/track/1P07WlENk05jGivgkHqa2p) | [SOLO THIEF](https://open.spotify.com/artist/67hrGusXpfFjHwmAtNbRy2) | [how to rob the supermarket and sell your soul to the devil at the same time](https://open.spotify.com/album/0jX9TJiGOnGn6pHfxwFKJZ) | 3:53 | 2025-10-31 | 2025-12-09 |
 | [By Your Bed](https://open.spotify.com/track/4GquSoDNuCpvpGrjpBFCSs) | [Arn\-Identified Flying Objects and Alien Friends](https://open.spotify.com/artist/4qw8JsPgdrMpDFeTwaaCCD) | [No Sweets for E.](https://open.spotify.com/album/6nLsrLoaBkpTo4ClRFq6iO) | 4:00 | 2025-11-09 |  |
 | [café de los viernes \(el tiempo\)](https://open.spotify.com/track/5g86G6yvzEcDQRwvRUI5k9) | [MAZU](https://open.spotify.com/artist/2breQ5ihxCV86kdRRWHWBf) | [café de los viernes \(el tiempo\)](https://open.spotify.com/album/4rS1YJ7P7UWECrxDo7CtkY) | 2:25 | 2026-10-27 |  |
@@ -188,7 +189,7 @@
 | [The Price of Not Being Me](https://open.spotify.com/track/5QEcw5tlMYZlbmTq1qxjdV) | [Donkey Shots](https://open.spotify.com/artist/30je3FKxjeqo7gHq3VYVNx) | [The Price of Not Being Me](https://open.spotify.com/album/7dUP5R8LClZXSqEuSOVdUA) | 3:34 | 2025-11-02 | 2025-12-09 |
 | [The Road Less Travelled](https://open.spotify.com/track/343vOMd6pDa254603WoQlV) | [Julience](https://open.spotify.com/artist/4SlykBMGNk8EXDDFfphLvL) | [The Road Less Travelled](https://open.spotify.com/album/4hKhTfDR48nGOzM7uNSeTQ) | 4:54 | 2026-05-07 |  |
 | [The Turning Point](https://open.spotify.com/track/5kFgMlMk1wvKenZf1nCDSP) | [VREL](https://open.spotify.com/artist/4VYMhPaNqKnplswQ5GI7ha) | [The Turning Point](https://open.spotify.com/album/5rqqkgOdog8f9wjqZ2htIh) | 3:34 | 2026-12-01 |  |
-| [The Underdog](https://open.spotify.com/track/1bc0hEk0B8trPeHKqisMvT) | [7 Seconds Later](https://open.spotify.com/artist/23sO4cYkyuwZmUuQC7o57N) | [7 Seconds Later](https://open.spotify.com/album/1V2De7aUannpYQgZPC7g11) | 3:39 | 2026-06-05 |  |
+| [The Underdog](https://open.spotify.com/track/1bc0hEk0B8trPeHKqisMvT) | [7 Seconds Later](https://open.spotify.com/artist/23sO4cYkyuwZmUuQC7o57N) | [7 Seconds Later](https://open.spotify.com/album/1V2De7aUannpYQgZPC7g11) | 3:39 | 2026-06-05 | 2027-01-02 |
 | [Thrift Store Girl](https://open.spotify.com/track/2jq9HoHfKXEJJR3noL0DQM) | [Idan Altman](https://open.spotify.com/artist/7MomsgGtMu3PUg3dRGleQQ) | [It all works out in the ☰nd](https://open.spotify.com/album/6j6ll53WaTvtgH4CYz4MAw) | 3:45 | 2025-12-17 |  |
 | [Throw Away](https://open.spotify.com/track/5XTdP95dDp4lm16ptkd3Hw) | [Mosaik](https://open.spotify.com/artist/1MuSqoanz47Wl7MBgO4OPy) | [Throw Away](https://open.spotify.com/album/7oPIvz4AFsZQjoWo1YkrE9) | 4:08 | 2026-06-03 |  |
 | [tiny thoughts](https://open.spotify.com/track/1Egax32yGqCIA0Fcw2PDDN) | [Summer in the Attic](https://open.spotify.com/artist/6FCmzxfv8RUz0EWJN4BYRq) | [Queso](https://open.spotify.com/album/4lx4JYfBKtdluI1pwxXuuD) | 2:37 | 2025-11-24 | 2026-06-14 |
@@ -225,7 +226,7 @@
 | [Yo Quebré Tu Corazón](https://open.spotify.com/track/2V8QtChjDwcQHiqc9mWx3y) | [Nacho Sarmiento](https://open.spotify.com/artist/2r302cqUviplTGkXuBlLmr) | [Yo Quebré Tu Corazón](https://open.spotify.com/album/0swb7yBxDIRhe764xEsGS8) | 3:45 | 2026-11-23 |  |
 | [You Got The Chops](https://open.spotify.com/track/4cV8r6HqCU5M237e2E62Gw) | [Mark Rosal](https://open.spotify.com/artist/4rCAMDYZqXv0TYKBFaU4YW) | [You Got The Chops](https://open.spotify.com/album/0ruXTwor3TO4B7Y8MZJt0I) | 4:00 | 2026-01-22 |  |
 | [You Made Me Bad](https://open.spotify.com/track/62J0xJ2NX4JXj7IZLyDZSL) | [Rayka Blake](https://open.spotify.com/artist/3ZUceWi9BIfBu7bDaocYzc) | [You Made Me Bad](https://open.spotify.com/album/461TAonuSzvYSZ77SCdpbc) | 3:40 | 2026-06-03 |  |
-| [You Make Me Feel](https://open.spotify.com/track/0bqIWe0gXVy222fYhUlsrd) | [Gary.D.Pearson and the Distance](https://open.spotify.com/artist/6OSDFdZOodz0A77i9QbSXd) | [You Make Me Feel](https://open.spotify.com/album/63wp42Wp0TYwyKtqACYONM) | 3:59 | 2026-08-27 |  |
+| [You Make Me Feel](https://open.spotify.com/track/0bqIWe0gXVy222fYhUlsrd) | [Gary.D.Pearson and the Distance](https://open.spotify.com/artist/6OSDFdZOodz0A77i9QbSXd) | [You Make Me Feel](https://open.spotify.com/album/63wp42Wp0TYwyKtqACYONM) | 3:59 | 2026-08-27 | 2027-01-02 |
 | [You Raise Me Up](https://open.spotify.com/track/2H9sN3ccjkpQhWkL1NR6md) | [PeterLs](https://open.spotify.com/artist/20TrfcXGJiAyUCmOwjxcP5) | [You Raise Me Up](https://open.spotify.com/album/3RNkBQWOZD24ZMGZ3Quxva) | 3:12 | 2026-08-24 |  |
 | [You Were The One](https://open.spotify.com/track/0RxMAdHlXWQYK8iTPb0Z3C) | [Chain Avenue](https://open.spotify.com/artist/3wGXfF2V7Gole9ALgupdFO) | [You Were The One](https://open.spotify.com/album/3eFt5Sv8i1AqcGskcvK6sX) | 4:45 | 2026-06-18 |  |
 | [Your Way](https://open.spotify.com/track/4QSLf4BxEwJw9T2OyKzAZc) | [1POINT5](https://open.spotify.com/artist/4PPHoRT5RMRHTbMGeQXiA3) | [Your Way](https://open.spotify.com/album/6M71haNo2UkinTsC27uRAn) | 2:56 | 2025-11-03 | 2025-12-09 |

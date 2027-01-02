@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > Happy New Year! The latest from Doja Cat, ADÉLA, Walk off the Earth, Connor Price and mmj.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,199 likes - 100 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,514 likes - 100 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

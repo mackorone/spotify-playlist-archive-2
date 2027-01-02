@@ -170,10 +170,32 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 300666,
       "name": "Chocolate",
       "url": "https://open.spotify.com/track/3RCX4p7p2WMjzxFGjoxY28"
+    },
+    {
+      "album": {
+        "name": "Body Language",
+        "url": "https://open.spotify.com/album/49Wlbfa4PgIdDpiQUqcl4d"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        },
+        {
+          "name": "A Guevara",
+          "url": "https://open.spotify.com/artist/1jPP6QhDYcXW9BQKM4qBbr"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300666,
+      "name": "Chocolate",
+      "url": "https://open.spotify.com/track/5oEOcAGwYHKu1Awbm6Whj5"
     },
     {
       "album": {
@@ -522,10 +544,32 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 187626,
       "name": "Higher",
       "url": "https://open.spotify.com/track/6AxCr5G75R5rqyNCYWVpTo"
+    },
+    {
+      "album": {
+        "name": "Rokstarr (Special Edition)",
+        "url": "https://open.spotify.com/album/7CCqoU4oEIV3bSLm75IL5n"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        },
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187666,
+      "name": "Higher",
+      "url": "https://open.spotify.com/track/089vxHEH64AKLKhokNXEJx"
     },
     {
       "album": {
@@ -652,10 +696,32 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 286706,
       "name": "Kids",
       "url": "https://open.spotify.com/track/21pvCJBSp34fC17YHOtw05"
+    },
+    {
+      "album": {
+        "name": "Sing When You're Winning",
+        "url": "https://open.spotify.com/album/0fpjbJvjq6Zxj8xoIjX31m"
+      },
+      "artists": [
+        {
+          "name": "Robbie Williams",
+          "url": "https://open.spotify.com/artist/2HcwFjNelS49kFbfvMxQYw"
+        },
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288706,
+      "name": "Kids",
+      "url": "https://open.spotify.com/track/1xhOTZQnG1aZV8xMQok8Ak"
     },
     {
       "album": {
@@ -728,7 +794,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-27",
+      "date_removed": null,
       "duration_ms": 197538,
       "name": "Light Up (From the Netflix Documentary 'Kylie')",
       "url": "https://open.spotify.com/track/5z8BOVrdo09o6VFR7AuhXk"
@@ -966,6 +1032,24 @@
     {
       "album": {
         "name": "Light Years",
+        "url": "https://open.spotify.com/album/3vH4V069uawep9By3y6EP7"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212973,
+      "name": "On a Night like This",
+      "url": "https://open.spotify.com/track/2tLbE0bYuG2Nf4tl8dKlNy"
+    },
+    {
+      "album": {
+        "name": "Light Years",
         "url": "https://open.spotify.com/album/7vPWwkCumK2sGsdADtBlwB"
       },
       "artists": [
@@ -976,7 +1060,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 213160,
       "name": "On a Night Like This",
       "url": "https://open.spotify.com/track/5mu9hVvdpVnAXqbiQgPl4Y"
@@ -1078,6 +1162,24 @@
     {
       "album": {
         "name": "Body Language",
+        "url": "https://open.spotify.com/album/49Wlbfa4PgIdDpiQUqcl4d"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193666,
+      "name": "Slow",
+      "url": "https://open.spotify.com/track/2DAxu8f0ZupOzkFEZz8kqE"
+    },
+    {
+      "album": {
+        "name": "Body Language",
         "url": "https://open.spotify.com/album/7vd7tsL9QEJSKX4nvkkP9T"
       },
       "artists": [
@@ -1088,7 +1190,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 193666,
       "name": "Slow",
       "url": "https://open.spotify.com/track/3Q88P7QB30k4iT4kty7nyZ"
@@ -1114,6 +1216,24 @@
     {
       "album": {
         "name": "Light Years",
+        "url": "https://open.spotify.com/album/3vH4V069uawep9By3y6EP7"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206626,
+      "name": "Spinning Around",
+      "url": "https://open.spotify.com/track/0JcgDliDqDac8iOFFRm7tZ"
+    },
+    {
+      "album": {
+        "name": "Light Years",
         "url": "https://open.spotify.com/album/7vPWwkCumK2sGsdADtBlwB"
       },
       "artists": [
@@ -1124,7 +1244,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 207866,
       "name": "Spinning Around",
       "url": "https://open.spotify.com/track/3eXI3pYpiY1nRwhvW0c8Qi"
@@ -1414,6 +1534,24 @@
     {
       "album": {
         "name": "Kylie",
+        "url": "https://open.spotify.com/album/7lZXsT33rkuXF3WBZc5rQv"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216839,
+      "name": "Turn It into Love",
+      "url": "https://open.spotify.com/track/76ulBvdYaNoYlBxLcWUiER"
+    },
+    {
+      "album": {
+        "name": "Kylie",
         "url": "https://open.spotify.com/album/1uMNoNdPEtf8jhK6gxaDTO"
       },
       "artists": [
@@ -1424,7 +1562,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 217333,
       "name": "Turn It into Love",
       "url": "https://open.spotify.com/track/1LH4pipBS71ZUPHmFS4gpC"
@@ -1442,7 +1580,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 213026,
       "name": "Vegas High",
       "url": "https://open.spotify.com/track/7HZtHUlDXG5eSm1PiTOrKP"

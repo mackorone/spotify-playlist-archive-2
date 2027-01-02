@@ -4,7 +4,7 @@
 
 > The newest arrivals\. Cover: F3miii
 
-1,728 songs - 3 day 11 hr 54 min
+1,729 songs - 3 day 11 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1072,6 +1072,7 @@
 | [nobody has to know \(with Ronald Isley\)](https://open.spotify.com/track/3CpYc8sEJUAgusqSZZKzi3) | [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Ronald Isley](https://open.spotify.com/artist/6W9RUw7xnNRYtgh8dimg7L) | [nobody has to know \(with Ronald Isley\)](https://open.spotify.com/album/1dLxVKDkwe9nALHF5ErQEd) | 3:17 | 2026-03-06 | 2026-03-20 |
 | [NOIR](https://open.spotify.com/track/6j9o2EMWUSdTG3JnetYfAv) | [JAY1](https://open.spotify.com/artist/0BKx4UjPvXVGY15u0xFbbi) | [NOIR](https://open.spotify.com/album/4RlBJWlVB5OPhdxb0NAj3W) | 2:46 | 2025-12-12 | 2026-01-15 |
 | [Nonchalant](https://open.spotify.com/track/4usbXc7kKixh1pN7qrnzZd) | [Digga D](https://open.spotify.com/artist/57n1OF36WvtOeATY6WQ6iw), [Horrid1](https://open.spotify.com/artist/6BmZMwPlspsjzleRVb8rTZ) | [Nonchalant](https://open.spotify.com/album/2cviWMLKGdqmjXNtq1ESdZ) | 2:31 | 2025-12-05 | 2026-01-03 |
+| [Normally](https://open.spotify.com/track/6KABPqxp06PM7mSpfXwRSO) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Normally](https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS) | 2:18 | 2027-01-01 |  |
 | [Not a Love Letter](https://open.spotify.com/track/72H3TyPm9zq8gbBoUR8Lf5) | [Mellina Tey](https://open.spotify.com/artist/3dmTSthHSYiq7NndeKYGdx) | [Did You Get the Memo?](https://open.spotify.com/album/03dTLis6hgyGu6ah32RudD) | 2:40 | 2026-03-27 | 2026-04-03 |
 | [NOT DONE YET](https://open.spotify.com/track/4KennPL81X3O5OM0HyL9Eh) | [Tkandz](https://open.spotify.com/artist/4Uwx6qzRn0kA9sz6cCDpBO) | [NOT DONE YET](https://open.spotify.com/album/5JBeoAwfsMCOlBvb8VWyhY) | 2:25 | 2026-12-11 |  |
 | [Not Mine \- OWA Remix](https://open.spotify.com/track/5kpDYXrOimQzyZWDseDoau) | [Owen Saward](https://open.spotify.com/artist/6uoe9e35wfVDtfCYtPoZdd), [Angel](https://open.spotify.com/artist/6RIJu05yhEIYskbVgxmk3R), [WSTRN](https://open.spotify.com/artist/5nSAh3wlH7VaqpnkiMjzDs) | [Not Mine \(OWA Remix\)](https://open.spotify.com/album/4oKtJxFokgcslDj9KXecQU) | 3:35 | 2026-09-10 | 2026-09-18 |

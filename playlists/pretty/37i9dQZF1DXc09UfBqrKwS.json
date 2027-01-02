@@ -1,6 +1,6 @@
 {
   "description": "hora d hacer la meme",
-  "num_followers": 111200,
+  "num_followers": 111205,
   "original_name": "mimir",
   "owner": {
     "name": "Spotify",
@@ -43,18 +43,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "The Stillpoint Between Waves",
-        "url": "https://open.spotify.com/album/3QPvbJB5pK5WSl37DNAQcT"
+        "name": "Opening",
+        "url": "https://open.spotify.com/album/6GTl0Lm3f5c5PjNEdiGJ5k"
       },
       "artists": [
         {
-          "name": "Elunara Mare",
-          "url": "https://open.spotify.com/artist/52VdaCQAM3PCg8pQjPUaEV"
+          "name": "Amarin",
+          "url": "https://open.spotify.com/artist/2KcH0OwHlGSNgnazBYf5xM"
         }
       ],
-      "duration_ms": 124500,
-      "name": "The Stillpoint Between Waves",
-      "url": "https://open.spotify.com/track/5PSz8jVwK1l81SY7TpzdUX"
+      "duration_ms": 134237,
+      "name": "Opening",
+      "url": "https://open.spotify.com/track/7JsLI1JVEgqjCamkT78vNZ"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -107,18 +107,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Opening",
-        "url": "https://open.spotify.com/album/6GTl0Lm3f5c5PjNEdiGJ5k"
+        "name": "The Stillpoint Between Waves",
+        "url": "https://open.spotify.com/album/3QPvbJB5pK5WSl37DNAQcT"
       },
       "artists": [
         {
-          "name": "Amarin",
-          "url": "https://open.spotify.com/artist/2KcH0OwHlGSNgnazBYf5xM"
+          "name": "Elunara Mare",
+          "url": "https://open.spotify.com/artist/52VdaCQAM3PCg8pQjPUaEV"
         }
       ],
-      "duration_ms": 134237,
-      "name": "Opening",
-      "url": "https://open.spotify.com/track/7JsLI1JVEgqjCamkT78vNZ"
+      "duration_ms": 124500,
+      "name": "The Stillpoint Between Waves",
+      "url": "https://open.spotify.com/track/5PSz8jVwK1l81SY7TpzdUX"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -363,22 +363,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "The Slow Bloom",
-        "url": "https://open.spotify.com/album/5LXL8qb6zPFszVoS1ek9Dl"
-      },
-      "artists": [
-        {
-          "name": "Selma Moore",
-          "url": "https://open.spotify.com/artist/2JMWh2t6eo5FgtnVUTX7Im"
-        }
-      ],
-      "duration_ms": 146600,
-      "name": "The Slow Bloom",
-      "url": "https://open.spotify.com/track/3QipTmcVQtv5GDG6pe4RS7"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Placid",
         "url": "https://open.spotify.com/album/5DckMEoufXVkRjne54lPdo"
       },
@@ -395,18 +379,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Over the mountains",
-        "url": "https://open.spotify.com/album/2jR7xAr5B0XPhc2Bkoto18"
+        "name": "The Slow Bloom",
+        "url": "https://open.spotify.com/album/5LXL8qb6zPFszVoS1ek9Dl"
       },
       "artists": [
         {
-          "name": "Chalka",
-          "url": "https://open.spotify.com/artist/4KeiTFOQUfYZW2T741yGFt"
+          "name": "Selma Moore",
+          "url": "https://open.spotify.com/artist/2JMWh2t6eo5FgtnVUTX7Im"
         }
       ],
-      "duration_ms": 155044,
-      "name": "Over the mountains",
-      "url": "https://open.spotify.com/track/1oECbIn3Z5ZOnaKYNt2xYK"
+      "duration_ms": 146600,
+      "name": "The Slow Bloom",
+      "url": "https://open.spotify.com/track/3QipTmcVQtv5GDG6pe4RS7"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -423,6 +407,22 @@
       "duration_ms": 187875,
       "name": "Neium",
       "url": "https://open.spotify.com/track/6qAGR5OFfPAIz037BxHKQq"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Over the mountains",
+        "url": "https://open.spotify.com/album/2jR7xAr5B0XPhc2Bkoto18"
+      },
+      "artists": [
+        {
+          "name": "Chalka",
+          "url": "https://open.spotify.com/artist/4KeiTFOQUfYZW2T741yGFt"
+        }
+      ],
+      "duration_ms": 155044,
+      "name": "Over the mountains",
+      "url": "https://open.spotify.com/track/1oECbIn3Z5ZOnaKYNt2xYK"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Silenqua",
-        "url": "https://open.spotify.com/album/2BmTpeQ3CP1cgRDKRLewvj"
-      },
-      "artists": [
-        {
-          "name": "Foreglow",
-          "url": "https://open.spotify.com/artist/2fxdHlNjFfdYlMltby9IpJ"
-        }
-      ],
-      "duration_ms": 152405,
-      "name": "Silenqua",
-      "url": "https://open.spotify.com/track/1VqIIzV1rlvuarEotVVE1C"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Dusk Through Pines",
         "url": "https://open.spotify.com/album/7i5WQFocyLrxkJowleLRm3"
       },
@@ -523,6 +507,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Silenqua",
+        "url": "https://open.spotify.com/album/2BmTpeQ3CP1cgRDKRLewvj"
+      },
+      "artists": [
+        {
+          "name": "Foreglow",
+          "url": "https://open.spotify.com/artist/2fxdHlNjFfdYlMltby9IpJ"
+        }
+      ],
+      "duration_ms": 152405,
+      "name": "Silenqua",
+      "url": "https://open.spotify.com/track/1VqIIzV1rlvuarEotVVE1C"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Home",
         "url": "https://open.spotify.com/album/5tQk90xoP12PWz4lZ9m7KP"
       },
@@ -535,22 +535,6 @@
       "duration_ms": 176410,
       "name": "Home",
       "url": "https://open.spotify.com/track/7LUaFc4qz1PbRjJ776R1mp"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "In Warmth",
-        "url": "https://open.spotify.com/album/6Mgqs0QSsWG6j6jXC5MuNm"
-      },
-      "artists": [
-        {
-          "name": "The Lay-Backs",
-          "url": "https://open.spotify.com/artist/3hcHU2Pwf2YPgQXqdEi83C"
-        }
-      ],
-      "duration_ms": 153937,
-      "name": "In Warmth",
-      "url": "https://open.spotify.com/track/28xW5WozDABhJvfxNx3XDq"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -587,18 +571,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Calm Current",
-        "url": "https://open.spotify.com/album/57eSKJkvIywj2qc90yBEFQ"
+        "name": "In Warmth",
+        "url": "https://open.spotify.com/album/6Mgqs0QSsWG6j6jXC5MuNm"
       },
       "artists": [
         {
-          "name": "Marble Sky",
-          "url": "https://open.spotify.com/artist/2awMBCWxb7gBGkxyC4QTRI"
+          "name": "The Lay-Backs",
+          "url": "https://open.spotify.com/artist/3hcHU2Pwf2YPgQXqdEi83C"
         }
       ],
-      "duration_ms": 168254,
-      "name": "Calm Current",
-      "url": "https://open.spotify.com/track/3sKTHvgQztu24ZMymoPqBI"
+      "duration_ms": 153937,
+      "name": "In Warmth",
+      "url": "https://open.spotify.com/track/28xW5WozDABhJvfxNx3XDq"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -615,6 +599,22 @@
       "duration_ms": 130000,
       "name": "Night Mirror",
       "url": "https://open.spotify.com/track/3xBx69gEzMT5OLS28Fq5OZ"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Calm Current",
+        "url": "https://open.spotify.com/album/57eSKJkvIywj2qc90yBEFQ"
+      },
+      "artists": [
+        {
+          "name": "Marble Sky",
+          "url": "https://open.spotify.com/artist/2awMBCWxb7gBGkxyC4QTRI"
+        }
+      ],
+      "duration_ms": 168254,
+      "name": "Calm Current",
+      "url": "https://open.spotify.com/track/3sKTHvgQztu24ZMymoPqBI"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Doze",
-        "url": "https://open.spotify.com/album/1WMLr1i1P5093q0mECbk1O"
-      },
-      "artists": [
-        {
-          "name": "Sleep Advisor",
-          "url": "https://open.spotify.com/artist/0Il8fx16KHOeF6EdGdCgE6"
-        }
-      ],
-      "duration_ms": 165677,
-      "name": "Doze",
-      "url": "https://open.spotify.com/track/47SXoCdTY5ywuh7Fbf9Cjf"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Galaxy Dream",
         "url": "https://open.spotify.com/album/3201S4iC4hthfy6I18VQcI"
       },
@@ -843,18 +827,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Blueprint",
-        "url": "https://open.spotify.com/album/0TQiKp38s6qBxrVRpLqXkX"
+        "name": "Doze",
+        "url": "https://open.spotify.com/album/1WMLr1i1P5093q0mECbk1O"
       },
       "artists": [
         {
-          "name": "Dawnveil",
-          "url": "https://open.spotify.com/artist/6CYkhlH8BegFF1PSBGT4fm"
+          "name": "Sleep Advisor",
+          "url": "https://open.spotify.com/artist/0Il8fx16KHOeF6EdGdCgE6"
         }
       ],
-      "duration_ms": 196406,
-      "name": "Blueprint",
-      "url": "https://open.spotify.com/track/3KFarwyQ7jXUYq9PUMId7y"
+      "duration_ms": 165677,
+      "name": "Doze",
+      "url": "https://open.spotify.com/track/47SXoCdTY5ywuh7Fbf9Cjf"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -871,6 +855,22 @@
       "duration_ms": 132800,
       "name": "Lumina",
       "url": "https://open.spotify.com/track/091cKGIgsRDItpOtzfaNLR"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Blueprint",
+        "url": "https://open.spotify.com/album/0TQiKp38s6qBxrVRpLqXkX"
+      },
+      "artists": [
+        {
+          "name": "Dawnveil",
+          "url": "https://open.spotify.com/artist/6CYkhlH8BegFF1PSBGT4fm"
+        }
+      ],
+      "duration_ms": 196406,
+      "name": "Blueprint",
+      "url": "https://open.spotify.com/track/3KFarwyQ7jXUYq9PUMId7y"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1067,22 +1067,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Afterthought",
-        "url": "https://open.spotify.com/album/2zguEFgXd8mk0nFYoay25R"
-      },
-      "artists": [
-        {
-          "name": "Nova Issue",
-          "url": "https://open.spotify.com/artist/2JG4r9snKhqze9RGKeGEvh"
-        }
-      ],
-      "duration_ms": 154693,
-      "name": "Afterthought",
-      "url": "https://open.spotify.com/track/3E2dsbt4QWyHsgLgWktE4z"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Gentle Twilight",
         "url": "https://open.spotify.com/album/0JYLeD8c83WY4XImvRjEFj"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 169123,
       "name": "Mane",
       "url": "https://open.spotify.com/track/1VPuoTekZ0B8VyztiDq9aZ"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Afterthought",
+        "url": "https://open.spotify.com/album/2zguEFgXd8mk0nFYoay25R"
+      },
+      "artists": [
+        {
+          "name": "Nova Issue",
+          "url": "https://open.spotify.com/artist/2JG4r9snKhqze9RGKeGEvh"
+        }
+      ],
+      "duration_ms": 154693,
+      "name": "Afterthought",
+      "url": "https://open.spotify.com/track/3E2dsbt4QWyHsgLgWktE4z"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Interval",
-        "url": "https://open.spotify.com/album/2Lp1JXEQHW4W7uSGteugMY"
-      },
-      "artists": [
-        {
-          "name": "Luminary Night",
-          "url": "https://open.spotify.com/artist/1nWniKVaY64039kcA7kfRj"
-        }
-      ],
-      "duration_ms": 148258,
-      "name": "Interval",
-      "url": "https://open.spotify.com/track/5beZ2FfZVWYUfguamVswOD"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Nebulith",
         "url": "https://open.spotify.com/album/4Y1DKGsMwxMEefEvwLhOG3"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 171437,
       "name": "Nebulith",
       "url": "https://open.spotify.com/track/6kUw11kP5u86xesGhYlKtn"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Interval",
+        "url": "https://open.spotify.com/album/2Lp1JXEQHW4W7uSGteugMY"
+      },
+      "artists": [
+        {
+          "name": "Luminary Night",
+          "url": "https://open.spotify.com/artist/1nWniKVaY64039kcA7kfRj"
+        }
+      ],
+      "duration_ms": 148258,
+      "name": "Interval",
+      "url": "https://open.spotify.com/track/5beZ2FfZVWYUfguamVswOD"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Dream Path",
-        "url": "https://open.spotify.com/album/3DUF8FElAy18CXwWhvk73K"
-      },
-      "artists": [
-        {
-          "name": "Kaiser Hulenstadt",
-          "url": "https://open.spotify.com/artist/1oFe0IcP3ZDv5MK0sbq8tS"
-        }
-      ],
-      "duration_ms": 154191,
-      "name": "Dream Path",
-      "url": "https://open.spotify.com/track/2KSykAv743DfpWv5Eyu0VV"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Somehow",
         "url": "https://open.spotify.com/album/1zAHjeiIhu46tI4gSnhslp"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 170238,
       "name": "Somehow",
       "url": "https://open.spotify.com/track/1duFJu4fsHT5qrtGGRbxhg"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Dream Path",
+        "url": "https://open.spotify.com/album/3DUF8FElAy18CXwWhvk73K"
+      },
+      "artists": [
+        {
+          "name": "Kaiser Hulenstadt",
+          "url": "https://open.spotify.com/artist/1oFe0IcP3ZDv5MK0sbq8tS"
+        }
+      ],
+      "duration_ms": 154191,
+      "name": "Dream Path",
+      "url": "https://open.spotify.com/track/2KSykAv743DfpWv5Eyu0VV"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Subdued",
-        "url": "https://open.spotify.com/album/50ZvcPrxTGKJkxEBJ2BPJO"
-      },
-      "artists": [
-        {
-          "name": "Sonical Serenity",
-          "url": "https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM"
-        }
-      ],
-      "duration_ms": 155044,
-      "name": "Subdued",
-      "url": "https://open.spotify.com/track/5mGl14H6nVCjNxBIEdFQIH"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Dreamplay",
         "url": "https://open.spotify.com/album/0Dr78N59UGKGci0dtR5Xoj"
       },
@@ -1415,6 +1399,22 @@
       "duration_ms": 170000,
       "name": "Dreamplay",
       "url": "https://open.spotify.com/track/2LkRhuE955ZZ5QLCYNU1HM"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Subdued",
+        "url": "https://open.spotify.com/album/50ZvcPrxTGKJkxEBJ2BPJO"
+      },
+      "artists": [
+        {
+          "name": "Sonical Serenity",
+          "url": "https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM"
+        }
+      ],
+      "duration_ms": 155044,
+      "name": "Subdued",
+      "url": "https://open.spotify.com/track/5mGl14H6nVCjNxBIEdFQIH"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1451,22 +1451,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Indevotion",
-        "url": "https://open.spotify.com/album/0AYM3u9BPqgwid49Y4g1Zy"
-      },
-      "artists": [
-        {
-          "name": "Author S",
-          "url": "https://open.spotify.com/artist/7velK5j4c1vTfJLItteMBm"
-        }
-      ],
-      "duration_ms": 154180,
-      "name": "Indevotion",
-      "url": "https://open.spotify.com/track/1HRBykBRCr7YjarwKv5TzZ"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Unforth",
         "url": "https://open.spotify.com/album/1oOM4l1GYiF7tNBMMU8X5w"
       },
@@ -1495,6 +1479,22 @@
       "duration_ms": 174983,
       "name": "Myriad Calm",
       "url": "https://open.spotify.com/track/0REjyvDIwTTIydfZNxqL7y"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Indevotion",
+        "url": "https://open.spotify.com/album/0AYM3u9BPqgwid49Y4g1Zy"
+      },
+      "artists": [
+        {
+          "name": "Author S",
+          "url": "https://open.spotify.com/artist/7velK5j4c1vTfJLItteMBm"
+        }
+      ],
+      "duration_ms": 154180,
+      "name": "Indevotion",
+      "url": "https://open.spotify.com/track/1HRBykBRCr7YjarwKv5TzZ"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Veins of the Earth",
-        "url": "https://open.spotify.com/album/2R20QNRCDMavzgVfbfrWUp"
-      },
-      "artists": [
-        {
-          "name": "Amos Stremann",
-          "url": "https://open.spotify.com/artist/3bG8t8K1zUVkhWwUHMO6yV"
-        }
-      ],
-      "duration_ms": 145400,
-      "name": "Veins of the Earth",
-      "url": "https://open.spotify.com/track/5puBWtKVUepWBZIjQRhg7b"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Stellar Nursery",
         "url": "https://open.spotify.com/album/3Yx1n5wZxuVihXlaX08s3F"
       },
@@ -1579,18 +1563,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Rituals",
-        "url": "https://open.spotify.com/album/5ipVpC156LAZdVwgE6JApj"
+        "name": "Veins of the Earth",
+        "url": "https://open.spotify.com/album/2R20QNRCDMavzgVfbfrWUp"
       },
       "artists": [
         {
-          "name": "Aurora Chamber",
-          "url": "https://open.spotify.com/artist/5RskfD8FI7hAdPYRLno1OX"
+          "name": "Amos Stremann",
+          "url": "https://open.spotify.com/artist/3bG8t8K1zUVkhWwUHMO6yV"
         }
       ],
-      "duration_ms": 170646,
-      "name": "Rituals",
-      "url": "https://open.spotify.com/track/6amYDqp1Jctu3jbFGIFzaT"
+      "duration_ms": 145400,
+      "name": "Veins of the Earth",
+      "url": "https://open.spotify.com/track/5puBWtKVUepWBZIjQRhg7b"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1611,6 +1595,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Rituals",
+        "url": "https://open.spotify.com/album/5ipVpC156LAZdVwgE6JApj"
+      },
+      "artists": [
+        {
+          "name": "Aurora Chamber",
+          "url": "https://open.spotify.com/artist/5RskfD8FI7hAdPYRLno1OX"
+        }
+      ],
+      "duration_ms": 170646,
+      "name": "Rituals",
+      "url": "https://open.spotify.com/track/6amYDqp1Jctu3jbFGIFzaT"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Moments",
         "url": "https://open.spotify.com/album/4AexG0a3gfyojeCr9q0nte"
       },
@@ -1623,22 +1623,6 @@
       "duration_ms": 146000,
       "name": "Moments",
       "url": "https://open.spotify.com/track/3bpTDWQZfVP0aR966sdktb"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "White Mist",
-        "url": "https://open.spotify.com/album/5Pm9Q853Bhwe3qyHal42i0"
-      },
-      "artists": [
-        {
-          "name": "Tristan Axvall",
-          "url": "https://open.spotify.com/artist/79hIyTprTNhtNGjYBW42s1"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "White Mist",
-      "url": "https://open.spotify.com/track/2y5hF6IeXqWkCfPbR4dVP3"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1675,18 +1659,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Mirage",
-        "url": "https://open.spotify.com/album/4i0PuQlDnKEbyYe3Qh5nIX"
+        "name": "White Mist",
+        "url": "https://open.spotify.com/album/5Pm9Q853Bhwe3qyHal42i0"
       },
       "artists": [
         {
-          "name": "Foreglow",
-          "url": "https://open.spotify.com/artist/2fxdHlNjFfdYlMltby9IpJ"
+          "name": "Tristan Axvall",
+          "url": "https://open.spotify.com/artist/79hIyTprTNhtNGjYBW42s1"
         }
       ],
-      "duration_ms": 158490,
-      "name": "Mirage",
-      "url": "https://open.spotify.com/track/6DRFqcpIn6lH267u3pIMnF"
+      "duration_ms": 190000,
+      "name": "White Mist",
+      "url": "https://open.spotify.com/track/2y5hF6IeXqWkCfPbR4dVP3"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1707,18 +1691,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Cynosure",
-        "url": "https://open.spotify.com/album/4O0gCkddeyolsrAetSBx0d"
+        "name": "Mirage",
+        "url": "https://open.spotify.com/album/4i0PuQlDnKEbyYe3Qh5nIX"
       },
       "artists": [
         {
-          "name": "Elio Moreno",
-          "url": "https://open.spotify.com/artist/1EXbdr1s2LkGffmFbmPAC1"
+          "name": "Foreglow",
+          "url": "https://open.spotify.com/artist/2fxdHlNjFfdYlMltby9IpJ"
         }
       ],
-      "duration_ms": 156243,
-      "name": "Cynosure",
-      "url": "https://open.spotify.com/track/7lIKaNo2Pgd4vl7HhPHEji"
+      "duration_ms": 158490,
+      "name": "Mirage",
+      "url": "https://open.spotify.com/track/6DRFqcpIn6lH267u3pIMnF"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1751,6 +1735,22 @@
       "duration_ms": 146000,
       "name": "Flood of Calm",
       "url": "https://open.spotify.com/track/1JKeT1X6VB3JHXevW3IQOj"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Cynosure",
+        "url": "https://open.spotify.com/album/4O0gCkddeyolsrAetSBx0d"
+      },
+      "artists": [
+        {
+          "name": "Elio Moreno",
+          "url": "https://open.spotify.com/artist/1EXbdr1s2LkGffmFbmPAC1"
+        }
+      ],
+      "duration_ms": 156243,
+      "name": "Cynosure",
+      "url": "https://open.spotify.com/track/7lIKaNo2Pgd4vl7HhPHEji"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1851,22 +1851,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Aerial",
-        "url": "https://open.spotify.com/album/6q6CnKHeC97pdfRLQppXfX"
-      },
-      "artists": [
-        {
-          "name": "Steve Stanton",
-          "url": "https://open.spotify.com/artist/5twRNI5wpRSlkGL3opeJYq"
-        }
-      ],
-      "duration_ms": 174221,
-      "name": "Aerial",
-      "url": "https://open.spotify.com/track/1MVY6Gy3xQ8VuGQKY3JOBi"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Nest",
         "url": "https://open.spotify.com/album/0CY9syTC0yIdmBy8x84jZ2"
       },
@@ -1915,18 +1899,34 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Tranquess Aura",
-        "url": "https://open.spotify.com/album/4gZekvtxzT1qkYhI7NTyrf"
+        "name": "Aerial",
+        "url": "https://open.spotify.com/album/6q6CnKHeC97pdfRLQppXfX"
       },
       "artists": [
         {
-          "name": "Diphthong",
-          "url": "https://open.spotify.com/artist/6rFQdN2p2yfZ9rk88nKYTY"
+          "name": "Steve Stanton",
+          "url": "https://open.spotify.com/artist/5twRNI5wpRSlkGL3opeJYq"
         }
       ],
-      "duration_ms": 156642,
-      "name": "Tranquess Aura",
-      "url": "https://open.spotify.com/track/3TDLjKbsDIK2LEwkXLanjy"
+      "duration_ms": 174221,
+      "name": "Aerial",
+      "url": "https://open.spotify.com/track/1MVY6Gy3xQ8VuGQKY3JOBi"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Hope Revived",
+        "url": "https://open.spotify.com/album/5NUCTUE7K0bNsG17LSKIih"
+      },
+      "artists": [
+        {
+          "name": "Eztebe Matia",
+          "url": "https://open.spotify.com/artist/3n2j9RLqJFPzyI8WGn94bm"
+        }
+      ],
+      "duration_ms": 163902,
+      "name": "Hope Revived",
+      "url": "https://open.spotify.com/track/2LwI8aXNTImWLGQL7oXwF8"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -1947,6 +1947,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Tranquess Aura",
+        "url": "https://open.spotify.com/album/4gZekvtxzT1qkYhI7NTyrf"
+      },
+      "artists": [
+        {
+          "name": "Diphthong",
+          "url": "https://open.spotify.com/artist/6rFQdN2p2yfZ9rk88nKYTY"
+        }
+      ],
+      "duration_ms": 156642,
+      "name": "Tranquess Aura",
+      "url": "https://open.spotify.com/track/3TDLjKbsDIK2LEwkXLanjy"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Cinder",
         "url": "https://open.spotify.com/album/02LdsDFTMklRADkMFvzlGS"
       },
@@ -1959,22 +1975,6 @@
       "duration_ms": 141000,
       "name": "Cinder",
       "url": "https://open.spotify.com/track/50CWf2dFYLzrWmfdHAUBsi"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Hope Revived",
-        "url": "https://open.spotify.com/album/5NUCTUE7K0bNsG17LSKIih"
-      },
-      "artists": [
-        {
-          "name": "Eztebe Matia",
-          "url": "https://open.spotify.com/artist/3n2j9RLqJFPzyI8WGn94bm"
-        }
-      ],
-      "duration_ms": 163902,
-      "name": "Hope Revived",
-      "url": "https://open.spotify.com/track/2LwI8aXNTImWLGQL7oXwF8"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2027,22 +2027,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Andromeda",
-        "url": "https://open.spotify.com/album/5UWoInbBcEf3ngD39NYlsg"
-      },
-      "artists": [
-        {
-          "name": "Circumvenio",
-          "url": "https://open.spotify.com/artist/6vP0W1WisgwHQBBIZf1gH7"
-        }
-      ],
-      "duration_ms": 182432,
-      "name": "Andromeda",
-      "url": "https://open.spotify.com/track/6pWoHLqpZB8MYLpsMG2dtD"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Eternal Light",
         "url": "https://open.spotify.com/album/4DYU6pA0baCjYA0rvZIM85"
       },
@@ -2055,6 +2039,22 @@
       "duration_ms": 212323,
       "name": "Eternal Light",
       "url": "https://open.spotify.com/track/4pkHydc5a9caMfoO7iCKME"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Andromeda",
+        "url": "https://open.spotify.com/album/5UWoInbBcEf3ngD39NYlsg"
+      },
+      "artists": [
+        {
+          "name": "Circumvenio",
+          "url": "https://open.spotify.com/artist/6vP0W1WisgwHQBBIZf1gH7"
+        }
+      ],
+      "duration_ms": 182432,
+      "name": "Andromeda",
+      "url": "https://open.spotify.com/track/6pWoHLqpZB8MYLpsMG2dtD"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2091,22 +2091,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Somnolence",
-        "url": "https://open.spotify.com/album/5QM7r1Z4sHLn55HW8FkQJD"
-      },
-      "artists": [
-        {
-          "name": "Dream Agent",
-          "url": "https://open.spotify.com/artist/3c38G2ko0FlIdDYqW0Xqx4"
-        }
-      ],
-      "duration_ms": 145125,
-      "name": "Somnolence",
-      "url": "https://open.spotify.com/track/3oV8YW1inAjaRJeT6z4wVe"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Sevilla",
         "url": "https://open.spotify.com/album/5SV89iyraYaQVOj1V0QgCm"
       },
@@ -2119,6 +2103,22 @@
       "duration_ms": 165326,
       "name": "Sevilla",
       "url": "https://open.spotify.com/track/64fz5F58GuEhzsbI4BubCP"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Somnolence",
+        "url": "https://open.spotify.com/album/5QM7r1Z4sHLn55HW8FkQJD"
+      },
+      "artists": [
+        {
+          "name": "Dream Agent",
+          "url": "https://open.spotify.com/artist/3c38G2ko0FlIdDYqW0Xqx4"
+        }
+      ],
+      "duration_ms": 145125,
+      "name": "Somnolence",
+      "url": "https://open.spotify.com/track/3oV8YW1inAjaRJeT6z4wVe"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2187,6 +2187,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Beyond The Horizon",
+        "url": "https://open.spotify.com/album/10PvdHe0YBhGeb12OWZQBl"
+      },
+      "artists": [
+        {
+          "name": "Polaria",
+          "url": "https://open.spotify.com/artist/4bnzugdxmIaM1LHUuAdoig"
+        }
+      ],
+      "duration_ms": 160759,
+      "name": "Beyond The Horizon",
+      "url": "https://open.spotify.com/track/16TEWxPhoA7HCq3AX7DPjw"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Slowly Drifting",
         "url": "https://open.spotify.com/album/5jgv7o7Z4MlPAiS43hFdkZ"
       },
@@ -2203,18 +2219,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Beyond The Horizon",
-        "url": "https://open.spotify.com/album/10PvdHe0YBhGeb12OWZQBl"
+        "name": "Branches of Air",
+        "url": "https://open.spotify.com/album/5JW1SgUY9iz0S2EIDlC2kN"
       },
       "artists": [
         {
-          "name": "Polaria",
-          "url": "https://open.spotify.com/artist/4bnzugdxmIaM1LHUuAdoig"
+          "name": "Silvender",
+          "url": "https://open.spotify.com/artist/27X4biNzBbSANHTSO2stdZ"
         }
       ],
-      "duration_ms": 160759,
-      "name": "Beyond The Horizon",
-      "url": "https://open.spotify.com/track/16TEWxPhoA7HCq3AX7DPjw"
+      "duration_ms": 136500,
+      "name": "Branches of Air",
+      "url": "https://open.spotify.com/track/5H2ObgLV0efeX7GPqVobHZ"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2267,18 +2283,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Branches of Air",
-        "url": "https://open.spotify.com/album/5JW1SgUY9iz0S2EIDlC2kN"
+        "name": "Into the Quiet",
+        "url": "https://open.spotify.com/album/06HzVCSW7suHfuHGp7rJHg"
       },
       "artists": [
         {
-          "name": "Silvender",
-          "url": "https://open.spotify.com/artist/27X4biNzBbSANHTSO2stdZ"
+          "name": "Stellar Voyager",
+          "url": "https://open.spotify.com/artist/3yO4gt9FGhJNeaeLbxIVTQ"
         }
       ],
-      "duration_ms": 136500,
-      "name": "Branches of Air",
-      "url": "https://open.spotify.com/track/5H2ObgLV0efeX7GPqVobHZ"
+      "duration_ms": 126109,
+      "name": "Into the Quiet",
+      "url": "https://open.spotify.com/track/4cYUIjtVBnq71PlHvaYXQc"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2299,22 +2315,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Into the Quiet",
-        "url": "https://open.spotify.com/album/06HzVCSW7suHfuHGp7rJHg"
-      },
-      "artists": [
-        {
-          "name": "Stellar Voyager",
-          "url": "https://open.spotify.com/artist/3yO4gt9FGhJNeaeLbxIVTQ"
-        }
-      ],
-      "duration_ms": 126109,
-      "name": "Into the Quiet",
-      "url": "https://open.spotify.com/track/4cYUIjtVBnq71PlHvaYXQc"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Northern Lights",
         "url": "https://open.spotify.com/album/31UKreiSXDDzLgPT2r3L2E"
       },
@@ -2327,22 +2327,6 @@
       "duration_ms": 130285,
       "name": "Northern Lights",
       "url": "https://open.spotify.com/track/49M1JaGyrEF94bra6LvwzS"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Nightfall",
-        "url": "https://open.spotify.com/album/2bwacRdVqpeopwLiXL8r2X"
-      },
-      "artists": [
-        {
-          "name": "Imperial Atlas",
-          "url": "https://open.spotify.com/artist/76BYMatrC95a7MaFSxeU9g"
-        }
-      ],
-      "duration_ms": 179466,
-      "name": "Nightfall",
-      "url": "https://open.spotify.com/track/06jxKLpRUEKFDrhf7DcqAW"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2395,6 +2379,38 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Nightfall",
+        "url": "https://open.spotify.com/album/2bwacRdVqpeopwLiXL8r2X"
+      },
+      "artists": [
+        {
+          "name": "Imperial Atlas",
+          "url": "https://open.spotify.com/artist/76BYMatrC95a7MaFSxeU9g"
+        }
+      ],
+      "duration_ms": 179466,
+      "name": "Nightfall",
+      "url": "https://open.spotify.com/track/06jxKLpRUEKFDrhf7DcqAW"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Somina",
+        "url": "https://open.spotify.com/album/0R2KHe5NnnNWmLBgik5za6"
+      },
+      "artists": [
+        {
+          "name": "Yavannah",
+          "url": "https://open.spotify.com/artist/2i9RUDCIF8Aqr3sq19hTZI"
+        }
+      ],
+      "duration_ms": 155660,
+      "name": "Somina",
+      "url": "https://open.spotify.com/track/59j3se5giJrBHhUvUilTH5"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Nimbus",
         "url": "https://open.spotify.com/album/4skUek92hc2FzXRUSrXnEJ"
       },
@@ -2407,22 +2423,6 @@
       "duration_ms": 162187,
       "name": "Nimbus",
       "url": "https://open.spotify.com/track/3J6ywQydA3NXiFqWMLTAKU"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Reflections",
-        "url": "https://open.spotify.com/album/7CBdIfVzECewERr8nvYolp"
-      },
-      "artists": [
-        {
-          "name": "Joseph Sai",
-          "url": "https://open.spotify.com/artist/7tVx3YEKyoSaM7CcmlneBc"
-        }
-      ],
-      "duration_ms": 197000,
-      "name": "Reflections",
-      "url": "https://open.spotify.com/track/0WMxqTBStEzYizr2V3Z35z"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2443,18 +2443,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Somina",
-        "url": "https://open.spotify.com/album/0R2KHe5NnnNWmLBgik5za6"
+        "name": "Reflections",
+        "url": "https://open.spotify.com/album/7CBdIfVzECewERr8nvYolp"
       },
       "artists": [
         {
-          "name": "Yavannah",
-          "url": "https://open.spotify.com/artist/2i9RUDCIF8Aqr3sq19hTZI"
+          "name": "Joseph Sai",
+          "url": "https://open.spotify.com/artist/7tVx3YEKyoSaM7CcmlneBc"
         }
       ],
-      "duration_ms": 155660,
-      "name": "Somina",
-      "url": "https://open.spotify.com/track/59j3se5giJrBHhUvUilTH5"
+      "duration_ms": 197000,
+      "name": "Reflections",
+      "url": "https://open.spotify.com/track/0WMxqTBStEzYizr2V3Z35z"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2539,18 +2539,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Event Horizon",
-        "url": "https://open.spotify.com/album/6CB3TWNd7JBcfMKwTWuLxf"
+        "name": "Longitude",
+        "url": "https://open.spotify.com/album/43oakVv7ck9y8l6UtA3HrQ"
       },
       "artists": [
         {
-          "name": "Vayuna",
-          "url": "https://open.spotify.com/artist/51DnjE7wsvjNXT1FQCyvZS"
+          "name": "Lou D'Audrey",
+          "url": "https://open.spotify.com/artist/1Af7tZT5ll2gtgG4jO1Kxl"
         }
       ],
-      "duration_ms": 145442,
-      "name": "Event Horizon",
-      "url": "https://open.spotify.com/track/34Kr8Wb6JCb7NiwYZ9ANW4"
+      "duration_ms": 140000,
+      "name": "Longitude",
+      "url": "https://open.spotify.com/track/7n8srNM3t3aHoAiJL358dn"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2587,18 +2587,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Longitude",
-        "url": "https://open.spotify.com/album/43oakVv7ck9y8l6UtA3HrQ"
+        "name": "Event Horizon",
+        "url": "https://open.spotify.com/album/6CB3TWNd7JBcfMKwTWuLxf"
       },
       "artists": [
         {
-          "name": "Lou D'Audrey",
-          "url": "https://open.spotify.com/artist/1Af7tZT5ll2gtgG4jO1Kxl"
+          "name": "Vayuna",
+          "url": "https://open.spotify.com/artist/51DnjE7wsvjNXT1FQCyvZS"
         }
       ],
-      "duration_ms": 140000,
-      "name": "Longitude",
-      "url": "https://open.spotify.com/track/7n8srNM3t3aHoAiJL358dn"
+      "duration_ms": 145442,
+      "name": "Event Horizon",
+      "url": "https://open.spotify.com/track/34Kr8Wb6JCb7NiwYZ9ANW4"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2619,22 +2619,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Still Wave",
-        "url": "https://open.spotify.com/album/13KIC6bLCVGmEa4rd7bxMQ"
-      },
-      "artists": [
-        {
-          "name": "Mysticallity",
-          "url": "https://open.spotify.com/artist/7eEI21fbhljWItUT4biPTI"
-        }
-      ],
-      "duration_ms": 196571,
-      "name": "Still Wave",
-      "url": "https://open.spotify.com/track/74JWsnkBZ3ZIFdBP2brhow"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Dream Fountain",
         "url": "https://open.spotify.com/album/3TjtXdldQx6It13RoLVtRA"
       },
@@ -2647,6 +2631,22 @@
       "duration_ms": 177500,
       "name": "Dream Fountain",
       "url": "https://open.spotify.com/track/4en66Y5GGUZeUK5Q89RGvJ"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Still Wave",
+        "url": "https://open.spotify.com/album/13KIC6bLCVGmEa4rd7bxMQ"
+      },
+      "artists": [
+        {
+          "name": "Mysticallity",
+          "url": "https://open.spotify.com/artist/7eEI21fbhljWItUT4biPTI"
+        }
+      ],
+      "duration_ms": 196571,
+      "name": "Still Wave",
+      "url": "https://open.spotify.com/track/74JWsnkBZ3ZIFdBP2brhow"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2667,38 +2667,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Familiar Hemisphere",
-        "url": "https://open.spotify.com/album/0LhQd7xIBY0Dbg62mbvVe2"
-      },
-      "artists": [
-        {
-          "name": "Adrien Magnusen",
-          "url": "https://open.spotify.com/artist/4GjMz4ePaiqSI3rOWIiLir"
-        }
-      ],
-      "duration_ms": 129740,
-      "name": "Familiar Hemisphere",
-      "url": "https://open.spotify.com/track/79QDfGlwn1LjdNyHPJuucN"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Moments",
-        "url": "https://open.spotify.com/album/3v2iN5hsEJ2UlS2ECAtJbN"
-      },
-      "artists": [
-        {
-          "name": "Oliver \u00d3lafsson",
-          "url": "https://open.spotify.com/artist/0xgumNwunVskpeLSl8FyjU"
-        }
-      ],
-      "duration_ms": 145920,
-      "name": "Moments",
-      "url": "https://open.spotify.com/track/09gam7W4R7EnINv1m1j3Pi"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Brightest Star",
         "url": "https://open.spotify.com/album/3dfwDFrevs09WWMaepN1N8"
       },
@@ -2715,6 +2683,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Familiar Hemisphere",
+        "url": "https://open.spotify.com/album/0LhQd7xIBY0Dbg62mbvVe2"
+      },
+      "artists": [
+        {
+          "name": "Adrien Magnusen",
+          "url": "https://open.spotify.com/artist/4GjMz4ePaiqSI3rOWIiLir"
+        }
+      ],
+      "duration_ms": 129740,
+      "name": "Familiar Hemisphere",
+      "url": "https://open.spotify.com/track/79QDfGlwn1LjdNyHPJuucN"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Sutileza",
         "url": "https://open.spotify.com/album/7BhBK2Lrf2twjmiLa0iuSR"
       },
@@ -2727,6 +2711,22 @@
       "duration_ms": 206217,
       "name": "Sutileza",
       "url": "https://open.spotify.com/track/1Vi8gkIwXkHu20uZLebHRM"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Moments",
+        "url": "https://open.spotify.com/album/3v2iN5hsEJ2UlS2ECAtJbN"
+      },
+      "artists": [
+        {
+          "name": "Oliver \u00d3lafsson",
+          "url": "https://open.spotify.com/artist/0xgumNwunVskpeLSl8FyjU"
+        }
+      ],
+      "duration_ms": 145920,
+      "name": "Moments",
+      "url": "https://open.spotify.com/track/09gam7W4R7EnINv1m1j3Pi"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2779,18 +2779,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Deep Abyssal",
-        "url": "https://open.spotify.com/album/187qENgE5y5f3XeEFVjkx3"
+        "name": "Apprised",
+        "url": "https://open.spotify.com/album/3yS9RWOBRyhmCFNLe5zo59"
       },
       "artists": [
         {
-          "name": "Meloleon",
-          "url": "https://open.spotify.com/artist/0KB7j94GTdhFMPEEmBMGAI"
+          "name": "Jupiter Sorrow",
+          "url": "https://open.spotify.com/artist/3jqblnBchsyc0UJrQ9YJMw"
         }
       ],
-      "duration_ms": 180186,
-      "name": "Deep Abyssal",
-      "url": "https://open.spotify.com/track/22LEo2UNoQMBaJWApcj5gE"
+      "duration_ms": 173127,
+      "name": "Apprised",
+      "url": "https://open.spotify.com/track/1Myj2GCUiyNoqmupleLETF"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2811,18 +2811,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Apprised",
-        "url": "https://open.spotify.com/album/3yS9RWOBRyhmCFNLe5zo59"
+        "name": "Deep Abyssal",
+        "url": "https://open.spotify.com/album/187qENgE5y5f3XeEFVjkx3"
       },
       "artists": [
         {
-          "name": "Jupiter Sorrow",
-          "url": "https://open.spotify.com/artist/3jqblnBchsyc0UJrQ9YJMw"
+          "name": "Meloleon",
+          "url": "https://open.spotify.com/artist/0KB7j94GTdhFMPEEmBMGAI"
         }
       ],
-      "duration_ms": 173127,
-      "name": "Apprised",
-      "url": "https://open.spotify.com/track/1Myj2GCUiyNoqmupleLETF"
+      "duration_ms": 180186,
+      "name": "Deep Abyssal",
+      "url": "https://open.spotify.com/track/22LEo2UNoQMBaJWApcj5gE"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2843,22 +2843,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Between Spaces",
-        "url": "https://open.spotify.com/album/0gyYNp77oMaSl5QsVX9Qju"
-      },
-      "artists": [
-        {
-          "name": "Nathaniel Rembrandt",
-          "url": "https://open.spotify.com/artist/42o9XvYCWagpauD2sbHOPY"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "Between Spaces",
-      "url": "https://open.spotify.com/track/7nvjIHMHFMoh6Sabzs4pfX"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Eternal Nights",
         "url": "https://open.spotify.com/album/0LgeHvnfkXYP9fFgFNsZBi"
       },
@@ -2871,6 +2855,22 @@
       "duration_ms": 160000,
       "name": "Eternal Nights",
       "url": "https://open.spotify.com/track/3loo68uNjRw2MwGB8YjQ7s"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Between Spaces",
+        "url": "https://open.spotify.com/album/0gyYNp77oMaSl5QsVX9Qju"
+      },
+      "artists": [
+        {
+          "name": "Nathaniel Rembrandt",
+          "url": "https://open.spotify.com/artist/42o9XvYCWagpauD2sbHOPY"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "Between Spaces",
+      "url": "https://open.spotify.com/track/7nvjIHMHFMoh6Sabzs4pfX"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -2923,22 +2923,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Eclipse",
-        "url": "https://open.spotify.com/album/2wlxAZhAdQXkDLRmuZk4G6"
-      },
-      "artists": [
-        {
-          "name": "Foramina Nigra",
-          "url": "https://open.spotify.com/artist/60DvyJ9hOPSC7lBgeSMb2T"
-        }
-      ],
-      "duration_ms": 146828,
-      "name": "Eclipse",
-      "url": "https://open.spotify.com/track/01VGmfU4QvSYaYA0TvWaL4"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Sagacity",
         "url": "https://open.spotify.com/album/5C38y3p4mUoSCaKunDAT2e"
       },
@@ -2951,6 +2935,22 @@
       "duration_ms": 185859,
       "name": "Sagacity",
       "url": "https://open.spotify.com/track/4L57QX9LdhQyrJUn7VQq1H"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Eclipse",
+        "url": "https://open.spotify.com/album/2wlxAZhAdQXkDLRmuZk4G6"
+      },
+      "artists": [
+        {
+          "name": "Foramina Nigra",
+          "url": "https://open.spotify.com/artist/60DvyJ9hOPSC7lBgeSMb2T"
+        }
+      ],
+      "duration_ms": 146828,
+      "name": "Eclipse",
+      "url": "https://open.spotify.com/track/01VGmfU4QvSYaYA0TvWaL4"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3163,22 +3163,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Ethereal Waves",
-        "url": "https://open.spotify.com/album/2QTKxexNGpnwGtfo82Mu6Z"
-      },
-      "artists": [
-        {
-          "name": "Spatia Sonica",
-          "url": "https://open.spotify.com/artist/52CWUxOpQe9GHy9aCN0Irk"
-        }
-      ],
-      "duration_ms": 157000,
-      "name": "Ethereal Waves",
-      "url": "https://open.spotify.com/track/1Nct3sYCWShQT1AxaRmIOz"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Navala",
         "url": "https://open.spotify.com/album/6xPKS6K54lWJM5CFEs8Wvr"
       },
@@ -3191,6 +3175,22 @@
       "duration_ms": 159270,
       "name": "Navala",
       "url": "https://open.spotify.com/track/4CCctITmHTWCoZpTK3Qi0I"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Ethereal Waves",
+        "url": "https://open.spotify.com/album/2QTKxexNGpnwGtfo82Mu6Z"
+      },
+      "artists": [
+        {
+          "name": "Spatia Sonica",
+          "url": "https://open.spotify.com/artist/52CWUxOpQe9GHy9aCN0Irk"
+        }
+      ],
+      "duration_ms": 157000,
+      "name": "Ethereal Waves",
+      "url": "https://open.spotify.com/track/1Nct3sYCWShQT1AxaRmIOz"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3211,22 +3211,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Evergreen",
-        "url": "https://open.spotify.com/album/0rZfWmfqKjTSATBvIZ33TT"
-      },
-      "artists": [
-        {
-          "name": "Jack Allenson",
-          "url": "https://open.spotify.com/artist/3xmdKBMDTE4t48Il54UmBb"
-        }
-      ],
-      "duration_ms": 177615,
-      "name": "Evergreen",
-      "url": "https://open.spotify.com/track/4mw9pIQnrqSVv8bH0h3Jig"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Les dormeurs",
         "url": "https://open.spotify.com/album/5EJzEhMPzGxDBIrpsK9Rwt"
       },
@@ -3239,6 +3223,22 @@
       "duration_ms": 141581,
       "name": "Les dormeurs",
       "url": "https://open.spotify.com/track/7ygS19lO68LzUmz355qp3S"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Evergreen",
+        "url": "https://open.spotify.com/album/0rZfWmfqKjTSATBvIZ33TT"
+      },
+      "artists": [
+        {
+          "name": "Jack Allenson",
+          "url": "https://open.spotify.com/artist/3xmdKBMDTE4t48Il54UmBb"
+        }
+      ],
+      "duration_ms": 177615,
+      "name": "Evergreen",
+      "url": "https://open.spotify.com/track/4mw9pIQnrqSVv8bH0h3Jig"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3419,22 +3419,6 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "Letters Never Sent",
-        "url": "https://open.spotify.com/album/1k3FzXQseLosEj5hP5sRFG"
-      },
-      "artists": [
-        {
-          "name": "Greyling",
-          "url": "https://open.spotify.com/artist/48urdq4J33JKnATnJNT1Xz"
-        }
-      ],
-      "duration_ms": 131129,
-      "name": "Letters Never Sent",
-      "url": "https://open.spotify.com/track/4Kvv7noJbZIPJLQ7BplKDI"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
         "name": "Latitude",
         "url": "https://open.spotify.com/album/3FrqjMioXMdod4NEdio5cA"
       },
@@ -3467,6 +3451,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "Letters Never Sent",
+        "url": "https://open.spotify.com/album/1k3FzXQseLosEj5hP5sRFG"
+      },
+      "artists": [
+        {
+          "name": "Greyling",
+          "url": "https://open.spotify.com/artist/48urdq4J33JKnATnJNT1Xz"
+        }
+      ],
+      "duration_ms": 131129,
+      "name": "Letters Never Sent",
+      "url": "https://open.spotify.com/track/4Kvv7noJbZIPJLQ7BplKDI"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Astral Mist",
         "url": "https://open.spotify.com/album/1YrKVtvfsYGvy0rvIFt1QP"
       },
@@ -3479,6 +3479,22 @@
       "duration_ms": 174000,
       "name": "Astral Mist",
       "url": "https://open.spotify.com/track/6HFgHAnBdNf3iZVYwqFC4a"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
+        "name": "Placid Meadow",
+        "url": "https://open.spotify.com/album/2NttgSl71sdervU4tsb5sq"
+      },
+      "artists": [
+        {
+          "name": "Zephyrical",
+          "url": "https://open.spotify.com/artist/35kdbaWQLDJudwBytHuiyW"
+        }
+      ],
+      "duration_ms": 165092,
+      "name": "Placid Meadow",
+      "url": "https://open.spotify.com/track/1lASWxoxCu2S2HC7IsKgxJ"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3511,22 +3527,6 @@
       "duration_ms": 156250,
       "name": "Silent Nights",
       "url": "https://open.spotify.com/track/55dlo5smh5YA1N2y50e3zr"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Placid Meadow",
-        "url": "https://open.spotify.com/album/2NttgSl71sdervU4tsb5sq"
-      },
-      "artists": [
-        {
-          "name": "Zephyrical",
-          "url": "https://open.spotify.com/artist/35kdbaWQLDJudwBytHuiyW"
-        }
-      ],
-      "duration_ms": 165092,
-      "name": "Placid Meadow",
-      "url": "https://open.spotify.com/track/1lASWxoxCu2S2HC7IsKgxJ"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3691,18 +3691,18 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
-        "name": "In the Stillness",
-        "url": "https://open.spotify.com/album/1t7JhPDdr9OqJOez5uB1SW"
+        "name": "Chronology",
+        "url": "https://open.spotify.com/album/2GRYrVnMsBf6hqrK9ExqoY"
       },
       "artists": [
         {
-          "name": "Hector Warrens",
-          "url": "https://open.spotify.com/artist/18djQbUQxMlklEPDlDif6B"
+          "name": "Sleep Envoy",
+          "url": "https://open.spotify.com/artist/7hFdOASx9ClXjLhg4itqdc"
         }
       ],
-      "duration_ms": 189500,
-      "name": "In the Stillness",
-      "url": "https://open.spotify.com/track/38UK747YAiaElqtkXz8xmX"
+      "duration_ms": 158035,
+      "name": "Chronology",
+      "url": "https://open.spotify.com/track/31ne58AShJD0B4osFf15eY"
     },
     {
       "added_at": "2026-11-27 18:25:36",
@@ -3723,6 +3723,22 @@
     {
       "added_at": "2026-11-27 18:25:36",
       "album": {
+        "name": "In the Stillness",
+        "url": "https://open.spotify.com/album/1t7JhPDdr9OqJOez5uB1SW"
+      },
+      "artists": [
+        {
+          "name": "Hector Warrens",
+          "url": "https://open.spotify.com/artist/18djQbUQxMlklEPDlDif6B"
+        }
+      ],
+      "duration_ms": 189500,
+      "name": "In the Stillness",
+      "url": "https://open.spotify.com/track/38UK747YAiaElqtkXz8xmX"
+    },
+    {
+      "added_at": "2026-11-27 18:25:36",
+      "album": {
         "name": "Beyond the Silence",
         "url": "https://open.spotify.com/album/6Ma31neVFv5LDMNeg6nc40"
       },
@@ -3735,22 +3751,6 @@
       "duration_ms": 173850,
       "name": "Beyond the Silence",
       "url": "https://open.spotify.com/track/77h8U4nGrKuREPKF9krrYC"
-    },
-    {
-      "added_at": "2026-11-27 18:25:36",
-      "album": {
-        "name": "Chronology",
-        "url": "https://open.spotify.com/album/2GRYrVnMsBf6hqrK9ExqoY"
-      },
-      "artists": [
-        {
-          "name": "Sleep Envoy",
-          "url": "https://open.spotify.com/artist/7hFdOASx9ClXjLhg4itqdc"
-        }
-      ],
-      "duration_ms": 158035,
-      "name": "Chronology",
-      "url": "https://open.spotify.com/track/31ne58AShJD0B4osFf15eY"
     },
     {
       "added_at": "2026-11-27 18:25:36",

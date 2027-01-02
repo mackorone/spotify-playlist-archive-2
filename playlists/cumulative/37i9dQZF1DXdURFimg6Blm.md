@@ -4,7 +4,7 @@
 
 > Boost your energy with these dance tracks.
 
-828 songs - 1 day 17 hr 15 min
+829 songs - 1 day 17 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -273,7 +273,7 @@
 | [Follow](https://open.spotify.com/track/4xqKh9ZcFLssHKQWtnj6jl) | [Mathame](https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS), [Bonn](https://open.spotify.com/artist/7Io0XduXk7aOHFHA7sLru2) | [Follow](https://open.spotify.com/album/7wIlJaB1s21YFwKkMBlDY0) | 3:46 | 2026-07-31 |  |
 | [Follow The Light](https://open.spotify.com/track/3EQ70Nq9D03VLRblD2JlJZ) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174) | [Follow The Light](https://open.spotify.com/album/4eSiwGNJjDddi2a7YjVYZ8) | 3:12 | 2024-09-20 | 2025-07-01 |
 | [Fool 4 U \(feat\. Enisa\)](https://open.spotify.com/track/41aBRoaTTz9qq8UGIlykiZ) | [Galantis](https://open.spotify.com/artist/4sTQVOfp9vEMCemLw50sbu), [JVKE](https://open.spotify.com/artist/164Uj4eKjl6zTBKfJLFKKK), [Enisa](https://open.spotify.com/artist/19mMHUyLK5uYyg9D14yJP6) | [Fool 4 U \(feat\. Enisa\)](https://open.spotify.com/album/0ClMJUgs13v8GUyc40tpqT) | 2:26 | 2023-05-05 | 2023-07-25 |
-| [Football Anthem \(4x4\)](https://open.spotify.com/track/7o6qTnHjTi31FpgoJnfKUq) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk) | [Football Anthem \(4x4\)](https://open.spotify.com/album/5UKAPXhDNKM2Kws3GJNWQa) | 2:14 | 2026-12-18 |  |
+| [Football Anthem \(4x4\)](https://open.spotify.com/track/7o6qTnHjTi31FpgoJnfKUq) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk) | [Football Anthem \(4x4\)](https://open.spotify.com/album/5UKAPXhDNKM2Kws3GJNWQa) | 2:14 | 2026-12-18 | 2027-01-02 |
 | [For The Soul](https://open.spotify.com/track/3tvfmoyEtk3kuktDUssJam) | [Tini Gessler](https://open.spotify.com/artist/5k1fr2qbGZrk40njMAyv0x) | [For The Soul](https://open.spotify.com/album/2aOqjUv4Fw2t7TuUoIujEW) | 2:55 | 2026-03-13 |  |
 | [Forever](https://open.spotify.com/track/2G7qua6CG3xATC1EBGWscc) | [Darren Styles](https://open.spotify.com/artist/2gZzTzeACSwFqkMroVxmnm), [Olly James](https://open.spotify.com/artist/04Ze9i5w3NXno5DdMNpJZC), [Dee Dee](https://open.spotify.com/artist/6IdlUSa29eSvdn3yBAO1kg) | [Forever](https://open.spotify.com/album/73Q8HSEcHvCRTAHlBCPvDI) | 3:12 | 2022-02-18 | 2022-04-15 |
 | [Forever](https://open.spotify.com/track/2MZjkieXlnbynYBBM6y0Uj) | [Loreen](https://open.spotify.com/artist/49aaHxvAJ0tCh0F15OnwIl) | [Forever](https://open.spotify.com/album/6ExhrcMMCBhL4wSIpLffA7) | 3:23 | 2024-05-24 | 2024-08-28 |
@@ -562,6 +562,7 @@
 | [Only You](https://open.spotify.com/track/7mXNYEVh9FW72c12qBaO3p) | [Alesso](https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t), [Sentinel](https://open.spotify.com/artist/2GPNLOJ6KU8G9VyrLsz1Sw) | [Only You](https://open.spotify.com/album/7HYcGsdfiY8AEOgGesSknZ) | 2:25 | 2022-04-08 | 2023-02-25 |
 | [Oohla Oohla](https://open.spotify.com/track/3g36KmRGI8hmnCcTFak4Wn) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Lucas & Steve](https://open.spotify.com/artist/5wwneIFdawNgQ7GvKK29Z3) | [Oohla Oohla](https://open.spotify.com/album/5Oibr2iQxlF15CXazabggs) | 2:23 | 2022-01-07 | 2022-05-07 |
 | [Oops](https://open.spotify.com/track/7fdGGQpQQxwDhgurhKDWVL) | [Oliver Heldens](https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p), [Karen Harding](https://open.spotify.com/artist/1QOHbhVRpDoNtRkz79si6b) | [Oops](https://open.spotify.com/album/7c019FtvgrH286V56ZX9jp) | 2:48 | 2023-01-27 | 2023-02-25 |
+| [Open Up](https://open.spotify.com/track/1AvTBZBEpgAmfUGw4iDGzT) | [Victor Ruiz](https://open.spotify.com/artist/0xgdNNa5mIbnJKp8AG8S4z), [Kos:mo](https://open.spotify.com/artist/0DlU4o8v7xq5AnJTFb6onr), [Jabul](https://open.spotify.com/artist/2cHjzwS2x8PxOhEW5kJ29T) | [Open Up](https://open.spotify.com/album/192Pzuh4HmahIX9GQiLqaH) | 4:00 | 2026-12-18 |  |
 | [Original Don](https://open.spotify.com/track/3jzXUnJxAG8Yqj9IVR8RZx) | [Sub Focus](https://open.spotify.com/artist/0QaSiI5TLA4N7mcsdxShDO), [Fireboy DML](https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY), [IRAH](https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU) | [Original Don](https://open.spotify.com/album/7Jn24h49ditLNn0I2ePgsL) | 2:48 | 2025-09-26 | 2025-12-14 |
 | [Our Time](https://open.spotify.com/track/3MUFebos5drIwrUHxUorhP) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Amél](https://open.spotify.com/artist/6OHd6Z5k9ZmBJ91oqeSpDG) | [Our Time](https://open.spotify.com/album/1R0CAZwCU6rRvMsmaerCjz) | 2:41 | 2025-07-11 | 2026-04-18 |
 | [Out of My Mind](https://open.spotify.com/track/2ejlG3wXw0kCqHEcvCVqsw) | [Joshwa](https://open.spotify.com/artist/1PzAgFVk9v8cxn9flrqrv5) | [Out of My Mind EP](https://open.spotify.com/album/6yNf1ZQOOcc9fJun9HY1xa) | 3:24 | 2026-03-13 | 2026-08-23 |

@@ -33115,6 +33115,24 @@
     },
     {
       "album": {
+        "name": "\uc0ac\uacc4\ube44\ud589 \u56db\u5b63\u98db\u884c (Everflight)",
+        "url": "https://open.spotify.com/album/2QhobVx04F4j4J2tbYENRA"
+      },
+      "artists": [
+        {
+          "name": "MAKTUB",
+          "url": "https://open.spotify.com/artist/0frNU3rG4ltOP4GNBA1g4j"
+        }
+      ],
+      "date_added": "2026-12-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230980,
+      "name": "\uc0ac\uacc4\ube44\ud589 \u56db\u5b63\u98db\u884c (Everflight)",
+      "url": "https://open.spotify.com/track/1jaX4YmUvkCz2Xc2OGNNnV"
+    },
+    {
+      "album": {
         "name": "RAINBOW STATION Episode.4",
         "url": "https://open.spotify.com/album/2ebrszefspT0qZJkhQlgsm"
       },

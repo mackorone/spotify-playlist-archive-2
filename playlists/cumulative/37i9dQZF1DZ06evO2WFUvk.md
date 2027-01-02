@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-47 songs - 3 hr 7 min
+48 songs - 3 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@
 | [Los Intelectuales](https://open.spotify.com/track/7zPsqNF4oTx9XQMRoNZt5y) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Aventuras En el Defe](https://open.spotify.com/album/0YEo5rYkXvYJ8l2oJgJEed) | 3:16 | 2023-01-14 |  |
 | [Make Me Feel \- Original Mix](https://open.spotify.com/track/77LQaMRRaciUEzl0NgQN2v) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Deep Inside](https://open.spotify.com/album/31sPRBlkwIXf4wGo3HnA6T) | 7:36 | 2023-01-14 | 2025-11-01 |
 | [Metro Balderas \(Estación del metro Balderas\)](https://open.spotify.com/track/3onGkwXY04Neo2WWbkZiUU) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Hurbanistorias](https://open.spotify.com/album/1o8wNJhnLL493SfrM5McrY) | 4:48 | 2023-01-14 |  |
+| [Mojave Drift](https://open.spotify.com/track/6AsRaW6DrpLB55aKMpzEhe) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Mojave Drift](https://open.spotify.com/album/6ORWAGtbhhmo89peAkoER2) | 2:56 | 2027-01-02 |  |
 | [No Estoy Loco](https://open.spotify.com/track/6qMMS6BRlyKrVU7uApmK3I) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [No Estoy Loco](https://open.spotify.com/album/7iTLSVhwf8c3gSfuqhtKSq) | 2:10 | 2023-01-14 |  |
 | [No Tengo Tiempo \(De Cambiar Mi Vida\)](https://open.spotify.com/track/1vD2RhbLWWdGZRUvUkWjAQ) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Hurbanistorias](https://open.spotify.com/album/1o8wNJhnLL493SfrM5McrY) | 4:31 | 2023-01-14 |  |
 | [Not From This Neighborhood](https://open.spotify.com/track/32FIj8Ff7mkjC0P2Art9GX) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Not From This Neighborhood](https://open.spotify.com/album/2qIfAO5AwiqtJoIHAJMGJv) | 4:33 | 2026-03-29 | 2026-04-08 |

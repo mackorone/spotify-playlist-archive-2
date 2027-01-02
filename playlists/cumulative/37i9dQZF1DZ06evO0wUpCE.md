@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-86 songs - 5 hr 8 min
+87 songs - 5 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -81,7 +81,8 @@
 | [Te Sigo Amando](https://open.spotify.com/track/06ObpSp29jQW8zOhpYrmSq) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Sueños](https://open.spotify.com/album/6RHhs75iZiSjKMSemcyh24) | 3:33 | 2025-03-20 | 2026-08-27 |
 | [Te Voy A Conquistar](https://open.spotify.com/track/4d6qswupJd3fNwwN7t8kr2) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [IV](https://open.spotify.com/album/43UFBkcvSy10IIqsGIJzUw) | 2:34 | 2023-08-08 | 2026-08-27 |
 | [Tu Adiós No Mata](https://open.spotify.com/track/5sz7opyzt4gWqn5mKbKg4e) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [2C](https://open.spotify.com/album/3IjzhpUUoLW0VFp4agHElm) | 3:44 | 2023-12-20 |  |
-| [Tu Soledad Y La Mía](https://open.spotify.com/track/477tplqFCCEPOalRb7OCnL) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Tu Soledad Y La Mía](https://open.spotify.com/album/24gc3AiZc6RHJr4sqNsdJm) | 3:54 | 2023-08-08 |  |
+| [Tu Soledad Y La Mía](https://open.spotify.com/track/0zruCJKifhqLZk8IwfvNrM) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Percepción](https://open.spotify.com/album/6T90K6IjMkXv1JjRE8lXxB) | 3:53 | 2027-01-02 |  |
+| [Tu Soledad Y La Mía](https://open.spotify.com/track/477tplqFCCEPOalRb7OCnL) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Tu Soledad Y La Mía](https://open.spotify.com/album/24gc3AiZc6RHJr4sqNsdJm) | 3:54 | 2023-08-08 | 2027-01-02 |
 | [Un Desengaño](https://open.spotify.com/track/1ZAZ1mKRV35Hosm3KPWNzK) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Contigo](https://open.spotify.com/album/2UlbB3uHQNJlaYYBB2ljm0) | 3:34 | 2023-08-08 |  |
 | [Un Poquito Tuyo](https://open.spotify.com/track/4Xite6iT0HSbmG6h2cnia2) | [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Un Poquito Tuyo](https://open.spotify.com/album/36zNWFQ7R29rlWz68ymO6a) | 2:55 | 2023-08-08 | 2023-12-14 |
 | [Uncertain, TX \(feat\. Intocable\) \- Spanish Version](https://open.spotify.com/track/3CF6hmINIcPUh0wfxN0ft3) | [Kacey Musgraves](https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424), [Intocable](https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02) | [Uncertain, TX \(feat\. Intocable\) \[Spanish Version\]](https://open.spotify.com/album/7rWbojvauIqKj6PHESW6YB) | 3:33 | 2026-10-15 | 2026-12-08 |

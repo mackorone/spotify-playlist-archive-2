@@ -2018,7 +2018,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 433043,
       "name": "S\u00f3 H\u00e1 Um Deus - Ao Vivo",
       "url": "https://open.spotify.com/track/0INpu0CUJMi5YDe4Am16Ba"
@@ -2342,6 +2342,28 @@
       "duration_ms": 280171,
       "name": "Via Dolorosa",
       "url": "https://open.spotify.com/track/7FgZmixef7Zws3uiAD21sw"
+    },
+    {
+      "album": {
+        "name": "Gloria In Rio",
+        "url": "https://open.spotify.com/album/78vmV9Bre28h0ygRwo1l5I"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Brum",
+          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+        },
+        {
+          "name": "Afrolata",
+          "url": "https://open.spotify.com/artist/07fS012MdL6ohH4TU8vzfy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 311472,
+      "name": "Videira",
+      "url": "https://open.spotify.com/track/7cbTgPfkFDF0cpRmGCx2qQ"
     },
     {
       "album": {

@@ -4698,7 +4698,7 @@
       ],
       "date_added": "2024-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 409000,
       "name": "Legacy",
       "url": "https://open.spotify.com/track/0aMonkh8OKgqx1K0viRHRT"
@@ -8328,6 +8328,28 @@
       "duration_ms": 288000,
       "name": "Violence",
       "url": "https://open.spotify.com/track/6TBZKterLaIPKrP9Ba8vMX"
+    },
+    {
+      "album": {
+        "name": "VOICES IN MY HEAD",
+        "url": "https://open.spotify.com/album/2oNM2weQ8CxuwgUx7jOerO"
+      },
+      "artists": [
+        {
+          "name": "GRAVEDGR",
+          "url": "https://open.spotify.com/artist/1kiZfWU37oS0pCOV7Os1Pj"
+        },
+        {
+          "name": "WINSON",
+          "url": "https://open.spotify.com/artist/2z9op9COiMU6QquVfY8HTN"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "VOICES IN MY HEAD",
+      "url": "https://open.spotify.com/track/7FGGzGiHaSXaxuR8VSrRIN"
     },
     {
       "album": {

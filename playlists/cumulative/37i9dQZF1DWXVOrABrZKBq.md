@@ -4,7 +4,7 @@
 
 > Les nouveautés rap franco sans frontières\. Photo: La Rvfleuze
 
-884 songs - 1 day 18 hr 14 min
+885 songs - 1 day 18 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -243,7 +243,7 @@
 | [Derrière moi](https://open.spotify.com/track/1tfBv2wvPyymCVXaZ25N2n) | [Booska\-P](https://open.spotify.com/artist/49mOLAzenRv6kDrr4Akajh), [Ino Casablanca](https://open.spotify.com/artist/5blvB6N3OACeH0gJL9BRqf) | [Les 11 à suivre 2026](https://open.spotify.com/album/316y2Syts5IHMvJMVTdxsA) | 1:25 | 2026-01-30 | 2026-03-21 |
 | [Des mouchoirs et des violons](https://open.spotify.com/track/3xtCqBkPYgR2f3Ig2257GI) | [Lost](https://open.spotify.com/artist/5Pd7zqwUqC1INMJAT2Df7b) | [Des mouchoirs et des violons](https://open.spotify.com/album/1V1CkE7UyNgPaISmV9IAnQ) | 2:30 | 2026-12-18 |  |
 | [DEVANT LA MER](https://open.spotify.com/track/5ued3TFeQe30wBA0NCsiIF) | [twinsmatic](https://open.spotify.com/artist/3gYoYSbWPhxA0zY9lZ4Ldv), [Bekar](https://open.spotify.com/artist/6wjkiUBMMYSIx5UBTp7eKC) | [DEVANT LA MER](https://open.spotify.com/album/2Tc7RWAkIqOGbDEdLQI1bY) | 3:00 | 2026-09-25 | 2026-10-07 |
-| [Devin Booker](https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT) | [JRK 19](https://open.spotify.com/artist/081t7kkrq7re69pk4vTurz), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Devin Booker](https://open.spotify.com/album/5G8XQqyBmncdzpdTqhG1bt) | 2:53 | 2026-06-12 |  |
+| [Devin Booker](https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT) | [JRK 19](https://open.spotify.com/artist/081t7kkrq7re69pk4vTurz), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Devin Booker](https://open.spotify.com/album/5G8XQqyBmncdzpdTqhG1bt) | 2:53 | 2026-06-12 | 2027-01-02 |
 | [Diablo](https://open.spotify.com/track/4uUHWmCZYw49Ssd7de6Wwq) | [Souldia](https://open.spotify.com/artist/6ekcMUMZoiX2HBbQGZgNh1), [Tronel](https://open.spotify.com/artist/6n7VICMu1PgML7oEbDLmWu) | [Non conventionnel](https://open.spotify.com/album/6TDvloGavY7sFzhm78Al2l) | 3:30 | 2023-08-25 | 2023-09-09 |
 | [Diamant](https://open.spotify.com/track/62Ktq84kSEvVvbSXGj1jU1) | [Ya Cetidon](https://open.spotify.com/artist/2CRqfNWZYEQ7KuWr9XewAj) | [Diamant](https://open.spotify.com/album/62T0Y5Pb7tzEWWkBobeY5b) | 2:22 | 2025-12-05 | 2026-02-21 |
 | [Diapason](https://open.spotify.com/track/1dBIUdxZnd3ula7ajkegSt) | [2L](https://open.spotify.com/artist/2N6RfSP8wXKS6cTraTbqKj) | [Aria](https://open.spotify.com/album/7eyBsX2SGwVPl4ch6GX0xq) | 2:52 | 2026-02-20 | 2026-04-04 |
@@ -513,7 +513,7 @@
 | [Maradona](https://open.spotify.com/track/2dTrVHZNTqbPbiwhQK60Kk) | [Rim'K](https://open.spotify.com/artist/2eh8cEKZk4VeruUrGq748D), [Niaks](https://open.spotify.com/artist/2vVtmqEXliBFxqCa3Juo5W) | [Maradona](https://open.spotify.com/album/68Y8cUOYmf7KMnuP5aa5Is) | 2:43 | 2026-07-31 | 2026-10-09 |
 | [Marilouu](https://open.spotify.com/track/6DNAlKetFxMYm8EWwKlhar) | [Obia le Chef](https://open.spotify.com/artist/2gHIHPqWAWEDnmT2qSTEK3), [Doomin](https://open.spotify.com/artist/4cPAp5uh4P7OS28y6V01pQ) | [Marilouu](https://open.spotify.com/album/7xKwSliy7AuPxZjf0So8RT) | 2:18 | 2026-07-17 | 2026-08-15 |
 | [MARRAKECH](https://open.spotify.com/track/0WgP5mMrAcsntAw9pilJ5N) | [Genezio](https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz) | [MARRAKECH](https://open.spotify.com/album/0KlUKaSSx57e4ealwtsNTp) | 2:22 | 2026-07-31 | 2026-08-22 |
-| [Marsellus Wallace](https://open.spotify.com/track/1bvYpfabzNITCIx3xr0dfC) | [Heuss L'enfoiré](https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE) | [Marsellus Wallace](https://open.spotify.com/album/1pZ9OND8KLqWX58PbT2f97) | 2:30 | 2026-06-12 | 2026-08-15 |
+| [Marsellus Wallace](https://open.spotify.com/track/1bvYpfabzNITCIx3xr0dfC) | [Heuss L'enfoiré](https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE) | [Marsellus Wallace](https://open.spotify.com/album/1pZ9OND8KLqWX58PbT2f97) | 2:30 | 2026-06-12 |  |
 | [Martin Scor16](https://open.spotify.com/track/6dMLqVPw4cK0Vi3JioqbqK) | [Yaro](https://open.spotify.com/artist/09E5z6upwkmwTKX8LGQgMo) | [Martin Scor16](https://open.spotify.com/album/5mvsMwvSSLRHNxjcT7oAww) | 2:28 | 2026-02-06 | 2026-04-11 |
 | [mathieu darche](https://open.spotify.com/track/7tRlbB7v0KLE8eJeXN1yex) | [Cheidah](https://open.spotify.com/artist/0v2CHzWKYC1pLE2hL4zmMT) | [mathieu darche](https://open.spotify.com/album/5x50TN9fDcxvmud1iZZUr8) | 2:31 | 2026-12-04 | 2026-12-11 |
 | [Maths rapides](https://open.spotify.com/track/5ae3ybr5JtlLV9yyIkD8DA) | [Butter Bullets](https://open.spotify.com/artist/5CMldmksskHkkH5CoGeY8m), [SeinsSucrer](https://open.spotify.com/artist/6AFFCSzexIvA2fBeEpe0nP) | [Comme chien et chat](https://open.spotify.com/album/2dCR2GC4aYmUwADzjBB9uL) | 2:10 | 2025-11-07 | 2025-12-27 |
@@ -667,6 +667,7 @@
 | [Popstar](https://open.spotify.com/track/3W1iqxNR7WbQWJFPzcFqcq) | [Folie's](https://open.spotify.com/artist/0pyhWJCYRgIoXusQQuMO4c) | [Popstar](https://open.spotify.com/album/6JFvb1V2Vw9UBTbuCKHYvJ) | 2:47 | 2026-08-07 | 2026-08-15 |
 | [PORT D'ARME](https://open.spotify.com/track/3RdzJ2qCGDEFkSGe9jFgCJ) | [Enima](https://open.spotify.com/artist/47cHAE0NFwzGOlc3L4oszT), [RK](https://open.spotify.com/artist/2s7fZ34RK8RUJQ2ewsh6I5) | [DZ D’AMERIQUE](https://open.spotify.com/album/6AYsObXMfjrgj5qaH4zLRA) | 3:02 | 2024-04-19 | 2024-06-29 |
 | [Poupette](https://open.spotify.com/track/3eWusNcbxRcHPCSJlFjB2O) | [Vacra](https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu) | [Poupette](https://open.spotify.com/album/01ueFOS0oqSbQmjtMUnyL8) | 3:02 | 2026-11-06 |  |
+| [Poupée](https://open.spotify.com/track/1n5gBpAwupaKQlPUdW9wVB) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Poupée](https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0) | 3:21 | 2027-01-01 |  |
 | [POUR ELLE](https://open.spotify.com/track/5jX61gvbNenSDMldQrbtsU) | [SDM](https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB) | [A LA VIE A LA MORT](https://open.spotify.com/album/22NwdsP47PnWsA58u3z7S9) | 2:59 | 2024-10-04 | 2025-10-18 |
 | [Pourquoi tout changer ?](https://open.spotify.com/track/4gzRDQLvtNgN628993Egg6) | [RandJess](https://open.spotify.com/artist/6jZCC4zK2doZjBdXJhaRPJ) | [Pourquoi tout changer ?](https://open.spotify.com/album/6ETtIoHt0wJPhJh0hIgXce) | 3:03 | 2026-02-27 | 2026-04-25 |
 | [Pow Pow / Allo Doudou](https://open.spotify.com/track/4hTc2VnvYoOJwS8QXXhT0p) | [Niska](https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV), [litleboy lsbeats767](https://open.spotify.com/artist/63eOPc8OECJcJQDoNrD4zY), [Miimii KDS](https://open.spotify.com/artist/0mpZpEH8VcL0tYoGLhR8sd) | [Pow Pow / Allo Doudou](https://open.spotify.com/album/5mnRbWynBTViMMW10m1nlB) | 3:39 | 2026-06-26 |  |

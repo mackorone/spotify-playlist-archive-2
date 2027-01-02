@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 
 > Cozy Christmas jazz tunes for your shopping, wrapping, cooking, studying or relaxing.
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,049 likes - 80 songs - 3 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 71,987 likes - 80 songs - 3 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,8 +17,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 | 7 | [Let it Snow](https://open.spotify.com/track/7fdouZD8z3H05NzuqHNKvz) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [This Time of Year](https://open.spotify.com/album/0UPpgjXaveyo92FO0zdIIL) | 1:48 |
 | 8 | [Jingle Bells](https://open.spotify.com/track/05q69fBUn0jOLzb5Ayx4Xh) | [Niels Henningsen](https://open.spotify.com/artist/6j9utDobDDjqHOlkOlpg0x) | [Jingle Bells](https://open.spotify.com/album/2qywGmaYwao9a8NnWUJVhM) | 2:43 |
 | 9 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/0enMSlACfwj5R3U6cKjNeF) | [Denzel Sachs](https://open.spotify.com/artist/3SB6ICG4p7cvBEjSLNSBMw) | [Have Yourself A Merry Little Christmas](https://open.spotify.com/album/6m7JdrIDGe2xc7l3nCOFh5) | 4:11 |
-| 10 | [O come all ye faithful](https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog) | [Jeff Laine & Co](https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva) | [O come all ye faithful](https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1) | 3:06 |
-| 11 | [Somewhere In My Memory](https://open.spotify.com/track/2okeg8ZIf25wcY5QGCjZAz) | [Ron Bladworth](https://open.spotify.com/artist/0BqBNOQfrBTClJMq6n03Mf) | [Somewhere In My Memory](https://open.spotify.com/album/3xVrlYjcB3OKVvfdvzMbCX) | 3:22 |
+| 10 | [Somewhere In My Memory](https://open.spotify.com/track/2okeg8ZIf25wcY5QGCjZAz) | [Ron Bladworth](https://open.spotify.com/artist/0BqBNOQfrBTClJMq6n03Mf) | [Somewhere In My Memory](https://open.spotify.com/album/3xVrlYjcB3OKVvfdvzMbCX) | 3:22 |
+| 11 | [O come all ye faithful](https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog) | [Jeff Laine & Co](https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva) | [O come all ye faithful](https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1) | 3:06 |
 | 12 | [Slides Across The Snow](https://open.spotify.com/track/34X9nQST5kNnFUVoubt5uF) | [Ornette Haynes](https://open.spotify.com/artist/5Fb5lnOYweoOU7Xt5qQ1h6) | [Slides Across The Snow](https://open.spotify.com/album/19DU6jIdm4zjOj1ZLqY6ws) | 3:41 |
 | 13 | [I'll Be Home for Christmas](https://open.spotify.com/track/3F1Fpjt9EksbXyF88kwlvc) | [Corner Table Trio](https://open.spotify.com/artist/0qpszOIZxPxJbvYHnpWtBs) | [I'll Be Home for Christmas](https://open.spotify.com/album/2xxJD8McJsnlQlkNj9NILv) | 2:34 |
 | 14 | [A December Dream](https://open.spotify.com/track/3wWurMX9uyG7SA8mXkYx33) | [Eternal Time Trio](https://open.spotify.com/artist/7Db24rMZl5sv7EQL5CP988) | [A December Dream](https://open.spotify.com/album/7vr14mFSBoe0JEuKiKQdZH) | 2:32 |
@@ -52,8 +52,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdtUil6LVy3L.md) - [plain]
 | 42 | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/2ioguoFCOE58pRKNGMefjP) | [Cecil Andrews](https://open.spotify.com/artist/3w12mAdbXsNTiBc4xhM0OV) | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/album/4IpcuV2yZNt4kWiwgwAJ5A) | 2:14 |
 | 43 | [My Favourite Time of Year](https://open.spotify.com/track/61IXkIVYvfpKdjzEQeMU54) | [Kingsley Thomas](https://open.spotify.com/artist/754IxKxKlDAQO5YATUAd6t) | [My Favourite Time of Year](https://open.spotify.com/album/5erwrkAgvvtsofeB64etXw) | 4:02 |
 | 44 | [Sleigh Ride](https://open.spotify.com/track/3R52G5gjn3i2Gv91lvY4iL) | [Glass Trio](https://open.spotify.com/artist/2RfscHz3ooemLWvQslMeqm) | [Sleigh Ride](https://open.spotify.com/album/6hbTuHeuAM0yemXJ1mmqQO) | 6:19 |
-| 45 | [A Christmas Love Song](https://open.spotify.com/track/3srmpEPRcrE5FAGJcsHk55) | [Francis Graden](https://open.spotify.com/artist/2oImW6t3VIxRmM8DdwEH4w) | [A Christmas Love Song](https://open.spotify.com/album/3KBCBLVGamNAwM1pPY65rJ) | 2:38 |
-| 46 | [Candy Canes and Silver Lanes](https://open.spotify.com/track/2q9XGPnpBqtHd0JnKN3tH6) | [Brandon's Three](https://open.spotify.com/artist/2YPncTc0Vj6Ofh2DDooAbM) | [Candy Canes and Silver Lanes](https://open.spotify.com/album/7bBNCGA5mKWVHVBqoJPPXC) | 3:43 |
+| 45 | [Candy Canes and Silver Lanes](https://open.spotify.com/track/2q9XGPnpBqtHd0JnKN3tH6) | [Brandon's Three](https://open.spotify.com/artist/2YPncTc0Vj6Ofh2DDooAbM) | [Candy Canes and Silver Lanes](https://open.spotify.com/album/7bBNCGA5mKWVHVBqoJPPXC) | 3:43 |
+| 46 | [A Christmas Love Song](https://open.spotify.com/track/3srmpEPRcrE5FAGJcsHk55) | [Francis Graden](https://open.spotify.com/artist/2oImW6t3VIxRmM8DdwEH4w) | [A Christmas Love Song](https://open.spotify.com/album/3KBCBLVGamNAwM1pPY65rJ) | 2:38 |
 | 47 | [The Christmas Waltz](https://open.spotify.com/track/1q2XwPvKpt7ujJ9LoC1cbo) | [Rudy Winston](https://open.spotify.com/artist/0eg5Y6qtyXmuDqBqEHbJ6L) | [The Christmas Waltz](https://open.spotify.com/album/2NUdN3lW2hk36jWM29TV3f) | 2:33 |
 | 48 | [The Gift of Joy](https://open.spotify.com/track/4depPKWxAgfS0Okw7ZY41V) | [Tyrone Coates & Friends](https://open.spotify.com/artist/2XSpojB87LHkWSrF4yBNmC) | [The Gift of Joy](https://open.spotify.com/album/5eRAFq93ULac7FqDP2uKna) | 2:57 |
 | 49 | [Tis the season](https://open.spotify.com/track/7lA5vslbewlQUi7gRiAbOJ) | [Wonder Eve](https://open.spotify.com/artist/2UWIuNSfLubqitB2Kf0rAa) | [Tis the season](https://open.spotify.com/album/02lApfaX6ADtpenYYHS3nC) | 3:34 |

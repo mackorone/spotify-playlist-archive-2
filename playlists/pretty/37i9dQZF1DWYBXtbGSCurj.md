@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 
 > O Trap brasileiro puro ouro, pra você garimpar lançamentos\. Foto: Borges
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,272 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,357 likes - 75 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 | 74 | [OURO ROSE](https://open.spotify.com/track/3z93i2wdsFVjgmzqwwSNBc) | [Nebrugg](https://open.spotify.com/artist/2UD8upUvL1eqllSlMpDIeC) | [NUNK MAIS QUEBRADO](https://open.spotify.com/album/3vNbzCVb6bgBaOWZpFHZlv) | 1:50 |
 | 75 | [Vai pra cima](https://open.spotify.com/track/7I0uU3wE32OrvYykfkIk1q) | [Dfideliz](https://open.spotify.com/artist/0oNOkdVXXFaWC9tPb7Ol10), [Jé](https://open.spotify.com/artist/4xKfNBUXa00go8RU9TwwkI), [Trap Select](https://open.spotify.com/artist/1VlNGdzvBRtCDPi18GuX91) | [Vai ser sempre nós](https://open.spotify.com/album/6PDIBE83EvajobdAN8m3QF) | 3:04 |
 
-Snapshot ID: `AAAAADC6U/Ms7O9l3UPz0pg/4qcKUAXM`
+Snapshot ID: `AAAAAByjntOsO6Z2Gqq2KdgcscfD9u3S`

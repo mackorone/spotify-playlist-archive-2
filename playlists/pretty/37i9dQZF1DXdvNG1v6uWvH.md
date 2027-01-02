@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 
 > Loksins New Music Friday! Ný tónlist frá Jimi Somewhere, FKA Twigs og mörgum fleirum!
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,739 likes - 46 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,742 likes - 46 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,9 +27,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 17 | [FRSH UT](https://open.spotify.com/track/2OBor9MxkV7f4m5xEBfqKL) | [GULEED](https://open.spotify.com/artist/1Mw40k757jZuiL0NIJpdO5) | [FRSH UT](https://open.spotify.com/album/5kaO7gCEOEoqicLYLMjCi1) | 2:31 |
 | 18 | [louisiana](https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n) | [wadiwasneverhere](https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg) | [louisiana](https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy) | 3:18 |
 | 19 | [Ambulance In My Head](https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [Ambulance In My Head](https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5) | 3:23 |
-| 20 | [Backdoor To Heaven](https://open.spotify.com/track/1rQRaSO8J6zPgZZLcx8MeX) | [Deki Alem](https://open.spotify.com/artist/2AK3F4tVjxYuqSGefozy52) | [Backdoor To Heaven / Pretty Toes](https://open.spotify.com/album/5YG3KwkyZ2VKKYEnDnP1pM) | 2:19 |
-| 21 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
-| 22 | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq) | [Isak Benjamin](https://open.spotify.com/artist/7D4TM2uAKuP21SZw2G9V4C), [Johanna Söderberg](https://open.spotify.com/artist/3vRpnwSal7tMfcveVFDqPT) | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp) | 2:52 |
+| 20 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 21 | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq) | [Isak Benjamin](https://open.spotify.com/artist/7D4TM2uAKuP21SZw2G9V4C), [Johanna Söderberg](https://open.spotify.com/artist/3vRpnwSal7tMfcveVFDqPT) | [Take a Piece of Me \(From Tunna Blå Linjen\)](https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp) | 2:52 |
+| 22 | [Backdoor To Heaven](https://open.spotify.com/track/1rQRaSO8J6zPgZZLcx8MeX) | [Deki Alem](https://open.spotify.com/artist/2AK3F4tVjxYuqSGefozy52) | [Backdoor To Heaven / Pretty Toes](https://open.spotify.com/album/5YG3KwkyZ2VKKYEnDnP1pM) | 2:19 |
 | 23 | [Ny sång](https://open.spotify.com/track/0rvCApYtGdKkf4NPSFiXv1) | [Jonathan Johansson](https://open.spotify.com/artist/3i0VvjFfLzfX8TgDhgNWfe) | [Ny sång](https://open.spotify.com/album/1tHxXxX7HSxvpQhL5WN1tH) | 3:16 |
 | 24 | [Anything & Everything](https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH) | [Glayden](https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj) | [Anything & Everything](https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE) | 3:13 |
 | 25 | [okay](https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7) | [bob junior](https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne) | [okay](https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk) | 3:15 |

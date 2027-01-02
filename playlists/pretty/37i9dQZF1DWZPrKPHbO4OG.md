@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZPrKPHbO4OG.md) - [plain]
 
 > Your ultimate gym playlist featuring upbeat Marathi tracks.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,581 likes - 43 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,595 likes - 43 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZPrKPHbO4OG.md) - [plain]
 | 8 | [Wajle Ki Bara](https://open.spotify.com/track/5se64jXNVjK96bNOBxBkX7) | [Bela Shende](https://open.spotify.com/artist/60f431EIEmwOfJJOJhdyQR) | [Natarang \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0bbVCC53O6wV2nMLHfoo8I) | 6:38 |
 | 9 | [Ved Lavlay](https://open.spotify.com/track/7tVqxbTLELBul4nLg08mMn) | [Ajay\-Atul](https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM), [Vishal Dadlani](https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k), [Ajay Gogavale](https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI) | [Ved \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5Zs7pmwTEUYubRl75dvoSR) | 3:51 |
 | 10 | [Madanmanjiri \- From "Phullwanti"](https://open.spotify.com/track/6kB4DcotytyuuwzJPIJpTb) | [Vaishali Made](https://open.spotify.com/artist/3eD8Whpe2NYdslFWQfKnQl), [Avinash Vishwajeet](https://open.spotify.com/artist/2iwsLM6ElwZhvevHv4N6gg), [Vishwajeet Joshi](https://open.spotify.com/artist/6pZC32UwCkacYrMSTOJY2B) | [Madanmanjiri \(From "Phullwanti"\)](https://open.spotify.com/album/65IiH0e1yYb7dFzL9l4rEV) | 5:59 |
-| 11 | [Shitti Wajali Gaadi Sutali](https://open.spotify.com/track/44FmJZhQSghzLkKd2E5kMy) | [Anand Shinde](https://open.spotify.com/artist/7vJyQMmionozMmzgDkyqUd), [Avadhoot Gupte](https://open.spotify.com/artist/6mxY3ekITToaEK2XGtaock) | [Rege \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0i1f1m6uGlS7LoL2WtOCEP) | 5:07 |
-| 12 | [Shantabai](https://open.spotify.com/track/4fsBQ3trBRsga19INrgFSf) | [Sanjay Londhe](https://open.spotify.com/artist/22nw9IYsHI6TpbvuJuTtA0) | [Top 30 Marathi Hit's](https://open.spotify.com/album/0vTxBgQEYZ0xqAZvgqeW6m) | 3:28 |
+| 11 | [Shantabai](https://open.spotify.com/track/4fsBQ3trBRsga19INrgFSf) | [Sanjay Londhe](https://open.spotify.com/artist/22nw9IYsHI6TpbvuJuTtA0) | [Top 30 Marathi Hit's](https://open.spotify.com/album/0vTxBgQEYZ0xqAZvgqeW6m) | 3:28 |
+| 12 | [Shitti Wajali Gaadi Sutali](https://open.spotify.com/track/44FmJZhQSghzLkKd2E5kMy) | [Anand Shinde](https://open.spotify.com/artist/7vJyQMmionozMmzgDkyqUd), [Avadhoot Gupte](https://open.spotify.com/artist/6mxY3ekITToaEK2XGtaock) | [Rege \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0i1f1m6uGlS7LoL2WtOCEP) | 5:07 |
 | 13 | [Zingaat](https://open.spotify.com/track/1Mi5Q2PMz4euXqJ3IwdFfX) | [Atul Gogavale](https://open.spotify.com/artist/2muHoS1rv7HcYG5hqW0Zob), [Ajay Gogavale](https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI) | [Ajay Gogavale Marathi Hits](https://open.spotify.com/album/1yyZeTlOf1fPF188RD1oHV) | 3:46 |
 | 14 | [Hey Pavlaay](https://open.spotify.com/track/35LJQhz82wUfSztjpHV4ss) | [Preet Bandre](https://open.spotify.com/artist/53vx7sCjX8Ll1I0H59ZDr2), [Dhruvan Moorthy](https://open.spotify.com/artist/3psleO4ViEBEsBsLHNF1Iu) | [Hey Pavlaay](https://open.spotify.com/album/3sgeiiKEmNqOW2A5uphB4P) | 1:53 |
 | 15 | [Angaat Aalaya](https://open.spotify.com/track/3CdyqQCvlKJLVr9II5XIDT) | [Rohan Pradhan](https://open.spotify.com/artist/5OvvUIcEWpnKuP0F3HoRce), [Rohan Rohan](https://open.spotify.com/artist/6wnx3CHIWmuaOWubIXn6UE) | [Angaat Aalaya \- Zombivli](https://open.spotify.com/album/5GJgMooWCCoTVFJ4TOyIkx) | 3:46 |

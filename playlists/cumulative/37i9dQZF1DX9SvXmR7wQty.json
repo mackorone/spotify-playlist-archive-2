@@ -80333,6 +80333,24 @@
     },
     {
       "album": {
+        "name": "Poup\u00e9e",
+        "url": "https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0"
+      },
+      "artists": [
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201230,
+      "name": "Poup\u00e9e",
+      "url": "https://open.spotify.com/track/1n5gBpAwupaKQlPUdW9wVB"
+    },
+    {
+      "album": {
         "name": "Reine des Drames",
         "url": "https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU"
       },

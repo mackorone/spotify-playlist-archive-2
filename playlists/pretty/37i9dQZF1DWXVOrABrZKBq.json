@@ -1,6 +1,6 @@
 {
   "description": "Les nouveaut\u00e9s rap franco sans fronti\u00e8res. Photo: La Rvfleuze",
-  "num_followers": 25867,
+  "num_followers": 25902,
   "original_name": "Rap francophone",
   "owner": {
     "name": "Spotify",
@@ -8,6 +8,22 @@
   },
   "snapshot_id": "AAAAAH8iP7cc8wdC87CzfsOpkKrJGeCg",
   "tracks": [
+    {
+      "added_at": "2027-01-01 05:01:19",
+      "album": {
+        "name": "Poup\u00e9e",
+        "url": "https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0"
+      },
+      "artists": [
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "duration_ms": 201230,
+      "name": "Poup\u00e9e",
+      "url": "https://open.spotify.com/track/1n5gBpAwupaKQlPUdW9wVB"
+    },
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
@@ -715,22 +731,6 @@
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
-        "name": "Num\u00e9ro d'\u00e9crou",
-        "url": "https://open.spotify.com/album/5d0BjgEFwZpszVVLbAbDBf"
-      },
-      "artists": [
-        {
-          "name": "La Rvfleuze",
-          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
-        }
-      ],
-      "duration_ms": 141266,
-      "name": "PARLU",
-      "url": "https://open.spotify.com/track/15phEH3Qqe3k1f94EhC5DA"
-    },
-    {
-      "added_at": "2027-01-01 05:01:19",
-      "album": {
         "name": "Allo Doudou",
         "url": "https://open.spotify.com/album/46wfAT112nlHK5bOeQIF2U"
       },
@@ -751,6 +751,22 @@
       "duration_ms": 170681,
       "name": "Allo Doudou",
       "url": "https://open.spotify.com/track/7ifMy6is2OsYKY21l12BKk"
+    },
+    {
+      "added_at": "2027-01-01 05:01:19",
+      "album": {
+        "name": "Num\u00e9ro d'\u00e9crou",
+        "url": "https://open.spotify.com/album/5d0BjgEFwZpszVVLbAbDBf"
+      },
+      "artists": [
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "duration_ms": 141266,
+      "name": "PARLU",
+      "url": "https://open.spotify.com/track/15phEH3Qqe3k1f94EhC5DA"
     },
     {
       "added_at": "2027-01-01 05:01:19",
@@ -1311,22 +1327,6 @@
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
-        "name": "On s'en remettra",
-        "url": "https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx"
-      },
-      "artists": [
-        {
-          "name": "Bigflo & Oli",
-          "url": "https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs"
-        }
-      ],
-      "duration_ms": 184073,
-      "name": "On s'en remettra",
-      "url": "https://open.spotify.com/track/7JvzRToaM519jq828PQtX2"
-    },
-    {
-      "added_at": "2027-01-01 05:01:19",
-      "album": {
         "name": "Lululemon",
         "url": "https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P"
       },
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
-        "name": "Mati\u00e8re Noire",
-        "url": "https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A"
-      },
-      "artists": [
-        {
-          "name": "Djadja & Dinaz",
-          "url": "https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v"
-        }
-      ],
-      "duration_ms": 210091,
-      "name": "Maman ne dort pas",
-      "url": "https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr"
-    },
-    {
-      "added_at": "2027-01-01 05:01:19",
-      "album": {
         "name": "FRENCH CONNEXION, Pt.3",
         "url": "https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 208372,
       "name": "FRENCH CONNEXION, Pt.3",
       "url": "https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP"
+    },
+    {
+      "added_at": "2027-01-01 05:01:19",
+      "album": {
+        "name": "Mati\u00e8re Noire",
+        "url": "https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A"
+      },
+      "artists": [
+        {
+          "name": "Djadja & Dinaz",
+          "url": "https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v"
+        }
+      ],
+      "duration_ms": 210091,
+      "name": "Maman ne dort pas",
+      "url": "https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr"
     },
     {
       "added_at": "2027-01-01 05:01:19",
@@ -1395,6 +1395,22 @@
       "duration_ms": 163465,
       "name": "ATL",
       "url": "https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt"
+    },
+    {
+      "added_at": "2027-01-01 05:01:19",
+      "album": {
+        "name": "On s'en remettra",
+        "url": "https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx"
+      },
+      "artists": [
+        {
+          "name": "Bigflo & Oli",
+          "url": "https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs"
+        }
+      ],
+      "duration_ms": 184073,
+      "name": "On s'en remettra",
+      "url": "https://open.spotify.com/track/7JvzRToaM519jq828PQtX2"
     },
     {
       "added_at": "2027-01-01 05:01:19",
@@ -1523,22 +1539,6 @@
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
-        "name": "RANIA",
-        "url": "https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV"
-      },
-      "artists": [
-        {
-          "name": "Niro",
-          "url": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q"
-        }
-      ],
-      "duration_ms": 222369,
-      "name": "RANIA",
-      "url": "https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL"
-    },
-    {
-      "added_at": "2027-01-01 05:01:19",
-      "album": {
         "name": "NETFLIX CHILL",
         "url": "https://open.spotify.com/album/2jJBGEZ6vfmQXQ4qJUeVq2"
       },
@@ -1559,6 +1559,22 @@
       "duration_ms": 148676,
       "name": "NETFLIX CHILL",
       "url": "https://open.spotify.com/track/6Ap1nvdC4XT3p2Oj627ciD"
+    },
+    {
+      "added_at": "2027-01-01 05:01:19",
+      "album": {
+        "name": "RANIA",
+        "url": "https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV"
+      },
+      "artists": [
+        {
+          "name": "Niro",
+          "url": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q"
+        }
+      ],
+      "duration_ms": 222369,
+      "name": "RANIA",
+      "url": "https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL"
     },
     {
       "added_at": "2027-01-01 05:01:19",
@@ -1751,22 +1767,18 @@
     {
       "added_at": "2027-01-01 05:01:19",
       "album": {
-        "name": "Devin Booker",
-        "url": "https://open.spotify.com/album/5G8XQqyBmncdzpdTqhG1bt"
+        "name": "Marsellus Wallace",
+        "url": "https://open.spotify.com/album/1pZ9OND8KLqWX58PbT2f97"
       },
       "artists": [
         {
-          "name": "JRK 19",
-          "url": "https://open.spotify.com/artist/081t7kkrq7re69pk4vTurz"
-        },
-        {
-          "name": "La Rvfleuze",
-          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+          "name": "Heuss L'enfoir\u00e9",
+          "url": "https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE"
         }
       ],
-      "duration_ms": 173324,
-      "name": "Devin Booker",
-      "url": "https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT"
+      "duration_ms": 150679,
+      "name": "Marsellus Wallace",
+      "url": "https://open.spotify.com/track/1bvYpfabzNITCIx3xr0dfC"
     }
   ],
   "unique_name": "Rap francophone",

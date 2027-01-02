@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain](/playlists/plain/7dDJX06UClvROSRLl7vtNx) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/7dDJX06UClvROSRLl7vtNx)
 
-### [Beach Lounge 2026 🌴 IBIZA Summer Chillout](https://open.spotify.com/playlist/7dDJX06UClvROSRLl7vtNx)
+### [Beach Lounge 2027 🌴 IBIZA Summer Chillout](https://open.spotify.com/playlist/7dDJX06UClvROSRLl7vtNx)
 
-> Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
+> Summer 2027 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-[j\-dosch](https://open.spotify.com/user/j-dosch) - 140,045 likes - 243 songs - 10 hr 27 min
+[j\-dosch](https://open.spotify.com/user/j-dosch) - 140,055 likes - 244 songs - 10 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -251,5 +251,6 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 241 | [Don't Forget \(About Me\)](https://open.spotify.com/track/7mIwqQouqiZVRYa0b13RLK) | [Lost Frequencies](https://open.spotify.com/artist/7f5Zgnp2spUuuzKplmRkt7) | [Don't Forget \(About Me\)](https://open.spotify.com/album/30bKA6XdH6Fa5ghF1O29uc) | 2:51 |
 | 242 | [Home](https://open.spotify.com/track/5HWCxkwA5qLLrBscW5HhFD) | [Le Jardin Secret](https://open.spotify.com/artist/0Hzo0ny2O7V0MK5HbttDi5) | [Home](https://open.spotify.com/album/76mbt0RzaX7fKqXIBP0KvW) | 3:01 |
 | 243 | [Vertigo](https://open.spotify.com/track/7Beh2TUnja03EuKnHatkJ8) | [Nova Sol](https://open.spotify.com/artist/7BJp4lQ3gUtMLkUFgcmLLs) | [Vertigo](https://open.spotify.com/album/2bFQ86DKDZk7Qvp3w4v32P) | 2:07 |
+| 244 | [Dancing In The Circles](https://open.spotify.com/track/6fxwPx8irNW4ay725Y99sg) | [Nico Sol](https://open.spotify.com/artist/2YCUMKtJeXKE4mseMN8tVJ) | [Dancing In The Circles](https://open.spotify.com/album/193k828NkO0MVlYhyNr5i9) | 2:18 |
 
-Snapshot ID: `AABX6e5jlNqt/gPchl5iiA6aTzRZD2E0`
+Snapshot ID: `AABX7WZ+j0HK/UpIbrYtpqcmqavZ9FqW`

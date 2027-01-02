@@ -295,6 +295,28 @@
     },
     {
       "album": {
+        "name": "Housewife (Peggy Gou Remix)",
+        "url": "https://open.spotify.com/album/6w2q2i7npovG0r4tGgQlIS"
+      },
+      "artists": [
+        {
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        },
+        {
+          "name": "Peggy Gou",
+          "url": "https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308999,
+      "name": "Housewife - Peggy Gou Remix",
+      "url": "https://open.spotify.com/track/33BWA1hoekHOAqWx0XK9nE"
+    },
+    {
+      "album": {
         "name": "Once",
         "url": "https://open.spotify.com/album/6iPrb23tXiLrKCCmiAqVTA"
       },

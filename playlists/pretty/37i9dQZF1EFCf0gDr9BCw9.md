@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCf0gDr9BCw9.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5fDwKN0rk0zEGCIvuj9XFs">Billy Strayhorn</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 683 likes - 180 songs - 13 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 684 likes - 180 songs - 13 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,8 +54,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCf0gDr9BCw9.md) - [plain]
 | 44 | [Midriff \(12\)](https://open.spotify.com/track/23NLaObSzSJAmhdhHuumEA) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Historically Speaking \- The Duke \(Remastered 2014\)](https://open.spotify.com/album/7muEOF7DUhMsvqAN0nwsJw) | 3:51 |
 | 45 | [On the Wrong Side of the Railroad Tracks](https://open.spotify.com/track/3sEbCLAkVB1FmdXdJUverM) | [Dr\. John](https://open.spotify.com/artist/320TrJub4arztwXRm7kqVO) | [Duke Elegant](https://open.spotify.com/album/32944vJtxt5vMbR8dAMViB) | 5:42 |
 | 46 | [Imagine My Frustration](https://open.spotify.com/track/1xyeSKAwSndIk52wwkRPms) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz), [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Ella At Duke's Place](https://open.spotify.com/album/1pznhTLv7PV8Lx9lqMJJ5I) | 4:51 |
-| 47 | [Snibor](https://open.spotify.com/track/4HUpyGt2Ay4gEsshn1PeWI) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [...And His Mother Called Him Bill](https://open.spotify.com/album/39ZPIDYNwj9B5x9eUpE2Ie) | 4:18 |
-| 48 | [Girls](https://open.spotify.com/track/0jz6M9pb3tH0UfQmc0fROr) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [The Nutcracker Suite \(Expanded Edition\)](https://open.spotify.com/album/6QHkNHDNvVkR3G8CDvF1Ug) | 2:40 |
+| 47 | [Girls](https://open.spotify.com/track/0jz6M9pb3tH0UfQmc0fROr) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [The Nutcracker Suite \(Expanded Edition\)](https://open.spotify.com/album/6QHkNHDNvVkR3G8CDvF1Ug) | 2:40 |
+| 48 | [Snibor](https://open.spotify.com/track/4HUpyGt2Ay4gEsshn1PeWI) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [...And His Mother Called Him Bill](https://open.spotify.com/album/39ZPIDYNwj9B5x9eUpE2Ie) | 4:18 |
 | 49 | [Duke Ellington Medley \- Live](https://open.spotify.com/track/0SrJrHWV3abLD4h7KUONN2) | [Mel Tormé](https://open.spotify.com/artist/4X8QFzZ1HqwPfwDfyjtwXC), [Gerry Mulligan](https://open.spotify.com/artist/6l40OFJhuTbHQ9V12evc9K), [George Shearing](https://open.spotify.com/artist/7uUBTiZ2u5b40vymlFmXrn) | [The Classic Concert Live](https://open.spotify.com/album/0aGbP1QfJ6beGHdSLPyVXU) | 5:24 |
 | 50 | [Sonnet for Caesar](https://open.spotify.com/track/3ePKylz8H0t1sNI1yBh5sS) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Such Sweet Thunder \(Expanded Edition\)](https://open.spotify.com/album/2atnsiXP0oFjUE7SGFdzNA) | 2:56 |
 | 51 | [Juanita](https://open.spotify.com/track/4Af3a5GQkggFmsjylz5Psn) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [The Nutcracker Suite \(Expanded Edition\)](https://open.spotify.com/album/6QHkNHDNvVkR3G8CDvF1Ug) | 3:17 |
@@ -189,4 +189,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCf0gDr9BCw9.md) - [plain]
 | 179 | [House on a Hill](https://open.spotify.com/track/1mq8MMOu9j3E5xCBu5B4L8) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:22 |
 | 180 | [Got No Time](https://open.spotify.com/track/1JmMx3NHZvtCg5n4W66jXQ) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:12 |
 
-Snapshot ID: `Acl0XAAAAADkKSj6JrXliDEuachtz4rB`
+Snapshot ID: `Acl5wAAAAACP2Tz9A6gmEltgmYcubPJ8`

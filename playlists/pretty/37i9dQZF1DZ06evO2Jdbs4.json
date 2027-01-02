@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 34857,
+  "num_followers": 34871,
   "original_name": "This Is Bobby Pulido",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAADza9aVEhueY0PwHiAT9EWp",
+  "snapshot_id": "azWbAAAAAAClpQAGRdw8V8QCrHaLyUMe",
   "tracks": [
     {
       "added_at": null,
@@ -871,22 +871,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "En Camino",
-        "url": "https://open.spotify.com/album/77tJHDyUdGZcPjez0lvqQJ"
+        "name": "Puras M\u00edas. Las Que Faltaron (En Vivo)",
+        "url": "https://open.spotify.com/album/0oAXOEufeHqqbJv4gSi2Hp"
       },
       "artists": [
-        {
-          "name": "Vuelta en U",
-          "url": "https://open.spotify.com/artist/6tHXJ2caQoobX1cnUAEa8S"
-        },
         {
           "name": "Bobby Pulido",
           "url": "https://open.spotify.com/artist/4EEZg8R3dxbTCCQ1DVWtHg"
         }
       ],
-      "duration_ms": 217199,
-      "name": "Vuelta En U (feat. Bobby Pulido)",
-      "url": "https://open.spotify.com/track/2xW2DGL2h5q3DImxQMAW3C"
+      "duration_ms": 834303,
+      "name": "Medley (Palabra De Hombre / C\u00f3mo Le Har\u00e9 / Ya Ves / Ahora Qu\u00e9 Hago Sin Ti) - En Vivo",
+      "url": "https://open.spotify.com/track/03FIvMXYVn5eyAEQH8U8Hi"
     }
   ],
   "unique_name": "This Is Bobby Pulido",

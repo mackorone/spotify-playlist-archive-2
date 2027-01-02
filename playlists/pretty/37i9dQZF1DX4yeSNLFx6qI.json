@@ -1,6 +1,6 @@
 {
   "description": "sad songs 4 sad days.",
-  "num_followers": 1605750,
+  "num_followers": 1605527,
   "original_name": "canciones tristes que me recuerdan a ti",
   "owner": {
     "name": "Spotify",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-11-18 23:35:18",
       "album": {
-        "name": "No es justo",
-        "url": "https://open.spotify.com/album/5V1D9Vk5sIU000H2ZY0Spj"
-      },
-      "artists": [
-        {
-          "name": "Xavibo",
-          "url": "https://open.spotify.com/artist/3v2sYzsuZVd0gAhMWgl9I7"
-        }
-      ],
-      "duration_ms": 178141,
-      "name": "No es justo",
-      "url": "https://open.spotify.com/track/4C6UKkTUIdgsfF3QxDs7rL"
-    },
-    {
-      "added_at": "2026-11-18 23:35:18",
-      "album": {
         "name": "Gracias por Nada",
         "url": "https://open.spotify.com/album/7GceIonKv0MVw9HUcHw6ra"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 123658,
       "name": "Gracias por Nada",
       "url": "https://open.spotify.com/track/1cNKHvYhFbaRfvcRuKLTeI"
+    },
+    {
+      "added_at": "2026-11-18 23:35:18",
+      "album": {
+        "name": "No es justo",
+        "url": "https://open.spotify.com/album/5V1D9Vk5sIU000H2ZY0Spj"
+      },
+      "artists": [
+        {
+          "name": "Xavibo",
+          "url": "https://open.spotify.com/artist/3v2sYzsuZVd0gAhMWgl9I7"
+        }
+      ],
+      "duration_ms": 178141,
+      "name": "No es justo",
+      "url": "https://open.spotify.com/track/4C6UKkTUIdgsfF3QxDs7rL"
     },
     {
       "added_at": "2026-11-18 23:35:18",

@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Los grandes nombres del Vallenato viven aqu\u00ed!",
-  "num_followers": 229835,
+  "num_followers": 229870,
   "original_name": "Vallenato Full Bacano",
   "owner": {
     "name": "Spotify",
@@ -471,6 +471,26 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
+        "name": "The Essential Guide To Vallenato",
+        "url": "https://open.spotify.com/album/5EWPR1oc0VwYr780d11MLo"
+      },
+      "artists": [
+        {
+          "name": "Otto Serge",
+          "url": "https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF"
+        },
+        {
+          "name": "Rafael Ricardo",
+          "url": "https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe"
+        }
+      ],
+      "duration_ms": 297626,
+      "name": "El Mochuelo",
+      "url": "https://open.spotify.com/track/5ICnQxOX8VzXnS6pWBiznc"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
         "name": "S\u00f3lo Cl\u00e1sicos",
         "url": "https://open.spotify.com/album/3iKjZoqGQKfJ9zUDBE5Jzr"
       },
@@ -503,6 +523,22 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
+        "name": "Grandes Hits",
+        "url": "https://open.spotify.com/album/29Jat1EcKzilBPkmmd1d3R"
+      },
+      "artists": [
+        {
+          "name": "Binomio de Oro de Am\u00e9rica",
+          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
+        }
+      ],
+      "duration_ms": 308040,
+      "name": "Ni\u00f1a Bonita",
+      "url": "https://open.spotify.com/track/3sMUVwOyhOuQYFmpHfzBZn"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
         "name": "Diomedes Diaz, La Ventana Marroncita y 15 \u00c9xitos M\u00e1s!",
         "url": "https://open.spotify.com/album/4bqctdZq7FUy0C397pcguV"
       },
@@ -519,22 +555,6 @@
       "duration_ms": 275040,
       "name": "Te Necesito",
       "url": "https://open.spotify.com/track/0pPJL3LP1YRXlalklDNwpt"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "S\u00f3lo Clasicos",
-        "url": "https://open.spotify.com/album/3S5zHT8Grf9yHPq2hvP6gm"
-      },
-      "artists": [
-        {
-          "name": "Binomio de Oro de Am\u00e9rica",
-          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
-        }
-      ],
-      "duration_ms": 287093,
-      "name": "Dime C\u00f3mo Te Olvido",
-      "url": "https://open.spotify.com/track/3eY3uh3Rj7AkUM6A0qWnYt"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -591,6 +611,74 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
+        "name": "S\u00f3lo Clasicos",
+        "url": "https://open.spotify.com/album/3S5zHT8Grf9yHPq2hvP6gm"
+      },
+      "artists": [
+        {
+          "name": "Binomio de Oro de Am\u00e9rica",
+          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
+        }
+      ],
+      "duration_ms": 287093,
+      "name": "Dime C\u00f3mo Te Olvido",
+      "url": "https://open.spotify.com/track/3eY3uh3Rj7AkUM6A0qWnYt"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
+        "name": "Vallenatos Bonitos Bonitos",
+        "url": "https://open.spotify.com/album/3zwrFhwgWu2efe7YcS68zn"
+      },
+      "artists": [
+        {
+          "name": "Erick Escobar Nayo Quintero Y La Decision Vallenata",
+          "url": "https://open.spotify.com/artist/1fWDfU0nNn9izFAjKDaMWO"
+        }
+      ],
+      "duration_ms": 235235,
+      "name": "No Pude Quitarte las Espinas",
+      "url": "https://open.spotify.com/track/0kboeujB0vMltPld2uhRPR"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
+        "name": "Los 50 vallenatos m\u00e1s recordados, dedicados, vendidos y sonados",
+        "url": "https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA"
+      },
+      "artists": [
+        {
+          "name": "Otto Serge",
+          "url": "https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF"
+        },
+        {
+          "name": "Rafael Ricardo",
+          "url": "https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe"
+        }
+      ],
+      "duration_ms": 238892,
+      "name": "Se\u00f1ora",
+      "url": "https://open.spotify.com/track/5tY5SZELFkC8VTlHAp9HPx"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
+        "name": "Versi\u00f3n Original",
+        "url": "https://open.spotify.com/album/79bVLSKqyyQWGjQLI55HRw"
+      },
+      "artists": [
+        {
+          "name": "Los Diablitos",
+          "url": "https://open.spotify.com/artist/1f6CQnTy4FKDgLGzp6G2Wd"
+        }
+      ],
+      "duration_ms": 266573,
+      "name": "Me Tiraste Al Mar",
+      "url": "https://open.spotify.com/track/6dqxQhRZG8bsBfJBQft24Y"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
         "name": "30 Mejores",
         "url": "https://open.spotify.com/album/2Iv7OLyqu6PsirJxTERAe6"
       },
@@ -616,9 +704,9 @@
           "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
         }
       ],
-      "duration_ms": 308040,
-      "name": "Ni\u00f1a Bonita",
-      "url": "https://open.spotify.com/track/3sMUVwOyhOuQYFmpHfzBZn"
+      "duration_ms": 298986,
+      "name": "Quiero Que Seas Mi Estrella",
+      "url": "https://open.spotify.com/track/1BId2hCYqsaajdDYbwZc1p"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -639,22 +727,6 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "Versi\u00f3n Original",
-        "url": "https://open.spotify.com/album/79bVLSKqyyQWGjQLI55HRw"
-      },
-      "artists": [
-        {
-          "name": "Los Diablitos",
-          "url": "https://open.spotify.com/artist/1f6CQnTy4FKDgLGzp6G2Wd"
-        }
-      ],
-      "duration_ms": 266573,
-      "name": "Me Tiraste Al Mar",
-      "url": "https://open.spotify.com/track/6dqxQhRZG8bsBfJBQft24Y"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
         "name": "S\u00f3lo Cl\u00e1sicos - Miguel Morales",
         "url": "https://open.spotify.com/album/2arurJc4cJuCD6USvybpRF"
       },
@@ -667,6 +739,22 @@
       "duration_ms": 310933,
       "name": "Sirena Encantadora",
       "url": "https://open.spotify.com/track/3wVuD02J4ErPU2jp5QtX10"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
+        "name": "Versi\u00f3n Original",
+        "url": "https://open.spotify.com/album/79bVLSKqyyQWGjQLI55HRw"
+      },
+      "artists": [
+        {
+          "name": "Los Diablitos",
+          "url": "https://open.spotify.com/artist/1f6CQnTy4FKDgLGzp6G2Wd"
+        }
+      ],
+      "duration_ms": 297240,
+      "name": "No Te Vayas",
+      "url": "https://open.spotify.com/track/78Bem5yP49K6uybhAMAFdy"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -687,22 +775,6 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "Grandes Hits",
-        "url": "https://open.spotify.com/album/29Jat1EcKzilBPkmmd1d3R"
-      },
-      "artists": [
-        {
-          "name": "Binomio de Oro de Am\u00e9rica",
-          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
-        }
-      ],
-      "duration_ms": 298986,
-      "name": "Quiero Que Seas Mi Estrella",
-      "url": "https://open.spotify.com/track/1BId2hCYqsaajdDYbwZc1p"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
         "name": "Los 50 vallenatos m\u00e1s recordados, dedicados, vendidos y sonados",
         "url": "https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA"
       },
@@ -715,22 +787,6 @@
       "duration_ms": 297746,
       "name": "Como duele el frio",
       "url": "https://open.spotify.com/track/7mu5YOeMeTQz8Vv8iE9HQx"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "Versi\u00f3n Original",
-        "url": "https://open.spotify.com/album/79bVLSKqyyQWGjQLI55HRw"
-      },
-      "artists": [
-        {
-          "name": "Los Diablitos",
-          "url": "https://open.spotify.com/artist/1f6CQnTy4FKDgLGzp6G2Wd"
-        }
-      ],
-      "duration_ms": 297240,
-      "name": "No Te Vayas",
-      "url": "https://open.spotify.com/track/78Bem5yP49K6uybhAMAFdy"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -771,22 +827,6 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "30 Mejores",
-        "url": "https://open.spotify.com/album/2Iv7OLyqu6PsirJxTERAe6"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 292800,
-      "name": "Perd\u00f3name la Vida",
-      "url": "https://open.spotify.com/track/1MdKgwGs2hW1cJUzsIxWVV"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
         "name": "Historia Musical de Luis Mateus y la Nueva Generaci\u00f3n",
         "url": "https://open.spotify.com/album/75nLOjeMuoVdB375ClTVmP"
       },
@@ -803,22 +843,18 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "The Essential Guide To Vallenato",
-        "url": "https://open.spotify.com/album/5EWPR1oc0VwYr780d11MLo"
+        "name": "30 Mejores",
+        "url": "https://open.spotify.com/album/2Iv7OLyqu6PsirJxTERAe6"
       },
       "artists": [
         {
-          "name": "Otto Serge",
-          "url": "https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF"
-        },
-        {
-          "name": "Rafael Ricardo",
-          "url": "https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe"
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 297626,
-      "name": "El Mochuelo",
-      "url": "https://open.spotify.com/track/5ICnQxOX8VzXnS6pWBiznc"
+      "duration_ms": 292800,
+      "name": "Perd\u00f3name la Vida",
+      "url": "https://open.spotify.com/track/1MdKgwGs2hW1cJUzsIxWVV"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -859,22 +895,6 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "30 Mejores",
-        "url": "https://open.spotify.com/album/2Iv7OLyqu6PsirJxTERAe6"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 257640,
-      "name": "No Le Temas al Amor",
-      "url": "https://open.spotify.com/track/0WTm21amOR7KQNh67GA1OP"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
         "name": "Los 50 vallenatos m\u00e1s recordados, dedicados, vendidos y sonados",
         "url": "https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA"
       },
@@ -891,18 +911,34 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
-        "name": "Vallenatos Bonitos Bonitos",
-        "url": "https://open.spotify.com/album/3zwrFhwgWu2efe7YcS68zn"
+        "name": "Grandes \u00c9xitos - Luis Mateus y David Rend\u00f3n",
+        "url": "https://open.spotify.com/album/7nfMoMwDa68qYPOKjjM7tU"
       },
       "artists": [
         {
-          "name": "Erick Escobar Nayo Quintero Y La Decision Vallenata",
-          "url": "https://open.spotify.com/artist/1fWDfU0nNn9izFAjKDaMWO"
+          "name": "Luis Mateus",
+          "url": "https://open.spotify.com/artist/4jsqU2b9LBP6vjIGl3KWyW"
         }
       ],
-      "duration_ms": 235235,
-      "name": "No Pude Quitarte las Espinas",
-      "url": "https://open.spotify.com/track/0kboeujB0vMltPld2uhRPR"
+      "duration_ms": 259015,
+      "name": "Adi\u00f3s Amor",
+      "url": "https://open.spotify.com/track/5aRkqvho3gUvxrljEbpnTT"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
+        "name": "30 Mejores",
+        "url": "https://open.spotify.com/album/2Iv7OLyqu6PsirJxTERAe6"
+      },
+      "artists": [
+        {
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
+        }
+      ],
+      "duration_ms": 257640,
+      "name": "No Le Temas al Amor",
+      "url": "https://open.spotify.com/track/0WTm21amOR7KQNh67GA1OP"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -923,22 +959,6 @@
       "duration_ms": 300333,
       "name": "Sin Medir Distancias",
       "url": "https://open.spotify.com/track/01hWPDDBph6Lndib76j8mn"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "Grandes \u00c9xitos - Luis Mateus y David Rend\u00f3n",
-        "url": "https://open.spotify.com/album/7nfMoMwDa68qYPOKjjM7tU"
-      },
-      "artists": [
-        {
-          "name": "Luis Mateus",
-          "url": "https://open.spotify.com/artist/4jsqU2b9LBP6vjIGl3KWyW"
-        }
-      ],
-      "duration_ms": 259015,
-      "name": "Adi\u00f3s Amor",
-      "url": "https://open.spotify.com/track/5aRkqvho3gUvxrljEbpnTT"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -1023,26 +1043,6 @@
       "duration_ms": 286533,
       "name": "No Te Detengas",
       "url": "https://open.spotify.com/track/06steha7z7DuxqiJrqm4Gu"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "Los 50 vallenatos m\u00e1s recordados, dedicados, vendidos y sonados",
-        "url": "https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA"
-      },
-      "artists": [
-        {
-          "name": "Otto Serge",
-          "url": "https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF"
-        },
-        {
-          "name": "Rafael Ricardo",
-          "url": "https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe"
-        }
-      ],
-      "duration_ms": 238892,
-      "name": "Se\u00f1ora",
-      "url": "https://open.spotify.com/track/5tY5SZELFkC8VTlHAp9HPx"
     },
     {
       "added_at": "2025-06-06 05:39:08",

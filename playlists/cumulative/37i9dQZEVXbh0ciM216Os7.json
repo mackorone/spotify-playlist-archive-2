@@ -249,6 +249,24 @@
     },
     {
       "album": {
+        "name": "GIRLJUNK MIXTAPE",
+        "url": "https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd"
+      },
+      "artists": [
+        {
+          "name": "Doja Cat",
+          "url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155493,
+      "name": "09",
+      "url": "https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3"
+    },
+    {
+      "album": {
         "name": "1,2,3",
         "url": "https://open.spotify.com/album/0cPsq00Sji6goDviluDhHo"
       },
@@ -3394,7 +3412,7 @@
       ],
       "date_added": "2027-01-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 182472,
       "name": "ALL IS LOVE",
       "url": "https://open.spotify.com/track/6w0CeAeqpSfP7B6sKtTJOu"
@@ -38386,6 +38404,24 @@
       "duration_ms": 244145,
       "name": "Iris (Goes Metal)",
       "url": "https://open.spotify.com/track/2WXQuFXyp7XCbh3CLIvALK"
+    },
+    {
+      "album": {
+        "name": "IRON LUNGS",
+        "url": "https://open.spotify.com/album/0aw5ZB0IDZlzbLF9fPwzzD"
+      },
+      "artists": [
+        {
+          "name": "Michael Wilbur",
+          "url": "https://open.spotify.com/artist/4xa7ht9m5Uj0YhGWIm0K9n"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187741,
+      "name": "IRON LUNGS",
+      "url": "https://open.spotify.com/track/6H86EHuXco289v0AEMbLtB"
     },
     {
       "album": {
@@ -77942,7 +77978,7 @@
       ],
       "date_added": "2027-01-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 219642,
       "name": "The World Is On Fire!",
       "url": "https://open.spotify.com/track/6Vdy3OwG7lamdMTbdc2WbX"
@@ -81538,7 +81574,7 @@
       ],
       "date_added": "2027-01-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 162493,
       "name": "uni",
       "url": "https://open.spotify.com/track/5AZAJ5HLKqSIJi1q8CdNP5"
@@ -89696,6 +89732,24 @@
       "duration_ms": 185626,
       "name": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
       "url": "https://open.spotify.com/track/6KYOlIwDHbrbeBbJEtQ0Fj"
+    },
+    {
+      "album": {
+        "name": "Turdus merula",
+        "url": "https://open.spotify.com/album/6KdmeqZWqjqdR7rZe6CwLk"
+      },
+      "artists": [
+        {
+          "name": "Syd",
+          "url": "https://open.spotify.com/artist/3jk39CGeaaSO3FPKNx1RUx"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 350400,
+      "name": "\u30d2\u30e9\u30e1\u30ad\uff01\u30c8\u30ed\u30d4\u30ab\u30eb\u30d1\u30e9\u30c0\u30a4\u30b9\uff01\uff01",
+      "url": "https://open.spotify.com/track/1386Lcygd4D57eT0oj3tkn"
     },
     {
       "album": {

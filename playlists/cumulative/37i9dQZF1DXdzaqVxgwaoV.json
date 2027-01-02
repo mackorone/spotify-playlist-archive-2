@@ -598,7 +598,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 194730,
       "name": "Av\u00e9 Pa Ve",
       "url": "https://open.spotify.com/track/1nleosTUpcplhNd730Ckjk"
@@ -2597,6 +2597,28 @@
     },
     {
       "album": {
+        "name": "The Essential Guide To Vallenato",
+        "url": "https://open.spotify.com/album/5EWPR1oc0VwYr780d11MLo"
+      },
+      "artists": [
+        {
+          "name": "Otto Serge",
+          "url": "https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF"
+        },
+        {
+          "name": "Rafael Ricardo",
+          "url": "https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 297626,
+      "name": "El Mochuelo",
+      "url": "https://open.spotify.com/track/5ICnQxOX8VzXnS6pWBiznc"
+    },
+    {
+      "album": {
         "name": "El Mujeriego",
         "url": "https://open.spotify.com/album/2txJvfyWUlQSjWV6RNtHiv"
       },
@@ -2974,7 +2996,7 @@
       ],
       "date_added": "2023-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 162298,
       "name": "El Ron de Vinola",
       "url": "https://open.spotify.com/track/0kyzl82KTVUF6WHpCQ0GpI"
@@ -3394,6 +3416,24 @@
       "duration_ms": 194986,
       "name": "Eres Mi Droga",
       "url": "https://open.spotify.com/track/3jWMdxA8deSoncSMcnihjJ"
+    },
+    {
+      "album": {
+        "name": "Mexicumbias Tropicales de Colombia, Vol. 1",
+        "url": "https://open.spotify.com/album/6tSjiR14huA7Lhe58RQGoq"
+      },
+      "artists": [
+        {
+          "name": "Afrosound",
+          "url": "https://open.spotify.com/artist/0i4Qda0k4nf7jnNHmSNpYv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171975,
+      "name": "Esa Pareja",
+      "url": "https://open.spotify.com/track/0jcMSAehfniSEThT1MJCb8"
     },
     {
       "album": {
@@ -6336,7 +6376,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 220354,
       "name": "Ojitos Hechiceros",
       "url": "https://open.spotify.com/track/6ACbgxx9BXs64G1aWVXJOV"
@@ -7450,7 +7490,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 219498,
       "name": "Se Va la Vida",
       "url": "https://open.spotify.com/track/5ayLeELVP0BNklcdHvSiDj"
@@ -8240,7 +8280,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 288194,
       "name": "Tierra Mala",
       "url": "https://open.spotify.com/track/5BX4ez5Wz62RdJANkifj3k"
@@ -8854,6 +8894,24 @@
       "duration_ms": 188733,
       "name": "Ya Voy Hacia Ti",
       "url": "https://open.spotify.com/track/30Kl5EJVC72aAk01VmEpr1"
+    },
+    {
+      "album": {
+        "name": "Bailando Lambada",
+        "url": "https://open.spotify.com/album/4ilpZLrVk38MepODyBUjX6"
+      },
+      "artists": [
+        {
+          "name": "Liz",
+          "url": "https://open.spotify.com/artist/4zLCaxN5L394pfzaKd3Yqb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262013,
+      "name": "Z\u00fambalo",
+      "url": "https://open.spotify.com/track/2Xn5o0MhShu0lOiWuw4Khr"
     },
     {
       "album": {

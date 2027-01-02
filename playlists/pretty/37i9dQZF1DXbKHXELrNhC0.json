@@ -1,6 +1,6 @@
 {
   "description": "This is C\u00e9line Dion. The essential tracks, all in one playlist.",
-  "num_followers": 713346,
+  "num_followers": 713344,
   "original_name": "This Is C\u00e9line Dion",
   "owner": {
     "name": "Spotify",
@@ -323,22 +323,22 @@
     {
       "added_at": "2026-09-15 18:16:17",
       "album": {
-        "name": "Sogno (Remastered)",
-        "url": "https://open.spotify.com/album/3xhRgHkv00ZZMKjUghMUjz"
+        "name": "These are Special Times",
+        "url": "https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN"
       },
       "artists": [
         {
-          "name": "Andrea Bocelli",
-          "url": "https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo"
-        },
-        {
           "name": "C\u00e9line Dion",
           "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        },
+        {
+          "name": "Andrea Bocelli",
+          "url": "https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo"
         }
       ],
-      "duration_ms": 266927,
-      "name": "The Prayer - With Celine Dion",
-      "url": "https://open.spotify.com/track/3KKVu1TlUgYtM7zlIm9uhz"
+      "duration_ms": 268933,
+      "name": "The Prayer",
+      "url": "https://open.spotify.com/track/6zlY4xmlgqvn4LxjzoS2mz"
     },
     {
       "added_at": "2026-09-15 18:16:17",

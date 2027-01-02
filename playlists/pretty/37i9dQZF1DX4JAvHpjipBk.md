@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Doja Cat, ADÉLA, Jon Pardi, Lainey Wilson and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,663,138 likes - 97 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,667,818 likes - 100 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,20 +90,23 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 | 80 | [R.I.P.](https://open.spotify.com/track/2CCb45tIxHTSgxdO1nwFC6) | [Lee Vasi](https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf) | [R.I.P.](https://open.spotify.com/album/7ecP6HbLIor88Q1Llup1tI) | 3:12 |
 | 81 | [Sugar Rush](https://open.spotify.com/track/6SF8H0Yi6UqS2SCSWmS9U1) | [Peyton Shay](https://open.spotify.com/artist/3ASCFTkBFRrX6KDFju42Xd) | [Sugar Rush](https://open.spotify.com/album/4CL7tcLFnx3Kt1y6yNC7Lq) | 2:55 |
 | 82 | [NEVER TOO LATE](https://open.spotify.com/track/78nPjWeHiUe4rKOLy7JXPl) | [MORGXN](https://open.spotify.com/artist/034u8Qcs47NHkRQXaWkLXW) | [NEVER TOO LATE](https://open.spotify.com/album/2T7L40ZNEHiA7z6o8Orlfd) | 3:00 |
-| 83 | [Thief's Betrayal](https://open.spotify.com/track/4rx5GBEOCviLeEXCySeQLE) | [Starlito](https://open.spotify.com/artist/4SjND9kT6Ja5TSPZTyUUab) | [JUPITER's GRAVITY](https://open.spotify.com/album/5reESKQm0v8LGzpb7iJ3fS) | 2:49 |
-| 84 | [BITE BACK](https://open.spotify.com/track/5Na3Vgq3sfAnKQtQ0WcvUO) | [WOOAH](https://open.spotify.com/artist/7mgY992t7YTx6UELsoIMRa) | [Wish With W : Vol.5](https://open.spotify.com/album/32SA8bhsAJBL6hX4N02ViQ) | 3:02 |
-| 85 | [i almost loved you this morning](https://open.spotify.com/track/2jkppFXjnVvUGTHOJBWZmL) | [Philip Brooks](https://open.spotify.com/artist/6Bo5UEoUopq42HZX3apU1w) | [i almost loved you this morning](https://open.spotify.com/album/4iIZvnv7Xzi0nTKbCew5zm) | 3:29 |
-| 86 | [My Day Just Got Better](https://open.spotify.com/track/16543pjcJ0nYutcWQtGRJO) | [Walk off the Earth](https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX) | [My Day Just Got Better](https://open.spotify.com/album/7m1J44Lgsyv5SUgVedkeLq) | 2:34 |
-| 87 | [Sold On Life](https://open.spotify.com/track/1CHAaMduJx4c1IMn4B2i0j) | [Steve Moakler](https://open.spotify.com/artist/63t3EqMeymxd4CM85RqsCd) | [Sold On Life](https://open.spotify.com/album/0uN7WPKzogTaniyfLxakU8) | 3:07 |
-| 88 | [Stevia](https://open.spotify.com/track/5xtTlHNisGVRqjwhfzA4fS) | [Cate Tomlinson](https://open.spotify.com/artist/44JI8Kf7e9qDhfEebdD2Y2) | [Stevia](https://open.spotify.com/album/6dnqWXCGaf832PIMDvKabE) | 2:43 |
-| 89 | [Ivy](https://open.spotify.com/track/2JzxbM9iZd1aND1IuSOOUB) | [William Fitzsimmons](https://open.spotify.com/artist/41FEVJCBGidsJwbjq0KfgM) | [Ivy](https://open.spotify.com/album/0wt1T1Kg9aeYBtP9ABSmIl) | 4:17 |
-| 90 | [Good People](https://open.spotify.com/track/2Wtz9Z0JhCnqdveFlh25fa) | [Trevor Martin](https://open.spotify.com/artist/1FeE27dT4UOntdjYV9uUgt) | [Good People](https://open.spotify.com/album/3ZZfSf4u68ajcqotfICGK0) | 3:17 |
-| 91 | [L2L](https://open.spotify.com/track/6IBBqtAZKnaxxMVB3vCIyD) | [EVALINA](https://open.spotify.com/artist/2EOdORJgTiT4w2eLQk1IWE) | [L2L](https://open.spotify.com/album/2T3KZ0EVYlwQdgu4x51qGn) | 3:18 |
-| 92 | [Reminders](https://open.spotify.com/track/6O7Vo1fibgYTNfJWelI0ti) | [Myles Erlick](https://open.spotify.com/artist/66j659Hro81qoa1vgG75Ae) | [Reminders](https://open.spotify.com/album/1LVBxQMhOt8M0riS3kskT2) | 3:07 |
-| 93 | [The Sound](https://open.spotify.com/track/6DgSCJzifnlJHZTj4bm4Ri) | [Gungor](https://open.spotify.com/artist/4J4o73Oun7v0XXRjN8DPif), [Laura C](https://open.spotify.com/artist/2QXiJH1K9OEDvejWMc0EYr) | [The Sound](https://open.spotify.com/album/48eBvmCNoaTP89z1LEDjFT) | 3:03 |
-| 94 | [ONE](https://open.spotify.com/track/3M0H8g5lzYh1XQIzAOJXAg) | [AHI](https://open.spotify.com/artist/08Uextujt6ZT2iQmSYAJfH) | [ONE](https://open.spotify.com/album/3BmomGJrSQCnzg1dQuoQAb) | 3:48 |
-| 95 | [It Girl Playbook](https://open.spotify.com/track/7g8YORyh1Kb2dLLh88NMIZ) | [XTIE](https://open.spotify.com/artist/4CTOMcrGypQOoxVO3yFlE9) | [It Girl Playbook](https://open.spotify.com/album/0APAsEx62Zh3C4fiMAGwsu) | 2:59 |
-| 96 | [All The Times](https://open.spotify.com/track/4X8Zg8J1nhAAhAi5mPr41f) | [Jomo Kays](https://open.spotify.com/artist/6HgVrnIzIRLkFK9SwLOphG) | [All The Times](https://open.spotify.com/album/36NkykD60GNe8bHuo9F0ZK) | 3:17 |
-| 97 | [What the F?!](https://open.spotify.com/track/6stoAXahZG1Rz763jcpSQ9) | [Reserv](https://open.spotify.com/artist/2TirMwFqYsNDTIOURZb9LS), [Culour](https://open.spotify.com/artist/0KHORdmouQCurZ8BL5v0gL) | [Natural, Pure, Simple](https://open.spotify.com/album/19i3MKU9po6HQ7S3yvWJMc) | 3:16 |
+| 83 | [UNGOVERNABLE](https://open.spotify.com/track/4Is28gBWQYeGZkF2hecu2I) | [THOT SQUAD](https://open.spotify.com/artist/3tQfr3HUAPHG9roF9VN1gE) | [UNGOVERNABLE](https://open.spotify.com/album/6TT2IJjeusS2mdoRk9SINh) | 2:38 |
+| 84 | [Thief's Betrayal](https://open.spotify.com/track/4rx5GBEOCviLeEXCySeQLE) | [Starlito](https://open.spotify.com/artist/4SjND9kT6Ja5TSPZTyUUab) | [JUPITER's GRAVITY](https://open.spotify.com/album/5reESKQm0v8LGzpb7iJ3fS) | 2:49 |
+| 85 | [BITE BACK](https://open.spotify.com/track/5Na3Vgq3sfAnKQtQ0WcvUO) | [WOOAH](https://open.spotify.com/artist/7mgY992t7YTx6UELsoIMRa) | [Wish With W : Vol.5](https://open.spotify.com/album/32SA8bhsAJBL6hX4N02ViQ) | 3:02 |
+| 86 | [i almost loved you this morning](https://open.spotify.com/track/2jkppFXjnVvUGTHOJBWZmL) | [Philip Brooks](https://open.spotify.com/artist/6Bo5UEoUopq42HZX3apU1w) | [i almost loved you this morning](https://open.spotify.com/album/4iIZvnv7Xzi0nTKbCew5zm) | 3:29 |
+| 87 | [My Day Just Got Better](https://open.spotify.com/track/16543pjcJ0nYutcWQtGRJO) | [Walk off the Earth](https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX) | [My Day Just Got Better](https://open.spotify.com/album/7m1J44Lgsyv5SUgVedkeLq) | 2:34 |
+| 88 | [Sold On Life](https://open.spotify.com/track/1CHAaMduJx4c1IMn4B2i0j) | [Steve Moakler](https://open.spotify.com/artist/63t3EqMeymxd4CM85RqsCd) | [Sold On Life](https://open.spotify.com/album/0uN7WPKzogTaniyfLxakU8) | 3:07 |
+| 89 | [Stevia](https://open.spotify.com/track/5xtTlHNisGVRqjwhfzA4fS) | [Cate Tomlinson](https://open.spotify.com/artist/44JI8Kf7e9qDhfEebdD2Y2) | [Stevia](https://open.spotify.com/album/6dnqWXCGaf832PIMDvKabE) | 2:43 |
+| 90 | [BIG MANG](https://open.spotify.com/track/1x8fq357hy7NdlUbYFc2Vi) | [JayWood](https://open.spotify.com/artist/4b9Dr3XFxT65mrPBFY6mqG) | [BIG MANG](https://open.spotify.com/album/0tpCmtoZXzNrMWjUQH4OQE) | 2:29 |
+| 91 | [Ivy](https://open.spotify.com/track/2JzxbM9iZd1aND1IuSOOUB) | [William Fitzsimmons](https://open.spotify.com/artist/41FEVJCBGidsJwbjq0KfgM) | [Ivy](https://open.spotify.com/album/0wt1T1Kg9aeYBtP9ABSmIl) | 4:17 |
+| 92 | [Good People](https://open.spotify.com/track/2Wtz9Z0JhCnqdveFlh25fa) | [Trevor Martin](https://open.spotify.com/artist/1FeE27dT4UOntdjYV9uUgt) | [Good People](https://open.spotify.com/album/3ZZfSf4u68ajcqotfICGK0) | 3:17 |
+| 93 | [L2L](https://open.spotify.com/track/6IBBqtAZKnaxxMVB3vCIyD) | [EVALINA](https://open.spotify.com/artist/2EOdORJgTiT4w2eLQk1IWE) | [L2L](https://open.spotify.com/album/2T3KZ0EVYlwQdgu4x51qGn) | 3:18 |
+| 94 | [Reminders](https://open.spotify.com/track/6O7Vo1fibgYTNfJWelI0ti) | [Myles Erlick](https://open.spotify.com/artist/66j659Hro81qoa1vgG75Ae) | [Reminders](https://open.spotify.com/album/1LVBxQMhOt8M0riS3kskT2) | 3:07 |
+| 95 | [The Sound](https://open.spotify.com/track/6DgSCJzifnlJHZTj4bm4Ri) | [Gungor](https://open.spotify.com/artist/4J4o73Oun7v0XXRjN8DPif), [Laura C](https://open.spotify.com/artist/2QXiJH1K9OEDvejWMc0EYr) | [The Sound](https://open.spotify.com/album/48eBvmCNoaTP89z1LEDjFT) | 3:03 |
+| 96 | [ONE](https://open.spotify.com/track/3M0H8g5lzYh1XQIzAOJXAg) | [AHI](https://open.spotify.com/artist/08Uextujt6ZT2iQmSYAJfH) | [ONE](https://open.spotify.com/album/3BmomGJrSQCnzg1dQuoQAb) | 3:48 |
+| 97 | [It Girl Playbook](https://open.spotify.com/track/7g8YORyh1Kb2dLLh88NMIZ) | [XTIE](https://open.spotify.com/artist/4CTOMcrGypQOoxVO3yFlE9) | [It Girl Playbook](https://open.spotify.com/album/0APAsEx62Zh3C4fiMAGwsu) | 2:59 |
+| 98 | [All The Times](https://open.spotify.com/track/4X8Zg8J1nhAAhAi5mPr41f) | [Jomo Kays](https://open.spotify.com/artist/6HgVrnIzIRLkFK9SwLOphG) | [All The Times](https://open.spotify.com/album/36NkykD60GNe8bHuo9F0ZK) | 3:17 |
+| 99 | [What the F?!](https://open.spotify.com/track/6stoAXahZG1Rz763jcpSQ9) | [Reserv](https://open.spotify.com/artist/2TirMwFqYsNDTIOURZb9LS), [Culour](https://open.spotify.com/artist/0KHORdmouQCurZ8BL5v0gL) | [Natural, Pure, Simple](https://open.spotify.com/album/19i3MKU9po6HQ7S3yvWJMc) | 3:16 |
+| 100 | [Without You](https://open.spotify.com/track/3LxPQ0nNbw4zFXUVs6bprs) | [Isla Vista Worship](https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB), [Aaron Cottman](https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2) | [Without You](https://open.spotify.com/album/0XK9E9dhwLBVFxE4RMf8N9) | 4:21 |
 
-Snapshot ID: `AAAAADpDaPO8Tdilp6/RkHRjwPI/wo9h`
+Snapshot ID: `AAAAAAW1B/+Uw6DLm+hCy+gcCAvioV3o`

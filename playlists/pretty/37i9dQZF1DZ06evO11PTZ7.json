@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8233,
+  "num_followers": 8235,
   "original_name": "This Is Sick Of It All",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAACNWKzQfexrxkvVI3tzuvyx",
+  "snapshot_id": "azWbAAAAAAC7Rq/wDU4JWeR+5aGlk1hX",
   "tracks": [
     {
       "added_at": null,
@@ -379,8 +379,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wake The Sleeping Dragon!",
-        "url": "https://open.spotify.com/album/0a3peoydFvzUOVj0N5deVv"
+        "name": "Built to Last",
+        "url": "https://open.spotify.com/album/6plWnkOqYLKAcildPicG7k"
       },
       "artists": [
         {
@@ -388,9 +388,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 58093,
-      "name": "Self Important Shithead",
-      "url": "https://open.spotify.com/track/3ULS41Bx8vkzKz1lbB69jJ"
+      "duration_ms": 127573,
+      "name": "One Step Ahead",
+      "url": "https://open.spotify.com/track/2Lzi8DXYLHSN2vYPV2zrK4"
     },
     {
       "added_at": null,
@@ -427,8 +427,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Built to Last",
-        "url": "https://open.spotify.com/album/6plWnkOqYLKAcildPicG7k"
+        "name": "Wake The Sleeping Dragon!",
+        "url": "https://open.spotify.com/album/0a3peoydFvzUOVj0N5deVv"
       },
       "artists": [
         {
@@ -436,25 +436,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 127573,
-      "name": "One Step Ahead",
-      "url": "https://open.spotify.com/track/2Lzi8DXYLHSN2vYPV2zrK4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Based On A True Story",
-        "url": "https://open.spotify.com/album/0j5btQuKiIItbfTJ7ZECy3"
-      },
-      "artists": [
-        {
-          "name": "Sick Of It All",
-          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
-        }
-      ],
-      "duration_ms": 171200,
-      "name": "Death Or Jail",
-      "url": "https://open.spotify.com/track/1UKnxebB3vbl2amZs3Y4vv"
+      "duration_ms": 58093,
+      "name": "Self Important Shithead",
+      "url": "https://open.spotify.com/track/3ULS41Bx8vkzKz1lbB69jJ"
     },
     {
       "added_at": null,
@@ -471,6 +455,22 @@
       "duration_ms": 156826,
       "name": "The Shield",
       "url": "https://open.spotify.com/track/5lvwWeseoP8J62xwRx4pug"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Based On A True Story",
+        "url": "https://open.spotify.com/album/0j5btQuKiIItbfTJ7ZECy3"
+      },
+      "artists": [
+        {
+          "name": "Sick Of It All",
+          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
+        }
+      ],
+      "duration_ms": 171200,
+      "name": "Death Or Jail",
+      "url": "https://open.spotify.com/track/1UKnxebB3vbl2amZs3Y4vv"
     },
     {
       "added_at": null,
@@ -507,38 +507,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sick Of It All",
-        "url": "https://open.spotify.com/album/6A77TL9MlqLZtpoaE8j48R"
-      },
-      "artists": [
-        {
-          "name": "Sick Of It All",
-          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
-        }
-      ],
-      "duration_ms": 45226,
-      "name": "It's Clobberin' Time",
-      "url": "https://open.spotify.com/track/157CCj9ID91CGvG2hy0XQE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Just Look Around",
-        "url": "https://open.spotify.com/album/7r3YuSgJLQKLxVmW2mcX74"
-      },
-      "artists": [
-        {
-          "name": "Sick Of It All",
-          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
-        }
-      ],
-      "duration_ms": 132506,
-      "name": "Shut Me Out",
-      "url": "https://open.spotify.com/track/4dksuobarzFXwunwiyriAT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Scratch the Surface",
         "url": "https://open.spotify.com/album/64XtvdUB3Ph6xnajJyUIJc"
       },
@@ -555,8 +523,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Wake The Sleeping Dragon!",
-        "url": "https://open.spotify.com/album/0a3peoydFvzUOVj0N5deVv"
+        "name": "Last Act of Defiance",
+        "url": "https://open.spotify.com/album/7I8FZgFrOsxTKy8lG3fYkV"
       },
       "artists": [
         {
@@ -564,9 +532,25 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 125320,
-      "name": "That Crazy White Boy Shit",
-      "url": "https://open.spotify.com/track/2XtbO6Tm7vSC4JWXYQ4iLy"
+      "duration_ms": 162945,
+      "name": "DNC",
+      "url": "https://open.spotify.com/track/5UE9WdcsB6fnOJGgm5psjw"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sick Of It All",
+        "url": "https://open.spotify.com/album/6A77TL9MlqLZtpoaE8j48R"
+      },
+      "artists": [
+        {
+          "name": "Sick Of It All",
+          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
+        }
+      ],
+      "duration_ms": 45226,
+      "name": "It's Clobberin' Time",
+      "url": "https://open.spotify.com/track/157CCj9ID91CGvG2hy0XQE"
     },
     {
       "added_at": null,
@@ -587,8 +571,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Just Look Around",
-        "url": "https://open.spotify.com/album/7r3YuSgJLQKLxVmW2mcX74"
+        "name": "Wake The Sleeping Dragon!",
+        "url": "https://open.spotify.com/album/0a3peoydFvzUOVj0N5deVv"
       },
       "artists": [
         {
@@ -596,9 +580,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 164666,
-      "name": "We Stand Alone",
-      "url": "https://open.spotify.com/track/2JC2KxEwvV8z1LlajPa6X7"
+      "duration_ms": 125320,
+      "name": "That Crazy White Boy Shit",
+      "url": "https://open.spotify.com/track/2XtbO6Tm7vSC4JWXYQ4iLy"
     },
     {
       "added_at": null,
@@ -619,8 +603,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Last Act of Defiance",
-        "url": "https://open.spotify.com/album/7I8FZgFrOsxTKy8lG3fYkV"
+        "name": "Just Look Around",
+        "url": "https://open.spotify.com/album/7r3YuSgJLQKLxVmW2mcX74"
       },
       "artists": [
         {
@@ -628,9 +612,25 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 162945,
-      "name": "DNC",
-      "url": "https://open.spotify.com/track/5UE9WdcsB6fnOJGgm5psjw"
+      "duration_ms": 132506,
+      "name": "Shut Me Out",
+      "url": "https://open.spotify.com/track/4dksuobarzFXwunwiyriAT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Death To Tyrants",
+        "url": "https://open.spotify.com/album/1pOJv3HAZ2cBQX0R2rz5Mg"
+      },
+      "artists": [
+        {
+          "name": "Sick Of It All",
+          "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
+        }
+      ],
+      "duration_ms": 123906,
+      "name": "Machete",
+      "url": "https://open.spotify.com/track/5hTFZOModIYTJpyZZvVO7H"
     },
     {
       "added_at": null,
@@ -667,8 +667,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Death To Tyrants",
-        "url": "https://open.spotify.com/album/1pOJv3HAZ2cBQX0R2rz5Mg"
+        "name": "Just Look Around",
+        "url": "https://open.spotify.com/album/7r3YuSgJLQKLxVmW2mcX74"
       },
       "artists": [
         {
@@ -676,9 +676,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 123906,
-      "name": "Machete",
-      "url": "https://open.spotify.com/track/5hTFZOModIYTJpyZZvVO7H"
+      "duration_ms": 164666,
+      "name": "We Stand Alone",
+      "url": "https://open.spotify.com/track/2JC2KxEwvV8z1LlajPa6X7"
     },
     {
       "added_at": null,
@@ -699,8 +699,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nonstop",
-        "url": "https://open.spotify.com/album/5bdXigJqWl2VDffgjWdcXU"
+        "name": "Call to Arms",
+        "url": "https://open.spotify.com/album/5W2cHsMZjPa6iYtfIUvntU"
       },
       "artists": [
         {
@@ -708,9 +708,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 69840,
-      "name": "Clobberin' Time",
-      "url": "https://open.spotify.com/track/7AIqWpo3KRHEGA2ECSF3FH"
+      "duration_ms": 87893,
+      "name": "Pass the Buck",
+      "url": "https://open.spotify.com/track/39nxkNV9hkVUjpMmBp9HG4"
     },
     {
       "added_at": null,
@@ -731,8 +731,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Call to Arms",
-        "url": "https://open.spotify.com/album/5W2cHsMZjPa6iYtfIUvntU"
+        "name": "Nonstop",
+        "url": "https://open.spotify.com/album/5bdXigJqWl2VDffgjWdcXU"
       },
       "artists": [
         {
@@ -740,9 +740,9 @@
           "url": "https://open.spotify.com/artist/1Px6nQCyIRM4Gj0tyvZ1TU"
         }
       ],
-      "duration_ms": 87893,
-      "name": "Pass the Buck",
-      "url": "https://open.spotify.com/track/39nxkNV9hkVUjpMmBp9HG4"
+      "duration_ms": 69840,
+      "name": "Clobberin' Time",
+      "url": "https://open.spotify.com/track/7AIqWpo3KRHEGA2ECSF3FH"
     },
     {
       "added_at": null,

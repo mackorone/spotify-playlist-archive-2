@@ -11753,6 +11753,24 @@
     },
     {
       "album": {
+        "name": "Kiki Ope",
+        "url": "https://open.spotify.com/album/6RT60THWIjouUUI64MWeeM"
+      },
+      "artists": [
+        {
+          "name": "Rotimikeys",
+          "url": "https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188750,
+      "name": "Kiki Ope",
+      "url": "https://open.spotify.com/track/2rpn6hGAo4JQWjbHIkmMsU"
+    },
+    {
+      "album": {
         "name": "Kilimanjaro",
         "url": "https://open.spotify.com/album/6RGuQkXCIhH61VcUa6BBXl"
       },
@@ -15866,7 +15884,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 200071,
       "name": "Obuliwo",
       "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"

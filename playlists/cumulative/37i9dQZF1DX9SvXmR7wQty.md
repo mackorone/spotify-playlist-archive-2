@@ -4,7 +4,7 @@
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec Classe Moyenne, La Rvfleuze, SeinsSucrer, Monsi, et plus!
 
-5,707 songs - 12 day 9 hr 32 min
+5,708 songs - 12 day 9 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -4130,6 +4130,7 @@
 | [Post mortem](https://open.spotify.com/track/60TztDj0niSWokNuDrAlx8) | [Bkay](https://open.spotify.com/artist/5JoE2pt6hYEd4g4qq5rQHl) | [Post mortem](https://open.spotify.com/album/0oT0z4MkqXDQlGsmK7fh6a) | 3:30 | 2022-02-11 | 2022-02-19 |
 | [Poulpe](https://open.spotify.com/track/19X3vwy5UerNhVQI2vp9DH) | [Duu](https://open.spotify.com/artist/1SsXg212vipwIjhJp0Ut9q) | [Strobus / Banksiana](https://open.spotify.com/album/5PAT7mWa6xPCiKHGdtuxDx) | 3:56 | 2026-10-09 | 2026-10-24 |
 | [Poupette](https://open.spotify.com/track/3eWusNcbxRcHPCSJlFjB2O) | [Vacra](https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu) | [Poupette](https://open.spotify.com/album/01ueFOS0oqSbQmjtMUnyL8) | 3:02 | 2026-11-06 | 2026-11-27 |
+| [Poupée](https://open.spotify.com/track/1n5gBpAwupaKQlPUdW9wVB) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Poupée](https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0) | 3:21 | 2027-01-01 |  |
 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des Drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 | 2026-11-27 | 2026-12-19 |
 | [Poupée russe](https://open.spotify.com/track/3h2CXZ3Ax0kLDbUZTv2mSa) | [Vanille](https://open.spotify.com/artist/3tHAfDZrW7zR6hXd4FzWWn), [Corail](https://open.spotify.com/artist/6gBH7tdzTkIiWtVw8JCwzr) | [Tu me vois comme je suis](https://open.spotify.com/album/0ENy8em7mPxpasIcTxnuSv) | 2:46 | 2024-06-07 | 2024-06-15 |
 | [Pour aimer](https://open.spotify.com/track/5ZROIvFCNYbO43yBoug4Z2) | [Alphonse Bisaillon](https://open.spotify.com/artist/2D6FbkaHZ4AYvKzp2E2Plt) | [Alphonse Bisaillon](https://open.spotify.com/album/6PyPzNL8xzpUn5yFl99xWW) | 2:46 | 2022-10-28 | 2022-11-12 |

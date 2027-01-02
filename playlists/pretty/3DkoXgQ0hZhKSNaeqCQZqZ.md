@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 
 > FurryRadio.com, furry music for furs, by furs.
 
-[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,378 likes - 449 songs - 23 hr 4 min
+[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,379 likes - 449 songs - 23 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,8 +27,8 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 | 17 | [We Built Pillow Forts](https://open.spotify.com/track/7gCEHgBxNJQElU2AInPSHM) | [Ian Martyn](https://open.spotify.com/artist/2Cr72BRpUOdDM2Bt3YCmvB) | [My Dreams Are Real](https://open.spotify.com/album/6soBQtjobykfuHBvghbfcm) | 4:51 |
 | 18 | [out of luv](https://open.spotify.com/track/3NP3mCoQWnZGUWtPUfCg6y) | [alexx](https://open.spotify.com/artist/0AmAHEoSgWULygymmiY5AI) | [out of luv](https://open.spotify.com/album/3UfyiOqsYM9jdIq92nTiBE) | 2:27 |
 | 19 | [roots](https://open.spotify.com/track/5TzBch1n0o6r7Ww0Swt5Ew) | [lillybug](https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U) | [roots](https://open.spotify.com/album/3CfZ1cEQTU4SxJTA2lm3U5) | 4:15 |
-| 20 | [No Matter What \- 2026](https://open.spotify.com/track/3CP7pmfH0P5xlWJvbA5458) | [Vylet Pony](https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j), [Sylver Stripe](https://open.spotify.com/artist/0aohwwtpLSJi4RAXQkjKkb), [NekoSnicker](https://open.spotify.com/artist/0u5lrFG404zDUFTmcBmijo), [Dexter Daybreaker](https://open.spotify.com/artist/32rPckov3NCvAG9rXUTyas) | [No Matter What \(2026\)](https://open.spotify.com/album/2GRK3FlQtRyQBSCS8kpTtf) | 5:02 |
-| 21 | [antler crimes](https://open.spotify.com/track/4aNz4UAOIBvC6hnnobhUuF) | [bit depth](https://open.spotify.com/artist/3ANWcrMiEHWt9CdQaLBRiZ) | [herdbound](https://open.spotify.com/album/1U37WNDGRpBEG0SreBA2Yy) | 4:43 |
+| 20 | [antler crimes](https://open.spotify.com/track/4aNz4UAOIBvC6hnnobhUuF) | [bit depth](https://open.spotify.com/artist/3ANWcrMiEHWt9CdQaLBRiZ) | [herdbound](https://open.spotify.com/album/1U37WNDGRpBEG0SreBA2Yy) | 4:43 |
+| 21 | [No Matter What \- 2026](https://open.spotify.com/track/3CP7pmfH0P5xlWJvbA5458) | [Vylet Pony](https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j), [Sylver Stripe](https://open.spotify.com/artist/0aohwwtpLSJi4RAXQkjKkb), [NekoSnicker](https://open.spotify.com/artist/0u5lrFG404zDUFTmcBmijo), [Dexter Daybreaker](https://open.spotify.com/artist/32rPckov3NCvAG9rXUTyas) | [No Matter What \(2026\)](https://open.spotify.com/album/2GRK3FlQtRyQBSCS8kpTtf) | 5:02 |
 | 22 | [bleed4U!](https://open.spotify.com/track/3RuJ2AuahRIqgbdFMg1hff) | [Jaylaflame](https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U), [ghostsocial](https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN) | [Prince of Light](https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI) | 2:00 |
 | 23 | [PTSU](https://open.spotify.com/track/4057j0MGR7sOO2rW2Jhy30) | [Jaylaflame](https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U), [Shwabadi](https://open.spotify.com/artist/7CCLirH6tIf750hgYn1Y4X) | [Prince of Light](https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI) | 2:59 |
 | 24 | [DOG BLESS](https://open.spotify.com/track/52EGnRVLvjoj0oQLibaZQm) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 1:50 |
@@ -458,4 +458,4 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 | 448 | [No Eternity](https://open.spotify.com/track/4QuiLRd0pznAAdBBxVh5Gq) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [RET TRO](https://open.spotify.com/artist/0a2CSknxVwcDWdXR3QfO4x) | [No Eternity](https://open.spotify.com/album/7fLZtXo4I8mDBQZCmf9GaN) | 3:17 |
 | 449 | [i don't wanna](https://open.spotify.com/track/6WpDJFIu49wWtpPViObMXv) | [snuffles](https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6) | [i don't wanna](https://open.spotify.com/album/3d9cpBCj3cSiBaI1ErfsPv) | 2:06 |
 
-Snapshot ID: `AAAG1hDcwxsUW8sAU+iZbzxM8yxIf7OJ`
+Snapshot ID: `AAAG2Oa3n7mLmrFhXCUjqlufhXefDFql`

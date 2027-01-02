@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2480,
+  "num_followers": 2482,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAAhE0AJjvknfcOTZLuy7/J/",
+  "snapshot_id": "azWbAAAAAADPiNJpOs9DXxfe0BJQ5WKh",
   "tracks": [
     {
       "added_at": null,
@@ -168,7 +168,7 @@
       "added_at": null,
       "album": {
         "name": "Fiesta",
-        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
+        "url": "https://open.spotify.com/album/16fJ94vjUFbTrtIZ4WgtMP"
       },
       "artists": [
         {
@@ -186,7 +186,7 @@
       ],
       "duration_ms": 586053,
       "name": "Danz\u00f3n No. 2 - Live At Centro de Acci\u00f3n Social por la M\u00fasica, Sala Sim\u00f3n Bolivar, Caracas / 2008",
-      "url": "https://open.spotify.com/track/7GbK3f9cwrDzNorVym0Dg1"
+      "url": "https://open.spotify.com/track/2JU5PrwuA7VY3MrutRs72h"
     },
     {
       "added_at": null,
@@ -232,9 +232,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 687720,
-      "name": "Night on Bald Mountain",
-      "url": "https://open.spotify.com/track/6ejFaLGH7F4J5tnaYirs2G"
+      "duration_ms": 95400,
+      "name": "Pictures at an Exhibition (Orch. Ravel): Promenade I",
+      "url": "https://open.spotify.com/track/4edX8xopbaXGJN8n1rW7Vk"
     },
     {
       "added_at": null,
@@ -336,9 +336,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 95400,
-      "name": "Pictures at an Exhibition (Orch. Ravel): Promenade I",
-      "url": "https://open.spotify.com/track/4edX8xopbaXGJN8n1rW7Vk"
+      "duration_ms": 687720,
+      "name": "Night on Bald Mountain",
+      "url": "https://open.spotify.com/track/6ejFaLGH7F4J5tnaYirs2G"
     },
     {
       "added_at": null,
@@ -591,30 +591,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Homage to Heifetz",
-        "url": "https://open.spotify.com/album/2G6BxZBQ8C3QA0PqgPdS09"
+        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
+        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
       },
       "artists": [
         {
-          "name": "\u00c9douard Lalo",
-          "url": "https://open.spotify.com/artist/4kWXpaUAQNnuCcaPiwFYW1"
-        },
-        {
-          "name": "Mar\u00eda Due\u00f1as",
-          "url": "https://open.spotify.com/artist/3tzzRz6WvbIF021Ak4l2PE"
-        },
-        {
-          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
-          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
         },
         {
           "name": "Gustavo Dudamel",
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        },
+        {
+          "name": "Wiener Philharmoniker",
+          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
         }
       ],
-      "duration_ms": 394160,
-      "name": "Symphonie espagnole, Op. 21: IV. Andante",
-      "url": "https://open.spotify.com/track/2xHvsR402Hr8Cb6oSA6D4R"
+      "duration_ms": 162253,
+      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
+      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
     },
     {
       "added_at": null,
@@ -667,8 +663,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Discoveries",
-        "url": "https://open.spotify.com/album/1vjm2BRgppYPG6A70CG3cP"
+        "name": "Tchaikovsky: Classical Creations",
+        "url": "https://open.spotify.com/album/3IyBnoXfi2MiuIqMlgeKBf"
       },
       "artists": [
         {
@@ -684,9 +680,37 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 67826,
+      "duration_ms": 68280,
       "name": "Nutcracker Suite, Op. 71a, TH. 35: IIc. Danse russe Tr\u00e9pak (Tempo di Tr\u00e9pak, molto vivace)",
-      "url": "https://open.spotify.com/track/2ZVHeQ8vl4BomNPGnSpf6K"
+      "url": "https://open.spotify.com/track/6J2xHDd8AngbN46mtJ257Z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Homage to Heifetz",
+        "url": "https://open.spotify.com/album/2G6BxZBQ8C3QA0PqgPdS09"
+      },
+      "artists": [
+        {
+          "name": "\u00c9douard Lalo",
+          "url": "https://open.spotify.com/artist/4kWXpaUAQNnuCcaPiwFYW1"
+        },
+        {
+          "name": "Mar\u00eda Due\u00f1as",
+          "url": "https://open.spotify.com/artist/3tzzRz6WvbIF021Ak4l2PE"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 394160,
+      "name": "Symphonie espagnole, Op. 21: IV. Andante",
+      "url": "https://open.spotify.com/track/2xHvsR402Hr8Cb6oSA6D4R"
     },
     {
       "added_at": null,
@@ -719,32 +743,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
-        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
-      },
-      "artists": [
-        {
-          "name": "Johann Strauss II",
-          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        },
-        {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        }
-      ],
-      "duration_ms": 162253,
-      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
-      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Fiesta",
-        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
+        "name": "Discoveries",
+        "url": "https://open.spotify.com/album/4rr7ZgoMZeLymesIwiPibB"
       },
       "artists": [
         {
@@ -760,9 +760,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 293173,
+      "duration_ms": 290360,
       "name": "Conga del Fuego - Live",
-      "url": "https://open.spotify.com/track/0UbyYfjUgbB4baKWTlKTvK"
+      "url": "https://open.spotify.com/track/6e5CBUukWeEC6oGhcOPz3C"
     },
     {
       "added_at": null,
@@ -835,6 +835,30 @@
       "duration_ms": 214946,
       "name": "Radetzky-Marsch, Op. 228",
       "url": "https://open.spotify.com/track/0AuMBvPEM7o3U3xvfErFt7"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\"",
+        "url": "https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 274148,
+      "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
+      "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"
     },
     {
       "added_at": null,

@@ -2718,7 +2718,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 248215,
       "name": "Danoto kopay",
       "url": "https://open.spotify.com/track/1NCd6Euj3t2wiYRgPaX162"
@@ -4768,7 +4768,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -5270,7 +5270,7 @@
       ],
       "date_added": "2025-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 207760,
       "name": "Imame li vrazka",
       "url": "https://open.spotify.com/track/3XNlp4fJs4W7jbeYDfD3aD"
@@ -5542,7 +5542,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 130973,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
@@ -7076,7 +7076,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 216873,
       "name": "Mutsuna",
       "url": "https://open.spotify.com/track/1AZk3XywowE0xQvHOVU6NB"
@@ -8307,6 +8307,24 @@
     },
     {
       "album": {
+        "name": "Peperudka",
+        "url": "https://open.spotify.com/album/1G9Zn1gD0vowwxOiofVYA8"
+      },
+      "artists": [
+        {
+          "name": "Stefcho Bend",
+          "url": "https://open.spotify.com/artist/3eurqBUqxPJRHcaUCKZxrA"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179124,
+      "name": "Peperudka",
+      "url": "https://open.spotify.com/track/6B2N7yH9ywX96N7nqeHG5D"
+    },
+    {
+      "album": {
         "name": "SAUCE KID 4",
         "url": "https://open.spotify.com/album/4x3QcWrWwD5hCpnGRJNXSE"
       },
@@ -9126,7 +9144,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 126266,
       "name": "Rockin' Around The Christmas Tree",
       "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
@@ -9228,7 +9246,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204093,
       "name": "Santa Tell Me",
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
@@ -9694,7 +9712,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
@@ -11216,7 +11234,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -11350,7 +11368,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 252000,
       "name": "Vij Kakvo",
       "url": "https://open.spotify.com/track/1BWqkdZhZbKsWg6qzFsqbp"
@@ -11386,7 +11404,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 222493,
       "name": "Vinovna",
       "url": "https://open.spotify.com/track/3rCr3GaLdvKdIaA3jJW50l"
@@ -11426,7 +11444,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 203708,
       "name": "Vreme e",
       "url": "https://open.spotify.com/track/3JOJCNsWThMKEeWBXWDgxI"
@@ -11778,7 +11796,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-24",
+      "date_removed": null,
       "duration_ms": 189080,
       "name": "Yako mi e",
       "url": "https://open.spotify.com/track/55ly0w81L3r7MicGng6QiS"
@@ -13206,7 +13224,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 225064,
       "name": "\u0417\u0430\u0440\u044f\u0437\u0430\u043d",
       "url": "https://open.spotify.com/track/3f9supfupV4i2WU5yjv41N"
@@ -13420,6 +13438,24 @@
       "duration_ms": 163636,
       "name": "\u0418\u0437\u043d\u0435\u0432\u044f\u0440\u0430",
       "url": "https://open.spotify.com/track/2l7755O6QVrXpkadsQcZic"
+    },
+    {
+      "album": {
+        "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u0438 \u0437\u0430 \u043a\u0440\u0430\u0439",
+        "url": "https://open.spotify.com/album/6pBsnczHy9qzzLLKyEEIZT"
+      },
+      "artists": [
+        {
+          "name": "Preslava",
+          "url": "https://open.spotify.com/artist/2Dj0euYPa8eiI6Ee5VLBwg"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207692,
+      "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u0438 \u0437\u0430 \u043a\u0440\u0430\u0439",
+      "url": "https://open.spotify.com/track/0T3mw8i7XmUo5SZtX3DDPh"
     },
     {
       "album": {
@@ -14437,6 +14473,36 @@
     },
     {
       "album": {
+        "name": "\u041d\u0430\u0439-\u0433\u043e\u043b\u0435\u043c\u0438\u0442\u0435 \u0433\u044a\u0437\u0430\u0440\u0438",
+        "url": "https://open.spotify.com/album/14kJyOKsjBIUu4LaQFtE2Z"
+      },
+      "artists": [
+        {
+          "name": "Nasyo Chernia",
+          "url": "https://open.spotify.com/artist/14hRjnPyJXRdg38ghjQA9H"
+        },
+        {
+          "name": "Fury",
+          "url": "https://open.spotify.com/artist/5lFkqerQpBp3EKb9byy8CS"
+        },
+        {
+          "name": "Bobo Armani",
+          "url": "https://open.spotify.com/artist/1qlcFQMEzCTkYb6TsvirQg"
+        },
+        {
+          "name": "Beatris",
+          "url": "https://open.spotify.com/artist/29MN0yjTnpXAU1M7NIETxK"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198038,
+      "name": "\u041d\u0430\u0439-\u0433\u043e\u043b\u0435\u043c\u0438\u0442\u0435 \u0433\u044a\u0437\u0430\u0440\u0438",
+      "url": "https://open.spotify.com/track/6jqLoGfceM3FBJxDvIlEGH"
+    },
+    {
+      "album": {
         "name": "\u041d\u0430\u043a\u0430\u0437\u0430\u043d\u0438",
         "url": "https://open.spotify.com/album/114DIUrERZcJPT8paH4YN2"
       },
@@ -15173,6 +15239,32 @@
     },
     {
       "album": {
+        "name": "\u041f\u0441\u0438\u0445\u043e\u043f\u0430\u0442",
+        "url": "https://open.spotify.com/album/3JKbpjoQjVtoOxfkWKgS5R"
+      },
+      "artists": [
+        {
+          "name": "Diona",
+          "url": "https://open.spotify.com/artist/5OyVwBuWRLl5npoif9l5sJ"
+        },
+        {
+          "name": "SIMONA",
+          "url": "https://open.spotify.com/artist/6NtH0d4qlaU5FakRdrdNwq"
+        },
+        {
+          "name": "Mirela",
+          "url": "https://open.spotify.com/artist/4aPsL8sPDTXIR11gYfAb0i"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184921,
+      "name": "\u041f\u0441\u0438\u0445\u043e\u043f\u0430\u0442",
+      "url": "https://open.spotify.com/track/47Fx9QQwLd4hL7JqSdL7pk"
+    },
+    {
+      "album": {
         "name": "\u041f\u0443\u0448\u0438, \u043f\u0443\u0448\u0438",
         "url": "https://open.spotify.com/album/6xYrQirspZgjqoetOnUS5f"
       },
@@ -15366,7 +15458,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 230275,
       "name": "\u0420\u043e\u043a\u043b\u044f\u0442\u0430 \u0442\u0438 \u043f\u0430\u0434\u0430",
       "url": "https://open.spotify.com/track/4SAkhbT3gRgT0vMhxQnwtT"
@@ -15454,7 +15546,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165000,
       "name": "\u0421\u0430\u0442\u0430\u043b\u0430\u043d\u0430",
       "url": "https://open.spotify.com/track/4gYpj0besTcqmhtizTMQMD"
@@ -15690,7 +15782,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 151304,
       "name": "\u0422\u0430\u0440\u0438\u043a\u0430\u0442",
       "url": "https://open.spotify.com/track/2hSloAMRlwf37vFG8xeLM4"
@@ -16118,6 +16210,24 @@
       "duration_ms": 194000,
       "name": "\u0426\u0435\u043b\u0443\u0432\u043a\u0430 \u0441 Tequila",
       "url": "https://open.spotify.com/track/0DWuEaw17uIBKJVNd1ev5X"
+    },
+    {
+      "album": {
+        "name": "\u0426\u044a\u043a \u0426\u044a\u043a",
+        "url": "https://open.spotify.com/album/4z8WlwfLKlgUUHXNSosXBy"
+      },
+      "artists": [
+        {
+          "name": "Djordan",
+          "url": "https://open.spotify.com/artist/4vczAVLBVJzhMndKRCsQls"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180084,
+      "name": "\u0426\u044a\u043a \u0426\u044a\u043a",
+      "url": "https://open.spotify.com/track/7AJR2fmjRjZeUOLTGaRZZL"
     },
     {
       "album": {

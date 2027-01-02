@@ -287,6 +287,24 @@
     },
     {
       "album": {
+        "name": "Duele Todav\u00eda",
+        "url": "https://open.spotify.com/album/6zEDuqH1KH9pSRFlrOuRMX"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201958,
+      "name": "Con 60 Minutos",
+      "url": "https://open.spotify.com/track/3EtK1ymedJx7RuEa1SbA8U"
+    },
+    {
+      "album": {
         "name": "25 Aniversario",
         "url": "https://open.spotify.com/album/58sbO4leQqMEydqYOHE1Xq"
       },
@@ -298,7 +316,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 203640,
       "name": "Con 60 minutos",
       "url": "https://open.spotify.com/track/74eRlfZmAw26Q3d8t5o0tY"
@@ -478,10 +496,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 225173,
       "name": "El retrato de mam\u00e1",
       "url": "https://open.spotify.com/track/2L8uzQnGf2UUWeKHPbsv8F"
+    },
+    {
+      "album": {
+        "name": "Las 20 Poderosas (USA)",
+        "url": "https://open.spotify.com/album/43eQSAjeMmLHKPslPiUB7l"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225173,
+      "name": "El retrato de mam\u00e1",
+      "url": "https://open.spotify.com/track/3RfPhwmBLPhqadYhfoIYkO"
     },
     {
       "album": {
@@ -514,10 +550,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 175400,
       "name": "Eso no, no, no",
       "url": "https://open.spotify.com/track/2qoGdSISEegf5cdtapA8om"
+    },
+    {
+      "album": {
+        "name": "Las 20 Poderosas (USA)",
+        "url": "https://open.spotify.com/album/43eQSAjeMmLHKPslPiUB7l"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175400,
+      "name": "Eso no, no, no",
+      "url": "https://open.spotify.com/track/5oXY2tOOcrI6ePYJfNrx3d"
     },
     {
       "album": {
@@ -633,6 +687,24 @@
     },
     {
       "album": {
+        "name": "25 Bandazos de Peque\u00f1os Musical (Vol. 1) [USA]",
+        "url": "https://open.spotify.com/album/7g3IdcuzbSoWHVKWfKIY2x"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174106,
+      "name": "La nena",
+      "url": "https://open.spotify.com/track/5OwFcVt4icprLmc5bO9ruK"
+    },
+    {
+      "album": {
         "name": "Banda Peque\u00f1os Musical",
         "url": "https://open.spotify.com/album/7M8M3UTkpnW9EZ6Lq4fdpY"
       },
@@ -644,7 +716,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 174146,
       "name": "La nena",
       "url": "https://open.spotify.com/track/11nbpj3Am8EBgjdGw3dqjY"
@@ -842,10 +914,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 225640,
       "name": "Me encantar\u00eda",
       "url": "https://open.spotify.com/track/1BVfDRwrBnmr23EuL06dXA"
+    },
+    {
+      "album": {
+        "name": "Reencuentro",
+        "url": "https://open.spotify.com/album/7AAMxkRhwiPTDzApQYJdns"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225653,
+      "name": "Me Encantar\u00eda",
+      "url": "https://open.spotify.com/track/2OpI7zHFQS0NAaaTkZFjzt"
     },
     {
       "album": {
@@ -860,7 +950,7 @@
       ],
       "date_added": "2024-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 205813,
       "name": "Me equivoqu\u00e9",
       "url": "https://open.spotify.com/track/2b9l3Hx1Msq36CiiVoqmtX"
@@ -878,10 +968,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": "2024-06-01",
+      "date_removed": null,
       "duration_ms": 205813,
       "name": "Me equivoqu\u00e9",
       "url": "https://open.spotify.com/track/2yHKjT0dQOZJQlyIATUXit"
+    },
+    {
+      "album": {
+        "name": "iCollection",
+        "url": "https://open.spotify.com/album/0NoewilYR9MjVYd8gPfCCI"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174986,
+      "name": "Me toc\u00f3 perder",
+      "url": "https://open.spotify.com/track/1L20xLI9WKwlJPKmy9aYjC"
     },
     {
       "album": {
@@ -896,7 +1004,7 @@
       ],
       "date_added": "2022-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 174986,
       "name": "Me toc\u00f3 perder",
       "url": "https://open.spotify.com/track/1VSCn6pepqpFo3ZReTkpWQ"
@@ -950,7 +1058,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": "2023-03-02",
+      "date_removed": null,
       "duration_ms": 174400,
       "name": "Mi coraz\u00f3n y yo",
       "url": "https://open.spotify.com/track/5Xb6GxBcyLNdeYpu4BoGJX"
@@ -968,7 +1076,7 @@
       ],
       "date_added": "2023-03-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 174400,
       "name": "Mi coraz\u00f3n y yo",
       "url": "https://open.spotify.com/track/6ALYG2LeuuLis4Yjnrnx2t"
@@ -1008,10 +1116,28 @@
       ],
       "date_added": "2022-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 187960,
       "name": "Mi fracaso",
       "url": "https://open.spotify.com/track/1w11SiJRAxlFNNmTWs2Cue"
+    },
+    {
+      "album": {
+        "name": "Las 20 Poderosas (USA)",
+        "url": "https://open.spotify.com/album/43eQSAjeMmLHKPslPiUB7l"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187960,
+      "name": "Mi fracaso",
+      "url": "https://open.spotify.com/track/6AYFxNxmpVz9qtgZ4I9hVd"
     },
     {
       "album": {
@@ -1080,7 +1206,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 197573,
       "name": "Mujer infiel",
       "url": "https://open.spotify.com/track/6UVkP7C83ln9B3JbPPChDs"
@@ -1098,7 +1224,7 @@
       ],
       "date_added": "2025-07-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-08-05",
+      "date_removed": null,
       "duration_ms": 197626,
       "name": "Mujer infiel",
       "url": "https://open.spotify.com/track/2FErDANLWRdeRprGMLffeq"
@@ -1177,6 +1303,24 @@
     },
     {
       "album": {
+        "name": "Mix movidas rom\u00e1nticas (USA)",
+        "url": "https://open.spotify.com/album/6XhzyrKMawpGgrMm32F70e"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188653,
+      "name": "No necesitas a Carlo",
+      "url": "https://open.spotify.com/track/1hqcDw6dKtC8d0ueGsFMWM"
+    },
+    {
+      "album": {
         "name": "Hoy y Siempre",
         "url": "https://open.spotify.com/album/44tTvWJzOg7rxrMphXBZaL"
       },
@@ -1188,7 +1332,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 188653,
       "name": "No necesitas a Carlo",
       "url": "https://open.spotify.com/track/7iHKGbJSzClb7Q8IK9OH18"
@@ -1465,6 +1609,24 @@
     },
     {
       "album": {
+        "name": "Recargado",
+        "url": "https://open.spotify.com/album/5YowNW67zOzSLBZeavAxWM"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175520,
+      "name": "Regresando",
+      "url": "https://open.spotify.com/track/1MYnsQ1SjqafDGbyR4zDZS"
+    },
+    {
+      "album": {
         "name": "15 \u00c9xitos 2004-2005",
         "url": "https://open.spotify.com/album/3xKyBeB8ovduhZwPtgPZBo"
       },
@@ -1476,7 +1638,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 175520,
       "name": "Regresando",
       "url": "https://open.spotify.com/track/5irLWAgnD8YXe3MdxI3jkx"
@@ -1512,10 +1674,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 223466,
       "name": "Rom\u00e1ntico incurable",
       "url": "https://open.spotify.com/track/0jxbA98tGD0s18YVfpOEco"
+    },
+    {
+      "album": {
+        "name": "Un loco solitario",
+        "url": "https://open.spotify.com/album/1KFQSNKFlb2DYyi7x001OQ"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223466,
+      "name": "Rom\u00e1ntico incurable",
+      "url": "https://open.spotify.com/track/3jPuWFKxMmBVvo238aYJwS"
     },
     {
       "album": {
@@ -1534,6 +1714,24 @@
       "duration_ms": 178394,
       "name": "Se Va A Repetir",
       "url": "https://open.spotify.com/track/4F29GPJbbAxj5cIbowmCXx"
+    },
+    {
+      "album": {
+        "name": "Un loco solitario",
+        "url": "https://open.spotify.com/album/1KFQSNKFlb2DYyi7x001OQ"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177213,
+      "name": "Te extra\u00f1o",
+      "url": "https://open.spotify.com/track/2EIiRiZRCNHsvgPqjqzvNx"
     },
     {
       "album": {
@@ -1566,7 +1764,7 @@
       ],
       "date_added": "2022-09-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 177213,
       "name": "Te extra\u00f1o",
       "url": "https://open.spotify.com/track/7wv6p1I2GWuZ1eQ1Iok3u1"
@@ -1620,7 +1818,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-16",
+      "date_removed": null,
       "duration_ms": 203773,
       "name": "Tengo que regresar",
       "url": "https://open.spotify.com/track/7GV3ncNCPyywOjPGU0oVCw"
@@ -1638,7 +1836,7 @@
       ],
       "date_added": "2023-02-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204813,
       "name": "Tengo que regresar",
       "url": "https://open.spotify.com/track/17RGBYLFlyJzVPpgvgFW6j"
@@ -1757,6 +1955,24 @@
     },
     {
       "album": {
+        "name": "Duele Todav\u00eda",
+        "url": "https://open.spotify.com/album/6zEDuqH1KH9pSRFlrOuRMX"
+      },
+      "artists": [
+        {
+          "name": "Banda Peque\u00f1os Musical",
+          "url": "https://open.spotify.com/artist/46WT0eTBzCslHoVsLahvfE"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208740,
+      "name": "Ven t\u00fa",
+      "url": "https://open.spotify.com/track/6LaU5qt8DrgeSvxWVM8Zzu"
+    },
+    {
+      "album": {
         "name": "25 Aniversario",
         "url": "https://open.spotify.com/album/58sbO4leQqMEydqYOHE1Xq"
       },
@@ -1768,7 +1984,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 210640,
       "name": "Ven t\u00fa",
       "url": "https://open.spotify.com/track/5uv8cC9SHR5gtEwBscOr4d"

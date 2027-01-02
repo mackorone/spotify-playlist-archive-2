@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,597 likes - 44 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,575 likes - 44 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,8 +44,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 34 | [Feed Your Love \- Demo](https://open.spotify.com/track/7aKBMW87CsSfE5GJB8rOHF) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Wannabe 25](https://open.spotify.com/album/1tFyfGyTsrI95m2xBUjczL) | 5:13 |
 | 35 | [Walk Of Life](https://open.spotify.com/track/4zlUwX3UTWZe6CthxuMpSM) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 4:16 |
 | 36 | [We Are Family \- Live](https://open.spotify.com/track/0SnF7B4aTiEg1xRsWeqcWe) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Goodbye](https://open.spotify.com/album/2lm2EzzckeiF3TJAZ9czOG) | 3:34 |
-| 37 | [Seremos 1 Los 2 \- Versión En Español](https://open.spotify.com/track/6hcNd7nKFpTt06C754iIg0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [2 Become 1](https://open.spotify.com/album/7hNNgDU4imUDX29rfuKBGO) | 3:50 |
-| 38 | [Spice Invaders](https://open.spotify.com/track/08DJaUZjWzdRhr9EIdEgg0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice Up Your Life](https://open.spotify.com/album/4XIOBbf2ELRI4NHelbxRCq) | 3:38 |
+| 37 | [Spice Invaders](https://open.spotify.com/track/08DJaUZjWzdRhr9EIdEgg0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice Up Your Life](https://open.spotify.com/album/4XIOBbf2ELRI4NHelbxRCq) | 3:38 |
+| 38 | [Seremos 1 Los 2 \- Versión En Español](https://open.spotify.com/track/6hcNd7nKFpTt06C754iIg0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [2 Become 1](https://open.spotify.com/album/7hNNgDU4imUDX29rfuKBGO) | 3:50 |
 | 39 | [Spice Girls Party Mix](https://open.spotify.com/track/0b6QDY3DSV733KWYX6yWTU) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 14:44 |
 | 40 | [Do You Think About Me \- Demo](https://open.spotify.com/track/3VyJpNVylH7FIFe1OrNNqg) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [The Demos](https://open.spotify.com/album/2NVkVYh844ZBezoE5RB2Lk) | 4:06 |
 | 41 | [One Of These Girls](https://open.spotify.com/track/7a901tm0xql6ytmNPIkS1C) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 3:33 |
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 43 | [Move Over / Generationext \- Live](https://open.spotify.com/track/6sbBHj5SxmQSgDd3c5yHF2) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Step To Me](https://open.spotify.com/album/2eNV48rbqQaJlWxGfVnabw) | 5:29 |
 | 44 | [Spice Chat 2 “Shall We Say ‘Goodbye’ Then?’](https://open.spotify.com/track/3BDGPPDaW1dwVjOoLO5uPl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 0:48 |
 
-Snapshot ID: `azRJgAAAAACW0xuD0N0Up+EtcSdKyX/D`
+Snapshot ID: `azWbAAAAAACcI9i77ILP11su34NpYq0I`

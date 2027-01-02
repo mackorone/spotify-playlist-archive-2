@@ -738,7 +738,7 @@
       ],
       "date_added": "2026-01-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 226122,
       "name": "Ansia 162",
       "url": "https://open.spotify.com/track/2ChzQPvoJcidNVv393v6H4"
@@ -2859,6 +2859,24 @@
     },
     {
       "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181905,
+      "name": "Felice oppure no",
+      "url": "https://open.spotify.com/track/2bcJGFOe1BVRKCBZPxhB1y"
+    },
+    {
+      "album": {
         "name": "Fenicottero Rosa",
         "url": "https://open.spotify.com/album/0U9bke0LcFrC3HybNmGZzm"
       },
@@ -3900,7 +3918,7 @@
       ],
       "date_added": "2025-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 144671,
       "name": "Lacrime",
       "url": "https://open.spotify.com/track/58Z81LreWvl772tymig5fd"
@@ -5664,6 +5682,24 @@
       "duration_ms": 175849,
       "name": "nuda in casa #41",
       "url": "https://open.spotify.com/track/0hnau4E4zk3VOZ2UfXuXGs"
+    },
+    {
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170823,
+      "name": "Nuove esperienze",
+      "url": "https://open.spotify.com/track/0wKqjBe2o1V8Rcv38QlWDW"
     },
     {
       "album": {
@@ -7976,6 +8012,24 @@
       "duration_ms": 204575,
       "name": "Tempo (feat. Latrelle, Promessa)",
       "url": "https://open.spotify.com/track/7fRk1NaO920sA3g8L8CWTK"
+    },
+    {
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193043,
+      "name": "Ti amo ti odio",
+      "url": "https://open.spotify.com/track/7pJlTBo3Xj2CzZtSfXzKqf"
     },
     {
       "album": {

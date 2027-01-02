@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,456 likes - 46 songs - 2 hr 35 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,474 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,5 +54,9 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 44 | [Stepping Into Light](https://open.spotify.com/track/15jMSKPy3o21cXSQaZkBH9) | [UDrimmy](https://open.spotify.com/artist/1z4UTJXpmJbT6kgP7hjhMl) | [Stepping Into Light](https://open.spotify.com/album/02AhcKAh5E7tqvtjG4cr9b) | 3:10 |
 | 45 | [Ocean](https://open.spotify.com/track/0zJluBh4nDegpYeSNeD4d0) | [Lunna Lucci](https://open.spotify.com/artist/30IVnXMgAE5SH1SzymlePr) | [Ocean](https://open.spotify.com/album/29j2MOCylrdPwx0uE8zGfQ) | 3:35 |
 | 46 | [Memphis 3](https://open.spotify.com/track/6khSbTIfn5sZATx7AA0UNd) | [Graveyard Choir](https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2) | [Memphis 3](https://open.spotify.com/album/27VNYFFSUzJb8GzJkMHJuX) | 4:23 |
+| 47 | [You Know Me](https://open.spotify.com/track/1MHlCS5yEwdtQv55v9pnMc) | [Point Pleasant](https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt) | [You Know Me](https://open.spotify.com/album/05nDF9y2mIAm3cEcLBEx9y) | 6:20 |
+| 48 | [People Like The Fools](https://open.spotify.com/track/4xvB5FhCHHIjw8a5cnBWSg) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [People Like The Fools](https://open.spotify.com/album/3cPcEMRcmvdk9cIDoLUwxm) | 1:54 |
+| 49 | [Instant Karma](https://open.spotify.com/track/4pquBiim3Tfa1XUVnkehRT) | [Twmmy](https://open.spotify.com/artist/5THmuI6mHhk4dkJcLEJSBx) | [Instant Karma](https://open.spotify.com/album/32Ml130BPv1wfiFvHXpwHp) | 3:27 |
+| 50 | [No Fear](https://open.spotify.com/track/7caKs4RqUustcwHjWi3Gtp) | [Ask The Dust](https://open.spotify.com/artist/7F3WOicrHPUVKyOhZUCrND) | [No Fear](https://open.spotify.com/album/1Pz6qTKDsxqXsLRV4mfqcr) | 3:23 |
 
-Snapshot ID: `AAAE4QGDgTSMdx20HqlmdNO8OLWA9KMl`
+Snapshot ID: `AAAE5cIyb8mCvZ8o15RsDpd1tYMDAmLs`

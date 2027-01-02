@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 
 > casaco de pele ✅ cabelo sempre na estica ✅ // Afrodite Bxd
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,653 likes - 50 songs - 2 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,638 likes - 50 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 | 49 | [PESTE \- TropikalSession \#09](https://open.spotify.com/track/2OKNNEI45g2cGkFFUo9WxI) | [BIONE](https://open.spotify.com/artist/2rezeeC5zV7kCkdjqT1nGz), [Tropikal081](https://open.spotify.com/artist/12fnsAKGl0HK8gWMl60QQG) | [PESTE \- TropikalSession \#09](https://open.spotify.com/album/3rUv1MpRHYONIQoMO69Egg) | 2:11 |
 | 50 | [Amina](https://open.spotify.com/track/3g4j9Q0F4WX1Fdqo5nE2Tl) | [Tasha & Tracie](https://open.spotify.com/artist/5Gv1C1LY8pWiYcfcdjSNMT) | [Amina](https://open.spotify.com/album/4YaElPtMIzHGiDsnlqh29O) | 3:05 |
 
-Snapshot ID: `AAAAAFB5aO02otMKMUknAg8HpPOYsgAQ`
+Snapshot ID: `AAAAAJYB4gHIODCSp17NKmEFvhgCTF4R`

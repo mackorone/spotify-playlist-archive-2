@@ -1,32 +1,28 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 116456,
+  "num_followers": 116462,
   "original_name": "This Is Parkway Drive",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAADHRBc4eqheGPXkaUATBOJu",
+  "snapshot_id": "azWbAAAAAAA57vFGSgkpn0P6Obes2znE",
   "tracks": [
     {
       "added_at": null,
       "album": {
-        "name": "HOME (Live at the Sydney Opera House)",
-        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+        "name": "Darker Still",
+        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
       },
       "artists": [
         {
           "name": "Parkway Drive",
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        },
-        {
-          "name": "Nooky",
-          "url": "https://open.spotify.com/artist/5CCyr43Q4JJ85Cz6Ln28gs"
         }
       ],
-      "duration_ms": 353955,
-      "name": "Shadow Boxing - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/7ja0m6siDsNWkbWAy0zdZo"
+      "duration_ms": 261811,
+      "name": "Glitch",
+      "url": "https://open.spotify.com/track/1jKH10ufuA4EzUCdobVxu0"
     },
     {
       "added_at": null,
@@ -43,22 +39,6 @@
       "duration_ms": 187960,
       "name": "Carrion",
       "url": "https://open.spotify.com/track/0xfWKcNu13xxXQ2GT0P09M"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Darker Still",
-        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 261811,
-      "name": "Glitch",
-      "url": "https://open.spotify.com/track/1jKH10ufuA4EzUCdobVxu0"
     },
     {
       "added_at": null,
@@ -435,6 +415,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Nooky",
+          "url": "https://open.spotify.com/artist/5CCyr43Q4JJ85Cz6Ln28gs"
+        }
+      ],
+      "duration_ms": 353955,
+      "name": "Shadow Boxing - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/7ja0m6siDsNWkbWAy0zdZo"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Deep Blue",
         "url": "https://open.spotify.com/album/3sj64vlMjeymCV05otr8FA"
       },
@@ -631,22 +631,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Horizons (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4GnybptVxP8FoxVfnSjMqM"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 218120,
-      "name": "Breaking Point",
-      "url": "https://open.spotify.com/track/7nhVZs10XVluL6RKtv86q9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ire",
         "url": "https://open.spotify.com/album/7712cWOELt2oQyxrlFWY8D"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 263962,
       "name": "Writings on the Wall",
       "url": "https://open.spotify.com/track/4gkl7JKIBa2aM18Vm6tfAp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Horizons (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4GnybptVxP8FoxVfnSjMqM"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 218120,
+      "name": "Breaking Point",
+      "url": "https://open.spotify.com/track/7nhVZs10XVluL6RKtv86q9"
     },
     {
       "added_at": null,
@@ -679,22 +679,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 211733,
-      "name": "Swing",
-      "url": "https://open.spotify.com/track/7EuOA3u04bWOvNw6RZQZy7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Killing With A Smile",
         "url": "https://open.spotify.com/album/7J8yT8vOWAX5OxvSlcJVS1"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 238440,
       "name": "Pandora",
       "url": "https://open.spotify.com/track/0DvT1fJmgN0pWA7R7AlGAf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Atlas",
+        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 211733,
+      "name": "Swing",
+      "url": "https://open.spotify.com/track/7EuOA3u04bWOvNw6RZQZy7"
     },
     {
       "added_at": null,
@@ -743,22 +743,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Horizons (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4GnybptVxP8FoxVfnSjMqM"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 155013,
-      "name": "Feed Them to the Pigs",
-      "url": "https://open.spotify.com/track/6LIbQIlw1duibkEMrvkGy9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Killing With A Smile",
         "url": "https://open.spotify.com/album/7J8yT8vOWAX5OxvSlcJVS1"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 220346,
       "name": "Smoke 'Em If You Got 'Em",
       "url": "https://open.spotify.com/track/3vbplXokNSSglwXOyZtnY5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Horizons (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4GnybptVxP8FoxVfnSjMqM"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 155013,
+      "name": "Feed Them to the Pigs",
+      "url": "https://open.spotify.com/track/6LIbQIlw1duibkEMrvkGy9"
     },
     {
       "added_at": null,

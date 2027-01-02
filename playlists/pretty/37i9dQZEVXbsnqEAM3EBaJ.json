@@ -47,6 +47,30 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
+        "name": "compare",
+        "url": "https://open.spotify.com/album/5covxfd84wxnUKbvDhWC68"
+      },
+      "artists": [
+        {
+          "name": "iGNITE",
+          "url": "https://open.spotify.com/artist/4YkwhAXJijJ0RtUSrMp7Fp"
+        },
+        {
+          "name": "Antidote",
+          "url": "https://open.spotify.com/artist/1OFrg8HC3awabzh3Mqw3tG"
+        },
+        {
+          "name": "Poison",
+          "url": "https://open.spotify.com/artist/1fBCIkoPOPCDLUxGuWNvyo"
+        }
+      ],
+      "duration_ms": 206399,
+      "name": "compare",
+      "url": "https://open.spotify.com/track/1Y5M6T7qj0DoGBLco5E2IO"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
         "name": "\"076 Classical Evocations\": Vent D'ouest",
         "url": "https://open.spotify.com/album/61ZAC1yF0LhhFiLiG8XiPt"
       },
@@ -128,9 +152,9 @@
           "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
         }
       ],
-      "duration_ms": 153767,
-      "name": "Orrustumaul",
-      "url": "https://open.spotify.com/track/43My1jKLlqLYJebedq6Hjs"
+      "duration_ms": 249950,
+      "name": "Sverdhas\u00f8ngurin",
+      "url": "https://open.spotify.com/track/1lzugYnbce8Ji4GEZhw114"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -235,22 +259,6 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "Chrysalis (2026 Remixed and Remastered)",
-        "url": "https://open.spotify.com/album/3gvcwPnC1UuPa8Y7KrydnR"
-      },
-      "artists": [
-        {
-          "name": "Opeth",
-          "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
-        }
-      ],
-      "duration_ms": 435760,
-      "name": "Chrysalis - 2026 Remixed and Remastered",
-      "url": "https://open.spotify.com/track/0U74INleS9K6OQkeGH75Ym"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
         "name": "Wild at Heart",
         "url": "https://open.spotify.com/album/0kIH1v0HDJkGWJpNsCX1oe"
       },
@@ -267,18 +275,18 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "Go Your Own Way / Silver Springs",
-        "url": "https://open.spotify.com/album/3xZq0sG5X4qQqokVw7xeVT"
+        "name": "Chrysalis (2026 Remixed and Remastered)",
+        "url": "https://open.spotify.com/album/3gvcwPnC1UuPa8Y7KrydnR"
       },
       "artists": [
         {
-          "name": "Fleetwood Mac",
-          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+          "name": "Opeth",
+          "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
         }
       ],
-      "duration_ms": 269016,
-      "name": "Silver Springs - 7\" Mix",
-      "url": "https://open.spotify.com/track/4TIz6Ts9XHwP8PLhaYVjix"
+      "duration_ms": 435760,
+      "name": "Chrysalis - 2026 Remixed and Remastered",
+      "url": "https://open.spotify.com/track/0U74INleS9K6OQkeGH75Ym"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -295,6 +303,22 @@
       "duration_ms": 176707,
       "name": "Gaza Resiste",
       "url": "https://open.spotify.com/track/3k5VDtZSkr8vydYaz2cNCl"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
+        "name": "Go Your Own Way / Silver Springs",
+        "url": "https://open.spotify.com/album/3xZq0sG5X4qQqokVw7xeVT"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "duration_ms": 269016,
+      "name": "Silver Springs - 7\" Mix",
+      "url": "https://open.spotify.com/track/4TIz6Ts9XHwP8PLhaYVjix"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -331,22 +355,6 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "The Greatest 30 Years On Earth (Live)",
-        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
-      },
-      "artists": [
-        {
-          "name": "Nightwish",
-          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
-        }
-      ],
-      "duration_ms": 76480,
-      "name": "Intro - Live in Amsterdam 2022",
-      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
         "name": "Dirty Keys",
         "url": "https://open.spotify.com/album/2XqkjDXlVCk2VnZHBHiQ6f"
       },
@@ -363,6 +371,22 @@
       "duration_ms": 301682,
       "name": "Dirty Keys (The Sea Cures Everything)",
       "url": "https://open.spotify.com/track/4t2K4CVbMbnMfl5VHNlwaP"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
+        "name": "The Greatest 30 Years On Earth (Live)",
+        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
+      },
+      "artists": [
+        {
+          "name": "Nightwish",
+          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
+        }
+      ],
+      "duration_ms": 76480,
+      "name": "Intro - Live in Amsterdam 2022",
+      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -551,6 +575,22 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
+        "name": "Our Secrets Are the Same",
+        "url": "https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl"
+      },
+      "artists": [
+        {
+          "name": "Simple Minds",
+          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
+        }
+      ],
+      "duration_ms": 206973,
+      "name": "Our Secrets Are the Same",
+      "url": "https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
         "name": "A Great Big Holiday Jam '26",
         "url": "https://open.spotify.com/album/01GF12876WzZee9F8IMTRE"
       },
@@ -583,22 +623,6 @@
       "duration_ms": 238719,
       "name": "Happy Xmas (War is Over)",
       "url": "https://open.spotify.com/track/7s8UlLZcbSLUH5a1oz6o5D"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
-        "name": "Our Secrets Are the Same",
-        "url": "https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl"
-      },
-      "artists": [
-        {
-          "name": "Simple Minds",
-          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
-        }
-      ],
-      "duration_ms": 206973,
-      "name": "Our Secrets Are the Same",
-      "url": "https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -667,22 +691,6 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "The Listening Chair (0 to 49 years)",
-        "url": "https://open.spotify.com/album/5kkksAAjS1pqNpmcI9J8il"
-      },
-      "artists": [
-        {
-          "name": "Imogen Heap",
-          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
-        }
-      ],
-      "duration_ms": 449097,
-      "name": "The Listening Chair - 0 to 49 years",
-      "url": "https://open.spotify.com/track/3axNbe7GDLjW749h8BYY8F"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
         "name": "This Love You Breathe",
         "url": "https://open.spotify.com/album/7D2H0cDyz7kjYR22qhKVI3"
       },
@@ -695,6 +703,22 @@
       "duration_ms": 389088,
       "name": "This Love You Breathe",
       "url": "https://open.spotify.com/track/7hg8cOIJ4Pd6nmJynAMoOk"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
+        "name": "The Listening Chair (0 to 49 years)",
+        "url": "https://open.spotify.com/album/5kkksAAjS1pqNpmcI9J8il"
+      },
+      "artists": [
+        {
+          "name": "Imogen Heap",
+          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
+        }
+      ],
+      "duration_ms": 449097,
+      "name": "The Listening Chair - 0 to 49 years",
+      "url": "https://open.spotify.com/track/3axNbe7GDLjW749h8BYY8F"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -719,6 +743,22 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
+        "name": "3121 (Expanded Edition)",
+        "url": "https://open.spotify.com/album/5Gj6SZqTqYVwjFVPYX9ac3"
+      },
+      "artists": [
+        {
+          "name": "Prince",
+          "url": "https://open.spotify.com/artist/5a2EaR3hamoenG9rDuVn8j"
+        }
+      ],
+      "duration_ms": 225210,
+      "name": "Another Girl",
+      "url": "https://open.spotify.com/track/3xbLUYSOKEbJ4l7AbzfOfN"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
         "name": "Lone Whitethorn / Heave",
         "url": "https://open.spotify.com/album/5IiWx5VSgAH6jrURhpopoO"
       },
@@ -739,18 +779,22 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "3121 (Expanded Edition)",
-        "url": "https://open.spotify.com/album/5Gj6SZqTqYVwjFVPYX9ac3"
+        "name": "Fat Lip (Diamond Version)",
+        "url": "https://open.spotify.com/album/41mxUueTTNf8Aa3uYwre5J"
       },
       "artists": [
         {
-          "name": "Prince",
-          "url": "https://open.spotify.com/artist/5a2EaR3hamoenG9rDuVn8j"
+          "name": "Sum 41",
+          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
+        },
+        {
+          "name": "Deryck Whibley",
+          "url": "https://open.spotify.com/artist/4qJK4cVUMM04auRU8oa4bf"
         }
       ],
-      "duration_ms": 225210,
-      "name": "Another Girl",
-      "url": "https://open.spotify.com/track/3xbLUYSOKEbJ4l7AbzfOfN"
+      "duration_ms": 227019,
+      "name": "Fat Lip - Diamond Version",
+      "url": "https://open.spotify.com/track/2QcIjtvF7nbwLdIaJzQDf4"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -771,26 +815,6 @@
       "duration_ms": 240000,
       "name": "Atrapado en la niebla",
       "url": "https://open.spotify.com/track/1ys7DesaFCHh7t0GF9Y764"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
-        "name": "Fat Lip (Diamond Version)",
-        "url": "https://open.spotify.com/album/41mxUueTTNf8Aa3uYwre5J"
-      },
-      "artists": [
-        {
-          "name": "Sum 41",
-          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
-        },
-        {
-          "name": "Deryck Whibley",
-          "url": "https://open.spotify.com/artist/4qJK4cVUMM04auRU8oa4bf"
-        }
-      ],
-      "duration_ms": 227019,
-      "name": "Fat Lip - Diamond Version",
-      "url": "https://open.spotify.com/track/2QcIjtvF7nbwLdIaJzQDf4"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -855,6 +879,22 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
         "name": "Santiago Brooklyn",
         "url": "https://open.spotify.com/album/58bIrqa1iGVE4yLrFdDA2i"
       },
@@ -875,38 +915,6 @@
       "duration_ms": 174226,
       "name": "Diantres Nena",
       "url": "https://open.spotify.com/track/2OCLqOjkEAKFr4uEhUtVzB"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
-        "name": "Through The White",
-        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
-      },
-      "artists": [
-        {
-          "name": "Breaking Benjamin",
-          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
-        }
-      ],
-      "duration_ms": 168169,
-      "name": "Through The White",
-      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
-        "name": "The Lucifer Principle (Redux)",
-        "url": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa"
-      },
-      "artists": [
-        {
-          "name": "Panzerfaust",
-          "url": "https://open.spotify.com/artist/39THyu7mxjdqTKk4zHGjrb"
-        }
-      ],
-      "duration_ms": 433379,
-      "name": "Gods Gonna Cut You Down - Redux",
-      "url": "https://open.spotify.com/track/0xViY3U4MhdBDYrIojooeh"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -943,18 +951,18 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
-        "name": "Swallowed by Darkness",
-        "url": "https://open.spotify.com/album/6x9uLVnKKXHVqISIXygkNW"
+        "name": "The Lucifer Principle (Redux)",
+        "url": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa"
       },
       "artists": [
         {
-          "name": "Sankara",
-          "url": "https://open.spotify.com/artist/10jQiHjeqG2iYmFO9MhGR6"
+          "name": "Panzerfaust",
+          "url": "https://open.spotify.com/artist/39THyu7mxjdqTKk4zHGjrb"
         }
       ],
-      "duration_ms": 121411,
-      "name": "Swallowed by Darkness",
-      "url": "https://open.spotify.com/track/5FnsmybFwm9BF23bUkr4PY"
+      "duration_ms": 433379,
+      "name": "Gods Gonna Cut You Down - Redux",
+      "url": "https://open.spotify.com/track/0xViY3U4MhdBDYrIojooeh"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -975,6 +983,22 @@
       "duration_ms": 173053,
       "name": "Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
       "url": "https://open.spotify.com/track/0e2a4267bzZpIIjXYq0Vdu"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
+        "name": "Swallowed by Darkness",
+        "url": "https://open.spotify.com/album/6x9uLVnKKXHVqISIXygkNW"
+      },
+      "artists": [
+        {
+          "name": "Sankara",
+          "url": "https://open.spotify.com/artist/10jQiHjeqG2iYmFO9MhGR6"
+        }
+      ],
+      "duration_ms": 121411,
+      "name": "Swallowed by Darkness",
+      "url": "https://open.spotify.com/track/5FnsmybFwm9BF23bUkr4PY"
     },
     {
       "added_at": "2027-01-01 03:00:00",
@@ -1023,6 +1047,22 @@
     {
       "added_at": "2027-01-01 03:00:00",
       "album": {
+        "name": "Relentless",
+        "url": "https://open.spotify.com/album/6DxnaKsq7BDcGQbGCjZ7Fm"
+      },
+      "artists": [
+        {
+          "name": "As I Lay Dying",
+          "url": "https://open.spotify.com/artist/2vd2HnNh4pdYa9gDVHFjEu"
+        }
+      ],
+      "duration_ms": 221973,
+      "name": "Relentless",
+      "url": "https://open.spotify.com/track/0tmNar9sFZFlOedqoeksaL"
+    },
+    {
+      "added_at": "2027-01-01 03:00:00",
+      "album": {
         "name": "No Espero Nada",
         "url": "https://open.spotify.com/album/2UR0NrFGxGpYrbl3MMG1tF"
       },
@@ -1047,22 +1087,6 @@
       "duration_ms": 288000,
       "name": "No Espero Nada",
       "url": "https://open.spotify.com/track/0XrwE0Mrx7JX03lKUT6nmd"
-    },
-    {
-      "added_at": "2027-01-01 03:00:00",
-      "album": {
-        "name": "Relentless",
-        "url": "https://open.spotify.com/album/6DxnaKsq7BDcGQbGCjZ7Fm"
-      },
-      "artists": [
-        {
-          "name": "As I Lay Dying",
-          "url": "https://open.spotify.com/artist/2vd2HnNh4pdYa9gDVHFjEu"
-        }
-      ],
-      "duration_ms": 221973,
-      "name": "Relentless",
-      "url": "https://open.spotify.com/track/0tmNar9sFZFlOedqoeksaL"
     },
     {
       "added_at": "2027-01-01 03:00:00",

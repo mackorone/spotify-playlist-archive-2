@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,071 songs - 7 day 10 hr 42 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 363 likes - 3,075 songs - 7 day 10 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3079,5 +3079,9 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3069 | [Hustle](https://open.spotify.com/track/1cMWVLJ89ESAURkAEhAR4s) | [XGee](https://open.spotify.com/artist/3O63QS5bGscvAG6LMpmT7T) | [Hustle](https://open.spotify.com/album/4TfKKDtyHmO5PwieEK7zDW) | 2:25 |
 | 3070 | [Strange Pair of Dice](https://open.spotify.com/track/5w7eltKVmStoGzhDmbudin) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Strange Pair of Dice](https://open.spotify.com/album/2501GpckBSRZHhIA1cM7f6) | 2:22 |
 | 3071 | [FIRST ONE YEAR](https://open.spotify.com/track/6vYPWUcqetMxIsVwki2pFe) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ONE YEAR](https://open.spotify.com/album/00ChBp1WfkR5FqEGsBykR1) | 3:12 |
+| 3072 | [Ballin' Like This](https://open.spotify.com/track/2AHH2l3Z5h2JdK9U6B481j) | [CLYDE](https://open.spotify.com/artist/1Umiu5dlQGNpocDqQ4xp6U) | [Ballin' Like This](https://open.spotify.com/album/4zWjYegSmheUlwqcRSAVLv) | 2:19 |
+| 3073 | [Chica Saudade](https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 2:55 |
+| 3074 | [LA DANZA \- Radio Edit](https://open.spotify.com/track/0priqxx8f3xdj0Ia7w5mpA) | [Andrea Belli](https://open.spotify.com/artist/65buRrCpNVkMbkKspjt5iR) | [LA DANZA](https://open.spotify.com/album/48I3tSDKxAgv6RccZfuaFA) | 2:52 |
+| 3075 | [NUEVA](https://open.spotify.com/track/1Vbts0mZYfkp4VjMhhKn79) | [Dia Malai](https://open.spotify.com/artist/3EqbFKPbarLgtE4i8vG9RM) | [NUEVA](https://open.spotify.com/album/1RHkRAcHJAwRRQP07ueVPe) | 2:48 |
 
-Snapshot ID: `AAAM31IGCA8GNTNqKtXEmj1O2kYEEiT1`
+Snapshot ID: `AAAM42zfK/nUAbJnOyOsHTadUl+EP6Of`

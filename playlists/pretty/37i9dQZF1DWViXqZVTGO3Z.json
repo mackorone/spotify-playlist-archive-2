@@ -1,6 +1,6 @@
 {
   "description": "Get in the Christmas spirit while listening to some of your favorite Christian artists sing and celebrate the birth of Jesus. Cover: Lauren Daigle",
-  "num_followers": 177335,
+  "num_followers": 177308,
   "original_name": "Christmas Spirit",
   "owner": {
     "name": "Spotify",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "This Christmas",
-        "url": "https://open.spotify.com/album/2qvU0V1K9WGP13QBztAKVF"
-      },
-      "artists": [
-        {
-          "name": "Francesca Battistelli",
-          "url": "https://open.spotify.com/artist/29ywwKkxfoH7iWwNY1UezA"
-        }
-      ],
-      "duration_ms": 218482,
-      "name": "Messiah",
-      "url": "https://open.spotify.com/track/4egkdMYi6fuLYH2PNTnpGW"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "Hark! The Herald Angels Sing",
         "url": "https://open.spotify.com/album/54dgq6fcNkhpvXIJTlGIBe"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 190434,
       "name": "Hark! The Herald Angels Sing",
       "url": "https://open.spotify.com/track/5MpIFI9fBWoUy77DOJZhDZ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "This Christmas",
+        "url": "https://open.spotify.com/album/2qvU0V1K9WGP13QBztAKVF"
+      },
+      "artists": [
+        {
+          "name": "Francesca Battistelli",
+          "url": "https://open.spotify.com/artist/29ywwKkxfoH7iWwNY1UezA"
+        }
+      ],
+      "duration_ms": 218482,
+      "name": "Messiah",
+      "url": "https://open.spotify.com/track/4egkdMYi6fuLYH2PNTnpGW"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -623,22 +623,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "Do You Hear What I Hear?",
-        "url": "https://open.spotify.com/album/6CKcVxmwmCBIjzwdlqbTjs"
-      },
-      "artists": [
-        {
-          "name": "DOE",
-          "url": "https://open.spotify.com/artist/7z7byOJ4AJnMY2NHE66ZpW"
-        }
-      ],
-      "duration_ms": 157500,
-      "name": "Do You Hear What I Hear?",
-      "url": "https://open.spotify.com/track/6LG4dromxBPPU2hON0JHPi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "These Christmas Lights",
         "url": "https://open.spotify.com/album/5pgUIgHDhjfGe2rGunmU7a"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 316213,
       "name": "His Name Shall Be",
       "url": "https://open.spotify.com/track/1rhs3UZ8J2xXbrJnbOqRPa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "Do You Hear What I Hear?",
+        "url": "https://open.spotify.com/album/6CKcVxmwmCBIjzwdlqbTjs"
+      },
+      "artists": [
+        {
+          "name": "DOE",
+          "url": "https://open.spotify.com/artist/7z7byOJ4AJnMY2NHE66ZpW"
+        }
+      ],
+      "duration_ms": 157500,
+      "name": "Do You Hear What I Hear?",
+      "url": "https://open.spotify.com/track/6LG4dromxBPPU2hON0JHPi"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "A Drummer Boy Christmas (LIVE) [The Cinematic Concert Album]",
-        "url": "https://open.spotify.com/album/21WSbTkFweBSY9F6rCblFd"
-      },
-      "artists": [
-        {
-          "name": "for KING & COUNTRY",
-          "url": "https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC"
-        }
-      ],
-      "duration_ms": 250415,
-      "name": "O Come, O Come Emmanuel - (LIVE)",
-      "url": "https://open.spotify.com/track/1JTeFxmkEddzZEphSzJJzF"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "JOY!",
         "url": "https://open.spotify.com/album/65o6I2FdBaDI0OAOrt4au1"
       },
@@ -1311,6 +1295,22 @@
       "duration_ms": 159668,
       "name": "JOY!",
       "url": "https://open.spotify.com/track/6Lj7IFSKXS2v36B4kWliJM"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "A Drummer Boy Christmas (LIVE) [The Cinematic Concert Album]",
+        "url": "https://open.spotify.com/album/21WSbTkFweBSY9F6rCblFd"
+      },
+      "artists": [
+        {
+          "name": "for KING & COUNTRY",
+          "url": "https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC"
+        }
+      ],
+      "duration_ms": 250415,
+      "name": "O Come, O Come Emmanuel - (LIVE)",
+      "url": "https://open.spotify.com/track/1JTeFxmkEddzZEphSzJJzF"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -1759,6 +1759,22 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
+        "name": "O Come, O Come Emmanuel",
+        "url": "https://open.spotify.com/album/0wMfIQ6DrpIEc8CJofyMcA"
+      },
+      "artists": [
+        {
+          "name": "Genavieve Linkowski",
+          "url": "https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF"
+        }
+      ],
+      "duration_ms": 237500,
+      "name": "O Come, O Come Emmanuel",
+      "url": "https://open.spotify.com/track/3THnAb1zw5Wz9vJ1kPmi4Z"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
         "name": "A Camp Family Christmas",
         "url": "https://open.spotify.com/album/0kwJHeGEh3UKTQfG8bDshG"
       },
@@ -1775,22 +1791,6 @@
       "duration_ms": 277839,
       "name": "O Holy Night",
       "url": "https://open.spotify.com/track/7sHL1fsQmlJ7WaYyd9U5bM"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
-        "name": "O Come, O Come Emmanuel",
-        "url": "https://open.spotify.com/album/0wMfIQ6DrpIEc8CJofyMcA"
-      },
-      "artists": [
-        {
-          "name": "Genavieve Linkowski",
-          "url": "https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF"
-        }
-      ],
-      "duration_ms": 237500,
-      "name": "O Come, O Come Emmanuel",
-      "url": "https://open.spotify.com/track/3THnAb1zw5Wz9vJ1kPmi4Z"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -2023,26 +2023,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "Joyful Joyful",
-        "url": "https://open.spotify.com/album/58GiXgshHNpd87M0YI0mND"
-      },
-      "artists": [
-        {
-          "name": "ash wiseman",
-          "url": "https://open.spotify.com/artist/1ajtUdfdUZ7ZDTKRpWEOVm"
-        },
-        {
-          "name": "Jordynne Bently",
-          "url": "https://open.spotify.com/artist/4F21dpaSwSKbFFa1MiDjyO"
-        }
-      ],
-      "duration_ms": 210000,
-      "name": "Joyful Joyful",
-      "url": "https://open.spotify.com/track/7w8Yz6Wq7JFZhBiiSKTIrb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "Let Us Adore Him",
         "url": "https://open.spotify.com/album/5KDftQWimbNBvTt8Q20dbO"
       },
@@ -2059,6 +2039,26 @@
       "duration_ms": 331427,
       "name": "Let Us Adore Him",
       "url": "https://open.spotify.com/track/5U9DztiUSA9QlnyqE30axR"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "Joyful Joyful",
+        "url": "https://open.spotify.com/album/58GiXgshHNpd87M0YI0mND"
+      },
+      "artists": [
+        {
+          "name": "ash wiseman",
+          "url": "https://open.spotify.com/artist/1ajtUdfdUZ7ZDTKRpWEOVm"
+        },
+        {
+          "name": "Jordynne Bently",
+          "url": "https://open.spotify.com/artist/4F21dpaSwSKbFFa1MiDjyO"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "Joyful Joyful",
+      "url": "https://open.spotify.com/track/7w8Yz6Wq7JFZhBiiSKTIrb"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -2363,22 +2363,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "Creator Of The Stars Of Night",
-        "url": "https://open.spotify.com/album/10kQzwlnz9Lr13J5il5pJq"
-      },
-      "artists": [
-        {
-          "name": "Sarah Kroger",
-          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
-        }
-      ],
-      "duration_ms": 196600,
-      "name": "Creator Of The Stars Of Night",
-      "url": "https://open.spotify.com/track/3bvTzoVbDtac28Sap48qfr"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "Christian Carols",
         "url": "https://open.spotify.com/album/2ZxCaMDNTiLchIYZoP0toC"
       },
@@ -2391,6 +2375,22 @@
       "duration_ms": 344698,
       "name": "O Holy Night",
       "url": "https://open.spotify.com/track/3R2hkvfbrV4ig1zW4pBmMW"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "Creator Of The Stars Of Night",
+        "url": "https://open.spotify.com/album/10kQzwlnz9Lr13J5il5pJq"
+      },
+      "artists": [
+        {
+          "name": "Sarah Kroger",
+          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
+        }
+      ],
+      "duration_ms": 196600,
+      "name": "Creator Of The Stars Of Night",
+      "url": "https://open.spotify.com/track/3bvTzoVbDtac28Sap48qfr"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -2427,22 +2427,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "It's Christmastime",
-        "url": "https://open.spotify.com/album/5ERy83u8h7P6BppwtG0rCZ"
-      },
-      "artists": [
-        {
-          "name": "Evvie McKinney",
-          "url": "https://open.spotify.com/artist/7G7JWOsGhDMily2HtfzcIZ"
-        }
-      ],
-      "duration_ms": 182040,
-      "name": "It's Christmastime",
-      "url": "https://open.spotify.com/track/3HpjbC0AWdWjXrMDG88SsM"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "God with us (Emmanuel)",
         "url": "https://open.spotify.com/album/6uJ2ZsKta2YMpTPHhdZImd"
       },
@@ -2463,6 +2447,22 @@
       "duration_ms": 287865,
       "name": "God with us (Emmanuel)",
       "url": "https://open.spotify.com/track/52QhZarxeJTVbc4Hjr3kff"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "It's Christmastime",
+        "url": "https://open.spotify.com/album/5ERy83u8h7P6BppwtG0rCZ"
+      },
+      "artists": [
+        {
+          "name": "Evvie McKinney",
+          "url": "https://open.spotify.com/artist/7G7JWOsGhDMily2HtfzcIZ"
+        }
+      ],
+      "duration_ms": 182040,
+      "name": "It's Christmastime",
+      "url": "https://open.spotify.com/track/3HpjbC0AWdWjXrMDG88SsM"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -3163,22 +3163,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "Have Yourself a Merry Little Christmas",
-        "url": "https://open.spotify.com/album/72z7GRVkOmZu5nRv8dwlzt"
-      },
-      "artists": [
-        {
-          "name": "Rhett Walker",
-          "url": "https://open.spotify.com/artist/4ImxhwjNOz0es0voxGHCoP"
-        }
-      ],
-      "duration_ms": 212658,
-      "name": "Have Yourself a Merry Little Christmas",
-      "url": "https://open.spotify.com/track/5BgbXwxUyCoeZ7PS4pBVl5"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "God Rest Ye Merry Gentlemen (2022 Radio Mix)",
         "url": "https://open.spotify.com/album/0SG7JLxAyAJOvLafGFvmEx"
       },
@@ -3191,6 +3175,22 @@
       "duration_ms": 174260,
       "name": "God Rest Ye Merry Gentlemen - 2022 Radio Mix",
       "url": "https://open.spotify.com/track/2BBA3WUtUNeFji6cBY6mxf"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "Have Yourself a Merry Little Christmas",
+        "url": "https://open.spotify.com/album/72z7GRVkOmZu5nRv8dwlzt"
+      },
+      "artists": [
+        {
+          "name": "Rhett Walker",
+          "url": "https://open.spotify.com/artist/4ImxhwjNOz0es0voxGHCoP"
+        }
+      ],
+      "duration_ms": 212658,
+      "name": "Have Yourself a Merry Little Christmas",
+      "url": "https://open.spotify.com/track/5BgbXwxUyCoeZ7PS4pBVl5"
     },
     {
       "added_at": "2026-12-07 12:00:12",
@@ -3227,22 +3227,6 @@
     {
       "added_at": "2026-12-07 12:00:12",
       "album": {
-        "name": "Just A Breath Away (Noel) [Radio Version]",
-        "url": "https://open.spotify.com/album/2BIt2v8Y5YJ3o1gzZy8i7B"
-      },
-      "artists": [
-        {
-          "name": "Jonas Myrin",
-          "url": "https://open.spotify.com/artist/2NFO8MvrS1FOyjQZKwgra5"
-        }
-      ],
-      "duration_ms": 190958,
-      "name": "Just A Breath Away (Noel) - Radio Version",
-      "url": "https://open.spotify.com/track/1UGK7thDiNRQA7P4rQVOrd"
-    },
-    {
-      "added_at": "2026-12-07 12:00:12",
-      "album": {
         "name": "This Christmas With Adia",
         "url": "https://open.spotify.com/album/2q0E1jPdh2ZxAN1qdZ1eUq"
       },
@@ -3255,6 +3239,22 @@
       "duration_ms": 183464,
       "name": "Mine Again",
       "url": "https://open.spotify.com/track/3b9Ypp1Ij2iilaP3Ae7A7U"
+    },
+    {
+      "added_at": "2026-12-07 12:00:12",
+      "album": {
+        "name": "Just A Breath Away (Noel) [Radio Version]",
+        "url": "https://open.spotify.com/album/2BIt2v8Y5YJ3o1gzZy8i7B"
+      },
+      "artists": [
+        {
+          "name": "Jonas Myrin",
+          "url": "https://open.spotify.com/artist/2NFO8MvrS1FOyjQZKwgra5"
+        }
+      ],
+      "duration_ms": 190958,
+      "name": "Just A Breath Away (Noel) - Radio Version",
+      "url": "https://open.spotify.com/track/1UGK7thDiNRQA7P4rQVOrd"
     },
     {
       "added_at": "2026-12-07 12:00:12",

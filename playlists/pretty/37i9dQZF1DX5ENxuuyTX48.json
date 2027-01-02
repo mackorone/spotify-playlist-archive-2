@@ -1,6 +1,6 @@
 {
   "description": "After all, we are all siblings. Cover: SEEN",
-  "num_followers": 37533,
+  "num_followers": 37535,
   "original_name": "mantap vibes",
   "owner": {
     "name": "Spotify",
@@ -1031,22 +1031,6 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Kacamata",
-        "url": "https://open.spotify.com/album/7A28H5rQ3TaREoMvcqJZqP"
-      },
-      "artists": [
-        {
-          "name": "Afgan",
-          "url": "https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du"
-        }
-      ],
-      "duration_ms": 196434,
-      "name": "Kacamata",
-      "url": "https://open.spotify.com/track/3f3eUkY1fLK7hqqtByAhUm"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
         "name": "Sang Penikam 2026",
         "url": "https://open.spotify.com/album/5UCmJPDYgmKNRnzm7vWAUy"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 344090,
       "name": "Sang Penikam 2026",
       "url": "https://open.spotify.com/track/6JUiXGuIM4xVf56nivKJ9K"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
+        "name": "Kacamata",
+        "url": "https://open.spotify.com/album/7A28H5rQ3TaREoMvcqJZqP"
+      },
+      "artists": [
+        {
+          "name": "Afgan",
+          "url": "https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du"
+        }
+      ],
+      "duration_ms": 196434,
+      "name": "Kacamata",
+      "url": "https://open.spotify.com/track/3f3eUkY1fLK7hqqtByAhUm"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1087,30 +1087,6 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Salahi Aku (Ku Jatuh Cinta Lagi)",
-        "url": "https://open.spotify.com/album/6m3iOCDJ6F2jRM0suelfQZ"
-      },
-      "artists": [
-        {
-          "name": "Yovie Widianto",
-          "url": "https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp"
-        },
-        {
-          "name": "Andi Rianto",
-          "url": "https://open.spotify.com/artist/4yRVdMqPrguKBFwZYpmke0"
-        },
-        {
-          "name": "Rony Parulian",
-          "url": "https://open.spotify.com/artist/13y29W8mEcA2gKqUr1SPLJ"
-        }
-      ],
-      "duration_ms": 235784,
-      "name": "Salahi Aku (Ku Jatuh Cinta Lagi)",
-      "url": "https://open.spotify.com/track/2AWbMJ1zHlXiSIzT93VeZ4"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
         "name": "Jagat Rasa",
         "url": "https://open.spotify.com/album/7hlS6Qo6pkJJhTj4hlOa5G"
       },
@@ -1123,6 +1099,26 @@
       "duration_ms": 217464,
       "name": "Jagat Rasa",
       "url": "https://open.spotify.com/track/7hdbQm5MDOGozVSmrHm8Mw"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
+        "name": "Tanpa Cinta",
+        "url": "https://open.spotify.com/album/5FZVotW2jvhK31tvGSCKHz"
+      },
+      "artists": [
+        {
+          "name": "Yovie Widianto",
+          "url": "https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp"
+        },
+        {
+          "name": "Tiara Andini",
+          "url": "https://open.spotify.com/artist/0kPb52ySN2k9P6wEZPTUzm"
+        }
+      ],
+      "duration_ms": 255327,
+      "name": "Tanpa Cinta",
+      "url": "https://open.spotify.com/track/3CSFXGhoR8C9kBF90xhIXG"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1175,26 +1171,6 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Tanpa Cinta",
-        "url": "https://open.spotify.com/album/5FZVotW2jvhK31tvGSCKHz"
-      },
-      "artists": [
-        {
-          "name": "Yovie Widianto",
-          "url": "https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp"
-        },
-        {
-          "name": "Tiara Andini",
-          "url": "https://open.spotify.com/artist/0kPb52ySN2k9P6wEZPTUzm"
-        }
-      ],
-      "duration_ms": 255327,
-      "name": "Tanpa Cinta",
-      "url": "https://open.spotify.com/track/3CSFXGhoR8C9kBF90xhIXG"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
         "name": "Sudah Tahu Tuhan Kita Berbeda",
         "url": "https://open.spotify.com/album/7EAshI20RwWEFLHhuxhKbb"
       },
@@ -1211,6 +1187,30 @@
       "duration_ms": 232615,
       "name": "Sudah Tahu Tuhan Kita Berbeda",
       "url": "https://open.spotify.com/track/17JYicZJSXhHJ3FCY9pv6L"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
+        "name": "Salahi Aku (Ku Jatuh Cinta Lagi)",
+        "url": "https://open.spotify.com/album/6m3iOCDJ6F2jRM0suelfQZ"
+      },
+      "artists": [
+        {
+          "name": "Yovie Widianto",
+          "url": "https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp"
+        },
+        {
+          "name": "Andi Rianto",
+          "url": "https://open.spotify.com/artist/4yRVdMqPrguKBFwZYpmke0"
+        },
+        {
+          "name": "Rony Parulian",
+          "url": "https://open.spotify.com/artist/13y29W8mEcA2gKqUr1SPLJ"
+        }
+      ],
+      "duration_ms": 235784,
+      "name": "Salahi Aku (Ku Jatuh Cinta Lagi)",
+      "url": "https://open.spotify.com/track/2AWbMJ1zHlXiSIzT93VeZ4"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1331,22 +1331,6 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Who's Been Loving You",
-        "url": "https://open.spotify.com/album/4LNoVtvDvjmj2zhSCyH7OL"
-      },
-      "artists": [
-        {
-          "name": "Celine Wanyi",
-          "url": "https://open.spotify.com/artist/6TDH7ncjLQmNKM1SdbggnZ"
-        }
-      ],
-      "duration_ms": 179718,
-      "name": "Who's Been Loving You",
-      "url": "https://open.spotify.com/track/0CSGGNzJMPJe8IgpcAvmqo"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
         "name": "Semusim",
         "url": "https://open.spotify.com/album/2SwklQLPnXVIJIS0ZqIlrL"
       },
@@ -1367,18 +1351,18 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Tulips",
-        "url": "https://open.spotify.com/album/5Dzekft2Oi1AkJKLBhJrcs"
+        "name": "Who's Been Loving You",
+        "url": "https://open.spotify.com/album/4LNoVtvDvjmj2zhSCyH7OL"
       },
       "artists": [
         {
-          "name": "kasper",
-          "url": "https://open.spotify.com/artist/4kwRGpvKw9YsV0DTRZQKyH"
+          "name": "Celine Wanyi",
+          "url": "https://open.spotify.com/artist/6TDH7ncjLQmNKM1SdbggnZ"
         }
       ],
-      "duration_ms": 254400,
-      "name": "Tulips",
-      "url": "https://open.spotify.com/track/358ebpX0j2KttZ9IxzEjKB"
+      "duration_ms": 179718,
+      "name": "Who's Been Loving You",
+      "url": "https://open.spotify.com/track/0CSGGNzJMPJe8IgpcAvmqo"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1395,6 +1379,22 @@
       "duration_ms": 186957,
       "name": "Adu Pandang",
       "url": "https://open.spotify.com/track/4DqIWiVTcYzMuaZaa6QIEc"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
+        "name": "Tulips",
+        "url": "https://open.spotify.com/album/5Dzekft2Oi1AkJKLBhJrcs"
+      },
+      "artists": [
+        {
+          "name": "kasper",
+          "url": "https://open.spotify.com/artist/4kwRGpvKw9YsV0DTRZQKyH"
+        }
+      ],
+      "duration_ms": 254400,
+      "name": "Tulips",
+      "url": "https://open.spotify.com/track/358ebpX0j2KttZ9IxzEjKB"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1483,6 +1483,22 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
+        "name": "Adam",
+        "url": "https://open.spotify.com/album/4BE9BCipCOJ3URXXyWUTNo"
+      },
+      "artists": [
+        {
+          "name": "Pamungkas",
+          "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
+        }
+      ],
+      "duration_ms": 284000,
+      "name": "Adam",
+      "url": "https://open.spotify.com/track/3GDr3vHPxSJT75J3r6JRlY"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
         "name": "Menjaga Hati",
         "url": "https://open.spotify.com/album/5zAZDy6OPD6u04TCIAo0Ou"
       },
@@ -1499,22 +1515,6 @@
       "duration_ms": 233410,
       "name": "Menjaga Hati",
       "url": "https://open.spotify.com/track/4OzWgPNMaXEAeUCPy3RTMk"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
-        "name": "Adam",
-        "url": "https://open.spotify.com/album/4BE9BCipCOJ3URXXyWUTNo"
-      },
-      "artists": [
-        {
-          "name": "Pamungkas",
-          "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
-        }
-      ],
-      "duration_ms": 284000,
-      "name": "Adam",
-      "url": "https://open.spotify.com/track/3GDr3vHPxSJT75J3r6JRlY"
     },
     {
       "added_at": "2026-12-17 16:00:25",
@@ -1747,22 +1747,6 @@
     {
       "added_at": "2026-12-17 16:00:25",
       "album": {
-        "name": "Break",
-        "url": "https://open.spotify.com/album/4vyh6vlmj9iZwRHYwT00l8"
-      },
-      "artists": [
-        {
-          "name": "Misha Omar",
-          "url": "https://open.spotify.com/artist/5cpxHc2y6L3Jn3FWY3z94Q"
-        }
-      ],
-      "duration_ms": 256500,
-      "name": "Break",
-      "url": "https://open.spotify.com/track/7fr4AUYWGcrzxJZJc7My4U"
-    },
-    {
-      "added_at": "2026-12-17 16:00:25",
-      "album": {
         "name": "Keliling",
         "url": "https://open.spotify.com/album/3q9Q1LA1ZWOVeH4oITyTPx"
       },
@@ -1775,6 +1759,22 @@
       "duration_ms": 179225,
       "name": "Keliling",
       "url": "https://open.spotify.com/track/5HbQ8H511rysCzppm22YSR"
+    },
+    {
+      "added_at": "2026-12-17 16:00:25",
+      "album": {
+        "name": "Break",
+        "url": "https://open.spotify.com/album/4vyh6vlmj9iZwRHYwT00l8"
+      },
+      "artists": [
+        {
+          "name": "Misha Omar",
+          "url": "https://open.spotify.com/artist/5cpxHc2y6L3Jn3FWY3z94Q"
+        }
+      ],
+      "duration_ms": 256500,
+      "name": "Break",
+      "url": "https://open.spotify.com/track/7fr4AUYWGcrzxJZJc7My4U"
     }
   ],
   "unique_name": "mantap vibes",

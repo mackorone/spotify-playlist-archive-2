@@ -4,7 +4,7 @@
 
 > New & hot K\-Pop ballads\. \(Cover: Sung Si Kyung \(성시경\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-1,845 songs - 4 day 23 hr 47 min
+1,846 songs - 4 day 23 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1799,6 +1799,7 @@
 | [비가 \(feat\. 박재정\)](https://open.spotify.com/track/1k9K2j7YUYubvuhCX0h6tH) | [피아노맨](https://open.spotify.com/artist/0Ue5N6ZoKngSO5l9o1gNQZ), [Parc Jae Jung](https://open.spotify.com/artist/7kXQtwn3ZRTBc8JYNyGwQy) | [비가 \(feat\. 박재정\)](https://open.spotify.com/album/5gfO6H8ME6OQm0ct3pKfMz) | 4:59 | 2025-02-10 | 2025-05-31 |
 | [비밀의 화원 the secret garden](https://open.spotify.com/track/37oNX55SMkw6bWjv8BL07C) | [안단테 ANDANTE](https://open.spotify.com/artist/06HP47mq0TcpHMhsOrAIOB) | [안단테 NO.1 The Korea Crossover Andante NO.1 The Korea Crossover](https://open.spotify.com/album/7xSniY5bw35nzJLlyix4MI) | 4:49 | 2021-12-23 | 2022-04-19 |
 | [사계\(Always\)](https://open.spotify.com/track/5nQgn6RGGRUUiGFFXsdkGI) | [LEE JUNHO](https://open.spotify.com/artist/1nEFr6pWrot80eRuOkZQxg) | [사계\(Always\)](https://open.spotify.com/album/7EpmyESabuBhOt6CBErubi) | 4:00 | 2026-01-27 | 2026-05-29 |
+| [사계비행 四季飛行 \(Everflight\)](https://open.spotify.com/track/1jaX4YmUvkCz2Xc2OGNNnV) | [MAKTUB](https://open.spotify.com/artist/0frNU3rG4ltOP4GNBA1g4j) | [사계비행 四季飛行 \(Everflight\)](https://open.spotify.com/album/2QhobVx04F4j4J2tbYENRA) | 3:50 | 2026-12-29 |  |
 | [사계절이 지나 다시 가을이 와도](https://open.spotify.com/track/0LNFfjxX0BXK4aRJBOqvND) | [Sangmin Chu](https://open.spotify.com/artist/1h1MFg2X9xB9Gx32edDF2f) | [RAINBOW STATION Episode.4](https://open.spotify.com/album/2ebrszefspT0qZJkhQlgsm) | 3:33 | 2022-11-03 | 2023-01-21 |
 | [사랑보다 깊은 상처](https://open.spotify.com/track/0cnx6iVwTUVLLnaTJKsZy2) | [Lim Jae Beum](https://open.spotify.com/artist/7cYFopPCh8aSpBHANLgLaV) | [그 사람, 그 사랑](https://open.spotify.com/album/3s0zdlcbovF0Yp2JJ3x1VA) | 4:30 | 2024-02-20 | 2024-06-18 |
 | [사랑을 믿어요](https://open.spotify.com/track/3Qxoh4asAlkbzk5QffZjIS) | [JINWOOCHUL](https://open.spotify.com/artist/4xvPog1scf67ui3Lrb5FYZ) | [사랑을 믿어요](https://open.spotify.com/album/1B2UTfGDOuENmhHGnySfrO) | 3:39 | 2022-08-12 | 2022-09-30 |

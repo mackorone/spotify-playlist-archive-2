@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 
 > Snowy days, cozy nights.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,614,307 likes - 75 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,614,188 likes - 75 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 | 70 | [Colors](https://open.spotify.com/track/4oKETAVxHNsloyQw57pe7P) | [Natalie Jane Hill](https://open.spotify.com/artist/4fuJe6HS0wXyzuNeffCoSu) | [Hopeful Woman](https://open.spotify.com/album/7CzWRTEkDT86573k129prU) | 3:30 |
 | 71 | [Please Don’t Be So Kind](https://open.spotify.com/track/449H5vs37E1XeIOBnPohcS) | [Marika Hackman](https://open.spotify.com/artist/5DGJC3n9DS0Y9eY5ul9y0O) | [Big Sigh](https://open.spotify.com/album/4avbkkvHGFFLBfcuyipQFw) | 4:29 |
 | 72 | [Big Solo](https://open.spotify.com/track/6hXZ1dD9oNhJ0ircyjsrjR) | [Alba Akvama](https://open.spotify.com/artist/0aOHcQWEx7wsZg277ZOcGe) | [Minute Nothing](https://open.spotify.com/album/6vSqgWESqtKe3zTatouCUz) | 3:38 |
-| 73 | [The Trial](https://open.spotify.com/track/5C1uMRZw2WCgbM02E2IcGq) | [True Mountain Laurel](https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU) | [Angel So Bad](https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u) | 3:33 |
+| 73 | [Baby Where You Are](https://open.spotify.com/track/2q3adjzFfbOf1KmwKKEhUn) | [Mountain Man](https://open.spotify.com/artist/5kmPNusdo1mCTyz4u1uEGm) | [Magic Ship](https://open.spotify.com/album/3cls8jXcq4ujDisvbaf5zu) | 2:49 |
 | 74 | [angie's orchard](https://open.spotify.com/track/7x9AWCBBSwo0bv5531RQ34) | [deeper sleeper](https://open.spotify.com/artist/641zDmmghbd2tTMqrj3HBZ) | [deeper sleeper](https://open.spotify.com/album/4JH3jfuhTmXCqNCCrwSODW) | 3:01 |
-| 75 | [Baby Where You Are](https://open.spotify.com/track/2q3adjzFfbOf1KmwKKEhUn) | [Mountain Man](https://open.spotify.com/artist/5kmPNusdo1mCTyz4u1uEGm) | [Magic Ship](https://open.spotify.com/album/3cls8jXcq4ujDisvbaf5zu) | 2:49 |
+| 75 | [The Trial](https://open.spotify.com/track/5C1uMRZw2WCgbM02E2IcGq) | [True Mountain Laurel](https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU) | [Angel So Bad](https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u) | 3:33 |
 
 Snapshot ID: `AAAAAGb9dhv4sfkrXdcWXbr8D5B0vbZg`

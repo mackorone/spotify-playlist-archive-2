@@ -528,7 +528,7 @@
       ],
       "date_added": "2025-01-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -682,7 +682,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 176640,
       "name": "andy warhol",
       "url": "https://open.spotify.com/track/2fZUqNHa6gSskIpsMA6Nuq"
@@ -2962,7 +2962,7 @@
       ],
       "date_added": "2025-01-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 130973,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
@@ -3180,7 +3180,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -3364,7 +3364,7 @@
       ],
       "date_added": "2024-01-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-26",
+      "date_removed": null,
       "duration_ms": 114437,
       "name": "Lost Angeles",
       "url": "https://open.spotify.com/track/11gTRcdz4wK32fghA2vrX7"
@@ -4750,7 +4750,7 @@
       ],
       "date_added": "2026-01-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 126266,
       "name": "Rockin' Around The Christmas Tree",
       "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
@@ -5604,7 +5604,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 159007,
       "name": "SWIM",
       "url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712"
@@ -6086,7 +6086,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 173033,
       "name": "White Christmas (with V of BTS)",
       "url": "https://open.spotify.com/track/7134tEHq45eL6am9oVazZU"
@@ -6162,6 +6162,28 @@
       "duration_ms": 166809,
       "name": "Who (Shibuyakei Remix)",
       "url": "https://open.spotify.com/track/1ySWoGgrduSzvtJ3PUzO41"
+    },
+    {
+      "album": {
+        "name": "Windows",
+        "url": "https://open.spotify.com/album/6AtPpohkBTPBkAlwpZ29tX"
+      },
+      "artists": [
+        {
+          "name": "Big Baby Tape",
+          "url": "https://open.spotify.com/artist/5NMwoStnfHT4LdETlJSwDT"
+        },
+        {
+          "name": "kizaru",
+          "url": "https://open.spotify.com/artist/5NipqMGsY4AUeb7kGT8aVz"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173303,
+      "name": "Windows",
+      "url": "https://open.spotify.com/track/1Encx9CL98e0FDkfxTcYGG"
     },
     {
       "album": {
@@ -6928,7 +6950,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 250906,
       "name": "\u0412\u0435\u0442\u0440\u043e\u043c \u0421\u043d\u0435\u0433\u043e\u043c \u0417\u043d\u043e\u0435\u043c",
       "url": "https://open.spotify.com/track/563FvINGHxMRUsytFrhzgP"
@@ -7070,6 +7092,24 @@
       "duration_ms": 178421,
       "name": "\u0412\u043e\u0434\u043a\u0430 3",
       "url": "https://open.spotify.com/track/4I11780uj8FnDyry5vk10W"
+    },
+    {
+      "album": {
+        "name": "\u0432\u0440\u0435\u0434\u043d\u043e",
+        "url": "https://open.spotify.com/album/4jrwJ3JbLOisL1d215RhuK"
+      },
+      "artists": [
+        {
+          "name": "madk1d",
+          "url": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 97897,
+      "name": "\u0432\u0440\u0435\u0434\u043d\u043e",
+      "url": "https://open.spotify.com/track/5jlAjOfotqeTGPdHlidEej"
     },
     {
       "album": {
@@ -7678,7 +7718,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 142325,
       "name": "\u0434\u043d\u044f\u043c\u0438 \u0438 \u043d\u043e\u0447\u0430\u043c\u0438",
       "url": "https://open.spotify.com/track/5c5PYbVqMGltm76SjqmF0o"
@@ -7882,7 +7922,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 105524,
       "name": "\u0435\u0441\u043b\u0438 \u044f \u0431\u0443\u0434\u0443 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u0432\u0435\u043a\u043e\u0432\u044c\u0435 \u0443 \u043c\u0435\u043d\u044f \u0431\u0443\u0434\u0435\u0442 \u043e\u0433\u0440\u043e\u043c\u043d\u044b\u0439 \u043c\u0435\u0447",
       "url": "https://open.spotify.com/track/0BfCur2gicDr3YjbKdmIbn"
@@ -8282,7 +8322,7 @@
       ],
       "date_added": "2026-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 119259,
       "name": "\u0438\u0437\u043c\u0435\u043d\u0449\u0438\u043a+\u0434\u0435\u0431\u0438\u043b",
       "url": "https://open.spotify.com/track/0oJCM9nOJnT0lGxwTUNq33"
@@ -8844,7 +8884,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 86000,
       "name": "\u043b\u044e\u0431\u043b\u044e \u043c\u043e\u0441\u043a\u0432\u0443, \u043d\u043e \u0441\u043d\u0438\u0442\u0441\u044f london",
       "url": "https://open.spotify.com/track/5B21WvNT0r4SsmmnLKenpF"
@@ -9481,6 +9521,28 @@
     },
     {
       "album": {
+        "name": "I AM 2",
+        "url": "https://open.spotify.com/album/3qlvAeKLG1MTdXSrHF2ktU"
+      },
+      "artists": [
+        {
+          "name": "MACAN",
+          "url": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+        },
+        {
+          "name": "Kiliana",
+          "url": "https://open.spotify.com/artist/1EDrjPOlEjmbzjbet1DxTN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168750,
+      "name": "\u041d\u0430\u0441 \u0443\u043a\u0440\u043e\u0435\u0442 \u043d\u043e\u0447\u044c",
+      "url": "https://open.spotify.com/track/5TEH5CbkyeHzPYrtsKIS04"
+    },
+    {
+      "album": {
         "name": "\u041d\u0430\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u043e",
         "url": "https://open.spotify.com/album/5C1zzkzaOByykAk3Hj6jYz"
       },
@@ -9746,7 +9808,7 @@
       ],
       "date_added": "2025-01-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 311688,
       "name": "\u041d\u043e\u0432\u043e\u0433\u043e\u0434\u043d\u044f\u044f",
       "url": "https://open.spotify.com/track/2CZPJLTtQ8fNps1iOw4xfb"
@@ -10596,7 +10658,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 135755,
       "name": "\u043f\u0440\u043e\u0441\u0442\u0438 \u044f \u043d\u0435 \u0437\u043d\u0430\u044e",
       "url": "https://open.spotify.com/track/4hcyGb2pj8a21jVkbz4y3o"
@@ -10788,7 +10850,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 219167,
       "name": "\u041f\u044c\u044f\u043d\u044b\u0439",
       "url": "https://open.spotify.com/track/4I1zHwedXs8RLfXs4nWSIK"
@@ -12008,7 +12070,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 160478,
       "name": "\u0422\u043c\u0441\u0442\u0441",
       "url": "https://open.spotify.com/track/5Y084CcomD6DRot7KJtNC2"

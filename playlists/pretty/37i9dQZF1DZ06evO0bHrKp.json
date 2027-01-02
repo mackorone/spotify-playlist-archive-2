@@ -1,18 +1,18 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 217116,
+  "num_followers": 217119,
   "original_name": "This Is Sum 41",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAD4dda1BZdITsEYiy64gs7A",
+  "snapshot_id": "azWbAAAAAABwXewwJvuuz8LxH4mboqh+",
   "tracks": [
     {
       "added_at": null,
       "album": {
         "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
       },
       "artists": [
         {
@@ -22,7 +22,7 @@
       ],
       "duration_ms": 158733,
       "name": "Still Waiting",
-      "url": "https://open.spotify.com/track/0jqK7sGTLsHPkQrrcrGuKD"
+      "url": "https://open.spotify.com/track/2OMqSRS11ly56zg9u5za6c"
     },
     {
       "added_at": null,
@@ -76,7 +76,7 @@
       "added_at": null,
       "album": {
         "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
       },
       "artists": [
         {
@@ -86,7 +86,7 @@
       ],
       "duration_ms": 198493,
       "name": "The Hell Song",
-      "url": "https://open.spotify.com/track/6hqt1z34Oz0OZtSfy62OFD"
+      "url": "https://open.spotify.com/track/17XgxMFNzBYv38TEJRC18D"
     },
     {
       "added_at": null,
@@ -156,7 +156,7 @@
       "added_at": null,
       "album": {
         "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
       },
       "artists": [
         {
@@ -166,7 +166,7 @@
       ],
       "duration_ms": 149306,
       "name": "Over My Head (Better Off Dead)",
-      "url": "https://open.spotify.com/track/40sl0jG01g4FZkCrBzQhZX"
+      "url": "https://open.spotify.com/track/3SO0vfryYv381w1ImgWONG"
     },
     {
       "added_at": null,
@@ -460,7 +460,7 @@
       "added_at": null,
       "album": {
         "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
       },
       "artists": [
         {
@@ -470,7 +470,7 @@
       ],
       "duration_ms": 184440,
       "name": "Thanks For Nothing",
-      "url": "https://open.spotify.com/track/2fTom1sc4WE2jugw05Usfw"
+      "url": "https://open.spotify.com/track/74YVs8w9ORaD0O2C2dlEL2"
     },
     {
       "added_at": null,
@@ -523,22 +523,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
-      },
-      "artists": [
-        {
-          "name": "Sum 41",
-          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
-        }
-      ],
-      "duration_ms": 166293,
-      "name": "No Brains",
-      "url": "https://open.spotify.com/track/0pvUdDg7RELxs2XBz956r2"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Order In Decline B-Sides",
         "url": "https://open.spotify.com/album/0Yo21ZkARyJ5vmGzDMrAko"
       },
@@ -551,6 +535,22 @@
       "duration_ms": 240019,
       "name": "Catching Fire (Acoustic)",
       "url": "https://open.spotify.com/track/5ULYE2LqN7zp0uCNWG1CHA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Does This Look Infected?",
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
+      },
+      "artists": [
+        {
+          "name": "Sum 41",
+          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
+        }
+      ],
+      "duration_ms": 166293,
+      "name": "No Brains",
+      "url": "https://open.spotify.com/track/4w5Ffe2mX2eZpTyR1rBF6J"
     },
     {
       "added_at": null,
@@ -688,7 +688,7 @@
       "added_at": null,
       "album": {
         "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/2iOJEUCKJaYseov1qA8ot8"
+        "url": "https://open.spotify.com/album/2kLmv0O8blKeM5HKxLtQrC"
       },
       "artists": [
         {
@@ -698,7 +698,7 @@
       ],
       "duration_ms": 122693,
       "name": "My Direction",
-      "url": "https://open.spotify.com/track/0JS5s9DeP9ycfzEIKTwMys"
+      "url": "https://open.spotify.com/track/5hpnDwwgd16krey1a1LVzn"
     },
     {
       "added_at": null,

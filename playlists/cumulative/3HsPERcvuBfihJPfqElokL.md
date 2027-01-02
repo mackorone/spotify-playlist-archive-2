@@ -4,7 +4,7 @@
 
 > New Synthwave, Retrowave &amp; Chillwave releases selected by Synthbuster\. Fresh discoveries, independent artists and new music added regularly\. Submit your track → https:&\#x2F;&\#x2F;sbmt.to&\#x2F;synthbuster
 
-120 songs - 7 hr 16 min
+122 songs - 7 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -73,6 +73,7 @@
 | [Memory Trace](https://open.spotify.com/track/6DU6fBYCGL7Nj8VhCBaqgU) | [Francois Smith](https://open.spotify.com/artist/4AOXd36Sp0jRG6obhrHxE6) | [Memory Trace](https://open.spotify.com/album/3X2YTtLzUpYJN2ANSrl4As) | 3:28 | 2026-11-04 |  |
 | [mentalPicture](https://open.spotify.com/track/1NPTafHfyNwCNAQpEW66by) | [Pablo Arty](https://open.spotify.com/artist/5wHTNcTwbB69kX3OtUg1o0) | [Synthwave Comp, Vol\. 1](https://open.spotify.com/album/7D7x0UCr1yLi10dXsY253C) | 2:37 | 2026-11-26 |  |
 | [Miami Drive](https://open.spotify.com/track/6Q4RDwputTNNmeH24EegrY) | [Synthbuster](https://open.spotify.com/artist/7LMD5usbr7L9Gla1lthUSl) | [Miami Drive](https://open.spotify.com/album/32RNYPAua3VZd6A7VezQCZ) | 3:19 | 2026-10-16 |  |
+| [Microgravity](https://open.spotify.com/track/4NqgfeXawwAY0MT6XHgIYv) | [Neologisticism](https://open.spotify.com/artist/3xbD7wzBaXIOMz7Zc6VftW) | [Microgravity](https://open.spotify.com/album/4fMNW50DcJOosYkQ2sdEnD) | 4:12 | 2027-01-01 |  |
 | [Miss You, Bro](https://open.spotify.com/track/2a24zCeEuTCY09GLOxyqsY) | [Lost Tapes of 88](https://open.spotify.com/artist/2Q4yKJAz8IXUzHNsiL02tW) | [NANDO](https://open.spotify.com/album/4KBhgfkATGrs6iESWRAz5y) | 4:04 | 2026-10-30 | 2026-12-31 |
 | [Monsoon Coast](https://open.spotify.com/track/6V1miRJp6epBWv79pMA2yA) | [Innervisions](https://open.spotify.com/artist/1RukLZLE3Kh0aMz2bmE9LI) | [Monsoon Coast](https://open.spotify.com/album/3PNR8b4o6EF6iOE1Pok286) | 2:53 | 2026-12-17 |  |
 | [Mukashi Mukashi](https://open.spotify.com/track/3HNjb1JVEmwahgPK35RCux) | [Pratev](https://open.spotify.com/artist/2XDxA6p9DyHCq2mwJGCG8g) | [Mukashi Mukashi](https://open.spotify.com/album/6qEl2Yc3tTAuPX4eBf2B1T) | 3:39 | 2026-10-30 |  |
@@ -80,17 +81,18 @@
 | [Neo](https://open.spotify.com/track/3HCABV256s35Jaxo8cMN03) | [Frequency](https://open.spotify.com/artist/5g5p6tE51vXj77ksFisdvU) | [Neo](https://open.spotify.com/album/2kzboDLYj2bTbZ1UXzg84T) | 2:50 | 2026-11-09 |  |
 | [Never Too Late](https://open.spotify.com/track/2g1haYrE4Ps5hGlmi8O6Md) | [TC Lofi](https://open.spotify.com/artist/0UHuIBdO33lrpA5wIaOvjJ) | [Never Too Late](https://open.spotify.com/album/3PDUV8Ug9ZVTlzXCiAqti7) | 2:24 | 2026-10-18 |  |
 | [Next](https://open.spotify.com/track/2YEwJiQ91MIIZdTAoVVxmT) | [The Juno Legacy](https://open.spotify.com/artist/1st3aiuNQW9zcnh93jussY) | [Next](https://open.spotify.com/album/6sKNCRL7UlCmHoe9l15V7Q) | 3:38 | 2026-12-06 |  |
-| [Night Dreams](https://open.spotify.com/track/5Sl9kd327bKRm22rDWA6sp) | [Edward Grant](https://open.spotify.com/artist/7FT1EuyzqxCOQVqORATA16) | [Night Dreams](https://open.spotify.com/album/4L3KpYgBTV6tj5d9mTFmbz) | 3:27 | 2026-10-30 |  |
+| [Night Dreams](https://open.spotify.com/track/5Sl9kd327bKRm22rDWA6sp) | [Edward Grant](https://open.spotify.com/artist/7FT1EuyzqxCOQVqORATA16) | [Night Dreams](https://open.spotify.com/album/4L3KpYgBTV6tj5d9mTFmbz) | 3:27 | 2026-10-30 | 2027-01-02 |
 | [Nightlife](https://open.spotify.com/track/6MCEId9LXSlRJwy5MaVRNy) | [nobou](https://open.spotify.com/artist/50Tid7JtzoZwriBTcWqZCn) | [Nightlife](https://open.spotify.com/album/2Y5bo3xmP107fEY2R1YWAC) | 2:41 | 2026-12-11 |  |
 | [Odyssey](https://open.spotify.com/track/0cjBoPjZHJEbqsMixZj7CO) | [Francois Smith](https://open.spotify.com/artist/4AOXd36Sp0jRG6obhrHxE6) | [Odyssey](https://open.spotify.com/album/2J8bVQt8IGjVPj8XugriCF) | 3:26 | 2026-11-02 |  |
 | [One of These Days](https://open.spotify.com/track/2YGBrMqAxEkf3Jd2HCOsxG) | [Harry Bertora](https://open.spotify.com/artist/0V13wPjbDVmeAOrHYo8zlw) | [Goodbye](https://open.spotify.com/album/3m8I3QsVLGcSwCwJWdmmhF) | 2:55 | 2026-11-22 |  |
+| [ONEINAMILLION](https://open.spotify.com/track/6dCJVHAIi0wrKF9KXLa6Mk) | [Sehven](https://open.spotify.com/artist/4N2BFxQsCpAKudPRKQAchS) | [ONEINAMILLION](https://open.spotify.com/album/0aacYHq0YYzLSyis5EixC6) | 4:44 | 2027-01-01 |  |
 | [Oneira](https://open.spotify.com/track/0bapfzBWKACOmOnQvAXx65) | [jacket.](https://open.spotify.com/artist/1WRSKgBDoWpIPJnDQvwPAt) | [Volume III: Human](https://open.spotify.com/album/7c4rVOapQfENW7yib5MNea) | 3:15 | 2026-11-29 |  |
 | [Only Hope](https://open.spotify.com/track/3UP6i1rvLzXc39TbGPJWNp) | [Envotion](https://open.spotify.com/artist/2TVhFzZ7bKLx162ooMcMMS), [Teya Flow](https://open.spotify.com/artist/3Ivw1pmqhRCnaRKXHk2esg) | [Only Hope](https://open.spotify.com/album/75z2s42qTtvVsIK3zHWLXz) | 3:52 | 2026-12-06 |  |
 | [Our Only Home](https://open.spotify.com/track/1CQLnxToveQmky8A0bM4ZQ) | [Phantom Voyager](https://open.spotify.com/artist/6uXbf0rO0rPigAJJOIXmDN) | [Our Only Home](https://open.spotify.com/album/4ZljX82Sv4gr3Zwx367BZk) | 3:52 | 2026-11-13 |  |
 | [Overdrive](https://open.spotify.com/track/6pRvJX4fpWIYi1vjhg1w9K) | [ERRØR](https://open.spotify.com/artist/3wtYP8W3PY7JIUGLuBPGdp) | [Overdrive](https://open.spotify.com/album/4swkFit5YL1rE4OGoaplDO) | 2:18 | 2026-10-31 | 2026-12-22 |
 | [Pacific Dreams](https://open.spotify.com/track/0w8mWlqdEzcXGEJSER6bqk) | [Michael Elliot](https://open.spotify.com/artist/1JeUSF5KcrVdCmM3792WKt) | [Pacific Dreams](https://open.spotify.com/album/0NXk58DeEb2qvWKVhN2rE6) | 4:26 | 2026-10-10 | 2026-12-22 |
 | [Pale Blue Dot](https://open.spotify.com/track/1Vy4Kl2ofwAxmAzAFh56o0) | [ØRBITA](https://open.spotify.com/artist/3imLuNjeeZoOij17klCjec) | [Escape](https://open.spotify.com/album/38rDrq1zGUNcs4XKkSboB4) | 3:02 | 2026-12-04 |  |
-| [Peace with the dark](https://open.spotify.com/track/4caLsiYiNk5m92gNQUtPws) | [Jessy Mach](https://open.spotify.com/artist/1TQlkahZRIbzxA02tAeCCK) | [The other side of justice](https://open.spotify.com/album/2eej0uOng3gQ0UpvHIKeYq) | 3:09 | 2026-10-23 |  |
+| [Peace with the dark](https://open.spotify.com/track/4caLsiYiNk5m92gNQUtPws) | [Jessy Mach](https://open.spotify.com/artist/1TQlkahZRIbzxA02tAeCCK) | [The other side of justice](https://open.spotify.com/album/2eej0uOng3gQ0UpvHIKeYq) | 3:09 | 2026-10-23 | 2027-01-02 |
 | [Planning Our Headstones](https://open.spotify.com/track/1p04Hq78ZUOF3eZa1xZ0fv) | [Wax Pools](https://open.spotify.com/artist/4jZispW7sL4Mivz0hc1aYH) | [Planning Our Headstones](https://open.spotify.com/album/0jn6MpscGNM9hGXdyOjIqI) | 4:13 | 2026-11-13 |  |
 | [PLAY](https://open.spotify.com/track/4W1EN7uuSep8dTdxTJ0DGL) | [Save Space](https://open.spotify.com/artist/4EKGfmx7Dr9izPCoJoglva) | [PLAY](https://open.spotify.com/album/5uyHhziwhjvjKPf5W9YdVM) | 4:53 | 2026-12-17 |  |
 | [Reality Check](https://open.spotify.com/track/2JghhgXOsAXYN9mnc7KoPU) | [Cloned Clouds](https://open.spotify.com/artist/1ZAzHOklRnzauXs4DNYB0f) | [Reality Check](https://open.spotify.com/album/4y0YT0QRpvkuEL8MC7EjQl) | 2:58 | 2026-12-17 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Uncle Waffles, Mellow & Sleazy, Obongjayar, Sinéad Harnett and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,191 likes - 55 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,639 likes - 55 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 36 | [Chayela](https://open.spotify.com/track/5zigGKTjnX6n8xNuwjTDHv) | [MetroBeatz RSA](https://open.spotify.com/artist/7Kskt2yUczkdJk7p1YkKv1), [EeQue](https://open.spotify.com/artist/4VqCBSJ9fvJ1XDQUd7K2Ft) | [Nkateko \- Deluxe Edition](https://open.spotify.com/album/2JpfZd1IrFr9a6OYQKFHPs) | 3:27 |
 | 37 | [Pesa](https://open.spotify.com/track/37RWakOFcKYLRGggy4OVNa) | [Itaré](https://open.spotify.com/artist/3yI6gNRof3sCjlPnUPX1Ps) | [Pesa](https://open.spotify.com/album/0sSFRdaj8EYXUeS4i9Ng0O) | 2:51 |
 | 38 | [Dogs of Life \(feat\. Agzo\)](https://open.spotify.com/track/721yycAkaqzKwvU5qYvWUt) | [Carter IV](https://open.spotify.com/artist/6AKhNwrvLRa7X9xratTu8s), [Sleazy](https://open.spotify.com/artist/6PzSfB1y18O3Bmnq5jhPS9), [Ag'zo](https://open.spotify.com/artist/7fFBrQbrXeRMqudomlc0As) | [Gustavo El Presente](https://open.spotify.com/album/61pSIArc2lE4eDsISJGGbj) | 7:00 |
-| 39 | [Keo ratile](https://open.spotify.com/track/5Y63NHxKbp6ksgfu2QIoRD) | [Wiky Neva](https://open.spotify.com/artist/5Msl5msqxvLhAgogn7lZPT), [Man Jay SA](https://open.spotify.com/artist/1iJFNgrUc5UDZb17wYEUDQ) | [Keo ratile](https://open.spotify.com/album/5P1vnD30rLcIckncJpv4WG) | 2:46 |
+| 39 | [Keo ratile](https://open.spotify.com/track/5Y63NHxKbp6ksgfu2QIoRD) | [Wiky Neva](https://open.spotify.com/artist/5Msl5msqxvLhAgogn7lZPT), [Man jay S.A](https://open.spotify.com/artist/6zScf5ehspcWILgEgt5qWl) | [Keo ratile](https://open.spotify.com/album/5P1vnD30rLcIckncJpv4WG) | 2:46 |
 | 40 | [The End of the World](https://open.spotify.com/track/6hT9oWKWgnz2s5Jxa8eGzc) | [Lira](https://open.spotify.com/artist/1ChWj9EwLoK9J0hnHMgKHj), [Wouter Kellerman](https://open.spotify.com/artist/10Rq3Te2tos6wrd84zWxml) | [The End of the World](https://open.spotify.com/album/7H4zDh4H9MmYvGNlmDaghz) | 4:19 |
 | 41 | [Location](https://open.spotify.com/track/4uP9lCbIsPcxxhzw8tiQDK) | [Steve Jay MusiQ](https://open.spotify.com/artist/3ssz1kxO79bw2LAikjWq1z), [Da Real X\-Keyz](https://open.spotify.com/artist/014QNBpElqeBXp3oZPuFfH), [Treezy\_T](https://open.spotify.com/artist/5adrPIcai5SeDTvIMhh3o1), [Hennesse](https://open.spotify.com/artist/0SR64Hs8nAP3nuCXrGKOqT) | [Location](https://open.spotify.com/album/6tgkXbox5SJrOGxmE2WIDn) | 5:56 |
 | 42 | [Gijima \(feat\. Queen Gogo\)](https://open.spotify.com/track/3qEVepiiwar4VDgumzlzo6) | [DJ DADAMAN](https://open.spotify.com/artist/6ju6BoDzlFPDxI9ghiSL4H), [D.Nice](https://open.spotify.com/artist/5SAbnsVRg1T6d8wzYGg0F5), [Queen Gogo](https://open.spotify.com/artist/0wqexH8uGzgbByi0ZgMneG) | [Gijima \(feat\. Queen Gogo\)](https://open.spotify.com/album/5w2Hhp3WWitpvtRItbWATO) | 5:04 |

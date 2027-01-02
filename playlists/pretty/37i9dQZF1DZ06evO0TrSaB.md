@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0TrSaB.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 388 likes - 30 songs - 1 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 390 likes - 30 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Miss Thing](https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr) | [Wynne](https://open.spotify.com/artist/3fhz0PcZrd3o3xB8APuoPX), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Miss Thing](https://open.spotify.com/album/67wayTGw2oI3Bo0oZ3CYYh) | 3:19 |
-| 2 | [Won't Force You](https://open.spotify.com/track/4c7awiaRsAal1uZXPDbpBr) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 3:26 |
+| 1 | [Won't Force You](https://open.spotify.com/track/4c7awiaRsAal1uZXPDbpBr) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 3:26 |
+| 2 | [Miss Thing](https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr) | [Wynne](https://open.spotify.com/artist/3fhz0PcZrd3o3xB8APuoPX), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Miss Thing](https://open.spotify.com/album/67wayTGw2oI3Bo0oZ3CYYh) | 3:19 |
 | 3 | [Mixed Signals](https://open.spotify.com/track/37Ul8ruDPOdhMuCRYbSUn6) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr), [Matt McGhee](https://open.spotify.com/artist/40Viqfc5ZdF69hIKjktCZN) | [Conversations From A Payphone](https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7) | 4:08 |
 | 4 | [Southern Delicacy](https://open.spotify.com/track/3TzHYI4SvydLcaQxGJZ7Mm) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Southern Delicacy](https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2) | 3:17 |
 | 5 | [I Believe \(Selfish\)](https://open.spotify.com/track/7vpejOgd1PfPuBqFZ6Sw0y) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 4:00 |
@@ -31,12 +31,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0TrSaB.md) - [plain]
 | 21 | [Housewife](https://open.spotify.com/track/5XL0u4OlkzjotTazxDzjNL) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 2:39 |
 | 22 | [Pay For My Drink](https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Southern Delicacy](https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2) | 3:50 |
 | 23 | [You Ain't Gotta Worry](https://open.spotify.com/track/2FPutcjGpvreg2cAOw2X5f) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Illustrations](https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW) | 4:09 |
-| 24 | [All Mine](https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [All Mine](https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa) | 3:28 |
-| 25 | [Death of a Black Girl](https://open.spotify.com/track/6SIYky2birhxaoD3EocVJK) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Death of a Black Girl](https://open.spotify.com/album/60xqp6M0V9taSTnnScMoDR) | 3:11 |
+| 24 | [Death of a Black Girl](https://open.spotify.com/track/6SIYky2birhxaoD3EocVJK) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Death of a Black Girl](https://open.spotify.com/album/60xqp6M0V9taSTnnScMoDR) | 3:11 |
+| 25 | [All Mine](https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [All Mine](https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa) | 3:28 |
 | 26 | [Take Me Higher](https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Southern Delicacy](https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2) | 3:00 |
-| 27 | [A Few Things](https://open.spotify.com/track/2OsQEM8BSFHky9SmDgmocL) | [Guapdad 4000](https://open.spotify.com/artist/0NcPKaSNIHAM2RfioH9vMT), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [A Few Things](https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv) | 3:21 |
-| 28 | [Fall](https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Illustrations](https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW) | 6:40 |
-| 29 | [Rescue](https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ) | [Nahree](https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [SAVE!](https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE) | 2:30 |
+| 27 | [Rescue](https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ) | [Nahree](https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [SAVE!](https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE) | 2:30 |
+| 28 | [A Few Things](https://open.spotify.com/track/2OsQEM8BSFHky9SmDgmocL) | [Guapdad 4000](https://open.spotify.com/artist/0NcPKaSNIHAM2RfioH9vMT), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [A Few Things](https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv) | 3:21 |
+| 29 | [Fall](https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Illustrations](https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW) | 6:40 |
 | 30 | [Alright](https://open.spotify.com/track/4HsA9X8NaDP3G1NkEL8xOQ) | [MC Lyte](https://open.spotify.com/artist/2ZbWlThDW0qSbI3hinpl0w), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [1 of 1](https://open.spotify.com/album/6brCUPL6IPmTwlesTAPDjj) | 3:44 |
 
-Snapshot ID: `azRJgAAAAAAp2AoatjBGK/7YJ0MuSYVs`
+Snapshot ID: `azWbAAAAAADOzygak5cuzwkyFtQL4wZm`

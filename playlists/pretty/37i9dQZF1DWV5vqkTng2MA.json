@@ -1,6 +1,6 @@
 {
   "description": "Make it new. Fresh takes on vintage soul, folk, blues, and roots rock. Cover: Marfa",
-  "num_followers": 429889,
+  "num_followers": 429894,
   "original_name": "the new retro",
   "owner": {
     "name": "Spotify",
@@ -231,18 +231,18 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "someone to you",
-        "url": "https://open.spotify.com/album/4WcXbD9aj2KAajoRnHK20p"
+        "name": "Staring at the Wall",
+        "url": "https://open.spotify.com/album/5tknEZvydcc1zkg5CWOcym"
       },
       "artists": [
         {
-          "name": "Macy Todd",
-          "url": "https://open.spotify.com/artist/36LLquZpLrRaGaMRivV2CD"
+          "name": "Norah Jones",
+          "url": "https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N"
         }
       ],
-      "duration_ms": 199091,
-      "name": "someone to you",
-      "url": "https://open.spotify.com/track/7uk0hE1Wa4QaFHzEbLPhwt"
+      "duration_ms": 271257,
+      "name": "Staring at the Wall",
+      "url": "https://open.spotify.com/track/1vaE2g2ECAPiSDve8ApSGm"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -275,18 +275,18 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Staring at the Wall",
-        "url": "https://open.spotify.com/album/5tknEZvydcc1zkg5CWOcym"
+        "name": "someone to you",
+        "url": "https://open.spotify.com/album/4WcXbD9aj2KAajoRnHK20p"
       },
       "artists": [
         {
-          "name": "Norah Jones",
-          "url": "https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N"
+          "name": "Macy Todd",
+          "url": "https://open.spotify.com/artist/36LLquZpLrRaGaMRivV2CD"
         }
       ],
-      "duration_ms": 271257,
-      "name": "Staring at the Wall",
-      "url": "https://open.spotify.com/track/1vaE2g2ECAPiSDve8ApSGm"
+      "duration_ms": 199091,
+      "name": "someone to you",
+      "url": "https://open.spotify.com/track/7uk0hE1Wa4QaFHzEbLPhwt"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -611,22 +611,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Madelyn",
-        "url": "https://open.spotify.com/album/2GxqnG8rJVHG18Bm27vpo0"
-      },
-      "artists": [
-        {
-          "name": "Anderson East",
-          "url": "https://open.spotify.com/artist/5q6z6GTth6lMbL9I8CAgby"
-        }
-      ],
-      "duration_ms": 195413,
-      "name": "Madelyn",
-      "url": "https://open.spotify.com/track/39ZpHwLpCFBDeLpOphQYLQ"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "Logan Ledger",
         "url": "https://open.spotify.com/album/6unbrJ83ygRGVgd6VeBfQD"
       },
@@ -639,6 +623,22 @@
       "duration_ms": 172480,
       "name": "(I\u2019m Gonna Get Over This) Some Day",
       "url": "https://open.spotify.com/track/2cLGgmjT7pQ4MhcwpdqA4E"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "Madelyn",
+        "url": "https://open.spotify.com/album/2GxqnG8rJVHG18Bm27vpo0"
+      },
+      "artists": [
+        {
+          "name": "Anderson East",
+          "url": "https://open.spotify.com/artist/5q6z6GTth6lMbL9I8CAgby"
+        }
+      ],
+      "duration_ms": 195413,
+      "name": "Madelyn",
+      "url": "https://open.spotify.com/track/39ZpHwLpCFBDeLpOphQYLQ"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Delilah",
-        "url": "https://open.spotify.com/album/2iOEBkiMCteCJExhYgVpXZ"
-      },
-      "artists": [
-        {
-          "name": "Anderson East",
-          "url": "https://open.spotify.com/artist/5q6z6GTth6lMbL9I8CAgby"
-        }
-      ],
-      "duration_ms": 221280,
-      "name": "Devil in Me",
-      "url": "https://open.spotify.com/track/3LcrBMmEejUO09Lrmyixzb"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "Sushi and Coca-Cola",
         "url": "https://open.spotify.com/album/3QSjD8VyfUBGICacKVLzk4"
       },
@@ -723,6 +707,22 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
+        "name": "Delilah",
+        "url": "https://open.spotify.com/album/2iOEBkiMCteCJExhYgVpXZ"
+      },
+      "artists": [
+        {
+          "name": "Anderson East",
+          "url": "https://open.spotify.com/artist/5q6z6GTth6lMbL9I8CAgby"
+        }
+      ],
+      "duration_ms": 221280,
+      "name": "Devil in Me",
+      "url": "https://open.spotify.com/track/3LcrBMmEejUO09Lrmyixzb"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
         "name": "Songs About You",
         "url": "https://open.spotify.com/album/4fjThpTcrlhAbO8o50vMFc"
       },
@@ -735,6 +735,22 @@
       "duration_ms": 217099,
       "name": "Songs About You",
       "url": "https://open.spotify.com/track/2Q2r9GPlQF6d9WdrPDKUtV"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "CLAIM",
+        "url": "https://open.spotify.com/album/0pnpObbo9YZxQ9MzZ1A2Br"
+      },
+      "artists": [
+        {
+          "name": "Jesper Munk",
+          "url": "https://open.spotify.com/artist/7lS8dsCoC7M6QbNp3MRpmw"
+        }
+      ],
+      "duration_ms": 215853,
+      "name": "Morning Coffee",
+      "url": "https://open.spotify.com/track/5JChez1hix3cio2LrHgScq"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -767,22 +783,6 @@
       "duration_ms": 289313,
       "name": "Take It As It Is",
       "url": "https://open.spotify.com/track/1exBcwZfWI6lafCCDtauBp"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
-        "name": "CLAIM",
-        "url": "https://open.spotify.com/album/0pnpObbo9YZxQ9MzZ1A2Br"
-      },
-      "artists": [
-        {
-          "name": "Jesper Munk",
-          "url": "https://open.spotify.com/artist/7lS8dsCoC7M6QbNp3MRpmw"
-        }
-      ],
-      "duration_ms": 215853,
-      "name": "Morning Coffee",
-      "url": "https://open.spotify.com/track/5JChez1hix3cio2LrHgScq"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -871,6 +871,22 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
+        "name": "Good Together",
+        "url": "https://open.spotify.com/album/0h5oGdKMLQchyJljb7Q0Qk"
+      },
+      "artists": [
+        {
+          "name": "Lake Street Dive",
+          "url": "https://open.spotify.com/artist/3nuc29fYGlQbIrwh4yrNWd"
+        }
+      ],
+      "duration_ms": 201045,
+      "name": "Good Together",
+      "url": "https://open.spotify.com/track/1WhKc5DGuabpiPgZ9c375T"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
         "name": "Moonlit Breakers (feat. Dijon)",
         "url": "https://open.spotify.com/album/2wnS7uImW9YKItsZ0cyTxD"
       },
@@ -887,22 +903,6 @@
       "duration_ms": 234681,
       "name": "Moonlit Breakers (feat. Dijon)",
       "url": "https://open.spotify.com/track/2eROz9rnZZAX3xAcN2fhNP"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
-        "name": "Good Together",
-        "url": "https://open.spotify.com/album/0h5oGdKMLQchyJljb7Q0Qk"
-      },
-      "artists": [
-        {
-          "name": "Lake Street Dive",
-          "url": "https://open.spotify.com/artist/3nuc29fYGlQbIrwh4yrNWd"
-        }
-      ],
-      "duration_ms": 201045,
-      "name": "Good Together",
-      "url": "https://open.spotify.com/track/1WhKc5DGuabpiPgZ9c375T"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -959,22 +959,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Act I",
-        "url": "https://open.spotify.com/album/7tJwgD3IbrgdlNNfv2nE1R"
-      },
-      "artists": [
-        {
-          "name": "Kashus Culpepper",
-          "url": "https://open.spotify.com/artist/2MPe4h9blynt1CfCkMku6j"
-        }
-      ],
-      "duration_ms": 192463,
-      "name": "Stay",
-      "url": "https://open.spotify.com/track/353A1eattWX5QjVnE5yd5X"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "Landfill Poetry",
         "url": "https://open.spotify.com/album/0FQC88MBO0njsv7tnfBTI3"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 257522,
       "name": "Hay Hay Hay",
       "url": "https://open.spotify.com/track/6VHLbJATDyuk4w4dWbe4aC"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "Act I",
+        "url": "https://open.spotify.com/album/7tJwgD3IbrgdlNNfv2nE1R"
+      },
+      "artists": [
+        {
+          "name": "Kashus Culpepper",
+          "url": "https://open.spotify.com/artist/2MPe4h9blynt1CfCkMku6j"
+        }
+      ],
+      "duration_ms": 192463,
+      "name": "Stay",
+      "url": "https://open.spotify.com/track/353A1eattWX5QjVnE5yd5X"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Free Again",
-        "url": "https://open.spotify.com/album/7DEAG8vu1hH69Uumg8qsAs"
-      },
-      "artists": [
-        {
-          "name": "Sam Burton",
-          "url": "https://open.spotify.com/artist/38uF92nRI3YmOAeocf4D6J"
-        }
-      ],
-      "duration_ms": 232104,
-      "name": "Free Again",
-      "url": "https://open.spotify.com/track/0baB7MojwdkkJE69tF5Kjw"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "The People's House (with The War And Treaty)",
         "url": "https://open.spotify.com/album/0sW2pBU8D2VwVcOQXEYfqA"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 265846,
       "name": "The People's House (with The War And Treaty)",
       "url": "https://open.spotify.com/track/77XBtOgLzi7mdSMFPvJqM9"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "Free Again",
+        "url": "https://open.spotify.com/album/7DEAG8vu1hH69Uumg8qsAs"
+      },
+      "artists": [
+        {
+          "name": "Sam Burton",
+          "url": "https://open.spotify.com/artist/38uF92nRI3YmOAeocf4D6J"
+        }
+      ],
+      "duration_ms": 232104,
+      "name": "Free Again",
+      "url": "https://open.spotify.com/track/0baB7MojwdkkJE69tF5Kjw"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "Tetris",
-        "url": "https://open.spotify.com/album/5k6k7smqMIAQt78wLhV4El"
-      },
-      "artists": [
-        {
-          "name": "Meg McRee",
-          "url": "https://open.spotify.com/artist/2XXRe7XAVLJZUUOjlEdssy"
-        }
-      ],
-      "duration_ms": 197000,
-      "name": "Tetris",
-      "url": "https://open.spotify.com/track/5InHPth2cbafb1CLzx904x"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "Darlin'",
         "url": "https://open.spotify.com/album/0OytsWs4ItvGyNP9hbBkcI"
       },
@@ -1311,6 +1295,22 @@
       "duration_ms": 178626,
       "name": "Darlin\u2019",
       "url": "https://open.spotify.com/track/74XIo9SlfPvxTh2dFM8Uq1"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "Tetris",
+        "url": "https://open.spotify.com/album/5k6k7smqMIAQt78wLhV4El"
+      },
+      "artists": [
+        {
+          "name": "Meg McRee",
+          "url": "https://open.spotify.com/artist/2XXRe7XAVLJZUUOjlEdssy"
+        }
+      ],
+      "duration_ms": 197000,
+      "name": "Tetris",
+      "url": "https://open.spotify.com/track/5InHPth2cbafb1CLzx904x"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "We Can Always Come Back To This (Music From The Series This Is Us)",
-        "url": "https://open.spotify.com/album/3toZNs0m6NgYQS6fN80ACN"
-      },
-      "artists": [
-        {
-          "name": "Brian Tyree Henry",
-          "url": "https://open.spotify.com/artist/2dovDW77FbEJm18yuZ92cK"
-        }
-      ],
-      "duration_ms": 254329,
-      "name": "We Can Always Come Back To This",
-      "url": "https://open.spotify.com/track/20rztDEfgrFOuHDhAeVDt3"
-    },
-    {
-      "added_at": "2026-11-20 05:01:38",
-      "album": {
         "name": "Reelin'",
         "url": "https://open.spotify.com/album/03Mo7DOvoSR7GUcLE0w52C"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 208250,
       "name": "Reelin'",
       "url": "https://open.spotify.com/track/6PbIRZxg5wqwqngBSXsP0y"
+    },
+    {
+      "added_at": "2026-11-20 05:01:38",
+      "album": {
+        "name": "We Can Always Come Back To This (Music From The Series This Is Us)",
+        "url": "https://open.spotify.com/album/3toZNs0m6NgYQS6fN80ACN"
+      },
+      "artists": [
+        {
+          "name": "Brian Tyree Henry",
+          "url": "https://open.spotify.com/artist/2dovDW77FbEJm18yuZ92cK"
+        }
+      ],
+      "duration_ms": 254329,
+      "name": "We Can Always Come Back To This",
+      "url": "https://open.spotify.com/track/20rztDEfgrFOuHDhAeVDt3"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -1523,22 +1523,18 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "I'll Be Your Fool (feat. The McCrary Sisters)",
-        "url": "https://open.spotify.com/album/0LOwGeTAFeD4qSFXr4pKf8"
+        "name": "What You Don't Do",
+        "url": "https://open.spotify.com/album/54lLC6rMU62oNOYyyzUEVF"
       },
       "artists": [
         {
-          "name": "Josh Farrow",
-          "url": "https://open.spotify.com/artist/0qPDkDToiabkQi2YhNFt4d"
-        },
-        {
-          "name": "The McCrary Sisters",
-          "url": "https://open.spotify.com/artist/2YXGrg4YP1eBA4bLPTP5lq"
+          "name": "Lianne La Havas",
+          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
         }
       ],
-      "duration_ms": 215986,
-      "name": "I'll Be Your Fool (feat. The McCrary Sisters)",
-      "url": "https://open.spotify.com/track/43zk0iEDzsjOBOzJmEx6Nv"
+      "duration_ms": 220586,
+      "name": "What You Don't Do",
+      "url": "https://open.spotify.com/track/2txZKGnh75sFb3FFnuwjgF"
     },
     {
       "added_at": "2026-11-20 05:01:38",
@@ -1559,18 +1555,22 @@
     {
       "added_at": "2026-11-20 05:01:38",
       "album": {
-        "name": "What You Don't Do",
-        "url": "https://open.spotify.com/album/54lLC6rMU62oNOYyyzUEVF"
+        "name": "I'll Be Your Fool (feat. The McCrary Sisters)",
+        "url": "https://open.spotify.com/album/0LOwGeTAFeD4qSFXr4pKf8"
       },
       "artists": [
         {
-          "name": "Lianne La Havas",
-          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
+          "name": "Josh Farrow",
+          "url": "https://open.spotify.com/artist/0qPDkDToiabkQi2YhNFt4d"
+        },
+        {
+          "name": "The McCrary Sisters",
+          "url": "https://open.spotify.com/artist/2YXGrg4YP1eBA4bLPTP5lq"
         }
       ],
-      "duration_ms": 220586,
-      "name": "What You Don't Do",
-      "url": "https://open.spotify.com/track/2txZKGnh75sFb3FFnuwjgF"
+      "duration_ms": 215986,
+      "name": "I'll Be Your Fool (feat. The McCrary Sisters)",
+      "url": "https://open.spotify.com/track/43zk0iEDzsjOBOzJmEx6Nv"
     },
     {
       "added_at": "2026-11-20 05:01:38",

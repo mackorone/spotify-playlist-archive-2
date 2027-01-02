@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: テレビ大陸音頭 TV TAIRIKU ONDO
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,677 likes - 100 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,687 likes - 100 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 | 99 | [迷惑をあなたに](https://open.spotify.com/track/3FHXuLnLf6skxHqBLQxRjS) | [ノトロマンス](https://open.spotify.com/artist/5ODhXktL0f4HOQeXyDbxfO) | [the great hobby](https://open.spotify.com/album/3ikfiATANWRmClpnIiXG9d) | 3:10 |
 | 100 | [つん](https://open.spotify.com/track/2v6VSrfu9UPwyF6WOvT0sl) | [みらん](https://open.spotify.com/artist/2yfpy1pbfniKZ3I4rMjKnX) | [つん](https://open.spotify.com/album/74aV9oaUCBo0YWItOWUCuX) | 2:38 |
 
-Snapshot ID: `AAAAAKnuv0rPUpKY74DxWjOo1YDLsyjZ`
+Snapshot ID: `AAAAADnW/TCEsZE/iB2V30B6Zcz2BdEm`

@@ -1,18 +1,18 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 50398,
+  "num_followers": 50404,
   "original_name": "This Is La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAACdijytBDN3r8qK7YwcVb0W",
+  "snapshot_id": "azWbAAAAAAB1PRxTBj2Es8KwjKFQfbF8",
   "tracks": [
     {
       "added_at": null,
       "album": {
-        "name": "De Aqu\u00ed Pal Real",
-        "url": "https://open.spotify.com/album/6XUS7DX5FZD6gGN2uaCdVk"
+        "name": "De Aqu\u00ed Pa'l Real",
+        "url": "https://open.spotify.com/album/0JdVLsrQshSvoWiPSW6M8D"
       },
       "artists": [
         {
@@ -22,7 +22,7 @@
       ],
       "duration_ms": 183933,
       "name": "Algo Oficial",
-      "url": "https://open.spotify.com/track/4GuQY57gbi7DEgc2AJoyBh"
+      "url": "https://open.spotify.com/track/3jsFqBP0XmFtybEqaB2MVe"
     },
     {
       "added_at": null,
@@ -419,8 +419,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mayor de Edad",
-        "url": "https://open.spotify.com/album/24wgUlFCUqnyaZzjZAxbic"
+        "name": "Medio Siglo",
+        "url": "https://open.spotify.com/album/5DWuNwCOHBE61d2owmCv1R"
       },
       "artists": [
         {
@@ -428,25 +428,9 @@
           "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
         }
       ],
-      "duration_ms": 239837,
+      "duration_ms": 239666,
       "name": "Mayor de Edad",
-      "url": "https://open.spotify.com/track/5P4FXbpd632sEdxCHAhBnU"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "35 Aniversario",
-        "url": "https://open.spotify.com/album/5qvNbTZEJ48abjhoGHikA9"
-      },
-      "artists": [
-        {
-          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
-          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
-        }
-      ],
-      "duration_ms": 184986,
-      "name": "Qu\u00e9 Voy Hacer para Olvidarte",
-      "url": "https://open.spotify.com/track/76MEP7F83IjuWJLi1L7keD"
+      "url": "https://open.spotify.com/track/7koq8V24Ju3EJKdSKlrna7"
     },
     {
       "added_at": null,
@@ -471,6 +455,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "De Aqu\u00ed Pa'l Real",
+        "url": "https://open.spotify.com/album/0JdVLsrQshSvoWiPSW6M8D"
+      },
+      "artists": [
+        {
+          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
+          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
+        }
+      ],
+      "duration_ms": 246746,
+      "name": "Sin Permiso Para Amarte",
+      "url": "https://open.spotify.com/track/3Dd6c1FZDaxvoPfPRLyhBa"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Nuestra Colecci\u00f3n de Oro",
         "url": "https://open.spotify.com/album/3NLVLDgR1CFQwCf1lBb0Je"
       },
@@ -487,6 +487,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "35 Aniversario",
+        "url": "https://open.spotify.com/album/5qvNbTZEJ48abjhoGHikA9"
+      },
+      "artists": [
+        {
+          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
+          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
+        }
+      ],
+      "duration_ms": 184986,
+      "name": "Qu\u00e9 Voy Hacer para Olvidarte",
+      "url": "https://open.spotify.com/track/76MEP7F83IjuWJLi1L7keD"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Arriba Sinaloa: Las Mejores Voces De Banda Sinaloense",
         "url": "https://open.spotify.com/album/0KWZFuJ6Ye5QP1eHveu60F"
       },
@@ -499,22 +515,6 @@
       "duration_ms": 226866,
       "name": "La Original",
       "url": "https://open.spotify.com/track/3bb3PqcfIPpLgAJ62rL2eB"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "De Aqu\u00ed Pa'l Real",
-        "url": "https://open.spotify.com/album/0JdVLsrQshSvoWiPSW6M8D"
-      },
-      "artists": [
-        {
-          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
-          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
-        }
-      ],
-      "duration_ms": 246746,
-      "name": "Sin Permiso Para Amarte",
-      "url": "https://open.spotify.com/track/3Dd6c1FZDaxvoPfPRLyhBa"
     },
     {
       "added_at": null,

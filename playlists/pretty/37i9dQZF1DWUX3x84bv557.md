@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUX3x84bv557.md) - [plain]
 
 > Frisse Nederlandse pop\. Cover: Miss Montreal
 
-[Spotify](https://open.spotify.com/user/spotify) - 245,541 likes - 100 songs - 4 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 245,545 likes - 100 songs - 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUX3x84bv557.md) - [plain]
 | 4 | [Iemand Om Me Heen](https://open.spotify.com/track/6wVJJqgF9ffhoBUzfUpvs7) | [Brace](https://open.spotify.com/artist/2eHZ1Vns5972fZNdhnjopG) | [Iemand Om Me Heen](https://open.spotify.com/album/1hZvtYbHEeC8sHikgmrX5W) | 2:46 |
 | 5 | [Afscheid Nemen Bestaat Niet \- Live in de Ziggo Dome 2026](https://open.spotify.com/track/10NLZzHb1P7TLBpcX9ejXb) | [Yves Berendse](https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F) | [Live in de Ziggo Dome 2026](https://open.spotify.com/album/4Wa2RMBr3l2DzMcH6fIxn8) | 3:52 |
 | 6 | [Mama’s Boy](https://open.spotify.com/track/1IvSecMshkWk1khhk0OTiH) | [Zoë Tauran](https://open.spotify.com/artist/5fg02ZNJViLdPyxJnRdcsi) | [Mama’s Boy](https://open.spotify.com/album/7en0My7lsVzWxdbNkfnYoP) | 2:41 |
-| 7 | [voor altijd in mij.](https://open.spotify.com/track/7vOAOlzAZ4FUDGANpK5sOh) | [Yuki Kempees](https://open.spotify.com/artist/56Jq2BwfHlkLfRBadczzmr) | [voor altijd in mij.](https://open.spotify.com/album/5vU9BBzXWGVHOnLj8HvnOf) | 3:06 |
+| 7 | [voor altijd in mij.](https://open.spotify.com/track/7vOAOlzAZ4FUDGANpK5sOh) | [Yuki Kempees](https://open.spotify.com/artist/612yT1I01LbUQMbc1kU9yw) | [voor altijd in mij.](https://open.spotify.com/album/5vU9BBzXWGVHOnLj8HvnOf) | 3:06 |
 | 8 | [Heb Ik Vandaag Al Gezegd Dat Ik Van Je Hou](https://open.spotify.com/track/5IwAnQS7jY3EPB1zvZEmXL) | [Glenn Palm](https://open.spotify.com/artist/4acmXsmHRrMeHSkPTh1msf), [Yves Berendse](https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F), [Nick Schilder](https://open.spotify.com/artist/4pbY2GIsT2jDoVxKqNQcpu) | [Sing With Me \(Aflevering 4\)](https://open.spotify.com/album/0dRtQZx2OV91SHjqGdT6Oo) | 2:41 |
 | 9 | [Alles Wat Ik Weet](https://open.spotify.com/track/6LhqF0ZTwXV9gYm724Cnpo) | [Amèl](https://open.spotify.com/artist/2dl0KJ2w556Fc4IdSqyECG), [Big2](https://open.spotify.com/artist/3B1Z5CuKo6kA4NzitgWwWV) | [Alles Wat Ik Weet](https://open.spotify.com/album/19qwZ2aQZr6rqoGpECwDHZ) | 2:25 |
 | 10 | [Laat Haar Gaan](https://open.spotify.com/track/4PRG0H4K1mwRGcaOOq39uT) | [Sabien](https://open.spotify.com/artist/5crEEdqLKMj9sfD2vdeo5o) | [Blijf Bij Mij](https://open.spotify.com/album/6I03uyttbMLbqNygx2QRYv) | 3:10 |

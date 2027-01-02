@@ -1,6 +1,6 @@
 {
   "description": "The best new and classic South African Rock. Cover: Vreemd",
-  "num_followers": 29171,
+  "num_followers": 29178,
   "original_name": "SA Rock ",
   "owner": {
     "name": "Spotify",
@@ -193,42 +193,6 @@
       "url": "https://open.spotify.com/track/0CYKkA90kXsGRV5xLrWX6L"
     },
     {
-      "added_at": "2026-11-13 06:35:25",
-      "album": {
-        "name": "Make Me Believe",
-        "url": "https://open.spotify.com/album/3HZr1ltoGVr0Pb7ebclPsi"
-      },
-      "artists": [
-        {
-          "name": "RICKY",
-          "url": "https://open.spotify.com/artist/1vsGHYgsUeGCF5SiR1Ghnj"
-        }
-      ],
-      "duration_ms": 180527,
-      "name": "Make Me Believe",
-      "url": "https://open.spotify.com/track/2BLc8yO5Rf6233hFynzg3y"
-    },
-    {
-      "added_at": "2026-12-10 22:00:26",
-      "album": {
-        "name": "Blood Orange - 6 Irritating variations in Psychedelic Blues",
-        "url": "https://open.spotify.com/album/2lJmjsUuI60XJzR35aRObq"
-      },
-      "artists": [
-        {
-          "name": "Reverend Beat-Man",
-          "url": "https://open.spotify.com/artist/0QadvhbAld0b6jk5ei3b5S"
-        },
-        {
-          "name": "Bye Beneco",
-          "url": "https://open.spotify.com/artist/3kMHWNlRYrb3c6NpmP8EQh"
-        }
-      ],
-      "duration_ms": 247080,
-      "name": "A Date With Myself",
-      "url": "https://open.spotify.com/track/4pGeeJPxrPNDAcZqp5FAKk"
-    },
-    {
       "added_at": "2026-08-27 22:01:29",
       "album": {
         "name": "Hoe Nou?",
@@ -251,6 +215,42 @@
       "duration_ms": 179002,
       "name": "Hoe Nou?",
       "url": "https://open.spotify.com/track/5woFmhSriTtpjYcaho6Ici"
+    },
+    {
+      "added_at": "2026-12-10 22:00:26",
+      "album": {
+        "name": "Blood Orange - 6 Irritating variations in Psychedelic Blues",
+        "url": "https://open.spotify.com/album/2lJmjsUuI60XJzR35aRObq"
+      },
+      "artists": [
+        {
+          "name": "Reverend Beat-Man",
+          "url": "https://open.spotify.com/artist/0QadvhbAld0b6jk5ei3b5S"
+        },
+        {
+          "name": "Bye Beneco",
+          "url": "https://open.spotify.com/artist/3kMHWNlRYrb3c6NpmP8EQh"
+        }
+      ],
+      "duration_ms": 247080,
+      "name": "A Date With Myself",
+      "url": "https://open.spotify.com/track/4pGeeJPxrPNDAcZqp5FAKk"
+    },
+    {
+      "added_at": "2026-11-13 06:35:25",
+      "album": {
+        "name": "Make Me Believe",
+        "url": "https://open.spotify.com/album/3HZr1ltoGVr0Pb7ebclPsi"
+      },
+      "artists": [
+        {
+          "name": "RICKY",
+          "url": "https://open.spotify.com/artist/1vsGHYgsUeGCF5SiR1Ghnj"
+        }
+      ],
+      "duration_ms": 180527,
+      "name": "Make Me Believe",
+      "url": "https://open.spotify.com/track/2BLc8yO5Rf6233hFynzg3y"
     },
     {
       "added_at": "2026-12-03 22:00:16",
@@ -305,24 +305,20 @@
       "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
     },
     {
-      "added_at": "2026-08-27 22:01:29",
+      "added_at": "2026-11-13 06:35:25",
       "album": {
-        "name": "Vanfokkingtasties Akoesties",
-        "url": "https://open.spotify.com/album/4OaB5LtEhBtOBycsi2a5BH"
+        "name": "Vlugteling",
+        "url": "https://open.spotify.com/album/6bmbl1gbnzMfYDqSRiUNuj"
       },
       "artists": [
         {
-          "name": "Vanfokkingtasties",
-          "url": "https://open.spotify.com/artist/27JfNPJM3KuEAK7AWH6fHD"
-        },
-        {
-          "name": "Fokofpolisiekar",
-          "url": "https://open.spotify.com/artist/7JL8PgOQe05PjPZtwBfR8x"
+          "name": "Die Heuwels Fantasties",
+          "url": "https://open.spotify.com/artist/0FrkoXLOCHCWfMXw10Apxb"
         }
       ],
-      "duration_ms": 210520,
-      "name": "Dagdronk",
-      "url": "https://open.spotify.com/track/7MaLgpnWJbSYO4LhS2k0ex"
+      "duration_ms": 228771,
+      "name": "Vlugteling",
+      "url": "https://open.spotify.com/track/6rhIzSp4KslsMpEUtTLgdj"
     },
     {
       "added_at": "2026-12-03 22:00:16",
@@ -341,20 +337,24 @@
       "url": "https://open.spotify.com/track/6fYgcG1G63KpfaL3SU8tA9"
     },
     {
-      "added_at": "2026-11-13 06:35:25",
+      "added_at": "2026-08-27 22:01:29",
       "album": {
-        "name": "Vlugteling",
-        "url": "https://open.spotify.com/album/6bmbl1gbnzMfYDqSRiUNuj"
+        "name": "Vanfokkingtasties Akoesties",
+        "url": "https://open.spotify.com/album/4OaB5LtEhBtOBycsi2a5BH"
       },
       "artists": [
         {
-          "name": "Die Heuwels Fantasties",
-          "url": "https://open.spotify.com/artist/0FrkoXLOCHCWfMXw10Apxb"
+          "name": "Vanfokkingtasties",
+          "url": "https://open.spotify.com/artist/27JfNPJM3KuEAK7AWH6fHD"
+        },
+        {
+          "name": "Fokofpolisiekar",
+          "url": "https://open.spotify.com/artist/7JL8PgOQe05PjPZtwBfR8x"
         }
       ],
-      "duration_ms": 228771,
-      "name": "Vlugteling",
-      "url": "https://open.spotify.com/track/6rhIzSp4KslsMpEUtTLgdj"
+      "duration_ms": 210520,
+      "name": "Dagdronk",
+      "url": "https://open.spotify.com/track/7MaLgpnWJbSYO4LhS2k0ex"
     },
     {
       "added_at": "2026-11-26 22:00:29",
@@ -423,6 +423,22 @@
     {
       "added_at": "2026-08-27 22:01:29",
       "album": {
+        "name": "Hello Crazy World -10th Anniversary Special",
+        "url": "https://open.spotify.com/album/5f9Nran4TZNkU6A3GNtE34"
+      },
+      "artists": [
+        {
+          "name": "Prime Circle",
+          "url": "https://open.spotify.com/artist/2ZVouz4dTMifmRDJLVfySB"
+        }
+      ],
+      "duration_ms": 222666,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/79EZCPwVxh2E6NFBMJt90c"
+    },
+    {
+      "added_at": "2026-08-27 22:01:29",
+      "album": {
         "name": "Gatvol",
         "url": "https://open.spotify.com/album/5E7TdN3L8hkXbusyHFlbKI"
       },
@@ -439,22 +455,6 @@
       "duration_ms": 166031,
       "name": "Gatvol",
       "url": "https://open.spotify.com/track/07uTj3wCEQf5d1K34KZh8P"
-    },
-    {
-      "added_at": "2026-08-27 22:01:29",
-      "album": {
-        "name": "Hello Crazy World -10th Anniversary Special",
-        "url": "https://open.spotify.com/album/5f9Nran4TZNkU6A3GNtE34"
-      },
-      "artists": [
-        {
-          "name": "Prime Circle",
-          "url": "https://open.spotify.com/artist/2ZVouz4dTMifmRDJLVfySB"
-        }
-      ],
-      "duration_ms": 222666,
-      "name": "Hello",
-      "url": "https://open.spotify.com/track/79EZCPwVxh2E6NFBMJt90c"
     },
     {
       "added_at": "2026-11-26 22:00:29",
@@ -617,38 +617,6 @@
       "url": "https://open.spotify.com/track/271svPyW4FFl01FgHOzLQE"
     },
     {
-      "added_at": "2026-09-24 22:01:39",
-      "album": {
-        "name": "Sweef",
-        "url": "https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1"
-      },
-      "artists": [
-        {
-          "name": "GSTRiNG",
-          "url": "https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5"
-        }
-      ],
-      "duration_ms": 205032,
-      "name": "Sweef",
-      "url": "https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24"
-    },
-    {
-      "added_at": "2026-12-03 22:00:16",
-      "album": {
-        "name": "Verwag",
-        "url": "https://open.spotify.com/album/1Joq6pbiJBQh0OwsqDiXdI"
-      },
-      "artists": [
-        {
-          "name": "Tot Stilstand",
-          "url": "https://open.spotify.com/artist/7DLmVHAVKRMGZuA1KEk11S"
-        }
-      ],
-      "duration_ms": 202894,
-      "name": "Verwag",
-      "url": "https://open.spotify.com/track/13xa30KT5OsWNeUlBpeEhK"
-    },
-    {
       "added_at": "2026-08-27 22:01:29",
       "album": {
         "name": "Nagmerries (Bye Bye Baby)",
@@ -667,6 +635,38 @@
     {
       "added_at": "2026-12-03 22:00:16",
       "album": {
+        "name": "Verwag",
+        "url": "https://open.spotify.com/album/1Joq6pbiJBQh0OwsqDiXdI"
+      },
+      "artists": [
+        {
+          "name": "Tot Stilstand",
+          "url": "https://open.spotify.com/artist/7DLmVHAVKRMGZuA1KEk11S"
+        }
+      ],
+      "duration_ms": 202894,
+      "name": "Verwag",
+      "url": "https://open.spotify.com/track/13xa30KT5OsWNeUlBpeEhK"
+    },
+    {
+      "added_at": "2026-09-24 22:01:39",
+      "album": {
+        "name": "Sweef",
+        "url": "https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1"
+      },
+      "artists": [
+        {
+          "name": "GSTRiNG",
+          "url": "https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5"
+        }
+      ],
+      "duration_ms": 205032,
+      "name": "Sweef",
+      "url": "https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24"
+    },
+    {
+      "added_at": "2026-12-03 22:00:16",
+      "album": {
         "name": "Kruispad",
         "url": "https://open.spotify.com/album/4AcQbCsXHEqxN8DdevvjbS"
       },
@@ -679,22 +679,6 @@
       "duration_ms": 371202,
       "name": "Kruispad",
       "url": "https://open.spotify.com/track/16WvxcWwG3Op0hIclKRLrO"
-    },
-    {
-      "added_at": "2026-10-16 08:01:36",
-      "album": {
-        "name": "Kleiner",
-        "url": "https://open.spotify.com/album/1LYVEZzgNtSpZKK4k4xOnS"
-      },
-      "artists": [
-        {
-          "name": "Spoegwolf",
-          "url": "https://open.spotify.com/artist/6o4TnAxiqaQfZMLl55NFdn"
-        }
-      ],
-      "duration_ms": 193413,
-      "name": "Die Re\u00ebnmasjien",
-      "url": "https://open.spotify.com/track/15zECs6Gbi1MFSKdxEUZ1F"
     },
     {
       "added_at": "2026-08-27 22:01:29",
@@ -711,6 +695,22 @@
       "duration_ms": 233200,
       "name": "Blue Eyes",
       "url": "https://open.spotify.com/track/7DirY6NZx5zbsNChNHUZNb"
+    },
+    {
+      "added_at": "2026-10-16 08:01:36",
+      "album": {
+        "name": "Kleiner",
+        "url": "https://open.spotify.com/album/1LYVEZzgNtSpZKK4k4xOnS"
+      },
+      "artists": [
+        {
+          "name": "Spoegwolf",
+          "url": "https://open.spotify.com/artist/6o4TnAxiqaQfZMLl55NFdn"
+        }
+      ],
+      "duration_ms": 193413,
+      "name": "Die Re\u00ebnmasjien",
+      "url": "https://open.spotify.com/track/15zECs6Gbi1MFSKdxEUZ1F"
     },
     {
       "added_at": "2026-11-13 06:35:25",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-08-27 22:01:29",
       "album": {
-        "name": "Pose",
-        "url": "https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY"
-      },
-      "artists": [
-        {
-          "name": "Blush",
-          "url": "https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F"
-        }
-      ],
-      "duration_ms": 202887,
-      "name": "Pose",
-      "url": "https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2"
-    },
-    {
-      "added_at": "2026-08-27 22:01:29",
-      "album": {
         "name": "Stellies (feat. Rooksein)",
         "url": "https://open.spotify.com/album/7yIBnPs996KLu8Sx48GtAK"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 167727,
       "name": "Stellies (feat. Rooksein)",
       "url": "https://open.spotify.com/track/5gwdkMm5nxMXUilAEADX76"
+    },
+    {
+      "added_at": "2026-08-27 22:01:29",
+      "album": {
+        "name": "Pose",
+        "url": "https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY"
+      },
+      "artists": [
+        {
+          "name": "Blush",
+          "url": "https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F"
+        }
+      ],
+      "duration_ms": 202887,
+      "name": "Pose",
+      "url": "https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2"
     },
     {
       "added_at": "2026-11-13 06:35:25",

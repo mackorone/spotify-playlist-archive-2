@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Ayla Çelik
 
-864 songs - 1 day 20 hr 9 min
+865 songs - 1 day 20 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -723,6 +723,7 @@
 | [Uçurumlar](https://open.spotify.com/track/6yORKL9Z81FgAKhES34xmG) | [Ceren Sagu](https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX) | [Uçurumlar](https://open.spotify.com/album/3OD01SSLj7ve2GLSBjRHzj) | 2:11 | 2026-01-12 | 2026-02-27 |
 | [Vakitsiz Geldin](https://open.spotify.com/track/4sXE51Fg8kmWLzoi9cXvun) | [Ebru Gündeş](https://open.spotify.com/artist/5AboYJAlMb9FGadTTDKRoN) | [Aşığım Hâlâ](https://open.spotify.com/album/26zTtSG5cpSRvIS7ibxG0O) | 3:41 | 2024-06-27 | 2024-11-11 |
 | [Vaktimiz Dar Sevgilim](https://open.spotify.com/track/61J7Zh1Nj0vCive6SKdy7O) | [Bengü Beker](https://open.spotify.com/artist/3D1JNJeLVPBmwhCbyqlTHW) | [Bir Yol Bu](https://open.spotify.com/album/2OAJgY6y0u5IIRJES9mP03) | 4:54 | 2025-05-15 | 2025-08-20 |
+| [Vallahi](https://open.spotify.com/track/3CbvgpZzKd8Ws5LNFZJNTW) | [Mehmet Elmas](https://open.spotify.com/artist/10BA29Asr9YbvkcBFJixDb), [Yener Çevik](https://open.spotify.com/artist/5rBUMBV7L6zPsEKnlgiOm9) | [Vallahi](https://open.spotify.com/album/6StmV9rtvLQ444518DOwwV) | 2:09 | 2026-12-29 |  |
 | [vasiyet](https://open.spotify.com/track/738T9j1VjSGY8JTyWcgYYT) | [wayb](https://open.spotify.com/artist/29gpTAlwRTTA0LPefQr22Y), [Afra](https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9) | [vasiyet](https://open.spotify.com/album/40gQ8mCkyXMnPXFvgNLDlh) | 2:41 | 2026-12-22 |  |
 | [Vay](https://open.spotify.com/track/6j9GkmIC8yTqovupNVYOKU) | [Selin Sümbültepe](https://open.spotify.com/artist/0KmKUL5Vh4hWu4y94z4L2l) | [Vay](https://open.spotify.com/album/1UDtrI9k7CGQ921YMPNaYA) | 3:48 | 2026-11-17 | 2026-12-01 |
 | [Vazgeçemem](https://open.spotify.com/track/0CMXBZFcJZkqCpTVnGsiod) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY), [Azer Bülbül](https://open.spotify.com/artist/2E7qpjo4NUBhV8tEUdPVkJ) | [Vazgeçemem](https://open.spotify.com/album/665aKvT1hmIZ3ixjNNa0T1) | 3:58 | 2025-12-18 | 2026-02-21 |
@@ -866,7 +867,7 @@
 | [Şehir Uyumaz](https://open.spotify.com/track/5neDaxItqF4c3BLDmrwcN6) | [Güneş](https://open.spotify.com/artist/0L3wrFI3QcbXAvFL7IaPQX) | [Şehir Uyumaz](https://open.spotify.com/album/65WTiIQ7hpECDFr2r239C9) | 2:26 | 2024-11-28 | 2024-12-20 |
 | [Şerbetli](https://open.spotify.com/track/0tUu5krJnjTs3ebdeHP3uL) | [Tarkan](https://open.spotify.com/artist/2yMN0IP20GOaN6q0p0zL5k) | [Kuantum 51](https://open.spotify.com/album/7jra0F6rSOJ36HIsTmwFfC) | 3:14 | 2024-06-27 | 2026-04-10 |
 | [Şikayetim Var](https://open.spotify.com/track/7onYzrrFm0IKK8XueTNDxH) | [Demet Sağıroğlu](https://open.spotify.com/artist/1JezmRKWjau6fQtfotfhZY), [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Şikayetim Var](https://open.spotify.com/album/3jIfiKKxGNdtCv8ZDsdEey) | 3:37 | 2026-11-03 | 2026-11-25 |
-| [Şimdi O Gitti](https://open.spotify.com/track/6u0XU6T2Nm1tLfUpzGjHuN) | [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp), [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC) | [Şimdi O Gitti](https://open.spotify.com/album/5mpTolfGTag27ejG3AYESu) | 2:26 | 2025-09-04 |  |
+| [Şimdi O Gitti](https://open.spotify.com/track/6u0XU6T2Nm1tLfUpzGjHuN) | [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp), [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC) | [Şimdi O Gitti](https://open.spotify.com/album/5mpTolfGTag27ejG3AYESu) | 2:26 | 2025-09-04 | 2027-01-02 |
 | [ŞIP](https://open.spotify.com/track/6f1Aj9Qf85b0Za8SRJCmbK) | [Selin](https://open.spotify.com/artist/5xkqotsRPu6KQ4PiWjSGQf) | [ŞIP](https://open.spotify.com/album/5OMktJw6YrtuxDDi28lCA9) | 3:19 | 2024-12-05 | 2025-02-16 |
 | [Şu Halime Baksana](https://open.spotify.com/track/4s2XGE3LH1KeTfL5fDjioX) | [M Lisa](https://open.spotify.com/artist/7CLojerj7StFcAX03tA8Pc) | [Şu Halime Baksana](https://open.spotify.com/album/4EKBEBKefMfWffaEbXbqhl) | 2:38 | 2025-04-10 | 2025-08-01 |
 | [Şu Yaşamak Bizi Öldürüyor](https://open.spotify.com/track/4GShG17POCV9fFHIt9SI27) | [Ragıb Narin](https://open.spotify.com/artist/3RcnnVusQQzqEtkvSVKPKg), [Ece Mumay](https://open.spotify.com/artist/5FK1YzcREfjBuxM8i7UtBe) | [Şu Yaşamak Bizi Öldürüyor](https://open.spotify.com/album/6Uk3ecLg0tyYd5x6iIMJgD) | 2:30 | 2026-05-07 | 2026-07-11 |

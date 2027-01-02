@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 460971,
+  "num_followers": 460940,
   "original_name": "This Is Jennifer Lopez",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAA6dQ1C0I9qV7QMjOO8g4WH",
+  "snapshot_id": "azWbAAAAAAAzibIixcSznbzWhf4J0Ld1",
   "tracks": [
     {
       "added_at": null,
@@ -332,9 +332,9 @@
           "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
         }
       ],
-      "duration_ms": 266000,
-      "name": "If You Had My Love",
-      "url": "https://open.spotify.com/track/3x4yV0hW5Ve3TKhFkXSqFn"
+      "duration_ms": 246426,
+      "name": "Waiting for Tonight",
+      "url": "https://open.spotify.com/track/5yaCquc7koPqtgj7v0lwHX"
     },
     {
       "added_at": null,
@@ -408,9 +408,9 @@
           "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
         }
       ],
-      "duration_ms": 246426,
-      "name": "Waiting for Tonight",
-      "url": "https://open.spotify.com/track/5yaCquc7koPqtgj7v0lwHX"
+      "duration_ms": 266000,
+      "name": "If You Had My Love",
+      "url": "https://open.spotify.com/track/3x4yV0hW5Ve3TKhFkXSqFn"
     },
     {
       "added_at": null,
@@ -467,6 +467,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Love?",
+        "url": "https://open.spotify.com/album/3sysiYphqNRQw7VKLCg1yE"
+      },
+      "artists": [
+        {
+          "name": "Jennifer Lopez",
+          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+        }
+      ],
+      "duration_ms": 223493,
+      "name": "Papi",
+      "url": "https://open.spotify.com/track/1nAGuIZXz6vb8XW0xiMqic"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Everything's Fine",
         "url": "https://open.spotify.com/album/2VpmMSVWQmFCqLRi0En2JR"
       },
@@ -487,22 +503,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Love?",
-        "url": "https://open.spotify.com/album/3sysiYphqNRQw7VKLCg1yE"
-      },
-      "artists": [
-        {
-          "name": "Jennifer Lopez",
-          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
-        }
-      ],
-      "duration_ms": 223493,
-      "name": "Papi",
-      "url": "https://open.spotify.com/track/1nAGuIZXz6vb8XW0xiMqic"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Eterno Agosto",
         "url": "https://open.spotify.com/album/5jJXDZo4k8z4eMWB9ZxjDX"
       },
@@ -519,22 +519,6 @@
       "duration_ms": 188093,
       "name": "El Mismo Sol",
       "url": "https://open.spotify.com/track/4OKmYJF7Wk8uJxv68wFH0j"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Proof of Love",
-        "url": "https://open.spotify.com/album/5B5SjCdkCIqaV1wDXBqfVZ"
-      },
-      "artists": [
-        {
-          "name": "Jennifer Lopez",
-          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
-        }
-      ],
-      "duration_ms": 223541,
-      "name": "Proof of Love",
-      "url": "https://open.spotify.com/track/4reTscO3zE2lAu4HuirHlG"
     },
     {
       "added_at": null,
@@ -563,6 +547,22 @@
       "duration_ms": 172240,
       "name": "I'm Gonna Be Alright (feat. Nas)",
       "url": "https://open.spotify.com/track/3SHSWxOXqCrw55LiXAB8J1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Proof of Love",
+        "url": "https://open.spotify.com/album/5B5SjCdkCIqaV1wDXBqfVZ"
+      },
+      "artists": [
+        {
+          "name": "Jennifer Lopez",
+          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+        }
+      ],
+      "duration_ms": 223541,
+      "name": "Proof of Love",
+      "url": "https://open.spotify.com/track/4reTscO3zE2lAu4HuirHlG"
     },
     {
       "added_at": null,
@@ -683,22 +683,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Feel The Light (From The \"Home\" Soundtrack)",
-        "url": "https://open.spotify.com/album/4M3KMVcGDPrJvSXn37r54K"
-      },
-      "artists": [
-        {
-          "name": "Jennifer Lopez",
-          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
-        }
-      ],
-      "duration_ms": 291546,
-      "name": "Feel The Light - From The \"Home\" Soundtrack",
-      "url": "https://open.spotify.com/track/26Zco2DqGMnDIjOX0aIqER"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "J.Lo",
         "url": "https://open.spotify.com/album/76QqoE30i9HVwxtxYMkWXT"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 211493,
       "name": "Play",
       "url": "https://open.spotify.com/track/7fFCnttacpotkyhTOxKv14"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Feel The Light (From The \"Home\" Soundtrack)",
+        "url": "https://open.spotify.com/album/4M3KMVcGDPrJvSXn37r54K"
+      },
+      "artists": [
+        {
+          "name": "Jennifer Lopez",
+          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+        }
+      ],
+      "duration_ms": 291546,
+      "name": "Feel The Light - From The \"Home\" Soundtrack",
+      "url": "https://open.spotify.com/track/26Zco2DqGMnDIjOX0aIqER"
     },
     {
       "added_at": null,
@@ -735,26 +735,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Te Guste",
-        "url": "https://open.spotify.com/album/0TV9iQEnYeQeKZOfXhok1D"
-      },
-      "artists": [
-        {
-          "name": "Jennifer Lopez",
-          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
-        },
-        {
-          "name": "Bad Bunny",
-          "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-        }
-      ],
-      "duration_ms": 222786,
-      "name": "Te Guste",
-      "url": "https://open.spotify.com/track/0ifLplTQxXkFZKMQpWCHii"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Olv\u00eddame y Pega la Vuelta",
         "url": "https://open.spotify.com/album/7i0IU9ewVxt4do3QZZLXzN"
       },
@@ -771,6 +751,26 @@
       "duration_ms": 211054,
       "name": "Olv\u00eddame y Pega la Vuelta",
       "url": "https://open.spotify.com/track/2tergQtVsHUBYlL76Kx93c"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Te Guste",
+        "url": "https://open.spotify.com/album/0TV9iQEnYeQeKZOfXhok1D"
+      },
+      "artists": [
+        {
+          "name": "Jennifer Lopez",
+          "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+        },
+        {
+          "name": "Bad Bunny",
+          "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "duration_ms": 222786,
+      "name": "Te Guste",
+      "url": "https://open.spotify.com/track/0ifLplTQxXkFZKMQpWCHii"
     },
     {
       "added_at": null,

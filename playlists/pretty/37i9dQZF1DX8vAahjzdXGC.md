@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru dari Last Child, Rex Orange County, Arash Buana, Keshya Valerie, Stray Kids\. Akan kembali diperbarui tanggal 8 Januari 2027\. Selamat tahun baru!
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,590 likes - 78 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,835 likes - 78 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,4 +87,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 77 | [Relung Hangat Lara](https://open.spotify.com/track/1Q4xq8s8841rPPnTooplFK) | [Rafli Pradanto](https://open.spotify.com/artist/0izdWpzfkXzgI7IZqpj1xX) | [Relung Hangat Lara](https://open.spotify.com/album/75d12LrXYbRZaIoBl0obra) | 4:38 |
 | 78 | [Six Weeks](https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t) | [The Grogans](https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv) | [Six Weeks](https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN) | 2:32 |
 
-Snapshot ID: `AAAAAETs0fpzyAnOx2TfVGMH12RFTTFR`
+Snapshot ID: `AAAAACp+r/dMiFpBDjbrxMmnmDOohzua`

@@ -1,6 +1,6 @@
 {
   "description": "B\u0105d\u017a sob\u0105 \u2728 Pos\u0142uchaj g\u0142osu polskich artyst\u00f3w LGBTQIA+. Cover:  <a href=\"spotify:artist:2uJ59FpkNK76iqMlZSUtkM\">agatheanneg</a>",
-  "num_followers": 42058,
+  "num_followers": 42054,
   "original_name": "GLOW Polska",
   "owner": {
     "name": "Spotify",
@@ -307,22 +307,18 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "KR\u0118CI CI\u0118",
-        "url": "https://open.spotify.com/album/7zQQ7eBRHDMWlHqJUTo5Jf"
+        "name": "CHECK",
+        "url": "https://open.spotify.com/album/683OmGOwNc1AHtC6eEXFFE"
       },
       "artists": [
         {
           "name": "Baby V",
           "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
-        },
-        {
-          "name": "Kacpersuperswag",
-          "url": "https://open.spotify.com/artist/2XJdKwVmkAYEeJ6aXtmnB3"
         }
       ],
-      "duration_ms": 145101,
-      "name": "KR\u0118CI CI\u0118",
-      "url": "https://open.spotify.com/track/4OdxzBAgiwhydKazqsM4qg"
+      "duration_ms": 149538,
+      "name": "CHECK",
+      "url": "https://open.spotify.com/track/0Yu6ApyECjr0h0J2MdBKeA"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -359,6 +355,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
+        "name": "PRAY",
+        "url": "https://open.spotify.com/album/0i3m0nLfvE8essSOZrlStQ"
+      },
+      "artists": [
+        {
+          "name": "Kuba Szmajkowsky",
+          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
+        }
+      ],
+      "duration_ms": 165517,
+      "name": "PRAY",
+      "url": "https://open.spotify.com/track/47hPDWjpKJBtNTZ5mvpdBt"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
         "name": "Sam na sam",
         "url": "https://open.spotify.com/album/67Py7H63MfFwKSOiIQQLFk"
       },
@@ -379,34 +391,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "PRAY",
-        "url": "https://open.spotify.com/album/0i3m0nLfvE8essSOZrlStQ"
-      },
-      "artists": [
-        {
-          "name": "Kuba Szmajkowsky",
-          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
-        }
-      ],
-      "duration_ms": 165517,
-      "name": "PRAY",
-      "url": "https://open.spotify.com/track/47hPDWjpKJBtNTZ5mvpdBt"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "CHECK",
-        "url": "https://open.spotify.com/album/683OmGOwNc1AHtC6eEXFFE"
+        "name": "KR\u0118CI CI\u0118",
+        "url": "https://open.spotify.com/album/7zQQ7eBRHDMWlHqJUTo5Jf"
       },
       "artists": [
         {
           "name": "Baby V",
           "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
+        },
+        {
+          "name": "Kacpersuperswag",
+          "url": "https://open.spotify.com/artist/2XJdKwVmkAYEeJ6aXtmnB3"
         }
       ],
-      "duration_ms": 149538,
-      "name": "CHECK",
-      "url": "https://open.spotify.com/track/0Yu6ApyECjr0h0J2MdBKeA"
+      "duration_ms": 145101,
+      "name": "KR\u0118CI CI\u0118",
+      "url": "https://open.spotify.com/track/4OdxzBAgiwhydKazqsM4qg"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -527,6 +527,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
+        "name": "Back To Your Hands",
+        "url": "https://open.spotify.com/album/4yESGVh0sy7EIIgt5HRBZi"
+      },
+      "artists": [
+        {
+          "name": "Kuba Szmajkowsky",
+          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
+        }
+      ],
+      "duration_ms": 171840,
+      "name": "Back To Your Hands",
+      "url": "https://open.spotify.com/track/1i5LtlPvzpwbYhEEpyVOLT"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
         "name": "Inny",
         "url": "https://open.spotify.com/album/4NnGDciJnY0amspOhznLX3"
       },
@@ -543,22 +559,6 @@
       "duration_ms": 204878,
       "name": "Stoj\u0119 (na stacji paliw)",
       "url": "https://open.spotify.com/track/13Piq3mRqhDFClyldq9WiO"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "Back To Your Hands",
-        "url": "https://open.spotify.com/album/4yESGVh0sy7EIIgt5HRBZi"
-      },
-      "artists": [
-        {
-          "name": "Kuba Szmajkowsky",
-          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
-        }
-      ],
-      "duration_ms": 171840,
-      "name": "Back To Your Hands",
-      "url": "https://open.spotify.com/track/1i5LtlPvzpwbYhEEpyVOLT"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "nie pow\u00f3d do p\u0142aczu",
-        "url": "https://open.spotify.com/album/3JOXWqsgFd02CfFsb1yStE"
-      },
-      "artists": [
-        {
-          "name": "color blue",
-          "url": "https://open.spotify.com/artist/4xnkAP7SRXVpNik1sc9Amd"
-        }
-      ],
-      "duration_ms": 209706,
-      "name": "dotkliwie",
-      "url": "https://open.spotify.com/track/3i8HGoWPINUw33Ig9Cu8eS"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
         "name": "DON JULIO",
         "url": "https://open.spotify.com/album/6xCBm3N0O7SPkHh1gTJqgR"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 164776,
       "name": "DON JULIO",
       "url": "https://open.spotify.com/track/5540G3oL3tJVuL6zF1trC6"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Lady Popular",
+        "url": "https://open.spotify.com/album/7fcDhdjJKUS25To6O7o871"
+      },
+      "artists": [
+        {
+          "name": "Bella \u0106wir",
+          "url": "https://open.spotify.com/artist/6OvHhxtifb9FdKtKlsgJUz"
+        }
+      ],
+      "duration_ms": 212846,
+      "name": "Drogie Ciuchy",
+      "url": "https://open.spotify.com/track/2ID6W7vsOptcxlmZLzTsML"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -683,18 +683,18 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Lady Popular",
-        "url": "https://open.spotify.com/album/7fcDhdjJKUS25To6O7o871"
+        "name": "nie pow\u00f3d do p\u0142aczu",
+        "url": "https://open.spotify.com/album/3JOXWqsgFd02CfFsb1yStE"
       },
       "artists": [
         {
-          "name": "Bella \u0106wir",
-          "url": "https://open.spotify.com/artist/6OvHhxtifb9FdKtKlsgJUz"
+          "name": "color blue",
+          "url": "https://open.spotify.com/artist/4xnkAP7SRXVpNik1sc9Amd"
         }
       ],
-      "duration_ms": 212846,
-      "name": "Drogie Ciuchy",
-      "url": "https://open.spotify.com/track/2ID6W7vsOptcxlmZLzTsML"
+      "duration_ms": 209706,
+      "name": "dotkliwie",
+      "url": "https://open.spotify.com/track/3i8HGoWPINUw33Ig9Cu8eS"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -871,6 +871,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
+        "name": "United Kingdom Of Anxiety",
+        "url": "https://open.spotify.com/album/1iuoxBPvyLVjTRBFvc1IID"
+      },
+      "artists": [
+        {
+          "name": "Zamilska",
+          "url": "https://open.spotify.com/artist/5spFDEIIv5V1yEHxIBStKH"
+        }
+      ],
+      "duration_ms": 196982,
+      "name": "Mommy",
+      "url": "https://open.spotify.com/track/3DrzLPfYYs3QGbZ4kYueZP"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
         "name": "Oprawieni Idole",
         "url": "https://open.spotify.com/album/3tzpTWcA4jLEOqzUNSaZdN"
       },
@@ -899,22 +915,6 @@
       "duration_ms": 198704,
       "name": "Hold You (Only When I Want To)",
       "url": "https://open.spotify.com/track/59gQjV5wGuQwIvrm44Iby9"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "United Kingdom Of Anxiety",
-        "url": "https://open.spotify.com/album/1iuoxBPvyLVjTRBFvc1IID"
-      },
-      "artists": [
-        {
-          "name": "Zamilska",
-          "url": "https://open.spotify.com/artist/5spFDEIIv5V1yEHxIBStKH"
-        }
-      ],
-      "duration_ms": 196982,
-      "name": "Mommy",
-      "url": "https://open.spotify.com/track/3DrzLPfYYs3QGbZ4kYueZP"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1027,22 +1027,6 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "zosta\u0144/wyjd\u017a",
-        "url": "https://open.spotify.com/album/54HXHeIDjOU8wbcbHXudBz"
-      },
-      "artists": [
-        {
-          "name": "duszno",
-          "url": "https://open.spotify.com/artist/2utOsBf2Kzg9lYHKSMxClB"
-        }
-      ],
-      "duration_ms": 238000,
-      "name": "10 mieczy",
-      "url": "https://open.spotify.com/track/7kf7gulETpZkOubCt7D7pA"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
         "name": "maybe someday",
         "url": "https://open.spotify.com/album/1k4kqCQl0RAM8gMxpRDC7S"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 292000,
       "name": "maybe someday",
       "url": "https://open.spotify.com/track/54J49JuwN6GkJAm6K18Vjz"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "zosta\u0144/wyjd\u017a",
+        "url": "https://open.spotify.com/album/54HXHeIDjOU8wbcbHXudBz"
+      },
+      "artists": [
+        {
+          "name": "duszno",
+          "url": "https://open.spotify.com/artist/2utOsBf2Kzg9lYHKSMxClB"
+        }
+      ],
+      "duration_ms": 238000,
+      "name": "10 mieczy",
+      "url": "https://open.spotify.com/track/7kf7gulETpZkOubCt7D7pA"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1095,6 +1095,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
+        "name": "Vogule Poland",
+        "url": "https://open.spotify.com/album/2Usg5a4KfUfcghVFNgtb11"
+      },
+      "artists": [
+        {
+          "name": "Vogule Poland",
+          "url": "https://open.spotify.com/artist/7xQ2tZuY7ylZxfIkPNRz45"
+        }
+      ],
+      "duration_ms": 164640,
+      "name": "Vogule Poland",
+      "url": "https://open.spotify.com/track/4Bnl28oCgwo9ewBgQeA4Kv"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
         "name": "Finally",
         "url": "https://open.spotify.com/album/3V18o8IniBevJq4qByhi6I"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 150735,
       "name": "Trust The Melody",
       "url": "https://open.spotify.com/track/364f3usZXzhxqoWitTAOAo"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "Vogule Poland",
-        "url": "https://open.spotify.com/album/2Usg5a4KfUfcghVFNgtb11"
-      },
-      "artists": [
-        {
-          "name": "Vogule Poland",
-          "url": "https://open.spotify.com/artist/7xQ2tZuY7ylZxfIkPNRz45"
-        }
-      ],
-      "duration_ms": 164640,
-      "name": "Vogule Poland",
-      "url": "https://open.spotify.com/track/4Bnl28oCgwo9ewBgQeA4Kv"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1163,6 +1163,22 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
+        "name": "Pani Baudelaire",
+        "url": "https://open.spotify.com/album/4DrgyKUeUcho4KbposE5V6"
+      },
+      "artists": [
+        {
+          "name": "Sylvia Baudelaire",
+          "url": "https://open.spotify.com/artist/2aAx96PFuLYY2cpRXE5buF"
+        }
+      ],
+      "duration_ms": 177846,
+      "name": "Pani Baudelaire",
+      "url": "https://open.spotify.com/track/7csGhaDyjxYEnyP2tgRqf8"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
         "name": "Tent (145BPM)",
         "url": "https://open.spotify.com/album/0ZTYYldfr7bI6F2DgGghlc"
       },
@@ -1175,6 +1191,22 @@
       "duration_ms": 141677,
       "name": "Tent - 145BPM",
       "url": "https://open.spotify.com/track/5os2WyV8sSqTSJiMOM3nGl"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "DENS MA SENS",
+        "url": "https://open.spotify.com/album/4SpP4bS2qd8HnozpPonNGC"
+      },
+      "artists": [
+        {
+          "name": "QueenKutee",
+          "url": "https://open.spotify.com/artist/5eqHDE9r1yrBnr3kPAu96H"
+        }
+      ],
+      "duration_ms": 133000,
+      "name": "Moje Baby",
+      "url": "https://open.spotify.com/track/1E93HVgzjDuJYuzAMQuUoQ"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1195,38 +1227,6 @@
       "duration_ms": 213351,
       "name": "Odyssey",
       "url": "https://open.spotify.com/track/25YnWoOmRGDR2ozZtkTjJ2"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "Pani Baudelaire",
-        "url": "https://open.spotify.com/album/4DrgyKUeUcho4KbposE5V6"
-      },
-      "artists": [
-        {
-          "name": "Sylvia Baudelaire",
-          "url": "https://open.spotify.com/artist/2aAx96PFuLYY2cpRXE5buF"
-        }
-      ],
-      "duration_ms": 177846,
-      "name": "Pani Baudelaire",
-      "url": "https://open.spotify.com/track/7csGhaDyjxYEnyP2tgRqf8"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
-        "name": "DENS MA SENS",
-        "url": "https://open.spotify.com/album/4SpP4bS2qd8HnozpPonNGC"
-      },
-      "artists": [
-        {
-          "name": "QueenKutee",
-          "url": "https://open.spotify.com/artist/5eqHDE9r1yrBnr3kPAu96H"
-        }
-      ],
-      "duration_ms": 133000,
-      "name": "Moje Baby",
-      "url": "https://open.spotify.com/track/1E93HVgzjDuJYuzAMQuUoQ"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "\u015awi\u0119ty spok\u00f3j",
-        "url": "https://open.spotify.com/album/52fFuGo5vtR3PXeUlDETg7"
-      },
-      "artists": [
-        {
-          "name": "Pan Mariuszek",
-          "url": "https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9"
-        }
-      ],
-      "duration_ms": 231818,
-      "name": "\u015awi\u0119ty spok\u00f3j",
-      "url": "https://open.spotify.com/track/2hw2Xp5OnqQ9OWQAlFuwYD"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
         "name": "The Moon",
         "url": "https://open.spotify.com/album/1zagFHQjBkeYbAQBTfcbsU"
       },
@@ -1303,6 +1287,22 @@
       "duration_ms": 284422,
       "name": "The Moon",
       "url": "https://open.spotify.com/track/0OE1ohr4hpGd7icsVJ8W8g"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "\u015awi\u0119ty spok\u00f3j",
+        "url": "https://open.spotify.com/album/52fFuGo5vtR3PXeUlDETg7"
+      },
+      "artists": [
+        {
+          "name": "Pan Mariuszek",
+          "url": "https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9"
+        }
+      ],
+      "duration_ms": 231818,
+      "name": "\u015awi\u0119ty spok\u00f3j",
+      "url": "https://open.spotify.com/track/2hw2Xp5OnqQ9OWQAlFuwYD"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "LA LA LAND",
-        "url": "https://open.spotify.com/album/5D2XdawNntHAOkK8VFnJfQ"
-      },
-      "artists": [
-        {
-          "name": "Norbert Wronka",
-          "url": "https://open.spotify.com/artist/5jPmnL6vRtGz8pNWsv7ujq"
-        }
-      ],
-      "duration_ms": 154285,
-      "name": "LA LA LAND",
-      "url": "https://open.spotify.com/track/4OX9vHNy02Gl84Z883WdZ7"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
         "name": "I_N_T_E_R_V_A_L_S",
         "url": "https://open.spotify.com/album/1lWe1UoaNbUi3074ATSOOk"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 367226,
       "name": "Moonsong",
       "url": "https://open.spotify.com/track/699PNgLiQWfmcaFSO3dhFB"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "LA LA LAND",
+        "url": "https://open.spotify.com/album/5D2XdawNntHAOkK8VFnJfQ"
+      },
+      "artists": [
+        {
+          "name": "Norbert Wronka",
+          "url": "https://open.spotify.com/artist/5jPmnL6vRtGz8pNWsv7ujq"
+        }
+      ],
+      "duration_ms": 154285,
+      "name": "LA LA LAND",
+      "url": "https://open.spotify.com/track/4OX9vHNy02Gl84Z883WdZ7"
     },
     {
       "added_at": "2026-12-07 23:00:32",
@@ -1671,22 +1671,6 @@
     {
       "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Doskonale",
-        "url": "https://open.spotify.com/album/3IqbO4JQwOXpRvht7A1PB7"
-      },
-      "artists": [
-        {
-          "name": "DIMoN",
-          "url": "https://open.spotify.com/artist/6dxSlnodoLHLVoeiQ602RM"
-        }
-      ],
-      "duration_ms": 182493,
-      "name": "Drap mnie",
-      "url": "https://open.spotify.com/track/6dkbUSu6hHnWeKtSpHEmAb"
-    },
-    {
-      "added_at": "2026-12-07 23:00:32",
-      "album": {
         "name": "DRAG!",
         "url": "https://open.spotify.com/album/51LcBrPFFnEZ3nzZutsko8"
       },
@@ -1723,6 +1707,22 @@
       "duration_ms": 236444,
       "name": "Nice from Poland - DJ BLIK remix",
       "url": "https://open.spotify.com/track/49NWBgKq5JxteqNIQ6IVhu"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Doskonale",
+        "url": "https://open.spotify.com/album/3IqbO4JQwOXpRvht7A1PB7"
+      },
+      "artists": [
+        {
+          "name": "DIMoN",
+          "url": "https://open.spotify.com/artist/6dxSlnodoLHLVoeiQ602RM"
+        }
+      ],
+      "duration_ms": 182493,
+      "name": "Drap mnie",
+      "url": "https://open.spotify.com/track/6dkbUSu6hHnWeKtSpHEmAb"
     },
     {
       "added_at": "2026-12-07 23:00:32",

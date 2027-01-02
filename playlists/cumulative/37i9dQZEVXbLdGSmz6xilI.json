@@ -408,7 +408,7 @@
       ],
       "date_added": "2026-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 257000,
       "name": "24h",
       "url": "https://open.spotify.com/track/4inMQ83GNpQ2OHDredH5hW"
@@ -2018,7 +2018,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 278333,
       "name": "Anh V\u1eabn \u1ede \u0110\u00e2y",
       "url": "https://open.spotify.com/track/1ULhtqJ4p9g0Giyu8bxCb4"
@@ -2178,7 +2178,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 268178,
       "name": "Anh \u0110\u00e3 Quen V\u1edbi C\u00f4 \u0110\u01a1n",
       "url": "https://open.spotify.com/track/39KWnPNEvbXt423CzjvBfA"
@@ -4048,7 +4048,7 @@
       ],
       "date_added": "2026-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 313157,
       "name": "B\u00e2ng Khu\u00e2ng",
       "url": "https://open.spotify.com/track/2gaAcgDNzxHMgYO5SmsY0I"
@@ -4110,7 +4110,7 @@
       ],
       "date_added": "2024-09-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 195974,
       "name": "b\u00ecnh y\u00ean",
       "url": "https://open.spotify.com/track/41DlPJXKTCypXdf2eSqa03"
@@ -8384,7 +8384,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 284288,
       "name": "D\u1ea1o N\u00e0y",
       "url": "https://open.spotify.com/track/6vq9mSv7KaZj193QEAAkAt"
@@ -9180,7 +9180,7 @@
       ],
       "date_added": "2021-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 267230,
       "name": "Em \u0110\u1eebng Kh\u00f3c",
       "url": "https://open.spotify.com/track/0JKEP4dB1riE6l7Kq5kJm1"
@@ -9362,7 +9362,7 @@
       ],
       "date_added": "2026-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 216500,
       "name": "ex's hate me, Pt.2",
       "url": "https://open.spotify.com/track/5tdz7T4hTxA1ipJMBe24uX"
@@ -14428,7 +14428,7 @@
       ],
       "date_added": "2024-10-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 232647,
       "name": "Kh\u00f4ng Y\u00eau Em Th\u00ec Y\u00eau Ai?",
       "url": "https://open.spotify.com/track/0e6fZkLArSmDIHnZcIua7t"
@@ -19285,6 +19285,24 @@
     },
     {
       "album": {
+        "name": "Ng\u01b0\u1eddi \u0110\u00e1ng Th\u01b0\u01a1ng L\u00e0 Anh",
+        "url": "https://open.spotify.com/album/3HTzIHC1xfZ5Znb3h6cTOv"
+      },
+      "artists": [
+        {
+          "name": "Only C",
+          "url": "https://open.spotify.com/artist/5GBXwBVQufRCmwI1bNRIUo"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291995,
+      "name": "Ng\u01b0\u1eddi \u0110\u00e1ng Th\u01b0\u01a1ng L\u00e0 Anh",
+      "url": "https://open.spotify.com/track/55K3e7BGewGDUJ4ZQwkh7M"
+    },
+    {
+      "album": {
         "name": "Rap Vi\u1ec7t M\u00f9a 3 (2023) - T\u1eadp 16",
         "url": "https://open.spotify.com/album/0k2f6jlkFe5UzBbc1PMzVS"
       },
@@ -19748,7 +19766,7 @@
       ],
       "date_added": "2024-09-28",
       "date_added_asterisk": false,
-      "date_removed": "2025-06-21",
+      "date_removed": null,
       "duration_ms": 236262,
       "name": "Nh\u1eefng L\u1eddi H\u1ee9a B\u1ecf Qu\u00ean",
       "url": "https://open.spotify.com/track/1LJyhnPdYGRLerwJd8CmL1"
@@ -28472,7 +28490,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": "2027-01-01",
+      "date_removed": null,
       "duration_ms": 300750,
       "name": "T\u00ecnh M\u00ecnh L\u1ea1 K\u00ec",
       "url": "https://open.spotify.com/track/0pSTK0qekDyWdGvbDuuCfC"
@@ -28508,7 +28526,7 @@
       ],
       "date_added": "2026-03-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 300750,
       "name": "T\u00ecnh M\u00ecnh L\u1ea1 K\u00ec",
       "url": "https://open.spotify.com/track/3VkV6L37ub0rtuYQoawAqz"
@@ -29934,7 +29952,7 @@
       ],
       "date_added": "2025-09-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-30",
+      "date_removed": null,
       "duration_ms": 210067,
       "name": "V\u1ebft M\u01b0a",
       "url": "https://open.spotify.com/track/5cn5oHiXJTLiuthgbgfkMh"
@@ -31827,6 +31845,28 @@
     },
     {
       "album": {
+        "name": "\u00d4m em l\u1ea7n cu\u1ed1i",
+        "url": "https://open.spotify.com/album/0d5d4qUuA0Glw25a65V9jj"
+      },
+      "artists": [
+        {
+          "name": "NIT",
+          "url": "https://open.spotify.com/artist/1MTANbmLhUqJXlLuqADGE7"
+        },
+        {
+          "name": "Sing",
+          "url": "https://open.spotify.com/artist/79RTt4imwk0NaxS5lCnm29"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243692,
+      "name": "\u00d4m em l\u1ea7n cu\u1ed1i",
+      "url": "https://open.spotify.com/track/0PcydKNpMjC1Yygy6CdQhr"
+    },
+    {
+      "album": {
         "name": "\u00d4m Em Th\u1eadt L\u00e2u",
         "url": "https://open.spotify.com/album/3CTTcXuoGRc5jX3pOyFsST"
       },
@@ -32740,7 +32780,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 214153,
       "name": "\u0110\u1ec3 D\u00e0nh Khi Th\u1ee9c Gi\u1ea5c",
       "url": "https://open.spotify.com/track/7Ap1JyVKsS8dWQgyKUCUwy"

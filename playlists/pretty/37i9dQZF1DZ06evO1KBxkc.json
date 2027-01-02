@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 205246,
+  "num_followers": 205253,
   "original_name": "This Is A Boogie Wit da Hoodie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAA2dRwpYIFOfzn3cJThd3y7",
+  "snapshot_id": "azWbAAAAAAB7jc/Tile3ZLERBNZCm4yr",
   "tracks": [
     {
       "added_at": null,
@@ -875,22 +875,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Bigger Artist",
-        "url": "https://open.spotify.com/album/3HHp5I6Q6SEyU5bkvoCtnV"
-      },
-      "artists": [
-        {
-          "name": "A Boogie Wit da Hoodie",
-          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
-        }
-      ],
-      "duration_ms": 214853,
-      "name": "Say A'",
-      "url": "https://open.spotify.com/track/3AMnOVxEHUgVrythGgqPhI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Catch These Vibes",
         "url": "https://open.spotify.com/album/2sCwWLX6DJgjCACS0iEBHD"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 210652,
       "name": "Lovin' (feat. A Boogie wit da Hoodie)",
       "url": "https://open.spotify.com/track/2bwN9oZIn9XXSd8RlJ4FDM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Bigger Artist",
+        "url": "https://open.spotify.com/album/3HHp5I6Q6SEyU5bkvoCtnV"
+      },
+      "artists": [
+        {
+          "name": "A Boogie Wit da Hoodie",
+          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+        }
+      ],
+      "duration_ms": 214853,
+      "name": "Say A'",
+      "url": "https://open.spotify.com/track/3AMnOVxEHUgVrythGgqPhI"
     },
     {
       "added_at": null,
@@ -947,8 +947,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Horses (with PnB Rock, Kodak Black & A Boogie Wit da Hoodie)",
-        "url": "https://open.spotify.com/album/4oiTkphB9JYcl3lRVYGxCv"
+        "name": "The Fate of the Furious: The Album",
+        "url": "https://open.spotify.com/album/2FoY0AdBnIYxOH7Z2arD89"
       },
       "artists": [
         {
@@ -966,7 +966,7 @@
       ],
       "duration_ms": 249240,
       "name": "Horses (with PnB Rock, Kodak Black & A Boogie Wit da Hoodie)",
-      "url": "https://open.spotify.com/track/5de7ci7TFqbQ1PFgKAD7MR"
+      "url": "https://open.spotify.com/track/53dUsHPehH9DtFMpoFE146"
     },
     {
       "added_at": null,

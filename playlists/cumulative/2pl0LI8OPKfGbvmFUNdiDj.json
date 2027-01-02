@@ -5455,6 +5455,24 @@
     },
     {
       "album": {
+        "name": "Instant Karma",
+        "url": "https://open.spotify.com/album/32Ml130BPv1wfiFvHXpwHp"
+      },
+      "artists": [
+        {
+          "name": "Twmmy",
+          "url": "https://open.spotify.com/artist/5THmuI6mHhk4dkJcLEJSBx"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207413,
+      "name": "Instant Karma",
+      "url": "https://open.spotify.com/track/4pquBiim3Tfa1XUVnkehRT"
+    },
+    {
+      "album": {
         "name": "Intent\u00e9 Olvidarte",
         "url": "https://open.spotify.com/album/7nMf1VS5aC6F7jPMiUpCje"
       },
@@ -7447,6 +7465,24 @@
     },
     {
       "album": {
+        "name": "No Fear",
+        "url": "https://open.spotify.com/album/1Pz6qTKDsxqXsLRV4mfqcr"
+      },
+      "artists": [
+        {
+          "name": "Ask The Dust",
+          "url": "https://open.spotify.com/artist/7F3WOicrHPUVKyOhZUCrND"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203765,
+      "name": "No Fear",
+      "url": "https://open.spotify.com/track/7caKs4RqUustcwHjWi3Gtp"
+    },
+    {
+      "album": {
         "name": "NO MORE",
         "url": "https://open.spotify.com/album/3qrUMGe7eqlbinJrDOJKJw"
       },
@@ -7920,6 +7956,24 @@
       "duration_ms": 165723,
       "name": "Paranoia",
       "url": "https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO"
+    },
+    {
+      "album": {
+        "name": "People Like The Fools",
+        "url": "https://open.spotify.com/album/3cPcEMRcmvdk9cIDoLUwxm"
+      },
+      "artists": [
+        {
+          "name": "Kevin ISM",
+          "url": "https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114627,
+      "name": "People Like The Fools",
+      "url": "https://open.spotify.com/track/4xvB5FhCHHIjw8a5cnBWSg"
     },
     {
       "album": {
@@ -11966,6 +12020,24 @@
       "duration_ms": 253017,
       "name": "You Got the Feeling",
       "url": "https://open.spotify.com/track/4k6zhS7VG4AadaoJHpcb3k"
+    },
+    {
+      "album": {
+        "name": "You Know Me",
+        "url": "https://open.spotify.com/album/05nDF9y2mIAm3cEcLBEx9y"
+      },
+      "artists": [
+        {
+          "name": "Point Pleasant",
+          "url": "https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 380609,
+      "name": "You Know Me",
+      "url": "https://open.spotify.com/track/1MHlCS5yEwdtQv55v9pnMc"
     },
     {
       "album": {

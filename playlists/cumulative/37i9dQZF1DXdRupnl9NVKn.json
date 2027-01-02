@@ -52,10 +52,28 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 198520,
       "name": "7Days",
       "url": "https://open.spotify.com/track/1U7dCgahLpmAqLQ8YLh7tP"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198520,
+      "name": "7Days",
+      "url": "https://open.spotify.com/track/1utnnO6NzxIAmfBxYYq0ox"
     },
     {
       "album": {
@@ -114,6 +132,24 @@
     {
       "album": {
         "name": "A-MOONO-KE",
+        "url": "https://open.spotify.com/album/4QWBh0fvUWaLN0WRYeZadD"
+      },
+      "artists": [
+        {
+          "name": "SOYEON",
+          "url": "https://open.spotify.com/artist/6Xg22wJOAcnvPUfk5WvODH"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177840,
+      "name": "A-MOONO-KE (I\u2019m OK)",
+      "url": "https://open.spotify.com/track/4E6S17Z3utf3yhmoMenAV0"
+    },
+    {
+      "album": {
+        "name": "A-MOONO-KE",
         "url": "https://open.spotify.com/album/0rRs35ls1ttKAtw0ioIAlJ"
       },
       "artists": [
@@ -124,7 +160,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 177840,
       "name": "A-MOONO-KE (I\u2019m OK)",
       "url": "https://open.spotify.com/track/7bmjqFnamwu5iGT3WeKOdG"
@@ -168,6 +204,24 @@
     {
       "album": {
         "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "All Night",
+      "url": "https://open.spotify.com/track/3kUHpxlfCr8DnGLhgYlymy"
+    },
+    {
+      "album": {
+        "name": "I feel",
         "url": "https://open.spotify.com/album/2cBuoAocFtOZU31Tk6UmTt"
       },
       "artists": [
@@ -178,7 +232,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 146000,
       "name": "All Night",
       "url": "https://open.spotify.com/track/3rrYAxy6f1Aj5GO9vVRyDr"
@@ -232,7 +286,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 162786,
       "name": "Allergy",
       "url": "https://open.spotify.com/track/0afnaAYZk1IPQSFDd2MGw0"
@@ -257,6 +311,24 @@
     },
     {
       "album": {
+        "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162786,
+      "name": "Allergy",
+      "url": "https://open.spotify.com/track/2LK7nYspMBl6cpgDfWAb5v"
+    },
+    {
+      "album": {
         "name": "I NEVER DIE",
         "url": "https://open.spotify.com/album/1T2W9vDajFreUuycPDjUXk"
       },
@@ -268,10 +340,28 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 201546,
       "name": "ALREADY",
       "url": "https://open.spotify.com/track/1hQtfLmNABXQMSjjYRXqAX"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201546,
+      "name": "ALREADY",
+      "url": "https://open.spotify.com/track/2gX3Qz8rqEju9YdqahLkBc"
     },
     {
       "album": {
@@ -304,7 +394,7 @@
       ],
       "date_added": "2025-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 177200,
       "name": "ARISE",
       "url": "https://open.spotify.com/track/1Zpi3A3zcSIPTGt4mhJsNo"
@@ -322,7 +412,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 177200,
       "name": "ARISE",
       "url": "https://open.spotify.com/track/3Bl1ObVZ4NFzzWoXsCjKCC"
@@ -366,6 +456,24 @@
     {
       "album": {
         "name": "I SWAY",
+        "url": "https://open.spotify.com/album/1ZeoWHfBcRZoh1QVMCA3A9"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194453,
+      "name": "Bloom",
+      "url": "https://open.spotify.com/track/68atgysTxX8Xye0Bw9AfoX"
+    },
+    {
+      "album": {
+        "name": "I SWAY",
         "url": "https://open.spotify.com/album/5WzUVTkKAvOayPui3DnsDz"
       },
       "artists": [
@@ -376,7 +484,7 @@
       ],
       "date_added": "2024-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 194453,
       "name": "Bloom",
       "url": "https://open.spotify.com/track/6VMWKUfMM8l0Toddh1Lqto"
@@ -524,10 +632,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 204040,
       "name": "Change",
       "url": "https://open.spotify.com/track/00XrbymEYDhTSLwsWTzxor"
+    },
+    {
+      "album": {
+        "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204040,
+      "name": "Change",
+      "url": "https://open.spotify.com/track/5D5j8SmB0oPakRW3uXIQWT"
     },
     {
       "album": {
@@ -567,6 +693,24 @@
     },
     {
       "album": {
+        "name": "YUQ1",
+        "url": "https://open.spotify.com/album/6zRnY0EUgBBjKct867pA1D"
+      },
+      "artists": [
+        {
+          "name": "YUQI",
+          "url": "https://open.spotify.com/artist/22aCD8IrQZjcPgZw728QT6"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189786,
+      "name": "Could It Be",
+      "url": "https://open.spotify.com/track/4y3D5KgbqiXczHzq8MWPum"
+    },
+    {
+      "album": {
         "name": "Could It Be",
         "url": "https://open.spotify.com/album/5vxRsSVH24F86nh4vuQVOI"
       },
@@ -578,7 +722,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 189786,
       "name": "Could It Be",
       "url": "https://open.spotify.com/track/5EP0eADsE1wRAbnET9k5u8"
@@ -622,6 +766,24 @@
     {
       "album": {
         "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165453,
+      "name": "DARK (X-file)",
+      "url": "https://open.spotify.com/track/3w9jbPpwNo423Rd9PZlH92"
+    },
+    {
+      "album": {
+        "name": "I love",
         "url": "https://open.spotify.com/album/2Hyuin3i1cSZ1FlQFeCPZH"
       },
       "artists": [
@@ -632,7 +794,7 @@
       ],
       "date_added": "2022-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165453,
       "name": "DARK (X-file)",
       "url": "https://open.spotify.com/track/4xc3JpkI8kxLwk1SJafjzh"
@@ -650,10 +812,28 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 153546,
       "name": "Doll",
       "url": "https://open.spotify.com/track/4C7PyWUlTLUUgVZQVboCma"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153546,
+      "name": "Doll",
+      "url": "https://open.spotify.com/track/4d5LIEhHqcfXSJoWvZBYjm"
     },
     {
       "album": {
@@ -740,10 +920,28 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 201613,
       "name": "Drive",
       "url": "https://open.spotify.com/track/0nsIi8do34jaxhKI8C6QLP"
+    },
+    {
+      "album": {
+        "name": "MY",
+        "url": "https://open.spotify.com/album/20AzX1J1OmvVOyIcpJinZz"
+      },
+      "artists": [
+        {
+          "name": "MIYEON",
+          "url": "https://open.spotify.com/artist/779v40cWIJUUoIDtC1IGaF"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201613,
+      "name": "Drive",
+      "url": "https://open.spotify.com/track/4pFexrxaG5VG5jgQtxhuRx"
     },
     {
       "album": {
@@ -820,7 +1018,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 209293,
       "name": "ESCAPE",
       "url": "https://open.spotify.com/track/4O7tVdjaOQARI1rS6E6CCx"
@@ -842,6 +1040,24 @@
       "duration_ms": 209293,
       "name": "ESCAPE",
       "url": "https://open.spotify.com/track/4uo75E28aaS8wEznph0x8F"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209293,
+      "name": "ESCAPE",
+      "url": "https://open.spotify.com/track/6FerLCCh97d2DZvBV4VNXf"
     },
     {
       "album": {
@@ -882,7 +1098,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 197666,
       "name": "Eyes Roll",
       "url": "https://open.spotify.com/track/4xU71Cm2Qtfy9znMtXsS3r"
@@ -900,7 +1116,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 197666,
       "name": "Eyes Roll",
       "url": "https://open.spotify.com/track/79yymC6QQaZ81jR2UYcPfy"
@@ -918,10 +1134,28 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 161546,
       "name": "Fate",
       "url": "https://open.spotify.com/track/2vNPGH1x5ZwxTjlvzLCyc2"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161546,
+      "name": "Fate",
+      "url": "https://open.spotify.com/track/35EZ942OFUpbWWGm8TbE1D"
     },
     {
       "album": {
@@ -972,7 +1206,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 176573,
       "name": "Flip It",
       "url": "https://open.spotify.com/track/0W3ekPhkpDFjAym6E5RdPM"
@@ -990,7 +1224,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 176573,
       "name": "Flip It",
       "url": "https://open.spotify.com/track/7j7qvzytTcY1ssGnz47rUZ"
@@ -1044,10 +1278,28 @@
       ],
       "date_added": "2024-04-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 171080,
       "name": "FREAK",
       "url": "https://open.spotify.com/track/6ERs9uORCo1MfV0m9ixCuv"
+    },
+    {
+      "album": {
+        "name": "YUQ1",
+        "url": "https://open.spotify.com/album/6zRnY0EUgBBjKct867pA1D"
+      },
+      "artists": [
+        {
+          "name": "YUQI",
+          "url": "https://open.spotify.com/artist/22aCD8IrQZjcPgZw728QT6"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171080,
+      "name": "FREAK",
+      "url": "https://open.spotify.com/track/6JgEbE6tFhcKILTL4Z82VA"
     },
     {
       "album": {
@@ -1080,7 +1332,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 228080,
       "name": "Getaway",
       "url": "https://open.spotify.com/track/41nBWFdECOtxYnygCpL6AH"
@@ -1098,7 +1350,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 228080,
       "name": "Getaway",
       "url": "https://open.spotify.com/track/5pWd8NRoi9yY1K2Fz9nIVh"
@@ -1158,7 +1410,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 191720,
       "name": "GIANTS",
       "url": "https://open.spotify.com/track/5C0ivQMxes2lWuOANhvVAm"
@@ -1200,7 +1452,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 191720,
       "name": "GIANTS",
       "url": "https://open.spotify.com/track/5Eoq0zBxTqE5VntEYclSwU"
@@ -1416,7 +1668,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 238630,
       "name": "Help Me",
       "url": "https://open.spotify.com/track/1LdSxQ9HNRtXa6fQ2Bcjos"
@@ -1434,7 +1686,7 @@
       ],
       "date_added": "2022-07-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 238630,
       "name": "Help Me",
       "url": "https://open.spotify.com/track/7lZqVyqbMtx4O1lrJCvRH0"
@@ -1452,7 +1704,7 @@
       ],
       "date_added": "2025-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 159797,
       "name": "HER",
       "url": "https://open.spotify.com/track/2MbPhDgeXVipowltFneRH2"
@@ -1474,6 +1726,24 @@
       "duration_ms": 159797,
       "name": "HER",
       "url": "https://open.spotify.com/track/5KtcF2a6H6h7A1oM2kSKRr"
+    },
+    {
+      "album": {
+        "name": "HER",
+        "url": "https://open.spotify.com/album/6DfVtpSGyPP9EHQOwYqPsq"
+      },
+      "artists": [
+        {
+          "name": "MINNIE",
+          "url": "https://open.spotify.com/artist/2pHkxVNynHBwQHhGaoBIXX"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159797,
+      "name": "HER",
+      "url": "https://open.spotify.com/track/6XtNw289lraKPESASgB5Hj"
     },
     {
       "album": {
@@ -1528,7 +1798,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 190113,
       "name": "I DO",
       "url": "https://open.spotify.com/track/23z04slx9PgvUYCOKkd27X"
@@ -1546,7 +1816,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 190113,
       "name": "I DO",
       "url": "https://open.spotify.com/track/4DBLBCVLDOmJwRysidmjHL"
@@ -1564,7 +1834,7 @@
       ],
       "date_added": "2023-07-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 190113,
       "name": "I DO",
       "url": "https://open.spotify.com/track/6SePnvTZkIXZznc8Ftc6vM"
@@ -1582,7 +1852,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 171666,
       "name": "I Want That",
       "url": "https://open.spotify.com/track/2oGscqSTag2iNgQYNn1dhg"
@@ -1600,7 +1870,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 171666,
       "name": "I Want That",
       "url": "https://open.spotify.com/track/34pKV56b6d7Nz1l6av1nZ1"
@@ -1796,6 +2066,24 @@
     {
       "album": {
         "name": "I SWAY",
+        "url": "https://open.spotify.com/album/1ZeoWHfBcRZoh1QVMCA3A9"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175106,
+      "name": "Klaxon",
+      "url": "https://open.spotify.com/track/0d2ykpjGQwxSw7huc3l7vw"
+    },
+    {
+      "album": {
+        "name": "I SWAY",
         "url": "https://open.spotify.com/album/1ATLgfjWOcIbpjl9LnIiGK"
       },
       "artists": [
@@ -1824,7 +2112,7 @@
       ],
       "date_added": "2024-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 175106,
       "name": "Klaxon",
       "url": "https://open.spotify.com/track/294hRgOqnGW2BemqP8D35X"
@@ -1842,7 +2130,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 184920,
       "name": "Last Dance",
       "url": "https://open.spotify.com/track/1fxKKzZ6YmnrYmD7fCrBo9"
@@ -1860,7 +2148,7 @@
       ],
       "date_added": "2023-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 184920,
       "name": "Last Dance (Prod. GroovyRoom)",
       "url": "https://open.spotify.com/track/7EI7PpLESJmbAnaK4zCmFm"
@@ -1878,10 +2166,28 @@
       ],
       "date_added": "2024-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 145506,
       "name": "Last Forever",
       "url": "https://open.spotify.com/track/1jQmZ2rSe2jA5i6HfE5JG9"
+    },
+    {
+      "album": {
+        "name": "I SWAY",
+        "url": "https://open.spotify.com/album/1ZeoWHfBcRZoh1QVMCA3A9"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145506,
+      "name": "Last Forever",
+      "url": "https://open.spotify.com/track/2QcT3mwErl92KduUArSxZP"
     },
     {
       "album": {
@@ -1940,6 +2246,24 @@
     {
       "album": {
         "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171506,
+      "name": "LIAR",
+      "url": "https://open.spotify.com/track/1SrM3XUPuoNMNNz1sEqeVY"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
         "url": "https://open.spotify.com/album/1T2W9vDajFreUuycPDjUXk"
       },
       "artists": [
@@ -1950,7 +2274,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 171506,
       "name": "LIAR",
       "url": "https://open.spotify.com/track/4NrmxVJURTgzMH0QKyYy1a"
@@ -2058,10 +2382,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 197173,
       "name": "LOVE",
       "url": "https://open.spotify.com/track/0VkO3m9iY9vzNFtTbdhH3e"
+    },
+    {
+      "album": {
+        "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197173,
+      "name": "LOVE",
+      "url": "https://open.spotify.com/track/5lAT7Ql1hnC4XaBr2XLVJC"
     },
     {
       "album": {
@@ -2138,6 +2480,24 @@
     {
       "album": {
         "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175826,
+      "name": "Lucid",
+      "url": "https://open.spotify.com/track/1G64jIdreOVG3uHkh7bFnJ"
+    },
+    {
+      "album": {
+        "name": "I feel",
         "url": "https://open.spotify.com/album/6X4BDc0ZhfszR53DqgzCDV"
       },
       "artists": [
@@ -2166,7 +2526,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 175826,
       "name": "Lucid",
       "url": "https://open.spotify.com/track/6pIimsQ4dcMfTkf013pcKO"
@@ -2342,7 +2702,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 217088,
       "name": "MORE",
       "url": "https://open.spotify.com/track/65pHtEdxGt4e3Fv1ncPi6V"
@@ -2384,7 +2744,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 217088,
       "name": "MORE",
       "url": "https://open.spotify.com/track/6ZlvEI2HQC6R5TahN9Ffm4"
@@ -2402,7 +2762,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 160520,
       "name": "MY BAG",
       "url": "https://open.spotify.com/track/1t8sqIScEIP0B4bQzBuI2P"
@@ -2427,6 +2787,24 @@
     },
     {
       "album": {
+        "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160520,
+      "name": "MY BAG",
+      "url": "https://open.spotify.com/track/7EWjUkNJWtRJgpnV5j4nOf"
+    },
+    {
+      "album": {
         "name": "TALE OF THE NINE TAILED (Original Television Soundtrack), Pt. 8",
         "url": "https://open.spotify.com/album/7qjpNy78ZbcFqdit0g5xWD"
       },
@@ -2446,6 +2824,24 @@
     {
       "album": {
         "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144240,
+      "name": "Never Stop Me",
+      "url": "https://open.spotify.com/track/0XiPx28hrT0Ls6iVLkSzzk"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
         "url": "https://open.spotify.com/album/1T2W9vDajFreUuycPDjUXk"
       },
       "artists": [
@@ -2456,7 +2852,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 144240,
       "name": "Never Stop Me",
       "url": "https://open.spotify.com/track/0ckILmtBH2r5UFOtTf2cN0"
@@ -2478,6 +2874,24 @@
       "duration_ms": 144240,
       "name": "Never Stop Me",
       "url": "https://open.spotify.com/track/7isN3ZQLD7etHWOnr8Tb8L"
+    },
+    {
+      "album": {
+        "name": "I SWAY",
+        "url": "https://open.spotify.com/album/1ZeoWHfBcRZoh1QVMCA3A9"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165146,
+      "name": "Neverland",
+      "url": "https://open.spotify.com/track/3XnQkV0o2vPruDgyqdeui4"
     },
     {
       "album": {
@@ -2510,7 +2924,7 @@
       ],
       "date_added": "2024-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165146,
       "name": "Neverland",
       "url": "https://open.spotify.com/track/7xWEF7qpFsMzv9pS7Tnoor"
@@ -2564,10 +2978,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 178453,
       "name": "Nxde",
       "url": "https://open.spotify.com/track/5PQPfjjCJn5wBUJWzTXpLE"
+    },
+    {
+      "album": {
+        "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178453,
+      "name": "Nxde",
+      "url": "https://open.spotify.com/track/7N1X5WzBTCoDh4ocuPlZUC"
     },
     {
       "album": {
@@ -2608,7 +3040,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 167645,
       "name": "Nxde (Steve Aoki Remix)",
       "url": "https://open.spotify.com/track/2qyfkXZhtjf3bZ7WBaY3kT"
@@ -2634,6 +3066,28 @@
       "duration_ms": 167645,
       "name": "Nxde - Steve Aoki Remix",
       "url": "https://open.spotify.com/track/0GIIRcwP0WVOPOpC7Kfba1"
+    },
+    {
+      "album": {
+        "name": "Nxde (Steve Aoki Remix)",
+        "url": "https://open.spotify.com/album/1j4CFmDXIz9MdAfHic2fth"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        },
+        {
+          "name": "Steve Aoki",
+          "url": "https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167645,
+      "name": "Nxde - Steve Aoki Remix",
+      "url": "https://open.spotify.com/track/4ljGMHRzzWHGFUx8WBsMSb"
     },
     {
       "album": {
@@ -2720,10 +3174,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 189066,
       "name": "Paradise",
       "url": "https://open.spotify.com/track/2ABNxVi4qs7nyjArD25hrr"
+    },
+    {
+      "album": {
+        "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189066,
+      "name": "Paradise",
+      "url": "https://open.spotify.com/track/5SMCAxhCBEWzT3kKxQinsk"
     },
     {
       "album": {
@@ -2764,6 +3236,24 @@
     {
       "album": {
         "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190946,
+      "name": "Peter Pan",
+      "url": "https://open.spotify.com/track/5M69KxMorxHvVP2oNpuAOU"
+    },
+    {
+      "album": {
+        "name": "I feel",
         "url": "https://open.spotify.com/album/2cBuoAocFtOZU31Tk6UmTt"
       },
       "artists": [
@@ -2774,7 +3264,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 190946,
       "name": "Peter Pan",
       "url": "https://open.spotify.com/track/5mhvd7AyGwL35oKEPfrJqJ"
@@ -2828,10 +3318,28 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 218546,
       "name": "POLAROID",
       "url": "https://open.spotify.com/track/1XCoTc12Trl56sgCPP4R8M"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218546,
+      "name": "POLAROID",
+      "url": "https://open.spotify.com/track/1jbZEeDIDXFO4cLyNtOlPb"
     },
     {
       "album": {
@@ -2862,7 +3370,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 191100,
       "name": "POP/STARS",
       "url": "https://open.spotify.com/track/3em2uN4cCWHcCXhjMzJ8ps"
@@ -2896,7 +3404,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 191100,
       "name": "POP/STARS",
       "url": "https://open.spotify.com/track/5sbooPcNgIE22DwO0VNGUJ"
@@ -2914,7 +3422,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 255666,
       "name": "Pray - Acoustic Version",
       "url": "https://open.spotify.com/track/5RHTYAm1iUgx1Iqr3z5nUA"
@@ -2932,7 +3440,7 @@
       ],
       "date_added": "2024-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 255666,
       "name": "Pray - Acoustic Version",
       "url": "https://open.spotify.com/track/7eYd3EsCSSPmigEGKMruWQ"
@@ -2986,7 +3494,7 @@
       ],
       "date_added": "2022-07-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 256493,
       "name": "Put It Straight - Nightmare Version",
       "url": "https://open.spotify.com/track/3VqP1DVYFoS6sLhPbEtifi"
@@ -3004,7 +3512,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 256493,
       "name": "Put It Straight - Nightmare Version",
       "url": "https://open.spotify.com/track/6BheMIaNvX13rcfENmYTww"
@@ -3026,6 +3534,24 @@
       "duration_ms": 161240,
       "name": "Queencard",
       "url": "https://open.spotify.com/track/4uOBL4DDWWVx4RhYKlPbPC"
+    },
+    {
+      "album": {
+        "name": "I feel",
+        "url": "https://open.spotify.com/album/1EKNNtcJL6t84IS1ALWVdt"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161240,
+      "name": "Queencard",
+      "url": "https://open.spotify.com/track/3xtPQCHJQ3o70PeVAaZSG2"
     },
     {
       "album": {
@@ -3058,7 +3584,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 161240,
       "name": "Queencard",
       "url": "https://open.spotify.com/track/68r87x3VZdAMhv8nBVuynz"
@@ -3130,7 +3656,7 @@
       ],
       "date_added": "2022-07-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 223346,
       "name": "Relay",
       "url": "https://open.spotify.com/track/310Qb2mSocNLguFicxzRnD"
@@ -3174,6 +3700,24 @@
     {
       "album": {
         "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182026,
+      "name": "Reset",
+      "url": "https://open.spotify.com/track/3fhisKa0XWcTRWHanR7IOZ"
+    },
+    {
+      "album": {
+        "name": "I love",
         "url": "https://open.spotify.com/album/5P2uqhsUdWHQ8sEdsX9xZE"
       },
       "artists": [
@@ -3184,10 +3728,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 182026,
       "name": "Reset",
       "url": "https://open.spotify.com/track/69zyhwAN4buVmk0ASqJd3F"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144053,
+      "name": "Revenge",
+      "url": "https://open.spotify.com/track/3GwmjxMoBSFbcYVvZooKOQ"
     },
     {
       "album": {
@@ -3202,7 +3764,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 144053,
       "name": "Revenge",
       "url": "https://open.spotify.com/track/3qWCIDzq2fBeCMNOL27XLX"
@@ -3246,6 +3808,24 @@
     {
       "album": {
         "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163573,
+      "name": "Rollie",
+      "url": "https://open.spotify.com/track/4LG5kI1I08NAZEWV08A57S"
+    },
+    {
+      "album": {
+        "name": "2",
         "url": "https://open.spotify.com/album/0mC9MXPddkzggVsOXh5gd3"
       },
       "artists": [
@@ -3256,7 +3836,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 163573,
       "name": "Rollie",
       "url": "https://open.spotify.com/track/71E2JcSbv1abMaua23RBSV"
@@ -3328,10 +3908,28 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 186733,
       "name": "Sculpture",
       "url": "https://open.spotify.com/track/1fpCZrcCW7Gyg16wsuUK8N"
+    },
+    {
+      "album": {
+        "name": "I love",
+        "url": "https://open.spotify.com/album/4oqiehLc63HiXVDB20o98I"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186733,
+      "name": "Sculpture",
+      "url": "https://open.spotify.com/track/3kidrbNd03aWLuHFszrSSx"
     },
     {
       "album": {
@@ -3400,7 +3998,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 191360,
       "name": "Show",
       "url": "https://open.spotify.com/track/6rUDyzoRnBanKXvaflVLiA"
@@ -3418,10 +4016,28 @@
       ],
       "date_added": "2022-07-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 191360,
       "name": "Show",
       "url": "https://open.spotify.com/track/3hMtT4xgDCXPd7WLPzBZX9"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152186,
+      "name": "Super Lady",
+      "url": "https://open.spotify.com/track/0uLcuydgTo4ErT6aQQayuw"
     },
     {
       "album": {
@@ -3454,7 +4070,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 152186,
       "name": "Super Lady",
       "url": "https://open.spotify.com/track/5qI5EUqfDJpQ7w6sMECK7U"
@@ -3472,7 +4088,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 165013,
       "name": "Tall Trees",
       "url": "https://open.spotify.com/track/0HYBmUvAyjKlpK7iL385zf"
@@ -3490,7 +4106,7 @@
       ],
       "date_added": "2023-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165013,
       "name": "Tall Trees",
       "url": "https://open.spotify.com/track/3NwamGRtyCi0MmVDjqOL2S"
@@ -3524,7 +4140,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 162600,
       "name": "THE BADDEST",
       "url": "https://open.spotify.com/track/2V4Fx72svQRxrFvNT1eq5f"
@@ -3558,7 +4174,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 162600,
       "name": "THE BADDEST",
       "url": "https://open.spotify.com/track/6y3EPT8iw6HmuMpX05gyvt"
@@ -3638,10 +4254,28 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 174386,
       "name": "TOMBOY",
       "url": "https://open.spotify.com/track/0IGUXY4JbK18bu9oD4mPIm"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174386,
+      "name": "TOMBOY",
+      "url": "https://open.spotify.com/track/5L7MoCA875qqRJoKnGCxkE"
     },
     {
       "album": {
@@ -3776,6 +4410,24 @@
     {
       "album": {
         "name": "I NEVER DIE",
+        "url": "https://open.spotify.com/album/0jij9evzJv4xj8Xx34LjDZ"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184813,
+      "name": "VILLAIN DIES",
+      "url": "https://open.spotify.com/track/5SQviGLr0oQArwwV44JAWD"
+    },
+    {
+      "album": {
+        "name": "I NEVER DIE",
         "url": "https://open.spotify.com/album/1T2W9vDajFreUuycPDjUXk"
       },
       "artists": [
@@ -3786,10 +4438,28 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 184813,
       "name": "VILLAIN DIES",
       "url": "https://open.spotify.com/track/6adPuBjUw3Zh6wK27d8Rgv"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160826,
+      "name": "Vision",
+      "url": "https://open.spotify.com/track/3dwhMWS21ApFph68S4VzNz"
     },
     {
       "album": {
@@ -3822,7 +4492,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 160826,
       "name": "Vision",
       "url": "https://open.spotify.com/track/7Dc5JF6aM3FjRMemwC39Ho"
@@ -3974,10 +4644,28 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 121226,
       "name": "Wife",
       "url": "https://open.spotify.com/track/1j8jqwFpFQ8YqsIJAiYFLZ"
+    },
+    {
+      "album": {
+        "name": "2",
+        "url": "https://open.spotify.com/album/3SZZriuBZnmKfQ7LqEH6It"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        }
+      ],
+      "date_added": "2026-02-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121226,
+      "name": "Wife",
+      "url": "https://open.spotify.com/track/326PEjfqveu646UhjHrth9"
     },
     {
       "album": {
@@ -4112,7 +4800,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 212826,
       "name": "\ub108\ub294 \ub098\uc758 \uc228\uc774\uc600\ub2e4",
       "url": "https://open.spotify.com/track/49Su0Oz6iJlVO2qXAAYrss"
@@ -4130,7 +4818,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-31",
+      "date_removed": null,
       "duration_ms": 212826,
       "name": "\ub108\ub294 \ub098\uc758 \uc228\uc774\uc600\ub2e4",
       "url": "https://open.spotify.com/track/7jaIZl693GebJMTLWUWMxK"
@@ -4148,7 +4836,7 @@
       ],
       "date_added": "2022-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 223346,
       "name": "\ub2ec\ub824! Relay",
       "url": "https://open.spotify.com/track/7iH3faubNoXfhxmQUzUGGq"

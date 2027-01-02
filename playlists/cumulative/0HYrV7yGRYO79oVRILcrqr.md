@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,135 songs - 2 day 22 hr 52 min
+1,139 songs - 2 day 23 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -146,6 +146,7 @@
 | [Camgirl](https://open.spotify.com/track/5YXhWJnu9N8MWknVCROT4s) | [Dirty Heavens](https://open.spotify.com/artist/7oVjzuQ1XlgK3y5qCsEm3e) | [Camgirl](https://open.spotify.com/album/2AMBpnaYyvfBN9XRFNeZkt) | 4:08 | 2026-01-13 | 2026-03-18 |
 | [Caminhos de Paz](https://open.spotify.com/track/0S28V1639JxeR58ByJYUF8) | [De Santtis](https://open.spotify.com/artist/2HnzHLy6N3v8egi2chpYmN) | [Caminhos de Paz](https://open.spotify.com/album/1HgyvbF4rQJ3pvO4IGqVFM) | 3:38 | 2025-12-30 | 2026-03-18 |
 | [Can I Live](https://open.spotify.com/track/1QuSUTpldgCeHGKIf9xgtl) | [All Souls Day](https://open.spotify.com/artist/0CnTLNnLUOJGrqDD4i1G9d) | [Can I Live](https://open.spotify.com/album/5VT6rJc0a4qwbWLqLMrK2F) | 3:40 | 2026-12-27 |  |
+| [Can't Be Apart](https://open.spotify.com/track/1Xi8NENTpeLV3xnRR2MkM4) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:20 | 2027-01-01 |  |
 | [Can't Deal](https://open.spotify.com/track/1fiAU5MBb9G49KKshVBeGU) | [Infuriate Souls](https://open.spotify.com/artist/4kGaDNHuSf9oJkmVxF370j) | [Can't Deal](https://open.spotify.com/album/5hQYNmfAJqpVSAygYtaQ4K) | 3:12 | 2026-12-15 |  |
 | [Can't Get Enough \- Live](https://open.spotify.com/track/55KAZ5rHlaRtWfY83vva54) | [Rockers On Broadway](https://open.spotify.com/artist/4tBjymJzFjkdHwNPk0aKZP), [Donnie Kehr](https://open.spotify.com/artist/5iMECNzLtUZYMgkGoxRTRG), [Simon Kirke](https://open.spotify.com/artist/0vKffNhiMY9sJ6lyOJL6NF) | [Rockers On Broadway, Vol\. 2 \(Live\)](https://open.spotify.com/album/1WHUj6k8JuNzn5yjGC7IFQ) | 3:10 | 2025-10-17 | 2025-11-28 |
 | [Can't Stop The Bop!](https://open.spotify.com/track/54WZmqgaoO1OyiA7fkurMI) | [Cealee Maag](https://open.spotify.com/artist/595TbVycqvKvUL0dYIudlM), [Pleach](https://open.spotify.com/artist/5fFkXBl9jCXDHcRnJDHeus) | [Can't Stop The Bop!](https://open.spotify.com/album/5p6wMOgSdy4vRwRQLRQK8h) | 4:27 | 2025-10-04 | 2025-12-17 |
@@ -309,6 +310,7 @@
 | [Ethereal Minds](https://open.spotify.com/track/0J8fMIRWCqRQTEJ0qGWTmL) | [Yemi Rodriguez](https://open.spotify.com/artist/3odakE6AblqZliRzZgIK4Y), [MISSESSMITH](https://open.spotify.com/artist/5gu3Iq1jnTEhndRX1DMdKv) | [Introspectiva](https://open.spotify.com/album/7iWEPLoe47QR8jGBTzkVpo) | 3:27 | 2026-07-19 | 2026-08-01 |
 | [Even Louder](https://open.spotify.com/track/2lUjj5qfdPg2U90RuxWxvL) | [Starikova](https://open.spotify.com/artist/7lVjvuDLeUaqOqsTAiw2oA) | [More Power Rabbit / Even Louder](https://open.spotify.com/album/7q7TMjhI1AewPGDXzHU16L) | 4:02 | 2026-12-29 |  |
 | [Everything We Need](https://open.spotify.com/track/49oa7JSJcv7pqW1rZRV0Pr) | [Dorian Whisper](https://open.spotify.com/artist/5RcwM81PTfdO1ZFHR1kiWD) | [Everything We Need](https://open.spotify.com/album/15QtcRURErRuxLLODiPbfR) | 3:24 | 2026-06-09 | 2026-06-25 |
+| [Everything You Got](https://open.spotify.com/track/4wvlnhCnz2V3AOr1S9PXoZ) | [The Thundercracks](https://open.spotify.com/artist/7ASdBF3BAerPO7pd4KEs1I) | [The Light In The Dark](https://open.spotify.com/album/5xOtGuhOg63hpzlmGNDnBp) | 3:17 | 2027-01-01 |  |
 | [EX](https://open.spotify.com/track/2x6uxhbPVhUobfPzlEHAUK) | [TotoFuoriclasse](https://open.spotify.com/artist/3EhWMTwP7dGIl3Y6MiscVL) | [EX](https://open.spotify.com/album/3HqyGKFgZnme52jqSt2fW5) | 2:57 | 2026-05-14 | 2026-05-26 |
 | [Fade Away](https://open.spotify.com/track/3JBGCbPBHf7cqQQCGLgFEN) | [Goyell Saab](https://open.spotify.com/artist/2CN4nSMtSdnMyn6IGAttPF) | [Fade Away](https://open.spotify.com/album/5T5ICVWiYt4D61ZHaXhBak) | 5:53 | 2026-12-29 |  |
 | [Faded Sun](https://open.spotify.com/track/4yoShDFZqFOsrXTdUzxpz6) | [OberTonic](https://open.spotify.com/artist/0D2hc3aCon3HUemLWIj2pR) | [Faded Sun](https://open.spotify.com/album/6Nj3qWQMCdy0Z9kNwhLiYq) | 3:05 | 2025-11-29 | 2025-12-17 |
@@ -366,6 +368,7 @@
 | [Get up on Your Feet](https://open.spotify.com/track/54QamBb8HwxpfeiTFNwaKZ) | [Jangle Wave](https://open.spotify.com/artist/46IbeWIF6yDPAZ1Me3Mrqv) | [Get up on Your Feet](https://open.spotify.com/album/3VGwnfhp3TtamNolKFcFvd) | 3:34 | 2026-09-07 |  |
 | [Ghost in the Machine](https://open.spotify.com/track/4FpzYZW8n0ACFuqPbgYVHY) | [Dan Folland](https://open.spotify.com/artist/0LCVaqmDMsBXKbN8JINKFu) | [Ghost in the Machine](https://open.spotify.com/album/4odVoAJovnpjem0S5Fx0Oy) | 3:10 | 2026-10-16 | 2026-12-02 |
 | [Ghost of Paris Square](https://open.spotify.com/track/45LOcDxw9QwI3brWr7SgY1) | [Continental Lovers](https://open.spotify.com/artist/6cc52xhf2jcAUXOnAPdI6K) | [Ghost of Paris Square](https://open.spotify.com/album/2GZQ6y16qXyF2syESWCr1C) | 3:36 | 2026-12-14 |  |
+| [ghostlight \- acoustic version](https://open.spotify.com/track/0T84uq8B8MErYjJemihA5p) | [Neonblaze](https://open.spotify.com/artist/70iNFfcV3UwEAU0u1YFbgR) | [ghostlight](https://open.spotify.com/album/6j5m11U6pR3Vaa6G9LJPn5) | 3:58 | 2027-01-01 |  |
 | [Ghostprint](https://open.spotify.com/track/5wBXiMvviukja7UJui6WCk) | [santyskies](https://open.spotify.com/artist/6Ow8olhOixQI8aiRnhcayv) | [Don’t let the overshadow](https://open.spotify.com/album/2cEf0VRnSzQtBTh9E4Iafq) | 4:40 | 2026-01-11 | 2026-03-18 |
 | [Girl Gone Bad](https://open.spotify.com/track/0CfgCWKXlUNGNO2IGpT6WF) | [Marc Miner](https://open.spotify.com/artist/1805X4Dsc005LhyxsQgu5A) | [Last Heroes](https://open.spotify.com/album/1fsRse0jMTidK4lzVSdgMF) | 4:56 | 2025-09-01 | 2025-11-28 |
 | [GIVE ME A LITTLE SOMETHING](https://open.spotify.com/track/31g6LI5FcZIg8qtwJu9adO) | [Whiskey South](https://open.spotify.com/artist/3FW9jdn2u4rDfo73WkfLsk) | [GIVE ME A LITTLE SOMETHING](https://open.spotify.com/album/3EQVs1LxN2BAc1rSHHp9iB) | 2:49 | 2026-01-27 | 2026-03-18 |
@@ -742,6 +745,7 @@
 | [Phoenix Blood](https://open.spotify.com/track/5T9vB7ik3DayIDTKArLzWN) | [Beyond Forever](https://open.spotify.com/artist/4IidouvoRFPlb95I8JEPKL) | [Phoenix Blood](https://open.spotify.com/album/25H5LMWei4hNC8dZQhspZa) | 3:02 | 2025-11-01 | 2025-12-17 |
 | [Piensalo dos veces](https://open.spotify.com/track/6c1YfviezL0YtuQGNslWZi) | [Rokdëbil](https://open.spotify.com/artist/6XwejHVkpCvWg3DTD249Lf) | [Piensalo dos veces](https://open.spotify.com/album/74DWhau5rAHpE1XerTaVxW) | 4:55 | 2026-10-21 | 2026-12-02 |
 | [Pink Mars](https://open.spotify.com/track/6ZqwVLomAVnI6sKukX2coy) | [Shayan Regan](https://open.spotify.com/artist/4MqBmgnfLeYmizJVpJz65k) | [Pink Mars](https://open.spotify.com/album/7z1mPkBv180DxtOMmyWICw) | 3:44 | 2025-11-29 | 2025-12-17 |
+| [Pipeline](https://open.spotify.com/track/0yDTF3z1aLIOXrJ4p7J5CW) | [Uolevi](https://open.spotify.com/artist/45VsA9bFMSyj2vQzFSDmzt) | [Mandatory, Vol\. 1](https://open.spotify.com/album/4x7O8WL0xbzV5GowQjtFqF) | 2:34 | 2027-01-01 |  |
 | [Polaroid](https://open.spotify.com/track/4GQAIUhNo73PKzoCAJGFcs) | [Artide](https://open.spotify.com/artist/7JDUHZiaiEls9VVH7hmnNF) | [Polaroid](https://open.spotify.com/album/1vQ9FBJUrpnFFRabr4Q50s) | 3:23 | 2026-05-21 | 2026-06-18 |
 | [Pongo Pygmeaus](https://open.spotify.com/track/43PVaUwpwUbo1FRsngTdTW) | [Prognoz](https://open.spotify.com/artist/48D2g5B3xl0nzi9H36ZlzB) | [Flower](https://open.spotify.com/album/3GwlbFzX1GgH0skFuDnFjG) | 6:16 | 2026-07-08 | 2026-12-02 |
 | [Por Debajo](https://open.spotify.com/track/0DTe6BsI9yodMWVcq6dnfG) | [Gary Tapiego](https://open.spotify.com/artist/73rYkLqdQlbp7BM6tDuo5v) | [Por Debajo](https://open.spotify.com/album/047zkzrHJj829LNoXWd0jt) | 2:41 | 2025-10-21 | 2025-11-28 |

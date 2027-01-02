@@ -265,6 +265,32 @@
     },
     {
       "album": {
+        "name": "Recorded In Rio De Janerio",
+        "url": "https://open.spotify.com/album/79OsoQaD3nePfKIsCRcXsw"
+      },
+      "artists": [
+        {
+          "name": "Herbie Mann",
+          "url": "https://open.spotify.com/artist/6ycoXr0Ayd89vFUT6BOiWo"
+        },
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        },
+        {
+          "name": "Ant\u00f4nio Carlos Jobim",
+          "url": "https://open.spotify.com/artist/3pO5VjZ4wOHCMBXOvbMISG"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 74173,
+      "name": "Bim bom",
+      "url": "https://open.spotify.com/track/12n3PukMRPUHYqcjaR5wZX"
+    },
+    {
+      "album": {
         "name": "Bossa Nova Caf\u00e9",
         "url": "https://open.spotify.com/album/2umykbaUStNVXKLtbGclUz"
       },
@@ -348,7 +374,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 77346,
       "name": "Bim Bom",
       "url": "https://open.spotify.com/track/1A6KDZo2l03lUbPLgnN0Ls"
@@ -428,10 +454,28 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 126573,
       "name": "Brigas Nunca Mais",
       "url": "https://open.spotify.com/track/2e7rOjqAJYTJ12BN4uk53L"
+    },
+    {
+      "album": {
+        "name": "Getz Gilberto",
+        "url": "https://open.spotify.com/album/3Znr9Y1i0Eq1VP32WTKIhr"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129880,
+      "name": "Brigas Nunca Mais (Fights Never More)",
+      "url": "https://open.spotify.com/track/1MQY8beOCjfQQyhp9GzhwW"
     },
     {
       "album": {
@@ -446,7 +490,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 121906,
       "name": "Chega de saudade",
       "url": "https://open.spotify.com/track/380KZqSJVBziAQrvx7rdGW"
@@ -482,7 +526,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 123386,
       "name": "Chega de Saudade",
       "url": "https://open.spotify.com/track/2TTDfPtov15ivnqIFjA6KQ"
@@ -504,6 +548,24 @@
       "duration_ms": 123386,
       "name": "Chega de Saudade",
       "url": "https://open.spotify.com/track/6LCwCVq2PeDxNDf4yWaCv8"
+    },
+    {
+      "album": {
+        "name": "Legado Musical Latino (Vol. 8)",
+        "url": "https://open.spotify.com/album/6PwigaILD98gS0K1xDWX7K"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167090,
+      "name": "Coisa Mais Linda",
+      "url": "https://open.spotify.com/track/64V2xOeMmqepPr9xm5pEf3"
     },
     {
       "album": {
@@ -536,7 +598,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 171546,
       "name": "Coisa Mais Linda",
       "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
@@ -773,6 +835,36 @@
     },
     {
       "album": {
+        "name": "Recorded In Rio De Janerio",
+        "url": "https://open.spotify.com/album/79OsoQaD3nePfKIsCRcXsw"
+      },
+      "artists": [
+        {
+          "name": "Herbie Mann",
+          "url": "https://open.spotify.com/artist/6ycoXr0Ayd89vFUT6BOiWo"
+        },
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        },
+        {
+          "name": "Ant\u00f4nio Carlos Jobim",
+          "url": "https://open.spotify.com/artist/3pO5VjZ4wOHCMBXOvbMISG"
+        },
+        {
+          "name": "Newton Mendonca",
+          "url": "https://open.spotify.com/artist/262bgqGzOolsUiR9RuKwx1"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118880,
+      "name": "Desafinado",
+      "url": "https://open.spotify.com/track/6MCUMvQ3qpGMc0sQGcDUFV"
+    },
+    {
+      "album": {
         "name": "Ultimate Guitar Classics 1951-1961",
         "url": "https://open.spotify.com/album/0d03HJwweHFZRzvqzCrito"
       },
@@ -802,7 +894,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 118120,
       "name": "Desafinado",
       "url": "https://open.spotify.com/track/0GfWvzWhRGaImbsTKPvRQ1"
@@ -1345,6 +1437,24 @@
     },
     {
       "album": {
+        "name": "Bossa Nova Guitar",
+        "url": "https://open.spotify.com/album/0tVJrdZ39E43z9lDmTjHep"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 119066,
+      "name": "It's Just A Luxury",
+      "url": "https://open.spotify.com/track/2FYsp5pCCWuH29ftEYoxo3"
+    },
+    {
+      "album": {
         "name": "Jo\u00e3o Gilberto",
         "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
       },
@@ -1363,6 +1473,24 @@
     },
     {
       "album": {
+        "name": "Getz Gilberto",
+        "url": "https://open.spotify.com/album/3Znr9Y1i0Eq1VP32WTKIhr"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 81013,
+      "name": "Lobo Bobo",
+      "url": "https://open.spotify.com/track/7bddvMSts7k5hXEy6fYWQL"
+    },
+    {
+      "album": {
         "name": "Chega de saudade by Jo\u00e3o Gilberto",
         "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
       },
@@ -1374,7 +1502,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 81200,
       "name": "Lobo Bobo",
       "url": "https://open.spotify.com/track/1wQmTn8KjbQtx2blKjyprZ"
@@ -1453,6 +1581,24 @@
     },
     {
       "album": {
+        "name": "Getz Gilberto",
+        "url": "https://open.spotify.com/album/3Znr9Y1i0Eq1VP32WTKIhr"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 107213,
+      "name": "Medita\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/17NSUKF3MZZa1Q1DdlTlfA"
+    },
+    {
+      "album": {
         "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
         "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
       },
@@ -1464,7 +1610,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 106110,
       "name": "Medita\u00e7\u00e3o - Ultimate Mix",
       "url": "https://open.spotify.com/track/0mdesrM7UZZuDAu8RjBkMy"
@@ -1536,10 +1682,28 @@
       ],
       "date_added": "2026-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 150857,
       "name": "O Barquinho",
       "url": "https://open.spotify.com/track/6Ik8XZNTmccrLsDAntx9iO"
+    },
+    {
+      "album": {
+        "name": "Recorded In Rio De Janerio",
+        "url": "https://open.spotify.com/album/79OsoQaD3nePfKIsCRcXsw"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151053,
+      "name": "O barquinho",
+      "url": "https://open.spotify.com/track/2pfSXfUhO7OHBH1kfOgQiI"
     },
     {
       "album": {
@@ -1566,6 +1730,24 @@
       "duration_ms": 327280,
       "name": "O Grande Amor",
       "url": "https://open.spotify.com/track/5GjCLHeNC77C0IbTkOU3tI"
+    },
+    {
+      "album": {
+        "name": "Getz Gilberto",
+        "url": "https://open.spotify.com/album/3Znr9Y1i0Eq1VP32WTKIhr"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122413,
+      "name": "O Pato",
+      "url": "https://open.spotify.com/track/64TrAFM8s8poKLgvdfpCSv"
     },
     {
       "album": {
@@ -1602,7 +1784,7 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 118361,
       "name": "O Pato - Ultimate Mix",
       "url": "https://open.spotify.com/track/5nHimcXKoQiJtKytX9Gx21"
@@ -1784,10 +1966,46 @@
       ],
       "date_added": "2025-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 97359,
       "name": "Samba de uma Nota S\u00f3 - Ultimate Mix",
       "url": "https://open.spotify.com/track/7joZ2HZJxMLeT5Gpz3YYsR"
+    },
+    {
+      "album": {
+        "name": "The Warm World Of Antonio Carlos Jobim",
+        "url": "https://open.spotify.com/album/1kLK56dm27VEH9Ydn0oYGw"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 98480,
+      "name": "Sambs De Uma Nota S\u00f3",
+      "url": "https://open.spotify.com/track/1k1Wi890umZMbQgKO3VpPG"
+    },
+    {
+      "album": {
+        "name": "Getz Gilberto",
+        "url": "https://open.spotify.com/album/3Znr9Y1i0Eq1VP32WTKIhr"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108013,
+      "name": "Saudade Fez Um Samba",
+      "url": "https://open.spotify.com/track/0wuk99vU8dn3KZMYVsalEi"
     },
     {
       "album": {
@@ -1838,7 +2056,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 107560,
       "name": "Saudade F\u00eaz Um Samba",
       "url": "https://open.spotify.com/track/2HB65gfPOVg8Nh2xD4hpIV"
@@ -2039,6 +2257,24 @@
     },
     {
       "album": {
+        "name": "The Roadtrip: Brazil",
+        "url": "https://open.spotify.com/album/4JNxzJjFUzm0iktALzwm3t"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150426,
+      "name": "Voce e Eu",
+      "url": "https://open.spotify.com/track/1Wd1QY1s4KYN1TTszcJHDn"
+    },
+    {
+      "album": {
         "name": "Coisa Mais Linda",
         "url": "https://open.spotify.com/album/5BMFtsnspzFaIevSlyNaeX"
       },
@@ -2068,7 +2304,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 151040,
       "name": "Voc\u00ea e Eu",
       "url": "https://open.spotify.com/track/0LBeJsEwfKyfAFCHe1dmSr"
@@ -2140,7 +2376,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 117890,
       "name": "\u00c9 Luxo S\u00f3",
       "url": "https://open.spotify.com/track/766DAwYroox3quOnc9poes"

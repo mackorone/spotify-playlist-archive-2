@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,613 songs - 13 day 2 hr 13 min
+5,614 songs - 13 day 2 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -803,6 +803,7 @@
 | [Chemical Burn](https://open.spotify.com/track/6bp0vOGq6an2p1LjAm0SsB) | [NASTY LITTLE GREEN MAN](https://open.spotify.com/artist/1BAKYRCjQvS23yWPwCmogy) | [Chemical Burn](https://open.spotify.com/album/50HmYbLbJe2XdTke43VcJU) | 2:23 | 2025-12-04 |  |
 | [Chibo Da Paz](https://open.spotify.com/track/5QGSThpT3sVeE91IySPHBe) | [David Lisboa](https://open.spotify.com/artist/6C1HHrKkNoObr8bS8IrgGG) | [Super\-Heriós](https://open.spotify.com/album/5kVLd6P222EsnzQMNz54bP) | 3:19 | 2026-07-08 |  |
 | [Chibo Da Paz](https://open.spotify.com/track/5YdFeUWIdKNS9CWXkwpFaH) | [David Lisboa](https://open.spotify.com/artist/6C1HHrKkNoObr8bS8IrgGG) | [Chibo Da Paz](https://open.spotify.com/album/2Ly60U1eaASX4ADbkzgv7K) | 3:19 | 2025-07-09 |  |
+| [Chica Saudade](https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 2:55 | 2027-01-01 |  |
 | [Chica Saudade](https://open.spotify.com/track/351XciqTe9cQ26gglBEXNI) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 2:55 | 2026-12-28 |  |
 | [Chikondi](https://open.spotify.com/track/4QctHxDeCYTz4Ui41BprWg) | [Massa xrossfyah](https://open.spotify.com/artist/5N5tnA4Nsyxply1JlzKEih) | [Maziko](https://open.spotify.com/album/1pjoMRLCPXS12v8dRh2NiF) | 2:58 | 2025-06-04 |  |
 | [Children’s Party](https://open.spotify.com/track/3K3GKqWpa9ZFWyDTskBI2h) | [murCATolog](https://open.spotify.com/artist/2KoZ9RKRH2ktVlVpDEUoYj) | [Children’s Party](https://open.spotify.com/album/2WBD3o8lG79rrmd3Fmd0la) | 3:37 | 2025-06-04 |  |

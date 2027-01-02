@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-161 songs - 7 hr 7 min
+162 songs - 7 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -107,7 +107,8 @@
 | [On The Street Where You Live \- Remastered 1998](https://open.spotify.com/track/6qMMQzYTKabamnMPlCmfxb) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [This Time I'm Swingin'](https://open.spotify.com/album/6BzWacVGd1soCBPYzGRm2Y) | 3:41 | 2024-01-05 |  |
 | [Pardon \(Perdoname\) \- Remastered 1998](https://open.spotify.com/track/5GeDGni5lEHwKak7ACYarN) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [Italian Love Songs](https://open.spotify.com/album/5IRbN6WBo1ZMpOkbQdTF10) | 3:01 | 2024-01-24 | 2024-06-13 |
 | [Please Don't Talk About Me When I'm Gone](https://open.spotify.com/track/2cCbzl5QTO0bWgjRPI6yPY) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [This Time I'm Swingin'](https://open.spotify.com/album/6BzWacVGd1soCBPYzGRm2Y) | 2:24 | 2023-12-31 | 2024-07-19 |
-| [Pretty As A Picture \- Remastered 1996](https://open.spotify.com/track/7omhSfHyh2upy3qBdkg8Wn) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9), [Dick Stabile](https://open.spotify.com/artist/5lLwrwVHGlErj8cObYCWyi) | [The Singles](https://open.spotify.com/album/5LoOStQoPOCIyOReBVcbtR) | 2:32 | 2026-12-07 |  |
+| [Pretty As A Picture](https://open.spotify.com/track/5wZkZOHom6KQQVoNQnAs9Z) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9), [Dick Stabile](https://open.spotify.com/artist/5lLwrwVHGlErj8cObYCWyi) | [Dean Martin: The Capitol Recordings, Vol\. 3 \(1951\-1952\)](https://open.spotify.com/album/2Kk2yOUlO23aSwwJBTeXPu) | 2:32 | 2027-01-02 |  |
+| [Pretty As A Picture \- Remastered 1996](https://open.spotify.com/track/7omhSfHyh2upy3qBdkg8Wn) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9), [Dick Stabile](https://open.spotify.com/artist/5lLwrwVHGlErj8cObYCWyi) | [The Singles](https://open.spotify.com/album/5LoOStQoPOCIyOReBVcbtR) | 2:32 | 2026-12-07 | 2027-01-02 |
 | [Promise Her Anything \- 1998 Digital Remaster](https://open.spotify.com/track/4UXSAkJHUU8SYwpux3ikRq) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [This Is Dean Martin](https://open.spotify.com/album/7dfnxOYh1XR9AKqCcGckGX) | 2:57 | 2023-12-26 |  |
 | [Ramblin' Rose](https://open.spotify.com/track/4k97sNw4iFVcCOUPqnsq6G) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [Sittin' on Top of the World](https://open.spotify.com/album/5IfdowEBvjMzJyEg7ASAIf) | 2:13 | 2023-12-29 | 2024-04-27 |
 | [Red Roses for a Blue Lady](https://open.spotify.com/track/3dP26yhAx1murb5j0Y833W) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [\(Remember Me\) I'm the One That Loves You](https://open.spotify.com/album/5tG8Yo4TbHyzirUGDq02xK) | 2:45 | 2023-12-26 | 2024-11-10 |

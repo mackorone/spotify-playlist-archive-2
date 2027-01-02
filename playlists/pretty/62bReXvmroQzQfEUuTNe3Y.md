@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/62bReXvmroQzQfEUuTNe3Y.md) - [plain]
 
 > Chill tracks to vibe or relax to in 2027\. Updated weekly!
 
-[selected.](https://open.spotify.com/user/selectedbase) - 2,081,661 likes - 164 songs - 8 hr 13 min
+[selected.](https://open.spotify.com/user/selectedbase) - 2,082,265 likes - 164 songs - 8 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

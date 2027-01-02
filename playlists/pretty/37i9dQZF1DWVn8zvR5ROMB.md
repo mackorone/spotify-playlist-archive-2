@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Lainey Wilson, Jon Pardi, and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 414,411 likes - 138 songs - 7 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 414,569 likes - 138 songs - 7 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

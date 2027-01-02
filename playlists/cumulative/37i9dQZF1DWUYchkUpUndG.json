@@ -22095,6 +22095,24 @@
     },
     {
       "album": {
+        "name": "Born to Win",
+        "url": "https://open.spotify.com/album/048VfUlyz2EyHqgOtuVPLP"
+      },
+      "artists": [
+        {
+          "name": "Taiwo Oshin",
+          "url": "https://open.spotify.com/artist/7hZuTavDZ9G7EcIaPgpC8U"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "Born to win",
+      "url": "https://open.spotify.com/track/1P7lgbbryrN09lKnFalfQE"
+    },
+    {
+      "album": {
         "name": "Bounce",
         "url": "https://open.spotify.com/album/2c6KjonDuShEWfW4VFPQfq"
       },
@@ -160070,6 +160088,24 @@
       "duration_ms": 191471,
       "name": "Sop\u00e9",
       "url": "https://open.spotify.com/track/2ZZktX4Tq10Q4nNgCF4t9e"
+    },
+    {
+      "album": {
+        "name": "Soro",
+        "url": "https://open.spotify.com/album/2I2W86yhHQNtgV0ySjZY2V"
+      },
+      "artists": [
+        {
+          "name": "Keji Hamilton",
+          "url": "https://open.spotify.com/artist/58sb9RPgs0Q668sLDU2zTN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170004,
+      "name": "Soro",
+      "url": "https://open.spotify.com/track/0uc2jM79RNsZA6DLaboC2e"
     },
     {
       "album": {

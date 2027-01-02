@@ -1,6 +1,6 @@
 {
   "description": "viral, trend ve y\u00fckselenler. Kapak: EGE!",
-  "num_followers": 588869,
+  "num_followers": 588870,
   "original_name": "trend 2026",
   "owner": {
     "name": "Spotify",
@@ -523,6 +523,26 @@
     {
       "added_at": "2026-12-28 10:00:07",
       "album": {
+        "name": "GEL GEL GEL",
+        "url": "https://open.spotify.com/album/6POXXtou8ETiuvDKpCc5HK"
+      },
+      "artists": [
+        {
+          "name": "Lvbel C5",
+          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
+        },
+        {
+          "name": "DYSTINCT",
+          "url": "https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG"
+        }
+      ],
+      "duration_ms": 160087,
+      "name": "GEL GEL GEL",
+      "url": "https://open.spotify.com/track/2tni0FShSW5lPlCGyhy6xR"
+    },
+    {
+      "added_at": "2026-12-28 10:00:07",
+      "album": {
         "name": "Kalpsiz Bir Serseri (Live)",
         "url": "https://open.spotify.com/album/3R7BUFaIAw3RPuf6eybWHB"
       },
@@ -551,26 +571,6 @@
       "duration_ms": 179657,
       "name": "R\u00fcya Gibiydin",
       "url": "https://open.spotify.com/track/4JHGcwZZo5yodlq5qQbSQw"
-    },
-    {
-      "added_at": "2026-12-28 10:00:07",
-      "album": {
-        "name": "GEL GEL GEL",
-        "url": "https://open.spotify.com/album/6POXXtou8ETiuvDKpCc5HK"
-      },
-      "artists": [
-        {
-          "name": "Lvbel C5",
-          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
-        },
-        {
-          "name": "DYSTINCT",
-          "url": "https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG"
-        }
-      ],
-      "duration_ms": 160087,
-      "name": "GEL GEL GEL",
-      "url": "https://open.spotify.com/track/2tni0FShSW5lPlCGyhy6xR"
     },
     {
       "added_at": "2026-12-28 10:00:07",
@@ -615,6 +615,30 @@
     {
       "added_at": "2026-12-28 10:00:07",
       "album": {
+        "name": "HER \u015eEYE RA\u011eMEN G\u00dcL\u00dcMSE",
+        "url": "https://open.spotify.com/album/5U33S9N6sGJmMrtApJjulD"
+      },
+      "artists": [
+        {
+          "name": "Lvbel C5",
+          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
+        },
+        {
+          "name": "AKDO",
+          "url": "https://open.spotify.com/artist/17EAWIoXAMU9Vo9xRrdZQ0"
+        },
+        {
+          "name": "\u0130smail YK",
+          "url": "https://open.spotify.com/artist/6BPzJMh8hXyURWbYwE2p1h"
+        }
+      ],
+      "duration_ms": 154023,
+      "name": "SALDIR SALDIR",
+      "url": "https://open.spotify.com/track/5XRwp5CUoxLeL2ymbXEI7N"
+    },
+    {
+      "added_at": "2026-12-28 10:00:07",
+      "album": {
         "name": "Eller \u00dczer",
         "url": "https://open.spotify.com/album/5pMJtaEOanoR0cWndtA0p4"
       },
@@ -643,30 +667,6 @@
       "duration_ms": 172000,
       "name": "Ak\u015fam\u00fcst\u00fc",
       "url": "https://open.spotify.com/track/2DuqHDhcgQJ4Rz8noWFsgR"
-    },
-    {
-      "added_at": "2026-12-28 10:00:07",
-      "album": {
-        "name": "HER \u015eEYE RA\u011eMEN G\u00dcL\u00dcMSE",
-        "url": "https://open.spotify.com/album/5U33S9N6sGJmMrtApJjulD"
-      },
-      "artists": [
-        {
-          "name": "Lvbel C5",
-          "url": "https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r"
-        },
-        {
-          "name": "AKDO",
-          "url": "https://open.spotify.com/artist/17EAWIoXAMU9Vo9xRrdZQ0"
-        },
-        {
-          "name": "\u0130smail YK",
-          "url": "https://open.spotify.com/artist/6BPzJMh8hXyURWbYwE2p1h"
-        }
-      ],
-      "duration_ms": 154023,
-      "name": "SALDIR SALDIR",
-      "url": "https://open.spotify.com/track/5XRwp5CUoxLeL2ymbXEI7N"
     },
     {
       "added_at": "2026-12-28 10:00:07",

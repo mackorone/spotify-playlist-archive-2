@@ -1,6 +1,6 @@
 {
   "description": "Calming music accompanied by the waves of the ocean. Breathe with the ebb and flow of the sea. ",
-  "num_followers": 75261,
+  "num_followers": 75286,
   "original_name": "Serene Ocean Music",
   "owner": {
     "name": "Spotify",
@@ -235,22 +235,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "De Cinere (Ocean Sounds)",
-        "url": "https://open.spotify.com/album/3Aovt09jCbvgv0b2ps45W3"
-      },
-      "artists": [
-        {
-          "name": "Estado De Calma",
-          "url": "https://open.spotify.com/artist/0E1GrT0XtW2bcQvEuu7ajV"
-        }
-      ],
-      "duration_ms": 148609,
-      "name": "De Cinere (Ocean Sounds)",
-      "url": "https://open.spotify.com/track/5dmeWKlGuZy4i0BlhLQ8QF"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Calming Seas",
         "url": "https://open.spotify.com/album/45cNIJRwioXWqXRnzc6z0P"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 203871,
       "name": "Calming Seas",
       "url": "https://open.spotify.com/track/4fMwSkpBaG61fufc3eaRSq"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "De Cinere (Ocean Sounds)",
+        "url": "https://open.spotify.com/album/3Aovt09jCbvgv0b2ps45W3"
+      },
+      "artists": [
+        {
+          "name": "Estado De Calma",
+          "url": "https://open.spotify.com/artist/0E1GrT0XtW2bcQvEuu7ajV"
+        }
+      ],
+      "duration_ms": 148609,
+      "name": "De Cinere (Ocean Sounds)",
+      "url": "https://open.spotify.com/track/5dmeWKlGuZy4i0BlhLQ8QF"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -571,22 +571,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Still Waters, Quiet Mind",
-        "url": "https://open.spotify.com/album/2YQf6IxmD1MzKRoXxIQz09"
-      },
-      "artists": [
-        {
-          "name": "Leo Lindholm",
-          "url": "https://open.spotify.com/artist/4rkUkNV8IzVS3jRYgPmB8h"
-        }
-      ],
-      "duration_ms": 189152,
-      "name": "Still Waters, Quiet Mind",
-      "url": "https://open.spotify.com/track/1lUXrJsW48SWLI98Guazol"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Seas in Balance",
         "url": "https://open.spotify.com/album/448smD1wZADRppxWq8tmS4"
       },
@@ -599,6 +583,22 @@
       "duration_ms": 142000,
       "name": "Seas in Balance",
       "url": "https://open.spotify.com/track/3nZWbaCeHbuczBt6KrgerH"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Still Waters, Quiet Mind",
+        "url": "https://open.spotify.com/album/2YQf6IxmD1MzKRoXxIQz09"
+      },
+      "artists": [
+        {
+          "name": "Leo Lindholm",
+          "url": "https://open.spotify.com/artist/4rkUkNV8IzVS3jRYgPmB8h"
+        }
+      ],
+      "duration_ms": 189152,
+      "name": "Still Waters, Quiet Mind",
+      "url": "https://open.spotify.com/track/1lUXrJsW48SWLI98Guazol"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Lunar Light",
-        "url": "https://open.spotify.com/album/6R8vfuIg3yjiwI4wH9P2L9"
-      },
-      "artists": [
-        {
-          "name": "J. Cartwright",
-          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
-        }
-      ],
-      "duration_ms": 152441,
-      "name": "Lunar Light",
-      "url": "https://open.spotify.com/track/0dmBrC4r1VWnGusD26usj1"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Oceanic Breathing",
         "url": "https://open.spotify.com/album/6eMHxOiVMQ7SVYIi2ZAeSt"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 190374,
       "name": "Oceanic Breathing",
       "url": "https://open.spotify.com/track/4Dh5oYEfeVcDIApq68VnwV"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Lunar Light",
+        "url": "https://open.spotify.com/album/6R8vfuIg3yjiwI4wH9P2L9"
+      },
+      "artists": [
+        {
+          "name": "J. Cartwright",
+          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
+        }
+      ],
+      "duration_ms": 152441,
+      "name": "Lunar Light",
+      "url": "https://open.spotify.com/track/0dmBrC4r1VWnGusD26usj1"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -699,38 +699,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Horizon",
-        "url": "https://open.spotify.com/album/79JYZGVV44vTeiP1VbZEob"
-      },
-      "artists": [
-        {
-          "name": "J. Cartwright",
-          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
-        }
-      ],
-      "duration_ms": 153164,
-      "name": "Horizon",
-      "url": "https://open.spotify.com/track/3vh3W77oJHFoR0gOSfWGxk"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Shoreline Serenity",
-        "url": "https://open.spotify.com/album/5tlda8TQsXWnCNf2isVNxg"
-      },
-      "artists": [
-        {
-          "name": "Carmela Zavala",
-          "url": "https://open.spotify.com/artist/00OuphZkinOuOhenMlndwQ"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Shoreline Serenity",
-      "url": "https://open.spotify.com/track/4pJ0qiET0w17eYIangFjDo"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Briongl\u00f3id (Sound Bath)",
         "url": "https://open.spotify.com/album/59lt6zR15MfN9LUnMpTD1Y"
       },
@@ -747,6 +715,22 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
+        "name": "Horizon",
+        "url": "https://open.spotify.com/album/79JYZGVV44vTeiP1VbZEob"
+      },
+      "artists": [
+        {
+          "name": "J. Cartwright",
+          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
+        }
+      ],
+      "duration_ms": 153164,
+      "name": "Horizon",
+      "url": "https://open.spotify.com/track/3vh3W77oJHFoR0gOSfWGxk"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
         "name": "Walk Along The Ocean",
         "url": "https://open.spotify.com/album/28ODbPuwRuIQr5RZOL3GFp"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 172000,
       "name": "Walk Along The Ocean",
       "url": "https://open.spotify.com/track/5ABusCPxzgAShqK5wkInOo"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Shoreline Serenity",
+        "url": "https://open.spotify.com/album/5tlda8TQsXWnCNf2isVNxg"
+      },
+      "artists": [
+        {
+          "name": "Carmela Zavala",
+          "url": "https://open.spotify.com/artist/00OuphZkinOuOhenMlndwQ"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Shoreline Serenity",
+      "url": "https://open.spotify.com/track/4pJ0qiET0w17eYIangFjDo"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Another World",
-        "url": "https://open.spotify.com/album/0HnGZ4yQPFXqPFU6EtrGYn"
-      },
-      "artists": [
-        {
-          "name": "Waves Of Aware",
-          "url": "https://open.spotify.com/artist/2q4nJLQKqcI65BMW9CuORq"
-        }
-      ],
-      "duration_ms": 164637,
-      "name": "Another World",
-      "url": "https://open.spotify.com/track/2SOGbt8MlCF9d7h3ZGbRVh"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Blue Dreams",
         "url": "https://open.spotify.com/album/6b6Lkkp7RpGB6fevcuc62j"
       },
@@ -843,8 +827,8 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Silent Waves",
-        "url": "https://open.spotify.com/album/30vVxFBpztDxlkyd4DeacV"
+        "name": "Beneath The Waves",
+        "url": "https://open.spotify.com/album/0sIwg2z4loWkH79RAxxxc6"
       },
       "artists": [
         {
@@ -852,9 +836,25 @@
           "url": "https://open.spotify.com/artist/3N7b5YuDB0LngChyXbKZZK"
         }
       ],
-      "duration_ms": 143661,
-      "name": "Silent Waves",
-      "url": "https://open.spotify.com/track/3UxluevQPkyXgUd119eNFp"
+      "duration_ms": 143777,
+      "name": "Beneath The Waves",
+      "url": "https://open.spotify.com/track/6PToosTpwEblKqcS51pc3A"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Another World",
+        "url": "https://open.spotify.com/album/0HnGZ4yQPFXqPFU6EtrGYn"
+      },
+      "artists": [
+        {
+          "name": "Waves Of Aware",
+          "url": "https://open.spotify.com/artist/2q4nJLQKqcI65BMW9CuORq"
+        }
+      ],
+      "duration_ms": 164637,
+      "name": "Another World",
+      "url": "https://open.spotify.com/track/2SOGbt8MlCF9d7h3ZGbRVh"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -907,6 +907,22 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
+        "name": "Silent Waves",
+        "url": "https://open.spotify.com/album/30vVxFBpztDxlkyd4DeacV"
+      },
+      "artists": [
+        {
+          "name": "turquoise waters",
+          "url": "https://open.spotify.com/artist/3N7b5YuDB0LngChyXbKZZK"
+        }
+      ],
+      "duration_ms": 143661,
+      "name": "Silent Waves",
+      "url": "https://open.spotify.com/track/3UxluevQPkyXgUd119eNFp"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
         "name": "Marine Street",
         "url": "https://open.spotify.com/album/1Fp2d5yuRdVrIo0jm9i1mK"
       },
@@ -919,22 +935,6 @@
       "duration_ms": 151000,
       "name": "Marine Street",
       "url": "https://open.spotify.com/track/1BS4ZGBY0GDXzW1E5uhDfE"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Beneath The Waves",
-        "url": "https://open.spotify.com/album/0sIwg2z4loWkH79RAxxxc6"
-      },
-      "artists": [
-        {
-          "name": "turquoise waters",
-          "url": "https://open.spotify.com/artist/3N7b5YuDB0LngChyXbKZZK"
-        }
-      ],
-      "duration_ms": 143777,
-      "name": "Beneath The Waves",
-      "url": "https://open.spotify.com/track/6PToosTpwEblKqcS51pc3A"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "From Within",
-        "url": "https://open.spotify.com/album/0UZaQABB0qZ1wDFF7keDfK"
-      },
-      "artists": [
-        {
-          "name": "Infinity Equals",
-          "url": "https://open.spotify.com/artist/3gqTdyMEE37wzRZA9HEWTQ"
-        }
-      ],
-      "duration_ms": 160333,
-      "name": "From Within",
-      "url": "https://open.spotify.com/track/7zyc5lRXmothc3kTRi9mfr"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Oceans 16",
         "url": "https://open.spotify.com/album/5JRGnnaXHthGY4IcYv2yY4"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 214621,
       "name": "Oceans 16",
       "url": "https://open.spotify.com/track/0CODdnGuzzZrgn9yYBuaPL"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "From Within",
+        "url": "https://open.spotify.com/album/0UZaQABB0qZ1wDFF7keDfK"
+      },
+      "artists": [
+        {
+          "name": "Infinity Equals",
+          "url": "https://open.spotify.com/artist/3gqTdyMEE37wzRZA9HEWTQ"
+        }
+      ],
+      "duration_ms": 160333,
+      "name": "From Within",
+      "url": "https://open.spotify.com/track/7zyc5lRXmothc3kTRi9mfr"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Sand Mountain",
-        "url": "https://open.spotify.com/album/7HXnsk96PhsG1lvoksUYeq"
-      },
-      "artists": [
-        {
-          "name": "Flyndon",
-          "url": "https://open.spotify.com/artist/7E4blUHUdA8BXReNUeeIKl"
-        }
-      ],
-      "duration_ms": 138576,
-      "name": "Sand Mountain",
-      "url": "https://open.spotify.com/track/3EvomX9g0fEOKTCRUTcvg1"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Pause",
         "url": "https://open.spotify.com/album/11LiscRx3U15NtTLyzF0Cy"
       },
@@ -1067,18 +1051,18 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Melu",
-        "url": "https://open.spotify.com/album/2lmQPms03gfoixIfZJ6h7r"
+        "name": "Sand Mountain",
+        "url": "https://open.spotify.com/album/7HXnsk96PhsG1lvoksUYeq"
       },
       "artists": [
         {
-          "name": "Livrunna",
-          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
+          "name": "Flyndon",
+          "url": "https://open.spotify.com/artist/7E4blUHUdA8BXReNUeeIKl"
         }
       ],
-      "duration_ms": 182375,
-      "name": "Melu",
-      "url": "https://open.spotify.com/track/36Bye5FdbcXLd6AiHIhfbY"
+      "duration_ms": 138576,
+      "name": "Sand Mountain",
+      "url": "https://open.spotify.com/track/3EvomX9g0fEOKTCRUTcvg1"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1095,6 +1079,22 @@
       "duration_ms": 168000,
       "name": "Waves of Freedom",
       "url": "https://open.spotify.com/track/7Ix1cfDeXslQvYURAxc8sU"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Melu",
+        "url": "https://open.spotify.com/album/2lmQPms03gfoixIfZJ6h7r"
+      },
+      "artists": [
+        {
+          "name": "Livrunna",
+          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
+        }
+      ],
+      "duration_ms": 182375,
+      "name": "Melu",
+      "url": "https://open.spotify.com/track/36Bye5FdbcXLd6AiHIhfbY"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1211,22 +1211,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Ocean in a Drop",
-        "url": "https://open.spotify.com/album/6xF8SMoiAmYx8VSrzdbja2"
-      },
-      "artists": [
-        {
-          "name": "Gaiasphere",
-          "url": "https://open.spotify.com/artist/39LUEKMNXRlQBUDMwwK14q"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Ocean in a Drop",
-      "url": "https://open.spotify.com/track/5yxqIaxcAWpcxcX95a6QYt"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Lumino",
         "url": "https://open.spotify.com/album/5YlsKz9vxUCNUhtdYlLO3k"
       },
@@ -1239,6 +1223,22 @@
       "duration_ms": 130612,
       "name": "Lumino",
       "url": "https://open.spotify.com/track/4a2GwfS0VGVv39t5rGlBh3"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Ocean in a Drop",
+        "url": "https://open.spotify.com/album/6xF8SMoiAmYx8VSrzdbja2"
+      },
+      "artists": [
+        {
+          "name": "Gaiasphere",
+          "url": "https://open.spotify.com/artist/39LUEKMNXRlQBUDMwwK14q"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "Ocean in a Drop",
+      "url": "https://open.spotify.com/track/5yxqIaxcAWpcxcX95a6QYt"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1275,18 +1275,18 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Sunayama Waves",
-        "url": "https://open.spotify.com/album/1P1b2rr8ePh6iGxy2brHv7"
+        "name": "Sensual Ocean",
+        "url": "https://open.spotify.com/album/062bVbe4HIKx2JoaFd2YLU"
       },
       "artists": [
         {
-          "name": "Sangenjaya",
-          "url": "https://open.spotify.com/artist/5ZrrEKTUqjrI6kAVj5Mfrl"
+          "name": "Lovisa Gulli",
+          "url": "https://open.spotify.com/artist/58n0GT0HiGmwsB3cyH6Bfl"
         }
       ],
-      "duration_ms": 166000,
-      "name": "Sunayama Waves",
-      "url": "https://open.spotify.com/track/5CDCVLx37JUz3TNkmzxxZk"
+      "duration_ms": 186666,
+      "name": "Sensual Ocean",
+      "url": "https://open.spotify.com/track/3w1O6FSaSrc7UnobR68H7K"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1307,34 +1307,18 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Sensual Ocean",
-        "url": "https://open.spotify.com/album/062bVbe4HIKx2JoaFd2YLU"
+        "name": "Sunayama Waves",
+        "url": "https://open.spotify.com/album/1P1b2rr8ePh6iGxy2brHv7"
       },
       "artists": [
         {
-          "name": "Lovisa Gulli",
-          "url": "https://open.spotify.com/artist/58n0GT0HiGmwsB3cyH6Bfl"
+          "name": "Sangenjaya",
+          "url": "https://open.spotify.com/artist/5ZrrEKTUqjrI6kAVj5Mfrl"
         }
       ],
-      "duration_ms": 186666,
-      "name": "Sensual Ocean",
-      "url": "https://open.spotify.com/track/3w1O6FSaSrc7UnobR68H7K"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Ocean Dive",
-        "url": "https://open.spotify.com/album/5Ck9ina89LcfFVMej8G4ti"
-      },
-      "artists": [
-        {
-          "name": "Livrunna",
-          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
-        }
-      ],
-      "duration_ms": 213472,
-      "name": "Ocean Dive",
-      "url": "https://open.spotify.com/track/2r4NivF3SETTKXKvhp1mYm"
+      "duration_ms": 166000,
+      "name": "Sunayama Waves",
+      "url": "https://open.spotify.com/track/5CDCVLx37JUz3TNkmzxxZk"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1351,6 +1335,22 @@
       "duration_ms": 153658,
       "name": "Driftwood",
       "url": "https://open.spotify.com/track/3cVQJRndyIwxIe3BDjUKkD"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Ocean Dive",
+        "url": "https://open.spotify.com/album/5Ck9ina89LcfFVMej8G4ti"
+      },
+      "artists": [
+        {
+          "name": "Livrunna",
+          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
+        }
+      ],
+      "duration_ms": 213472,
+      "name": "Ocean Dive",
+      "url": "https://open.spotify.com/track/2r4NivF3SETTKXKvhp1mYm"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1403,70 +1403,6 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
-        "name": "Awavey",
-        "url": "https://open.spotify.com/album/3tvcVHmb0HEEdOfzcHFbsS"
-      },
-      "artists": [
-        {
-          "name": "Livrunna",
-          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
-        }
-      ],
-      "duration_ms": 155747,
-      "name": "Awavey",
-      "url": "https://open.spotify.com/track/75fJofLZqwb7NrF8mPJE25"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Euphoric",
-        "url": "https://open.spotify.com/album/0UTyOSNu07yud4P1TRb8Zl"
-      },
-      "artists": [
-        {
-          "name": "myndstream",
-          "url": "https://open.spotify.com/artist/4XeAwrDuVTNPa9WzLAerm3"
-        }
-      ],
-      "duration_ms": 231626,
-      "name": "Euphoric",
-      "url": "https://open.spotify.com/track/5VisOtLAFNMe3xWAT8p1RQ"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Enlightened Adrift",
-        "url": "https://open.spotify.com/album/3cA59rCXHo1nQETme2Musp"
-      },
-      "artists": [
-        {
-          "name": "J. Cartwright",
-          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
-        }
-      ],
-      "duration_ms": 150625,
-      "name": "Enlightened Adrift",
-      "url": "https://open.spotify.com/track/2qnd80g4Q2voFJONxPEZff"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
-        "name": "Venus",
-        "url": "https://open.spotify.com/album/7293b3ELIM6qa5akPQZQgQ"
-      },
-      "artists": [
-        {
-          "name": "Crystallinum",
-          "url": "https://open.spotify.com/artist/61JNuXysnsPfOH5HoqzBoO"
-        }
-      ],
-      "duration_ms": 163000,
-      "name": "Venus Beach",
-      "url": "https://open.spotify.com/track/5YjawZBUOTnv8TZHC3ybTj"
-    },
-    {
-      "added_at": "2026-10-05 15:45:52",
-      "album": {
         "name": "Gently Rising",
         "url": "https://open.spotify.com/album/5iFfvWhsBoA1fggxtFZqsx"
       },
@@ -1479,6 +1415,22 @@
       "duration_ms": 173166,
       "name": "Gently Rising",
       "url": "https://open.spotify.com/track/4vd9CyTzJ2kFkqYUSgycTT"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Awavey",
+        "url": "https://open.spotify.com/album/3tvcVHmb0HEEdOfzcHFbsS"
+      },
+      "artists": [
+        {
+          "name": "Livrunna",
+          "url": "https://open.spotify.com/artist/3cU2VnsMPqdGDchmD1XYCz"
+        }
+      ],
+      "duration_ms": 155747,
+      "name": "Awavey",
+      "url": "https://open.spotify.com/track/75fJofLZqwb7NrF8mPJE25"
     },
     {
       "added_at": "2026-10-05 15:45:52",
@@ -1499,6 +1451,38 @@
     {
       "added_at": "2026-10-05 15:45:52",
       "album": {
+        "name": "Euphoric",
+        "url": "https://open.spotify.com/album/0UTyOSNu07yud4P1TRb8Zl"
+      },
+      "artists": [
+        {
+          "name": "myndstream",
+          "url": "https://open.spotify.com/artist/4XeAwrDuVTNPa9WzLAerm3"
+        }
+      ],
+      "duration_ms": 231626,
+      "name": "Euphoric",
+      "url": "https://open.spotify.com/track/5VisOtLAFNMe3xWAT8p1RQ"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Venus",
+        "url": "https://open.spotify.com/album/7293b3ELIM6qa5akPQZQgQ"
+      },
+      "artists": [
+        {
+          "name": "Crystallinum",
+          "url": "https://open.spotify.com/artist/61JNuXysnsPfOH5HoqzBoO"
+        }
+      ],
+      "duration_ms": 163000,
+      "name": "Venus Beach",
+      "url": "https://open.spotify.com/track/5YjawZBUOTnv8TZHC3ybTj"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
         "name": "Ocean Healing",
         "url": "https://open.spotify.com/album/28gd2fvoaM7XH1fJEBCnEM"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 212000,
       "name": "Ocean Healing",
       "url": "https://open.spotify.com/track/49nZSk6EBugEBSfNQlkr0y"
+    },
+    {
+      "added_at": "2026-10-05 15:45:52",
+      "album": {
+        "name": "Enlightened Adrift",
+        "url": "https://open.spotify.com/album/3cA59rCXHo1nQETme2Musp"
+      },
+      "artists": [
+        {
+          "name": "J. Cartwright",
+          "url": "https://open.spotify.com/artist/4DQYUQ3tze2DqQtZUkXdcC"
+        }
+      ],
+      "duration_ms": 150625,
+      "name": "Enlightened Adrift",
+      "url": "https://open.spotify.com/track/2qnd80g4Q2voFJONxPEZff"
     },
     {
       "added_at": "2026-10-05 15:45:52",

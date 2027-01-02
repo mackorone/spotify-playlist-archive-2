@@ -4,7 +4,7 @@
 
 > Brand new music from ADÉLA, Doja Cat, Digga, SAULT and more!
 
-24,944 songs - 56 day 8 hr 20 min
+24,946 songs - 56 day 8 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -4933,6 +4933,7 @@
 | [darkroom](https://open.spotify.com/track/4pyVRH0ExZOtrJCxS2e4gM) | [not dvr](https://open.spotify.com/artist/5Xpb5H2bMANDgdjX287U6k) | [darkroom](https://open.spotify.com/album/1o46mtab2pTJc2EOO7f3KT) | 2:36 | 2023-06-08 | 2023-06-16 |
 | [DArkSide](https://open.spotify.com/track/19vHgVS1aukRiQWhTqfKnE) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF) | [DArkSide](https://open.spotify.com/album/3E21iYJYv6lSkBkHBv3SKq) | 2:44 | 2023-10-12 | 2023-10-20 |
 | [Darkside](https://open.spotify.com/track/15t2iqFhnbDl9zgggMlpam) | [Joe Butler](https://open.spotify.com/artist/2KSi09E9Ll6vK9aUcbusFw) | [Darkside](https://open.spotify.com/album/5R317VA16WWT6pfr9Xskn4) | 1:38 | 2025-01-03 | 2025-01-10 |
+| [DARKSTARs](https://open.spotify.com/track/5tGQyVOciksgGQG6vzjwoE) | [hockeysuperstar](https://open.spotify.com/artist/0DXBvSrgNuojNmLWM0DuGu) | [DARKSTARs](https://open.spotify.com/album/3a0Z60kmNFaLEWKteZio9y) | 2:52 | 2027-01-01 |  |
 | [Darlin' \(feat\. Sean Paul & Brodie\)](https://open.spotify.com/track/3nzc4SgSCinAI09fpGaHxT) | [Luude](https://open.spotify.com/artist/20cmhoGvN0eyzhmsHJH1Mg), [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9), [Brodie](https://open.spotify.com/artist/7HvAimFUDbhD9XRv1dbJ9t) | [Darlin' \(feat\. Sean Paul & Brodie\)](https://open.spotify.com/album/0ixEaoNaJMDniffs0HfMpt) | 2:34 | 2025-08-01 | 2025-08-09 |
 | [Darling](https://open.spotify.com/track/1Xl7BcVmwEW6FpnnIAFGJm) | [Jazmin Bean](https://open.spotify.com/artist/6blEmsLU25ewy8hHtgZaSL) | [Darling](https://open.spotify.com/album/2x8RBnasrwFI2F9DS3uG3a) | 3:34 | 2026-05-14 | 2026-05-22 |
 | [Darling](https://open.spotify.com/track/1ZeEODzwG5LeyqweYo5XlG) | [Lewis Fitzgerald](https://open.spotify.com/artist/6ovKHvbGzE1fZaLY0S4cOf) | [Darling](https://open.spotify.com/album/0wwW3LpFKxz8FIPx6iVYXB) | 2:09 | 2023-08-03 | 2023-08-11 |
@@ -15349,6 +15350,7 @@
 | [NOPE!](https://open.spotify.com/track/3ChHYksmnJ1JgAIFYJTh8D) | [New Rules](https://open.spotify.com/artist/75ois9nn8xMuOgVk2oCN1C) | [NOPE!](https://open.spotify.com/album/7Aij3pToUpZ1czvFtzePpa) | 2:45 | 2023-08-24 | 2023-09-01 |
 | [Normal](https://open.spotify.com/track/7rWUc4LuZ081oZ9VBZd6JK) | [Skrapz](https://open.spotify.com/artist/67R8l2OLqGwA9V4BKllYQY) | [Normal](https://open.spotify.com/album/7jrM2dAzQWlu8WYTGnyhHo) | 2:38 | 2023-09-07 | 2023-09-15 |
 | [Normal People Things](https://open.spotify.com/track/1vJmd8YIIAz6XQ9GHlUr5p) | [Lovejoy](https://open.spotify.com/artist/33tFkBLsl6f8TjKkV0uF0C) | [Normal People Things](https://open.spotify.com/album/2fzxvtlp5mqgJktyPAt5UC) | 2:44 | 2023-10-05 | 2023-10-13 |
+| [Normally](https://open.spotify.com/track/6KABPqxp06PM7mSpfXwRSO) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Normally](https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS) | 2:18 | 2027-01-01 |  |
 | [Normally](https://open.spotify.com/track/4cPKw3rzgmaU4zixJe6wge) | [Joeboy](https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF), [BNXN fka Buju](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x), [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy) | [Body & Soul](https://open.spotify.com/album/1TGcgugu0CxUp5rhS7SyCW) | 3:24 | 2023-05-18 | 2023-05-26 |
 | [Normally \(feat\. NSG\)](https://open.spotify.com/track/3xo3GCZI9Vz1GVDeIKWJhR) | [JAE5](https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p), [NSG](https://open.spotify.com/artist/31Ua7zSTJxegjyd49ujbSA) | [Normally \(feat\. NSG\)](https://open.spotify.com/album/5ED2pTvFshAEdAru6rbhhs) | 2:44 | 2024-05-23 | 2024-06-01 |
 | [Nortee](https://open.spotify.com/track/14QnsxkZBL2Ca8p7D4uzGf) | [DEL\-30](https://open.spotify.com/artist/3YUMfiE2ROxoup2bHSUXjU) | [Nortee](https://open.spotify.com/album/4gKOUYMVm7ulca4gY697Uw) | 3:02 | 2023-12-15 | 2023-12-22 |

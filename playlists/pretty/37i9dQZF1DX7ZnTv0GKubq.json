@@ -1,6 +1,6 @@
 {
   "description": "Late night chilled vibes, for those intimate moments.",
-  "num_followers": 369260,
+  "num_followers": 369242,
   "original_name": "Spotify & Chill",
   "owner": {
     "name": "Spotify",
@@ -695,22 +695,6 @@
     {
       "added_at": "2026-04-09 11:21:32",
       "album": {
-        "name": "H2L",
-        "url": "https://open.spotify.com/album/410DaQe7k4IzCAyOffL6eG"
-      },
-      "artists": [
-        {
-          "name": "Loie",
-          "url": "https://open.spotify.com/artist/1IcA6oyWXac8laFWul0ZaJ"
-        }
-      ],
-      "duration_ms": 227653,
-      "name": "H2L",
-      "url": "https://open.spotify.com/track/4JsBp3ThdeJQ6SNdtLO1yw"
-    },
-    {
-      "added_at": "2026-04-09 11:21:32",
-      "album": {
         "name": "You & I",
         "url": "https://open.spotify.com/album/7cX35zQ6fvQgO5JjSNWmbA"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 194880,
       "name": "You & I",
       "url": "https://open.spotify.com/track/4cpQrTmSubTzMzFgquNpsa"
+    },
+    {
+      "added_at": "2026-04-09 11:21:32",
+      "album": {
+        "name": "H2L",
+        "url": "https://open.spotify.com/album/410DaQe7k4IzCAyOffL6eG"
+      },
+      "artists": [
+        {
+          "name": "Loie",
+          "url": "https://open.spotify.com/artist/1IcA6oyWXac8laFWul0ZaJ"
+        }
+      ],
+      "duration_ms": 227653,
+      "name": "H2L",
+      "url": "https://open.spotify.com/track/4JsBp3ThdeJQ6SNdtLO1yw"
     },
     {
       "added_at": "2026-04-09 11:21:32",

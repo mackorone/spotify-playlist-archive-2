@@ -6,6 +6,24 @@
     {
       "album": {
         "name": "Everything Is A-OK",
+        "url": "https://open.spotify.com/album/4IayAjHP3LfFZZ79jetguT"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163233,
+      "name": "A-Ok",
+      "url": "https://open.spotify.com/track/50AQqk5yO0RmvKZrYJMHKL"
+    },
+    {
+      "album": {
+        "name": "Everything Is A-OK",
         "url": "https://open.spotify.com/album/0NoURVN52i7sOfSHeoVXKd"
       },
       "artists": [
@@ -16,7 +34,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 163233,
       "name": "A-OK",
       "url": "https://open.spotify.com/track/7fRmDecaHguRLdKIlccebL"
@@ -34,10 +52,46 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 228426,
       "name": "Blanket",
       "url": "https://open.spotify.com/track/08k7gNeLvsZamR6Thx8lzZ"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228426,
+      "name": "Blanket",
+      "url": "https://open.spotify.com/track/2aFOV7iXR9nh8CZ2n0E7mb"
+    },
+    {
+      "album": {
+        "name": "Violent Soho",
+        "url": "https://open.spotify.com/album/752CwfZ8NvwXHv8IOjnWV0"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189573,
+      "name": "Bombs Over Broadway",
+      "url": "https://open.spotify.com/track/6rmc0meKnbOoSySp6js1Ye"
     },
     {
       "album": {
@@ -52,10 +106,28 @@
       ],
       "date_added": "2025-01-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 189573,
       "name": "Bombs Over Broadway",
       "url": "https://open.spotify.com/track/7LdStk1dbQmtLGTbkk1Vv2"
+    },
+    {
+      "album": {
+        "name": "Everything Is A-OK",
+        "url": "https://open.spotify.com/album/4IayAjHP3LfFZZ79jetguT"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209946,
+      "name": "Canada",
+      "url": "https://open.spotify.com/track/19ZnM3GGeOP8RONpFoN8wW"
     },
     {
       "album": {
@@ -70,7 +142,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 209946,
       "name": "Canada",
       "url": "https://open.spotify.com/track/7eqpBCYDhTfqDCluyE6Ssd"
@@ -88,10 +160,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 212546,
       "name": "Covered in Chrome",
       "url": "https://open.spotify.com/track/3aQ4lsLwgACSSp2vS5OzC9"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212546,
+      "name": "Covered In Chrome",
+      "url": "https://open.spotify.com/track/5iOavxDH1hLhPsdv8aJorR"
     },
     {
       "album": {
@@ -124,10 +214,28 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 219773,
       "name": "Domestic La La",
       "url": "https://open.spotify.com/track/1FLaMV2scHd7mxqAGgOxB0"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost (10 Year Anniversary Edition)",
+        "url": "https://open.spotify.com/album/7pwsiRW8xhsNKLjY7ohTPo"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219773,
+      "name": "Domestic La La",
+      "url": "https://open.spotify.com/track/4gLgtihwCrWevcul0a8BWY"
     },
     {
       "album": {
@@ -142,10 +250,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 304057,
       "name": "Dope Calypso",
       "url": "https://open.spotify.com/track/0SUXtdt8aLCt6ENqPwrJ2V"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304057,
+      "name": "Dope Calypso",
+      "url": "https://open.spotify.com/track/2fopOuBkVLeJC9rL5UtONS"
     },
     {
       "album": {
@@ -196,10 +322,46 @@
       ],
       "date_added": "2023-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 224495,
       "name": "Follow Me Here - Demo",
       "url": "https://open.spotify.com/track/1ukz3bcQKDvEpsrd9ioWKL"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost (10 Year Anniversary Edition)",
+        "url": "https://open.spotify.com/album/7pwsiRW8xhsNKLjY7ohTPo"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224495,
+      "name": "Follow Me Here - Demo",
+      "url": "https://open.spotify.com/track/3ite3EKiqwX3Ormj6irTws"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273280,
+      "name": "Fur Eyes",
+      "url": "https://open.spotify.com/track/5Qatoi6AQo54M6B5wvC3nl"
     },
     {
       "album": {
@@ -214,7 +376,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 273280,
       "name": "Fur Eyes",
       "url": "https://open.spotify.com/track/7LWjyfOdMrdRWnetsxqBsu"
@@ -250,10 +412,28 @@
       ],
       "date_added": "2026-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 289165,
       "name": "Golden Days - B-Side",
       "url": "https://open.spotify.com/track/0psOxAjyK4knJpByjZNyX4"
+    },
+    {
+      "album": {
+        "name": "WACO (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/0nKJjIek7EpGsG6X85CojE"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 289165,
+      "name": "Golden Days - B-Side",
+      "url": "https://open.spotify.com/track/3yyoZttRufKkmA5pu91s7z"
     },
     {
       "album": {
@@ -275,6 +455,24 @@
     },
     {
       "album": {
+        "name": "Hungry Ghost (10 Year Anniversary Edition)",
+        "url": "https://open.spotify.com/album/7pwsiRW8xhsNKLjY7ohTPo"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223240,
+      "name": "Home Haircut",
+      "url": "https://open.spotify.com/track/20BiVPWNAeyE81NBxbp8LX"
+    },
+    {
+      "album": {
         "name": "Hungry Ghost (10th Anniversary Edition)",
         "url": "https://open.spotify.com/album/60MN8kBj6WRBu4igkP0LSQ"
       },
@@ -286,10 +484,28 @@
       ],
       "date_added": "2023-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 223240,
       "name": "Home Haircut",
       "url": "https://open.spotify.com/track/6TOZ2DXR90uyBn12wG3oGQ"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270773,
+      "name": "How To Taste",
+      "url": "https://open.spotify.com/track/1fK6o4rgEQMX8o1Y9O4XsL"
     },
     {
       "album": {
@@ -304,7 +520,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 270773,
       "name": "How To Taste",
       "url": "https://open.spotify.com/track/4TDUxnS5QcrrKua4AKOnPk"
@@ -322,10 +538,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 221893,
       "name": "In The Aisle",
       "url": "https://open.spotify.com/track/463MctMxMjFOa8fIgC3lry"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221893,
+      "name": "In the Aisle",
+      "url": "https://open.spotify.com/track/6xosrAL0Va2HRcLGHoXAQH"
     },
     {
       "album": {
@@ -348,6 +582,24 @@
     {
       "album": {
         "name": "Kamikaze",
+        "url": "https://open.spotify.com/album/1Mkw4WVQayaOJUOQDnhv8T"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202740,
+      "name": "Kamikaze",
+      "url": "https://open.spotify.com/track/2sqNP3eZQzEaiy2cSrMKC6"
+    },
+    {
+      "album": {
+        "name": "Kamikaze",
         "url": "https://open.spotify.com/album/3ljqE5xXeHOgMHJ0ydRmBV"
       },
       "artists": [
@@ -358,7 +610,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 202740,
       "name": "Kamikaze",
       "url": "https://open.spotify.com/track/4LSj32kCt3uKefJZfWiMd8"
@@ -376,10 +628,46 @@
       ],
       "date_added": "2026-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 223521,
       "name": "Lay Me Down - B-Side",
       "url": "https://open.spotify.com/track/0ZG80WaQJoqPeoHl48knRg"
+    },
+    {
+      "album": {
+        "name": "WACO (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/0nKJjIek7EpGsG6X85CojE"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223521,
+      "name": "Lay Me Down - B-Side",
+      "url": "https://open.spotify.com/track/5caJrAFM6Uqs1Gv9JeYXof"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242133,
+      "name": "Like Soda",
+      "url": "https://open.spotify.com/track/0zYYSmrMkEJtTV3orE7vRi"
     },
     {
       "album": {
@@ -394,7 +682,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 242133,
       "name": "Like Soda",
       "url": "https://open.spotify.com/track/4h2Pby8QuTBUbsjzn9d81Q"
@@ -430,7 +718,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": "2023-08-20",
+      "date_removed": null,
       "duration_ms": 203022,
       "name": "Lying on the Floor",
       "url": "https://open.spotify.com/track/4T9wBvnIkUC8bZDQVXW9BB"
@@ -448,7 +736,7 @@
       ],
       "date_added": "2023-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 203022,
       "name": "Lying On The Floor",
       "url": "https://open.spotify.com/track/6Z1M64sIAU2d2NNOEDZlkS"
@@ -466,7 +754,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 196333,
       "name": "Muscle Junkie",
       "url": "https://open.spotify.com/track/400Gd3YEAtEPlNxeCa0TsC"
@@ -484,10 +772,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 196333,
       "name": "Muscle Junkie",
       "url": "https://open.spotify.com/track/6gDmTuKbuGUkFSpVqdZH4r"
+    },
+    {
+      "album": {
+        "name": "Violent Soho",
+        "url": "https://open.spotify.com/album/752CwfZ8NvwXHv8IOjnWV0"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182813,
+      "name": "My Generation",
+      "url": "https://open.spotify.com/track/0U25HQdDam01MLv0cH3O4O"
     },
     {
       "album": {
@@ -502,7 +808,7 @@
       ],
       "date_added": "2024-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 182813,
       "name": "My Generation",
       "url": "https://open.spotify.com/track/6RKmCIFlpsc0QjIg59giI0"
@@ -520,7 +826,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 216466,
       "name": "Narrow Ways",
       "url": "https://open.spotify.com/track/0Ge9FCkOZ6MP6cR4x9RRUS"
@@ -538,7 +844,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-18",
+      "date_removed": null,
       "duration_ms": 216466,
       "name": "Narrow Ways",
       "url": "https://open.spotify.com/track/0k3F1sYirFzPz7o5MW6b2Q"
@@ -556,10 +862,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 213626,
       "name": "Neighbour Neighbour",
       "url": "https://open.spotify.com/track/25RDhyRdQzU2k7jsgn04h5"
+    },
+    {
+      "album": {
+        "name": "Tinderbox / Neighbour Neighbour",
+        "url": "https://open.spotify.com/album/4y85IUMUyB7fMKmrkRkqD5"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213626,
+      "name": "Neighbour Neighbour",
+      "url": "https://open.spotify.com/track/5QGoD1Za0BrQP749romgxA"
     },
     {
       "album": {
@@ -574,10 +898,46 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 253360,
       "name": "No Shade",
       "url": "https://open.spotify.com/track/0KveCmWIH6u2VQ5MpgeobH"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253360,
+      "name": "No Shade",
+      "url": "https://open.spotify.com/track/0kDzYUB1AhuotnOu7hcpWn"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284293,
+      "name": "OK Cathedral",
+      "url": "https://open.spotify.com/track/21Oc9VoVuBOMhEaRjRLU5a"
     },
     {
       "album": {
@@ -592,7 +952,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 284293,
       "name": "OK Cathedral",
       "url": "https://open.spotify.com/track/45ERko0Qgz1a1xAHrrKLD9"
@@ -654,7 +1014,7 @@
     {
       "album": {
         "name": "Everything Is A-OK",
-        "url": "https://open.spotify.com/album/0NoURVN52i7sOfSHeoVXKd"
+        "url": "https://open.spotify.com/album/4IayAjHP3LfFZZ79jetguT"
       },
       "artists": [
         {
@@ -662,48 +1022,12 @@
           "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
         }
       ],
-      "date_added": "2022-09-16",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 190422,
-      "name": "Pick it Up Again",
-      "url": "https://open.spotify.com/track/1viAAfAMoasBY2OrIiGlxC"
-    },
-    {
-      "album": {
-        "name": "Hungry Ghost",
-        "url": "https://open.spotify.com/album/7MGL9NDDFd6JdFUAcJ0GbZ"
-      },
-      "artists": [
-        {
-          "name": "Violent Soho",
-          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
-        }
-      ],
-      "date_added": "2022-09-16",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 240146,
-      "name": "Saramona Said",
-      "url": "https://open.spotify.com/track/6n0UZBn3qWgsm13ihODEMS"
-    },
-    {
-      "album": {
-        "name": "Violent Soho (Australia Version)",
-        "url": "https://open.spotify.com/album/6JekHcc4LeZNIYLanvjWW2"
-      },
-      "artists": [
-        {
-          "name": "Violent Soho",
-          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
-        }
-      ],
-      "date_added": "2026-08-08",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 182866,
-      "name": "Slippery Tongue",
-      "url": "https://open.spotify.com/track/6asCL7Mii0tK9xInsyrz8L"
+      "name": "Pick It up Again",
+      "url": "https://open.spotify.com/track/04NIZKiZ8kn11vBh0BTqpg"
     },
     {
       "album": {
@@ -718,10 +1042,136 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 190422,
+      "name": "Pick it Up Again",
+      "url": "https://open.spotify.com/track/1viAAfAMoasBY2OrIiGlxC"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/1yN8DvSPdu0bruVzUgl8Wy"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240146,
+      "name": "Saramona Said",
+      "url": "https://open.spotify.com/track/3JwuA9ReiKluZ5ICWvIGCc"
+    },
+    {
+      "album": {
+        "name": "Hungry Ghost",
+        "url": "https://open.spotify.com/album/7MGL9NDDFd6JdFUAcJ0GbZ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2022-09-16",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 240146,
+      "name": "Saramona Said",
+      "url": "https://open.spotify.com/track/6n0UZBn3qWgsm13ihODEMS"
+    },
+    {
+      "album": {
+        "name": "Violent Soho",
+        "url": "https://open.spotify.com/album/752CwfZ8NvwXHv8IOjnWV0"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182866,
+      "name": "Slippery Tongue",
+      "url": "https://open.spotify.com/track/42yOEAW4ssO0nt4DSEP6UK"
+    },
+    {
+      "album": {
+        "name": "Violent Soho (Australia Version)",
+        "url": "https://open.spotify.com/album/6JekHcc4LeZNIYLanvjWW2"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2026-08-08",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 182866,
+      "name": "Slippery Tongue",
+      "url": "https://open.spotify.com/track/6asCL7Mii0tK9xInsyrz8L"
+    },
+    {
+      "album": {
+        "name": "Everything Is A-OK",
+        "url": "https://open.spotify.com/album/4IayAjHP3LfFZZ79jetguT"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 225858,
       "name": "Slow Down Sonic",
+      "url": "https://open.spotify.com/track/1x04VboDRnMAXg9wgdQmNB"
+    },
+    {
+      "album": {
+        "name": "Everything Is A-OK",
+        "url": "https://open.spotify.com/album/0NoURVN52i7sOfSHeoVXKd"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2022-09-16",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 225858,
+      "name": "Slow Down Sonic",
       "url": "https://open.spotify.com/track/5hWH1tL8kaEOIuUWPMt7ei"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252226,
+      "name": "So Sentimental",
+      "url": "https://open.spotify.com/track/4sMNuWQdomx19LF0bCRi6i"
     },
     {
       "album": {
@@ -736,7 +1186,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 252226,
       "name": "So Sentimental",
       "url": "https://open.spotify.com/track/6QVLOVHtYM3oCbiLkr8B8K"
@@ -772,10 +1222,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 234414,
       "name": "Tinderbox",
       "url": "https://open.spotify.com/track/4kzdwZS1CRsIb391XOeTcO"
+    },
+    {
+      "album": {
+        "name": "Tinderbox / Neighbour Neighbour",
+        "url": "https://open.spotify.com/album/4y85IUMUyB7fMKmrkRkqD5"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234451,
+      "name": "Tinderbox",
+      "url": "https://open.spotify.com/track/0mD3vXzHCnurMclf8b8o80"
     },
     {
       "album": {
@@ -790,7 +1258,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": "2023-07-22",
+      "date_removed": null,
       "duration_ms": 268519,
       "name": "Vacation Forever",
       "url": "https://open.spotify.com/track/0MkH3VaXZB98jWQ5JnDeu9"
@@ -808,7 +1276,7 @@
       ],
       "date_added": "2023-07-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 268519,
       "name": "Vacation Forever",
       "url": "https://open.spotify.com/track/0PlcJd4OgydtKD775w0y6J"
@@ -826,10 +1294,28 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 194479,
       "name": "Viceroy",
       "url": "https://open.spotify.com/track/1GDHLUJbmUrd0Jf88q2pZP"
+    },
+    {
+      "album": {
+        "name": "WACO",
+        "url": "https://open.spotify.com/album/09r7ZftxNPYGv8sVKPo2VJ"
+      },
+      "artists": [
+        {
+          "name": "Violent Soho",
+          "url": "https://open.spotify.com/artist/2N2EFVDEbp2JB8ulEUVIxp"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194479,
+      "name": "Viceroy",
+      "url": "https://open.spotify.com/track/5RKtqp85lascT6MyHIXA76"
     },
     {
       "album": {

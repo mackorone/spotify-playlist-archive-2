@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 29446,
+  "num_followers": 29448,
   "original_name": "This Is David Allan Coe",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAACvtUD4h2SJWJA7m8TXD5EW",
+  "snapshot_id": "azWbAAAAAAB2OnAKpGUbuod+84ptJmEZ",
   "tracks": [
     {
       "added_at": null,
@@ -463,8 +463,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Ghost Of Hank Williams",
-        "url": "https://open.spotify.com/album/4YHDqO2kuMg0spQU7xawgS"
+        "name": "A Matter of Life and Death",
+        "url": "https://open.spotify.com/album/5iAcxskUK5WGatU8Yzkp2e"
       },
       "artists": [
         {
@@ -472,9 +472,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 187786,
-      "name": "The Ghost Of Hank Williams",
-      "url": "https://open.spotify.com/track/3bRHTSQK0iz9f07hhfifgm"
+      "duration_ms": 159200,
+      "name": "Southern Star",
+      "url": "https://open.spotify.com/track/6X8awE7FqsGMyZCkH1psD7"
     },
     {
       "added_at": null,
@@ -495,8 +495,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Matter of Life and Death",
-        "url": "https://open.spotify.com/album/5iAcxskUK5WGatU8Yzkp2e"
+        "name": "The Ghost Of Hank Williams",
+        "url": "https://open.spotify.com/album/4YHDqO2kuMg0spQU7xawgS"
       },
       "artists": [
         {
@@ -504,9 +504,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 159200,
-      "name": "Southern Star",
-      "url": "https://open.spotify.com/track/6X8awE7FqsGMyZCkH1psD7"
+      "duration_ms": 187786,
+      "name": "The Ghost Of Hank Williams",
+      "url": "https://open.spotify.com/track/3bRHTSQK0iz9f07hhfifgm"
     },
     {
       "added_at": null,

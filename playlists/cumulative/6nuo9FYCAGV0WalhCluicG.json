@@ -1877,6 +1877,28 @@
     },
     {
       "album": {
+        "name": "LOCKED IN",
+        "url": "https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ"
+      },
+      "artists": [
+        {
+          "name": "Nemzzz",
+          "url": "https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7"
+        },
+        {
+          "name": "Lil Yachty",
+          "url": "https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152533,
+      "name": "GEEKIN (feat. Lil Yachty)",
+      "url": "https://open.spotify.com/track/6Wu2yPTcnY9pGJ3tmJxwAU"
+    },
+    {
+      "album": {
         "name": "Gets Like Dat",
         "url": "https://open.spotify.com/album/42Ej7KiRXZaYe5kTEcZR1R"
       },
@@ -3142,7 +3164,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 157968,
       "name": "Need No One (feat. VICI)",
       "url": "https://open.spotify.com/track/00Q8DINwsW6Oe1kr62D2Lt"

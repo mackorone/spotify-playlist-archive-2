@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,352 likes - 202 songs - 12 hr 13 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,352 likes - 204 songs - 12 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -210,5 +210,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 200 | [Le Brise Larme](https://open.spotify.com/track/2UUO4Plp9TwbRG3z7nKf3R) | [Vilvorde](https://open.spotify.com/artist/5yUlTmFQZKjySPxb5fbqRN), [Milla](https://open.spotify.com/artist/6rE5eLk3qCfZo8LDBKuYxN) | [Le Brise Larme](https://open.spotify.com/album/2WpFGkJ1Pxk06js7EF35AP) | 3:28 |
 | 201 | [조금 늦어도 나를 기다려줄래?](https://open.spotify.com/track/2ix6v6xCdGT8LYmnsymJHG) | [ssongssong](https://open.spotify.com/artist/2rutOe5BzgBNMmn5zPwK2n) | [조금 늦어도 나를 기다려줄래?](https://open.spotify.com/album/7K8qK7GLzbOCR2PI4Xs1fq) | 3:21 |
 | 202 | [Raise A Glass To New Year](https://open.spotify.com/track/74YsmDOvlGHOEd94fEdPLq) | [Keith McLoughlin](https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A) | [Raise A Glass To New Year](https://open.spotify.com/album/5f4gjHAKAInPr52HssYaJn) | 3:15 |
+| 203 | [Te Falta Verdade](https://open.spotify.com/track/4D1JkrlvykZhG0HRXL8Vax) | [RAPHA CAMELO](https://open.spotify.com/artist/4rAGmMQdavjk8pIexzzDbN) | [Te Falta Verdade](https://open.spotify.com/album/5KwCqZqf2FWGG8P55dhy7p) | 3:45 |
+| 204 | [Stupida domenica](https://open.spotify.com/track/4I41rIoc9tKkHk37oBAmLZ) | [Tommaso Giusti](https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a) | [Stupida domenica](https://open.spotify.com/album/0U3XrBlzXYxr2sLYHhCKkk) | 2:42 |
 
-Snapshot ID: `AAAauhLzgmvnkUCh+SzVP0Sba9B9flEa`
+Snapshot ID: `AAAavMzfKS/A7bLoc8MO4O2qTYWS+8yi`

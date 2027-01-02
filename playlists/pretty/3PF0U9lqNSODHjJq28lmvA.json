@@ -1,716 +1,144 @@
 {
   "description": "This playlist highlights new music from independent artists all over the world, distributed by Record Union, updated every Friday \ud83d\ude0e",
-  "num_followers": 2671,
+  "num_followers": 2674,
   "original_name": "Independent Music Friday",
   "owner": {
     "name": "Record Union",
     "url": "https://open.spotify.com/user/recordunion"
   },
-  "snapshot_id": "AAAGJDqgzCTYTJhjk82AmCYhZtu6taKO",
+  "snapshot_id": "AAAGJiu8FcYpOacPMIXkyZqIuEN5AETW",
   "tracks": [
     {
-      "added_at": "2026-12-25 15:35:19",
+      "added_at": "2027-01-01 16:39:20",
       "album": {
-        "name": "Feliz Navidad",
-        "url": "https://open.spotify.com/album/0iqx4kKv5d8stqB2Z2yPfC"
+        "name": "Philosophy on Death",
+        "url": "https://open.spotify.com/album/4JiAMIOHyiapwShW33F5ck"
       },
       "artists": [
         {
-          "name": "Che Velasquez",
-          "url": "https://open.spotify.com/artist/6dLbPLbrdvcPNdkWnMMQxE"
+          "name": "Sound Interface Device",
+          "url": "https://open.spotify.com/artist/2EiEOoh9IlTvUTLtb3z7xo"
+        }
+      ],
+      "duration_ms": 257088,
+      "name": "His Own Gateway",
+      "url": "https://open.spotify.com/track/5qhDilx5o8hwCz49s3eSsE"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "Witchery",
+        "url": "https://open.spotify.com/album/3sxhz4ddg7JMwAYN9TfzCt"
+      },
+      "artists": [
+        {
+          "name": "Satanic Overdrive",
+          "url": "https://open.spotify.com/artist/1Aq32Fzfrby7g5MQLgQ2SF"
+        }
+      ],
+      "duration_ms": 191947,
+      "name": "Witchery",
+      "url": "https://open.spotify.com/track/0OIzabslQPD3BU1vEuitxE"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "Aika Telottaa III",
+        "url": "https://open.spotify.com/album/0wvuW8T5ROLEjhS8ZWDHnK"
+      },
+      "artists": [
+        {
+          "name": "Jumal Velho",
+          "url": "https://open.spotify.com/artist/5HZeWJteVCHn2PLNSIhoAy"
+        }
+      ],
+      "duration_ms": 171081,
+      "name": "Aika Telottaa III",
+      "url": "https://open.spotify.com/track/4pQVK3e5UNX4eF4sGRsvWv"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "That sound",
+        "url": "https://open.spotify.com/album/5x7pz6jTWtsEtqylFl4Dfn"
+      },
+      "artists": [
+        {
+          "name": "Inzoule",
+          "url": "https://open.spotify.com/artist/3wtxbK6kyLVWm6cGDFwONK"
+        }
+      ],
+      "duration_ms": 227960,
+      "name": "That sound",
+      "url": "https://open.spotify.com/track/4clTD8Hj5m0WexwFmtUBWr"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "The Last Two Years",
+        "url": "https://open.spotify.com/album/2ZurTy4OQlicQ2HiVFGZMH"
+      },
+      "artists": [
+        {
+          "name": "Matthew W Charles",
+          "url": "https://open.spotify.com/artist/6rn2Hi68O9H3fVQy0d8P43"
+        }
+      ],
+      "duration_ms": 177428,
+      "name": "Standing Still",
+      "url": "https://open.spotify.com/track/02qLPC7ERwW5iPpD06ls5W"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "Si Decidimos Estar",
+        "url": "https://open.spotify.com/album/4BOmE01xFeCtP1LbCSOtsu"
+      },
+      "artists": [
+        {
+          "name": "Pr\u00e1cticas Cotidianas",
+          "url": "https://open.spotify.com/artist/1oXLUxSiGobTlJdL4xvNiV"
+        }
+      ],
+      "duration_ms": 194452,
+      "name": "Memoria Colectiva",
+      "url": "https://open.spotify.com/track/7tr3gciZiRNoUPbyVZyQ9j"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "Let It All Go",
+        "url": "https://open.spotify.com/album/5zMOlTz9tnR233AiAwpe2p"
+      },
+      "artists": [
+        {
+          "name": "JANELIA",
+          "url": "https://open.spotify.com/artist/6iYVabk3wyvkGqdGrCLtnp"
+        }
+      ],
+      "duration_ms": 194411,
+      "name": "Let It All Go",
+      "url": "https://open.spotify.com/track/3Kc0Uj4HnqKZm0ir40gJ1H"
+    },
+    {
+      "added_at": "2027-01-01 16:39:20",
+      "album": {
+        "name": "Critical Mass",
+        "url": "https://open.spotify.com/album/460UeL2hAunEJToUn4PhWB"
+      },
+      "artists": [
+        {
+          "name": "Too Hard To Spell",
+          "url": "https://open.spotify.com/artist/2EQcck7DUz4tBSp2zRKC55"
         },
         {
-          "name": "Banda Redenci\u00f3n",
-          "url": "https://open.spotify.com/artist/62OwxN4riWBKc4kRZeKzCj"
+          "name": "Impulse Live",
+          "url": "https://open.spotify.com/artist/3ya89iitoloda0ReL0JLSM"
         }
       ],
-      "duration_ms": 209367,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/051H6JU0XZVBdYmH8RGMIm"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Dark Moon Legion",
-        "url": "https://open.spotify.com/album/664vqpFkdvOVYhEDDOzVqh"
-      },
-      "artists": [
-        {
-          "name": "Asteriya",
-          "url": "https://open.spotify.com/artist/1q1aar37HOYyG7AGhfI8F5"
-        }
-      ],
-      "duration_ms": 253820,
-      "name": "Dark Moon Legion",
-      "url": "https://open.spotify.com/track/2tVWStcpBGVr2MhLqZYKbG"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "I Believe In A Thing Called Love",
-        "url": "https://open.spotify.com/album/5Zx5UABTFYzTKdsB0nijYw"
-      },
-      "artists": [
-        {
-          "name": "Marylebone Jelly",
-          "url": "https://open.spotify.com/artist/70DzJ7idRVPsCEQokmGykT"
-        }
-      ],
-      "duration_ms": 219307,
-      "name": "I Believe In A Thing Called Love",
-      "url": "https://open.spotify.com/track/4tX3YzgZOVgQtAdZsYDnlg"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Jul i Kil",
-        "url": "https://open.spotify.com/album/6LrteiefCieODsKlsZghK3"
-      },
-      "artists": [
-        {
-          "name": "Christer Larsson",
-          "url": "https://open.spotify.com/artist/3QH1EAz6bc4C3CYHDtSALW"
-        }
-      ],
-      "duration_ms": 195560,
-      "name": "Jul i Kil",
-      "url": "https://open.spotify.com/track/5SuqTnHP6dVgTwG7RWZtx7"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Jul i juli (Edit)",
-        "url": "https://open.spotify.com/album/1yf0TjdXNk7GAYKgUrOAF6"
-      },
-      "artists": [
-        {
-          "name": "Tr\u00f6st",
-          "url": "https://open.spotify.com/artist/6mK0tTwRa66p8BsyYqno1G"
-        },
-        {
-          "name": "GenerativeAI",
-          "url": "https://open.spotify.com/artist/1hXvacVsCidOGwadRofPxw"
-        }
-      ],
-      "duration_ms": 197560,
-      "name": "Jul i juli - Edit",
-      "url": "https://open.spotify.com/track/3P8lXxYBrOE2uRhFwHMEUh"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Coconut Christmas",
-        "url": "https://open.spotify.com/album/5u6Jgr5uu7CSb50bzuMDmv"
-      },
-      "artists": [
-        {
-          "name": "Mango Wille",
-          "url": "https://open.spotify.com/artist/61BRh1VldCflNmwlws6HFZ"
-        }
-      ],
-      "duration_ms": 157200,
-      "name": "Coconut Christmas",
-      "url": "https://open.spotify.com/track/5sSWBB6aP3M4YcffbuJUnL"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Failures",
-        "url": "https://open.spotify.com/album/18dM3pRsqXcsb8z8JzLDon"
-      },
-      "artists": [
-        {
-          "name": "PART2",
-          "url": "https://open.spotify.com/artist/5SURSeACq4tUIOrwiFiVc0"
-        }
-      ],
-      "duration_ms": 248347,
-      "name": "Christmas Failures",
-      "url": "https://open.spotify.com/track/429nul8auPY6YSGqeWK9ws"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Cold Christmas night",
-        "url": "https://open.spotify.com/album/4ETRqtUdDPLoZcfyJFe1aV"
-      },
-      "artists": [
-        {
-          "name": "Erik Gullbransson",
-          "url": "https://open.spotify.com/artist/7fcGzWn0vEbwKY8wICokV1"
-        }
-      ],
-      "duration_ms": 206475,
-      "name": "Cold Christmas night",
-      "url": "https://open.spotify.com/track/7da9O5K1B7JAKFhGvEOLZf"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/0AnZIttvzIQrxYA4IKLWr1"
-      },
-      "artists": [
-        {
-          "name": "Kalinka Events",
-          "url": "https://open.spotify.com/artist/0L5fT5ZFgUbDUH3gW1LWTX"
-        }
-      ],
-      "duration_ms": 216774,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/4iwksFSXxIvNmzNtqAlrHm"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas In Our Little Town",
-        "url": "https://open.spotify.com/album/2lJmv1rrWGKvT8vC9jZZvU"
-      },
-      "artists": [
-        {
-          "name": "Tracy Todd",
-          "url": "https://open.spotify.com/artist/5VzSeyiSVPjIQC95HFeecB"
-        },
-        {
-          "name": "Todd Shannon",
-          "url": "https://open.spotify.com/artist/07QzXb9fTKQmnoHEOShf19"
-        }
-      ],
-      "duration_ms": 234360,
-      "name": "Christmas In Our Little Town",
-      "url": "https://open.spotify.com/track/0TKvpfHQZnqTiqArgNmtwx"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Maybe This Christmas",
-        "url": "https://open.spotify.com/album/3iGcwUzxtxbYhXdEuFTjdn"
-      },
-      "artists": [
-        {
-          "name": "Alma vokalensemble",
-          "url": "https://open.spotify.com/artist/5YnFNdcwvndeLT7AB7RIIv"
-        }
-      ],
-      "duration_ms": 167309,
-      "name": "Maybe This Christmas",
-      "url": "https://open.spotify.com/track/1vV0wDnC9uAWSvCcQYLkBs"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "You know it\u00b4s Christmas",
-        "url": "https://open.spotify.com/album/5dBOZ63Dr9Nyszx2flrs6u"
-      },
-      "artists": [
-        {
-          "name": "Far From North",
-          "url": "https://open.spotify.com/artist/5LQXTGcKJO1MaDrbasCBtR"
-        },
-        {
-          "name": "Benjamin Sp\u00e5ngberg",
-          "url": "https://open.spotify.com/artist/5oleFU8RpemCJNbHCmpBzx"
-        }
-      ],
-      "duration_ms": 187741,
-      "name": "You know it\u00b4s Christmas",
-      "url": "https://open.spotify.com/track/0LZQjKqHv3AeGIjONF9zYF"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "The Gift of Christmas",
-        "url": "https://open.spotify.com/album/2z0mRhzzOOVdjq8DPxh7nl"
-      },
-      "artists": [
-        {
-          "name": "Nancy Pallerine",
-          "url": "https://open.spotify.com/artist/67vAUI2RUID9nKEK7xOWtT"
-        }
-      ],
-      "duration_ms": 383200,
-      "name": "The Gift of Christmas",
-      "url": "https://open.spotify.com/track/4V8CJ4gFHCd9b6PxNNiUwJ"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas without you",
-        "url": "https://open.spotify.com/album/1TwjA3rAuFBLMCphhNXEva"
-      },
-      "artists": [
-        {
-          "name": "First train rootsband",
-          "url": "https://open.spotify.com/artist/7qkR9n1WPtgV3jE77j85Gk"
-        }
-      ],
-      "duration_ms": 274895,
-      "name": "Christmas without you",
-      "url": "https://open.spotify.com/track/0qGNLQmE5nfLBOuwI20EDo"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Alone for Christmas",
-        "url": "https://open.spotify.com/album/5wo8wtux8HmTmpnPshjxTk"
-      },
-      "artists": [
-        {
-          "name": "Lady K",
-          "url": "https://open.spotify.com/artist/6nJ1NBN7cTGhVvnXmg57yA"
-        }
-      ],
-      "duration_ms": 201535,
-      "name": "Alone for Christmas",
-      "url": "https://open.spotify.com/track/5SVQGXIJ3kAcZTlk43UlA0"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Cold Glass Of Gold At Christmas",
-        "url": "https://open.spotify.com/album/5crG50fESiOoifDF9RqKG3"
-      },
-      "artists": [
-        {
-          "name": "Norrlands Radio",
-          "url": "https://open.spotify.com/artist/47VFUrfcldh6F7Sneo1cIk"
-        }
-      ],
-      "duration_ms": 179383,
-      "name": "Cold Glass Of Gold At Christmas",
-      "url": "https://open.spotify.com/track/6ekdV2gK0rxTwnWhI9nX8P"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 288486,
-      "name": "Here's to Christmas, Here's to Us",
-      "url": "https://open.spotify.com/track/20GPhPTGMKpQ8T8IqlhOKI"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Go Go",
-        "url": "https://open.spotify.com/album/3Orza7jN7Fo4Qh7Mtve0He"
-      },
-      "artists": [
-        {
-          "name": "Dom Astro",
-          "url": "https://open.spotify.com/artist/1yYvhpN73lwkBiZwwu16xi"
-        },
-        {
-          "name": "Annabelle Clark",
-          "url": "https://open.spotify.com/artist/55ZlRF8gs2na677g2Tt5vU"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "Go Go",
-      "url": "https://open.spotify.com/track/4IbQ9803AA2pPv6XBXJG43"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 256757,
-      "name": "Let the Christmas Feeling Roll",
-      "url": "https://open.spotify.com/track/76RlPb6ZBuvNIccIt3EYcJ"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Alone for Christmas",
-        "url": "https://open.spotify.com/album/5wo8wtux8HmTmpnPshjxTk"
-      },
-      "artists": [
-        {
-          "name": "Lady K",
-          "url": "https://open.spotify.com/artist/6nJ1NBN7cTGhVvnXmg57yA"
-        },
-        {
-          "name": "Clyde Lawless",
-          "url": "https://open.spotify.com/artist/3y85tY7qm7lnb4I2oRLEh5"
-        }
-      ],
-      "duration_ms": 218080,
-      "name": "Santa's Death List",
-      "url": "https://open.spotify.com/track/1G2xsQkusf6NEGu9yjWI3H"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 268659,
-      "name": "Keep the Christmas Lights On",
-      "url": "https://open.spotify.com/track/7Jpw4jRIAz0mwGMmEtzLuT"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 276234,
-      "name": "Swing Into Christmas",
-      "url": "https://open.spotify.com/track/6ImXr2EFXVBawSIFZ080Wj"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 259232,
-      "name": "A Little More Christmas",
-      "url": "https://open.spotify.com/track/7kHrfDzV77IP8YWBjHMaSX"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 287357,
-      "name": "Midnight Cocoa & Candlelight",
-      "url": "https://open.spotify.com/track/6losXUL0bjzMJ7QPAZ5dbz"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 273573,
-      "name": "Everybody's Home for Christmas",
-      "url": "https://open.spotify.com/track/6TVCa2jUveq7lohfsQWdkU"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 282133,
-      "name": "Christmas Is in the Air",
-      "url": "https://open.spotify.com/track/3i1j7xvrB0VnhAPZWxcgaF"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 276984,
-      "name": "Under the Mistletoe Tonight",
-      "url": "https://open.spotify.com/track/4lpz2WNdEifHUimKtYTNj9"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 268659,
-      "name": "Keep the Christmas Lights On",
-      "url": "https://open.spotify.com/track/7Jpw4jRIAz0mwGMmEtzLuT"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 298263,
-      "name": "My Favorite Gift Is You",
-      "url": "https://open.spotify.com/track/3aqpr80FrK9m3Z2wtY17i1"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas",
-        "url": "https://open.spotify.com/album/5tzzTN4qbNTFvzzN1zlNtF"
-      },
-      "artists": [
-        {
-          "name": "MHeden",
-          "url": "https://open.spotify.com/artist/3eCSPoDgLi4kPxenqewxR6"
-        }
-      ],
-      "duration_ms": 189213,
-      "name": "Christmas",
-      "url": "https://open.spotify.com/track/5wnIMoGNlwR9PBjRczuV0u"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 276234,
-      "name": "Swing Into Christmas",
-      "url": "https://open.spotify.com/track/6ImXr2EFXVBawSIFZ080Wj"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 259232,
-      "name": "A Little More Christmas",
-      "url": "https://open.spotify.com/track/7kHrfDzV77IP8YWBjHMaSX"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Every Day",
-        "url": "https://open.spotify.com/album/5FoVyuS07R4wpAxCmaBbVT"
-      },
-      "artists": [
-        {
-          "name": "Yab Yao",
-          "url": "https://open.spotify.com/artist/2ne8dZXDOrRycBzJD2mCK9"
-        },
-        {
-          "name": "Estrid",
-          "url": "https://open.spotify.com/artist/5DmmbzsJ6vTlFoS1kXMwWG"
-        }
-      ],
-      "duration_ms": 183456,
-      "name": "Christmas Every Day",
-      "url": "https://open.spotify.com/track/6LtWgIYgHjijwjkvB21WEP"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 259964,
-      "name": "Dancing Through December",
-      "url": "https://open.spotify.com/track/6ieFAqq6a2ndU4Scos4oNY"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 287357,
-      "name": "Midnight Cocoa & Candlelight",
-      "url": "https://open.spotify.com/track/6losXUL0bjzMJ7QPAZ5dbz"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 292620,
-      "name": "The Magic We Remember",
-      "url": "https://open.spotify.com/track/7ykbHseaYBOwlEu9Aefsv0"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 273573,
-      "name": "Everybody's Home for Christmas",
-      "url": "https://open.spotify.com/track/6TVCa2jUveq7lohfsQWdkU"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Day",
-        "url": "https://open.spotify.com/album/6chavZm8Y04tcG0oYNoCaS"
-      },
-      "artists": [
-        {
-          "name": "Sandy Rhinestone",
-          "url": "https://open.spotify.com/artist/4qG1Rwq5SEFhOdxzkWu1Gw"
-        },
-        {
-          "name": "The Low Rollers",
-          "url": "https://open.spotify.com/artist/7wdOsWu5Djhf2khEya7UB5"
-        }
-      ],
-      "duration_ms": 167500,
-      "name": "Christmas Day",
-      "url": "https://open.spotify.com/track/3JRJOytnSxsnCJFAYZ3FeL"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 282133,
-      "name": "Christmas Is in the Air",
-      "url": "https://open.spotify.com/track/3i1j7xvrB0VnhAPZWxcgaF"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Jackpot (Yes, I am ready!)",
-        "url": "https://open.spotify.com/album/1SgrTPChYaWurSSxIMki9K"
-      },
-      "artists": [
-        {
-          "name": "Sotirios Ikonomou",
-          "url": "https://open.spotify.com/artist/0oYU0a8AK3in6mPEX3LxTG"
-        }
-      ],
-      "duration_ms": 249520,
-      "name": "Christmas Jackpot - Jingle bells (Yes, I am ready !)",
-      "url": "https://open.spotify.com/track/6XPtJndqGJSvi5ULUbNeW6"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Is In The Air",
-        "url": "https://open.spotify.com/album/66QDYbp7gpgolbcwcn3e16"
-      },
-      "artists": [
-        {
-          "name": "auravoy",
-          "url": "https://open.spotify.com/artist/0Qg7Xchp4hsBQHHb7tfK7g"
-        }
-      ],
-      "duration_ms": 276984,
-      "name": "Under the Mistletoe Tonight",
-      "url": "https://open.spotify.com/track/4lpz2WNdEifHUimKtYTNj9"
-    },
-    {
-      "added_at": "2026-12-25 15:35:19",
-      "album": {
-        "name": "Christmas Night",
-        "url": "https://open.spotify.com/album/6x3t9n9MCBh6ecEzwDAeVX"
-      },
-      "artists": [
-        {
-          "name": "No Moon Tomorrow",
-          "url": "https://open.spotify.com/artist/7urYK3fuNooMgfgxTkeU17"
-        }
-      ],
-      "duration_ms": 239000,
-      "name": "Christmas Night",
-      "url": "https://open.spotify.com/track/48UgCFqNcLMlDcPFqmK1Xe"
+      "duration_ms": 208000,
+      "name": "Critical Mass",
+      "url": "https://open.spotify.com/track/22FlkMk6DzOcNAieIHc11x"
     }
   ],
   "unique_name": "Independent Music Friday",

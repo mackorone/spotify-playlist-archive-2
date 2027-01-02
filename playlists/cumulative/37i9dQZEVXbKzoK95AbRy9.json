@@ -1034,7 +1034,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 133913,
       "name": "Ai Beb\u00ea",
       "url": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz"
@@ -2492,7 +2492,7 @@
       ],
       "date_added": "2025-07-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-11",
+      "date_removed": null,
       "duration_ms": 216818,
       "name": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo)",
       "url": "https://open.spotify.com/track/1N19UVD4GRBFT6UrDaX6rk"
@@ -3884,7 +3884,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 426666,
       "name": "Contagem Regressiva 2",
       "url": "https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef"
@@ -6030,7 +6030,7 @@
       ],
       "date_added": "2025-08-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-24",
+      "date_removed": null,
       "duration_ms": 205714,
       "name": "Eu Me Apaixonei",
       "url": "https://open.spotify.com/track/4SjcIkVc4cvFgURD1EHxDM"
@@ -9147,6 +9147,40 @@
     },
     {
       "album": {
+        "name": "RESTRITO",
+        "url": "https://open.spotify.com/album/38UkBGNsOOiOQOPzKGnlKY"
+      },
+      "artists": [
+        {
+          "name": "Mc Kelvinho",
+          "url": "https://open.spotify.com/artist/1S4ASTDQvMwm6jP95pIsYB"
+        },
+        {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "DJ Glenner",
+          "url": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
+        },
+        {
+          "name": "Caio Passos",
+          "url": "https://open.spotify.com/artist/6zGPa2tLMJ5HQYUddZI8di"
+        },
+        {
+          "name": "DJ Thi Marquez",
+          "url": "https://open.spotify.com/artist/3PqV7Fyye1JcHwZHQ8BjoA"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203520,
+      "name": "MDT",
+      "url": "https://open.spotify.com/track/7yAQYz9ST8JaH9NCj3wyfp"
+    },
+    {
+      "album": {
         "name": "Me Ama Ou Me Larga (Ao Vivo)",
         "url": "https://open.spotify.com/album/1UkbgOVEnnomwxvclUDYmS"
       },
@@ -10856,7 +10890,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 167399,
       "name": "Nem Balancei",
       "url": "https://open.spotify.com/track/05DdX8vwi9kiPbWr3fkeZp"
@@ -11758,7 +11792,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 307755,
       "name": "O Que Eu Fa\u00e7o Amanh\u00e3 - Ao Vivo",
       "url": "https://open.spotify.com/track/2RholJSxEimfDpUMw8bd5E"
@@ -14285,6 +14319,88 @@
     },
     {
       "album": {
+        "name": "Resenha 081",
+        "url": "https://open.spotify.com/album/0LowqNH4rakqVgYGmulrHX"
+      },
+      "artists": [
+        {
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        },
+        {
+          "name": "Mc Livinho",
+          "url": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
+        },
+        {
+          "name": "Jo\u00e3o Gomes",
+          "url": "https://open.spotify.com/artist/4JNo6Q5KdcRf1vtSX9mB0S"
+        },
+        {
+          "name": "Tarc\u00edsio do Acordeon",
+          "url": "https://open.spotify.com/artist/48HORs6F9P7IgdyKrk4MZC"
+        },
+        {
+          "name": "Sofia Reis",
+          "url": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+        },
+        {
+          "name": "Camila Miranda",
+          "url": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
+        },
+        {
+          "name": "Mc Don Juan",
+          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
+        },
+        {
+          "name": "MC Mari",
+          "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
+        },
+        {
+          "name": "Davi Motta",
+          "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "name": "Iguzin",
+          "url": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        },
+        {
+          "name": "J. Eskine",
+          "url": "https://open.spotify.com/artist/4gKSUeHW82tGBeJsJSB1JC"
+        },
+        {
+          "name": "Luan Pereira",
+          "url": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
+        },
+        {
+          "name": "Iguinho e Lulinha",
+          "url": "https://open.spotify.com/artist/45MLFvHRAGIOvnslTnzS8C"
+        },
+        {
+          "name": "Vitor Fernandes",
+          "url": "https://open.spotify.com/artist/3TJGVUkSJzk5ZPixMFczZX"
+        },
+        {
+          "name": "Du Love",
+          "url": "https://open.spotify.com/artist/72If6psEDQCurs068vHOlI"
+        },
+        {
+          "name": "Mc Elvis",
+          "url": "https://open.spotify.com/artist/1CFhifYnc1SnQc4ilM6aWe"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 825758,
+      "name": "Resenha 081",
+      "url": "https://open.spotify.com/track/2fWc9Gfyq0XPGjr092DBNl"
+    },
+    {
+      "album": {
         "name": "Resenha 085",
         "url": "https://open.spotify.com/album/6drKzUUN8HZWJXk0DgEiGW"
       },
@@ -14462,7 +14578,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 269988,
       "name": "Resenha dos Amigos 1.0 ( Especial )",
       "url": "https://open.spotify.com/track/5tYGcyOLzgmwKomShRjjDb"
@@ -14558,7 +14674,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 295466,
       "name": "Resenha dos Amigos 3.0 ( Especial )",
       "url": "https://open.spotify.com/track/1I7sCUUiIHTu4bPt3CaeYm"

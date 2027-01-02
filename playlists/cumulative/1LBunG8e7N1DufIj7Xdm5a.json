@@ -14635,6 +14635,24 @@
     },
     {
       "album": {
+        "name": "Passione Artificiale",
+        "url": "https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB"
+      },
+      "artists": [
+        {
+          "name": "Jack Vultur",
+          "url": "https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175159,
+      "name": "Chica Saudade",
+      "url": "https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp"
+    },
+    {
+      "album": {
         "name": "Spaziotempo",
         "url": "https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ewVhAJ17m4.md) - [plain]
 
 > All the best new songs from the pop punk scene\. Cover: Like Roses
 
-[Spotify](https://open.spotify.com/user/spotify) - 604,284 likes - 125 songs - 6 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 604,262 likes - 125 songs - 6 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,8 +51,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ewVhAJ17m4.md) - [plain]
 | 41 | [Evil Is Contagious](https://open.spotify.com/track/2B1d9bRfVu4uc8hhKzuyAO) | [TX2](https://open.spotify.com/artist/1QQ0zBYrjIUnXvHf5iiV5H), [Reel Big Fish](https://open.spotify.com/artist/3bXhZFreBJF4QDUUiMmtZW) | [Evil Is Contagious](https://open.spotify.com/album/42S1PHOH7Ha9JweYNiCeFJ) | 3:16 |
 | 42 | [See Through](https://open.spotify.com/track/5cKBypXWgDxzGcDwX0sGwW) | [Story Of The Year](https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt) | [A.R.S.O.N.](https://open.spotify.com/album/1Y4mInJWLEVgF3ly7Cop9d) | 2:38 |
 | 43 | [You Should See Me Now](https://open.spotify.com/track/2F9c0gRcMvPm8AinfcuJek) | [Neck Deep](https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH) | [You Should See Me Now](https://open.spotify.com/album/45Hi3e8WGVcpjTiYx8vvth) | 3:44 |
-| 44 | [WONKY](https://open.spotify.com/track/56mDUvJ6kBQoO5XEEKVeuB) | [NOAHFINNCE](https://open.spotify.com/artist/6y7T3BaNMGAYgRbATEq4cM) | [WONKY](https://open.spotify.com/album/7wz0tB8ek3ZiW0H2mY6yEa) | 2:55 |
-| 45 | [Barely Here](https://open.spotify.com/track/31JIr6kHiX8KOJB3M0XeLF) | [Koyo](https://open.spotify.com/artist/4np3dM8CSvjKhToa0Epfs9) | [Barely Here](https://open.spotify.com/album/7wRLUzbIKo1teiHHukMg2U) | 2:44 |
+| 44 | [Barely Here](https://open.spotify.com/track/31JIr6kHiX8KOJB3M0XeLF) | [Koyo](https://open.spotify.com/artist/4np3dM8CSvjKhToa0Epfs9) | [Barely Here](https://open.spotify.com/album/7wRLUzbIKo1teiHHukMg2U) | 2:44 |
+| 45 | [WONKY](https://open.spotify.com/track/56mDUvJ6kBQoO5XEEKVeuB) | [NOAHFINNCE](https://open.spotify.com/artist/6y7T3BaNMGAYgRbATEq4cM) | [WONKY](https://open.spotify.com/album/7wz0tB8ek3ZiW0H2mY6yEa) | 2:55 |
 | 46 | [Rejects](https://open.spotify.com/track/3I09R9N2WwbP0B1SExxkWq) | [Good Charlotte](https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS) | [Rejects](https://open.spotify.com/album/78grezRlmscONkCdIIvkQa) | 2:54 |
 | 47 | [FAKE FEELINGS](https://open.spotify.com/track/5VvE6jfg00Mt17bGDTKVP5) | [all in ur head](https://open.spotify.com/artist/4N6UmTDmrZtbku2ZfdfIDd) | [FAKE FEELINGS](https://open.spotify.com/album/0Z87ON0ERp62oEq898whkF) | 3:05 |
 | 48 | [Sweet Sad Sugar](https://open.spotify.com/track/6XPnQtpYuNe8X0wvn4p5K3) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [Sugar](https://open.spotify.com/album/0rcadyPvkCU8RqcfjHiTuh) | 3:44 |
@@ -93,8 +93,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ewVhAJ17m4.md) - [plain]
 | 83 | [All In](https://open.spotify.com/track/4WITjHzYfcwafn02StU5VA) | [Good Terms](https://open.spotify.com/artist/6L1oTvVHQOHmsmoVewQpuB) | [Burnout \(Deluxe\)](https://open.spotify.com/album/3LmX1xv47y93fNKCV6nnD7) | 3:36 |
 | 84 | [Don't Let Me Get Too Low](https://open.spotify.com/track/2HazFhqPwSFVyLL1piMoCh) | [Silverstein](https://open.spotify.com/artist/1Tsag5J854qxeOo2apszug) | [Don't Let Me Get Too Low](https://open.spotify.com/album/2JT0MoB5ESOA30VZwlq4af) | 2:38 |
 | 85 | [Phoenix Down](https://open.spotify.com/track/2KTXPQ7PG1Z4yrjAmmsjdl) | [Free Throw](https://open.spotify.com/artist/49b68DLRK5eCbtJf7Xx4Cc) | [Moments Before The Wind \(Deluxe\)](https://open.spotify.com/album/2TBomMshXvL6lQZpt2CG3r) | 2:35 |
-| 86 | [Someone You Need](https://open.spotify.com/track/28aV10DPdhF068Utw7d4ZY) | [Broadside](https://open.spotify.com/artist/7EGdqeEDe7WMqOVyDFUYyo) | [Someone You Need](https://open.spotify.com/album/7vwwoea4VauM5Jt2PRPbdy) | 3:03 |
-| 87 | [F.O.M.O.](https://open.spotify.com/track/6jOawNlALCZPj7L0MZALIz) | [SUCKERPUNCH!](https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp) | [F.O.M.O.](https://open.spotify.com/album/72XfxMBfIthRjqqB7jvJA6) | 3:00 |
+| 86 | [F.O.M.O.](https://open.spotify.com/track/6jOawNlALCZPj7L0MZALIz) | [SUCKERPUNCH!](https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp) | [F.O.M.O.](https://open.spotify.com/album/72XfxMBfIthRjqqB7jvJA6) | 3:00 |
+| 87 | [Someone You Need](https://open.spotify.com/track/28aV10DPdhF068Utw7d4ZY) | [Broadside](https://open.spotify.com/artist/7EGdqeEDe7WMqOVyDFUYyo) | [Someone You Need](https://open.spotify.com/album/7vwwoea4VauM5Jt2PRPbdy) | 3:03 |
 | 88 | [Take What You Want](https://open.spotify.com/track/00u5kDzvaEAOFBLhUQWFx5) | [Yellowcard](https://open.spotify.com/artist/3zxKH0qp3nBCuPZCZT5Vaf) | [Take What You Want](https://open.spotify.com/album/6czWnjVM7aX9VUoV4fmDnw) | 2:26 |
 | 89 | [me against me](https://open.spotify.com/track/2lj5ljvoJTA7wZnEHL8gnI) | [senses](https://open.spotify.com/artist/0lXMA1fi5NwMBAXdwTnnYB) | [me against me](https://open.spotify.com/album/0OCwUiSpRZNj9GQATlexSE) | 3:43 |
 | 90 | [Fields Behind the House](https://open.spotify.com/track/56S9xo3qIGOeLAhcYJzWxt) | [Oakwood](https://open.spotify.com/artist/26QUnNKXoLwA4M7EPXMVCf) | [Fields Behind The House](https://open.spotify.com/album/7v2BjRHb8j9D90khy7VPJF) | 2:42 |
@@ -112,11 +112,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ewVhAJ17m4.md) - [plain]
 | 102 | [Die A Million Times](https://open.spotify.com/track/13vBvwz8OIu1gbgKWFCsir) | [FLØRE](https://open.spotify.com/artist/5aUy7Z5Q1m6f9fNp8or3sD) | [Die A Million Times](https://open.spotify.com/album/0HEF2ivJVzvDrbJggVouGp) | 3:26 |
 | 103 | [All or Nothing](https://open.spotify.com/track/10A8idGyFoxYjRHlL08UGP) | [RODERIK](https://open.spotify.com/artist/6ZWEU3cIwl4EdCVRaeLtZS) | [All or Nothing](https://open.spotify.com/album/24DUTjkvAU6WUd7vnxrPAk) | 3:05 |
 | 104 | [Right Place, Wrong Timing](https://open.spotify.com/track/6CkPEo3j7XXNlNluwrMfYO) | [Games We Play](https://open.spotify.com/artist/4yP4eYthbuCNIcoQtqwj40) | [Right Place, Wrong Timing](https://open.spotify.com/album/3ghkOYTOyYQFjI83YpDpEn) | 2:58 |
-| 105 | [The Opposite of Luck](https://open.spotify.com/track/56fk5nFh3D3XPX9QzQaPHh) | [Goalkeeper](https://open.spotify.com/artist/1foCMRbxVRo99EWPglSD3n) | [The Opposite of Luck](https://open.spotify.com/album/4G770FQ0qYG6aoBUcYF2dh) | 2:37 |
+| 105 | [Get Your Ass To Mars](https://open.spotify.com/track/66OzlSp5sPkJOoeWXCh9r8) | [Hit The Lights](https://open.spotify.com/artist/5fyHpJg1xW8OZqPyzmQv2C) | [Get Your Ass To Mars](https://open.spotify.com/album/41kUIzh1ng3MqRIH83oxyC) | 4:30 |
 | 106 | [Oxy Moron](https://open.spotify.com/track/3JTy5HftSASB9yTXwoRTAn) | [Cartel](https://open.spotify.com/artist/6wQMF27xWhSyJFnO9L5mQk) | [Oxy Moron](https://open.spotify.com/album/3lVC4YhcGK3nmktbvCTts6) | 4:06 |
-| 107 | [Get Your Ass To Mars](https://open.spotify.com/track/66OzlSp5sPkJOoeWXCh9r8) | [Hit The Lights](https://open.spotify.com/artist/5fyHpJg1xW8OZqPyzmQv2C) | [Get Your Ass To Mars](https://open.spotify.com/album/41kUIzh1ng3MqRIH83oxyC) | 4:30 |
-| 108 | [Shadows](https://open.spotify.com/track/5pf9ubEtF0feNcDK50En35) | [Bike Routes](https://open.spotify.com/artist/0sBN7TbbFmFYH29xxa6VGA) | [Shadows](https://open.spotify.com/album/0GMTrpJfT9tGbL4sfeyptj) | 3:17 |
-| 109 | [Like Me Less](https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl) | [Harrison Gordon](https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV) | [Like Me Less](https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc) | 2:52 |
+| 107 | [The Opposite of Luck](https://open.spotify.com/track/56fk5nFh3D3XPX9QzQaPHh) | [Goalkeeper](https://open.spotify.com/artist/1foCMRbxVRo99EWPglSD3n) | [The Opposite of Luck](https://open.spotify.com/album/4G770FQ0qYG6aoBUcYF2dh) | 2:37 |
+| 108 | [Like Me Less](https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl) | [Harrison Gordon](https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV) | [Like Me Less](https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc) | 2:52 |
+| 109 | [Shadows](https://open.spotify.com/track/5pf9ubEtF0feNcDK50En35) | [Bike Routes](https://open.spotify.com/artist/0sBN7TbbFmFYH29xxa6VGA) | [Shadows](https://open.spotify.com/album/0GMTrpJfT9tGbL4sfeyptj) | 3:17 |
 | 110 | [Lately](https://open.spotify.com/track/2S4TKNuAVR0nZDsEwOU7Ff) | [Beauty School](https://open.spotify.com/artist/46yPZXaKNR5nkEqMzhifG6) | [Lately](https://open.spotify.com/album/2MSwYhP12GYM8zETFwUiOP) | 3:51 |
 | 111 | [Run Away](https://open.spotify.com/track/2YcUWBymYJzYYumtJPMJE4) | [Fluorescents](https://open.spotify.com/artist/3k7eYa4LVI5wqhLj7PACE2) | [Run Away](https://open.spotify.com/album/3WRLRzAkTcrrGemtia8jxF) | 3:03 |
 | 112 | [Here in This Crazy](https://open.spotify.com/track/148KOFeRMqre2RdKYPxnHr) | [I Hate Kate](https://open.spotify.com/artist/35AoyOxoAjV1IlfGOH2MKc) | [Here in This Crazy](https://open.spotify.com/album/04NVpBsdEGpCwmhbfvV2l5) | 3:41 |

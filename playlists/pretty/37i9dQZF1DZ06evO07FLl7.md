@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO07FLl7.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,420 likes - 50 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,421 likes - 50 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,8 +21,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO07FLl7.md) - [plain]
 | 11 | [Bem Longe do Fim](https://open.spotify.com/track/28dQMrPIlNMFg5dyRqzO2x) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Bem Longe do Fim](https://open.spotify.com/album/2oAIZ24pZgBQt08z0jtl2h) | 3:33 |
 | 12 | [SUBMERSA](https://open.spotify.com/track/0oevLkW1wWfUzHqPio7BdO) | [Amanda Sarmento](https://open.spotify.com/artist/2QFGLsI0ugeKkmGSggCr73), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [ECLIPSE](https://open.spotify.com/album/4plwkBclI12RlG2soBaV4l) | 2:49 |
 | 13 | [Brecha](https://open.spotify.com/track/32gBZWk97ZnBANJwI7lWqR) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Topo da Minha Cabeça](https://open.spotify.com/album/4G5dpUUYXH9HcOIBywF7iC) | 3:01 |
-| 14 | [Contramão](https://open.spotify.com/track/1V3FaAOYea3Hxw5SYvi8tl) | [Pitty](https://open.spotify.com/artist/2dmQ0vMD3THLMcz7DsvfaT), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Emmily Barreto](https://open.spotify.com/artist/4682txRR20t1JBUHiHpMGz) | [Contramão](https://open.spotify.com/album/6CjxDtHwR2tTnYKw1x9xv1) | 4:54 |
-| 15 | [O Último Love Bombing](https://open.spotify.com/track/6SKMjYMwAh16b731vvkEM7) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Jules Hiero](https://open.spotify.com/artist/2eK4vL0m6Ws2vg078EGk8J) | [Love Bombing Project](https://open.spotify.com/album/7Kn1K9MDHzxirOicneQYSd) | 3:19 |
+| 14 | [O Último Love Bombing](https://open.spotify.com/track/6SKMjYMwAh16b731vvkEM7) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Jules Hiero](https://open.spotify.com/artist/2eK4vL0m6Ws2vg078EGk8J) | [Love Bombing Project](https://open.spotify.com/album/7Kn1K9MDHzxirOicneQYSd) | 3:19 |
+| 15 | [Contramão](https://open.spotify.com/track/1V3FaAOYea3Hxw5SYvi8tl) | [Pitty](https://open.spotify.com/artist/2dmQ0vMD3THLMcz7DsvfaT), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Emmily Barreto](https://open.spotify.com/artist/4682txRR20t1JBUHiHpMGz) | [Contramão](https://open.spotify.com/album/6CjxDtHwR2tTnYKw1x9xv1) | 4:54 |
 | 16 | [Compartilhando o céu](https://open.spotify.com/track/79o4A5fUPdeniOCFNIb4Ag) | [Bebé](https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Dissolução](https://open.spotify.com/album/7m90r6b0oCcJlMPMzW9NXB) | 2:59 |
 | 17 | [Asfalto Selvagem](https://open.spotify.com/track/3IdRb6OVNZT71mshYXmKZa) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Topo da Minha Cabeça](https://open.spotify.com/album/4G5dpUUYXH9HcOIBywF7iC) | 2:56 |
 | 18 | [Boxokê](https://open.spotify.com/track/2c9w7HlmwbZzSSRNoMO5ba) | [Liniker e os Caramelows](https://open.spotify.com/artist/5ZtyHkAGvYFPSYcWPfmL5n), [Caramelows](https://open.spotify.com/artist/7v5Y5Ua4GZTLrbYUUfK9Hi), [Liniker](https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C), [ATR](https://open.spotify.com/artist/4l4EjHjmOJyDgzN9Vqukn0), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Remonta](https://open.spotify.com/album/4N6Ps2F2pA3yHKRTwLpwJn) | 3:16 |
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO07FLl7.md) - [plain]
 | 46 | [Me Diga](https://open.spotify.com/track/70PYwbbOgWXjTCtzAUV53l) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Próspera](https://open.spotify.com/album/5lPf3mZW1C3ftYCbTklzC3) | 3:30 |
 | 47 | [Calma Preta](https://open.spotify.com/track/32D34IsYWHiw2bAtqRTaos) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Tássia Reis](https://open.spotify.com/album/2fJu0321VqW7REAwvLZDHE) | 3:09 |
 | 48 | [Da Lama / Afrontamento](https://open.spotify.com/track/6Zkb1V7bbL5hIR4SEdhmGm) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Stefanie](https://open.spotify.com/artist/2Pm1qbLKTFFJC5WTQWEtOe) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 6:24 |
-| 49 | [Encontrar](https://open.spotify.com/track/3JhNkfCNxZGyAgywEtP6By) | [IVYO](https://open.spotify.com/artist/3HbuQbAHMPwBb4mQyNllCa), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Bia Trindade](https://open.spotify.com/artist/7l8w6DIaC0D9ioT6CvmVTT) | [Frequência Tropical](https://open.spotify.com/album/2Y4HnY79Rwq5TmFMYzCZMT) | 3:23 |
-| 50 | [Os Pretinho Bem](https://open.spotify.com/track/2zTphbX1ECZs792jAqYove) | [Thiago Elniño](https://open.spotify.com/artist/5x7AmAnecUurZjYguXAwED), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Pedras, Flechas, Lanças, Espadas e Espelhos](https://open.spotify.com/album/0bpL7wxpMjqxhrrV81pKzY) | 3:25 |
+| 49 | [Os Pretinho Bem](https://open.spotify.com/track/2zTphbX1ECZs792jAqYove) | [Thiago Elniño](https://open.spotify.com/artist/5x7AmAnecUurZjYguXAwED), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Pedras, Flechas, Lanças, Espadas e Espelhos](https://open.spotify.com/album/0bpL7wxpMjqxhrrV81pKzY) | 3:25 |
+| 50 | [Encontrar](https://open.spotify.com/track/3JhNkfCNxZGyAgywEtP6By) | [IVYO](https://open.spotify.com/artist/3HbuQbAHMPwBb4mQyNllCa), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Bia Trindade](https://open.spotify.com/artist/7l8w6DIaC0D9ioT6CvmVTT) | [Frequência Tropical](https://open.spotify.com/album/2Y4HnY79Rwq5TmFMYzCZMT) | 3:23 |
 
-Snapshot ID: `azRJgAAAAABKRPQ0YXlvhDupdRH9aWcn`
+Snapshot ID: `azWbAAAAAAC7xvUFsanWgFB3mPfHPdjO`

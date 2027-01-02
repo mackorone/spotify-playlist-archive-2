@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 645959,
+  "num_followers": 646213,
   "original_name": "This Is Grupo Frontera",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAABLVj4orTT2b4eVhFxwEdy7",
+  "snapshot_id": "azWbAAAAAAD+LRwH268F49WAgujNPf7+",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "GRUPO FRONTERA - LIVE FROM RED ROCKS",
-        "url": "https://open.spotify.com/album/3YoKuTYZjPL2dfiRkABjoN"
-      },
-      "artists": [
-        {
-          "name": "Grupo Frontera",
-          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-        }
-      ],
-      "duration_ms": 385536,
-      "name": "COQUETA - LIVE FROM RED ROCKS",
-      "url": "https://open.spotify.com/track/2T6lbf4Y3thGvQVscZfn10"
-    },
     {
       "added_at": null,
       "album": {
@@ -319,26 +303,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "201",
-        "url": "https://open.spotify.com/album/3w4tn0BuFHNjiqGMevGaz9"
-      },
-      "artists": [
-        {
-          "name": "Manuel Turizo",
-          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
-        },
-        {
-          "name": "Grupo Frontera",
-          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-        }
-      ],
-      "duration_ms": 188413,
-      "name": "DE LUNES A LUNES",
-      "url": "https://open.spotify.com/track/4IIdIBVQEXwpE6MlLkHeBm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "PREG\u00daNTALE",
         "url": "https://open.spotify.com/album/6IhSzxBGlZi3IYFNXa9tDp"
       },
@@ -363,6 +327,26 @@
       "duration_ms": 213583,
       "name": "PREG\u00daNTALE",
       "url": "https://open.spotify.com/track/0IosvjZunjOyxUqVgEaqrg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "201",
+        "url": "https://open.spotify.com/album/3w4tn0BuFHNjiqGMevGaz9"
+      },
+      "artists": [
+        {
+          "name": "Manuel Turizo",
+          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
+        },
+        {
+          "name": "Grupo Frontera",
+          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
+        }
+      ],
+      "duration_ms": 188413,
+      "name": "DE LUNES A LUNES",
+      "url": "https://open.spotify.com/track/4IIdIBVQEXwpE6MlLkHeBm"
     },
     {
       "added_at": null,
@@ -487,26 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "M\u00e1scara",
-        "url": "https://open.spotify.com/album/1azhxOhp22sBy9vbyclsVN"
-      },
-      "artists": [
-        {
-          "name": "Yandel",
-          "url": "https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD"
-        },
-        {
-          "name": "Grupo Frontera",
-          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-        }
-      ],
-      "duration_ms": 209640,
-      "name": "M\u00e1scara",
-      "url": "https://open.spotify.com/track/0EaRUdHtdMq2PzOFqB8dCC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "DOSIS",
         "url": "https://open.spotify.com/album/3ubgQrcjkyLeiRuTSfOR3Z"
       },
@@ -523,6 +487,26 @@
       "duration_ms": 194605,
       "name": "No Capea",
       "url": "https://open.spotify.com/track/4mcOeFtzOZXiy1hdqCXW3O"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "M\u00e1scara",
+        "url": "https://open.spotify.com/album/1azhxOhp22sBy9vbyclsVN"
+      },
+      "artists": [
+        {
+          "name": "Yandel",
+          "url": "https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD"
+        },
+        {
+          "name": "Grupo Frontera",
+          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
+        }
+      ],
+      "duration_ms": 209640,
+      "name": "M\u00e1scara",
+      "url": "https://open.spotify.com/track/0EaRUdHtdMq2PzOFqB8dCC"
     },
     {
       "added_at": null,
@@ -987,6 +971,22 @@
       "duration_ms": 219164,
       "name": "AURORA (feat. Armenta)",
       "url": "https://open.spotify.com/track/3s0rq0VmyDLZKjAnEjrQIZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "LO QUE ME FALTA POR LLORAR",
+        "url": "https://open.spotify.com/album/1rQaw35QueiDUvAhvTOWZi"
+      },
+      "artists": [
+        {
+          "name": "Grupo Frontera",
+          "url": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
+        }
+      ],
+      "duration_ms": 218353,
+      "name": "monterrey",
+      "url": "https://open.spotify.com/track/4WK3s6BZwopY5tdJLcXlBg"
     }
   ],
   "unique_name": "This Is Grupo Frontera",

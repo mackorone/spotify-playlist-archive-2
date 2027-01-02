@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Jok'air x Linema, Doja Cat, ADÉLA et Mathilde au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,090 likes - 49 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,294 likes - 49 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

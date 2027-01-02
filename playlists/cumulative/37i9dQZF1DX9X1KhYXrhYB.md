@@ -4,7 +4,7 @@
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-168 songs - 10 hr 57 min
+172 songs - 11 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | [I'm Too Sexy](https://open.spotify.com/track/2wmnubOPY1hyR4fSaZ9o1T) | [Right Said Fred](https://open.spotify.com/artist/15ajdFAi5bjj5pS9laBfBL) | [Up](https://open.spotify.com/album/78u5gGU8ALR3TuvEVWV3tH) | 2:50 | 2025-02-27 |  |
 | [Inertia Creeps](https://open.spotify.com/track/3N2UhXZI4Gf64Ku3cCjz2g) | [Massive Attack](https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X) | [Mezzanine](https://open.spotify.com/album/49MNmJhZQewjt06rpwp6QR) | 5:57 | 2023-05-26 |  |
 | [Informer](https://open.spotify.com/track/2LjiPAQOVazT8sRyXL3XRs) | [Snow](https://open.spotify.com/artist/3uZFBSsMiooimnprFL9jD1) | [12 Inches Of Snow](https://open.spotify.com/album/6bNWz7bHK8M0xPfAPmFSRW) | 4:28 | 2023-05-26 |  |
+| [Insane in the Brain](https://open.spotify.com/track/1oTHteQbmJw15rPxPVXUTv) | [Cypress Hill](https://open.spotify.com/artist/4P0dddbxPil35MNN9G2MEX) | [Black Sunday](https://open.spotify.com/album/02lktkm4J7K7N8T63Gm7KX) | 3:28 | 2027-01-02 |  |
 | [Insomnia \- Radio Edit](https://open.spotify.com/track/65alEHNH6CrabO8o4dXPj7) | [Faithless](https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE) | [Insomnia \(30th Anniversary\)](https://open.spotify.com/album/7lVTyKn79gfh5yQYjBngvs) | 3:34 | 2026-12-26 |  |
 | [It's My Life](https://open.spotify.com/track/0v1XpBHnsbkCn7iJ9Ucr1l) | [Bon Jovi](https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp) | [Crush](https://open.spotify.com/album/0Q9SljCrM0CL0bR23MuP69) | 3:44 | 2026-12-17 |  |
 | [Just A Girl \- From The Original Series “Yellowjackets”](https://open.spotify.com/track/7DtbrNlYifGnJc7HY0fS9i) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [Just A Girl \(From The Original Series “Yellowjackets”\)](https://open.spotify.com/album/2g9A59r1lqhUp29wxLY3Nk) | 4:34 | 2023-05-26 |  |
@@ -116,6 +117,7 @@
 | [Past Not Forgotten](https://open.spotify.com/track/0Gv3Pm7Xmvg8vTluHuEHPE) | [The Parachute Men](https://open.spotify.com/artist/7w8dRX0Z71kXZPfsN5hPP2) | [The Innocents](https://open.spotify.com/album/00jDUAeVerSYOzYdU4gKyS) | 4:08 | 2023-05-26 |  |
 | [Pitseleh](https://open.spotify.com/track/1Q0sk7b7PAGjgC3R5zyuWt) | [Elliott Smith](https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG) | [XO](https://open.spotify.com/album/1zOxlHQGGV6EH7n4OIFTyh) | 3:22 | 2023-05-26 |  |
 | [Poor Sucker](https://open.spotify.com/track/6PuOEtCr2MMaBshh3bNhc8) | [Low](https://open.spotify.com/artist/0wz0jO9anccPzH04N7FLBH) | [Double Negative](https://open.spotify.com/album/0fWKkkVCj14CllpjPLjU9P) | 3:35 | 2023-05-26 |  |
+| [Possum Kingdom](https://open.spotify.com/track/56SkdBKyR2zOkjk6wVFI9s) | [Toadies](https://open.spotify.com/artist/2QMMktUMtwMSwUZATX1cRO) | [Rubberneck](https://open.spotify.com/album/7tFTqVGHceSlXOaz8IylBN) | 5:08 | 2027-01-02 |  |
 | [Queen Of Hearts](https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv) | [Juice Newton](https://open.spotify.com/artist/4L1z1IcfK7lbqx8izGHaw5) | [Juice](https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc) | 3:25 | 2025-02-14 |  |
 | [Rainbow Tour](https://open.spotify.com/track/3YHnV1dBdPNts2q43w9BcI) | [Andrew Lloyd Webber](https://open.spotify.com/artist/4aP1lp10BRYZO658B2NwkG), [“Evita” 2006 London Cast](https://open.spotify.com/artist/6fXDhR9Gyg3TGnyxFe5ZGq) | [Evita](https://open.spotify.com/album/6q7kvF1D7EFQFWDaoAxJMj) | 4:40 | 2023-05-26 |  |
 | [Raining Blood](https://open.spotify.com/track/4fiOTntQKr24p07FvQDHZE) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood \(Expanded\)](https://open.spotify.com/album/5v5BfkxWDAKTkzrXl3H0mU) | 4:15 | 2025-04-14 |  |
@@ -162,10 +164,12 @@
 | [Virtual Insanity](https://open.spotify.com/track/24SUWisv2lYQiB3bVpE1sn) | [Jamiroquai](https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid) | [Pop Music: The Modern Era 1976\-1999](https://open.spotify.com/album/0Jh7XIEQrNQAXm7a6hbJ1h) | 3:47 | 2025-02-14 |  |
 | [Walkin' On The Sun](https://open.spotify.com/track/5kE47kpoZ7qs0jNQbqWOvU) | [Smash Mouth](https://open.spotify.com/artist/2iEvnFsWxR0Syqu2JNopAd) | [Walkin' On The Sun](https://open.spotify.com/album/7CaTN2gKvpkiNWT0Urwl5x) | 3:24 | 2026-12-21 |  |
 | [Wandering Star](https://open.spotify.com/track/7h14W1uQK7sjpVI1oVTobt) | [Portishead](https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y) | [Dummy](https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno) | 4:53 | 2026-11-27 |  |
+| [Wannabe](https://open.spotify.com/track/1Je1IMUlBXcx1Fz0WE7oPT) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 2:53 | 2027-01-02 |  |
 | [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) | [TLC](https://open.spotify.com/artist/0TImkz4nPqjegtVSMZnMRq) | [Crazysexycool](https://open.spotify.com/album/5eg56dCpFn32neJak2vk0f) | 4:39 | 2026-12-21 |  |
 | [What If...](https://open.spotify.com/track/3qZgd4HWXOdAabUK4OCQTf) | [Dore Soul](https://open.spotify.com/artist/75MOaB7tN9qveuE1xtpqdm) | [The New Shit](https://open.spotify.com/album/4xPqDWxiHDO75FrTko7CIP) | 3:39 | 2023-05-26 |  |
 | [What's Up?](https://open.spotify.com/track/0jWgAnTrNZmOGmqgvHhZEm) | [4 Non Blondes](https://open.spotify.com/artist/0Je74SitssvJg1w4Ra2EK7) | [Bigger, Better, Faster, More !](https://open.spotify.com/album/2P8M5eo4zWFD0JJtH4D0iA) | 4:55 | 2023-05-26 |  |
 | [When I Go Walking](https://open.spotify.com/track/598xDgAdZrcgGl8enCL9Qi) | [Popecoke](https://open.spotify.com/artist/7eymBgyW6fYpsZbDWonk2k) | [Popecoke](https://open.spotify.com/album/1Gnb0IRbTRUVVTL2ybfucV) | 2:03 | 2023-05-26 |  |
+| [When The Lights Go Out \(Diner Version\) \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/track/5g030KEPxMwV75UmL4bpNh) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [When The Lights Go Out \(Diner Version\) \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/album/5SQqXs3YXGR7LMUyM6Jfrm) | 4:42 | 2027-01-02 |  |
 | [When The Lights Go Out \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/track/5QaPtC9c5x4G99NLIYkaLE) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [When The Lights Go Out \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/album/0j4D8ag52rWX089qEtCNFE) | 3:58 | 2026-12-05 |  |
 | [Where Did You Sleep Last Night \- Live](https://open.spotify.com/track/551qy5vUgrUfEUc4dCNfht) | [Nirvana](https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh) | [MTV Unplugged In New York](https://open.spotify.com/album/1To7kv722A8SpZF789MZy7) | 5:06 | 2026-11-20 |  |
 | [Wind Beneath My Wings](https://open.spotify.com/track/6DhKGbbZfwPJMLw5maH8vU) | [Bette Midler](https://open.spotify.com/artist/13y0kncDD4J9wxCyfKr10W) | [the 100 greatest love songs](https://open.spotify.com/album/0yj8CEr0csSnOmDeBHyxbK) | 4:53 | 2026-12-04 |  |

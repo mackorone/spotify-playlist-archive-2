@@ -1,6 +1,6 @@
 {
   "description": "Essential club anthems from the golden era of house music. Cover: Crystal Waters",
-  "num_followers": 626877,
+  "num_followers": 627110,
   "original_name": "90s House Classics",
   "owner": {
     "name": "Spotify",
@@ -359,6 +359,26 @@
     {
       "added_at": "2026-05-04 16:53:23",
       "album": {
+        "name": "Club Epic - A Collection Of Classic Dance Mixes: Volume 4",
+        "url": "https://open.spotify.com/album/5EeLmKBK9L5zt1m2hpzIjW"
+      },
+      "artists": [
+        {
+          "name": "Lil' Louis",
+          "url": "https://open.spotify.com/artist/5A16TE7083RJq3yzpdsQWs"
+        },
+        {
+          "name": "The World",
+          "url": "https://open.spotify.com/artist/62ltJFdLVl9JUrdhzWqp0F"
+        }
+      ],
+      "duration_ms": 591733,
+      "name": "French Kiss - The Original Underground Mix",
+      "url": "https://open.spotify.com/track/7hnqJYCKZFW7vMoykaraZG"
+    },
+    {
+      "added_at": "2026-05-04 16:53:23",
+      "album": {
         "name": "Nitelife - Armand Van Helden Remixes",
         "url": "https://open.spotify.com/album/0ZyL3OOBX6XeFfXMvwrcen"
       },
@@ -387,26 +407,6 @@
       "duration_ms": 227093,
       "name": "Closer Than Close - Mentor Original Radio Edit",
       "url": "https://open.spotify.com/track/16pww8bqjeYClGmsbd0AXK"
-    },
-    {
-      "added_at": "2026-05-04 16:53:23",
-      "album": {
-        "name": "Club Epic - A Collection Of Classic Dance Mixes: Volume 4",
-        "url": "https://open.spotify.com/album/5EeLmKBK9L5zt1m2hpzIjW"
-      },
-      "artists": [
-        {
-          "name": "Lil' Louis",
-          "url": "https://open.spotify.com/artist/5A16TE7083RJq3yzpdsQWs"
-        },
-        {
-          "name": "The World",
-          "url": "https://open.spotify.com/artist/62ltJFdLVl9JUrdhzWqp0F"
-        }
-      ],
-      "duration_ms": 591733,
-      "name": "French Kiss - The Original Underground Mix",
-      "url": "https://open.spotify.com/track/7hnqJYCKZFW7vMoykaraZG"
     },
     {
       "added_at": "2026-05-04 16:53:23",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-05-04 16:53:23",
       "album": {
-        "name": "Beyond The Mix",
-        "url": "https://open.spotify.com/album/0DdX2VkXM0LmUU2S7S3QeD"
-      },
-      "artists": [
-        {
-          "name": "Frankie Knuckles",
-          "url": "https://open.spotify.com/artist/63yl9nDNrHpiAYGlNJxxjc"
-        }
-      ],
-      "duration_ms": 417706,
-      "name": "The Whistle Song",
-      "url": "https://open.spotify.com/track/0DwAc0Z8Td3jv5frUznqu1"
-    },
-    {
-      "added_at": "2026-05-04 16:53:23",
-      "album": {
         "name": "The Best Of Crystal Waters",
         "url": "https://open.spotify.com/album/3u9FnafwttOYXAz9fznSAg"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 227440,
       "name": "Gypsy Woman (She's Homeless) (La Da Dee La Da Da) - Radio Edit",
       "url": "https://open.spotify.com/track/4PxoDlPrwGtmWqFA4pm57U"
+    },
+    {
+      "added_at": "2026-05-04 16:53:23",
+      "album": {
+        "name": "Beyond The Mix",
+        "url": "https://open.spotify.com/album/0DdX2VkXM0LmUU2S7S3QeD"
+      },
+      "artists": [
+        {
+          "name": "Frankie Knuckles",
+          "url": "https://open.spotify.com/artist/63yl9nDNrHpiAYGlNJxxjc"
+        }
+      ],
+      "duration_ms": 417706,
+      "name": "The Whistle Song",
+      "url": "https://open.spotify.com/track/0DwAc0Z8Td3jv5frUznqu1"
     },
     {
       "added_at": "2026-05-04 16:53:23",

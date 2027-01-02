@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3S9miHGqiEuJftY8aaaBvm">Paul \(of Waterboutus\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 55 likes - 150 songs - 6 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 56 likes - 150 songs - 6 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -93,8 +93,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 83 | [Kronleuchter](https://open.spotify.com/track/3S1nKUgekSLhaqYrmtb9vc) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 2:43 |
 | 84 | [Oxygen](https://open.spotify.com/track/1ldGKrswcYHf1dVrIQEhqF) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 1:40 |
 | 85 | [Hoch](https://open.spotify.com/track/46J1w8OPUxruyaNPGNvt81) | [Gianni Suave](https://open.spotify.com/artist/1krJvMu9OkhIxX5cMoZGLb), [Ramzey](https://open.spotify.com/artist/4LiSTXiV4QgUW5ZmJMaAm5), [Tom Hengst](https://open.spotify.com/artist/1KGwASmnB2xhGcJGt9epDc) | [Ich falle in Frieden \(Deluxe\)](https://open.spotify.com/album/4FqZDl238SgxOnB2JD30RI) | 2:46 |
-| 86 | [Too Many](https://open.spotify.com/track/7lU5Ai0Zqrq9Kone1nfKVq) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [LUIS](https://open.spotify.com/artist/1GdFniPzxbAmIGIn89RwoI) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 2:48 |
-| 87 | [grabstein](https://open.spotify.com/track/1OQqkQLV6RCq2FMJdbMkqk) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [grabstein](https://open.spotify.com/album/2E9G6LTul1R8tLNrRjql31) | 2:45 |
+| 86 | [grabstein](https://open.spotify.com/track/1OQqkQLV6RCq2FMJdbMkqk) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [grabstein](https://open.spotify.com/album/2E9G6LTul1R8tLNrRjql31) | 2:45 |
+| 87 | [Too Many](https://open.spotify.com/track/7lU5Ai0Zqrq9Kone1nfKVq) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [LUIS](https://open.spotify.com/artist/1GdFniPzxbAmIGIn89RwoI) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 2:48 |
 | 88 | [RICH BITCH](https://open.spotify.com/track/0KwDfeMNRdw6h8fZVma1Ef) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:28 |
 | 89 | [fast schon frei](https://open.spotify.com/track/6MYE0gOvIj9PjJHdsCgRBw) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4), [Lolito](https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm) | [fast schon frei](https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h) | 3:29 |
 | 90 | [Manie](https://open.spotify.com/track/3iTZSWuyt8q63NYYef57TH) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 3:20 |
@@ -140,8 +140,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 130 | [premium outro](https://open.spotify.com/track/71sUd2pvKNxpDteulxtgcC) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:45 |
 | 131 | [prelude komm näher](https://open.spotify.com/track/2NjDjsLx26IeQWZtXbmT7L) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:53 |
 | 132 | [INTERLUDE](https://open.spotify.com/track/0b5pVfha6s9naqBeZUJnjB) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 2:25 |
-| 133 | [DU BIST](https://open.spotify.com/track/4YIHEP52AVXgzxpDzwaQqT) | [Mathea](https://open.spotify.com/artist/3r5Kc95Oz8lDc8BL9ChO7n) | [DU BIST](https://open.spotify.com/album/3aUs4NkHYXsMUP5i0eqOW8) | 2:37 |
-| 134 | [Kaltblut](https://open.spotify.com/track/7FBPhx8xt7R5iKPUpO1omc) | [Bambita](https://open.spotify.com/artist/5VRTu30WwBk1CacbGruYWT) | [Kaltblut](https://open.spotify.com/album/6F2WmbKGPC2NQCtogZe2rY) | 2:14 |
+| 133 | [Kaltblut](https://open.spotify.com/track/7FBPhx8xt7R5iKPUpO1omc) | [Bambita](https://open.spotify.com/artist/5VRTu30WwBk1CacbGruYWT) | [Kaltblut](https://open.spotify.com/album/6F2WmbKGPC2NQCtogZe2rY) | 2:14 |
+| 134 | [DU BIST](https://open.spotify.com/track/4YIHEP52AVXgzxpDzwaQqT) | [Mathea](https://open.spotify.com/artist/3r5Kc95Oz8lDc8BL9ChO7n) | [DU BIST](https://open.spotify.com/album/3aUs4NkHYXsMUP5i0eqOW8) | 2:37 |
 | 135 | [so ist life](https://open.spotify.com/track/1H8gdQpKDFHvJNS4kw9U20) | [Stoopid Lou](https://open.spotify.com/artist/3Cz2lOY9tNQ4hEraVbTFXi), [SWEETBOYBLONDEY](https://open.spotify.com/artist/5PKNAQEEXyfYEmteXrSCGI) | [so ist life](https://open.spotify.com/album/38WeIcCo0Mrde5y3dVgyMk) | 1:57 |
 | 136 | [RIC FLAIR](https://open.spotify.com/track/3Yhkz4n2VyWHijaZSJMC88) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:39 |
 | 137 | [Gone](https://open.spotify.com/track/5QUYv8Tr6EwFPuwgA4nk2R) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 2:16 |
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 149 | [prelude german dream](https://open.spotify.com/track/01evqoqXak7CRQfusYyKff) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:28 |
 | 150 | [prelude girls night](https://open.spotify.com/track/5ee8yJCvuureS0rSQDJywm) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:14 |
 
-Snapshot ID: `Acl0XAAAAADRwT7kmk2Xydw9oF7pgaop`
+Snapshot ID: `Acl5wAAAAACSD+Rgp+TwVrlqy1y2+Sa9`

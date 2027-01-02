@@ -52773,6 +52773,24 @@
     },
     {
       "album": {
+        "name": "Normally",
+        "url": "https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS"
+      },
+      "artists": [
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138048,
+      "name": "Normally",
+      "url": "https://open.spotify.com/track/6KABPqxp06PM7mSpfXwRSO"
+    },
+    {
+      "album": {
         "name": "Normally (feat. NSG)",
         "url": "https://open.spotify.com/album/5ED2pTvFshAEdAru6rbhhs"
       },

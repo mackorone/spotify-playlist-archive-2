@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 58895,
+  "num_followers": 58891,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -395,6 +395,26 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "BRATZIT",
+        "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
+      },
+      "artists": [
+        {
+          "name": "Victor Nordis",
+          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
+        },
+        {
+          "name": "S4RA",
+          "url": "https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB"
+        }
+      ],
+      "duration_ms": 141101,
+      "name": "BRATZIT",
+      "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Lohik\u00e4\u00e4rmeit & legendoi",
         "url": "https://open.spotify.com/album/36QVsMHnpQWW6fF63ZYYOL"
       },
@@ -427,26 +447,6 @@
       "duration_ms": 164717,
       "name": "Voidaaks rikkoo hiljaisuus",
       "url": "https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "BRATZIT",
-        "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
-      },
-      "artists": [
-        {
-          "name": "Victor Nordis",
-          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
-        },
-        {
-          "name": "S4RA",
-          "url": "https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB"
-        }
-      ],
-      "duration_ms": 141101,
-      "name": "BRATZIT",
-      "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -499,6 +499,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "M\u00e4 nautin",
+        "url": "https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C"
+      },
+      "artists": [
+        {
+          "name": "Senya",
+          "url": "https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO"
+        }
+      ],
+      "duration_ms": 195997,
+      "name": "M\u00e4 nautin",
+      "url": "https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "T\u00e4htisilm\u00e4",
         "url": "https://open.spotify.com/album/58OzpAaGLpBGvyHNaZOogK"
       },
@@ -531,22 +547,6 @@
       "duration_ms": 158833,
       "name": "Spotlight",
       "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "M\u00e4 nautin",
-        "url": "https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C"
-      },
-      "artists": [
-        {
-          "name": "Senya",
-          "url": "https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO"
-        }
-      ],
-      "duration_ms": 195997,
-      "name": "M\u00e4 nautin",
-      "url": "https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -587,22 +587,6 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "marras",
-        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
-      },
-      "artists": [
-        {
-          "name": "finnj\u00e4vel",
-          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
-        }
-      ],
-      "duration_ms": 207718,
-      "name": "summer's over",
-      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
         "name": "W",
         "url": "https://open.spotify.com/album/2kfSV0m5oSJe7N7FKlZIgs"
       },
@@ -615,6 +599,22 @@
       "duration_ms": 135464,
       "name": "W",
       "url": "https://open.spotify.com/track/2vrAiDBNyQA040lLd9cs6z"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -759,6 +759,30 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "Miss Helsinki (with meik & AB)",
+        "url": "https://open.spotify.com/album/10DCv3bWx2eYHuV8c5feC6"
+      },
+      "artists": [
+        {
+          "name": "Victor Nordis",
+          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
+        },
+        {
+          "name": "meik",
+          "url": "https://open.spotify.com/artist/3lWLx3XSIXTsTcWH30Xs95"
+        },
+        {
+          "name": "AB",
+          "url": "https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm"
+        }
+      ],
+      "duration_ms": 174000,
+      "name": "Miss Helsinki (with meik & AB)",
+      "url": "https://open.spotify.com/track/4zHJILWfqn5mukqZUUa4bi"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Edestakaisin",
         "url": "https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK"
       },
@@ -787,30 +811,6 @@
       "duration_ms": 236943,
       "name": "Mielikuvitusta",
       "url": "https://open.spotify.com/track/5FhFbwrMFYU7WkWdkenPvR"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "Miss Helsinki (with meik & AB)",
-        "url": "https://open.spotify.com/album/10DCv3bWx2eYHuV8c5feC6"
-      },
-      "artists": [
-        {
-          "name": "Victor Nordis",
-          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
-        },
-        {
-          "name": "meik",
-          "url": "https://open.spotify.com/artist/3lWLx3XSIXTsTcWH30Xs95"
-        },
-        {
-          "name": "AB",
-          "url": "https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm"
-        }
-      ],
-      "duration_ms": 174000,
-      "name": "Miss Helsinki (with meik & AB)",
-      "url": "https://open.spotify.com/track/4zHJILWfqn5mukqZUUa4bi"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -867,18 +867,18 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "M\u00e4 en oo sun \u00e4iti",
-        "url": "https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz"
+        "name": "Ep\u00e4luotettava kertoja",
+        "url": "https://open.spotify.com/album/1tp3f07KieBQX2xPnn9ztW"
       },
       "artists": [
         {
-          "name": "Raama",
-          "url": "https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb"
+          "name": "Lilja Lund\u00e9n",
+          "url": "https://open.spotify.com/artist/0wNcJZGfhunx6ws14pNya1"
         }
       ],
-      "duration_ms": 156000,
-      "name": "M\u00e4 en oo sun \u00e4iti",
-      "url": "https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C"
+      "duration_ms": 178200,
+      "name": "Syd\u00e4nsuruvirasto",
+      "url": "https://open.spotify.com/track/2PPRIvkiBPdaTnVesastZW"
     }
   ],
   "unique_name": "Nousussa",

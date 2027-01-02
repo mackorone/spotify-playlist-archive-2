@@ -27649,6 +27649,24 @@
     },
     {
       "album": {
+        "name": "Stupida domenica",
+        "url": "https://open.spotify.com/album/0U3XrBlzXYxr2sLYHhCKkk"
+      },
+      "artists": [
+        {
+          "name": "Tommaso Giusti",
+          "url": "https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162800,
+      "name": "Stupida domenica",
+      "url": "https://open.spotify.com/track/4I41rIoc9tKkHk37oBAmLZ"
+    },
+    {
+      "album": {
         "name": "Suelto y conf\u00edo",
         "url": "https://open.spotify.com/album/2L8Iefk4mOcE8eWhNcyr8X"
       },
@@ -28404,6 +28422,24 @@
       "duration_ms": 233570,
       "name": "Taxi a Arenales",
       "url": "https://open.spotify.com/track/35malk9KXRyc4rcZn3RSf7"
+    },
+    {
+      "album": {
+        "name": "Te Falta Verdade",
+        "url": "https://open.spotify.com/album/5KwCqZqf2FWGG8P55dhy7p"
+      },
+      "artists": [
+        {
+          "name": "RAPHA CAMELO",
+          "url": "https://open.spotify.com/artist/4rAGmMQdavjk8pIexzzDbN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225750,
+      "name": "Te Falta Verdade",
+      "url": "https://open.spotify.com/track/4D1JkrlvykZhG0HRXL8Vax"
     },
     {
       "album": {

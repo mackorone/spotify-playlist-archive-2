@@ -587,26 +587,6 @@
     {
       "added_at": "2026-12-24 01:05:59",
       "album": {
-        "name": "Bye Bye Inhibitions",
-        "url": "https://open.spotify.com/album/39DwtUa6MsygEQAFlyExSq"
-      },
-      "artists": [
-        {
-          "name": "Alok",
-          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
-        },
-        {
-          "name": "NAYEON",
-          "url": "https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A"
-        }
-      ],
-      "duration_ms": 146666,
-      "name": "Bye Bye Inhibitions",
-      "url": "https://open.spotify.com/track/0uI8zAUhinOJDIfWYam8lX"
-    },
-    {
-      "added_at": "2026-12-24 01:05:59",
-      "album": {
         "name": "blue (with MINNIE)",
         "url": "https://open.spotify.com/album/2nikWz2AcwtWjdNMKCs6sG"
       },
@@ -623,6 +603,26 @@
       "duration_ms": 213323,
       "name": "blue (with MINNIE)",
       "url": "https://open.spotify.com/track/6HIngEWX8ycnLjuUfSZyah"
+    },
+    {
+      "added_at": "2026-12-24 01:05:59",
+      "album": {
+        "name": "Bye Bye Inhibitions",
+        "url": "https://open.spotify.com/album/39DwtUa6MsygEQAFlyExSq"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "NAYEON",
+          "url": "https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A"
+        }
+      ],
+      "duration_ms": 146666,
+      "name": "Bye Bye Inhibitions",
+      "url": "https://open.spotify.com/track/0uI8zAUhinOJDIfWYam8lX"
     },
     {
       "added_at": "2026-12-24 01:05:59",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-24 01:05:59",
       "album": {
-        "name": "Home [The Seasons : Sung Si-kyung's Ear Candy]",
-        "url": "https://open.spotify.com/album/4sPc1UoWFrsBFimrYwdfF1"
-      },
-      "artists": [
-        {
-          "name": "YEONJUN",
-          "url": "https://open.spotify.com/artist/2Mo2yHjmrDRZW7yRuJwR2w"
-        }
-      ],
-      "duration_ms": 219833,
-      "name": "Home",
-      "url": "https://open.spotify.com/track/1ios97PK96GBYvGeLwwKqb"
-    },
-    {
-      "added_at": "2026-12-24 01:05:59",
-      "album": {
         "name": "LOVE INSANE (Feat. JAY of ENHYPEN)",
         "url": "https://open.spotify.com/album/2U3VnUzhG6tRWT7ZrjOWQI"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 151067,
       "name": "LOVE INSANE (Feat. JAY of ENHYPEN)",
       "url": "https://open.spotify.com/track/3IglY1ukGerwdCA0FVWY2i"
+    },
+    {
+      "added_at": "2026-12-24 01:05:59",
+      "album": {
+        "name": "Home [The Seasons : Sung Si-kyung's Ear Candy]",
+        "url": "https://open.spotify.com/album/4sPc1UoWFrsBFimrYwdfF1"
+      },
+      "artists": [
+        {
+          "name": "YEONJUN",
+          "url": "https://open.spotify.com/artist/2Mo2yHjmrDRZW7yRuJwR2w"
+        }
+      ],
+      "duration_ms": 219833,
+      "name": "Home",
+      "url": "https://open.spotify.com/track/1ios97PK96GBYvGeLwwKqb"
     },
     {
       "added_at": "2026-12-24 01:05:59",

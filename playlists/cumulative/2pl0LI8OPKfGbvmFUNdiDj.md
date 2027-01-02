@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-657 songs - 1 day 13 hr 19 min
+661 songs - 1 day 13 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -301,6 +301,7 @@
 | [Indigo](https://open.spotify.com/track/7yrwz7QkYtNkntwUc0ei8q) | [John Da Lemon](https://open.spotify.com/artist/4mZMlXKDeS8tEuMLn2SHRE), [Skiii](https://open.spotify.com/artist/0ZEcn782e3S6O9XgaSFHnU) | [Indigo](https://open.spotify.com/album/6Ipsfviteblf4qjAgFCCYk) | 3:26 | 2026-11-16 | 2026-12-20 |
 | [Infinity](https://open.spotify.com/track/6pPe9uz0EzSQ2bLeNyXimB) | [N£GRA](https://open.spotify.com/artist/3mL5x6RnF0pJ8dBSU1beSW) | [Infinity](https://open.spotify.com/album/79hfXejPfxPxshntSaHAvA) | 3:10 | 2026-10-21 | 2026-11-23 |
 | [Insolvent Love](https://open.spotify.com/track/5TMBHV3UPXiuaSA1oy2vxz) | [BONAHORA](https://open.spotify.com/artist/7iPRlF2QA4RRVLYWSArhbu), [Melisa Chao](https://open.spotify.com/artist/4l8Lziz8oaVTHc1v08gsTK) | [Insolvent Love](https://open.spotify.com/album/0OkCXDp010u6owuApBMxOt) | 4:04 | 2026-10-27 | 2026-11-23 |
+| [Instant Karma](https://open.spotify.com/track/4pquBiim3Tfa1XUVnkehRT) | [Twmmy](https://open.spotify.com/artist/5THmuI6mHhk4dkJcLEJSBx) | [Instant Karma](https://open.spotify.com/album/32Ml130BPv1wfiFvHXpwHp) | 3:27 | 2027-01-01 |  |
 | [Intenté Olvidarte](https://open.spotify.com/track/3ksN7lVHRGcQaulNC24Z1w) | [Nacho Sarmiento](https://open.spotify.com/artist/2r302cqUviplTGkXuBlLmr) | [Intenté Olvidarte](https://open.spotify.com/album/7nMf1VS5aC6F7jPMiUpCje) | 3:47 | 2026-08-04 | 2026-10-14 |
 | [Interest Free](https://open.spotify.com/track/04oLfpOdFBPSM7GJmwmGX4) | [Lost Trends](https://open.spotify.com/artist/6kZpNXyeuRmP1DkYDiNSbV) | [Interest Free](https://open.spotify.com/album/1aPNhzmMkxcFpppkxtKWqZ) | 2:37 | 2026-02-14 |  |
 | [Invisible](https://open.spotify.com/track/4wdDAHGHSVvjvgFUefA0He) | [Melany Cubero](https://open.spotify.com/artist/4OrIEJHh24oAbE1evJRR7c) | [Invisible](https://open.spotify.com/album/26CgmwfJA3HjUE9A8SBZ47) | 2:05 | 2026-05-25 | 2026-07-02 |
@@ -409,6 +410,7 @@
 | [Nie mehr halbe Wege](https://open.spotify.com/track/5d67NYBPqOhyeSVlVMWy8K) | [Voltwechsel](https://open.spotify.com/artist/2uf0QPyHmDcE3UG5etXM0j) | [Nie mehr halbe Wege](https://open.spotify.com/album/7GyjaLz41aITtFW85NAE7T) | 3:25 | 2026-06-17 | 2026-08-08 |
 | [Night After Night](https://open.spotify.com/track/1XDirGFSQxJOw7Lt37Plfm) | [Theo Ford](https://open.spotify.com/artist/2ohDR2ERUEVCG3RgeXSS7S) | [Timelapse](https://open.spotify.com/album/71NZkMm8F19VNaLbFDQkYE) | 5:04 | 2025-12-28 | 2026-01-25 |
 | [Nights Like These](https://open.spotify.com/track/4VA5EXvQ8AXhszTsAuZFPe) | [Lex Bauman](https://open.spotify.com/artist/0z0QAReD9ZD9jFugcn0G2g) | [The Dangerous Game](https://open.spotify.com/album/54X4nQApX8hqmZo0fAli56) | 3:55 | 2026-11-15 | 2026-12-20 |
+| [No Fear](https://open.spotify.com/track/7caKs4RqUustcwHjWi3Gtp) | [Ask The Dust](https://open.spotify.com/artist/7F3WOicrHPUVKyOhZUCrND) | [No Fear](https://open.spotify.com/album/1Pz6qTKDsxqXsLRV4mfqcr) | 3:23 | 2027-01-01 |  |
 | [NO MORE](https://open.spotify.com/track/3qHpMci96Sgq3mam3pdDBz) | [Amanda Holley](https://open.spotify.com/artist/2ASA4rXgSzpdkJ7khMDj5j) | [NO MORE](https://open.spotify.com/album/3qrUMGe7eqlbinJrDOJKJw) | 2:55 | 2026-08-29 |  |
 | [No More Heroes](https://open.spotify.com/track/5O9TUKCbroCDPvgIWqLLsr) | [Chris Corey](https://open.spotify.com/artist/4tGupj3nwiwHdv8hyHhJLZ) | [Midnight Forever](https://open.spotify.com/album/48WzX6lRKNkIVlScImDdGZ) | 3:07 | 2026-02-08 | 2026-07-02 |
 | [No puedo pensar](https://open.spotify.com/track/2QWqsVpYnzMgUeIl2JCvNC) | [Carles Giuliani](https://open.spotify.com/artist/0mIqIlApPH7AVy5DO1Q3A0), [Caro Norte](https://open.spotify.com/artist/4wYRZ47TgRCFTlGuP27e2t) | [No puedo pensar](https://open.spotify.com/album/05DkJnHEO5uj6HRavpncNw) | 2:35 | 2025-11-17 | 2026-01-05 |
@@ -435,6 +437,7 @@
 | [Out of Sight Out of Mind](https://open.spotify.com/track/4r8lcR7J6O9sfCuShKjEQt) | [SEY.MOUR.](https://open.spotify.com/artist/1HoBRELAzXZS4JQbrKE3hE), [The Misses](https://open.spotify.com/artist/0ht4iZpWs4Jwv01e8OR0Jf) | [Out of Sight Out of Mind](https://open.spotify.com/album/09PVg8ju4pSHyVN9ZkJmwZ) | 2:31 | 2026-11-05 | 2026-12-20 |
 | [Paranoia](https://open.spotify.com/track/6CM6qw4O87GLSeB3QN5qNK) | [ADAD Audio](https://open.spotify.com/artist/5E6ZCRSMAyeT15BqrWOdy5) | [Paranoia](https://open.spotify.com/album/2LMkARZTUDgGgbaiexYWsH) | 3:24 | 2025-12-28 | 2026-01-25 |
 | [Paranoia](https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Paranoia](https://open.spotify.com/album/7cztImoabH0nnQFCja9TKR) | 2:45 | 2026-10-05 | 2026-11-23 |
+| [People Like The Fools](https://open.spotify.com/track/4xvB5FhCHHIjw8a5cnBWSg) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [People Like The Fools](https://open.spotify.com/album/3cPcEMRcmvdk9cIDoLUwxm) | 1:54 | 2027-01-01 |  |
 | [Perdu dans ma toile](https://open.spotify.com/track/7MrFMCAUuaOe2qDvzAJJMH) | [Deladjaya trio](https://open.spotify.com/artist/4LDCQbS3K5R9uKaSFtcB2r) | [Album, No\. 1](https://open.spotify.com/album/1lIQtgbBGZasEbhnF7JtbD) | 3:43 | 2025-12-23 | 2026-01-15 |
 | [Persephone](https://open.spotify.com/track/54bU2JvnZ03zsHNaNaU98v) | [The Night Herons](https://open.spotify.com/artist/4L6aCmOtfPzMjIfCNukBK0) | [Persephone](https://open.spotify.com/album/4jwuM7kTSJEE7IHelVBVnw) | 4:08 | 2025-11-17 | 2026-01-05 |
 | [Picket Fences On Fire](https://open.spotify.com/track/7wTmXJVVrhDYpYXceSNupJ) | [Crooked Cat Adams](https://open.spotify.com/artist/3bJ6ZrdsE17kTt9hqQV42i) | [Hernando County, F.L.A](https://open.spotify.com/album/0bTEZg0TQmkwnBwG73LRiW) | 5:04 | 2025-11-24 | 2026-01-05 |
@@ -652,6 +655,7 @@
 | [Yeti](https://open.spotify.com/track/5Im51GtWo7shSTcT1lLyu5) | [The Lunar Conspiracy](https://open.spotify.com/artist/5s8FHpyZT9uMPbPpnZGhPA) | [Yeti](https://open.spotify.com/album/1y52VUBQmPBqDw4lOKK5Dk) | 4:30 | 2025-12-26 | 2026-01-15 |
 | [You cannot be serious](https://open.spotify.com/track/4k5pHEY7ar3lX8iS4vStqv) | [VIBE](https://open.spotify.com/artist/3JYPwdF2X6M7rv0AL9xGTo) | [YOU CANNOT BE SERIOUS](https://open.spotify.com/album/4AquZxIQcvhnbNUOESi7OO) | 4:42 | 2026-03-17 | 2026-05-26 |
 | [You Got the Feeling](https://open.spotify.com/track/4k6zhS7VG4AadaoJHpcb3k) | [The Steel](https://open.spotify.com/artist/0o8mtfGFaxEYBF5TtoVOGY) | [The Evolution of Love](https://open.spotify.com/album/3lal0yLRsw3QQ1PiuqN3aL) | 4:13 | 2025-11-24 | 2026-01-05 |
+| [You Know Me](https://open.spotify.com/track/1MHlCS5yEwdtQv55v9pnMc) | [Point Pleasant](https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt) | [You Know Me](https://open.spotify.com/album/05nDF9y2mIAm3cEcLBEx9y) | 6:20 | 2027-01-01 |  |
 | [You Make Me Feel](https://open.spotify.com/track/6GowrMYjvh0Ercfkg8QQfC) | [James Sebastian](https://open.spotify.com/artist/6IX76Xz04QnJdDtcDIfoD6) | [You Make Me Feel](https://open.spotify.com/album/2b3uNUKmyiWJCaxQtXSmhq) | 3:11 | 2026-04-08 | 2026-05-26 |
 | [You Never Died](https://open.spotify.com/track/3JBFbPQRqufCifcueo0BeG) | [Boneyard Lily](https://open.spotify.com/artist/4X258WlI0oC78zl7HC2jMn) | [You Never Died](https://open.spotify.com/album/57brjzlWROvtNLEMsNNnem) | 3:38 | 2025-11-11 | 2025-12-01 |
 | [You Planned This](https://open.spotify.com/track/5pFBa9Ks4FJEsTCE624jid) | [ARIE](https://open.spotify.com/artist/6dA76J841h4udyGQEoxnng) | [You Planned This](https://open.spotify.com/album/4ZnAzHdUUYFktDE3u3rRNO) | 3:20 | 2026-04-25 |  |

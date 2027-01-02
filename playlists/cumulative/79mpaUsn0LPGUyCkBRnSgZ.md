@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,318 songs - 3 day 13 hr 0 min
+1,319 songs - 3 day 13 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -724,6 +724,7 @@
 | [Middle of Nowhere](https://open.spotify.com/track/3kABshsEtLKsJpi8Oh0Wr4) | [Kacey Musgraves](https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424) | [Middle of Nowhere](https://open.spotify.com/album/1quFS6EneVBW7PTbipPlNg) | 2:36 | 2026-09-02 | 2026-09-11 |
 | [Midnight In Paris](https://open.spotify.com/track/6ymzeC4hAANuO98puy82eA) | [Michael Hurley](https://open.spotify.com/artist/3XHvzfKFZkSXEUiZE4WrIz), [Unholy Modal Rounders](https://open.spotify.com/artist/6Q5S79gQdzhWg7M4JnN020), [Jeffrey Frederick & The Clamtones](https://open.spotify.com/artist/4EcAdmBYoJcCKPazSjp2n1) | [Have Moicy!](https://open.spotify.com/album/3r512B1IHua0oDxxN3ndcd) | 3:17 | 2026-07-26 |  |
 | [Million Miles](https://open.spotify.com/track/4xdI8pbmdmECyTS1WeUt1K) | [Mirah](https://open.spotify.com/artist/5AZHg5fZjuN4FzGUnaiQcj) | [You Think It's Like This But Really It's Like This](https://open.spotify.com/album/2TBjVIWGpjU5J0VkKNq0Ff) | 1:55 | 2026-11-18 |  |
+| [Miniature Overture](https://open.spotify.com/track/5nAV0lUkVeRgEmzJIIdfFE) | [Nussy Andrews](https://open.spotify.com/artist/48mrlfTc9BWIyEY4girVfN) | [High Self Esteem](https://open.spotify.com/album/6FxcjYT140XlzXsT1L10Jt) | 1:25 | 2027-01-01 |  |
 | [Minim: Part I](https://open.spotify.com/track/2eUc6nuQT2m0wJX8GjbzPL) | [Yasunao Tone](https://open.spotify.com/artist/452pwHumVmgYOV4tLv1F7N) | [Solo For Wounded](https://open.spotify.com/album/6UvuhanBfE1cn4vxMyqaIJ) | 14:17 | 2024-10-27 | 2024-11-05 |
 | [Minor Feelings](https://open.spotify.com/track/5TqFLW9Acy8okYDpHluHMV) | [Rina Sawayama](https://open.spotify.com/artist/2KEqzdPS7M5YwGmiuPTdr5) | [Hold The Girl](https://open.spotify.com/album/0JO5WJ19NtFRtVYOnw24xS) | 2:00 | 2022-09-19 |  |
 | [Miracle](https://open.spotify.com/track/1CUm4jatb0BDL7RGwBV1j2) | [Nico Segal](https://open.spotify.com/artist/0ojcq9LJQWMawQdFDw3M0L) | [Surf](https://open.spotify.com/album/3eM1KTKmpqrQOvuvYY42cr) | 4:10 | 2023-02-10 | 2023-08-09 |

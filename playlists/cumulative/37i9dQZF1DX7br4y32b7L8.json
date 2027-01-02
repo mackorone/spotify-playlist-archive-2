@@ -4722,10 +4722,32 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 141149,
       "name": "Een Droom",
       "url": "https://open.spotify.com/track/0GO9dV7Tk8uV5n5khaH7VA"
+    },
+    {
+      "album": {
+        "name": "Iedereen Is Anders",
+        "url": "https://open.spotify.com/album/4Z1oxzW8z9h2PcIZI0dMq2"
+      },
+      "artists": [
+        {
+          "name": "Het Goede Doel",
+          "url": "https://open.spotify.com/artist/73G7RMWMbWUGc8tkXeQoJQ"
+        },
+        {
+          "name": "Rene Froger",
+          "url": "https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245466,
+      "name": "Een Eigen Huis (Alles Kan Een Mens Gelukkig maken)",
+      "url": "https://open.spotify.com/track/0nayjV7O5JtsHkwyWxm8Nf"
     },
     {
       "album": {
@@ -15175,6 +15197,24 @@
     },
     {
       "album": {
+        "name": "SILENCE",
+        "url": "https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122880,
+      "name": "SILENCE",
+      "url": "https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms"
+    },
+    {
+      "album": {
         "name": "SITU",
         "url": "https://open.spotify.com/album/7euM4uBIBJRoTU76sqd6aJ"
       },
@@ -15944,7 +15984,7 @@
       ],
       "date_added": "2026-06-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 109954,
       "name": "STUK",
       "url": "https://open.spotify.com/track/6ktcLOodfzrT0e9G810fVZ"

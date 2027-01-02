@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-19",
-  "description": "Tracks popping off in the Afro scene. Cover: Seyi Vibez",
+  "description": "Tracks popping off in the Afro scene. Cover: Adekunle Gold",
   "name": "Afro Station",
   "tracks": [
     {
@@ -20492,6 +20492,24 @@
       "duration_ms": 229345,
       "name": "Non Living Thing (feat. Oxlade)",
       "url": "https://open.spotify.com/track/5Ky8pIlNDaSQtxfY45dqMw"
+    },
+    {
+      "album": {
+        "name": "Normally",
+        "url": "https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS"
+      },
+      "artists": [
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138048,
+      "name": "Normally",
+      "url": "https://open.spotify.com/track/6KABPqxp06PM7mSpfXwRSO"
     },
     {
       "album": {

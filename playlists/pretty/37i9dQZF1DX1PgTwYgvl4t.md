@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Mercy Chinwo
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,273 likes - 100 songs - 15 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,408 likes - 100 songs - 15 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

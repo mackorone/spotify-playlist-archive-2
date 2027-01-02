@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSWubjQuAKF1.md) - [plain]
 
 > świeże brzmienia na horyzoncie ✨ Cover: Julia Rocka
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,923 likes - 65 songs - 3 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 26,938 likes - 65 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,8 +36,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSWubjQuAKF1.md) - [plain]
 | 26 | [BYŁBYM W STANIE ZABIĆ](https://open.spotify.com/track/6QlugLgOfTY2hX8nmXAGZo) | [AG](https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I) | [Homme Fatale](https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3) | 3:30 |
 | 27 | [DESZCZOWE DNI](https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU) | [FANKA](https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg) | [DESZCZOWE DNI](https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j) | 2:50 |
 | 28 | [LOT](https://open.spotify.com/track/7IXd2FFIU23r2VRc71FtJ9) | [Hugo Tarres](https://open.spotify.com/artist/6VaYrjshHIPyNBnmVdLdgQ) | [LOT](https://open.spotify.com/album/2MpvuXx9wwXU4g9gL2ahvC) | 2:49 |
-| 29 | [Dzień jeden w roku](https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK) | [Evelina Ross](https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw), [DrySkull](https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp) | [Dzień jeden w roku](https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce) | 2:57 |
-| 30 | [śniło mi się, że się nie zakochałam](https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg) | [zofia justyńska](https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4) | [śniło mi się, że się nie zakochałam](https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn) | 2:53 |
+| 29 | [śniło mi się, że się nie zakochałam](https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg) | [zofia justyńska](https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4) | [śniło mi się, że się nie zakochałam](https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn) | 2:53 |
+| 30 | [Dzień jeden w roku](https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK) | [Evelina Ross](https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw), [DrySkull](https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp) | [Dzień jeden w roku](https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce) | 2:57 |
 | 31 | [Moment](https://open.spotify.com/track/5Z1RT5LfXWW7xTiKmYmKkX) | [Kinga Wołoszyn](https://open.spotify.com/artist/1Yb0ZnfUIx73l3N47KWmed) | [Moment](https://open.spotify.com/album/1SxgGDpTsjFDMHbmp23CNb) | 3:14 |
 | 32 | [Ojciec](https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv) | [Kamil Hussein](https://open.spotify.com/artist/2MqM2nYRVxkDzcFsAxwD9A) | [Ojciec](https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx) | 4:06 |
 | 33 | [luvvv<3](https://open.spotify.com/track/49duYLA0Ro10jlqgoPG7s3) | [ggluv](https://open.spotify.com/artist/2YjBfW9J5WxnoYKDuYyj5D) | [luvvv<3](https://open.spotify.com/album/4hGf7Tx2EYgdb4wzDI9oay) | 2:00 |
@@ -54,8 +54,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSWubjQuAKF1.md) - [plain]
 | 44 | [A2](https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa) | [Carla Fernandes](https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF) | [A2](https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB) | 3:15 |
 | 45 | [To zabolało](https://open.spotify.com/track/3kXR6IRV64WAsQPRWZndc8) | [Nita](https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi), [Jeremi Sikorski](https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw) | [To zabolało](https://open.spotify.com/album/3QqOU9qWuNfSgj5D8LN3mf) | 3:45 |
 | 46 | [THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO](https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu) | [Marie](https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M) | [THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO](https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8) | 2:16 |
-| 47 | [Gdy dotknę dna](https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P) | [Anastazja](https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3), [Dizzma](https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1) | [Gdy dotknę dna](https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h) | 2:42 |
-| 48 | [cisza](https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt) | [emi](https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu), [obi](https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk), [Urmi](https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX) | [cisza](https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj) | 2:40 |
+| 47 | [cisza](https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt) | [emi](https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu), [obi](https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk), [Urmi](https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX) | [cisza](https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj) | 2:40 |
+| 48 | [Gdy dotknę dna](https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P) | [Anastazja](https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3), [Dizzma](https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1) | [Gdy dotknę dna](https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h) | 2:42 |
 | 49 | [\_\_21\_\_](https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI) | [kubera](https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw) | [\_\_21\_\_](https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh) | 2:23 |
 | 50 | [To zabolało](https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE) | [Nita](https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi) | [To zabolało](https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn) | 3:13 |
 | 51 | [Żebro](https://open.spotify.com/track/5lkBxACWDaBkG91TtfGDUk) | [Natalia Marczuk](https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62) | [Plamy](https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P) | 3:31 |
@@ -69,9 +69,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSWubjQuAKF1.md) - [plain]
 | 59 | [To nie koniec](https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y) | [Marcin Maciejczak](https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2) | [To nie koniec](https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD) | 3:01 |
 | 60 | [Kręci się ziemia](https://open.spotify.com/track/1PiLxgvgCjTIaXzXolXF3g) | [Leon Krześniak](https://open.spotify.com/artist/1otG4oP2AJMnYAW0ufLKEU) | [Kręci się ziemia](https://open.spotify.com/album/6GCVq8w7OneerzKxZnx69b) | 2:32 |
 | 61 | [kim mam być?](https://open.spotify.com/track/4bN4eZWTCASsnzf8vK27oc) | [Maja Golec](https://open.spotify.com/artist/5aoyFu4Ipc5PSsDfqgzS2X), [Backstage Brassband](https://open.spotify.com/artist/5Yrovzk2rDUVXNBD6N71jR) | [kim mam być?](https://open.spotify.com/album/5lrhYfmlcjk0eGOaw6ItOt) | 3:23 |
-| 62 | [sad, alone?](https://open.spotify.com/track/6FTZamgX8SUlpTL9xKgMtZ) | [bartek turski](https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR), [kurtis baker](https://open.spotify.com/artist/3r9YAOUaPgQV22zcFmHMXv) | [sad, alone?](https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q) | 2:41 |
-| 63 | [Jeśli coś ma być](https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w) | [Zofia Alaya](https://open.spotify.com/artist/1G5x2erYy0IZLTgy7jieik) | [Jeśli coś ma być](https://open.spotify.com/album/0c39eUKo9o1CurcJM20rfz) | 2:22 |
+| 62 | [Jeśli coś ma być](https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w) | [Zofia Alaya](https://open.spotify.com/artist/1G5x2erYy0IZLTgy7jieik) | [Jeśli coś ma być](https://open.spotify.com/album/0c39eUKo9o1CurcJM20rfz) | 2:22 |
+| 63 | [sad, alone?](https://open.spotify.com/track/6FTZamgX8SUlpTL9xKgMtZ) | [bartek turski](https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR), [kurtis baker](https://open.spotify.com/artist/3r9YAOUaPgQV22zcFmHMXv) | [sad, alone?](https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q) | 2:41 |
 | 64 | [na cały głos](https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp) | [Manya](https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL) | [na cały głos](https://open.spotify.com/album/5imufcIm9serkUaGp48NIp) | 2:05 |
-| 65 | [NO LUV](https://open.spotify.com/track/6u6DCwbtN56Gj35AGVv46M) | [maja janowska](https://open.spotify.com/artist/7qAu2kYGjO28g0CJERiQhM), [octoblxst](https://open.spotify.com/artist/1LGiix82lfaHRfzCVMlvrL), [nouserline](https://open.spotify.com/artist/4QN3xq0dDCfswGdQdZ1rwp) | [NO LUV](https://open.spotify.com/album/51xvWVptIEi1fE6i4VfyiW) | 2:05 |
+| 65 | [non stop](https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo) | [Dominika Płonka](https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8) | [non stop](https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R) | 2:58 |
 
 Snapshot ID: `AAAAAMOWPEL49z1wPb5DBt/3mAnn9otj`

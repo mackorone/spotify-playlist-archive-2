@@ -4,7 +4,7 @@
 
 > 
 
-2,473 songs - 5 day 23 hr 43 min
+2,474 songs - 5 day 23 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2354,6 +2354,7 @@
 | [What's Wrong With Me? \(Reprise\)](https://open.spotify.com/track/2mKwJdkejPRSH5uan5lNjo) | [Kerry Butler](https://open.spotify.com/artist/0EcmCI0dVPDdkPciENZ6x7), [Ashley Park](https://open.spotify.com/artist/59QZR94fPLVcOx2sWEk7xn) | [Mean Girls \(Original Broadway Cast Recording\)](https://open.spotify.com/album/6m7n9JuAOMcy8X3ntO0Ktf) | 1:50 | 2025-12-18 |  |
 | [what's your problem?](https://open.spotify.com/track/3yoIliXhnorEdfTZ93W2YL) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [i used to think i could fly](https://open.spotify.com/album/5fhTetHew6Eph6HfQ9O5gJ) | 2:47 | 2025-01-08 | 2026-10-23 |
 | [Whataya Want from Me](https://open.spotify.com/track/7zyouSj7YXEEaB6cuC09ra) | [Philippe Arroyo](https://open.spotify.com/artist/3gqKMI93MvrhTeUPVzTOoU), [Justin David Sullivan](https://open.spotify.com/artist/5yLz64XzBGjynT2efGGKRp) | [& Juliet \(Original Broadway Cast Recording\)](https://open.spotify.com/album/2lZR9j0d9P7u7bvJZwJOKD) | 2:23 | 2026-08-15 | 2026-12-10 |
+| [When A Good Man Cries](https://open.spotify.com/track/6VXIZWHmdOTHIFhsSkYFgQ) | [CMAT](https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv) | [EURO\-COUNTRY](https://open.spotify.com/album/6p8GFQi9D44s9ODeml47ag) | 4:32 | 2027-01-01 |  |
 | [When A Good Man Cries](https://open.spotify.com/track/1HSlejzShERikzumCKdKdt) | [Rosander](https://open.spotify.com/artist/5K5iJUtUXI0IdsOhY26jQO) | [When A Good Man Cries](https://open.spotify.com/album/1fToSHeh3K4rHxesrxN9ga) | 3:16 | 2026-07-08 | 2026-12-07 |
 | [When All Is Said And Done \- From 'Mamma Mia!' Original Motion Picture Soundtrack](https://open.spotify.com/track/43eWoKLdHEVT26MGT5P2n6) | [Pierce Brosnan](https://open.spotify.com/artist/6wbpT3ouvjUUWqKWJ5iQ9z), [Meryl Streep](https://open.spotify.com/artist/2HB65P72dFRiOKvbLLcil2) | [Mamma Mia! The Movie Soundtrack](https://open.spotify.com/album/6QtnCAFmqOwR75jOOmU7k9) | 3:18 | 2025-04-06 |  |
 | [When Am I Going to Make a Living](https://open.spotify.com/track/5DYD5pUUnf3MT6LafqPqOt) | [Sade](https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx) | [Diamond Life](https://open.spotify.com/album/3JcNnjMVSKiNpqhErZarW0) | 3:25 | 2026-12-28 |  |

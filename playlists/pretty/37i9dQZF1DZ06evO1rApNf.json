@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 128029,
+  "num_followers": 128031,
   "original_name": "This Is Mau y Ricky",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAB9UP2+49XhyI9nj7X+m7z/",
+  "snapshot_id": "azWbAAAAAABeybYwJQlE5knfOJs9kK6H",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
-        "url": "https://open.spotify.com/album/4aMJZ0FhJBpr9Kb9OxvduV"
-      },
-      "artists": [
-        {
-          "name": "Mau y Ricky",
-          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        }
-      ],
-      "duration_ms": 220705,
-      "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
-      "url": "https://open.spotify.com/track/107P8IzypsPalYGx7Mq1xF"
-    },
     {
       "added_at": null,
       "album": {
@@ -147,6 +131,22 @@
       "duration_ms": 125482,
       "name": "Te Quiero",
       "url": "https://open.spotify.com/track/7fqEH7LykvJAOE0xhhOY0r"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+        "url": "https://open.spotify.com/album/4aMJZ0FhJBpr9Kb9OxvduV"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "duration_ms": 220705,
+      "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+      "url": "https://open.spotify.com/track/107P8IzypsPalYGx7Mq1xF"
     },
     {
       "added_at": null,
@@ -423,22 +423,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Para Aventuras y Curiosidades",
-        "url": "https://open.spotify.com/album/01yYW0rRRwlEZx1dMmc5ff"
-      },
-      "artists": [
-        {
-          "name": "Mau y Ricky",
-          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        }
-      ],
-      "duration_ms": 208983,
-      "name": "Perd\u00f3name",
-      "url": "https://open.spotify.com/track/4mivRZXyZbIDecPTiCtOjw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "TINI TINI TINI",
         "url": "https://open.spotify.com/album/7LP6bUlMdnuqeP2etuw7wI"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 179980,
       "name": "Las Flores",
       "url": "https://open.spotify.com/track/3Whi7ZFkEc21gRmahglUf3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Para Aventuras y Curiosidades",
+        "url": "https://open.spotify.com/album/01yYW0rRRwlEZx1dMmc5ff"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "duration_ms": 208983,
+      "name": "Perd\u00f3name",
+      "url": "https://open.spotify.com/track/4mivRZXyZbIDecPTiCtOjw"
     },
     {
       "added_at": null,
@@ -515,22 +515,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Qu\u00e9 Dir\u00edas?",
-        "url": "https://open.spotify.com/album/6nz3906mjf2FD4EiuzBrGM"
-      },
-      "artists": [
-        {
-          "name": "Mau y Ricky",
-          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        }
-      ],
-      "duration_ms": 183613,
-      "name": "Qu\u00e9 Dir\u00edas?",
-      "url": "https://open.spotify.com/track/3HPvXWekjDqIppRxhpHkDT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ricky y Mau",
         "url": "https://open.spotify.com/album/0wfdo9fpL4o4oNBWKUPmLg"
       },
@@ -547,6 +531,22 @@
       "duration_ms": 224030,
       "name": "L\u00edos",
       "url": "https://open.spotify.com/track/4ZZwG6Lxgqiax3fvU6bNAD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Qu\u00e9 Dir\u00edas?",
+        "url": "https://open.spotify.com/album/6nz3906mjf2FD4EiuzBrGM"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "duration_ms": 183613,
+      "name": "Qu\u00e9 Dir\u00edas?",
+      "url": "https://open.spotify.com/track/3HPvXWekjDqIppRxhpHkDT"
     },
     {
       "added_at": null,
@@ -631,6 +631,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "rifresh",
+        "url": "https://open.spotify.com/album/7nGv8O2aompJCOD5N4DO24"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "duration_ms": 177515,
+      "name": "Doler\u00eda",
+      "url": "https://open.spotify.com/track/4Qo19cJDhL3G4cJaAqmhk1"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Manos Fr\u00edas (con Reik, Be\u00e9le)",
         "url": "https://open.spotify.com/album/2CmFiY185Jg2DeXasl2Pxo"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 216809,
       "name": "Manos Fr\u00edas",
       "url": "https://open.spotify.com/track/14SFx9btIIv81LSbaajTv1"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "rifresh",
-        "url": "https://open.spotify.com/album/7nGv8O2aompJCOD5N4DO24"
-      },
-      "artists": [
-        {
-          "name": "Mau y Ricky",
-          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        }
-      ],
-      "duration_ms": 177515,
-      "name": "Doler\u00eda",
-      "url": "https://open.spotify.com/track/4Qo19cJDhL3G4cJaAqmhk1"
     },
     {
       "added_at": null,
@@ -867,6 +867,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Cocoterapia",
+        "url": "https://open.spotify.com/album/0vmNJ8cSNDKIOSOuYSnIz1"
+      },
+      "artists": [
+        {
+          "name": "L\u00e9rica",
+          "url": "https://open.spotify.com/artist/4d3kmfoZBTuUPSUjgP45uo"
+        },
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "duration_ms": 160653,
+      "name": "Hijos Contigo",
+      "url": "https://open.spotify.com/track/3m4nEtqr8vaHJCfc6yjasu"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Cari\u00f1o M\u00edo",
         "url": "https://open.spotify.com/album/1ji75N7d6k9Btn72mVLWyj"
       },
@@ -899,26 +919,6 @@
       "duration_ms": 193186,
       "name": "PAP\u00c1S",
       "url": "https://open.spotify.com/track/2pI0OyprOJssVYlqx9ZO3t"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cocoterapia",
-        "url": "https://open.spotify.com/album/0vmNJ8cSNDKIOSOuYSnIz1"
-      },
-      "artists": [
-        {
-          "name": "L\u00e9rica",
-          "url": "https://open.spotify.com/artist/4d3kmfoZBTuUPSUjgP45uo"
-        },
-        {
-          "name": "Mau y Ricky",
-          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        }
-      ],
-      "duration_ms": 160653,
-      "name": "Hijos Contigo",
-      "url": "https://open.spotify.com/track/3m4nEtqr8vaHJCfc6yjasu"
     },
     {
       "added_at": null,
@@ -1075,30 +1075,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ya No Tiene Novio (Remix)",
-        "url": "https://open.spotify.com/album/5DhvMwwdPorHfK7Aihfrc3"
+        "name": "Malcriado",
+        "url": "https://open.spotify.com/album/7cqCTMBfcNv0JBVIMBHwu3"
       },
       "artists": [
         {
-          "name": "Sebastian Yatra",
-          "url": "https://open.spotify.com/artist/07YUOmWljBTXwIseAUd9TW"
+          "name": "Lasso",
+          "url": "https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd"
         },
         {
           "name": "Mau y Ricky",
           "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
-        },
-        {
-          "name": "Farruko",
-          "url": "https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO"
-        },
-        {
-          "name": "Sharo Towers",
-          "url": "https://open.spotify.com/artist/4h6Eg0dBZ4Fr8vRcSn8r5r"
         }
       ],
-      "duration_ms": 212053,
-      "name": "Ya No Tiene Novio - Remix",
-      "url": "https://open.spotify.com/track/7o3FMIu6KldnAwXaA8MO8x"
+      "duration_ms": 174353,
+      "name": "Biling\u00fces",
+      "url": "https://open.spotify.com/track/6MUUIuJAgulhbQRmYGlVWH"
     }
   ],
   "unique_name": "This Is Mau y Ricky",

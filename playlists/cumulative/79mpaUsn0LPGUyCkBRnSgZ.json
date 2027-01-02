@@ -13405,6 +13405,24 @@
     },
     {
       "album": {
+        "name": "High Self Esteem",
+        "url": "https://open.spotify.com/album/6FxcjYT140XlzXsT1L10Jt"
+      },
+      "artists": [
+        {
+          "name": "Nussy Andrews",
+          "url": "https://open.spotify.com/artist/48mrlfTc9BWIyEY4girVfN"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85567,
+      "name": "Miniature Overture",
+      "url": "https://open.spotify.com/track/5nAV0lUkVeRgEmzJIIdfFE"
+    },
+    {
+      "album": {
         "name": "Solo For Wounded",
         "url": "https://open.spotify.com/album/6UvuhanBfE1cn4vxMyqaIJ"
       },

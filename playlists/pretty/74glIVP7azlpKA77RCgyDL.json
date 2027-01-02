@@ -1,13 +1,117 @@
 {
   "description": "Every week badass heavy-music artists drop badass new cuts, and every week we&#x27;ll add those tracks to this evolving list for your headbanging pleasure.",
-  "num_followers": 9221,
+  "num_followers": 9223,
   "original_name": "Best New Songs Right Now",
   "owner": {
     "name": "revolvermagazine",
     "url": "https://open.spotify.com/user/revolvermagazine"
   },
-  "snapshot_id": "AAARtq5CluSF7eKJsguEvp/aeclTZk8F",
+  "snapshot_id": "AAARxrXNbVDMtBm7dCJPHFOVYkeLNYRR",
   "tracks": [
+    {
+      "added_at": "2027-01-01 21:20:20",
+      "album": {
+        "name": "Ungrateful",
+        "url": "https://open.spotify.com/album/2HqrI6pxFi8j9ib64IfWF7"
+      },
+      "artists": [
+        {
+          "name": "Face Yourself",
+          "url": "https://open.spotify.com/artist/26DU5Lk20t68F2rYc2DcNU"
+        }
+      ],
+      "duration_ms": 174398,
+      "name": "Ungrateful",
+      "url": "https://open.spotify.com/track/2F3umwSvmd4VGr5AoHbbAs"
+    },
+    {
+      "added_at": "2027-01-01 21:20:04",
+      "album": {
+        "name": "RETURN TO ONE",
+        "url": "https://open.spotify.com/album/4WXJ98YDq1g02fyQbi1EIh"
+      },
+      "artists": [
+        {
+          "name": "Ninth Key",
+          "url": "https://open.spotify.com/artist/4lcvro3hYRhGU6BtcNIIYx"
+        },
+        {
+          "name": "Ekoh",
+          "url": "https://open.spotify.com/artist/5lC7N2Mm9i92KSfW4opawO"
+        },
+        {
+          "name": "L\u00f8 Spirit",
+          "url": "https://open.spotify.com/artist/7cImXesjInq0e25gQLHWoV"
+        }
+      ],
+      "duration_ms": 64900,
+      "name": "RETURN TO ONE",
+      "url": "https://open.spotify.com/track/29g4kBk8gi7t2kObaXJX9H"
+    },
+    {
+      "added_at": "2027-01-01 21:20:36",
+      "album": {
+        "name": "The Blooming Stone",
+        "url": "https://open.spotify.com/album/3s1SUybojP70CIvJ6wXBzC"
+      },
+      "artists": [
+        {
+          "name": "ilen",
+          "url": "https://open.spotify.com/artist/4OvJFVWAVUMJJdvUyQFn7b"
+        }
+      ],
+      "duration_ms": 219130,
+      "name": "Bokeh",
+      "url": "https://open.spotify.com/track/2uAUxNS6WO4vEPwzY4hjeM"
+    },
+    {
+      "added_at": "2027-01-01 21:19:52",
+      "album": {
+        "name": "The Return",
+        "url": "https://open.spotify.com/album/56zKnGTUZCb8jzuQZARGm1"
+      },
+      "artists": [
+        {
+          "name": "Merauder",
+          "url": "https://open.spotify.com/artist/4tXd1KfFcRxGENurl1B6AZ"
+        }
+      ],
+      "duration_ms": 222306,
+      "name": "The Return",
+      "url": "https://open.spotify.com/track/2qnGyGgchTwNfrFhpnXwZ4"
+    },
+    {
+      "added_at": "2027-01-01 21:21:08",
+      "album": {
+        "name": "The Ghosts Of Spring Street",
+        "url": "https://open.spotify.com/album/1HdHxNtykwpLD6nNFnTiRZ"
+      },
+      "artists": [
+        {
+          "name": "Wisdom In Chains",
+          "url": "https://open.spotify.com/artist/4dtEJEODoOpnmnjnsNDaSd"
+        }
+      ],
+      "duration_ms": 168107,
+      "name": "Ghosts of Spring Street",
+      "url": "https://open.spotify.com/track/4dGLPs3ym0dqnQdkNjtMbg"
+    },
+    {
+      "added_at": "2027-01-01 21:20:52",
+      "album": {
+        "name": "PRISONER.",
+        "url": "https://open.spotify.com/album/6uIoIjgqFfeZqUFXLhRvck"
+      },
+      "artists": [
+        {
+          "name": "Kill Dyll",
+          "url": "https://open.spotify.com/artist/1r5YzslA0QwyIZISgHJrU7"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "MOTION SICKNESS",
+      "url": "https://open.spotify.com/track/5rWjsu7KhuE33TxAcAjg7k"
+    },
     {
       "added_at": "2026-12-18 20:55:43",
       "album": {

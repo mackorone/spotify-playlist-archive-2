@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Bente, FLEMMING & Mart Hoogkamer, Flaire, ADÉLA, F3miii, Doja Cat en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,156 likes - 39 songs - 1 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 303,318 likes - 40 songs - 2 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,13 +16,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 6 | [Bitch Ik Ben Oké](https://open.spotify.com/track/7pPPXDQMeMLz8u1XOtffFL) | [Flaire](https://open.spotify.com/artist/24prX5FxY9YygEvM0AkXOH) | [Bitch Ik Ben Oké](https://open.spotify.com/album/4j6XWBLWjyMt1TsA0pUpOc) | 2:38 |
 | 7 | [Courage](https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV) | [SAULT](https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR) | [UNTITLED \(Courage\)](https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW) | 6:24 |
 | 8 | [Godzijdank](https://open.spotify.com/track/34vgwpucbk0SgBx5rHkzjm) | [Miss Montreal](https://open.spotify.com/artist/06eTdzI1FA6c2cPQAeVHY2) | [Godzijdank](https://open.spotify.com/album/4oBKTsH4Dznn5H17c58Yv7) | 2:24 |
-| 9 | [ALL IS LOVE](https://open.spotify.com/track/6w0CeAeqpSfP7B6sKtTJOu) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [ALL IS LOVE](https://open.spotify.com/album/3J5K1bynQVOJ6NmAXKK3Oo) | 3:02 |
-| 10 | [To Speak or To Die](https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x) | [Mulaa Joans](https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs) | [To Speak or To Die](https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl) | 3:37 |
-| 11 | [MISS GORGEOUS](https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [MISS GORGEOUS](https://open.spotify.com/album/1SPtoIi0wtVKBXgg88OOas) | 2:20 |
+| 9 | [To Speak or To Die](https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x) | [Mulaa Joans](https://open.spotify.com/artist/2bas662BATSVlnZULsRIXs) | [To Speak or To Die](https://open.spotify.com/album/1v8tI3Cwup6DHXmuMUOHWl) | 3:37 |
+| 10 | [MISS GORGEOUS](https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [MISS GORGEOUS](https://open.spotify.com/album/1SPtoIi0wtVKBXgg88OOas) | 2:20 |
+| 11 | [Normally](https://open.spotify.com/track/7BigAgIJdWoSgTDJsQu68U) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Normally](https://open.spotify.com/album/3W05Ow4XVBoadDiTMlPkzf) | 2:18 |
 | 12 | [00:01](https://open.spotify.com/track/1Iz2pq0kn6f82GNX2hyzK7) | [Jesse Hoefnagels](https://open.spotify.com/artist/6TqU4DvvYvem6oqVn9PM8q) | [00:01](https://open.spotify.com/album/4lGyccijQ4d7LgYzlcFTYk) | 2:24 |
 | 13 | [Ik Huil Ook Voor Jou](https://open.spotify.com/track/6Ba7NSi4h4XE8ABkL5N1aL) | [Frans Duijts](https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t) | [Ik Huil Ook Voor Jou](https://open.spotify.com/album/0th6k9IP5TJvEBglMq3wL8) | 3:04 |
 | 14 | [Vacuum](https://open.spotify.com/track/2yVhOEktbFoQECDY9y4f3x) | [Urban Dance Squad](https://open.spotify.com/artist/0Vo614yFlepUdpdbkggrmC) | [Vacuum](https://open.spotify.com/album/3HnMCcRenqZa04adhx1bFn) | 4:11 |
-| 15 | [voor altijd in mij.](https://open.spotify.com/track/7vOAOlzAZ4FUDGANpK5sOh) | [Yuki Kempees](https://open.spotify.com/artist/56Jq2BwfHlkLfRBadczzmr) | [voor altijd in mij.](https://open.spotify.com/album/5vU9BBzXWGVHOnLj8HvnOf) | 3:06 |
+| 15 | [voor altijd in mij.](https://open.spotify.com/track/7vOAOlzAZ4FUDGANpK5sOh) | [Yuki Kempees](https://open.spotify.com/artist/612yT1I01LbUQMbc1kU9yw) | [voor altijd in mij.](https://open.spotify.com/album/5vU9BBzXWGVHOnLj8HvnOf) | 3:06 |
 | 16 | [The Pool](https://open.spotify.com/track/5L5VZ78XxcPC6YpmhiFrfq) | [Farm Girl](https://open.spotify.com/artist/43jKNTe3gAlbXSiV51xsw7) | [The Pool](https://open.spotify.com/album/1PbUp6Nsr0wAqnM2C6C5KW) | 3:20 |
 | 17 | [From Far \(from the Netflix Film "Rebel Moon"\) \- Symphonic Version](https://open.spotify.com/track/5LcFSlX2Q7BqGu7fGNiOhd) | [Rose Betts](https://open.spotify.com/artist/3DYAP9CXyfNiM2nlu09w4i) | [Far From Far](https://open.spotify.com/album/1h5zK702FvRfyWLaLlXDz1) | 3:31 |
 | 18 | [Bandaid](https://open.spotify.com/track/1ihkwY0tNYgH6pUP35N4Pt) | [December 10](https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr) | [Bandaid](https://open.spotify.com/album/2wwPixmpH82ogzWlNk03CK) | 3:21 |
@@ -47,5 +47,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 37 | [Low Waist](https://open.spotify.com/track/2T5F3eOyPx7TmOXsa9N8xy) | [C\-Mart](https://open.spotify.com/artist/5Gp2z5HyXJ8ezC5if2DlXk), [SEAVA](https://open.spotify.com/artist/4leulnj3ly111SBI2QDlL9), [Fresh Coast](https://open.spotify.com/artist/6AiABQVLpWNCWDhBmYbRqG), [Sico Vox](https://open.spotify.com/artist/2pNk2cveUVPedNtESA1PsP) | [Low Waist](https://open.spotify.com/album/5xPl3zgzw7nf6JyJZTg9vf) | 2:13 |
 | 38 | [P.C Hooftstraat](https://open.spotify.com/track/2pQ2TaxXUbAsutN5ORYhh7) | [Taylorr](https://open.spotify.com/artist/0NhVoTFmR7nYqDwqJO4Uqz), [Hmizo](https://open.spotify.com/artist/6gYNHOJgGijmZUjpcEGCEB) | [Architectuur](https://open.spotify.com/album/3IKRw1QKtRyxCG7leHUP8n) | 1:52 |
 | 39 | [Goat Sight](https://open.spotify.com/track/0iyqs8VscZX8EbyWbKXPsE) | [Romée Avril](https://open.spotify.com/artist/5NNIEvvzg9aYRADDP10uEd) | [Goat Sight](https://open.spotify.com/album/1Qs6HQG9MXnGctHm1AcBi9) | 2:22 |
+| 40 | [White Two Seater](https://open.spotify.com/track/6whGn8tYqTa1HTL1hDujGC) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [White Two Seater](https://open.spotify.com/album/66QCxnmQmt7LYU5Wa1OYra) | 3:01 |
 
-Snapshot ID: `AAAAAENLHoq1e8gida9WIGJC2t1Mylq/`
+Snapshot ID: `AAAAAFcmbdM3n6IYw/bbDzCE/WW0jO9G`

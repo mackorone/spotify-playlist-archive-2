@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 837 songs - 2 day 6 hr 7 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 838 songs - 2 day 6 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -845,5 +845,6 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 835 | [Am I Awake, Man?](https://open.spotify.com/track/37dMwLYIlT6u2GG0rr6jmA) | [Cat Mountain](https://open.spotify.com/artist/6omjSTF161xrWCodW1OLGY) | [House for the Ready](https://open.spotify.com/album/1Idrjh2N9qtHEJwhgD5cfG) | 3:15 |
 | 836 | [Black Box](https://open.spotify.com/track/45c2puZgmaC23MaKgeHda2) | [Automatic](https://open.spotify.com/artist/3uX1tstdmFJyxW9b5mSNlU) | [Is It Now?](https://open.spotify.com/album/2jliA7qOg03hZjRqumKssq) | 4:05 |
 | 837 | [Reaper](https://open.spotify.com/track/0kUCdcn9yrGjJsNQEJqzpP) | [Kelsey Lu](https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5) | [So Help Me God](https://open.spotify.com/album/1NRIhAmDSsF25lFAwv4pDt) | 8:32 |
+| 838 | [Miniature Overture](https://open.spotify.com/track/5nAV0lUkVeRgEmzJIIdfFE) | [Nussy Andrews](https://open.spotify.com/artist/48mrlfTc9BWIyEY4girVfN) | [High Self Esteem](https://open.spotify.com/album/6FxcjYT140XlzXsT1L10Jt) | 1:25 |
 
-Snapshot ID: `AAAKOC9GyfG6GpsJu4egkzHmxD+x0LeN`
+Snapshot ID: `AAAKOfaPNt6NvfRVyW4xeyOcGglnofzZ`

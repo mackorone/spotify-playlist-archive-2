@@ -4,7 +4,7 @@
 
 > Stay relaxed with these low\-key beats and instrumentals.
 
-602 songs - 1 day 1 hr 7 min
+603 songs - 1 day 1 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -315,6 +315,7 @@
 | [Mad Skillz](https://open.spotify.com/track/6TjxqtYXNC0TIhq03rDJ9n) | [Remulak](https://open.spotify.com/artist/5epeii4aAE7NXFsBkqoJxB), [Type.Raw](https://open.spotify.com/artist/5esWbbDTsZQ6mM3OHd4fSg) | [Mad Skillz](https://open.spotify.com/album/73XpuHdsSUhYWIfmqugGVj) | 2:31 | 2020-08-30 | 2022-07-28 |
 | [Magic Hoodie](https://open.spotify.com/track/3Q5uu90ueSV1hk1bIKYBKu) | [Jazzinuf](https://open.spotify.com/artist/6rJ1GwtHin2BJbKLuNn9pi) | [Dazzle](https://open.spotify.com/album/3lJ3wJoBUclrt7c1QNHAwv) | 1:58 | 2019-05-26\* | 2020-01-14 |
 | [mahogany](https://open.spotify.com/track/5kfT4wqQPUX94Ske9tAg6k) | [hario island](https://open.spotify.com/artist/4SSYmqlXA8awmX7PHheCJN), [very noise person](https://open.spotify.com/artist/1YAZ1Efx4AY14uJAfsBEDv) | [deep forest](https://open.spotify.com/album/3U6IW47ndf3rwqLW7ZMd5B) | 2:18 | 2024-06-28 | 2024-07-17 |
+| [Main Street](https://open.spotify.com/track/5VRz3nM0qDYzbyJ4gVY4oX) | [Sachiho](https://open.spotify.com/artist/5tf5EwCHOh2BP2zYdBvdqa) | [Main Street](https://open.spotify.com/album/4ONR8o84lc4n959ckanNsF) | 2:24 | 2026-11-15 |  |
 | [Malibu](https://open.spotify.com/track/4NXIuzWmpfa9LzH6I2LMR9) | [SYNC.EXE](https://open.spotify.com/artist/2SvBRTr0oEXAaTzqw7p4rx) | [Malibu](https://open.spotify.com/album/0JWDRkkv8o6WYYHFCQJcn1) | 2:22 | 2020-08-30 |  |
 | [Mantra](https://open.spotify.com/track/0YujDBL42417VRfnHi2rdo) | [Nogymx](https://open.spotify.com/artist/0F1wth3t5bL0Vdjuk34yMP) | [Mantra](https://open.spotify.com/album/4NxHtseeKcZCw2EK6rPFTl) | 2:20 | 2020-06-29 | 2021-10-16 |
 | [MAR](https://open.spotify.com/track/38mHYq8J7mGPl7M9S6aGlS) | [Bajune Tobeta](https://open.spotify.com/artist/1fAAIQj0OEjNlUeGTW26W7) | [MAR](https://open.spotify.com/album/4tikL23aWFPLQIkS7DH0vO) | 2:49 | 2024-07-26 | 2024-10-28 |
@@ -358,7 +359,7 @@
 | [NIGHT RIDER](https://open.spotify.com/track/3wALcNc2paWyAkJQqO7eLZ) | [sophisticated silence](https://open.spotify.com/artist/3DiUEs5iNZXUZSD28bMaKH) | [sophisticated silence](https://open.spotify.com/album/0cd465hlsnC86kvwrGYq8z) | 2:35 | 2024-10-26 | 2026-06-11 |
 | [Night Shift](https://open.spotify.com/track/6VdE9gYhKxz8Gct9mochHs) | [Noflik](https://open.spotify.com/artist/4adNSdgdmFQ1vVIebJxwVt) | [Night Shift](https://open.spotify.com/album/5MxnbwEmkDQWxSUE8GoMQZ) | 1:40 | 2020-01-14 | 2020-10-21 |
 | [night sky](https://open.spotify.com/track/5lMjVg7lcKqXey9vKAzgl4) | [Sachiho](https://open.spotify.com/artist/5tf5EwCHOh2BP2zYdBvdqa), [Kanzas\-City](https://open.spotify.com/artist/49Z5vwf8nQWwSkOt6BUSZD) | [night sky](https://open.spotify.com/album/516345pBZ5P5mVE99OPnLf) | 1:46 | 2023-08-31 | 2025-01-11 |
-| [Night Step](https://open.spotify.com/track/7wzdW1urmtdQZk4KQBOtX8) | [Wataru Fujiwara](https://open.spotify.com/artist/0wOfP27EddIPwwB7X7ZrWP) | [Night Step](https://open.spotify.com/album/5NKwXKL1deztn3vmc7E7Ki) | 2:30 | 2024-11-15 |  |
+| [Night Step](https://open.spotify.com/track/7wzdW1urmtdQZk4KQBOtX8) | [Wataru Fujiwara](https://open.spotify.com/artist/0wOfP27EddIPwwB7X7ZrWP) | [Night Step](https://open.spotify.com/album/5NKwXKL1deztn3vmc7E7Ki) | 2:30 | 2024-11-15 | 2027-01-02 |
 | [Night Vision](https://open.spotify.com/track/2y8veQasjoS5HrSoJwRdaX) | [Bayek](https://open.spotify.com/artist/6UydKr9YdLmI3AzEjfnKGh), [Shiloh Dynasty](https://open.spotify.com/artist/1wxPItEzr7U7rGSMPqZ25r) | [Night Vision](https://open.spotify.com/album/2l9Ag3O0tfmogbuJ8ravko) | 1:30 | 2023-04-13 | 2023-05-19 |
 | [Night Vision](https://open.spotify.com/track/62TWSulSg6OuPEwEdmIMQL) | [Bayek](https://open.spotify.com/artist/6UydKr9YdLmI3AzEjfnKGh), [Shiloh Dynasty](https://open.spotify.com/artist/1wxPItEzr7U7rGSMPqZ25r) | [Night Vision](https://open.spotify.com/album/6GblXcxt5814Mq4kIT7ZII) | 1:30 | 2023-05-19 | 2024-04-19 |
 | [nightfall](https://open.spotify.com/track/7KPcjAcacdXvba3njXGCXT) | [edbl](https://open.spotify.com/artist/7ncd26zzbpqgZRroBKmReO), [Otis Ubaka](https://open.spotify.com/artist/1YreDOGr8en691i5jQJJMK) | [nightfall](https://open.spotify.com/album/2YSgbVJI3mec5LKx3bOtLl) | 2:51 | 2021-05-07 | 2021-09-10 |

@@ -147,8 +147,8 @@
     },
     {
       "album": {
-        "name": "Fiesta",
-        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
+        "name": "Discoveries",
+        "url": "https://open.spotify.com/album/4rr7ZgoMZeLymesIwiPibB"
       },
       "artists": [
         {
@@ -164,12 +164,12 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "date_added": "2026-09-12",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 293173,
+      "duration_ms": 290360,
       "name": "Conga del Fuego - Live",
-      "url": "https://open.spotify.com/track/0UbyYfjUgbB4baKWTlKTvK"
+      "url": "https://open.spotify.com/track/6e5CBUukWeEC6oGhcOPz3C"
     },
     {
       "album": {
@@ -192,7 +192,59 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 293173,
+      "name": "Conga del Fuego - Live",
+      "url": "https://open.spotify.com/track/0UbyYfjUgbB4baKWTlKTvK"
+    },
+    {
+      "album": {
+        "name": "Fiesta",
+        "url": "https://open.spotify.com/album/16fJ94vjUFbTrtIZ4WgtMP"
+      },
+      "artists": [
+        {
+          "name": "Arturo M\u00e1rquez",
+          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Youth Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/2U5rLdZ4ARUFcaSYw0shXn"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 586053,
+      "name": "Danz\u00f3n No. 2 - Live At Centro de Acci\u00f3n Social por la M\u00fasica, Sala Sim\u00f3n Bolivar, Caracas / 2008",
+      "url": "https://open.spotify.com/track/2JU5PrwuA7VY3MrutRs72h"
+    },
+    {
+      "album": {
+        "name": "Fiesta",
+        "url": "https://open.spotify.com/album/3zmMKlNwdrOXmHVzSkslOo"
+      },
+      "artists": [
+        {
+          "name": "Arturo M\u00e1rquez",
+          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Youth Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/2U5rLdZ4ARUFcaSYw0shXn"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "date_added": "2026-09-12",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 586053,
       "name": "Danz\u00f3n No. 2 - Live At Centro de Acci\u00f3n Social por la M\u00fasica, Sala Sim\u00f3n Bolivar, Caracas / 2008",
       "url": "https://open.spotify.com/track/7GbK3f9cwrDzNorVym0Dg1"
@@ -368,10 +420,36 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 67826,
       "name": "Nutcracker Suite, Op. 71a, TH. 35: IIc. Danse russe Tr\u00e9pak (Tempo di Tr\u00e9pak, molto vivace)",
       "url": "https://open.spotify.com/track/2ZVHeQ8vl4BomNPGnSpf6K"
+    },
+    {
+      "album": {
+        "name": "Tchaikovsky: Classical Creations",
+        "url": "https://open.spotify.com/album/3IyBnoXfi2MiuIqMlgeKBf"
+      },
+      "artists": [
+        {
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Youth Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/2U5rLdZ4ARUFcaSYw0shXn"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 68280,
+      "name": "Nutcracker Suite, Op. 71a, TH. 35: IIc. Danse russe Tr\u00e9pak (Tempo di Tr\u00e9pak, molto vivace)",
+      "url": "https://open.spotify.com/track/6J2xHDd8AngbN46mtJ257Z"
     },
     {
       "album": {
@@ -1308,7 +1386,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2027-01-01",
+      "date_removed": null,
       "duration_ms": 274148,
       "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
       "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"

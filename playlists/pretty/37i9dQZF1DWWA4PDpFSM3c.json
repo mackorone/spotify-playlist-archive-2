@@ -1,6 +1,6 @@
 {
   "description": "Mellow down the mood with these Telugu tracks\nCover: Dear Comrade",
-  "num_followers": 115214,
+  "num_followers": 115244,
   "original_name": "Mellow Telugu",
   "owner": {
     "name": "Spotify",
@@ -151,30 +151,6 @@
     {
       "added_at": "2026-08-27 10:33:18",
       "album": {
-        "name": "Pokiri",
-        "url": "https://open.spotify.com/album/3kqeFrlPfnGdhHraAvAByi"
-      },
-      "artists": [
-        {
-          "name": "Mani Sharma",
-          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
-        },
-        {
-          "name": "Nihal",
-          "url": "https://open.spotify.com/artist/7DX2CLnA9ajgQuNf5jqEXl"
-        },
-        {
-          "name": "Kandikonda",
-          "url": "https://open.spotify.com/artist/75T7nqM0p6CtKg7drFVl9I"
-        }
-      ],
-      "duration_ms": 273769,
-      "name": "Gala Gala Paruthunna",
-      "url": "https://open.spotify.com/track/7kIkKzjeL1IVphTYYWIaQJ"
-    },
-    {
-      "added_at": "2026-08-27 10:33:18",
-      "album": {
         "name": "Endukante Premanta",
         "url": "https://open.spotify.com/album/0TUZIDy2nyZLmzYyF8eGwx"
       },
@@ -199,6 +175,30 @@
       "duration_ms": 360000,
       "name": "Nee Choopule",
       "url": "https://open.spotify.com/track/6Aj47EmEZoiKAUIQspyC9D"
+    },
+    {
+      "added_at": "2026-08-27 10:33:18",
+      "album": {
+        "name": "Pokiri",
+        "url": "https://open.spotify.com/album/3kqeFrlPfnGdhHraAvAByi"
+      },
+      "artists": [
+        {
+          "name": "Mani Sharma",
+          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
+        },
+        {
+          "name": "Nihal",
+          "url": "https://open.spotify.com/artist/7DX2CLnA9ajgQuNf5jqEXl"
+        },
+        {
+          "name": "Kandikonda",
+          "url": "https://open.spotify.com/artist/75T7nqM0p6CtKg7drFVl9I"
+        }
+      ],
+      "duration_ms": 273769,
+      "name": "Gala Gala Paruthunna",
+      "url": "https://open.spotify.com/track/7kIkKzjeL1IVphTYYWIaQJ"
     },
     {
       "added_at": "2026-08-27 10:33:18",
@@ -271,6 +271,26 @@
     {
       "added_at": "2026-08-27 10:33:18",
       "album": {
+        "name": "Sakhi",
+        "url": "https://open.spotify.com/album/0x25Nwzk4BVwlUaZq5Hczu"
+      },
+      "artists": [
+        {
+          "name": "Srinivas",
+          "url": "https://open.spotify.com/artist/3K9qRRRqtuxgBRLxRCxpDl"
+        },
+        {
+          "name": "Sadhana Sargam",
+          "url": "https://open.spotify.com/artist/1HGMG8RHvcu1mfdM9MeTek"
+        }
+      ],
+      "duration_ms": 367160,
+      "name": "Snehithudaa",
+      "url": "https://open.spotify.com/track/0b7HiR0vRs2gUbwZeJjfN3"
+    },
+    {
+      "added_at": "2026-08-27 10:33:18",
+      "album": {
         "name": "Gudumba Shankar",
         "url": "https://open.spotify.com/album/4NZCKWyfrZC82wCR5fC7in"
       },
@@ -295,26 +315,6 @@
       "duration_ms": 378279,
       "name": "Emantaro",
       "url": "https://open.spotify.com/track/0ZOlLikCYIMHF2sJcx3oS8"
-    },
-    {
-      "added_at": "2026-08-27 10:33:18",
-      "album": {
-        "name": "Sakhi",
-        "url": "https://open.spotify.com/album/0x25Nwzk4BVwlUaZq5Hczu"
-      },
-      "artists": [
-        {
-          "name": "Srinivas",
-          "url": "https://open.spotify.com/artist/3K9qRRRqtuxgBRLxRCxpDl"
-        },
-        {
-          "name": "Sadhana Sargam",
-          "url": "https://open.spotify.com/artist/1HGMG8RHvcu1mfdM9MeTek"
-        }
-      ],
-      "duration_ms": 367160,
-      "name": "Snehithudaa",
-      "url": "https://open.spotify.com/track/0b7HiR0vRs2gUbwZeJjfN3"
     },
     {
       "added_at": "2026-08-27 10:33:18",

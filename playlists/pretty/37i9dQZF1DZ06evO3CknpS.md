@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3CknpS.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,749 likes - 26 songs - 1 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,751 likes - 26 songs - 1 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,4 +35,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3CknpS.md) - [plain]
 | 25 | [Sonata for violin and piano in A major: Allegretto ben moderato](https://open.spotify.com/track/4wznvZut2lTTZwOjG6jJo6) | [César Franck](https://open.spotify.com/artist/1C3sffOOvQNUwg4YIsvKqy), [Clara Rockmore](https://open.spotify.com/artist/68fVdoSpVmeUUnSirEif4Q), [Nadia Reisenberg](https://open.spotify.com/artist/5WKWtfP2aDQAOwAvhxquPR) | [Music and Memories: Clara Rockmore](https://open.spotify.com/album/74CsKqZHXphRAMS7dPYnoy) | 6:41 |
 | 26 | [Theremin Concerto: Broadcast Commentary](https://open.spotify.com/track/06UdNlrbPzDtAD7SGKqr9u) | [Anis Fuleihan](https://open.spotify.com/artist/5gHoKuc3ZL5JlXOXJnyP9E), [Clara Rockmore](https://open.spotify.com/artist/68fVdoSpVmeUUnSirEif4Q), [New York Symphony Orchestra](https://open.spotify.com/artist/2Ygb9yY45hoD9IZOFKAngE), [Leopold Stokowski](https://open.spotify.com/artist/52sDxFX9DvIxUupTy8f1yx) | [Ionisation \(1927\-1945\)](https://open.spotify.com/album/74Ef8hYM9W1XIuu3G1BU5F) | 0:59 |
 
-Snapshot ID: `azL4AAAAAADcGKxzwSzsuhsT+UdgCX4Z`
+Snapshot ID: `azWbAAAAAACLK3hncedPSVKhwh+Sxu1u`

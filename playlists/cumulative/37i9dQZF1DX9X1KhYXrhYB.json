@@ -1243,6 +1243,24 @@
     },
     {
       "album": {
+        "name": "Black Sunday",
+        "url": "https://open.spotify.com/album/02lktkm4J7K7N8T63Gm7KX"
+      },
+      "artists": [
+        {
+          "name": "Cypress Hill",
+          "url": "https://open.spotify.com/artist/4P0dddbxPil35MNN9G2MEX"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208266,
+      "name": "Insane in the Brain",
+      "url": "https://open.spotify.com/track/1oTHteQbmJw15rPxPVXUTv"
+    },
+    {
+      "album": {
         "name": "Insomnia (30th Anniversary)",
         "url": "https://open.spotify.com/album/7lVTyKn79gfh5yQYjBngvs"
       },
@@ -2002,6 +2020,24 @@
       "duration_ms": 215965,
       "name": "Poor Sucker",
       "url": "https://open.spotify.com/track/6PuOEtCr2MMaBshh3bNhc8"
+    },
+    {
+      "album": {
+        "name": "Rubberneck",
+        "url": "https://open.spotify.com/album/7tFTqVGHceSlXOaz8IylBN"
+      },
+      "artists": [
+        {
+          "name": "Toadies",
+          "url": "https://open.spotify.com/artist/2QMMktUMtwMSwUZATX1cRO"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308333,
+      "name": "Possum Kingdom",
+      "url": "https://open.spotify.com/track/56SkdBKyR2zOkjk6wVFI9s"
     },
     {
       "album": {
@@ -2869,6 +2905,24 @@
     },
     {
       "album": {
+        "name": "Spice",
+        "url": "https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ"
+      },
+      "artists": [
+        {
+          "name": "Spice Girls",
+          "url": "https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173026,
+      "name": "Wannabe",
+      "url": "https://open.spotify.com/track/1Je1IMUlBXcx1Fz0WE7oPT"
+    },
+    {
+      "album": {
         "name": "Crazysexycool",
         "url": "https://open.spotify.com/album/5eg56dCpFn32neJak2vk0f"
       },
@@ -2938,6 +2992,28 @@
       "duration_ms": 123653,
       "name": "When I Go Walking",
       "url": "https://open.spotify.com/track/598xDgAdZrcgGl8enCL9Qi"
+    },
+    {
+      "album": {
+        "name": "When The Lights Go Out (Diner Version) (Original Song From The TV Series Yellowjackets)",
+        "url": "https://open.spotify.com/album/5SQqXs3YXGR7LMUyM6Jfrm"
+      },
+      "artists": [
+        {
+          "name": "Craig Wedren",
+          "url": "https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh"
+        },
+        {
+          "name": "Anna Waronker",
+          "url": "https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282120,
+      "name": "When The Lights Go Out (Diner Version) (Original Song From The TV Series Yellowjackets)",
+      "url": "https://open.spotify.com/track/5g030KEPxMwV75UmL4bpNh"
     },
     {
       "album": {

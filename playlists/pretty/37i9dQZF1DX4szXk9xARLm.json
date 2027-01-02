@@ -1,6 +1,6 @@
 {
   "description": "\u0623\u062d\u0644\u0649 \u0623\u063a\u0627\u0646\u064a \u0627\u0644\u0645\u0633\u0644\u0633\u0644\u0627\u062a \u0627\u0644\u0645\u0635\u0631\u064a\u0629 \ud83d\udcfa\u2728",
-  "num_followers": 59508,
+  "num_followers": 59528,
   "original_name": "\u0623\u063a\u0627\u0646\u064a \u0645\u0633\u0644\u0633\u0644\u0627\u062a",
   "owner": {
     "name": "Spotify",
@@ -373,22 +373,6 @@
       "url": "https://open.spotify.com/track/6bltDO0jvqd9OQqhtR4Hjf"
     },
     {
-      "added_at": "2026-12-15 10:38:44",
-      "album": {
-        "name": "Yealam Rabena",
-        "url": "https://open.spotify.com/album/3I5f54kwQrwGjetCxx39Jy"
-      },
-      "artists": [
-        {
-          "name": "Ahmed Sheba",
-          "url": "https://open.spotify.com/artist/7BugP3twaHMfVgDlgiEvLc"
-        }
-      ],
-      "duration_ms": 337257,
-      "name": "Yealam Rabena",
-      "url": "https://open.spotify.com/track/4x4LAl0oiTfH249YP6POYB"
-    },
-    {
       "added_at": "2026-12-15 09:42:08",
       "album": {
         "name": "\u0643\u0644\u0643\u0648\u0627 \u062e\u0627\u064a\u0646\u064a\u0646",
@@ -403,6 +387,22 @@
       "duration_ms": 241800,
       "name": "\u0643\u0644\u0643\u0648\u0627 \u062e\u0627\u064a\u0646\u064a\u0646",
       "url": "https://open.spotify.com/track/5CxPmDlf5OyhaRbuh09tWj"
+    },
+    {
+      "added_at": "2026-12-15 10:38:44",
+      "album": {
+        "name": "Yealam Rabena",
+        "url": "https://open.spotify.com/album/3I5f54kwQrwGjetCxx39Jy"
+      },
+      "artists": [
+        {
+          "name": "Ahmed Sheba",
+          "url": "https://open.spotify.com/artist/7BugP3twaHMfVgDlgiEvLc"
+        }
+      ],
+      "duration_ms": 337257,
+      "name": "Yealam Rabena",
+      "url": "https://open.spotify.com/track/4x4LAl0oiTfH249YP6POYB"
     },
     {
       "added_at": "2026-12-15 09:42:08",
@@ -473,22 +473,6 @@
       "url": "https://open.spotify.com/track/616hWRC1yQfaAQAwSqsqpz"
     },
     {
-      "added_at": "2026-12-15 10:38:44",
-      "album": {
-        "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
-        "url": "https://open.spotify.com/album/7b3HsBstujKBNDT9tJQQRc"
-      },
-      "artists": [
-        {
-          "name": "\u0647\u0646\u0627\u0621 \u064a\u0633\u0631\u064a",
-          "url": "https://open.spotify.com/artist/21mycRtvhUO077yAXgb9H3"
-        }
-      ],
-      "duration_ms": 237411,
-      "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
-      "url": "https://open.spotify.com/track/5mHgUdUiaLYXyCLzbOfhfD"
-    },
-    {
       "added_at": "2026-12-15 09:42:08",
       "album": {
         "name": "Alf Mara (Kamel El Adad++ series)",
@@ -503,6 +487,22 @@
       "duration_ms": 158661,
       "name": "Alf Mara (Kamel El Adad++ series)",
       "url": "https://open.spotify.com/track/2aZNUu6LFLD0nsppiw8f0p"
+    },
+    {
+      "added_at": "2026-12-15 10:38:44",
+      "album": {
+        "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
+        "url": "https://open.spotify.com/album/7b3HsBstujKBNDT9tJQQRc"
+      },
+      "artists": [
+        {
+          "name": "\u0647\u0646\u0627\u0621 \u064a\u0633\u0631\u064a",
+          "url": "https://open.spotify.com/artist/21mycRtvhUO077yAXgb9H3"
+        }
+      ],
+      "duration_ms": 237411,
+      "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
+      "url": "https://open.spotify.com/track/5mHgUdUiaLYXyCLzbOfhfD"
     },
     {
       "added_at": "2026-12-15 09:42:08",
@@ -851,6 +851,22 @@
     {
       "added_at": "2026-12-15 09:42:08",
       "album": {
+        "name": "Qabeel (Byad Ou Khal Soundtrack)",
+        "url": "https://open.spotify.com/album/6BNvDpII7YrU4m6bAgrUpz"
+      },
+      "artists": [
+        {
+          "name": "Dizzy DROS",
+          "url": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh"
+        }
+      ],
+      "duration_ms": 176953,
+      "name": "Qabeel (Byad Ou Khal Soundtrack)",
+      "url": "https://open.spotify.com/track/0Aq9BOAm6Qbr264MupIUh8"
+    },
+    {
+      "added_at": "2026-12-15 09:42:08",
+      "album": {
         "name": "\u0642\u0627\u0644\u062a\u0644\u064a \u0644\u0627 \u0644\u0627 (\u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0627\u0644\u0639\u062a\u0627\u0648\u0644\u0629 \u0662)",
         "url": "https://open.spotify.com/album/11dWPCENI07626fPX39wJD"
       },
@@ -883,22 +899,6 @@
       "duration_ms": 233454,
       "name": "\u0627\u0644\u0641\u0631\u062d\u0647 \u0641\u0631\u062d\u062a\u0646\u0627 - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0668\u0660 \u0628\u0627\u0643\u0648",
       "url": "https://open.spotify.com/track/1vwTWLElYkCftcMNnTmfnE"
-    },
-    {
-      "added_at": "2026-12-15 09:42:08",
-      "album": {
-        "name": "Qabeel (Byad Ou Khal Soundtrack)",
-        "url": "https://open.spotify.com/album/6BNvDpII7YrU4m6bAgrUpz"
-      },
-      "artists": [
-        {
-          "name": "Dizzy DROS",
-          "url": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh"
-        }
-      ],
-      "duration_ms": 176953,
-      "name": "Qabeel (Byad Ou Khal Soundtrack)",
-      "url": "https://open.spotify.com/track/0Aq9BOAm6Qbr264MupIUh8"
     },
     {
       "added_at": "2026-12-15 09:42:08",
@@ -1031,18 +1031,18 @@
     {
       "added_at": "2026-12-15 09:42:08",
       "album": {
-        "name": "Sahbek Rajel (\u0635\u0627\u062d\u0628\u0643 \u0631\u0627\u062c\u0644)",
-        "url": "https://open.spotify.com/album/2krftAwqsvgtMWh2e6RbTN"
+        "name": "\u062f\u0648\u0627\u0631\u0629",
+        "url": "https://open.spotify.com/album/0Gnt7VNxg6SGCpeGlbPSvP"
       },
       "artists": [
         {
-          "name": "Balti",
-          "url": "https://open.spotify.com/artist/4cgw3nEf6uOQ2NqHwSXErR"
+          "name": "Abd El Basset Hamouda",
+          "url": "https://open.spotify.com/artist/6uxT2qSLGzGkm3frsoMPuw"
         }
       ],
-      "duration_ms": 197777,
-      "name": "Sahbek Rajel - \u0635\u0627\u062d\u0628\u0643 \u0631\u0627\u062c\u0644",
-      "url": "https://open.spotify.com/track/31NbnvqbqAzvQ2nv301VZA"
+      "duration_ms": 197647,
+      "name": "\u062f\u0648\u0627\u0631\u0629",
+      "url": "https://open.spotify.com/track/5OXhTWBpG2CKbPjORQXmCf"
     },
     {
       "added_at": "2026-12-15 09:42:08",
@@ -1063,18 +1063,18 @@
     {
       "added_at": "2026-12-15 09:42:08",
       "album": {
-        "name": "\u062f\u0648\u0627\u0631\u0629",
-        "url": "https://open.spotify.com/album/0Gnt7VNxg6SGCpeGlbPSvP"
+        "name": "Sahbek Rajel (\u0635\u0627\u062d\u0628\u0643 \u0631\u0627\u062c\u0644)",
+        "url": "https://open.spotify.com/album/2krftAwqsvgtMWh2e6RbTN"
       },
       "artists": [
         {
-          "name": "Abd El Basset Hamouda",
-          "url": "https://open.spotify.com/artist/6uxT2qSLGzGkm3frsoMPuw"
+          "name": "Balti",
+          "url": "https://open.spotify.com/artist/4cgw3nEf6uOQ2NqHwSXErR"
         }
       ],
-      "duration_ms": 197647,
-      "name": "\u062f\u0648\u0627\u0631\u0629",
-      "url": "https://open.spotify.com/track/5OXhTWBpG2CKbPjORQXmCf"
+      "duration_ms": 197777,
+      "name": "Sahbek Rajel - \u0635\u0627\u062d\u0628\u0643 \u0631\u0627\u062c\u0644",
+      "url": "https://open.spotify.com/track/31NbnvqbqAzvQ2nv301VZA"
     },
     {
       "added_at": "2026-12-15 09:42:08",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-12-15 10:38:44",
       "album": {
-        "name": "\u0643\u0648\u0643\u062a\u064a\u0644 \u0623\u0646\u063a\u0627\u0645",
-        "url": "https://open.spotify.com/album/6X0739quvs9MurToYbtJYO"
-      },
-      "artists": [
-        {
-          "name": "Angham",
-          "url": "https://open.spotify.com/artist/0IiR4LJwslf6HBSdk9W3Dg"
-        }
-      ],
-      "duration_ms": 363545,
-      "name": "\u0628\u0643\u0631\u0629 \u062a\u0634\u0648\u0641",
-      "url": "https://open.spotify.com/track/4GJx1n3IB7L81iXtVDuxtI"
-    },
-    {
-      "added_at": "2026-12-15 10:38:44",
-      "album": {
         "name": "Masri",
         "url": "https://open.spotify.com/album/7tmtSqLLcKVVlVdgyzLIXC"
       },
@@ -1631,22 +1615,6 @@
     {
       "added_at": "2026-12-15 09:42:08",
       "album": {
-        "name": "\u0639\u0648\u0636\u064a \u0639\u0644\u0649 \u0627\u0644\u0644\u0647",
-        "url": "https://open.spotify.com/album/4ZKhuztTCbtjtr1E1qloIY"
-      },
-      "artists": [
-        {
-          "name": "Maha Ftouni",
-          "url": "https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn"
-        }
-      ],
-      "duration_ms": 196957,
-      "name": "\u0639\u0648\u0636\u064a \u0639\u0644\u0649 \u0627\u0644\u0644\u0647",
-      "url": "https://open.spotify.com/track/0efourIzovJKGWQ1XuTuTg"
-    },
-    {
-      "added_at": "2026-12-15 09:42:08",
-      "album": {
         "name": "Jarh 9dim",
         "url": "https://open.spotify.com/album/7K2R7t8bkj3N8T58r48tVw"
       },
@@ -1659,6 +1627,38 @@
       "duration_ms": 177600,
       "name": "Jarh 9Dim",
       "url": "https://open.spotify.com/track/2D90uQttl2UcZRgYDKDIMD"
+    },
+    {
+      "added_at": "2026-12-15 10:38:44",
+      "album": {
+        "name": "\u0643\u0648\u0643\u062a\u064a\u0644 \u0623\u0646\u063a\u0627\u0645",
+        "url": "https://open.spotify.com/album/6X0739quvs9MurToYbtJYO"
+      },
+      "artists": [
+        {
+          "name": "Angham",
+          "url": "https://open.spotify.com/artist/0IiR4LJwslf6HBSdk9W3Dg"
+        }
+      ],
+      "duration_ms": 363545,
+      "name": "\u0628\u0643\u0631\u0629 \u062a\u0634\u0648\u0641",
+      "url": "https://open.spotify.com/track/4GJx1n3IB7L81iXtVDuxtI"
+    },
+    {
+      "added_at": "2026-12-15 09:42:08",
+      "album": {
+        "name": "\u0639\u0648\u0636\u064a \u0639\u0644\u0649 \u0627\u0644\u0644\u0647",
+        "url": "https://open.spotify.com/album/4ZKhuztTCbtjtr1E1qloIY"
+      },
+      "artists": [
+        {
+          "name": "Maha Ftouni",
+          "url": "https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn"
+        }
+      ],
+      "duration_ms": 196957,
+      "name": "\u0639\u0648\u0636\u064a \u0639\u0644\u0649 \u0627\u0644\u0644\u0647",
+      "url": "https://open.spotify.com/track/0efourIzovJKGWQ1XuTuTg"
     }
   ],
   "unique_name": "\u0623\u063a\u0627\u0646\u064a \u0645\u0633\u0644\u0633\u0644\u0627\u062a",

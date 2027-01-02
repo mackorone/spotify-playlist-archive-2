@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa41CMuUARjl.md) - [plain]
 
 > This week's best new <a href="spotify:genre:edm\_dance">dance and electronic releases</a> from Walker & Royce, Peggy Gou, OMRI., Sullivan King & Kompany and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 578,418 likes - 95 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 578,504 likes - 95 songs - 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa41CMuUARjl.md) - [plain]
 | 32 | [Flower In A Hurricane](https://open.spotify.com/track/5C0WHz4y2sspsViaAO9MaD) | [BEAUZ](https://open.spotify.com/artist/2Wzb0u138rgoZQTK3ytknT), [Acigode](https://open.spotify.com/artist/5IULZnKTP4kyJp4T9AT86B) | [Flower In A Hurricane](https://open.spotify.com/album/79M29oFJOOzEGulQjNllkT) | 2:37 |
 | 33 | [GET STUPID!](https://open.spotify.com/track/0I55bUSTY8HopLMfdBcuYO) | [Higgo](https://open.spotify.com/artist/0f1qSxprIDtLaJfIaEJb64) | [GET STUPID!](https://open.spotify.com/album/3chBIAhhGwAed5hfeVJ9rP) | 2:54 |
 | 34 | [Destiny](https://open.spotify.com/track/2JYwtvvow9tW20I4SIbUbm) | [Ciaran McAuley](https://open.spotify.com/artist/4tTgD3KLaNlHg2nxAgGaRi) | [Destiny](https://open.spotify.com/album/1udtTvlBkkJLiMgyUIlGKI) | 2:55 |
-| 35 | [Maxin](https://open.spotify.com/track/2VRXbqI82wCf4EejmIFucR) | [Enzo](https://open.spotify.com/artist/3yqVGerYiH2wXdwajUy8vR) | [Maxin](https://open.spotify.com/album/1Dw5eSR0qGTLXk6GGaVmco) | 3:28 |
+| 35 | [Maxin](https://open.spotify.com/track/2VRXbqI82wCf4EejmIFucR) | [Enzo](https://open.spotify.com/artist/3yqVGerYiH2wXdwajUy8vR) | [Maxin](https://open.spotify.com/album/1Dw5eSR0qGTLXk6GGaVmco) | 3:09 |
 | 36 | [Pressure](https://open.spotify.com/track/0Ruue3ozUbI2Ryezm1la7h) | [AVE](https://open.spotify.com/artist/65aOyzXKa857ZYymGRKmqE) | [Pressure](https://open.spotify.com/album/0C34yCgTfKFDo2VzxD2CgC) | 3:23 |
 | 37 | [FROSTBITTEN](https://open.spotify.com/track/50rVbIICymNSJUlzZpQtG0) | [K\-WEST](https://open.spotify.com/artist/5r7gEZSdjYZZfDtYN0k3TX) | [FROSTBITTEN](https://open.spotify.com/album/27X0aq7N9iKpmKfy3mCekt) | 4:24 |
 | 38 | [Proof of Love \- Robin Schulz Remix](https://open.spotify.com/track/4UYYsCrXV1ecBokI1qyf2E) | [Jennifer Lopez](https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR), [Robin Schulz](https://open.spotify.com/artist/3t5xRXzsuZmMDkQzgOX35S) | [Proof of Love \(Robin Schulz Remix\)](https://open.spotify.com/album/6FY7MEgs22AHoJSEjXyez8) | 3:37 |

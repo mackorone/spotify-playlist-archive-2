@@ -1,6 +1,6 @@
 {
   "description": "Lagu-lagu pilihan yang cocok nemenin kamu menuju Bekasi",
-  "num_followers": 22099,
+  "num_followers": 22101,
   "original_name": "Bekasi Jauh, Semangat! ",
   "owner": {
     "name": "Spotify",
@@ -755,6 +755,22 @@
     {
       "added_at": "2025-09-26 09:30:14",
       "album": {
+        "name": "JASS FRIEND",
+        "url": "https://open.spotify.com/album/2qZpBiwLuXXqtiBoz7Hv5i"
+      },
+      "artists": [
+        {
+          "name": "Kuburan",
+          "url": "https://open.spotify.com/artist/7GuqVpODs8wCyUXNDCLhkb"
+        }
+      ],
+      "duration_ms": 177000,
+      "name": "Kanebo Kering",
+      "url": "https://open.spotify.com/track/7KWNzwt17jrydxTkSB5VZD"
+    },
+    {
+      "added_at": "2025-09-26 09:30:14",
+      "album": {
         "name": "ISYANA",
         "url": "https://open.spotify.com/album/5j8Y7IqRpYBl9PnA4Tl1qI"
       },
@@ -771,22 +787,6 @@
       "duration_ms": 411653,
       "name": "UNDER GOD'S PLAN",
       "url": "https://open.spotify.com/track/04gCHn28qdAxXudjuvLUMh"
-    },
-    {
-      "added_at": "2025-09-26 09:30:14",
-      "album": {
-        "name": "JASS FRIEND",
-        "url": "https://open.spotify.com/album/2qZpBiwLuXXqtiBoz7Hv5i"
-      },
-      "artists": [
-        {
-          "name": "Kuburan",
-          "url": "https://open.spotify.com/artist/7GuqVpODs8wCyUXNDCLhkb"
-        }
-      ],
-      "duration_ms": 177000,
-      "name": "Kanebo Kering",
-      "url": "https://open.spotify.com/track/7KWNzwt17jrydxTkSB5VZD"
     },
     {
       "added_at": "2025-09-26 09:30:14",

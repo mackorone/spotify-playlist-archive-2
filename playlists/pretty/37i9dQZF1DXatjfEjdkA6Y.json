@@ -1,6 +1,6 @@
 {
   "description": "The highlights of Eurovision from the 50s, 60s & 70s. Cover: ABBA",
-  "num_followers": 6426,
+  "num_followers": 6425,
   "original_name": "Eurovision Gold",
   "owner": {
     "name": "Spotify",
@@ -107,18 +107,18 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Anne-Marie David",
-        "url": "https://open.spotify.com/album/76xEb046LMXr8felVtFMOS"
+        "name": "Conny's Party",
+        "url": "https://open.spotify.com/album/78QEFBFzUrexKwAgCHQKTP"
       },
       "artists": [
         {
-          "name": "Anne-Marie David",
-          "url": "https://open.spotify.com/artist/7s6Q4UQZNcIL7wt3frgxWF"
+          "name": "Conny Froboess",
+          "url": "https://open.spotify.com/artist/6f2LUH4PkJ5glS83rEyyOk"
         }
       ],
-      "duration_ms": 159013,
-      "name": "Tu te reconnaitras",
-      "url": "https://open.spotify.com/track/3682WlWtLmx44QNpB6Py4X"
+      "duration_ms": 165266,
+      "name": "Zwei kleine Italiener",
+      "url": "https://open.spotify.com/track/2v3TG35plidR486Cltpgxs"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -139,18 +139,18 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Conny's Party",
-        "url": "https://open.spotify.com/album/78QEFBFzUrexKwAgCHQKTP"
+        "name": "Anne-Marie David",
+        "url": "https://open.spotify.com/album/76xEb046LMXr8felVtFMOS"
       },
       "artists": [
         {
-          "name": "Conny Froboess",
-          "url": "https://open.spotify.com/artist/6f2LUH4PkJ5glS83rEyyOk"
+          "name": "Anne-Marie David",
+          "url": "https://open.spotify.com/artist/7s6Q4UQZNcIL7wt3frgxWF"
         }
       ],
-      "duration_ms": 165266,
-      "name": "Zwei kleine Italiener",
-      "url": "https://open.spotify.com/track/2v3TG35plidR486Cltpgxs"
+      "duration_ms": 159013,
+      "name": "Tu te reconnaitras",
+      "url": "https://open.spotify.com/track/3682WlWtLmx44QNpB6Py4X"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -187,22 +187,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Gianni Morandi",
-        "url": "https://open.spotify.com/album/0Bp1XMvxKay4gZrEkMXn6w"
-      },
-      "artists": [
-        {
-          "name": "Gianni Morandi",
-          "url": "https://open.spotify.com/artist/15FrhfFYJIx7Ijltkpjbsr"
-        }
-      ],
-      "duration_ms": 172240,
-      "name": "Occhi di ragazza",
-      "url": "https://open.spotify.com/track/1w7ID6DNVqWTkFigG5bHgE"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Disco Tango [Remastered]",
         "url": "https://open.spotify.com/album/6ejeH3NNZ33ZjDbYdJXdcY"
       },
@@ -215,6 +199,22 @@
       "duration_ms": 170173,
       "name": "Disco Tango",
       "url": "https://open.spotify.com/track/5JpYM0yLDfKfoPWqydsqgj"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Gianni Morandi",
+        "url": "https://open.spotify.com/album/0Bp1XMvxKay4gZrEkMXn6w"
+      },
+      "artists": [
+        {
+          "name": "Gianni Morandi",
+          "url": "https://open.spotify.com/artist/15FrhfFYJIx7Ijltkpjbsr"
+        }
+      ],
+      "duration_ms": 172240,
+      "name": "Occhi di ragazza",
+      "url": "https://open.spotify.com/track/1w7ID6DNVqWTkFigG5bHgE"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -283,6 +283,26 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
+        "name": "16 Hits",
+        "url": "https://open.spotify.com/album/74u48w2QLDrnp2neG6hzLN"
+      },
+      "artists": [
+        {
+          "name": "Grethe Ingmann",
+          "url": "https://open.spotify.com/artist/74NZRc4VtnABmp3rP9e1Gs"
+        },
+        {
+          "name": "J\u00f8rgen Ingmann",
+          "url": "https://open.spotify.com/artist/1mUxA8Bcd9qdMgH9uMOIQb"
+        }
+      ],
+      "duration_ms": 177293,
+      "name": "Dansevise",
+      "url": "https://open.spotify.com/track/1oIVUqdVUFouSa6xsSN5aM"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
         "name": "M\u00e9lodie bleue",
         "url": "https://open.spotify.com/album/3Oa1HzOfHQPaHUtbNUJ6jm"
       },
@@ -315,26 +335,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "16 Hits",
-        "url": "https://open.spotify.com/album/74u48w2QLDrnp2neG6hzLN"
-      },
-      "artists": [
-        {
-          "name": "Grethe Ingmann",
-          "url": "https://open.spotify.com/artist/74NZRc4VtnABmp3rP9e1Gs"
-        },
-        {
-          "name": "J\u00f8rgen Ingmann",
-          "url": "https://open.spotify.com/artist/1mUxA8Bcd9qdMgH9uMOIQb"
-        }
-      ],
-      "duration_ms": 177293,
-      "name": "Dansevise",
-      "url": "https://open.spotify.com/track/1oIVUqdVUFouSa6xsSN5aM"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "The Albums 1970-73",
         "url": "https://open.spotify.com/album/7fCJV5AS4vWwgSaeYPwKEj"
       },
@@ -347,22 +347,6 @@
       "duration_ms": 167600,
       "name": "Beg, Steal Or Borrow",
       "url": "https://open.spotify.com/track/0oIL0V8acWjmUDs79Uiqsz"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
-        "name": "Grandes \u00e9xitos",
-        "url": "https://open.spotify.com/album/2rG4mklkRJ3gltZM7dvVbl"
-      },
-      "artists": [
-        {
-          "name": "Raphael",
-          "url": "https://open.spotify.com/artist/796OSRuB0E9Hq55uTFL9U8"
-        }
-      ],
-      "duration_ms": 159560,
-      "name": "Yo soy aqu\u00e9l",
-      "url": "https://open.spotify.com/track/6b3ub116kE1T15h1yzaiTy"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -383,6 +367,22 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
+        "name": "Grandes \u00e9xitos",
+        "url": "https://open.spotify.com/album/2rG4mklkRJ3gltZM7dvVbl"
+      },
+      "artists": [
+        {
+          "name": "Raphael",
+          "url": "https://open.spotify.com/artist/796OSRuB0E9Hq55uTFL9U8"
+        }
+      ],
+      "duration_ms": 159560,
+      "name": "Yo soy aqu\u00e9l",
+      "url": "https://open.spotify.com/track/6b3ub116kE1T15h1yzaiTy"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
         "name": "40 Golden Greats",
         "url": "https://open.spotify.com/album/0SW33rIKZ2v0EmfqRLKufz"
       },
@@ -399,22 +399,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Bobby Solo Cantaitalia",
-        "url": "https://open.spotify.com/album/6ESzygL26GaA2DNaG8UHNy"
-      },
-      "artists": [
-        {
-          "name": "Bobby Solo",
-          "url": "https://open.spotify.com/artist/7GxkHuCxqtPAVnpBTjObpn"
-        }
-      ],
-      "duration_ms": 204336,
-      "name": "Se Piangi Se Ridi",
-      "url": "https://open.spotify.com/track/3KFtTMzhe5hVTfMur4osaL"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Musik vi minns... / Lasse Berghagen",
         "url": "https://open.spotify.com/album/12dP4FPuOJu4ZDd2KXDEHH"
       },
@@ -427,6 +411,38 @@
       "duration_ms": 206400,
       "name": "Jennie Jennie",
       "url": "https://open.spotify.com/track/3BdAVTDazl0jW9Jpxz0VYh"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Angelique",
+        "url": "https://open.spotify.com/album/3CcczhxqVZaCyoRAKdOuqq"
+      },
+      "artists": [
+        {
+          "name": "Dario Campeotto",
+          "url": "https://open.spotify.com/artist/1WILNNzCiLQRsDKIJPFYRE"
+        }
+      ],
+      "duration_ms": 239120,
+      "name": "Angelique",
+      "url": "https://open.spotify.com/track/7ETXytirTgnMJzyxl4e7UI"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Bobby Solo Cantaitalia",
+        "url": "https://open.spotify.com/album/6ESzygL26GaA2DNaG8UHNy"
+      },
+      "artists": [
+        {
+          "name": "Bobby Solo",
+          "url": "https://open.spotify.com/artist/7GxkHuCxqtPAVnpBTjObpn"
+        }
+      ],
+      "duration_ms": 204336,
+      "name": "Se Piangi Se Ridi",
+      "url": "https://open.spotify.com/track/3KFtTMzhe5hVTfMur4osaL"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -459,22 +475,6 @@
       "duration_ms": 209786,
       "name": "T\u00fa Volver\u00e1s",
       "url": "https://open.spotify.com/track/2KYlV00chBWcckA8smxYJW"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
-        "name": "Angelique",
-        "url": "https://open.spotify.com/album/3CcczhxqVZaCyoRAKdOuqq"
-      },
-      "artists": [
-        {
-          "name": "Dario Campeotto",
-          "url": "https://open.spotify.com/artist/1WILNNzCiLQRsDKIJPFYRE"
-        }
-      ],
-      "duration_ms": 239120,
-      "name": "Angelique",
-      "url": "https://open.spotify.com/track/7ETXytirTgnMJzyxl4e7UI"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -687,22 +687,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Alle Macht den Gef\u00fchlen",
-        "url": "https://open.spotify.com/album/20OmM7msF0aALXBhaWgUFI"
-      },
-      "artists": [
-        {
-          "name": "Udo J\u00fcrgens",
-          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
-        }
-      ],
-      "duration_ms": 166026,
-      "name": "Merci Ch\u00e9rie - Studio-Version 1972",
-      "url": "https://open.spotify.com/track/29wXI6B7d5vy3iPfXhYMuP"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Best Of",
         "url": "https://open.spotify.com/album/40coqImDQgGDlN8TxMhJwJ"
       },
@@ -719,18 +703,18 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Shadows - The Collection",
-        "url": "https://open.spotify.com/album/64pi43eHLCnVZHpcIdhoLa"
+        "name": "Alle Macht den Gef\u00fchlen",
+        "url": "https://open.spotify.com/album/20OmM7msF0aALXBhaWgUFI"
       },
       "artists": [
         {
-          "name": "The Shadows",
-          "url": "https://open.spotify.com/artist/03hfAxVdAWj7kxDnSG0fLD"
+          "name": "Udo J\u00fcrgens",
+          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
         }
       ],
-      "duration_ms": 170600,
-      "name": "Let Me Be the One",
-      "url": "https://open.spotify.com/track/6gZvvkOUTl33NDsbi3lzKr"
+      "duration_ms": 166026,
+      "name": "Merci Ch\u00e9rie - Studio-Version 1972",
+      "url": "https://open.spotify.com/track/29wXI6B7d5vy3iPfXhYMuP"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -751,6 +735,22 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
+        "name": "Shadows - The Collection",
+        "url": "https://open.spotify.com/album/64pi43eHLCnVZHpcIdhoLa"
+      },
+      "artists": [
+        {
+          "name": "The Shadows",
+          "url": "https://open.spotify.com/artist/03hfAxVdAWj7kxDnSG0fLD"
+        }
+      ],
+      "duration_ms": 170600,
+      "name": "Let Me Be the One",
+      "url": "https://open.spotify.com/track/6gZvvkOUTl33NDsbi3lzKr"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
         "name": "Solino",
         "url": "https://open.spotify.com/album/0I3MXd5FYGAj6X9GOJepMb"
       },
@@ -763,22 +763,6 @@
       "duration_ms": 178720,
       "name": "Uno Per Tutte",
       "url": "https://open.spotify.com/track/4OF9t8dHcIBMip0Vc5hSlk"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
-        "name": "Udo J\u00fcrgens - Die Erfolgsgeschichte",
-        "url": "https://open.spotify.com/album/7ux7Y97oJmhfjtYKO95Ku6"
-      },
-      "artists": [
-        {
-          "name": "Udo J\u00fcrgens",
-          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
-        }
-      ],
-      "duration_ms": 178826,
-      "name": "Warum nur, warum",
-      "url": "https://open.spotify.com/track/231iiM3Zt82cVUjEUHFSZA"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -799,6 +783,22 @@
       "duration_ms": 173040,
       "name": "Era",
       "url": "https://open.spotify.com/track/6rOWvMzDHtOUabr8TsDVrh"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Udo J\u00fcrgens - Die Erfolgsgeschichte",
+        "url": "https://open.spotify.com/album/7ux7Y97oJmhfjtYKO95Ku6"
+      },
+      "artists": [
+        {
+          "name": "Udo J\u00fcrgens",
+          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
+        }
+      ],
+      "duration_ms": 178826,
+      "name": "Warum nur, warum",
+      "url": "https://open.spotify.com/track/231iiM3Zt82cVUjEUHFSZA"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -967,22 +967,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Nicole Rieu",
-        "url": "https://open.spotify.com/album/6pgSHh4Sb9J1ttOTDrgtwl"
-      },
-      "artists": [
-        {
-          "name": "Nicole Rieu",
-          "url": "https://open.spotify.com/artist/77eP94nF4XoaYvzx5W8CVC"
-        }
-      ],
-      "duration_ms": 222493,
-      "name": "Et Bonjour A Toi l'Artiste",
-      "url": "https://open.spotify.com/track/5eGnVU7C3mRbXMergmSz9Q"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Mega 50 - Die 70er Jahre",
         "url": "https://open.spotify.com/album/4Jy5Oy9tA5kSnjsz0YyAls"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 183466,
       "name": "Feuer - Remastered 1996",
       "url": "https://open.spotify.com/track/1bBZVweXaAyLI8FkuhoOyb"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Nicole Rieu",
+        "url": "https://open.spotify.com/album/6pgSHh4Sb9J1ttOTDrgtwl"
+      },
+      "artists": [
+        {
+          "name": "Nicole Rieu",
+          "url": "https://open.spotify.com/artist/77eP94nF4XoaYvzx5W8CVC"
+        }
+      ],
+      "duration_ms": 222493,
+      "name": "Et Bonjour A Toi l'Artiste",
+      "url": "https://open.spotify.com/track/5eGnVU7C3mRbXMergmSz9Q"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -1079,6 +1079,22 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
+        "name": "Big-5: Marion",
+        "url": "https://open.spotify.com/album/1wLH0O9ZGMxKl9R9JbFM6U"
+      },
+      "artists": [
+        {
+          "name": "Marion Rung",
+          "url": "https://open.spotify.com/artist/3IUX9s0yHuyUq3KSo4SXym"
+        }
+      ],
+      "duration_ms": 175746,
+      "name": "Tom Tom Tom",
+      "url": "https://open.spotify.com/track/5r4mWGBL8NKQL02ARMP2dg"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
         "name": "Reeling In The Decades",
         "url": "https://open.spotify.com/album/4FLE3sQpCWW9zwB1HE7erQ"
       },
@@ -1107,22 +1123,6 @@
       "duration_ms": 171000,
       "name": "Tsarly Tsaplin",
       "url": "https://open.spotify.com/track/2BcjzwGE9Nwoqe6rqplYxD"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
-        "name": "Big-5: Marion",
-        "url": "https://open.spotify.com/album/1wLH0O9ZGMxKl9R9JbFM6U"
-      },
-      "artists": [
-        {
-          "name": "Marion Rung",
-          "url": "https://open.spotify.com/artist/3IUX9s0yHuyUq3KSo4SXym"
-        }
-      ],
-      "duration_ms": 175746,
-      "name": "Tom Tom Tom",
-      "url": "https://open.spotify.com/track/5r4mWGBL8NKQL02ARMP2dg"
     },
     {
       "added_at": "2025-03-14 16:55:23",

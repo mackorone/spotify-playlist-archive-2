@@ -4,7 +4,7 @@
 
 > New music from Doja Cat, ADÉLA, Jon Pardi, Lainey Wilson and more!
 
-37,359 songs - 82 day 12 hr 16 min
+37,362 songs - 82 day 12 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3648,6 +3648,7 @@
 | [Big Lyfe](https://open.spotify.com/track/6wEPrD0SJCskcRE8n7zzMD) | [Kevin Gates](https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe) | [Big Lyfe](https://open.spotify.com/album/0Cxay38E2XjkKimvzh3clU) | 4:00 | 2022-04-29 | 2022-05-07 |
 | [Big Mad \(feat\. Flo Milli\)](https://open.spotify.com/track/6UliIDFULJHvJpSfQ61zu5) | [Icandy](https://open.spotify.com/artist/1I0tv3cE1cDIJvQpHyuCYN), [Flo Milli](https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd) | [Big Mad \(feat\. Flo Milli\)](https://open.spotify.com/album/04jIgr8btAumWJzTRIhrxl) | 1:50 | 2023-09-22 | 2023-09-30 |
 | [Big Mama](https://open.spotify.com/track/5NVOE8wRgmgNGTJNys871J) | [Latto](https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ) | [Big Mama](https://open.spotify.com/album/48QEe8MSJns89FcFSzSfky) | 2:54 | 2024-06-28 | 2024-07-06 |
+| [BIG MANG](https://open.spotify.com/track/1x8fq357hy7NdlUbYFc2Vi) | [JayWood](https://open.spotify.com/artist/4b9Dr3XFxT65mrPBFY6mqG) | [BIG MANG](https://open.spotify.com/album/0tpCmtoZXzNrMWjUQH4OQE) | 2:29 | 2027-01-01 |  |
 | [Big Mistake](https://open.spotify.com/track/043bwUOxMoxTIPvjkvHAwS) | [LAVI$H](https://open.spotify.com/artist/5E4159ttrOB57XW0YdLT32) | [You Made A Big Mistake](https://open.spotify.com/album/2DCU3YNuwMQEJo6mgzK3hK) | 3:20 | 2023-06-09 | 2023-06-17 |
 | [BIG MONEY](https://open.spotify.com/track/55Xw7I5I01M0Bs4QW1MNR2) | [Jon Batiste](https://open.spotify.com/artist/0eRbECAGCLLiTyVXPBRexU) | [BIG MONEY](https://open.spotify.com/album/6pOJaihjrHalPcX6SeuEuH) | 2:34 | 2025-07-11 | 2025-07-19 |
 | [Big Money](https://open.spotify.com/track/4TVhyPsVcbNP2xZcmnSZrN) | [Madlib](https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf), [Meyhem Lauren](https://open.spotify.com/artist/4lph4e07jjlKkioG1bQx95), [DJ Muggs](https://open.spotify.com/artist/7pDkjftAxiFHomWsPNkapS) | [Champagne For Breakfast](https://open.spotify.com/album/5pA2URj3rPHWDoSnInQpjD) | 3:25 | 2023-04-07 | 2023-04-15 |
@@ -34225,6 +34226,7 @@
 | [UNFORGIVEN \(feat\. Nile Rodgers\)](https://open.spotify.com/track/51vRumtqbkNW9wrKfESwfu) | [LE SSERAFIM](https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [UNFORGIVEN](https://open.spotify.com/album/4Oz7K9DRwwGMN49i4NbVDT) | 3:02 | 2023-05-05 | 2023-05-13 |
 | [Unfortunately](https://open.spotify.com/track/6vvZsgPWTtMqfCPPwz2fDP) | [Juls](https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic), [R2Bees](https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4), [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8), [KiDi](https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V) | [PALMWINE DIARIES VOL.1](https://open.spotify.com/album/4ehet3qgwyHG62UNZpgD5N) | 4:00 | 2023-09-15 | 2023-09-23 |
 | [Unglued](https://open.spotify.com/track/0a4LBxkuNMw8SMj5vX2EiM) | [Flatland Cavalry](https://open.spotify.com/artist/4SfGzWmeoNPKIOmiyc7Pav) | [Work of Heart](https://open.spotify.com/album/54R9tAXXFNij2gxlcKnvdG) | 3:54 | 2026-03-27 | 2026-04-04 |
+| [UNGOVERNABLE](https://open.spotify.com/track/4Is28gBWQYeGZkF2hecu2I) | [THOT SQUAD](https://open.spotify.com/artist/3tQfr3HUAPHG9roF9VN1gE) | [UNGOVERNABLE](https://open.spotify.com/album/6TT2IJjeusS2mdoRk9SINh) | 2:38 | 2027-01-01 |  |
 | [Unh Unh](https://open.spotify.com/track/6NBGEI2cU71eT8wM98bF2d) | [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG) | [Anyways, Life’s Great…](https://open.spotify.com/album/1kLWQJYzHP0kX6peGevMkC) | 2:49 | 2022-11-11 | 2022-11-19 |
 | [UNHEALTHY \(feat\. Shania Twain\)](https://open.spotify.com/track/2doTn2LWTKN1Z0lZJG2WQw) | [Anne\-Marie](https://open.spotify.com/artist/1zNqDE7qDGCsyzJwohVaoX), [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [UNHEALTHY \(feat\. Shania Twain\)](https://open.spotify.com/album/6QEbEpz7fWR5N3HoIiSHFo) | 2:29 | 2023-05-19 | 2023-05-27 |
 | [Unhinged](https://open.spotify.com/track/5hvyS23Ya468Sp4VeL48U5) | [Masego](https://open.spotify.com/artist/3ycxRkcZ67ALN3GQJ57Vig) | [Unhinged](https://open.spotify.com/album/3NQxrzLOQvUi82RbGIMgIA) | 3:04 | 2025-10-17 | 2025-10-25 |
@@ -36373,6 +36375,7 @@
 | [Without You](https://open.spotify.com/track/5s8sOdSoJFcahdaqPjAsD1) | [Aodhán King](https://open.spotify.com/artist/2EpEo5cgrVpjbLIVlwyyQf) | [Without You & Pray You Never Leave](https://open.spotify.com/album/6wwnMCgf9B8Y3DxqKONZsi) | 3:47 | 2024-09-06 | 2024-09-14 |
 | [Without You](https://open.spotify.com/track/0EDJIsRjaFxyfYfI8blQnB) | [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i) | [Without You](https://open.spotify.com/album/5rgrEeyvQn0yAVYWjPFhfv) | 2:57 | 2024-03-08 | 2024-03-16 |
 | [Without You](https://open.spotify.com/track/7Ksw8nf3U4g8rcJOoFkxaT) | [I\. JORDAN](https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4), [ASHWARYA](https://open.spotify.com/artist/4meOm0fRIyy8gmJ9QVpGpk) | [Without You](https://open.spotify.com/album/5PlzsOCOn76AF8NnmjScU8) | 3:55 | 2025-09-05 | 2025-09-13 |
+| [Without You](https://open.spotify.com/track/3LxPQ0nNbw4zFXUVs6bprs) | [Isla Vista Worship](https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB), [Aaron Cottman](https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2) | [Without You](https://open.spotify.com/album/0XK9E9dhwLBVFxE4RMf8N9) | 4:21 | 2027-01-01 |  |
 | [Without You](https://open.spotify.com/track/34slXA5D75T5S0dwYYRd4J) | [Luke Combs](https://open.spotify.com/artist/718COspgdWOnwOFpJHRZHS), [Amanda Shires](https://open.spotify.com/artist/5yN0nwLpUCaZ2gr67bndCN) | [Without You](https://open.spotify.com/album/3uGsdBLGyKfbP3OXzDL48Y) | 3:44 | 2020-09-18 | 2020-09-25 |
 | [Without You](https://open.spotify.com/track/2isk4ahMzyfi3qaZBcNWZ8) | [NEFFEX](https://open.spotify.com/artist/3z97WMRi731dCvKklIf2X6) | [Q203](https://open.spotify.com/album/6tRs3PyzKPot7gLsNPTvAz) | 3:10 | 2019-10-22\* | 2019-10-25 |
 | [Without You](https://open.spotify.com/track/2SPxgEush9C8GS5RqgXdqi) | [Perfume Genius](https://open.spotify.com/artist/2ueoLVCXQ948OfhVvAy3Nn) | [Set My Heart On Fire Immediately](https://open.spotify.com/album/6daEdTBi1hyFQgmsnR7oRr) | 2:35 | 2020-05-15 | 2020-05-22 |

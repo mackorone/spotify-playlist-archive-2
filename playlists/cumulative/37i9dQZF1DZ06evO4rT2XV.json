@@ -5,6 +5,132 @@
   "tracks": [
     {
       "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230040,
+      "name": "3 Gnossiennes: No. 1",
+      "url": "https://open.spotify.com/track/06gjEz0APAuBIAsXg4mjg6"
+    },
+    {
+      "album": {
+        "name": "Erik Satie: The Complete Solo Piano Music",
+        "url": "https://open.spotify.com/album/2j9bJ924xvtumGl4vsS5r4"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Pascal Rog\u00e9",
+          "url": "https://open.spotify.com/artist/5X5cGjYEmKnuihYXEePQcs"
+        },
+        {
+          "name": "Jean-Philippe Collard",
+          "url": "https://open.spotify.com/artist/3bLTVhgwYcsH54wmhf31Nd"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203226,
+      "name": "3 Morceaux en forme de poire: No. 1, Mani\u00e8re de commencement",
+      "url": "https://open.spotify.com/track/4JWahu8mLBaapOganH9EAq"
+    },
+    {
+      "album": {
+        "name": "Erik Satie: The Complete Solo Piano Music",
+        "url": "https://open.spotify.com/album/2j9bJ924xvtumGl4vsS5r4"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Pascal Rog\u00e9",
+          "url": "https://open.spotify.com/artist/5X5cGjYEmKnuihYXEePQcs"
+        },
+        {
+          "name": "Jean-Philippe Collard",
+          "url": "https://open.spotify.com/artist/3bLTVhgwYcsH54wmhf31Nd"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 79293,
+      "name": "3 Morceaux en forme de poire: No. 3, Morceau I. Lentement",
+      "url": "https://open.spotify.com/track/7mRT0BHsSuTPbctkNqXbCw"
+    },
+    {
+      "album": {
+        "name": "Erik Satie: The Complete Solo Piano Music",
+        "url": "https://open.spotify.com/album/2j9bJ924xvtumGl4vsS5r4"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Pascal Rog\u00e9",
+          "url": "https://open.spotify.com/artist/5X5cGjYEmKnuihYXEePQcs"
+        },
+        {
+          "name": "Jean-Philippe Collard",
+          "url": "https://open.spotify.com/artist/3bLTVhgwYcsH54wmhf31Nd"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 58480,
+      "name": "3 Petites pi\u00e8ces mont\u00e9es: No. 2, Marche de Cocagne (D\u00e9marche)",
+      "url": "https://open.spotify.com/track/2GMwLxwujdcZZhBx9ygnSf"
+    },
+    {
+      "album": {
+        "name": "Erik Satie: The Complete Solo Piano Music",
+        "url": "https://open.spotify.com/album/2j9bJ924xvtumGl4vsS5r4"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Pascal Rog\u00e9",
+          "url": "https://open.spotify.com/artist/5X5cGjYEmKnuihYXEePQcs"
+        },
+        {
+          "name": "Jean-Philippe Collard",
+          "url": "https://open.spotify.com/artist/3bLTVhgwYcsH54wmhf31Nd"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 95480,
+      "name": "3 Petites pi\u00e8ces mont\u00e9es: No. 3, Jeux de Gargantua (Coin de Polka)",
+      "url": "https://open.spotify.com/track/3KVOKJvgCyHPP3FCYRsGAH"
+    },
+    {
+      "album": {
         "name": "Piano Zen - Tchaikovsky, Scriabin, Stravinsky",
         "url": "https://open.spotify.com/album/6Y0wCkSsQACfy6ZoixPomA"
       },
@@ -20,10 +146,58 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 62280,
       "name": "5 Easy Pieces for Piano Duet: 1. Andante",
       "url": "https://open.spotify.com/track/4qA6Z0XySIBz5EBmzdG1aL"
+    },
+    {
+      "album": {
+        "name": "Stravinsky: Concerto For 2 Pianos; 3 Movements From Petrushka; 5 Easy Pieces; 3 Easy Pieces",
+        "url": "https://open.spotify.com/album/6IOg6vsKZbt0B61ndLfNGr"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 68666,
+      "name": "5 Easy Pieces for Piano Duet: 1. Andante",
+      "url": "https://open.spotify.com/track/4M44F44cFOp3n3HJ0Xzdp5"
+    },
+    {
+      "album": {
+        "name": "Satie Piano",
+        "url": "https://open.spotify.com/album/0pgOF4qLCx3tlQgR4BAPJ3"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 98480,
+      "name": "6 Gnossiennes: No. 6",
+      "url": "https://open.spotify.com/track/4bGyQK4TE2UKH4gHHAVEQr"
     },
     {
       "album": {
@@ -42,10 +216,36 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 132373,
       "name": "6 \u00c9pigraphes antiques, L.131: 1. Pour invoquer Pan, dieu du vent d'\u00e9t\u00e9",
       "url": "https://open.spotify.com/track/2gvq7EbtNaDRtHqYyMLxCn"
+    },
+    {
+      "album": {
+        "name": "en blanc et noir - The Debussy Album",
+        "url": "https://open.spotify.com/album/4AwTi59RNtYRTbFwU7nXrI"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142000,
+      "name": "6 \u00c9pigraphes antiques, L.131: 1. Pour invoquer Pan, dieu du vent d'\u00e9t\u00e9",
+      "url": "https://open.spotify.com/track/005XOSuqULDjKpa7d998H2"
     },
     {
       "album": {
@@ -64,13 +264,39 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 240400,
       "name": "6 \u00c9pigraphes antiques, L.131: 2. Pour un tombeau sans nom",
       "url": "https://open.spotify.com/track/4x7SJ0cDgiGJA6n8UPFhls"
     },
     {
       "album": {
+        "name": "Invocations",
+        "url": "https://open.spotify.com/album/45yeNL0TrBtYcjTFqpvXBa"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240400,
+      "name": "6 \u00c9pigraphes antiques, L.131: 2. Pour un tombeau sans nom",
+      "url": "https://open.spotify.com/track/52bxCvzrsYH3XfjHGWEGSu"
+    },
+    {
+      "album": {
         "name": "'Deux': French Duets",
         "url": "https://open.spotify.com/album/6LujMEQ47KtlXWVkrBskEc"
       },
@@ -86,13 +312,39 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 141093,
       "name": "6 \u00c9pigraphes antiques, L.131: 3. Pour que la nuit soit propice",
       "url": "https://open.spotify.com/track/4WzKJeostuEFwlEMt4qrjp"
     },
     {
       "album": {
+        "name": "\"Deux\" - French Duets",
+        "url": "https://open.spotify.com/album/4jB2veQxFIjb7ASz3jy3Ic"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141093,
+      "name": "6 \u00c9pigraphes antiques, L.131: 3. Pour que la nuit soit propice",
+      "url": "https://open.spotify.com/track/2NZUIkeqaYRTpxDWrXyDHK"
+    },
+    {
+      "album": {
         "name": "'Deux': French Duets",
         "url": "https://open.spotify.com/album/6LujMEQ47KtlXWVkrBskEc"
       },
@@ -108,15 +360,15 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 144866,
       "name": "6 \u00c9pigraphes antiques, L.131: 4. Pour la danseuse aux crotales",
       "url": "https://open.spotify.com/track/06p9QqL0naNvHfc0JlZxB7"
     },
     {
       "album": {
-        "name": "'Deux': French Duets",
-        "url": "https://open.spotify.com/album/6LujMEQ47KtlXWVkrBskEc"
+        "name": "Debussy Piano",
+        "url": "https://open.spotify.com/album/2hrwC5RRxIOCi4dWbE8bVv"
       },
       "artists": [
         {
@@ -124,16 +376,20 @@
           "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
         },
         {
-          "name": "Katia & Marielle Lab\u00e8que",
-          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
         }
       ],
-      "date_added": "2026-06-13",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 178120,
-      "name": "6 \u00c9pigraphes antiques, L.131: 5. Pour l'Egyptienne",
-      "url": "https://open.spotify.com/track/0GJ7u3fhop5jP9aLZUhDUx"
+      "duration_ms": 144866,
+      "name": "6 \u00c9pigraphes antiques, L.131: 4. Pour la danseuse aux crotales",
+      "url": "https://open.spotify.com/track/2KLunp00a10X3QJ9GcxSs0"
     },
     {
       "album": {
@@ -152,10 +408,84 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 178120,
+      "name": "6 \u00c9pigraphes antiques, L.131: 5. Pour l'Egyptienne",
+      "url": "https://open.spotify.com/track/0GJ7u3fhop5jP9aLZUhDUx"
+    },
+    {
+      "album": {
+        "name": "Debussy Piano",
+        "url": "https://open.spotify.com/album/2hrwC5RRxIOCi4dWbE8bVv"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 178120,
+      "name": "6 \u00c9pigraphes antiques, L.131: 5. Pour l'Egyptienne",
+      "url": "https://open.spotify.com/track/1iX6GcoHNqodU0sowFLNmS"
+    },
+    {
+      "album": {
+        "name": "'Deux': French Duets",
+        "url": "https://open.spotify.com/album/6LujMEQ47KtlXWVkrBskEc"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia & Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+        }
+      ],
+      "date_added": "2026-06-13",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 142653,
       "name": "6 \u00c9pigraphes antiques, L.131: 6. Pour remercier la pluie au matin",
       "url": "https://open.spotify.com/track/3TFXXzHoAFDV2BfcYa2pIz"
+    },
+    {
+      "album": {
+        "name": "\"Deux\" - French Duets",
+        "url": "https://open.spotify.com/album/4jB2veQxFIjb7ASz3jy3Ic"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142653,
+      "name": "6 \u00c9pigraphes antiques, L.131: 6. Pour remercier la pluie au matin",
+      "url": "https://open.spotify.com/track/72cMVkkc91fTeYIeouW8Ue"
     },
     {
       "album": {
@@ -192,10 +522,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 130542,
       "name": "Avril 14",
       "url": "https://open.spotify.com/track/2NLkCjVcQsxEGKS3aNJHfN"
+    },
+    {
+      "album": {
+        "name": "Minimalist Dream House",
+        "url": "https://open.spotify.com/album/6lqauMvwLe98n5BlPVo5AY"
+      },
+      "artists": [
+        {
+          "name": "Richard James",
+          "url": "https://open.spotify.com/artist/3tLAo2h1FKZl4VSW6NkzYq"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130542,
+      "name": "Avril 14",
+      "url": "https://open.spotify.com/track/21TjqAMXKFL1AHccaI7OQr"
     },
     {
       "album": {
@@ -352,7 +708,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 362280,
       "name": "Concerto pour 2 pianos solo: 1. Con moto",
       "url": "https://open.spotify.com/track/0sw3pWr90aBoR6bEBb3Kj1"
@@ -360,7 +716,7 @@
     {
       "album": {
         "name": "Sisters",
-        "url": "https://open.spotify.com/album/17lELLYOvxjy8CM6TjJxJb"
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
       },
       "artists": [
         {
@@ -368,16 +724,20 @@
           "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
         },
         {
-          "name": "Katia & Marielle Lab\u00e8que",
-          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
         }
       ],
-      "date_added": "2026-09-16",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 67880,
-      "name": "Concerto pour 2 pianos solo: 3. Quattro Variazioni. Variation I",
-      "url": "https://open.spotify.com/track/0kJQP54pkZfuI9QKs2GuXA"
+      "duration_ms": 362280,
+      "name": "Concerto pour 2 pianos solo: 1. Con moto",
+      "url": "https://open.spotify.com/track/2eeQS0FuwQVEdQzS8SZZgi"
     },
     {
       "album": {
@@ -396,10 +756,84 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 67880,
+      "name": "Concerto pour 2 pianos solo: 3. Quattro Variazioni. Variation I",
+      "url": "https://open.spotify.com/track/0kJQP54pkZfuI9QKs2GuXA"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 67880,
+      "name": "Concerto pour 2 pianos solo: 3. Quattro Variazioni. Variation I",
+      "url": "https://open.spotify.com/track/3UtD2aDdd9na9JrMtEEF1o"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/17lELLYOvxjy8CM6TjJxJb"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia & Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+        }
+      ],
+      "date_added": "2026-09-16",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 47120,
       "name": "Concerto pour 2 pianos solo: 4. Quattro Variazioni. Variation II",
       "url": "https://open.spotify.com/track/1492vV8uTGCZZpgHYXiE79"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 47120,
+      "name": "Concerto pour 2 pianos solo: 4. Quattro Variazioni. Variation II",
+      "url": "https://open.spotify.com/track/5RIwHYFy5zyf9K8Qr39PQs"
     },
     {
       "album": {
@@ -418,10 +852,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 76760,
       "name": "Concerto pour 2 pianos solo: 7. Pr\u00e9lude",
       "url": "https://open.spotify.com/track/1BXV2y6YImlM8JGmlnRrHt"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76760,
+      "name": "Concerto pour 2 pianos solo: 7. Pr\u00e9lude",
+      "url": "https://open.spotify.com/track/6ygyhukmI2AO6bdIqVhMgB"
     },
     {
       "album": {
@@ -506,10 +966,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 264586,
       "name": "En blanc et noir, L.134: 1. Avec emportement",
       "url": "https://open.spotify.com/track/3mdIw4kS2KUbEbiIjngd3v"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264586,
+      "name": "En blanc et noir, L.134: 1. Avec emportement",
+      "url": "https://open.spotify.com/track/5u3QOix1Kzg298pvHOc1AK"
     },
     {
       "album": {
@@ -528,10 +1014,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 408413,
       "name": "En blanc et noir, L.134: 2. Lent. Sombre",
       "url": "https://open.spotify.com/track/5QhIIZHq2sQ5myuFZg0IrG"
+    },
+    {
+      "album": {
+        "name": "en blanc et noir - The Debussy Album",
+        "url": "https://open.spotify.com/album/4AwTi59RNtYRTbFwU7nXrI"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 400000,
+      "name": "En blanc et noir, L.134: 2. Lent. Sombre",
+      "url": "https://open.spotify.com/track/17K9iMmcqfOi2CRikT8gsv"
     },
     {
       "album": {
@@ -572,10 +1084,36 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 305226,
       "name": "Fantasy in F minor, D. 940 (Op.103) for piano duet: 1. Allegro molto moderato",
       "url": "https://open.spotify.com/track/1hr9L7FOEvbDNJMdsiWGRi"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Franz Schubert",
+          "url": "https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305226,
+      "name": "Fantasy in F minor, D. 940 (Op.103) for piano duet: 1. Allegro molto moderato",
+      "url": "https://open.spotify.com/track/2bfAiuNQYtMqhaPSi5r81z"
     },
     {
       "album": {
@@ -594,10 +1132,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 385253,
       "name": "Fantasy in F minor, D. 940 (Op.103) for piano duet: 3. Allegro vivace",
       "url": "https://open.spotify.com/track/3T18PFp9FaLNkW3M2Mvg8l"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Franz Schubert",
+          "url": "https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 385253,
+      "name": "Fantasy in F minor, D. 940 (Op.103) for piano duet: 3. Allegro vivace",
+      "url": "https://open.spotify.com/track/1kdsGJN9hc8WA3JL9dZcor"
     },
     {
       "album": {
@@ -624,10 +1188,44 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 366391,
       "name": "Gameland",
       "url": "https://open.spotify.com/track/0hgks30iXkIyju4sGXtCh7"
+    },
+    {
+      "album": {
+        "name": "Minimalist Dream House",
+        "url": "https://open.spotify.com/album/6lqauMvwLe98n5BlPVo5AY"
+      },
+      "artists": [
+        {
+          "name": "David Chalmin",
+          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        },
+        {
+          "name": "Rapha\u00ebl Seguinier",
+          "url": "https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy"
+        },
+        {
+          "name": "Nicola Tescari",
+          "url": "https://open.spotify.com/artist/0c3LvuiTNcaDYbkaVFwLSW"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 366391,
+      "name": "Gameland",
+      "url": "https://open.spotify.com/track/0BinZvQ9AKJEsxgIjIOsT7"
     },
     {
       "album": {
@@ -642,7 +1240,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 230000,
       "name": "Gnossienne n\u00b0 1",
       "url": "https://open.spotify.com/track/1X4P2r2UKT5HvruA8NkYNz"
@@ -660,7 +1258,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 98440,
       "name": "Gnossienne n\u00b0 6",
       "url": "https://open.spotify.com/track/0OdA7VEnKhxRKlNGXS0D2r"
@@ -704,10 +1302,40 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 176173,
       "name": "Int\u00e9ntalo Encontrar",
       "url": "https://open.spotify.com/track/2fHvq1WZYX9NCe9YtFiF3n"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Luis Mont\u00f3n",
+          "url": "https://open.spotify.com/artist/1oioXBS3TyOjlS0cG3WG91"
+        },
+        {
+          "name": "Mayte Martin",
+          "url": "https://open.spotify.com/artist/3sDu0EmS1aAWSsRwn1ZcQd"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176173,
+      "name": "Int\u00e9ntalo Encontrar",
+      "url": "https://open.spotify.com/track/0WgzUOZrop3X1n5CTIc7fo"
     },
     {
       "album": {
@@ -726,10 +1354,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 165360,
       "name": "Jeux d'enfants, Op. 22 - 12 pieces for Piano duet: 11. Petit mari, petite femme",
       "url": "https://open.spotify.com/track/09TXUMPzCKRiED1TFLyCfu"
+    },
+    {
+      "album": {
+        "name": "Bizet: An Introduction",
+        "url": "https://open.spotify.com/album/4OEs4IqZqecSRGEklgxQWi"
+      },
+      "artists": [
+        {
+          "name": "Georges Bizet",
+          "url": "https://open.spotify.com/artist/2D7RkvtKKb6E5UmbjQM1Jd"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165360,
+      "name": "Jeux d'enfants, Op. 22 - 12 pieces for Piano duet: 11. Petit mari, petite femme",
+      "url": "https://open.spotify.com/track/1uWCODPSlktVUF7DQqJQci"
     },
     {
       "album": {
@@ -744,7 +1398,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 34960,
       "name": "La Balan\u00e7oire",
       "url": "https://open.spotify.com/track/0sMVmDkRN74UeMU7xzjmOr"
@@ -820,7 +1474,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 36626,
       "name": "Le Water-Chute",
       "url": "https://open.spotify.com/track/0rg9jqB6p5XBqas1EaN2Ez"
@@ -1077,6 +1731,32 @@
     },
     {
       "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Maurice Ravel",
+          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 392000,
+      "name": "Pavane pour une infante d\u00e9funte, M.19 (Transcr. for Piano duet)",
+      "url": "https://open.spotify.com/track/5qx7Sa4Ux79Pmh25hcOW6g"
+    },
+    {
+      "album": {
         "name": "Piano Meditation - Debussy, Ravel, Satie",
         "url": "https://open.spotify.com/album/0316bf5urlwuprBFXSri6p"
       },
@@ -1092,7 +1772,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 392000,
       "name": "Pavane pour une infante d\u00e9funte, M.19 - Transcr. for Piano Four-Hands: Pavane pour une infante d\u00e9funte, M.19",
       "url": "https://open.spotify.com/track/4PTf2rkZZsj4yOEYLP4IAp"
@@ -1177,6 +1857,32 @@
     },
     {
       "album": {
+        "name": "Satie Gymnopedies and More",
+        "url": "https://open.spotify.com/album/7miNls37UZ5pwQAodjAAka"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157040,
+      "name": "Satie: Trois morceaux en forme de poire: En plus",
+      "url": "https://open.spotify.com/track/5a5lHqFswQ8YkfwEOnQXvv"
+    },
+    {
+      "album": {
         "name": "Sisters",
         "url": "https://open.spotify.com/album/17lELLYOvxjy8CM6TjJxJb"
       },
@@ -1196,10 +1902,84 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 147160,
       "name": "Siete canciones populares espa\u00f1olas: 5. Nana",
       "url": "https://open.spotify.com/track/0yTxcuNkyQokoYSWtPL6ys"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Manuel de Falla",
+          "url": "https://open.spotify.com/artist/5BcbyYRgvvhfVGmCJSjHlT"
+        },
+        {
+          "name": "Mayte Martin",
+          "url": "https://open.spotify.com/artist/3sDu0EmS1aAWSsRwn1ZcQd"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147160,
+      "name": "Siete canciones populares espa\u00f1olas: 5. Nana",
+      "url": "https://open.spotify.com/track/5cQIBP7BySxqcmlaUPPE5g"
+    },
+    {
+      "album": {
+        "name": "Satie Piano",
+        "url": "https://open.spotify.com/album/0pgOF4qLCx3tlQgR4BAPJ3"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 35000,
+      "name": "Sports et Divertissements: La balan\u00e7oire",
+      "url": "https://open.spotify.com/track/0Zara6IKrhoulLtY8bCbtB"
+    },
+    {
+      "album": {
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 36613,
+      "name": "Sports et Divertissements: Le water-chute",
+      "url": "https://open.spotify.com/track/1IcXyiz6W0JwZ5nnJ8xat4"
     },
     {
       "album": {
@@ -1230,6 +2010,36 @@
     {
       "album": {
         "name": "Love Stories",
+        "url": "https://open.spotify.com/album/7AsayXIHzU8rhJeJEtVtI7"
+      },
+      "artists": [
+        {
+          "name": "David Chalmin",
+          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        },
+        {
+          "name": "Rapha\u00ebl Seguinier",
+          "url": "https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116253,
+      "name": "Star-Cross'd Lovers: Act I: Star-Cross'd Lovers",
+      "url": "https://open.spotify.com/track/6eHgweVhg4FBd0msyQj0uG"
+    },
+    {
+      "album": {
+        "name": "Love Stories",
         "url": "https://open.spotify.com/album/6ATtDU7yIgqeYBmOpMl2bb"
       },
       "artists": [
@@ -1248,7 +2058,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 116253,
       "name": "Star-Cross'd Lovers: Act I: Star-Cross'd Lovers",
       "url": "https://open.spotify.com/track/0VY2FCyUvqAdO28kAGPr8v"
@@ -1282,28 +2092,32 @@
     {
       "album": {
         "name": "Love Stories",
-        "url": "https://open.spotify.com/album/6ATtDU7yIgqeYBmOpMl2bb"
+        "url": "https://open.spotify.com/album/7AsayXIHzU8rhJeJEtVtI7"
       },
       "artists": [
         {
-          "name": "Katia & Marielle Lab\u00e8que",
-          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+          "name": "David Chalmin",
+          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
         },
         {
           "name": "Rapha\u00ebl Seguinier",
           "url": "https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy"
-        },
-        {
-          "name": "David Chalmin",
-          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
         }
       ],
-      "date_added": "2026-09-16",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 204026,
       "name": "Star-Cross'd Lovers: Act I: The Party",
-      "url": "https://open.spotify.com/track/1hFhplytZnI9IwNUUpFEOh"
+      "url": "https://open.spotify.com/track/0jvO6eNikQUGAuZowuzS91"
     },
     {
       "album": {
@@ -1326,7 +2140,63 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 204026,
+      "name": "Star-Cross'd Lovers: Act I: The Party",
+      "url": "https://open.spotify.com/track/1hFhplytZnI9IwNUUpFEOh"
+    },
+    {
+      "album": {
+        "name": "Love Stories",
+        "url": "https://open.spotify.com/album/7AsayXIHzU8rhJeJEtVtI7"
+      },
+      "artists": [
+        {
+          "name": "David Chalmin",
+          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        },
+        {
+          "name": "Rapha\u00ebl Seguinier",
+          "url": "https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 83440,
+      "name": "Star-Cross'd Lovers: Act III: Mercutio's Death",
+      "url": "https://open.spotify.com/track/5rpNTUW3JDprRN8VOnD2a0"
+    },
+    {
+      "album": {
+        "name": "Love Stories",
+        "url": "https://open.spotify.com/album/6ATtDU7yIgqeYBmOpMl2bb"
+      },
+      "artists": [
+        {
+          "name": "Katia & Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+        },
+        {
+          "name": "Rapha\u00ebl Seguinier",
+          "url": "https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy"
+        },
+        {
+          "name": "David Chalmin",
+          "url": "https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT"
+        }
+      ],
+      "date_added": "2026-09-16",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 83440,
       "name": "Star-Cross'd Lovers: Act III: Mercutio's Death",
       "url": "https://open.spotify.com/track/1rVNt8SZHzTMrr2QXXytJu"
@@ -1452,10 +2322,36 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 264973,
       "name": "Swan Lake, Op. 20, TH.12 - Arr. for piano duet: Russian dance",
       "url": "https://open.spotify.com/track/2JX2Jkpv8IlkzhVIt9UZOB"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264973,
+      "name": "Swan Lake, Op. 20, TH.12 - Arr. for piano duet: Russian dance",
+      "url": "https://open.spotify.com/track/2kNkEgYmtuGH9VycHHtuKn"
     },
     {
       "album": {
@@ -1496,10 +2392,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 103880,
       "name": "Three Easy Pieces (for Piano Four-Hands): II. Waltz",
       "url": "https://open.spotify.com/track/1S399IwUjFfAnQ5Pj150cv"
+    },
+    {
+      "album": {
+        "name": "Sisters",
+        "url": "https://open.spotify.com/album/16p8FEFp8sj9nxBjYfoaxb"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113613,
+      "name": "Three Easy Pieces (for Piano Four-Hands): II. Waltz",
+      "url": "https://open.spotify.com/track/4uFrBZZQklxFVvVNNyd2Oy"
     },
     {
       "album": {
@@ -1518,7 +2440,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 157040,
       "name": "Trois morceaux en forme de poire: En plus",
       "url": "https://open.spotify.com/track/4iusuwMI9i5qctl0jwH98G"
@@ -1540,7 +2462,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 214733,
       "name": "Trois morceaux en forme de poire: Mani\u00e8re de commencement",
       "url": "https://open.spotify.com/track/6oRFhce9pq43Li2xy0KvmA"
@@ -1562,7 +2484,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 73866,
       "name": "Trois morceaux en forme de poire: No.1 - Lentement",
       "url": "https://open.spotify.com/track/1xetkj1yTIoeHhca20uAyu"
@@ -1584,13 +2506,39 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 136573,
       "name": "Trois morceaux en forme de poire: No.2 - Enlev\u00e9",
       "url": "https://open.spotify.com/track/3LnVLotiBRBe4Qgx1DLD8J"
     },
     {
       "album": {
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136573,
+      "name": "Trois morceaux en forme de poire: No.2 - Enlev\u00e9",
+      "url": "https://open.spotify.com/track/3cJBu8Cu9bWx5Uaw8zMRwt"
+    },
+    {
+      "album": {
         "name": "Satie Autumnal Study Vibes",
         "url": "https://open.spotify.com/album/0ISuPqfiWZvrGm6SeFwXSq"
       },
@@ -1606,15 +2554,15 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 172200,
       "name": "Trois morceaux en forme de poire: No.3 - Brutal",
       "url": "https://open.spotify.com/track/6c7udTupLNql3nYjOOfn0m"
     },
     {
       "album": {
-        "name": "Satie Autumnal Study Vibes",
-        "url": "https://open.spotify.com/album/0ISuPqfiWZvrGm6SeFwXSq"
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
       },
       "artists": [
         {
@@ -1622,16 +2570,20 @@
           "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
         },
         {
-          "name": "Katia & Marielle Lab\u00e8que",
-          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
         }
       ],
-      "date_added": "2026-06-13",
+      "date_added": "2027-01-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 47226,
-      "name": "Trois morceaux en forme de poire: Prolongation du m\u00eame. Au pas",
-      "url": "https://open.spotify.com/track/2DV9BWfp1uIBCF1Oow1i5v"
+      "duration_ms": 172200,
+      "name": "Trois morceaux en forme de poire: No.3 - Brutal",
+      "url": "https://open.spotify.com/track/5fxGX7IuUwh2G4SCDIf4Pb"
     },
     {
       "album": {
@@ -1650,10 +2602,84 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
+      "duration_ms": 47226,
+      "name": "Trois morceaux en forme de poire: Prolongation du m\u00eame. Au pas",
+      "url": "https://open.spotify.com/track/2DV9BWfp1uIBCF1Oow1i5v"
+    },
+    {
+      "album": {
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 47226,
+      "name": "Trois morceaux en forme de poire: Prolongation du m\u00eame. Au pas",
+      "url": "https://open.spotify.com/track/5hLL3BEqGIxoiaAcyp3Kgb"
+    },
+    {
+      "album": {
+        "name": "Satie Autumnal Study Vibes",
+        "url": "https://open.spotify.com/album/0ISuPqfiWZvrGm6SeFwXSq"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia & Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2"
+        }
+      ],
+      "date_added": "2026-06-13",
+      "date_added_asterisk": false,
+      "date_removed": "2027-01-02",
       "duration_ms": 73200,
       "name": "Trois morceaux en forme de poire: Redite",
       "url": "https://open.spotify.com/track/44xiviLIZPLZCO5LBHcwvY"
+    },
+    {
+      "album": {
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 73200,
+      "name": "Trois morceaux en forme de poire: Redite",
+      "url": "https://open.spotify.com/track/2ZPcMJO4B5G6hXPGOY7egm"
     },
     {
       "album": {
@@ -1672,10 +2698,36 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 73346,
       "name": "Trois Petites Pi\u00e8ces mont\u00e9es: 1. De l'enfance de Pantagruel (R\u00eaverie)",
       "url": "https://open.spotify.com/track/4bxS8Ozv6gUt9usO1Sf3Ww"
+    },
+    {
+      "album": {
+        "name": "Masters - Satie",
+        "url": "https://open.spotify.com/album/3JQKLCIW0iyX3AR8mp8c5g"
+      },
+      "artists": [
+        {
+          "name": "Erik Satie",
+          "url": "https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK"
+        },
+        {
+          "name": "Katia Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL"
+        },
+        {
+          "name": "Marielle Lab\u00e8que",
+          "url": "https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 73346,
+      "name": "Trois Petites Pi\u00e8ces mont\u00e9es: 1. De l'enfance de Pantagruel (R\u00eaverie)",
+      "url": "https://open.spotify.com/track/6yoNNDg580RBJnxHSmbZHO"
     },
     {
       "album": {
@@ -1694,7 +2746,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 58120,
       "name": "Trois Petites Pi\u00e8ces mont\u00e9es: 2. Marche de Cocagne (D\u00e9marche)",
       "url": "https://open.spotify.com/track/3eKpbH90xbtxTbGDV6irze"
@@ -1716,7 +2768,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 105120,
       "name": "Trois Petites Pi\u00e8ces mont\u00e9es: 3. Jeux de Gargantua (Coin de Polka)",
       "url": "https://open.spotify.com/track/4cp4Gab0ZN70uc0DbsPa1r"

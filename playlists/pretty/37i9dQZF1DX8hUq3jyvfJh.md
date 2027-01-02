@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 195,965 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 195,960 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,8 +28,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 18 | [PRÓLOGO \(Levando O Sol Comigo\)](https://open.spotify.com/track/6gp2F6jcBdNllpl5yE7kn9) | [NandaTsunami](https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk), [Supernova Ent](https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw) | [PRÓLOGO \(Levando O Sol Comigo\)](https://open.spotify.com/album/4By2pwKdLSDPNyoEbrAcX5) | 2:12 |
 | 19 | [Saí para ver o mar](https://open.spotify.com/track/3IFWQxX0TlPCKlyju1kAHB) | [Marina Sena](https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L), [Rachel Reis](https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR) | [Saí para ver o mar](https://open.spotify.com/album/2eHFDRyLAzE0XvfFniWO5O) | 3:11 |
 | 20 | [Circo \- Ao Vivo](https://open.spotify.com/track/6vAktd1q4mCewhxKRlCSla) | [Paula Fernandes](https://open.spotify.com/artist/1nca3OA1kKCpP6aPJcBL92), [Simone Mendes](https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3) | [Circo \(Ao Vivo\)](https://open.spotify.com/album/7B5Tyl9g7Z3J00ptBEetSk) | 2:50 |
-| 21 | [BH](https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [assumo os riscos](https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5) | 2:37 |
-| 22 | [Carta Branca / Três Palavras / Nem Pensar \- Ao Vivo](https://open.spotify.com/track/3ogXYZ71jgO9hxfhIkfkDp) | [Thais Macedo](https://open.spotify.com/artist/6UwezAoo5IVh7Ned3j5eVP) | [Do Meu Jeito \(Ao Vivo\)](https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM) | 5:02 |
+| 21 | [Carta Branca / Três Palavras / Nem Pensar \- Ao Vivo](https://open.spotify.com/track/3ogXYZ71jgO9hxfhIkfkDp) | [Thais Macedo](https://open.spotify.com/artist/6UwezAoo5IVh7Ned3j5eVP) | [Do Meu Jeito \(Ao Vivo\)](https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM) | 5:02 |
+| 22 | [BH](https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [assumo os riscos](https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5) | 2:37 |
 | 23 | [Nunca \- Ao Vivo](https://open.spotify.com/track/1VS0p774MhhcDUdNqrqVUI) | [Duda Bertelli](https://open.spotify.com/artist/0Zuy8Df6xyPDVxstUOsHQO), [Mariana Fagundes](https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox) | [Nunca \(Ao Vivo\)](https://open.spotify.com/album/1Hu9FD0vAoKNhlCifNYl3S) | 2:22 |
 | 24 | [CARNAVAL](https://open.spotify.com/track/3CaW1cyS7f9PC8Bf0XCpZ6) | [Marina Sena](https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L) | [Coisas Naturais](https://open.spotify.com/album/2PRDU8Oeb9f0lpgSjbaJXE) | 1:13 |
 | 25 | [Só Elas \(feat\. Klessinha, Fernanda e Amanda, Gabi & Rapha & Filtr Music Brasil\) \- Ao Vivo](https://open.spotify.com/track/0OphSZmgHVpdXHVr9No13U) | [Yasmin Santos](https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz), [Raphaela Santos](https://open.spotify.com/artist/1xUYzPQi0zdezdLkEjuqQH), [Fiorella](https://open.spotify.com/artist/6cX9Qyl1Ug5lli2y2yBm52), [Reddy](https://open.spotify.com/artist/7nOz5jOgDguue2Zbr7W603), [Klessinha](https://open.spotify.com/artist/6pNNbixzbEeQvi5jMaxugZ), [Fernanda e Amanda](https://open.spotify.com/artist/3l28N5cWmSQEXuhMvZNaW8), [Gabi & Rapha](https://open.spotify.com/artist/0wFCZHWqWZeqZGxnEPCaBD), [Filtr Music Brasil](https://open.spotify.com/artist/3HS6PhyJJP5YNb5OFw1E5Q) | [Só Elas \(feat\. Klessinha, Fernanda e Amanda, Gabi & Rapha & Filtr Music Brasil\) \[Ao Vivo\]](https://open.spotify.com/album/0yb9fMx7K43iNHL3wzXgNO) | 2:34 |

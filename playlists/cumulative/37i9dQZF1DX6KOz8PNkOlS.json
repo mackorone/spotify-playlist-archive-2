@@ -1256,7 +1256,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 338306,
       "name": "Decades",
       "url": "https://open.spotify.com/track/5pkvcaSw5hDvccOLQKma4c"
@@ -3724,6 +3724,24 @@
       "duration_ms": 192931,
       "name": "PAPO DE EDREDOM",
       "url": "https://open.spotify.com/track/5v3dDDH14tXlNkgcKxhplo"
+    },
+    {
+      "album": {
+        "name": "Miss Universe",
+        "url": "https://open.spotify.com/album/1kodX6YjT66DyInfVS6aGv"
+      },
+      "artists": [
+        {
+          "name": "Nil\u00fcfer Yanya",
+          "url": "https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA"
+        }
+      ],
+      "date_added": "2026-11-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238219,
+      "name": "Paradise",
+      "url": "https://open.spotify.com/track/02cgOcXNV1geVn6Paplsob"
     },
     {
       "album": {

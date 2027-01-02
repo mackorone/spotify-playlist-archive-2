@@ -4,7 +4,7 @@
 
 > New music by ARIA VEGA & Beéle, Clave Especial, Myke Towers and more.
 
-13,531 songs - 29 day 7 hr 0 min
+13,532 songs - 29 day 7 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -12866,6 +12866,7 @@
 | [VENTE CONMIGO](https://open.spotify.com/track/4zzyCocu8LZVqctOGSfVKz) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [VENTE CONMIGO](https://open.spotify.com/album/5SULZpveqjEFxoMoZjudDB) | 3:06 | 2023-08-04 | 2023-08-12 |
 | [Vente Pa Aca](https://open.spotify.com/track/080DuuIelsTw0XhJszJShf) | [PIERI](https://open.spotify.com/artist/6ieMOnAUmVIEjspgbWnqEX) | [Vente Pa Aca](https://open.spotify.com/album/0nhd9ZGStaMez6B6g9L4gJ) | 3:03 | 2022-04-08 | 2022-04-16 |
 | [venus & romeo](https://open.spotify.com/track/7xPYhm2jFGzO6dZBjlS58n) | [aLex vs aLex](https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM) | [venus & romeo](https://open.spotify.com/album/2nKTInQL5qoLf11ZXXBHnb) | 2:03 | 2026-05-01 | 2026-05-09 |
+| [VENÍ BB ;\)](https://open.spotify.com/track/76j5kyUlYaHC7tDCsHdBlQ) | [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg) | [VENÍ BB ;\)](https://open.spotify.com/album/33KNviDDB2oD8fSblVkIVH) | 2:16 | 2027-01-01 |  |
 | [Veo Luces](https://open.spotify.com/track/63wvx0oN5gandg86x2FSup) | [Pink Pablo](https://open.spotify.com/artist/6grKEGFYz5bqq0IQraQhsQ) | [Veo Luces](https://open.spotify.com/album/4fscuZRhvbb7O0qgPFODlf) | 3:26 | 2023-07-28 | 2023-08-05 |
 | [Veo Veo](https://open.spotify.com/track/6VmDwb3Uk7Vvzurp5FWDmt) | [Mola Mola](https://open.spotify.com/artist/0GvoilgXudnVgLkkxYCttN) | [Veo Veo](https://open.spotify.com/album/0sBeDMdIrwSIX942vmKL2X) | 2:58 | 2024-07-12 | 2024-07-19 |
 | [Veo Veo](https://open.spotify.com/track/7dm2eWzZsI3mW1oKgF21qV) | [Rapeton Approved](https://open.spotify.com/artist/2Tdsb1uIuHJrG5SllTLyCw), [Villano Antillano](https://open.spotify.com/artist/1pi7nGhOM7PTHR5YEgXVGq) | [Veo Veo](https://open.spotify.com/album/6axheBYNM1GRM1aMxZpDN0) | 2:53 | 2022-03-11 | 2022-03-18 |

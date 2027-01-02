@@ -1,12 +1,12 @@
 {
   "description": "\u65b0\u9032\u6c17\u92ed\u306e\u90a6\u30ed\u30c3\u30af\u30b5\u30a6\u30f3\u30c9\u3092\u3072\u3068\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002cover: \u306a\u304d\u3054\u3068",
-  "num_followers": 23517,
+  "num_followers": 23534,
   "original_name": "\u9752\u6625\u3068\u4e00\u77ac",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA1FBa5GocI/MmCCmJoip3/hn8Tv",
+  "snapshot_id": "AAAAAKguhKeO6bxldbiQwIKa9OWEUhr6",
   "tracks": [
     {
       "added_at": "2026-12-22 18:02:53",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u30d1\u30e9\u30ec\u30eb\u30ca\u30a4\u30c8",
-        "url": "https://open.spotify.com/album/7eLUFaFni4wNgQTnOSmU3I"
-      },
-      "artists": [
-        {
-          "name": "BILLY BOO",
-          "url": "https://open.spotify.com/artist/22RzKvEl3GXukiDDKub9Ey"
-        }
-      ],
-      "duration_ms": 261145,
-      "name": "\u30d1\u30e9\u30ec\u30eb\u30ca\u30a4\u30c8",
-      "url": "https://open.spotify.com/track/3sUupr1kIWVUtNOgjIAFhg"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u307e\u3070\u305f\u304d",
         "url": "https://open.spotify.com/album/3NuPaqQCc8bkmGe4IsvKfC"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 196900,
       "name": "\u307e\u3070\u305f\u304d",
       "url": "https://open.spotify.com/track/7C8ZmYeJN1UfmgrOiXD31c"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u30d1\u30e9\u30ec\u30eb\u30ca\u30a4\u30c8",
+        "url": "https://open.spotify.com/album/7eLUFaFni4wNgQTnOSmU3I"
+      },
+      "artists": [
+        {
+          "name": "BILLY BOO",
+          "url": "https://open.spotify.com/artist/22RzKvEl3GXukiDDKub9Ey"
+        }
+      ],
+      "duration_ms": 261145,
+      "name": "\u30d1\u30e9\u30ec\u30eb\u30ca\u30a4\u30c8",
+      "url": "https://open.spotify.com/track/3sUupr1kIWVUtNOgjIAFhg"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -827,6 +827,22 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
+        "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+        "url": "https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC"
+      },
+      "artists": [
+        {
+          "name": "Junkie Machine",
+          "url": "https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg"
+        }
+      ],
+      "duration_ms": 244714,
+      "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+      "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
         "name": "SWEET AND SOUR",
         "url": "https://open.spotify.com/album/27qRVeCalrcCi8BQHrSBLm"
       },
@@ -855,22 +871,6 @@
       "duration_ms": 194864,
       "name": "\u547c\u3073\u3059\u3066",
       "url": "https://open.spotify.com/track/0NsG8pKxHHaVPnvHf1Rqtf"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
-        "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
-        "url": "https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC"
-      },
-      "artists": [
-        {
-          "name": "Junkie Machine",
-          "url": "https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg"
-        }
-      ],
-      "duration_ms": 244714,
-      "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
-      "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "lost child",
-        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
-      },
-      "artists": [
-        {
-          "name": "chilldspot",
-          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
-        }
-      ],
-      "duration_ms": 221250,
-      "name": "lost child",
-      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "I-BULL",
         "url": "https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 176386,
       "name": "YOROSHIKU!!!",
       "url": "https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "lost child",
+        "url": "https://open.spotify.com/album/5r1CErElcmXVYJP21FzzAd"
+      },
+      "artists": [
+        {
+          "name": "chilldspot",
+          "url": "https://open.spotify.com/artist/4uJKSLGvdvinobijrcfKw4"
+        }
+      ],
+      "duration_ms": 221250,
+      "name": "lost child",
+      "url": "https://open.spotify.com/track/0malRIspJdEgbXYxYiP4IU"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u58f0",
-        "url": "https://open.spotify.com/album/235jTSmJ5xMNzaj7ojmXWz"
-      },
-      "artists": [
-        {
-          "name": "yutori",
-          "url": "https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0"
-        }
-      ],
-      "duration_ms": 168874,
-      "name": "answer",
-      "url": "https://open.spotify.com/track/2z9vNaaAx1T5QXGQuhNNm6"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u30ca\u30a4\u30b9\u30ac\u30a4",
         "url": "https://open.spotify.com/album/71UfO8ZStLV5wOQL6IbRpk"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 152365,
       "name": "\u30ca\u30a4\u30b9\u30ac\u30a4",
       "url": "https://open.spotify.com/track/7vt0Ihx3ny7v1yTTttARNt"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u58f0",
+        "url": "https://open.spotify.com/album/235jTSmJ5xMNzaj7ojmXWz"
+      },
+      "artists": [
+        {
+          "name": "yutori",
+          "url": "https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0"
+        }
+      ],
+      "duration_ms": 168874,
+      "name": "answer",
+      "url": "https://open.spotify.com/track/2z9vNaaAx1T5QXGQuhNNm6"
     },
     {
       "added_at": "2026-12-22 18:02:53",
@@ -1563,22 +1563,6 @@
     {
       "added_at": "2026-12-22 18:02:53",
       "album": {
-        "name": "\u82b1\u8a00\u8449",
-        "url": "https://open.spotify.com/album/1WrvwqwzqPECWvjBJMRPtq"
-      },
-      "artists": [
-        {
-          "name": "Broken my toybox",
-          "url": "https://open.spotify.com/artist/029Mw3yRazj0XYdWr72c61"
-        }
-      ],
-      "duration_ms": 228571,
-      "name": "\u82b1\u8a00\u8449",
-      "url": "https://open.spotify.com/track/774RhEeVmvXHB7HF9ZcAeI"
-    },
-    {
-      "added_at": "2026-12-22 18:02:53",
-      "album": {
         "name": "\u5909\u8eab",
         "url": "https://open.spotify.com/album/1CDH9lLnJZbcQJyoBNKnjH"
       },
@@ -1591,6 +1575,22 @@
       "duration_ms": 195104,
       "name": "\u5909\u8eab",
       "url": "https://open.spotify.com/track/3uNJ9D0sA2lwpGHmRepL1Z"
+    },
+    {
+      "added_at": "2026-12-22 18:02:53",
+      "album": {
+        "name": "\u82b1\u8a00\u8449",
+        "url": "https://open.spotify.com/album/1WrvwqwzqPECWvjBJMRPtq"
+      },
+      "artists": [
+        {
+          "name": "Broken my toybox",
+          "url": "https://open.spotify.com/artist/029Mw3yRazj0XYdWr72c61"
+        }
+      ],
+      "duration_ms": 228571,
+      "name": "\u82b1\u8a00\u8449",
+      "url": "https://open.spotify.com/track/774RhEeVmvXHB7HF9ZcAeI"
     },
     {
       "added_at": "2026-12-22 18:02:53",

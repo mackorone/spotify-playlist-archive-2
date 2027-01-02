@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 62712,
+  "num_followers": 62708,
   "original_name": "This Is Joan Jett & the Blackhearts",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAACaYu9KTsT0Vl8R7LJDb+s2",
+  "snapshot_id": "azWbAAAAAAA0E4jOTOOY8Wg2Q4BHJv36",
   "tracks": [
     {
       "added_at": null,
@@ -136,9 +136,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 213840,
-      "name": "Have You Ever Seen the Rain?",
-      "url": "https://open.spotify.com/track/3Z900JDFWm60pRruOQXf5H"
+      "duration_ms": 197760,
+      "name": "Dirty Deeds",
+      "url": "https://open.spotify.com/track/467yP2IMsETCOa6SYeaaIG"
     },
     {
       "added_at": null,
@@ -200,9 +200,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 197760,
-      "name": "Dirty Deeds",
-      "url": "https://open.spotify.com/track/467yP2IMsETCOa6SYeaaIG"
+      "duration_ms": 213840,
+      "name": "Have You Ever Seen the Rain?",
+      "url": "https://open.spotify.com/track/3Z900JDFWm60pRruOQXf5H"
     },
     {
       "added_at": null,
@@ -471,22 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bad Reputation (Expanded Edition)",
-        "url": "https://open.spotify.com/album/4xAJmkDRtJcSmRWpAEtRRB"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 140066,
-      "name": "Wooly Bully",
-      "url": "https://open.spotify.com/track/0FDzI3JpnrDxYyaxJU6AwN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "First Sessions",
         "url": "https://open.spotify.com/album/7i1OFBJxdffF2n51eE8DWv"
       },
@@ -499,6 +483,22 @@
       "duration_ms": 161066,
       "name": "I Want You",
       "url": "https://open.spotify.com/track/3k3HYJsn50Gq3dEwD43tA1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bad Reputation (Expanded Edition)",
+        "url": "https://open.spotify.com/album/4xAJmkDRtJcSmRWpAEtRRB"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 140066,
+      "name": "Wooly Bully",
+      "url": "https://open.spotify.com/track/0FDzI3JpnrDxYyaxJU6AwN"
     },
     {
       "added_at": null,
@@ -647,22 +647,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I Love Rock 'N Roll (The Shadow Album)",
-        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 243975,
-      "name": "Star Star - Shadow Album Version",
-      "url": "https://open.spotify.com/track/2TzHGNWx1eAIX6lwiMqr9q"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Essentials",
         "url": "https://open.spotify.com/album/6OcJjMjfTSTQs7j5JpgNNf"
       },
@@ -695,6 +679,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 243975,
+      "name": "Star Star - Shadow Album Version",
+      "url": "https://open.spotify.com/track/2TzHGNWx1eAIX6lwiMqr9q"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Dr. Demento Covered In Punk",
         "url": "https://open.spotify.com/album/2uGft4b3hT4lbPEeg89wh3"
       },
@@ -707,30 +707,6 @@
       "duration_ms": 234795,
       "name": "Science Fiction/Double Feature",
       "url": "https://open.spotify.com/track/4Ox0knu2d0pShadIkPIjeh"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Encore",
-        "url": "https://open.spotify.com/album/2JaDeYoIt0NUOFuiPaLs51"
-      },
-      "artists": [
-        {
-          "name": "Wanda Jackson",
-          "url": "https://open.spotify.com/artist/5ZKMPRDHc7qElVJFh3uRqB"
-        },
-        {
-          "name": "Elle King",
-          "url": "https://open.spotify.com/artist/3bhu7P5PfngueRHiB9hjcx"
-        },
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 170506,
-      "name": "Two Shots",
-      "url": "https://open.spotify.com/track/3xmDEGMS0QDkMe4Mhm8Gxy"
     },
     {
       "added_at": null,
@@ -767,6 +743,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Encore",
+        "url": "https://open.spotify.com/album/2JaDeYoIt0NUOFuiPaLs51"
+      },
+      "artists": [
+        {
+          "name": "Wanda Jackson",
+          "url": "https://open.spotify.com/artist/5ZKMPRDHc7qElVJFh3uRqB"
+        },
+        {
+          "name": "Elle King",
+          "url": "https://open.spotify.com/artist/3bhu7P5PfngueRHiB9hjcx"
+        },
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 170506,
+      "name": "Two Shots",
+      "url": "https://open.spotify.com/track/3xmDEGMS0QDkMe4Mhm8Gxy"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Hit List",
         "url": "https://open.spotify.com/album/1RjBf95Z4ltd5TMMlZZeZV"
       },
@@ -799,6 +799,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Sinner",
+        "url": "https://open.spotify.com/album/6qang4P5Ki0TKkQUl61hZc"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 188053,
+      "name": "Androgynous",
+      "url": "https://open.spotify.com/track/6Dks5KMCopv8WqhzXJ3Urm"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Fake Friends",
         "url": "https://open.spotify.com/album/6mEhhqIxasWb9MAc2thrPR"
       },
@@ -815,22 +831,6 @@
       "duration_ms": 188880,
       "name": "Fake Friends (feat. Joan Jett)",
       "url": "https://open.spotify.com/track/7l24L0JxuMCU14BJk5rTPS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sinner",
-        "url": "https://open.spotify.com/album/6qang4P5Ki0TKkQUl61hZc"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 188053,
-      "name": "Androgynous",
-      "url": "https://open.spotify.com/track/6Dks5KMCopv8WqhzXJ3Urm"
     }
   ],
   "unique_name": "This Is Joan Jett & the Blackhearts",

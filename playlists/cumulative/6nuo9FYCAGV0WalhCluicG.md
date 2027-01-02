@@ -4,7 +4,7 @@
 
 > The hottest UK rap, drill, grime and hip\-hop right now\. British rap, drill rap and freestyle rap, with british grime, british bangers and bangers only from Nemzzz, EsDeeKid, KidWild and more\. Cover: Nemzzz\.  Today's hit: Gass \- Travis Scott x Nemzzz
 
-236 songs - 10 hr 43 min
+237 songs - 10 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -100,6 +100,7 @@
 | [GEEKIN](https://open.spotify.com/track/71ziqZUTX40nwZWrlBjJ5q) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [GEEKIN](https://open.spotify.com/album/1jotK23sLfoL2zqonVjUHG) | 2:32 | 2026-05-08 | 2026-07-18 |
 | [GEEKIN \(feat\. AJ Tracey\)](https://open.spotify.com/track/3R9AZOrnO20E5MVMBiofqH) | [Nafe Smallz](https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0), [AJ Tracey](https://open.spotify.com/artist/4Xi6LSfFqv26XgP9NKN26U) | [GEEKIN \(feat\. AJ Tracey\)](https://open.spotify.com/album/4Aq9PhYsSQU4N6mUyXA2kV) | 2:45 | 2025-10-03 | 2026-03-14 |
 | [GEEKIN \(feat\. Lil Yachty\)](https://open.spotify.com/track/0rGxIKdpNUy15kCLea8Woh) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [GEEKIN \(feat\. Lil Yachty\)](https://open.spotify.com/album/3p3rk95jqISXQf26v9cz3u) | 2:32 | 2026-08-12 |  |
+| [GEEKIN \(feat\. Lil Yachty\)](https://open.spotify.com/track/6Wu2yPTcnY9pGJ3tmJxwAU) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [LOCKED IN](https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ) | 2:32 | 2027-01-01 |  |
 | [Gets Like Dat](https://open.spotify.com/track/2JnBLtbhdDUiIUn3jeBY9O) | [Ceebo](https://open.spotify.com/artist/4wtelmF043mIcSEjNs7wWB), [Blanco](https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y) | [Gets Like Dat](https://open.spotify.com/album/42Ej7KiRXZaYe5kTEcZR1R) | 3:30 | 2026-09-04 | 2026-10-03 |
 | [Go Hard](https://open.spotify.com/track/0QOH6bHAImf5LAjhuphkEn) | [deed0t](https://open.spotify.com/artist/6FKQHCg6j9fZ76nB91B80N) | [Go Hard](https://open.spotify.com/album/6J2MGTEEZg033tXQiqSHVp) | 2:55 | 2025-10-03 | 2026-03-14 |
 | [Gorilla](https://open.spotify.com/track/31kE0Epw1WK2qZxAxJLzzh) | [Rimzee](https://open.spotify.com/artist/65QlWmtWjcK3CPBung0ATT), [Tiggs Da Author](https://open.spotify.com/artist/0S2dfczvN0sOxEw559snHT) | [Gorilla](https://open.spotify.com/album/7EwikeoUfXNYmpvDQ5ccav) | 2:42 | 2025-10-03 | 2026-03-14 |
@@ -159,7 +160,7 @@
 | [Mother I](https://open.spotify.com/track/3hKHw5ikgYgoh5BVO2B6Zz) | [Bugzy Malone](https://open.spotify.com/artist/4Dokdwa3WB7ilQ2c2qvIBL) | [Make It Maintain It, Pt\. 1](https://open.spotify.com/album/7MaDLk0Mecy27Ax6B1HWUV) | 4:07 | 2026-10-30 | 2026-11-07 |
 | [Mount Rushmore \(feat\. Kano & Wretch 32\)](https://open.spotify.com/track/39aFGcwsZSn4zjKepcBXE0) | [Ghetts](https://open.spotify.com/artist/7zJL978NtANOysfGY21ty6), [Kano](https://open.spotify.com/artist/50nN8IFD4xA67fI4jYbLV4), [Wretch 32](https://open.spotify.com/artist/0T2sGLJKge2eaFmZJxX7sq) | [On Purpose, With Purpose](https://open.spotify.com/album/5hJdThiWNAo9kIURyWRKwd) | 5:05 | 2025-10-03 | 2026-08-08 |
 | [MR DND](https://open.spotify.com/track/7KVkMVxVs3GqO7Vzy9hzjk) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7) | [From Me 2 U](https://open.spotify.com/album/4SWWl5H8G1ZVx56WQV3yhY) | 1:44 | 2025-11-21 | 2026-07-25 |
-| [Need No One \(feat\. VICI\)](https://open.spotify.com/track/00Q8DINwsW6Oe1kr62D2Lt) | [Bugzy Malone](https://open.spotify.com/artist/4Dokdwa3WB7ilQ2c2qvIBL), [VICI](https://open.spotify.com/artist/1VgmNNs0nqvTXv6mMdzyFk) | [Need No One \(feat\. VICI\)](https://open.spotify.com/album/3pIOWf5V8zS7V56vynnVDs) | 2:37 | 2026-08-21 |  |
+| [Need No One \(feat\. VICI\)](https://open.spotify.com/track/00Q8DINwsW6Oe1kr62D2Lt) | [Bugzy Malone](https://open.spotify.com/artist/4Dokdwa3WB7ilQ2c2qvIBL), [VICI](https://open.spotify.com/artist/1VgmNNs0nqvTXv6mMdzyFk) | [Need No One \(feat\. VICI\)](https://open.spotify.com/album/3pIOWf5V8zS7V56vynnVDs) | 2:37 | 2026-08-21 | 2027-01-02 |
 | [NEW DROP](https://open.spotify.com/track/2c7z5oRcPBbqRaBY2mLWcf) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [HARDSTONE PSYCHO](https://open.spotify.com/album/0Kzb3u6kMnOJOZXYFSk33F) | 3:37 | 2025-10-03 | 2026-03-14 |
 | [NKITA \(feat\. Fimiguerrero\)](https://open.spotify.com/track/0ZTM2WCM4fAOwmYtG9pbnm) | [Knucks](https://open.spotify.com/artist/6W4vm8P3JFQboO4cvHeqaa), [Fimiguerrero](https://open.spotify.com/artist/4M5b70A8aORXdyJVjRJ8du) | [NKITA \(feat\. Fimiguerrero\)](https://open.spotify.com/album/1oTf2VWsO3CWjc1S4EWDkz) | 2:25 | 2025-10-03 | 2026-03-14 |
 | [NO GOOD](https://open.spotify.com/track/4GkE15Y2zlM05q2NbutbWb) | [Unknown T](https://open.spotify.com/artist/3iAhNz3e31lBuXYOsqGsf3) | [LISTEN.](https://open.spotify.com/album/7jufnBW8dw0gpB0F4FkcWu) | 2:16 | 2026-10-23 |  |

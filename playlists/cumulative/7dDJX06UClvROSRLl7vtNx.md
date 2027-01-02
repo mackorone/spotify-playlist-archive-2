@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/7dDJX06UClvROSRLl7vtNx.md) - cumulative - [plain](/playlists/plain/7dDJX06UClvROSRLl7vtNx) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/7dDJX06UClvROSRLl7vtNx)
 
-### [Beach Lounge 2026 🌴 IBIZA Summer Chillout](https://open.spotify.com/playlist/7dDJX06UClvROSRLl7vtNx)
+### [Beach Lounge 2027 🌴 IBIZA Summer Chillout](https://open.spotify.com/playlist/7dDJX06UClvROSRLl7vtNx)
 
-> Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
+> Summer 2027 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-1,580 songs - 2 day 19 hr 57 min
+1,581 songs - 2 day 19 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -278,6 +278,7 @@
 | [Dance until the mornin'](https://open.spotify.com/track/6zipXvd54OTGLb6NAu8KdP) | [The kid in blue](https://open.spotify.com/artist/0RMiVWe4b7wnzAFwgFBUfD), [Alberto Ciccarini](https://open.spotify.com/artist/3zw2PGpf4w7YefHvDAdcyS), [Velaur](https://open.spotify.com/artist/39FlLQiyUMJsl6lB0Y30sK) | [Dance until the mornin'](https://open.spotify.com/album/1JiIuQa0cRun02X7XfhE3a) | 2:44 | 2026-07-23 |  |
 | [Dancing In My Mind](https://open.spotify.com/track/3eCGc11ZdggTwvnNwkBH0t) | [Benedict Ammann](https://open.spotify.com/artist/60kjG4d8jemoykwV2UU3fw), [Toby Smith](https://open.spotify.com/artist/4Kme2dQygiJYKgUiDDnLHt), [Moosi](https://open.spotify.com/artist/7KIvB6mbIzIYklLSrz9vVB) | [Dancing In My Mind](https://open.spotify.com/album/3Wbg4MGTu8AvdYpm3HVg2Q) | 2:19 | 2025-08-08 |  |
 | [Dancing In Paradise](https://open.spotify.com/track/3Nv2beExBt4oAue009Nauu) | [Solar State](https://open.spotify.com/artist/6apP9Y1rUXNySghaBvyRzu), [DT James](https://open.spotify.com/artist/4a5dX5Y0Q6ib3nR6zzpHwX) | [Dancing In Paradise](https://open.spotify.com/album/6as4f68RUfAHN24OFfHB0d) | 2:27 | 2024-05-27 | 2024-06-24 |
+| [Dancing In The Circles](https://open.spotify.com/track/6fxwPx8irNW4ay725Y99sg) | [Nico Sol](https://open.spotify.com/artist/2YCUMKtJeXKE4mseMN8tVJ) | [Dancing In The Circles](https://open.spotify.com/album/193k828NkO0MVlYhyNr5i9) | 2:18 | 2027-01-01 |  |
 | [Dancing In The Dark](https://open.spotify.com/track/6gZK2MGC3Ezyxl8Y9KrrwJ) | [Lima Riff](https://open.spotify.com/artist/4qysYl9hMKYs6FdekZ3xFZ), [Impani](https://open.spotify.com/artist/17aRTH8IYiW9945DeGB25Y) | [Dancing In The Dark](https://open.spotify.com/album/583mvkdGfgaZeuc6hPJf8K) | 2:28 | 2025-03-16 | 2025-04-22 |
 | [Dancing In The Dark Alone](https://open.spotify.com/track/30wl8lwvSVJosX6GuR2HEw) | [Deepend](https://open.spotify.com/artist/0uGApGjjFXKwUOAqYBeX7B), [Carston](https://open.spotify.com/artist/0WRqpklDf9jCcdVitOJGn6), [Horxata](https://open.spotify.com/artist/3QkSqgd7THUtqWlJjL4iRn) | [Dancing In The Dark Alone](https://open.spotify.com/album/1ZRIEje3280qmimMVmHYck) | 2:14 | 2024-09-08 | 2024-09-21 |
 | [Dancing In The Distance](https://open.spotify.com/track/7lwlgaQVTCbQL10jLIhLzA) | [Saimöö](https://open.spotify.com/artist/5lmROWXyhhJDAH65lZLDKt), [Ideo](https://open.spotify.com/artist/2f5hd9R0JjvRR9vb7QvYZl), [WILS](https://open.spotify.com/artist/2s7MSmBHBen5bxastq4E0O) | [Dancing In The Distance](https://open.spotify.com/album/16AY17P4yDFwroCPUSRSZm) | 2:50 | 2026-06-28 | 2026-07-21 |

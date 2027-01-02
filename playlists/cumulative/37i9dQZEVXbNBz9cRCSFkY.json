@@ -536,7 +536,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 326490,
       "name": "About You",
       "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg"
@@ -687,6 +687,28 @@
     },
     {
       "album": {
+        "name": "Akala Ko Nung Una (feat. Future Thug)",
+        "url": "https://open.spotify.com/album/12M1BApkNERrP03UxO4naK"
+      },
+      "artists": [
+        {
+          "name": "O.C. Dawgs",
+          "url": "https://open.spotify.com/artist/00xU4wfephkJrjwJPDvfkf"
+        },
+        {
+          "name": "Future Thug",
+          "url": "https://open.spotify.com/artist/76NxcmJ0WRPzIP6CSn4Ccu"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301388,
+      "name": "Akala Ko Nung Una (feat. Future Thug)",
+      "url": "https://open.spotify.com/track/2aoiMd5FGyG5NfVDdiwjuM"
+    },
+    {
+      "album": {
         "name": "ako ang bagyo",
         "url": "https://open.spotify.com/album/1NbossHYBFf6JNb9CJx0LO"
       },
@@ -796,7 +818,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-06",
+      "date_removed": null,
       "duration_ms": 223500,
       "name": "Alam Mo Ba Girl",
       "url": "https://open.spotify.com/track/57Z7lSnhwx82laEb6rdZPB"
@@ -1314,6 +1336,24 @@
       "duration_ms": 196453,
       "name": "Angels Like You",
       "url": "https://open.spotify.com/track/1daDRI9ahBonbWD8YcxOIB"
+    },
+    {
+      "album": {
+        "name": "Anghell",
+        "url": "https://open.spotify.com/album/0wNJmbsSk4jOeu4Qn6pjuF"
+      },
+      "artists": [
+        {
+          "name": "HELLMERRY",
+          "url": "https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259764,
+      "name": "Anghell",
+      "url": "https://open.spotify.com/track/493Oixkg3WHKFRdVl8o5OP"
     },
     {
       "album": {
@@ -2552,7 +2592,7 @@
       ],
       "date_added": "2023-08-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-21",
+      "date_removed": null,
       "duration_ms": 227986,
       "name": "Beauty And A Beat",
       "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7"
@@ -8000,7 +8040,7 @@
       ],
       "date_added": "2026-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 213529,
       "name": "Halik Sobrang Diin Pt. 2",
       "url": "https://open.spotify.com/track/7dfdFXTFrHUfsS6ff6RQgb"
@@ -10174,7 +10214,7 @@
       ],
       "date_added": "2025-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 247000,
       "name": "Ipagdadamot Kita",
       "url": "https://open.spotify.com/track/4F1lbAADITrGQaHh0F6g58"
@@ -10264,7 +10304,7 @@
       ],
       "date_added": "2022-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 269256,
       "name": "Isa lang",
       "url": "https://open.spotify.com/track/0HAG6nIiEKd75yGpovuSJQ"
@@ -12002,7 +12042,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 278413,
       "name": "Lifetime (Reimagined)",
       "url": "https://open.spotify.com/track/6vdy4GJNemrTHWhXojtM8k"
@@ -17620,7 +17660,7 @@
       ],
       "date_added": "2026-03-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 250058,
       "name": "Rosas",
       "url": "https://open.spotify.com/track/7o1BMqnl3zLTd7RrF4oVTg"
@@ -18082,7 +18122,7 @@
       ],
       "date_added": "2025-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 259058,
       "name": "Saksi Ang Langit",
       "url": "https://open.spotify.com/track/6tPFZRJKj5JR7qO3qWxaVm"
@@ -20752,7 +20792,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-25",
+      "date_removed": null,
       "duration_ms": 255386,
       "name": "Tao Lang",
       "url": "https://open.spotify.com/track/3rIsR2jKs5Tntk0621jFW8"

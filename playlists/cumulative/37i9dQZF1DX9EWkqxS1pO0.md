@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: Umut Arda
 
-572 songs - 1 day 5 hr 27 min
+573 songs - 1 day 5 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | [Benden Sonrası Tufan](https://open.spotify.com/track/22emMQzyNowMFrRpXPqrQF) | [Kül](https://open.spotify.com/artist/153DHS1YhPGqmOaCGWg1NP) | [Benden Sonrası Tufan](https://open.spotify.com/album/42kMv3DMpkO6gFQCM1g7GY) | 5:47 | 2026-12-22 |  |
 | [Benden Öte](https://open.spotify.com/track/6JfgPAQw0QReNRefKBu13n) | [Kaan Ceylan](https://open.spotify.com/artist/3c78ilDTckX5klD0x6fHlj) | [Benden Öte](https://open.spotify.com/album/6Qq7CP7qhgqwW3bvrMpHnw) | 2:50 | 2025-12-11 |  |
 | [Beni Alıp Götürmüşler](https://open.spotify.com/track/33cFNf5A2VxX8pHjeC3Xam) | [2bin7](https://open.spotify.com/artist/2M3UxH9J4IsFHtY9OUNSlk) | [Beni Alıp Götürmüşler](https://open.spotify.com/album/36pTGIULIAIzLWLFLBY1AR) | 4:01 | 2026-02-27 | 2026-03-28 |
-| [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 |  |
+| [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 | 2027-01-02 |
 | [beni arama](https://open.spotify.com/track/6LM3yarovhF9jCQlw4mfhv) | [zei](https://open.spotify.com/artist/0EuuCfvKdq4FHDyXHoOspa) | [beni arama](https://open.spotify.com/album/6caVqc1z4VLFKXFpkEBvJB) | 2:08 | 2025-07-24 | 2026-03-28 |
 | [Beni de Kendine Benzettin](https://open.spotify.com/track/2ZbYaf7AzESGpVd3yjcKeD) | [üçkuruş](https://open.spotify.com/artist/52j3mRmOcAWQ5BfBAwkoqK) | [Beni de Kendine Benzettin](https://open.spotify.com/album/4FrcDo79Wu0sZkhPPnOw6F) | 2:58 | 2024-08-08 | 2024-10-10 |
 | [beni sen delirttin](https://open.spotify.com/track/3QUTdtNOBOgwvuFazxpyBN) | [Öykü Dörter](https://open.spotify.com/artist/610R56u4V2V2kVtyLenbFA) | [beni sen delirttin](https://open.spotify.com/album/70ETsLDEvUTlcYgJn2Pi4R) | 2:56 | 2024-06-20 | 2025-03-01 |
@@ -303,6 +303,7 @@
 | [Kaçıncı Yalan](https://open.spotify.com/track/6Fa9gCZDAtVHzG67zVzOAt) | [İnsan Mıyız](https://open.spotify.com/artist/6rhzUB6lAmzEpEDVkBIi7T) | [Kaçıncı Yalan](https://open.spotify.com/album/1BJAuJgaKr1dKCh19TpARY) | 2:11 | 2024-06-20 | 2024-07-20 |
 | [kelepçe](https://open.spotify.com/track/0m6ph12BbDXzfgNPwA83ne) | [Sena Şahin](https://open.spotify.com/artist/40VwjQ6yxDV90bjbDU124W), [Reflectionz](https://open.spotify.com/artist/5r0ab3bcrUY6uixHCr28Xo) | [kelepçe](https://open.spotify.com/album/0VVAz2skQSINs9D64ODr6w) | 2:19 | 2024-06-20 | 2026-10-14 |
 | [Ken Sushi](https://open.spotify.com/track/0knpKaPPLEohsBapMZ0ZBb) | [Baby Tjörk](https://open.spotify.com/artist/3dn8vuqBZ5ktIZWMfQE2ra), [VONN](https://open.spotify.com/artist/4pjd7yxYQD79BfEiph7RH2) | [Ken Sushi](https://open.spotify.com/album/6RstaWqfruLnGNa6CEoXLA) | 2:21 | 2026-12-29 |  |
+| [Kendimden Kendime](https://open.spotify.com/track/01tb7XzgfoLRVw5Jc7wjzM) | [Tuğba Gülyeşil](https://open.spotify.com/artist/4TTu1U0yTzPbhsRXk1wBfI) | [Kendimden Kendime](https://open.spotify.com/album/5U6baMVBSTHBU9jVmFrc1d) | 2:18 | 2026-12-29 |  |
 | [kendimle](https://open.spotify.com/track/4zWbbIGGVsXBuB6vOizjMz) | [ekin](https://open.spotify.com/artist/2dY28UlMdYfDiTQDtIWvpz) | [kendimle](https://open.spotify.com/album/4qUlfWr5B5cEfvyzc6d9fG) | 2:08 | 2026-11-17 | 2026-12-01 |
 | [KERVAN](https://open.spotify.com/track/3E5H8RQtUBF2Czhyj62Xw9) | [Deli Dünya](https://open.spotify.com/artist/2qEQduFpnIytlnQzkPozTA) | [KERVAN](https://open.spotify.com/album/7zTJBS6s2YuhyHGIdl0N2n) | 4:10 | 2025-05-08 | 2026-01-25 |
 | [Kes](https://open.spotify.com/track/3uJh4SvyVFG9P8uZBLiV5g) | [Güner Künier](https://open.spotify.com/artist/1R3ze0S5sCH3Hz9HXGxyk0) | [Kes](https://open.spotify.com/album/5W6exc9dSsVEsoKxFyYHwZ) | 3:17 | 2026-04-17 | 2026-05-09 |

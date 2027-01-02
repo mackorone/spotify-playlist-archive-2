@@ -1,15 +1,31 @@
 {
-  "description": "Sempre aggiornata \ud83d\ude08 Con nuovi brani di G. Mineiro, Salmo, VillaBanks e tanti altri.",
-  "num_followers": 56487,
+  "description": "Sempre aggiornata \ud83d\ude08 Con nuovi brani di Tony Boy, G. Mineiro, Villabanks e tanti altri.",
+  "num_followers": 56501,
   "original_name": "Novit\u00e0 Rap Italiano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADdVLqF9EtWG4bmDznIzfdZdyF7l",
+  "snapshot_id": "AAAAAF3ZStlzz/Mah27KrfbwwZStxdw7",
   "tracks": [
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "duration_ms": 193043,
+      "name": "Ti amo ti odio",
+      "url": "https://open.spotify.com/track/7pJlTBo3Xj2CzZtSfXzKqf"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "L\u2019Amante & il Bpolare",
         "url": "https://open.spotify.com/album/6ypBtNjdscOUNrlLHzHBmX"
@@ -33,7 +49,23 @@
       "url": "https://open.spotify.com/track/2E0rjpic3dPMYCdk8bL0Fk"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "duration_ms": 181905,
+      "name": "Felice oppure no",
+      "url": "https://open.spotify.com/track/2bcJGFOe1BVRKCBZPxhB1y"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "A controcuore",
         "url": "https://open.spotify.com/album/0xEyA7gsIN5BzbEw1MOYQQ"
@@ -49,7 +81,39 @@
       "url": "https://open.spotify.com/track/11LFhfOurC0d0yENbjNg66"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "SCP-096",
+        "url": "https://open.spotify.com/album/6yCe98sTLwXHajdfihB1bZ"
+      },
+      "artists": [
+        {
+          "name": "Giovane Drago",
+          "url": "https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg"
+        }
+      ],
+      "duration_ms": 121263,
+      "name": "SCP-096",
+      "url": "https://open.spotify.com/track/06zanuq934DONEwB6maLbH"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "duration_ms": 163210,
+      "name": "Fuori dal castello",
+      "url": "https://open.spotify.com/track/4eoBA8qXTKYD5Vs8g2zohX"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "L\u2019inferno lontano",
         "url": "https://open.spotify.com/album/4c3a5bA3FghrMCmyXSS7BF"
@@ -65,7 +129,7 @@
       "url": "https://open.spotify.com/track/4TIh1R5890vkOOIGLWJUqf"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "QUASI TUTTO (THE OFFICE Live Session)",
         "url": "https://open.spotify.com/album/5wx2RVvB8PE8Xy6leYEeR3"
@@ -93,75 +157,7 @@
       "url": "https://open.spotify.com/track/5GN4R3fytzIWMIKFs83Evw"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
-      "album": {
-        "name": "SCP-096",
-        "url": "https://open.spotify.com/album/6yCe98sTLwXHajdfihB1bZ"
-      },
-      "artists": [
-        {
-          "name": "Giovane Drago",
-          "url": "https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg"
-        }
-      ],
-      "duration_ms": 121263,
-      "name": "SCP-096",
-      "url": "https://open.spotify.com/track/06zanuq934DONEwB6maLbH"
-    },
-    {
-      "added_at": "2026-12-31 23:01:26",
-      "album": {
-        "name": "Top Del Top",
-        "url": "https://open.spotify.com/album/2vagqVukJTaK7TP9HtYf28"
-      },
-      "artists": [
-        {
-          "name": "DECE",
-          "url": "https://open.spotify.com/artist/2HKtgBTmN62XHz06cIZiOZ"
-        },
-        {
-          "name": "Baby Gang",
-          "url": "https://open.spotify.com/artist/3LvwPiJQJ0da0GurKMToV0"
-        }
-      ],
-      "duration_ms": 166250,
-      "name": "Top Del Top",
-      "url": "https://open.spotify.com/track/0qHODwJTQimFY0CPNlneBA"
-    },
-    {
-      "added_at": "2026-12-31 23:01:26",
-      "album": {
-        "name": "Rondini di Luglio",
-        "url": "https://open.spotify.com/album/3EqZBTZYonXCu5oi3H9nsF"
-      },
-      "artists": [
-        {
-          "name": "Pepe",
-          "url": "https://open.spotify.com/artist/0J9n6t3JoIJDwPFHBsdPZH"
-        }
-      ],
-      "duration_ms": 152125,
-      "name": "Rondini di Luglio",
-      "url": "https://open.spotify.com/track/2PchMte4xsofn0OxILojCG"
-    },
-    {
-      "added_at": "2026-12-31 23:01:26",
-      "album": {
-        "name": "TOMASO",
-        "url": "https://open.spotify.com/album/7cbwFZa3xWVD51C0xwssV2"
-      },
-      "artists": [
-        {
-          "name": "Rasty Kilo",
-          "url": "https://open.spotify.com/artist/0W7yEx7tCUH0FGMHB3DUL8"
-        }
-      ],
-      "duration_ms": 192500,
-      "name": "TOMASO",
-      "url": "https://open.spotify.com/track/0Plb7iqx0rXwOZ5gaQzZi2"
-    },
-    {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Discoteca (Prod. by Roberto Ferrante)",
         "url": "https://open.spotify.com/album/3jwKyo8ogXSt64cPBwUwA9"
@@ -185,7 +181,55 @@
       "url": "https://open.spotify.com/track/0gAsQY5OTHNa6VnU1mczSB"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "CURA",
+        "url": "https://open.spotify.com/album/0Y45xq2sd83nkecTgTF97n"
+      },
+      "artists": [
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "duration_ms": 173333,
+      "name": "Jungla 2",
+      "url": "https://open.spotify.com/track/1A4b7XdRmrOlPR7X7KeDr3"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "Rondini di Luglio",
+        "url": "https://open.spotify.com/album/3EqZBTZYonXCu5oi3H9nsF"
+      },
+      "artists": [
+        {
+          "name": "Pepe",
+          "url": "https://open.spotify.com/artist/0J9n6t3JoIJDwPFHBsdPZH"
+        }
+      ],
+      "duration_ms": 152125,
+      "name": "Rondini di Luglio",
+      "url": "https://open.spotify.com/track/2PchMte4xsofn0OxILojCG"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "TOMASO",
+        "url": "https://open.spotify.com/album/7cbwFZa3xWVD51C0xwssV2"
+      },
+      "artists": [
+        {
+          "name": "Rasty Kilo",
+          "url": "https://open.spotify.com/artist/0W7yEx7tCUH0FGMHB3DUL8"
+        }
+      ],
+      "duration_ms": 192500,
+      "name": "TOMASO",
+      "url": "https://open.spotify.com/track/0Plb7iqx0rXwOZ5gaQzZi2"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "VOLERE \u00c8 POTERE",
         "url": "https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx"
@@ -201,7 +245,27 @@
       "url": "https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "Top Del Top",
+        "url": "https://open.spotify.com/album/2vagqVukJTaK7TP9HtYf28"
+      },
+      "artists": [
+        {
+          "name": "DECE",
+          "url": "https://open.spotify.com/artist/2HKtgBTmN62XHz06cIZiOZ"
+        },
+        {
+          "name": "Baby Gang",
+          "url": "https://open.spotify.com/artist/3LvwPiJQJ0da0GurKMToV0"
+        }
+      ],
+      "duration_ms": 166250,
+      "name": "Top Del Top",
+      "url": "https://open.spotify.com/track/0qHODwJTQimFY0CPNlneBA"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LEBONSKI PARK LIVE26",
         "url": "https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1"
@@ -221,7 +285,7 @@
       "url": "https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -249,7 +313,7 @@
       "url": "https://open.spotify.com/track/1cbYqyNuwTrzjcRfLr8mNo"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LIVIDI",
         "url": "https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg"
@@ -269,7 +333,7 @@
       "url": "https://open.spotify.com/track/2q4s2l8OS6bfVyq0kCQGgl"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LA CURA (con Salmo)",
         "url": "https://open.spotify.com/album/5aQT9mSDBsk7Pu3FbzrZ53"
@@ -289,7 +353,7 @@
       "url": "https://open.spotify.com/track/3Hdjfw2BGiS7TfrZ2KJSfI"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "GHIACCIO",
         "url": "https://open.spotify.com/album/3znGtxXVWKbbXsA8Zv0fKN"
@@ -305,7 +369,7 @@
       "url": "https://open.spotify.com/track/2I4r7bawdN1eLdbqPO1DRt"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "CHARLES BUKOWSKI",
         "url": "https://open.spotify.com/album/7ctTsoA6r5fF9KSYSyve5g"
@@ -321,7 +385,7 @@
       "url": "https://open.spotify.com/track/76O3ZTlVO8C0sV3oDHzjB5"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "memorie di velluto",
         "url": "https://open.spotify.com/album/2N3O1oBlQqEN01YubfCOpk"
@@ -337,7 +401,7 @@
       "url": "https://open.spotify.com/track/0Wyqne6lpLV93zaDagaNF6"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "ricordi?",
         "url": "https://open.spotify.com/album/6zFZoBCvIa7WheAD0yRbFU"
@@ -353,7 +417,7 @@
       "url": "https://open.spotify.com/track/4W9nW0u8qt1FMcxgFQGSFk"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "#FREEDOG",
         "url": "https://open.spotify.com/album/5ajcfqGRVXQ67VcGO0yEks"
@@ -369,7 +433,7 @@
       "url": "https://open.spotify.com/track/0GGkaIT1yTof6uwpQgI5hW"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "OBLIO",
         "url": "https://open.spotify.com/album/4ish82riFRCFABDafGIPPd"
@@ -389,7 +453,23 @@
       "url": "https://open.spotify.com/track/7BwoGOkDRRdZ19N4WRFo38"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
+      "album": {
+        "name": "FASHION WEEK",
+        "url": "https://open.spotify.com/album/6rtW63plS9GK0oV6eDiiN9"
+      },
+      "artists": [
+        {
+          "name": "Tremezio",
+          "url": "https://open.spotify.com/artist/02abHMifVy7w6c885Shskd"
+        }
+      ],
+      "duration_ms": 157447,
+      "name": "FASHION WEEK",
+      "url": "https://open.spotify.com/track/3fT11rvKJqsjS2hok0Tpkf"
+    },
+    {
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "CATTIVI",
         "url": "https://open.spotify.com/album/6gfb710zdOJNdaDN1mwkML"
@@ -405,7 +485,7 @@
       "url": "https://open.spotify.com/track/1OTj9LrG89J89XrtpadCsj"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Malcolm",
         "url": "https://open.spotify.com/album/2s1nagdu4HVXb5WpGZyOcw"
@@ -421,7 +501,7 @@
       "url": "https://open.spotify.com/track/019n6B4U0KERNYJdppb9Jb"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SERIE A",
         "url": "https://open.spotify.com/album/1ep7cEz2cGNUdOkrWFUqrL"
@@ -437,7 +517,7 @@
       "url": "https://open.spotify.com/track/4WdJMZQjwv77BFvOx4cfSa"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Bla bla",
         "url": "https://open.spotify.com/album/7BLLqCUPOZPRTCFGFfWcq1"
@@ -453,7 +533,7 @@
       "url": "https://open.spotify.com/track/2iCu89vsaX8fIiiNNw48cL"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "ANSEDONIA \u2122",
         "url": "https://open.spotify.com/album/7pIacTjxzdvOOqBxxJPT3P"
@@ -469,7 +549,7 @@
       "url": "https://open.spotify.com/track/412dXTXLRRypEO8oVIYtJJ"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Corner Tales",
         "url": "https://open.spotify.com/album/5f155bvL0PvXjNgPGRuRyI"
@@ -489,7 +569,7 @@
       "url": "https://open.spotify.com/track/1TyTSTjndUjCJ17IpoProd"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "IL MIO MODO DI FARE",
         "url": "https://open.spotify.com/album/5twqljz8wjtOPYsFIZcLKS"
@@ -505,7 +585,7 @@
       "url": "https://open.spotify.com/track/6WMDASa71p7GEtzLCnKiZH"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Toma",
         "url": "https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y"
@@ -529,7 +609,7 @@
       "url": "https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -553,7 +633,7 @@
       "url": "https://open.spotify.com/track/5nRXcawnaN7zniqZXqfIl0"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "TIPSY",
         "url": "https://open.spotify.com/album/2FscRlI9x5v4eZnVRvjBml"
@@ -569,7 +649,7 @@
       "url": "https://open.spotify.com/track/477dask6e891CM3v46u5iD"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "STFU",
         "url": "https://open.spotify.com/album/4Ra8YBieZPgDr8PXISEvOF"
@@ -585,7 +665,7 @@
       "url": "https://open.spotify.com/track/7fVoVUUm3ybDGJKV7j1oV5"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "7arbi",
         "url": "https://open.spotify.com/album/0yTjoSQze2kR0aWQ573pBJ"
@@ -601,7 +681,7 @@
       "url": "https://open.spotify.com/track/4YG8qU2X4zO8mz0xzrdOjH"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Goku",
         "url": "https://open.spotify.com/album/0EZJGneIyiuCwJFHWZ5xKo"
@@ -617,7 +697,7 @@
       "url": "https://open.spotify.com/track/5zFrvbkfMvwctplCaCE5xk"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "TRA LE MANI",
         "url": "https://open.spotify.com/album/1rUu1ijcp1MulE0uRmZUeN"
@@ -637,7 +717,7 @@
       "url": "https://open.spotify.com/track/0TWoWVRob3N75kVAFmwaIO"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "392",
         "url": "https://open.spotify.com/album/5FiiWC3Vscsp4WKx40VpfJ"
@@ -653,7 +733,7 @@
       "url": "https://open.spotify.com/track/2OTvbzLe2ef6MLzitu7Ppt"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LAST ACTION HEROES",
         "url": "https://open.spotify.com/album/1sViBc3UfIY193BvcnoxRX"
@@ -681,7 +761,7 @@
       "url": "https://open.spotify.com/track/7e9afZZu7EpAJQ2TkudUH3"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "2 MINUTI",
         "url": "https://open.spotify.com/album/6nTpsUi0CCc6cLeB12WDru"
@@ -697,7 +777,7 @@
       "url": "https://open.spotify.com/track/5JmcQ7pfvbfUYs4me1h40t"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "QUELLI COME NOI (melodramma)",
         "url": "https://open.spotify.com/album/2ELEfnVk5aF2mahhmY7TKL"
@@ -717,7 +797,7 @@
       "url": "https://open.spotify.com/track/7APyl3DqoglEfFlO75CphN"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "FOR THE PEOPLE",
         "url": "https://open.spotify.com/album/4uH0piznZtB8lJ6fb0R5T1"
@@ -737,7 +817,7 @@
       "url": "https://open.spotify.com/track/5MO4FYWP9TBaJlDtKbHoSR"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Occhio per Occhio",
         "url": "https://open.spotify.com/album/6Y5biZ3pUQgYAL9stFxgJS"
@@ -757,7 +837,7 @@
       "url": "https://open.spotify.com/track/3nNcA4HZREWSsQhNDGq7as"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -785,7 +865,7 @@
       "url": "https://open.spotify.com/track/65mFtMgnv4Utz3sCipiGh6"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "ER TEATRO MIO",
         "url": "https://open.spotify.com/album/0vOSLlefT9BjzclXjfvfh4"
@@ -801,7 +881,7 @@
       "url": "https://open.spotify.com/track/1yuxQtB9gfy4cvlvmnq1zp"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "devi fare ci\u00f2 che ti fa stare bene",
         "url": "https://open.spotify.com/album/6FRCKpLpmzhn6HgAQ2Mfqc"
@@ -817,7 +897,7 @@
       "url": "https://open.spotify.com/track/61XWsBjYa039aqIfiLSfxJ"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "FINCH\u00c9 FA MALE",
         "url": "https://open.spotify.com/album/1cUhIGR9fpJcvTwLPCLQYJ"
@@ -837,7 +917,7 @@
       "url": "https://open.spotify.com/track/3j9v6IiQoQ8fwgj5DutHPN"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Nuje",
         "url": "https://open.spotify.com/album/4uzCAyEyPc6i0fK10hFmFT"
@@ -853,7 +933,7 @@
       "url": "https://open.spotify.com/track/6lstayOkJ4HbwgsBhwQ9SV"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "BRUTTO SCHERZO",
         "url": "https://open.spotify.com/album/2eT7cYMHLDozO3hQRwYJnE"
@@ -869,7 +949,7 @@
       "url": "https://open.spotify.com/track/0LTq4IhYCaUloVMYSRGmgn"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Genesi III - Acqua Caura",
         "url": "https://open.spotify.com/album/4pMGqo23qINPuPM4kEA9WO"
@@ -893,7 +973,7 @@
       "url": "https://open.spotify.com/track/51Olzw2spzqrxPVGvF2tQH"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "F\u23fbck al Tuo \u261e Party",
         "url": "https://open.spotify.com/album/2UwUk4fQE027EWnpzckZlY"
@@ -909,7 +989,7 @@
       "url": "https://open.spotify.com/track/10BTQBJFIMMCqDL2yOptqr"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "tu e io vs. il mondo",
         "url": "https://open.spotify.com/album/0WmlwwjVrtxdsSUeRV3cu6"
@@ -925,7 +1005,7 @@
       "url": "https://open.spotify.com/track/2Y7cRaT7JDg5YKEr2x75fr"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Ormai",
         "url": "https://open.spotify.com/album/3Hu5nraVkfshEYnLV7JjbT"
@@ -941,7 +1021,7 @@
       "url": "https://open.spotify.com/track/0RuSaQz4hcJbmVw30O06Jr"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "MONZA BRIANZA",
         "url": "https://open.spotify.com/album/5XYXwC8TGLg4SWx8HB1cLW"
@@ -957,7 +1037,7 @@
       "url": "https://open.spotify.com/track/3kRirZ2O3W4hAkTQrqLqzy"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Radical Chic",
         "url": "https://open.spotify.com/album/5fubCmQVhNacGkBDh2Uglx"
@@ -973,7 +1053,7 @@
       "url": "https://open.spotify.com/track/6vYmQ1PhSmcPLuVntAUu7z"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LAURA PAUSINI (AMORE STALINGRADO)",
         "url": "https://open.spotify.com/album/1BtkyIBVknbyoQ6nT2kX6N"
@@ -989,7 +1069,7 @@
       "url": "https://open.spotify.com/track/5nF2nx3DSYhzGygZwcvE2j"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "MONCLER A COURMAYEUR",
         "url": "https://open.spotify.com/album/27QSKpxeOPosKXGaTJvhG5"
@@ -1009,7 +1089,7 @@
       "url": "https://open.spotify.com/track/3l89pK4LojyoyKAm1d4Gmp"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Amo La Mia Hoe",
         "url": "https://open.spotify.com/album/4X6tWfqiPkC30MUev4cc4E"
@@ -1025,7 +1105,7 @@
       "url": "https://open.spotify.com/track/7L997uVIdbh83ZPSLTfTSO"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -1053,7 +1133,7 @@
       "url": "https://open.spotify.com/track/6sYwgBOGSrxgfk9UJs0LRf"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Romance",
         "url": "https://open.spotify.com/album/0I45TkRdBbaLzZaictRQ13"
@@ -1073,7 +1153,7 @@
       "url": "https://open.spotify.com/track/2oblsDT5Mb9SMA5EOEJFBz"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "OCCHI DI FENDI / DIGITALE",
         "url": "https://open.spotify.com/album/71ZhlHh8a9UhOMiKHO25wm"
@@ -1093,7 +1173,7 @@
       "url": "https://open.spotify.com/track/3pR4oe2JjSMjxWbKYYnUuJ"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LIVIDI",
         "url": "https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg"
@@ -1109,7 +1189,7 @@
       "url": "https://open.spotify.com/track/2Pt6Q52oJN3BLV7t9MDbcZ"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -1129,7 +1209,7 @@
       "url": "https://open.spotify.com/track/5LomumiRKKSCMvzAp0dW3m"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Non Dirmi Di No (feat. Dav\u00ecdd)",
         "url": "https://open.spotify.com/album/5C9hSXa5DBXGmFNaftGyuz"
@@ -1149,7 +1229,7 @@
       "url": "https://open.spotify.com/track/6Vl3cYmSTRdnaN5tqareMM"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Nel Torace",
         "url": "https://open.spotify.com/album/3bZLkjDoYkrw7SMnlRGNye"
@@ -1165,7 +1245,7 @@
       "url": "https://open.spotify.com/track/77WDvSENxVSdz0xcRZtiYW"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "KELLY (feat. Le-one, RRARI DAL TACCO, Dipinto)",
         "url": "https://open.spotify.com/album/3rerZ6Xbp2EYcl2foELWKL"
@@ -1193,7 +1273,7 @@
       "url": "https://open.spotify.com/track/2ZBPl1BQrgHMsAKqzGaJk9"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "COSA MI IMPORTA",
         "url": "https://open.spotify.com/album/3rqv0l0hkAJC1kUdzajy6u"
@@ -1209,7 +1289,7 @@
       "url": "https://open.spotify.com/track/4hPKsoQuhgYUOY2BThD8R3"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "TIC TAC",
         "url": "https://open.spotify.com/album/0VpFrdDP8BNnYSRXw7ZcF5"
@@ -1225,7 +1305,7 @@
       "url": "https://open.spotify.com/track/7EAEBpHaa6uKjDDTHbUSym"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Nevicare",
         "url": "https://open.spotify.com/album/3WakXDh7bEwO42ETKBaicv"
@@ -1241,7 +1321,7 @@
       "url": "https://open.spotify.com/track/2PqIY9tvGpXTSOS7M9m7ie"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "C\u2019ERA UNA VOLTA (feat. Vale Pain)",
         "url": "https://open.spotify.com/album/3VKbRFk31QjBVPOBMVKMFJ"
@@ -1261,7 +1341,7 @@
       "url": "https://open.spotify.com/track/1a2ueZGLLbV1UHLqQwLCzC"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "CAPA",
         "url": "https://open.spotify.com/album/68C3oKUxk2nBk6oB5MUDDy"
@@ -1281,7 +1361,7 @@
       "url": "https://open.spotify.com/track/4p7SQ6p5IML6yKnJ3cRaCT"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "LUPO SOLITARIO",
         "url": "https://open.spotify.com/album/7oyCZ0h1o2TesFYaTxWEUy"
@@ -1301,7 +1381,7 @@
       "url": "https://open.spotify.com/track/6G92KayKzj2Xoojclo4fX0"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "VESTITONELLADOCCIA",
         "url": "https://open.spotify.com/album/6Z9NF2WGisqtmBPCRiZ2Cq"
@@ -1317,7 +1397,7 @@
       "url": "https://open.spotify.com/track/2XpLBntruYtl9dVhqlb873"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "PILLOLE",
         "url": "https://open.spotify.com/album/5qgXiWaY7tgQ6zFPQvOrwq"
@@ -1333,7 +1413,7 @@
       "url": "https://open.spotify.com/track/3HvgQKWyXg7zqMGYm37NHj"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "DUEMILA",
         "url": "https://open.spotify.com/album/1i0DiiVWEqndZphMDg3X5F"
@@ -1349,7 +1429,7 @@
       "url": "https://open.spotify.com/track/6GeCoG89TkDgskdGMRNWeQ"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "SAINT LAURENT",
         "url": "https://open.spotify.com/album/5qpGs8d9aUcQt1CljFM2kR"
@@ -1369,7 +1449,7 @@
       "url": "https://open.spotify.com/track/48ANoweu6nKUyQr2Mg8Atu"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Heidi",
         "url": "https://open.spotify.com/album/6GvsGdBs1hWMv0lEocA8qz"
@@ -1385,7 +1465,7 @@
       "url": "https://open.spotify.com/track/7hfo9mgd572z6JXb3OC6rV"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "pochi auguri flow",
         "url": "https://open.spotify.com/album/5ftVdXWmlqb5ySKtiSZdkv"
@@ -1401,7 +1481,7 @@
       "url": "https://open.spotify.com/track/5xU7nXWhKE7RMb0Lhc0rqx"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "\u00c7A VA SANS DIRE",
         "url": "https://open.spotify.com/album/2KJ2vBvFDf3XkrGx9d3N86"
@@ -1425,7 +1505,7 @@
       "url": "https://open.spotify.com/track/5mY7hiJ96pPu26xyp8oCgE"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "IL PREZZO DEL VELLUTO",
         "url": "https://open.spotify.com/album/2Qo495hphv4a0vWrO3bBtN"
@@ -1449,7 +1529,7 @@
       "url": "https://open.spotify.com/track/53v4W8crh40yTwyT1qNY2t"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "DOVE VUOI CHE VADA ?",
         "url": "https://open.spotify.com/album/0hjDAmds8jiFAO54ZYQxvU"
@@ -1469,7 +1549,7 @@
       "url": "https://open.spotify.com/track/0dT1ly4JYBBWdfybcFkQ6N"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "PUOI SENTIRE?",
         "url": "https://open.spotify.com/album/42Uuq8lbKvH0gZV9az9r40"
@@ -1485,7 +1565,7 @@
       "url": "https://open.spotify.com/track/4Z7o5XHzSig7Cn7vtwFm8c"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "COPPIA D'ATTACCO",
         "url": "https://open.spotify.com/album/63qz7jKV1Wxv7xlRaGCdt6"
@@ -1509,7 +1589,7 @@
       "url": "https://open.spotify.com/track/0fsyGoCl8WG8Xok27jRYm0"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "NUVOLE DI PARANOIE",
         "url": "https://open.spotify.com/album/66SNKIAFCqQJA6jRwZozua"
@@ -1529,7 +1609,7 @@
       "url": "https://open.spotify.com/track/1bcgB6wpIuNFJRyXzOLydc"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Vita Sbagliata",
         "url": "https://open.spotify.com/album/3WDQoPcPzjCtmo00DBP4Nu"
@@ -1549,7 +1629,7 @@
       "url": "https://open.spotify.com/track/7dIL7xvuIFN6pR9YXQKYDX"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "ARMI IN MONTAGNA",
         "url": "https://open.spotify.com/album/2RpEf7s1SubF45CwBPguVL"
@@ -1565,7 +1645,7 @@
       "url": "https://open.spotify.com/track/0HSbPB7lPymXRxP9D7GkBK"
     },
     {
-      "added_at": "2026-12-31 23:01:26",
+      "added_at": "2027-01-02 00:01:27",
       "album": {
         "name": "Rain Check",
         "url": "https://open.spotify.com/album/2Xx09apf4At9AXAZLWlS7B"

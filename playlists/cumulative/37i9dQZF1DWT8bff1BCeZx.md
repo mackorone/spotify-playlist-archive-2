@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,208 songs - 3 day 8 hr 54 min
+1,209 songs - 3 day 8 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -568,6 +568,7 @@
 | [Keep](https://open.spotify.com/track/4gT7jYdMr1OepzgR5azyGa) | [JOSHUA LAZER](https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0) | [Keep](https://open.spotify.com/album/6lcPOAFNFMJzWu0hF9PVki) | 2:18 | 2024-09-27 | 2025-03-14 |
 | [Keep On Running](https://open.spotify.com/track/6IwCXOQfKE6nLvjbxEkOXz) | [Circanineti](https://open.spotify.com/artist/32MTX0JRGzSVe8CM158bEn) | [Keep On Running](https://open.spotify.com/album/1kAfaExfmttQmhrhr0MH2o) | 2:30 | 2026-05-01 | 2026-07-31 |
 | [Kele Jehovah](https://open.spotify.com/track/05NQGVJqDquur7S2UsrxG5) | [Emandiong](https://open.spotify.com/artist/5Vvh5iDYvPE6EHhUZbgpBs) | [BETHEL](https://open.spotify.com/album/50MpjTelBNmWQ1UDB40RIv) | 2:11 | 2025-03-07 | 2025-03-14 |
+| [Kiki Ope](https://open.spotify.com/track/2rpn6hGAo4JQWjbHIkmMsU) | [Rotimikeys](https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR) | [Kiki Ope](https://open.spotify.com/album/6RT60THWIjouUUI64MWeeM) | 3:08 | 2027-01-01 |  |
 | [Kilimanjaro](https://open.spotify.com/track/3e1w8pEen0F6uhOYCvm6Xq) | [Mike Abdul](https://open.spotify.com/artist/2xsK8uSdgTzy65SicS3LzK), [Monique](https://open.spotify.com/artist/1q7y0t9L4YGi0wl8Xo75c3) | [Kilimanjaro](https://open.spotify.com/album/6RGuQkXCIhH61VcUa6BBXl) | 3:05 | 2026-09-11 | 2026-10-09 |
 | [King Of Kings](https://open.spotify.com/track/3WDfiZYDY7cX4jluRUNpNz) | [Hillsong Worship](https://open.spotify.com/artist/3SgHzT552wy2W8pNLaLk24), [Brooke Ligertwood](https://open.spotify.com/artist/7iETGaxJ4crz3qaljDPCKC) | [Awake](https://open.spotify.com/album/0vtGFiSSmdHEnAb2faXyzC) | 4:25 | 2025-06-06 |  |
 | [KINGDOM](https://open.spotify.com/track/2GHhKyfvRJqKzlaih4tsPx) | [Dj Penny](https://open.spotify.com/artist/0m8Pugts84dRwQV3sYSJuY), [Sammy Sas](https://open.spotify.com/artist/6Kz5VJW0MekzAD8lHckzEv) | [KINGDOM](https://open.spotify.com/album/20PNz1RIBfLjNb62dIhfA0) | 1:36 | 2025-04-04 | 2025-06-06 |
@@ -767,7 +768,7 @@
 | [Nzira Yangu](https://open.spotify.com/track/69ZCgTZI6Wf5TKFHezFB5r) | [Justin Woodlake](https://open.spotify.com/artist/3F81eiUO2vynOEKTagezOa) | [Nzira Yangu](https://open.spotify.com/album/4i4tYNDTtZ9ct5GpDCk0xZ) | 3:33 | 2025-11-21 | 2026-02-06 |
 | [O Sure Ju](https://open.spotify.com/track/7FLo06amGY4ewrHUj0r5w0) | [TESTIMONY JAGA](https://open.spotify.com/artist/0RuEx08C8sVTmomMsW9N3h), [Pastor Korede Komaiya \(KK\)](https://open.spotify.com/artist/5RmNOMRj7cK1fBtH5HmePX) | [O Sure Ju](https://open.spotify.com/album/4VJlh9UEgp5Kclv2AwqTYE) | 4:00 | 2025-02-21 | 2025-05-09 |
 | [Oba Alasepe](https://open.spotify.com/track/5vv4lLVRcJOouMTJ2IKdBz) | [Paul Tomisin](https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ), [Tope Alabi](https://open.spotify.com/artist/1WDoaSGtFrO4ZPMZqLiaEU) | [Oba Alasepe](https://open.spotify.com/album/7h0BhlNZZUnG78qmDvsSmq) | 4:31 | 2024-05-10 | 2025-02-28 |
-| [Obuliwo](https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0) | [Emec King](https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs) | [Obuliwo](https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi) | 3:20 | 2026-10-23 |  |
+| [Obuliwo](https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0) | [Emec King](https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs) | [Obuliwo](https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi) | 3:20 | 2026-10-23 | 2027-01-02 |
 | [Odimafo \(Defender\)](https://open.spotify.com/track/3tpJBR2KkjeXIJ3I8Bs35P) | [Morris Singz](https://open.spotify.com/artist/3X3TVlZ7n0RSp3eVaM9nnP), [nina shezz](https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8) | [Odimafo \(Defender\)](https://open.spotify.com/album/1IlSu6Awaq4xaZOYNN7i2L) | 2:35 | 2026-01-30 | 2026-03-13 |
 | [Odogwu](https://open.spotify.com/track/2BLXAobKQpzreY5Ki1uMPR) | [Ailly Omojehova](https://open.spotify.com/artist/0EyjoqvAbdV5zlD9UEdMll) | [Odogwu](https://open.spotify.com/album/28lEpEHlTI2vafEOQzmKym) | 4:46 | 2026-09-04 | 2026-09-25 |
 | [Odogwu](https://open.spotify.com/track/01uhDCGyL6u6X8rao4eiCd) | [MUNACHi4u](https://open.spotify.com/artist/6xOOLSoOB6VI4n6X5pexao) | [Odogwu](https://open.spotify.com/album/2xSLwaPYjszcuzKMfB0TWd) | 3:04 | 2024-10-25 | 2025-05-09 |

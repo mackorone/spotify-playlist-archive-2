@@ -293,8 +293,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzEidMCVFNST.md) - [plain]
 | 283 | [Forte Candidata \- Ao Vivo](https://open.spotify.com/track/0ArhfmiDFGqmEZE33xXH1S) | [Lipe & Lyan](https://open.spotify.com/artist/0V8z8kSUX83Zq7KKaqEJxD) | [Daqui pra Sempre \(Ao Vivo\)](https://open.spotify.com/album/0ZGqMMjqP184TbUgVRNRfK) | 2:35 |
 | 284 | [Tira o Olho](https://open.spotify.com/track/0PiEYXPvlMj0rL9S2Ihv3a) | [Gabriel Gava](https://open.spotify.com/artist/01WrcqajqftNjrRuSqgyQA) | [Gabriel Gava](https://open.spotify.com/album/3KWrWyF0nrj6SL77zlutWr) | 2:50 |
 | 285 | [Caras e bocas](https://open.spotify.com/track/5aSWdEReJnQVje2xKAfC9o) | [Renno](https://open.spotify.com/artist/3yWtLbJMXNarBl4CQRA1go) | [Pra dançar curtir e beber](https://open.spotify.com/album/4wmnObrGXUAT7ukQSQ20ve) | 2:24 |
-| 286 | [Mentiroso](https://open.spotify.com/track/16JSs1ibLtVydL4Mf43w7x) | [Railan Soares](https://open.spotify.com/artist/1ZiAbjeFlD1GqnyYzDBLRQ), [MC Mari](https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth) | [Mentiroso](https://open.spotify.com/album/2QJKRsYTO9IXpPaGJUlgcf) | 2:22 |
-| 287 | [Mordida e Carinho](https://open.spotify.com/track/6ndDchFJol1XKQQ4GmMqei) | [Bia Brasil](https://open.spotify.com/artist/6pdabG7kszf6TdiJYHH1zx) | [Boteco da Novinha](https://open.spotify.com/album/0qBFDBVwVGkpqzJrbvJkBj) | 1:59 |
+| 286 | [Mordida e Carinho](https://open.spotify.com/track/6ndDchFJol1XKQQ4GmMqei) | [Bia Brasil](https://open.spotify.com/artist/6pdabG7kszf6TdiJYHH1zx) | [Boteco da Novinha](https://open.spotify.com/album/0qBFDBVwVGkpqzJrbvJkBj) | 1:59 |
+| 287 | [Mentiroso](https://open.spotify.com/track/16JSs1ibLtVydL4Mf43w7x) | [Railan Soares](https://open.spotify.com/artist/1ZiAbjeFlD1GqnyYzDBLRQ), [MC Mari](https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth) | [Mentiroso](https://open.spotify.com/album/2QJKRsYTO9IXpPaGJUlgcf) | 2:22 |
 | 288 | [Fora da Casinha](https://open.spotify.com/track/0u88kKTK3FOIQGLPfnKFKX) | [Iury Flores](https://open.spotify.com/artist/4cPlmIA5uZhDVIOwKXQXRd) | [Iury Flores](https://open.spotify.com/album/34ajoP6G7NZHukMNEi4ByB) | 2:36 |
 | 289 | [Tu Quer Fuder com Minha Vida?](https://open.spotify.com/track/2OwVZu7xO2BMnLNKfGM57r) | [Thiago Vas](https://open.spotify.com/artist/2CBClYgflxpLjU1YBatxUn) | [Tu Quer Fuder com Minha Vida?](https://open.spotify.com/album/3KJgaEu0WkqwMprMD0bHdy) | 2:34 |
 | 290 | [Xeque Mate](https://open.spotify.com/track/1oFZEYp028Mr4dpAkqyqpx) | [Menor](https://open.spotify.com/artist/0By75sLZQ06mWyzNiSdLUB) | [Acústico em Campos](https://open.spotify.com/album/1nrzwcI4qj87pevx4bMFPR) | 3:02 |
@@ -319,4 +319,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzEidMCVFNST.md) - [plain]
 | 309 | [Me Bloqueia Aí](https://open.spotify.com/track/0utltvJp9b2ZpIZjQTL2NV) | [Pablo Dez](https://open.spotify.com/artist/544PiyzO4Bvgl8podt4AhS) | [No Balanço do P10](https://open.spotify.com/album/0NWRfejnCJmKYWlxPa5sCS) | 2:44 |
 | 310 | [Usa Eu](https://open.spotify.com/track/3S5n25SLrJq2IhfOBMDnql) | [Tanury](https://open.spotify.com/artist/2nKnF9sJfToqlsxQpXGlW7) | [Tanury 2023](https://open.spotify.com/album/7pjafNe8mHr0Enwqgj8wAV) | 2:24 |
 
-Snapshot ID: `Acl0XAAAAABcCqiqSsq8NCnUcXxO5JZ0`
+Snapshot ID: `Acl5wAAAAACM30L6GhNhRyNmDpiByZDW`

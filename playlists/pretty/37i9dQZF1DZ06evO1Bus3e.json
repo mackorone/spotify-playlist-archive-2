@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAADXhvMANQpAzWW3ULvJjvf9",
+  "snapshot_id": "azWbAAAAAAAD83UAr8G3VQV3nQRGkeC8",
   "tracks": [
     {
       "added_at": null,
@@ -543,26 +543,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pura Lumbre",
-        "url": "https://open.spotify.com/album/5kyGKlaPLJ3SQB8KfZCcbz"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "Arsenal Efectivo",
-          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
-        }
-      ],
-      "duration_ms": 229004,
-      "name": "Los Recuerdos",
-      "url": "https://open.spotify.com/track/7kunViZSovu0ZkOcgg9LS8"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Peligro",
         "url": "https://open.spotify.com/album/1YcIp5ySMbCZJZAtBPuBAh"
       },
@@ -579,6 +559,26 @@
       "duration_ms": 128347,
       "name": "Peligro",
       "url": "https://open.spotify.com/track/4e57NeDTbHbdan24Vf6WU5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pura Lumbre",
+        "url": "https://open.spotify.com/album/5kyGKlaPLJ3SQB8KfZCcbz"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        },
+        {
+          "name": "Arsenal Efectivo",
+          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
+        }
+      ],
+      "duration_ms": 229004,
+      "name": "Los Recuerdos",
+      "url": "https://open.spotify.com/track/7kunViZSovu0ZkOcgg9LS8"
     },
     {
       "added_at": null,

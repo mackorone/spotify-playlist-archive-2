@@ -1,6 +1,6 @@
 {
   "description": "De grondleggers van de Nederlandse Hip-hop game",
-  "num_followers": 68503,
+  "num_followers": 68505,
   "original_name": "Grondleggers",
   "owner": {
     "name": "Spotify",
@@ -147,26 +147,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Fresku",
-        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
-      },
-      "artists": [
-        {
-          "name": "Fresku",
-          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
-        },
-        {
-          "name": "Winne",
-          "url": "https://open.spotify.com/artist/5cMMheSnLhCt0YdwFkp3R9"
-        }
-      ],
-      "duration_ms": 226693,
-      "name": "Nieuwe Dag",
-      "url": "https://open.spotify.com/track/7gq3uwW3kjZFupbrOtLvxQ"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Ik Ga Hard",
         "url": "https://open.spotify.com/album/5h6BEWVTml6KaB7pL4V2ir"
       },
@@ -191,6 +171,26 @@
       "duration_ms": 188026,
       "name": "Ik Ga Hard",
       "url": "https://open.spotify.com/track/0VrxOB23fTNCyG6WZCshd9"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Fresku",
+        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
+      },
+      "artists": [
+        {
+          "name": "Fresku",
+          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
+        },
+        {
+          "name": "Winne",
+          "url": "https://open.spotify.com/artist/5cMMheSnLhCt0YdwFkp3R9"
+        }
+      ],
+      "duration_ms": 226693,
+      "name": "Nieuwe Dag",
+      "url": "https://open.spotify.com/track/7gq3uwW3kjZFupbrOtLvxQ"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -339,22 +339,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Fresku",
-        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
-      },
-      "artists": [
-        {
-          "name": "Fresku",
-          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
-        }
-      ],
-      "duration_ms": 315893,
-      "name": "Twijfel",
-      "url": "https://open.spotify.com/track/2lT07B7yj0XFXdmeZJup7C"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Superstuntwerk",
         "url": "https://open.spotify.com/album/0wSDzGeN8VmYNV4zqpVBjE"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 219400,
       "name": "Als Zij Langsloopt",
       "url": "https://open.spotify.com/track/4SoDQVbhz2VRRNfgGm3HbR"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Fresku",
+        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
+      },
+      "artists": [
+        {
+          "name": "Fresku",
+          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
+        }
+      ],
+      "duration_ms": 315893,
+      "name": "Twijfel",
+      "url": "https://open.spotify.com/track/2lT07B7yj0XFXdmeZJup7C"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -595,22 +595,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Fresku",
-        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
-      },
-      "artists": [
-        {
-          "name": "Fresku",
-          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
-        }
-      ],
-      "duration_ms": 229960,
-      "name": "Alleen",
-      "url": "https://open.spotify.com/track/1RClBEEVn5SqHFM8gsyoXL"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Aap-O-Theek",
         "url": "https://open.spotify.com/album/2XzjpxK9vTlfjhWCAkaskT"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 186000,
       "name": "Wie Is Ut?",
       "url": "https://open.spotify.com/track/0wigYjF9exiXBoXN5Br2py"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Fresku",
+        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
+      },
+      "artists": [
+        {
+          "name": "Fresku",
+          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
+        }
+      ],
+      "duration_ms": 229960,
+      "name": "Alleen",
+      "url": "https://open.spotify.com/track/1RClBEEVn5SqHFM8gsyoXL"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -711,22 +711,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Ut Zwarte Aap",
-        "url": "https://open.spotify.com/album/4tbhduZVDvdN0WmqvIrBJI"
-      },
-      "artists": [
-        {
-          "name": "Jawat",
-          "url": "https://open.spotify.com/artist/72iS8ZcJzdBk2NKOZgeVPg"
-        }
-      ],
-      "duration_ms": 232880,
-      "name": "Zwarte Koffie",
-      "url": "https://open.spotify.com/track/0AUUsTWuBrQB0IEd5K63Sh"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Rock & Roll",
         "url": "https://open.spotify.com/album/2f03YFO7qQi18V1juyt5zS"
       },
@@ -747,6 +731,38 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Ut Zwarte Aap",
+        "url": "https://open.spotify.com/album/4tbhduZVDvdN0WmqvIrBJI"
+      },
+      "artists": [
+        {
+          "name": "Jawat",
+          "url": "https://open.spotify.com/artist/72iS8ZcJzdBk2NKOZgeVPg"
+        }
+      ],
+      "duration_ms": 232880,
+      "name": "Zwarte Koffie",
+      "url": "https://open.spotify.com/track/0AUUsTWuBrQB0IEd5K63Sh"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Documents (15th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3SD4TPqdN4sxNkKFwCHl1e"
+      },
+      "artists": [
+        {
+          "name": "Postmen",
+          "url": "https://open.spotify.com/artist/5k6U0H4M8ehwgYh8T2d6We"
+        }
+      ],
+      "duration_ms": 335773,
+      "name": "U Wait",
+      "url": "https://open.spotify.com/track/1p8zXLMnUsZa04rPs8FnL8"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Nooit Meer Terug",
         "url": "https://open.spotify.com/album/4Na1lbtiN4GSoNgY9Hrhvw"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 330699,
       "name": "Trots",
       "url": "https://open.spotify.com/track/3yMOCMDQIRQglxHdjGfP7G"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Du Zoon",
-        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
-      },
-      "artists": [
-        {
-          "name": "Kempi",
-          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
-        }
-      ],
-      "duration_ms": 179653,
-      "name": "Buschauffeur",
-      "url": "https://open.spotify.com/track/3N1qohiQ5xPgoYg9m0McId"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -795,18 +795,18 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Documents (15th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3SD4TPqdN4sxNkKFwCHl1e"
+        "name": "Du Zoon",
+        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
       },
       "artists": [
         {
-          "name": "Postmen",
-          "url": "https://open.spotify.com/artist/5k6U0H4M8ehwgYh8T2d6We"
+          "name": "Kempi",
+          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
         }
       ],
-      "duration_ms": 335773,
-      "name": "U Wait",
-      "url": "https://open.spotify.com/track/1p8zXLMnUsZa04rPs8FnL8"
+      "duration_ms": 179653,
+      "name": "Buschauffeur",
+      "url": "https://open.spotify.com/track/3N1qohiQ5xPgoYg9m0McId"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -851,22 +851,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Du Zoon",
-        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
-      },
-      "artists": [
-        {
-          "name": "Kempi",
-          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
-        }
-      ],
-      "duration_ms": 290906,
-      "name": "Wakker In Du Cel",
-      "url": "https://open.spotify.com/track/4CD7S5MjBQMTOZWEPMCqnd"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Alleen Maar Nette Mensen",
         "url": "https://open.spotify.com/album/2Ys1FuzId7YHRQfO60WpOj"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 247879,
       "name": "Superheld",
       "url": "https://open.spotify.com/track/5vWp375d8xJvYQfZpCM8mc"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Du Zoon",
+        "url": "https://open.spotify.com/album/3Ud6DOZSPYKFqxMPWjzvKU"
+      },
+      "artists": [
+        {
+          "name": "Kempi",
+          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
+        }
+      ],
+      "duration_ms": 290906,
+      "name": "Wakker In Du Cel",
+      "url": "https://open.spotify.com/track/4CD7S5MjBQMTOZWEPMCqnd"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -979,22 +979,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Bliksemschicht",
-        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
-      },
-      "artists": [
-        {
-          "name": "Zwart Licht",
-          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
-        }
-      ],
-      "duration_ms": 259240,
-      "name": "Vanaf Nu/Rauwe Hop",
-      "url": "https://open.spotify.com/track/4QflCpkH3K3A64KYiZS2df"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Rock & Roll",
         "url": "https://open.spotify.com/album/2f03YFO7qQi18V1juyt5zS"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 315826,
       "name": "Duivelszoon",
       "url": "https://open.spotify.com/track/11Vj2tq58GOIOdML7Tp7Kh"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Bliksemschicht",
+        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
+      },
+      "artists": [
+        {
+          "name": "Zwart Licht",
+          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
+        }
+      ],
+      "duration_ms": 259240,
+      "name": "Vanaf Nu/Rauwe Hop",
+      "url": "https://open.spotify.com/track/4QflCpkH3K3A64KYiZS2df"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "De Fik Erin",
+        "url": "https://open.spotify.com/album/6MAHQABck8mc1vPPwUHf0W"
+      },
+      "artists": [
+        {
+          "name": "The Opposites",
+          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
+        }
+      ],
+      "duration_ms": 211893,
+      "name": "Je Kan Niks Doen",
+      "url": "https://open.spotify.com/track/5zkRdTaRj9CeYp8F8zGfZW"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Buitenwesten",
         "url": "https://open.spotify.com/album/2hVxejRtyWEtdiAUbCtw57"
       },
@@ -1083,22 +1099,6 @@
       "duration_ms": 207986,
       "name": "Hamvraag",
       "url": "https://open.spotify.com/track/1sNi95HnJ68hxTvDUz9Bwv"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "De Fik Erin",
-        "url": "https://open.spotify.com/album/6MAHQABck8mc1vPPwUHf0W"
-      },
-      "artists": [
-        {
-          "name": "The Opposites",
-          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
-        }
-      ],
-      "duration_ms": 211893,
-      "name": "Je Kan Niks Doen",
-      "url": "https://open.spotify.com/track/5zkRdTaRj9CeYp8F8zGfZW"
     },
     {
       "added_at": "2024-09-09 11:56:35",

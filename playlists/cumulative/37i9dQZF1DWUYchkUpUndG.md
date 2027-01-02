@@ -4,7 +4,7 @@
 
 > Discover new christian and gospel music\. Cover: Gaise Baba
 
-9,912 songs - 31 day 13 hr 41 min
+9,914 songs - 31 day 13 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1089,6 +1089,7 @@
 | [Born In Bethlehem \(DEMO\)](https://open.spotify.com/track/4hlSRzpsYF9IMO5htmVURt) | [Chidiya Ohiagu](https://open.spotify.com/artist/7H9pyCCQxjzJb9aaIsrSgp) | [Born In Bethlehem \(DEMO\)](https://open.spotify.com/album/5fJRgdNxnj5YerP9t2LSPh) | 3:30 | 2025-11-28 | 2025-12-12 |
 | [Born Is the King](https://open.spotify.com/track/7pMe4QHMYYy5WOcQAJoqjI) | [Jakes Hinjari](https://open.spotify.com/artist/0vHke5zDphp49XceKxztGu) | [Born Is the King](https://open.spotify.com/album/24x1rTBbxvPwGwrgxsPxpu) | 2:55 | 2024-12-06 | 2024-12-20 |
 | [Born To Love You](https://open.spotify.com/track/7zXzJtdB9RidWS6LArqObG) | [Anton Scholl](https://open.spotify.com/artist/1wJkYCEK7M4hGlKLhGqQ4E) | [Born To Love You](https://open.spotify.com/album/5UK7nubmfVzZmLuEzls9N2) | 4:26 | 2025-10-17 | 2025-10-31 |
+| [Born to win](https://open.spotify.com/track/1P7lgbbryrN09lKnFalfQE) | [Taiwo Oshin](https://open.spotify.com/artist/7hZuTavDZ9G7EcIaPgpC8U) | [Born to Win](https://open.spotify.com/album/048VfUlyz2EyHqgOtuVPLP) | 3:08 | 2027-01-01 |  |
 | [Bounce](https://open.spotify.com/track/6DJ2rTBWLqqrEVsI8fBY11) | [Omebije](https://open.spotify.com/artist/7EBvpAzc3jqZTyClAnMe5E), [Aigbeh D'gong](https://open.spotify.com/artist/18WJX25TgcCtvjNJxgkBTX) | [Bounce](https://open.spotify.com/album/2c6KjonDuShEWfW4VFPQfq) | 2:17 | 2025-09-26 | 2025-10-10 |
 | [Bounce \(Bye Felicia\)](https://open.spotify.com/track/4L8ZJb7tkBM30CPZBwMwc3) | [Oba Nimi](https://open.spotify.com/artist/6WWxinjM3fHMFjOdCxPr9m), [AYJ AYANFLEX](https://open.spotify.com/artist/72ktLPjr1HEH1R72K5xw6x), [DF Damine](https://open.spotify.com/artist/4dxzVZl7lQo667mCc5tI3p) | [Bounce \(Bye Felicia\)](https://open.spotify.com/album/2JAakwqSAQdNiYkX6IFXuu) | 3:54 | 2026-11-27 | 2026-12-04 |
 | [Boundless Love](https://open.spotify.com/track/2Zh4ebJfOM4U3m3Gf6eqC3) | [Chigozie Wisdom](https://open.spotify.com/artist/1FVTCLEgnDnnE4kdK7l43z) | [Endless Worship](https://open.spotify.com/album/0RzwSPDwajoGi1WgGevbxX) | 6:55 | 2025-04-25 | 2025-05-09 |
@@ -7860,6 +7861,7 @@
 | [Songs of Gratitude Medley, Vol\. 1](https://open.spotify.com/track/6WZeaVfTxkh0yXCxuxFXv5) | [Reggie Jones](https://open.spotify.com/artist/2KKoX7eyiLdQMXHCWe69ae) | [With a Grateful Heart](https://open.spotify.com/album/1CLsvC5T6ty1bT7sIvEn5u) | 8:28 | 2026-10-09 | 2026-10-16 |
 | [Songs of Joy](https://open.spotify.com/track/7FxxEg3YNRJq1agzBQOprW) | [Tosin Bee](https://open.spotify.com/artist/1fjiVka7H0Dydce3sPArtt) | [Songs of Joy](https://open.spotify.com/album/1cFcYbpr60J707xz5MePR2) | 4:01 | 2026-01-09 | 2026-01-23 |
 | [Sopé](https://open.spotify.com/track/2ZZktX4Tq10Q4nNgCF4t9e) | [I\-fee Sound](https://open.spotify.com/artist/2KksbUKNi1zlUA3f2YEilP) | [Sopé](https://open.spotify.com/album/0MxW2tPq4Ua2Q5S8EpXUuM) | 3:11 | 2024-08-30 | 2024-09-14 |
+| [Soro](https://open.spotify.com/track/0uc2jM79RNsZA6DLaboC2e) | [Keji Hamilton](https://open.spotify.com/artist/58sb9RPgs0Q668sLDU2zTN) | [Soro](https://open.spotify.com/album/2I2W86yhHQNtgV0ySjZY2V) | 2:50 | 2027-01-01 |  |
 | [SORO \(speak\)](https://open.spotify.com/track/5R7K57LirFdfq4cpQjaUft) | [Uniekgrace](https://open.spotify.com/artist/2F7jyBFPwP1J8guQnTRaP7), [Apostle Richard Onebamoi](https://open.spotify.com/artist/1pX3Iyn0rqhwDo7vKN5tmY) | [SORO \(speak\)](https://open.spotify.com/album/7MrAxqjMlYl64mABcbRiQv) | 5:54 | 2025-01-24 | 2025-02-07 |
 | [Soromidayo \- Remix](https://open.spotify.com/track/11SyJSIgcMaAf6E6wMUNBd) | [Tosin Bee](https://open.spotify.com/artist/1fjiVka7H0Dydce3sPArtt), [Adeyinka Alaseyori](https://open.spotify.com/artist/47kN9Eik5yW2KPQciui9ob), [Toluwanisings](https://open.spotify.com/artist/2j4pzmR4TL58x3kdl50tnG) | [Soromidayo \(Remix\)](https://open.spotify.com/album/0Bx6K3hjOP5sUmFftoTC9V) | 4:28 | 2024-08-02 | 2024-08-16 |
 | [Sortez](https://open.spotify.com/track/7sID0XAljoP6YViGxJppsX) | [Marina kouassi](https://open.spotify.com/artist/5Pbc9jAONybyQWXdrkhZZ1) | [Sortez](https://open.spotify.com/album/6BO8d24oaDkhJzMzuRFiDE) | 2:42 | 2026-12-11 | 2026-12-25 |

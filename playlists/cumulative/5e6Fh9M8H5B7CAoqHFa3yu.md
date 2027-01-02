@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-3,017 songs - 7 day 7 hr 33 min
+3,021 songs - 7 day 7 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [Balance](https://open.spotify.com/track/4i61t5rdgzsaPTVPOFKewP) | [BxRI SzN](https://open.spotify.com/artist/1PUQFMKFlyhCunWecgoeSW), [D\-Raww](https://open.spotify.com/artist/1CUr1a68mFrVuSY5is9tBR) | [Balance](https://open.spotify.com/album/2W6Z6od5vV1eRr8BMFe5MQ) | 2:28 | 2025-11-28 |  |
 | [Balance](https://open.spotify.com/track/7eUNIfxTlIQyZVRzLHxx0N) | [Luna Dharma](https://open.spotify.com/artist/1RXLMXtNtNKXx5drIuuwjm) | [Balance](https://open.spotify.com/album/6LhEyeEepdi5yxhxpSlnO6) | 2:41 | 2024-04-20 |  |
 | [Balleremo](https://open.spotify.com/track/11MRGCvw1h8TmNTFLDSoOX) | [LUNAR](https://open.spotify.com/artist/5yE4UZ5hln5jeJs40vlvEK) | [Balleremo](https://open.spotify.com/album/2SyHV5TkkeL8DvWUmEZo50) | 2:48 | 2024-06-24 |  |
+| [Ballin' Like This](https://open.spotify.com/track/2AHH2l3Z5h2JdK9U6B481j) | [CLYDE](https://open.spotify.com/artist/1Umiu5dlQGNpocDqQ4xp6U) | [Ballin' Like This](https://open.spotify.com/album/4zWjYegSmheUlwqcRSAVLv) | 2:19 | 2027-01-01 |  |
 | [Ballittu \- Christmas Version](https://open.spotify.com/track/4BPaXKBrI9akQuFhccEVOO) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 2:39 | 2026-12-03 |  |
 | [Ballu 'E Ischina](https://open.spotify.com/track/4Om8rjIh4eYhtK2Px3yBP3) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 3:32 | 2026-12-03 |  |
 | [Ballu Brincu](https://open.spotify.com/track/5h1NeztvLdDdh1aDLOPoXC) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS](https://open.spotify.com/album/0XgcACPHAfBFdbzGR5h9WJ) | 2:12 | 2026-10-22 |  |
@@ -450,6 +451,7 @@
 | [Che cosa sei](https://open.spotify.com/track/3mmgHEuuhEdSPFpG30XgBy) | [Lucya](https://open.spotify.com/artist/0Xg8PoHJghxrn0g6coKbUy) | [Che cosa sei](https://open.spotify.com/album/5vdREj01XmHOMBqBzwkCxj) | 3:24 | 2024-06-20 |  |
 | [Checking In](https://open.spotify.com/track/4qQXrqAy6z0Rguk3YRYIgF) | [gungwave](https://open.spotify.com/artist/1LK36CHZv2UZGpAFicw0Sp) | [Checking In](https://open.spotify.com/album/3HW7qRR6F3573SWJQA04EQ) | 2:15 | 2025-11-02 |  |
 | [Cheer Up Baby](https://open.spotify.com/track/6ZDDcq12xtnkefCCogV6Hw) | [Dolour](https://open.spotify.com/artist/5aNyiLkMbHKufrAvfDNy0O), [Shane Tutmarc](https://open.spotify.com/artist/5HqeKeRTxCHQtcQeUUBBac) | [New Old Friends xx](https://open.spotify.com/album/56h5V73ud9WeiTURv7u5sv) | 3:42 | 2025-07-02 |  |
+| [Chica Saudade](https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 2:55 | 2027-01-01 |  |
 | [Chica Saudade](https://open.spotify.com/track/351XciqTe9cQ26gglBEXNI) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Spaziotempo](https://open.spotify.com/album/1aZCwn3hiBwpgYhHiZCqRb) | 2:55 | 2026-12-28 |  |
 | [Chicago Slow Evening](https://open.spotify.com/track/59f99k0X8tvkoEtBP3KO9P) | [Carlito Home](https://open.spotify.com/artist/0txTwV2vs7SBaepqBjalf0), [Mister BoO](https://open.spotify.com/artist/6r70GFn8sPjePrZadKcPHu) | [Chicago Slow Evening](https://open.spotify.com/album/54u39w6v10Pf3CTXCHwLHX) | 3:14 | 2026-11-27 |  |
 | [Chicken Nuggets](https://open.spotify.com/track/4P68x6XRWEZQDKzhZN0bAm) | [King Hansom](https://open.spotify.com/artist/19nbXBEBmc6z0hUdb9AB7f) | [Blasphemy](https://open.spotify.com/album/3Z4k9LlWDBV8vpALmVoO38) | 2:50 | 2025-10-07 |  |
@@ -1403,6 +1405,7 @@
 | [L'unica cosa che hai \(Piano Version\)](https://open.spotify.com/track/0qWpVwkDpRjBR4pDvdxBp8) | [Lucrezia Arcifa](https://open.spotify.com/artist/1x5hFkZWr1fO5bNVXilaNy) | [L'unica cosa che hai \(Piano Version\)](https://open.spotify.com/album/1a20fETULIZnHRL7kzEI25) | 3:22 | 2024-06-21 |  |
 | [L'été](https://open.spotify.com/track/1QCUwsbi0gzZjZWbBTfvNS) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [L'été](https://open.spotify.com/album/2Sc22SbioaEC7xBfK94JUc) | 3:58 | 2026-08-08 |  |
 | [La calle de la alegría](https://open.spotify.com/track/37LUExe8QBouKJhLAyeuTt) | [Javi Cobo](https://open.spotify.com/artist/3LCeawe313weY7jgIYBzkQ) | [La calle de la alegría](https://open.spotify.com/album/4WaspnySUvKQXHtGrnjIom) | 3:39 | 2026-01-20 |  |
+| [LA DANZA \- Radio Edit](https://open.spotify.com/track/0priqxx8f3xdj0Ia7w5mpA) | [Andrea Belli](https://open.spotify.com/artist/65buRrCpNVkMbkKspjt5iR) | [LA DANZA](https://open.spotify.com/album/48I3tSDKxAgv6RccZfuaFA) | 2:52 | 2027-01-01 |  |
 | [La Divisione Del Piacere](https://open.spotify.com/track/7lXQVtnuYlRQa1UTbPn2xF) | [Giuseppe Luca Rossitto](https://open.spotify.com/artist/5QnhAqWKyLyvz2mVeyp1So) | [La Divisione Del Piacere](https://open.spotify.com/album/6b8msGD271vEFaO0FuOgNk) | 4:41 | 2025-01-10 |  |
 | [La esclavitud remunerada](https://open.spotify.com/track/7kyVEfDvVgiYGdZsWxnRY7) | [La GueRRa DeL FLeTaN](https://open.spotify.com/artist/1AY0PqR58XigQxyYGtXabA) | [I](https://open.spotify.com/album/1PXIHiV2QqnJsVaN9MnonA) | 3:20 | 2025-03-21 |  |
 | [La Forma Del Vicio](https://open.spotify.com/track/6j6TPAgaN0kRYInKFB58ay) | [CUNA DE BRUJAS](https://open.spotify.com/artist/2mgsDkhfDsPbk3FFBUdm7i) | [La Forma Del Vicio](https://open.spotify.com/album/2ltXslhYwjk7osK1h45Bzm) | 5:34 | 2025-06-04 |  |
@@ -1853,6 +1856,7 @@
 | [nu](https://open.spotify.com/track/0Lcu9nd7cRUSALv5lFxVaf) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [nu](https://open.spotify.com/album/3H2DEOcKQKuOhqapbaqKYl) | 3:07 | 2025-08-19 |  |
 | [Nuestro Amor](https://open.spotify.com/track/4Abd2UraYIqNWFNzNcYHuK) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Futuro de ayer](https://open.spotify.com/album/7lUdUvmdDdK2mdysOuo5xn) | 3:20 | 2026-04-12 |  |
 | [Nuestro cielo](https://open.spotify.com/track/7mx5FacYX14sdove4ngb64) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Esfera](https://open.spotify.com/album/4tOgRDthKfbLEK1PkLIt9R) | 3:47 | 2026-03-15 |  |
+| [NUEVA](https://open.spotify.com/track/1Vbts0mZYfkp4VjMhhKn79) | [Dia Malai](https://open.spotify.com/artist/3EqbFKPbarLgtE4i8vG9RM) | [NUEVA](https://open.spotify.com/album/1RHkRAcHJAwRRQP07ueVPe) | 2:48 | 2027-01-01 |  |
 | [Numb It](https://open.spotify.com/track/5Cu0ZKQeGfxmZcSJHqlAlG) | [FiNiX](https://open.spotify.com/artist/2Z78u5tE6JlMW98GnyOvwp), [The Irie Lions](https://open.spotify.com/artist/4YJu9BNUR2dU09UuuKE5OQ) | [Numb It](https://open.spotify.com/album/7AFlVYlb35ZvmaMkhF5Hcl) | 4:06 | 2026-06-01 |  |
 | [Nunca existiu](https://open.spotify.com/track/7K8StUZmGTUCfz5tj5zE7z) | [Folk Soundtrack Band](https://open.spotify.com/artist/7msqMHsbi7Yvpy3gRfp31l), [Beto Carrara](https://open.spotify.com/artist/7A7ioygw9Zh8vJsOpSdlmW) | [Nunca existiu](https://open.spotify.com/album/6210vDcCo0uFR4kxpkQURI) | 2:44 | 2025-11-17 |  |
 | [Nura](https://open.spotify.com/track/1r0tSRtG85WzU8BXY9w3WP) | [Gary Tapiego](https://open.spotify.com/artist/73rYkLqdQlbp7BM6tDuo5v) | [Nura](https://open.spotify.com/album/3Qw5OcvnTYtXjU78OmDDwQ) | 2:00 | 2025-03-18 |  |

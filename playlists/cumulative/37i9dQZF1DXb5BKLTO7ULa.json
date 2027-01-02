@@ -12512,7 +12512,7 @@
       ],
       "date_added": "2026-12-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 182472,
       "name": "ALL IS LOVE",
       "url": "https://open.spotify.com/track/6w0CeAeqpSfP7B6sKtTJOu"
@@ -229869,6 +229869,24 @@
     },
     {
       "album": {
+        "name": "Normally",
+        "url": "https://open.spotify.com/album/3W05Ow4XVBoadDiTMlPkzf"
+      },
+      "artists": [
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138048,
+      "name": "Normally",
+      "url": "https://open.spotify.com/track/7BigAgIJdWoSgTDJsQu68U"
+    },
+    {
+      "album": {
         "name": "Body & Soul",
         "url": "https://open.spotify.com/album/1TGcgugu0CxUp5rhS7SyCW"
       },
@@ -342637,7 +342655,7 @@
       "artists": [
         {
           "name": "Yuki Kempees",
-          "url": "https://open.spotify.com/artist/56Jq2BwfHlkLfRBadczzmr"
+          "url": "https://open.spotify.com/artist/612yT1I01LbUQMbc1kU9yw"
         }
       ],
       "date_added": "2026-12-31",
@@ -357038,6 +357056,24 @@
       "duration_ms": 185174,
       "name": "White Rabbit",
       "url": "https://open.spotify.com/track/6ByihEGX73B1cMlcw78bvO"
+    },
+    {
+      "album": {
+        "name": "White Two Seater",
+        "url": "https://open.spotify.com/album/66QCxnmQmt7LYU5Wa1OYra"
+      },
+      "artists": [
+        {
+          "name": "glaive",
+          "url": "https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565"
+        }
+      ],
+      "date_added": "2027-01-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181681,
+      "name": "White Two Seater",
+      "url": "https://open.spotify.com/track/6whGn8tYqTa1HTL1hDujGC"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2TvuFmg5Ep8sodlGHVo1DI">Daniel Nigro</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,809 likes - 201 songs - 11 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,812 likes - 201 songs - 11 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -121,8 +121,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 111 | [Love In Stereo](https://open.spotify.com/track/1EuOJLjHYZCEPcGJqAC3wZ) | [Sky Ferreira](https://open.spotify.com/artist/7pyhre5oEEFMqcgMEvJY7q) | [Night Time, My Time](https://open.spotify.com/album/1bvCVYPVl445mO690M2dOr) | 3:17 |
 | 112 | [Sabotage](https://open.spotify.com/track/1eQZUmC4ZBYHvOOyl1JkN5) | [JAWNY](https://open.spotify.com/artist/25pd339V2rRJo84USlcSRP) | [For Abby](https://open.spotify.com/album/7KHTE99FaDr8r7V8BZG7WN) | 2:44 |
 | 113 | [I Will](https://open.spotify.com/track/5HEeBCUDho3uQVNu98CvsS) | [Sky Ferreira](https://open.spotify.com/artist/7pyhre5oEEFMqcgMEvJY7q) | [Night Time, My Time](https://open.spotify.com/album/1bvCVYPVl445mO690M2dOr) | 3:18 |
-| 114 | [Yellow Sun](https://open.spotify.com/track/4HJ1qXo8Rli20anAfBoz3A) | [Crystal Fighters](https://open.spotify.com/artist/75EZuo5MHV2572NRpMWotC) | [Everything Is My Family](https://open.spotify.com/album/0lyeKQY2Fwhe9ODXL1eTWz) | 3:28 |
-| 115 | [Choirs](https://open.spotify.com/track/38XutVx1wefIuW6emwiUrJ) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [Choirs](https://open.spotify.com/album/08NuS6FvhUKVuSvybpmqyz) | 3:02 |
+| 114 | [Choirs](https://open.spotify.com/track/38XutVx1wefIuW6emwiUrJ) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [Choirs](https://open.spotify.com/album/08NuS6FvhUKVuSvybpmqyz) | 3:02 |
+| 115 | [Yellow Sun](https://open.spotify.com/track/4HJ1qXo8Rli20anAfBoz3A) | [Crystal Fighters](https://open.spotify.com/artist/75EZuo5MHV2572NRpMWotC) | [Everything Is My Family](https://open.spotify.com/album/0lyeKQY2Fwhe9ODXL1eTWz) | 3:28 |
 | 116 | [Good Bad Times](https://open.spotify.com/track/3rUPp9J9J7UYAtK0Oq1rZQ) | [Hinds](https://open.spotify.com/artist/4piFCokRN13muTud5Y2lhz) | [The Prettiest Curse](https://open.spotify.com/album/6FumkInA48vTNiUcTMzlbp) | 3:18 |
 | 117 | [Baby Blue Bathing Suit](https://open.spotify.com/track/4oPiSIJ2h1AioMFWahsdk8) | [Stephen Sanchez](https://open.spotify.com/artist/5XKFrudbV4IiuE5WuTPRmT) | [Baby Blue Bathing Suit](https://open.spotify.com/album/4VuZSqNyECAByoSEQptr7C) | 3:15 |
 | 118 | [Are We Having Any Fun Yet?](https://open.spotify.com/track/4SFD0JypUDtH7omCJjoNQI) | [Larkins](https://open.spotify.com/artist/6cCfC12LHtD5XIc1rLsm8Y) | [JCOY](https://open.spotify.com/album/6BgcY6wNgindhEnSeCmJ5i) | 3:17 |
@@ -210,4 +210,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBhlBu4RteTU.md) - [plain]
 | 200 | [Room Full of Mirrors](https://open.spotify.com/track/575owOjbSHWq3uMcDNGGWa) | [Erick Serna and The Killing Floor](https://open.spotify.com/artist/2JfFx5R68c7Sv8d0DE3tpZ) | [Room Full of Mirrors](https://open.spotify.com/album/0glMPgDt0hUuMU3pE042BN) | 2:59 |
 | 201 | [True Colors](https://open.spotify.com/track/2gCCBKCqTMaWjt367MDSJR) | [Emi Secrest](https://open.spotify.com/artist/1bDakkWepyTf2HyB4ePueW) | [Blue](https://open.spotify.com/album/0BsInjENVZOfJq7DLdJBrn) | 2:38 |
 
-Snapshot ID: `Acl0XAAAAAC4I/cNDnP5osbARkF9DkMS`
+Snapshot ID: `Acl5wAAAAAAgdO5p/o26SQJJhH/yB+Tb`

@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Julia Rocka",
-  "num_followers": 26923,
+  "num_followers": 26938,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -475,6 +475,22 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
+        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
+      },
+      "artists": [
+        {
+          "name": "zofia justy\u0144ska",
+          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
+        }
+      ],
+      "duration_ms": 173382,
+      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
         "name": "Dzie\u0144 jeden w roku",
         "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
       },
@@ -491,22 +507,6 @@
       "duration_ms": 177777,
       "name": "Dzie\u0144 jeden w roku",
       "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
-        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
-      },
-      "artists": [
-        {
-          "name": "zofia justy\u0144ska",
-          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
-        }
-      ],
-      "duration_ms": 173382,
-      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -787,26 +787,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Gdy dotkn\u0119 dna",
-        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
-      },
-      "artists": [
-        {
-          "name": "Anastazja",
-          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
-        },
-        {
-          "name": "Dizzma",
-          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
-        }
-      ],
-      "duration_ms": 162034,
-      "name": "Gdy dotkn\u0119 dna",
-      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "cisza",
         "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
       },
@@ -827,6 +807,26 @@
       "duration_ms": 160000,
       "name": "cisza",
       "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "Gdy dotkn\u0119 dna",
+        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
+      },
+      "artists": [
+        {
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "duration_ms": 162034,
+      "name": "Gdy dotkn\u0119 dna",
+      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -1059,6 +1059,22 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
+        "name": "Je\u015bli co\u015b ma by\u0107",
+        "url": "https://open.spotify.com/album/0c39eUKo9o1CurcJM20rfz"
+      },
+      "artists": [
+        {
+          "name": "Zofia Alaya",
+          "url": "https://open.spotify.com/artist/1G5x2erYy0IZLTgy7jieik"
+        }
+      ],
+      "duration_ms": 142538,
+      "name": "Je\u015bli co\u015b ma by\u0107",
+      "url": "https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
         "name": "sad, alone?",
         "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
       },
@@ -1079,22 +1095,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Je\u015bli co\u015b ma by\u0107",
-        "url": "https://open.spotify.com/album/0c39eUKo9o1CurcJM20rfz"
-      },
-      "artists": [
-        {
-          "name": "Zofia Alaya",
-          "url": "https://open.spotify.com/artist/1G5x2erYy0IZLTgy7jieik"
-        }
-      ],
-      "duration_ms": 142538,
-      "name": "Je\u015bli co\u015b ma by\u0107",
-      "url": "https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "na ca\u0142y g\u0142os",
         "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
       },
@@ -1111,26 +1111,18 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "NO LUV",
-        "url": "https://open.spotify.com/album/51xvWVptIEi1fE6i4VfyiW"
+        "name": "non stop",
+        "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
       },
       "artists": [
         {
-          "name": "maja janowska",
-          "url": "https://open.spotify.com/artist/7qAu2kYGjO28g0CJERiQhM"
-        },
-        {
-          "name": "octoblxst",
-          "url": "https://open.spotify.com/artist/1LGiix82lfaHRfzCVMlvrL"
-        },
-        {
-          "name": "nouserline",
-          "url": "https://open.spotify.com/artist/4QN3xq0dDCfswGdQdZ1rwp"
+          "name": "Dominika P\u0142onka",
+          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
         }
       ],
-      "duration_ms": 125538,
-      "name": "NO LUV",
-      "url": "https://open.spotify.com/track/6u6DCwbtN56Gj35AGVv46M"
+      "duration_ms": 178331,
+      "name": "non stop",
+      "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
     }
   ],
   "unique_name": "up next",

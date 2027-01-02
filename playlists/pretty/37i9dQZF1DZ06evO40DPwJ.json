@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 19509,
+  "num_followers": 19514,
   "original_name": "This Is Taio Cruz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "azRJgAAAAAC1GtyuWF3zBVnJO00fbOHe",
+  "snapshot_id": "azWbAAAAAAB+zPT/I8YM3kq/hs+w0L/E",
   "tracks": [
     {
       "added_at": null,
@@ -299,26 +299,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dynamite (The Remixes)",
-        "url": "https://open.spotify.com/album/1QIRKG66PdTq9PKf7ooDQA"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        },
-        {
-          "name": "StoneBridge",
-          "url": "https://open.spotify.com/artist/1jpQ5Xepnpx5YAqKQITP4A"
-        }
-      ],
-      "duration_ms": 215226,
-      "name": "Dynamite - Stonebridge Remix Radio Edit",
-      "url": "https://open.spotify.com/track/3woqA7BkmDe9ROuGkqo7WT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Booty Bounce (Radio Edit)",
         "url": "https://open.spotify.com/album/0wIucx9FODLGqEkHXLEOut"
       },
@@ -359,22 +339,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Departure",
-        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        }
-      ],
-      "duration_ms": 203000,
-      "name": "Can't Say Go",
-      "url": "https://open.spotify.com/track/1ys0QvZtGmKK1A9gNYIoBU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Do What You Like",
         "url": "https://open.spotify.com/album/1JJDtUAw0hbuaq6mo4N4zy"
       },
@@ -387,6 +351,22 @@
       "duration_ms": 200340,
       "name": "Do What You Like",
       "url": "https://open.spotify.com/track/7rvGF77zKLQ6Z8AxBiWhnt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Departure",
+        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        }
+      ],
+      "duration_ms": 203000,
+      "name": "Can't Say Go",
+      "url": "https://open.spotify.com/track/1ys0QvZtGmKK1A9gNYIoBU"
     },
     {
       "added_at": null,
@@ -427,22 +407,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Departure",
-        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        }
-      ],
-      "duration_ms": 225306,
-      "name": "I Can Be",
-      "url": "https://open.spotify.com/track/49YfIDm5WBGKyUxL8Vt5FV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Row The Body (feat. French Montana)",
         "url": "https://open.spotify.com/album/0SK5cDgoWVerVQbHne2epR"
       },
@@ -459,6 +423,38 @@
       "duration_ms": 237500,
       "name": "Row The Body (feat. French Montana)",
       "url": "https://open.spotify.com/track/5qmR4IEKBUpgPa14pGuWuS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Departure",
+        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        }
+      ],
+      "duration_ms": 225306,
+      "name": "I Can Be",
+      "url": "https://open.spotify.com/track/49YfIDm5WBGKyUxL8Vt5FV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "TY.O (International Version)",
+        "url": "https://open.spotify.com/album/0TjgUvNEDN2PegfZVkoggi"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        }
+      ],
+      "duration_ms": 204493,
+      "name": "Shotcaller",
+      "url": "https://open.spotify.com/track/0lDKFNICklCakXQibsADpK"
     },
     {
       "added_at": null,
@@ -483,38 +479,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "TY.O (International Version)",
-        "url": "https://open.spotify.com/album/0TjgUvNEDN2PegfZVkoggi"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        }
-      ],
-      "duration_ms": 204493,
-      "name": "Shotcaller",
-      "url": "https://open.spotify.com/track/0lDKFNICklCakXQibsADpK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Departure",
-        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        }
-      ],
-      "duration_ms": 228866,
-      "name": "I'll Never Love Again",
-      "url": "https://open.spotify.com/track/5PmRkzt9g5o3GXqWgl12ES"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Me On You",
         "url": "https://open.spotify.com/album/59rLZXhHthZStCJJbn1Rme"
       },
@@ -531,6 +495,22 @@
       "duration_ms": 196222,
       "name": "Me On You",
       "url": "https://open.spotify.com/track/3nD6hpOexPDS1LHtoL7bPM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Departure",
+        "url": "https://open.spotify.com/album/2j6ELt08ZpDnHJWJsr4Cpp"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        }
+      ],
+      "duration_ms": 228866,
+      "name": "I'll Never Love Again",
+      "url": "https://open.spotify.com/track/5PmRkzt9g5o3GXqWgl12ES"
     },
     {
       "added_at": null,
@@ -707,6 +687,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Higher (International)",
+        "url": "https://open.spotify.com/album/5yUpgiR2rtjl8mLBamdDyY"
+      },
+      "artists": [
+        {
+          "name": "Taio Cruz",
+          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
+        }
+      ],
+      "duration_ms": 168160,
+      "name": "Little Lion Man - BBC Live version",
+      "url": "https://open.spotify.com/track/4VyOgFuAwUhYLFcRWWfZ7W"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Third Strike",
         "url": "https://open.spotify.com/album/2FpLsBqaonzdN5GrpQIZmJ"
       },
@@ -723,22 +719,6 @@
       "duration_ms": 208626,
       "name": "Second Chance",
       "url": "https://open.spotify.com/track/0vsKn0USf81XicoIV9XZ0P"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Higher (International)",
-        "url": "https://open.spotify.com/album/5yUpgiR2rtjl8mLBamdDyY"
-      },
-      "artists": [
-        {
-          "name": "Taio Cruz",
-          "url": "https://open.spotify.com/artist/6MF9fzBmfXghAz953czmBC"
-        }
-      ],
-      "duration_ms": 168160,
-      "name": "Little Lion Man - BBC Live version",
-      "url": "https://open.spotify.com/track/4VyOgFuAwUhYLFcRWWfZ7W"
     },
     {
       "added_at": null,

@@ -543,6 +543,24 @@
     },
     {
       "album": {
+        "name": "Mojave Drift",
+        "url": "https://open.spotify.com/album/6ORWAGtbhhmo89peAkoER2"
+      },
+      "artists": [
+        {
+          "name": "Rodrigo Gonzalez",
+          "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176751,
+      "name": "Mojave Drift",
+      "url": "https://open.spotify.com/track/6AsRaW6DrpLB55aKMpzEhe"
+    },
+    {
+      "album": {
         "name": "No Estoy Loco",
         "url": "https://open.spotify.com/album/7iTLSVhwf8c3gSfuqhtKSq"
       },

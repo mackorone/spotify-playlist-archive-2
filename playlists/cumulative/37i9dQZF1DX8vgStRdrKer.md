@@ -4,7 +4,7 @@
 
 > This playlist features gospel songs from Africa and beyond aimed at bringing you up close with the Lord\. Cover:  Mercy Chinwo
 
-923 songs - 3 day 10 hr 38 min
+924 songs - 3 day 10 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -464,6 +464,7 @@
 | [Kele Jehovah](https://open.spotify.com/track/05NQGVJqDquur7S2UsrxG5) | [Emandiong](https://open.spotify.com/artist/5Vvh5iDYvPE6EHhUZbgpBs) | [BETHEL](https://open.spotify.com/album/50MpjTelBNmWQ1UDB40RIv) | 2:11 | 2025-03-07 | 2025-05-09 |
 | [Kelee Chineke](https://open.spotify.com/track/6ptnzaxcyKNHb33Uk6DYX8) | [Yadah](https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q), [Ebuka Songs](https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM) | [Kelee Chineke](https://open.spotify.com/album/7LigltsueKJziItb4AwZwx) | 5:32 | 2025-11-14 |  |
 | [Keneya](https://open.spotify.com/track/7bvytgDbzEeUf2SuwNe5qs) | [Kennyice](https://open.spotify.com/artist/36fj0UBiN4y4kx2H98ofdO), [Jeriq](https://open.spotify.com/artist/7MJaBrtUNMCVWliXOa7mwk) | [Keneya](https://open.spotify.com/album/2kPm7KcYImvvkqYoWPETLb) | 2:39 | 2024-11-22 | 2025-02-13 |
+| [Kiki Ope](https://open.spotify.com/track/2rpn6hGAo4JQWjbHIkmMsU) | [Rotimikeys](https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR) | [Kiki Ope](https://open.spotify.com/album/6RT60THWIjouUUI64MWeeM) | 3:08 | 2027-01-01 |  |
 | [Kind](https://open.spotify.com/track/2SLtt8zr8BMh1D2twQ4bcX) | [Cory Asbury](https://open.spotify.com/artist/2gXmjQIxCO8lMnSncluZaU) | [Kind](https://open.spotify.com/album/6lJ9AWcHqRRW7SUTBfSZbZ) | 3:17 | 2023-09-15 | 2023-11-30 |
 | [King of Glory](https://open.spotify.com/track/0OhRz5NKEk9nGjzrSA6F6I) | [Toyin Ogunniyi](https://open.spotify.com/artist/485KdhvKOxbZt0CDo0fdAx) | [King of Glory](https://open.spotify.com/album/2bS4AU43AFQ9CK7XxUflbG) | 4:45 | 2026-08-21 | 2026-10-10 |
 | [KINGS AND PRIESTS \- Live](https://open.spotify.com/track/3V5B57fJImvhzpWuzrVyKi) | [Moses Akoh](https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT), [Caleb David](https://open.spotify.com/artist/7C2oEPctxS2j9pXPODStKz) | [KINGS AND PRIESTS \(Live\)](https://open.spotify.com/album/4VVIg3orQVZqpGEg3imi6C) | 11:36 | 2025-05-23 | 2025-07-31 |
@@ -624,7 +625,7 @@
 | [Olilayakedinso](https://open.spotify.com/track/5LFCesKNKi39WWuayMHeqg) | [Joseph Briggs](https://open.spotify.com/artist/4hmU9sdAYXsmDp6EzmXyEP) | [Olilayakedinso](https://open.spotify.com/album/3ijAq3OcOp11IvIi7MdaUJ) | 2:19 | 2026-05-22 | 2026-08-31 |
 | [Olodumare](https://open.spotify.com/track/5WEuQzrRJIY319WGxTQzap) | [THETIMO](https://open.spotify.com/artist/4ocXP9f57pHcTw7XdvB1VK) | [Olodumare](https://open.spotify.com/album/3kv2UzzY6XJo3L4DyXC1m8) | 5:21 | 2025-08-01 | 2025-09-23 |
 | [Oloruko Aperire](https://open.spotify.com/track/48QoGRjNBnczAjWumJXU44) | [Toyin Ogunniyi](https://open.spotify.com/artist/485KdhvKOxbZt0CDo0fdAx), [Damien Ollar](https://open.spotify.com/artist/677x4y8hdU2ZjSqjyoeRgF) | [Oloruko Aperire](https://open.spotify.com/album/2yM6S8VYCWtuBjSixb2wGe) | 4:55 | 2025-08-01 | 2025-08-13 |
-| [Oloruko Aperire \(The God whose name brings good tidings\)](https://open.spotify.com/track/03jto4VJ7fBUXCkYKyN43t) | [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Oloruko Aperire \(The God whose name brings good tidings\)](https://open.spotify.com/album/6QajJ7qolBeiNWvYAD44EP) | 12:42 | 2026-10-02 |  |
+| [Oloruko Aperire \(The God whose name brings good tidings\)](https://open.spotify.com/track/03jto4VJ7fBUXCkYKyN43t) | [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Oloruko Aperire \(The God whose name brings good tidings\)](https://open.spotify.com/album/6QajJ7qolBeiNWvYAD44EP) | 12:42 | 2026-10-02 | 2027-01-02 |
 | [Olorun Agbaye \- You Are Mighty](https://open.spotify.com/track/0gDyskuhux7JfUcGzn0gY9) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [Chandler Moore](https://open.spotify.com/artist/6y7frW1RUq3XBBXbYowVpk), [Oba](https://open.spotify.com/artist/1WLvxeydcpCGxEpV9pQCP2) | [Hallelujah Again \(Revelation 19:3\)](https://open.spotify.com/album/5HjyQX3GmSbNBL1bG3D6Gf) | 7:16 | 2023-09-15 | 2024-03-16 |
 | [Olorun Atijo](https://open.spotify.com/track/1A4RkSBsIEDZfvPOs9HDzB) | [BisiManuel](https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO) | [Ijinle Ninu Ijinle](https://open.spotify.com/album/1F3kNJLwbXG94UkKCjn23y) | 1:49 | 2025-05-23 | 2025-06-13 |
 | [OLULANA \- Live in Lagos](https://open.spotify.com/track/2oJ6YukjG68VK7MrMnFX4B) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [LIVE IN LAGOS](https://open.spotify.com/album/6pbRSHAID65hj5yDF7wSrk) | 3:37 | 2023-09-15 | 2023-11-03 |

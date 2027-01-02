@@ -1,12 +1,12 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1378,
+  "num_followers": 1379,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAG1hDcwxsUW8sAU+iZbzxM8yxIf7OJ",
+  "snapshot_id": "AAAG2Oa3n7mLmrFhXCUjqlufhXefDFql",
   "tracks": [
     {
       "added_at": "2026-12-23 15:22:40",
@@ -337,6 +337,22 @@
       "url": "https://open.spotify.com/track/5TzBch1n0o6r7Ww0Swt5Ew"
     },
     {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "herdbound",
+        "url": "https://open.spotify.com/album/1U37WNDGRpBEG0SreBA2Yy"
+      },
+      "artists": [
+        {
+          "name": "bit depth",
+          "url": "https://open.spotify.com/artist/3ANWcrMiEHWt9CdQaLBRiZ"
+        }
+      ],
+      "duration_ms": 283276,
+      "name": "antler crimes",
+      "url": "https://open.spotify.com/track/4aNz4UAOIBvC6hnnobhUuF"
+    },
+    {
       "added_at": "2026-12-24 02:02:40",
       "album": {
         "name": "No Matter What (2026)",
@@ -363,22 +379,6 @@
       "duration_ms": 302604,
       "name": "No Matter What - 2026",
       "url": "https://open.spotify.com/track/3CP7pmfH0P5xlWJvbA5458"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "herdbound",
-        "url": "https://open.spotify.com/album/1U37WNDGRpBEG0SreBA2Yy"
-      },
-      "artists": [
-        {
-          "name": "bit depth",
-          "url": "https://open.spotify.com/artist/3ANWcrMiEHWt9CdQaLBRiZ"
-        }
-      ],
-      "duration_ms": 283276,
-      "name": "antler crimes",
-      "url": "https://open.spotify.com/track/4aNz4UAOIBvC6hnnobhUuF"
     },
     {
       "added_at": "2026-12-21 19:22:41",

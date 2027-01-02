@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,656 songs - 13 day 4 hr 25 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,657 songs - 13 day 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5664,5 +5664,6 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5654 | [Quello che non c'è](https://open.spotify.com/track/78PomiUEKKDPXWjJCmXkBO) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Sa'Remo Noi](https://open.spotify.com/album/1woVvWSdcFXrKIP9xttHvV) | 3:34 |
 | 5655 | [Long Road](https://open.spotify.com/track/4guP79rLChyFhEpBSHafL6) | [Tilt 360](https://open.spotify.com/artist/32oplagvPK0sLgWgOm5u2x) | [Imperfect](https://open.spotify.com/album/6I6vd4Tz556IHhpAmrfWSZ) | 4:30 |
 | 5656 | [Margot](https://open.spotify.com/track/1FldKQAUlxOs8DyU5KaKOw) | [Mai](https://open.spotify.com/artist/32leutpuLB0T041S8WR4wb) | [Margot](https://open.spotify.com/album/5ViWit9WpvmEYdLCsRpYyO) | 4:11 |
+| 5657 | [Chica Saudade](https://open.spotify.com/track/1EeZam6N4HLmbJMYyID1sp) | [Jack Vultur](https://open.spotify.com/artist/4UIDVuQxTCzkVVNP2YAMf8) | [Passione Artificiale](https://open.spotify.com/album/5WP7WZTA8qZmWo0XLPKQPB) | 2:55 |
 
-Snapshot ID: `AAALgj1DKLE7cmp3gaoHdZHb4dhyoWM3`
+Snapshot ID: `AAALg4UqVzgPf0bT8N3Av3kokk+GYDx/`

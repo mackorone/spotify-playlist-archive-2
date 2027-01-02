@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Madrigal ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 333,403 likes - 117 songs - 6 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 333,698 likes - 117 songs - 6 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -126,4 +126,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 116 | [Kasap](https://open.spotify.com/track/79N5aq0pqQly2s4tYTgSo7) | [Majnoon](https://open.spotify.com/artist/1eeh7aqCuDjuEvPXhQSF1h), [Ali Deniz Kardelen](https://open.spotify.com/artist/1GUfE8P7ufNwfO5GeLKobP) | [Kasap](https://open.spotify.com/album/3fR1vpce27Alz5JtB6yYMF) | 2:16 |
 | 117 | [Kendimden Kendime](https://open.spotify.com/track/01tb7XzgfoLRVw5Jc7wjzM) | [Tuğba Gülyeşil](https://open.spotify.com/artist/4TTu1U0yTzPbhsRXk1wBfI) | [Kendimden Kendime](https://open.spotify.com/album/5U6baMVBSTHBU9jVmFrc1d) | 2:18 |
 
-Snapshot ID: `AAAAAOmWxdcVZaOcoQI9G18E0RSlmc9M`
+Snapshot ID: `AAAAALcMfi9Zx7MO2qi1gZdUveyAE0mB`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 
 > 
 
-[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 929 songs - 3 day 0 hr 33 min
+[Ryan Gards](https://open.spotify.com/user/1230953186) - 48 likes - 930 songs - 3 day 0 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -937,5 +937,6 @@ pretty - [cumulative](/playlists/cumulative/3a5epFDyqVvoo5wLyldV9d.md) - [plain]
 | 927 | [มันแปลกดีนะ](https://open.spotify.com/track/3vTTmNlC3WyHwO9xJZPbCZ) | [Ter Rewat](https://open.spotify.com/artist/0edoXHzI1rCbDSkMj8xYWz) | [เรวัต พุทธินันทน์ เต๋อ 2](https://open.spotify.com/album/1nOoT8fcd1kHyPNUu9MthW) | 3:13 |
 | 928 | [Ahora Te Puedes Marchar](https://open.spotify.com/track/1uKjQoh8JZj9ryuYRhpd7E) | [Luis Miguel](https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW) | [Soy Como Quiero Ser](https://open.spotify.com/album/2dJCC5WZDKqQbXmUJeLe9Z) | 3:11 |
 | 929 | [Metti una sera a cena](https://open.spotify.com/track/3MRGSdxYWgMxjFHZzei7wK) | [Ennio Morricone](https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C) | [Metti una sera a cena \(Gold Tracks\)](https://open.spotify.com/album/1zUPzH4VyC0Lwt3TvhYYZc) | 4:31 |
+| 930 | [墮落](https://open.spotify.com/track/31JddKnWd71ft2lbsGR3ER) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [浮躁](https://open.spotify.com/album/0PjUemJfxRF4GTwVHJ6Dml) | 3:42 |
 
-Snapshot ID: `AAAEKCvBbdgy3zWaBwAgJoWWYfzT54XA`
+Snapshot ID: `AAAEKbvX4pa8WADJtgYb4vNMPOyIqjsj`

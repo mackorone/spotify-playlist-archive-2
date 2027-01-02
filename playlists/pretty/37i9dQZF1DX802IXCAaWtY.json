@@ -1,6 +1,6 @@
 {
   "description": "Who doesn't love the 90s?",
-  "num_followers": 1552647,
+  "num_followers": 1552827,
   "original_name": "90s Dance Party",
   "owner": {
     "name": "Spotify",
@@ -8,22 +8,6 @@
   },
   "snapshot_id": "AAAAAKAoRaTXfDumykS+VhlN/oR239vf",
   "tracks": [
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
-        "name": "Show Me Love",
-        "url": "https://open.spotify.com/album/2xpjgSvZVYjzdlWxeAJFy8"
-      },
-      "artists": [
-        {
-          "name": "Robin S",
-          "url": "https://open.spotify.com/artist/2WvLeseDGPX1slhmxI59G3"
-        }
-      ],
-      "duration_ms": 252106,
-      "name": "Show Me Love",
-      "url": "https://open.spotify.com/track/4t0UsYzmmmZRMTWn77jiGF"
-    },
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
@@ -47,6 +31,22 @@
       "duration_ms": 213333,
       "name": "Freed From Desire",
       "url": "https://open.spotify.com/track/3u5N55tHf7hXATSQrjBh2q"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Show Me Love",
+        "url": "https://open.spotify.com/album/2xpjgSvZVYjzdlWxeAJFy8"
+      },
+      "artists": [
+        {
+          "name": "Robin S",
+          "url": "https://open.spotify.com/artist/2WvLeseDGPX1slhmxI59G3"
+        }
+      ],
+      "duration_ms": 252106,
+      "name": "Show Me Love",
+      "url": "https://open.spotify.com/track/4t0UsYzmmmZRMTWn77jiGF"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -131,22 +131,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Movin' Melodies",
-        "url": "https://open.spotify.com/album/4DfD9bqzlfSbEf5kWgufPk"
-      },
-      "artists": [
-        {
-          "name": "ATB",
-          "url": "https://open.spotify.com/artist/7jZM5w05mGhw6wTB1okhD9"
-        }
-      ],
-      "duration_ms": 193880,
-      "name": "9Pm (Till I Come)",
-      "url": "https://open.spotify.com/track/1CgbwsrNDlFrRuk2ebQ7zr"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "Scatman's World",
         "url": "https://open.spotify.com/album/2MRWFajfjxfLAF3wwmdv5j"
       },
@@ -159,6 +143,22 @@
       "duration_ms": 215973,
       "name": "Scatman (ski-ba-bop-ba-dop-bop)",
       "url": "https://open.spotify.com/track/623rRTKwGmgjH6sjE9uWLh"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Movin' Melodies",
+        "url": "https://open.spotify.com/album/4DfD9bqzlfSbEf5kWgufPk"
+      },
+      "artists": [
+        {
+          "name": "ATB",
+          "url": "https://open.spotify.com/artist/7jZM5w05mGhw6wTB1okhD9"
+        }
+      ],
+      "duration_ms": 193880,
+      "name": "9Pm (Till I Come)",
+      "url": "https://open.spotify.com/track/1CgbwsrNDlFrRuk2ebQ7zr"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -339,22 +339,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "2 Times (Full Package)",
-        "url": "https://open.spotify.com/album/0pAY6od68ZZOgxNWwSOHlv"
-      },
-      "artists": [
-        {
-          "name": "Ann Lee",
-          "url": "https://open.spotify.com/artist/1EN7GOzx8aDpiIbVVmQaaC"
-        }
-      ],
-      "duration_ms": 230933,
-      "name": "2 Times - Original",
-      "url": "https://open.spotify.com/track/4IiKITgHYaHrF1zUlcTyVH"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "Super Hits",
         "url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7"
       },
@@ -371,6 +355,22 @@
       "duration_ms": 244093,
       "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
       "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "2 Times (Full Package)",
+        "url": "https://open.spotify.com/album/0pAY6od68ZZOgxNWwSOHlv"
+      },
+      "artists": [
+        {
+          "name": "Ann Lee",
+          "url": "https://open.spotify.com/artist/1EN7GOzx8aDpiIbVVmQaaC"
+        }
+      ],
+      "duration_ms": 230933,
+      "name": "2 Times - Original",
+      "url": "https://open.spotify.com/track/4IiKITgHYaHrF1zUlcTyVH"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -575,22 +575,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Dreams",
-        "url": "https://open.spotify.com/album/3us11hQQJX1JXSIOz98bGG"
-      },
-      "artists": [
-        {
-          "name": "2 Brothers On The 4th Floor",
-          "url": "https://open.spotify.com/artist/5wsBGjgRsASMggXLPF7pYm"
-        }
-      ],
-      "duration_ms": 351026,
-      "name": "Never Alone",
-      "url": "https://open.spotify.com/track/4cqiLvFRDuV8ClE61eMmZx"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "Sandstorm",
         "url": "https://open.spotify.com/album/0SHWgw0LPDs37Go6oPdaqp"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 226533,
       "name": "Sandstorm - Radio Edit",
       "url": "https://open.spotify.com/track/2kWB9IV8EHDOU9EjgxWFrF"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Dreams",
+        "url": "https://open.spotify.com/album/3us11hQQJX1JXSIOz98bGG"
+      },
+      "artists": [
+        {
+          "name": "2 Brothers On The 4th Floor",
+          "url": "https://open.spotify.com/artist/5wsBGjgRsASMggXLPF7pYm"
+        }
+      ],
+      "duration_ms": 351026,
+      "name": "Never Alone",
+      "url": "https://open.spotify.com/track/4cqiLvFRDuV8ClE61eMmZx"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -759,34 +759,18 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Back to the Factory",
-        "url": "https://open.spotify.com/album/6jEa6t77CNNbH9z2Pax5wn"
+        "name": "Made In Sweden",
+        "url": "https://open.spotify.com/album/6HaxLemmf6z0xt74wnX8bA"
       },
       "artists": [
         {
-          "name": "Fun Factory",
-          "url": "https://open.spotify.com/artist/22p5npx84cXYat7kgGocRZ"
+          "name": "E-Type",
+          "url": "https://open.spotify.com/artist/53I4RAzuXWvaO1vzrCBJbD"
         }
       ],
-      "duration_ms": 218777,
-      "name": "Close to You",
-      "url": "https://open.spotify.com/track/70DbNpe8D1QnGi92Mo2MK1"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
-        "name": "Omen - The Story Continues",
-        "url": "https://open.spotify.com/album/6XlL7z7CWAcyVa3RpSRsMb"
-      },
-      "artists": [
-        {
-          "name": "Magic Affair",
-          "url": "https://open.spotify.com/artist/57wcrAkVrpq3DyUqt6S8Sg"
-        }
-      ],
-      "duration_ms": 382360,
-      "name": "In The Middle Of The Night",
-      "url": "https://open.spotify.com/track/0EYSAcArOvu8Pfqo347B2Y"
+      "duration_ms": 235293,
+      "name": "This Is The Way - Radio Edit",
+      "url": "https://open.spotify.com/track/1BBIW3lDfwK9PXOFOedZmo"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -807,18 +791,34 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Made In Sweden",
-        "url": "https://open.spotify.com/album/6HaxLemmf6z0xt74wnX8bA"
+        "name": "Omen - The Story Continues",
+        "url": "https://open.spotify.com/album/6XlL7z7CWAcyVa3RpSRsMb"
       },
       "artists": [
         {
-          "name": "E-Type",
-          "url": "https://open.spotify.com/artist/53I4RAzuXWvaO1vzrCBJbD"
+          "name": "Magic Affair",
+          "url": "https://open.spotify.com/artist/57wcrAkVrpq3DyUqt6S8Sg"
         }
       ],
-      "duration_ms": 235293,
-      "name": "This Is The Way - Radio Edit",
-      "url": "https://open.spotify.com/track/1BBIW3lDfwK9PXOFOedZmo"
+      "duration_ms": 382360,
+      "name": "In The Middle Of The Night",
+      "url": "https://open.spotify.com/track/0EYSAcArOvu8Pfqo347B2Y"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Back to the Factory",
+        "url": "https://open.spotify.com/album/6jEa6t77CNNbH9z2Pax5wn"
+      },
+      "artists": [
+        {
+          "name": "Fun Factory",
+          "url": "https://open.spotify.com/artist/22p5npx84cXYat7kgGocRZ"
+        }
+      ],
+      "duration_ms": 218777,
+      "name": "Close to You",
+      "url": "https://open.spotify.com/track/70DbNpe8D1QnGi92Mo2MK1"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -839,6 +839,22 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
+        "name": "Captain Jack",
+        "url": "https://open.spotify.com/album/0hpZzIHtMqYBt6RDYnLLww"
+      },
+      "artists": [
+        {
+          "name": "Captain Jack",
+          "url": "https://open.spotify.com/artist/1b81zU0IfjHE8krv2IZ0Hf"
+        }
+      ],
+      "duration_ms": 248533,
+      "name": "Captain Jack - Short Mix",
+      "url": "https://open.spotify.com/track/09uma8kvpf699ailOSlzds"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
         "name": "Super Heroes",
         "url": "https://open.spotify.com/album/37Zd5cmnjUQBxfkSe05OTp"
       },
@@ -851,22 +867,6 @@
       "duration_ms": 204733,
       "name": "Superhero",
       "url": "https://open.spotify.com/track/5w24xZUicD68LjnZvtougC"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
-        "name": "Colours",
-        "url": "https://open.spotify.com/album/5dmEmXqf6kIJPhTcmhItRd"
-      },
-      "artists": [
-        {
-          "name": "Masterboy",
-          "url": "https://open.spotify.com/artist/76JYFj8E2jcib0XIrnWR6E"
-        }
-      ],
-      "duration_ms": 269360,
-      "name": "Show me colours",
-      "url": "https://open.spotify.com/track/6xRRr4W5VQiQZOVhXzqtIr"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -887,18 +887,18 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Captain Jack",
-        "url": "https://open.spotify.com/album/0hpZzIHtMqYBt6RDYnLLww"
+        "name": "Colours",
+        "url": "https://open.spotify.com/album/5dmEmXqf6kIJPhTcmhItRd"
       },
       "artists": [
         {
-          "name": "Captain Jack",
-          "url": "https://open.spotify.com/artist/1b81zU0IfjHE8krv2IZ0Hf"
+          "name": "Masterboy",
+          "url": "https://open.spotify.com/artist/76JYFj8E2jcib0XIrnWR6E"
         }
       ],
-      "duration_ms": 248533,
-      "name": "Captain Jack - Short Mix",
-      "url": "https://open.spotify.com/track/09uma8kvpf699ailOSlzds"
+      "duration_ms": 269360,
+      "name": "Show me colours",
+      "url": "https://open.spotify.com/track/6xRRr4W5VQiQZOVhXzqtIr"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
+        "name": "Manic Panic",
+        "url": "https://open.spotify.com/album/4q9MDr1taMGMoRniqF6ZCA"
+      },
+      "artists": [
+        {
+          "name": "Leila K",
+          "url": "https://open.spotify.com/artist/61Da4fqVMgPoo9mYY0R3k6"
+        }
+      ],
+      "duration_ms": 216440,
+      "name": "Electric",
+      "url": "https://open.spotify.com/track/1qIhCupn4tcJWCQWoomnv7"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
         "name": "The Mission",
         "url": "https://open.spotify.com/album/6Szz8TwnGxRpFwu1s4v5OB"
       },
@@ -1103,18 +1119,34 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Manic Panic",
-        "url": "https://open.spotify.com/album/4q9MDr1taMGMoRniqF6ZCA"
+        "name": "90s Charthits",
+        "url": "https://open.spotify.com/album/070WMuqRUg4LdGqpzQzp1Q"
       },
       "artists": [
         {
-          "name": "Leila K",
-          "url": "https://open.spotify.com/artist/61Da4fqVMgPoo9mYY0R3k6"
+          "name": "Mark 'Oh",
+          "url": "https://open.spotify.com/artist/4PTTDM08OI9jnPTOZ7QRn1"
         }
       ],
-      "duration_ms": 216440,
-      "name": "Electric",
-      "url": "https://open.spotify.com/track/1qIhCupn4tcJWCQWoomnv7"
+      "duration_ms": 219080,
+      "name": "Tears Don't Lie - Long Version",
+      "url": "https://open.spotify.com/track/77DBnoXYTP9HNMunNaUqch"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Das Boot",
+        "url": "https://open.spotify.com/album/5geE4R8hMSYwkmJiUAAgCW"
+      },
+      "artists": [
+        {
+          "name": "U96",
+          "url": "https://open.spotify.com/artist/0RhnKJThw36HFitqY6dYgd"
+        }
+      ],
+      "duration_ms": 314000,
+      "name": "Das Boot",
+      "url": "https://open.spotify.com/track/0yMIs70Fr4pd8f4KV6jmHC"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -1135,22 +1167,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "90s Charthits",
-        "url": "https://open.spotify.com/album/070WMuqRUg4LdGqpzQzp1Q"
-      },
-      "artists": [
-        {
-          "name": "Mark 'Oh",
-          "url": "https://open.spotify.com/artist/4PTTDM08OI9jnPTOZ7QRn1"
-        }
-      ],
-      "duration_ms": 219080,
-      "name": "Tears Don't Lie - Long Version",
-      "url": "https://open.spotify.com/track/77DBnoXYTP9HNMunNaUqch"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "LP",
         "url": "https://open.spotify.com/album/7DItYlCOQS3UKW6scIHoDA"
       },
@@ -1163,22 +1179,6 @@
       "duration_ms": 208040,
       "name": "In My Mind",
       "url": "https://open.spotify.com/track/7FhMo3HBdR6CC5PMBVQoN3"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
-        "name": "Das Boot",
-        "url": "https://open.spotify.com/album/5geE4R8hMSYwkmJiUAAgCW"
-      },
-      "artists": [
-        {
-          "name": "U96",
-          "url": "https://open.spotify.com/artist/0RhnKJThw36HFitqY6dYgd"
-        }
-      ],
-      "duration_ms": 314000,
-      "name": "Das Boot",
-      "url": "https://open.spotify.com/track/0yMIs70Fr4pd8f4KV6jmHC"
     }
   ],
   "unique_name": "90s Dance Party",

@@ -41,6 +41,24 @@
     },
     {
       "album": {
+        "name": "50 Words for Snow (2018 Remaster)",
+        "url": "https://open.spotify.com/album/6c9t945C47iVugLeWj0bmJ"
+      },
+      "artists": [
+        {
+          "name": "Kate Bush",
+          "url": "https://open.spotify.com/artist/1aSxMhuvixZ8h9dK9jIDwL"
+        }
+      ],
+      "date_added": "2027-01-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 408373,
+      "name": "Among Angels - 2018 Remaster",
+      "url": "https://open.spotify.com/track/5ZH9Uj3YimcQNSR8biOB4E"
+    },
+    {
+      "album": {
         "name": "Aerial (2018 Remaster)",
         "url": "https://open.spotify.com/album/6EK8l8rFuMpAn27TNOCwsH"
       },
@@ -376,7 +394,7 @@
       ],
       "date_added": "2025-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2027-01-02",
       "duration_ms": 668120,
       "name": "Lake Tahoe",
       "url": "https://open.spotify.com/track/3lwgg0pIvYtG7nS6GV726C"

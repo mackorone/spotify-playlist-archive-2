@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSPX59wKzEbg.md) - [plain]
 
 > A festive mix of Christmas carols and classical crossover favorites, perfect for spending time with family this holiday season\. Cover: The Bocellis
 
-[Spotify](https://open.spotify.com/user/spotify) - 50,306 likes - 55 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 50,334 likes - 55 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSPX59wKzEbg.md) - [plain]
 | 54 | [O Holy Night](https://open.spotify.com/track/7vUNAnwqyXltVW22aPOxPo) | [Aled Jones](https://open.spotify.com/artist/1GeaYVIXCzBwEbjAvv0NYn), [Libera Boys Choir](https://open.spotify.com/artist/01GaB2c6sxYztDuahM22Oq) | [One Voice At Christmas](https://open.spotify.com/album/3iUdj01da7x8CWOtgT1FIU) | 3:46 |
 | 55 | [XMAS \- Choir Version](https://open.spotify.com/track/5r30qcANGA9tNRmshBfFuW) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [XMAS \(Choir Version\)](https://open.spotify.com/album/5GJbRBiu3kJjrTdd8oYnrq) | 3:16 |
 
-Snapshot ID: `AAAAABOuVTy7YVwI8GCRDt+HVn3uZpAc`
+Snapshot ID: `AAAAAG7pWbE5vSRooSmG8FnDkVVGaSXW`

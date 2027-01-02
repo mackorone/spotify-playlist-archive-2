@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,101 likes - 287 songs - 18 hr 17 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,101 likes - 291 songs - 18 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -295,5 +295,9 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 285 | [One Of Those Days](https://open.spotify.com/track/6ZbLcxy486dQgu0jIm3nye) | [Mainstreet](https://open.spotify.com/artist/2ieJa56Y6rxabwudx9GqlJ) | [One Of Those Days](https://open.spotify.com/album/0UCiaP620oJhVvVzeikehi) | 4:15 |
 | 286 | [Nevika](https://open.spotify.com/track/6jboGYcEUPAaGMFwxOnNFR) | [Edoardo Tincani](https://open.spotify.com/artist/76cMAkIwyKyBUx8GbW3qXF), [Lookin4](https://open.spotify.com/artist/7y3kmt9FzXFDBh8hfC0wOv) | [Nevika](https://open.spotify.com/album/4fc4OAgArphJ4G4mDP6M6V) | 2:57 |
 | 287 | [Messages From Spirit \(When We Fall When They Weep\)](https://open.spotify.com/track/2IPyDWbk0Y10Pwu6l6zfQ8) | [GNFINITY ART](https://open.spotify.com/artist/02OizNqP8GUjrQpBqfuYcO) | [INDIE DREAMS](https://open.spotify.com/album/48vsMWD9CrpxCm7y9BlJ5z) | 4:18 |
+| 288 | [Pipeline](https://open.spotify.com/track/0yDTF3z1aLIOXrJ4p7J5CW) | [Uolevi](https://open.spotify.com/artist/45VsA9bFMSyj2vQzFSDmzt) | [Mandatory, Vol\. 1](https://open.spotify.com/album/4x7O8WL0xbzV5GowQjtFqF) | 2:34 |
+| 289 | [ghostlight \- acoustic version](https://open.spotify.com/track/0T84uq8B8MErYjJemihA5p) | [Neonblaze](https://open.spotify.com/artist/70iNFfcV3UwEAU0u1YFbgR) | [ghostlight](https://open.spotify.com/album/6j5m11U6pR3Vaa6G9LJPn5) | 3:58 |
+| 290 | [Can't Be Apart](https://open.spotify.com/track/1Xi8NENTpeLV3xnRR2MkM4) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:20 |
+| 291 | [Everything You Got](https://open.spotify.com/track/4wvlnhCnz2V3AOr1S9PXoZ) | [The Thundercracks](https://open.spotify.com/artist/7ASdBF3BAerPO7pd4KEs1I) | [The Light In The Dark](https://open.spotify.com/album/5xOtGuhOg63hpzlmGNDnBp) | 3:17 |
 
-Snapshot ID: `AAAOQCQU5D0snYBNIQA+cm4EOwsz0o1s`
+Snapshot ID: `AAAORK5+n2J1CKX3fvJkRiq+xsGNZ5iR`

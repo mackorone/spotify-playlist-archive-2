@@ -4,7 +4,7 @@
 
 > Let the weights go up and the blessings come down!  Get your beast mode on!
 
-1,070 songs - 2 day 2 hr 18 min
+1,071 songs - 2 day 2 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -125,6 +125,7 @@
 | [Bom Tempo \(Good Time\)](https://open.spotify.com/track/2N32YQOuBOocvuvQdtKK2k) | [Adriel Cruz](https://open.spotify.com/artist/1aBDTgXnbKTDCUubYLbtoa), [Pregador Luo](https://open.spotify.com/artist/1dpUJl5huB5mtceAbK2E2r) | [Bom Tempo \(Good Time\)](https://open.spotify.com/album/7KOXaCUcUOCtl7RBUjaHt2) | 2:19 | 2022-02-04 | 2022-09-03 |
 | [BOOM!](https://open.spotify.com/track/7aip3a5tzvuRuS0MhdCOoF) | [Errol Allen](https://open.spotify.com/artist/0vPHZqFce2oHEMQfTL6Ohc) | [BOOM!](https://open.spotify.com/album/4t7qgQ1Q84zF9VILKYp017) | 2:18 | 2025-12-12 |  |
 | [Boost It Up](https://open.spotify.com/track/1M4xXF3ysXJhy0oOXYn60J) | [Miles Minnick](https://open.spotify.com/artist/1VEtrxO5KlDXfYGKBI6Ldr), [EGR](https://open.spotify.com/artist/4EJIkbig1thbV3C3B68c56) | [Boost It Up](https://open.spotify.com/album/4WnfeGJ9QVzmyrUa9v38Uc) | 2:37 | 2024-03-20 | 2024-06-08 |
+| [Born Again](https://open.spotify.com/track/7Mk6RlUipoMgfSdg5qnNgt) | [JustCordell](https://open.spotify.com/artist/4kyOIXivEHCVnJOfSo6lYn) | [Born Again](https://open.spotify.com/album/0WBVCqAGcC7yd9HhiiTz5p) | 2:19 | 2026-12-04 |  |
 | [BOSS](https://open.spotify.com/track/2YYMl0fsIdd0945tqeoruQ) | [NXTMIKE](https://open.spotify.com/artist/2yMOYu5UEVMeoZmBczRR5g), [Kip Wolfe](https://open.spotify.com/artist/2HIuIgSR9YhmXZCfv0SVhS), [TRAPSHIP COLLECTIVE](https://open.spotify.com/artist/7CsdYLl6ItJb7WK7Kak1Sz) | [BOSS](https://open.spotify.com/album/1VFRXgn1jNhvh76mJAA0aR) | 2:10 | 2022-02-04 | 2024-01-13 |
 | [BOTS \(freestyle\)](https://open.spotify.com/track/73csrPe5BOciEL8EQX6C0p) | [Tylynn](https://open.spotify.com/artist/3WYqnlpg5qWHujbvTFqUMg), [Lite Pole](https://open.spotify.com/artist/4VcphREP0VLTCdji1JEUHl) | [BOTS \(freestyle\)](https://open.spotify.com/album/7yv9goNuPJecL9U7LD5lhe) | 1:48 | 2022-03-23 | 2022-04-30 |
 | [bounce back.](https://open.spotify.com/track/4tNgJIUHrkkHt6iFESuJRi) | [Wes Harris](https://open.spotify.com/artist/2X0bW6IUNbMDrTFoSX05W2), [Sarah Nathalié](https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni) | [bounce back.](https://open.spotify.com/album/748L8OCoABosEZF41AzgtM) | 3:07 | 2022-07-17 | 2024-01-13 |
@@ -401,7 +402,7 @@
 | [Handle Business](https://open.spotify.com/track/25LfdW5FWP4VhQ6gfHbxH3) | [Errol Allen](https://open.spotify.com/artist/0vPHZqFce2oHEMQfTL6Ohc) | [Handle Business](https://open.spotify.com/album/0mlAXLropSds6j0dEgxfsV) | 2:28 | 2025-05-09 | 2025-11-05 |
 | [HANDS ON](https://open.spotify.com/track/2qX0JaY02CFB1av2QAzCoC) | [Issac Mansfield](https://open.spotify.com/artist/1QgXbOPk6XpELZrJOzz33w) | [From a Boy To a Man, Vol\. 5](https://open.spotify.com/album/1kCbGeGQT89KXNxaVecfuz) | 2:47 | 2026-07-03 | 2026-08-10 |
 | [Hands on Me](https://open.spotify.com/track/4fJPzIrLQPeHl9ONB4bPCD) | [Mike Teezy](https://open.spotify.com/artist/6tO2zQcTIRfR2Xdsm9XnL7), [Jekalyn Carr](https://open.spotify.com/artist/5ynRYAGjyPDE8unsFqi6MH) | [Hands on Me](https://open.spotify.com/album/0biyWpaRqrmazzLwt0pqts) | 2:16 | 2024-03-20 | 2025-02-08 |
-| [Havin'](https://open.spotify.com/track/1PwIBzaWVTzourrHRw6FTm) | [1K Phew](https://open.spotify.com/artist/6CQGrt3AJ2gx5oMSR0mwbl) | [Havin'](https://open.spotify.com/album/0VaOrpBKz0ObZaI74wuV2n) | 2:49 | 2026-05-01 |  |
+| [Havin'](https://open.spotify.com/track/1PwIBzaWVTzourrHRw6FTm) | [1K Phew](https://open.spotify.com/artist/6CQGrt3AJ2gx5oMSR0mwbl) | [Havin'](https://open.spotify.com/album/0VaOrpBKz0ObZaI74wuV2n) | 2:49 | 2026-05-01 | 2027-01-02 |
 | [HE BACK!](https://open.spotify.com/track/3Rbab48znK9UXKteEzmyeu) | [808 BEEZY](https://open.spotify.com/artist/3CltJZLndpJKtpUyRVBB1k) | [HE BACK!](https://open.spotify.com/album/6YONIZy4O4CSen2cbqhfn4) | 1:55 | 2024-03-20 | 2024-06-08 |
 | [He Coming Back](https://open.spotify.com/track/5TroTsO6UZ3nNVAnrPNsld) | [Anike](https://open.spotify.com/artist/0GdzQJqgRL5SHp7kXOKba0) | [He Coming Back](https://open.spotify.com/album/1Z8tV0zKdHZPBhVh7DJDsm) | 2:09 | 2026-11-06 |  |
 | [He Did It](https://open.spotify.com/track/1ZcHAmuAnQV85tGMlpHqfZ) | [Aklesso](https://open.spotify.com/artist/7r3HxO330lmabOprT2MMFK), [Ty Brasel](https://open.spotify.com/artist/419NjKezGEJOVPtiymCp2p) | [He Did It](https://open.spotify.com/album/4CiIwyMjh4kqP97DqFfbfT) | 2:37 | 2026-05-01 |  |
